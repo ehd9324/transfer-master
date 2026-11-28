@@ -1,0 +1,48 @@
+/* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
+const CACHE = 'transfer-master-v1';
+const ASSETS = ['./', './index.html', './manifest.webmanifest',
+  './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+
+self.addEventListener('install', (e) => {
+  self.skipWaiting();
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).catch(() => {}));
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  if (req.mode === 'navigate') {
+    e.respondWith((async () => {
+      try {
+        const fresh = await fetch(req);
+        const c = await caches.open(CACHE);
+        c.put('./index.html', fresh.clone());
+        return fresh;
+      } catch (err) {
+        const c = await caches.open(CACHE);
+        return (await c.match('./index.html')) || (await c.match('./')) || Response.error();
+      }
+    })());
+    return;
+  }
+  e.respondWith((async () => {
+    const c = await caches.open(CACHE);
+    const hit = await c.match(req);
+    if (hit) return hit;
+    try {
+      const res = await fetch(req);
+      if (res && res.status === 200) c.put(req, res.clone());
+      return res;
+    } catch (err) {
+      return Response.error();
+    }
+  })());
+});

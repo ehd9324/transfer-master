@@ -1,0 +1,37 @@
+{
+ "name": "편입영어 올인원 마스터",
+ "short_name": "편입마스터",
+ "description": "핵심어휘 1,852 · 독해 560 · 문법 10단원 140문항 · 통합 모의고사 · 취침 오디오",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#080c15",
+ "theme_color": "#0a0e15",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
