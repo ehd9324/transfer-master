@@ -636,7 +636,7 @@ function screenResult(){
       ${PARTS.map(([p,nm])=>{
         let c=0,n=0; if(scope==='last'){ c=st.part[p].c; n=st.part[p].n; } else { [1,2,3].forEach(d=>{ c+=cst.cells[p][d].c; n+=cst.cells[p][d].n; }); }
         const pc=n?Math.round(c/n*100):0;
-        return `<div class="partrow"><div class="top">${nm}<span>${n?`${Math.round(c)}/${Math.round(n)} · ${pc}%`:'응답 없음'}</span></div><div class="mini"><i style="width:${pc}%;background:${p==='vocab'?'var(--red)':p==='grammar'?'var(--amber)':p==='logic'?'var(--violet)':'var(--navy)'}"></i></div></div>`;
+        return `<div class="partrow"><div class="top">${nm}<span>${n?(scope==='last'?`${Math.round(c)}/${Math.round(n)} · ${pc}%`:`${pc}%`):'응답 없음'}</span></div><div class="mini"><i style="width:${pc}%;background:${p==='vocab'?'var(--red)':p==='grammar'?'var(--amber)':p==='logic'?'var(--violet)':'var(--navy)'}"></i></div></div>`;
       }).join('')}
     </div>
 
@@ -701,8 +701,8 @@ function screenSchools(){
       <div class="note" style="padding:10px 2px 0">${hasData?`${scope==='cum'?S.attempts.length+'회 누적':'최근 회차'} · 응답 ${cst.answered}문항 · 문항당 ${Math.round(spd)}초`:'아직 진단 기록이 없습니다. 진단을 마치면 대학별 적합도가 계산됩니다.'}</div>
     </div>
     ${hasData?`<div class="sec" style="margin-top:10px"><div class="card" style="padding:14px 16px">
-      <div class="chips">${groups.map(g=>`<button class="badge b-${g}" data-filter="${g}" style="${(view.filter||'전체')===g?'outline:2px solid currentColor':'opacity:.62'}">${g} ${ranked.filter(r=>r.judge===g).length}</button>`).join('')}
-        <button class="badge b-제외" data-filter="전체" style="${(view.filter||'전체')==='전체'?'outline:2px solid #C9C3B6':'opacity:.62'}">전체 ${ranked.length}</button>
+      <div class="chips">${groups.map(g=>`<button class="badge b-${g}" data-filter="${g}" style="font-size:12px;padding:6px 10px;${(view.filter||'전체')===g?'outline:2px solid currentColor;outline-offset:1px':'opacity:.9'}">${g} ${ranked.filter(r=>r.judge===g).length}</button>`).join('')}
+        <button class="badge b-제외" data-filter="전체" style="font-size:12px;padding:6px 10px;${(view.filter||'전체')==='전체'?'outline:2px solid #8E887C;outline-offset:1px':''}">전체 ${ranked.length}</button>
       </div>
       <div class="tiny" style="margin-top:10px">적합도 = 파트 정답률 × 대학 출제 비중 × 난이도 요구치, 문항당 시간 초과 시 최대 12% 감점. 판정은 요구 적합도 대비 ±8점 구간.</div>
     </div></div>`:''}
