@@ -664,7 +664,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     h += '<div class="pron"><button class="spk" id="spk">🔊 발음 듣기 <span style="opacity:.7;font-weight:600">en-US</span></button>' +
       (w.lvl === 1 ? '<span style="font-size:11px;color:var(--dim2)">1순위 빈출</span>' : '') + '</div>';
     h += '<div class="means">';
-    w.m.slice(0, 3).forEach(function (m, i) { h += '<div><span class="n">' + (i + 1) + '</span>' + V.esc(stripNum(m)) + '</div>'; });
+    w.m.slice(0, 3).forEach(function (m, i) { h += '<div><span class="n">' + (i + 1) + '</span> ' + V.esc(stripNum(m)) + '</div>'; });
     h += '</div>';
     if (w.t) h += '<div class="block"><div class="lab">연상 훅 · 장면</div><div class="hook">' + V.esc(w.t) + '</div></div>';
     if (w.e) h += '<div class="block"><div class="lab">어근 · 접사</div><div class="root">' + V.esc(w.e) + '</div></div>';
@@ -687,6 +687,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   function bindImprint() {
     var w = S.words[S.idx];
+    bindMemo(w);
     V.qs('#spk').onclick = function () { V.speak(w.w); };
     V.qs('#exit').onclick = function () { if (confirm('학습을 그만둘까요? 지금까지의 기록은 저장됩니다.')) finish(true); };
     V.qs('#know').onclick = function () { nextImprint(false); };
@@ -755,6 +756,9 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
       h += '<div style="height:8px"></div>';
     }
     h += '</div>';
+    h += '</div>';
+    if (memoOn()) h += memoHTML(q.w);
+    h += '</div>';
     return h;
   }
 
@@ -765,6 +769,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   function bindQuiz() {
     var q = S.item;
+    bindMemo(q.w);
     var exit = V.qs('#exit');
     if (exit) exit.onclick = function () { if (confirm('학습을 그만둘까요? 지금까지의 기록은 저장됩니다.')) finish(true); };
     if (!q) return;
