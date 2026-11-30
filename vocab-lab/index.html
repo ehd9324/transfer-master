@@ -931,6 +931,26 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   function todaySets() { return V.today().sets || 0; }
 
   // expose for the renderer in app_core
+  /* keyboard: Enter/Space advances, 1-4 pick an option, U marks unsure */
+  document.addEventListener('keydown', function (e) {
+    if (!S || S.phase === 'done') return;
+    var tag = (document.activeElement && document.activeElement.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (S.phase === 'imprint') {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); nextImprint(false); }
+      else if (e.key === 'u' || e.key === 'U') { e.preventDefault(); nextImprint(true); }
+      return;
+    }
+    if (S.phase === 'quiz') {
+      if (!S.answered && /^[1-4]$/.test(e.key) && S.item) {
+        var k = parseInt(e.key, 10) - 1;
+        if (S.item.opts[k]) { e.preventDefault(); checkAnswer(S.item.opts[k], false); }
+      } else if (S.answered && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault(); advance();
+      }
+    }
+  });
+
   V.render();
 
   window.VLSTART_LEARN = startLearn;
