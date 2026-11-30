@@ -1,5 +1,7 @@
 /* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
 const CACHE = 'transfer-master-v1';
+// 이 서비스워커가 서빙하는 기준 경로 (예: '/transfer-master/')
+const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
@@ -19,6 +21,9 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  // /diagnosis/ 는 이 앱과 별도로 배포되는 페이지다. 탐색·캐시를 가로채지 않는다.
+  const reqPath = new URL(req.url).pathname;
+  if (reqPath.startsWith(BASE + 'diagnosis/')) return;
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {

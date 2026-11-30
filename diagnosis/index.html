@@ -1,0 +1,1621 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2F4F8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="2027 인서울 편입영어 실력진단 · 약점·풀이속도 리포트 · 대학별 상향/적정/안정 배치">
+<title>편입 실력진단 · 합격예측</title>
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --bg:#F2F4F8; --card:#FFFFFF; --ink:#191F28; --sub:#6B7684; --sub2:#8B95A1;
+  --line:#E5E8EB; --line2:#EFF1F4; --blue:#3182F6; --blue-weak:#E8F1FE;
+  --green:#009E7F; --green-weak:#E5F6F1; --amber:#E08D00; --amber-weak:#FFF4E0;
+  --red:#E0344B; --red-weak:#FDECEE; --violet:#6B5BFF;
+  --radius:20px; --shadow:0 1px 2px rgba(17,24,39,.04),0 6px 18px rgba(17,24,39,.045);
+  --serif:"Georgia","Times New Roman","Nanum Myeongjo","Noto Serif KR","Noto Serif CJK KR",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans); background:var(--bg); color:var(--ink);
+  font-size:16px; line-height:1.5; letter-spacing:-.01em;
+  -webkit-text-size-adjust:100%; overscroll-behavior-y:none;
+}
+button{font-family:inherit;border:0;background:none;cursor:pointer;color:inherit}
+input,select{font-family:inherit;font-size:16px;color:inherit}
+a{color:var(--blue);text-decoration:none}
+.shell{max-width:760px;margin:0 auto;min-height:100vh;min-height:100dvh;background:var(--bg);position:relative;padding-bottom:92px}
+.shell.notabs{padding-bottom:24px}
+.wrap{padding:0 16px}
+.screen{animation:fade .22s ease}
+@keyframes fade{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- header ---------- */
+.topbar{position:sticky;top:0;z-index:30;padding-top:env(safe-area-inset-top);background:rgba(242,244,248,.92);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+.topbar.solid{background:rgba(255,255,255,.94);border-bottom-color:var(--line)}
+.topbar-in{max-width:760px;margin:0 auto;height:56px;display:flex;align-items:center;gap:8px;padding:0 12px 0 6px}
+.tb-title{font-size:17px;font-weight:700;letter-spacing:-.02em;flex:1;text-align:center;padding-right:38px}
+.tb-title.left{text-align:left;padding-right:0}
+.iconbtn{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.iconbtn:active{background:#E9ECF1}
+.iconbtn svg{width:22px;height:22px}
+
+/* ---------- home ---------- */
+.hero{padding:20px 16px 6px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--blue);letter-spacing:0}
+.hero h1{font-size:29px;line-height:1.28;margin:8px 0 8px;letter-spacing:-.035em;font-weight:800}
+.hero p{color:var(--sub);font-size:15px;margin:0 0 4px}
+.hero .who{color:var(--sub);font-size:13.5px;margin-top:10px}
+.hero .who b{color:var(--ink);font-weight:600}
+.dday{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 11px;font-size:12.5px;color:var(--sub);margin-top:12px;box-shadow:var(--shadow)}
+.dday b{color:var(--red);font-weight:700}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.card + .card{margin-top:12px}
+.card.tight{padding:16px}
+.section-h{display:flex;align-items:baseline;justify-content:space-between;margin:26px 16px 10px}
+.section-h h2{font-size:19px;font-weight:800;margin:0;letter-spacing:-.03em}
+.section-h .link{font-size:13.5px;font-weight:600;color:var(--sub)}
+
+.modecard{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;border:1.5px solid transparent;transition:transform .12s,border-color .12s}
+.modecard:active{transform:scale(.985);border-color:#D7E3F8}
+.modecard + .modecard{margin-top:10px}
+.modecard .mi{width:48px;height:48px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:22px;flex:0 0 48px}
+.modecard .mi svg{width:24px;height:24px}
+.modecard .mt{flex:1;min-width:0}
+.modecard .mt b{display:block;font-size:17px;font-weight:700;letter-spacing:-.02em;margin-bottom:3px}
+.modecard .mt span{display:block;font-size:13.5px;color:var(--sub)}
+.modecard .arrow{color:#C6CDD6;font-size:20px;flex:0 0 auto}
+.modecard .tagline{display:flex;gap:6px;margin-top:7px;flex-wrap:wrap}
+
+.lastscore{display:flex;align-items:center;gap:16px}
+.lastscore .big{font-size:42px;font-weight:800;letter-spacing:-.045em;line-height:1}
+.lastscore .big small{font-size:17px;font-weight:600;color:var(--sub);letter-spacing:0}
+.lastscore .meta{flex:1;font-size:13px;color:var(--sub);line-height:1.6}
+.spark{display:flex;align-items:flex-end;gap:3px;height:34px}
+.spark i{display:block;width:6px;border-radius:3px;background:#CFE0FB}
+
+.quicklinks{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px}
+.ql{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px 13px;box-shadow:var(--shadow);font-size:14px;font-weight:600;color:var(--ink)}
+.ql span.d{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;flex:0 0 30px}
+
+/* ---------- test ---------- */
+.testbar{position:sticky;top:0;z-index:40;padding-top:env(safe-area-inset-top);background:rgba(255,255,255,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.testbar-in{max-width:760px;margin:0 auto;padding:10px 16px 9px}
+.tb-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tb-left{font-size:13px;font-weight:700;color:var(--sub);flex:1}
+.testbar .tclose{width:34px;height:34px;margin-right:2px;color:var(--ink)}
+.testbar .tclose svg{width:19px;height:19px}
+.tb-left b{color:var(--ink);font-size:15px}
+.tb-time{font-variant-numeric:tabular-nums;font-size:16px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.tb-time.warn{color:var(--red)}
+.progress{height:4px;background:var(--line2);border-radius:4px;margin-top:9px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--blue);border-radius:4px;transition:width .25s}
+.qmeta{display:flex;align-items:center;gap:8px;justify-content:space-between;padding:14px 16px 0}
+.areachip{font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--blue-weak);color:var(--blue)}
+.areachip.grammar{background:#EEEBFE;color:#5B4BE0}
+.areachip.logic{background:var(--amber-weak);color:var(--amber)}
+.areachip.reading{background:var(--green-weak);color:var(--green)}
+.itemtimer{font-size:12.5px;color:var(--sub);font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:5px}
+.itemtimer b{color:var(--ink);font-weight:700}
+.qcard{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);margin:10px 16px 0;padding:20px 18px 22px}
+.passage-box{margin:-4px -4px 16px;border:1px solid var(--line);border-radius:14px;background:#FCFCFD;overflow:hidden}
+.passage-box summary{list-style:none;cursor:pointer;padding:11px 13px;font-size:12.5px;font-weight:700;color:var(--sub);display:flex;align-items:center;justify-content:space-between;background:#F7F8FA}
+.passage-box summary::-webkit-details-marker{display:none}
+.passage-box summary span.c{font-weight:600;color:var(--sub2)}
+.passage-box .psg{padding:14px 14px 20px;max-height:54vh;overflow:auto;-webkit-overflow-scrolling:touch}
+.passage-box:after{content:'';position:absolute;left:1px;right:1px;bottom:1px;height:30px;border-radius:0 0 13px 13px;background:linear-gradient(rgba(252,252,253,0),rgba(252,252,253,.96));pointer-events:none}
+.passage-box .psg p{margin:0 0 12px}
+.passage-box .psg p:last-child{margin-bottom:0}
+.serif{font-family:var(--serif);letter-spacing:0}
+.psg{font-size:16.5px;line-height:1.92;color:#1B2430}
+.instr{font-size:14px;font-weight:700;color:var(--sub);margin:0 0 12px;letter-spacing:0}
+.qbody{font-family:var(--serif);font-size:19px;line-height:1.85;color:#111;margin:0 0 18px;letter-spacing:.002em;word-break:normal;overflow-wrap:break-word}
+.qbody u,.psg u{text-decoration:none;border-bottom:2px solid #191F28;padding-bottom:1px}
+.qbody .mk{font-family:var(--sans);font-weight:800;font-size:15px;color:var(--blue);margin-right:1px}
+.qbody .blank{display:inline-block;min-width:96px;border-bottom:2px solid #191F28;transform:translateY(-3px)}
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:13px 14px;font-size:16px;line-height:1.55;transition:border-color .12s,background .12s}
+.opt:active{background:#F7F9FC}
+.opt .num{flex:0 0 24px;height:24px;border-radius:50%;border:1.5px solid #D5DAE0;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;color:var(--sub);margin-top:1px;font-family:var(--sans)}
+.opt .ot{flex:1;font-family:var(--serif);font-size:17px;line-height:1.6;letter-spacing:0}
+.opt.sel{border-color:var(--blue);background:#F4F8FF}
+.opt.sel .num{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt.sel .ot{color:#0D3F8F;font-weight:600}
+.testfoot{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.testfoot-in{max-width:760px;margin:0 auto;display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:52px;border-radius:14px;background:var(--blue);color:#fff;font-size:16.5px;font-weight:700;letter-spacing:-.01em;padding:0 20px;transition:transform .1s,opacity .15s}
+.btn:active{transform:scale(.985);opacity:.92}
+.btn.block{width:100%}
+.btn.ghost{background:#EDF1F6;color:var(--ink)}
+.btn.line{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.btn.danger{background:var(--red-weak);color:var(--red)}
+.btn.sm{height:42px;font-size:14.5px;border-radius:12px;padding:0 14px}
+.btn:disabled{opacity:.42}
+.btn .k{font-size:13px;font-weight:600;opacity:.85}
+.qnav{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:10px 16px 4px;scrollbar-width:none}
+.qnav::-webkit-scrollbar{display:none}
+.qnav button{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:#fff;border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--sub)}
+.qnav button.done{background:var(--blue-weak);border-color:#CFE0FB;color:var(--blue)}
+.qnav button.cur{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* ---------- result ---------- */
+.scorehero{margin:14px 16px 0;background:linear-gradient(160deg,#FFFFFF 0%,#F7FAFF 100%);border-radius:24px;box-shadow:var(--shadow);padding:24px 20px;border:1px solid #EDF2F9}
+.scorehero .lab{font-size:13px;font-weight:700;color:var(--sub)}
+.scorehero .val{display:flex;align-items:flex-end;gap:6px;margin:6px 0 2px}
+.scorehero .val b{font-size:56px;line-height:.95;font-weight:800;letter-spacing:-.05em}
+.scorehero .val span{font-size:18px;font-weight:700;color:var(--sub);padding-bottom:6px}
+.scorehero .sub{font-size:13.5px;color:var(--sub)}
+.scorehero .sub b{color:var(--ink)}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:16px}
+.classbox{border-radius:14px;padding:12px 13px;background:#fff;border:1px solid var(--line)}
+.classbox b{display:block;font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.classbox span{font-size:12.5px;font-weight:600;color:var(--sub);display:block;margin-top:2px}
+.classbox.fr{background:var(--green-weak);border-color:#CDEDE4}
+.classbox.fw{background:var(--amber-weak);border-color:#F8E3BB}
+.classbox.tr{background:#EDF3FE;border-color:#D8E5FB}
+.classbox.tw{background:var(--red-weak);border-color:#F8D6DB}
+.classbox.fr b{color:var(--green)}.classbox.fw b{color:var(--amber)}.classbox.tr b{color:var(--blue)}.classbox.tw b{color:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:12px;font-size:12px;color:var(--sub)}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+
+.areacard{padding:16px 16px 14px}
+.areacard .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.areacard .hd b{font-size:16px;font-weight:700}
+.areacard .hd .acc{font-size:24px;font-weight:800;letter-spacing:-.03em}
+.areacard .hd .acc small{font-size:13px;color:var(--sub);font-weight:600;letter-spacing:0}
+.meter{height:9px;border-radius:6px;background:var(--line2);position:relative;overflow:visible;margin:10px 0 6px}
+.meter i{display:block;height:100%;border-radius:6px;background:var(--blue)}
+.meter .tick{position:absolute;top:-4px;width:2px;height:17px;background:#B9C2CC;border-radius:2px}
+.meter.amber i{background:var(--amber)}
+.areacard .nums{display:flex;justify-content:space-between;font-size:12.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.areacard .nums b{color:var(--ink);font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;background:#F2F4F8;color:var(--sub)}
+.pill.g{background:var(--green-weak);color:var(--green)}
+.pill.a{background:var(--amber-weak);color:var(--amber)}
+.pill.r{background:var(--red-weak);color:var(--red)}
+.pill.b{background:var(--blue-weak);color:var(--blue)}
+
+.rxcard{position:relative;overflow:hidden}
+.rxcard .rank{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.rxcard .rank .n{width:26px;height:26px;border-radius:9px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.rxcard .rank b{font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+.rxcard .gap{font-family:var(--serif);font-size:15px;line-height:1.75;color:#2B3542;margin:4px 0 10px}
+.rxcard .do{font-size:14px;line-height:1.75;color:var(--ink);background:#F7F9FC;border-radius:12px;padding:12px 13px}
+.rxcard .do b{color:var(--blue)}
+.rxcard .links{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+.chip-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;padding:7px 11px;border-radius:10px;background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.chip-link:active{background:#F2F4F8}
+
+.review{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.review details{border-bottom:1px solid var(--line2)}
+.review details:last-child{border-bottom:0}
+.review summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 13px;cursor:pointer}
+.review summary::-webkit-details-marker{display:none}
+.review .rn{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:800;flex:0 0 30px;background:#F2F4F8;color:var(--sub)}
+.review .rn.ok{background:var(--green-weak);color:var(--green)}
+.review .rn.no{background:var(--red-weak);color:var(--red)}
+.review .rt{flex:1;min-width:0;font-size:13.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.review .rtt{font-size:11.5px;color:var(--sub);font-variant-numeric:tabular-nums;flex:0 0 auto}
+.review .ex{padding:0 14px 16px;font-size:14px;line-height:1.75;color:#333D4B;background:#FBFCFD}
+.review .ex .k{font-weight:700;color:var(--ink);margin:10px 0 4px;font-size:12.5px;letter-spacing:0}
+.review .ex p{margin:0 0 6px}
+.review .ex .en{font-family:var(--serif);font-size:14.5px}
+
+/* ---------- placement ---------- */
+.controls{margin:12px 16px 0}
+.ctrl-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line2)}
+.ctrl-row:last-child{border-bottom:0}
+.ctrl-row .lb{font-size:14px;font-weight:600;color:var(--sub)}
+.seg{display:flex;background:#EDF1F6;border-radius:12px;padding:3px}
+.seg button{padding:8px 14px;border-radius:9px;font-size:13.5px;font-weight:700;color:var(--sub)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.numin{display:flex;align-items:center;gap:6px}
+.numin input{width:74px;height:40px;border:1.5px solid var(--line);border-radius:11px;text-align:right;padding:0 10px;font-weight:700;font-variant-numeric:tabular-nums;background:#fff}
+.numin span{font-size:13px;color:var(--sub)}
+.slider-wrap{margin:6px 16px 0}
+.slider-top{display:flex;align-items:baseline;justify-content:space-between;padding:0 2px 6px}
+.slider-top .t{font-size:13.5px;font-weight:700;color:var(--sub)}
+.slider-top .v{font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--blue)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:34px;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:6px;background:linear-gradient(90deg,#BFD7FB,#3182F6)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:1.5px solid #D5DAE0;box-shadow:0 2px 6px rgba(0,0,0,.16);margin-top:-10px}
+input[type=range]::-moz-range-track{height:8px;border-radius:6px;background:#BFD7FB}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:1.5px solid #D5DAE0}
+.ticks{display:flex;justify-content:space-between;font-size:11.5px;color:var(--sub2);padding:0 4px;margin-top:-4px}
+.summary{display:flex;gap:6px;margin:12px 0 0;flex-wrap:wrap}
+.summary .s{flex:1 1 0;min-width:70px;background:#fff;border-radius:13px;padding:10px 8px;text-align:center;box-shadow:var(--shadow)}
+.summary .s b{display:block;font-size:19px;font-weight:800;letter-spacing:-.03em}
+.summary .s span{font-size:11.5px;font-weight:600;color:var(--sub)}
+.summary .s.g b{color:var(--green)}.summary .s.b b{color:var(--blue)}.summary .s.a b{color:var(--amber)}.summary .s.r b{color:var(--red)}
+
+.ugroup{margin:18px 16px 0}
+.ugroup .gh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.ugroup .gh b{font-size:15px;font-weight:800}
+.ugroup .gh span{font-size:12px;color:var(--sub);font-weight:600}
+.uni{background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:15px 15px 13px;border:1.5px solid transparent;transition:border-color .3s,box-shadow .3s}
+.uni + .uni{margin-top:8px}
+.uni.changed{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,158,127,.1),var(--shadow)}
+.uni .uhead{display:flex;align-items:flex-start;gap:10px}
+.uni .uname{flex:1;min-width:0}
+.uni .uname b{font-size:16.5px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.uni .uname .meta{font-size:12.5px;color:var(--sub);margin-top:3px}
+.badge{font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:6px;letter-spacing:0}
+.badge.c27{background:#E7F7F2;color:#00876C}
+.badge.c26{background:#F1F3F6;color:#7A8594}
+.badge.est{background:#FFF3E0;color:#B27300}
+.badge.toeic{background:#FDECEE;color:#C02A40}
+.rating{font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;flex:0 0 auto}
+.rating.안정{background:var(--green-weak);color:var(--green)}
+.rating.적정{background:var(--blue-weak);color:var(--blue)}
+.rating.소신{background:var(--amber-weak);color:var(--amber)}
+.rating.상향{background:var(--red-weak);color:var(--red)}
+.gauge{margin:26px 0 8px;position:relative;height:26px}
+.gauge .track{position:absolute;left:0;right:0;top:9px;height:8px;border-radius:5px;background:#EDF1F6}
+.gauge .band{position:absolute;top:8px;height:10px;border-radius:5px;background:linear-gradient(90deg,#F9C3CB 0%,#F3D7A8 45%,#A8DFCF 100%);box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.gauge .mark{position:absolute;top:0;width:3px;height:26px;border-radius:3px;background:var(--ink);transform:translateX(-1.5px)}
+.gauge .mark span{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:800;white-space:nowrap;background:var(--ink);color:#fff;padding:2px 6px;border-radius:5px}
+.gauge .scl{position:absolute;bottom:-2px;font-size:10px;color:var(--sub2)}
+.uni .facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.fact{font-size:11.5px;color:var(--sub);background:#F5F7FA;border-radius:7px;padding:5px 8px}
+.fact b{color:var(--ink);font-weight:700}
+.uni details{margin-top:10px}
+.uni details summary{list-style:none;font-size:12.5px;font-weight:700;color:var(--sub);display:flex;align-items:center;gap:4px;cursor:pointer}
+.uni details summary::-webkit-details-marker{display:none}
+.uni details summary svg{width:14px;height:14px;opacity:.55;margin-left:2px}
+.uni .detail{font-size:13px;line-height:1.75;color:#4A5563;margin-top:8px;background:#FBFCFD;border:1px solid var(--line2);border-radius:12px;padding:12px}
+.uni .detail .row{display:flex;gap:8px;margin-bottom:6px}
+.uni .detail .row .k{flex:0 0 72px;color:var(--sub);font-weight:600}
+.uni .detail .row .v{flex:1}
+.uni .detail .row:last-child{margin-bottom:0}
+
+.notice{margin:16px 16px 0;font-size:12.5px;line-height:1.7;color:var(--sub);background:#fff;border-radius:14px;padding:13px 14px;border:1px dashed #DCE2EA}
+.notice b{color:var(--ink)}
+
+/* ---------- records ---------- */
+.rec{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line2);width:100%;text-align:left}
+.rec:last-child{border-bottom:0}
+.rec .d{width:44px;flex:0 0 44px;text-align:center}
+.rec .d b{display:block;font-size:17px;font-weight:800;letter-spacing:-.03em}
+.rec .d span{font-size:10.5px;color:var(--sub)}
+.rec .mid{flex:1;min-width:0}
+.rec .mid b{font-size:14.5px;font-weight:700;display:block}
+.rec .mid span{font-size:12px;color:var(--sub)}
+.rec .sc{font-size:19px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.rec .sc small{font-size:11px;color:var(--sub);font-weight:600}
+.empty{text-align:center;padding:34px 12px;color:var(--sub)}
+.empty .e{font-size:34px;margin-bottom:8px}
+
+/* ---------- manual ---------- */
+.preset{display:flex;gap:7px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+.preset::-webkit-scrollbar{display:none}
+.preset button{flex:0 0 auto;font-size:13px;font-weight:700;padding:9px 13px;border-radius:11px;background:#fff;border:1.5px solid var(--line);color:var(--sub)}
+.preset button.on{border-color:var(--blue);color:var(--blue);background:#F4F8FF}
+.mrow{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line2)}
+.mrow:last-child{border-bottom:0}
+.mrow .ml{flex:1;min-width:0}
+.mrow .ml{flex:1;min-width:52px}
+.mrow .ml b{font-size:14.5px;font-weight:700;display:block}
+.mrow .ml span{font-size:11.5px;color:var(--sub)}
+.mfield{display:flex;flex-direction:column;align-items:center;gap:3px;flex:0 0 auto}
+.mfield > span{font-size:10.5px;font-weight:700;color:var(--sub2);letter-spacing:0}
+.mfield .stepper .v{min-width:34px}
+.stepper{display:flex;align-items:center;gap:2px;background:#F2F4F8;border-radius:11px;padding:3px}
+.stepper button{width:34px;height:34px;border-radius:9px;background:#fff;font-size:18px;font-weight:700;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.stepper button:disabled{opacity:.35}
+.stepper .v{min-width:42px;text-align:center;font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.stepper .v small{font-size:11px;color:var(--sub);font-weight:600}
+
+/* ---------- bottom nav / toast / modal ---------- */
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.bnav-in{max-width:760px;margin:0 auto;display:flex}
+.bnav button{flex:1;height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;font-weight:700;color:#9AA4B1}
+.bnav button svg{width:23px;height:23px}
+.bnav button.on{color:var(--blue)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,10px);z-index:80;background:rgba(25,31,40,.94);color:#fff;font-size:13.5px;font-weight:600;padding:12px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sheet-bg{position:fixed;inset:0;background:rgba(15,20,30,.42);z-index:90;display:none;align-items:flex-end;justify-content:center}
+.sheet-bg.show{display:flex}
+.sheet{background:#fff;width:100%;max-width:760px;border-radius:22px 22px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom));animation:up .25s ease}
+@keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+.sheet h3{margin:0 0 6px;font-size:18px;font-weight:800;letter-spacing:-.03em}
+.sheet p{margin:0 0 16px;font-size:14px;color:var(--sub);line-height:1.65}
+.sheet .acts{display:flex;gap:8px}
+.sheet .acts .btn{flex:1}
+.sketched{display:none}
+
+/* desktop / tablet */
+@media (min-width:700px){
+  .shell{box-shadow:0 0 0 1px rgba(17,24,39,.03);border-radius:0}
+  .hero h1{font-size:34px}
+  .grid4{grid-template-columns:repeat(4,1fr)}
+  .quicklinks{grid-template-columns:repeat(4,1fr)}
+  .qbody{font-size:20px}
+  .psg{font-size:17.5px}
+  .qcard{margin:14px 20px 0;padding:24px}
+  .scorehero{margin:16px 20px 0}
+  .wrap{padding:0 20px}
+  .section-h{margin-left:20px;margin-right:20px}
+  .controls,.slider-wrap,.ugroup,.notice{margin-left:20px;margin-right:20px}
+  .quicklinks{padding:0 20px}
+  .testbar-in{padding:12px 20px 10px}
+}
+@media (min-width:900px){
+  .shell{max-width:820px}
+}
+
+.topbar.plain{position:static;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.psg .insmark,.qbody .insmark{font-family:var(--sans);font-weight:800;font-size:14px;color:var(--blue);padding:0 1px}
+.opt .ot u{text-decoration:none;border-bottom:1.5px solid currentColor}
+
+.review .rtt{display:inline-flex;align-items:center;gap:4px}
+.review .dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+
+.textbtn{display:block;width:100%;text-align:center;padding:13px 8px 4px;font-size:13px;font-weight:600;color:var(--sub)}
+.textbtn:active{color:var(--blue)}
+
+.ctrl-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:8px}
+.cf{display:flex;flex-direction:column;gap:5px;min-width:0}
+.cf span{font-size:11.5px;font-weight:700;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf .box{display:flex;align-items:center;gap:3px;border:1.5px solid var(--line);border-radius:11px;padding:0 9px;height:46px;background:#fff}
+.cf input{border:0;width:100%;min-width:0;text-align:right;font-weight:800;font-size:16.5px;background:transparent;padding:0;font-variant-numeric:tabular-nums}
+.cf input:focus{outline:none}
+.cf .box:focus-within{border-color:var(--blue)}
+.cf em{font-style:normal;font-size:11px;color:var(--sub);flex:0 0 auto}
+
+.passage-box .psg.long{font-size:16px;line-height:1.78}
+@media (min-width:700px){.passage-box .psg.long{font-size:17px;line-height:1.85}}
+
+</style>
+</head>
+<body>
+<div class="shell" id="shell">
+  <div id="topbar"></div>
+  <div id="app"><noscript><div class="wrap" style="padding:24px">이 페이지는 자바스크립트가 필요합니다.</div></noscript></div>
+  <div id="bnav"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sheet-bg" id="sheet"><div class="sheet" id="sheetBody"></div></div>
+<script>
+var BANK = {"meta":{"title":"편입 실력진단 · 합격예측 플랫폼","built":"2026-11-30","sources":"숭실대 2023~2026 · 건국대 2023/2024/2026 · 홍익대 2026 실제 기출 문항에서 선별"},"items":[{"id":"ssu2026-v3","area":"vocab","source":"숭실대 2026학년도 인문 3번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"The CEO sought to __________ the company’s brand image by launching a series of eco-friendly initiatives.","options":["egotize","eject","elegize","enhance"],"answer":4,"key":"친환경 이니셔티브로 브랜드 이미지를 ‘높이다·개선하다’는 문맥이므로 **enhance**입니다.","why":["① egotize(자기중심적으로 만들다): 무관합니다.","② eject(내쫓다): 무관합니다.","③ elegize(애가를 짓다): 무관합니다."],"trap":"e-로 시작하는 생소한 동사 셋은 소거용입니다. 목적어(brand image)와 결합하는 동사는 enhance뿐입니다.","trans":"","target":15},{"id":"ssu2026-v4","area":"vocab","source":"숭실대 2026학년도 인문 4번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"Heavy rainfall and poor drainage systems can __________ the risk of flooding in low-lying urban areas.","options":["accommodate","exacerbate","diminish","obfuscate"],"answer":2,"key":"폭우와 배수 불량이 저지대 도시의 홍수 위험을 ‘악화시킨다’는 문맥이므로 **exacerbate**입니다.","why":["① accommodate(수용하다): risk와 결합하지 않습니다.","③ diminish(줄이다): 위험을 키우는 쪽이므로 반대입니다.","④ obfuscate(혼란스럽게 하다): 무관합니다."],"trap":"risk와 결합하는 동사는 increase·exacerbate·heighten입니다. diminish는 방향이 반대입니다.","trans":"","target":15},{"id":"ssu2026-v5","area":"vocab","source":"숭실대 2026학년도 인문 5번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"The committee failed to __________ the proposed budget due to conflicting interests among its members.","options":["modify","ratify","rectify","typify"],"answer":2,"key":"구성원 간 이해 충돌로 위원회가 예산안을 ‘비준하지 못했다’는 문맥이므로 **ratify**입니다.","why":["① modify(수정하다): ‘실패했다’는 결과와 어긋납니다.","③ rectify(바로잡다): 예산안 승인과 다른 개념입니다.","④ typify(전형이 되다): 무관합니다."],"trap":"failed to ___ the proposed budget — ‘승인·비준’ 계열만 자연스럽습니다.","trans":"","target":15},{"id":"ssu2026-v6","area":"vocab","source":"숭실대 2026학년도 인문 6번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"Despite the economic downturn, the company’s __________ in the face of adversity was praised by investors.","options":["complacency","leniency","passivity","resilience"],"answer":4,"key":"경제 침체에도 불구하고 회사의 ‘회복력’이 투자자들에게 칭찬받았다는 문맥이므로 **resilience**입니다.","why":["① complacency(안주): 칭찬이 될 수 없습니다.","② leniency(관대함): 무관합니다.","③ passivity(수동성): praised와 어긋납니다."],"trap":"in the face of adversity(역경 속에서)가 resilience의 결정적 단서입니다.","trans":"","target":15},{"id":"ssu2026-v7","area":"vocab","source":"숭실대 2026학년도 인문 7번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"The constant noise from the construction site served to [worsen] his already severe headache.","options":["aggravate","allocate","clarify","facilitate"],"answer":1,"key":"건설 소음이 두통을 더 심하게 만들었다는 문맥이므로 worsen = **aggravate(악화시키다)**입니다.","why":["② allocate(배분하다): 무관합니다.","③ clarify(명확히 하다): 무관합니다.","④ facilitate(촉진하다): 두통과 방향이 반대입니다."],"trap":"worsen · aggravate · exacerbate는 한 묶음입니다. 편입 어휘의 단골 동의어군입니다.","trans":"","target":15},{"id":"ssu2026-v8","area":"vocab","source":"숭실대 2026학년도 인문 8번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"The lawyer presented several documents to [substantiate] his client’s claim regarding the ownership of the property.","options":["complicate","fabricate","refute","verify"],"answer":4,"key":"변호사가 소유권 주장을 뒷받침할 서류를 제시했다는 문맥이므로 substantiate = **verify(입증하다)**입니다.","why":["① complicate(복잡하게 하다): 반대입니다.","② fabricate(조작하다): 주장을 뒷받침하는 서류와 반대입니다.","③ refute(반박하다): 자기 의뢰인의 주장을 반박하지 않습니다."],"trap":"substantiate는 ‘근거로 뒷받침하다’. fabricate(조작)와 철자가 비슷해 함정이 됩니다.","trans":"","target":15},{"id":"ssu2026-v9","area":"vocab","source":"숭실대 2026학년도 인문 9번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"Environmental organizations are working tirelessly to [mitigate] the harmful effects of industrial pollution on marine life.","options":["alleviate","ignore","intensify","prolong"],"answer":1,"key":"산업 오염이 해양 생물에 주는 해악을 줄이려 노력한다는 문맥이므로 mitigate = **alleviate(완화하다)**입니다.","why":["② ignore(무시하다): 반대입니다.","③ intensify(강화하다): 반대입니다.","④ prolong(연장하다): 해악을 줄이려는 목적과 반대입니다."],"trap":"mitigate · alleviate · curb · ease가 한 묶음입니다. harmful effects와 결합합니다.","trans":"","target":15},{"id":"ssu2026-v10","area":"vocab","source":"숭실대 2026학년도 인문 10번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"The report contained a lot of [superfluous] information that was not relevant to the main research question.","options":["coherent","essential","insufficient","redundant"],"answer":4,"key":"연구 질문과 관련 없는 정보가 많았다는 문맥이므로 superfluous = **redundant(불필요한·중복된)**입니다.","why":["① coherent(일관된): 반대입니다.","② essential(필수적인): 반대입니다.","③ insufficient(불충분한): 반대입니다."],"trap":"not relevant to the main research question이 ‘불필요’의 단서입니다.","trans":"","target":15},{"id":"ssu2023-v3","area":"vocab","source":"숭실대 2023학년도 인문 3번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"Many people see him as a __________ profiteer whose dealings with government are aimed at maximizing his income and evading responsibility.","options":["adorable","benevolent","rapacious","altruistic"],"answer":3,"key":"정부와의 거래로 이익을 극대화하고 책임을 회피하는 사람을 가리키므로 **rapacious(탐욕스러운)**가 맞습니다.","why":["① adorable(사랑스러운): 부정적 평가와 정반대입니다.","② benevolent(자애로운): 이익 추구·책임 회피와 반대입니다.","④ altruistic(이타적인): 자기 이익을 챙기는 사람과 반대입니다."],"trap":"profiteer(부당이익을 취하는 사람)라는 명사가 부정적 형용사를 요구합니다. 긍정 형용사 셋은 소거용입니다.","trans":"","target":15},{"id":"ssu2023-v4","area":"vocab","source":"숭실대 2023학년도 인문 4번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"The report detailed how the university profited from the sale of 272 enslaved people in 1838, and recommended reparation measures for the university to __________ for its role.","options":["conceal","extol","deceive","atone"],"answer":4,"key":"노예 매매로 얻은 이익에 대해 대학이 ‘속죄하도록’ 권고했다는 문맥이므로 **atone for**가 맞습니다.","why":["① conceal(은폐하다): reparation measures(배상 조치)와 모순됩니다.","② extol(칭송하다): 배상 권고와 정반대입니다.","③ deceive(속이다): 대학의 역할에 대한 권고와 무관합니다."],"trap":"atone for는 ‘~을 속죄하다’로 for와 결합합니다. reparation이 동의어 단서입니다.","trans":"","target":15},{"id":"ssu2023-v5","area":"vocab","source":"숭실대 2023학년도 인문 5번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"Kari and Britt Altizer had to put in long hours at work, she in life-insurance sales and he as a restaurant manager, to support their young family. Their lives were __________, their schedules controlled by their jobs.","options":["frenetic","superstitious","fraudulent","intriguing"],"answer":1,"key":"두 사람이 장시간 일하고 스케줄이 직장에 지배당하는 삶을 설명하므로 **frenetic(정신없이 바쁜)**이 맞습니다.","why":["② superstitious(미신적인): 문맥에 단서가 없습니다.","③ fraudulent(사기성의): 부정행위 언급이 없습니다.","④ intriguing(흥미로운): 지친 삶의 묘사와 어긋납니다."],"trap":"long hours, controlled by their jobs가 frenetic의 단서입니다. 형용사 문제는 뒤에 붙는 부연이 근거입니다.","trans":"","target":15},{"id":"ssu2023-v6","area":"vocab","source":"숭실대 2023학년도 인문 6번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸","body":"Over the past 40 years, while wages have soared for higher-income workers, they have barely __________ for people at the bottom of the income scale. From 1979 to 2019, wages for the lowest-paid decile of workers rose only 3.3%, while wages for the top 5% of workers rose 63.2%.","options":["persisted","diminished","budged","expired"],"answer":3,"key":"최저임금 노동자의 임금이 40년간 3.3%밖에 오르지 않았다는 대비가 핵심입니다. 즉 ‘거의 움직이지 않았다’이므로 **budged(조금 움직이다)**가 맞습니다.","why":["① persisted(지속되었다): 3.3% 대 63.2%의 대비를 살리지 못합니다.","② diminished(줄었다): rose only 3.3%는 상승입니다.","④ expired(만료되었다): 임금에는 쓰지 않는 동사입니다."],"trap":"barely budged = 거의 변하지 않았다. 부정어 barely와 함께 쓰이는 budge를 기억하세요.","trans":"","target":15},{"id":"ssu2023-v7","area":"vocab","source":"숭실대 2023학년도 인문 7번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"Pressed on the problems facing the current system, he suggests such concerns are the gripes of [congenital] pessimists.","options":["inherent","malicious","ardent","conscientious"],"answer":1,"key":"선천적으로 비관적인 사람들의 불평이라는 문맥이므로 congenital = **inherent(타고난)**입니다.","why":["② malicious(악의적인): 비관과 다른 개념입니다.","③ ardent(열렬한): 강도가 아니라 기원을 말하는 단어입니다.","④ conscientious(양심적인): 문맥과 무관합니다."],"trap":"congenital = inherent = innate. ‘선천적’이라는 뜻으로 편입에 반복 출제됩니다.","trans":"","target":15},{"id":"ssu2023-v10","area":"vocab","source":"숭실대 2023학년도 인문 10번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"Engineers and investors had been trying for decades to make electric cars [viable].","options":["feasible","affordable","transportable","durable"],"answer":1,"key":"수십 년간 전기차를 ‘실현 가능하게’ 만들려 했다는 문맥이므로 viable = **feasible(실행 가능한)**입니다.","why":["② affordable(저렴한): 가격 문제로 한정됩니다.","③ transportable(운반 가능한): 문맥과 무관합니다.","④ durable(내구성 있는): 무관합니다."],"trap":"viable은 ‘생존 가능한’보다 ‘실행 가능한·사업성이 있는’ 뜻으로 자주 출제됩니다.","trans":"","target":15},{"id":"kku2026-v1","area":"vocab","source":"건국대 2026학년도 인문 A형 1번","instr":"밑줄 친 어휘와 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"Interior designers may claim that a [solitary] goldfish displayed in a glass bowl makes a striking minimalist fashion statement.","options":["skittish","transparent","isolated","dependent","asinine"],"answer":3,"key":"solitary = 혼자인, 외로운. 유리 어항에 ‘단 한 마리’ 전시된 금붕어라는 서술이므로 isolated(고립된)가 가장 가깝습니다.","why":["① skittish(겁 많은)는 성질이지 수의 문제가 아닙니다.","② transparent(투명한)는 어항·물의 성질입니다.","④ dependent(의존하는)는 의존 관계를 말합니다.","⑤ asinine(어리석은)은 판단력 평가입니다."],"trap":"solitude(고독) → solitary. alone·isolated·lone이 같은 편, gregarious(무리 지어 사는)가 반대편입니다.","trans":"","target":15},{"id":"kku2026-v2","area":"vocab","source":"건국대 2026학년도 인문 A형 2번","instr":"밑줄 친 어휘와 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"There is now good evidence that the amygdala is critical in the triggering of rapid physiological changes in response to emotionally [conspicuous] stimuli.","options":["prominent","aberrant","arduous","immutable","esoteric"],"answer":1,"key":"conspicuous = 눈에 띄는, 두드러진. 편도체가 ‘정서적으로 ___ 자극’에 반응해 빠른 생리 변화를 촉발한다는 서술이므로 prominent(두드러진)가 맞습니다.","why":["② aberrant(정상을 벗어난)는 규범 이탈을 말합니다.","③ arduous(힘든)는 노력의 강도를 말합니다.","④ immutable(불변의)은 변하지 않음을 말합니다.","⑤ esoteric(난해한)은 이해하기 어려움을 말합니다."],"trap":"conspicuous ↔ inconspicuous. ‘눈에 띄는’이라는 뜻을 prominent·noticeable·striking으로 묶어 두세요.","trans":"","target":15},{"id":"kku2026-v3","area":"vocab","source":"건국대 2026학년도 인문 A형 3번","instr":"밑줄 친 어휘와 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"In everyday life some memories are incorporated into dreams and daydreams, plans, evaluations, and reasoning that take place [covertly].","options":["ephemerally","imperviously","vitally","surreptitiously","indolently"],"answer":4,"key":"covertly = 남몰래, 은밀하게. 꿈·백일몽·계획·평가·추론이 ‘은밀히’ 일어난다는 서술이므로 surreptitiously(몰래)가 맞습니다.","why":["① ephemerally(덧없이)는 지속 시간의 문제입니다.","② imperviously(꿋꿋이)는 영향받지 않음을 말합니다.","③ vitally(생생하게·중대하게)는 중요도·활기를 말합니다.","⑤ indolently(나태하게)는 태도의 문제입니다."],"trap":"covert ↔ overt. covertly·surreptitiously·secretly가 한 묶음입니다.","trans":"","target":15},{"id":"hk2026-v1","area":"vocab","source":"홍익대 2026학년도 인문 A형 1번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"Even though she didn't have any evidence but she desperately wanted to believe that her destiny to be an architecture is [[preordained]] at birth.","options":["transmuted","amplified","perforated","determined"],"answer":4,"key":"태어날 때부터 ‘미리 정해져 있다’는 문맥이므로 **determined**(정해진)입니다. pre-(미리) + ordain(정하다)입니다.","why":["① transmuted(변형된): 다른 것으로 바뀌었다는 뜻이라 ‘미리 정해짐’과 다릅니다.","② amplified(증폭된): 정도의 확대이지 예정이 아닙니다.","③ perforated(구멍 뚫린): 문맥과 무관합니다.","④ determined: 정답."],"trap":"pre-가 붙으면 ‘미리’. at birth, destiny와 함께 나오면 ‘정해짐’ 계열이 답입니다.","trans":"","target":15},{"id":"hk2026-v2","area":"vocab","source":"홍익대 2026학년도 인문 A형 2번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"He lost his normally [[buoyant]] mood when he heard the news of his best friend and prominent music critic's death last night.","options":["sanguine","dissolved","morose","sullenly"],"answer":1,"key":"평소의 ‘들뜬·명랑한’ 기분을 잃었다는 문맥이므로 **sanguine**(쾌활한·낙관적인)입니다.","why":["① sanguine: 정답.","② dissolved(해소된): 동사·분사라 mood를 앞에서 꾸미기 어색합니다.","③ morose(침울한): 잃어버린 기분과 반대입니다.","④ sullenly(부루퉁하게): 부사라 명사 mood를 꾸밀 수 없습니다."],"trap":"lost his normally buoyant mood → 원래 기분은 밝은 쪽. 반대어(morose)를 먼저 지우세요.","trans":"","target":15},{"id":"hk2026-v3","area":"vocab","source":"홍익대 2026학년도 인문 A형 3번","instr":"밑줄 친 부분과 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"We feel defrauded of the retribution due to evil acts, because the criminal adheres to his vice and [[contumacy]] and does not come to a crisis or judgment anywhere in visible nature.","options":["ministration","succor","waywardness","easement"],"answer":3,"key":"악행을 고치지 않고 ‘완강하게 버티는’ 성질이므로 **waywardness**(고집스러운 비뚤어짐)입니다.","why":["① ministration(시중듦): 사람을 돕는 행위라 반대 결입니다.","② succor(구원): 마찬가지로 도움입니다.","③ waywardness: 정답.","④ easement(편의·지역권): 문맥과 무관합니다."],"trap":"vice and ___ 병렬이므로 vice와 같은 부정적 성질이어야 합니다. contumacy = 완강한 불복종.","trans":"","target":15},{"id":"kku2024-v1","area":"vocab","source":"건국대 2024학년도 인문 1번","instr":"밑줄 친 어휘와 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"The [endorsement] of our native powers of making sense of our experience according to our own standards of rationality should also make it possible for us to acknowledge the ubiquitous contributions made by sense perception to the tacit components of articulate knowledge.","options":["dissociation","ratification","equilibrium","incongruity","alienation"],"answer":2,"key":"endorsement = 승인, 지지. ‘우리 경험을 합리성 기준으로 이해하는 타고난 능력을 ___하는 것’이 뒤의 ‘인정하게 한다(make it possible ... to acknowledge)’로 이어지므로 ratification(비준·승인)이 맞습니다.","why":["① dissociation(분리)는 승인과 반대 방향입니다.","③ equilibrium(평형)은 상태를 말할 뿐 승인의 뜻이 없습니다.","④ incongruity(불일치)는 앞뒤가 맞지 않는 성질입니다.","⑤ alienation(소외)는 부정적 관계를 말합니다."],"trap":"endorse(지지하다)의 명사가 endorsement. ratification·approval·sanction이 같은 편입니다.","trans":"","target":15},{"id":"kku2024-v2","area":"vocab","source":"건국대 2024학년도 인문 2번","instr":"밑줄 친 어휘와 의미가 가장 가까운 것을 고르시오.","sub":"동의어","body":"The main difference between a [fictitious] mathematical entity, like a complex number, and a fantastic character like Sherlock Holmes, lies in the greater hold which the latter has on our imagination.","options":["veritable","spurious","legitimate","detrimental","tangible"],"answer":2,"key":"fictitious = 실제로 존재하지 않는, 허구의. ‘복소수 같은 수학적 실체’와 ‘셜록 홈즈 같은 인물’을 나란히 놓고 차이를 말하므로, 허구라는 뜻의 spurious(가짜의)가 가장 가깝습니다.","why":["① veritable(진짜의)은 정반대입니다.","③ legitimate(정당한)는 합법성의 문제입니다.","④ detrimental(해로운)은 가치 판단입니다.","⑤ tangible(만질 수 있는)은 물리적 실체성입니다."],"trap":"fictitious·fictional·spurious·apocryphal을 ‘허구’ 묶음으로. veritable(진짜)은 반대편입니다.","trans":"","target":15},{"id":"ssu2026-g1","area":"grammar","source":"숭실대 2026학년도 인문 1번","instr":"어법상 옳지 않은 것을 고르시오.","sub":"밑줄 어법","body":"The marketing director proposed ①increasing the advertising budget, ②hiring more social media influencers, and to ③adopt a new series of promotional plans ④aimed at younger consumers.","options":["①","②","③","④"],"answer":3,"key":"③은 proposed의 목적어가 increasing · hiring · (to) adopt로 이어지는 병렬 구조입니다. 앞의 두 동명사와 병렬을 이루려면 **adopt**여야 하고, to adopt는 병렬을 깹니다.","why":["① increasing the advertising budget — 동명사 목적어, 옳습니다.","② hiring more social media influencers — 동명사, 옳습니다.","④ aimed at younger consumers — 과거분사 수식, 옳습니다."],"trap":"and로 이어지는 병렬은 앞 성분의 형태를 그대로 따릅니다. V-ing … V-ing … and to V는 대표적 병렬 오류입니다.","trans":"마케팅 이사는 광고 예산을 늘리고, 소셜 미디어 인플루언서를 더 고용하고, 젊은 소비자를 겨냥한 새로운 일련의 판촉 계획을 채택하자고 제안했다.","target":30},{"id":"ssu2026-g2","area":"grammar","source":"숭실대 2026학년도 인문 2번","instr":"어법상 옳지 않은 것을 고르시오.","sub":"밑줄 어법","body":"①Known for its breathtaking scenery, the island attracts ②millions of tourists every year, most of ③them ④are looking for a peaceful getaway.","options":["①","②","③","④"],"answer":4,"key":"④ most of them 뒤에 정동사 are looking이 오면 접속사 없이 두 문장이 이어져 오류입니다. 분사 **looking**으로 만들어 독립분사구문으로 써야 합니다.","why":["① Known for its breathtaking scenery — 과거분사구, 옳습니다.","② attracts millions of tourists — 주어 the island에 맞춘 단수동사, 옳습니다.","③ most of them — 콤마 뒤 독립분사구문의 의미상 주어로 옳습니다."],"trap":"‘most of them + 분사’는 흔한 구문입니다. most of whom이라면 정동사가 올 수 있습니다.","trans":"숨 막힐 듯한 경치로 알려진 그 섬은 해마다 수백만 명의 관광객을 끌어들이며, 그들 대부분은 평화로운 휴식을 찾고 있다.","target":30},{"id":"kku2026-g21","area":"grammar","source":"건국대 2026학년도 인문 A형 21번","instr":"밑줄 친 (A)~(E) 중 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Using technologies in the classroom (A) has been encouraged for a long time. In every field, however, there are aspects of the curriculum that should (B) be taught without screens or Net connections. In the field of law, for instance, the computer has no place in a classroom (C) where a wonderful teacher is firing questions at a first-year student, (D) quizzing him about a legal case. Many surveys indicate that students have a preference for a moderate use of technology in the classroom. The way that students learn to think critically, much of the time, (E) are through old-fashioned dialogue.","options":["(A)","(B)","(C)","(D)","(E)"],"answer":5,"key":"(E) are → is. 주어는 The way(단수)이고 much of the time은 삽입구입니다. 따라서 is through old-fashioned dialogue가 되어야 합니다.","why":["(A) has been encouraged — 동명사구 주어 Using technologies를 단수로 본 현재완료 수동입니다.","(B) be taught — should 뒤의 동사원형 수동태로 옳습니다.","(C) where ~ — 장소 선행사 a classroom에 맞는 관계부사입니다.","(D) quizzing him — 분사구가 앞 절을 이어 설명하는 정상 구조입니다."],"trap":"주어와 동사 사이에 삽입구(much of the time)가 들어가면 수일치를 놓치기 쉽습니다. 주어 The way를 찾으세요.","trans":"교실에서 기술을 사용하는 것은 오래 장려되어 왔다. 그러나 모든 분야에서 화면이나 인터넷 연결 없이 가르쳐야 할 교육과정의 측면이 있다. 예컨대 법학 분야에서 훌륭한 교사가 1학년 학생에게 질문을 쏟아 내며 법적 사건을 묻는 교실에는 컴퓨터가 들어설 자리가 없다. 많은 조사는 학생들이 교실에서 기술의 적당한 사용을 선호한다는 것을 보여 준다. 학생들이 비판적으로 생각하는 법을 배우는 방식은 대부분의 경우 오래된 대화를 통해서다.","target":45},{"id":"kku2026-g22","area":"grammar","source":"건국대 2026학년도 인문 A형 22번","instr":"밑줄 친 (A)~(E) 중 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"(A) Despite of numerous investigations, the debate concerning whether Neanderthals became extinct because of climate change or competition with modern humans (B) is still unresolved. Some researchers argue that competition alone cannot be the cause of Neanderthal extinction. By contrast, (C) other authors support the existence of competitive exclusion for the same niche and argue that competition played a major role in the demise of the Neanderthal population. Some analyses, which are based on mathematical modeling, lack plausibility because they are too theoretical; others, (D) which are based on more integrative simulations or which take into account archaeological and ethno-logic examples, are more (E) convincing.","options":["(A)","(B)","(C)","(D)","(E)"],"answer":1,"key":"(A) Despite of → Despite. despite는 전치사이므로 of를 붙이지 않습니다. (in spite of와 혼동한 형태입니다.)","why":["(B) is still unresolved — 주어 the debate(단수)에 맞는 단수 동사입니다.","(C) other authors support — 복수 주어에 맞는 복수 동사입니다.","(D) which are based on — 선행사 others(복수)를 받는 관계사절로 옳습니다.","(E) convincing — 주격 보어로 쓰인 현재분사입니다."],"trap":"despite / in spite of / although의 짝을 외우세요. despite of는 오류입니다.","trans":"수많은 조사에도 불구하고 네안데르탈인이 기후 변화 때문에 멸종했는지 현생 인류와의 경쟁 때문에 멸종했는지를 둘러싼 논쟁은 여전히 해결되지 않았다. 어떤 연구자는 경쟁만으로는 네안데르탈인 멸종의 원인이 될 수 없다고 주장한다. 반대로 다른 학자들은 같은 생태적 지위에 대한 경쟁적 배제의 존재를 지지하며 경쟁이 네안데르탈인 집단의 소멸에 주요한 역할을 했다고 주장한다. 수학적 모형에 기반한 일부 분석은 너무 이론적이어서 설득력이 부족하고, 더 통합적인 시뮬레이션에 기반하거나 고고학적·민족학적 사례를 고려한 다른 분석들은 더 설득력이 있다.","target":45},{"id":"kku2026-g23","area":"grammar","source":"건국대 2026학년도 인문 A형 23번","instr":"밑줄 친 (A)~(E) 중 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Appreciation of music and the other arts is an activity somewhat removed from our ordinary life of getting and spending. We set aside particular periods of time for (A) it; and we often go to special places like concert halls and art galleries to find (B) that we are looking for. In pre-literate cultures, the arts are more closely (C) integrated with ordinary life. In Western societies, the arts tend (D) to occupy a special niche of their own, as if they might be a luxury rather than a vital part of human life. This (E) has made it possible for the unenlightened to argue that music and the other arts are some kind of substitute for, or escape from, ‘real’ life.","options":["(A)","(B)","(C)","(D)","(E)"],"answer":2,"key":"(B) that → what. find의 목적어 자리에 ‘우리가 찾고 있는 것’이라는 선행사를 포함한 관계대명사 what이 와야 합니다. find that we are looking for는 목적어가 없는 불완전한 구조입니다.","why":["(A) it — Appreciation of music and the other arts를 받는 대명사로 옳습니다.","(C) integrated with — be integrated with의 수동 표현입니다.","(D) tend to occupy — tend + to부정사로 옳습니다.","(E) has made it possible — 가목적어 it 구문으로 옳습니다."],"trap":"find/look for 뒤에 ‘것’이 필요하면 what입니다. that은 뒤에 완전한 절이 와야 합니다.","trans":"음악과 다른 예술에 대한 감상은 우리의 평범한 획득과 소비의 삶에서 다소 떨어진 활동이다. 우리는 그것을 위해 특정한 시간을 떼어 두고, 콘서트홀이나 미술관 같은 특별한 장소에 가서 우리가 찾는 것을 찾는다. 문자 이전 문화에서 예술은 일상생활과 더 긴밀하게 통합되어 있다. 서구 사회에서 예술은 마치 인간 삶의 필수적인 부분이 아니라 사치품인 것처럼 자기만의 특별한 틈새를 차지하는 경향이 있다. 이것이 깨우침이 없는 사람들이 음악과 다른 예술이 ‘진짜’ 삶의 일종의 대체물이거나 도피라고 주장할 수 있게 했다.","target":45},{"id":"kku2026-g24","area":"grammar","source":"건국대 2026학년도 인문 A형 24번","instr":"밑줄 친 (A)~(E) 중 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Ozone is a form of oxygen (A) in which each molecule consists of three atoms instead of the two atoms usually found in an oxygen molecule. Ozone forms in the stratosphere in a process that is initiated by ultraviolet radiation from the Sun. UV radiation from the Sun splits oxygen molecules with two atoms into free oxygen atoms, and each of these (B) unattaching oxygen atoms then joins up with an oxygen molecule to form ozone. UV radiation is also capable of splitting up ozone molecules: thus, ozone is constantly forming, splitting, and reforming in the stratosphere. When UV radiation is absorbed during the process of ozone formation and reformation, it is unable to (C) reach Earth and cause damage there. Recently, however, the ozone layer over parts of the earth (D) has been diminishing. (E) Chief among the culprits in the case of the disappearing ozone, those that are really responsible, are the chloroflurocarbons.","options":["(A)","(B)","(C)","(D)","(E)"],"answer":2,"key":"(B) unattaching → unattached. ‘붙어 있지 않은(자유로운) 산소 원자’라는 뜻이므로 형용사 unattached가 와야 합니다. 능동의 -ing는 ‘스스로 떼어내는’이라는 뜻이 되어 문맥에 맞지 않습니다.","why":["(A) in which each molecule consists of — a form of oxygen을 수식하는 전치사 + 관계대명사입니다.","(C) reach Earth — be unable to 뒤의 동사원형으로 옳습니다.","(D) has been diminishing — 주어 the ozone layer(단수)에 맞는 현재완료 진행입니다.","(E) Chief among the culprits ... are the chloroflurocarbons — 보어가 앞으로 나간 도치 구문으로 성립합니다."],"trap":"명사를 앞에서 수식하는 형용사 자리에는 -ed(상태)를 씁니다. attached ↔ unattached를 기억하세요.","trans":"오존은 산소의 한 형태로, 각 분자가 보통 산소 분자에서 발견되는 두 개 대신 세 개의 원자로 이루어진다. 오존은 태양의 자외선이 시작하는 과정에서 성층권에 형성된다. 태양의 자외선은 두 원자의 산소 분자를 유리 산소 원자로 쪼개고, 각각의 이 분리된 산소 원자는 산소 분자와 결합해 오존을 만든다. 자외선은 오존 분자를 쪼갤 수도 있다. 따라서 오존은 성층권에서 끊임없이 형성되고 쪼개지고 재형성된다. 오존의 형성과 재형성 과정에서 자외선이 흡수되면 그것은 지구에 도달해 피해를 줄 수 없다. 그러나 최근 지구 일부 상공의 오존층이 줄어들고 있다. 사라지는 오존의 원인 중 으뜸, 정말로 책임이 있는 것은 염화불화탄소다.","target":45},{"id":"kku2024-g21","area":"grammar","source":"건국대 2024학년도 인문 21번","instr":"밑줄 친 (A)~(E) 가운데 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Aesthetic designs are more effective at fostering positive attitudes than unaesthetic designs, and make people more (A) tolerant of design problems. For example, it is common for people to name and develop feelings toward designs that have fostered positive attitudes (e.g., naming a car), and (B) rare for people to do the same with designs that have fostered negative attitudes. Such personal and positive relationships with a design (C) evoke feelings of affection, loyalty, and patience―all significant factors in the long-term usability and overall success of a design. These positive relationships have implications for (D) what effectively people interact with designs. Positive relationships with a design result in an interaction that helps (E) catalyze creative thinking and problem solving.","options":["(A) tolerant of design problems","(B) rare for people to do the same","(C) evoke feelings of affection, loyalty, and patience","(D) what effectively people interact with designs","(E) catalyze creative thinking and problem solving"],"answer":4,"key":"(D) what → how. ‘사람들이 디자인과 얼마나 효과적으로 상호작용하는가’라는 뜻이므로 how effectively people interact with designs가 되어야 합니다. what은 뒤의 완전한 절을 이끌 수 없습니다.","why":["(A) tolerant of — more tolerant of의 비교급 구조로 옳습니다.","(B) rare for people to do the same — it is rare for A to do로 이어지는 가주어 구문입니다.","(C) evoke — 복수 주어 relationships에 맞는 복수 동사입니다.","(E) helps catalyze — help + (to)부정사/동사원형으로 옳습니다."],"trap":"how + 부사 + 주어 + 동사 어순을 확인하세요. what이 이끄는 절은 불완전해야 한다는 규칙이 판정 기준입니다.","trans":"미적인 디자인은 비미적인 디자인보다 긍정적 태도를 기르는 데 더 효과적이며, 사람들이 디자인 문제를 더 관대하게 받아들이게 한다. 예컨대 사람들이 긍정적 태도를 기른 디자인에 이름을 붙이고 애정을 키우는 것(자동차에 이름을 붙이는 것)은 흔하고, 부정적 태도를 기른 디자인에 그렇게 하는 것은 드물다. 디자인과의 그런 개인적이고 긍정적인 관계는 애정과 충성, 인내의 감정을 불러일으키며, 모두 디자인의 장기적 사용성과 전반적 성공에 중요한 요인이다. 이런 긍정적 관계는 사람들이 디자인과 얼마나 효과적으로 상호작용하는지에 함의를 지닌다. 디자인과의 긍정적 관계는 창의적 사고와 문제 해결을 촉진하는 상호작용을 낳는다.","target":45},{"id":"kku2024-g22","area":"grammar","source":"건국대 2024학년도 인문 22번","instr":"밑줄 친 (A)~(E) 가운데 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Timber is a challenging material because architects and engineers must understand (A) how nature designed it as well as what they are trying to do with it. Wood itself has evolved over millions of years to withstand the forces it encounters in nature while also being able to transport water and nutrients and (B) performs functions necessary for the tree’s survival. Engineers are concerned with predicting the strength and stiffness of wood, a prediction (C) which involves accounting for knots, grain structure, moisture content, species, deviations in grade, etc. Such deviations are commonly referred to as defects. These “defects” serve a purpose for the tree and are intrinsic to (D) its structure. As trees are harvested from the forest, humankind seeks to reformulate or re-engineer wood (E) to fulfill a new purpose.","options":["(A) how nature designed it","(B) performs functions necessary for the tree’s survival","(C) a prediction which involves accounting for knots","(D) intrinsic to its structure","(E) to fulfill a new purpose"],"answer":2,"key":"(B) performs → perform(ing). while also being able to transport ... and (to) perform ... 구조로, being able to 뒤의 동사는 원형이어야 합니다. 병렬 구조가 깨진 것이 오류입니다.","why":["(A) how nature designed it — 의문사 + 주어 + 동사의 간접의문문 어순입니다.","(C) a prediction which involves ~ — 동격의 명사구 + 관계사절로 옳습니다.","(D) intrinsic to its structure — its는 the tree를 받습니다.","(E) to fulfill a new purpose — 목적의 to부정사입니다."],"trap":"being able to + 동사원형, and로 병렬이 이어지면 앞의 형태를 그대로 맞추세요. 3인칭 -s가 끼어들면 오류입니다.","trans":"목재는 건축가와 기술자가 자연이 그것을 어떻게 설계했는지와 그것으로 무엇을 하려 하는지를 모두 이해해야 하므로 까다로운 재료다. 나무 자체는 수백만 년에 걸쳐 자연에서 마주치는 힘을 견디면서 물과 영양분을 운반하고 나무의 생존에 필요한 기능을 수행하도록 진화했다. 기술자들은 목재의 강도와 강성을 예측하는 데 관심이 있고, 그 예측은 옹이와 결, 함수율, 수종, 등급 편차 등을 고려하는 일을 포함한다. 그런 편차는 흔히 결함이라 불린다. 이 ‘결함’은 나무에게 목적이 있고 그 구조에 내재한다. 나무가 숲에서 벌목되면 인류는 새로운 목적을 이루기 위해 목재를 재구성하거나 재설계하려 한다.","target":45},{"id":"kku2024-g23","area":"grammar","source":"건국대 2024학년도 인문 23번","instr":"밑줄 친 (A)~(E) 가운데 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Those speakers of creole languages (A) who had access to education (B) were duly (C) convincing that their speech (D) was wrong, and they often tried to make it more similar to the (E) standard.","options":["(A) who had access to education","(B) were duly","(C) convincing that their speech was wrong","(D) was wrong","(E) standard"],"answer":3,"key":"(C) convincing → convinced. 사람이 ‘~라고 확신하게 되었다’는 수동·상태 표현이므로 be convinced that이 되어야 합니다. 뒤의 ‘그래서 표준어에 가깝게 만들려 했다’가 확신의 결과입니다.","why":["(A) who had access to education — 선행사 speakers를 받는 관계사절로 옳습니다.","(B) were duly — 복수 주어 Those speakers에 맞는 be동사입니다.","(D) was wrong — 주어 their speech가 단수 취급되어 was가 옳습니다.","(E) the standard — ‘표준어’를 가리키는 명사로 옳습니다."],"trap":"-ing(능동·진행)와 -ed(수동·상태)를 가르는 기준은 ‘주어가 감정을 일으키는가, 느끼는가’입니다. 사람이 느끼면 -ed입니다.","trans":"교육에 접근할 수 있었던 크리올어 화자들은 자기 말투가 틀렸다고 확신하게 되었고, 종종 그것을 표준에 더 비슷하게 만들려 했다.","target":45},{"id":"kku2024-g24","area":"grammar","source":"건국대 2024학년도 인문 24번","instr":"밑줄 친 (A)~(E) 가운데 어법상 옳지 않은 것을 고르시오.","sub":"문단 어법","body":"Then, since no discussion (A) of pragmatics can proceed without a basic understanding of semantics and the (B) proposed theoretical bases (C) for distinguishing (D) between the two fields, the remainder of the chapter will be devoted to (E) sketch the domains of semantics and pragmatics.","options":["(A) of pragmatics","(B) proposed theoretical bases","(C) for distinguishing","(D) between the two fields","(E) sketch the domains"],"answer":5,"key":"(E) sketch → sketching. be devoted to의 to는 전치사이므로 뒤에 동명사가 와야 합니다. be devoted to sketching이 되어야 합니다.","why":["(A) discussion of pragmatics — 전치사 of와 명사의 정상 결합입니다.","(B) the proposed theoretical bases — 과거분사 proposed가 bases를 수식합니다.","(C) for distinguishing — 전치사 for + 동명사로 옳습니다.","(D) between the two fields — 두 대상 사이를 나타내는 between이 맞습니다."],"trap":"be devoted to / look forward to / object to의 to는 전치사입니다. 뒤에 동사원형이 오면 오류입니다.","trans":"그다음, 의미론과 화용론을 구별하는 이론적 근거에 대한 기본적 이해 없이는 화용론에 관한 어떤 논의도 진행될 수 없으므로, 이 장의 나머지는 의미론과 화용론의 영역을 개괄하는 데 할애될 것이다.","target":45},{"id":"hk2026-g11","area":"grammar","source":"홍익대 2026학년도 인문 A형 11번","instr":"(A)~(D) 중 어법상 옳지 않은 것을 고르시오.","sub":"밑줄 어법","body":"①[[Understanding]] the complexity of human life in the past requires ②[[to be employed by]] a wider lens, one that ③[[recognizes]] the similarities as well as the differences ④[[with]] past actors.","options":["① Understanding","② to be employed by","③ recognizes","④ with"],"answer":2,"key":"require는 목적어 없이 to부정사를 바로 받지 못합니다. ‘a wider lens to be employed’ 또는 ‘the use of a wider lens’가 되어야 하므로 ②가 틀렸습니다.","why":["① Understanding: 동명사 주어로 맞습니다.","② to be employed by: require의 목적어 구조가 잘못되었고, by의 행위자도 어색합니다.","③ recognizes: one(단수)을 받는 동사로 맞습니다.","④ with: the differences with past actors — ‘과거 행위자들과의 차이’로 성립합니다."],"trap":"require/demand/need + 목적어 + to do. require 바로 뒤 to부정사가 보이면 오류입니다.","trans":"과거 인간 삶의 복잡성을 이해하려면 더 넓은 렌즈, 즉 과거 행위자들과의 차이뿐 아니라 유사성도 인식하는 렌즈를 써야 한다.","target":40},{"id":"hk2026-g12","area":"grammar","source":"홍익대 2026학년도 인문 A형 12번","instr":"(A)~(D) 중 어법상 옳지 않은 것을 고르시오.","sub":"밑줄 어법","body":"One might be ①[[tempting]] to assume from ②[[this]] that the allele ③[[is]] more adaptive ④[[than]] any alternative one.","options":["① tempting","② this","③ is","④ than"],"answer":1,"key":"주어 One(사람)이 ‘유혹받는’ 쪽이므로 과거분사 **tempted**여야 합니다.","why":["① tempting: 사물이 사람을 유혹하는 능동 분사라 주어 One과 맞지 않습니다.","② this: 앞 내용을 받는 지시대명사로 맞습니다.","③ is: 단수 주어 the allele와 맞습니다.","④ than: 비교급 more adaptive와 짝입니다."],"trap":"감정 분사는 주어가 느끼면 -ed, 사물이 유발하면 -ing입니다. One might be tempted가 표준입니다.","trans":"이것으로부터 그 대립유전자가 다른 어떤 대안보다 더 적응적이라고 가정하고 싶어질 수 있다.","target":40},{"id":"hk2026-g13","area":"grammar","source":"홍익대 2026학년도 인문 A형 13번","instr":"(A)~(D) 중 어법상 옳지 않은 것을 고르시오.","sub":"밑줄 어법","body":"The performance ①[[in question]] can ②[[best be thought of]] as belonging to a kind of game ③[[which rules]] are already in place and to ④[[engage in which]] one must be “second-person competent.”","options":["① in question","② best be thought of","③ which rules","④ engage in which"],"answer":3,"key":"‘규칙들이 이미 마련된 게임’이므로 소유격 관계대명사 **whose rules**여야 합니다.","why":["① in question: ‘문제의·해당’이라는 관용 표현 — 맞습니다.","② best be thought of: can best be thought of as — 맞습니다.","③ which rules: which는 소유격을 나타내지 못합니다.","④ engage in which: 전치사+관계대명사로 맞습니다."],"trap":"관계절 안 명사 앞에서 ‘~의’를 나타내려면 whose입니다. which rules는 ‘어떤 규칙들’로 읽혀 절이 깨집니다.","trans":"문제의 그 공연은 규칙이 이미 마련되어 있고 참여하려면 ‘2인칭 능력’을 갖추어야 하는 일종의 게임에 속한다고 보는 것이 가장 좋다.","target":40},{"id":"hk2026-g14","area":"grammar","source":"홍익대 2026학년도 인문 A형 14번","instr":"(A)~(D) 중 어법상 옳지 않은 것을 고르시오.","sub":"밑줄 어법","body":"The foreign institutions and collectors who are accused ①[[for stealing]] many ancient objects often saved them ②[[from destruction]] or slow decay, and the true significance of many sites and artifacts ③[[might never have been]] known without the careful handling and ④[[study they received]] from Western experts.","options":["① for stealing","② from destruction","③ might never have been","④ study they received"],"answer":1,"key":"accuse는 **accuse A of B**로 씁니다. 따라서 for stealing이 아니라 **of stealing**이어야 합니다.","why":["① for stealing: 전치사 결합 오류입니다.","② from destruction: save A from B — 맞습니다.","③ might never have been known: without이 가정의 조건 역할을 하는 과거 반대 추측 — 맞습니다.","④ study they received: 관계사가 생략된 목적격 구조 — 맞습니다."],"trap":"accuse of / charge with / blame for. accuse 뒤에 for가 오면 오류입니다.","trans":"많은 고대 유물을 훔친 혐의로 고발된 외국 기관과 수집가들은 종종 그 유물을 파괴나 느린 부식에서 구했으며, 서구 전문가의 세심한 처리와 연구가 없었다면 많은 유적과 유물의 진정한 의미는 결코 알려지지 않았을지도 모른다.","target":40},{"id":"kku2026-l16","area":"logic","source":"건국대 2026학년도 인문 A형 16번","instr":"빈칸에 들어갈 가장 적절한 단어를 고르시오.","sub":"빈칸 추론","body":"All men are aware of tragedy in life. But tragedy as a form of drama is not universal. Oriental art knows violence, grief, and the stroke of natural or contrived disaster; the Japanese theatre is full of ferocity and ceremonial death. But that representation of personal suffering and heroism which we call tragic drama is distinctive of the western tradition. It has become so much a part of our sense of the possibilities of human conduct, the Oresteia, Hamlet, and Phèdre are so ___________ in our habits of spirit, that we forget what a strange and complex idea it is to reenact private anguish on a public stage.","options":["ambiguous","ingrained","precarious","dilute","illusionary"],"answer":2,"key":"비극이 ‘인간 행동의 가능성에 대한 우리 감각의 일부’가 될 만큼 깊이 박혀 있다는 서술입니다. so ~ that we forget(~해서 잊을 정도로)이 근거이므로 ingrained(깊이 배어든)이 맞습니다.","why":["① ambiguous(모호한)는 의미가 갈림을 말합니다.","③ precarious(불안정한)는 정반대입니다.","④ dilute(희석된)는 약해짐을 말합니다.","⑤ illusionary(환상적인)는 실재성 부정입니다."],"trap":"so ___ in our habits of spirit that we forget — ‘습관에 깊이 배어 잊을 정도’라는 정도 구문이 정답을 정합니다.","trans":"","target":60},{"id":"kku2026-l17","area":"logic","source":"건국대 2026학년도 인문 A형 17번","instr":"빈칸에 들어갈 가장 적절한 단어를 고르시오.","sub":"빈칸 추론","body":"When we’re living like this, the brain cannot prioritize making habitual and behavioural __________. The hardware that is your brain is working hard to operate and it cannot make any software updates without crashing.","options":["advantages","repetitions","changes","opportunities","intentions"],"answer":3,"key":"앞에서 ‘저전력 모드에서는 옛 습관을 되풀이한다’, 뒤에서 ‘소프트웨어 업데이트(변화)를 할 수 없다’고 했습니다. 습관적·행동적 ‘변화’를 우선시할 수 없다는 뜻이므로 changes가 맞습니다.","why":["① advantages(이점)는 소프트웨어 업데이트와 연결되지 않습니다.","② repetitions(반복)은 오히려 앞의 옛 습관 되풀이와 같은 말입니다.","④ opportunities(기회)는 변화의 내용을 담지 못합니다.","⑤ intentions(의도)는 행동 변화와 다릅니다."],"trap":"software updates라는 비유가 ‘변화’의 단서입니다. low-power mode는 변화를 못 만드는 상태입니다.","trans":"","target":60},{"id":"kku2026-l18","area":"logic","source":"건국대 2026학년도 인문 A형 18번","instr":"빈칸에 들어갈 가장 적절한 단어를 고르시오.","sub":"빈칸 추론","body":"Fiction not only satiates theory of mind but also instructs it. People who read more fiction exhibit enhanced social reasoning, from identifying others’ emotions, to adopting their perspective, to empathizing with their situation. Some of the most compelling evidence for this relationship comes from a test called “Reading the Mind in the Eyes.” Determining what people are thinking just by looking at their eyes can be highly __________. It’s not too difficult to tell whether they are happy or sad, but could you tell if they were suspicious or indecisive? Accusing or irritated? Such differences are detectable, but not everyone is skilled at detecting them.","options":["impulsive","inadvertent","intuitive","challenging","consequential"],"answer":4,"key":"‘행복/슬픔은 쉽게 알지만 의심/우유부단, 비난/짜증은 구별할 수 있겠는가’, ‘모두가 능숙한 것은 아니다’가 근거입니다. 눈만 보고 마음을 읽는 일은 ‘매우 어렵다(challenging)’가 맞습니다.","why":["① impulsive(충동적인)는 판단의 성질이 아닙니다.","② inadvertent(부주의한)는 실수·무심을 말합니다.","③ intuitive(직관적인)는 오히려 쉬움을 암시합니다.","⑤ consequential(중대한)는 중요도 평가입니다."],"trap":"It’s not too difficult ... but could you tell ~?의 대비가 ‘어렵다’를 가리킵니다.","trans":"","target":60},{"id":"kku2026-l19","area":"logic","source":"건국대 2026학년도 인문 A형 19번","instr":"빈칸에 들어갈 가장 적절한 단어를 고르시오.","sub":"빈칸 추론","body":"Although business partnerships enjoy certain advantages over sole proprietorships, there are drawbacks as well. One problem that may afflict partnerships is the fact that each general partner is liable for the debts incurred by any other partner. Moreover, he or she is responsible for lawsuits resulting from any partner’s malpractice. Interpersonal conflicts may also _____________ partnerships. All partnerships, from law firms to rock groups, face the problem of personal disagreements. Another problem is the difficulty of dissolving partnerships.","options":["plague","mature","amplify","salvage","ameliorate"],"answer":1,"key":"drawbacks(단점)를 나열하는 문단입니다. ‘대인 갈등이 파트너십을 ___할 수 있다’ 뒤에 ‘모든 파트너십이 개인적 의견 충돌 문제를 겪는다’가 이어지므로 plague(괴롭히다)가 맞습니다.","why":["② mature(성숙시키다)는 단점 나열과 반대입니다.","③ amplify(증폭시키다)는 소리·신호에 주로 쓰이며 ‘문제를 겪게 하다’와 다릅니다.","④ salvage(구조하다)는 긍정적입니다.","⑤ ameliorate(개선하다)도 긍정적입니다."],"trap":"Although ... drawbacks as well이 단점 나열의 신호입니다. 빈칸에는 부정적 동사가 와야 합니다.","trans":"","target":60},{"id":"kku2026-l20","area":"logic","source":"건국대 2026학년도 인문 A형 20번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"How we write is as important as what we write. From this perspective, rhetoric aims at knowledge, or makes it available. How it is made available will vary according to the apparatus in which it is generated. It could be argued that the academic essay, as it has come to be institutionalized within the humanities, is a writing that demonstrates all the virtues of mainstream literacy― unity, coherence, perspicuity, closure, and correctness. However, what students learn from the process of writing essays which, rhetorically, have been stripped of the art of invention, is to close discourse down, to let the conclusion dictate their thinking, and to necessarily censor whatever imagined possibilities seem irrelevant or inappropriate. What they learn is ____________________.","options":["to include as many important things as possible","how to overcome the limitations of their vocabulary","the overuse of rhetoric in their formal essay writing","how to minimize difficulties in writing formal essays","a trained incapacity to try stylistic and formal alternatives"],"answer":5,"key":"학생들이 배우는 것은 ‘담론을 닫아 버리기, 결론이 사고를 지배하게 하기, 상상적 가능성을 검열하기’입니다. 즉 다른 문체·형식을 시도할 수 없게 되는 ‘훈련된 무능’이므로 ⑤입니다.","why":["① 중요한 것을 많이 포함하는 것은 이 문단의 훈련과 반대입니다.","② 어휘의 한계를 극복하는 방법은 언급되지 않습니다.","③ 수사법의 남용을 배운다는 것은 ‘수사학의 예술을 제거당한’ 글쓰기와 맞지 않습니다.","④ 어려움을 최소화하는 방법을 배운다는 서술도 근거가 없습니다."],"trap":"close discourse down / dictate / censor의 부정적 결과를 한 개념으로 묶은 선지가 정답입니다. trained incapacity(훈련된 무능)가 핵심 표현입니다.","trans":"","target":60},{"id":"kku2023-l21","area":"logic","source":"건국대 2023학년도 인문 21번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"Traditionally, many linguists stressed ______________ while teaching English. In recent years, the majority of educators have become more aware of the fallacy of this approach and other approaches, promoting vocabulary development have gained popularity. It has been found out, without vocabulary to put on top of the grammar system, the learners can actually say very little despite being able to manipulate complex grammatical structures in exercise drills. It is obvious that to learn English, one needs to learn many words.","options":["the value of exercise drills","the effect of word frequency","the process of language acquisition","the significance of speaking and listening","the importance of mastering grammar first"],"answer":5,"key":"뒤에 ‘이 접근법의 오류(fallacy)’를 깨달았다고 하고, ‘문법 체계 위에 올릴 어휘가 없으면 말을 거의 못 한다’고 반박합니다. 전통적 언어학자들이 강조한 것이 바로 ‘문법을 먼저 익히는 것’이므로 ⑤입니다.","why":["① exercise drills는 문법을 연습하는 수단일 뿐, 전통적 강조점 자체가 아닙니다.","② word frequency는 뒤에서 어휘 수(5,000개)를 설명할 때 나오는 개념입니다.","③ language acquisition은 글의 주제 범위가 너무 넓습니다.","④ speaking and listening은 ‘어휘가 없으면 말을 못 한다’는 결과를 설명하는 말입니다."],"trap":"전통 vs 최근의 대비를 잡으세요. 뒤에 나오는 ‘어휘의 중요성’과 반대편에 있는 것이 빈칸입니다.","trans":"","target":60},{"id":"kku2023-l22","area":"logic","source":"건국대 2023학년도 인문 22번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"Strong and resilient, polyurethane foam is now the most widely used filling for lift-out seat and back cushions. Because it is quite firm, it is most comfortable when wrapped with another material, such as down or polyester batting. To test the quality of a polyurethane-foam cushion, pick one up. If it is very light, it may be made of poor-quality material. As a rule of thumb, an 8-inch cushion that measures 2x3 feet _______________.","options":["can surely be called polyurethane foam","is likely to be more comfortable","is considered the most typical","should not weigh less than 3 pounds","is not qualified for down batting"],"answer":4,"key":"앞에서 ‘아주 가벼우면 품질이 나쁜 재료일 수 있다’고 했으므로, 이어지는 경험칙은 ‘가벼워서는 안 된다’는 무게 기준이어야 합니다. 8인치·2x3피트 쿠션의 최소 무게 3파운드가 그 기준입니다.","why":["① 이름을 무엇이라 부를지는 무게와 무관합니다.","② 편안함은 down이나 polyester batting으로 감쌀 때의 이야기입니다.","③ ‘가장 전형적’이라는 판정은 앞의 무게 언급과 연결되지 않습니다.","⑤ down batting은 감싸는 재료이지 쿠션의 자격 조건이 아닙니다."],"trap":"If it is very light, it may be made of poor-quality material → As a rule of thumb 순서에서 ‘무게 기준’을 잡아야 합니다.","trans":"","target":60},{"id":"kku2023-l23","area":"logic","source":"건국대 2023학년도 인문 23번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"Many have claimed that, with billions of Earth-like planets, civilizations like ours must be common in our galaxy. However, the more we learn, the more __________ that appears. SETI—the Search for Extraterrestrial Intelligence program—has been scanning the sky for radio signals over more than forty years, and they have failed to intercept a single coherent message. More fundamentally, complex biological beings did not evolve to traverse the vastness of interstellar space; if interstellar travelers exist, they will be robots capable of “sleeping” over many thousands of years.","options":["mysterious","unlikely","enormous","complicated","tortuous"],"answer":2,"key":"However로 반전한 뒤 ‘40년 넘게 신호를 찾았지만 단 하나도 잡지 못했다’와 ‘생물학적 존재는 성간 공간을 건너도록 진화하지 않았다’가 근거입니다. 외계 문명이 흔하다는 주장이 갈수록 ‘가능성이 낮아 보인다’는 흐름이므로 unlikely입니다.","why":["① mysterious는 ‘신비롭다’로, 근거가 제시된 뒤의 평가로는 약합니다.","③ enormous는 규모를 말할 뿐 가능성의 방향을 나타내지 못합니다.","④ complicated는 주장의 구조가 복잡하다는 뜻이 아닙니다.","⑤ tortuous는 ‘구불구불한’이라는 물리적 표현입니다."],"trap":"the more we learn, the more unlikely that appears — ‘that’은 앞의 주장(civilizations must be common)을 받습니다. 대명사가 무엇을 받는지 확인하세요.","trans":"","target":60},{"id":"kku2023-l24","area":"logic","source":"건국대 2023학년도 인문 24번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"Mardi Gras, which means “Fat Tuesday” in French, was introduced to America by French colonists in the early eighteenth century. From that time it has grown in __________, particularly in New Orleans, and today it is actually a legal holiday in several southern states. The Mardi Gras celebration in New Orleans begins well before the actual Mardi Gras Day. Parades, parties, balls, and numerous festivities take place throughout the week before Mardi Gras Day. Tourists from various countries throughout the world flock to New Orleans for the celebration.","options":["place","notoriety","dilution","popularity","anonymity"],"answer":4,"key":"‘법정 공휴일이 될 만큼 커졌다’, ‘전 세계 관광객이 몰려든다’가 근거입니다. 규모와 인지도가 커졌다는 뜻이므로 grown in popularity가 맞습니다.","why":["① grown in place는 ‘자리를 잡았다’로 어색하고, 뒤의 관광객 행렬을 설명하지 못합니다.","② notoriety는 ‘악명’이라는 부정적 뜻이라 축제의 성장과 맞지 않습니다.","③ dilution(희석)은 성장의 반대입니다.","⑤ anonymity(익명성)은 유명세와 정반대입니다."],"trap":"notoriety를 fame의 동의어로 착각하기 쉽습니다. 부정적 뉘앙스(악명)라는 점이 함정입니다.","trans":"","target":60},{"id":"kku2023-l25","area":"logic","source":"건국대 2023학년도 인문 25번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"Surprisingly, primitive and well-formed utterances were understood equally well by the mothers. There seemed to be no communication pressure for grammatical utterances. A mother is apparently too engaged in interacting with a child to pay attention to the linguistic form of their utterances. Parents pay attention to the __________ of child speech, approving true utterances and criticizing false ones, without regard to grammaticality.","options":["solution","clarity","content","grammar","fluency"],"answer":3,"key":"‘문법성과 무관하게(without regard to grammaticality) 참인 발화를 칭찬하고 거짓인 발화를 비판한다’가 결정적 근거입니다. 부모가 보는 것은 형식이 아니라 말의 ‘내용’이므로 content입니다.","why":["① solution은 ‘해결’이라는 뜻으로 발화의 성질을 말하지 않습니다.","② clarity는 ‘명료함’이지 참·거짓을 가르는 기준이 아닙니다.","④ grammar는 without regard to grammaticality와 정면으로 충돌합니다.","⑤ fluency는 유창성으로, 참·거짓 판단과 무관합니다."],"trap":"approving true utterances and criticizing false ones가 빈칸의 정의입니다. 참·거짓은 곧 내용입니다.","trans":"","target":60},{"id":"kku2023-l26","area":"logic","source":"건국대 2023학년도 인문 26번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"Language is often __________ specific, and historians must be extremely cautious not to read modern definitions into past times and thereby corrupt meaning. Words may have had a specific meaning or use in the past that is far different from current usage. For example, the past use of the word icon would have religious connotations, while in the twenty-first century the word would often be associated with a clickable image on a computer screen.","options":["dictionary","corruption","currency","usage","period"],"answer":5,"key":"‘과거의 의미를 현재의 정의로 읽으면 안 된다’, ‘icon은 과거에 종교적 함의, 21세기에는 클릭 가능한 이미지’라는 예가 근거입니다. 언어는 ‘시대(period)에 따라’ 달라진다는 뜻입니다.","why":["① dictionary specific은 ‘사전에 특정된’이라는 어색한 표현입니다.","② corruption specific은 문장 뒷부분의 corrupt meaning과 겹쳐 순환 논리가 됩니다.","③ currency specific은 통화·유통과 관련된 뜻으로 문맥에 맞지 않습니다.","④ usage specific은 ‘용법에 특정된’이 되어, 시대에 따라 달라진다는 논지와 어긋납니다."],"trap":"뒤의 For example이 빈칸의 정의를 풀어 줍니다. past use ↔ twenty-first century = period입니다.","trans":"","target":60},{"id":"kku2023-l27","area":"logic","source":"건국대 2023학년도 인문 27번","instr":"빈칸에 들어갈 말로 가장 적절한 것을 고르시오.","sub":"빈칸 추론","body":"The state of awareness which involves concentrating on a particular aspect of the environment while ignoring other aspects is known as selective attention. An experiment was carried out to demonstrate how selective attention operates. In the experiment, participants looked at a video of two ball-passing games. One team of players wore white uniforms; the other wore black. The participants in the experiment had to determine the number of passes occurring between members wearing black uniforms. During the games, a woman with an umbrella suddenly walked across the basketball court where the players were competing. The woman could clearly be seen for four seconds. When asked about the video, only 21% of the participants said they saw the woman with the umbrella. This is because of selective attention ______________ part of the stimulus.","options":["adapting to","filtering out","substituting for","weighing down","dissimilating from"],"answer":2,"key":"패스 수를 세는 과제에 집중한 참가자 79%가 우산 쓴 여성을 보지 못했습니다. 선택적 주의가 자극의 일부를 ‘걸러낸다’는 뜻이므로 filtering out입니다.","why":["① adapting to(적응하다)는 자극에 익숙해지는 것이지 못 보는 이유가 아닙니다.","③ substituting for(대체하다)는 대체 관계를 말하지 않습니다.","④ weighing down(무겁게 누르다)은 주의와 무관합니다.","⑤ dissimilating from은 ‘달라지게 하다’로 사전적으로도 이 자리에 맞지 않습니다."],"trap":"selective attention의 정의(concentrating on ~ while ignoring other aspects)가 그대로 filtering out의 근거입니다.","trans":"","target":60},{"id":"kku2024-l27","area":"logic","source":"건국대 2024학년도 인문 27번","instr":"빈칸에 들어갈 가장 적절한 단어를 고르시오.","sub":"빈칸 추론","body":"In one psychological study of confirming-evidence bias, two groups read two reports of carefully conducted research on the effectiveness of the death penalty as deterrent to crime. One report concluded that the death penalty was effective; the other concluded it was not. Despite being exposed to solid scientific information supporting counter-arguments, the members of both groups became even more convinced of the ____________ of their own position after reading both reports. They automatically accepted the supporting information and dismissed the conflicting information.","options":["nature","characteristic","validity","aspect","deficiency"],"answer":3,"key":"반대 근거를 읽고도 ‘자기 입장의 ___에 더 확신하게 되었다’는 문맥입니다. 지지 정보만 받아들이고 상충 정보를 무시했으므로 ‘타당성(validity)에 대한 확신’이 맞습니다.","why":["① nature(성질)는 확신의 대상이 되기 어렵습니다.","② characteristic(특성)도 확신과 짝을 이루지 않습니다.","④ aspect(측면)는 ‘더 확신하게 되었다’와 어울리지 않습니다.","⑤ deficiency(결함)는 확신의 방향과 반대입니다."],"trap":"be convinced of the ___ of one’s position — 확신은 ‘옳음·타당성’에 대한 것입니다. confirming-evidence bias의 정의와 연결하세요.","trans":"","target":60},{"id":"kku2024-l28","area":"logic","source":"건국대 2024학년도 인문 28번","instr":"빈칸에 들어갈 가장 적절한 단어를 고르시오.","sub":"빈칸 추론","body":"Intelligent technology can help us overcome many cultural and societal obstacles. If we build them correctly, artificially intelligent machines can become mediators and arbiters, providing communal guidance we can rely upon to be ____________. A group of politically neutral programmers have formed a coalition to build a “truth machine.” Thirty of the biggest and most influential tech companies have authored the Digital Geneva Accord, subscribing to a set of principles that commits them not to assist any governments to mount cyber-attacks.","options":["powerful","impartial","efficient","communicative","innovative"],"answer":2,"key":"중재자·조정자(mediators and arbiters)로서 ‘믿고 의지할 수 있는 공동의 지침’을 준다는 것, 그리고 ‘정치적으로 중립적인 프로그래머들’이 진실 기계를 만든다는 예가 근거입니다. 따라서 impartial(공정한)입니다.","why":["① powerful(강력한)는 신뢰의 근거가 아닙니다.","③ efficient는 속도·효율의 문제입니다.","④ communicative는 의사소통 능력입니다.","⑤ innovative는 새로움입니다."],"trap":"politically neutral이라는 표현이 impartial의 직접적 단서입니다.","trans":"","target":60},{"id":"ssu2026-r13-13","area":"reading","source":"숭실대 2026학년도 인문 [13-15] 13번","instr":"Which of the following would be the author’s tone when discussing (A)?","sub":"지문 독해","body":"","options":["Critical and disapproving","Appreciative and supportive","Objective and affirmative","Apathetic and indifferent"],"answer":1,"key":"(A) managerialism을 논하면서 ‘관리주의의 승리, 의미의 패배(triumph of management over meaning)’라고 평가합니다. 비판적·못마땅한 어조입니다.","why":["② 지지·감상이 아닙니다.","③ 객관적·긍정적이 아닙니다.","④ 무관심이 아닙니다."],"trap":"어조 문제는 평가 어휘(withers on the vine, reduced to sociology)를 찾으면 정해집니다.","trans":"","target":90},{"id":"ssu2026-r13-14","area":"reading","source":"숭실대 2026학년도 인문 [13-15] 14번","instr":"Which of the following is true about (B)?","sub":"지문 독해","body":"","options":["Art has been expanded to sociology and theory, building its connection to tradition","Artworks are neglected and stolen, while state stewardship has flourished","Art is valued for economic outputs and social impact rather than aesthetic mastery","Culture itself withers as bureaucratic institutions begin to decline"],"answer":3,"key":"작품은 장인적 탁월함이 아니라 ‘impact’나 사회적으로 승인된 미덕으로 평가된다고 서술됩니다. 즉 경제적 산출과 사회적 영향이 기준입니다.","why":["① 예술이 사회학·이론으로 확대되었다는 것은 (C) 문단의 내용이고, 전통과의 연결을 쌓았다는 것은 반대입니다.","② 국가의 관리가 번성했다는 것은 반대입니다(작품은 도난·훼손).","④ 문화가 쇠퇴하는 것은 맞지만 ‘제도가 쇠퇴해서’가 아닙니다."],"trap":"인과를 뒤집은 ④가 함정입니다. 문화 쇠퇴의 원인은 관리주의의 확산입니다.","trans":"","target":90},{"id":"ssu2026-r13-15","area":"reading","source":"숭실대 2026학년도 인문 [13-15] 15번","instr":"According to the passage, what can be inferred about (C)?","sub":"지문 독해","body":"","options":["They have expanded and managed cultural funding","They begin to foster the lost faith in artistic excellence","They focus mainly on preserving traditional aesthetic values","They directly produce most of major artworks themselves"],"answer":1,"key":"(C) 뒤 문단은 문화부·준정부기관·예술위원회가 막대한 예산을 다룬다고 서술합니다. 즉 문화 자금을 확대하고 관리하는 주체입니다.","why":["② 예술적 탁월함에 대한 신뢰를 북돋운다는 것은 반대입니다.","③ 전통 미학 보존이 중심이 아닙니다.","④ 작품을 직접 생산하지는 않습니다."],"trap":"추론 문제는 ‘서술된 역할’을 일반화합니다. 예산·기금 운영 = 자금 관리.","trans":"","target":90},{"id":"ssu2026-r16-16","area":"reading","source":"숭실대 2026학년도 인문 [16-18] 16번","instr":"Which of the following is best for the title?","sub":"지문 독해","body":"","options":["The Myth of Multitasking and the Switch Cost Effect","How to Improve Your Tax Return Efficiency","The Scientific Benefits of Doing Several Tasks at Once","Screen Time: An Accurate Measure of Productivity"],"answer":1,"key":"사람들은 멀티태스킹을 한다고 믿지만 실제로는 과제를 전환하며 비용을 치른다는 글입니다. ‘멀티태스킹의 신화’가 제목입니다.","why":["② 세금 신고 효율이 주제가 아닙니다.","③ 여러 일을 동시에 하는 것이 이롭다는 것은 반대입니다.","④ 스크린 타임은 예시일 뿐입니다."],"trap":"Myth(신화)와 switch cost가 함께 들어간 제목이 정답입니다.","trans":"","target":90},{"id":"ssu2026-r16-17","area":"reading","source":"숭실대 2026학년도 인문 [16-18] 17번","instr":"Why do people believe they are multitasking when they are actually “juggling”?","sub":"지문 독해","body":"","options":["Because they are capable of doing several complex tasks at once without cost","Because their brain creates a seamless experience of consciousness to hide the switching","Because scientists have proven that the brain can reconfigure instantly","Because they spend a lot of time strictly focusing on one task"],"answer":2,"key":"뇌가 전환을 ‘덮어서(papers it over)’ 매끄러운 의식 경험을 만들어 주기 때문에 전환을 알아차리지 못합니다.","why":["① 비용 없이 가능하다는 것은 과학자들이 부정한 믿음입니다.","③ 즉각 재구성된다는 것은 지문과 반대입니다.","④ 한 가지 일에 집중한다는 것은 반대입니다."],"trap":"because their brain sort of papers it over — 인용문 안의 because가 정답 근거입니다.","trans":"","target":90},{"id":"ssu2026-r16-18","area":"reading","source":"숭실대 2026학년도 인문 [16-18] 18번","instr":"In the passage, the phrase (A) most nearly means:","sub":"지문 독해","body":"","options":["Requires financial expense","Leads to physical exhaustion","Results in negative consequences","Demands professional supervision"],"answer":3,"key":"comes with a cost는 ‘부정적 결과를 수반한다’는 뜻입니다.","why":["① 재정적 비용이 아닙니다.","② 신체적 피로가 아닙니다.","④ 전문적 감독과 무관합니다."],"trap":"cost는 문맥상 ‘대가·손실’입니다. performance drops, slower가 그 내용입니다.","trans":"","target":90},{"id":"ssu2026-r22-22","area":"reading","source":"숭실대 2026학년도 인문 [22-24] 22번","instr":"Which of the following best describes what Billy Baker means by “box-checky way” in paragraph 1?","sub":"지문 독해","body":"","options":["He lived his life spontaneously without a plan","He only cared about his career and nothing else","He was obsessed with organizing physical boxes in his home","He focused on completing standard societal duties and responsibilities"],"answer":4,"key":"box-checky way — 정해진 항목을 하나씩 체크하듯 사는 방식입니다. 뒤 문장(좋은 남편·아버지·직원이 되려 했다)이 그 해설입니다.","why":["① 즉흥적으로 살았다는 것은 반대입니다.","② 커리어만 챙겼다는 것은 지문에 없습니다.","③ 실제 상자를 정리했다는 뜻이 아닙니다."],"trap":"비유 표현은 바로 뒤 문장이 해설합니다. 인용문 다음 문장을 먼저 읽으세요.","trans":"","target":90},{"id":"ssu2026-r22-23","area":"reading","source":"숭실대 2026학년도 인문 [22-24] 23번","instr":"Which of the following is mentioned in paragraph 3 as a major factor influencing depression?","sub":"지문 독해","body":"","options":["Lack of professional success","Eating a poor diet sporadically","Having a trusted person to confide in","Smoking cigarettes successively"],"answer":3,"key":"106개 우울 요인 중 ‘믿고 털어놓을 사람(confidante)’이 가장 강력한 요인으로 제시됩니다.","why":["① 직업적 성공 부족은 언급되지 않습니다.","② ‘가끔 나쁜 식사’가 아니라 나쁜 식단이 비교 대상입니다.","④ 흡연은 비유로 쓰였습니다."],"trap":"most powerful라는 표현이 붙은 항목을 찾으세요. 2문항의 답은 대개 최상급 문장에 있습니다.","trans":"","target":90},{"id":"ssu2026-r22-24","area":"reading","source":"숭실대 2026학년도 인문 [22-24] 24번","instr":"The author implies that the primary reason people diminish the importance of friendship is because:","sub":"지문 독해","body":"","options":["They do not believe the scientific studies presented","Its benefits are not physically obvious like diet or exercise","They prioritize their careers over their personal lives","They have been hurt by friends in the past"],"answer":2,"key":"우정의 혜택이 눈에 보이지 않아(invisible healer) 그 중요성을 축소한다고 서술합니다.","why":["① 연구를 믿지 않는다는 것이 아닙니다.","③ 커리어 우선이 이유로 제시되지 않습니다.","④ 과거의 상처가 이유가 아닙니다."],"trap":"This isn't intuitive, though, because connection's influence is intangible — 이유를 직접 밝힌 문장입니다.","trans":"","target":90},{"id":"ssu2026-r34-34","area":"reading","source":"숭실대 2026학년도 인문 [34-36] 34번","instr":"Which of the following is true about The Grumbling Hive?","sub":"지문 독해","body":"","options":["It depicts a society where vice and corruption drove economic prosperity","It describes a utopian society where honesty led to immediate wealth","It argues that moral reform was the only way to save the economy","It is a serious scientific treatise promoting strict religious virtues"],"answer":1,"key":"Grumbling Hive는 악덕과 부패가 경제적 번영을 이끈 사회를 그립니다. 도덕 개혁 후 사회가 몰락합니다.","why":["② 정직이 즉시 부를 가져왔다는 것은 반대입니다.","③ 도덕 개혁이 유일한 해법이라는 것은 반대입니다.","④ 진지한 과학 논문이 아니라 우화시(doggerel poem)입니다."],"trap":"개혁 후 ‘catastrophe’가 일어난다는 반전이 핵심입니다.","trans":"","target":90},{"id":"ssu2026-r34-35","area":"reading","source":"숭실대 2026학년도 인문 [34-36] 35번","instr":"Why does the author mention (A)?","sub":"지문 독해","body":"","options":["To show that Mandeville supported strict laws to eliminate vice from society","To suggest that Mandeville believed moral reform would inevitably succeed","To emphasize that society’s prosperity depends on behaviors traditionally viewed as immoral","To argue that private vices always destroy individuals and nations"],"answer":3,"key":"(A) private vices are public benefits — 사적 악덕이 공적 이익이 된다는 역설입니다. 사회의 번영이 전통적으로 부도덕하다고 여긴 행동에 의존한다는 뜻입니다.","why":["① 악덕을 없애는 법을 지지하지 않습니다.","② 도덕 개혁이 성공한다고 보지 않습니다.","④ 악덕이 국가를 파괴한다는 것은 반대입니다."],"trap":"why does the author mention (A) 유형은 ‘앞뒤 문장의 주장’을 확인합니다.","trans":"","target":90},{"id":"ssu2026-r34-36","area":"reading","source":"숭실대 2026학년도 인문 [34-36] 36번","instr":"What can be inferred about Mandeville’s virtue?","sub":"지문 독해","body":"","options":["A form of hypocrisy and self-deception, driven by self-serving motives","The essential foundation for a strong economy, superior to vice","Easy achievement through simple moral reform without divine help","A genuine expression of altruism that eliminates selfishness"],"answer":1,"key":"미덕은 위선이자 자기기만이며, 표면적으로 덕 있는 사람의 동기도 자기 이익이라고 서술됩니다.","why":["② 경제의 토대라는 것은 반대입니다.","③ 신의 도움 없이 쉽게 달성된다는 것은 반대입니다.","④ 진정한 이타심이라는 것은 반대입니다."],"trap":"Virtue was always a form of hypocrisy and self-deception — 문장 전체가 정답입니다.","trans":"","target":90},{"id":"ssu2026-r37-37","area":"reading","source":"숭실대 2026학년도 인문 [37-39] 37번","instr":"What can be inferred from the passage about the relationship between emotional self-sufficiency and community engagement?","sub":"지문 독해","body":"","options":["Having a strong relationship with oneself is a necessary foundation for being a valuable member of a group","People must disconnect from their local communities to truly achieve emotional self-sufficiency","Emotional self-sufficiency usually leads to isolation and a lack of interest in community issues","Community engagement is the only proven method to develop the skills required for emotional self-sufficiency"],"answer":1,"key":"3문단 — 집단·팀·공동체의 가치 있는 구성원이 되려면 자신과의 좋은 관계가 먼저 필요하다고 합니다.","why":["② 지역사회와 단절해야 한다는 것은 반대입니다.","③ 정서적 자립이 고립을 낳는다는 것은 반대입니다.","④ 공동체 참여가 유일한 방법이라는 것은 반대입니다."],"trap":"precondition(전제 조건)이라는 표현이 ‘필요 조건’을 뜻합니다. ①의 necessary foundation과 대응합니다.","trans":"","target":90},{"id":"ssu2026-r37-38","area":"reading","source":"숭실대 2026학년도 인문 [37-39] 38번","instr":"According to paragraph 2, why does the author consider the current “communal solutions” to loneliness to be ineffective in practice?","sub":"지문 독해","body":"","options":["Because policymakers refuse to implement the suggestions made by the US Surgeon General","Because social media networks have become too powerful to be regulated by local communities","Because society is becoming increasingly lonely and divided despite more discussions about community","Because “otroverts” are naturally resistant to joining traditional support networks"],"answer":3,"key":"공동체에 대한 대화는 늘지만 사회는 더 외롭고 분열되고 있기 때문입니다.","why":["① 정책 입안자가 제안을 거부한다는 내용은 없습니다.","② SNS 규제 문제가 아닙니다.","④ 오트로버트가 전통적 지지망에 저항한다는 것은 없습니다."],"trap":"more and more conversations ... while continuing to become lonelier — while절이 이유입니다.","trans":"","target":90},{"id":"ssu2026-r37-39","area":"reading","source":"숭실대 2026학년도 인문 [37-39] 39번","instr":"Which of the following is mentioned in paragraph 3 as a key characteristic of how otroverts view others?","sub":"지문 독해","body":"","options":["They prefer to interact with people solely through digital means to maintain distance","They view people as distinct individuals rather than as nameless members of a group","They tend to generalize their hostility toward groups they perceive as threatening","They focus exclusively on the collective good rather than their own emotional needs"],"answer":2,"key":"오트로버트는 사람을 집단의 얼굴 없는 구성원이 아니라 개인으로 봅니다.","why":["① 디지털 수단으로만 소통한다는 것은 없습니다.","③ 적대감을 일반화한다는 것은 반대입니다.","④ 집단의 이익만 생각한다는 것은 반대입니다."],"trap":"see people ... as individuals, not just faceless members of a group — 그대로 대응되는 선지가 정답입니다.","trans":"","target":90},{"id":"ssu2025-r21-21","area":"reading","source":"숭실대 2025학년도 인문 [21-23] 21번","instr":"Which of the following is best for the title?","sub":"지문 독해","body":"","options":["The Lingua Franca Paradox: English’s Reluctant Dominance in a Multilingual World","The Power of British Empire: The Sole Engine of English Language Proliferation","English Ascendant: Historical Imperialism, Economic Power, and Technological Necessity","Global Vernacular: The Structure of the English Language"],"answer":3,"key":"영국 제국의 팽창, 미국의 경제·군사·과학 패권, 기술 발전에 따른 국제 커뮤니케이션 수요를 차례로 제시합니다. 영어가 왜 세계어가 되었는지를 세 축으로 설명하는 제목이 맞습니다.","why":["① Lingua Franca Paradox: 3문단 일부만 담아 글 전체를 덮지 못합니다.","② The Sole Engine: 영국 제국만이 유일한 동력이라는 과장입니다.","④ The Structure of the English Language: 언어 구조를 다루지 않습니다."],"trap":"제목은 ‘글 전체를 덮는가’로 고릅니다. 일부 문단만 담은 선지는 범위가 좁아 오답입니다.","trans":"","target":90},{"id":"ssu2025-r21-22","area":"reading","source":"숭실대 2025학년도 인문 [21-23] 22번","instr":"Which of the following best interprets (A)?","sub":"지문 독해","body":"","options":["American media subtly colonizes global digital discourse","American English dominates IT, not all global communication","Organizations strategically promote American English globally","American English naturally emerges as dialect of innovation"],"answer":2,"key":"(A) “American English is king”은 정보기술 분야에서 미국 영어가 왕이라는 뜻입니다. 전체 국제 커뮤니케이션의 지배를 뜻하지 않습니다.","why":["① 문화 식민주의라는 평가는 지문에 없는 해석입니다.","③ 조직이 전략적으로 미국 영어를 홍보한다는 내용은 없습니다.","④ 미국 영어가 혁신의 방언으로 자연스럽게 떠올랐다는 해석은 ‘king’의 의미와 다릅니다."],"trap":"비유 표현은 ‘어디까지 한정하는가’가 핵심입니다. in information technology라는 범위 표지를 놓치지 마세요.","trans":"","target":90},{"id":"ssu2025-r21-23","area":"reading","source":"숭실대 2025학년도 인문 [21-23] 23번","instr":"Which of the following is true?","sub":"지문 독해","body":"","options":["English replaces local languages in all EU communication","EU reluctantly adopts English, yet it’s widely studied and pervasive","Tech drives English spread; history, economy less important","English creates uniform global linguistic standard"],"answer":2,"key":"EU는 마지못해 영어를 실무어로 채택했지만, EU 학생 10명 중 9명이 영어를 배우고 영어가 제도와 문화·경제 전반에 퍼지고 있다는 진술이 지문과 일치합니다.","why":["① 모든 EU 의사소통을 대체한다는 것은 과장입니다.","③ 기술이 주도하고 역사·경제는 덜 중요하다는 것은 지문의 강조와 반대입니다.","④ 획일적 표준을 만든다는 진술은 지문에 없습니다."],"trap":"‘reluctantly adopted’와 ‘permeates’가 함께 나오는 것이 이 지문의 특징입니다. 한쪽만 읽으면 ①·③에 걸립니다.","trans":"","target":90},{"id":"hk2026-r29-29","area":"reading","source":"홍익대 2026학년도 인문 A형 IV 29번","instr":"According to the passage, which of the following is <b>unlikely</b> to be the meaning of the word ‘metaphysics’ as ‘the study of the absolute’?","sub":"지문 독해","body":"","options":["In cosmology, it means a study of the first principles and forces of nature.","In ontology, it means a study of the most general predicates of being.","In theology, it means a study of the highest being.","In biology, it means a study of the most variable species of animals and plants."],"answer":4,"key":"지문은 형이상학을 ‘절대자에 대한 이성적 인식’, ‘순수 이성으로 무조건자를 알려는 시도’로 규정합니다. **가장 변이가 심한 종**을 연구하는 생물학은 조건에 따라 달라지는 개별 대상을 다루므로 ‘무조건자’ 연구가 될 수 없습니다.","why":["① 제1원리와 자연의 힘은 가장 근본적인 것을 다루므로 절대자 탐구에 해당합니다.","② 존재의 가장 일반적 술어도 근본 원리 탐구입니다.","③ 최고 존재는 무조건자에 해당합니다.","④ 정답. 변이하는 개별 종은 조건 지어진 대상입니다."],"trap":"‘절대자 = 어떤 것에도 조건 지어지지 않는 것’이라는 정의를 기준으로 삼으세요. 조건에 따라 변하는 대상은 탈락입니다.","trans":"","target":90},{"id":"hk2026-r29-30","area":"reading","source":"홍익대 2026학년도 인문 A형 IV 30번","instr":"Which of the following is most appropriate for the word ‘never’ to be inserted in?","sub":"지문 독해","body":"","options":["① [A]","② [B]","③ [C]","④ [D]"],"answer":3,"key":"[C]는 ‘헤겔 자신은 그 용어에 대한 간단한 정의를 **제공한다**’인데, 뒤에서 그 정의는 셸링이 준 것이라고 합니다. [C]에 never를 넣어야 ‘헤겔은 결코 정의를 내놓지 않았고, 정의는 셸링이 주었다’는 양보-대조 구조가 성립합니다.","why":["[A]: never를 넣으면 ‘헤겔이 그 말을 늘 받아들였다’가 되어 even if Hegel avoided the term과 모순됩니다.","[B]: 넣으면 콜론 뒤 설명과 부합하지 않는다는 뜻이 되어 지문과 어긋납니다.","[C]: 정답.","[D]: 스피노자의 인용문이라 never를 넣으면 자기 정의를 부정하는 꼴이 됩니다."],"trap":"삽입어는 양보절(Although)의 논리와 맞아야 합니다. ‘Although A, B’에서 A를 부정하면 B의 필요성이 생깁니다.","trans":"","target":90},{"id":"hk2026-r29-31","area":"reading","source":"홍익대 2026학년도 인문 A형 IV 31번","instr":"Which of the following is most likely to be inferred from the passage?","sub":"지문 독해","body":"","options":["Schelling understood the notion ‘the absolute’ as the one that exists by itself and is conditioned by all other things.","Hegel first used the term ‘metaphysics’ only negatively, but changed his mind later and used the term frequently.","Kant tried to escape from the notion of the metaphysics by rationally analyzing the conditioned in his Critique of Pure Reason.","Following Spinoza, Hegel and Schelling argued that only the universe as a whole can be understood as Spinoza's substance."],"answer":4,"key":"지문은 ‘스피노자처럼 그들은 이 정의를 충족하는 것은 오직 하나, **우주 전체**라고 주장했다’고 명시합니다. ④가 그대로 추론됩니다.","why":["① 절대자는 ‘다른 모든 것에 의해 조건 지어지지 않는’ 것입니다. conditioned이 반대입니다.","② 나중에 마음을 바꿔 그 말을 자주 썼다는 서술은 없습니다.","③ 칸트가 다룬 것은 ‘조건 지어진 것’이 아니라 무조건자입니다.","④ 정답."],"trap":"①③은 핵심 개념(조건 지어짐/무조건자)을 뒤집은 함정입니다. 정의 문장을 그대로 대입하세요.","trans":"","target":90},{"id":"hk2026-r32-32","area":"reading","source":"홍익대 2026학년도 인문 A형 V 32번","instr":"Which of the following is most likely to <b>follow</b> the passage?","sub":"지문 독해","body":"","options":["How speech acts are not related to the notion of context in three different ways","How different speakers can entertain different notions of context without conversations","An analysis of a specific conversation based on the presented informal notion of context","Other two different notions of context which are formally and theoretically defined"],"answer":4,"key":"글은 ‘context라는 말에는 세 가지 개념이 있다. 먼저 첫째, 비형식적 개념부터 보자’로 시작해 첫 번째 개념만 설명하고 끝납니다. 따라서 다음에는 **나머지 두 개념**이 이어집니다.","why":["① ‘세 가지 방식으로 관련 없다’는 지문의 논지와 반대입니다.","② 화자가 서로 다른 맥락 개념을 가진다는 논의는 나오지 않습니다.","③ 특정 대화 분석은 ‘형식적 대상’ 설명 이후의 일입니다.","④ 정답."],"trap":"서두의 ‘three different notions ... Let me begin with the first’가 다음 내용의 예고입니다. 첫째만 다룬 글의 다음은 둘째·셋째입니다.","trans":"","target":90},{"id":"hk2026-r32-33","area":"reading","source":"홍익대 2026학년도 인문 A형 V 33번","instr":"Which of the following is most appropriate for the sentence below to be inserted in?","sub":"지문 독해","body":"","options":["① [A]","② [B]","③ [C]","④ [D]"],"answer":3,"key":"삽입 문장은 ‘화자가 맥락의 특징에 기대어 말과 뜻을 정할 수 있다’는 내용입니다. [C] 앞 문장이 ‘첫째, 맥락은 참여자가 소통 목적을 이루기 위해 쓰는 **자원**’이므로 그 자원을 어떻게 쓰는지 풀어 주는 자리입니다.","why":["[A]: 맥락의 정체성 유지 논의라 초점이 다릅니다.","[B]: 구성 규칙과 무관하다는 논의라 흐름이 어긋납니다.","[C]: 정답.","[D]: 이론적 개념으로 넘어간 대목이라 비형식적 개념 설명과 층위가 다릅니다."],"trap":"삽입 문장의 They는 앞 문장의 participants를 받습니다. 대명사 지시 대상을 먼저 확인하세요.","trans":"","target":90},{"id":"hk2026-r32-34","area":"reading","source":"홍익대 2026학년도 인문 A형 V 34번","instr":"Which of the following is <b>unlikely</b> to be inferred from the passage?","sub":"지문 독해","body":"","options":["A context can be the resource of a conversation as well as the one that speech acts act upon.","While the conversations progress and speakers exchange questions and answers, different speakers may belong to different contexts.","A context may evolve during a conversation as speakers may change their beliefs as well as the topics of the conversation.","Ordinarily speaking, a context is a situation where any kind of actions, including linguistic ones, can occur."],"answer":2,"key":"지문은 ‘내가 질문할 때와 네가 답할 때 우리는 같은 맥락에 있다’고 명시합니다. 화자가 바뀌어도 서로 **다른 맥락에 속하지 않는다**는 것이므로 ②는 추론 불가입니다.","why":["① 맥락은 ‘자원’이면서 ‘화행이 작용하는 대상’이라는 두 역할이 서술됩니다.","② 정답. 지문과 정반대입니다.","③ 맥락은 대화 중 ‘변하지만 정체성은 유지’되며 신념과 주제가 바뀐다고 했습니다.","④ ‘언어 행위만이 아니라 온갖 행위가 맥락에서 일어난다’고 했습니다."],"trap":"unlikely 문항은 지문의 문장을 뒤집은 선지를 찾습니다. ②는 ‘같은 맥락’을 ‘다른 맥락’으로 바꿨습니다.","trans":"","target":90}],"sets":[{"id":"ssu2026-r13","source":"숭실대 2026학년도 인문 [13-15]","passage":"The bureaucracies that govern cultural life today are fundamentally uninterested in cultivating any proper sense of what art is, what it is “for,” and how new creations converse with the canon. We are governed by a post-cultural state, a regime in which art is increasingly mediated through (A) managerialism. The post-cultural state prides itself on “access” and “impact,” while culture itself withers on the vine. When the state and its great museums cease to act as reliable stewards, the result is significant material loss: works stolen, vandalized, or left to decay. In theory, the state still funds and celebrates culture, but only insofar as it justifies cultural “performance” in terms of economics or “outputs.” It is a triumph of management over meaning. At the core of the post-cultural state is a cultural malaise that has quietly eroded the West’s confidence in itself: a faltering faith in its roots, its traditions, and, above all, the idea of aesthetic excellence tout court, a celebration of what lifts us above the bleakly material, our consolation against mortality. (B) Artworks are no longer prized for their mastery, their capacity to evoke wonder, or the quality of their dialogue with the virtues past masters have taught us to cherish. Instead, often reduced to one-note acts of transgressive daring, they’re valued according to “impact,” or by the standard of the latest socially approved virtue. 영 어 And yet the state is no absent landlord in cultural life. (C) Ministries of culture have proliferated across the West; quangos dictate and dole out funds, universities churn out disciplines devoted to “theory,” and art is reduced to sociology. Scholarships and tax incentives are designed to prop up the “creative industries.” In Britain, the Arts Council wields portfolios worth hundreds of millions of pounds. France basks in the grandeur of its Ministère de la Culture. Germany’s Kulturstaat is a monument to state ambition in the arts. The United States sustains a labyrinth of foundations, libraries, and university museums.","items":["ssu2026-r13-13","ssu2026-r13-14","ssu2026-r13-15"],"wc":328},{"id":"ssu2026-r16","source":"숭실대 2026학년도 인문 [16-18]","passage":"Some scientists used to side with my initial gut instinct—they believed it was possible for people to do several complex tasks at once. So they started to get people into labs, and they told them to do lots of things at the same time, and they monitored how well it went. What the scientists discovered is that, in fact, when people think they’re doing several things at once, they’re actually—as Professor Earl Miller explained—“juggling. They’re switching back and forth. They don’t notice the switching because their brain sort of papers it over, to give a seamless experience of consciousness, but what they’re actually doing is switching and reconfiguring their brain moment to moment, task to task—[and] that (A) comes with a cost.” There are three ways, he explained, in which this constant switching degrades your ability to focus. The first is called the switch cost effect. There is broad scientific evidence for this. Imagine you are doing your tax return and you receive a text, and you look at it—it’s only a glance, taking five seconds—and then you go back to your tax return. In that moment, “Your brain has to reconfigure, when it goes from one task to another,” he said. You have to remember what you were doing before, and you have to remember what you thought about it, “and that takes a little bit of time.” When this happens, the evidence shows that “your performance drops. You’re slower. All as a result of the switching.” So if you check your texts often while trying to work, you aren’t only losing the little bursts of time you spend looking at the texts—you are also losing the time it takes to refocus afterwards, which can be much longer. He said: “If you’re spending a lot of your time not really thinking, but wasting it on switching, that’s just wasted brain-processing time.” This means that if your Screen Time shows you are using your phone four hours a day, you are losing much more time than that in lost focus.","items":["ssu2026-r16-16","ssu2026-r16-17","ssu2026-r16-18"],"wc":340},{"id":"ssu2026-r22","source":"숭실대 2026학년도 인문 [22-24]","passage":"Billy Baker is a journalist and father who works for the Boston Globe. He wrote a memoir, We Need to Hang Out, about his quest to make friends. The book idea originated from a Boston Globe article, one of the most popular in the news outlet’s history. The article detailed men’s struggles in making friends, and Billy’s in particular. So many could relate to Billy’s friendlessness that the article went viral. When I interviewed Billy, I asked him what he learned in his journey to make friends. “I’ve always been a mostly good human being, in a box-checky way,” he said. “I woke up every day and I was going to be a good husband and a good father and I was gonna go to the gym and I was gonna eat my broccoli and I was gonna be a good employee. What I have done is added ‘be a good friend’ to the list.” It’s easy to scrap friends from the list. There’s so much we juggle, from spouses, to children, to health, to work that never ceases. Friendship takes energy that we don’t feel like we have. It’s effort to think about what your friend wants for their birthday, or bring up a problem, or answer a friend’s panicked call at 1:00 a.m., or pick them up from the airport, or reach out, or pause to reflect and express how much they mean to you. And it’s not always clear that it’s worth it. But it is. I’ve pelted you with studies to demonstrate just how worth it it is. I shared how having social connection is one of the strongest determinants of our happiness. Out of 106 factors that influence depression, having a confidante is the most powerful. Loneliness is more fatal than a poor diet or lack of exercise, as corrosive as smoking fifteen cigarettes a day. Friendship literally saves our lives. This isn’t intuitive, though, because connection’s influence is intangible. It doesn’t have the same perceivable impact on our bodies as ingesting asparagus or feeling beads of sweat trickle down our arm. It’s an invisible healer, so it’s easy to diminish the importance of adding it to the list.","items":["ssu2026-r22-22","ssu2026-r22-23","ssu2026-r22-24"],"wc":364},{"id":"ssu2026-r34","source":"숭실대 2026학년도 인문 [34-36]","passage":"In 1705, Bernard Mandeville, a Dutch physician resident in London, published a doggerel poem, The Grumbling Hive, reissued with a commentary in 1714 as The Fable of the Bees. Mandeville’s Grumbling Hive is a society indistinguishable from the England of his day— powerful, prosperous, but also teeming with every imaginable vice. The inhabitants of the Grumbling Hive protest against the corruption, decadence, and dishonesty that everywhere surround them. Alas, God hears their complaints; the whole society is instantaneously reformed, and the result is catastrophe. Full now of honest, industrious, thrifty citizens the society rapidly becomes impoverished and enfeebled. It turns out that what kept the wheels of commerce turning, and laid the foundations for military power, was extravagance, hypocrisy, pride, boastfulness, and laziness. It was these that gave employment to the poor and profits to the sharp-witted. Once people start living within their means, being thrifty and frugal, and working hard, trade dries up, and living standards collapse. Mandeville’s moral is a striking one: (A) private vices are public benefits. Moralists inveigh against luxurious living; but it is extravagance and avarice that make prosperity possible. There was thus a neat fit between Mandeville’s psychology and his economic theory. Human beings, he held, are naturally selfish; selfishness, unchecked, leads to prosperity. Other enlightenment thinkers acknowledged the importance of self-love, but they advocated a forethoughtful selfishness, a restricted range of passions which would keep the individual, and society, out of trouble. Mandeville, on the other hand, thought whoring, boozing, gambling, fine clothes, fancy carriages, and magnificent houses were all essential for prosperity and for state power. Moreover, moral reform (without divine intervention) was impossible. Virtue was always a form of hypocrisy and self-deception, an attempt to look good in the eyes of others and in one’s own eyes, and the motives of the superficially virtuous were as self-serving as those of the greedy and improvident. Selfish human beings have to be domesticated to live in a society without violence and lawlessness, but the efforts to improve human nature should not be allowed to go too far, for they would prove self-defeating.","items":["ssu2026-r34-34","ssu2026-r34-35","ssu2026-r34-36"],"wc":349},{"id":"ssu2026-r37","source":"숭실대 2026학년도 인문 [37-39]","passage":"Otroverts are all around us. They have always been, even if we haven’t had a name for them until now. If, like me, you are one of them, I hope you have recognized yourself in these pages. Whether you are an otrovert or not, I hope you will come away from this book with a greater appreciation for the virtues of the otrovert personality, and what we all can learn from them. In recent years, there has been much hand-wringing over the record levels of loneliness, alienation, and polarization that plague our society today. Countless writers, thinkers, policymakers, and even the US Surgeon General have cited the decline of communal life as a principal cause of this mental health epidemic and proposed a variety of communal solutions ranging from getting off social media and expanding our social support networks to getting more involved in our local communities and so forth. In theory, these ideas are not without merit. But in practice, we are a society having more and more conversations about the importance of community while continuing to become lonelier and more divided than ever. Otroverts are well equipped not only to thrive in our fractured, angry world, but also to show others the way. The reason for this is simple: they know how to forge deep and fulfilling relationships with themselves. Emotional self-sufficiency is a precondition for both happiness and success, not just for them but for everyone. To be a valuable member of a group, a team, or a community, you must have a good relationship with yourself too. Despite their proclivity to focus on themselves rather than the collective, otroverts don’t eschew social connection. They simply see people, including themselves, as individuals, not just faceless members of a group. It is easy to hate a formless group that you are taught to perceive as different, inferior, or threatening. But it is much harder to generalize your hostility when you grasp people as individuals. Otroverts show us that it does not need to be so hard to be genuinely caring about the plight of another. In dismantling reductive notions of “us versus them,” they demonstrate how to exercise empathy, bridge tribal differences, and get along with people better.","items":["ssu2026-r37-37","ssu2026-r37-38","ssu2026-r37-39"],"wc":370},{"id":"ssu2025-r21","source":"숭실대 2025학년도 인문 [21-23]","passage":"What made English the world language? Behind its success story there are two main factors: first, the expansion and influence of British colonial power―by the late nineteenth century the British Empire covered a considerable part of the earth’s land surface, and subjects of the British monarch totalled nearly a quarter of the world’s population; second, the status of the United States of America as the leading economic, military and scientific power of the twentieth century. And there are yet other contributing factors. One is the increasing need for international communication as a result of modern technology: such innovations as the telephone, radio, television, jetliner transport and computers each introduced a step-change in the potential for international communication. Air traffic controllers all over the world use English when talking to pilots, whether Russian or Danish or Chinese, and whether at John F. Kennedy or Schiphol or Narita airport. And, of course, in information technology, (A)American English is king. Yet another factor: in countries or groups of countries where people have several or many different first languages, English may be the preferred lingua franca because it is felt to be neutral ground. In the global economy, many multinationals have adopted English as the workplace vernacular. Half of all Russian business is said to be conducted in English. In the European Union (EU), the practical “working language” in communication across language barriers is usually English, often reluctantly adopted as the only language that is sufficiently widely used. Across the EU (excluding the British Isles), nine out of ten students choose to study English as a foreign language. English is said to permeate EU institutional activities and many areas of cultural and economic life more and more thoroughly. Today, it is hardly possible to pursue an international career without English. As a window on the world, English is looked upon as the best means to achieve economic, social and political success.","items":["ssu2025-r21-21","ssu2025-r21-22","ssu2025-r21-23"],"wc":317},{"id":"hk2026-r29","source":"홍익대 2026학년도 인문 A형 IV","passage":"Before we examine Hegel’s defense of metaphysics, we need some account of what he means by “metaphysics.” Actually, Hegel [A] refuses to adopt it. When he uses the term, it is almost always in a negative sense to refer to the antiquated doctrines and methods of the rationalist tradition, the metaphysics of Descartes, Leibniz, and Wolff, which had been discredited by Kant’s critique of knowledge. The term “metaphysics” had fallen into disrepute by the early 1800s, as Hegel himself noted, so reviving it would have been impossible without invoking negative connotations. Nevertheless, even if Hegel avoided the term, he had a conception of philosophy that can only be described as “metaphysical.” In his early Jena years, and indeed throughout his career, Hegel saw the purpose of philosophy as the rational knowledge of the absolute. This [B] conforms to one of the classical senses of the term “metaphysics,” a sense given to it by Kant in the Critique of Pure Reason: the attempt to know the unconditioned through pure reason.\n\nIf we define metaphysics as the knowledge of the absolute, we are still far from a clear understanding of its purpose and nature. What does Hegel mean by “the absolute?” Although Hegel himself [C] provides a simple definition of the term, one is given by his former philosophical ally, F.W.J. Schelling. According to Schelling, the absolute is that which does not depend upon anything else in order to exist or be conceived. Both in its existence and essence, the absolute is independent of, or unconditioned by, all other things. In other words, the absolute is causi sui, that whose essence necessarily involves existence. The historical antecedent of this concept is Spinoza’s definition of substance in the Ethics: “By substance, I [D] mean that which is in itself, and is conceived through itself; in other words, that of which a conception can be formed independently of any other conception.” Making no secret of his debt to Spinoza, Schelling readily followed his definition by calling the absolute “the infinite substance,” or, less eloquently, “the in-itself” (das An-sich). Schelling and Hegel did not hesitate to draw Spinozistic conclusions from this definition of substance. Like Spinoza, they argued that only one thing can satisfy this definition: the universe as a whole. Since the universe as a whole contains everything, there will be nothing outside it for it to depend upon; for anything less than the universe as a whole, however, there will be something outside it in relation to which it must be conceived. With these Spinozistic arguments in mind, Schelling wrote in his 1800 Presentation of My System of Philosophy: “The absolute is not the cause of the universe but the universe itself.” Hegel too embraced Spinoza’s conclusions. As late as the 1820s, he paid handsome tribute to the Spinozistic conception of the absolute: “When one begins to philosophize one must be first a Spinozist…”","items":["hk2026-r29-29","hk2026-r29-30","hk2026-r29-31"],"wc":null},{"id":"hk2026-r32","source":"홍익대 2026학년도 인문 A형 V","passage":"There are three different notions of the term ‘context.’ Let me begin with the first, the informal target notion, the intuitive idea of a context: the thing one gets quoted out of, or that one provides some of when one sets the stage for a report, a discussion or a deliberation (“let me give you some context”). It is worth taking a quick look at the intuitive notion or notions of context before looking at the formal objects that theory uses to explain some of the phenomena that we describe in terms of these intuitive notions.\n\nIt is natural to think of a speech context as the concrete situation in which a conversation takes place, a situation with a more or less definite group of participants with certain beliefs, including beliefs about what the others know and believe, and certain interests and purposes, both common interests and purposes, and interests and purposes that are recognized to diverge. Contexts, in the ordinary sense, evolve in the course of a conversational exchange, but retain their identity. We are, in a sense, in the same context when I ask you a question as when you give the answer, even though a different person is speaking, and even though beliefs about each other and about the subject matter of the conversation are changing as we speak. [A]\n\nIt seems reasonable to take a context, in the ordinary sense, as a situation that is intelligible independently of any institutional linguistic practice. A context is not defined by the constitutive rules of some language game; it is enough that a group of people is in some common setting, with some recognition of each other’s presence. The constitutive rules of an institutional linguistic practice may appeal to facts about the setting in which speech takes place, and the beliefs of the members of the group in terms of which the context is defined may include beliefs about the rules of a linguistic practice. [B] But the notion of a context does not seem to involve essentially any rules or conventions. It is not just linguistic actions, but actions of any kind that take place in a context.\n\nFeatures of a context, as informally understood, might be relevant in at least two different ways to the understanding of what is going on in a conversation. First, the context is a resource that the participants might use to achieve their communicative purposes. [C] Second, the context, since it includes the beliefs, plans and purposes of the participants, is what speech acts act upon. In this sense, it is their point to change certain features of the context. To account for the first of these two roles, a theoretical notion of context should identify the features of the setting in which speech takes place that semantic rules exploit. [D] To account for the second of the roles, a theoretical notion should help to sharpen our understanding of the intended effects of speech acts. A notion of context playing these two roles will be involved both in an account of what language is used to do, and in an account of the mechanisms it uses to do it.","items":["hk2026-r32-32","hk2026-r32-33","hk2026-r32-34"],"wc":null}]};
+var UNIS = [{"id":"konkuk","name":"건국대(서울)","campus":"인문계 · 자체 편입영어","status":"2027","est":false,"applyStart":"2026-12-01","applyLabel":"12/1(화) 10:00 ~ 12/3(목) 17:00","examLabel":"12/24(목) 10:00~11:00 · 인문 60분","quota":{"gen":123,"bsc":24},"quotaNote":"2027 인문 · 학사 전체 60명","ratio2026":27.42,"stage1":"필답 영어 100% · 7배수","stage2":"1단계 70 + 서류 30 (학업역량 200점)","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[74,88],"cutBasis":"2027 1차 합격자 컷 74~88점대 (모집요강 공개 기준)","note":"2단계 서류는 GPA 환산이 아니라 학업역량·진로 서류 평가입니다. 토익은 반영되지 않습니다."},{"id":"kookmin","name":"국민대","campus":"인문계 · 자체 편입영어","status":"2027","est":true,"applyStart":"2026-12-01","applyLabel":"12/1(화) 10:00 ~ 12/3(목) 18:00","examLabel":"12/20(일) · 인문 영어 60분","quota":{"gen":70,"bsc":24},"quotaNote":"2027 인문 · 학사 15배수","ratio2026":25.58,"stage1":"영어 100% · 학사 15배수","stage2":"1단계 70 + 전적대 30","gpaWeight":30,"toeicUse":"none","toeicCut":0,"cut":[70,82],"cutBasis":"2026 최종 경쟁률 25.58:1 · 15배수 기반 추정 (대학 점수 미공개)","note":"전적대 30%가 들어가 학점이 낮을수록 불리합니다. 필답에서 3~4점 더 필요합니다."},{"id":"gachon","name":"가천대","campus":"인문계 · 자체 편입영어","status":"2027","est":false,"applyStart":"2026-12-02","applyLabel":"12/2(수) 09:00 ~ 12/4(금) 18:00","examLabel":"12/28(월) · 영어 40문항 60분","quota":{"gen":132,"bsc":30},"quotaNote":"2027 인문 · 학사 전체 81명","ratio2026":16.32,"stage1":"필기고사 100%","stage2":"없음 (GPA 미반영)","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[50,68],"cutBasis":"2026 등록자 영어 평균 49~69점대 (인문 16개 학과 공개)","note":"학사는 GPA를 보지 않는 몇 안 되는 대학입니다. 인문 최저는 관광경영 49.05·한국어문 50.15였습니다."},{"id":"kyonggi","name":"경기대","campus":"인문계 · 자체 편입영어","status":"2027","est":false,"applyStart":"2026-12-01","applyLabel":"12/1(화) 09:00 ~ 12/4(금) 17:00","examLabel":"12/19(토) 10:00~11:00 · 인문 40문항 60분","quota":{"gen":161,"bsc":32},"quotaNote":"2027 인문 · 학사 32명","ratio2026":null,"stage1":"필기 100%(100점) · 인문계","stage2":"없음 (필기 성적순)","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[67,76],"cutBasis":"2026 등록자 평균 67~76점대 (공개 자료)","note":"수원캠퍼스에서 시행합니다. 2027 필기고사는 인문계 40문항 100점 만점입니다."},{"id":"soongsil","name":"숭실대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정 (2026: 12월 초순)","examLabel":"1/5(화) 예정 · 영어 50문항 90분","quota":{"gen":null,"bsc":53},"quotaNote":"2027 인원·전형 미공개","ratio2026":27.28,"stage1":"필답 영어 100% · 11배수","stage2":"1단계 90 + 전적대 10","gpaWeight":10,"toeicUse":"none","toeicCut":0,"cut":[74,86],"cutBasis":"2027 1차 컷 추정 (2026 경쟁률 27.28:1 · 11배수 · 점수 미공개)","note":"국내에서 GPA 반영이 가장 낮은 축(10%)이라 학점 부담이 작은 편입니다. 2027 최종요강은 11월 말 공개 예고."},{"id":"hongik","name":"홍익대(서울)","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 필답","quota":{"gen":null,"bsc":48},"quotaNote":"경영학부 9명 (2026)","ratio2026":29.06,"stage1":"영어 100%","stage2":"서류(전적대) 25%","gpaWeight":25,"toeicUse":"none","toeicCut":0,"cut":[78,90],"cutBasis":"추정 (2026 경쟁률 29.06:1 · 점수 미공개)","note":"경영학부 9명으로 인문계에서 큰 편이지만 경쟁률이 가장 높은 축입니다."},{"id":"dongguk","name":"동국대(서울)","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정 (12월)","examLabel":"2027년 1월 · 영어 40문항 70분","quota":{"gen":null,"bsc":56},"quotaNote":"인문 19개 학과","ratio2026":26.86,"stage1":"필답 100% · 학사 10배수","stage2":"1단계 70 + 전적대 30","gpaWeight":30,"toeicUse":"none","toeicCut":0,"cut":[73,85],"cutBasis":"추정 (2026 경쟁률 26.86:1 · 학사 10배수 · 점수 미공개)","note":"인문 19개 학과로 선택지가 넓습니다. 전적대 30%가 부담입니다."},{"id":"sejong","name":"세종대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 필답","quota":{"gen":null,"bsc":49},"quotaNote":"계열모집 5개","ratio2026":20.43,"stage1":"인문 영어 필답 100%","stage2":"—","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[59,71],"cutBasis":"추정 (2026 경쟁률 20.43:1 · 점수 미공개)","note":"계열모집 5개 + 학과모집 구조입니다."},{"id":"dankook","name":"단국대(죽전)","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 필답","quota":{"gen":null,"bsc":45},"quotaNote":"학사가 일반보다 어려움","ratio2026":21.58,"stage1":"영어 필답","stage2":"필기 90 + 전적대 10","gpaWeight":10,"toeicUse":"none","toeicCut":0,"cut":[61,73],"cutBasis":"추정 (2026 경쟁률 21.58:1 · 점수 미공개)","note":"일반편입 최종등록자 평균은 84~89점(별도 척도)이지만 학사는 더 어렵습니다."},{"id":"kwangwoon","name":"광운대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 인문 영어","quota":{"gen":null,"bsc":33},"quotaNote":"일정 사전안내 단계","ratio2026":24.64,"stage1":"인문 영어 100%","stage2":"—","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[68,80],"cutBasis":"추정 (2026 경쟁률 24.64:1 · 점수 미공개)","note":"필답 일정만 사전 안내된 상태입니다."},{"id":"myongji","name":"명지대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"1/14(목) · 인문사회 영어 25문항 60분","quota":{"gen":null,"bsc":25},"quotaNote":"시험이 가장 늦은 편","ratio2026":24.2,"stage1":"영어 100% (1,000점)","stage2":"—","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[67,79],"cutBasis":"추정 (2026 경쟁률 24.20:1 · 점수 미공개)","note":"인서울에서 시험이 가장 늦은 편(1/14)이라 마지막 카드로 쓸 수 있습니다."},{"id":"sangmyung","name":"상명대(서울)","campus":"공인영어 전형","status":"2026","est":false,"applyStart":null,"applyLabel":"2027년 1월","examLabel":"자체 필기 없음","quota":{"gen":null,"bsc":26},"quotaNote":"공인영어 100%","ratio2026":8.42,"stage1":"공인영어 100%","stage2":"—","gpaWeight":0,"toeicUse":"cut","toeicCut":800,"cut":[0,0],"cutBasis":"공인영어 전형 — 자체 편입영어 시험이 없습니다","note":"경쟁률은 낮아 보이지만 토익으로만 줄을 세웁니다. 토익이 낮으면 상위권 진입이 어렵습니다."},{"id":"catholic","name":"가톨릭대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 40문항 90분","quota":{"gen":null,"bsc":33},"quotaNote":"1단계 500%","ratio2026":13.82,"stage1":"영어 100% · 1단계 500%","stage2":"1단계 70 + 전적대 30","gpaWeight":30,"toeicUse":"none","toeicCut":0,"cut":[45,57],"cutBasis":"추정 (2026 경쟁률 13.82:1 · 점수 미공개)","note":"1단계 500%로 넉넉히 뽑지만 2단계에서 전적대 30%가 들어갑니다."},{"id":"inha","name":"인하대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 40문항 80분","quota":{"gen":null,"bsc":68},"quotaNote":"2026 인원 기준","ratio2026":16.44,"stage1":"영어 100%","stage2":"필기 70 + 전적대 30","gpaWeight":30,"toeicUse":"none","toeicCut":0,"cut":[50,62],"cutBasis":"추정 (2026 경쟁률 16.44:1 · 점수 미공개)","note":"학사 68명으로 인원이 많습니다. 전적대 30% 반영."},{"id":"ajou","name":"아주대","campus":"인문계 · 수강능력시험","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2026 기준 1/5 · 수강능력시험 50문항","quota":{"gen":null,"bsc":37},"quotaNote":"1명 모집 23개 학과","ratio2026":24.27,"stage1":"수강능력시험 100% 일괄합산","stage2":"일부 학과 면접","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[67,79],"cutBasis":"추정 (2026 경쟁률 24.27:1 · 점수 미공개)","note":"학사 29개 학과 중 23개가 1명 모집입니다. 면접을 보는 학과가 있습니다."},{"id":"hufs","name":"한국외대","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 50문항","quota":{"gen":null,"bsc":38},"quotaNote":"계열 통합선발","ratio2026":22.95,"stage1":"영어 필답 100%","stage2":"—","gpaWeight":0,"toeicUse":"none","toeicCut":0,"cut":[64,76],"cutBasis":"추정 (2026 경쟁률 22.95:1 · 점수 미공개)","note":"계열·단과대 통합 선발 모집단위가 있어 학과별 인원은 요강 확인이 필요합니다."},{"id":"cau","name":"중앙대(서울)","campus":"인문계 · 자체 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 100","quota":{"gen":null,"bsc":87},"quotaNote":"인서울 최대 인원","ratio2026":20.9,"stage1":"영어 100%","stage2":"1단계 60 + 서류 40","gpaWeight":40,"toeicUse":"none","toeicCut":0,"cut":[60,72],"cutBasis":"추정 (2026 경쟁률 20.90:1 · 점수 미공개)","note":"인원은 가장 많지만 인문은 학사가 일반보다 어렵고 서류 40%가 들어갑니다."},{"id":"khu","name":"경희대(서울)","campus":"공인영어 + 편입영어","status":"2026","est":true,"applyStart":null,"applyLabel":"2027 미확정","examLabel":"2027 미확정 · 영어 필답","quota":{"gen":null,"bsc":47},"quotaNote":"공인영어 감점","ratio2026":18.7,"stage1":"공인영어 + 편입영어","stage2":"요강 확인 필요","gpaWeight":0,"toeicUse":"penalty","toeicCut":800,"cut":[55,67],"cutBasis":"추정 (2026 경쟁률 18.70:1 · 공인영어 실질 컷 800점대)","note":"공인영어가 감점 요소입니다. 토익이 낮으면 필답으로 만회해야 하는 구조입니다."}];
+</script>
+<script>
+/* =========================================================
+   편입 실력진단 · 합격예측 플랫폼  —  app.js
+   ========================================================= */
+(function(){
+'use strict';
+
+/* ---------------- 기본 상수 ---------------- */
+var AREAS = {
+  vocab:   {key:'vocab',   label:'어휘',     cls:'',        target:15, short:'어휘'},
+  grammar: {key:'grammar', label:'문법',     cls:'grammar', target:35, short:'문법'},
+  logic:   {key:'logic',   label:'논리완성', cls:'logic',   target:55, short:'논리'},
+  reading: {key:'reading', label:'독해',     cls:'reading', target:90, short:'독해'}
+};
+var AREA_ORDER = ['vocab','grammar','logic','reading'];
+var MODES = {
+  quick: {label:'빠른 진단',  minutes:25, need:{vocab:5, grammar:5, logic:4, reading:2}, desc:'20문항 · 25분'},
+  full:  {label:'실전 풀세트', minutes:60, need:{vocab:10,grammar:10,logic:8, reading:4}, desc:'40문항 · 60분'}
+};
+var LINKS = {
+  vocab:  [{n:'1852 단어장', u:'https://ehd9324.github.io/vocab--1852/'}],
+  grammar:[{n:'문법 웹앱',   u:'https://ehd9324.github.io/grammar-prep/'}],
+  logic:  [{n:'숭실대 웹앱', u:'https://ehd9324.github.io/ssu-prep/'},{n:'건국대 웹앱', u:'https://ehd9324.github.io/kku-prep/'}],
+  reading:[{n:'숭실대 웹앱', u:'https://ehd9324.github.io/ssu-prep/'},{n:'홍익대 웹앱', u:'https://ehd9324.github.io/hongik-prep/'}]
+};
+var STORE_KEY = 'dx.platform.records.v1';
+var SET_KEY   = 'dx.platform.settings.v1';
+
+/* ---------------- 상태 ---------------- */
+var S = {
+  screen:'home',
+  tab:'home',
+  stack:[],
+  test:null,
+  report:null,
+  records:[],
+  place:{type:'bsc', score:null, bonus:0, gpa:null, toeic:null, open:{}},
+  manual:null,
+  tick:null
+};
+var $ = function(id){ return document.getElementById(id); };
+
+/* ---------------- 유틸 ---------------- */
+function esc(s){
+  return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function allowTags(s){
+  return s.replace(/&lt;(\/?)(b|i|u|em|strong)&gt;/g, '<$1$2>');
+}
+/* 문제 본문: [[밑줄]], [밑줄], ①표시, 빈칸 */
+function rich(t, underlineSingle){
+  if(!t) return '';
+  var s = allowTags(esc(t));
+  s = s.replace(/([①②③④⑤])/g, '\u0001$1\u0002');
+  s = s.replace(/\[\[([^\]]+)\]\]/g, '<u>$1</u>');
+  if(underlineSingle) s = s.replace(/\[([^\[\]]{1,40})\]/g, '<u>$1</u>');
+  s = s.replace(/_{3,}/g, '<span class="blank"></span>');
+  s = s.replace(/\u0001/g, '<b class="mk">').replace(/\u0002/g, '</b>');
+  return s;
+}
+/* 지문: 마커 [A]~[D]는 삽입 위치 표시 */
+function richPassage(t){
+  if(!t) return '';
+  var s = allowTags(esc(t));
+  s = s.split(/\n{2,}/).map(function(p){ return '<p>'+p.replace(/\n/g,' ')+'</p>'; }).join('');
+  s = s.replace(/\[([A-E])\]/g, '<b class="insmark">[$1]</b>');
+  s = s.replace(/\(([A-E])\)/g, '<b class="insmark">($1)</b>');
+  return s;
+}
+function fmtClock(sec){
+  sec = Math.max(0, Math.round(sec));
+  var m = Math.floor(sec/60), s = sec%60;
+  return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+}
+function fmtSec(v){ return (Math.round(v*10)/10).toFixed(v<10?1:0); }
+function pct(v){ return Math.round(v*100); }
+function clamp(v,a,b){ return Math.max(a, Math.min(b, v)); }
+function dday(dateStr){
+  if(!dateStr) return null;
+  var t = new Date(dateStr+'T00:00:00');
+  if(isNaN(t.getTime())) return null;
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var diff = Math.round((t-today)/86400000);
+  return diff;
+}
+function dateLabel(s){
+  if(!s) return '—';
+  var p = s.split('-');
+  if(p.length!==3) return s;
+  return Number(p[1])+'/'+Number(p[2]);
+}
+function toast(msg){
+  var el = $('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(el._t);
+  el._t = setTimeout(function(){ el.classList.remove('show'); }, 2400);
+}
+function confirmSheet(title, desc, okLabel, onOk, danger){
+  var bg = $('sheet'), body = $('sheetBody');
+  body.innerHTML = '<h3>'+esc(title)+'</h3><p>'+desc+'</p>'+
+    '<div class="acts"><button class="btn ghost" data-act="sheet-close">취소</button>'+
+    '<button class="btn '+(danger?'danger':'')+'" id="sheetOk">'+esc(okLabel)+'</button></div>';
+  bg.classList.add('show');
+  var close = function(){ bg.classList.remove('show'); };
+  $('sheetOk').onclick = function(){ close(); onOk(); };
+  body.querySelector('[data-act="sheet-close"]').onclick = close;
+  bg.onclick = function(e){ if(e.target===bg) close(); };
+}
+function download(name, text, mime){
+  var blob = new Blob([text], {type: mime||'application/json'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(url); a.remove(); }, 400);
+}
+function todayStamp(){
+  var d = new Date();
+  var p = function(n){ return (n<10?'0':'')+n; };
+  return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
+}
+
+/* ---------------- 저장소 ---------------- */
+function lsGet(k, def){
+  try{
+    var v = localStorage.getItem(k);
+    return v ? JSON.parse(v) : def;
+  }catch(e){ return def; }
+}
+function lsSet(k, v){
+  try{ localStorage.setItem(k, JSON.stringify(v)); return true; }
+  catch(e){ return false; }
+}
+function loadRecords(){ S.records = lsGet(STORE_KEY, []) || []; }
+function persistRecords(){ lsSet(STORE_KEY, S.records); }
+function saveSettings(){ lsSet(SET_KEY, {gpa:S.place.gpa, toeic:S.place.toeic, type:S.place.type, score:S.place.score}); }
+
+/* ---------------- 문항 은행 ---------------- */
+var ITEMS = BANK.items;
+var SETS = BANK.sets;
+var BY_ID = {};
+ITEMS.forEach(function(it){ BY_ID[it.id] = it; });
+var ITEM_BY_SET = {};
+SETS.forEach(function(s){ s.items.forEach(function(id){ ITEM_BY_SET[id] = s; }); });
+function passageAllowance(s){
+  if(!s) return 0;
+  var wc = s.wc || (s.passage ? s.passage.split(/\s+/).length : 0);
+  return clamp(Math.round(wc/150*60), 60, 260);
+}
+function shuffle(a){
+  a = a.slice();
+  for(var i=a.length-1;i>0;i--){ var j = Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
+  return a;
+}
+function buildSeq(mode, random){
+  var need = MODES[mode].need;
+  var seq = [];
+  AREA_ORDER.forEach(function(area){
+    if(area==='reading'){
+      var sets = SETS.filter(function(x){ return x.items.length>=3; }).slice();
+      if(random) sets = shuffle(sets);
+      sets.slice(0, need.reading).forEach(function(set){
+        set.items.forEach(function(id, k){
+          seq.push({item:BY_ID[id], set:set, first:(k===0), no:0});
+        });
+      });
+    }else{
+      var pool = ITEMS.filter(function(it){ return it.area===area; });
+      if(random) pool = shuffle(pool);
+      pool.slice(0, need[area]).forEach(function(it){ seq.push({item:it, set:null, first:false, no:0}); });
+    }
+  });
+  seq.forEach(function(q,i){ q.no = i+1; });
+  return seq;
+}
+
+/* ---------------- 화면 전환 ---------------- */
+function go(screen, opts){
+  opts = opts||{};
+  if(S.screen && S.screen!=='home' && !opts.replace) S.stack.push({s:S.screen, report:S.report, test:S.test});
+  S.screen = screen;
+  if(opts.tab) S.tab = opts.tab;
+  render();
+  window.scrollTo(0,0);
+}
+function back(){
+  if(S.test && S.screen==='test'){
+    confirmSheet('진단을 그만둘까요?', '지금 나가면 이번 회차는 채점되지 않고 기록에도 남지 않습니다.', '나가기', function(){
+      stopTimer(); S.test = null; S.screen='home'; S.tab='home'; render();
+    }, true);
+    return;
+  }
+  var prev = S.stack.pop();
+  if(prev){ S.screen = prev.s; if(prev.report) S.report = prev.report; render(); window.scrollTo(0,0); return; }
+  S.screen='home'; S.tab='home'; render();
+}
+function render(){
+  stopTimer();
+  var isTest = S.screen==='test';
+  $('shell').className = 'shell' + (isTest ? '' : '');
+  renderTop();
+  var html = '';
+  if(S.screen==='home') html = viewHome();
+  else if(S.screen==='test') html = viewTest();
+  else if(S.screen==='result') html = viewResult();
+  else if(S.screen==='place') html = viewPlace();
+  else if(S.screen==='records') html = viewRecords();
+  else if(S.screen==='manual') html = viewManual();
+  $('app').innerHTML = html;
+  renderNav();
+  if(S.screen==='test'){ bindTest(); startTick(); }
+  if(S.screen==='result') drawResultCharts();
+  if(S.screen==='records'){ drawTrend(); drawSpeedTrend(); }
+  if(S.screen==='place') syncPlaceInputs();
+}
+function renderTop(){
+  var tb = $('topbar');
+  if(S.screen==='home'){
+    tb.className='topbar';
+    tb.innerHTML = '<div class="topbar-in"><div class="tb-title left" style="font-weight:800;font-size:18px">편입 진단</div>'+
+      '<button class="iconbtn" data-act="open-records" aria-label="기록">'+ico('chart')+'</button></div>';
+    return;
+  }
+  if(S.screen==='test'){
+    tb.className='topbar plain';
+    tb.innerHTML = '';
+    return;
+  }
+  tb.className='topbar solid';
+  var t = {result:'진단 리포트', place:'대학 배치', records:'내 기록', manual:'점수 입력'}[S.screen]||'';
+  tb.innerHTML = '<div class="topbar-in"><button class="iconbtn" data-act="back" aria-label="뒤로">'+ico('back')+'</button>'+
+    '<div class="tb-title">'+esc(t)+'</div><span style="width:40px"></span></div>';
+}
+function renderNav(){
+  var nav = $('bnav');
+  if(S.screen==='test'){ nav.innerHTML=''; nav.style.display='none'; return; }
+  nav.style.display='block';
+  var items = [
+    {k:'home', l:'진단', i:'home'},
+    {k:'place', l:'대학 배치', i:'cap'},
+    {k:'records', l:'기록', i:'chart'}
+  ];
+  nav.innerHTML = '<div class="bnav"><div class="bnav-in">'+items.map(function(it){
+    var on = (S.tab===it.k) || (it.k==='home' && (S.tab==='home'||S.tab==='result'));
+    return '<button class="'+(on?'on':'')+'" data-act="tab" data-tab="'+it.k+'">'+ico(it.i)+'<span>'+it.l+'</span></button>';
+  }).join('')+'</div></div>';
+}
+function icoBig(n){
+  var open = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">';
+  if(n==='bolt') return open+'<path d="M13.2 2.5 4.6 13.4h5.6l-.6 8.1 8.7-11h-5.6z"/></svg>';
+  if(n==='target') return open+'<circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg>';
+  if(n==='edit') return open+'<path d="M4 20h4.2L19 9.2a2.1 2.1 0 0 0 0-3l-1.2-1.2a2.1 2.1 0 0 0-3 0L4 15.8z"/><path d="M13.6 6.4l4 4"/></svg>';
+  return '';
+}
+function ico(n){
+  var p = {
+    home:'M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z',
+    chart:'M4 20V10m5 10V4m5 16v-7m5 7V7',
+    cap:'M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5',
+    back:'M15 19l-7-7 7-7',
+    close:'M6 6l12 12M18 6L6 18',
+    chev:'M9 6l6 6-6 6'
+  }[n]||'';
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="'+p+'"/></svg>';
+}
+
+/* ---------------- 홈 ---------------- */
+function viewHome(){
+  var last = S.records.length ? S.records[S.records.length-1] : null;
+  var h = '';
+  h += '<div class="hero"><div class="eyebrow">2027학년도 인서울 학사·일반편입</div>'+
+       '<h1>내 편입 영어,<br>지금 어디쯤일까</h1>'+
+       '<p>실제 기출로 진단하고, 2027 대학별 배치까지 한 번에.</p>'+
+       '';
+  var d = dday('2026-12-01');
+  if(d!==null && d>=0 && d<=7) h += '<div class="dday">📌 인서울 원서접수 시작 <b>'+(d===0?'오늘':('D-'+d))+'</b> · 건국·국민 12/1~3</div>';
+  h += '</div>';
+
+  /* 내 기준 — 개인정보를 심지 않고, 이 기기에서 직접 입력 */
+  var gpaVal = (typeof S.place.gpa==='number') ? S.place.gpa : '';
+  var toeicVal = (typeof S.place.toeic==='number') ? S.place.toeic : '';
+  h += '<div class="wrap" style="margin-top:14px"><div class="card" style="padding:13px 14px 14px">'+
+    '<div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">'+
+      '<b style="font-size:15px">내 기준</b><span style="font-size:11.5px;color:var(--sub2)">이 기기에만 저장됩니다</span></div>'+
+    '<div class="ctrl-grid" style="grid-template-columns:1fr 1fr;margin-top:10px">'+
+      '<label class="cf"><span>전적대 학점</span><div class="box"><input type="number" id="homeGpa" inputmode="decimal" min="0" max="4.5" step="0.01" value="'+gpaVal+'" placeholder="예: 3.8"><em>/4.5</em></div></label>'+
+      '<label class="cf"><span>TOEIC</span><div class="box"><input type="number" id="homeToeic" inputmode="numeric" min="0" max="990" step="5" value="'+toeicVal+'" placeholder="예: 700"><em>점</em></div></label>'+
+    '</div>'+
+    '<div style="font-size:11.5px;line-height:1.6;color:var(--sub2);margin-top:9px">학점은 GPA를 보는 대학의 합격선 보정에, 토익은 공인영어 전형 판정에만 쓰입니다. 비워 두면 반영하지 않습니다.</div>'+
+    '</div></div>';
+
+  if(last){
+    var bars = S.records.length>1 ? S.records.slice(-10).map(function(r){
+      var hh = clamp(Math.round(r.score*0.44), 6, 34);
+      return '<i style="height:'+hh+'px;background:'+(r===last?'#3182F6':'#CFE0FB')+'"></i>';
+    }).join('') : '';
+    h += '<div class="wrap" style="margin-top:14px"><button class="card" style="width:100%;text-align:left" data-act="last-report">'+
+      '<div class="lastscore"><div><div class="big">'+last.score+'<small>점</small></div></div>'+
+      '<div class="meta">'+esc(last.modeLabel)+' · '+esc(last.dateLabel)+'<br>'+last.correct+'/'+last.total+' 정답 · '+fmtClock(last.totalTime)+
+      '</div><div class="spark">'+bars+'</div></div></button></div>';
+  }
+
+  h += '<div class="section-h"><h2>진단 시작</h2><span class="link">'+(S.records.length? S.records.length+'회 기록':'첫 진단')+'</span></div>';
+  h += '<div class="wrap">';
+  h += '<button class="modecard" data-act="start" data-mode="quick"><div class="mi" style="background:#E8F1FE;color:#3182F6">'+icoBig('bolt')+'</div>'+
+       '<div class="mt"><b>빠른 진단</b><span>어휘 5 · 문법 5 · 논리 4 · 독해 6 · 25분</span>'+
+       '<div class="tagline"><span class="pill b">20문항</span><span class="pill">약 25분</span><span class="pill">약점 TOP3</span></div></div>'+
+       '<span class="arrow">'+ico('chev')+'</span></button>';
+  h += '<button class="modecard" data-act="start" data-mode="full"><div class="mi" style="background:#EEEBFE;color:#6B5BFF">'+icoBig('target')+'</div>'+
+       '<div class="mt"><b>실전 풀세트</b><span>어휘 10 · 문법 10 · 논리 8 · 독해 12</span>'+
+       '<div class="tagline"><span class="pill b">40문항</span><span class="pill">약 60분</span><span class="pill">대학 배치까지</span></div></div>'+
+       '<span class="arrow">'+ico('chev')+'</span></button>';
+  h += '<button class="modecard" data-act="manual"><div class="mi" style="background:#E5F6F1;color:#009E7F">'+icoBig('edit')+'</div>'+
+       '<div class="mt"><b>이미 본 시험 점수 입력</b><span>숭실대 2026 기출처럼 영역별 점수만 넣으면 바로 리포트</span>'+
+       '<div class="tagline"><span class="pill">시간 없이</span><span class="pill">1분</span></div></div>'+
+       '<span class="arrow">'+ico('chev')+'</span></button>';
+  h += '<button class="textbtn" data-act="start" data-mode="quick" data-rand="1">문항을 섞어서 풀기 (랜덤 출제) →</button>';
+  h += '</div>';
+
+  h += '<div class="section-h"><h2>대학 배치</h2><span class="link" data-act="tab" data-tab="place" style="cursor:pointer">'+UNIS.length+'개 대학 전체 →</span></div>';
+  h += '<div class="wrap"><button class="card" style="width:100%;text-align:left" data-act="tab" data-tab="place">'+
+    '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px">'+
+    '<div><b style="font-size:16px">2027 상향·적정·안정 판정</b><div style="font-size:13px;color:var(--sub);margin-top:4px">'+((typeof S.place.score==='number')?('내 점수 '+S.place.score+'점 기준 · 슬라이더로 +15점까지'):'진단을 보거나 점수를 넣으면 18개 대학 배치가 나옵니다')+'</div></div>'+
+    '<span class="pill b">시뮬레이터</span></div>'+
+    '<div style="display:flex;gap:6px;margin-top:14px">'+
+      ['안정','적정','소신','상향'].map(function(r){ return '<span class="rating '+r+'">'+r+'</span>'; }).join('')+
+    '</div></button></div>';
+
+  h += '<div class="section-h"><h2>학습 웹앱</h2><span class="link">바로 열기</span></div>';
+  h += '<div class="quicklinks">'+
+    '<a class="ql" href="https://ehd9324.github.io/vocab--1852/" target="_blank" rel="noopener"><span class="d" style="background:#3182F6">V</span>1852 단어장</a>'+
+    '<a class="ql" href="https://ehd9324.github.io/grammar-prep/" target="_blank" rel="noopener"><span class="d" style="background:#6B5BFF">G</span>문법</a>'+
+    '<a class="ql" href="https://ehd9324.github.io/ssu-prep/" target="_blank" rel="noopener"><span class="d" style="background:#009E7F">숭</span>숭실대</a>'+
+    '<a class="ql" href="https://ehd9324.github.io/kku-prep/" target="_blank" rel="noopener"><span class="d" style="background:#E08D00">건</span>건국대</a>'+
+    '</div>';
+  h += '<div style="height:26px"></div>';
+  return h;
+}
+
+/* ---------------- 진단 풀이 ---------------- */
+function startTest(mode, random){
+  var seq = buildSeq(mode, random);
+  S.test = {
+    mode:mode, seq:seq, i:0, answers:new Array(seq.length).fill(null),
+    times:new Array(seq.length).fill(0), limit:MODES[mode].minutes*60,
+    startedAt:Date.now(), curStart:Date.now(), allowanceDone:{}, finished:false
+  };
+  S.screen='test'; S.tab='home';
+  render(); window.scrollTo(0,0);
+}
+function currentQ(){ return S.test.seq[S.test.i]; }
+function totalElapsed(){ return (Date.now()-S.test.startedAt)/1000; }
+function remaining(){ return S.test.limit - totalElapsed(); }
+function startTick(){
+  stopTimer();
+  S.tick = setInterval(function(){
+    if(!S.test || S.test.finished) return;
+    var rem = remaining();
+    var te = $('totalTime'), ie = $('itemTime');
+    if(te){ te.textContent = fmtClock(rem); te.parentNode.classList.toggle('warn', rem<=300); }
+    if(ie){ ie.textContent = fmtClock(curItemTime()); }
+    if(rem<=0){ finish(true); }
+  }, 500);
+}
+function stopTimer(){ if(S.tick){ clearInterval(S.tick); S.tick=null; } }
+function curItemTime(){
+  if(!S.test) return 0;
+  return S.test.times[S.test.i] + (Date.now()-S.test.curStart)/1000;
+}
+function accrueTime(){
+  if(!S.test) return;
+  S.test.times[S.test.i] += (Date.now()-S.test.curStart)/1000;
+  S.test.curStart = Date.now();
+}
+function moveTo(i){
+  accrueTime();
+  S.test.i = clamp(i, 0, S.test.seq.length-1);
+  S.test.curStart = Date.now();
+  render(); window.scrollTo(0,0);
+}
+function viewTest(){
+  var T = S.test, q = currentQ(), it = q.item, area = AREAS[it.area];
+  var h = '<div class="testbar"><div class="testbar-in">'+
+    '<div class="tb-row"><button class="iconbtn tclose" data-act="quit-test" aria-label="나가기">'+ico('close')+'</button>'+
+    '<div class="tb-left"><b>'+q.no+'</b> / '+T.seq.length+'</div>'+
+    '<div class="tb-time" id="totalWrap"><span>남은 시간</span> <b id="totalTime">'+fmtClock(remaining())+'</b></div></div>'+
+    '<div class="progress"><i style="width:'+Math.round(q.no/T.seq.length*100)+'%"></i></div></div></div>';
+
+  h += '<div class="qmeta"><span class="areachip '+area.cls+'">'+area.label+' · '+it.sub+'</span>'+
+    '<span class="itemtimer">이 문항 <b id="itemTime">'+fmtClock(curItemTime())+'</b></span></div>';
+
+  h += '<div class="qcard">';
+  var longBody = !q.set && (it.body||'').length > 520;
+  if(q.set){
+    h += '<details class="passage-box"'+(q.first?' open':'')+'><summary><span>지문 · '+q.set.source+'</span><span class="c">'+(q.first?'펼침 · 스크롤':'펼치기')+'</span></summary>'+
+      '<div class="psg serif">'+richPassage(q.set.passage)+'</div></details>';
+  }
+  h += '<div class="instr">'+esc(it.instr)+'</div>';
+  if(longBody){
+    h += '<details class="passage-box" open><summary><span>본문 · '+esc(it.sub)+'</span><span class="c">펼침 · 스크롤</span></summary>'+
+      '<div class="psg serif long">'+rich(it.body, false)+'</div></details>';
+  }else if(it.body){
+    h += '<div class="qbody">'+rich(it.body, it.area==='vocab' && it.sub==='동의어')+'</div>';
+  }
+  h += '<div class="opts">';
+  it.options.forEach(function(o,k){
+    var sel = T.answers[T.i]===k;
+    h += '<button class="opt'+(sel?' sel':'')+'" data-act="pick" data-k="'+k+'">'+
+      '<span class="num">'+esc(optMarker(it,k,o))+'</span><span class="ot">'+rich(optionLabel(it,k,o),false)+'</span></button>';
+  });
+  h += '</div></div>';
+
+  h += '<div class="qnav">'+T.seq.map(function(qq,i){
+    var cls = i===T.i ? 'cur' : (T.answers[i]!==null?'done':'');
+    return '<button class="'+cls+'" data-act="jump" data-i="'+i+'">'+qq.no+'</button>';
+  }).join('')+'</div>';
+  h += '<div style="height:96px"></div>';
+
+  h += '<div class="testfoot"><div class="testfoot-in">'+
+    '<button class="btn ghost" style="flex:0 0 96px" data-act="prev"'+(T.i===0?' disabled':'')+'>이전</button>'+
+    (T.i===T.seq.length-1
+      ? '<button class="btn" style="flex:1" data-act="submit">채점하기 <span class="k">'+T.answers.filter(function(a){return a!==null;}).length+'/'+T.seq.length+'</span></button>'
+      : '<button class="btn" style="flex:1" data-act="next">다음 문항</button>')+
+    '</div></div>';
+  return h;
+}
+function bindTest(){
+  /* 옵션·이동은 이벤트 위임으로 처리 */
+}
+function pick(k){
+  S.test.answers[S.test.i] = k;
+  var opts = document.querySelectorAll('.opt');
+  opts.forEach(function(el){ el.classList.toggle('sel', Number(el.getAttribute('data-k'))===k); });
+  var navs = document.querySelectorAll('.qnav button');
+  if(navs[S.test.i]) navs[S.test.i].classList.add('done');
+  if(S.test.i===S.test.seq.length-1){
+    var b = document.querySelector('[data-act="submit"] .k');
+    if(b) b.textContent = S.test.answers.filter(function(a){return a!==null;}).length+'/'+S.test.seq.length;
+  }
+}
+function askSubmit(){
+  var unanswered = S.test.answers.filter(function(a){return a===null;}).length;
+  if(unanswered>0){
+    confirmSheet('아직 '+unanswered+'문항이 비어 있어요', '비어 있는 문항은 오답으로 채점됩니다. 지금 채점할까요?', '채점하기', function(){ finish(false); });
+  }else finish(false);
+}
+function finish(auto){
+  if(!S.test || S.test.finished) return;
+  accrueTime();
+  S.test.finished = true;
+  stopTimer();
+  var rep = grade(S.test);
+  S.report = rep;
+  S.place.score = rep.score;
+  addRecord(rep);
+  S.test = null;
+  S.screen='result'; S.tab='result'; S.stack=[];
+  render(); window.scrollTo(0,0);
+  toast(auto ? '시간이 종료되어 자동 채점했습니다' : '채점 완료 · 기록에 저장했어요');
+}
+
+/* ---------------- 채점 ---------------- */
+function grade(T){
+  var rows = [], correct = 0, totalTime = 0;
+  var counts = {fr:0, fw:0, tr:0, tw:0};
+  var areaAgg = {};
+  AREA_ORDER.forEach(function(a){ areaAgg[a] = {n:0, correct:0, time:0, target:AREAS[a].target}; });
+
+  T.seq.forEach(function(q,i){
+    var it = q.item, area = it.area;
+    var raw = T.times[i];
+    var allow = (q.first && q.set) ? passageAllowance(q.set) : 0;
+    var t = Math.max(3, raw - allow);
+    var ok = T.answers[i] === (it.answer - 1);
+    var fast = t <= AREAS[area].target + 10;
+    var cls = ok ? (fast?'fr':'fw') : (fast?'tr':'tw');
+    counts[cls]++;
+    if(ok) correct++;
+    totalTime += raw;
+    areaAgg[area].n++; areaAgg[area].time += t;
+    if(ok) areaAgg[area].correct++;
+    rows.push({id:it.id, no:q.no, area:area, sub:it.sub, ok:ok, chosen:T.answers[i], answer:it.answer-1, time:t, raw:raw, target:AREAS[area].target, cls:cls, source:it.source, setId:q.set?q.set.id:null});
+  });
+
+  var areas = {};
+  AREA_ORDER.forEach(function(a){
+    var g = areaAgg[a];
+    areas[a] = {n:g.n, correct:g.correct, acc:g.n? g.correct/g.n : 0, avg:g.n? g.time/g.n : 0, target:g.target};
+  });
+  return {
+    id:'r'+Date.now(),
+    ts:Date.now(),
+    dateLabel: (function(){ var d=new Date(); return (d.getMonth()+1)+'/'+d.getDate()+' '+(d.getHours()<10?'0':'')+d.getHours()+':'+(d.getMinutes()<10?'0':'')+d.getMinutes(); })(),
+    dateISO: todayStamp(),
+    mode:T.mode, modeLabel:MODES[T.mode].label+' '+MODES[T.mode].desc,
+    score: Math.round(correct/T.seq.length*100), correct:correct, total:T.seq.length,
+    totalTime:totalTime, counts:counts, areas:areas, rows:rows,
+    timed:true
+  };
+}
+
+/* ---------------- 리포트 ---------------- */
+function viewResult(){
+  var R = S.report;
+  if(!R) return '<div class="empty">리포트가 없습니다.</div>';
+  var h = '';
+  var grade = R.score>=85?'최상위권':R.score>=72?'상위권':R.score>=60?'중위권':R.score>=45?'중하위권':'기초 보완';
+  h += '<div class="scorehero"><div class="lab">'+esc(R.modeLabel)+'</div>'+
+    '<div class="val"><b>'+R.score+'</b><span>점 / 100</span></div>'+
+    '<div class="sub">'+R.correct+'/'+R.total+' 정답 · 총 '+fmtClock(R.totalTime)+' · <b>'+grade+'</b>'+(R.timed?'':' · 시간 미입력')+'</div>';
+  h += '<div class="grid4">'+
+    '<div class="classbox fr"><b>'+R.counts.fr+'</b><span>빠름 · 정답</span></div>'+
+    '<div class="classbox fw"><b>'+R.counts.fw+'</b><span>느림 · 정답</span></div>'+
+    '<div class="classbox tr"><b>'+R.counts.tr+'</b><span>빠름 · 오답</span></div>'+
+    '<div class="classbox tw"><b>'+R.counts.tw+'</b><span>느림 · 오답</span></div>'+
+    '</div>';
+  if(R.timed){
+    h += '<div class="legend"><span><i style="background:#009E7F"></i>실력으로 맞힘</span><span><i style="background:#E08D00"></i>시간 단축 필요</span>'+
+      '<span><i style="background:#3182F6"></i>실수/어휘 부족</span><span><i style="background:#E0344B"></i>핵심 약점</span></div>';
+  }
+  h += '</div>';
+
+  /* 한 줄 진단 */
+  var diag = oneLineDiag(R);
+  if(diag){
+    h += '<div class="wrap" style="margin-top:12px"><div class="card" style="padding:16px 16px 14px">'+
+      '<div style="font-size:12px;font-weight:800;color:var(--blue);margin-bottom:6px">한 줄 진단</div>'+
+      '<div style="font-family:var(--serif);font-size:15.5px;line-height:1.8;color:#1B2430">'+diag+'</div></div></div>';
+  }
+
+  /* 영역별 차트 */
+  h += '<div class="section-h"><h2>영역별 진단</h2><span class="link">'+(R.timed?'정답률 · 문항당 시간':'정답률')+'</span></div>';
+  h += '<div class="wrap" style="margin-bottom:12px"><div class="card" style="padding:16px 12px 8px">'+
+    '<div style="font-size:12.5px;font-weight:700;color:var(--sub);padding:0 6px 4px">영역별 정답률</div>'+
+    '<div id="areaChart"></div>'+
+    '<div style="font-size:12.5px;font-weight:700;color:var(--sub);padding:14px 6px 4px;border-top:1px solid var(--line2);margin-top:6px">문항당 평균 풀이 시간</div>'+
+    '<div id="timeChart"></div></div></div>';
+  AREA_ORDER.forEach(function(a){
+    var g = R.areas[a]; if(!g || !g.n) return;
+    var acc = pct(g.acc);
+    var diff = g.avg - g.target;
+    var timePill = !R.timed ? '<span class="pill">시간 미입력</span>'
+      : (diff<=0 ? '<span class="pill g">목표보다 '+fmtSec(-diff)+'초 빠름</span>'
+                 : '<span class="pill '+(diff>g.target*0.35?'r':'a')+'">목표보다 +'+fmtSec(diff)+'초</span>');
+    h += '<div class="wrap" style="margin-bottom:10px"><div class="card areacard">'+
+      '<div class="hd"><b>'+AREAS[a].label+' <span style="font-weight:600;color:var(--sub);font-size:12.5px">'+g.correct+'/'+g.n+'</span></b>'+
+      '<span class="acc">'+acc+'<small>%</small></span></div>'+
+      '<div class="meter"><i style="width:'+clamp(acc,2,100)+'%"></i><span class="tick" style="left:70%"></span></div>'+
+      '<div class="nums"><span>정답률 (목표 70%)</span><span>'+(R.timed?('문항당 <b>'+fmtSec(g.avg)+'초</b> / 목표 '+g.target+'초'):'')+'</span></div>';
+    if(R.timed){
+      var ratio = clamp(g.avg/g.target, 0, 1.6);
+      h += '<div class="meter amber" style="margin-top:12px"><i style="width:'+Math.round(clamp(ratio/1.6*100,3,100))+'%"></i>'+
+        '<span class="tick" style="left:'+Math.round(1/1.6*100)+'%"></span></div>'+
+        '<div class="nums"><span>풀이 속도 (막대가 짧을수록 빠름)</span><span>'+timePill+'</span></div>';
+    }else{
+      h += '<div class="nums" style="margin-top:8px"><span>'+timePill+'</span></div>';
+    }
+    h += '</div></div>';
+  });
+
+  h += '<div class="wrap" style="margin:-4px 0 0"><div style="font-size:11.5px;line-height:1.6;color:var(--sub2);padding:0 4px">목표 시간은 인서울 편입 기준 문항당 권장 시간(어휘 15초 · 문법 35초 · 논리 55초 · 독해 90초)입니다. 독해는 지문 읽기 시간을 빼고 계산합니다.</div></div>';
+
+  /* TOP3 */
+  var rx = prescriptions(R);
+  h += '<div class="section-h"><h2>최우선 보완 TOP 3</h2><span class="link">지금 할 일</span></div>';
+  rx.forEach(function(x,i){
+    h += '<div class="wrap" style="margin-bottom:10px"><div class="card rxcard">'+
+      '<div class="rank"><span class="n">'+(i+1)+'</span><b>'+x.title+'</b></div>'+
+      '<div class="gap">'+x.gap+'</div>'+
+      '<div class="do">'+x.do+'</div>'+
+      '<div class="links">'+x.links.map(function(l){ return '<a class="chip-link" href="'+l.u+'" target="_blank" rel="noopener">'+l.n+' →</a>'; }).join('')+'</div>'+
+      '</div></div>';
+  });
+
+  /* 문항별 */
+  if(R.rows && R.rows.length){
+  h += '<div class="section-h"><h2>문항별 리뷰</h2><span class="link">해설 펼치기</span></div>';
+  h += '<div class="wrap"><div class="review" id="review">';
+  R.rows.forEach(function(r){
+    var it = BY_ID[r.id];
+    if(!it) return;
+    var clsColor = {fr:'#009E7F', fw:'#E08D00', tr:'#3182F6', tw:'#E0344B'}[r.cls];
+    h += '<details><summary><span class="rn '+(r.ok?'ok':'no')+'">'+(r.ok?'○':'×')+'</span>'+
+      '<span class="rt">'+r.no+'. '+esc(qLabel(it))+' <span style="color:var(--sub)">· '+AREAS[r.area].short+'</span></span>'+
+      '<span class="rtt">'+(R.timed?('<i class="dot" style="background:'+clsColor+'"></i>'+fmtSec(r.time)+'s'):'')+'</span></summary>'+
+      '<div class="ex">'+itemDetail(it, r)+'</div></details>';
+  });
+  h += '</div></div>';
+  }else{
+    h += '<div class="wrap" style="margin-top:14px"><div class="card" style="font-size:13.5px;line-height:1.7;color:var(--sub)">'+
+      '직접 입력한 회차라 문항별 해설은 없습니다. 실제로 풀어 보면 문항별 시간·해설까지 볼 수 있습니다.</div></div>';
+  }
+
+  h += '<div class="wrap" style="margin-top:16px">'+
+    '<button class="btn block" data-act="tab" data-tab="place">이 점수로 대학 배치 보기</button>'+
+    '<div style="height:8px"></div>'+
+    '<button class="btn block ghost" data-act="start" data-mode="'+(R.mode==='quick'?'full':'quick')+'">'+(R.mode==='quick'?'실전 풀세트로 다시':'빠른 진단으로 다시')+'</button>'+
+    '</div><div style="height:24px"></div>';
+  return h;
+}
+function markedSeg(it,k){
+  var mk='①②③④⑤'[k], i=(it.body||'').indexOf(mk);
+  if(i<0) return '';
+  var rest=it.body.slice(i+1);
+  var m=rest.search(/[①②③④⑤]/);
+  var seg=(m>0?rest.slice(0,m):rest.slice(0,42));
+  var cut=seg.search(/[,;.](\s|$)/);
+  if(cut>3) seg=seg.slice(0,cut);
+  seg=seg.replace(/\s+/g,' ').trim();
+  return seg.length>60? seg.slice(0,58)+'…' : seg;
+}
+function parenSeg(it,k){
+  var tag='('+String.fromCharCode(65+k)+')', i=(it.body||'').indexOf(tag);
+  if(i<0) return '';
+  var rest=it.body.slice(i+tag.length);
+  var m=rest.search(/\([A-E]\)/);
+  var seg=(m>0?rest.slice(0,m):rest.slice(0,80));
+  seg=seg.replace(/\s+/g,' ').trim();
+  var cut=seg.search(/[.;:](\s|$)/);
+  if(cut>3) seg=seg.slice(0,cut);
+  return trimSeg(seg, 40);
+}
+function trimSeg(seg, lim){
+  seg = seg.replace(/\s+/g,' ').trim();
+  if(seg.length<=lim) return seg;
+  var cut = seg.lastIndexOf(' ', lim);
+  return (cut>lim*0.55? seg.slice(0,cut) : seg.slice(0,lim)) + '…';
+}
+function optMarker(it,k,o){
+  var t=String(o||'').trim();
+  var m=t.match(/^([①②③④⑤])/); if(m) return m[1];
+  m=t.match(/^\(([A-E])\)/); if(m) return m[1];
+  return String(k+1);
+}
+function optionLabel(it,k,o){
+  var t=String(o||'').trim();
+  if(/^[①②③④⑤]$/.test(t)) return trimSeg(markedSeg(it,k), 60);
+  if(/^\([A-E]\)$/.test(t)) return parenSeg(it,k);
+  var m=t.match(/^[①②③④⑤]\s*(.+)$/);
+  if(m && m[1]) return trimSeg(m[1], 60);
+  m=t.match(/^\([A-E]\)\s*(.+)$/);
+  if(m && m[1]) return trimSeg(m[1], 60);
+  return o;
+}
+function qLabel(it){
+  if(it.area==='reading' || it.area==='logic') return (it.instr||'').slice(0,46);
+  var t = (it.body||'').replace(/\[\[|\]\]|\[|\]/g,'').replace(/_{3,}/g,' ( ) ').replace(/\s+/g,' ');
+  return t.slice(0,46);
+}
+function itemDetail(it, r){
+  var h = '';
+  var chosen = r.chosen!=null ? it.options[r.chosen] : '(미응답)';
+  if(r.time!=null){
+    var clsName = {fr:'빠름 · 정답', fw:'느림 · 정답 (시간 단축 필요)', tr:'빠름 · 오답 (실수/어휘 부족)', tw:'느림 · 오답 (핵심 약점)'}[r.cls];
+    h += '<div class="k">풀이 기록</div><p>'+fmtSec(r.time)+'초 / 목표 '+r.target+'초 · <b>'+clsName+'</b></p>';
+  }
+  h += '<div class="k">내 답 / 정답</div><p>'+(r.ok?'<b style="color:var(--green)">정답</b>':'<b style="color:var(--red)">'+esc(chosen)+'</b>')+
+    ' → <b>'+esc(it.options[r.answer])+'</b></p>';
+  h += '<div class="k">해설</div><p>'+allowTags(esc(it.key)).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>')+'</p>';
+  if(it.why && it.why.length){
+    h += '<div class="k">선지별 판단</div>';
+    it.why.forEach(function(w){ h += '<p class="en">'+allowTags(esc(w))+'</p>'; });
+  }
+  if(it.trap) h += '<div class="k">함정 포인트</div><p>'+allowTags(esc(it.trap))+'</p>';
+  if(it.trans) h += '<div class="k">해석</div><p class="en">'+esc(it.trans)+'</p>';
+  h += '<div class="k">출처</div><p style="color:var(--sub)">'+esc(it.source)+'</p>';
+  return h;
+}
+function oneLineDiag(R){
+  var list = AREA_ORDER.filter(function(a){ return R.areas[a] && R.areas[a].n>=2; });
+  if(!list.length) return '';
+  var best = list.slice().sort(function(a,b){ return R.areas[b].acc-R.areas[a].acc; })[0];
+  var worst = list.slice().sort(function(a,b){ return R.areas[a].acc-R.areas[b].acc; })[0];
+  var parts = [];
+  parts.push(AREAS[best].label+' '+pct(R.areas[best].acc)+'%로 가장 앞서고, '+AREAS[worst].label+' '+pct(R.areas[worst].acc)+'%가 발목을 잡습니다.');
+  if(R.timed){
+    var slow = list.slice().sort(function(a,b){ return (R.areas[b].avg/R.areas[b].target)-(R.areas[a].avg/R.areas[a].target); })[0];
+    var g = R.areas[slow];
+    if(g.avg > g.target*1.1) parts.push(AREAS[slow].label+'는 문항당 '+fmtSec(g.avg)+'초로 목표('+g.target+'초)보다 '+Math.round((g.avg/g.target-1)*100)+'% 느립니다.');
+    else parts.push('풀이 속도는 전 영역에서 목표 안에 들어왔습니다.');
+  }
+  var hint = placementHint(R.score);
+  var cands = [];
+  UNIS.forEach(function(u){ var j=judge(u,R.score).r; if((j==='안정'||j==='적정') && cands.length<3) cands.push(u.name); });
+  if(cands.length) parts.push('이 점수면 '+cands.join('·')+'가 현실 후보입니다.');
+  else parts.push('아직 안정권이 없으니, +10~15점을 목표로 잡는 것이 좋습니다.');
+  return parts.join(' ');
+}
+function prescriptions(R){
+  var list = AREA_ORDER.filter(function(a){ return R.areas[a] && R.areas[a].n; }).map(function(a){
+    var g = R.areas[a];
+    var tPen = R.timed ? Math.max(0, (g.avg - g.target)/g.target) : 0;
+    var weakness = (1-g.acc)*100 + tPen*70;
+    return {a:a, g:g, weakness:weakness};
+  }).sort(function(x,y){ return y.weakness - x.weakness; }).slice(0,3);
+
+  return list.map(function(x){
+    var a = x.a, g = x.g, acc = pct(g.acc), tgt = g.target;
+    var title = AREAS[a].label;
+    var gap = '정답률 <b>'+acc+'%</b>'+(R.timed?(' · 문항당 <b>'+fmtSec(g.avg)+'초</b> (목표 '+tgt+'초)'):'');
+    var doTxt = '', links = LINKS[a];
+
+    if(a==='vocab'){
+      if(acc<60) doTxt = '하루 <b>50단어 3초컷</b>부터. 1852 단어장 1순위 200개를 소리 내어 뜻이 바로 튀어나올 때까지 돌리고, 매일 새 단어 10개 + 어제 틀린 단어 10개를 세트로 복습하세요.';
+      else if(R.timed && g.avg>tgt) doTxt = '아는 단어인데 읽느라 시간을 씁니다. <b>3초 안에 뜻이 안 나오면 모르는 단어</b>로 분류해 따로 묶고, 하루 50개를 스피드 체크하세요.';
+      else doTxt = '정답률은 좋습니다. 틀린 단어만 <b>파생어·반의어</b>까지 묶어 정리하면 5점 더 오릅니다.';
+    }else if(a==='grammar'){
+      if(acc<60) doTxt = '문법은 <b>개념 30개 → 밑줄형 20문항</b> 순서가 빠릅니다. 수일치·병렬·분사·관계사 4개 단원만 먼저 잡고, 틀린 문항은 “왜 틀렸는지 한 줄”로 적어 남기세요.';
+      else if(R.timed && g.avg>tgt) doTxt = '문단형 어법은 <b>밑줄 친 곳만 먼저 훑고</b> 본문을 읽으세요. (A)~(E) 다섯 곳을 표시한 뒤 각각 수일치·태·병렬만 확인하면 15초가 줄어듭니다.';
+      else doTxt = '오답이 <b>병렬·분사</b>에 몰려 있습니다. 함정 패턴 10개만 뽑아 하루 10문항씩 3일이면 정리됩니다.';
+    }else if(a==='logic'){
+      if(acc<60) doTxt = '빈칸 추론은 <b>접속사·역접 표지</b>가 답입니다. 지문에서 however·although·for example을 먼저 동그라미 치고, 빈칸 앞뒤 두 문장만으로 방향을 정하는 연습을 하루 10문항 하세요.';
+      else if(R.timed && g.avg>tgt) doTxt = '정답률은 버티는데 시간이 깁니다. <b>빈칸 문장만 읽고 선지 5개 지우기</b>부터. 30초 안에 2개로 좁히지 못하면 표시하고 넘어가세요.';
+      else doTxt = '방향은 맞습니다. <b>선지 단어의 강도</b>(항상·절대·불가능)에서 걸러내는 훈련을 10문항만 더 하세요.';
+    }else{
+      if(acc<60) doTxt = '독해는 <b>문단 첫 문장 + 마지막 문장</b>만 먼저 읽고 주제를 한 줄로 적는 훈련부터. 지문 1개당 3분 30초, 문항당 90초를 재면서 3세트만 풀어도 감이 잡힙니다.';
+      else if(R.timed && g.avg>tgt) doTxt = '문항당 <b>'+fmtSec(g.avg)+'초 → 90초</b>가 목표입니다. 지문을 두 번 읽지 말고, 문제에서 요구한 문단만 다시 보세요. 선택지 4개를 먼저 읽고 지문에서 근거 문장 하나만 찾는 방식이 빠릅니다.';
+      else doTxt = '정답률은 충분합니다. <b>추론·어휘 문제</b>만 따로 모아 20문항 풀면 마무리됩니다.';
+    }
+    return {title:title, gap:gap, do:doTxt, links:links, a:a, acc:acc, avg:g.avg, target:g.target};
+  });
+}
+
+/* ---------------- 리포트 차트 ---------------- */
+function drawResultCharts(){
+  var R = S.report; if(!R) return;
+  var box = $('areaChart');
+  if(!box) return;
+  var areas = AREA_ORDER.filter(function(a){ return R.areas[a] && R.areas[a].n; });
+  var W = 640, H = 190, padL = 62, padB = 26, padT = 14;
+  var bw = (W-padL-14)/areas.length;
+  var svg = '<svg viewBox="0 0 '+W+' '+H+'" width="100%" style="display:block;height:auto" role="img" aria-label="영역별 정답률">';
+  [0,25,50,75,100].forEach(function(v){
+    var y = padT + (1-v/100)*(H-padT-padB);
+    svg += '<line x1="'+padL+'" x2="'+(W-6)+'" y1="'+y+'" y2="'+y+'" stroke="#EFF1F4" stroke-width="1"/>'+
+      '<text x="'+(padL-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="#8B95A1">'+v+'%</text>';
+  });
+  areas.forEach(function(a,i){
+    var g = R.areas[a], v = pct(g.acc);
+    var x = padL + i*bw + bw*0.18, w = bw*0.64;
+    var y = padT + (1-v/100)*(H-padT-padB);
+    var hh = (H-padT-padB) - (y-padT);
+    svg += '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+Math.max(2,hh)+'" rx="7" fill="'+(v>=70?'#3182F6':v>=50?'#79ABF8':'#F2B24C')+'"/>'+
+      '<text x="'+(x+w/2)+'" y="'+(y-7)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#191F28">'+v+'</text>'+
+      '<text x="'+(x+w/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="12" fill="#6B7684">'+AREAS[a].label+'</text>';
+  });
+  svg += '</svg>';
+  box.innerHTML = svg;
+
+  var tbox = $('timeChart');
+  if(!tbox) return;
+  if(!R.timed){ tbox.innerHTML = '<div style="font-size:12.5px;color:var(--sub);padding:6px 2px">시간을 입력하지 않은 회차입니다. 직접 풀어 보면 문항당 속도까지 분석해 드립니다.</div>'; return; }
+  var W2=640, rowH=44, pt=16, pl=64, pr=56, pb=26;
+  var H2 = pt + rowH*areas.length + pb;
+  var s2='<svg viewBox="0 0 '+W2+' '+H2+'" width="100%" style="display:block;height:auto" role="img" aria-label="영역별 목표 대비 풀이 시간">';
+  var maxR = 2.0;
+  [0,0.5,1,1.5,2].forEach(function(f){
+    var x = pl + (W2-pl-pr)*(f/maxR);
+    s2 += '<line x1="'+x+'" x2="'+x+'" y1="'+pt+'" y2="'+(H2-pb)+'" stroke="'+(f===1?'#191F28':'#EFF1F4')+'" stroke-width="'+(f===1?1.4:1)+'" stroke-dasharray="'+(f===1?'4 3':'0')+'"/>'+
+      '<text x="'+x+'" y="'+(H2-9)+'" text-anchor="middle" font-size="10.5" fill="'+(f===1?'#191F28':'#8B95A1')+'">'+Math.round(f*100)+'%</text>';
+  });
+  areas.forEach(function(a,i){
+    var g=R.areas[a];
+    var ratio = clamp(g.avg/g.target, 0, maxR);
+    var y = pt + i*rowH + rowH*0.28, bh = rowH*0.34;
+    var w = (W2-pl-pr)*(ratio/maxR);
+    var col = g.avg<=g.target ? '#3182F6' : (g.avg<=g.target*1.3 ? '#F2B24C' : '#E0344B');
+    s2 += '<rect x="'+pl+'" y="'+y+'" width="'+Math.max(3,w)+'" height="'+bh+'" rx="5" fill="'+col+'"/>'+
+      '<text x="'+(pl-8)+'" y="'+(y+bh*0.85)+'" text-anchor="end" font-size="12" fill="#6B7684">'+AREAS[a].label+'</text>'+
+      '<text x="'+(W2-pr+6)+'" y="'+(y+bh*0.85)+'" font-size="11" font-weight="700" fill="#191F28">'+fmtSec(g.avg)+'s</text>';
+  });
+  s2 += '<text x="'+pl+'" y="'+(pt-6)+'" font-size="10.5" fill="#8B95A1">목표 대비 (%) · 100% = 권장 시간</text></svg>';
+  tbox.innerHTML = s2;
+}
+
+/* ---------------- 대학 배치 ---------------- */
+function gpaAdj(u, gpa){
+  if(!u.gpaWeight) return 0;
+  if(typeof gpa!=='number' || !isFinite(gpa)) return 0;
+  var p = gpa/4.5;
+  return (0.85 - p) * (u.gpaWeight/(100-u.gpaWeight)) * 100;
+}
+function judge(u, sc){
+  var P = S.place;
+  var hasToeic = (typeof P.toeic==='number' && isFinite(P.toeic));
+  if(u.toeicUse==='cut'){
+    if(!hasToeic) return {r:'상향', note:'공인영어 전형 · 토익 점수를 넣으면 지원 가능 여부를 계산합니다'};
+    if(P.toeic >= u.toeicCut) return {r:'안정', note:'공인영어 전형 · 토익 '+P.toeic+'점으로 지원 가능'};
+    if(P.toeic >= u.toeicCut-50) return {r:'소신', note:'공인영어 전형 · 토익 '+(u.toeicCut-P.toeic)+'점 부족'};
+    return {r:'상향', note:'공인영어 전형 · 토익 점수가 기준에 크게 못 미칩니다'};
+  }
+  var lo = u.cut[0], hi = u.cut[1];
+  if(P.type==='bsc'){ lo += 2; hi += 2; }
+  var adj = gpaAdj(u, P.gpa);
+  lo += adj; hi += adj;
+  if(u.toeicUse==='penalty' && hasToeic && P.toeic < u.toeicCut){ lo += 6; hi += 6; }
+  var s = sc;
+  var r;
+  if(s >= hi) r='안정';
+  else if(s >= lo + (hi-lo)*0.6) r='적정';
+  else if(s >= lo) r='소신';
+  else r='상향';
+  return {r:r, need:lo, safe:hi, note:''};
+}
+function placementHint(score){
+  var cnt = {안정:0, 적정:0, 소신:0, 상향:0};
+  UNIS.forEach(function(u){ cnt[judge(u,score).r]++; });
+  var ups = [];
+  UNIS.forEach(function(u){
+    var a = judge(u,score).r, b = judge(u,score+10).r;
+    if(a!==b && b!=='상향' && ups.length<3) ups.push(u.name);
+  });
+  return {cnt:cnt, ups:ups};
+}
+function viewPlace(){
+  var P = S.place;
+  var base = (typeof P.score==='number') ? P.score : null;
+  var cur  = (base==null) ? null : base + P.bonus;
+  var gpaV = (typeof P.gpa==='number') ? P.gpa : '';
+  var toeicV = (typeof P.toeic==='number') ? P.toeic : '';
+  var h = '';
+  h += '<div class="controls card" style="padding:12px 14px 14px">'+
+    '<div class="ctrl-row" style="padding:2px 0 10px"><span class="lb">전형</span><div class="seg">'+
+      '<button class="'+(P.type==='gen'?'on':'')+'" data-act="ptype" data-v="gen">일반편입</button>'+
+      '<button class="'+(P.type==='bsc'?'on':'')+'" data-act="ptype" data-v="bsc">학사편입</button></div></div>'+
+    '<div class="ctrl-grid">'+
+      '<label class="cf"><span>내 편입영어 점수</span><div class="box"><input type="number" id="inScore" inputmode="numeric" min="0" max="100" step="1" value="'+(base==null?'':base)+'" placeholder="예: 62"><em>점</em></div></label>'+
+      '<label class="cf"><span>전적대 학점</span><div class="box"><input type="number" id="inGpa" inputmode="decimal" min="0" max="4.5" step="0.01" value="'+gpaV+'" placeholder="예: 3.8"><em>/4.5</em></div></label>'+
+      '<label class="cf"><span>TOEIC</span><div class="box"><input type="number" id="inToeic" inputmode="numeric" min="0" max="990" step="5" value="'+toeicV+'" placeholder="예: 700"><em>점</em></div></label>'+
+    '</div></div>';
+
+  if(base==null){
+    h += '<div class="wrap" style="margin-top:12px"><div class="card" style="text-align:center;padding:22px 18px">'+
+      '<div style="font-size:30px;line-height:1">🎯</div>'+
+      '<b style="display:block;font-size:16px;margin:10px 0 6px">내 점수를 먼저 넣어 주세요</b>'+
+      '<div style="font-size:13px;line-height:1.7;color:var(--sub)">위 칸에 편입영어 점수를 넣거나<br>빠른 진단(20문항)을 풀면 18개 대학 배치가 계산됩니다.</div>'+
+      '<button class="btn sm" data-act="start" data-mode="quick" style="margin-top:14px">빠른 진단 시작</button></div></div>'+
+      '<div class="notice" style="margin:12px 16px 0">학점·토익은 필수가 아닙니다. 넣으면 GPA를 보는 대학의 합격선과 공인영어 전형 판정이 함께 조정되고, 비워 두면 그 항목은 반영하지 않습니다. 입력값은 이 기기 브라우저에만 저장됩니다.</div>'+
+      '<div style="height:26px"></div>';
+    return h;
+  }
+
+  h += '<div class="slider-wrap"><div class="slider-top"><span class="t">점수를 올리면?</span><span class="v">'+(P.bonus?'+'+P.bonus:'±0')+'점 → '+cur+'점</span></div>'+
+    '<input type="range" id="bonus" min="0" max="15" step="5" value="'+P.bonus+'">'+
+    '<div class="ticks"><span>현재</span><span>+5</span><span>+10</span><span>+15</span></div></div>';
+
+  var groups = {안정:[], 적정:[], 소신:[], 상향:[]};
+  UNIS.forEach(function(u){
+    var j = judge(u, cur), j0 = judge(u, base);
+    u._j = j; u._j0 = j0;
+    groups[j.r].push(u);
+  });
+  h += '<div class="wrap" style="margin-top:12px"><div class="summary">'+
+    ['안정','적정','소신','상향'].map(function(r){
+      var cls = {안정:'g',적정:'b',소신:'a',상향:'r'}[r];
+      return '<div class="s '+cls+'"><b>'+groups[r].length+'</b><span>'+r+'</span></div>';
+    }).join('')+
+    '</div>';
+  if(typeof P.gpa!=='number'){
+    h += '<div class="wrap" style="margin-top:8px"><div class="notice" style="margin:0">학점을 넣으면 GPA를 반영하는 대학(10~40%)의 합격선이 함께 조정됩니다. 지금은 학점 반영 없이 계산했습니다.</div></div>';
+  }
+  var hint = placementHint(cur);
+  var utxt = hint.ups.length ? ('<b>+10점('+(cur+10)+'점)</b>이면 '+hint.ups.join('·')+'가 한 단계 올라옵니다.') : '';
+  if(!utxt){
+    var best2 = UNIS.filter(function(u){ return groups.안정.indexOf(u)>=0 || groups.적정.indexOf(u)>=0; }).slice(0,3).map(function(u){ return u.name; });
+    utxt = best2.length ? ('지금 점수에서 <b>'+best2.join('·')+'</b>가 현실 후보입니다.') : '';
+  }
+  h += '<div class="card" style="margin-top:10px;padding:14px 15px;background:#F8FAFF;border:1px solid #E3ECFB;box-shadow:none">'+
+    '<div style="font-size:12px;font-weight:800;color:var(--blue);margin-bottom:4px">한 줄 전략</div>'+
+    '<div style="font-size:13.5px;line-height:1.7;color:#2B3542">'+cur+'점('+(P.type==='bsc'?'학사':'일반')+' 기준)에서 <b>안정 '+hint.cnt.안정+' · 적정 '+hint.cnt.적정+' · 소신 '+hint.cnt.소신+' · 상향 '+hint.cnt.상향+'</b>입니다. '+utxt+'</div>'+
+    '</div></div>';
+
+  ['안정','적정','소신','상향'].forEach(function(r){
+    if(!groups[r].length) return;
+    h += '<div class="ugroup"><div class="gh"><span class="rating '+r+'">'+r+'</span><span>'+groups[r].length+'곳</span></div>';
+    groups[r].sort(function(a,b){ return (a.cut[0]+a.cut[1]) - (b.cut[0]+b.cut[1]); }).forEach(function(u){
+      h += uniCard(u, cur, base);
+    });
+    h += '</div>';
+  });
+
+  h += '<div class="notice">'+
+    '<b>숫자를 읽는 법</b><br>'+
+    '· <b>2027 확정</b> 4곳(건국·국민·가천·경기)은 최종 모집요강 기준입니다.<br>'+
+    '· <b>2026 참고</b>는 2027 요강 발표 전까지 지난해 자료로 계산한 값입니다.<br>'+
+    '· <b>추정</b> 배지는 대학이 합격선을 공개하지 않아 2026 경쟁률·모집인원·전형구조로 계산한 값입니다. 실제 합격선이 아닙니다.<br>'+
+    '· 점수는 대학별 시험 난이도·채점 기준이 달라 절대 비교가 아닌 <b>대학별 자체 기준</b>입니다.</div>';
+  h += '<div style="height:26px"></div>';
+  return h;
+}
+function uniCard(u, cur, base){
+  var j = u._j, j0 = u._j0;
+  var changed = j.r !== j0.r;
+  var h = '<div class="uni'+(changed?' changed':'')+'">';
+  h += '<div class="uhead"><div class="uname"><b>'+esc(u.name)+
+    '<span class="badge '+(u.status==='2027'?'c27':'c26')+'">'+(u.status==='2027'?'2027 확정':'2026 참고')+'</span>'+
+    (u.est?'<span class="badge est">추정</span>':'')+
+    (u.toeicUse==='cut'?'<span class="badge toeic">공인영어</span>':'')+
+    (changed?'<span class="badge c27">▲ '+j0.r+'→'+j.r+'</span>':'')+
+    '</b><div class="meta">'+esc(u.campus)+' · '+(u.quotaNote||'')+'</div></div>'+
+    '<span class="rating '+j.r+'">'+j.r+'</span></div>';
+
+  var qv = u.quota ? (S.place.type==='bsc' ? u.quota.bsc : u.quota.gen) : null;
+  if(u.toeicUse==='cut'){
+    h += '<div class="facts"><span class="fact">TOEIC <b>'+u.toeicCut+'</b> 이상 필요</span>'+
+      '<span class="fact">내 토익 <b>'+((typeof S.place.toeic==='number')?S.place.toeic:'미입력')+'</b></span>'+
+      (typeof qv==='number' ? '<span class="fact">'+(S.place.type==='bsc'?'학사':'일반')+' <b>'+qv+'</b>명</span>' : '')+
+      '</div>';
+  }else{
+    var lo = j.need!=null?j.need:u.cut[0], hi = j.safe!=null?j.safe:u.cut[1];
+    var left = clamp(lo/100*100,0,100), width = clamp((hi-lo)/100*100,6,100), mark = clamp(cur,0,100);
+    h += '<div class="gauge"><div class="track"></div>'+
+      '<div class="band" style="left:'+left+'%;width:'+width+'%"></div>'+
+      (mark>=lo-0.5 && mark<=hi+0.5 ? '' : '')+
+      '<div class="mark" style="left:'+mark+'%"><span>'+cur+'</span></div>'+
+      '<span class="scl" style="left:0">0</span><span class="scl" style="right:0">100</span></div>'+
+      '<div class="facts">'+
+      '<span class="fact">합격선 <b>'+Math.round(lo)+'</b>점</span>'+
+      '<span class="fact">안정 <b>'+Math.round(hi)+'</b>점</span>'+
+      (typeof qv==='number'?('<span class="fact">'+(S.place.type==='bsc'?'학사':'일반')+' <b>'+qv+'</b>명</span>'):'')+
+      (u.ratio2026?('<span class="fact">2026 경쟁률 <b>'+u.ratio2026+':1</b></span>'):'')+
+      (u.gpaWeight?('<span class="fact">GPA <b>'+u.gpaWeight+'%</b></span>'):'<span class="fact">GPA <b>미반영</b></span>')+
+      '</div>';
+  }
+
+  var dd = u.applyStart? dday(u.applyStart):null;
+  h += '<details><summary>일정·전형 자세히 '+ico('chev')+'</summary><div class="detail">'+
+    '<div class="row"><span class="k">원서접수</span><span class="v">'+(u.applyLabel||'2027 미확정')+(dd!==null&&dd>=0?(' · <b style="color:var(--red)">D-'+dd+'</b>'):'')+'</span></div>'+
+    '<div class="row"><span class="k">필기고사</span><span class="v">'+(u.examLabel||'2027 미확정')+'</span></div>'+
+    '<div class="row"><span class="k">1단계</span><span class="v">'+esc(u.stage1||'—')+'</span></div>'+
+    '<div class="row"><span class="k">2단계</span><span class="v">'+esc(u.stage2||'—')+'</span></div>'+
+    '<div class="row"><span class="k">점수 근거</span><span class="v">'+esc(u.cutBasis)+'</span></div>'+
+    (u.note?('<div class="row"><span class="k">메모</span><span class="v">'+esc(u.note)+'</span></div>'):'')+
+    '</div></details>';
+  h += '</div>';
+  return h;
+}
+function syncPlaceInputs(){
+  var b = $('bonus');
+  if(b){
+    var lbl = document.querySelector('.slider-top .v');
+    b.oninput = function(){
+      S.place.bonus = Number(b.value);
+      if(lbl) lbl.textContent = (S.place.bonus?'+'+S.place.bonus:'±0')+'점 → '+(S.place.score+S.place.bonus)+'점';
+    };
+    b.onchange = function(){ render(); };
+  }
+  ['inScore','inGpa','inToeic'].forEach(function(id){
+    var el = $(id);
+    if(!el) return;
+    el.onchange = function(){
+      var raw = String(el.value).trim();
+      var v = (raw==='' || isNaN(Number(raw))) ? null : Number(raw);
+      if(id==='inScore'){ S.place.score = (v==null)?null:clamp(Math.round(v),0,100); }
+      if(id==='inGpa'){ S.place.gpa = (v==null)?null:clamp(v,0,4.5); }
+      if(id==='inToeic'){ S.place.toeic = (v==null)?null:clamp(Math.round(v),0,990); }
+      saveSettings(); render();
+    };
+  });
+}
+
+/* ---------------- 점수 입력 모드 ---------------- */
+var PRESETS = {
+  ssu:{name:'숭실대형', q:{vocab:8, grammar:2, logic:0, reading:40}},
+  kku:{name:'건국대형', q:{vocab:5, grammar:4, logic:17, reading:14}},
+  gachon:{name:'4영역 균등', q:{vocab:10, grammar:10, logic:10, reading:10}},
+  custom:{name:'직접 입력', q:{vocab:10, grammar:10, logic:10, reading:10}}
+};
+function viewManual(){
+  if(!S.manual){
+    S.manual = {preset:'ssu', q:{vocab:8,grammar:2,logic:0,reading:40}, c:{vocab:0,grammar:0,logic:0,reading:0}, name:'숭실대 2026 기출'};
+  }
+  var M = S.manual;
+  var totalQ = AREA_ORDER.reduce(function(s,a){ return s+M.q[a]; },0);
+  var totalC = AREA_ORDER.reduce(function(s,a){ return s+Math.min(M.c[a],M.q[a]); },0);
+  var h = '';
+  h += '<div class="wrap" style="padding-top:14px"><div class="card">'+
+    '<div style="font-size:13px;font-weight:700;color:var(--sub);margin-bottom:8px">시험 형식</div>'+
+    '<div class="preset">'+Object.keys(PRESETS).map(function(k){
+      return '<button class="'+(M.preset===k?'on':'')+'" data-act="preset" data-v="'+k+'">'+PRESETS[k].name+'</button>';
+    }).join('')+'</div>'+
+    '<div style="font-size:12.5px;color:var(--sub);margin-top:10px">문항 수만 맞으면 영역별 정답률로 약점을 계산합니다. 시간은 입력하지 않아도 됩니다.</div>'+
+    '</div></div>';
+
+  h += '<div class="wrap" style="margin-top:12px"><div class="card" style="padding:8px 16px">';
+  AREA_ORDER.forEach(function(a){
+    h += '<div class="mrow"><div class="ml"><b>'+AREAS[a].label+'</b><span>'+M.c[a]+' / '+M.q[a]+' 정답</span></div>'+
+      '<div class="mfield"><span>문항</span><div class="stepper"><button data-act="mq" data-a="'+a+'" data-d="-1"'+(M.q[a]<=0?' disabled':'')+'>−</button>'+
+      '<span class="v">'+M.q[a]+'</span><button data-act="mq" data-a="'+a+'" data-d="1">+</button></div></div>'+
+      '<div class="mfield"><span>정답</span><div class="stepper"><button data-act="mc" data-a="'+a+'" data-d="-1"'+(M.c[a]<=0?' disabled':'')+'>−</button>'+
+      '<span class="v">'+M.c[a]+'</span><button data-act="mc" data-a="'+a+'" data-d="1"'+(M.c[a]>=M.q[a]?' disabled':'')+'>+</button></div></div>'+
+      '</div>';
+  });
+  h += '</div></div>';
+
+  h += '<div class="wrap" style="margin-top:12px"><div class="card" style="text-align:center">'+
+    '<div style="font-size:13px;color:var(--sub);font-weight:600">환산 점수</div>'+
+    '<div style="font-size:44px;font-weight:800;letter-spacing:-.05em;line-height:1.1">'+Math.round(totalC/Math.max(1,totalQ)*100)+'<span style="font-size:18px;color:var(--sub)">점</span></div>'+
+    '<div style="font-size:13px;color:var(--sub)">'+totalC+' / '+totalQ+' 정답 · 100점 환산(문항 균등)</div></div></div>';
+
+  h += '<div class="wrap" style="margin-top:14px"><button class="btn block" data-act="manual-go"'+(totalC>0?'':' disabled')+'>이 점수로 리포트 보기</button></div>';
+  h += '<div class="notice">직접 입력 모드는 <b>풀이 시간을 분석하지 않습니다</b>. 정답률 기준으로 약점 TOP3와 대학 배치만 계산합니다. 시간까지 보려면 위에서 빠른 진단을 풀어 주세요.</div>';
+  h += '<div style="height:26px"></div>';
+  return h;
+}
+function manualGo(){
+  var M = S.manual;
+  var rows = [], correct=0, total=0, counts={fr:0,fw:0,tr:0,tw:0}, areas={};
+  AREA_ORDER.forEach(function(a){
+    var n = M.q[a], c = Math.min(M.c[a], n);
+    total += n; correct += c;
+    areas[a] = {n:n, correct:c, acc:n?c/n:0, avg:0, target:AREAS[a].target};
+  });
+  var rep = {
+    id:'r'+Date.now(), ts:Date.now(),
+    dateLabel:(function(){var d=new Date();return (d.getMonth()+1)+'/'+d.getDate();})(),
+    dateISO:todayStamp(), mode:'manual', modeLabel:'직접 입력 · '+(PRESETS[M.preset]||{}).name,
+    score:Math.round(correct/Math.max(1,total)*100), correct:correct, total:total,
+    totalTime:0, counts:counts, areas:areas, rows:[], timed:false
+  };
+  S.report = rep; S.place.score = rep.score;
+  addRecord(rep);
+  S.screen='result'; S.tab='result';
+  render(); window.scrollTo(0,0);
+  toast('입력한 점수로 리포트를 만들었습니다');
+}
+
+/* ---------------- 기록 ---------------- */
+function addRecord(rep){
+  S.records.push(rep);
+  if(!persistRecords()) toast('저장 공간이 부족해 이번 기록을 저장하지 못했습니다');
+}
+function viewRecords(){
+  var h = '';
+  if(!S.records.length){
+    h += '<div class="empty" style="padding-top:60px"><div class="e">🗂</div><b style="display:block;color:var(--ink);font-size:16px;margin-bottom:6px">아직 기록이 없습니다</b>'+
+      '진단을 한 번 풀면 점수·속도 변화가 여기에 쌓입니다.<br><br><button class="btn sm" data-act="start" data-mode="quick">빠른 진단 시작</button></div>';
+    return h;
+  }
+  h += '<div class="wrap" style="padding-top:14px"><div class="card">'+
+    '<div style="display:flex;align-items:baseline;justify-content:space-between"><b style="font-size:16px">점수 추이</b><span style="font-size:12px;color:var(--sub)">최근 '+Math.min(10,S.records.length)+'회</span></div>'+
+    '<div id="trend" style="margin-top:8px"></div></div></div>';
+
+  var avg = Math.round(S.records.reduce(function(s,r){return s+r.score;},0)/S.records.length);
+  var best = Math.max.apply(null, S.records.map(function(r){return r.score;}));
+  var timedRecs = S.records.filter(function(r){ return r.timed && r.totalTime>0; });
+  if(timedRecs.length){
+    h += '<div class="wrap" style="margin-top:12px"><div class="card">'+
+      '<div style="display:flex;align-items:baseline;justify-content:space-between"><b style="font-size:15px">문항당 평균 시간</b>'+
+      '<span style="font-size:12px;color:var(--sub)">낮을수록 빠름</span></div><div id="speedTrend" style="margin-top:6px"></div></div></div>';
+  }
+  h += '<div class="wrap" style="margin-top:12px"><div class="summary">'+
+    '<div class="s b"><b>'+S.records.length+'</b><span>진단 횟수</span></div>'+
+    '<div class="s g"><b>'+best+'</b><span>최고 점수</span></div>'+
+    '<div class="s"><b>'+avg+'</b><span>평균 점수</span></div></div></div>';
+
+  h += '<div class="section-h"><h2>회차 기록</h2><span class="link">눌러서 다시 보기</span></div>';
+  h += '<div class="wrap"><div class="card" style="padding:4px 16px">';
+  S.records.slice().reverse().forEach(function(r){
+    h += '<button class="rec" data-act="open-record" data-id="'+r.id+'">'+
+      '<span class="d"><b>'+esc(r.dateLabel.split(' ')[0])+'</b><span>'+esc((r.dateLabel.split(' ')[1]||''))+'</span></span>'+
+      '<span class="mid"><b>'+esc(r.modeLabel)+'</b><span>'+r.correct+'/'+r.total+' 정답 · '+(r.timed?fmtClock(r.totalTime):'시간 미입력')+'</span></span>'+
+      '<span class="sc">'+r.score+'<small>점</small></span></button>';
+  });
+  h += '</div></div>';
+
+  h += '<div class="wrap" style="margin-top:16px"><div class="card">'+
+    '<b style="font-size:15px">기기 간 이동</b>'+
+    '<p style="font-size:13px;color:var(--sub);line-height:1.7;margin:6px 0 12px">JSON으로 내보내 아이패드·안드로이드 어디서든 그대로 복원할 수 있습니다.</p>'+
+    '<div style="display:flex;gap:8px"><button class="btn sm line" style="flex:1" data-act="export">JSON 내보내기</button>'+
+    '<button class="btn sm line" style="flex:1" data-act="import">불러오기</button></div>'+
+    '<input type="file" id="importFile" accept="application/json,.json" style="display:none">'+
+    '<div style="height:10px"></div><button class="btn sm danger" style="width:100%" data-act="clear">기록 전체 삭제</button>'+
+    '</div></div>';
+  h += '<div style="height:26px"></div>';
+  return h;
+}
+function drawTrend(){
+  var box = $('trend'); if(!box) return;
+  var rs = S.records.slice(-10);
+  var W=640,H=170,pl=34,pr=14,pt=14,pb=24;
+  var maxS=100, minS=0;
+  var step = rs.length>1 ? (W-pl-pr)/(rs.length-1) : 0;
+  var svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" style="display:block;height:auto" role="img" aria-label="점수 추이">';
+  [0,50,100].forEach(function(v){
+    var y=pt+(1-v/100)*(H-pt-pb);
+    svg+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y+'" y2="'+y+'" stroke="#EFF1F4"/>'+
+      '<text x="'+(pl-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="10.5" fill="#8B95A1">'+v+'</text>';
+  });
+  var pts = rs.map(function(r,i){ return [rs.length>1? pl+i*step : (pl+W-pr)/2, pt+(1-r.score/100)*(H-pt-pb)]; });
+  if(pts.length>1){
+    svg += '<polyline fill="none" stroke="#3182F6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="'+pts.map(function(p){return p[0]+','+p[1];}).join(' ')+'"/>';
+  }
+  pts.forEach(function(p,i){
+    svg += '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="4.5" fill="#fff" stroke="#3182F6" stroke-width="2.4"/>'+
+      '<text x="'+p[0]+'" y="'+(p[1]-11)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#191F28">'+rs[i].score+'</text>';
+  });
+  svg += '</svg>';
+  box.innerHTML = svg;
+}
+function drawSpeedTrend(){
+  var box = $('speedTrend'); if(!box) return;
+  var rs = S.records.filter(function(r){ return r.timed && r.totalTime>0; }).slice(-10);
+  if(!rs.length) return;
+  var vals = rs.map(function(r){ return r.totalTime/r.total; });
+  var mx = Math.max.apply(null, vals)*1.25 || 1;
+  var W=640,H=130, pl=44, pr=12, pt=12, pb=24;
+  var bw = (W-pl-pr)/vals.length;
+  var svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" style="display:block;height:auto" role="img" aria-label="문항당 평균 시간 추이">';
+  [0,0.5,1].forEach(function(f){
+    var y=pt+(1-f)*(H-pt-pb);
+    svg += '<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y+'" y2="'+y+'" stroke="#EFF1F4"/>'+
+      '<text x="'+(pl-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="10" fill="#8B95A1">'+Math.round(mx*f)+'s</text>';
+  });
+  vals.forEach(function(v,i){
+    var w=Math.min(bw*0.5, 46), x=pl+i*bw+(bw-w)/2;
+    var hh=(v/mx)*(H-pt-pb), y=H-pb-hh;
+    var best = v===Math.min.apply(null,vals);
+    svg += '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+Math.max(2,hh)+'" rx="5" fill="'+(best?'#3182F6':'#B9D2FA')+'"/>'+
+      '<text x="'+(x+w/2)+'" y="'+(y-5)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="#191F28">'+Math.round(v)+'</text>';
+  });
+  svg += '</svg>';
+  box.innerHTML = svg;
+}
+function openRecord(id){
+  var r = S.records.filter(function(x){ return x.id===id; })[0];
+  if(!r) return;
+  if(!r.rows || !r.rows.length){
+    S.report = r; go('result');
+    toast('직접 입력 회차라 문항 해설은 없습니다');
+    return;
+  }
+  S.report = r; go('result');
+}
+function exportRecords(){
+  var data = {app:'편입 실력진단 · 합격예측', version:1, exportedAt:new Date().toISOString(), records:S.records};
+  download('편입_진단기록_'+todayStamp()+'.json', JSON.stringify(data,null,1));
+  toast('JSON 파일로 내보냈습니다');
+}
+function importRecords(file){
+  var fr = new FileReader();
+  fr.onload = function(){
+    try{
+      var d = JSON.parse(String(fr.result));
+      var arr = Array.isArray(d) ? d : d.records;
+      if(!Array.isArray(arr)) throw new Error('records 없음');
+      var n = 0, known = {};
+      S.records.forEach(function(r){ known[r.id]=1; });
+      arr.forEach(function(r){
+        if(!r || !r.id || typeof r.score!=='number' || !r.areas) return;
+        if(known[r.id]) return;
+        known[r.id]=1; S.records.push(r); n++;
+      });
+      S.records.sort(function(a,b){ return (a.ts||0)-(b.ts||0); });
+      persistRecords();
+      render();
+      toast(n? (n+'개 기록을 불러왔습니다') : '새로 추가할 기록이 없습니다');
+    }catch(e){
+      toast('파일을 읽을 수 없습니다. 내보낸 JSON인지 확인하세요');
+    }
+  };
+  fr.readAsText(file);
+}
+
+/* ---------------- 이벤트 ---------------- */
+document.addEventListener('click', function(e){
+  var el = e.target.closest('[data-act]');
+  if(!el) return;
+  var a = el.getAttribute('data-act');
+  if(a==='start'){ startTest(el.getAttribute('data-mode'), el.getAttribute('data-rand')==='1'); }
+  else if(a==='tab'){ var t=el.getAttribute('data-tab'); S.tab=t; if(t==='place'){ S.screen='place'; } else if(t==='records'){ S.screen='records'; } else { S.screen='home'; } S.stack=[]; render(); window.scrollTo(0,0); }
+  else if(a==='back'){ back(); }
+  else if(a==='quit-test'){ back(); }
+  else if(a==='pick'){ pick(Number(el.getAttribute('data-k'))); }
+  else if(a==='next'){ moveTo(S.test.i+1); }
+  else if(a==='prev'){ moveTo(S.test.i-1); }
+  else if(a==='jump'){ moveTo(Number(el.getAttribute('data-i'))); }
+  else if(a==='submit'){ askSubmit(); }
+  else if(a==='manual'){ S.manual=null; go('manual'); }
+  else if(a==='preset'){ var v=el.getAttribute('data-v'); S.manual.preset=v; S.manual.q=Object.assign({},PRESETS[v].q); S.manual.c={vocab:0,grammar:0,logic:0,reading:0}; render(); }
+  else if(a==='mq'){ var ar=el.getAttribute('data-a'), d=Number(el.getAttribute('data-d')); S.manual.q[ar]=clamp(S.manual.q[ar]+d,0,60); S.manual.c[ar]=Math.min(S.manual.c[ar],S.manual.q[ar]); render(); }
+  else if(a==='mc'){ var ar2=el.getAttribute('data-a'), d2=Number(el.getAttribute('data-d')); S.manual.c[ar2]=clamp(S.manual.c[ar2]+d2,0,S.manual.q[ar2]); render(); }
+  else if(a==='manual-go'){ manualGo(); }
+  else if(a==='ptype'){ S.place.type=el.getAttribute('data-v'); saveSettings(); render(); }
+  else if(a==='open-record'){ openRecord(el.getAttribute('data-id')); }
+  else if(a==='last-report'){ var last=S.records[S.records.length-1]; if(last){ openRecord(last.id); } }
+  else if(a==='open-records'){ S.screen='records'; S.tab='records'; render(); }
+  else if(a==='export'){ exportRecords(); }
+  else if(a==='import'){ var f=$('importFile'); if(f) f.click(); }
+  else if(a==='clear'){ confirmSheet('기록을 모두 지울까요?', '내보낸 JSON이 있으면 다시 불러올 수 있습니다. 이 기기에서 <b>'+S.records.length+'개</b> 기록이 삭제됩니다.', '전체 삭제', function(){ S.records=[]; persistRecords(); render(); toast('기록을 삭제했습니다'); }, true); }
+});
+document.addEventListener('change', function(e){
+  var t = e.target;
+  if(t && (t.id==='homeGpa' || t.id==='homeToeic')){
+    var raw = String(t.value).trim();
+    var v = (raw==='' || isNaN(Number(raw))) ? null : Number(raw);
+    if(t.id==='homeGpa')  S.place.gpa   = (v==null)?null:clamp(v,0,4.5);
+    if(t.id==='homeToeic')S.place.toeic = (v==null)?null:clamp(Math.round(v),0,990);
+    saveSettings(); render(); return;
+  }
+  if(e.target && e.target.id==='importFile' && e.target.files && e.target.files[0]){
+    importRecords(e.target.files[0]);
+    e.target.value='';
+  }
+});
+window.addEventListener('keydown', function(e){
+  if(S.screen!=='test') return;
+  if(e.key==='ArrowRight'){ if(S.test.i<S.test.seq.length-1) moveTo(S.test.i+1); }
+  if(e.key==='ArrowLeft'){ moveTo(S.test.i-1); }
+  var m = /^([1-5])$/.exec(e.key);
+  if(m && S.test){ var k=Number(m[1])-1; if(k<currentQ().item.options.length){ pick(k); } }
+});
+window.addEventListener('beforeunload', function(e){
+  if(S.screen==='test' && S.test && !S.test.finished){ e.preventDefault(); e.returnValue=''; }
+});
+
+/* ---------------- 초기화 ---------------- */
+function init(){
+  var set = lsGet(SET_KEY, {}) || {};
+  if(typeof set.gpa==='number') S.place.gpa = set.gpa;
+  if(typeof set.toeic==='number') S.place.toeic = set.toeic;
+  if(set.type) S.place.type = set.type;
+  if(typeof set.score==='number') S.place.score = set.score;
+  loadRecords();
+  render();
+}
+window.__dx = {S:S, judge:judge, grade:grade, BY_ID:BY_ID, ITEM_BY_SET:ITEM_BY_SET, render:render, AREAS:AREAS, buildSeq:buildSeq};
+init();
+})();
+
+</script>
+</body>
+</html>
