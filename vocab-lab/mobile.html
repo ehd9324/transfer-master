@@ -2,8 +2,9 @@
 <title>mobile 390×844 check</title>
 <style>html,body{margin:0;background:#111;display:flex;align-items:flex-start;justify-content:center}
 iframe{width:390px;height:844px;border:0;background:#0e1116}</style></head>
-<body><iframe id="f" src="./index.html?frame=1"></iframe>
+<body><iframe id="f"></iframe>
 <script>
+document.getElementById('f').src='./index.html?frame='+Date.now();
 window.addEventListener('load',function(){
   var d=document.getElementById('f').contentDocument;
   var r={inner:[d.documentElement.clientWidth,window.innerHeight],scrollW:d.documentElement.scrollWidth,bodyW:d.body.scrollWidth};
