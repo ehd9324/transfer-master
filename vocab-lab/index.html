@@ -566,7 +566,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   function buildQueue(opts) {
     var list = [];
     S.words.forEach(function (w, i) {
-      S.streak[i] = 0;
+      S.streak[i] = S.unsure[i] ? -1 : 0;
       list.push(makeItem(i, pickType(w, i)));
     });
     S.queue = V.shuffle(list);
@@ -758,11 +758,21 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     }
   }
 
+  function typingMatches(val, answer) {
+    var t = normalize(val), a = normalize(answer);
+    if (!t) return false;
+    if (t === a) return true;
+    var stem = a.replace(/e$/, '');
+    if (t.length > stem.length && t.indexOf(stem) === 0 && t.length - stem.length <= 5) return true;
+    return false;
+  }
+
   function checkAnswer(val, typed) {
     var q = S.item, item = S.queue[0], w = q.w;
-    var good = typed ? normalize(val) === normalize(q.answer) : String(val) === String(q.answer);
+    var good = typed ? typingMatches(val, q.answer) : String(val) === String(q.answer);
     S.answered = true; S.chosen = val; S.lastCorrect = good;
     S.qn++;
+    if (good) S.ok++;
     S.log.push({ w: w.w, type: q.type, ok: good });
     var d = V.today(); d.q++; if (good) d.ok++;
     var c = V.cardOf(w.w.toLowerCase()); c.seen = (c.seen || 0) + 1; c.ok = (c.ok || 0) + good; c.no = (c.no || 0) + (good ? 0 : 1);
