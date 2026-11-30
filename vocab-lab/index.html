@@ -223,6 +223,11 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   .stagerow .memo-cv{height:230px}
   .stagerow .memo-text{min-height:96px}
 }
+@media(min-width:768px){
+  #app.wide{max-width:940px}
+  #app.wide nav .inner{max-width:940px}
+  #app.wide .sess .ptop{padding-left:4px;padding-right:4px}
+}
 </style>
 </head>
 <body>
@@ -352,6 +357,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   function render() {
     var app = qs('#view');
+    var shell = qs('#app'); if (shell) shell.classList.remove('wide');
     if (V.name === 'home') app.innerHTML = homeHTML();
     else if (V.name === 'stats') app.innerHTML = statsHTML();
     else if (V.name === 'papers') app.innerHTML = papersHTML();
@@ -1030,7 +1036,8 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   }
   function bindMemo(w) {
     var tg = V.qs('#memotg');
-    window.__memoDbg = { tg: !!tg, qs: typeof V.qs, on: memoOn() };
+    var shell = document.getElementById('app');
+    if (shell) shell.classList.toggle('wide', memoOn());
     if (tg) tg.onclick = function () { memoToggle(); };
     var ta = V.qs('#memoText'), cv = V.qs('#memoCanvas');
     if (!ta || !cv) return;
