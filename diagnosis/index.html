@@ -406,6 +406,7 @@ function render(){
   if(view.screen==='exam'){ bindExam(); startTick(); }
   if(view.screen==='home') bindHome();
   if(view.screen==='profile') bindProfile();
+  if(view.screen==='result'){ const nr=$('#nextRound'); if(nr) nr.onclick=()=>confirmStart('full'); }
   const tb=$('#tabbar'); if(tb) $$('.tab',tb).forEach(t=>t.onclick=()=>{ const v=t.dataset.go; go(v==='home'?'home':v==='schools'?'schools':v==='history'?'history':'profile'); });
 }
 
@@ -662,7 +663,10 @@ function screenResult(){
       ${nextActions(cst, scope)}
     </div>
 
-    <div class="btnrow" style="padding:0;margin:18px 16px 6px">
+    <div class="btnrow" style="padding:0;margin:18px 16px 0">
+      <button class="btn primary wide" id="nextRound">다음 회차 진단 시작<small>${S.attempts.length<3?(S.attempts.length+1)+'차 · 새 문항 48문항':(S.attempts.length+1)+'차 · 오답·미출제 우선 48문항'}</small></button>
+    </div>
+    <div class="btnrow" style="padding:0;margin:10px 16px 6px">
       <button class="btn" data-go="review" data-id="${a.id}">틀린 문항 해설</button>
       <button class="btn" data-go="history">회차 추이</button>
     </div>
