@@ -681,7 +681,6 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     h += '<div class="qtag">' + (q.type === 'syn' ? '밑줄형 · 동의어' : '빈칸 · 문맥') + ' · ' + V.esc(q.tag) + '</div>';
     h += '<div class="qinstr">' + q.instr + '</div>';
     h += '<div class="qstem">' + q.stem + '</div>';
-    h += '<div class="qkr">' + V.esc(V.exKr(q.w)) + '</div>';
 
     if (S.answered) {
       h += '<div class="opts">';
@@ -702,8 +701,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     } else {
       h += '<div class="opts">';
       q.opts.forEach(function (o, i) {
-        h += '<button class="opt" data-opt="' + V.esc(o) + '"><span class="num">' + (i + 1) + '</span><span><span class="en">' + V.esc(o) + '</span>' +
-          (glossOf(o) ? '<span class="gl">' + V.esc(glossOf(o)) + '</span>' : '') + '</span></button>';
+        h += '<button class="opt" data-opt="' + V.esc(o) + '"><span class="num">' + (i + 1) + '</span><span><span class="en">' + V.esc(o) + '</span></span></button>';
       });
       h += '</div>';
       if (q.type === 'clo') h += '<button class="chip" style="margin-top:12px" id="tswitch">⌨️ 직접 입력으로 풀기</button>';
@@ -714,9 +712,11 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
       var good = S.lastCorrect;
       h += '<div class="fb ' + (good ? 'ok' : 'bad') + '">' +
         '<div class="hd">' + (good ? '정답 ✓' : '오답 — 이 단어는 3장·8장 뒤에 다시 나옵니다') + '</div>' +
-        '<div class="k">정답 <b>' + V.esc(q.answer) + '</b>' + (glossOf(q.answer) ? ' · ' + V.esc(glossOf(q.answer)) : '') + '</div>' +
-        '<div class="k" style="margin-top:4px">' + V.esc(q.w.w) + ' <b>' + V.esc(q.w.m[0]) + '</b></div>' +
-        (q.w.t ? '<div class="k" style="margin-top:4px">💡 ' + V.esc(q.w.t) + '</div>' : '') +
+        '<div class="k">정답 <b>' + V.esc(q.answer) + '</b>' + (glossOf(q.answer) ? ' — ' + V.esc(glossOf(q.answer)) : '') + '</div>' +
+        (!good && S.chosen && glossOf(S.chosen) ? '<div class="k" style="margin-top:3px">내가 고른 ' + V.esc(S.chosen) + ' — ' + V.esc(glossOf(S.chosen)) + '</div>' : '') +
+        '<div class="k" style="margin-top:6px">' + V.esc(q.w.w) + ' <b>' + V.esc(q.w.m.join(' / ')) + '</b></div>' +
+        '<div class="k" style="margin-top:3px">' + V.esc(V.exKr(q.w)) + '</div>' +
+        (q.w.t ? '<div class="k" style="margin-top:5px">💡 ' + V.esc(q.w.t) + '</div>' : '') +
         '</div>';
       h += '<div class="acts"><button class="b2" id="next">다음 →</button></div>';
     } else {
