@@ -276,10 +276,10 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
   }
-  function £(sel, root) { return (root || document).querySelector(sel); }
+  function qs(sel, root) { return (root || document).querySelector(sel); }
   var toastT;
   function toast(msg) {
-    var t = £('#toast'); t.textContent = msg; t.classList.add('on');
+    var t = qs('#toast'); t.textContent = msg; t.classList.add('on');
     clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1600);
   }
   var voice = null;
@@ -326,7 +326,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   function go(name, opts) { V = { name: name }; if (opts) for (var k in opts) V[k] = opts[k]; render(); window.scrollTo(0, 0); }
 
   function render() {
-    var app = £('#view');
+    var app = qs('#view');
     if (V.name === 'home') app.innerHTML = homeHTML();
     else if (V.name === 'stats') app.innerHTML = statsHTML();
     else if (V.name === 'papers') app.innerHTML = papersHTML();
@@ -500,7 +500,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     scored.sort(function (a, b) { return b.s - a.s; });
     return scored.slice(0, n).map(function (x) { return x.w; });
   }
-  window.VL = { go: go, toast: toast, speak: speak, esc: esc, pick: pick, shuffle: shuffle, £: £,
+  window.VL = { go: go, toast: toast, speak: speak, esc: esc, pick: pick, shuffle: shuffle, qs: qs,
     WORDS: WORDS, IDX: IDX, st: st, save: save, today: today, cardOf: cardOf, isDue: isDue,
     dueList: dueList, BOX_GAP: BOX_GAP, BOX_NAME: BOX_NAME, themeName: themeName, themeIcon: themeIcon,
     underlineStem: underlineStem, blankStem: blankStem, formInSentence: formInSentence, exKr: exKr,
@@ -656,10 +656,10 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   function bindImprint() {
     var w = S.words[S.idx];
-    V.£('#spk').onclick = function () { V.speak(w.w); };
-    V.£('#exit').onclick = function () { if (confirm('학습을 그만둘까요? 지금까지의 기록은 저장됩니다.')) finish(true); };
-    V.£('#know').onclick = function () { nextImprint(false); };
-    V.£('#unsure').onclick = function () { nextImprint(true); };
+    V.qs('#spk').onclick = function () { V.speak(w.w); };
+    V.qs('#exit').onclick = function () { if (confirm('학습을 그만둘까요? 지금까지의 기록은 저장됩니다.')) finish(true); };
+    V.qs('#know').onclick = function () { nextImprint(false); };
+    V.qs('#unsure').onclick = function () { nextImprint(true); };
   }
   function nextImprint(unsure) {
     if (unsure) { S.unsure[S.idx] = true; V.toast('헷갈린 단어는 세션 안에서 다시 나옵니다'); }
@@ -733,20 +733,20 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   function bindQuiz() {
     var q = S.item;
-    var exit = V.£('#exit');
+    var exit = V.qs('#exit');
     if (exit) exit.onclick = function () { if (confirm('학습을 그만둘까요? 지금까지의 기록은 저장됩니다.')) finish(true); };
     if (!q) return;
     if (S.answered) {
-      V.£('#next').onclick = function () { advance(); };
+      V.qs('#next').onclick = function () { advance(); };
       return;
     }
-    var sw = V.£('#tswitch');
+    var sw = V.qs('#tswitch');
     if (sw) sw.onclick = function () { S.typing = q.type === 'clo' ? !S.typing : S.typing; st.typing = S.typing; V.save(); V.render(); };
-    var tin = V.£('#tin');
+    var tin = V.qs('#tin');
     if (tin) {
       tin.focus();
       var go = function () { checkAnswer(tin.value, true); };
-      V.£('#tgo').onclick = go;
+      V.qs('#tgo').onclick = go;
       tin.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
       return;
     }
@@ -880,8 +880,8 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   }
 
   function bindResult() {
-    var a = V.£('#again'); if (a) a.onclick = function () { startLearn(); };
-    var h = V.£('#home'); if (h) h.onclick = function () { S = null; V.go('home'); };
+    var a = V.qs('#again'); if (a) a.onclick = function () { startLearn(); };
+    var h = V.qs('#home'); if (h) h.onclick = function () { S = null; V.go('home'); };
   }
 
   /* ---------------------------------------------------------------- wiring */
