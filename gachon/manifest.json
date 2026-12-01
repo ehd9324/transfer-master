@@ -1,0 +1,33 @@
+{
+ "name": "가천대 편입영어 실전",
+ "short_name": "가천대 편입영어",
+ "description": "가천대 편입영어 40문항 60분 동형 모의고사 3회 + 실제 기출 4개년",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./index.html?src=pwa",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f4f6f9",
+ "theme_color": "#0d3b7a",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
