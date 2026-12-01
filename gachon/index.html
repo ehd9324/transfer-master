@@ -1385,7 +1385,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var head = '<div class="cmp"><div class="cmprow head"><span class="cn">회차</span><span class="cs">점수</span><span class="cb">등급</span><span class="cd">이전 대비</span></div>';
     var foot = doneN > 1 ? '<div class="tiny muted" style="margin-top:7px">' + doneN + '회 평균 ' + (Math.round(sum / doneN * 10) / 10) + '점 · 점수는 회차 난이도에 따라 몇 점 움직일 수 있습니다.</div>' : '';
     return '<div class="card pad" style="margin-top:12px">' +
-      '<div class="row wrapf"><h3 style="font-size:15px">회차별 점수 추이</h3><span class="spacer"></span><span class="chip">동형 3 + 기출 3</span></div>' +
+      '<div class="row wrapf"><h3 style="font-size:15px">회차별 점수 추이</h3><span class="spacer"></span><span class="chip">동형 3 + 기출 4</span></div>' +
       '<div class="tiny muted" style="margin:2px 0 9px">점수와 등급, 파트별 정답률 변화를 회차끼리 비교합니다. 회차를 누르면 그 회차로 이동합니다.</div>' +
       head + rows + '</div>' + foot + '</div>';
   }
@@ -2125,7 +2125,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<div class="card pad">' +
       '<div class="row wrapf"><h3 style="font-size:16px">🔥 통합 오답 복습장</h3><span class="spacer"></span>' +
       (list.length ? '<button class="btn sm ghost" data-act="nb-clear">복습 기록 지우기</button>' : '') + '</div>' +
-      '<div class="tiny muted" style="margin:4px 0 9px">동형 3회 + 실제 기출 3개년에서 <b>틀리거나 비워 둔 문항</b>을 유형별로 모았습니다. 채점한 회차만 자동으로 들어옵니다.</div>' +
+      '<div class="tiny muted" style="margin:4px 0 9px">동형 3회 + 실제 기출 4개년에서 <b>틀리거나 비워 둔 문항</b>을 유형별로 모았습니다. 채점한 회차만 자동으로 들어옵니다.</div>' +
       '<div class="stat3"><div><b>' + c.all + '</b><span>모은 오답</span></div>' +
       '<div><b>' + d.n + '</b><span>복습한 문항</span></div>' +
       '<div><b>' + (d.n ? Math.round(d.ok / d.n * 100) + '%' : '—') + '</b><span>복습 정답률</span></div></div>' +
