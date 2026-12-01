@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0e1116">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>편입어휘 뇌과학 각인 트레이너</title>
 <meta name="description" content="인지심리학 논문 기법으로 만든 편입 어휘 10단어 루틴 — 각인·문맥 인출·간격 재출제·장기 복습">
 <style>:root{
@@ -15,6 +16,7 @@
   --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:#0e1116}
 html,body{margin:0;padding:0;height:100%}
 body{
   background:radial-gradient(1200px 600px at 50% -10%,#1b2740 0%,var(--bg) 55%) fixed;
@@ -29,7 +31,7 @@ h1,h2,h3{margin:0;line-height:1.3}
 .hide{display:none!important}
 
 /* ---------- top bar ---------- */
-.top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px;position:sticky;top:0;z-index:20;
+.top{display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 16px 8px;position:sticky;top:0;z-index:20;
   background:linear-gradient(180deg,rgba(14,17,22,.96) 60%,rgba(14,17,22,0));backdrop-filter:blur(8px)}
 .top h1{font-size:17px;font-weight:700;letter-spacing:-.2px}
 .top .sub{font-size:11.5px;color:var(--dim2);margin-top:1px}
@@ -89,7 +91,7 @@ h1,h2,h3{margin:0;line-height:1.3}
 
 /* ---------- nav ---------- */
 nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(17,22,30,.92);backdrop-filter:blur(14px);
-  border-top:1px solid var(--line);display:flex;padding:8px 0 10px}
+  border-top:1px solid var(--line);display:flex;padding:8px 0 max(10px,env(safe-area-inset-bottom))}
 nav .inner{max-width:520px;margin:0 auto;display:flex;width:100%}
 nav button{flex:1;display:grid;place-items:center;gap:2px;font-size:10.5px;color:var(--dim2);padding:2px}
 nav button.on{color:var(--accent2)}
@@ -97,7 +99,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
 /* ---------- session ---------- */
 .sess{min-height:100vh;display:flex;flex-direction:column}
-.ptop{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.ptop{display:flex;align-items:center;gap:12px;padding:max(12px,env(safe-area-inset-top)) 16px 12px}
 .ptop .track{flex:1;height:6px;border-radius:4px;background:#0d131c;border:1px solid #202a37;overflow:hidden}
 .ptop .track>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .3s}
 .ptop .cnt{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums;min-width:48px;text-align:right}
@@ -1111,20 +1113,16 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     if (!cur.text && !cur.draw) delete all[k]; else all[k] = cur;
     try { localStorage.setItem(MEMOS_KEY, JSON.stringify(all)); } catch (e) {}
   }
-  /* 메모 헤더에 단어명을 지금 보여도 되는지 — 아직 풀지 않은 빈칸 문제에서는 정답 노출이 된다 */
-  function memoReveal() {
-    if (!S) return true;
-    if (S.phase !== 'quiz') return true;      // 각인 단계는 단어가 공개된 카드
-    if (S.answered) return true;             // 정답 제출·해설이 열린 뒤
-    var q = S.item;
-    if (q && q.type === 'syn') return true;   // 동의어 문제는 밑줄 단어가 이미 문제에 제시됨
-    return false;
+  /* 메모 헤더에는 어느 단계에서도 단어명을 노출하지 않는다 (학습·인출 어느 화면에서도 정답이 새지 않도록) */
+  function memoLabel() {
+    if (S && S.mode === 'review') return '복습 메모';
+    if (S && S.phase === 'quiz') return '문제 메모';
+    return '메모';
   }
   function memoHTML(w) {
     var m = memoGet(w.w);
     var colors = ['#e8eef7', '#ffd166', '#7ee0b5', '#ff8b8b'];
-    var hd = memoReveal() ? '<b>✏️ ' + V.esc(w.w) + '</b>'
-      : '<b>✏️ ' + (S && S.mode === 'review' ? '복습 메모' : '문제 메모') + '</b>';
+    var hd = '<b>✏️ ' + memoLabel() + '</b>';
     var h = '<div class="memo" id="memo">' +
       '<div class="memo-hd">' + hd + '<span>자동 저장 · 이 단어 전용</span></div>' +
       '<textarea id="memoText" class="memo-text" placeholder="나만의 메모 (뜻·혼동·예문)" spellcheck="false">' + V.esc(m.text || '') + '</textarea>' +
