@@ -34,7 +34,7 @@ h1,h2,h3{margin:0;line-height:1.3}
 .hide{display:none!important}
 
 /* ---------- top bar ---------- */
-.top{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 10px;
+.top{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 20px) 16px 10px;
   position:sticky;top:0;z-index:20;background:var(--bg);
   -webkit-backdrop-filter:none;backdrop-filter:none}
 /* 바탕을 화면 폭 전체로 깔아 iPad처럼 좌우 여백이 보이는 화면에서도 상단이 한 덩어리로 보이게 */
@@ -111,14 +111,16 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
 /* ---------- session ---------- */
 .sess{min-height:100vh;display:flex;flex-direction:column}
-.ptop{display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 12px;
+.ptop{display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 20px) 16px 12px;
   background:var(--bg);position:relative;z-index:5;-webkit-backdrop-filter:none;backdrop-filter:none}
 .ptop:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:100vw;transform:translateX(-50%);
   background:var(--bg);z-index:-1}
 /* 홈 화면 웹앱(standalone)에서 iPad 상태바가 env()를 0으로 보고하는 경우에도
-   상태바 아래로 내려앉도록 최소 여백을 준다 */
+   상태바 아래로 내려앉도록 최소 여백을 준다.
+   iPadOS black-translucent 상태바의 시스템 흐림·디밍 띠가 화면 위에서 약 75px까지
+   내려오므로, 제목·버튼·진행바가 그 아래(82px)에서 시작하게 한다. */
 @media (display-mode:standalone){
-  .top,.ptop{padding-top:max(calc(env(safe-area-inset-top,0px) + 14px),44px)}
+  .top,.ptop{padding-top:max(calc(env(safe-area-inset-top,0px) + 14px),82px)}
 }
 .ptop .track{flex:1;height:6px;border-radius:4px;background:#0d131c;border:1px solid #202a37;overflow:hidden}
 .ptop .track>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .3s}
