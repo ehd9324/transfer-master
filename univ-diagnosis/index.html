@@ -836,7 +836,7 @@ function screenHome(){
   html += '<div id="ulist">' + univListHTML() + '</div>';
   html += '<div class="wrap" style="margin-top:18px"><p class="note">' +
     '· 문항은 22개 대학의 실제 배점 비중에 맞춰 새로 뽑습니다. 한 회차 안에서 지문이 겹치지 않습니다.<br>' +
-    '· 1차~4차는 서로 다른 문항으로 출제되어, 4차까지 보면 판정이 훨씬 정확해집니다.<br>' +
+    '· 회차마다 서로 다른 문항이 나옵니다. 반복할수록 판정 오차가 좁혀집니다.<br>' +
     '· 애플펜슬 필기를 켜면 지문에 직접 밑줄을 그을 수 있습니다(손가락은 스크롤·선택).</p></div>';
   return html;
 }
@@ -919,7 +919,7 @@ function screenUniv(id){
     html += '</div>';
   }
   html += '<div class="wrap" style="margin-top:16px"><p class="note">' + esc(josa(u.name, '은')) + ' 1차부터 새 문항으로 출제됩니다. ' +
-    '누적 40문항부터 대학별 판정이 안정되고, 80문항(4회)까지 보면 오차가 ±10%p 안으로 줄어듭니다.</p></div>';
+    '누적 40문항부터 대학별 판정이 안정되고, 최대 ' + mr + '회(' + (mr*20) + '문항)까지 보면 오차가 ±10%p 안으로 줄어듭니다.</p></div>';
   return html;
 }
 
