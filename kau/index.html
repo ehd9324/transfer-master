@@ -1332,7 +1332,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   function examPickHTML() {
     if (EXAM_N < 2) return '';
     var groups = [
-      { k: 'mock', t: '동형 모의고사', d: '유형 배열을 따라 새로 쓴 40문항 · ' + Math.min(3, EXAMS.length) + '회' },
+      { k: 'mock', t: '동형 모의고사', d: '유형 배열을 따라 새로 쓴 30문항 · ' + Math.min(3, EXAMS.length) + '회' },
       { k: 'real', t: CFG.realLabel || '실제 기출', d: CFG.realSub || '공개 문제지 원문 · 공식 정답표 대조' }
     ];
     var out = '<div class="card pad" style="margin-top:12px">' +
@@ -2049,7 +2049,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   }
 
   /* ---------------- 통합 오답 복습장 ---------------- */
-  var NB_LABEL = { syn: '어휘', blank: '단문 어휘', gram: '문법', read: '독해' };
+  var NB_LABEL = { syn: '동의어', blank: '빈칸', gram: '어법', read: '독해' };
   var NB_ORDER = ['syn', 'blank', 'gram', 'read'];
   var NBQ = null;
   function nbGroup(part) {
