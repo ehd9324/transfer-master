@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0e1116">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e1116" id="themeColor">
+<meta name="color-scheme" content="dark" id="colorScheme">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>편입어휘 뇌과학 각인 트레이너</title>
@@ -14,11 +14,12 @@
   --bg:#0e1116; --bg2:#151a22; --card:#1b222c; --card2:#222b37;
   --line:#2b3644; --txt:#eef2f7; --dim:#9aa7b8; --dim2:#6d7c8f;
   --accent:#5b8cff; --accent2:#7dd3fc; --ok:#31c48d; --bad:#f0616d; --warn:#f7b955;
+  --pad:#0d131c;
   --serif:"Noto Serif KR",Georgia,"Times New Roman",serif;
   --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{background:#0e1116}
+html{background:var(--bg)}
 html,body{margin:0;padding:0;height:100%}
 body{
   background:radial-gradient(1200px 600px at 50% -10%,#1b2740 0%,var(--bg) 55%) fixed;
@@ -33,12 +34,21 @@ h1,h2,h3{margin:0;line-height:1.3}
 .hide{display:none!important}
 
 /* ---------- top bar ---------- */
-.top{display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 16px 8px;position:sticky;top:0;z-index:20;
-  background:linear-gradient(180deg,rgba(14,17,22,.96) 60%,rgba(14,17,22,0));backdrop-filter:blur(8px)}
+.top{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 10px;
+  position:sticky;top:0;z-index:20;background:var(--bg);
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+/* 바탕을 화면 폭 전체로 깔아 iPad처럼 좌우 여백이 보이는 화면에서도 상단이 한 덩어리로 보이게 */
+.top:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:100vw;transform:translateX(-50%);
+  background:var(--bg);border-bottom:1px solid var(--line);z-index:-1}
+.top>div:first-child{min-width:0}
 .top h1{font-size:17px;font-weight:700;letter-spacing:-.2px}
 .top .sub{font-size:11.5px;color:var(--dim2);margin-top:1px}
 .icon-btn{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line)}
 .icon-btn:active{transform:scale(.94)}
+.theme-btn{flex:0 0 auto;margin-left:auto;align-self:flex-start;margin-top:1px;display:inline-flex;align-items:center;gap:5px;
+  padding:7px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line);
+  font-size:11.5px;font-weight:800;color:var(--dim);white-space:nowrap;letter-spacing:-.2px}
+.theme-btn:active{transform:scale(.96)}
 
 /* ---------- home ---------- */
 .hero{margin:6px 16px 14px;padding:18px;border-radius:20px;border:1px solid var(--line);
@@ -101,7 +111,15 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
 /* ---------- session ---------- */
 .sess{min-height:100vh;display:flex;flex-direction:column}
-.ptop{display:flex;align-items:center;gap:12px;padding:max(12px,env(safe-area-inset-top)) 16px 12px}
+.ptop{display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 12px;
+  background:var(--bg);position:relative;z-index:5;-webkit-backdrop-filter:none;backdrop-filter:none}
+.ptop:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:100vw;transform:translateX(-50%);
+  background:var(--bg);z-index:-1}
+/* 홈 화면 웹앱(standalone)에서 iPad 상태바가 env()를 0으로 보고하는 경우에도
+   상태바 아래로 내려앉도록 최소 여백을 준다 */
+@media (display-mode:standalone){
+  .top,.ptop{padding-top:max(calc(env(safe-area-inset-top,0px) + 14px),44px)}
+}
 .ptop .track{flex:1;height:6px;border-radius:4px;background:#0d131c;border:1px solid #202a37;overflow:hidden}
 .ptop .track>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .3s}
 .ptop .cnt{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums;min-width:48px;text-align:right}
@@ -240,15 +258,15 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 .stagerow .col-main{min-width:0;display:flex;flex-direction:column}
 .memo{margin:10px 16px 16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;box-sizing:border-box}
 .memo-hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:11px;color:var(--dim);margin-bottom:8px}
-.memo-hd b{font-size:13px;color:var(--text)}
-.memo-text{width:100%;box-sizing:border-box;min-height:70px;resize:vertical;background:#0d131c;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:10px;font-size:13px;font-family:inherit;line-height:1.55}
+.memo-hd b{font-size:13px;color:var(--txt)}
+.memo-text{width:100%;box-sizing:border-box;min-height:70px;resize:vertical;background:var(--pad);border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:10px;font-size:13px;font-family:inherit;line-height:1.55}
 .memo-text:focus{outline:none;border-color:var(--accent)}
 .memo-tools{display:flex;gap:8px;align-items:center;margin:8px 0}
 .pen{width:20px;height:20px;border-radius:50%;border:2px solid transparent;padding:0;cursor:pointer}
 .pen.on{border-color:var(--accent)}
 .memo-b{background:#141c27;border:1px solid var(--line);color:var(--dim);border-radius:9px;font-size:11px;padding:5px 8px;cursor:pointer}
-.memo-b.on{color:var(--text);border-color:var(--accent)}
-.memo-cv{display:block;width:100%;height:150px;border-radius:12px;border:1px solid var(--line);background:#0d131c;touch-action:none;cursor:crosshair}
+.memo-b.on{color:var(--txt);border-color:var(--accent)}
+.memo-cv{display:block;width:100%;height:150px;border-radius:12px;border:1px solid var(--line);background:var(--pad);touch-action:none;cursor:crosshair}
 @media(min-width:768px){
   .stagerow{flex-direction:row;align-items:flex-start;gap:16px;padding:0 16px}
   .stagerow .col-main{flex:1 1 auto}
@@ -263,7 +281,162 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   #app.wide nav .inner{max-width:940px}
   #app.wide .sess .ptop{padding-left:4px;padding-right:4px}
 }
+
+/* ============================================================
+   흑백 대조 모드 (High-Contrast B&W) — html[data-theme="bw"]
+   기본값은 다크 테마. 토글 상태는 localStorage('vl_theme_v1') = 'bw' | 'dark'
+   ============================================================ */
+html[data-theme="bw"]{
+  color-scheme:light;
+  --bg:#ffffff; --bg2:#f5f5f5; --card:#ffffff; --card2:#f0f0f0;
+  --line:#111111; --txt:#000000; --dim:#222222; --dim2:#444444;
+  --accent:#000000; --accent2:#000000; --ok:#000000; --bad:#000000; --warn:#000000;
+  --pad:#ffffff;
+  background:#ffffff;
+}
+html[data-theme="bw"] body{background:#ffffff;color:#000000}
+
+/* 상단 바 — 흐림·반투명 없이 순백 + 검정 헤어라인 */
+html[data-theme="bw"] .top,
+html[data-theme="bw"] .top:before{background:#ffffff;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-theme="bw"] .top:before{border-bottom:1.5px solid #000}
+html[data-theme="bw"] .ptop,
+html[data-theme="bw"] .ptop:before{background:#ffffff}
+html[data-theme="bw"] .top h1{color:#000}
+html[data-theme="bw"] .top .sub{color:#333}
+html[data-theme="bw"] .icon-btn{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .theme-btn{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .ptop .cnt{color:#000;font-weight:800}
+html[data-theme="bw"] .ptop .track{background:#fff;border:1px solid #000}
+html[data-theme="bw"] .ptop .track>i{background:#000}
+html[data-theme="bw"] .stage{color:#222;font-weight:600}
+
+/* 홈 */
+html[data-theme="bw"] .hero{background:#fff;border:1.5px solid #000}
+html[data-theme="bw"] .hero:after{content:none;display:none}
+html[data-theme="bw"] .hero .k{color:#000}
+html[data-theme="bw"] .hero .big{color:#000}
+html[data-theme="bw"] .bar{background:#fff;border:1px solid #000}
+html[data-theme="bw"] .bar>i{background:#000}
+html[data-theme="bw"] .part{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .part.on{background:#000;border-color:#000;color:#fff}
+html[data-theme="bw"] .part.on .nm,
+html[data-theme="bw"] .part.on .ct{color:#fff}
+html[data-theme="bw"] .part.on .on-dot{display:none}
+html[data-theme="bw"] .chip{background:#fff;border:1.5px solid #000;color:#000;font-weight:600}
+html[data-theme="bw"] .chip.on{background:#000;border-color:#000;color:#fff;font-weight:800}
+html[data-theme="bw"] .cta{background:#000;color:#fff;box-shadow:none}
+html[data-theme="bw"] .cta.ghost{background:#fff;border:2px solid #000;color:#000}
+html[data-theme="bw"] .tiles .tile,
+html[data-theme="bw"] .dgrid div,
+html[data-theme="bw"] .sched .s,
+html[data-theme="bw"] .row,
+html[data-theme="bw"] .paper{background:#fff;border:1.5px solid #000}
+html[data-theme="bw"] .row .pill{background:#000;color:#fff;border-color:#000}
+html[data-theme="bw"] .sec h2{color:#000}
+html[data-theme="bw"] .sec span{color:#333}
+
+/* 학습 카드 */
+html[data-theme="bw"] .card{background:#fff;border:1.5px solid #000;box-shadow:0 12px 26px -22px #000}
+html[data-theme="bw"] .word{color:#000}
+html[data-theme="bw"] .word small{color:#333}
+html[data-theme="bw"] .spk{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .hook,
+html[data-theme="bw"] .root,
+html[data-theme="bw"] .cx{color:#000}
+html[data-theme="bw"] .cx b{color:#000;text-decoration:underline}
+html[data-theme="bw"] .anti span{background:#fff;border:1.5px solid #000;color:#000;font-weight:600}
+html[data-theme="bw"] .ex{color:#111}
+html[data-theme="bw"] .ex i{color:#000;border-bottom:2px solid #000;font-weight:700}
+html[data-theme="bw"] .ex .kr{color:#333}
+html[data-theme="bw"] .syn{color:#333}
+html[data-theme="bw"] .syn b{color:#000}
+
+/* 파생어 · 어법 */
+html[data-theme="bw"] .frow b,
+html[data-theme="bw"] .frow.base b,
+html[data-theme="bw"] .frow.neg b{color:#000}
+html[data-theme="bw"] .frow .ftag{background:#fff;border:1px solid #000;color:#000}
+html[data-theme="bw"] .frow.base .ftag{background:#000;border-color:#000;color:#fff}
+html[data-theme="bw"] .frow.neg .ftag{background:#fff;border:1px dashed #000;color:#000}
+html[data-theme="bw"] .utog{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .utog.on{background:#000;border-color:#000;color:#fff}
+html[data-theme="bw"] .utog .cnt{background:#fff;border:1px solid #000;color:#000}
+html[data-theme="bw"] .utog.on .cnt{background:#000;border-color:#fff;color:#fff}
+html[data-theme="bw"] .urow b{color:#000}
+html[data-theme="bw"] .unote{background:#fff;border:2px solid #000;color:#000;font-weight:600}
+html[data-theme="bw"] .fb .fam,
+html[data-theme="bw"] .fb .usg{border-top-color:#000}
+html[data-theme="bw"] .fb .lab{color:#333}
+
+/* 액션 버튼 */
+html[data-theme="bw"] .b1{background:#fff;border:2px solid #000;color:#000}
+html[data-theme="bw"] .b2{background:#000;color:#fff;box-shadow:none}
+
+/* 퀴즈 */
+html[data-theme="bw"] .qtag{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .qstem u{color:#000;border-bottom:2px solid #000;font-weight:700}
+html[data-theme="bw"] .qstem .blank{border-bottom:2px solid #000;color:#000;font-weight:700}
+html[data-theme="bw"] .opt{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .opt .num{background:#fff;border:1px solid #000;color:#000}
+html[data-theme="bw"] .opt.ok{background:#000;border:2px solid #000;color:#fff}
+html[data-theme="bw"] .opt.ok .num{background:#fff;border-color:#fff;color:#000}
+html[data-theme="bw"] .opt.ok .gl{color:#fff}
+html[data-theme="bw"] .opt.bad{border:2px dashed #000;background:#fff;color:#000}
+html[data-theme="bw"] .opt.dim{opacity:.45}
+html[data-theme="bw"] .opt.ok::after,
+html[data-theme="bw"] .opt.bad::after{margin-left:auto;font-weight:900;font-size:15px;line-height:1}
+html[data-theme="bw"] .opt.ok::after{content:"✓";color:#fff}
+html[data-theme="bw"] .opt.bad::after{content:"✕";color:#000}
+html[data-theme="bw"] .fb{background:#fff;border:1.5px solid #000}
+html[data-theme="bw"] .fb.ok{border:2px solid #000;background:#fff}
+html[data-theme="bw"] .fb.bad{border:2px dashed #000;background:#fff}
+html[data-theme="bw"] .fb .hd{color:#000}
+html[data-theme="bw"] .fb .k b{color:#000}
+html[data-theme="bw"] .typebox input{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .typebox button{background:#000;color:#fff}
+html[data-theme="bw"] .hintline{color:#000}
+
+/* 결과 · 원리 · 토스트 */
+html[data-theme="bw"] .done h2{color:#000}
+html[data-theme="bw"] .dgrid b{color:#000}
+html[data-theme="bw"] .paper .c{color:#000}
+html[data-theme="bw"] .paper .f{color:#000;border-top-color:#000}
+html[data-theme="bw"] .toast{background:#000;border-color:#000;color:#fff;font-weight:700}
+html[data-theme="bw"] .empty,
+html[data-theme="bw"] .note{color:#333}
+
+/* 하단 내비게이션 */
+html[data-theme="bw"] nav{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border-top:1.5px solid #000}
+html[data-theme="bw"] nav button{color:#555}
+html[data-theme="bw"] nav button.on{color:#000;font-weight:800}
+
+/* 메모 (텍스트 · 손글씨) */
+html[data-theme="bw"] .memo{background:#fff;border:1.5px solid #000}
+html[data-theme="bw"] .memo-hd{color:#333}
+html[data-theme="bw"] .memo-hd b{color:#000}
+html[data-theme="bw"] .memo-text{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .memo-text:focus{border-color:#000;outline:2px solid #000;outline-offset:1px}
+html[data-theme="bw"] .memo-b{background:#fff;border:1.5px solid #000;color:#000}
+html[data-theme="bw"] .memo-b.on{background:#000;border-color:#000;color:#fff}
+html[data-theme="bw"] .memo-cv{background:#fff;border:1.5px solid #000}
+html[data-theme="bw"] .pen.on{border-color:#000}
+
+/* 컬러 이모지도 흑백으로 */
+html[data-theme="bw"] .part .ic,
+html[data-theme="bw"] .done .em,
+html[data-theme="bw"] .spk,
+html[data-theme="bw"] .theme-btn,
+html[data-theme="bw"] .memo-tg,
+html[data-theme="bw"] .memo-hd b,
+html[data-theme="bw"] .b1,
+html[data-theme="bw"] .chip,
+html[data-theme="bw"] .row .w,
+html[data-theme="bw"] .pico{filter:grayscale(1)}
 </style>
+<script>/* 첫 페인트 전에 저장된 흑백 대조 모드 적용 */
+(function(){try{if(localStorage.getItem('vl_theme_v1')==='bw'){var r=document.documentElement;r.setAttribute('data-theme','bw');var m=document.getElementById('themeColor'),c=document.getElementById('colorScheme');if(m)m.setAttribute('content','#ffffff');if(c)c.setAttribute('content','light');}}catch(e){}})();
+</script>
 </head>
 <body>
 <div id="app"><div id="view"></div><nav><div class="inner">
@@ -362,6 +535,35 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
   if ('speechSynthesis' in window) {
     window.speechSynthesis.onvoiceschanged = function () { voice = window.speechSynthesis.getVoices(); };
   }
+  /* ---------------------------------------------------------------- theme (흑백 대조 모드) */
+  var THEME_KEY = 'vl_theme_v1';
+  function themeGet() {
+    try { return localStorage.getItem(THEME_KEY) === 'bw' ? 'bw' : 'dark'; } catch (e) { return 'dark'; }
+  }
+  function themeApply() {
+    var bw = themeGet() === 'bw', r = document.documentElement;
+    if (bw) r.setAttribute('data-theme', 'bw'); else r.removeAttribute('data-theme');
+    var m = document.getElementById('themeColor');
+    if (m) m.setAttribute('content', bw ? '#ffffff' : '#0e1116');
+    var c = document.getElementById('colorScheme');
+    if (c) c.setAttribute('content', bw ? 'light' : 'dark');
+  }
+  function themeToggle() {
+    try { localStorage.setItem(THEME_KEY, themeGet() === 'bw' ? 'dark' : 'bw'); } catch (e) {}
+    themeApply(); render();
+  }
+  function themeBtn() {
+    var bw = themeGet() === 'bw';
+    return '<button class="theme-btn" data-theme-toggle type="button" title="' +
+      (bw ? '기본(다크) 화면으로' : '흑백 대조 모드로') + '">' + (bw ? '🌙 다크' : '◐ 흑백') + '</button>';
+  }
+  function themeIconBtn() {
+    var bw = themeGet() === 'bw';
+    return '<button class="icon-btn thm" id="themetg" type="button" title="' +
+      (bw ? '기본(다크) 화면으로' : '흑백 대조 모드로') + '" aria-label="흑백 대조 모드 전환">' +
+      (bw ? '🌙' : '◐') + '</button>';
+  }
+
   function themeName(id) {
     for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i].name;
     return '';
@@ -420,7 +622,8 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     var h = '';
     var S = DATA.stats || { unique: WORDS.length, cards: WORDS.length };
     h += '<div class="top"><div><h1>편입어휘 각인 트레이너</h1>' +
-      '<div class="sub">논문 기법 4단계 · 10단어 · 7분 · 고유 ' + S.unique.toLocaleString() + '단어 / 덱 카드 ' + S.cards.toLocaleString() + '장</div></div></div>';
+      '<div class="sub">논문 기법 4단계 · 10단어 · 7분 · 고유 ' + S.unique.toLocaleString() + '단어 / 덱 카드 ' + S.cards.toLocaleString() + '장</div></div>' +
+      themeBtn() + '</div>';
 
     h += '<div class="hero"><div class="k">오늘의 10분 루틴</div>' +
       '<div class="big">' + (sets >= goal ? '오늘 목표 달성 🎉' : (sets === 0 ? '지금 1세트 시작해 볼까요?' : '한 세트 더 붙여 볼까요?')) + '</div>' +
@@ -476,7 +679,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
       if (!byTheme[th]) continue;
       if (c.box >= 4) byTheme[th].m++; else if (c.box >= 0) byTheme[th].l++;
     }
-    var h = '<div class="top"><div><h1>내 기록</h1><div class="sub">모든 기록은 이 기기에만 저장됩니다</div></div></div>';
+    var h = '<div class="top"><div><h1>내 기록</h1><div class="sub">모든 기록은 이 기기에만 저장됩니다</div></div>' + themeBtn() + '</div>';
     h += '<div class="tiles"><div class="tile"><b>' + mc + '</b><span>완전 각인</span></div>' +
       '<div class="tile"><b>' + lc + '</b><span>학습 중</span></div>' +
       '<div class="tile"><b>' + dueList().length + '</b><span>오늘 복습 대기</span></div></div>';
@@ -488,7 +691,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
       var b = byTheme[t.id];
       var p = b.total ? Math.round(b.m / b.total * 100) : 0;
       h += '<div style="margin-bottom:12px"><div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px">' +
-        '<span>' + t.icon + ' ' + esc(t.name) + '</span><span style="color:var(--dim2)">' + b.m + ' / ' + b.total + '</span></div>' +
+        '<span class="pico">' + t.icon + ' ' + esc(t.name) + '</span><span style="color:var(--dim2)">' + b.m + ' / ' + b.total + '</span></div>' +
         '<div class="bar" style="margin:0"><i style="width:' + p + '%"></i></div></div>';
     });
     h += '</div>';
@@ -515,7 +718,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
       f: '3단계: 오답은 3장·8장 뒤 재출제 · 4단계: 10분·1일·3일·7일 복습' }
   ];
   function papersHTML() {
-    var h = '<div class="top"><div><h1>과학적 원리</h1><div class="sub">앱에 실제로 구현된 기법만 정리</div></div></div>';
+    var h = '<div class="top"><div><h1>과학적 원리</h1><div class="sub">앱에 실제로 구현된 기법만 정리</div></div>' + themeBtn() + '</div>';
     h += '<div class="note">아래 다섯 논문의 결론을 이 앱의 기능으로 옮겼습니다. 기능과 연결되지 않는 주장은 넣지 않았습니다.</div><div style="height:12px"></div>';
     PAPERS.forEach(function (p) {
       h += '<div class="paper"><div class="t">' + p.t + '</div><div class="c">' + p.c + '</div>' +
@@ -527,7 +730,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   function reviewHTML() {
     var due = dueList();
-    var h = '<div class="top"><div><h1>복습</h1><div class="sub">10분 · 1일 · 3일 · 7일 간격</div></div></div>';
+    var h = '<div class="top"><div><h1>복습</h1><div class="sub">10분 · 1일 · 3일 · 7일 간격</div></div>' + themeBtn() + '</div>';
     if (!due.length) {
       h += '<div class="empty">지금 복습할 단어가 없습니다.<br>새 단어를 학습하면 10분 뒤 첫 복습이 잡힙니다.</div>' +
         '<button class="cta" id="gohome">새 단어 학습하기</button>';
@@ -567,7 +770,9 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     scored.sort(function (a, b) { return b.s - a.s; });
     return scored.slice(0, n).map(function (x) { return x.w; });
   }
+  themeApply();
   window.VL = { go: go, toast: toast, speak: speak, esc: esc, pick: pick, shuffle: shuffle, qs: qs,
+    themeGet: themeGet, themeApply: themeApply, themeToggle: themeToggle, themeBtn: themeBtn, themeIconBtn: themeIconBtn,
     WORDS: WORDS, IDX: IDX, st: st, save: save, today: today, cardOf: cardOf, isDue: isDue,
     dueList: dueList, BOX_GAP: BOX_GAP, BOX_NAME: BOX_NAME, themeName: themeName, themeIcon: themeIcon,
     underlineStem: underlineStem, blankStem: blankStem, formInSentence: formInSentence, exKr: exKr,
@@ -746,6 +951,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     return '<div class="ptop"><button class="icon-btn" id="exit" aria-label="닫기">✕</button>' +
       '<div class="track"><i style="width:' + pct + '%"></i></div>' +
       '<div class="cnt" id="qcount">' + (S.phase === 'imprint' ? (S.idx + 1) + '/' + S.words.length : '졸업 ' + Object.keys(S.graduated).length + '/' + S.words.length) + '</div>' +
+      V.themeIconBtn() +
       '<button class="icon-btn memo-tg' + (memoOn() ? ' on' : '') + '" id="memotg" aria-label="단어 메모 켜기/끄기" title="단어 메모">✏️</button></div>' +
       '<div class="stage">' + sub + '</div>';
   }
@@ -1000,7 +1206,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     var mm = Math.floor(secs / 60), ss = secs % 60;
     var acc = S.qn ? Math.round(S.ok / S.qn * 100) : 0;
     var h = '<div class="sess"><div class="ptop"><div class="track"><i style="width:100%"></i></div>' +
-      '<div class="cnt">완료</div></div>';
+      '<div class="cnt">완료</div>' + V.themeIconBtn() + '</div>';
     h += '<div class="done"><div class="em">' + (g === total ? '🧠' : '💪') + '</div>' +
       '<h2>' + (S.mode === 'review' ? '복습 완료' : (g === total ? '세트 완주!' : '여기까지 저장했어요')) + '</h2>' +
       '<p>' + (S.mode === 'review' ? '다음 간격으로 자동 예약했습니다.' : '졸업한 단어는 10분 뒤 첫 복습으로 예약됩니다.') + '</p></div>';
@@ -1035,8 +1241,9 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
 
   /* ---------------------------------------------------------------- wiring */
   document.addEventListener('click', function (e) {
-    var t = e.target.closest ? e.target.closest('[data-part],[data-lvl],[data-v],#start,#startnew,#doreview,#gohome,#gopapers,#reset,#typchip') : null;
+    var t = e.target.closest ? e.target.closest('[data-part],[data-lvl],[data-v],[data-theme-toggle],#start,#startnew,#doreview,#gohome,#gopapers,#reset,#typchip,#themetg') : null;
     if (!t) return;
+    if (t.hasAttribute('data-theme-toggle') || t.id === 'themetg') { V.themeToggle(); return; }
     if (t.hasAttribute('data-part')) {
       st.part = t.getAttribute('data-part'); V.save(); V.render(); return;
     }
@@ -1121,9 +1328,14 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     if (S && S.phase === 'quiz') return '문제 메모';
     return '메모';
   }
+  function penPalette() {
+    return V.themeGet() === 'bw'
+      ? ['#000000', '#333333', '#666666', '#8c8c8c']
+      : ['#e8eef7', '#ffd166', '#7ee0b5', '#ff8b8b'];
+  }
   function memoHTML(w) {
     var m = memoGet(w.w);
-    var colors = ['#e8eef7', '#ffd166', '#7ee0b5', '#ff8b8b'];
+    var colors = penPalette();
     var hd = '<b>✏️ ' + memoLabel() + '</b>';
     var h = '<div class="memo" id="memo">' +
       '<div class="memo-hd">' + hd + '<span>자동 저장 · 이 단어 전용</span></div>' +
@@ -1148,8 +1360,8 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
     ta.value = m.text || '';
     ta.addEventListener('input', function () { memoSave(w.w, { text: ta.value }); });
     var ctx = cv.getContext('2d');
-    ctx.fillStyle = 'rgba(10,15,22,0.55)';
-    ctx.fillRect(0, 0, cv.width, cv.height);
+    /* 캔버스는 투명하게 두고 배경색은 CSS(--pad)가 담당한다.
+       저장 PNG에 배경이 구워지지 않으므로 테마를 바꿔도 필기가 그대로 보인다. */
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     function paint(src) {
       if (!src) return;
@@ -1158,7 +1370,7 @@ nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;st
       img.src = src;
     }
     paint(m.draw);
-    var color = '#e8eef7', erasing = false, drawing = false;
+    var color = penPalette()[0], erasing = false, drawing = false;
     Array.prototype.forEach.call(document.querySelectorAll('#memo .pen'), function (b) {
       b.onclick = function () {
         color = b.getAttribute('data-c'); erasing = false;
