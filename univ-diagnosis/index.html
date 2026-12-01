@@ -723,7 +723,7 @@ function cumFor(univId, mode){
     cumC += a.correct; cumN += a.total;
     var p = cumC / cumN;
     rows.push({ round:a.round, score:a.score, correct:a.correct, total:a.total,
-      cum: Math.round(p*1000)/10, ci: Math.round(196*Math.sqrt(p*(1-p)/Math.max(1,cumN)))/100,
+      cum: Math.round(p*1000)/10, ci: Math.round(1960*Math.sqrt(p*(1-p)/Math.max(1,cumN)))/10,
       ts:a.ts, id:a.id });
   });
   var last = rows[rows.length-1] || null;
@@ -1053,6 +1053,12 @@ function screenResult(id){
 
   // 누적
   var cum = cumFor(att.univ, att.mode);
+  var nextR = att.round + 1, mrNow = maxRounds(u, att.mode);
+  if(att.mode === 'quick' && nextR <= mrNow){
+    html += '<div class="modes" style="margin:12px 12px 0"><button class="mcard primary" data-act="start" data-mode="quick" data-univ="' + u.id + '" data-round="' + nextR + '">' +
+      '<div class="t"><b>' + nextR + '차 진단 이어서 보기</b><span class="go">새 문항 · ' + quickMinutes(u) + '분 →</span></div>' +
+      '<p>지금까지와 다른 문항으로 출제됩니다. ' + nextR + '차까지 누적하면 오차가 ±' + Math.round(cum.ci) + '%p로 줄어듭니다.</p></button></div>';
+  }
   if(cum.rows.length > 1){
     html += '<div class="sectioncard"><div class="sc-h"><b>회차별 누적</b><span>누적 ' + cum.n + '문항 · ±' + cum.ci + '%p</span></div>';
     cum.rows.forEach(function(r,i){
