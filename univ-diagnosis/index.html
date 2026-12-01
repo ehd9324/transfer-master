@@ -912,7 +912,7 @@ function screenUniv(id){
           '<span class="delta ' + (delta>0?'up':(delta<0?'down':'flat')) + '">' + (delta>0?'+':'') + delta + '</span>') + '</div></div>';
     });
     html += '<div class="cumsum">누적 정답률 <b>' + cum.cumScore + '%</b> (' + cum.n + '문항) · 오차 ±' + cum.ci + '%p<br>' +
-      (cum.n >= 60 ? '3회 이상 누적되어 판정 신뢰도가 높습니다.' : '20문항 기준 오차는 ±' + cum.ci + '%p입니다. 2~3회 더 보면 판정이 좁혀집니다.') +
+      (cum.n >= 60 ? '3회 이상 누적되어 판정 신뢰도가 높습니다.' : '누적 ' + cum.n + '문항 기준 오차는 ±' + cum.ci + '%p입니다. 2~3회 더 보면 판정이 좁혀집니다.') +
       '</div>';
     html += '<button class="mcard" style="margin:0 12px 12px" data-act="last" data-univ="' + u.id + '">' +
       '<div class="t"><b>마지막 진단 결과 보기</b><span class="go">리포트 →</span></div></button>';
@@ -1339,7 +1339,7 @@ document.addEventListener('click', function(e){
   if(act === 'home'){ go('home'); return; }
   if(act === 'filter'){ view.filter = v; render(); return; }
   if(act === 'history'){ go('history'); return; }
-  if(act === 'last'){ var as = attemptsOf(v); if(as.length) go('result', {id:as[as.length-1].id}); return; }
+  if(act === 'last'){ var las = attemptsOf(t.getAttribute('data-univ')); if(las.length) go('result', {id:las[las.length-1].id}); return; }
   if(act === 'result'){ go('result', {id:v}); return; }
   if(act === 'start'){
     var univ = t.getAttribute('data-univ'), mode = t.getAttribute('data-mode'), round = Number(t.getAttribute('data-round')) || 1;
@@ -1419,9 +1419,8 @@ function askStart(univ, mode, round){
   var c = countsFor(u, n);
   var mix = PARTS.filter(function(p){ return c[p[0]]>0; }).map(function(p){ return p[1] + ' ' + c[p[0]]; }).join(' · ');
   modal(u.name + ' ' + (mode==='quick'?'진단 '+round+'차':'실전 풀세트'),
-    esc(mix) + ' · ' + n + '문항 · ' + mins + '분<br>' +
-    (reuse ? '풀세트는 1회분이라 일부 문항이 반복됩니다.' : '이 회차는 앞선 회차와 다른 문항으로 출제됩니다.') +
-    '<br>시작하면 타이머가 바로 돌아갑니다.',
+    esc(mix) + '<br>' + n + '문항 · ' + mins + '분 · 타이머는 시작과 동시에 흐릅니다.<br>' +
+    (reuse ? '풀세트는 1회분이라 일부 문항이 반복됩니다.' : '이 회차는 앞선 회차와 다른 문항으로 출제됩니다.'),
     '시작하기', function(){ startExam(univ, mode, round); });
 }
 function askSubmit(){
