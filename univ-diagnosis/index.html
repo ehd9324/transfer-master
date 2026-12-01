@@ -1021,7 +1021,9 @@ function screenResult(id){
   an.strongSubs.slice(0,3).forEach(function(s){
     strongLines.push('<li><b>' + esc(s.sub) + '</b><span>' + s.c + '/' + s.n + ' 정답</span></li>');
   });
-  html += strongLines.length ? strongLines.join('') : '<li class="empty">아직 뚜렷한 강점이 보이지 않습니다. 2차를 보면 유형별 강점이 잡힙니다.</li>';
+  html += strongLines.length ? strongLines.join('') : '<li class="empty">' + (att.round > 1
+    ? '이번 회차에는 두드러진 강점이 없습니다. 가장 나은 영역은 ' + bestPartName(an) + '입니다. 그 영역을 유지하면서 약점만 올리면 점수가 오릅니다.'
+    : '아직 뚜렷한 강점이 보이지 않습니다. 2차를 보면 유형별 강점이 잡힙니다.') + '</li>';
   html += '</ul></div>';
   html += '<div class="sw bad"><h4>⚠️ 약점</h4><ul>';
   var weakLines = [];
@@ -1098,8 +1100,12 @@ function screenResult(id){
     '틀린 문항의 해설에서 근거 문장을 다시 읽고, 같은 유형의 다음 회차 문항으로 넘어가세요.</p></div>';
   return html;
 }
-function partVerdict(u, r){
-  var acc = r.acc || 0;
+function bestPartName(an){
+  var best = null;
+  an.asked.forEach(function(r){ if(r.acc != null && (!best || r.acc > best.acc)) best = r; });
+  return best ? (best.name + '(정답률 ' + Math.round(best.acc*100) + '%)') : '없음';
+}
+function partVerdict(u, r){  var acc = r.acc || 0;
   var w = r.w;
   if(r.n === 0) return '이 대학에서는 출제되지 않는 영역입니다.';
   if(acc < 0.5 && w >= 20) return '배점 ' + Math.round(w) + '%에서 절반 이하 — 지금 점수를 가장 크게 깎는 영역입니다.';
