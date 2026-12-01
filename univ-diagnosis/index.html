@@ -487,6 +487,22 @@ function maxRounds(u, mode){
   });
   return Math.max(1, Math.min(4, m));
 }
+/* 지금 남은 ‘처음 보는 문항’으로 몇 회차까지 더 볼 수 있는지 */
+function roundsLeft(u, mode){
+  var n = (mode === 'quick') ? 20 : u.items;
+  var c = countsFor(u, n);
+  var seen = seenOf(u.id), seenSet = {};
+  seen.forEach(function(id){ seenSet[id] = 1; });
+  var m = 99;
+  PARTS.forEach(function(p){
+    var need = c[p[0]];
+    if(need > 0){
+      var left = poolOf(p[0]).filter(function(q){ return !seenSet[q.id]; }).length;
+      m = Math.min(m, Math.floor(left / need));
+    }
+  });
+  return m === 99 ? 0 : m;
+}
 function quickMinutes(u){
   return clamp(Math.round(u.minutes * 20 / u.items / 5) * 5, 25, 45);
 }
@@ -519,8 +535,9 @@ function attemptsOf(univId, mode){
 function startExam(univId, mode, forceRound){
   var u = UM[univId];
   var done = attemptsOf(univId, mode).length;
+  var cap = Math.min(maxRounds(u, mode), done + roundsLeft(u, mode));
   var round = forceRound || (done + 1);
-  if(round > maxRounds(u, mode)) round = maxRounds(u, mode);
+  if(round > cap) round = Math.max(1, cap);
   var qids = buildExam(u, mode, round);
   A = {
     univ: univId, mode: mode, round: round, qids: qids,
@@ -849,6 +866,8 @@ function screenUniv(id){
   var quickDone = attemptsOf(u.id, 'quick');
   var fullDone = attemptsOf(u.id, 'full');
   var mr = maxRounds(u, 'quick');
+  var quickAvail = Math.min(mr, quickDone.length + roundsLeft(u, 'quick'));
+  var fullAvail = Math.min(maxRounds(u, 'full'), fullDone.length + roundsLeft(u, 'full'));
   var cum = cumFor(u.id, 'quick');
   var html = '';
   html += '<header class="topbar solid"><div class="tb"><button class="iconbtn" data-act="home">' + ICO.back + '</button>' +
@@ -883,7 +902,7 @@ function screenUniv(id){
     '<div class="rounds">' + [1,2,3,4].map(function(i){
       var done = quickDone.some(function(a){ return a.round === i; });
       var att = quickDone.filter(function(a){ return a.round===i; })[0];
-      var open = i <= mr && !done;
+      var open = i <= quickAvail && !done;
       var cls = done ? 'done' : (open ? 'now' : 'lock');
       return '<button class="rchip ' + cls + '" ' + (open?'data-act="start" data-mode="quick" data-univ="'+u.id+'" data-round="'+i+'"':'disabled') + '>' +
         '<b>' + i + '차</b><span>' + (done ? Math.round(att.score)+'점' : (open?'시작':'문항 소진')) + '</span></button>';
