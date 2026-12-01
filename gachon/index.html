@@ -1247,7 +1247,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var now = new Date();
     var seoul = new Date(now.getTime() + now.getTimezoneOffset() * 60000 + 9 * 3600000);
     var todayUTC = Date.UTC(seoul.getFullYear(), seoul.getMonth(), seoul.getDate());
-    var exUTC = Date.UTC(CFG.examYMD[0], CFG.examYMD[1], CFG.examYMD[2]);
+    var exUTC = Date.UTC(CFG.examYMD[0], CFG.examYMD[1] - 1, CFG.examYMD[2]);
     return Math.round((exUTC - todayUTC) / 86400000);
   }
   function renderHome() {
