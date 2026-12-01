@@ -1359,7 +1359,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       var scoreTxt = r ? '<b>' + (Math.round(r.score * 10) / 10) + '</b><span>점</span>' : '<b class="nod">' + state + '</b>';
       var bnd = r ? bandFor(r.score) : null;
       var bandTxt = bnd ? '<span class="dt ' + bnd.tone + '"></span>' + esc(bnd.name) : '<span class="muted">' + (r ? '' : '—') + '</span>';
-      var dTot = r ? deltaHTML(prevRes ? r.score - prevRes.score : null, '점') : '<span class="muted">—</span>';
+      var dTot = r ? deltaHTML(prevRes ? Math.round((r.score - prevRes.score) * 10) / 10 : null, '점') : '<span class="muted">—</span>';
       var parts = '';
       if (r) {
         doneN++; sum += r.score;
@@ -1832,7 +1832,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       var p = (t.got / t.max) * 100;
       var diff = Math.round((t.got - t.target) * 10) / 10;
       return '<div class="progrow"><span class="l">' + esc(t.label) + '</span>' + bar(p) +
-        '<span class="r">' + (Math.round(t.got * 10) / 10) + ' / ' + t.max + '</span></div>' +
+        '<span class="r">' + (Math.round(t.got * 10) / 10) + ' / ' + (Math.round(t.max * 10) / 10) + '</span></div>' +
         '<div class="tiny" style="margin:-3px 0 7px;color:' + (diff >= 0 ? 'var(--ok)' : 'var(--muted)') + '">목표 ' + t.target + '점 대비 ' + (diff >= 0 ? '+' + diff : diff) + ' · 정답 ' + t.c + '/' + t.n + '</div>';
     }).join('');
     var grid = '';
