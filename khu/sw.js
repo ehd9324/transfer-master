@@ -1,5 +1,5 @@
 /* 경희대 편입영어 실전앱 서비스워커 — 앱 자기 경로만 캐시 */
-const CACHE = 'khu-v1-c0e1b9b7';
+const CACHE = 'khu-v1-07fd4bc7';
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.json',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
