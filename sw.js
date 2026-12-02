@@ -32,6 +32,9 @@ self.addEventListener('fetch', (e) => {
   if (reqPath.startsWith(BASE + 'kau/')) return;
 // /gachon/ 은 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
   if (reqPath.startsWith(BASE + 'gachon/')) return;
+  // /inha/, /khu/ 는 독립 앱이다. 루트 SW가 탐색을 가로채지 않는다.
+  if (reqPath.startsWith(BASE + 'inha/')) return;
+  if (reqPath.startsWith(BASE + 'khu/')) return;
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
