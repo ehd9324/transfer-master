@@ -101,6 +101,17 @@ a{color:var(--navy)}
 .exam-head{padding:10px 16px 0}
 .exam-meta{display:flex;align-items:center;gap:8px;margin-bottom:8px}
 .qno{font-size:12.5px;font-weight:800;color:var(--navy);letter-spacing:0}
+.qcard{position:relative}
+canvas.inkcv{position:absolute;left:0;top:0;pointer-events:none;z-index:5;touch-action:pan-y}
+.inkbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 16px 0;padding:8px 10px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:12px}
+.inkbar .chip{cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--sub);padding:4px 8px;border-radius:8px;font-weight:700;font-size:11.5px}
+.inkbar .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.inkbar .chip.red.on{background:var(--red);border-color:var(--red)}
+.inkbar .chip.hl.on{background:#D99B16;border-color:#D99B16;color:#fff}
+.inkbar .sz{display:inline-flex;gap:3px;margin-left:2px}
+.inkbar .sz button{padding:3px 7px;border-radius:7px;border:1px solid var(--line);background:#fff;font-size:11px;font-weight:700;color:var(--sub)}
+.inkbar .sz button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.inkhint{width:100%;font-size:11px;color:var(--sub2);margin-top:2px}
 .exam-prog{height:4px;border-radius:99px;background:var(--line);overflow:hidden;margin:2px 16px 0}
 .exam-prog>i{display:block;height:100%;background:var(--red);transition:width .25s}
 .qcard{margin:14px 16px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px 20px;box-shadow:var(--shadow)}
@@ -335,7 +346,7 @@ function buildSet(mode){
 }
 function startAttempt(mode){
   const set=buildSet(mode);
-  A={ label:set.label, mode:set.mode, qids:set.qs.map(q=>q.id), answers:{}, qsec:{}, index:0, elapsed:0,
+  A={ label:set.label, mode:set.mode, qids:set.qs.map(q=>q.id), answers:{}, qsec:{}, ink:{}, index:0, elapsed:0,
       duration: set.mode==='full'?65*60:30*60, startTs:Date.now(), done:false };
   saveProg(); go('exam');
 }
@@ -574,6 +585,21 @@ function screenExam(){
     <span class="chip">${esc(q.sub)}</span>
   </div></div>
   <div class="exam-prog"><i style="width:${(A.index+1)/n*100}%"></i></div>
+  <div class="inkbar" id="inkbar">
+    <button type="button" class="chip" data-ink-t="toggle">✏️ 펜슬</button>
+    <button type="button" class="chip" data-ink-t="pen">검정</button>
+    <button type="button" class="chip red" data-ink-t="red">빨강</button>
+    <button type="button" class="chip hl" data-ink-t="hl">형광</button>
+    <button type="button" class="chip" data-ink-t="er">지우개</button>
+    <span class="sz">
+      <button type="button" data-ink-s="s">얇</button>
+      <button type="button" data-ink-s="m">중</button>
+      <button type="button" data-ink-s="l">굵</button>
+    </span>
+    <button type="button" class="chip" data-ink-t="touch">손으로도</button>
+    <button type="button" class="chip" data-ink-t="clear">지우기</button>
+    <span class="inkhint">애플펜슬로 바로 필기돼요 · 손가락은 스크롤·보기 선택</span>
+  </div>
   <div class="qcard" id="qcard">
     <div class="passage">${q.passage||''}</div>
     <div class="stem">${q.stem}</div>
@@ -590,7 +616,113 @@ function screenExam(){
   </div></div>`;
 }
 function partName(p){ const f=PARTS.find(x=>x[0]===p); return f?f[1]:p; }
+const INK={ on:true, touch:false, tool:'pen', size:'m', cur:null };
+const INK_SZ={ s:{pen:1.4,hl:10,er:14}, m:{pen:2.2,hl:16,er:22}, l:{pen:3.4,hl:24,er:32} };
+function inkCol(k){ return k==='red'?'rgba(182,48,36,.92)':k==='hl'?'rgba(250,204,21,.42)':'rgba(27,27,24,.90)'; }
+function inkW(k){ const s=INK_SZ[INK.size]||INK_SZ.m; return k==='hl'?s.hl:k==='er'?s.er:s.pen; }
+function inkList(qid){ A.ink=A.ink||{}; if(!A.ink[qid]) A.ink[qid]=[]; return A.ink[qid]; }
+function inkDrawStroke(ctx, s){
+  if(!s.pts||!s.pts.length) return;
+  ctx.save(); ctx.lineCap='round'; ctx.lineJoin='round';
+  ctx.globalCompositeOperation=s.er?'destination-out':'source-over';
+  ctx.strokeStyle=inkCol(s.k); ctx.fillStyle=inkCol(s.k); ctx.lineWidth=s.w;
+  if(s.pts.length===1){ ctx.beginPath(); ctx.arc(s.pts[0][0],s.pts[0][1],s.w/2,0,6.2832); ctx.fill(); }
+  else{ ctx.beginPath(); ctx.moveTo(s.pts[0][0],s.pts[0][1]); for(let i=1;i<s.pts.length;i++) ctx.lineTo(s.pts[i][0],s.pts[i][1]); ctx.stroke(); }
+  ctx.restore();
+}
+function inkRepaint(el, qid){
+  const cv=el.querySelector('canvas.inkcv'); if(!cv) return;
+  const ctx=cv.getContext('2d'), dpr=cv._dpr||1;
+  ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,cv.width,cv.height);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  inkList(qid).forEach(s=>inkDrawStroke(ctx,s));
+}
+function inkCanvas(el, qid){
+  let cv=el.querySelector('canvas.inkcv');
+  if(!cv){ cv=document.createElement('canvas'); cv.className='inkcv'; el.appendChild(cv); }
+  const w=Math.max(1,el.clientWidth), h=Math.max(1,el.scrollHeight), dpr=Math.min(2,window.devicePixelRatio||1);
+  if(cv._w!==w||cv._h!==h||cv._dpr!==dpr){
+    cv._w=w; cv._h=h; cv._dpr=dpr;
+    cv.width=Math.round(w*dpr); cv.height=Math.round(h*dpr);
+    cv.style.width=w+'px'; cv.style.height=h+'px';
+    inkRepaint(el, qid);
+  }
+  return cv;
+}
+function syncInkBar(){
+  const bar=$('#inkbar'); if(!bar) return;
+  $$('[data-ink-t]',bar).forEach(b=>{
+    const t=b.dataset.inkT;
+    if(t==='toggle') b.classList.toggle('on', INK.on);
+    else if(t==='touch') b.classList.toggle('on', INK.touch);
+    else if(t!=='clear') b.classList.toggle('on', INK.tool===t);
+  });
+  $$('[data-ink-s]',bar).forEach(b=>b.classList.toggle('on', b.dataset.inkS===INK.size));
+}
+function setupInk(){
+  const el=$('#qcard'), bar=$('#inkbar');
+  if(!el||!A) return;
+  const qid=curQ().id;
+  syncInkBar();
+  requestAnimationFrame(()=>{ inkCanvas(el, qid); inkRepaint(el, qid); });
+  if(bar && !bar.__bound){
+    bar.__bound=true;
+    bar.onclick=(ev)=>{
+      const sb=ev.target.closest('[data-ink-s]');
+      if(sb){ INK.size=sb.dataset.inkS; syncInkBar(); return; }
+      const tb=ev.target.closest('[data-ink-t]'); if(!tb) return;
+      const t=tb.dataset.inkT;
+      if(t==='toggle') INK.on=!INK.on;
+      else if(t==='touch') INK.touch=!INK.touch;
+      else if(t==='clear'){ A.ink=A.ink||{}; A.ink[curQ().id]=[]; inkRepaint($('#qcard'), curQ().id); saveProg(); return; }
+      else INK.tool=t;
+      syncInkBar();
+    };
+  }
+  if(el.__inkBound) return; el.__inkBound=true;
+  el.addEventListener('pointerdown', (ev)=>{
+    if(!INK.on) return;
+    const ty=ev.pointerType||'';
+    const ok=ty==='pen'||(INK.touch&&(ty==='touch'||ty==='mouse'));
+    if(!ok) return;
+    if(ev.target.closest('button')) return;
+    ev.preventDefault();
+    el.__penDown=true;
+    const qidNow=curQ().id;
+    const cv=inkCanvas(el, qidNow), ctx=cv.getContext('2d');
+    ctx.setTransform(cv._dpr,0,0,cv._dpr,0,0);
+    const r=cv.getBoundingClientRect();
+    const s={k:INK.tool, w:inkW(INK.tool), er:INK.tool==='er', pts:[[ev.clientX-r.left, ev.clientY-r.top]]};
+    inkList(qidNow).push(s);
+    INK.cur={s, ctx, id:ev.pointerId, el, qid:qidNow};
+    inkDrawStroke(ctx,s);
+    try{ el.setPointerCapture(ev.pointerId); }catch(e){}
+  }, {passive:false});
+  el.addEventListener('pointermove', (ev)=>{
+    if(!INK.cur||INK.cur.id!==ev.pointerId) return;
+    const cv=INK.cur.el.querySelector('canvas.inkcv'); if(!cv) return;
+    const r=cv.getBoundingClientRect();
+    const p=[ev.clientX-r.left, ev.clientY-r.top];
+    const s=INK.cur.s, last=s.pts[s.pts.length-1];
+    if(Math.abs(p[0]-last[0])+Math.abs(p[1]-last[1])<1.2) return;
+    s.pts.push(p);
+    const ctx=INK.cur.ctx;
+    ctx.save(); ctx.lineCap='round'; ctx.lineJoin='round';
+    ctx.globalCompositeOperation=s.er?'destination-out':'source-over';
+    ctx.strokeStyle=inkCol(s.k); ctx.lineWidth=s.w;
+    ctx.beginPath(); ctx.moveTo(last[0],last[1]); ctx.lineTo(p[0],p[1]); ctx.stroke();
+    ctx.restore();
+    if(ev.cancelable) ev.preventDefault();
+  }, {passive:false});
+  const end=(ev)=>{ if(INK.cur&&(!ev||INK.cur.id===ev.pointerId)){ INK.cur=null; el.__penDown=false; saveProg(); } };
+  el.addEventListener('pointerup', end);
+  el.addEventListener('pointercancel', end);
+  el.addEventListener('pointerleave', end);
+  el.addEventListener('touchstart', (ev)=>{ if(el.__penDown&&ev.cancelable) ev.preventDefault(); }, {passive:false});
+}
+
 function bindExam(){
+  setupInk();
   $$('#opts .opt').forEach(b=>b.onclick=()=>{
     const i=Number(b.dataset.i); A.answers[curQ().id]=i; saveProg();
     $$('#opts .opt').forEach(x=>x.classList.toggle('on', Number(x.dataset.i)===i));
