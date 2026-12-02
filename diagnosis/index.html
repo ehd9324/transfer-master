@@ -280,8 +280,15 @@ const DN=['','하','중','상'];
 const CN=['①','②','③','④'];
 
 function loadState(){
-  try{ const o=JSON.parse(localStorage.getItem(LS)); if(o&&Array.isArray(o.attempts)){ o.profile=o.profile||{targets:[]}; return o; } }catch(e){}
-  return {attempts:[], profile:{targets:[]}};
+  const defP={track:'bachelor', gpa:'3.47', eng:'540', targets:[]};
+  try{
+    const o=JSON.parse(localStorage.getItem(LS));
+    if(o&&Array.isArray(o.attempts)){
+      o.profile=Object.assign({}, defP, o.profile||{});
+      return o;
+    }
+  }catch(e){}
+  return {attempts:[], profile:defP};
 }
 let S=loadState();
 function save(){ try{ localStorage.setItem(LS, JSON.stringify(S)); }catch(e){} }
@@ -337,6 +344,34 @@ function startAttempt(mode){
 function newCells(){ const c={}; PARTS.forEach(([p])=>{ c[p]={1:{c:0,n:0},2:{c:0,n:0},3:{c:0,n:0}}; }); return c; }
 function addTo(cells,q,ok,w=1){ const cell=cells[q.part][q.diff]; cell.n+=w; if(ok) cell.c+=w; }
 function cellAcc(cell, k){ const prior = k||3; return (cell.c + 0.45*prior)/(cell.n + prior); }
+const SCHOOL_META = {
+  sogang:   {bDelta:-2.5, gpaW:0.10, docW:0.10, sch:'접수 12/15~17 · 필기 1/9 (30문항 60분)'},
+  skku:     {bDelta:-2.5, gpaW:0.00, docW:0.40, sch:'요강 대기 · 서류 40% 반영'},
+  hanyang:  {bDelta:-2.5, gpaW:0.00, docW:0.30, sch:'요강 대기 · 2단계 서류 30%'},
+  cau:      {bDelta:-3.0, gpaW:0.00, docW:0.40, sch:'요강 대기 · 2단계 서류 40%'},
+  khu:      {bDelta:-3.5, gpaW:0.00, docW:0.00, toeicW:0.10, sch:'접수 12/8~10 · 필기 12/25 · 영어90+공인10'},
+  hufs:     {bDelta:-4.0, gpaW:0.00, docW:0.00, sch:'요강 대기 · 영어 100% 일괄'},
+  konkuk:   {bDelta:-3.0, gpaW:0.00, docW:0.30, sch:'접수 12/1~3 · 필기 12/24 · 서류 30%'},
+  dongguk:  {bDelta:-4.0, gpaW:0.30, docW:0.00, sch:'요강 대기 · 학사 7배수 · 성적 30%'},
+  hongik:   {bDelta:-3.0, gpaW:0.00, docW:0.25, sch:'접수 12/7~9 · 필기 12/31 · 학사19명'},
+  ssu:      {bDelta:-5.0, gpaW:0.10, docW:0.00, sch:'접수 12/7~10 · 필기 1/5 · 성적 10%'},
+  kookmin:  {bDelta:-5.0, gpaW:0.30, docW:0.00, sch:'접수 12/1~3 · 필기 12/20 · 학사15배수'},
+  sejong:   {bDelta:-4.0, gpaW:0.00, docW:0.00, penalty:'오답감점', sch:'접수 12/14~17 · 필기 1/2 · 오답감점제'},
+  dankook:  {bDelta:-5.0, gpaW:0.10, docW:0.00, sch:'접수 12/7~10 · 필기 12/27 · 성적 10%'},
+  kw:       {bDelta:-5.0, gpaW:0.00, docW:0.00, sch:'접수 12/14~17 · 필기 1/13 · 영어 100%'},
+  mju:      {bDelta:-5.0, gpaW:0.00, docW:0.00, sch:'필기 1/14 예정 · 25문항 60분 · 영어 100%'},
+  smu:      {bDelta:-4.0, gpaW:0.00, docW:0.00, toeicOnly:true, sch:'공인영어 100% (편입영어 미실시)'},
+  catholic: {bDelta:-5.0, gpaW:0.30, docW:0.00, sch:'접수 12/8~10 · 성적 30%'},
+  sookmyung:{bDelta:-4.0, gpaW:0.00, docW:0.20, womenOnly:true, sch:'여대 (지원 불가)'},
+  gachon:   {bDelta:-5.5, gpaW:0.00, docW:0.00, sch:'접수 12/2~4 · 필기 12/28 · 학사81명'},
+  kyonggi:  {bDelta:-5.5, gpaW:0.00, docW:0.00, sch:'접수 12/1~4 · 필기 12/19 · 학사57명'},
+  ajou:     {bDelta:-4.5, gpaW:0.00, docW:0.00, sch:'접수 12/9~ · 필기 1/11 · 50문항 90분'},
+  inha:     {bDelta:-5.0, gpaW:0.30, docW:0.00, sch:'접수 12/7~11 · 필기 1/8 · 학사70명·성적30%'},
+  uos:      {bDelta:-3.5, gpaW:0.05, docW:0.40, toeicGate:750, sch:'1단계 공인영어 100% 컷'},
+  hansung:  {bDelta:-5.5, gpaW:0.00, docW:0.00, sch:'요강 대기 · 영어 100%'}
+};
+function parseToeic(v){ const m=String(v||'').match(/\d{3,4}/); return m?Number(m[0]):0; }
+function parseGpa(v){ const n=parseFloat(v); return isNaN(n)?0:clamp(n,0,4.5); }
 function latestAttempt(){ return S.attempts.length? S.attempts[S.attempts.length-1] : null; }
 function statsFor(scope){
   const cells=newCells(); let answered=0;
@@ -367,12 +402,31 @@ function fitFor(s, st, secPerQ){
   const schoolSec = s.items? (s.minutes*60/s.items) : 0;
   let pen=0;
   if(schoolSec && secPerQ && st.answered>=8){ const r=secPerQ/schoolSec; pen=Math.min(0.12, Math.max(0,r-1)*0.12); }
-  return { fit: clamp(f*(1-pen),0,99), pen, ratio: schoolSec? secPerQ/schoolSec : 0, schoolSec };
+  let fit = f*(1-pen);
+  const m = SCHOOL_META[s.id]||{};
+  const prof = S.profile||{};
+  const isBach = (prof.track||'bachelor')==='bachelor';
+  const effBar = s.bar ? Math.max(45, s.bar + (isBach?(m.bDelta||-4):0)) : 0;
+  const gpa = parseGpa(prof.gpa);
+  let gpaAdj = 0;
+  if(gpa>0 && m.gpaW){ gpaAdj = (gpa - 3.75) * 14 * m.gpaW; fit += gpaAdj; }
+  const toeic = parseToeic(prof.eng);
+  let toeicAdj = 0, blocked = false, warn = '';
+  if(m.womenOnly){ blocked=true; warn='여대 지원 불가'; }
+  else if(m.toeicOnly){ blocked=true; warn='공인영어 100%'; }
+  else if(m.toeicGate && toeic>0 && toeic<m.toeicGate){ blocked=true; warn=`1단계 공인영어 컷(${m.toeicGate}+) 미달`; }
+  else if(m.toeicW && toeic>0){ toeicAdj = clamp((toeic - 850)/990 * 100 * m.toeicW * 1.1, -6, 2); fit += toeicAdj; if(toeic<700) warn=`공인영어 ${Math.round(m.toeicW*100)}% 불리`; }
+  if(!warn && m.docW>=0.3) warn=`2단계 서류 ${Math.round(m.docW*100)}% 변수`;
+  if(!warn && m.penalty) warn='오답감점제 주의';
+  fit = clamp(fit, 0, 99);
+  const prob = (!effBar || blocked) ? 0 : Math.round(clamp(100/(1+Math.exp(-(fit - effBar)/5.5)), 4, 94));
+  return { fit, effBar, prob, pen, ratio: schoolSec? secPerQ/schoolSec : 0, schoolSec, gpaAdj, toeicAdj, blocked, warn, meta:m };
 }
-function judge(fit, bar){
-  if(!bar) return '제외';
-  const d=fit-bar;
-  if(d>=8) return '안정'; if(d>=0) return '적정'; if(d>=-8) return '소신'; return '상향';
+function judge(fit, bar, r){
+  if(!bar || (r&&r.blocked)) return '제외';
+  const eb = (r&&r.effBar)?r.effBar:bar;
+  const d=fit-eb;
+  if(d>=7) return '안정'; if(d>=0) return '적정'; if(d>=-7) return '소신'; return '상향';
 }
 function reliability(){
   const n = S.attempts.reduce((t,a)=>t+a.qids.filter(q=>a.answers[q]!=null).length,0);
@@ -406,7 +460,10 @@ function render(){
   if(view.screen==='exam'){ bindExam(); startTick(); }
   if(view.screen==='home') bindHome();
   if(view.screen==='profile') bindProfile();
-  if(view.screen==='result'){ const nr=$('#nextRound'); if(nr) nr.onclick=()=>confirmStart('full'); }
+  if(view.screen==='result'){
+    const nr=$('#nextRound'); if(nr) nr.onclick=()=>confirmStart('full');
+    const cp=$('#copyOwen'); if(cp) cp.onclick=()=>copyResultSummary(view.id||(latestAttempt()||{}).id, view.scope||'cum');
+  }
   const tb=$('#tabbar'); if(tb) $$('.tab',tb).forEach(t=>t.onclick=()=>{ const v=t.dataset.go; go(v==='home'?'home':v==='schools'?'schools':v==='history'?'history':'profile'); });
 }
 
@@ -613,7 +670,7 @@ function screenResult(){
   const scope=view.scope||'cum';
   const cst=statsFor(scope); const spd=speedOf(scope);
   const rel=reliability();
-  const ranked=DATA.schools.filter(s=>s.items>0).map(s=>{ const r=fitFor(s,cst,spd); return {s,...r,judge:judge(r.fit,s.bar)}; }).sort((x,y)=>y.fit-x.fit);
+  const ranked=DATA.schools.filter(s=>s.items>0).map(s=>{ const r=fitFor(s,cst,spd); return {s,...r,judge:judge(r.fit,s.bar,r)}; }).filter(r=>!r.blocked).sort((x,y)=>y.prob-x.prob || y.fit-x.fit);
   const top=ranked.slice(0,5);
   const comment = score>=80?'상위권 라인에서 충분히 겨룰 수 있는 점수대입니다.':score>=65?'중상위권 대학의 소신~적정 구간입니다. 약한 파트 하나를 잡으면 판이 바뀝니다.':score>=50?'중위권 대학부터 안정권이 형성됩니다. 어휘·문법 기본을 먼저 채우세요.':'기본기 구간입니다. 어휘와 문법 정확도를 먼저 끌어올리는 것이 효율적입니다.';
   const slowPart=(()=>{ let worst=null; PARTS.forEach(([p,nm])=>{ const qs=a.qids.filter(q=>QMAP[q].part===p&&a.answers[q]!=null); if(!qs.length) return; const s=qs.reduce((t,q)=>t+(a.qsec[q]||0),0)/qs.length; if(!worst||s>worst.s) worst={nm,s}; }); return worst; })();
@@ -651,8 +708,8 @@ function screenResult(){
     <div class="sec-h" style="margin-top:20px"><h2>대학 배치 요약</h2><span>${scope==='cum'?'누적 기준':'이번 회차 기준'}</span></div>
     <div class="card">
       ${top.map(t=>`<div class="uni" data-open="${t.s.id}">
-        <div class="uni-h"><div class="nm"><b>${esc(t.s.name)}</b><p>${t.s.region} · ${t.s.tier}</p></div>
-        <span class="badge b-${t.judge}">${t.judge}</span><span class="fit">${Math.round(t.fit)}</span></div>
+        <div class="uni-h"><div class="nm"><b>${esc(t.s.name)}</b><p>${t.meta.sch||t.s.region+' · '+t.s.tier}${t.warn?' · '+t.warn:''}</p></div>
+        <span class="badge b-${t.judge}">${t.judge} ${t.prob}%</span><span class="fit">${Math.round(t.fit)}<small style="font-size:11px;font-weight:600;color:var(--sub)">/${Math.round(t.effBar)}</small></span></div>
         <div class="bar"><i style="width:${t.fit}%;background:${t.judge==='안정'?'var(--green)':t.judge==='적정'?'var(--navy)':t.judge==='소신'?'var(--amber)':'var(--red)'}"></i></div>
       </div>`).join('')}
       <div class="row"><div class="grow"><b>24개 대학 전체 보기</b><p>비중·난이도·전형·합격선 자료까지</p></div><button class="fbtn" style="height:38px" data-go="schools">배치표</button></div>
@@ -664,7 +721,10 @@ function screenResult(){
     </div>
 
     <div class="btnrow" style="padding:0;margin:18px 16px 0">
-      <button class="btn primary wide" id="nextRound">다음 회차 진단 시작<small>${S.attempts.length<3?(S.attempts.length+1)+'차 · 새 문항 48문항':(S.attempts.length+1)+'차 · 오답·미출제 우선 48문항'}</small></button>
+      <button class="btn primary wide" id="copyOwen">Owen에게 보낼 결과 요약 복사<small>채팅창에 붙여넣기하면 바로 지원 전략 잡아드려요</small></button>
+    </div>
+    <div class="btnrow" style="padding:0;margin:10px 16px 0">
+      <button class="btn wide" id="nextRound">다음 회차 진단 시작<small>${S.attempts.length<3?(S.attempts.length+1)+'차 · 새 문항 48문항':(S.attempts.length+1)+'차 · 오답·미출제 우선 48문항'}</small></button>
     </div>
     <div class="btnrow" style="padding:0;margin:10px 16px 6px">
       <button class="btn" data-go="review" data-id="${a.id}">틀린 문항 해설</button>
@@ -685,11 +745,47 @@ function nextActions(cst, scope){
   return rows.join('');
 }
 
+function copyResultSummary(aid, scope){
+  const a=findAttempt(aid); if(!a) return;
+  const cst=statsFor(scope); const spd=speedOf(scope); const rel=reliability();
+  const st=attemptPartStats(a);
+  const ans=a.qids.length; const cor=a.qids.filter(q=>a.answers[q]!=null&&a.answers[q]===QMAP[q].ans).length;
+  const sc=Math.round(cor/Math.max(1,ans)*100);
+  const p=S.profile||{};
+  const pStr=PARTS.map(([k,nm])=>{
+    let c=0,n=0; if(scope==='last'){c=st.part[k].c;n=st.part[k].n;}else{[1,2,3].forEach(d=>{c+=cst.cells[k][d].c;n+=cst.cells[k][d].n;});}
+    return `${nm} ${n?Math.round(c/n*100):0}%`;
+  }).join(' / ');
+  const dStr=[1,2,3].map(d=>{
+    let c=0,n=0; if(scope==='last'){PARTS.forEach(([k])=>{c+=st.part[k]?0:0; c+=st.cells[k][d].c;n+=st.cells[k][d].n;});}else{PARTS.forEach(([k])=>{c+=cst.cells[k][d].c;n+=cst.cells[k][d].n;});}
+    return `${DN[d]} ${n?Math.round(c/n*100):0}%`;
+  }).join(' / ');
+  const ranked=DATA.schools.filter(s=>s.items>0).map(s=>{ const r=fitFor(s,cst,spd); return {s,...r,judge:judge(r.fit,s.bar,r)}; }).filter(r=>!r.blocked).sort((x,y)=>y.prob-x.prob).slice(0,10);
+  const lines=[
+    `[편입 진단 결과 · ${a.label}]`,
+    `점수: ${sc}점 (${cor}/${ans}) · ${Math.round(spd)}초/문항 · 누적신뢰도 ${rel.pct}% (${S.attempts.length}회)`,
+    `기준: ${(p.track||'bachelor')==='bachelor'?'학사편입':'일반편입'} · 학점 ${p.gpa||'미입력'} · 토익 ${p.eng||'미입력'}`,
+    `파트: ${pStr}`,
+    `난이도: ${dStr}`,
+    `대학 배치(${scope==='cum'?'누적':'이번'}):`,
+    ...ranked.map(r=>`- ${r.s.name}: ${r.judge} ${r.prob}% (${Math.round(r.fit)}/${Math.round(r.effBar)}${r.warn?', '+r.warn:''})`)
+  ];
+  const txt=lines.join('\n');
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=>toast('결과 요약을 복사했어요! 채팅에 붙여넣기 하세요')).catch(()=>fallbackCopy(txt));
+  } else fallbackCopy(txt);
+}
+function fallbackCopy(txt){
+  const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand('copy'); toast('결과 요약을 복사했어요!'); }catch(e){ toast('복사에 실패했어요'); }
+  ta.remove();
+}
+
 /* ---------- schools ---------- */
 function screenSchools(){
   const scope=view.scope||'cum'; const cst=statsFor(scope); const spd=speedOf(scope);
   const hasData=cst.answered>0;
-  const ranked=DATA.schools.filter(s=>s.items>0).map(s=>{ const r=fitFor(s,cst,spd); return {s,...r,judge:hasData?judge(r.fit,s.bar):'제외'}; }).sort((x,y)=>hasData? y.fit-x.fit : x.s.bar-y.s.bar);
+  const ranked=DATA.schools.filter(s=>s.items>0).map(s=>{ const r=fitFor(s,cst,spd); return {s,...r,judge:hasData?judge(r.fit,s.bar,r):'제외'}; }).sort((x,y)=>hasData? (x.blocked===y.blocked ? (y.prob-x.prob || y.fit-x.fit) : (x.blocked?1:-1)) : x.s.bar-y.s.bar);
   const excluded=DATA.schools.filter(s=>!s.items);
   const targets=S.profile.targets||[];
   const groups=['상향','소신','적정','안정'];
@@ -702,7 +798,7 @@ function screenSchools(){
         <button data-scope="cum" class="${scope==='cum'?'on':''}">누적 분석</button>
         <button data-scope="last" class="${scope==='last'?'on':''}">이번 회차</button>
       </div>
-      <div class="note" style="padding:10px 2px 0">${hasData?`${scope==='cum'?S.attempts.length+'회 누적':'최근 회차'} · 응답 ${cst.answered}문항 · 문항당 ${Math.round(spd)}초`:'아직 진단 기록이 없습니다. 진단을 마치면 대학별 적합도가 계산됩니다.'}</div>
+      <div class="note" style="padding:10px 2px 0">${(S.profile.track||'bachelor')==='bachelor'?'학사편입 기준':'일반편입 기준'}${S.profile.gpa?' · 학점 '+esc(S.profile.gpa):''}${S.profile.eng?' · 토익 '+esc(S.profile.eng):''} · ${hasData?`${scope==='cum'?S.attempts.length+'회 누적':'최근 회차'} (${cst.answered}문항, ${Math.round(spd)}초/문항)`:'진단 전'}</div>
     </div>
     ${hasData?`<div class="sec" style="margin-top:10px"><div class="card" style="padding:14px 16px">
       <div class="chips">${groups.map(g=>`<button class="badge b-${g}" data-filter="${g}" style="font-size:12px;padding:6px 10px;${(view.filter||'전체')===g?'outline:2px solid currentColor;outline-offset:1px':'opacity:.9'}">${g} ${ranked.filter(r=>r.judge===g).length}</button>`).join('')}
@@ -731,9 +827,9 @@ function uniCard(r,scope,cst,spd,hasData){
   }).join('');
   const reason = hasData? reasonText(s,cst,spd,r) : '';
   return `<details class="rev" data-uni="${s.id}" style="margin:8px 16px 0;background:var(--card)">
-    <summary><span class="badge b-${r.judge}" style="font-size:10.5px">${r.judge}</span>
+    <summary><span class="badge b-${r.judge}" style="font-size:10.5px">${r.judge}${hasData&&!r.blocked?' '+r.prob+'%':''}</span>
       <span class="q" style="font-family:var(--sans);font-weight:800;font-size:15px">${esc(s.name)}${tgt?' ★':''}</span>
-      <span style="font-size:11.5px;color:var(--sub);font-weight:700">${hasData?Math.round(r.fit)+'점':''}</span>
+      <span style="font-size:11.5px;color:var(--sub);font-weight:700">${hasData?(r.blocked?r.warn:Math.round(r.fit)+'/'+Math.round(r.effBar)):(r.meta&&r.meta.sch?r.meta.sch.split('·')[0]:'')}</span>
       <span style="color:var(--sub2)">▾</span></summary>
     <div class="body" style="border-top:1px solid var(--line2)">
       <div class="uni-h" style="margin-top:10px"><div class="nm"><p style="margin:0;font-size:11.5px;color:var(--sub2)">${s.region} · ${s.tier} · 난이도 ${s.levelLabel}</p></div>
@@ -867,13 +963,20 @@ function screenProfile(){
       </div>
       <div class="hint">진단 결과와 무관하게, 내가 가고 싶은 대학을 먼저 표시해 둘 수 있습니다.</div>
 
-      <label>학점 (4.5 만점, 선택)</label>
-      <input id="gpa" type="number" inputmode="decimal" step="0.01" min="0" max="4.5" placeholder="예: 3.80" value="${p.gpa!=null?esc(p.gpa):''}">
-      <div class="hint">2단계에서 학점을 반영하는 대학(건국·숭실 등)의 참고용. 적합도 계산에는 쓰지 않습니다.</div>
+      <label>지원 전형 (합격선·체감 확률에 바로 반영)</label>
+      <div class="seg" id="trackSeg" style="margin:0 0 6px">
+        <button type="button" data-tr="bachelor" class="${(p.track||'bachelor')==='bachelor'?'on':''}">학사편입</button>
+        <button type="button" data-tr="general" class="${p.track==='general'?'on':''}">일반편입</button>
+      </div>
+      <div class="hint">학사편입은 일반편입 대비 대학별 합격선 보정(-2.5~-5.5점)이 적용됩니다.</div>
 
-      <label>공인영어 점수 (선택)</label>
-      <input id="eng" type="text" inputmode="numeric" placeholder="예: 토익 700" value="${p.eng!=null?esc(p.eng):''}">
-      <div class="hint">경희·서울시립 등 공인영어를 반영하는 전형의 참고용입니다.</div>
+      <label>학점 (4.5 만점 · 2단계 반영 대학 자동 가감)</label>
+      <input id="gpa" type="number" inputmode="decimal" step="0.01" min="0" max="4.5" placeholder="예: 3.47" value="${p.gpa!=null?esc(p.gpa):''}">
+      <div class="hint">인하·국민·동국(30%), 숭실·단국·서강(10%) 배치 점수에 실제 반영됩니다.</div>
+
+      <label>토익 점수 (공인영어 반영 대학 자동 가감)</label>
+      <input id="eng" type="text" inputmode="numeric" placeholder="예: 540" value="${p.eng!=null?esc(p.eng):''}">
+      <div class="hint">경희대(10% 반영), 서울시립대(1단계 컷) 판정에 바로 반영됩니다.</div>
 
       <label>시험일 (선택)</label>
       <input id="dday" type="date" value="${p.dday||''}">
@@ -892,6 +995,11 @@ function bindProfile(){
     else if(targets.length<3) targets.push(id);
     else { toast('지망은 3곳까지 선택할 수 있어요'); return; }
     b.classList.toggle('on'); S.profile.targets=targets; save();
+  });
+  $$('#trackSeg button').forEach(b=>b.onclick=()=>{
+    S.profile.track=b.dataset.tr;
+    $$('#trackSeg button').forEach(x=>x.classList.toggle('on', x.dataset.tr===S.profile.track));
+    save();
   });
   const sp=$('#saveProfile'); if(sp) sp.onclick=()=>{
     S.profile.targets=targets;
