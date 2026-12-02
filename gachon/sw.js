@@ -1,12 +1,12 @@
 /* 가천대 편입영어 실전앱 서비스워커 — 앱 자기 경로만 캐시 */
-const CACHE = 'gachon-v3';
+const CACHE = 'gachon-v4-ed400a6e';
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.json',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).catch(() => {}));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).catch(() => {}));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
