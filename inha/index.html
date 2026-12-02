@@ -968,6 +968,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     if (s == null) return '';
     var t = esc(s);
     t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    t = t.replace(/\[([A-E])\]/g, '<u class="u">[$1]</u>');
     t = t.replace(/\[([^\]\n]{1,80})\]/g, '<u class="u">$1</u>');
     t = t.replace(/\(([A-E])\)/g, '<i class="mk">($1)</i>');
     t = t.replace(/([①②③④⑤])/g, '<i class="mk">$1</i>');
