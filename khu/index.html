@@ -1609,10 +1609,10 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     for (var i = 1; i <= it.options.length; i++) {
       if (i === it.answer) continue;
       var txt = wm[i] || '위 정답 근거와 대조해 이 선지가 어긋나는 지점을 확인하세요.';
-      whys += '<li><span class="b">' + CIRC[i - 1] + '</span><span>' + fmt(txt) + '</span></li>';
+      whys += '<li><span class="b">' + optLabel(it, i) + '</span><span>' + fmt(txt) + '</span></li>';
     }
     var okWhy = wm[it.answer] ? '<div class="small" style="margin-top:6px">' + fmt(wm[it.answer]) + '</div>' : '';
-    return '<div class="exbox key"><div class="lab">정답 근거 · ' + CIRC[it.answer - 1] + (it.marker_mode ? ' (' + LET[it.answer - 1] + ')' : '') + '</div>' +
+    return '<div class="exbox key"><div class="lab">정답 근거 · ' + (it.marker_mode ? '(' + LET[it.answer - 1] + ')' : CIRC[it.answer - 1]) + '</div>' +
       fmt(it.key) + okWhy + '</div>' +
       '<div class="exbox"><div class="lab">선지 소거 — 왜 오답인가</div><ul class="whylist">' + whys + '</ul></div>' +
       (it.trap ? '<div class="exbox trap"><div class="lab">함정 포인트</div>' + fmt(it.trap) + '</div>' : '') +
