@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>세종대 편입영어 실전 웹앱 — 2027 개편 45문항·오답감점·예상컷</title>
-<meta name="description" content="인하대 편입영어 40문항 80분 5지선다 ' + exMax() + '점 만점 — 실제 기출 2개년(2026·2025) + 동형 모의고사 3회, 채점·전체 해석·선지 소거 해설·21번 선공 모드·어휘장·유형별 스피드 드릴·전략">
+<meta name="description" content="세종대 편입영어 2027 개편 45문항 80분 오답감점(-1/4) — 실제 기출 2개년(2026·2025) + 2027 동형 모의고사 1회, 예상컷·경쟁률·애플펜슬 필기·어휘장·전략">
 <meta name="theme-color" content="#A01D36">
 <script>/* 테마 선적용 — 새로고침 때 흰 화면이 번쩍이지 않게 */try{var _t=localStorage.getItem("theme.sejong");if(_t==="sepia"||_t==="dark")document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
 <meta name="format-detection" content="telephone=no">
@@ -760,10 +760,10 @@ html[data-theme="dark"] .whylist li.isok .b{color:#0f1712}
 <header class="topbar">
   <div class="in">
     <div class="logo">
-      <span class="badge">🏫</span>
+      <span class="badge">🦅</span>
       <div>
-        <div class="t1">인하대 편입영어</div>
-        <div class="t2">INHA · 40문항 80분 70점</div>
+        <div class="t1">세종대 편입영어</div>
+        <div class="t2">SEJONG · 45문항 80분 · 오답감점(-1/4)</div>
       </div>
     </div>
     <span class="spacer"></span>
@@ -1144,7 +1144,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
         ex.status === 'running' || ex.status === 'paused' ? '이어서 풀기' : (res ? '결과 보기' : '회차 고르기'), 'exam') +
       tile('🗂', '어휘 ' + DATA.vocab.length + ' 플래시카드', known + '개 앎 · ' + unsure + '개 헷갈림 · ' + (DATA.vocab.length - seen) + '개 안 봄',
         (seen / DATA.vocab.length) * 100, '카드 열기', 'vocab') +
-      tile('🧭', '시험 전략 · 배점 지도', '21번 선공 · 80분 배분 · 유형별 손동작', 100, '전략 보기', 'strategy') +
+      tile('🧭', '시험 전략 · 예상컷 · 경쟁률', '예상 컷 · 2026 경쟁률 · 오답감점 전략', 100, '전략 보기', 'strategy') +
       tile('🔥', '통합 오답 복습장', nbSummary(), nbPct(), '복습장 열기', 'nb') +
       tile('⚡', '5문제 미니 드릴', drillSummary(), drillPct(), '드릴 시작', 'drill') +
       '</div>' +
@@ -1722,7 +1722,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
 
     // 복습 처방
     var rx = [];
-    if (r.blankN > 0) rx.push({ t: '미응답 ' + r.blankN + '문항부터 정리', d: 'OMR에서 미응답 번호를 확인하고, 모르는 문항은 30초 안에 소거 후 찍고 넘어가는 규칙을 정하세요.', a: 'omr', b: 'OMR 보기' });
+    if (r.blankN > 0) rx.push({ t: '미응답 ' + r.blankN + '문항 확인', d: '오답감점(-1/4) 때문에 선지 2개 이상 소거가 안 되면 빈칸(0점)으로 두는 편이 유리합니다. OMR에서 의도한 빈칸인지 실수인지 확인하세요.', a: 'omr', b: 'OMR 보기' });
     if (weak && weak.pp < 0.999) rx.push({ t: '가장 약한 파트 — ' + weak.k + ' (' + Math.round(weak.pp * 100) + '%)', d: partAdvice(weak.k, weak.pp), a: partAction(weak.k), b: partActionLabel(weak.k) });
     if (r.high.lost >= 3) rx.push({ t: '고배점 문항에서 ' + (Math.round(r.high.lost * 10) / 10) + '점 손실', d: CFG.highAdvice + ' 지금은 ' + CFG.highPoint + '점 이상 문항에서 ' + (Math.round(r.high.got * 10) / 10) + '/' + (Math.round(r.high.max * 10) / 10) + '점을 얻었습니다.', a: 'retry-high', b: '고배점 오답 다시 풀기' });
     if (avg > CFG.secPerQ * 1000 * 1.05) rx.push({ t: '문항당 평균 ' + Math.round(avg / 1000) + '초 — 목표 ' + CFG.secPerQ + '초보다 느림', d: '시간이 모자라면 뒤의 고배점 구간을 통째로 잃습니다. 지문당 상한을 정하고, 상한을 넘긴 세트는 표시만 하고 넘어가세요.', a: 'review', b: '세트별 시간 확인' });
