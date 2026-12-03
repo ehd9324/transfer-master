@@ -1365,12 +1365,12 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
       '<div class="exam-intro">' +
       '<div class="card pad">' +
       '<div class="row"><span class="chip ' + (examKind(EXAM) === 'real' ? 'gold' : '') + '">' + (examKind(EXAM) === 'real' ? '실제 기출' : '동형 모의고사') + '</span><span class="chip">' + CFG.school + ' · ' + CFG.optN + '지선다</span>' + (EXAM.year ? '<span class="chip">' + EXAM.year + '학년도</span>' : '') + '</div>' +
-      '<h2 style="font-size:22px;margin:11px 0 5px">' + exPre() + (examKind(EXAM) === 'real' ? '실제 기출 ' + CFG.total + '문항 · ' + exMins() + '분' : '실전 모의고사 ' + CFG.total + '문항 · ' + exMins() + '분') + '</h2>' +
+      '<h2 style="font-size:22px;margin:11px 0 5px">' + exPre() + (examKind(EXAM) === 'real' ? '실제 기출 ' + EXAMS.filter(function (e) { return e.no === EXAM.no; }).map(function (e) { return e.total; })[0] + '문항 · ' + exMins() + '분' : '실전 모의고사 ' + (EXAM.total || CFG.total) + '문항 · ' + exMins() + '분') + '</h2>' +
       '<p class="muted" style="font-size:13.5px">' + esc(EXAM.note || CFG.examBlurb) + '</p>' +
       (EXAM.source ? '<div class="tiny muted" style="margin-top:4px"><b>출처</b> ' + esc(EXAM.source) + '</div>' : '') +
       '<div class="stat3">' +
-      '<div><b>' + CFG.total + '</b><span>문항</span></div>' +
-      '<div><b>' + CFG.minutes + '분</b><span>시험 시간</span></div>' +
+      '<div><b>' + (EXAM.total || CFG.total) + '</b><span>문항</span></div>' +
+      '<div><b>' + exMins() + '분</b><span>시험 시간</span></div>' +
       '<div><b>' + exMax() + '점</b><span>차등 배점</span></div>' +
       '</div>' +
       '<div class="note" style="margin-top:12px"><span class="t">시작 전에</span>' +
@@ -1388,7 +1388,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
       '<h3 style="font-size:15px;margin-bottom:6px">문항 구성</h3>' +
       '<div class="tbl-wrap"><table class="tbl"><thead><tr><th>번호</th><th>유형</th><th class="c">문항</th><th class="c">배점</th></tr></thead><tbody>' +
       rows + '</tbody></table></div>' +
-      '<div class="tiny muted" style="margin-top:8px">합계 ' + CFG.total + '문항 · ' + exMax() + '점 만점 · ' + esc(EXAM.pointNote || CFG.pointNote) + '</div>' +
+      '<div class="tiny muted" style="margin-top:8px">합계 ' + (EXAM.total || CFG.total) + '문항 · ' + exMax() + '점 만점 · ' + esc(EXAM.pointNote || CFG.pointNote) + '</div>' +
       (last ? '<div class="divider"></div><div class="row" style="justify-content:space-between"><span class="small"><b>최근 결과</b> ' + (Math.round(last.score * 10) / 10) + '점 · ' + kdate(S.exam.submittedAt) + '</span><button class="btn sm" data-act="to-result">리포트 보기</button></div>' : '') +
       '</div></div>';
   }
