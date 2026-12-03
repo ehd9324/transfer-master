@@ -876,6 +876,9 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
   var CFG = window.__CFG__;
   var DATA = window.__DATA__;
   var EXAMS = DATA.exams || [{ no: 1, name: '제1회', blocks: DATA.blocks }];
+  var EXAM = EXAMS[0];
+  function exMins() { return (EXAM && EXAM.minutes) || CFG.minutes; }
+  function exMax() { return (EXAM && EXAM.maxScore) || CFG.maxScore; }
   var EXAM_N = EXAMS.length;
   var KEY = 'pkl.' + CFG.id + '.v1';
   var CIRC = ['①', '②', '③', '④', '⑤'];
