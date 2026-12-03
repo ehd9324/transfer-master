@@ -2839,7 +2839,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
       case 'vnext': vMove(1); break;
       case 'vmark': vMark(t.getAttribute('data-s')); break;
       case 'vshuffle': vShuffle(); break;
-      case 'vq-open': { var q1 = vqDefault(); q1.on = true; q1.stage = (q1.items && q1.items.length) ? 'run' : 'setup'; save(); renderVocab(); window.scrollTo(0, 0); break; }
+      case 'vq-open': { var q1 = vqDefault(), a0 = anaDefault(); a0.on = false; a0.stage = 'setup'; a0.picked = null; q1.on = true; q1.stage = (q1.items && q1.items.length) ? 'run' : 'setup'; save(); renderVocab(); window.scrollTo(0, 0); break; }
       case 'vq-exit': vqExit(); break;
       case 'vq-range': vqDefault().range = t.getAttribute('data-r') === 'unsure' ? 'unsure' : 'all'; save(); renderVocab(); break;
       case 'vq-n': vqDefault().n = Number(t.getAttribute('data-n')) || 10; save(); renderVocab(); break;
