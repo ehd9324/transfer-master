@@ -99,6 +99,15 @@ html[data-theme="eye"] .btn{color:#12171A}
 .result .score{font-size:44px;font-weight:800;letter-spacing:-1.5px}
 .result p{color:var(--muted);font-size:13px;margin:6px 0 0}
 .foot{margin:22px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.6}
+.en .pp{color:var(--accent);font-weight:800}
+.en .pat{display:inline}
+.pph{display:inline-block;min-width:32px;border-bottom:1.6px dashed var(--faint);color:var(--faint);cursor:pointer;text-align:center}
+html[data-theme="eye"] .pph{border-color:var(--muted);color:var(--muted)}
+.toolbar{flex-direction:column;align-items:stretch;gap:7px}
+.trow{display:flex;gap:6px;align-items:center;width:100%}
+.trow .search{flex:1 1 auto;min-width:0}
+.trow .togglebtn{flex:1 1 0;min-width:0;padding:0 10px}
+.trow .quizbtn{flex:0 0 auto}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
   background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
   pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
@@ -114,7 +123,7 @@ html[data-theme="eye"] .btn{color:#12171A}
   <div class="wrap">
     <div class="subbar"><a class="sublink" href="index.html">← 대학 목록</a></div>
     <div class="hbar">
-      <h1>📖 독해 빈출 표현·전치사</h1>
+      <h1>📖 독해 표현·짝짓기</h1>
       <span class="cnt" id="cnt"></span>
       <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
     </div>
@@ -125,13 +134,16 @@ html[data-theme="eye"] .btn{color:#12171A}
         <button data-c="prep" role="tab" aria-selected="false">전치사</button>
         <button data-c="verb" role="tab" aria-selected="false">구동사</button>
         <button data-c="flow" role="tab" aria-selected="false">흐름 신호</button>
+        <button data-c="colloc" role="tab" aria-selected="false">🔗 짝짓기</button>
+        <button data-c="infin" role="tab" aria-selected="false">부정사·동명사</button>
       </div>
-      <label class="search">
+      <div class="trow"><label class="search">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
         <input id="q" type="search" placeholder="표현·뜻 검색" autocomplete="off">
       </label>
-      <button class="togglebtn" id="hideBtn" aria-pressed="false">뜻 가리기</button>
-      <button class="quizbtn" id="quizBtn">4지선다</button>
+      <button class="quizbtn" id="quizBtn">📝 퀴즈</button></div>
+      <div class="trow"><button class="togglebtn" id="hideBtn" aria-pressed="false">뜻 가리기</button>
+      <button class="togglebtn" id="ppBtn" aria-pressed="false">전치사 가리기</button></div>
     </div>
   </div>
 </header>
@@ -200,42 +212,28 @@ window.PHRASES = [
 {en:"thanks to",ko:"~ 덕분에",c:"prep",ex:"Thanks to early warning, no one was hurt.",exKo:"조기 경보 덕에 다치지 않았다.",pt:"긍정적 원인. 부정적 결과에는 잘 쓰지 않습니다."},
 {en:"regardless of",ko:"~에 관계없이",c:"prep",ex:"The policy applies regardless of income.",exKo:"소득과 무관하게 적용된다.",pt:"조건을 무시합니다. irrespective of와 같은 뜻입니다."},
 {en:"in return for",ko:"~의 대가로",c:"prep",ex:"They offered tax cuts in return for investment.",exKo:"투자 대가로 감세를 제안했다.",pt:"교환 관계. in exchange for와 호환됩니다."},
-{en:"account for",ko:"설명하다 / 차지하다",c:"verb",ex:"Rising rents account for most of the increase.",exKo:"상승분의 대부분은 임대료 상승으로 설명된다.",pt:"비율('~를 차지하다')과 원인 설명 두 뜻. 수치 지문 단골입니다."},
-{en:"attribute A to B",ko:"A를 B의 탓으로 돌리다",c:"verb",ex:"Researchers attribute the decline to pollution.",exKo:"연구자들은 감소를 오염 탓으로 본다.",pt:"원인을 귀속시킵니다. 수동형 be attributed to도 빈출입니다."},
-{en:"stem from",ko:"~에서 비롯되다",c:"verb",ex:"The dispute stems from a mistranslation.",exKo:"분쟁은 오역에서 비롯됐다.",pt:"원인의 출처를 표시합니다. arise from과 호환됩니다."},
-{en:"hinge on",ko:"~에 달려 있다",c:"verb",ex:"The outcome hinges on turnout.",exKo:"결과는 투표율에 달려 있다.",pt:"결정적 조건을 강조합니다. depend on의 강조형입니다."},
-{en:"grapple with",ko:"~와 씨름하다",c:"verb",ex:"Cities grapple with rising waste.",exKo:"도시들은 늘어나는 쓰레기와 씨름한다.",pt:"어려운 문제에 대응하는 모습. wrestle with와 호환됩니다."},
-{en:"conform to",ko:"~에 따르다",c:"verb",ex:"The design conforms to safety standards.",exKo:"설계는 안전 기준을 따른다.",pt:"규범 준수. 반대는 deviate from입니다."},
-{en:"resort to",ko:"~에 의존하다, ~을 쓰다",c:"verb",ex:"They resorted to legal action.",exKo:"그들은 소송에 의존했다.",pt:"최후의 수단이라는 부정적 뉘앙스가 흔합니다."},
-{en:"dispense with",ko:"~없이 지내다",c:"verb",ex:"The new system dispenses with paper forms.",exKo:"새 시스템은 종이 서식이 필요 없다.",pt:"불필요해져 제거함을 뜻합니다. do away with와 유사합니다."},
 {en:"give rise to",ko:"~을 일으키다",c:"verb",ex:"The ruling gave rise to protests.",exKo:"그 판결이 시위를 일으켰다.",pt:"결과를 유발합니다. cause의 격식체입니다."},
 {en:"bring about",ko:"~을 초래하다",c:"verb",ex:"The reform brought about a sharp decline.",exKo:"개혁이 급격한 감소를 초래했다.",pt:"변화를 유발합니다. bring about change가 대표적입니다."},
 {en:"amount to",ko:"~에 이르다, 결국 ~이다",c:"verb",ex:"The evidence amounts to a weak case.",exKo:"증거는 결국 빈약한 사건이다.",pt:"총계와 본질 두 뜻. amount to nothing은 헛수고입니다."},
 {en:"call for",ko:"~을 요구하다",c:"verb",ex:"The report calls for stricter rules.",exKo:"보고서는 더 엄격한 규정을 요구한다.",pt:"필요·요청을 표시합니다. call for action이 대표적입니다."},
 {en:"carry out",ko:"수행하다",c:"verb",ex:"They carried out a nationwide survey.",exKo:"전국 조사를 수행했다.",pt:"계획을 실행합니다. conduct와 호환됩니다."},
 {en:"come up with",ko:"생각해내다",c:"verb",ex:"She came up with a cheaper method.",exKo:"그녀는 더 싼 방법을 생각해냈다.",pt:"해결책을 제시합니다. 구어적이지만 지문에도 흔합니다."},
-{en:"cope with",ko:"대처하다",c:"verb",ex:"Hospitals struggled to cope with the surge.",exKo:"병원은 환자 급증에 대처하느라 애먹었다.",pt:"감당·대응. deal with와 호환됩니다."},
 {en:"cut down on",ko:"~을 줄이다",c:"verb",ex:"The city cut down on car use.",exKo:"시는 차 사용을 줄였다.",pt:"소비를 감축합니다. cut back on과 같은 뜻입니다."},
-{en:"embark on",ko:"~에 착수하다",c:"verb",ex:"The firm embarked on a risky expansion.",exKo:"회사는 위험한 확장에 착수했다.",pt:"큰 사업을 시작합니다. embark upon으로도 씁니다."},
 {en:"fall short of",ko:"~에 미치지 못하다",c:"verb",ex:"Sales fell short of forecasts.",exKo:"판매는 예상에 못 미쳤다.",pt:"기대에 미달함. 반대는 exceed입니다."},
 {en:"get rid of",ko:"없애다",c:"verb",ex:"The city got rid of its old buses.",exKo:"시는 낡은 버스를 없앴다.",pt:"제거합니다. dispose of보다 구어적입니다."},
 {en:"keep up with",ko:"따라가다",c:"verb",ex:"Wages failed to keep up with prices.",exKo:"임금이 물가를 따라가지 못했다.",pt:"속도·수준을 유지합니다. keep pace with와 같습니다."},
-{en:"look into",ko:"조사하다",c:"verb",ex:"Officials will look into the complaint.",exKo:"당국이 민원을 조사할 것이다.",pt:"사실을 확인합니다. investigate의 구어체입니다."},
 {en:"make up for",ko:"보상하다",c:"verb",ex:"Nothing can make up for the loss.",exKo:"어떤 것도 그 손실을 보상할 수 없다.",pt:"결손을 보충합니다. compensate for와 호환됩니다."},
 {en:"put up with",ko:"참다",c:"verb",ex:"Residents put up with noise for years.",exKo:"주민들은 수년간 소음을 참았다.",pt:"불편을 감수합니다. tolerate와 같습니다."},
 {en:"rule out",ko:"배제하다",c:"verb",ex:"The study ruled out a genetic cause.",exKo:"연구는 유전적 원인을 배제했다.",pt:"가능성을 제거합니다. 반대는 point to입니다."},
 {en:"single out",ko:"지목하다",c:"verb",ex:"The report singles out two firms.",exKo:"보고서는 두 회사를 지목한다.",pt:"특정 대상을 부각합니다. single out A for B로도 씁니다."},
 {en:"take on",ko:"(책임을) 맡다",c:"verb",ex:"She took on the role of director.",exKo:"그녀는 이사직을 맡았다.",pt:"책임·역할을 수임합니다. take on a challenge도 흔합니다."},
 {en:"turn out",ko:"판명되다",c:"verb",ex:"The rumor turned out to be false.",exKo:"소문은 거짓으로 판명됐다.",pt:"결과가 밝혀짐. it turns out that 구문과 이어집니다."},
-{en:"yield to",ko:"~에 굴복하다",c:"verb",ex:"The government yielded to pressure.",exKo:"정부는 압력에 굴복했다.",pt:"양보를 표시합니다. give in to와 호환됩니다."},
-{en:"dwell on",ko:"곱씹다",c:"verb",ex:"The report dwells on past failures.",exKo:"보고서는 과거 실패를 곱씹는다.",pt:"특정 주제에 오래 머뭅니다. 대개 부정적 뉘앙스입니다."},
 {en:"break down",ko:"세분화하다 / 고장 나다",c:"verb",ex:"The data break down by region.",exKo:"자료는 지역별로 나뉜다.",pt:"분류와 기능 정지 두 뜻. 문맥으로 판별합니다."},
 {en:"contrary to popular belief",ko:"통념과 달리",c:"flow",ex:"Contrary to popular belief, fat is not always harmful.",exKo:"통념과 달리 지방이 항상 해로운 것은 아니다.",pt:"상식을 뒤집는 도입. 반전의 신호입니다."},
 {en:"at first glance",ko:"언뜻 보기에는",c:"flow",ex:"At first glance, the two cases look identical.",exKo:"언뜻 보면 두 사례는 같아 보인다.",pt:"뒤에 반전이 올 것을 예고합니다."},
 {en:"upon closer inspection",ko:"자세히 보면",c:"flow",ex:"Upon closer inspection, the numbers disagree.",exKo:"자세히 보면 수치가 어긋난다.",pt:"표면과 실제의 차이를 드러냅니다."},
 {en:"paradoxically",ko:"역설적으로",c:"flow",ex:"Paradoxically, aid sometimes prolongs conflict.",exKo:"역설적으로 원조가 갈등을 늘리기도 한다.",pt:"상식과 반대되는 결과를 강조합니다."},
 {en:"it turns out that",ko:"알고 보니",c:"flow",ex:"It turns out that the sample was contaminated.",exKo:"알고 보니 표본이 오염돼 있었다.",pt:"밝혀진 사실을 도입하며 결론을 제시합니다."},
-{en:"be prone to",ko:"~하기 쉽다",c:"flow",ex:"Dense cities are prone to heat waves.",exKo:"밀집 도시는 폭염에 취약하다.",pt:"부정적 경향을 표시합니다. be prone to error가 대표적입니다."},
 {en:"be bound to",ko:"반드시 ~할 것이다",c:"flow",ex:"Any fix is bound to create new problems.",exKo:"어떤 해결책도 새 문제를 낳기 마련이다.",pt:"확신·필연을 나타냅니다. be sure to보다 강합니다."},
 {en:"it is worth noting that",ko:"주목할 만하다",c:"flow",ex:"It is worth noting that costs fell first.",exKo:"비용이 먼저 줄었다는 점은 주목할 만하다.",pt:"중요한 단서를 표시합니다. 세부 근거를 강조합니다."},
 {en:"there is growing evidence that",ko:"~라는 증거가 늘고 있다",c:"flow",ex:"There is growing evidence that sleep aids memory.",exKo:"수면이 기억을 돕는다는 증거가 늘고 있다.",pt:"최근 연구 흐름을 근거로 제시합니다."},
@@ -247,11 +245,9 @@ window.PHRASES = [
 {en:"only to",ko:"결과적으로 ~했다 (반전)",c:"flow",ex:"They raised output, only to face a glut.",exKo:"생산을 늘렸지만 결국 과잉에 직면했다.",pt:"기대와 반대되는 결과를 붙일 때 콤마 뒤에 씁니다."},
 {en:"if anything",ko:"오히려",c:"flow",ex:"The second study, if anything, is weaker.",exKo:"두 번째 연구는 오히려 더 약하다.",pt:"앞 진술을 강화하거나 완곡하게 수정합니다."},
 {en:"all the more",ko:"더욱 더",c:"flow",ex:"The delay is all the more damaging now.",exKo:"그 지연은 지금 더 치명적이다.",pt:"이유·정도를 강조합니다. all the more ~ because 형태도 흔합니다."},
-{en:"be liable to",ko:"~하기 쉽다",c:"flow",ex:"Such plans are liable to fail.",exKo:"그런 계획은 실패하기 쉽다.",pt:"경향·위험을 표시합니다. be likely to와 유사하나 부정적입니다."},
 {en:"be indicative of",ko:"~을 보여주는",c:"flow",ex:"The drop is indicative of deeper trouble.",exKo:"그 하락은 더 깊은 문제를 보여준다.",pt:"증거에서 의미를 해석합니다. suggest로 바꿔 읽으면 쉽습니다."},
 {en:"be credited with",ko:"~의 공으로 여겨지다",c:"flow",ex:"She is credited with coining the term.",exKo:"그 용어를 만든 것은 그녀의 공으로 여겨진다.",pt:"공로를 인정합니다. 반대는 be blamed for입니다."},
 {en:"be confined to",ko:"~에 국한되다",c:"flow",ex:"The effect is confined to coastal areas.",exKo:"효과는 해안 지역에 국한된다.",pt:"범위를 한정하고 예외를 배제합니다."},
-{en:"be exposed to",ko:"~에 노출되다",c:"flow",ex:"Children are exposed to constant noise.",exKo:"아이들은 끊임없는 소음에 노출된다.",pt:"위험·영향에 노출됨을 나타내는 수동태입니다."},
 {en:"be inclined to",ko:"~하는 경향이 있다",c:"flow",ex:"People are inclined to trust numbers.",exKo:"사람들은 숫자를 믿는 경향이 있다.",pt:"성향을 표시합니다. tend to와 호환됩니다."},
 {en:"be reluctant to",ko:"~하기를 꺼리다",c:"flow",ex:"Firms are reluctant to disclose data.",exKo:"기업은 자료 공개를 꺼린다.",pt:"주저·반항. be unwilling to와 같습니다."},
 {en:"be apt to",ko:"~하기 쉽다",c:"flow",ex:"Rare events are apt to be dismissed.",exKo:"드문 사건은 대수롭지 않게 여겨지기 쉽다.",pt:"경향을 문어체로 표시합니다."},
@@ -340,20 +336,14 @@ window.PHRASES = [
 {en:"set out",ko:"시작하다, 서술하다",c:"verb",ex:"The report sets out three options.",exKo:"그 보고서는 세 가지 선택지를 서술한다.",pt:"목적을 밝히고 시작하거나 차례대로 적을 때."},
 {en:"point out",ko:"지적하다",c:"verb",ex:"She pointed out that the sample was too small.",exKo:"그녀는 표본이 너무 작다고 지적했다.",pt:"상대가 놓친 것을 짚습니다."},
 {en:"point to",ko:"가리키다, 시사하다",c:"verb",ex:"All the evidence points to a single cause.",exKo:"모든 증거가 한 가지 원인을 가리킨다.",pt:"증거가 방향을 제시함을 나타냅니다."},
-{en:"result in",ko:"~을 낳다",c:"verb",ex:"The cut resulted in longer waits.",exKo:"그 삭감은 더 긴 대기를 낳았다.",pt:"result from과 방향이 반대입니다."},
 {en:"result from",ko:"~에서 생기다",c:"verb",ex:"The wait resulted from a staffing gap.",exKo:"그 대기는 인력 공백에서 생겼다.",pt:"결과가 원인을 받습니다."},
 {en:"lead to",ko:"이끌다, 초래하다",c:"verb",ex:"Cheap credit led to a housing bubble.",exKo:"값싼 신용이 주택 거품을 초래했다.",pt:"연쇄의 방향을 표시합니다."},
-{en:"refrain from",ko:"~을 삼가다",c:"verb",ex:"Please refrain from smoking on the platform.",exKo:"승강장에서는 흡연을 삼가 주세요.",pt:"행동을 자제하라는 안내문 정형입니다."},
 {en:"abide by",ko:"준수하다",c:"verb",ex:"Members must abide by the ruling.",exKo:"회원은 그 결정을 준수해야 한다.",pt:"규칙·판정을 따르는 것을 말합니다."},
-{en:"comply with",ko:"따르다",c:"verb",ex:"The tank complies with the safety code.",exKo:"그 탱크는 안전 규정을 따른다.",pt:"규정 준수를 나타내는 격식체입니다."},
-{en:"adhere to",ko:"고수하다",c:"verb",ex:"The lab adheres to a strict protocol.",exKo:"그 실험실은 엄격한 절차를 고수한다.",pt:"원칙·절차를 굽히지 않음입니다."},
 {en:"carry over",ko:"이월되다",c:"verb",ex:"Unused leave carries over to March.",exKo:"쓰지 않은 휴가는 3월로 이월된다.",pt:"다음 기간으로 넘어감입니다."},
 {en:"take over",ko:"인수하다, 이어받다",c:"verb",ex:"A rival took over the failing chain.",exKo:"경쟁사가 기우는 체인을 인수했다.",pt:"지배권이 넘어감입니다."},
 {en:"phase out",ko:"단계적으로 없애다",c:"verb",ex:"The city will phase out the old buses by 2028.",exKo:"시는 2028년까지 옛 버스를 단계적으로 없앨 것이다.",pt:"갑자기가 아니라 차츰 폐지함입니다."},
 {en:"carry on",ko:"계속하다",c:"verb",ex:"They carried on as if nothing had changed.",exKo:"그들은 아무 일도 없던 듯 계속했다.",pt:"중단 없이 이어 감입니다."},
 {en:"account to",ko:"~에게 책임을 지다",c:"verb",ex:"The board accounts to the members once a year.",exKo:"이사회는 1년에 한 번 회원에게 책임을 진다.",pt:"보고·책임의 대상을 밝힙니다."},
-{en:"allow for",ko:"고려에 넣다",c:"verb",ex:"The schedule allows for two days of delay.",exKo:"그 일정은 이틀의 지연을 고려에 넣고 있다.",pt:"여유를 계산에 넣음을 말합니다."},
-{en:"guard against",ko:"대비하다, 막다",c:"verb",ex:"The coating guards against rust.",exKo:"그 코팅은 녹을 막는다.",pt:"위험을 미리 막는 예방입니다."},
 {en:"stand for",ko:"의미하다, 대표하다",c:"verb",ex:"The initials stand for the union's full name.",exKo:"그 머리글자는 노조의 정식 이름을 뜻한다.",pt:"약자·상징이 뜻하는 바를 말합니다."},
 {en:"draw on",ko:"활용하다",c:"verb",ex:"The study draws on sixty years of records.",exKo:"그 연구는 60년의 기록을 활용한다.",pt:"자원·경험을 끌어 씁니다."},
 {en:"build on",ko:"토대로 확장하다",c:"verb",ex:"The new rule builds on the 2019 framework.",exKo:"새 규칙은 2019년 틀을 토대로 확장한다.",pt:"기존 성과를 딛고 나아감입니다."},
@@ -412,15 +402,295 @@ window.PHRASES = [
 {en:"what matters is",ko:"중요한 것은",c:"flow",ex:"What matters is not speed but accuracy.",exKo:"중요한 것은 속도가 아니라 정확성이다.",pt:"기준을 바꿔 논의를 재정렬합니다."},
 {en:"it stands to reason that",ko:"~은 당연하다",c:"flow",ex:"It stands to reason that demand falls as prices rise.",exKo:"가격이 오르면 수요가 준다는 것은 당연하다.",pt:"상식적 추론을 이끕니다."},
 {en:"there is little doubt that",ko:"~은 거의 확실하다",c:"flow",ex:"There is little doubt that the rule will change.",exKo:"그 규칙이 바뀔 것은 거의 확실하다.",pt:"강한 확신을 완곡하게 표현합니다."},
-{en:"this is not to say that",ko:"그렇다고 ~라는 것은 아니다",c:"flow",ex:"This is not to say that the plan failed.",exKo:"그렇다고 그 계획이 실패했다는 것은 아니다.",pt:"오해를 미리 막는 장치입니다."}
+{en:"this is not to say that",ko:"그렇다고 ~라는 것은 아니다",c:"flow",ex:"This is not to say that the plan failed.",exKo:"그렇다고 그 계획이 실패했다는 것은 아니다.",pt:"오해를 미리 막는 장치입니다."},
+{en:"deprive A of B",ko:"A에게서 B를 빼앗다",c:"colloc",ex:"The new law will deprive citizens of their privacy.",exKo:"새 법은 시민에게서 사생활을 빼앗을 것이다.",pt:"deprive는 of와만 짝을 이룹니다. from을 넣으면 곧바로 오답입니다.",g:"v",prep:"of",enA:"deprive A ",enB:" B",bex:"The new law will deprive citizens ____ their privacy.",opts:["of", "to", "with", "from"],ans:"of",fill:"of"},
+{en:"rob A of B",ko:"A에게서 B를 강탈하다",c:"colloc",ex:"The storm robbed the town of its power.",exKo:"그 폭풍이 마을의 전력을 앗아 갔다.",pt:"rob은 사람·장소를 목적어로 두고, 빼앗긴 것은 of 뒤에 둡니다.",g:"v",prep:"of",enA:"rob A ",enB:" B",bex:"The storm robbed the town ____ its power.",opts:["of", "with", "from", "on"],ans:"of",fill:"of"},
+{en:"accuse A of B",ko:"A를 B로 고발하다",c:"colloc",ex:"They accused the firm of falsifying records.",exKo:"그들은 그 회사가 기록을 조작했다고 고발했다.",pt:"accuse A of ~ing ↔ charge A with B. 짝을 바꿔 외우는 것이 핵심입니다.",g:"v",prep:"of",enA:"accuse A ",enB:" B",bex:"They accused the firm ____ falsifying records.",opts:["of", "from", "on", "in"],ans:"of",fill:"of"},
+{en:"suspect A of B",ko:"A를 B로 의심하다",c:"colloc",ex:"Police suspect the driver of lying.",exKo:"경찰은 그 운전자가 거짓말했다고 의심한다.",pt:"suspect는 of를 받지만, doubt는 목적어를 바로 받습니다(doubt B).",g:"v",prep:"of",enA:"suspect A ",enB:" B",bex:"Police suspect the driver ____ lying.",opts:["of", "on", "in", "for"],ans:"of",fill:"of"},
+{en:"convict A of B",ko:"A에게 B의 유죄를 선고하다",c:"colloc",ex:"The court convicted him of fraud.",exKo:"법원은 그에게 사기죄를 선고했다.",pt:"수동 be convicted of ~가 시험에 더 자주 나옵니다.",g:"v",prep:"of",enA:"convict A ",enB:" B",bex:"The court convicted him ____ fraud.",opts:["of", "in", "for", "into"],ans:"of",fill:"of"},
+{en:"relieve A of B",ko:"A에게서 B를 덜어 주다",c:"colloc",ex:"The drug relieves patients of chronic pain.",exKo:"그 약은 환자에게서 만성 통증을 덜어 준다.",pt:"relieve A of B. of는 \"떼어 내는\" 방향입니다.",g:"v",prep:"of",enA:"relieve A ",enB:" B",bex:"The drug relieves patients ____ chronic pain.",opts:["of", "for", "into", "against"],ans:"of",fill:"of"},
+{en:"remind A of B",ko:"A에게 B를 상기시키다",c:"colloc",ex:"The smell reminded her of childhood.",exKo:"그 냄새가 그녀에게 어린 시절을 떠올리게 했다.",pt:"remind A of B(떠올리게 하다) ↔ remind A to V(하라고 일러 주다).",g:"v",prep:"of",enA:"remind A ",enB:" B",bex:"The smell reminded her ____ childhood.",opts:["of", "into", "against", "at"],ans:"of",fill:"of"},
+{en:"inform A of B",ko:"A에게 B를 알리다",c:"colloc",ex:"Please inform us of any change.",exKo:"변경 사항이 있으면 알려 주십시오.",pt:"inform A of B. tell A about B로 바꿔 쓰면 오답입니다.",g:"v",prep:"of",enA:"inform A ",enB:" B",bex:"Please inform us ____ any change.",opts:["of", "against", "at", "to"],ans:"of",fill:"of"},
+{en:"approve of",ko:"~을 찬성하다",c:"colloc",ex:"The board approved of the plan.",exKo:"이사회는 그 계획을 찬성했다.",pt:"approve of(찬성) ↔ approve A(승인하다). 목적어 유무로 뜻이 갈립니다.",g:"v",prep:"of",enA:"approve ",enB:"",bex:"The board approved ____ the plan.",opts:["of", "at", "to", "with"],ans:"of",fill:"of"},
+{en:"consist of",ko:"~로 구성되다",c:"colloc",ex:"The panel consists of five members.",exKo:"그 위원회는 다섯 명으로 구성된다.",pt:"consist of(구성) ↔ consist in(~에 있다). of를 in으로 바꾸면 뜻이 달라집니다.",g:"v",prep:"of",enA:"consist ",enB:"",bex:"The panel consists ____ five members.",opts:["of", "to", "with", "from"],ans:"of",fill:"of"},
+{en:"dispose of",ko:"~을 처리하다",c:"colloc",ex:"The plant disposes of waste safely.",exKo:"그 공장은 폐기물을 안전하게 처리한다.",pt:"dispose of(처리) ↔ dispose A to V(~할 마음을 갖게 하다).",g:"v",prep:"of",enA:"dispose ",enB:"",bex:"The plant disposes ____ waste safely.",opts:["of", "with", "from", "on"],ans:"of",fill:"of"},
+{en:"take advantage of",ko:"~을 이용하다",c:"colloc",ex:"Firms took advantage of the loophole.",exKo:"기업들은 그 허점을 이용했다.",pt:"take advantage of. advantage over는 \"~보다 우위\"입니다.",g:"v",prep:"of",enA:"take advantage ",enB:"",bex:"Firms took advantage ____ the loophole.",opts:["of", "from", "on", "in"],ans:"of",fill:"of"},
+{en:"make use of",ko:"~을 활용하다",c:"colloc",ex:"The city made use of empty offices.",exKo:"시는 빈 사무실을 활용했다.",pt:"make use of. of를 빼면 문장이 성립하지 않습니다.",g:"v",prep:"of",enA:"make use ",enB:"",bex:"The city made use ____ empty offices.",opts:["of", "on", "in", "for"],ans:"of",fill:"of"},
+{en:"attribute A to B",ko:"A를 B 탓으로 돌리다",c:"colloc",ex:"Researchers attribute the decline to pollution.",exKo:"연구자들은 그 감소를 오염 탓으로 본다.",pt:"수동 be attributed to ~가 훨씬 자주 출제됩니다.",g:"v",prep:"to",enA:"attribute A ",enB:" B",bex:"Researchers attribute the decline ____ pollution.",opts:["to", "in", "for", "into"],ans:"to",fill:"to"},
+{en:"ascribe A to B",ko:"A를 B의 결과로 보다",c:"colloc",ex:"He ascribes his success to luck.",exKo:"그는 자기 성공을 운으로 본다.",pt:"attribute A to B와 같은 뜻, 같은 to입니다.",g:"v",prep:"to",enA:"ascribe A ",enB:" B",bex:"He ascribes his success ____ luck.",opts:["to", "for", "into", "against"],ans:"to",fill:"to"},
+{en:"owe A to B",ko:"A를 B 덕분으로 여기다",c:"colloc",ex:"She owes her career to one mentor.",exKo:"그녀는 커리어를 멘토 한 사람 덕분으로 여긴다.",pt:"owe A to B. be owing to는 \"~ 때문에\"라는 전혀 다른 표현입니다.",g:"v",prep:"to",enA:"owe A ",enB:" B",bex:"She owes her career ____ one mentor.",opts:["to", "into", "against", "at"],ans:"to",fill:"to"},
+{en:"dedicate A to B",ko:"A를 B에 바치다",c:"colloc",ex:"He dedicated his life to teaching.",exKo:"그는 인생을 가르치는 일에 바쳤다.",pt:"dedicate oneself to ~ing도 같은 to. to 뒤는 명사·동명사입니다.",g:"v",prep:"to",enA:"dedicate A ",enB:" B",bex:"He dedicated his life ____ teaching.",opts:["to", "against", "at", "of"],ans:"to",fill:"to"},
+{en:"devote A to B",ko:"A를 B에 쏟다",c:"colloc",ex:"She devotes her evenings to research.",exKo:"그녀는 저녁 시간을 연구에 쏟는다.",pt:"devote A to B. to를 부정사로 착각해 V원형을 쓰면 오답입니다.",g:"v",prep:"to",enA:"devote A ",enB:" B",bex:"She devotes her evenings ____ research.",opts:["to", "at", "of", "with"],ans:"to",fill:"to"},
+{en:"subject A to B",ko:"A를 B에 노출시키다",c:"colloc",ex:"The samples were subjected to extreme heat.",exKo:"그 시료들은 극심한 열에 노출됐다.",pt:"be subjected to ~. to는 전치사라 뒤에 동명사가 옵니다.",g:"v",prep:"to",enA:"subject A ",enB:" B",bex:"The samples were subjected ____ extreme heat.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"commit A to B",ko:"A를 B에 맡기다·전념시키다",c:"colloc",ex:"The firm committed itself to net zero.",exKo:"그 회사는 탄소 순배출 제로에 전념하기로 했다.",pt:"commit oneself to ~ing. to는 전치사입니다.",g:"v",prep:"to",enA:"commit A ",enB:" B",bex:"The firm committed itself ____ net zero.",opts:["to", "with", "from", "on"],ans:"to",fill:"to"},
+{en:"conform to",ko:"~에 따르다",c:"colloc",ex:"The design conforms to safety standards.",exKo:"그 설계는 안전 기준을 따른다.",pt:"conform to. 반대는 deviate from. 전치사를 통째로 바꿔 외웁니다.",g:"v",prep:"to",enA:"conform ",enB:"",bex:"The design conforms ____ safety standards.",opts:["to", "from", "on", "in"],ans:"to",fill:"to"},
+{en:"adhere to",ko:"~을 고수하다",c:"colloc",ex:"The agency adheres to strict rules.",exKo:"그 기관은 엄격한 규정을 고수한다.",pt:"adhere to = stick to. to를 빼면 오답입니다.",g:"v",prep:"to",enA:"adhere ",enB:"",bex:"The agency adheres ____ strict rules.",opts:["to", "on", "in", "for"],ans:"to",fill:"to"},
+{en:"subscribe to",ko:"(견해를) 받아들이다 / 구독하다",c:"colloc",ex:"Few scientists subscribe to that view.",exKo:"그 견해를 받아들이는 과학자는 거의 없다.",pt:"신문 구독과 \"견해 지지\" 두 뜻 모두 to를 씁니다.",g:"v",prep:"to",enA:"subscribe ",enB:"",bex:"Few scientists subscribe ____ that view.",opts:["to", "in", "for", "into"],ans:"to",fill:"to"},
+{en:"resort to",ko:"~에 의존하다",c:"colloc",ex:"They resorted to legal action.",exKo:"그들은 소송에 의존했다.",pt:"resort to는 \"마지막 수단\"이라는 부정적 뉘앙스가 흔합니다.",g:"v",prep:"to",enA:"resort ",enB:"",bex:"They resorted ____ legal action.",opts:["to", "for", "into", "against"],ans:"to",fill:"to"},
+{en:"succumb to",ko:"~에 굴복하다·사망하다",c:"colloc",ex:"The patient succumbed to infection.",exKo:"그 환자는 감염으로 사망했다.",pt:"succumb to. yield to·give in to와 같은 계열입니다.",g:"v",prep:"to",enA:"succumb ",enB:"",bex:"The patient succumbed ____ infection.",opts:["to", "into", "against", "at"],ans:"to",fill:"to"},
+{en:"yield to",ko:"~에 굴복하다",c:"colloc",ex:"The government yielded to pressure.",exKo:"정부는 압력에 굴복했다.",pt:"yield to(굴복) ↔ yield A to B(A를 B에게 넘기다).",g:"v",prep:"to",enA:"yield ",enB:"",bex:"The government yielded ____ pressure.",opts:["to", "against", "at", "of"],ans:"to",fill:"to"},
+{en:"surrender to",ko:"~에 항복하다",c:"colloc",ex:"The board surrendered to the union's demands.",exKo:"이사회는 노조의 요구에 굴복했다.",pt:"surrender to. 포기·양도의 뜻도 같은 to를 씁니다.",g:"v",prep:"to",enA:"surrender ",enB:"",bex:"The board surrendered ____ the union's demands.",opts:["to", "at", "of", "with"],ans:"to",fill:"to"},
+{en:"refer to",ko:"~을 언급하다·참조하다",c:"colloc",ex:"The memo refers to an earlier decision.",exKo:"그 메모는 앞선 결정을 언급한다.",pt:"refer to A as B(~을 B라고 부르다)까지 함께 외웁니다.",g:"v",prep:"to",enA:"refer ",enB:"",bex:"The memo refers ____ an earlier decision.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"contribute to",ko:"~에 기여하다",c:"colloc",ex:"Tourism contributes to spreading the dialect.",exKo:"관광은 그 방언이 퍼지는 데 기여한다.",pt:"contribute to ~ing. to 뒤에 동명사가 오는 대표 함정입니다.",g:"v",prep:"to",enA:"contribute ",enB:"",bex:"Tourism contributes ____ spreading the dialect.",opts:["to", "with", "from", "on"],ans:"to",fill:"to"},
+{en:"testify to",ko:"~을 증언하다",c:"colloc",ex:"The ruins testify to a lost empire.",exKo:"그 폐허는 사라진 제국의 존재를 증언한다.",pt:"testify to = be evidence of. 사람을 증언할 때는 testify against입니다.",g:"v",prep:"to",enA:"testify ",enB:"",bex:"The ruins testify ____ a lost empire.",opts:["to", "from", "on", "in"],ans:"to",fill:"to"},
+{en:"attest to",ko:"~을 입증하다",c:"colloc",ex:"The figures attest to steady growth.",exKo:"그 수치들은 꾸준한 성장을 입증한다.",pt:"attest to. testify to와 호환됩니다.",g:"v",prep:"to",enA:"attest ",enB:"",bex:"The figures attest ____ steady growth.",opts:["to", "on", "in", "for"],ans:"to",fill:"to"},
+{en:"pertain to",ko:"~에 관한 것이다",c:"colloc",ex:"The clause pertains to overtime.",exKo:"그 조항은 초과 근무에 관한 것이다.",pt:"pertain to = relate to. to 고정입니다.",g:"v",prep:"to",enA:"pertain ",enB:"",bex:"The clause pertains ____ overtime.",opts:["to", "in", "for", "into"],ans:"to",fill:"to"},
+{en:"adapt to",ko:"~에 적응하다",c:"colloc",ex:"Species adapt to warmer winters.",exKo:"종은 더 따뜻해진 겨울에 적응한다.",pt:"adapt to(적응) ↔ adapt A to B(A를 B에 맞게 고치다).",g:"v",prep:"to",enA:"adapt ",enB:"",bex:"Species adapt ____ warmer winters.",opts:["to", "for", "into", "against"],ans:"to",fill:"to"},
+{en:"adjust to",ko:"~에 적응하다·맞추다",c:"colloc",ex:"It took months to adjust to the altitude.",exKo:"그 고도에 적응하는 데 몇 달이 걸렸다.",pt:"adjust to. adjust A to B도 같은 to입니다.",g:"v",prep:"to",enA:"adjust ",enB:"",bex:"It took months to adjust ____ the altitude.",opts:["to", "into", "against", "at"],ans:"to",fill:"to"},
+{en:"object to",ko:"~에 반대하다",c:"colloc",ex:"Residents object to the new tower.",exKo:"주민들은 새 타워에 반대한다.",pt:"object to ~ing. to 뒤에 동명사가 옵니다(부정사 아님).",g:"v",prep:"to",enA:"object ",enB:"",bex:"Residents object ____ the new tower.",opts:["to", "against", "at", "of"],ans:"to",fill:"to"},
+{en:"consent to",ko:"~에 동의하다",c:"colloc",ex:"The owner consented to the repair.",exKo:"건물주는 그 수리에 동의했다.",pt:"consent to ~ing. consent to ~가 시험 빈출입니다.",g:"v",prep:"to",enA:"consent ",enB:"",bex:"The owner consented ____ the repair.",opts:["to", "at", "of", "with"],ans:"to",fill:"to"},
+{en:"confess to",ko:"~을 자백하다",c:"colloc",ex:"She confessed to taking the files.",exKo:"그녀는 파일을 가져간 것을 자백했다.",pt:"confess to ~ing. to는 전치사입니다.",g:"v",prep:"to",enA:"confess ",enB:"",bex:"She confessed ____ taking the files.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"prefer A to B",ko:"A를 B보다 좋아하다",c:"colloc",ex:"Most readers prefer print to screens.",exKo:"대부분의 독자는 화면보다 종이를 선호한다.",pt:"prefer A to B. than을 쓰면 오답입니다.",g:"v",prep:"to",enA:"prefer A ",enB:" B",bex:"Most readers prefer print ____ screens.",opts:["to", "with", "from", "on"],ans:"to",fill:"to"},
+{en:"compare A to B",ko:"A를 B에 비유하다",c:"colloc",ex:"The poet compares memory to a tide.",exKo:"그 시인은 기억을 조수에 비유한다.",pt:"compare A to B(비유) ↔ compare A with B(비교).",g:"v",prep:"to",enA:"compare A ",enB:" B",bex:"The poet compares memory ____ a tide.",opts:["to", "from", "on", "in"],ans:"to",fill:"to"},
+{en:"apply to",ko:"~에 적용되다·지원하다",c:"colloc",ex:"The rule applies to all staff.",exKo:"그 규칙은 전 직원에게 적용된다.",pt:"apply to(적용·지원) ↔ apply for(직장·허가를 신청).",g:"v",prep:"to",enA:"apply ",enB:"",bex:"The rule applies ____ all staff.",opts:["to", "on", "in", "for"],ans:"to",fill:"to"},
+{en:"refrain from",ko:"~을 삼가다",c:"colloc",ex:"Drivers must refrain from using phones.",exKo:"운전자는 휴대전화 사용을 삼가야 한다.",pt:"refrain from ~ing. 부정사가 아니라 동명사가 옵니다.",g:"v",prep:"from",enA:"refrain ",enB:"",bex:"Drivers must refrain ____ using phones.",opts:["from", "in", "for", "into"],ans:"from",fill:"from"},
+{en:"abstain from",ko:"~을 자제하다 / 기권하다",c:"colloc",ex:"Two members abstained from voting.",exKo:"두 위원이 기권했다.",pt:"abstain from ~ing. 투표 기권도 같은 전치사입니다.",g:"v",prep:"from",enA:"abstain ",enB:"",bex:"Two members abstained ____ voting.",opts:["from", "for", "into", "against"],ans:"from",fill:"from"},
+{en:"prohibit A from ~ing",ko:"A가 ~하지 못하게 하다",c:"colloc",ex:"The rule prohibits vendors from selling alcohol.",exKo:"그 규정은 노점상이 술을 팔지 못하게 한다.",pt:"prohibit A from ~ing = ban A from ~ing. 같은 틀입니다.",g:"v",prep:"from",enA:"prohibit A ",enB:" ~ing",bex:"The rule prohibits vendors ____ selling alcohol.",opts:["from", "into", "against", "at"],ans:"from",fill:"from"},
+{en:"deter A from ~ing",ko:"A가 ~하지 못하게 막다",c:"colloc",ex:"High fees deter students from applying.",exKo:"높은 수수료가 학생들의 지원을 막는다.",pt:"deter A from ~ing. discourage A from ~ing와 호환됩니다.",g:"v",prep:"from",enA:"deter A ",enB:" ~ing",bex:"High fees deter students ____ applying.",opts:["from", "against", "at", "of"],ans:"from",fill:"from"},
+{en:"discourage A from ~ing",ko:"A가 ~하지 않도록 하다",c:"colloc",ex:"The warnings discouraged people from swimming.",exKo:"그 경고는 사람들이 수영하지 않도록 했다.",pt:"discourage A from ~ing ↔ encourage A to V. 반대말의 틀이 다릅니다.",g:"v",prep:"from",enA:"discourage A ",enB:" ~ing",bex:"The warnings discouraged people ____ swimming.",opts:["from", "at", "of", "to"],ans:"from",fill:"from"},
+{en:"prevent A from ~ing",ko:"A가 ~하지 못하게 하다",c:"colloc",ex:"The dam prevents salt from entering.",exKo:"그 댐이 소금이 들어오는 것을 막는다.",pt:"prevent A from ~ing = stop A from ~ing.",g:"v",prep:"from",enA:"prevent A ",enB:" ~ing",bex:"The dam prevents salt ____ entering.",opts:["from", "of", "to", "with"],ans:"from",fill:"from"},
+{en:"exempt A from B",ko:"A를 B에서 면제하다",c:"colloc",ex:"The law exempts charities from the fee.",exKo:"그 법은 자선단체를 수수료에서 면제한다.",pt:"exempt A from B. 형용사 be exempt from도 빈출입니다.",g:"v",prep:"from",enA:"exempt A ",enB:" B",bex:"The law exempts charities ____ the fee.",opts:["from", "to", "with", "on"],ans:"from",fill:"from"},
+{en:"distinguish A from B",ko:"A를 B와 구별하다",c:"colloc",ex:"It is hard to distinguish fact from rumor.",exKo:"사실과 소문을 구별하기 어렵다.",pt:"distinguish A from B = tell A from B.",g:"v",prep:"from",enA:"distinguish A ",enB:" B",bex:"It is hard to distinguish fact ____ rumor.",opts:["from", "with", "on", "in"],ans:"from",fill:"from"},
+{en:"stem from",ko:"~에서 비롯되다",c:"colloc",ex:"The dispute stems from a mistranslation.",exKo:"그 분쟁은 오역에서 비롯됐다.",pt:"stem from = arise from. result from과도 호환됩니다.",g:"v",prep:"from",enA:"stem ",enB:"",bex:"The dispute stems ____ a mistranslation.",opts:["from", "on", "in", "for"],ans:"from",fill:"from"},
+{en:"derive from",ko:"~에서 유래하다",c:"colloc",ex:"The word derives from Latin.",exKo:"그 단어는 라틴어에서 유래한다.",pt:"derive A from B(A를 B에서 끌어내다)도 같은 from입니다.",g:"v",prep:"from",enA:"derive ",enB:"",bex:"The word derives ____ Latin.",opts:["from", "in", "for", "into"],ans:"from",fill:"from"},
+{en:"arise from",ko:"~에서 생기다",c:"colloc",ex:"Problems arise from poor planning.",exKo:"문제는 부실한 계획에서 생긴다.",pt:"arise는 자동사라 수동태가 없습니다. be arisen은 오답.",g:"v",prep:"from",enA:"arise ",enB:"",bex:"Problems arise ____ poor planning.",opts:["from", "for", "into", "against"],ans:"from",fill:"from"},
+{en:"suffer from",ko:"~으로 고생하다",c:"colloc",ex:"Many residents suffer from asthma.",exKo:"많은 주민이 천식으로 고생한다.",pt:"suffer from(고통) ↔ suffer A(A를 겪다).",g:"v",prep:"from",enA:"suffer ",enB:"",bex:"Many residents suffer ____ asthma.",opts:["from", "into", "against", "at"],ans:"from",fill:"from"},
+{en:"benefit from",ko:"~에서 이득을 얻다",c:"colloc",ex:"Small firms benefit from the tax cut.",exKo:"소규모 기업이 감세로 이득을 본다.",pt:"benefit from(이득) ↔ benefit A(A에게 이익을 주다).",g:"v",prep:"from",enA:"benefit ",enB:"",bex:"Small firms benefit ____ the tax cut.",opts:["from", "against", "at", "of"],ans:"from",fill:"from"},
+{en:"recover from",ko:"~에서 회복하다",c:"colloc",ex:"The market recovered from the shock.",exKo:"시장은 그 충격에서 회복했다.",pt:"recover from(회복) ↔ recover A(A를 되찾다).",g:"v",prep:"from",enA:"recover ",enB:"",bex:"The market recovered ____ the shock.",opts:["from", "at", "of", "to"],ans:"from",fill:"from"},
+{en:"retire from",ko:"~에서 은퇴하다",c:"colloc",ex:"She retired from teaching in 2019.",exKo:"그녀는 2019년에 교직에서 은퇴했다.",pt:"retire from. retire on a pension(연금으로 생활하다)도 함께 봅니다.",g:"v",prep:"from",enA:"retire ",enB:"",bex:"She retired ____ teaching in 2019.",opts:["from", "of", "to", "with"],ans:"from",fill:"from"},
+{en:"comply with",ko:"~을 준수하다",c:"colloc",ex:"All plants must comply with the standard.",exKo:"모든 공장이 그 기준을 준수해야 한다.",pt:"comply with. conform to와 뜻은 같고 전치사가 다릅니다.",g:"v",prep:"with",enA:"comply ",enB:"",bex:"All plants must comply ____ the standard.",opts:["with", "to", "from", "on"],ans:"with",fill:"with"},
+{en:"dispense with",ko:"~없이 지내다",c:"colloc",ex:"The new system dispenses with paper forms.",exKo:"새 시스템은 종이 서식이 필요 없다.",pt:"dispense with = do away with. with를 빼면 오답입니다.",g:"v",prep:"with",enA:"dispense ",enB:"",bex:"The new system dispenses ____ paper forms.",opts:["with", "from", "on", "in"],ans:"with",fill:"with"},
+{en:"cope with",ko:"~에 대처하다",c:"colloc",ex:"Hospitals struggled to cope with the surge.",exKo:"병원들은 환자 급증에 대처하느라 애먹었다.",pt:"cope with = deal with. 전치사 with 고정입니다.",g:"v",prep:"with",enA:"cope ",enB:"",bex:"Hospitals struggled to cope ____ the surge.",opts:["with", "on", "in", "for"],ans:"with",fill:"with"},
+{en:"grapple with",ko:"~와 씨름하다",c:"colloc",ex:"Cities grapple with rising waste.",exKo:"도시들은 늘어나는 쓰레기와 씨름한다.",pt:"grapple with = wrestle with. 어려운 문제에 붙드는 그림입니다.",g:"v",prep:"with",enA:"grapple ",enB:"",bex:"Cities grapple ____ rising waste.",opts:["with", "in", "for", "into"],ans:"with",fill:"with"},
+{en:"tamper with",ko:"~을 손대다·훼손하다",c:"colloc",ex:"Someone tampered with the evidence.",exKo:"누군가 그 증거를 손댔다.",pt:"tamper with. 몰래 건드려 망가뜨리는 부정적 뉘앙스입니다.",g:"v",prep:"with",enA:"tamper ",enB:"",bex:"Someone tampered ____ the evidence.",opts:["with", "for", "into", "against"],ans:"with",fill:"with"},
+{en:"interfere with",ko:"~을 방해하다",c:"colloc",ex:"Noise interferes with sleep.",exKo:"소음은 수면을 방해한다.",pt:"interfere with(방해) ↔ interfere in(간섭하다).",g:"v",prep:"with",enA:"interfere ",enB:"",bex:"Noise interferes ____ sleep.",opts:["with", "into", "against", "at"],ans:"with",fill:"with"},
+{en:"coincide with",ko:"~와 동시에 일어나다",c:"colloc",ex:"The launch coincided with the holiday.",exKo:"그 출시는 휴일과 겹쳤다.",pt:"coincide with. agree with와 뜻이 다릅니다.",g:"v",prep:"with",enA:"coincide ",enB:"",bex:"The launch coincided ____ the holiday.",opts:["with", "against", "at", "of"],ans:"with",fill:"with"},
+{en:"identify A with B",ko:"A를 B와 동일시하다",c:"colloc",ex:"Readers identify the narrator with the author.",exKo:"독자들은 화자를 작가와 동일시한다.",pt:"identify A with B(동일시) ↔ identify A as B(A를 B로 확인).",g:"v",prep:"with",enA:"identify A ",enB:" B",bex:"Readers identify the narrator ____ the author.",opts:["with", "at", "of", "to"],ans:"with",fill:"with"},
+{en:"charge A with B",ko:"A를 B로 기소하다",c:"colloc",ex:"The prosecutor charged him with theft.",exKo:"검사는 그를 절도로 기소했다.",pt:"charge A with B ↔ accuse A of B. 짝을 바꿔 외웁니다.",g:"v",prep:"with",enA:"charge A ",enB:" B",bex:"The prosecutor charged him ____ theft.",opts:["with", "of", "to", "from"],ans:"with",fill:"with"},
+{en:"provide A with B",ko:"A에게 B를 제공하다",c:"colloc",ex:"The fund provides students with laptops.",exKo:"그 기금은 학생들에게 노트북을 준다.",pt:"provide A with B = provide B for A. 전치사 자리가 바뀝니다.",g:"v",prep:"with",enA:"provide A ",enB:" B",bex:"The fund provides students ____ laptops.",opts:["with", "to", "from", "on"],ans:"with",fill:"with"},
+{en:"supply A with B",ko:"A에게 B를 공급하다",c:"colloc",ex:"The farm supplies the city with milk.",exKo:"그 농장은 도시에 우유를 공급한다.",pt:"supply A with B = supply B to A.",g:"v",prep:"with",enA:"supply A ",enB:" B",bex:"The farm supplies the city ____ milk.",opts:["with", "from", "on", "in"],ans:"with",fill:"with"},
+{en:"equip A with B",ko:"A에게 B를 갖추어 주다",c:"colloc",ex:"The lab was equipped with new sensors.",exKo:"그 실험실에는 새 센서가 갖춰졌다.",pt:"be equipped with ~가 시험에 자주 나옵니다.",g:"v",prep:"with",enA:"equip A ",enB:" B",bex:"The lab was equipped ____ new sensors.",opts:["with", "on", "in", "for"],ans:"with",fill:"with"},
+{en:"confront A with B",ko:"A에게 B를 들이밀다",c:"colloc",ex:"They confronted him with the records.",exKo:"그들은 그에게 기록을 들이밀었다.",pt:"be confronted with ~(~에 직면하다)도 빈출입니다.",g:"v",prep:"with",enA:"confront A ",enB:" B",bex:"They confronted him ____ the records.",opts:["with", "in", "for", "into"],ans:"with",fill:"with"},
+{en:"threaten A with B",ko:"A를 B로 위협하다",c:"colloc",ex:"The union threatened the firm with a strike.",exKo:"노조는 파업으로 회사를 위협했다.",pt:"threaten A with B. threaten to V도 함께 외웁니다.",g:"v",prep:"with",enA:"threaten A ",enB:" B",bex:"The union threatened the firm ____ a strike.",opts:["with", "for", "into", "against"],ans:"with",fill:"with"},
+{en:"associate A with B",ko:"A를 B와 연관 짓다",c:"colloc",ex:"We associate that smell with winter.",exKo:"우리는 그 냄새를 겨울과 연결 짓는다.",pt:"be associated with ~가 독해 지문의 단골입니다.",g:"v",prep:"with",enA:"associate A ",enB:" B",bex:"We associate that smell ____ winter.",opts:["with", "into", "against", "at"],ans:"with",fill:"with"},
+{en:"burden A with B",ko:"A에게 B를 지우다",c:"colloc",ex:"Don't burden staff with paperwork.",exKo:"직원들에게 서류 일을 지우지 마라.",pt:"be burdened with ~. with 고정입니다.",g:"v",prep:"with",enA:"burden A ",enB:" B",bex:"Don't burden staff ____ paperwork.",opts:["with", "against", "at", "of"],ans:"with",fill:"with"},
+{en:"replace A with B",ko:"A를 B로 대체하다",c:"colloc",ex:"The city replaced buses with trams.",exKo:"시는 버스를 트램으로 대체했다.",pt:"replace A with B = substitute B for A. for와 with의 자리가 함정입니다.",g:"v",prep:"with",enA:"replace A ",enB:" B",bex:"The city replaced buses ____ trams.",opts:["with", "at", "of", "to"],ans:"with",fill:"with"},
+{en:"cater to",ko:"~에 맞추다",c:"colloc",ex:"The channel caters to young viewers.",exKo:"그 채널은 젊은 시청자에 맞춘다.",pt:"cater to(맞추다) ↔ cater for(제공하다). 영국식에서 갈립니다.",g:"v",prep:"to",enA:"cater ",enB:"",bex:"The channel caters ____ young viewers.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"hinge on",ko:"~에 달려 있다",c:"colloc",ex:"The outcome hinges on turnout.",exKo:"결과는 투표율에 달려 있다.",pt:"hinge on = depend on. upon도 가능합니다.",g:"v",prep:"on",enA:"hinge ",enB:"",bex:"The outcome hinges ____ turnout.",opts:["on", "to", "with", "from"],ans:"on",fill:"on"},
+{en:"embark on",ko:"~에 착수하다",c:"colloc",ex:"The firm embarked on a risky expansion.",exKo:"그 회사는 위험한 확장에 착수했다.",pt:"embark on. embark upon도 같은 뜻입니다.",g:"v",prep:"on",enA:"embark ",enB:"",bex:"The firm embarked ____ a risky expansion.",opts:["on", "with", "from", "in"],ans:"on",fill:"on"},
+{en:"dwell on",ko:"~을 곱씹다",c:"colloc",ex:"The report dwells on past failures.",exKo:"그 보고서는 과거 실패를 곱씹는다.",pt:"dwell on. 대개 부정적 뉘앙스로 오래 머무름을 말합니다.",g:"v",prep:"on",enA:"dwell ",enB:"",bex:"The report dwells ____ past failures.",opts:["on", "from", "in", "for"],ans:"on",fill:"on"},
+{en:"count on",ko:"~을 믿다",c:"colloc",ex:"You can count on the night shift.",exKo:"야간조를 믿어도 된다.",pt:"count on = rely on ↔ count A as B(A를 B로 여기다).",g:"v",prep:"on",enA:"count ",enB:"",bex:"You can count ____ the night shift.",opts:["on", "in", "for", "into"],ans:"on",fill:"on"},
+{en:"insist on",ko:"~을 주장하다",c:"colloc",ex:"She insisted on paying.",exKo:"그녀는 자기가 내겠다고 우겼다.",pt:"insist on ~ing ↔ insist that절. 두 틀을 모두 기억합니다.",g:"v",prep:"on",enA:"insist ",enB:"",bex:"She insisted ____ paying.",opts:["on", "for", "into", "against"],ans:"on",fill:"on"},
+{en:"impose A on B",ko:"A를 B에게 부과하다",c:"colloc",ex:"The city imposed a levy on landlords.",exKo:"시는 집주인들에게 부담금을 부과했다.",pt:"impose A on B(부과) ↔ impose on A(A에게 폐를 끼치다).",g:"v",prep:"on",enA:"impose A ",enB:" B",bex:"The city imposed a levy ____ landlords.",opts:["on", "into", "against", "at"],ans:"on",fill:"on"},
+{en:"comment on",ko:"~에 논평하다",c:"colloc",ex:"The minister refused to comment on the case.",exKo:"장관은 그 사건에 논평하기를 거부했다.",pt:"comment on = remark on. on 고정입니다.",g:"v",prep:"on",enA:"comment ",enB:"",bex:"The minister refused to comment ____ the case.",opts:["on", "against", "at", "of"],ans:"on",fill:"on"},
+{en:"elaborate on",ko:"~을 부연하다",c:"colloc",ex:"He elaborated on his earlier claim.",exKo:"그는 앞선 주장을 부연했다.",pt:"elaborate on = expand on.",g:"v",prep:"on",enA:"elaborate ",enB:"",bex:"He elaborated ____ his earlier claim.",opts:["on", "at", "of", "to"],ans:"on",fill:"on"},
+{en:"decide on",ko:"~을 정하다",c:"colloc",ex:"They decided on a date.",exKo:"그들은 날짜를 정했다.",pt:"decide on(고르다) ↔ decide to V(하기로 하다).",g:"v",prep:"on",enA:"decide ",enB:"",bex:"They decided ____ a date.",opts:["on", "of", "to", "with"],ans:"on",fill:"on"},
+{en:"focus on",ko:"~에 집중하다",c:"colloc",ex:"The study focuses on coastal towns.",exKo:"그 연구는 해안 마을에 집중한다.",pt:"focus on = concentrate on.",g:"v",prep:"on",enA:"focus ",enB:"",bex:"The study focuses ____ coastal towns.",opts:["on", "to", "with", "from"],ans:"on",fill:"on"},
+{en:"reflect on",ko:"~을 곱씹다·반영하다",c:"colloc",ex:"The report reflects on the failures.",exKo:"그 보고서는 실패를 되짚는다.",pt:"reflect on(숙고) ↔ be reflected in(~에 반영되다).",g:"v",prep:"on",enA:"reflect ",enB:"",bex:"The report reflects ____ the failures.",opts:["on", "with", "from", "in"],ans:"on",fill:"on"},
+{en:"rely on",ko:"~에 의존하다",c:"colloc",ex:"The town relies on the ferry.",exKo:"그 마을은 여객선에 의존한다.",pt:"rely on = depend on = count on.",g:"v",prep:"on",enA:"rely ",enB:"",bex:"The town relies ____ the ferry.",opts:["on", "from", "in", "for"],ans:"on",fill:"on"},
+{en:"prevail on",ko:"~을 설득하다",c:"colloc",ex:"She prevailed on him to stay.",exKo:"그녀는 그를 설득해 붙잡았다.",pt:"prevail on A to V(설득) ↔ prevail over(이기다).",g:"v",prep:"on",enA:"prevail ",enB:"",bex:"She prevailed ____ him to stay.",opts:["on", "in", "for", "into"],ans:"on",fill:"on"},
+{en:"pride oneself on",ko:"~을 자랑으로 여기다",c:"colloc",ex:"He prides himself on his accuracy.",exKo:"그는 자기 정확함을 자랑으로 여긴다.",pt:"take pride in과 같은 뜻이지만 전치사가 다릅니다.",g:"v",prep:"on",enA:"pride oneself ",enB:"",bex:"He prides himself ____ his accuracy.",opts:["on", "for", "into", "against"],ans:"on",fill:"on"},
+{en:"indulge in",ko:"~에 빠지다",c:"colloc",ex:"He indulges in self-criticism.",exKo:"그는 자기 비판에 빠진다.",pt:"indulge in(빠지다) ↔ indulge A(A를 즐기게 해 주다).",g:"v",prep:"in",enA:"indulge ",enB:"",bex:"He indulges ____ self-criticism.",opts:["in", "into", "against", "at"],ans:"in",fill:"in"},
+{en:"engage in",ko:"~에 참여하다",c:"colloc",ex:"Students engage in fieldwork.",exKo:"학생들은 현장 조사에 참여한다.",pt:"engage in(참여) ↔ engage with(교류하다).",g:"v",prep:"in",enA:"engage ",enB:"",bex:"Students engage ____ fieldwork.",opts:["in", "against", "at", "of"],ans:"in",fill:"in"},
+{en:"culminate in",ko:"~로 끝나다·절정에 이르다",c:"colloc",ex:"The campaign culminated in a vote.",exKo:"그 캠페인은 투표로 끝났다.",pt:"culminate in. 결과가 절정에 이르는 그림입니다.",g:"v",prep:"in",enA:"culminate ",enB:"",bex:"The campaign culminated ____ a vote.",opts:["in", "at", "of", "to"],ans:"in",fill:"in"},
+{en:"result in",ko:"~을 낳다",c:"colloc",ex:"The cuts resulted in layoffs.",exKo:"그 삭감은 해고를 낳았다.",pt:"result in(결과) ↔ result from(원인). 방향이 정반대입니다.",g:"v",prep:"in",enA:"result ",enB:"",bex:"The cuts resulted ____ layoffs.",opts:["in", "of", "to", "with"],ans:"in",fill:"in"},
+{en:"persist in",ko:"~을 계속하다",c:"colloc",ex:"He persisted in asking.",exKo:"그는 계속 물었다.",pt:"persist in ~ing. 고집의 뉘앙스가 있습니다.",g:"v",prep:"in",enA:"persist ",enB:"",bex:"He persisted ____ asking.",opts:["in", "to", "with", "from"],ans:"in",fill:"in"},
+{en:"succeed in",ko:"~에 성공하다",c:"colloc",ex:"The team succeeded in cutting costs.",exKo:"그 팀은 비용 절감에 성공했다.",pt:"succeed in ~ing(성공) ↔ succeed A(A를 뒤잇다).",g:"v",prep:"in",enA:"succeed ",enB:"",bex:"The team succeeded ____ cutting costs.",opts:["in", "with", "from", "on"],ans:"in",fill:"in"},
+{en:"specialize in",ko:"~을 전공하다",c:"colloc",ex:"She specializes in tax law.",exKo:"그녀는 세법을 전공한다.",pt:"specialize in. 영국식 specialise도 같습니다.",g:"v",prep:"in",enA:"specialize ",enB:"",bex:"She specializes ____ tax law.",opts:["in", "from", "on", "for"],ans:"in",fill:"in"},
+{en:"invest in",ko:"~에 투자하다",c:"colloc",ex:"The fund invests in small firms.",exKo:"그 기금은 소규모 기업에 투자한다.",pt:"invest in(투자) ↔ invest A with B(A에게 B를 수여하다).",g:"v",prep:"in",enA:"invest ",enB:"",bex:"The fund invests ____ small firms.",opts:["in", "on", "for", "into"],ans:"in",fill:"in"},
+{en:"participate in",ko:"~에 참여하다",c:"colloc",ex:"Ten cities participated in the trial.",exKo:"열 개 도시가 그 실험에 참여했다.",pt:"participate in = take part in.",g:"v",prep:"in",enA:"participate ",enB:"",bex:"Ten cities participated ____ the trial.",opts:["in", "for", "into", "against"],ans:"in",fill:"in"},
+{en:"blame A for B",ko:"A를 B 탓으로 하다",c:"colloc",ex:"Critics blamed the agency for the delay.",exKo:"비평가들은 그 지연을 기관 탓으로 했다.",pt:"be to blame for(~의 책임이 있다)도 빈출입니다.",g:"v",prep:"for",enA:"blame A ",enB:" B",bex:"Critics blamed the agency ____ the delay.",opts:["for", "into", "against", "at"],ans:"for",fill:"for"},
+{en:"substitute A for B",ko:"A를 B 대신 쓰다",c:"colloc",ex:"You can substitute honey for sugar.",exKo:"설탕 대신 꿀을 써도 된다.",pt:"substitute A for B = replace B with A. 자리 바꿈이 함정입니다.",g:"v",prep:"for",enA:"substitute A ",enB:" B",bex:"You can substitute honey ____ sugar.",opts:["for", "against", "at", "of"],ans:"for",fill:"for"},
+{en:"mistake A for B",ko:"A를 B로 착각하다",c:"colloc",ex:"People mistake silence for agreement.",exKo:"사람들은 침묵을 동의로 착각한다.",pt:"mistake A for B = take A for B.",g:"v",prep:"for",enA:"mistake A ",enB:" B",bex:"People mistake silence ____ agreement.",opts:["for", "at", "of", "to"],ans:"for",fill:"for"},
+{en:"account for",ko:"설명하다 / 차지하다",c:"colloc",ex:"Rising rents account for most of the increase.",exKo:"상승분의 대부분은 임대료 상승으로 설명된다.",pt:"\"차지하다\"와 \"설명하다\" 두 뜻. 수치 지문의 단골입니다.",g:"v",prep:"for",enA:"account ",enB:"",bex:"Rising rents account ____ most of the increase.",opts:["for", "of", "to", "with"],ans:"for",fill:"for"},
+{en:"allow for",ko:"~을 감안하다",c:"colloc",ex:"The plan allows for delays.",exKo:"그 계획은 지연을 감안한다.",pt:"allow for(감안) ↔ allow A to V(A가 ~하도록 허락).",g:"v",prep:"for",enA:"allow ",enB:"",bex:"The plan allows ____ delays.",opts:["for", "to", "with", "from"],ans:"for",fill:"for"},
+{en:"opt for",ko:"~을 택하다",c:"colloc",ex:"The city opted for rail over roads.",exKo:"시는 도로보다 철도를 택했다.",pt:"opt for = choose. opt to V도 가능합니다.",g:"v",prep:"for",enA:"opt ",enB:"",bex:"The city opted ____ rail over roads.",opts:["for", "with", "from", "on"],ans:"for",fill:"for"},
+{en:"vouch for",ko:"~을 보증하다",c:"colloc",ex:"No one could vouch for the data.",exKo:"아무도 그 자료를 보증할 수 없었다.",pt:"vouch for. 보증·입증의 뜻입니다.",g:"v",prep:"for",enA:"vouch ",enB:"",bex:"No one could vouch ____ the data.",opts:["for", "from", "on", "in"],ans:"for",fill:"for"},
+{en:"compensate for",ko:"~을 보상하다",c:"colloc",ex:"Nothing compensates for lost time.",exKo:"잃은 시간은 무엇으로도 보상되지 않는다.",pt:"compensate A for B(A에게 B를 보상하다)도 같은 for.",g:"v",prep:"for",enA:"compensate ",enB:"",bex:"Nothing compensates ____ lost time.",opts:["for", "on", "in", "into"],ans:"for",fill:"for"},
+{en:"strive for",ko:"~을 위해 애쓰다",c:"colloc",ex:"The city strives for cleaner air.",exKo:"시는 더 깨끗한 공기를 위해 애쓴다.",pt:"strive for / strive to V 둘 다 가능합니다.",g:"v",prep:"for",enA:"strive ",enB:"",bex:"The city strives ____ cleaner air.",opts:["for", "in", "into", "against"],ans:"for",fill:"for"},
+{en:"long for",ko:"~을 갈망하다",c:"colloc",ex:"Exiles long for home.",exKo:"망명자들은 고향을 갈망한다.",pt:"long for = yearn for. long to V도 가능합니다.",g:"v",prep:"for",enA:"long ",enB:"",bex:"Exiles long ____ home.",opts:["for", "into", "against", "at"],ans:"for",fill:"for"},
+{en:"push for",ko:"~을 밀어붙이다",c:"colloc",ex:"Unions pushed for a longer break.",exKo:"노조는 더 긴 휴식을 요구했다.",pt:"push for = demand strongly.",g:"v",prep:"for",enA:"push ",enB:"",bex:"Unions pushed ____ a longer break.",opts:["for", "against", "at", "of"],ans:"for",fill:"for"},
+{en:"look into",ko:"조사하다",c:"colloc",ex:"Officials will look into the complaint.",exKo:"당국이 그 민원을 조사할 것이다.",pt:"look into = investigate ↔ look at(보다).",g:"v",prep:"into",enA:"look ",enB:"",bex:"Officials will look ____ the complaint.",opts:["into", "at", "of", "to"],ans:"into",fill:"into"},
+{en:"run into",ko:"우연히 만나다·부딪치다",c:"colloc",ex:"The team ran into unexpected delays.",exKo:"그 팀은 예상 밖의 지연을 만났다.",pt:"run into(마주치다) ↔ run out of(다 쓰다).",g:"v",prep:"into",enA:"run ",enB:"",bex:"The team ran ____ unexpected delays.",opts:["into", "of", "to", "with"],ans:"into",fill:"into"},
+{en:"inquire into",ko:"~을 조사하다",c:"colloc",ex:"The board inquired into the loss.",exKo:"이사회는 그 손실을 조사했다.",pt:"inquire into(조사) ↔ inquire about(묻다).",g:"v",prep:"into",enA:"inquire ",enB:"",bex:"The board inquired ____ the loss.",opts:["into", "to", "with", "from"],ans:"into",fill:"into"},
+{en:"take A into account",ko:"A를 고려하다",c:"colloc",ex:"Planners took cost into account.",exKo:"계획자들은 비용을 고려했다.",pt:"take A into account = take account of A. 어순이 함정입니다.",g:"v",prep:"into",enA:"take A ",enB:" account",bex:"Planners took cost ____ account.",opts:["into", "with", "from", "on"],ans:"into",fill:"into"},
+{en:"discriminate against",ko:"~을 차별하다",c:"colloc",ex:"The law forbids discriminating against applicants.",exKo:"그 법은 지원자 차별을 금한다.",pt:"discriminate against(차별) ↔ discriminate A from B(구별).",g:"v",prep:"against",enA:"discriminate ",enB:"",bex:"The law forbids discriminating ____ applicants.",opts:["against", "from", "on", "in"],ans:"against",fill:"against"},
+{en:"rebel against",ko:"~에 반항하다",c:"colloc",ex:"Tenants rebelled against the rise.",exKo:"세입자들은 인상에 반항했다.",pt:"rebel against. resist보다 조직적·집단적입니다.",g:"v",prep:"against",enA:"rebel ",enB:"",bex:"Tenants rebelled ____ the rise.",opts:["against", "on", "in", "for"],ans:"against",fill:"against"},
+{en:"guard against",ko:"~을 막다·대비하다",c:"colloc",ex:"Vaccines guard against severe illness.",exKo:"백신은 중증 질환을 막는다.",pt:"guard against = protect against.",g:"v",prep:"against",enA:"guard ",enB:"",bex:"Vaccines guard ____ severe illness.",opts:["against", "in", "for", "into"],ans:"against",fill:"against"},
+{en:"protest against",ko:"~에 항의하다",c:"colloc",ex:"Workers protested against the cuts.",exKo:"노동자들은 삭감에 항의했다.",pt:"protest against ↔ protest A(반대하다). 둘 다 가능합니다.",g:"v",prep:"against",enA:"protest ",enB:"",bex:"Workers protested ____ the cuts.",opts:["against", "for", "into", "at"],ans:"against",fill:"against"},
+{en:"warn A against B",ko:"A에게 B를 경고하다",c:"colloc",ex:"Doctors warn patients against mixing drugs.",exKo:"의사는 환자에게 약 혼용을 경고한다.",pt:"warn A against B / warn A of B. of는 알림, against는 금지입니다.",g:"v",prep:"against",enA:"warn A ",enB:" B",bex:"Doctors warn patients ____ mixing drugs.",opts:["against", "into", "at", "of"],ans:"against",fill:"against"},
+{en:"insure A against B",ko:"A를 B에 대비해 보장하다",c:"colloc",ex:"The policy insures the house against floods.",exKo:"그 보험은 집을 홍수에 대비해 보장한다.",pt:"insure A against B ↔ insure A for B(금액을 보장).",g:"v",prep:"against",enA:"insure A ",enB:" B",bex:"The policy insures the house ____ floods.",opts:["against", "at", "of", "to"],ans:"against",fill:"against"},
+{en:"hold B against A",ko:"B를 A 탓으로 삼다",c:"colloc",ex:"She still holds the delay against him.",exKo:"그녀는 아직 그 지연을 그의 탓으로 삼는다.",pt:"hold B against A. 목적어 두 개의 어순이 함정입니다.",g:"v",prep:"against",enA:"hold B ",enB:" A",bex:"She still holds the delay ____ him.",opts:["against", "of", "to", "with"],ans:"against",fill:"against"},
+{en:"arrive at",ko:"(결론·작은 장소)에 이르다",c:"colloc",ex:"They arrived at a compromise.",exKo:"그들은 타협점에 이르렀다.",pt:"arrive at(작은 장소·결론) ↔ arrive in(도시·국가).",g:"v",prep:"at",enA:"arrive ",enB:"",bex:"They arrived ____ a compromise.",opts:["at", "to", "with", "from"],ans:"at",fill:"at"},
+{en:"aim at",ko:"~을 겨냥하다",c:"colloc",ex:"The ads aim at teenagers.",exKo:"그 광고는 십대를 겨냥한다.",pt:"aim at ~ing / aim to V. 둘 다 가능합니다.",g:"v",prep:"at",enA:"aim ",enB:"",bex:"The ads aim ____ teenagers.",opts:["at", "with", "from", "on"],ans:"at",fill:"at"},
+{en:"excel at",ko:"~에 뛰어나다",c:"colloc",ex:"She excels at explaining.",exKo:"그녀는 설명에 뛰어나다.",pt:"excel at/in 둘 다 가능. at 뒤에는 동명사.",g:"v",prep:"at",enA:"excel ",enB:"",bex:"She excels ____ explaining.",opts:["at", "from", "on", "in"],ans:"at",fill:"at"},
+{en:"marvel at",ko:"~에 감탄하다",c:"colloc",ex:"Visitors marvel at the bridge.",exKo:"방문객들은 그 다리에 감탄한다.",pt:"marvel at. admire와 달리 자동사로 at을 받습니다.",g:"v",prep:"at",enA:"marvel ",enB:"",bex:"Visitors marvel ____ the bridge.",opts:["at", "on", "in", "for"],ans:"at",fill:"at"},
+{en:"conducive to",ko:"~에 도움이 되는",c:"colloc",ex:"Quiet rooms are conducive to study.",exKo:"조용한 방은 공부에 도움이 된다.",pt:"conducive to. to 고정. for를 넣으면 오답입니다.",g:"a",prep:"to",enA:"conducive ",enB:"",bex:"Quiet rooms are conducive ____ study.",opts:["to", "for", "into", "against"],ans:"to",fill:"to"},
+{en:"susceptible to",ko:"~에 취약한",c:"colloc",ex:"Young trees are susceptible to frost.",exKo:"어린 나무는 서리에 취약하다.",pt:"susceptible to = vulnerable to.",g:"a",prep:"to",enA:"susceptible ",enB:"",bex:"Young trees are susceptible ____ frost.",opts:["to", "into", "against", "at"],ans:"to",fill:"to"},
+{en:"vulnerable to",ko:"~에 취약한",c:"colloc",ex:"Coastal towns are vulnerable to storms.",exKo:"해안 마을은 폭풍에 취약하다.",pt:"vulnerable to. 공격·피해의 대상이 뒤에 옵니다.",g:"a",prep:"to",enA:"vulnerable ",enB:"",bex:"Coastal towns are vulnerable ____ storms.",opts:["to", "against", "at", "of"],ans:"to",fill:"to"},
+{en:"immune to",ko:"~에 면역인·영향받지 않는",c:"colloc",ex:"No industry is immune to the slump.",exKo:"불황의 영향을 받지 않는 산업은 없다.",pt:"immune to(영향) ↔ immune from(법적 면제).",g:"a",prep:"to",enA:"immune ",enB:"",bex:"No industry is immune ____ the slump.",opts:["to", "at", "of", "with"],ans:"to",fill:"to"},
+{en:"prone to",ko:"~하기 쉬운",c:"colloc",ex:"Dense cities are prone to heat waves.",exKo:"밀집 도시는 폭염에 취약하다.",pt:"prone to ~ing. 부정적 경향을 말합니다.",g:"a",prep:"to",enA:"prone ",enB:"",bex:"Dense cities are prone ____ heat waves.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"indifferent to",ko:"~에 무관심한",c:"colloc",ex:"Voters were indifferent to the scandal.",exKo:"유권자들은 그 스캔들에 무관심했다.",pt:"indifferent to ↔ different from. 전치사가 다릅니다.",g:"a",prep:"to",enA:"indifferent ",enB:"",bex:"Voters were indifferent ____ the scandal.",opts:["to", "with", "from", "on"],ans:"to",fill:"to"},
+{en:"tantamount to",ko:"~에 다름없는",c:"colloc",ex:"Silence is tantamount to consent.",exKo:"침묵은 동의에 다름없다.",pt:"tantamount to. 뒤에 명사만 옵니다.",g:"a",prep:"to",enA:"tantamount ",enB:"",bex:"Silence is tantamount ____ consent.",opts:["to", "from", "on", "in"],ans:"to",fill:"to"},
+{en:"superior to",ko:"~보다 우수한",c:"colloc",ex:"The new model is superior to the old one.",exKo:"새 모델은 구형보다 우수하다.",pt:"superior to. than을 쓰면 오답입니다.",g:"a",prep:"to",enA:"superior ",enB:"",bex:"The new model is superior ____ the old one.",opts:["to", "on", "in", "for"],ans:"to",fill:"to"},
+{en:"inferior to",ko:"~보다 뒤떨어지는",c:"colloc",ex:"The copies are inferior to the originals.",exKo:"그 복제품은 원본보다 뒤떨어진다.",pt:"inferior to. senior/junior to도 같은 계열입니다.",g:"a",prep:"to",enA:"inferior ",enB:"",bex:"The copies are inferior ____ the originals.",opts:["to", "in", "for", "into"],ans:"to",fill:"to"},
+{en:"equivalent to",ko:"~와 동등한",c:"colloc",ex:"A day's pay is equivalent to ten hours.",exKo:"하루 임금은 열 시간에 해당한다.",pt:"equivalent to = equal to.",g:"a",prep:"to",enA:"equivalent ",enB:"",bex:"A day's pay is equivalent ____ ten hours.",opts:["to", "for", "into", "against"],ans:"to",fill:"to"},
+{en:"proportional to",ko:"~에 비례하는",c:"colloc",ex:"The fee is proportional to income.",exKo:"수수료는 소득에 비례한다.",pt:"반대는 inversely proportional to입니다.",g:"a",prep:"to",enA:"proportional ",enB:"",bex:"The fee is proportional ____ income.",opts:["to", "into", "against", "at"],ans:"to",fill:"to"},
+{en:"detrimental to",ko:"~에 해로운",c:"colloc",ex:"Noise is detrimental to learning.",exKo:"소음은 학습에 해롭다.",pt:"detrimental to = harmful to.",g:"a",prep:"to",enA:"detrimental ",enB:"",bex:"Noise is detrimental ____ learning.",opts:["to", "against", "at", "of"],ans:"to",fill:"to"},
+{en:"beneficial to",ko:"~에 이로운",c:"colloc",ex:"Green space is beneficial to health.",exKo:"녹지는 건강에 이롭다.",pt:"beneficial to. benefit은 동사, beneficial은 형용사.",g:"a",prep:"to",enA:"beneficial ",enB:"",bex:"Green space is beneficial ____ health.",opts:["to", "at", "of", "with"],ans:"to",fill:"to"},
+{en:"indispensable to",ko:"~에 없어서는 안 될",c:"colloc",ex:"Water is indispensable to farming.",exKo:"물은 농사에 없어서는 안 된다.",pt:"indispensable to/for. to가 더 우세합니다.",g:"a",prep:"to",enA:"indispensable ",enB:"",bex:"Water is indispensable ____ farming.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"alien to",ko:"~에 낯선",c:"colloc",ex:"The custom is alien to the region.",exKo:"그 관습은 이 지역에 낯설다.",pt:"alien to = foreign to.",g:"a",prep:"to",enA:"alien ",enB:"",bex:"The custom is alien ____ the region.",opts:["to", "with", "from", "on"],ans:"to",fill:"to"},
+{en:"sensitive to",ko:"~에 민감한",c:"colloc",ex:"The sensor is sensitive to dust.",exKo:"그 센서는 먼지에 민감하다.",pt:"sensitive to. sensible(분별 있는)과 혼동 주의.",g:"a",prep:"to",enA:"sensitive ",enB:"",bex:"The sensor is sensitive ____ dust.",opts:["to", "from", "on", "in"],ans:"to",fill:"to"},
+{en:"resistant to",ko:"~에 저항하는",c:"colloc",ex:"The crop is resistant to drought.",exKo:"그 작물은 가뭄에 강하다.",pt:"resistant to. resist는 전치사 없이 타동사.",g:"a",prep:"to",enA:"resistant ",enB:"",bex:"The crop is resistant ____ drought.",opts:["to", "on", "in", "for"],ans:"to",fill:"to"},
+{en:"accustomed to",ko:"~에 익숙한",c:"colloc",ex:"Staff are accustomed to long shifts.",exKo:"직원들은 긴 교대 근무에 익숙하다.",pt:"be accustomed to ~ing. to는 전치사입니다.",g:"a",prep:"to",enA:"accustomed ",enB:"",bex:"Staff are accustomed ____ long shifts.",opts:["to", "in", "for", "into"],ans:"to",fill:"to"},
+{en:"addicted to",ko:"~에 중독된",c:"colloc",ex:"The market is addicted to cheap credit.",exKo:"시장은 값싼 신용에 중독돼 있다.",pt:"addicted to ~ing. to는 전치사입니다.",g:"a",prep:"to",enA:"addicted ",enB:"",bex:"The market is addicted ____ cheap credit.",opts:["to", "for", "into", "against"],ans:"to",fill:"to"},
+{en:"committed to",ko:"~에 전념하는",c:"colloc",ex:"The city is committed to the plan.",exKo:"시는 그 계획에 전념한다.",pt:"committed to ~ing. commit의 수동형입니다.",g:"a",prep:"to",enA:"committed ",enB:"",bex:"The city is committed ____ the plan.",opts:["to", "into", "against", "at"],ans:"to",fill:"to"},
+{en:"devoted to",ko:"~에 바쳐진",c:"colloc",ex:"He is devoted to his students.",exKo:"그는 제자들에게 헌신적이다.",pt:"devoted to. devote A to B의 수동형입니다.",g:"a",prep:"to",enA:"devoted ",enB:"",bex:"He is devoted ____ his students.",opts:["to", "against", "at", "of"],ans:"to",fill:"to"},
+{en:"exposed to",ko:"~에 노출된",c:"colloc",ex:"Children are exposed to constant noise.",exKo:"아이들은 끊임없는 소음에 노출된다.",pt:"be exposed to. expose A to B의 수동형입니다.",g:"a",prep:"to",enA:"exposed ",enB:"",bex:"Children are exposed ____ constant noise.",opts:["to", "at", "of", "with"],ans:"to",fill:"to"},
+{en:"liable to",ko:"~하기 쉬운",c:"colloc",ex:"Such plans are liable to fail.",exKo:"그런 계획은 실패하기 쉽다.",pt:"liable to V(경향) ↔ liable for(법적 책임).",g:"a",prep:"to",enA:"liable ",enB:"",bex:"Such plans are liable ____ fail.",opts:["to", "of", "with", "from"],ans:"to",fill:"to"},
+{en:"devoid of",ko:"~이 결여된",c:"colloc",ex:"The report is devoid of evidence.",exKo:"그 보고서에는 증거가 없다.",pt:"devoid of. 격식체. of 고정입니다.",g:"a",prep:"of",enA:"devoid ",enB:"",bex:"The report is devoid ____ evidence.",opts:["of", "with", "from", "on"],ans:"of",fill:"of"},
+{en:"bereft of",ko:"~을 잃은",c:"colloc",ex:"The town was bereft of young workers.",exKo:"그 마을은 젊은 노동자를 잃었다.",pt:"bereft of. 문학·격식체입니다.",g:"a",prep:"of",enA:"bereft ",enB:"",bex:"The town was bereft ____ young workers.",opts:["of", "from", "on", "in"],ans:"of",fill:"of"},
+{en:"capable of",ko:"~할 수 있는",c:"colloc",ex:"The team is capable of faster work.",exKo:"그 팀은 더 빠른 작업이 가능하다.",pt:"capable of ~ing. able to V와 바꿔 쓰지 않습니다.",g:"a",prep:"of",enA:"capable ",enB:"",bex:"The team is capable ____ faster work.",opts:["of", "on", "in", "for"],ans:"of",fill:"of"},
+{en:"ignorant of",ko:"~을 모르는",c:"colloc",ex:"Many drivers are ignorant of the rule.",exKo:"많은 운전자가 그 규칙을 모른다.",pt:"ignorant of. ignore는 전치사 없이 타동사.",g:"a",prep:"of",enA:"ignorant ",enB:"",bex:"Many drivers are ignorant ____ the rule.",opts:["of", "in", "for", "into"],ans:"of",fill:"of"},
+{en:"reminiscent of",ko:"~을 연상시키는",c:"colloc",ex:"The hall is reminiscent of a station.",exKo:"그 홀은 역을 연상시킨다.",pt:"reminiscent of. remind A of B의 형용사형입니다.",g:"a",prep:"of",enA:"reminiscent ",enB:"",bex:"The hall is reminiscent ____ a station.",opts:["of", "for", "into", "against"],ans:"of",fill:"of"},
+{en:"conscious of",ko:"~을 의식하는",c:"colloc",ex:"Few are conscious of the cost.",exKo:"비용을 의식하는 사람은 적다.",pt:"conscious of = aware of.",g:"a",prep:"of",enA:"conscious ",enB:"",bex:"Few are conscious ____ the cost.",opts:["of", "into", "against", "at"],ans:"of",fill:"of"},
+{en:"aware of",ko:"~을 알고 있는",c:"colloc",ex:"The staff were aware of the risk.",exKo:"직원들은 그 위험을 알고 있었다.",pt:"aware of / aware that절. 두 틀 모두 가능.",g:"a",prep:"of",enA:"aware ",enB:"",bex:"The staff were aware ____ the risk.",opts:["of", "against", "at", "to"],ans:"of",fill:"of"},
+{en:"guilty of",ko:"~죄가 있는",c:"colloc",ex:"The firm was guilty of negligence.",exKo:"그 회사는 과실이 있었다.",pt:"guilty of ↔ innocent of. 짝으로 외웁니다.",g:"a",prep:"of",enA:"guilty ",enB:"",bex:"The firm was guilty ____ negligence.",opts:["of", "at", "to", "with"],ans:"of",fill:"of"},
+{en:"innocent of",ko:"~죄가 없는",c:"colloc",ex:"He was found innocent of fraud.",exKo:"그는 사기죄가 없는 것으로 밝혀졌다.",pt:"innocent of. \"결백한\"과 \"모르는\" 두 뜻.",g:"a",prep:"of",enA:"innocent ",enB:"",bex:"He was found innocent ____ fraud.",opts:["of", "to", "with", "from"],ans:"of",fill:"of"},
+{en:"worthy of",ko:"~에 걸맞은",c:"colloc",ex:"The result is worthy of note.",exKo:"그 결과는 주목할 만하다.",pt:"worthy of ↔ worth ~ing. 뒤에 오는 형태가 다릅니다.",g:"a",prep:"of",enA:"worthy ",enB:"",bex:"The result is worthy ____ note.",opts:["of", "with", "from", "on"],ans:"of",fill:"of"},
+{en:"compatible with",ko:"~와 양립하는",c:"colloc",ex:"The update is compatible with older phones.",exKo:"그 업데이트는 구형 폰과 호환된다.",pt:"compatible with. with 고정입니다.",g:"a",prep:"with",enA:"compatible ",enB:"",bex:"The update is compatible ____ older phones.",opts:["with", "from", "on", "in"],ans:"with",fill:"with"},
+{en:"consistent with",ko:"~와 일치하는",c:"colloc",ex:"The findings are consistent with earlier work.",exKo:"그 결과는 앞선 연구와 일치한다.",pt:"consistent with ↔ inconsistent with.",g:"a",prep:"with",enA:"consistent ",enB:"",bex:"The findings are consistent ____ earlier work.",opts:["with", "on", "in", "for"],ans:"with",fill:"with"},
+{en:"replete with",ko:"~로 가득한",c:"colloc",ex:"The archive is replete with errors.",exKo:"그 기록물은 오류투성이다.",pt:"replete with = full of.",g:"a",prep:"with",enA:"replete ",enB:"",bex:"The archive is replete ____ errors.",opts:["with", "in", "for", "into"],ans:"with",fill:"with"},
+{en:"obsessed with",ko:"~에 집착하는",c:"colloc",ex:"The firm is obsessed with growth.",exKo:"그 회사는 성장에 집착한다.",pt:"obsessed with. by도 가능하나 with가 우세합니다.",g:"a",prep:"with",enA:"obsessed ",enB:"",bex:"The firm is obsessed ____ growth.",opts:["with", "for", "into", "against"],ans:"with",fill:"with"},
+{en:"satisfied with",ko:"~에 만족하는",c:"colloc",ex:"Customers were satisfied with the fix.",exKo:"고객들은 그 수리에 만족했다.",pt:"satisfied with(사람이 대상에) / satisfied that절.",g:"a",prep:"with",enA:"satisfied ",enB:"",bex:"Customers were satisfied ____ the fix.",opts:["with", "into", "against", "at"],ans:"with",fill:"with"},
+{en:"confronted with",ko:"~에 직면한",c:"colloc",ex:"The city is confronted with a housing gap.",exKo:"시는 주택 부족에 직면했다.",pt:"be confronted with = face. face는 전치사 없이 타동사.",g:"a",prep:"with",enA:"confronted ",enB:"",bex:"The city is confronted ____ a housing gap.",opts:["with", "against", "at", "of"],ans:"with",fill:"with"},
+{en:"charged with",ko:"~의 혐의를 받는",c:"colloc",ex:"The manager was charged with fraud.",exKo:"그 관리자는 사기 혐의로 기소됐다.",pt:"charge A with B의 수동형입니다.",g:"a",prep:"with",enA:"charged ",enB:"",bex:"The manager was charged ____ fraud.",opts:["with", "at", "of", "to"],ans:"with",fill:"with"},
+{en:"familiar with",ko:"~에 익숙한",c:"colloc",ex:"Most staff are familiar with the tool.",exKo:"대부분 직원이 그 도구에 익숙하다.",pt:"familiar with(사람이 대상에) ↔ familiar to(대상이 사람에게).",g:"a",prep:"with",enA:"familiar ",enB:"",bex:"Most staff are familiar ____ the tool.",opts:["with", "of", "to", "from"],ans:"with",fill:"with"},
+{en:"contingent on",ko:"~에 달린",c:"colloc",ex:"Funding is contingent on results.",exKo:"자금은 결과에 달려 있다.",pt:"contingent on. upon도 가능합니다.",g:"a",prep:"on",enA:"contingent ",enB:"",bex:"Funding is contingent ____ results.",opts:["on", "to", "with", "from"],ans:"on",fill:"on"},
+{en:"intent on",ko:"~에 전념하는",c:"colloc",ex:"She was intent on finishing.",exKo:"그녀는 끝내는 데 전념했다.",pt:"intent on ~ing. to부정사가 아니라 동명사.",g:"a",prep:"on",enA:"intent ",enB:"",bex:"She was intent ____ finishing.",opts:["on", "with", "from", "in"],ans:"on",fill:"on"},
+{en:"bent on",ko:"~에 결심한",c:"colloc",ex:"The board is bent on cutting costs.",exKo:"이사회는 비용 절감에 결심했다.",pt:"bent on ~ing. 집념의 뉘앙스입니다.",g:"a",prep:"on",enA:"bent ",enB:"",bex:"The board is bent ____ cutting costs.",opts:["on", "from", "in", "for"],ans:"on",fill:"on"},
+{en:"dependent on",ko:"~에 의존하는",c:"colloc",ex:"The town is dependent on tourism.",exKo:"그 마을은 관광에 의존한다.",pt:"dependent on. depend on의 형용사형입니다.",g:"a",prep:"on",enA:"dependent ",enB:"",bex:"The town is dependent ____ tourism.",opts:["on", "in", "for", "into"],ans:"on",fill:"on"},
+{en:"incumbent on",ko:"~의 의무인",c:"colloc",ex:"It is incumbent on the board to report.",exKo:"보고하는 것은 이사회의 의무다.",pt:"incumbent on A to V. 격식체입니다.",g:"a",prep:"on",enA:"incumbent ",enB:"",bex:"It is incumbent ____ the board to report.",opts:["on", "for", "into", "against"],ans:"on",fill:"on"},
+{en:"exempt from",ko:"~에서 면제된",c:"colloc",ex:"Charities are exempt from the tax.",exKo:"자선단체는 그 세금에서 면제된다.",pt:"exempt from. exempt A from B의 형용사형입니다.",g:"a",prep:"from",enA:"exempt ",enB:"",bex:"Charities are exempt ____ the tax.",opts:["from", "into", "against", "at"],ans:"from",fill:"from"},
+{en:"absent from",ko:"~에 없는",c:"colloc",ex:"Two members were absent from the vote.",exKo:"두 위원이 그 표결에 없었다.",pt:"absent from(결석) ↔ absent in(다른 곳에 있음).",g:"a",prep:"from",enA:"absent ",enB:"",bex:"Two members were absent ____ the vote.",opts:["from", "against", "at", "of"],ans:"from",fill:"from"},
+{en:"distinct from",ko:"~와 다른",c:"colloc",ex:"The two dialects are distinct from each other.",exKo:"두 방언은 서로 다르다.",pt:"distinct from = different from.",g:"a",prep:"from",enA:"distinct ",enB:"",bex:"The two dialects are distinct ____ each other.",opts:["from", "at", "of", "to"],ans:"from",fill:"from"},
+{en:"inherent in",ko:"~에 내재한",c:"colloc",ex:"Risk is inherent in any trial.",exKo:"위험은 모든 실험에 내재한다.",pt:"inherent in. in 고정입니다.",g:"a",prep:"in",enA:"inherent ",enB:"",bex:"Risk is inherent ____ any trial.",opts:["in", "of", "to", "with"],ans:"in",fill:"in"},
+{en:"rooted in",ko:"~에 뿌리를 둔",c:"colloc",ex:"The custom is rooted in farming.",exKo:"그 관습은 농경에 뿌리를 둔다.",pt:"rooted in. root A in B의 수동형입니다.",g:"a",prep:"in",enA:"rooted ",enB:"",bex:"The custom is rooted ____ farming.",opts:["in", "to", "with", "from"],ans:"in",fill:"in"},
+{en:"deficient in",ko:"~이 부족한",c:"colloc",ex:"The soil is deficient in nitrogen.",exKo:"그 토양은 질소가 부족하다.",pt:"deficient in = short of.",g:"a",prep:"in",enA:"deficient ",enB:"",bex:"The soil is deficient ____ nitrogen.",opts:["in", "with", "from", "on"],ans:"in",fill:"in"},
+{en:"liable for",ko:"~에 법적 책임이 있는",c:"colloc",ex:"The driver is liable for the damage.",exKo:"그 운전자는 손해에 법적 책임이 있다.",pt:"liable for(책임) ↔ liable to V(경향).",g:"a",prep:"for",enA:"liable ",enB:"",bex:"The driver is liable ____ the damage.",opts:["for", "from", "on", "in"],ans:"for",fill:"for"},
+{en:"responsible for",ko:"~에 책임이 있는",c:"colloc",ex:"Managers are responsible for safety.",exKo:"관리자는 안전에 책임이 있다.",pt:"responsible for(책임) ↔ responsible to(상급자에게).",g:"a",prep:"for",enA:"responsible ",enB:"",bex:"Managers are responsible ____ safety.",opts:["for", "on", "in", "into"],ans:"for",fill:"for"},
+{en:"discuss",ko:"~을 논의하다",c:"colloc",ex:"The committee discussed the budget for two hours.",exKo:"위원회는 두 시간 동안 예산을 논의했다.",pt:"discuss는 타동사. discuss about은 대표적 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The committee discussed ____ the budget for two hours.",opts:["(전치사 없음)", "about", "on", "of"],ans:"(전치사 없음)",fill:""},
+{en:"mention",ko:"~을 언급하다",c:"colloc",ex:"She mentioned the delay in her note.",exKo:"그녀는 메모에서 그 지연을 언급했다.",pt:"mention은 타동사. mention about은 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"She mentioned ____ the delay in her note.",opts:["(전치사 없음)", "about", "to", "for"],ans:"(전치사 없음)",fill:""},
+{en:"approach",ko:"~에 접근하다",c:"colloc",ex:"Drivers must approach the junction slowly.",exKo:"운전자는 그 교차로에 천천히 접근해야 한다.",pt:"approach는 타동사. approach to는 명사 approach 뒤에만 씁니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"Drivers must approach ____ the junction slowly.",opts:["(전치사 없음)", "to", "at", "toward"],ans:"(전치사 없음)",fill:""},
+{en:"resemble",ko:"~와 닮다",c:"colloc",ex:"The pattern closely resembles a spider's web.",exKo:"그 무늬는 거미줄을 닮았다.",pt:"resemble은 타동사. resemble like/to는 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The pattern closely resembles ____ a spider's web.",opts:["(전치사 없음)", "to", "with", "like"],ans:"(전치사 없음)",fill:""},
+{en:"marry",ko:"~와 결혼하다",c:"colloc",ex:"She married a local teacher last spring.",exKo:"그녀는 지난봄 지역 교사와 결혼했다.",pt:"marry A(결혼하다) ↔ be married to A(결혼한 상태).",g:"t",prep:"(없음)",enA:null,enB:null,bex:"She married ____ a local teacher last spring.",opts:["(전치사 없음)", "with", "to", "for"],ans:"(전치사 없음)",fill:""},
+{en:"attend",ko:"~에 참석하다",c:"colloc",ex:"Nearly all members attended the meeting.",exKo:"거의 모든 위원이 회의에 참석했다.",pt:"attend A(참석) ↔ attend to A(A를 돌보다).",g:"t",prep:"(없음)",enA:null,enB:null,bex:"Nearly all members attended ____ the meeting.",opts:["(전치사 없음)", "to", "at", "in"],ans:"(전치사 없음)",fill:""},
+{en:"await",ko:"~을 기다리다",c:"colloc",ex:"The results are awaiting the board's decision.",exKo:"결과는 이사회의 결정을 기다리고 있다.",pt:"await는 타동사. await for는 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The results are awaiting ____ the board's decision.",opts:["(전치사 없음)", "for", "to", "on"],ans:"(전치사 없음)",fill:""},
+{en:"reach",ko:"~에 도달하다",c:"colloc",ex:"The team reached a compromise after hours.",exKo:"그 팀은 몇 시간 만에 타협점에 도달했다.",pt:"reach A(도달) ↔ arrive at A. reach at은 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The team reached ____ a compromise after hours.",opts:["(전치사 없음)", "at", "to", "in"],ans:"(전치사 없음)",fill:""},
+{en:"inhabit",ko:"~에 서식하다",c:"colloc",ex:"Rare birds inhabit the upper valley.",exKo:"희귀한 새들이 상류 계곡에 서식한다.",pt:"inhabit은 타동사. inhabit in은 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"Rare birds inhabit ____ the upper valley.",opts:["(전치사 없음)", "in", "on", "at"],ans:"(전치사 없음)",fill:""},
+{en:"comprise",ko:"~로 구성되다",c:"colloc",ex:"The committee comprises nine members.",exKo:"그 위원회는 아홉 명으로 구성된다.",pt:"comprise A(구성하다) ↔ be composed of A.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The committee comprises ____ nine members.",opts:["(전치사 없음)", "of", "with", "from"],ans:"(전치사 없음)",fill:""},
+{en:"enter",ko:"~에 들어가다",c:"colloc",ex:"The firm entered the Asian market in 2010.",exKo:"그 회사는 2010년 아시아 시장에 진출했다.",pt:"enter A(진출) ↔ enter into A(계약·협정을 맺다).",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The firm entered ____ the Asian market in 2010.",opts:["(전치사 없음)", "into", "to", "in"],ans:"(전치사 없음)",fill:""},
+{en:"emphasize",ko:"~을 강조하다",c:"colloc",ex:"The report emphasizes the need for training.",exKo:"그 보고서는 교육의 필요성을 강조한다.",pt:"emphasize는 타동사. emphasize on은 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The report emphasizes ____ the need for training.",opts:["(전치사 없음)", "on", "about", "to"],ans:"(전치사 없음)",fill:""},
+{en:"contact",ko:"~와 연락하다",c:"colloc",ex:"Please contact the office before Friday.",exKo:"금요일 전에 사무실로 연락해 주십시오.",pt:"contact는 타동사. contact with는 명사 contact 뒤에만.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"Please contact ____ the office before Friday.",opts:["(전치사 없음)", "with", "to", "at"],ans:"(전치사 없음)",fill:""},
+{en:"accompany",ko:"~와 동행하다",c:"colloc",ex:"She accompanied her sister to the clinic.",exKo:"그녀는 여동생과 함께 병원에 갔다.",pt:"accompany A(동행) ↔ be accompanied by A(A를 동반하고).",g:"t",prep:"(없음)",enA:null,enB:null,bex:"She accompanied ____ her sister to the clinic.",opts:["(전치사 없음)", "with", "by", "to"],ans:"(전치사 없음)",fill:""},
+{en:"violate",ko:"~을 위반하다",c:"colloc",ex:"The plant violated the emission rules.",exKo:"그 공장은 배출 규정을 위반했다.",pt:"violate는 타동사. violate against는 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The plant violated ____ the emission rules.",opts:["(전치사 없음)", "against", "to", "of"],ans:"(전치사 없음)",fill:""},
+{en:"overcome",ko:"~을 극복하다",c:"colloc",ex:"The city overcame the shortage quickly.",exKo:"시는 그 부족을 빠르게 극복했다.",pt:"overcome은 타동사. overcome over는 오답입니다.",g:"t",prep:"(없음)",enA:null,enB:null,bex:"The city overcame ____ the shortage quickly.",opts:["(전치사 없음)", "over", "against", "with"],ans:"(전치사 없음)",fill:""},
+{en:"answer",ko:"~에 답하다",c:"colloc",ex:"Nobody answered the question.",exKo:"아무도 그 질문에 답하지 않았다.",pt:"answer A(답하다) ↔ answer to A(~에 해당하다).",g:"t",prep:"(없음)",enA:null,enB:null,bex:"Nobody answered ____ the question.",opts:["(전치사 없음)", "to", "for", "at"],ans:"(전치사 없음)",fill:""},
+{en:"object to ~ing",ko:"~하는 데 반대하다",c:"infin",ex:"The committee objected to cutting the budget.",exKo:"위원회는 예산 삭감에 반대했다.",pt:"object to의 to는 전치사. 뒤에 동명사가 옵니다.",g:"to",bex:"The committee objected to ____ the budget.",opts:["cutting", "to cut", "cut", "being cut"],ans:"cutting",fill:"cutting",base:"cut",ing:"cutting",pp:"cut"},
+{en:"be opposed to ~ing",ko:"~하는 데 반대하다",c:"infin",ex:"Residents are opposed to building a new tower.",exKo:"주민들은 새 타워 건설에 반대한다.",pt:"be opposed to ~ing. oppose A(반대하다)와 틀이 다릅니다.",g:"to",bex:"Residents are opposed to ____ a new tower.",opts:["building", "to build", "build", "built"],ans:"building",fill:"building",base:"build",ing:"building",pp:"built"},
+{en:"be committed to ~ing",ko:"~하는 데 전념하다",c:"infin",ex:"The firm is committed to reducing emissions.",exKo:"그 회사는 배출 감축에 전념하고 있다.",pt:"be committed to ~ing. to는 전치사입니다.",g:"to",bex:"The firm is committed to ____ emissions.",opts:["reducing", "to reduce", "reduce", "reduced"],ans:"reducing",fill:"reducing",base:"reduce",ing:"reducing",pp:"reduced"},
+{en:"be dedicated to ~ing",ko:"~하는 데 헌신하다",c:"infin",ex:"She is dedicated to helping new students.",exKo:"그녀는 새 학생을 돕는 일에 헌신한다.",pt:"be dedicated to ~ing. dedicate A to B의 수동형입니다.",g:"to",bex:"She is dedicated to ____ new students.",opts:["helping", "to help", "help", "helped"],ans:"helping",fill:"helping",base:"help",ing:"helping",pp:"helped"},
+{en:"be devoted to ~ing",ko:"~하는 데 바쳐지다",c:"infin",ex:"He is devoted to caring for his parents.",exKo:"그는 부모를 돌보는 일에 헌신한다.",pt:"be devoted to ~ing. devote A to B의 수동형입니다.",g:"to",bex:"He is devoted to ____ for his parents.",opts:["caring", "to care", "care", "cared"],ans:"caring",fill:"caring",base:"care",ing:"caring",pp:"cared"},
+{en:"be accustomed to ~ing",ko:"~하는 데 익숙하다",c:"infin",ex:"Staff are accustomed to working nights.",exKo:"직원들은 야간 근무에 익숙하다.",pt:"be accustomed to ~ing = be used to ~ing. to는 전치사.",g:"to",bex:"Staff are accustomed to ____ nights.",opts:["working", "to work", "work", "worked"],ans:"working",fill:"working",base:"work",ing:"working",pp:"worked"},
+{en:"be used to ~ing",ko:"~하는 데 익숙하다",c:"infin",ex:"She is used to living alone.",exKo:"그녀는 혼자 사는 데 익숙하다.",pt:"be used to ~ing(익숙) ↔ used to V(과거 습관). 형태가 정반대입니다.",g:"to",bex:"She is used to ____ alone.",opts:["living", "to live", "live", "lived"],ans:"living",fill:"living",base:"live",ing:"living",pp:"lived"},
+{en:"look forward to ~ing",ko:"~하기를 기대하다",c:"infin",ex:"We look forward to hearing from you.",exKo:"답변을 기다리겠습니다.",pt:"look forward to ~ing. to를 부정사로 보면 오답입니다.",g:"to",bex:"We look forward to ____ from you.",opts:["hearing", "to hear", "hear", "heard"],ans:"hearing",fill:"hearing",base:"hear",ing:"hearing",pp:"heard"},
+{en:"contribute to ~ing",ko:"~하는 데 기여하다",c:"infin",ex:"Long hours contribute to making staff careless.",exKo:"장시간 노동은 직원을 부주의하게 만드는 데 기여한다.",pt:"contribute to ~ing. to 뒤에 동명사.",g:"to",bex:"Long hours contribute to ____ staff careless.",opts:["making", "to make", "make", "made"],ans:"making",fill:"making",base:"make",ing:"making",pp:"made"},
+{en:"resort to ~ing",ko:"~하는 데 의존하다",c:"infin",ex:"They resorted to borrowing money from family.",exKo:"그들은 가족에게 돈을 빌리는 데 의존했다.",pt:"resort to ~ing. 마지막 수단이라는 뉘앙스.",g:"to",bex:"They resorted to ____ money from family.",opts:["borrowing", "to borrow", "borrow", "borrowed"],ans:"borrowing",fill:"borrowing",base:"borrow",ing:"borrowing",pp:"borrowed"},
+{en:"when it comes to ~ing",ko:"~하는 데 관해서는",c:"infin",ex:"When it comes to saving money, she is ruthless.",exKo:"돈을 아끼는 일에 관해서는 그녀는 냉정하다.",pt:"when it comes to ~ing. to는 전치사입니다.",g:"to",bex:"When it comes to ____ money, she is ruthless.",opts:["saving", "to save", "save", "saved"],ans:"saving",fill:"saving",base:"save",ing:"saving",pp:"saved"},
+{en:"with a view to ~ing",ko:"~할 목적으로",c:"infin",ex:"The grant was given with a view to expanding research.",exKo:"그 지원금은 연구 확장을 목적으로 주어졌다.",pt:"with a view to ~ing. to 뒤는 동명사. in order to V와 구분.",g:"to",bex:"The grant was given with a view to ____ research.",opts:["expanding", "to expand", "expand", "expanded"],ans:"expanding",fill:"expanding",base:"expand",ing:"expanding",pp:"expanded"},
+{en:"in addition to ~ing",ko:"~하는 것 외에",c:"infin",ex:"In addition to teaching, he runs a lab.",exKo:"가르치는 것 외에 그는 실험실을 운영한다.",pt:"in addition to ~ing. to는 전치사입니다.",g:"to",bex:"In addition to ____, he runs a lab.",opts:["teaching", "to teach", "teach", "taught"],ans:"teaching",fill:"teaching",base:"teach",ing:"teaching",pp:"taught"},
+{en:"prior to ~ing",ko:"~하기 전에",c:"infin",ex:"Prior to joining the firm, she taught abroad.",exKo:"그 회사에 들어가기 전에 그녀는 해외에서 가르쳤다.",pt:"prior to ~ing = before ~ing. to는 전치사.",g:"to",bex:"Prior to ____ the firm, she taught abroad.",opts:["joining", "to join", "join", "joined"],ans:"joining",fill:"joining",base:"join",ing:"joining",pp:"joined"},
+{en:"be prone to ~ing",ko:"~하기 쉽다",c:"infin",ex:"The engine is prone to overheating.",exKo:"그 엔진은 과열되기 쉽다.",pt:"be prone to ~ing. 부정적 경향에 씁니다.",g:"to",bex:"The engine is prone to ____.",opts:["overheating", "to overheat", "overheat", "overheated"],ans:"overheating",fill:"overheating",base:"overheat",ing:"overheating",pp:"overheated"},
+{en:"take to ~ing",ko:"~하는 버릇이 들다",c:"infin",ex:"He took to writing at night.",exKo:"그는 밤에 글을 쓰는 버릇이 들었다.",pt:"take to ~ing(습관) ↔ take A to B(A를 B로 데려가다).",g:"to",bex:"He took to ____ at night.",opts:["writing", "to write", "write", "written"],ans:"writing",fill:"writing",base:"write",ing:"writing",pp:"written"},
+{en:"confess to ~ing",ko:"~한 것을 자백하다",c:"infin",ex:"He confessed to leaking the memo to a reporter.",exKo:"그는 기자를 만나 메모를 흘린 것을 자백했다.",pt:"confess to ~ing. to는 전치사입니다.",g:"to",bex:"He confessed to ____ the memo to a reporter.",opts:["leaking", "to leak", "leak", "leaked"],ans:"leaking",fill:"leaking",base:"leak",ing:"leaking",pp:"leaked"},
+{en:"be given to ~ing",ko:"~하는 경향이 있다",c:"infin",ex:"He is given to exaggerating his role.",exKo:"그는 자기 역할을 과장하는 경향이 있다.",pt:"be given to ~ing. 문어체의 경향 표현입니다.",g:"to",bex:"He is given to ____ his role.",opts:["exaggerating", "to exaggerate", "exaggerate", "exaggerated"],ans:"exaggerating",fill:"exaggerating",base:"exaggerate",ing:"exaggerating",pp:"exaggerated"},
+{en:"get around to ~ing",ko:"~할 시간을 내다",c:"infin",ex:"I never got around to reading the report.",exKo:"나는 그 보고서를 읽을 시간을 내지 못했다.",pt:"get around to ~ing. to는 전치사입니다.",g:"to",bex:"I never got around to ____ the report.",opts:["reading", "to read", "read", "being read"],ans:"reading",fill:"reading",base:"read",ing:"reading",pp:"read"},
+{en:"be equal to ~ing",ko:"~할 능력이 있다",c:"infin",ex:"She is equal to handling the case.",exKo:"그녀는 그 사건을 다룰 능력이 있다.",pt:"be equal to ~ing. to는 전치사입니다.",g:"to",bex:"She is equal to ____ the case.",opts:["handling", "to handle", "handle", "handled"],ans:"handling",fill:"handling",base:"handle",ing:"handling",pp:"handled"},
+{en:"be averse to ~ing",ko:"~하는 것을 싫어하다",c:"infin",ex:"The board is averse to raising fees.",exKo:"이사회는 수수료 인상을 싫어한다.",pt:"be averse to ~ing. 격식체입니다.",g:"to",bex:"The board is averse to ____ fees.",opts:["raising", "to raise", "raise", "raised"],ans:"raising",fill:"raising",base:"raise",ing:"raising",pp:"raised"},
+{en:"as opposed to ~ing",ko:"~하는 것과 대조적으로",c:"infin",ex:"The plan favors repair as opposed to replacing parts.",exKo:"그 계획은 부품 교체와 대조적으로 수리를 선호한다.",pt:"as opposed to ~ing. \"~와 달리\"라는 대조 표현입니다.",g:"to",bex:"The plan favors repair as opposed to ____ parts.",opts:["replacing", "to replace", "replace", "replaced"],ans:"replacing",fill:"replacing",base:"replace",ing:"replacing",pp:"replaced"},
+{en:"be key to ~ing",ko:"~하는 데 핵심이다",c:"infin",ex:"Practice is key to improving fluency.",exKo:"연습은 유창성을 높이는 데 핵심이다.",pt:"be key to ~ing. to는 전치사입니다.",g:"to",bex:"Practice is key to ____ fluency.",opts:["improving", "to improve", "improve", "improved"],ans:"improving",fill:"improving",base:"improve",ing:"improving",pp:"improved"},
+{en:"avoid ~ing",ko:"~하는 것을 피하다",c:"infin",ex:"Drivers should avoid using phones.",exKo:"운전자는 휴대전화 사용을 피해야 한다.",pt:"avoid는 동명사만 받습니다. avoid to V는 오답.",g:"ger",bex:"Drivers should avoid ____ phones.",opts:["using", "to use", "use", "used"],ans:"using",fill:"using",base:"use",ing:"using",pp:"used"},
+{en:"mind ~ing",ko:"~하는 것을 꺼리다",c:"infin",ex:"Would you mind closing the window?",exKo:"창문을 닫아 주시겠습니까?",pt:"mind ~ing. Would you mind ~ing?가 대표 정중 표현입니다.",g:"ger",bex:"Would you mind ____ the window?",opts:["closing", "to close", "close", "closed"],ans:"closing",fill:"closing",base:"close",ing:"closing",pp:"closed"},
+{en:"enjoy ~ing",ko:"~하는 것을 즐기다",c:"infin",ex:"She enjoys walking to work.",exKo:"그녀는 걸어서 출근하는 것을 즐긴다.",pt:"enjoy는 동명사만. enjoy to V는 오답입니다.",g:"ger",bex:"She enjoys ____ to work.",opts:["walking", "to walk", "walk", "walked"],ans:"walking",fill:"walking",base:"walk",ing:"walking",pp:"walked"},
+{en:"admit ~ing",ko:"~한 것을 인정하다",c:"infin",ex:"He admitted taking the money.",exKo:"그는 돈을 가져간 것을 인정했다.",pt:"admit ~ing. admit to ~ing도 같은 뜻입니다.",g:"ger",bex:"He admitted ____ the money.",opts:["taking", "to take", "take", "taken"],ans:"taking",fill:"taking",base:"take",ing:"taking",pp:"taken"},
+{en:"deny ~ing",ko:"~한 것을 부인하다",c:"infin",ex:"The firm denied leaking the memo.",exKo:"그 회사는 메모를 흘린 것을 부인했다.",pt:"deny ~ing. deny to V는 오답입니다.",g:"ger",bex:"The firm denied ____ the memo.",opts:["leaking", "to leak", "leak", "leaked"],ans:"leaking",fill:"leaking",base:"leak",ing:"leaking",pp:"leaked"},
+{en:"consider ~ing",ko:"~할 것을 고려하다",c:"infin",ex:"We are considering moving the office.",exKo:"우리는 사무실 이전을 고려하고 있다.",pt:"consider ~ing. consider to V는 오답입니다.",g:"ger",bex:"We are considering ____ the office.",opts:["moving", "to move", "move", "moved"],ans:"moving",fill:"moving",base:"move",ing:"moving",pp:"moved"},
+{en:"suggest ~ing",ko:"~할 것을 제안하다",c:"infin",ex:"She suggested meeting earlier.",exKo:"그녀는 더 일찍 만나자고 제안했다.",pt:"suggest ~ing ↔ suggest that S (should) V.",g:"ger",bex:"She suggested ____ earlier.",opts:["meeting", "to meet", "meet", "met"],ans:"meeting",fill:"meeting",base:"meet",ing:"meeting",pp:"met"},
+{en:"postpone ~ing",ko:"~하는 것을 미루다",c:"infin",ex:"They postponed signing the deal.",exKo:"그들은 계약서 서명을 미뤘다.",pt:"postpone ~ing = put off ~ing.",g:"ger",bex:"They postponed ____ the deal.",opts:["signing", "to sign", "sign", "signed"],ans:"signing",fill:"signing",base:"sign",ing:"signing",pp:"signed"},
+{en:"delay ~ing",ko:"~하는 것을 늦추다",c:"infin",ex:"Bad weather delayed opening the road.",exKo:"악천후가 도로 개통을 늦췄다.",pt:"delay ~ing. 목적어 자리에 동명사가 옵니다.",g:"ger",bex:"Bad weather delayed ____ the road.",opts:["opening", "to open", "open", "opened"],ans:"opening",fill:"opening",base:"open",ing:"opening",pp:"opened"},
+{en:"resist ~ing",ko:"~하는 것을 참다",c:"infin",ex:"Few could resist laughing.",exKo:"웃음을 참을 수 있는 사람은 거의 없었다.",pt:"resist ~ing. can't resist ~ing가 빈출입니다.",g:"ger",bex:"Few could resist ____.",opts:["laughing", "to laugh", "laugh", "laughed"],ans:"laughing",fill:"laughing",base:"laugh",ing:"laughing",pp:"laughed"},
+{en:"anticipate ~ing",ko:"~할 것을 예상하다",c:"infin",ex:"We anticipate facing delays.",exKo:"우리는 지연을 예상한다.",pt:"anticipate ~ing. expect to V와 형태가 다릅니다.",g:"ger",bex:"We anticipate ____ delays.",opts:["facing", "to face", "face", "faced"],ans:"facing",fill:"facing",base:"face",ing:"facing",pp:"faced"},
+{en:"resent ~ing",ko:"~하는 것을 분해하다",c:"infin",ex:"He resents working weekends.",exKo:"그는 주말에 일하는 것을 못마땅해한다.",pt:"resent ~ing. 감정 동사는 동명사를 받습니다.",g:"ger",bex:"He resents ____ weekends.",opts:["working", "to work", "work", "worked"],ans:"working",fill:"working",base:"work",ing:"working",pp:"worked"},
+{en:"escape ~ing",ko:"~하는 것을 모면하다",c:"infin",ex:"The town escaped flooding.",exKo:"그 마을은 홍수를 모면했다.",pt:"escape ~ing. escape from A(도망치다)와 구분.",g:"ger",bex:"The town escaped ____.",opts:["flooding", "to flood", "flood", "flooded"],ans:"flooding",fill:"flooding",base:"flood",ing:"flooding",pp:"flooded"},
+{en:"quit ~ing",ko:"~하는 것을 그만두다",c:"infin",ex:"He quit smoking last year.",exKo:"그는 작년에 담배를 끊었다.",pt:"quit ~ing. quit to V는 오답입니다.",g:"ger",bex:"He quit ____ last year.",opts:["smoking", "to smoke", "smoke", "smoked"],ans:"smoking",fill:"smoking",base:"smoke",ing:"smoking",pp:"smoked"},
+{en:"give up ~ing",ko:"~하는 것을 포기하다",c:"infin",ex:"She gave up trying to fix it.",exKo:"그녀는 그것을 고치려는 시도를 포기했다.",pt:"give up ~ing. 구동사 뒤에도 동명사가 옵니다.",g:"ger",bex:"She gave up ____ to fix it.",opts:["trying", "to try", "try", "tried"],ans:"trying",fill:"trying",base:"try",ing:"trying",pp:"tried"},
+{en:"put off ~ing",ko:"~하는 것을 미루다",c:"infin",ex:"They put off making a decision.",exKo:"그들은 결정을 미뤘다.",pt:"put off ~ing = postpone ~ing.",g:"ger",bex:"They put off ____ a decision.",opts:["making", "to make", "make", "made"],ans:"making",fill:"making",base:"make",ing:"making",pp:"made"},
+{en:"finish ~ing",ko:"~하는 것을 끝내다",c:"infin",ex:"He finished writing at dawn.",exKo:"그는 새벽에 글을 다 썼다.",pt:"finish ~ing. finish to V는 오답입니다.",g:"ger",bex:"He finished ____ at dawn.",opts:["writing", "to write", "write", "written"],ans:"writing",fill:"writing",base:"write",ing:"writing",pp:"written"},
+{en:"practice ~ing",ko:"~하는 것을 연습하다",c:"infin",ex:"She practices speaking every morning.",exKo:"그녀는 매일 아침 말하기를 연습한다.",pt:"practice ~ing. 명사 practice + of ~ing도 함께.",g:"ger",bex:"She practices ____ every morning.",opts:["speaking", "to speak", "speak", "spoken"],ans:"speaking",fill:"speaking",base:"speak",ing:"speaking",pp:"spoken"},
+{en:"risk ~ing",ko:"~할 위험을 무릅쓰다",c:"infin",ex:"The plan risks losing public trust.",exKo:"그 계획은 대중의 신뢰를 잃을 위험이 있다.",pt:"risk ~ing. risk to V는 오답입니다.",g:"ger",bex:"The plan risks ____ public trust.",opts:["losing", "to lose", "lose", "lost"],ans:"losing",fill:"losing",base:"lose",ing:"losing",pp:"lost"},
+{en:"involve ~ing",ko:"~하는 것을 포함하다",c:"infin",ex:"The job involves traveling abroad.",exKo:"그 일은 해외 출장을 포함한다.",pt:"involve ~ing. 수동 be involved in ~ing도 빈출.",g:"ger",bex:"The job involves ____ abroad.",opts:["traveling", "to travel", "travel", "traveled"],ans:"traveling",fill:"traveling",base:"travel",ing:"traveling",pp:"traveled"},
+{en:"appreciate ~ing",ko:"~하는 것을 고맙게 여기다",c:"infin",ex:"I appreciate your taking the time.",exKo:"시간을 내 주셔서 감사합니다.",pt:"appreciate ~ing. appreciate to V는 오답입니다.",g:"ger",bex:"I appreciate your ____ the time.",opts:["taking", "to take", "take", "taken"],ans:"taking",fill:"taking",base:"take",ing:"taking",pp:"taken"},
+{en:"tolerate ~ing",ko:"~하는 것을 용인하다",c:"infin",ex:"The school does not tolerate cheating.",exKo:"그 학교는 부정행위를 용인하지 않는다.",pt:"tolerate ~ing. tolerate to V는 오답입니다.",g:"ger",bex:"The school does not tolerate ____.",opts:["cheating", "to cheat", "cheat", "cheated"],ans:"cheating",fill:"cheating",base:"cheat",ing:"cheating",pp:"cheated"},
+{en:"recommend ~ing",ko:"~할 것을 권하다",c:"infin",ex:"Doctors recommend exercising daily.",exKo:"의사들은 매일 운동하라고 권한다.",pt:"recommend ~ing ↔ recommend that S (should) V.",g:"ger",bex:"Doctors recommend ____ daily.",opts:["exercising", "to exercise", "exercise", "exercised"],ans:"exercising",fill:"exercising",base:"exercise",ing:"exercising",pp:"exercised"},
+{en:"imagine ~ing",ko:"~하는 것을 상상하다",c:"infin",ex:"I can't imagine living there.",exKo:"나는 그곳에서 사는 것을 상상할 수 없다.",pt:"imagine ~ing. imagine to V는 오답입니다.",g:"ger",bex:"I can't imagine ____ there.",opts:["living", "to live", "live", "lived"],ans:"living",fill:"living",base:"live",ing:"living",pp:"lived"},
+{en:"keep ~ing",ko:"계속 ~하다",c:"infin",ex:"He kept asking the same question.",exKo:"그는 같은 질문을 계속했다.",pt:"keep ~ing = keep on ~ing. 계속의 진행형입니다.",g:"ger",bex:"He kept ____ the same question.",opts:["asking", "to ask", "ask", "asked"],ans:"asking",fill:"asking",base:"ask",ing:"asking",pp:"asked"},
+{en:"afford to V",ko:"~할 여유가 있다",c:"infin",ex:"Few families can afford to buy a house.",exKo:"집을 살 여유가 있는 가정은 드물다.",pt:"afford to V. 동명사는 오답입니다.",g:"inf",bex:"Few families can afford ____ a house.",opts:["to buy", "buying", "buy", "bought"],ans:"to buy",fill:"to buy",base:"buy",ing:"buying",pp:"bought"},
+{en:"refuse to V",ko:"~하기를 거부하다",c:"infin",ex:"The union refused to sign.",exKo:"노조는 서명을 거부했다.",pt:"refuse to V. refuse ~ing는 오답입니다.",g:"inf",bex:"The union refused ____.",opts:["to sign", "signing", "sign", "signed"],ans:"to sign",fill:"to sign",base:"sign",ing:"signing",pp:"signed"},
+{en:"hesitate to V",ko:"~하기를 망설이다",c:"infin",ex:"She hesitated to call.",exKo:"그녀는 전화하기를 망설였다.",pt:"hesitate to V. hesitate ~ing는 오답입니다.",g:"inf",bex:"She hesitated ____.",opts:["to call", "calling", "call", "called"],ans:"to call",fill:"to call",base:"call",ing:"calling",pp:"called"},
+{en:"fail to V",ko:"~하지 못하다",c:"infin",ex:"The firm failed to meet the deadline.",exKo:"그 회사는 기한을 지키지 못했다.",pt:"fail to V. fail ~ing는 오답입니다.",g:"inf",bex:"The firm failed ____ the deadline.",opts:["to meet", "meeting", "meet", "met"],ans:"to meet",fill:"to meet",base:"meet",ing:"meeting",pp:"met"},
+{en:"manage to V",ko:"간신히 ~해내다",c:"infin",ex:"He managed to finish on time.",exKo:"그는 간신히 제시간에 끝냈다.",pt:"manage to V. manage ~ing와 뜻이 다릅니다.",g:"inf",bex:"He managed ____ on time.",opts:["to finish", "finishing", "finish", "finished"],ans:"to finish",fill:"to finish",base:"finish",ing:"finishing",pp:"finished"},
+{en:"tend to V",ko:"~하는 경향이 있다",c:"infin",ex:"Prices tend to rise in winter.",exKo:"가격은 겨울에 오르는 경향이 있다.",pt:"tend to V. be inclined to V와 호환됩니다.",g:"inf",bex:"Prices tend ____ in winter.",opts:["to rise", "rising", "rise", "risen"],ans:"to rise",fill:"to rise",base:"rise",ing:"rising",pp:"risen"},
+{en:"strive to V",ko:"~하려고 애쓰다",c:"infin",ex:"The city strives to cut waste.",exKo:"시는 쓰레기를 줄이려고 애쓴다.",pt:"strive to V / strive for + 명사.",g:"inf",bex:"The city strives ____ waste.",opts:["to cut", "cutting", "cut", "being cut"],ans:"to cut",fill:"to cut",base:"cut",ing:"cutting",pp:"cut"},
+{en:"pretend to V",ko:"~하는 척하다",c:"infin",ex:"He pretended to listen.",exKo:"그는 듣는 척했다.",pt:"pretend to V. pretend ~ing는 오답입니다.",g:"inf",bex:"He pretended ____.",opts:["to listen", "listening", "listen", "listened"],ans:"to listen",fill:"to listen",base:"listen",ing:"listening",pp:"listened"},
+{en:"expect to V",ko:"~할 것으로 예상하다",c:"infin",ex:"Analysts expect to see a rebound.",exKo:"분석가들은 반등을 예상한다.",pt:"expect to V ↔ expect A to V. 목적어 유무로 갈립니다.",g:"inf",bex:"Analysts expect ____ a rebound.",opts:["to see", "seeing", "see", "seen"],ans:"to see",fill:"to see",base:"see",ing:"seeing",pp:"seen"},
+{en:"decide to V",ko:"~하기로 결정하다",c:"infin",ex:"They decided to wait.",exKo:"그들은 기다리기로 결정했다.",pt:"decide to V ↔ decide on + 명사.",g:"inf",bex:"They decided ____.",opts:["to wait", "waiting", "wait", "waited"],ans:"to wait",fill:"to wait",base:"wait",ing:"waiting",pp:"waited"},
+{en:"promise to V",ko:"~하기로 약속하다",c:"infin",ex:"She promised to return.",exKo:"그녀는 돌아오기로 약속했다.",pt:"promise to V. promise ~ing는 오답입니다.",g:"inf",bex:"She promised ____.",opts:["to return", "returning", "return", "returned"],ans:"to return",fill:"to return",base:"return",ing:"returning",pp:"returned"},
+{en:"agree to V",ko:"~하기로 동의하다",c:"infin",ex:"Both sides agreed to share costs.",exKo:"양측은 비용을 나누기로 동의했다.",pt:"agree to V ↔ agree to + 명사(제안).",g:"inf",bex:"Both sides agreed ____ costs.",opts:["to share", "sharing", "share", "shared"],ans:"to share",fill:"to share",base:"share",ing:"sharing",pp:"shared"},
+{en:"hope to V",ko:"~하기를 바라다",c:"infin",ex:"We hope to hear soon.",exKo:"우리는 곧 소식을 듣기를 바란다.",pt:"hope to V. hope ~ing는 오답입니다.",g:"inf",bex:"We hope ____ soon.",opts:["to hear", "hearing", "hear", "heard"],ans:"to hear",fill:"to hear",base:"hear",ing:"hearing",pp:"heard"},
+{en:"plan to V",ko:"~할 계획이다",c:"infin",ex:"The city plans to widen the road.",exKo:"시는 도로를 넓힐 계획이다.",pt:"plan to V ↔ plan on ~ing. 둘 다 가능하나 형태가 다릅니다.",g:"inf",bex:"The city plans ____ the road.",opts:["to widen", "widening", "widen", "widened"],ans:"to widen",fill:"to widen",base:"widen",ing:"widening",pp:"widened"},
+{en:"offer to V",ko:"~하겠다고 제안하다",c:"infin",ex:"He offered to help.",exKo:"그는 돕겠다고 제안했다.",pt:"offer to V. offer ~ing는 오답입니다.",g:"inf",bex:"He offered ____.",opts:["to help", "helping", "help", "helped"],ans:"to help",fill:"to help",base:"help",ing:"helping",pp:"helped"},
+{en:"deserve to V",ko:"~할 자격이 있다",c:"infin",ex:"The team deserves to win.",exKo:"그 팀은 이길 자격이 있다.",pt:"deserve to V. deserve ~ing는 수동 의미가 됩니다.",g:"inf",bex:"The team deserves ____.",opts:["to win", "winning", "win", "won"],ans:"to win",fill:"to win",base:"win",ing:"winning",pp:"won"},
+{en:"arrange to V",ko:"~할 것을 준비하다",c:"infin",ex:"They arranged to meet at noon.",exKo:"그들은 정오에 만나기로 준비했다.",pt:"arrange to V ↔ arrange for A to V.",g:"inf",bex:"They arranged ____ at noon.",opts:["to meet", "meeting", "meet", "met"],ans:"to meet",fill:"to meet",base:"meet",ing:"meeting",pp:"met"},
+{en:"choose to V",ko:"~하기로 택하다",c:"infin",ex:"She chose to stay.",exKo:"그녀는 남기로 택했다.",pt:"choose to V. choose ~ing는 오답입니다.",g:"inf",bex:"She chose ____.",opts:["to stay", "staying", "stay", "stayed"],ans:"to stay",fill:"to stay",base:"stay",ing:"staying",pp:"stayed"},
+{en:"remember to V",ko:"~할 것을 기억하다(앞으로)",c:"infin",ex:"Remember to lock the door.",exKo:"문 잠그는 것을 잊지 마라.",pt:"remember to V(앞으로 할 일) ↔ remember ~ing(과거에 한 일).",g:"diff",bex:"Remember ____ the door.",opts:["to lock", "locking", "lock", "locked"],ans:"to lock",fill:"to lock",base:"lock",ing:"locking",pp:"locked"},
+{en:"remember ~ing",ko:"~한 것을 기억하다(과거)",c:"infin",ex:"I remember locking the door.",exKo:"나는 문을 잠갔던 것이 기억난다.",pt:"remember ~ing는 이미 한 일의 기억입니다.",g:"diff",bex:"I remember ____ the door.",opts:["locking", "to lock", "lock", "locked"],ans:"locking",fill:"locking",base:"lock",ing:"locking",pp:"locked"},
+{en:"forget to V",ko:"~할 것을 잊다",c:"infin",ex:"Don't forget to call the clinic.",exKo:"병원에 전화하는 것을 잊지 마라.",pt:"forget to V(할 일을 잊음) ↔ forget ~ing(한 일을 잊음).",g:"diff",bex:"Don't forget ____ the clinic.",opts:["to call", "calling", "call", "called"],ans:"to call",fill:"to call",base:"call",ing:"calling",pp:"called"},
+{en:"forget ~ing",ko:"~했던 것을 잊다",c:"infin",ex:"I'll never forget seeing that play.",exKo:"그 연극을 봤던 것을 잊지 못할 것이다.",pt:"forget ~ing는 과거 경험을 잊는 것입니다.",g:"diff",bex:"I'll never forget ____ that play.",opts:["seeing", "to see", "see", "seen"],ans:"seeing",fill:"seeing",base:"see",ing:"seeing",pp:"seen"},
+{en:"regret to V",ko:"~하게 되어 유감이다",c:"infin",ex:"I regret to inform you of the delay.",exKo:"지연을 알리게 되어 유감입니다.",pt:"regret to V는 \"유감스럽게도 ~한다\"는 통지 표현입니다.",g:"diff",bex:"I regret ____ you of the delay.",opts:["to inform", "informing", "inform", "informed"],ans:"to inform",fill:"to inform",base:"inform",ing:"informing",pp:"informed"},
+{en:"regret ~ing",ko:"~한 것을 후회하다",c:"infin",ex:"He regrets quitting the team.",exKo:"그는 팀을 그만둔 것을 후회한다.",pt:"regret ~ing는 이미 한 일에 대한 후회입니다.",g:"diff",bex:"He regrets ____ the team.",opts:["quitting", "to quit", "quit", "being quit"],ans:"quitting",fill:"quitting",base:"quit",ing:"quitting",pp:"quit"},
+{en:"try to V",ko:"~하려고 노력하다",c:"infin",ex:"She tried to lift the box.",exKo:"그녀는 상자를 들려고 애썼다.",pt:"try to V(노력) ↔ try ~ing(시험 삼아 해 봄).",g:"diff",bex:"She tried ____ the box.",opts:["to lift", "lifting", "lift", "lifted"],ans:"to lift",fill:"to lift",base:"lift",ing:"lifting",pp:"lifted"},
+{en:"try ~ing",ko:"시험 삼아 ~해 보다",c:"infin",ex:"Try restarting the router.",exKo:"공유기를 다시 시작해 보세요.",pt:"try ~ing는 해결책을 시험해 보는 것입니다.",g:"diff",bex:"Try ____ the router.",opts:["restarting", "to restart", "restart", "restarted"],ans:"restarting",fill:"restarting",base:"restart",ing:"restarting",pp:"restarted"},
+{en:"stop to V",ko:"~하기 위해 멈추다",c:"infin",ex:"He stopped to check the map.",exKo:"그는 지도를 확인하려고 멈췄다.",pt:"stop to V(목적) ↔ stop ~ing(하던 일을 멈춤).",g:"diff",bex:"He stopped ____ the map.",opts:["to check", "checking", "check", "checked"],ans:"to check",fill:"to check",base:"check",ing:"checking",pp:"checked"},
+{en:"stop ~ing",ko:"~하던 것을 멈추다",c:"infin",ex:"He stopped smoking two years ago.",exKo:"그는 2년 전에 담배를 끊었다.",pt:"stop ~ing는 하던 행위를 그만두는 것입니다.",g:"diff",bex:"He stopped ____ two years ago.",opts:["smoking", "to smoke", "smoke", "smoked"],ans:"smoking",fill:"smoking",base:"smoke",ing:"smoking",pp:"smoked"},
+{en:"mean to V",ko:"~할 작정이다",c:"infin",ex:"I meant to call you.",exKo:"너에게 전화할 작정이었다.",pt:"mean to V(의도) ↔ mean ~ing(결과적으로 ~을 뜻하다).",g:"diff",bex:"I meant ____ you.",opts:["to call", "calling", "call", "called"],ans:"to call",fill:"to call",base:"call",ing:"calling",pp:"called"},
+{en:"mean ~ing",ko:"결과적으로 ~을 뜻하다",c:"infin",ex:"The cuts will mean losing ten jobs.",exKo:"그 삭감은 일자리 열 개를 잃는 것을 뜻한다.",pt:"mean ~ing는 결과·의미를 말합니다.",g:"diff",bex:"The cuts will mean ____ ten jobs.",opts:["losing", "to lose", "lose", "lost"],ans:"losing",fill:"losing",base:"lose",ing:"losing",pp:"lost"},
+{en:"used to V",ko:"예전에 ~하곤 했다",c:"infin",ex:"He used to live in Busan.",exKo:"그는 예전에 부산에 살았다.",pt:"used to V(과거 습관) ↔ be used to ~ing(익숙). 둘을 한 세트로 외웁니다.",g:"diff",bex:"He used to ____ in Busan.",opts:["live", "to live", "living", "lived"],ans:"live",fill:"live",base:"live",ing:"living",pp:"lived"},
+{en:"need ~ing",ko:"~될 필요가 있다",c:"infin",ex:"The roof needs repairing.",exKo:"지붕은 수리될 필요가 있다.",pt:"need ~ing = need to be p.p. 주어가 수리받는 대상입니다.",g:"need",bex:"The roof needs ____.",opts:["repairing", "to repair", "repair", "repaired"],ans:"repairing",fill:"repairing",base:"repair",ing:"repairing",pp:"repaired"},
+{en:"want ~ing",ko:"~될 필요가 있다",c:"infin",ex:"The fence wants painting.",exKo:"울타리는 칠할 필요가 있다.",pt:"want ~ing도 need ~ing와 같은 수동 의미입니다.",g:"need",bex:"The fence wants ____.",opts:["painting", "to paint", "paint", "painted"],ans:"painting",fill:"painting",base:"paint",ing:"painting",pp:"painted"},
+{en:"require ~ing",ko:"~될 필요가 있다",c:"infin",ex:"The form requires signing.",exKo:"그 서식은 서명이 필요하다.",pt:"require ~ing = require to be p.p.",g:"need",bex:"The form requires ____.",opts:["signing", "to sign", "sign", "signed"],ans:"signing",fill:"signing",base:"sign",ing:"signing",pp:"signed"},
+{en:"be worth ~ing",ko:"~할 가치가 있다",c:"infin",ex:"The film is worth watching.",exKo:"그 영화는 볼 가치가 있다.",pt:"be worth ~ing. worth to V는 오답입니다.",g:"need",bex:"The film is worth ____.",opts:["watching", "to watch", "watch", "watched"],ans:"watching",fill:"watching",base:"watch",ing:"watching",pp:"watched"}
 ];
+
 
 (function () {
   var PH = window.PHRASES;
-  var CATS = { all: '전체', logic: '논리 전환', prep: '전치사', verb: '구동사', flow: '흐름 신호' };
+  var CATS = { all: '전체', logic: '논리 전환', prep: '전치사', verb: '구동사', flow: '흐름 신호',
+               colloc: '🔗 짝짓기', infin: '부정사·동명사' };
+  var SUBS = { v: '동사+전치사', a: '형용사+전치사', t: '전치사 X 함정',
+               to: '전치사 to+~ing', ger: '동명사만', inf: 'to부정사만', diff: 'to V vs ~ing', need: '~ing = 수동' };
   var KEY = 'phrases_v2';
   var $ = function (s) { return document.querySelector(s); };
-  var Q = { c: 'all', q: '', hide: false };
+  var Q = { c: 'all', q: '', hide: false, hideP: false };
   var P = { seen: {}, ok: {}, wrong: {}, best: 0 };
   try {
     var raw = JSON.parse(localStorage.getItem(KEY) || 'null');
@@ -440,7 +710,7 @@ window.PHRASES = [
   }
   var lastSpoken = '';
   function speak(text, force) {
-    var w = String(text || '').replace(/[{}]/g, '').trim();
+    var w = String(text || '').replace(/[{}]/g, '').replace(/_{2,}/g, '').trim();
     if (!w) return;
     if (!force && w === lastSpoken) return;
     lastSpoken = w;
@@ -470,6 +740,10 @@ window.PHRASES = [
   });
   applyTheme(document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light');
 
+  function isColl(p) { return p.c === 'colloc'; }
+  function isInf(p) { return p.c === 'infin'; }
+  function chipOf(p) { return SUBS[p.g] || CATS[p.c] || ''; }
+
   function filtered() {
     var q = Q.q.trim().toLowerCase();
     return PH.filter(function (p) {
@@ -479,6 +753,15 @@ window.PHRASES = [
         p.ex.toLowerCase().indexOf(q) >= 0 || p.pt.indexOf(Q.q.trim()) >= 0;
     });
   }
+  function enHTML(p, hideOne) {
+    if (isColl(p) && typeof p.enA === 'string' && p.prep !== '(없음)') {
+      var mid = (Q.hideP && !hideOne)
+        ? '<span class="pph" data-pp="' + esc(p.prep) + '">___</span>'
+        : '<b class="pp">' + esc(p.prep) + '</b>';
+      return esc(p.enA) + mid + esc(p.enB);
+    }
+    return esc(p.en);
+  }
   function listHTML() {
     var arr = filtered();
     if (!arr.length) return '<div class="empty">조건에 맞는 표현이 없습니다.<br>검색어나 분류를 바꿔 보세요.</div>';
@@ -486,11 +769,12 @@ window.PHRASES = [
       var known = P.ok[p.en];
       var hideOne = Q.hide && !known;
       return '<article class="card" data-en="' + esc(p.en) + '">' +
-        '<div class="chd"><button class="en" data-say="' + esc(p.en) + '" aria-label="발음 듣기">' + esc(p.en) +
-        '<span class="spk">🔊</span></button><span class="cat">' + CATS[p.c] + '</span></div>' +
+        '<div class="chd"><button class="en" data-say="' + esc(p.ex) + '" aria-label="예문 듣기"><span class="pat">' + enHTML(p, hideOne) +
+        '</span><span class="spk">🔊</span></button><span class="cat">' + esc(chipOf(p)) + '</span></div>' +
         '<div class="ko' + (hideOne ? ' hidden' : '') + '" data-ko="1">' + (hideOne ? '▨ 눌러서 뜻 보기' : esc(p.ko)) + '</div>' +
         '<div class="ex">' + esc(p.ex) + '<span class="ko2">' + esc(p.exKo) + '</span></div>' +
-        '<div class="pt"><b>독해 포인트</b> · ' + (hideOne ? '▨ 뜻을 보면 함께 열립니다' : esc(p.pt)) + '</div>' +
+        '<div class="pt"><b>' + (isColl(p) || isInf(p) ? '함정 포인트' : '독해 포인트') + '</b> · ' +
+        (hideOne ? '▨ 뜻을 보면 함께 열립니다' : esc(p.pt)) + '</div>' +
         '</article>';
     }).join('') + '</div>';
   }
@@ -504,10 +788,14 @@ window.PHRASES = [
       var on = b.dataset.c === Q.c;
       b.classList.toggle('on', on);
       b.setAttribute('aria-selected', on ? 'true' : 'false');
+      if (on && b.scrollIntoView) { try { b.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) { } }
     });
     $('#hideBtn').classList.toggle('on', Q.hide);
     $('#hideBtn').setAttribute('aria-pressed', Q.hide ? 'true' : 'false');
     $('#hideBtn').textContent = Q.hide ? '뜻 가림 ON' : '뜻 가리기';
+    $('#ppBtn').classList.toggle('on', Q.hideP);
+    $('#ppBtn').setAttribute('aria-pressed', Q.hideP ? 'true' : 'false');
+    $('#ppBtn').textContent = Q.hideP ? '전치사 가림 ON' : '전치사 가리기';
     if (MODE.view === 'quiz') { renderQuiz(); return; }
     if (MODE.view === 'setup') { $('#main').innerHTML = setupHTML(); bindSetup(); return; }
     $('#main').innerHTML = listHTML();
@@ -517,18 +805,33 @@ window.PHRASES = [
   function wrongList() {
     return PH.filter(function (p) { return P.wrong[p.en]; });
   }
+  function ranges() {
+    return [['all', '전체'], ['colloc', '🔗 전치사 짝짓기'], ['infin', '부정사·동명사'],
+            ['logic', '논리 전환'], ['prep', '전치사'], ['verb', '구동사'], ['flow', '흐름 신호'],
+            ['wrong', '틀린 것만 (' + wrongList().length + ')']];
+  }
+  function typeOpts() {
+    if (SET.c === 'colloc') return [['mix', '뜻+전치사 섞기'], ['prep', '전치사 빈칸'], ['meaning', '뜻 고르기']];
+    if (SET.c === 'infin') return [['mix', '뜻+형태 섞기'], ['form', 'to V / ~ing 고르기'], ['meaning', '뜻 고르기']];
+    return [['mix', '뜻+빈칸 섞기'], ['meaning', '뜻 고르기'], ['blank', '빈칸 채우기']];
+  }
+  function curType() {
+    var opts = typeOpts(), ok = false;
+    for (var i = 0; i < opts.length; i++) { if (opts[i][0] === SET.type) ok = true; }
+    return ok ? SET.type : 'mix';
+  }
   function setupHTML() {
     var counts = {};
     PH.forEach(function (p) { (counts[p.c] = counts[p.c] || []).push(p); });
     var src = SET.c === 'wrong' ? wrongList() : (SET.c === 'all' ? PH : (counts[SET.c] || []));
+    var t = curType();
     return '<div class="qz"><div class="qhd"><span>퀴즈 설정</span><span class="sp"></span><span>' + src.length + '개 중 출제</span></div>' +
       '<div class="qbar"><i style="width:100%"></i></div>' +
       '<div class="qhint" style="margin-top:14px">범위</div>' +
       '<div class="opts" style="grid-template-columns:1fr 1fr">' +
-      [['all', '전체'], ['logic', '논리 전환'], ['prep', '전치사'], ['verb', '구동사'], ['flow', '흐름 신호'], ['wrong', '틀린 것만 (' + wrongList().length + ')']]
-        .map(function (o) {
-          return '<button class="opt' + (SET.c === o[0] ? ' ok' : '') + '" data-set="' + o[0] + '">' + o[1] + '</button>';
-        }).join('') + '</div>' +
+      ranges().map(function (o) {
+        return '<button class="opt' + (SET.c === o[0] ? ' ok' : '') + '" data-set="' + o[0] + '">' + o[1] + '</button>';
+      }).join('') + '</div>' +
       '<div class="qhint" style="margin-top:12px">문항 수</div>' +
       '<div class="opts" style="grid-template-columns:repeat(3,1fr)">' +
       [10, 15, 20].map(function (n) {
@@ -536,8 +839,8 @@ window.PHRASES = [
       }).join('') + '</div>' +
       '<div class="qhint" style="margin-top:12px">유형</div>' +
       '<div class="opts" style="grid-template-columns:1fr 1fr">' +
-      [['mix', '뜻+빈칸 섞기'], ['meaning', '뜻 고르기'], ['blank', '빈칸 채우기']].map(function (o) {
-        return '<button class="opt' + (SET.type === o[0] ? ' ok' : '') + '" data-type="' + o[0] + '">' + o[1] + '</button>';
+      typeOpts().map(function (o) {
+        return '<button class="opt' + (t === o[0] ? ' ok' : '') + '" data-type="' + o[0] + '">' + o[1] + '</button>';
       }).join('') + '</div>' +
       '<div class="qact" style="margin-top:16px"><button class="btn" id="qStart">퀴즈 시작</button>' +
       '<button class="btn ghost" id="qCancel">목록으로</button></div></div>';
@@ -568,27 +871,42 @@ window.PHRASES = [
     if (!m) return p.ex;
     return p.ex.slice(0, m.index) + '____' + p.ex.slice(m.index + m[0].length);
   }
+  function qType(p, t) {
+    if (t === 'meaning') return 'meaning';
+    if (isColl(p)) return 'prep';
+    if (isInf(p)) return 'form';
+    return 'blank';
+  }
   function makeQ(p, type) {
     if (type === 'meaning') {
       var others = shuffled(PH.filter(function (x) { return x.en !== p.en && x.ko !== p.ko; })).slice(0, 3);
       var opts = shuffled(others.map(function (o) { return o.ko; }).concat([p.ko]));
-      return { p: p, type: type, prompt: p.en, sub: CATS[p.c] + ' · 뜻을 고르세요', opts: opts, ans: opts.indexOf(p.ko), pick: null };
+      return { p: p, type: type, prompt: p.en, sub: chipOf(p) + ' · 뜻을 고르세요', opts: opts, ans: opts.indexOf(p.ko), pick: null };
+    }
+    if (type === 'prep') {
+      var o1 = shuffled(p.opts);
+      return { p: p, type: 'prep', prompt: p.bex, sub: chipOf(p) + ' · 전치사 빈칸', opts: o1, ans: o1.indexOf(p.ans), pick: null };
+    }
+    if (type === 'form') {
+      var o2 = shuffled(p.opts);
+      return { p: p, type: 'form', prompt: p.bex, sub: chipOf(p) + ' · to V / ~ing 고르기', opts: o2, ans: o2.indexOf(p.ans), pick: null };
     }
     var pool = PH.filter(function (x) { return x.en !== p.en && x.c === p.c; });
     if (pool.length < 3) pool = PH.filter(function (x) { return x.en !== p.en; });
     var ds = shuffled(pool).slice(0, 3).map(function (o) { return o.en; });
-    var o2 = shuffled(ds.concat([p.en]));
-    return { p: p, type: 'blank', prompt: blankOf(p), sub: CATS[p.c] + ' · 빈칸에 들어갈 표현을 고르세요', opts: o2, ans: o2.indexOf(p.en), pick: null };
+    var o3 = shuffled(ds.concat([p.en]));
+    return { p: p, type: 'blank', prompt: blankOf(p), sub: chipOf(p) + ' · 빈칸에 들어갈 표현을 고르세요', opts: o3, ans: o3.indexOf(p.en), pick: null };
   }
   function startQuiz() {
     var counts = {};
     PH.forEach(function (p) { (counts[p.c] = counts[p.c] || []).push(p); });
     var src = SET.c === 'wrong' ? wrongList() : (SET.c === 'all' ? PH : (counts[SET.c] || []));
-    if (src.length < 4) { toast('4개 이상 필요합니다'); return; }
+    if (!src.length) { toast('출제할 표현이 없습니다'); return; }
     var n = Math.min(SET.n, src.length);
     var picked = shuffled(src).slice(0, n);
+    SET.type = curType();
     var qs = picked.map(function (p) {
-      var t = SET.type === 'mix' ? (Math.random() < 0.5 ? 'meaning' : 'blank') : SET.type;
+      var t = SET.type === 'mix' ? (Math.random() < 0.5 ? 'meaning' : qType(p, '')) : qType(p, SET.type);
       return makeQ(p, t);
     });
     P.wrong = {};
@@ -611,7 +929,7 @@ window.PHRASES = [
         '<button class="btn ghost" id="qBack">목록으로</button></div></div>';
       $('#qAgain').onclick = startQuiz;
       if (wrongN) $('#qWrong').onclick = function () {
-        SET.c = 'wrong'; render();
+        SET.c = 'wrong'; SET.type = 'mix'; MODE = { view: 'setup', quiz: null }; render();
       };
       $('#qSetup').onclick = function () { MODE = { view: 'setup', quiz: null }; render(); };
       $('#qBack').onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
@@ -619,14 +937,15 @@ window.PHRASES = [
     }
     var cur = z.qs[z.i];
     var done = cur.pick !== null;
+    var wide = (cur.type === 'blank' || cur.type === 'prep' || cur.type === 'form');
     $('#main').innerHTML = '<div class="qz">' +
       '<div class="qhd"><span>퀴즈 ' + (z.i + 1) + ' / ' + z.qs.length + '</span><span class="sp"></span>' +
       '<span>정답 ' + z.ok + '</span></div>' +
       '<div class="qbar"><i style="width:' + Math.round(z.i / z.qs.length * 100) + '%"></i></div>' +
-      (cur.type === 'blank'
+      (wide
         ? '<div class="qen" style="font-size:17px;line-height:1.8">' + esc(cur.prompt) + '</div>'
         : '<div class="qen" id="qen">' + esc(cur.prompt) + '</div>') +
-      '<div class="qhint">' + cur.sub + (cur.type === 'meaning' ? ' <button class="en" data-say="' + esc(cur.p.en) + '" style="font-size:12px;color:var(--muted)">🔊</button>' : '') + '</div>' +
+      '<div class="qhint">' + cur.sub + (cur.type === 'meaning' ? ' <button class="en" data-say="' + esc(cur.p.ex) + '" style="font-size:12px;color:var(--muted)">🔊</button>' : '') + '</div>' +
       '<div class="opts">' + cur.opts.map(function (o, k) {
         var cls = 'opt';
         if (done) { if (k === cur.ans) cls += ' ok'; else if (k === cur.pick) cls += ' bad'; }
@@ -655,6 +974,13 @@ window.PHRASES = [
 
   /* ---------------- 이벤트 ---------------- */
   document.addEventListener('click', function (e) {
+    var pph = e.target.closest('[data-pp]');
+    if (pph) {
+      var b = document.createElement('b');
+      b.className = 'pp'; b.textContent = pph.dataset.pp;
+      pph.parentNode.replaceChild(b, pph);
+      return;
+    }
     var say = e.target.closest('[data-say]');
     if (say) { e.preventDefault(); speak(say.dataset.say, true); return; }
     var ko = e.target.closest('[data-ko]');
@@ -666,7 +992,7 @@ window.PHRASES = [
         ko.textContent = rec.ko;
         ko.classList.remove('hidden');
         var pt = art ? art.querySelector('.pt') : null;
-        if (pt) pt.innerHTML = '<b>독해 포인트</b> · ' + esc(rec.pt);
+        if (pt) pt.innerHTML = '<b>' + (isColl(rec) || isInf(rec) ? '함정 포인트' : '독해 포인트') + '</b> · ' + esc(rec.pt);
       }
       return;
     }
@@ -676,10 +1002,14 @@ window.PHRASES = [
   });
   $('#q').addEventListener('input', function (e) { Q.q = e.target.value; render(); });
   $('#hideBtn').addEventListener('click', function () { Q.hide = !Q.hide; render(); });
+  $('#ppBtn').addEventListener('click', function () { Q.hideP = !Q.hideP; render(); });
   $('#quizBtn').addEventListener('click', function () { Q.q = $('#q').value; MODE = { view: 'setup', quiz: null }; render(); });
 
   render();
-  window.__phrases = { count: PH.length, speak: speak, state: Q, mode: function () { return MODE; }, set: SET };
+  var counts = {};
+  PH.forEach(function (p) { counts[p.c] = (counts[p.c] || 0) + 1; });
+  window.__phrases = { count: PH.length, counts: counts, speak: speak, state: Q,
+    mode: function () { return MODE; }, set: SET };
 })();
 </script>
 </body>

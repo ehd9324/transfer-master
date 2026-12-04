@@ -1,5 +1,5 @@
 /* 편입 집중어휘 5종 — 오프라인 캐시 */
-const CACHE = 'vocab5-v1';
+const CACHE = 'vocab5-v2';
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./','./index.html','./konkuk.html','./cau.html','./khu.html','./sejong.html','./dongguk.html','./phrases.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-180.png'];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).catch(() => {})); });
