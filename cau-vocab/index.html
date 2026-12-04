@@ -866,14 +866,13 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
       var due = dueWords();
       if (!due.length) { toast('지금 복습할 단어가 없습니다'); return; }
       words = due.slice(0, b.n);
-      b.queue = shuffle(words.map(function (x) { return { i: x.i, k: 0, tries: 0 }; }));
     } else {
       words = brPickNew(b.n);
       if (!words.length) { toast('단어를 찾지 못했습니다'); return; }
-      b.words = words.map(function (x) { return x.i; });
-      b.idx = 0;
-      b.queue = shuffle(words.map(function (x) { return { i: x.i, k: 0, tries: 0 }; }));
     }
+    b.words = words.map(function (x) { return x.i; });
+    b.queue = shuffle(words.map(function (x) { return { i: x.i, k: 0, tries: 0 }; }));
+    b.idx = 0;
     b.mode = mode;
     b.stage = mode === 'review' ? 'quiz' : 'imprint';
     b.ok = 0; b.qn = 0; b.graduated = {}; b.cur = null; b.pick = null; b.answered = false; b.right = false;
@@ -991,10 +990,10 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
     var q = b.cur;
     if (!q) { b.queue.shift(); b.cur = null; save(); return viewBrQuiz(); }
     var answered = b.answered;
-    var doneN = b.words.length - b.queue.length;
+    var gN = Object.keys(b.graduated).length, tot = b.words.length || b.queue.length;
     var h = '<div class="card pad">';
-    h += '<div class="dbar"><span class="cnt">' + Math.max(1, doneN) + ' / ' + b.words.length + '</span>' +
-      '<div class="bar" style="flex:1"><i style="width:' + pct(doneN, b.words.length) + '%"></i></div>' +
+    h += '<div class="dbar"><span class="cnt">' + (b.mode === 'review' ? '복습 ' : '각인 ') + gN + ' / ' + tot + '</span>' +
+      '<div class="bar" style="flex:1"><i style="width:' + pct(gN, tot) + '%"></i></div>' +
       '<button class="btn sm ghost" data-brquit="1">그만</button></div>';
     h += '<div class="qmeta"><span class="tag' + (q.t === 'ant' ? ' ant' : q.t === 'mean' ? ' gold' : q.t === 'syn' ? '' : ' blank') + '">' + brTag(q) + '</span>' +
       '<span class="tiny muted">' + brInstr(q) + '</span></div>';
