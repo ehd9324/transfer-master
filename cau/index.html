@@ -1146,14 +1146,13 @@ window.__DATA__ = {"exams": [{"no": 3, "name": "2024학년도 기출", "kind": "
       '<div class="sub">' + CFG.subtitle + '</div>' +
       '<div class="facts">' + CFG.facts.map(function (f) { return '<span class="f">' + f + '</span>'; }).join('') + '</div></div>' +
       '<div class="grid2" style="margin-top:12px">' +
-      tile('📝', '실전 모의고사 · 기출 ' + EXAM_N + '회', examLine,
-        EXAM_N > 1 ? (doneN / EXAM_N) * 100 : (ex.status === 'idle' ? 0 : (Object.keys(ex.answers).length / TOTAL) * 100),
+      tile('📝', '실전 모의고사 · 기출 ' + shownExams().length + '회', examLine,
+        shownExams().length > 1 ? (doneN / shownExams().length) * 100 : (ex.status === 'idle' ? 0 : (Object.keys(ex.answers).length / TOTAL) * 100),
         ex.status === 'running' || ex.status === 'paused' ? '이어서 풀기' : (res ? '결과 보기' : '회차 고르기'), 'exam') +
       tile('🗂', '어휘 ' + DATA.vocab.length + ' 플래시카드', known + '개 앎 · ' + unsure + '개 헷갈림 · ' + (DATA.vocab.length - seen) + '개 안 봄',
         (seen / DATA.vocab.length) * 100, '카드 열기', 'vocab') +
       tile('🧠', '문법 ' + DATA.grammar.length + '포인트', gtotal ? ('O/X ' + gtotal + '문항 풀이 · 정답률 ' + Math.round(gok / gtotal * 100) + '%') : ('규칙 카드 + O/X ' + gCountSent() + '문장'),
         gtotal ? (gok / gtotal) * 100 : 0, gtotal ? '이어 풀기' : '문법 열기', 'grammar') +
-      tile('🧩', '논리완성 드릴', '단일 빈칸 · 장문 논리 · 5문항 컷', drillPct(), '드릴 열기', 'drill') +
       tile('🧭', '2027 요강 · 배점 · 예상컷', '40문항 60분 5지선다 · 유형 배분 · 시간 배분', 100, '전략 보기', 'strategy') +
       tile('🔥', '통합 오답 복습장', nbSummary(), nbPct(), '복습장 열기', 'nb') +
       tile('⚡', '5문제 미니 드릴', drillSummary(), drillPct(), '드릴 시작', 'drill') +
@@ -1194,7 +1193,7 @@ window.__DATA__ = {"exams": [{"no": 3, "name": "2024학년도 기출", "kind": "
     ];
     var out = '<div class="card pad" style="margin-top:12px">' +
       '<div class="row wrapf"><h3 style="font-size:15px">모의고사 · 기출 선택</h3><span class="spacer"></span>' +
-      '<span class="tiny muted">동형 1회 + 기출 2개년 · 회차마다 따로 저장</span></div>';
+      '<span class="tiny muted">동형 1회 + 기출 3개년 · 회차마다 따로 저장</span></div>';
     groups.forEach(function (g) {
       var list = EXAMS.filter(function (e) { return !e.hide && examKind(e) === g.k; });
       if (!list.length) return;
@@ -1221,7 +1220,7 @@ window.__DATA__ = {"exams": [{"no": 3, "name": "2024학년도 기출", "kind": "
   function scoreCompareHTML() {
     if (EXAM_N < 2) return '';
     var rows = '', prevRes = null, doneN = 0, sum = 0;
-    EXAMS.forEach(function (e) {
+    EXAMS.filter(function (e) { return !e.hide; }).forEach(function (e) {
       var s = S.exams[String(e.no)] || examDefault(), r = s.result;
       var state = s.status === 'running' ? '진행 중' : s.status === 'paused' ? '일시정지' : '미응시';
       var scoreTxt = r ? '<b>' + (Math.round(r.score * 10) / 10) + '</b><span>점</span>' : '<b class="nod">' + state + '</b>';
@@ -2106,7 +2105,7 @@ window.__DATA__ = {"exams": [{"no": 3, "name": "2024학년도 기출", "kind": "
   }
   function drillSummary() {
     var s = drillStat();
-    if (!s.n) return '삽입·부적절·빈칸·독해 중 골라 5문항만 빠르게';
+    if (!s.n) return '장문 논리·단일 빈칸·동의어·문법·독해 중 골라 5문항만 빠르게';
     return '누적 ' + s.n + '문항 · 정답률 ' + Math.round(s.ok / s.n * 100) + '%';
   }
   function drillPct() { var s = drillStat(); return s.n ? (s.ok / s.n) * 100 : 0; }
