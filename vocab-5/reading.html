@@ -468,8 +468,8 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
     var m = $('#main');
     if (VIEW.mode === 'set') {
       var p = byId[VIEW.id] || D[0];
-      $('#htitle').textContent = p ? '지문 ' + p.no : '독해 지문 해부';
-      $('#hcount').textContent = p ? p.sentences.length + '문장 · 3단계' : '';
+      $('#htitle').textContent = '독해 지문 해부';
+      $('#hcount').textContent = p ? '지문 ' + p.no + ' / ' + D.length : '';
       m.innerHTML = setHTML();
     } else {
       $('#htitle').textContent = '독해 지문 해부';
