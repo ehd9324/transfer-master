@@ -513,7 +513,11 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     Web.timer = setInterval(function () {
       if (!B.playing || B.paused) return;
       B.remaining = B.minutes === 0 ? 0 : Math.max(0, (Web.endAt - Date.now()) / 1000);
-      if (B.minutes > 0 && B.remaining <= 0) { webStop(3); B.playing = false; B.paused = false; toast('타이머가 끝나 사운드를 멈췄습니다'); }
+      if (B.minutes > 0 && B.remaining <= 0) {
+        webStop(3); B.playing = false; B.paused = false;
+        clearInterval(Web.timer); Web.timer = null;
+        toast('타이머가 끝나 사운드를 멈췄습니다');
+      }
       paint();
     }, 500);
   }
