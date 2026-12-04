@@ -485,7 +485,7 @@ function screenHome(){
   const rounds=[1,2,3].map(i=>{
     const a=S.attempts[i-1];
     if(a){ const st=attemptPartStats(a); const tot=a.qids.filter(q=>a.answers[q]!=null).length; const c=a.qids.filter(q=>a.answers[q]===QMAP[q].ans).length;
-      return `<div class="rnd done"><b>${i}차</b><span>${Math.round(c/Math.max(1,tot)*100)}점 · ${tot}문항</span></div>`;
+      return `<div class="rnd done" data-id="${a.id}" style="cursor:pointer"><b>${i}차 결과 →</b><span>${Math.round(c/Math.max(1,tot)*100)}점 · ${tot}문항</span></div>`;
     }
     if(i===nextN) return `<div class="rnd now"><b>${i}차</b><span>응시 전</span></div>`;
     return `<div class="rnd"><b>${i}차</b><span>예정</span></div>`;
@@ -544,6 +544,9 @@ function screenHome(){
   ${tabbar('home')}`;
 }
 function bindHome(){
+  $$('.rnd.done[data-id]').forEach(el => {
+    el.onclick = () => go('result', { id: el.getAttribute('data-id'), scope:'cum' });
+  });
   const f=$('#startFull'), q=$('#startQuick');
   if(f) f.onclick=()=>confirmStart('full');
   if(q) q.onclick=()=>confirmStart('quick');
@@ -1029,11 +1032,11 @@ function screenHistory(){
     <div class="sec-h" style="margin-top:20px"><h2>응시 기록</h2><span>${S.attempts.length}회</span></div>
     <div class="card">
       ${rows.length?rows.map(a=>{ const st=attemptPartStats(a).part; const tot=a.qids.filter(q=>a.answers[q]!=null).length; const c=a.qids.filter(q=>a.answers[q]===QMAP[q].ans).length;
-        return `<div class="hrow"><div class="no">${a.qids.length>24?'48':'24'}</div><div class="grow"><b>${esc(a.label)}</b><p>${fmtDate(a.ts)} · ${tot}문항 응답 · 문항당 ${Math.round(a.elapsed/Math.max(1,tot))}초</p>
+        return `<div class="hrow" data-id="${a.id}" style="cursor:pointer"><div class="no">${a.qids.length>24?'48':'24'}</div><div class="grow"><b>${esc(a.label)} <small style="color:#1E3A63;font-weight:600">결과 보기 →</small></b><p>${fmtDate(a.ts)} · ${tot}문항 응답 · 문항당 ${Math.round(a.elapsed/Math.max(1,tot))}초</p>
           <div class="chips" style="margin-top:5px">${PARTS.map(([p,nm])=>`<span class="chip">${nm} ${Math.round(st[p].acc*100)}%</span>`).join('')}</div></div>
         <div class="sc">${tot?Math.round(c/tot*100):0}</div></div>`; }).join(''):'<div class="empty">기록이 없습니다.</div>'}
     </div>
-    <div class="btnrow" style="margin-top:16px"><button class="btn" id="exportBtn">기록 내보내기</button><button class="btn" id="resetBtn">기록 삭제</button></div>
+    <div class="btnrow" style="margin-top:16px"><button class="btn primary" id="importBtn">기록 불러오기</button><button class="btn" id="exportBtn">기록 내보내기</button><button class="btn" id="resetBtn">기록 삭제</button><input type="file" id="importFileInput" accept=".json" style="display:none"></div>
     <div class="note" style="padding-bottom:26px">기록은 이 기기 브라우저에만 저장됩니다. 서버로 전송되지 않습니다.</div>
   </div>
   ${tabbar('history')}`;
@@ -1068,6 +1071,43 @@ function chart(series){
   </svg></div>`;
 }
 function bindHistory(){
+  $$('.hrow[data-id]').forEach(el=>{
+    el.onclick=()=> go('result', { id: el.getAttribute('data-id'), scope:'cum' });
+  });
+  const fileInput = $('#importFileInput');
+  const imp = $('#importBtn');
+  if(imp && fileInput){
+    imp.onclick = () => fileInput.click();
+    fileInput.onchange = (e) => {
+      const file = e.target.files && e.target.files[0];
+      if(!file) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        try {
+          const raw = JSON.parse(evt.target.result);
+          if(!raw || (!Array.isArray(raw.attempts) && !raw.data)) throw new Error('올바른 기록 파일이 아닙니다.');
+          const incomingAttempts = Array.isArray(raw.attempts) ? raw.attempts : (raw.data && raw.data.attempts) || [];
+          if(!incomingAttempts.length) throw new Error('기록에 응시 내역이 없습니다.');
+          const existingIds = new Set(S.attempts.map(a => a.id));
+          let added = 0;
+          incomingAttempts.forEach(att => {
+            if(!existingIds.has(att.id)) {
+              S.attempts.push(att);
+              existingIds.add(att.id);
+              added++;
+            }
+          });
+          if(raw.profile) S.profile = Object.assign({}, S.profile, raw.profile);
+          save();
+          alert(`${added}개의 진단 기록을 불러왔습니다!`);
+          go('history');
+        } catch(err) {
+          alert('기록 불러오기 실패: ' + err.message);
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+    };
+  }
   const ex=$('#exportBtn'); if(ex) ex.onclick=()=>{
     const blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});
     const u=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=u; a.download='편입진단_기록.json'; a.click(); URL.revokeObjectURL(u);
