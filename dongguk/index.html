@@ -792,7 +792,7 @@ html[data-theme="dark"] .whylist li.isok .b{color:#0f1712}
     <button class="tab" data-tab="home" role="tab" aria-selected="true">홈</button>
     <button class="tab" data-tab="exam" role="tab" aria-selected="false">모의고사·기출</button>
     <button class="tab" data-tab="nb" role="tab" aria-selected="false">오답복습</button>
-    <button class="tab" data-tab="drill" role="tab" aria-selected="false">논리 드릴</button>
+    <button class="tab" data-tab="drill" role="tab" aria-selected="false">미니 드릴</button>
     <button class="tab" data-tab="vocab" role="tab" aria-selected="false">어휘장</button>
     <button class="tab" data-tab="grammar" role="tab" aria-selected="false">문법</button>
         <button class="tab" data-tab="strategy" role="tab" aria-selected="false">전략</button>
@@ -1197,7 +1197,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
         (seen / DATA.vocab.length) * 100, '카드 열기', 'vocab') +
       tile('🧠', '문법 ' + DATA.grammar.length + '포인트', gtotal ? ('O/X ' + gtotal + '문항 풀이 · 정답률 ' + Math.round(gok / gtotal * 100) + '%') : ('규칙 카드 + O/X ' + gCountSent() + '문장'),
         gtotal ? (gok / gtotal) * 100 : 0, gtotal ? '이어 풀기' : '문법 열기', 'grammar') +
-      tile('🧭', '2027 요강 · 배점 · 예상컷', '40문항 60분 5지선다 · 유형 배분 · 시간 배분', 100, '전략 보기', 'strategy') +
+      tile('🧭', '2027 요강 · 배점 · 예상컷', '40문항 70분 5지선다 · 유형 배분 · 시간 배분', 100, '전략 보기', 'strategy') +
       tile('🔥', '통합 오답 복습장', nbSummary(), nbPct(), '복습장 열기', 'nb') +
       tile('⚡', '5문제 미니 드릴', drillSummary(), drillPct(), '드릴 시작', 'drill') +
       '</div>' +
@@ -1232,12 +1232,12 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
   function examPickHTML() {
     if (EXAM_N < 2) return '';
     var groups = [
-      { k: 'mock', t: '동형 모의고사', d: '2027 개편 규격 40문항 · 60분 · 5지선다 · 1회' },
+      { k: 'mock', t: '동형 모의고사', d: '2027 동형 규격 40문항 · 70분 · 5지선다 · 1회' },
       { k: 'real', t: CFG.realLabel || '실제 기출', d: CFG.realSub || '공개 문제지 원문 · 공식 정답표 대조' }
     ];
     var out = '<div class="card pad" style="margin-top:12px">' +
       '<div class="row wrapf"><h3 style="font-size:15px">모의고사 · 기출 선택</h3><span class="spacer"></span>' +
-      '<span class="tiny muted">동형 1회 + 기출 3개년 · 회차마다 따로 저장</span></div>';
+      '<span class="tiny muted">동형 1회 + 기출 2개년 · 회차마다 따로 저장</span></div>';
     groups.forEach(function (g) {
       var list = EXAMS.filter(function (e) { return !e.hide && examKind(e) === g.k; });
       if (!list.length) return;
@@ -1296,7 +1296,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
     var head = '<div class="cmp"><div class="cmprow head"><span class="cn">회차</span><span class="cs">점수</span><span class="cb">등급</span><span class="cd">이전 대비</span></div>';
     var foot = doneN > 1 ? '<div class="tiny muted" style="margin-top:7px">' + doneN + '회 평균 ' + (Math.round(sum / doneN * 10) / 10) + '점 · 점수는 회차 난이도에 따라 몇 점 움직일 수 있습니다.</div>' : '';
     return '<div class="card pad" style="margin-top:12px">' +
-      '<div class="row wrapf"><h3 style="font-size:15px">회차별 점수 추이</h3><span class="spacer"></span><span class="chip">동형 1 + 기출 3</span></div>' +
+      '<div class="row wrapf"><h3 style="font-size:15px">회차별 점수 추이</h3><span class="spacer"></span><span class="chip">동형 1 + 기출 2</span></div>' +
       '<div class="tiny muted" style="margin:2px 0 9px">점수와 등급, 파트별 정답률 변화를 회차끼리 비교합니다. 회차를 누르면 그 회차로 이동합니다.</div>' +
       head + rows + '</div>' + foot + '</div>';
   }
@@ -1959,7 +1959,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
   }
 
   /* ---------------- 통합 오답 복습장 ---------------- */
-  var NB_LABEL = { syn: '동의어', blank: '단일 빈칸', logic: '장문 논리', gram: '문법', dialogue: '생활영어', read: '독해' };
+  var NB_LABEL = { syn: '동의어', blank: '빈칸', logic: '논리', gram: '어법', dialogue: '생활영어', read: '독해' };
   var NB_ORDER = ['syn', 'dialogue', 'gram', 'blank', 'logic', 'read'];
   var NBQ = null;
   function nbGroup(part) {
@@ -2051,7 +2051,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
       '<div class="card pad">' +
       '<div class="row wrapf"><h3 style="font-size:16px">🔥 통합 오답 복습장</h3><span class="spacer"></span>' +
       (list.length ? '<button class="btn sm ghost" data-act="nb-clear">복습 기록 지우기</button>' : '') + '</div>' +
-      '<div class="tiny muted" style="margin:4px 0 9px">동형 1회 + 실제 기출 3개년(120문항)에서 <b>틀리거나 비워 둔 문항</b>을 유형별로 모았습니다. 채점한 회차만 자동으로 들어옵니다.</div>' +
+      '<div class="tiny muted" style="margin:4px 0 9px">동형 1회 + 실제 기출 2개년(80문항)에서 <b>틀리거나 비워 둔 문항</b>을 유형별로 모았습니다. 채점한 회차만 자동으로 들어옵니다.</div>' +
       '<div class="stat3"><div><b>' + c.all + '</b><span>모은 오답</span></div>' +
       '<div><b>' + d.n + '</b><span>복습한 문항</span></div>' +
       '<div><b>' + (d.n ? Math.round(d.ok / d.n * 100) + '%' : '—') + '</b><span>복습 정답률</span></div></div>' +
@@ -2150,7 +2150,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
   }
   function drillSummary() {
     var s = drillStat();
-    if (!s.n) return '장문 논리·단일 빈칸·동의어·문법·독해 중 골라 5문항만 빠르게';
+    if (!s.n) return '빈칸·동의어·어법·독해 중 골라 5문항만 빠르게';
     return '누적 ' + s.n + '문항 · 정답률 ' + Math.round(s.ok / s.n * 100) + '%';
   }
   function drillPct() { var s = drillStat(); return s.n ? (s.ok / s.n) * 100 : 0; }
@@ -2658,7 +2658,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
         return '<button class="chip ' + (a.n === k ? 'on' : '') + '" data-act="ana-n" data-n="' + k + '">' + k + '문항</button>';
       }).join('') + '</div>' +
       '<button class="btn primary big" style="margin-top:16px" data-act="ana-start">' + n + '문항 시작</button>' +
-      '<div class="note small" style="margin-top:12px"><span class="t">관계 유형</span>유의어 · 반의어 · 원인-결과 · 수단-목적 · 도구-사용자 · 개별-범주 · 새끼-성체 · 학문-대상. 동국대는 유추(단어 관계) 문항을 내지 않으므로 이 탭은 참고용입니다.</div></div>';
+      '<div class="note small" style="margin-top:12px"><span class="t">관계 유형</span>유의어 · 반의어 · 원인-결과 · 수단-목적 · 도구-사용자 · 개별-범주 · 새끼-성체 · 학문-대상. 동국대는 유추 문항을 내지 않으므로 이 탭은 참고용입니다.</div></div>';
   }
   function anaRunHTML(it, a) {
     var revealed = a.picked != null, right = a.picked === it[2];
