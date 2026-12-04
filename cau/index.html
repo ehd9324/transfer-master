@@ -755,6 +755,18 @@ html[data-theme="dark"] .whylist li.isok .b{color:#0f1712}
   .themebtn .ti{font-size:14px}
 }
 
+
+/* ---- 모바일(≤640px): 히어로 D-day가 kicker를 짓누르지 않도록 ---- */
+@media (max-width:640px){
+  .hero{padding:20px 18px 16px}
+  .hero .htop{flex-wrap:wrap}
+  .hero .kick{flex:1 1 100%; letter-spacing:.06em}
+  .hero .dday{margin-left:0; margin-top:8px; padding-left:0; width:100%; text-align:left; display:flex; align-items:baseline; gap:8px}
+  .hero .dday b{font-size:22px}
+  .hero .dday span{white-space:normal}
+  .hero h1{font-size:22px}
+  .hero .sub{font-size:13.5px}
+}
 </style>
 </head>
 <body>
