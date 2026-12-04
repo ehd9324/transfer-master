@@ -1227,12 +1227,13 @@ function reviewCard(q, i, mine, ok){
   var badge = (q.fmt === '밑줄 오류' || CN.indexOf((q.options[0]||'')[0]) >= 0);
   var open = !!revOpen[q.id];
   var ansTxt = q.options[q.ans] || '';
+  var isMark = function(t){ return /^[①②③④⑤]$/.test(String(t).trim()); };
   var why = q.why || q.exp || '';
   var h = '<div class="rev" id="rev-' + q.id + '"><div class="rev-h"><span class="no">Q' + (i+1) + '</span>' +
     '<span class="chip navy">' + PART_NAME[q.part] + '</span><span class="chip">' + esc(q.sub) + '</span><span class="sp"></span>' +
     '<span class="ok ' + (ok?'y':'n') + '">' + (ok?'정답':'오답') + '</span></div><div class="rev-body">';
   h += '<div class="ansrow"><span class="lab">' + (ok?'정답·내 답':'정답') + '</span><span class="ab">' + MK(q.ans) + '</span>' +
-       '<span class="atxt">' + esc(ansTxt) + '</span></div>';
+       '<span class="atxt">' + (isMark(ansTxt) ? '' : esc(ansTxt)) + '</span></div>';
   if(!ok){
     if(mine == null) h += '<div class="ansrow mine"><span class="lab">내 답</span><span class="ab">–</span><span class="atxt">응답하지 않았습니다.</span></div>';
     else h += '<div class="ansrow mine"><span class="lab">내 답</span><span class="ab">' + MK(mine) + '</span><span class="atxt">' + esc(q.options[mine]||'') + '</span></div>';
