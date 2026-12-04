@@ -800,6 +800,7 @@ html[data-theme="eye"] .stats-card{background:var(--card)}
         hp = src.filter(function (q) { return q.hopts; });
         if (kind === 'syn' && st.kind !== 'mix') hp = hp.filter(function (q) { return q.t === st.kind; });
         hp = hp.map(hardify);
+        if (hp.length) toast('이 범위에는 함정 문항이 없어 전체 고난도에서 출제합니다');
       }
       p = hp;
     }
