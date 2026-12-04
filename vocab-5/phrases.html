@@ -127,6 +127,17 @@ html[data-theme="eye"] .pph{border-color:var(--muted);color:var(--muted)}
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <meta name="apple-mobile-web-app-title" content="편입 집중어휘">
+
+<style id="ipad-css">
+@media (min-width:900px){
+  .wrap{max-width:820px}
+  .toolbar{flex-direction:row;flex-wrap:wrap;align-items:center}
+  .toolbar>.seg{flex:1 1 100%}
+  .toolbar>.trow{width:auto;flex:1 1 auto;min-width:0}
+  .toolbar>.trow .togglebtn{flex:0 0 auto}
+  .toolbar>.trow .quizbtn{flex:0 0 auto}
+}
+</style>
 </head>
 <body>
 <header class="top">

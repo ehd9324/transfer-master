@@ -121,6 +121,18 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   .ucard{grid-template-columns:auto minmax(0,1fr)}
   .ucard .chev{display:none}
 }
+/* 아이패드·태블릿 가로: 컨테이너를 넓히고 상단 두 카드도 2열로 나란히 */
+@media(min-width:720px){
+  .wrap{max-width:960px;padding:0 24px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .duo>.sec{margin-top:22px}
+  .duo>.sec>.cards{grid-template-columns:1fr}
+  .cards{gap:12px}
+  .hd{padding-top:calc(26px + env(safe-area-inset-top))}
+  h1{font-size:27px}
+  .sounds{grid-template-columns:1fr 1fr 1fr}
+  .timebig{font-size:46px}
+}
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -139,6 +151,7 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     </div>
   </header>
 
+  <div class="duo">
   <section class="sec" aria-label="성·한·중·경·외 고난도 어휘">
     <div class="sechd"><h2>📗 성·한·중·경·외 고난도 어휘</h2><span>755단어 · 중복·기초어 제외</span></div>
     <div class="cards" id="top5"></div>
@@ -148,6 +161,7 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     <div class="sechd"><h2>📘 학원 예상 어휘</h2><span>677단어 · 대학 어휘와 겹치지 않는 신규</span></div>
     <div class="cards" id="acad"></div>
   </section>
+  </div>
 
   <section class="sec" aria-label="대학별 집중어휘">
     <div class="sechd"><h2>대학별 집중 어휘</h2><span>600단어 · 뇌각인 · 5지선다</span></div>
@@ -311,6 +325,9 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   var B = {
     sound: 0, minutes: 60, volume: 0.45,
     playing: false, paused: false, remaining: 3600, total: 3600,
+    // 남은 시간의 기준이 되는 목표 종료 시각(ms). 표시는 이 값에서 매번 다시 계산한다.
+    // (네이티브는 0.7초 폴링의 정수 초를 그대로 쓰지 않아 초가 엇박자로 튀지 않는다)
+    endAtMs: 0,
     // 시작·일시정지·재개 직후 서비스가 상태를 올리기까지의 유예 윈도우.
     // 이 사이에 poll()이 서비스의 옛 상태를 읽어 버튼/시간을 되돌리는 레이스 컨디션을 막는다.
     pendingUntil: 0
@@ -331,7 +348,7 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   }
 
   function fmt(sec) {
-    sec = Math.max(0, Math.round(sec));
+    sec = Math.max(0, Math.ceil(sec));
     var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
     function p(n) { return (n < 10 ? '0' : '') + n; }
     return h > 0 ? h + ':' + p(m) + ':' + p(s) : m + ':' + p(s);
@@ -360,19 +377,54 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     if (stopBtn) stopBtn.classList.toggle('on', !!(B.playing || B.paused));
   }
 
-  function setRemainingFromNative(st) {
-    var active = !!st.playing || !!st.paused;
-    B.playing = !!st.playing;
-    B.paused = !!st.paused;
-    // 서비스가 실제로 재생 중일 때만 네이티브 상태를 따른다.
-    // (정지 상태에서 사용자가 고른 사운드·타이머를 서비스의 옛 값으로 덮어쓰지 않도록)
-    if (active) {
-      if (typeof st.sound === 'number') B.sound = st.sound;
-      if (typeof st.minutes === 'number') B.minutes = st.minutes;
-      if (typeof st.remainingSec === 'number') B.remaining = st.remainingSec;
-      if (typeof st.volume === 'number') B.volume = st.volume;
+  /* ---------- 남은 시간 표시 루프 ----------
+     목표 종료 시각(B.endAtMs)에서 매 200ms 다시 계산해 **정수 초가 바뀔 때만** 그린다.
+     네이티브 폴링(0.7초)·웹 타이머(0.5초)의 정수 초를 그대로 칠하지 않으므로
+     어떤 초는 0.7초, 어떤 초는 1.4초 머무는 엇박자가 생기지 않는다. */
+  function tick() {
+    if (B.minutes === 0) {
+      if (B.remaining !== 0) { B.remaining = 0; paint(); }
+      return;
     }
-    paint();
+    var sec = B.remaining;
+    if (B.playing && B.endAtMs) sec = Math.max(0, Math.ceil((B.endAtMs - Date.now()) / 1000));
+    if (sec !== B.remaining) { B.remaining = sec; paint(); }
+  }
+  setInterval(tick, 200);
+
+  /* 네이티브 서비스 상태 반영 — 재생 중에는 '목표 종료 시각'만 보정하고,
+     일시정지 중에는 멈춰 둔 남은 시간을 고정 표시한다. */
+  function syncNative(st) {
+    var stMin = typeof st.minutes === 'number' ? st.minutes : null;
+    var rm = typeof st.remainMs === 'number' ? st.remainMs
+      : (typeof st.remainingSec === 'number' ? st.remainingSec * 1000 : null);
+
+    if (st.paused) {
+      B.playing = false; B.paused = true; B.endAtMs = 0;
+      if (stMin !== null) { B.minutes = stMin; B.total = B.minutes * 60; }
+      if (rm !== null && B.minutes > 0) B.remaining = Math.max(0, Math.ceil(rm / 1000));
+      return true;
+    }
+
+    if (st.playing) {
+      B.playing = true; B.paused = false;
+      if (typeof st.sound === 'number') B.sound = st.sound;
+      if (typeof st.volume === 'number') B.volume = st.volume;
+      if (stMin !== null) { B.minutes = stMin; B.total = B.minutes * 60; }
+      if (B.minutes === 0) { B.endAtMs = 0; return true; }
+      if (rm !== null) {
+        var target = Date.now() + rm;
+        // 1.2초 넘게 어긋났을 때만 목표 시각을 갈아 끼운다(잔물결로 초가 튀지 않게)
+        if (!B.endAtMs || Math.abs(B.endAtMs - target) > 1200) B.endAtMs = target;
+      }
+      return true;
+    }
+
+    // 서비스가 완전히 멈춘 상태 — 시작 직후 유예 구간에서는 로컬 상태를 지킨다.
+    if (Date.now() < B.pendingUntil) return false;
+    B.playing = false; B.paused = false; B.endAtMs = 0;
+    B.remaining = B.minutes * 60;
+    return true;
   }
 
   /* ----- 웹 폴백 엔진 (Chromium 검수용 · 실제 앱에서는 네이티브가 담당) ----- */
@@ -512,14 +564,15 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     clearInterval(Web.timer);
     Web.timer = setInterval(function () {
       if (!B.playing || B.paused) return;
-      B.remaining = B.minutes === 0 ? 0 : Math.max(0, (Web.endAt - Date.now()) / 1000);
-      if (B.minutes > 0 && B.remaining <= 0) {
-        webStop(3); B.playing = false; B.paused = false;
+      if (B.minutes === 0) return;
+      // 표시는 tick()이 목표 시각에서 계산한다. 여기서는 종료 시점만 감시한다.
+      if (Web.endAt && Date.now() >= Web.endAt) {
+        webStop(3); B.playing = false; B.paused = false; B.endAtMs = 0;
         clearInterval(Web.timer); Web.timer = null;
+        B.remaining = 0; paint();
         toast('타이머가 끝나 사운드를 멈췄습니다');
       }
-      paint();
-    }, 500);
+    }, 400);
   }
 
   /* ----- 공개 동작 ----- */
@@ -527,13 +580,14 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     B.total = B.minutes * 60;
     B.remaining = B.total;
     B.playing = true; B.paused = false;
+    B.endAtMs = B.minutes === 0 ? 0 : Date.now() + B.total * 1000;
     B.pendingUntil = Date.now() + 1500;   // 서비스가 sPlaying 을 올리기 전 poll() 이 끄지 않도록
     saveSound();
     if (NATIVE) {
       try { window.AndroidBGM.start(B.sound, B.minutes, B.volume); } catch (e) { }
     } else {
-      if (!webPlay(B.sound, B.volume)) { B.playing = false; B.pendingUntil = 0; paint(); return; }
-      Web.endAt = Date.now() + B.total * 1000;
+      if (!webPlay(B.sound, B.volume)) { B.playing = false; B.endAtMs = 0; B.pendingUntil = 0; paint(); return; }
+      Web.endAt = B.endAtMs;
       Web.pausedRemainMs = B.total * 1000;
       webTimerLoop();
     }
@@ -541,9 +595,10 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   }
   function stopAll() {
     B.playing = false; B.paused = false;
+    B.endAtMs = 0;
     B.pendingUntil = 0;
     if (NATIVE) { try { window.AndroidBGM.stop(); } catch (e) { } }
-    else { webStop(0.6); clearInterval(Web.timer); Web.timer = null; Web.pausedRemainMs = 0; }
+    else { webStop(0.6); clearInterval(Web.timer); Web.timer = null; Web.pausedRemainMs = 0; Web.endAt = 0; }
     B.remaining = B.minutes * 60;
     paint();
   }
@@ -556,23 +611,30 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
       var remainMs = Math.max(0, B.remaining * 1000);
       B.paused = false;
       B.playing = true;
+      // 네이티브: 서비스의 실제 종료 시각을 다음 poll이 정확히 물려준다(그 전까지 표시는 얼어 있음)
+      // 웹: 로컬에서 바로 종료 시각을 잡는다.
+      B.endAtMs = NATIVE || B.minutes === 0 ? 0 : Date.now() + remainMs;
       B.pendingUntil = Date.now() + 1500;
       if (NATIVE) { try { window.AndroidBGM.resume(); } catch (e) { } }
       else {
         try { if (Web.ctx && Web.ctx.state === 'suspended') Web.ctx.resume(); } catch (e) { }
         Web.pausedRemainMs = remainMs;
-        if (B.minutes > 0) Web.endAt = Date.now() + remainMs;
+        Web.endAt = B.minutes === 0 ? 0 : B.endAtMs;
         webTimerLoop();
       }
     } else {
       /* ⏸ 일시정지 — 남은 시간을 그 자리에서 고정한다(뒤에서 흐르지 않게) */
+      if (B.minutes > 0) {
+        B.remaining = B.endAtMs ? Math.max(0, Math.ceil((B.endAtMs - Date.now()) / 1000)) : Math.ceil(B.remaining);
+      }
+      B.endAtMs = 0;
       B.paused = true;
       B.playing = false;
       B.pendingUntil = Date.now() + 1500;
       if (NATIVE) { try { window.AndroidBGM.pause(); } catch (e) { } }
       else {
         Web.pausedRemainMs = Math.max(0, Web.endAt - Date.now());
-        if (B.minutes > 0) B.remaining = Web.pausedRemainMs / 1000;
+        Web.endAt = 0;
         clearInterval(Web.timer); Web.timer = null;
         try { if (Web.ctx) Web.ctx.suspend(); } catch (e) { }
       }
@@ -618,21 +680,11 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
       try {
         var st = JSON.parse(window.AndroidBGM.status());
         if (!st) return;
-        // 시작·일시정지·재개 직후 1.5초는 서비스가 아직 상태를 못 올린 구간이다.
-        // 이때 서비스의 옛 상태(playing=false)로 로컬 상태를 덮어쓰면 시간이 튀고
-        // 버튼이 '▶ 재생' 으로 되돌아가므로, 로컬 상태를 유지하고 남은 시간만 받아 둔다.
-        if (Date.now() < B.pendingUntil) {
-          if (!B.paused && typeof st.remainingSec === 'number' && st.remainingSec > 0 && st.remainingSec <= (B.total || 7200)) {
-            B.remaining = st.remainingSec;
-          }
-          paint();
-          return;
-        }
-        var wasPlaying = B.playing;
-        setRemainingFromNative(st);
-        // 서비스가 완전히 멈춘 경우(타이머 종료·정지)에만 시간을 처음으로 되돌린다.
-        // 일시정지(st.paused) 중에는 남은 시간을 그대로 둔다.
-        if (wasPlaying && !st.playing && !st.paused) { B.remaining = B.minutes * 60; paint(); }
+        var before = [B.remaining, B.playing, B.paused, B.minutes, B.sound].join('|');
+        if (!syncNative(st)) return;
+        var after = [B.remaining, B.playing, B.paused, B.minutes, B.sound].join('|');
+        if (before !== after) paint();
+        tick();
       } catch (e) { }
     };
     poll();
