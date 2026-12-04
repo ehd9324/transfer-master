@@ -145,7 +145,7 @@ main{padding:16px 0 60px}
 .vrow .st{font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 5px;flex:0 0 auto}
 .st.k{color:var(--ok);background:var(--okbg)}
 .st.u{color:var(--bad);background:var(--badbg)}
-.st.n{color:var(--faint);background:var(--line2)}
+.st.n{display:none}
 .chapgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .chapgrid button{padding:12px 8px;border-radius:12px;border:1px solid var(--line);background:#fff;text-align:center}
 .chapgrid button.on{border-color:var(--blue);background:var(--blue-l);color:var(--blue-d)}
@@ -227,6 +227,11 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
   .flip .front-ex{font-size:15.5px;line-height:1.75}
 }
 @media(min-width:720px){
+  .chapgrid{grid-template-columns:repeat(7,1fr);gap:6px}
+  .chapgrid button{padding:9px 6px}
+  .chapgrid b{font-size:12.5px}
+  .chapgrid span{font-size:10.5px}
+
   main{padding-top:22px}
   .study-cols{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
   .flip .inner{min-height:430px}
