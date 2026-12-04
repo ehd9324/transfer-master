@@ -1,7 +1,7 @@
 /* 건국대 집중 어휘 — 오프라인 캐시
    화면(index.html)은 항상 네트워크를 먼저 보고(업데이트가 바로 반영),
    끊겼을 때만 캐시로 연다. 아이콘·정적 파일은 캐시 우선. */
-const CACHE = 'konkuk-vocab-2026-12-04a';
+const CACHE = 'konkuk-vocab-2026-12-04b';
 const ASSETS = ['./', './index.html', './manifest.json', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
