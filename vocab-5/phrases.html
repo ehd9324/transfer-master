@@ -111,6 +111,13 @@ html[data-theme="eye"] .pph{border-color:var(--muted);color:var(--muted)}
 .trow .search{flex:1 1 auto;min-width:0}
 .trow .togglebtn{flex:1 1 0;min-width:0;padding:0 10px}
 .trow .quizbtn{flex:0 0 auto}
+.ex .w2{display:block;margin-top:3px;color:var(--bad)}
+.qfeed2{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--surf);
+  border:1px solid var(--line);font-size:12.5px;color:var(--ink2);line-height:1.65;letter-spacing:-.15px}
+.qfeed2 b{color:var(--ink);font-weight:800}
+.qfeed2 .okline{color:var(--ok);font-weight:700}
+.result .qact{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn{min-height:44px;height:auto;padding:10px 10px;line-height:1.25}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
   background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
   pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
@@ -139,6 +146,7 @@ html[data-theme="eye"] .pph{border-color:var(--muted);color:var(--muted)}
         <button data-c="flow" role="tab" aria-selected="false">흐름 신호</button>
         <button data-c="colloc" role="tab" aria-selected="false">🔗 짝짓기</button>
         <button data-c="infin" role="tab" aria-selected="false">부정사·동명사</button>
+        <button data-c="trap" role="tab" aria-selected="false">🚫 수동·진행 불가</button>
       </div>
       <div class="trow"><label class="search">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
@@ -258,7 +266,7 @@ window.PHRASES = [
 {en:"for the most part",ko:"대체로",c:"flow",ex:"For the most part, the data hold up.",exKo:"대체로 자료는 견고하다.",pt:"전체 중 대부분. 부분적 예외를 인정합니다."},
 {en:"in the long run",ko:"장기적으로",c:"flow",ex:"In the long run, automation creates jobs.",exKo:"장기적으로 자동화는 일자리를 만든다.",pt:"장기 관점으로 전환합니다. in the short run과 짝입니다."},
 {en:"on balance",ko:"모든 것을 고려하면",c:"flow",ex:"On balance, the reform helped.",exKo:"모든 것을 고려하면 개혁은 도움이 됐다.",pt:"종합 판단. 필자의 최종 평가를 표시합니다."},
-{en:"to say the least",ko:"조금 말해서 (상당히)",c:"flow",ex:"The results were surprising, to say the least.",exKo:"그 결과는 조금 말해 상당히 놀라웠다.",pt:"완곡한 강조. 실제 의미는 '매우'입니다."},
+{en:"to say the least",ko:"조금만 말해도 (실제로는 훨씬)",c:"flow",ex:"The results were surprising, to say the least.",exKo:"그 결과는 조금만 말해도 놀라울 정도였다.",pt:"완곡한 강조. 실제 의미는 '매우'입니다."},
 {en:"therefore",ko:"그러므로",c:"logic",ex:"The data were incomplete; therefore, no conclusion was drawn.",exKo:"자료가 불완전했다. 그러므로 결론을 내리지 않았다.",pt:"논리적 결론의 기본 표지. 격식문에서 가장 흔합니다."},
 {en:"as a result",ko:"그 결과",c:"logic",ex:"As a result of the strike, the port closed for a week.",exKo:"파업의 결과로 항구가 일주일 닫혔다.",pt:"'as a result of + 명사'로 원인을 받습니다."},
 {en:"in turn",ko:"그 결과, 차례로",c:"logic",ex:"Prices rose, which in turn reduced demand.",exKo:"가격이 올랐고, 그 결과 수요가 줄었다.",pt:"연쇄의 고리를 이어 줍니다. '차례로'로도 읽힙니다."},
@@ -285,7 +293,7 @@ window.PHRASES = [
 {en:"in principle",ko:"원칙상",c:"logic",ex:"In principle, the rule applies to everyone.",exKo:"원칙상 그 규칙은 모두에게 적용된다.",pt:"실제와 다를 수 있는 원칙적 진술입니다."},
 {en:"in practice",ko:"실제로는",c:"logic",ex:"In practice, few clinics follow the guidance.",exKo:"실제로는 그 지침을 따르는 진료소가 거의 없다.",pt:"원칙과 현실의 간격을 드러냅니다."},
 {en:"in theory",ko:"이론상",c:"logic",ex:"In theory, the market corrects itself quickly.",exKo:"이론상 시장은 스스로 빨리 조정된다.",pt:"이론과 실제를 대조할 때 짝을 이룹니다."},
-{en:"for that matter",ko:"그건 그렇고",c:"logic",ex:"He never called; for that matter, nobody did.",exKo:"그는 전화하지 않았다. 그건 그렇고 아무도 하지 않았다.",pt:"앞말을 더 넓은 범위로 확장합니다."},
+{en:"for that matter",ko:"그 점에 관해서도 (마찬가지로)",c:"logic",ex:"He never called; for that matter, nobody did.",exKo:"그는 전화하지 않았다. 그 점에서는 아무도 마찬가지였다.",pt:"앞말을 더 넓은 범위로 확장합니다."},
 {en:"by contrast",ko:"이와 대조적으로",c:"logic",ex:"By contrast, the second group improved.",exKo:"이와 대조적으로 두 번째 집단은 나아졌다.",pt:"두 집단·두 시점을 마주 세웁니다."},
 {en:"rather than",ko:"~보다는",c:"logic",ex:"They blamed the weather rather than the schedule.",exKo:"그들은 일정보다 날씨를 탓했다.",pt:"A rather than B: B가 아니라 A."},
 {en:"alternatively",ko:"그렇지 않으면, 아니면",c:"logic",ex:"Alternatively, the two labs could share one machine.",exKo:"아니면 두 실험실이 기계 하나를 함께 쓸 수도 있다.",pt:"다른 선택지를 제시합니다."},
@@ -512,7 +520,7 @@ window.PHRASES = [
 {en:"compensate for",ko:"~을 보상하다",c:"colloc",ex:"Nothing compensates for lost time.",exKo:"잃은 시간은 무엇으로도 보상되지 않는다.",pt:"compensate A for B(A에게 B를 보상하다)도 같은 for.",g:"v",prep:"for",enA:"compensate ",enB:"",bex:"Nothing compensates ____ lost time.",opts:["for", "on", "in", "into"],ans:"for",fill:"for"},
 {en:"strive for",ko:"~을 위해 애쓰다",c:"colloc",ex:"The city strives for cleaner air.",exKo:"시는 더 깨끗한 공기를 위해 애쓴다.",pt:"strive for / strive to V 둘 다 가능합니다.",g:"v",prep:"for",enA:"strive ",enB:"",bex:"The city strives ____ cleaner air.",opts:["for", "in", "into", "against"],ans:"for",fill:"for"},
 {en:"long for",ko:"~을 갈망하다",c:"colloc",ex:"Exiles long for home.",exKo:"망명자들은 고향을 갈망한다.",pt:"long for = yearn for. long to V도 가능합니다.",g:"v",prep:"for",enA:"long ",enB:"",bex:"Exiles long ____ home.",opts:["for", "into", "against", "at"],ans:"for",fill:"for"},
-{en:"push for",ko:"~을 밀어붙이다",c:"colloc",ex:"Unions pushed for a longer break.",exKo:"노조는 더 긴 휴식을 요구했다.",pt:"push for = demand strongly.",g:"v",prep:"for",enA:"push ",enB:"",bex:"Unions pushed ____ a longer break.",opts:["for", "against", "at", "of"],ans:"for",fill:"for"},
+{en:"push for",ko:"~을 강력히 요구하다",c:"colloc",ex:"Unions pushed for a longer break.",exKo:"노조는 더 긴 휴식을 요구했다.",pt:"push for = demand strongly.",g:"v",prep:"for",enA:"push ",enB:"",bex:"Unions pushed ____ a longer break.",opts:["for", "against", "at", "of"],ans:"for",fill:"for"},
 {en:"look into",ko:"조사하다",c:"colloc",ex:"Officials will look into the complaint.",exKo:"당국이 그 민원을 조사할 것이다.",pt:"look into = investigate ↔ look at(보다).",g:"v",prep:"into",enA:"look ",enB:"",bex:"Officials will look ____ the complaint.",opts:["into", "at", "of", "to"],ans:"into",fill:"into"},
 {en:"run into",ko:"우연히 만나다·부딪치다",c:"colloc",ex:"The team ran into unexpected delays.",exKo:"그 팀은 예상 밖의 지연을 만났다.",pt:"run into(마주치다) ↔ run out of(다 쓰다).",g:"v",prep:"into",enA:"run ",enB:"",bex:"The team ran ____ unexpected delays.",opts:["into", "of", "to", "with"],ans:"into",fill:"into"},
 {en:"inquire into",ko:"~을 조사하다",c:"colloc",ex:"The board inquired into the loss.",exKo:"이사회는 그 손실을 조사했다.",pt:"inquire into(조사) ↔ inquire about(묻다).",g:"v",prep:"into",enA:"inquire ",enB:"",bex:"The board inquired ____ the loss.",opts:["into", "to", "with", "from"],ans:"into",fill:"into"},
@@ -633,7 +641,7 @@ window.PHRASES = [
 {en:"delay ~ing",ko:"~하는 것을 늦추다",c:"infin",ex:"Bad weather delayed opening the road.",exKo:"악천후가 도로 개통을 늦췄다.",pt:"delay ~ing. 목적어 자리에 동명사가 옵니다.",g:"ger",bex:"Bad weather delayed ____ the road.",opts:["opening", "to open", "open", "opened"],ans:"opening",fill:"opening",base:"open",ing:"opening",pp:"opened"},
 {en:"resist ~ing",ko:"~하는 것을 참다",c:"infin",ex:"Few could resist laughing.",exKo:"웃음을 참을 수 있는 사람은 거의 없었다.",pt:"resist ~ing. can't resist ~ing가 빈출입니다.",g:"ger",bex:"Few could resist ____.",opts:["laughing", "to laugh", "laugh", "laughed"],ans:"laughing",fill:"laughing",base:"laugh",ing:"laughing",pp:"laughed"},
 {en:"anticipate ~ing",ko:"~할 것을 예상하다",c:"infin",ex:"We anticipate facing delays.",exKo:"우리는 지연을 예상한다.",pt:"anticipate ~ing. expect to V와 형태가 다릅니다.",g:"ger",bex:"We anticipate ____ delays.",opts:["facing", "to face", "face", "faced"],ans:"facing",fill:"facing",base:"face",ing:"facing",pp:"faced"},
-{en:"resent ~ing",ko:"~하는 것을 분해하다",c:"infin",ex:"He resents working weekends.",exKo:"그는 주말에 일하는 것을 못마땅해한다.",pt:"resent ~ing. 감정 동사는 동명사를 받습니다.",g:"ger",bex:"He resents ____ weekends.",opts:["working", "to work", "work", "worked"],ans:"working",fill:"working",base:"work",ing:"working",pp:"worked"},
+{en:"resent ~ing",ko:"~하는 것을 분개하다·못마땅해하다",c:"infin",ex:"He resents working weekends.",exKo:"그는 주말에 일하는 것을 못마땅해한다.",pt:"resent ~ing. 감정 동사는 동명사를 받습니다.",g:"ger",bex:"He resents ____ weekends.",opts:["working", "to work", "work", "worked"],ans:"working",fill:"working",base:"work",ing:"working",pp:"worked"},
 {en:"escape ~ing",ko:"~하는 것을 모면하다",c:"infin",ex:"The town escaped flooding.",exKo:"그 마을은 홍수를 모면했다.",pt:"escape ~ing. escape from A(도망치다)와 구분.",g:"ger",bex:"The town escaped ____.",opts:["flooding", "to flood", "flood", "flooded"],ans:"flooding",fill:"flooding",base:"flood",ing:"flooding",pp:"flooded"},
 {en:"quit ~ing",ko:"~하는 것을 그만두다",c:"infin",ex:"He quit smoking last year.",exKo:"그는 작년에 담배를 끊었다.",pt:"quit ~ing. quit to V는 오답입니다.",g:"ger",bex:"He quit ____ last year.",opts:["smoking", "to smoke", "smoke", "smoked"],ans:"smoking",fill:"smoking",base:"smoke",ing:"smoking",pp:"smoked"},
 {en:"give up ~ing",ko:"~하는 것을 포기하다",c:"infin",ex:"She gave up trying to fix it.",exKo:"그녀는 그것을 고치려는 시도를 포기했다.",pt:"give up ~ing. 구동사 뒤에도 동명사가 옵니다.",g:"ger",bex:"She gave up ____ to fix it.",opts:["trying", "to try", "try", "tried"],ans:"trying",fill:"trying",base:"try",ing:"trying",pp:"tried"},
@@ -681,16 +689,87 @@ window.PHRASES = [
 {en:"need ~ing",ko:"~될 필요가 있다",c:"infin",ex:"The roof needs repairing.",exKo:"지붕은 수리될 필요가 있다.",pt:"need ~ing = need to be p.p. 주어가 수리받는 대상입니다.",g:"need",bex:"The roof needs ____.",opts:["repairing", "to repair", "repair", "repaired"],ans:"repairing",fill:"repairing",base:"repair",ing:"repairing",pp:"repaired"},
 {en:"want ~ing",ko:"~될 필요가 있다",c:"infin",ex:"The fence wants painting.",exKo:"울타리는 칠할 필요가 있다.",pt:"want ~ing도 need ~ing와 같은 수동 의미입니다.",g:"need",bex:"The fence wants ____.",opts:["painting", "to paint", "paint", "painted"],ans:"painting",fill:"painting",base:"paint",ing:"painting",pp:"painted"},
 {en:"require ~ing",ko:"~될 필요가 있다",c:"infin",ex:"The form requires signing.",exKo:"그 서식은 서명이 필요하다.",pt:"require ~ing = require to be p.p.",g:"need",bex:"The form requires ____.",opts:["signing", "to sign", "sign", "signed"],ans:"signing",fill:"signing",base:"sign",ing:"signing",pp:"signed"},
-{en:"be worth ~ing",ko:"~할 가치가 있다",c:"infin",ex:"The film is worth watching.",exKo:"그 영화는 볼 가치가 있다.",pt:"be worth ~ing. worth to V는 오답입니다.",g:"need",bex:"The film is worth ____.",opts:["watching", "to watch", "watch", "watched"],ans:"watching",fill:"watching",base:"watch",ing:"watching",pp:"watched"}
+{en:"be worth ~ing",ko:"~할 가치가 있다",c:"infin",ex:"The film is worth watching.",exKo:"그 영화는 볼 가치가 있다.",pt:"be worth ~ing. worth to V는 오답입니다.",g:"need",bex:"The film is worth ____.",opts:["watching", "to watch", "watch", "watched"],ans:"watching",fill:"watching",base:"watch",ing:"watching",pp:"watched"},
+{en:"happen (수동태 X)",ko:"일어나다, 발생하다",c:"trap",ex:"The accident happened near the station.",exKo:"그 사고는 역 근처에서 일어났다.",pt:"자동사이므로 was happened·is happened 같은 수동태는 무조건 오답입니다.",g:"nopass",bex:"The accident ____ near the station.",opts:["happened", "was happened", "is happened", "has been happened"],ans:"happened",wrong_ex:"The accident was happened near the station.",fix:"happen은 목적어를 갖지 않는 자동사라 was happened로 쓸 수 없습니다."},
+{en:"occur (수동태 X)",ko:"발생하다, 일어나다",c:"trap",ex:"A sudden change occurred during the experiment.",exKo:"실험 도중 갑작스러운 변화가 일어났다.",pt:"occur는 목적어가 없는 자동사라 be occurred 형태를 쓸 수 없습니다.",g:"nopass",bex:"A sudden change ____ during the experiment.",opts:["occurred", "was occurred", "is occurred", "been occurred"],ans:"occurred",wrong_ex:"A sudden change was occurred during the experiment.",fix:"occur는 자동사라 was occurred가 아니라 능동 occurred로 씁니다."},
+{en:"take place (수동태 X)",ko:"개최되다, 일어나다",c:"trap",ex:"The opening ceremony took place in the main hall.",exKo:"개막식은 본관에서 열렸다.",pt:"우리말로 '열리다'처럼 수동으로 해석되지만 능동(took place)만 씁니다.",g:"nopass",bex:"The opening ceremony ____ in the main hall.",opts:["took place", "was taken place", "is taken place", "has been taken place"],ans:"took place",wrong_ex:"The opening ceremony was taken place in the main hall.",fix:"take place는 '열리다'로 해석돼도 자동사구라 was taken place는 틀립니다."},
+{en:"appear (수동태 X)",ko:"나타나다, ~인 것 같다",c:"trap",ex:"A new symptom appeared after two days.",exKo:"이틀 뒤에 새로운 증상이 나타났다.",pt:"나타나다·~처럼 보이다 모두 자동사이므로 be appeared는 틀립니다.",g:"nopass",bex:"A new symptom ____ after two days.",opts:["appeared", "was appeared", "is appeared", "were appeared"],ans:"appeared",wrong_ex:"A new symptom was appeared after two days.",fix:"appear는 자동사라 was appeared가 아니라 appeared입니다."},
+{en:"disappear (수동태 X)",ko:"사라지다",c:"trap",ex:"The ancient manuscript disappeared from the archive.",exKo:"그 고문서는 기록 보관소에서 사라졌다.",pt:"완전 자동사이므로 was disappeared 같은 수동태를 만들 수 없습니다.",g:"nopass",bex:"The ancient manuscript ____ from the archive.",opts:["disappeared", "was disappeared", "is disappeared", "has been disappeared"],ans:"disappeared",wrong_ex:"The ancient manuscript was disappeared from the archive.",fix:"disappear는 목적어를 취하지 않으므로 수동태 was disappeared는 불가입니다."},
+{en:"emerge (수동태 X)",ko:"드러나다, 출현하다",c:"trap",ex:"Several flaws emerged in the final audit.",exKo:"최종 감사에서 여러 결함이 드러났다.",pt:"'드러나다'라는 뜻이지만 자동사라 능동형(emerged)으로만 씁니다.",g:"nopass",bex:"Several flaws ____ in the final audit.",opts:["emerged", "were emerged", "are emerged", "been emerged"],ans:"emerged",wrong_ex:"Several flaws were emerged in the final audit.",fix:"emerge는 자동사라 were emerged로 쓰지 않고 emerged로 씁니다."},
+{en:"arise (수동태 X)",ko:"생기다, 발생하다",c:"trap",ex:"A serious dispute arose over the contract.",exKo:"계약을 두고 심각한 분쟁이 발생했다.",pt:"arise(발생하다)는 자동사(arise-arose-arisen)이며 수동태 불가입니다.",g:"nopass",bex:"A serious dispute ____ over the contract.",opts:["arose", "was arisen", "is arisen", "has been arisen"],ans:"arose",wrong_ex:"A serious dispute was arisen over the contract.",fix:"arise는 자동사라 was arisen이 아니라 과거형 arose를 씁니다."},
+{en:"consist of (수동태·진행형 X)",ko:"~로 구성되다 (수동태·진행형 불가)",c:"trap",ex:"The committee consists of twelve members.",exKo:"그 위원회는 12명의 위원으로 구성되어 있다.",pt:"'~로 구성되다'로 해석돼도 is consisted of·is consisting of 모두 오답입니다.",g:"nopass",bex:"The committee ____ twelve members.",opts:["consists of", "is consisted of", "is consisting of", "was consisted of"],ans:"consists of",wrong_ex:"The committee is consisted of twelve members.",fix:"consist of는 자동사구라 is consisted of가 아니라 능동 consists of입니다."},
+{en:"belong to (수동태·진행형 X)",ko:"~에 속하다",c:"trap",ex:"This island belongs to the southern province.",exKo:"이 섬은 남부 도에 속한다.",pt:"소속 상태를 나타내는 자동사로 수동태(is belonged to)와 진행형 둘 다 불가입니다.",g:"nopass",bex:"This island ____ the southern province.",opts:["belongs to", "is belonged to", "is belonging to", "was belonged to"],ans:"belongs to",wrong_ex:"This island is belonged to the southern province.",fix:"belong to는 상태를 나타내는 자동사구라 is belonged to로 쓰지 않습니다."},
+{en:"remain (수동태 X)",ko:"남아 있다, 여전히 ~이다",c:"trap",ex:"Many questions remain unanswered.",exKo:"많은 질문이 여전히 답이 없는 채로 남아 있다.",pt:"2형식 자동사로 is remained 같은 수동태는 쓰지 않습니다.",g:"nopass",bex:"Many questions ____ unanswered.",opts:["remain", "are remained", "were remained", "been remained"],ans:"remain",wrong_ex:"Many questions are remained unanswered.",fix:"remain은 2형식 자동사라 are remained가 아니라 능동 remain입니다."},
+{en:"exist (수동태·진행형 X)",ko:"존재하다",c:"trap",ex:"Strict rules exist to protect consumers.",exKo:"소비자를 보호하기 위해 엄격한 규칙이 존재한다.",pt:"존재를 뜻하는 자동사이므로 수동태와 진행형을 모두 쓰지 않습니다.",g:"nopass",bex:"Strict rules ____ to protect consumers.",opts:["exist", "are existed", "are existing", "were existed"],ans:"exist",wrong_ex:"Strict rules are existed to protect consumers.",fix:"exist는 존재를 나타내는 자동사라 are existed로 쓸 수 없습니다."},
+{en:"last (수동태 X)",ko:"지속되다, 계속되다",c:"trap",ex:"The power outage lasted for three hours.",exKo:"정전은 3시간 동안 지속되었다.",pt:"기간을 나타내는 자동사 last는 was lasted로 쓸 수 없습니다.",g:"nopass",bex:"The power outage ____ for three hours.",opts:["lasted", "was lasted", "is lasted", "has been lasted"],ans:"lasted",wrong_ex:"The power outage was lasted for three hours.",fix:"last는 '지속되다'라는 자동사라 was lasted가 아니라 lasted입니다."},
+{en:"result from (수동태 X)",ko:"~에서 비롯되다 (수동태 불가)",c:"trap",ex:"The delay resulted from heavy fog.",exKo:"그 지연은 짙은 안개에서 비롯되었다.",pt:"원인을 나타내는 자동사구로 was resulted from은 오답입니다.",g:"nopass",bex:"The delay ____ heavy fog.",opts:["resulted from", "was resulted from", "is resulted from", "been resulted from"],ans:"resulted from",wrong_ex:"The delay was resulted from heavy fog.",fix:"result from은 자동사구라 was resulted from이 아니라 resulted from입니다."},
+{en:"result in (수동태 X)",ko:"~을 초래하다, 결과가 되다",c:"trap",ex:"The new policy resulted in higher costs.",exKo:"새 정책은 비용 상승을 초래했다.",pt:"result in(~을 초래하다)도 자동사구. result from(원인)과 뜻을 구별하세요.",g:"nopass",bex:"The new policy ____ higher costs.",opts:["resulted in", "was resulted in", "is resulted in", "has been resulted in"],ans:"resulted in",wrong_ex:"The new policy was resulted in higher costs.",fix:"result in은 '결과가 되다'라는 자동사구라 was resulted in으로 쓰지 않습니다."},
+{en:"suffer from (수동태 X)",ko:"~로 고통받다, 앓다",c:"trap",ex:"Many residents suffer from chronic headaches.",exKo:"많은 주민이 만성 두통으로 고통받는다.",pt:"수동태(are suffered from)는 불가지만 진행형(are suffering from)은 가능합니다.",g:"nopass",bex:"Many residents ____ chronic headaches.",opts:["suffer from", "are suffered from", "were suffered from", "have been suffered from"],ans:"suffer from",wrong_ex:"Many residents are suffered from chronic headaches.",fix:"suffer from은 자동사구라 are suffered from이 아니라 능동으로 씁니다."},
+{en:"break out (수동태 X)",ko:"(화재·전쟁이) 발생하다",c:"trap",ex:"A fire broke out in the warehouse last night.",exKo:"어젯밤 창고에서 화재가 발생했다.",pt:"break out은 '발생하다'라는 자동사구. was broken out은 오답입니다.",g:"nopass",bex:"A fire ____ in the warehouse last night.",opts:["broke out", "was broken out", "is broken out", "has been broken out"],ans:"broke out",wrong_ex:"A fire was broken out in the warehouse last night.",fix:"break out은 자동사구라 수동태 was broken out이 아니라 broke out입니다."},
+{en:"come about (수동태 X)",ko:"일어나다, 생기다",c:"trap",ex:"The change came about through years of effort.",exKo:"그 변화는 수년간의 노력으로 생겨났다.",pt:"come about(~이 생기다)은 자동사구로 was come about은 불가입니다.",g:"nopass",bex:"The change ____ through years of effort.",opts:["came about", "was come about", "is come about", "has been come about"],ans:"came about",wrong_ex:"The change was come about through years of effort.",fix:"come about은 자동사구라 was come about이 아니라 came about입니다."},
+{en:"arrive (수동태 X)",ko:"도착하다",c:"trap",ex:"The delegation arrived at the airport at noon.",exKo:"대표단은 정오에 공항에 도착했다.",pt:"arrive는 자동사. arrive at(장소)·arrive in(도시·국가)와 함께 수동태 불가입니다.",g:"nopass",bex:"The delegation ____ at the airport at noon.",opts:["arrived", "was arrived", "is arrived", "has been arrived"],ans:"arrived",wrong_ex:"The delegation was arrived at the airport at noon.",fix:"arrive는 자동사라 was arrived가 아니라 능동 arrived입니다."},
+{en:"die (수동태 X)",ko:"죽다",c:"trap",ex:"The old oak tree died last winter.",exKo:"그 오래된 참나무는 지난겨울에 죽었다.",pt:"die는 자동사라 was died 불가. 진행형 be dying은 '죽어 가다·간절히 ~하다'입니다.",g:"nopass",bex:"The old oak tree ____ last winter.",opts:["died", "was died", "is died", "has been died"],ans:"died",wrong_ex:"The old oak tree was died last winter.",fix:"die는 자동사라 was died로 쓸 수 없고 died입니다."},
+{en:"fall (수동태 X)",ko:"떨어지다, 하락하다",c:"trap",ex:"The temperature fell sharply overnight.",exKo:"밤사이 기온이 급격히 떨어졌다.",pt:"fall(떨어지다·하락하다)은 자동사(fall-fell-fallen)로 수동태 불가입니다.",g:"nopass",bex:"The temperature ____ sharply overnight.",opts:["fell", "was fallen", "is fallen", "has been fallen"],ans:"fell",wrong_ex:"The temperature was fallen sharply overnight.",fix:"fall은 자동사라 was fallen이 아니라 과거형 fell입니다."},
+{en:"rise (수동태 X)",ko:"오르다, 상승하다",c:"trap",ex:"Prices rose by ten percent this year.",exKo:"올해 물가가 10퍼센트 올랐다.",pt:"rise(자동사: 오르다)와 raise(타동사: 올리다)를 구별하세요.",g:"nopass",bex:"Prices ____ by ten percent this year.",opts:["rose", "was risen", "is risen", "has been risen"],ans:"rose",wrong_ex:"Prices was risen by ten percent this year.",fix:"rise는 자동사(rose-risen)라 was risen이 아니라 rose입니다."},
+{en:"lie (수동태 X)",ko:"놓여 있다, 위치하다",c:"trap",ex:"The village lies at the foot of the mountain.",exKo:"그 마을은 산기슭에 자리 잡고 있다.",pt:"lie(놓이다: lie-lay-lain)와 lay(놓다: lay-laid-laid)를 혼동하면 is laid로 틀립니다.",g:"nopass",bex:"The village ____ at the foot of the mountain.",opts:["lies", "is laid", "is lain", "has been lain"],ans:"lies",wrong_ex:"The village is laid at the foot of the mountain.",fix:"lie는 자동사(lie-lay-lain)라 수동태 is laid를 쓰지 않고 lies입니다."},
+{en:"sit (수동태 X)",ko:"위치하다, 놓여 있다",c:"trap",ex:"The monument sits at the entrance of the park.",exKo:"그 기념비는 공원 입구에 자리 잡고 있다.",pt:"sit은 자동사. 'is sat'은 수동태로 만들 수 없는 형태입니다.",g:"nopass",bex:"The monument ____ at the entrance of the park.",opts:["sits", "is sat", "was sat", "has been sat"],ans:"sits",wrong_ex:"The monument is sat at the entrance of the park.",fix:"sit은 자동사라 is sat이 아니라 능동 sits로 씁니다."},
+{en:"stand (수동태 X)",ko:"서 있다, 위치하다",c:"trap",ex:"The tower stands at the center of the plaza.",exKo:"그 탑은 광장 한가운데에 서 있다.",pt:"stand는 자동사라 is stood 불가. 'be located at'으로 바꿔 쓸 수 있습니다.",g:"nopass",bex:"The tower ____ at the center of the plaza.",opts:["stands", "is stood", "was stood", "has been stood"],ans:"stands",wrong_ex:"The tower is stood at the center of the plaza.",fix:"stand는 자동사라 is stood가 아니라 stands입니다."},
+{en:"sound (2형식 감각동사, 수동태 X)",ko:"~하게 들리다",c:"trap",ex:"The plan sounds reasonable to everyone.",exKo:"그 계획은 누구에게나 합리적으로 들린다.",pt:"감각동사 sound는 형용사 보어를 취하는 2형식 자동사라 수동태 불가입니다.",g:"nopass",bex:"The plan ____ reasonable to everyone.",opts:["sounds", "is sounded", "was sounded", "has been sounded"],ans:"sounds",wrong_ex:"The plan is sounded reasonable to everyone.",fix:"sound가 '~하게 들리다'일 때는 2형식 자동사라 is sounded로 쓰지 않습니다."},
+{en:"taste (2형식 감각동사, 수동태 X)",ko:"~한 맛이 나다",c:"trap",ex:"The soup tastes a bit salty.",exKo:"그 수프는 조금 짜게 맛이 난다.",pt:"look/sound/smell/taste/feel 뒤에 형용사가 오면 2형식 자동사, 수동태 불가입니다.",g:"nopass",bex:"The soup ____ a bit salty.",opts:["tastes", "is tasted", "was tasted", "has been tasted"],ans:"tastes",wrong_ex:"The soup is tasted a bit salty.",fix:"taste가 '~한 맛이 나다'일 때는 2형식 자동사라 is tasted를 쓸 수 없습니다."},
+{en:"prove (2형식, 수동태 X)",ko:"~로 판명되다",c:"trap",ex:"The rumor proved false.",exKo:"그 소문은 거짓으로 판명되었다.",pt:"2형식 prove(∼로 판명되다)는 형용사 보어를 취하며, 시험에서는 능동 proved로 씁니다.",g:"nopass",bex:"The rumor ____ false.",opts:["proved", "was proved", "is proved", "has been proved"],ans:"proved",wrong_ex:"The rumor was proved false.",fix:"2형식 '~로 판명되다'의 prove는 목적어가 없어 was proved 대신 proved false로 씁니다."},
+{en:"collapse (수동태 X)",ko:"붕괴하다, 무너지다",c:"trap",ex:"The old bridge collapsed during the storm.",exKo:"그 낡은 다리는 폭풍 중에 무너졌다.",pt:"collapse는 자동사. was collapsed·is collapsed 모두 오답입니다.",g:"nopass",bex:"The old bridge ____ during the storm.",opts:["collapsed", "was collapsed", "is collapsed", "has been collapsed"],ans:"collapsed",wrong_ex:"The old bridge was collapsed during the storm.",fix:"collapse는 자동사라 was collapsed가 아니라 collapsed입니다."},
+{en:"depart (수동태 X)",ko:"출발하다, 떠나다",c:"trap",ex:"The train departed from platform three.",exKo:"그 기차는 3번 승강장에서 출발했다.",pt:"depart는 자동사. 수동태 대신 depart from으로 씁니다.",g:"nopass",bex:"The train ____ from platform three.",opts:["departed", "was departed", "is departed", "has been departed"],ans:"departed",wrong_ex:"The train was departed from platform three.",fix:"depart는 자동사라 was departed가 아니라 departed from입니다."},
+{en:"resemble (진행형·수동태·전치사 X)",ko:"~와 닮다 (진행형·수동태 불가)",c:"trap",ex:"The new model closely resembles the original.",exKo:"새 모델은 원형과 매우 닮았다.",pt:"진행형(is resembling)·수동태(is resembled)·전치사(resemble with/to) 3가지 다 불가입니다.",g:"noprog",bex:"The new model closely ____ the original.",opts:["resembles", "is resembling", "is resembled", "resembles with"],ans:"resembles",wrong_ex:"The new model closely is resembling the original.",fix:"resemble은 상태동사라 진행형 is resembling을 쓰지 않고, 전치사 없이 목적어를 취합니다."},
+{en:"possess (진행형 X)",ko:"소유하다, 지니다",c:"trap",ex:"She possesses rare leadership skills.",exKo:"그녀는 드문 리더십 역량을 지니고 있다.",pt:"소유 상태동사 possess는 진행형(is possessing)으로 쓰지 않습니다.",g:"noprog",bex:"She ____ rare leadership skills.",opts:["possesses", "is possessing", "was possessing", "has been possessing"],ans:"possesses",wrong_ex:"She is possessing rare leadership skills.",fix:"possess는 소유 상태를 나타내는 상태동사라 is possessing으로 쓰지 않습니다."},
+{en:"own (진행형 X)",ko:"소유하다",c:"trap",ex:"The family owns a small vineyard in Napa.",exKo:"그 가족은 나파에 작은 포도밭을 소유하고 있다.",pt:"소유를 뜻할 때 is owning은 틀린 표현입니다.",g:"noprog",bex:"The family ____ a small vineyard in Napa.",opts:["owns", "is owning", "was owning", "has been owning"],ans:"owns",wrong_ex:"The family is owning a small vineyard in Napa.",fix:"소유의 own은 상태동사라 is owning이 아니라 owns입니다."},
+{en:"have (소유, 진행형 X)",ko:"가지고 있다",c:"trap",ex:"We have three offices in the city.",exKo:"우리는 시내에 사무실을 세 곳 가지고 있다.",pt:"소유의 have는 진행형 불가. are having은 '식사·경험하다'일 때만 씁니다.",g:"noprog",bex:"We ____ three offices in the city.",opts:["have", "are having", "were having", "have been having"],ans:"have",wrong_ex:"We are having three offices in the city.",fix:"'소유하다'의 have는 상태동사라 are having을 쓸 수 없습니다."},
+{en:"contain (진행형 X)",ko:"포함하다, 들어 있다",c:"trap",ex:"This document contains confidential data.",exKo:"이 문서에는 기밀 자료가 들어 있다.",pt:"포함 상태를 나타내는 동사로 is containing은 원칙적으로 오답입니다.",g:"noprog",bex:"This document ____ confidential data.",opts:["contains", "is containing", "was containing", "has been containing"],ans:"contains",wrong_ex:"This document is containing confidential data.",fix:"contain은 포함 상태를 나타내는 상태동사라 is containing으로 쓰지 않습니다."},
+{en:"include (진행형 X)",ko:"포함하다",c:"trap",ex:"The price includes breakfast and parking.",exKo:"그 가격에는 조식과 주차가 포함된다.",pt:"include는 상태동사로 진행형(is including)을 쓰지 않습니다.",g:"noprog",bex:"The price ____ breakfast and parking.",opts:["includes", "is including", "was including", "has been including"],ans:"includes",wrong_ex:"The price is including breakfast and parking.",fix:"include는 포함 관계를 나타내는 상태동사라 is including이 아니라 includes입니다."},
+{en:"know (진행형 X)",ko:"알고 있다",c:"trap",ex:"Everyone knows the deadline is tomorrow.",exKo:"모두가 마감이 내일이라는 것을 알고 있다.",pt:"인지 상태동사 know는 is knowing으로 쓰지 않습니다.",g:"noprog",bex:"Everyone ____ the deadline is tomorrow.",opts:["knows", "is knowing", "was knowing", "has been knowing"],ans:"knows",wrong_ex:"Everyone is knowing the deadline is tomorrow.",fix:"know는 인지 상태동사라 진행형 is knowing을 쓰지 않고 knows입니다."},
+{en:"believe (진행형 X)",ko:"믿다",c:"trap",ex:"Many scientists believe the glacier is melting faster.",exKo:"많은 과학자는 빙하가 더 빠르게 녹고 있다고 믿는다.",pt:"신념·판단 상태동사 believe는 진행형(are believing)을 쓰지 않습니다.",g:"noprog",bex:"Many scientists ____ the glacier is melting faster.",opts:["believe", "are believing", "is believing", "were believing"],ans:"believe",wrong_ex:"Many scientists are believing the glacier is melting faster.",fix:"believe는 신념을 나타내는 상태동사라 are believing으로 쓰지 않습니다."},
+{en:"understand (진행형 X)",ko:"이해하다",c:"trap",ex:"I fully understand your concern.",exKo:"당신의 우려를 충분히 이해합니다.",pt:"인지 상태동사로 am understanding은 문법 시험에서 오답입니다.",g:"noprog",bex:"I fully ____ your concern.",opts:["understand", "am understanding", "is understanding", "was understanding"],ans:"understand",wrong_ex:"I fully am understanding your concern.",fix:"understand는 인지 상태동사라 am understanding이 아니라 understand입니다."},
+{en:"recognize (진행형 X)",ko:"알아보다, 인정하다",c:"trap",ex:"The board recognizes the value of the proposal.",exKo:"이사회는 그 제안의 가치를 인정하고 있다.",pt:"인지·인정 상태동사 recognize는 진행형을 쓰지 않습니다.",g:"noprog",bex:"The board ____ the value of the proposal.",opts:["recognizes", "is recognizing", "was recognizing", "has been recognizing"],ans:"recognizes",wrong_ex:"The board is recognizing the value of the proposal.",fix:"recognize는 인정·인지의 상태동사라 is recognizing으로 쓰지 않습니다."},
+{en:"realize (진행형 X)",ko:"깨닫다, 실현하다",c:"trap",ex:"She realized her mistake at once.",exKo:"그녀는 즉시 자기 실수를 깨달았다.",pt:"'깨닫다'의 realize는 상태동사로 진행형을 쓰지 않습니다.",g:"noprog",bex:"She ____ her mistake at once.",opts:["realized", "was realizing", "is realizing", "has been realizing"],ans:"realized",wrong_ex:"She was realizing her mistake at once.",fix:"'깨닫다'의 realize는 상태동사라 was realizing이 아니라 realized입니다."},
+{en:"remember (진행형 X)",ko:"기억하다",c:"trap",ex:"I still remember the day we met.",exKo:"나는 우리가 만났던 날을 여전히 기억한다.",pt:"기억 상태동사 remember는 진행형(am remembering)을 쓰지 않습니다.",g:"noprog",bex:"I still ____ the day we met.",opts:["remember", "am remembering", "is remembering", "was remembering"],ans:"remember",wrong_ex:"I still am remembering the day we met.",fix:"remember는 기억 상태를 나타내는 상태동사라 am remembering으로 쓰지 않습니다."},
+{en:"forget (진행형 X)",ko:"잊다",c:"trap",ex:"She forgot to lock the door.",exKo:"그녀는 문을 잠그는 것을 잊었다.",pt:"forget은 상태동사로 진행형을 쓰지 않습니다. forget to V(잊다)/forget ~ing(잊고 있다) 구별도 필수.",g:"noprog",bex:"She ____ to lock the door.",opts:["forgot", "was forgetting", "is forgetting", "has been forgetting"],ans:"forgot",wrong_ex:"She was forgetting to lock the door.",fix:"forget은 상태동사라 was forgetting이 아니라 과거형 forgot입니다."},
+{en:"think (의견, 진행형 X)",ko:"~라고 생각하다",c:"trap",ex:"Most experts think the policy will succeed.",exKo:"대부분의 전문가는 그 정책이 성공할 것이라고 생각한다.",pt:"'~라고 생각하다'의 think는 진행형 불가. '생각 중이다'는 am thinking that ~으로 씁니다.",g:"noprog",bex:"Most experts ____ the policy will succeed.",opts:["think", "are thinking", "is thinking", "were thinking"],ans:"think",wrong_ex:"Most experts are thinking the policy will succeed.",fix:"의견을 말하는 think는 상태동사라 are thinking으로 쓰지 않습니다."},
+{en:"seem (진행형·수동태 X)",ko:"~인 것 같다",c:"trap",ex:"The plan seems feasible at first glance.",exKo:"그 계획은 언뜻 보기에 실행 가능해 보인다.",pt:"seem은 진행형(is seeming)과 수동태(is seemed) 둘 다 불가입니다.",g:"noprog",bex:"The plan ____ feasible at first glance.",opts:["seems", "is seeming", "is seemed", "was seeming"],ans:"seems",wrong_ex:"The plan is seeming feasible at first glance.",fix:"seem은 2형식 상태동사라 is seeming·is seemed 모두 쓸 수 없습니다."},
+{en:"prefer (진행형 X)",ko:"더 선호하다",c:"trap",ex:"Most commuters prefer trains to buses.",exKo:"대부분의 통근자는 버스보다 기차를 더 선호한다.",pt:"기호·선호 상태동사 prefer는 진행형(are preferring)을 쓰지 않습니다.",g:"noprog",bex:"Most commuters ____ trains to buses.",opts:["prefer", "are preferring", "is preferring", "were preferring"],ans:"prefer",wrong_ex:"Most commuters are preferring trains to buses.",fix:"prefer는 선호 상태동사라 are preferring이 아니라 prefer입니다."},
+{en:"love (진행형 X)",ko:"사랑하다, 매우 좋아하다",c:"trap",ex:"Many readers love this novel.",exKo:"많은 독자가 이 소설을 매우 좋아한다.",pt:"감정 상태동사 love는 시험 문법에서 진행형 불가로 출제됩니다.",g:"noprog",bex:"Many readers ____ this novel.",opts:["love", "are loving", "is loving", "were loving"],ans:"love",wrong_ex:"Many readers are loving this novel.",fix:"love는 감정 상태동사라 are loving으로 쓰지 않고 love입니다."},
+{en:"hate (진행형 X)",ko:"몹시 싫어하다",c:"trap",ex:"She hates getting up early.",exKo:"그녀는 일찍 일어나는 것을 몹시 싫어한다.",pt:"감정 상태동사 hate는 진행형(is hating)을 쓰지 않습니다.",g:"noprog",bex:"She ____ getting up early.",opts:["hates", "is hating", "was hating", "has been hating"],ans:"hates",wrong_ex:"She is hating getting up early.",fix:"hate는 감정 상태동사라 is hating이 아니라 hates입니다."},
+{en:"want (진행형 X)",ko:"원하다",c:"trap",ex:"Many students want more practice time.",exKo:"많은 학생이 더 많은 연습 시간을 원한다.",pt:"소망·욕구 상태동사 want는 진행형(are wanting)을 쓰지 않습니다.",g:"noprog",bex:"Many students ____ more practice time.",opts:["want", "are wanting", "is wanting", "were wanting"],ans:"want",wrong_ex:"Many students are wanting more practice time.",fix:"want는 욕구 상태동사라 are wanting으로 쓰지 않습니다."},
+{en:"need (진행형 X)",ko:"필요로 하다",c:"trap",ex:"The engine needs urgent repairs.",exKo:"그 엔진은 긴급 수리가 필요하다.",pt:"need는 상태동사로 is needing을 쓰지 않습니다.",g:"noprog",bex:"The engine ____ urgent repairs.",opts:["needs", "is needing", "was needing", "has been needing"],ans:"needs",wrong_ex:"The engine is needing urgent repairs.",fix:"need는 상태동사라 is needing이 아니라 needs입니다."},
+{en:"wish (진행형 X)",ko:"바라다, 빌다",c:"trap",ex:"I wish you a speedy recovery.",exKo:"빠른 쾌유를 빕니다.",pt:"wish는 소망 상태동사로 진행형(am wishing)을 쓰지 않습니다.",g:"noprog",bex:"I ____ you a speedy recovery.",opts:["wish", "am wishing", "is wishing", "was wishing"],ans:"wish",wrong_ex:"I am wishing you a speedy recovery.",fix:"wish는 소망을 나타내는 상태동사라 am wishing으로 쓰지 않습니다."},
+{en:"weigh (~의 무게가 나가다, 진행형 X)",ko:"무게가 ~이다",c:"trap",ex:"The package weighs five kilograms.",exKo:"그 소포는 무게가 5킬로그램이다.",pt:"무게가 나가다는 상태동사. '무게를 재고 있다'는 is weighing입니다.",g:"noprog",bex:"The package ____ five kilograms.",opts:["weighs", "is weighing", "was weighing", "has been weighing"],ans:"weighs",wrong_ex:"The package is weighing five kilograms.",fix:"'무게가 ~이다'의 weigh는 상태동사라 is weighing이 아니라 weighs입니다."},
+{en:"measure (~의 치수가 되다, 진행형 X)",ko:"치수가 ~이다",c:"trap",ex:"The room measures four by six meters.",exKo:"그 방은 치수가 4미터 곱하기 6미터이다.",pt:"치수가 ~이다라는 상태동사. '측정하고 있다'는 is measuring입니다.",g:"noprog",bex:"The room ____ four by six meters.",opts:["measures", "is measuring", "was measuring", "has been measuring"],ans:"measures",wrong_ex:"The room is measuring four by six meters.",fix:"'치수가 ~이다'의 measure는 상태동사라 is measuring이 아니라 measures입니다."},
+{en:"cost (~의 값이 나가다, 진행형 X)",ko:"값이 ~이다, 비용이 들다",c:"trap",ex:"The ticket costs twenty dollars.",exKo:"그 표는 값이 20달러이다.",pt:"가격을 나타내는 cost는 상태동사로 진행형을 쓰지 않습니다.",g:"noprog",bex:"The ticket ____ twenty dollars.",opts:["costs", "is costing", "was costing", "has been costing"],ans:"costs",wrong_ex:"The ticket is costing twenty dollars.",fix:"가격을 나타내는 cost는 상태동사라 is costing이 아니라 costs입니다."},
+{en:"lack (진행형·수동태 X)",ko:"~이 부족하다",c:"trap",ex:"The report lacks concrete evidence.",exKo:"그 보고서는 구체적인 증거가 부족하다.",pt:"타동사 lack은 진행형(is lacking)·수동태(is lacked) 모두 피하고 of도 쓰지 않습니다.",g:"noprog",bex:"The report ____ concrete evidence.",opts:["lacks", "is lacking", "is lacked", "lacks of"],ans:"lacks",wrong_ex:"The report is lacking concrete evidence.",fix:"lack은 타동사라 is lacking·is lacked·lacks of 대신 lacks로 씁니다."},
+{en:"matter (진행형 X)",ko:"중요하다",c:"trap",ex:"Grades matter more than fame to her.",exKo:"그녀에게는 명성보다 성적이 더 중요하다.",pt:"matter는 상태동사로 진행형(are mattering)을 쓰지 않습니다.",g:"noprog",bex:"Grades ____ more than fame to her.",opts:["matter", "are mattering", "is mattering", "were mattering"],ans:"matter",wrong_ex:"Grades are mattering more than fame to her.",fix:"matter는 '중요하다'라는 상태동사라 are mattering이 아니라 matter입니다."},
+{en:"depend on (진행형 X)",ko:"~에 달려 있다 (진행형 불가)",c:"trap",ex:"Success depends on consistent practice.",exKo:"성공은 꾸준한 연습에 달려 있다.",pt:"depend on은 상태를 나타내는 동사구로 진행형을 쓰지 않습니다.",g:"noprog",bex:"Success ____ consistent practice.",opts:["depends on", "is depending on", "was depending on", "has been depending on"],ans:"depends on",wrong_ex:"Success is depending on consistent practice.",fix:"'~에 달려 있다'의 depend on은 상태 표현이라 is depending on으로 쓰지 않습니다."},
+{en:"deserve (진행형 X)",ko:"~할 자격이 있다 (진행형 불가)",c:"trap",ex:"She deserves a second chance.",exKo:"그녀는 두 번째 기회를 받을 자격이 있다.",pt:"deserve는 상태동사로 진행형(is deserving)을 쓰지 않습니다.",g:"noprog",bex:"She ____ a second chance.",opts:["deserves", "is deserving", "is deserved", "has been deserving"],ans:"deserves",wrong_ex:"She is deserving a second chance.",fix:"deserve는 자격 상태를 나타내는 상태동사라 is deserving이 아니라 deserves입니다."},
+{en:"lay vs lie (타동사 lay)",ko:"놓다, 눕히다",c:"trap",ex:"Please lay the files on my desk.",exKo:"서류를 내 책상 위에 놓아 주세요.",pt:"lay(놓다: lay-laid-laid)는 타동사, lie(눕다: lie-lay-lain)는 자동사입니다.",g:"confuse",bex:"Please ____ the files on my desk.",opts:["lay", "lie", "laid", "lain"],ans:"lay",wrong_ex:"Please lie the files on my desk.",fix:"lie는 자동사라 목적어 the files를 취할 수 없으므로 타동사 lay가 맞습니다."},
+{en:"lie vs lay (자동사 lie의 과거)",ko:"놓여 있다, 눕다",c:"trap",ex:"The book lay open on the table.",exKo:"그 책은 탁자 위에 펼쳐진 채 놓여 있었다.",pt:"lie(놓여 있다)의 과거는 lay. laid는 타동사 lay(놓다)의 과거입니다.",g:"confuse",bex:"The book ____ open on the table.",opts:["lay", "laid", "lain", "lying"],ans:"lay",wrong_ex:"The book laid open on the table.",fix:"lie(놓여 있다)의 과거형은 lay이고, laid는 '놓다'라는 타동사 lay의 과거입니다."},
+{en:"raise vs rise (타동사 raise)",ko:"올리다, 인상하다",c:"trap",ex:"The company raised its prices last month.",exKo:"그 회사는 지난달 가격을 인상했다.",pt:"raise는 목적어를 취하는 타동사(올리다), rise는 자동사(오르다)입니다.",g:"confuse",bex:"The company ____ its prices last month.",opts:["raised", "rose", "risen", "raise"],ans:"raised",wrong_ex:"The company rose its prices last month.",fix:"rise는 자동사라 목적어 its prices를 취할 수 없고, 타동사 raised가 맞습니다."},
+{en:"seat vs sit (타동사 seat)",ko:"앉히다",c:"trap",ex:"The usher seated the guests near the stage.",exKo:"안내원은 손님들을 무대 가까이에 앉혔다.",pt:"seat은 '앉히다'라는 타동사, sit은 '앉다'라는 자동사입니다.",g:"confuse",bex:"The usher ____ the guests near the stage.",opts:["seated", "sat", "is seating", "has seated"],ans:"seated",wrong_ex:"The usher sat the guests near the stage.",fix:"sit은 자동사라 the guests를 목적어로 취할 수 없고, 타동사 seated가 맞습니다."},
+{en:"fell vs fall (타동사 fell)",ko:"베어 넘기다",c:"trap",ex:"The lumberjack felled the tree in minutes.",exKo:"그 나무꾼은 몇 분 만에 나무를 베어 넘겼다.",pt:"fell(베다: fell-felled-felled)은 타동사, fall(떨어지다: fall-fell-fallen)은 자동사입니다.",g:"confuse",bex:"The lumberjack ____ the tree in minutes.",opts:["felled", "fell", "fallen", "felling"],ans:"felled",wrong_ex:"The lumberjack fell the tree in minutes.",fix:"fall의 과거 fell은 자동사라 the tree를 목적어로 취할 수 없고, 타동사 felled가 맞습니다."},
+{en:"arouse vs arise (타동사 arouse)",ko:"불러일으키다, 자극하다",c:"trap",ex:"The scandal aroused public anger.",exKo:"그 스캔들은 대중의 분노를 불러일으켰다.",pt:"arouse(불러일으키다)는 타동사, arise(발생하다: arose-arisen)는 자동사입니다.",g:"confuse",bex:"The scandal ____ public anger.",opts:["aroused", "arose", "arisen", "arousing"],ans:"aroused",wrong_ex:"The scandal arose public anger.",fix:"arise는 자동사라 public anger를 목적어로 취할 수 없고, 타동사 aroused가 맞습니다."},
+{en:"during vs while (전치사 during)",ko:"~동안 (전치사)",c:"trap",ex:"The lights went out during the performance.",exKo:"공연 중에 불이 까졌다.",pt:"during은 전치사라 뒤에 명사구, while은 접속사라 뒤에 주어+동사가 옵니다.",g:"conjprep",bex:"The lights went out ____ the performance.",opts:["during", "while", "although", "despite"],ans:"during",wrong_ex:"The lights went out while the performance.",fix:"while는 접속사라 뒤에 절이 와야 하므로, 명사구 the performance 앞에는 전치사 during이 맞습니다."},
+{en:"while vs during (접속사 while)",ko:"~하는 동안 (접속사)",c:"trap",ex:"While the audience waited, the stage was being prepared.",exKo:"관객이 기다리는 동안 무대가 준비되고 있었다.",pt:"뒤에 '주어+동사'가 오면 접속사 while, 명사구가 오면 전치사 during입니다.",g:"conjprep",bex:"____ the audience waited, the stage was being prepared.",opts:["While", "During", "Despite", "Because of"],ans:"While",wrong_ex:"During the audience waited, the stage was being prepared.",fix:"뒤에 절(the audience waited)이 오므로 전치사 During이 아니라 접속사 While이 맞습니다."},
+{en:"despite vs although (전치사 despite)",ko:"~에도 불구하고 (전치사)",c:"trap",ex:"Despite the heavy rain, the match continued.",exKo:"폭우에도 불구하고 경기는 계속되었다.",pt:"despite는 전치사, although는 접속사. 뒤에 명사구가 오면 despite입니다.",g:"conjprep",bex:"____ the heavy rain, the match continued.",opts:["Despite", "Although", "Even though", "While"],ans:"Despite",wrong_ex:"Although the heavy rain, the match continued.",fix:"although는 접속사라 명사구 the heavy rain 앞에 쓸 수 없고, 전치사 Despite가 맞습니다."},
+{en:"although vs despite (접속사 although)",ko:"~에도 불구하고 (접속사)",c:"trap",ex:"Although it rained heavily, the match continued.",exKo:"비가 많이 왔음에도 불구하고 경기는 계속되었다.",pt:"뒤에 '주어+동사'가 오면 although, 명사구가 오면 despite입니다.",g:"conjprep",bex:"____ it rained heavily, the match continued.",opts:["Although", "Despite", "Because of", "During"],ans:"Although",wrong_ex:"Despite it rained heavily, the match continued.",fix:"뒤에 절(it rained heavily)이 오므로 전치사 Despite가 아니라 접속사 Although가 맞습니다."},
+{en:"because of vs because (전치사구)",ko:"~ 때문에 (전치사구)",c:"trap",ex:"The flight was canceled because of the storm.",exKo:"그 항공편은 폭풍 때문에 취소되었다.",pt:"because of는 전치사구로 명사구를, because는 접속사로 절을 이끕니다.",g:"conjprep",bex:"The flight was canceled ____ the storm.",opts:["because of", "because", "so that", "as if"],ans:"because of",wrong_ex:"The flight was canceled because the storm.",fix:"because는 접속사라 명사구 the storm 앞에 쓸 수 없고, 전치사구 because of가 맞습니다."},
+{en:"because vs because of (접속사 because)",ko:"~ 때문에 (접속사)",c:"trap",ex:"The game was postponed because the field was flooded.",exKo:"경기장이 물에 잠겨서 경기가 연기되었다.",pt:"뒤에 절이 오면 because, 명사구가 오면 because of입니다.",g:"conjprep",bex:"The game was postponed ____ the field was flooded.",opts:["because", "because of", "despite", "during"],ans:"because",wrong_ex:"The game was postponed because of the field was flooded.",fix:"뒤에 절(the field was flooded)이 오므로 전치사구 because of가 아니라 접속사 because가 맞습니다."}
 ];
 
 
 (function () {
   var PH = window.PHRASES;
   var CATS = { all: '전체', logic: '논리 전환', prep: '전치사', verb: '구동사', flow: '흐름 신호',
-               colloc: '🔗 짝짓기', infin: '부정사·동명사' };
+               colloc: '🔗 짝짓기', infin: '부정사·동명사', trap: '🚫 수동·진행 불가' };
   var SUBS = { v: '동사+전치사', a: '형용사+전치사', t: '전치사 X 함정',
-               to: '전치사 to+~ing', ger: '동명사만', inf: 'to부정사만', diff: 'to V vs ~ing', need: '~ing = 수동' };
+               to: '전치사 to+~ing', ger: '동명사만', inf: 'to부정사만', diff: 'to V vs ~ing', need: '~ing = 수동',
+               nopass: '수동태 불가', noprog: '진행형 불가',
+               confuse: '자·타동사 혼동', conjprep: '전치사 vs 접속사' };
   var KEY = 'phrases_v2';
   var $ = function (s) { return document.querySelector(s); };
   var Q = { c: 'all', q: '', hide: false, hideP: false };
@@ -745,6 +824,8 @@ window.PHRASES = [
 
   function isColl(p) { return p.c === 'colloc'; }
   function isInf(p) { return p.c === 'infin'; }
+  function isTrap(p) { return p.c === 'trap'; }
+  function ptLabel(p) { return (isColl(p) || isInf(p) || isTrap(p)) ? '함정 포인트' : '독해 포인트'; }
   function chipOf(p) { return SUBS[p.g] || CATS[p.c] || ''; }
 
   function filtered() {
@@ -775,8 +856,9 @@ window.PHRASES = [
         '<div class="chd"><button class="en" data-say="' + esc(p.ex) + '" aria-label="예문 듣기"><span class="pat">' + enHTML(p, hideOne) +
         '</span><span class="spk">🔊</span></button><span class="cat">' + esc(chipOf(p)) + '</span></div>' +
         '<div class="ko' + (hideOne ? ' hidden' : '') + '" data-ko="1">' + (hideOne ? '▨ 눌러서 뜻 보기' : esc(p.ko)) + '</div>' +
-        '<div class="ex">' + esc(p.ex) + '<span class="ko2">' + esc(p.exKo) + '</span></div>' +
-        '<div class="pt"><b>' + (isColl(p) || isInf(p) ? '함정 포인트' : '독해 포인트') + '</b> · ' +
+        '<div class="ex">' + esc(p.ex) + '<span class="ko2">' + esc(p.exKo) + '</span>' +
+        (isTrap(p) && p.wrong_ex ? '<span class="w2">❌ ' + esc(p.wrong_ex) + '</span>' : '') + '</div>' +
+        '<div class="pt"><b>' + ptLabel(p) + '</b> · ' +
         (hideOne ? '▨ 뜻을 보면 함께 열립니다' : esc(p.pt)) + '</div>' +
         '</article>';
     }).join('') + '</div>';
@@ -810,12 +892,14 @@ window.PHRASES = [
   }
   function ranges() {
     return [['all', '전체'], ['colloc', '🔗 전치사 짝짓기'], ['infin', '부정사·동명사'],
+            ['trap', '🚫 수동·진행 불가'],
             ['logic', '논리 전환'], ['prep', '전치사'], ['verb', '구동사'], ['flow', '흐름 신호'],
             ['wrong', '틀린 것만 (' + wrongList().length + ')']];
   }
   function typeOpts() {
     if (SET.c === 'colloc') return [['mix', '뜻+전치사 섞기'], ['prep', '전치사 빈칸'], ['meaning', '뜻 고르기']];
     if (SET.c === 'infin') return [['mix', '뜻+형태 섞기'], ['form', 'to V / ~ing 고르기'], ['meaning', '뜻 고르기']];
+    if (SET.c === 'trap') return [['mix', 'O/X + 4지선다 섞기'], ['ox', '⭕/❌ O·X'], ['trap4', '4지선다']];
     return [['mix', '뜻+빈칸 섞기'], ['meaning', '뜻 고르기'], ['blank', '빈칸 채우기']];
   }
   function curType() {
@@ -875,20 +959,44 @@ window.PHRASES = [
     return p.ex.slice(0, m.index) + '____' + p.ex.slice(m.index + m[0].length);
   }
   function qType(p, t) {
+    if (isTrap(p)) return t === 'ox' ? 'ox' : 'trap4';
     if (t === 'meaning') return 'meaning';
     if (isColl(p)) return 'prep';
     if (isInf(p)) return 'form';
     return 'blank';
   }
   function makeQ(p, type) {
+    if (isTrap(p)) {
+      if (type === 'ox') {
+        var truth = Math.random() < 0.5;
+        return { p: p, type: 'ox', prompt: truth ? p.ex : p.wrong_ex,
+                 sub: chipOf(p) + ' · 문법에 맞으면 ⭕, 틀리면 ❌',
+                 opts: ['⭕ 맞다', '❌ 틀리다'], ans: truth ? 0 : 1, pick: null,
+                 note: '<b>올바른 문장</b> · <span class="okline">' + esc(p.ex) + '</span><br>' +
+                       '<b>이유</b> · ' + esc(p.fix) + '<br><b>함정 포인트</b> · ' + esc(p.pt) };
+      }
+      var o4 = shuffled(p.opts);
+      return { p: p, type: 'trap4', prompt: p.bex, sub: chipOf(p) + ' · 빈칸에 알맞은 동사 형태',
+               opts: o4, ans: o4.indexOf(p.ans), pick: null,
+               note: '<b>함정 포인트</b> · ' + esc(p.pt) };
+    }
     if (type === 'meaning') {
       var others = shuffled(PH.filter(function (x) { return x.en !== p.en && x.ko !== p.ko; })).slice(0, 3);
       var opts = shuffled(others.map(function (o) { return o.ko; }).concat([p.ko]));
       return { p: p, type: type, prompt: p.en, sub: chipOf(p) + ' · 뜻을 고르세요', opts: opts, ans: opts.indexOf(p.ko), pick: null };
     }
     if (type === 'prep') {
-      var o1 = shuffled(p.opts);
-      return { p: p, type: 'prep', prompt: p.bex, sub: chipOf(p) + ' · 전치사 빈칸', opts: o1, ans: o1.indexOf(p.ans), pick: null };
+      var XOPT = '✕ (전치사 없음)';
+      var preps = shuffled(p.opts.filter(function (x) { return x !== '(전치사 없음)' && x !== XOPT; }));
+      if (preps.length < 4) {
+        var extra = ['to', 'for', 'with', 'on', 'in', 'from', 'of', 'at', 'by', 'about'];
+        for (var k = 0; k < extra.length && preps.length < 4; k++) {
+          if (preps.indexOf(extra[k]) < 0) preps.push(extra[k]);
+        }
+      }
+      var o1 = preps.slice(0, 4).concat([XOPT]);
+      var ansText = (p.ans === '(전치사 없음)' || p.ans === XOPT) ? XOPT : p.ans;
+      return { p: p, type: 'prep', prompt: p.bex, sub: chipOf(p) + ' · 전치사 빈칸', opts: o1, ans: o1.indexOf(ansText), pick: null };
     }
     if (type === 'form') {
       var o2 = shuffled(p.opts);
@@ -909,7 +1017,9 @@ window.PHRASES = [
     var picked = shuffled(src).slice(0, n);
     SET.type = curType();
     var qs = picked.map(function (p) {
-      var t = SET.type === 'mix' ? (Math.random() < 0.5 ? 'meaning' : qType(p, '')) : qType(p, SET.type);
+      var t = SET.type !== 'mix' ? qType(p, SET.type)
+        : (isTrap(p) ? (Math.random() < 0.5 ? 'ox' : 'trap4')
+                     : (Math.random() < 0.5 ? 'meaning' : qType(p, '')));
       return makeQ(p, t);
     });
     P.wrong = {};
@@ -925,11 +1035,11 @@ window.PHRASES = [
       saveP();
       var wrongN = Object.keys(z.wrongSet).length;
       $('#main').innerHTML = '<div class="qz"><div class="result"><div class="score">' + z.ok + ' / ' + z.qs.length + '</div>' +
-        '<p>' + pct + '% · 최고 기록 ' + P.best + '%</p></div>' +
+        '<p>' + pct + '% · 최고 기록 ' + P.best + '%</p>' +
         '<div class="qact"><button class="btn" id="qAgain">같은 설정으로 다시</button>' +
         (wrongN ? '<button class="btn" id="qWrong">틀린 ' + wrongN + '개만 다시</button>' : '') +
         '<button class="btn ghost" id="qSetup">설정으로</button>' +
-        '<button class="btn ghost" id="qBack">목록으로</button></div></div>';
+        '<button class="btn ghost" id="qBack">목록으로</button></div></div></div>';
       $('#qAgain').onclick = startQuiz;
       if (wrongN) $('#qWrong').onclick = function () {
         SET.c = 'wrong'; SET.type = 'mix'; MODE = { view: 'setup', quiz: null }; render();
@@ -940,7 +1050,8 @@ window.PHRASES = [
     }
     var cur = z.qs[z.i];
     var done = cur.pick !== null;
-    var wide = (cur.type === 'blank' || cur.type === 'prep' || cur.type === 'form');
+    var wide = (cur.type === 'blank' || cur.type === 'prep' || cur.type === 'form' ||
+                cur.type === 'ox' || cur.type === 'trap4');
     $('#main').innerHTML = '<div class="qz">' +
       '<div class="qhd"><span>퀴즈 ' + (z.i + 1) + ' / ' + z.qs.length + '</span><span class="sp"></span>' +
       '<span>정답 ' + z.ok + '</span></div>' +
@@ -956,6 +1067,7 @@ window.PHRASES = [
       }).join('') + '</div>' +
       (done ? '<div class="qfeed">' + (cur.pick === cur.ans ? '<b>정답</b> · ' : '<b>정답은 ' + esc(cur.opts[cur.ans]) + '</b> · ') +
         esc(cur.p.ko) + ' — ' + esc(cur.p.pt) + '</div>' +
+        (done && cur.note ? '<div class="qfeed2">' + cur.note + '</div>' : '') +
         '<div class="qact"><button class="btn" id="qNext">' + (z.i + 1 === z.qs.length ? '결과 보기' : '다음 문제') + '</button></div>' : '') +
       '<div class="qact" style="margin-top:10px"><button class="btn ghost" id="qQuit">목록으로</button></div>' +
       '</div>';
@@ -995,7 +1107,7 @@ window.PHRASES = [
         ko.textContent = rec.ko;
         ko.classList.remove('hidden');
         var pt = art ? art.querySelector('.pt') : null;
-        if (pt) pt.innerHTML = '<b>' + (isColl(rec) || isInf(rec) ? '함정 포인트' : '독해 포인트') + '</b> · ' + esc(rec.pt);
+        if (pt) pt.innerHTML = '<b>' + ptLabel(rec) + '</b> · ' + esc(rec.pt);
       }
       return;
     }
