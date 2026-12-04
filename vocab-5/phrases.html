@@ -99,6 +99,9 @@ html[data-theme="eye"] .btn{color:#12171A}
 .result .score{font-size:44px;font-weight:800;letter-spacing:-1.5px}
 .result p{color:var(--muted);font-size:13px;margin:6px 0 0}
 .foot{margin:22px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.6}
+html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none}
+.wrap,.top,main,.toolbar,.qz,.card{max-width:100%;min-width:0}
+.seg{width:100%;max-width:100%;flex:0 0 auto;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 .en .pp{color:var(--accent);font-weight:800}
 .en .pat{display:inline}
 .pph{display:inline-block;min-width:32px;border-bottom:1.6px dashed var(--faint);color:var(--faint);cursor:pointer;text-align:center}
@@ -1003,7 +1006,7 @@ window.PHRASES = [
   $('#q').addEventListener('input', function (e) { Q.q = e.target.value; render(); });
   $('#hideBtn').addEventListener('click', function () { Q.hide = !Q.hide; render(); });
   $('#ppBtn').addEventListener('click', function () { Q.hideP = !Q.hideP; render(); });
-  $('#quizBtn').addEventListener('click', function () { Q.q = $('#q').value; MODE = { view: 'setup', quiz: null }; render(); });
+  $('#quizBtn').addEventListener('click', function () { Q.q = $('#q').value; if (Q.c && Q.c !== 'all') SET.c = Q.c; MODE = { view: 'setup', quiz: null }; render(); });
 
   render();
   var counts = {};
