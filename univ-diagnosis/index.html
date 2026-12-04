@@ -71,6 +71,76 @@ input{font-family:inherit}
 .hero .st b{display:block;font-size:19px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .hero .st span{font-size:11.5px;color:var(--sub2);font-weight:650}
 
+/* ---------- 기록 바로가기 · 기록 행 ---------- */
+.recbar{display:flex;align-items:center;gap:11px;width:calc(100% - 32px);margin:14px 16px 0;padding:12px 14px;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);text-align:left}
+.recbar:active{background:#FAFAF8}
+.recbar .ic{flex:0 0 auto;width:36px;height:36px;border-radius:11px;background:var(--navy-weak);
+  display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1}
+.recbar .tx{flex:1;min-width:0;display:block}
+.recbar .tx b{display:block;font-size:14.5px;font-weight:750;letter-spacing:-.03em}
+.recbar .tx em{display:block;font-style:normal;font-size:11.5px;color:var(--sub2);font-weight:600;margin-top:3px;line-height:1.4}
+.recbar .go{flex:0 0 auto;font-size:12.5px;font-weight:750;color:var(--navy)}
+
+.hlist{padding:4px 12px 12px}
+.hitem{display:flex;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  box-shadow:0 1px 2px rgba(20,22,26,.03);overflow:hidden}
+.hitem+.hitem{margin-top:8px}
+.hmain{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding:12px 12px 12px 13px;text-align:left}
+.hmain:active{background:#FAFAF8}
+.hbadge{flex:0 0 auto;font-size:10.5px;font-weight:800;padding:5px 7px;border-radius:7px;
+  background:var(--navy-weak);color:var(--navy);letter-spacing:-.01em}
+.hbadge.full{background:var(--violet-weak);color:var(--violet)}
+.hbadge.review{background:var(--amber-weak);color:var(--amber)}
+.hb{flex:1;min-width:0;display:block}
+.hb b{display:block;font-size:14px;font-weight:750;letter-spacing:-.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hb em{display:block;font-style:normal;font-size:11.5px;color:var(--sub2);font-weight:600;margin-top:3px;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hsc{flex:0 0 auto;font-size:15.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--ink)}
+.hsc small{font-size:10.5px;color:var(--sub2);font-weight:700;margin-left:1px}
+.hretry{flex:0 0 auto;display:flex;align-items:center;padding:0 11px;border-left:1px solid var(--line2);
+  background:#FCFCFB;font-size:11px;font-weight:800;color:var(--navy);white-space:nowrap;letter-spacing:-.01em}
+.hretry:active{background:var(--navy-weak)}
+
+/* 백업 카드 */
+.bkcard{margin:12px 12px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 15px;box-shadow:var(--shadow)}
+.bkcard h3{margin:0;font-size:14.5px;font-weight:800;letter-spacing:-.03em;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.bkcard h3 span{font-size:11px;font-weight:700;color:var(--sub2)}
+.bkcard p{margin:7px 0 0;font-size:12px;color:var(--sub);line-height:1.65}
+.bkcard p b{color:var(--ink);font-weight:750}
+.bkbtns{display:flex;gap:7px;margin-top:11px}
+.bkbtns button{flex:1;height:41px;border-radius:11px;font-size:13px;font-weight:750;border:1px solid var(--line);
+  background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:5px}
+.bkbtns button:active{background:#FAFAF8}
+.bkbtns button.navy{background:var(--navy);border-color:var(--navy);color:#fff}
+.bkbtns button.navy:active{background:var(--navy2)}
+
+/* 복습 재응시 */
+.retry{display:flex;gap:8px;padding:4px 16px 14px}
+.retry button{flex:1;height:44px;border-radius:12px;font-size:13px;font-weight:750;border:1px solid var(--line);
+  background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:4px;letter-spacing:-.02em}
+.retry button.navy{background:var(--navy);border-color:var(--navy);color:#fff}
+.retry button:disabled{opacity:.4}
+
+/* 내보내기 · 불러오기 패널 */
+.panel{position:fixed;inset:0;z-index:70;background:rgba(20,20,18,.42);display:flex;align-items:flex-end}
+.panel-in{width:100%;max-width:760px;margin:0 auto;background:var(--card);border-radius:20px 20px 0 0;
+  padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:90vh;overflow:auto;animation:up .22s ease}
+.panel-h{display:flex;align-items:flex-start;gap:10px}
+.panel-h>div{flex:1;min-width:0}
+.panel-h b{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.035em}
+.panel-h p{margin:5px 0 0;font-size:12px;color:var(--sub);line-height:1.6}
+.panel-h p b{display:inline;font-size:12px;letter-spacing:0}
+.panel-x{flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  color:var(--sub);background:var(--line2)}
+.panel-x svg{width:17px;height:17px}
+.panel .ta{width:100%;height:112px;margin-top:13px;border:1px solid var(--line);border-radius:12px;background:#FAFAF7;
+  padding:10px 11px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;line-height:1.55;
+  color:#3B3F46;resize:none;outline:0;word-break:break-all}
+.panel .ta:focus{border-color:var(--navy)}
+.panel .hint{margin-top:9px;font-size:11px;color:var(--sub2);line-height:1.65}
+.panel .hint b{color:var(--sub);font-weight:750}
+
 /* ---------- search / filter ---------- */
 .search{margin:14px 16px 0;position:relative}
 .search input{width:100%;height:46px;border-radius:13px;border:1px solid var(--line);background:var(--card);
@@ -394,6 +464,128 @@ function markSeen(u, ids){
   arr.forEach(function(id){ set[id] = 1; });
   ids.forEach(function(id){ if(!set[id]){ arr.push(id); set[id] = 1; } });
 }
+function modeName(m){ return m === 'quick' ? '진단' : (m === 'full' ? '실전' : '복습'); }
+function findAttemptById(id){
+  return S.attempts.filter(function(x){ return x.id === Number(id); })[0] || null;
+}
+
+/* ---------- 백업 (기기 간 내보내기 · 불러오기) ----------
+   기록은 localStorage에만 있어 기기를 바꾸면 사라진다.
+   {app, v, at, data:{attempts, seen, ui, prog}} JSON 한 덩어리로 주고받는다.
+   예전 저장소 원본({v:1, seen, attempts, ui})도 그대로 읽어 준다. */
+var BK_APP = 'univ-dx', BK_V = 1;
+function newAttemptId(){
+  var id = Date.now();
+  while(S.attempts.some(function(a){ return a.id === id; })) id++;
+  return id;
+}
+function bkData(){
+  return { app:BK_APP, v:BK_V, at:new Date().toISOString(), count:S.attempts.length,
+           data:{ attempts:S.attempts, seen:S.seen, ui:S.ui, prog:readProg() } };
+}
+function bkText(){ return JSON.stringify(bkData()); }
+function bkFileName(){
+  var d = new Date(), p = function(n){ return ('0'+n).slice(-2); };
+  return 'univ-diagnosis-기록-' + d.getFullYear() + p(d.getMonth()+1) + p(d.getDate()) + '-' + p(d.getHours()) + p(d.getMinutes()) + '.json';
+}
+/* 불러온 응시는 답안·문항을 현재 문항 풀과 대조해 점수를 다시 계산한다(깨진 값 방지) */
+function cleanAttemptList(list){
+  var out = [], used = {};
+  (list || []).forEach(function(a){
+    if(!a || typeof a !== 'object') return;
+    var u = UM[a.univ];
+    if(!u) return;
+    if(['quick','full','review'].indexOf(a.mode) < 0) return;
+    var qids = [], inQ = {};
+    (a.qids || []).forEach(function(id){
+      if(QM[id] && !inQ[id]){ inQ[id] = 1; qids.push(id); }
+    });
+    if(!qids.length) return;
+    var src = (a.answers && typeof a.answers === 'object') ? a.answers : {};
+    var answers = {};
+    qids.forEach(function(id){
+      var v = src[id];
+      if(v == null) return;
+      v = Number(v);
+      if(!isFinite(v) || v < 0) return;
+      if(QM[id].options && v >= QM[id].options.length) return;
+      answers[id] = Math.floor(v);
+    });
+    var g = grade({ qids:qids, answers:answers });
+    var id = Number(a.id);
+    if(!isFinite(id) || id <= 0) id = Date.now() + out.length;
+    while(used[id]) id++;
+    used[id] = 1;
+    out.push({
+      id:id, ts:Number(a.ts) || Date.now(), univ:a.univ, mode:a.mode, round:Number(a.round) || 1,
+      qids:qids, answers:answers, qsec:(a.qsec && typeof a.qsec === 'object') ? a.qsec : {},
+      elapsed:Number(a.elapsed) || 0, duration:Number(a.duration) || u.minutes * 60,
+      score:g.score, correct:g.correct, total:g.total, parts:g.parts, subs:g.subs, auto:!!a.auto,
+      reviewOf:a.reviewOf != null ? Number(a.reviewOf) : null,
+      reviewScope:a.reviewScope === 'wrong' ? 'wrong' : (a.reviewScope ? 'all' : null)
+    });
+  });
+  return out;
+}
+function bkParse(txt){
+  var raw = String(txt == null ? '' : txt).trim();
+  if(!raw) throw new Error('붙여넣은 내용이 없습니다. 백업 코드를 붙여넣거나 파일을 골라 주세요.');
+  var o;
+  try{ o = JSON.parse(raw); }catch(e){
+    throw new Error('백업 코드를 읽지 못했습니다. 코드 앞뒤가 잘리지 않았는지 확인해 주세요.');
+  }
+  var d = null;
+  if(o && o.data && o.data.attempts) d = o.data;
+  else if(o && o.attempts) d = o;
+  if(!d) throw new Error('대학별 진단 기록 파일이 아닙니다.');
+  var atts = cleanAttemptList(d.attempts);
+  var seenIn = (d.seen && typeof d.seen === 'object') ? d.seen : {};
+  if(!atts.length && !Object.keys(seenIn).length) throw new Error('불러올 응시 기록이 없습니다.');
+  return { attempts:atts, seen:seenIn,
+           ui:(d.ui && typeof d.ui === 'object') ? d.ui : {},
+           prog:(d.prog && typeof d.prog === 'object') ? d.prog : null };
+}
+/* mode: 'merge' 기존 기록 유지 + 새 회차만 추가 / 'overwrite' 이 기기 기록을 교체 */
+function bkApply(parsed, mode){
+  var added = 0, skipped = 0;
+  if(mode === 'overwrite'){
+    S.attempts = parsed.attempts.slice();
+    added = S.attempts.length;
+    S.seen = {};
+    S.ui = {};
+  }else{
+    var ids = {}, keys = {};
+    S.attempts.forEach(function(a){
+      ids[a.id] = 1; keys[a.univ + '|' + a.mode + '|' + a.round + '|' + a.ts] = 1;
+    });
+    parsed.attempts.forEach(function(a){
+      if(keys[a.univ + '|' + a.mode + '|' + a.round + '|' + a.ts]){ skipped++; return; }
+      while(ids[a.id]) a.id++;
+      ids[a.id] = 1; keys[a.univ + '|' + a.mode + '|' + a.round + '|' + a.ts] = 1;
+      S.attempts.push(a); added++;
+    });
+  }
+  Object.keys(parsed.seen).forEach(function(u){
+    if(!UM[u] || !Array.isArray(parsed.seen[u])) return;
+    markSeen(u, parsed.seen[u].filter(function(id){ return !!QM[id]; }));
+  });
+  S.attempts.forEach(function(a){ if(UM[a.univ]) markSeen(a.univ, a.qids); });
+  if(mode === 'overwrite'){
+    Object.keys(parsed.ui).forEach(function(k){ S.ui[k] = parsed.ui[k]; });
+  }
+  S.attempts.sort(function(a,b){ return a.ts - b.ts || a.id - b.id; });
+  saveS();
+  /* 진행 중인 시험이 이 기기에 없으면 같이 복원한다 */
+  if(parsed.prog && parsed.prog.qids && parsed.prog.qids.length && !readProg()){
+    var pu = UM[parsed.prog.univ];
+    var okq = parsed.prog.qids.filter(function(id){ return !!QM[id]; });
+    if(pu && okq.length === parsed.prog.qids.length){
+      parsed.prog.ink = parsed.prog.ink || {}; parsed.prog.qsec = parsed.prog.qsec || {};
+      try{ localStorage.setItem(LS_PROG, JSON.stringify(parsed.prog)); }catch(e){}
+    }
+  }
+  return { added:added, skipped:skipped, total:S.attempts.length };
+}
 
 /* ---------- 유틸 ---------- */
 function esc(s){
@@ -574,6 +766,31 @@ function attemptsOf(univId, mode){
   return S.attempts.filter(function(a){ return a.univ === univId && (!mode || a.mode === mode); })
     .sort(function(a,b){ return a.round - b.round; });
 }
+/* ---------- 복습(같은 문항 다시 풀기) ---------- */
+function reviewQids(att, scope){
+  if(!att) return [];
+  if(scope !== 'wrong') return att.qids.slice();
+  return att.qids.filter(function(id){ var q = QM[id]; return q && att.answers[id] !== q.ans; });
+}
+function reviewMinutes(att, n){
+  var total = att.qids.length || n;
+  return Math.max(3, Math.round((att.duration || 1200) / 60 * n / total));
+}
+/* 복습은 mode:'review'로 저장해 진단/실전 회차·누적 통계를 건드리지 않는다 */
+function startReview(attId, scope){
+  var src = findAttemptById(attId);
+  if(!src) return false;
+  var qids = reviewQids(src, scope);
+  if(!qids.length) return false;
+  A = {
+    univ:src.univ, mode:'review', round:src.round, qids:qids,
+    answers:{}, idx:0, elapsed:0, qsec:{}, ink:{}, started:Date.now(),
+    duration:reviewMinutes(src, qids.length) * 60,
+    reviewOf:src.id, reviewScope:(scope === 'wrong' ? 'wrong' : 'all')
+  };
+  saveProg();
+  return true;
+}
 function startExam(univId, mode, forceRound){
   var u = UM[univId];
   var done = attemptsOf(univId, mode).length;
@@ -593,7 +810,10 @@ function startExam(univId, mode, forceRound){
 function resumeExam(){
   var o = readProg(); if(!o) return false;
   if(!UM[o.univ]) { clearProg(); return false; }
-  A = o; A.ink = A.ink || {}; A.qsec = A.qsec || {};
+  var okq = (o.qids || []).filter(function(id){ return !!QM[id]; });
+  if(!okq.length || okq.length !== (o.qids || []).length){ clearProg(); return false; }
+  A = o; A.ink = A.ink || {}; A.qsec = A.qsec || {}; A.answers = A.answers || {};
+  if(A.mode === 'review'){ A.reviewOf = A.reviewOf || null; A.reviewScope = A.reviewScope || 'all'; }
   return true;
 }
 function curQ(){ return A ? QM[A.qids[A.idx]] : null; }
@@ -631,11 +851,12 @@ function submitExam(auto){
   if(!A) return;
   var u = UM[A.univ], g = grade(A);
   var att = {
-    id: Date.now(), ts: Date.now(), univ: A.univ, mode: A.mode, round: A.round,
+    id: newAttemptId(), ts: Date.now(), univ: A.univ, mode: A.mode, round: A.round,
     qids: A.qids.slice(), answers: JSON.parse(JSON.stringify(A.answers)),
     qsec: JSON.parse(JSON.stringify(A.qsec)), elapsed: A.elapsed,
     duration: A.duration, score: g.score, correct: g.correct, total: g.total,
-    parts: g.parts, subs: g.subs, auto: !!auto
+    parts: g.parts, subs: g.subs, auto: !!auto,
+    reviewOf: A.reviewOf || null, reviewScope: A.reviewScope || null
   };
   S.attempts.push(att); saveS();
   clearProg(); A = null; stopTick();
@@ -848,6 +1069,40 @@ function bestAttempt(u){
   if(!as.length) return null;
   return as[as.length-1];
 }
+function dateStr(ts){
+  var d = new Date(Number(ts) || 0);
+  return (d.getMonth()+1) + '/' + d.getDate() + ' ' + ('0'+d.getHours()).slice(-2) + ':' + ('0'+d.getMinutes()).slice(-2);
+}
+/* 홈·대학 화면·기록 화면 공통 — 한 회치 행 (결과 열기 + 다시 풀기) */
+function histRow(a, showUniv){
+  var u = UM[a.univ] || { name:a.univ };
+  var mn = modeName(a.mode);
+  var cls = a.mode === 'quick' ? '' : (a.mode === 'full' ? ' full' : ' review');
+  var title = (showUniv ? esc(u.name) + ' · ' : '') + mn + ' ' + a.round + '차';
+  var meta = dateStr(a.ts) + ' · ' + a.correct + '/' + a.total + ' · ' + fmtTime(a.elapsed);
+  if(a.reviewScope === 'wrong') meta = '틀린 문항만 · ' + meta;
+  return '<div class="hitem">' +
+    '<button class="hmain" data-act="result" data-v="' + a.id + '">' +
+      '<span class="hbadge' + cls + '">' + mn + '</span>' +
+      '<span class="hb"><b>' + title + '</b><em>' + meta + '</em></span>' +
+      '<span class="hsc">' + Math.round(a.score) + '<small>점</small></span>' +
+    '</button>' +
+    '<button class="hretry" data-act="retry" data-v="all" data-a="' + a.id + '">다시 풀기</button>' +
+  '</div>';
+}
+/* 홈 화면 — 풀었던 기록·불러오기 진입 버튼 */
+function recordBarHTML(){
+  var n = S.attempts.length;
+  var prog = readProg();
+  var em = n ? (n + '회 응시 저장됨 · 지난 결과 보기 · 다시 풀기')
+             : '아직 기록 없음 · 백업 코드로 불러오기';
+  if(prog) em = '진행 중인 시험 있음 · ' + (n ? n + '회 응시 저장됨' : '아직 완료한 회차 없음');
+  return '<button class="recbar" data-act="history">' +
+    '<span class="ic">📂</span>' +
+    '<span class="tx"><b>내 진단 기록 · 불러오기' + (n ? ' (' + n + '건)' : '') + '</b><em>' + em + '</em></span>' +
+    '<span class="go">열기 →</span>' +
+  '</button>';
+}
 function univListHTML(){
   var list = UNIVS.filter(function(u){
     if(view.filter === 'seoul' && regionCat(u) !== '서울') return false;
@@ -896,9 +1151,10 @@ function screenHome(){
     var left = prog.qids.length - Object.keys(prog.answers||{}).length;
     html += '<div class="modes" style="margin-top:14px"><button class="mcard primary" data-act="resume">' +
       '<div class="t"><b>이어서 풀기 · ' + esc(pu?pu.name:'') + '</b><span class="go">계속 →</span></div>' +
-      '<p>' + (prog.mode==='quick'?'진단 20문항':'실전 풀세트') + ' ' + prog.round + '차 · ' + left + '문항 남음 · ' +
+      '<p>' + (prog.mode==='quick'?'진단 20문항':(prog.mode==='review'?'복습 ' + (prog.reviewScope==='wrong'?'틀린 문항':'같은 문항'):'실전 풀세트')) + ' ' + prog.round + '차 · ' + left + '문항 남음 · ' +
       fmtTime(prog.duration - prog.elapsed) + ' 남음</p></button></div>';
   }
+  html += recordBarHTML();
   html += '<div class="search"><span>' + ICO.search + '</span>' +
           '<input id="q" type="search" placeholder="대학 이름 검색 (예: 건국)" value="' + esc(view.q) + '"></div>';
   html += '<div class="filters">' +
@@ -972,6 +1228,17 @@ function screenUniv(id){
     (fullDone.length ? '<p style="margin-top:8px;font-size:11.5px;color:var(--amber)">풀세트는 1회분입니다. 다시 풀면 일부 문항이 반복됩니다.</p>' : '') +
     '</button></div>';
 
+  // 지난 기록 — 이미 푼 회차를 여기서 바로 연다
+  var pastAll = attemptsOf(u.id).slice().sort(function(a,b){ return b.ts - a.ts; });
+  if(pastAll.length){
+    html += '<div class="sectioncard" style="margin-top:16px"><div class="sc-h"><b>지난 기록 · 바로 보기</b>' +
+      '<span>' + pastAll.length + '회 · 탭하면 결과</span></div>' +
+      '<div class="hlist">' + pastAll.slice(0, 6).map(function(a){ return histRow(a, false); }).join('') + '</div>' +
+      '<button class="mcard" style="margin:0 12px 12px" data-act="history">' +
+      '<div class="t"><b>전체 기록 · 기기 간 옮기기</b><span class="go">불러오기 →</span></div>' +
+      '<p>다른 기기(아이폰·아이패드·안드로이드)로 기록을 내보내고 불러올 수 있습니다.</p></button></div>';
+  }
+
   // 누적
   if(cum.rows.length){
     html += '<div class="sectioncard" style="margin-top:16px"><div class="sc-h"><b>누적 진단</b>' +
@@ -1006,7 +1273,7 @@ function screenExam(){
   var html = '';
   html += '<header class="topbar solid"><div class="tb">' +
     '<button class="iconbtn" data-act="quit">' + ICO.x + '</button>' +
-    '<h1>' + esc(u.name) + ' · ' + (A.mode==='quick'?'진단':'실전') + ' ' + A.round + '차</h1>' +
+    '<h1>' + esc(u.name) + ' · ' + (A.mode==='review' ? '복습 · ' + A.round + '차' : modeName(A.mode) + ' ' + A.round + '차') + '</h1>' +
     '<div class="timer" id="timer">' + fmtTime(A.duration - A.elapsed) + '</div></div></header>';
   html += '<div class="examhead"><div class="exam-meta">' +
     '<span class="qno">' + String(A.idx+1).padStart(2,'0') + ' / ' + n + '</span>' +
@@ -1055,7 +1322,7 @@ function screenResult(id){
   var pass = g.score >= u.bar;
   var html = '';
   html += '<header class="topbar solid"><div class="tb"><button class="iconbtn" data-act="univ" data-v="' + u.id + '">' + ICO.back + '</button>' +
-    '<h1>' + esc(u.name) + ' ' + (att.mode==='quick'?'진단':'실전') + ' ' + att.round + '차 결과</h1></div></header>';
+    '<h1>' + esc(u.name) + ' ' + modeName(att.mode) + ' ' + att.round + '차 결과</h1></div></header>';
 
   // 점수
   html += '<div class="scorecard ' + (pass?'pass':'') + '">' +
@@ -1071,6 +1338,19 @@ function screenResult(id){
       '<span>소요 <b>' + fmtTime(att.elapsed) + '</b> / ' + (att.duration/60) + '분</span>' +
       '<span>문항당 <b>' + Math.round(an.time.avg) + '초</b></span>' +
     '</div></div>';
+
+  // 복습 결과 — 원 회차와 비교
+  if(att.mode === 'review'){
+    var srcA = findAttemptById(att.reviewOf);
+    var dlt = srcA ? Math.round((g.score - srcA.score)*10)/10 : null;
+    html += '<div class="sectioncard" style="margin-top:12px"><div class="sc-h"><b>복습 결과</b><span>' +
+      (att.reviewScope === 'wrong' ? '틀린 문항만' : '같은 문항 전체') + '</span></div>' +
+      '<div class="cumsum">' +
+        (srcA ? '원래 ' + modeName(srcA.mode) + ' ' + srcA.round + '차 ' + Math.round(srcA.score) + '점(' + srcA.correct + '/' + srcA.total + ') → 이번 복습 <b>' +
+          Math.round(g.score) + '점(' + g.correct + '/' + g.total + ')</b>' +
+          (dlt == null ? '' : (dlt > 0 ? ' · <b>+' + dlt + '점</b> 올랐습니다.' : (dlt < 0 ? ' · ' + dlt + '점' : ' · 같은 점수입니다.'))) : '') +
+        (srcA ? '<br>' : '') + '복습은 별도 기록으로 저장됩니다. 기존 진단·실전 기록과 누적 점수·회차는 바뀌지 않습니다.</div></div>';
+  }
 
   // 영역 분석
   html += '<div class="sectioncard"><div class="sc-h"><b>영역별 진단</b><span>배점 대비 정답률</span></div>';
@@ -1129,9 +1409,10 @@ function screenResult(id){
       return '<div class="rx"><div class="n">' + (i+1) + '</div><div class="t"><b>' + esc(r.t) + '</b>' + esc(r.d) + '</div></div>';
     }).join('') + '</div>';
 
-  // 누적
+  // 누적 (복습은 별도 기록이므로 누적·다음 회차 안내를 건너뛴다)
   var cum = cumFor(att.univ, att.mode);
   var nextR = att.round + 1, mrNow = maxRounds(u, att.mode);
+  if(att.mode !== 'review'){
   if(att.mode === 'quick' && nextR <= mrNow){
     var pNow = cum.cumScore/100, nNext = cum.n + 20;
     var ciNext = Math.round(1960*Math.sqrt(pNow*(1-pNow)/nNext))/10;
@@ -1163,6 +1444,7 @@ function screenResult(id){
       '<button class="mcard" style="margin:0 12px 12px" data-act="start" data-mode="quick" data-univ="' + u.id + '" data-round="' + (att.round+1) + '">' +
       '<div class="t"><b>' + (att.round+1) + '차 진단 보기</b><span class="go">새 문항으로 →</span></div></button></div>';
   }
+  }
 
   // 리뷰
   html += '<div class="wrap" style="margin-top:20px;display:flex;align-items:center;justify-content:space-between">' +
@@ -1178,6 +1460,16 @@ function screenResult(id){
   html += '<div id="revlist">' + reviewList(att, revScope) + '</div>';
   html += '<div class="wrap" style="margin-top:18px"><p class="note">모든 문항에 <b>전체 해석 · 정답 근거 · 선지별 오답 소거</b>가 붙어 있습니다. ' +
     '맞힌 문항도 근거 문장을 확인하면 같은 유형의 변형 문제에서 흔들리지 않습니다.</p></div>';
+
+  // 다시 풀기 — 같은 문항으로 복습 (기존 기록 보존)
+  html += '<div class="sectioncard" style="margin-top:16px"><div class="sc-h"><b>이 회차 다시 풀기</b><span>같은 문항으로 복습</span></div>' +
+    '<div class="cumsum" style="padding-top:4px">' +
+      '풀었던 문항을 그대로 다시 불러옵니다. 복습은 새 기록으로 저장되고, 지금 결과와 누적 점수는 그대로 남습니다.</div>' +
+    '<div class="retry">' +
+      '<button class="navy" data-act="retry" data-v="all" data-a="' + att.id + '">이 회차 다시 풀기</button>' +
+      '<button data-act="retry" data-v="wrong" data-a="' + att.id + '"' + (nWrong ? '' : ' disabled') + '>' +
+        '틀린 문항만' + (nWrong ? ' (' + nWrong + ')' : ' · 없음') + '</button>' +
+    '</div></div>';
   return html;
 }
 function bestPartName(an){
@@ -1265,26 +1557,171 @@ function reviewCard(q, i, mine, ok){
 }
 
 /* ---------- 기록 ---------- */
+function backupCardHTML(prog){
+  var n = S.attempts.length;
+  var sub = n ? '이 기기에 <b>' + n + '회</b> 응시 기록이 있습니다.' : '이 기기에는 아직 응시 기록이 없습니다.';
+  if(prog){
+    var pu = UM[prog.univ];
+    sub += ' 진행 중인 ' + esc(pu ? pu.name : '') + ' ' + (prog.mode==='review'?'복습':'진단') + ' ' + prog.round + '차도 함께 저장됩니다.';
+  }
+  return '<div class="bkcard">' +
+    '<h3>기기 간 이동 <span>아이폰 · 아이패드 · 안드로이드</span></h3>' +
+    '<p>' + sub + '<br>코드로 복사하거나 파일(.json)로 저장해, 다른 기기·브라우저·인앱 브라우저에서 그대로 불러올 수 있습니다.</p>' +
+    '<div class="bkbtns">' +
+      '<button class="navy" data-act="bk:open">기록 내보내기</button>' +
+      '<button data-act="bk:restore">기록 불러오기</button>' +
+    '</div></div>';
+}
 function screenHistory(){
   var atts = S.attempts.slice().sort(function(a,b){ return b.ts - a.ts; });
+  var prog = readProg();
   var html = '<header class="topbar solid"><div class="tb"><button class="iconbtn" data-act="home">' + ICO.back + '</button>' +
     '<h1>내 진단 기록</h1><span class="sub">' + atts.length + '회</span></div></header>';
+  html += backupCardHTML(prog);
   if(!atts.length){
-    html += '<div class="wrap" style="padding:60px 16px;text-align:center"><p class="muted">아직 기록이 없습니다.<br>대학을 골라 1차 진단을 시작해 보세요.</p></div>';
+    html += '<div class="wrap" style="padding:30px 16px 10px;text-align:center"><p class="muted" style="font-size:13.5px;line-height:1.75">' +
+      '아직 이 기기에 저장된 기록이 없습니다.<br>다른 기기에서 <b>기록 내보내기</b>로 만든 코드를 위 <b>기록 불러오기</b>에 넣으면 그대로 복원됩니다.</p></div>';
+    html += '<div class="wrap" style="margin-top:8px"><p class="note">기록은 브라우저(기기)마다 따로 저장됩니다. 앱을 지우거나 브라우저 기록을 삭제하면 함께 사라지니, 시험 전에는 한 번씩 내보내 두세요.</p></div>';
     return html;
   }
-  html += '<div class="ulist" style="margin-top:14px">' + atts.map(function(a){
-    var u = UM[a.univ] || {name:a.univ};
-    var d = new Date(a.ts);
-    var ds = (d.getMonth()+1) + '/' + d.getDate() + ' ' + ('0'+d.getHours()).slice(-2) + ':' + ('0'+d.getMinutes()).slice(-2);
-    return '<button class="ucard" data-act="result" data-v="' + a.id + '"><div class="nm"><b>' + esc(u.name) + '</b>' +
-      '<div class="line2"><span class="chip line">' + (a.mode==='quick'?'진단':'실전') + ' ' + a.round + '차</span>' +
-      '<i>' + ds + '</i><i>' + fmtTime(a.elapsed) + '</i></div></div>' +
-      '<div class="right"><div class="score">' + Math.round(a.score) + '<small>점</small></div>' +
-      '<div class="tiny muted">' + a.correct + '/' + a.total + '</div></div></button>';
-  }).join('') + '</div>';
+  html += '<div class="hlist" style="margin-top:14px">' + atts.map(function(a){ return histRow(a, true); }).join('') + '</div>';
+  html += '<div class="wrap" style="margin-top:16px"><p class="note">· 회차를 누르면 그때의 점수·해설·필기를 다시 볼 수 있습니다.<br>' +
+    '· <b>다시 풀기</b>는 같은 문항으로 복습 응시를 만들고, 원래 기록과 누적 점수는 건드리지 않습니다.<br>' +
+    '· 기록은 이 브라우저에만 저장됩니다. 기기를 바꿀 때는 <b>기록 내보내기 → 불러오기</b>로 옮기세요.</p></div>';
   return html;
 }
+
+/* ---------- 기록 내보내기 · 불러오기 패널 ---------- */
+function closePanel(){
+  var p = document.getElementById('panel');
+  if(p && p.parentNode) p.parentNode.removeChild(p);
+}
+function copyText(txt, cb){
+  function exec(){
+    var ok = false;
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.setAttribute('readonly','');
+      ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;border:0;padding:0';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try{ ta.setSelectionRange(0, txt.length); }catch(e){}
+      ok = document.execCommand && document.execCommand('copy');
+      document.body.removeChild(ta);
+    }catch(e){ ok = false; }
+    cb(!!ok);
+  }
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){ cb(true); }, exec);
+      return;
+    }
+  }catch(e){}
+  exec();
+}
+function downloadText(name, txt){
+  try{
+    if(!window.Blob || !window.URL || !window.URL.createObjectURL) return false;
+    var blob = new Blob([txt], { type:'application/json;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name; a.rel = 'noopener';
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){ try{ URL.revokeObjectURL(url); }catch(e){} if(a.parentNode) a.parentNode.removeChild(a); }, 2000);
+    return true;
+  }catch(e){ return false; }
+}
+function openBackup(){
+  closePanel(); closeModal();
+  var txt = bkText();
+  var n = S.attempts.length, prog = readProg();
+  var u = prog ? UM[prog.univ] : null;
+  var now = n ? n + '회 응시 기록' + (u ? ' + 진행 중인 ' + esc(u.name) + ' ' + prog.round + '차' : '')
+              : (u ? '진행 중인 ' + esc(u.name) + ' ' + prog.round + '차만' : '저장된 기록 없음');
+  var html = '<div class="panel" id="panel"><div class="panel-in">' +
+    '<div class="panel-h"><div><b>기록 내보내기</b>' +
+      '<p>' + now + '을 코드 한 줄로 만듭니다.<br>다른 기기의 <b>기록 불러오기</b>에 붙여넣으면 그대로 복원됩니다.</p>' +
+    '</div><button class="panel-x" data-act="bk:close" aria-label="닫기">' + ICO.x + '</button></div>' +
+    '<textarea class="ta" id="bkTa" readonly>' + esc(txt) + '</textarea>' +
+    '<div class="bkbtns" style="margin-top:10px">' +
+      '<button class="navy" data-act="bk:copy">코드 복사</button>' +
+      '<button data-act="bk:save">파일로 저장</button>' +
+    '</div>' +
+    '<p class="hint">복사가 막히는 브라우저에서는 위 코드를 길게 눌러 전체 선택한 뒤 복사하세요. 파일로 저장해 카톡·메일로 보내도 됩니다. 이 코드에는 응시 기록·답안·필기와 진행 중인 시험이 담깁니다.</p>' +
+  '</div></div>';
+  document.body.insertAdjacentHTML('beforeend', html);
+}
+function openRestore(){
+  closePanel(); closeModal();
+  var html = '<div class="panel" id="panel"><div class="panel-in">' +
+    '<div class="panel-h"><div><b>기록 불러오기</b>' +
+      '<p>다른 기기에서 <b>기록 내보내기</b>로 만든 코드를 붙여넣거나 .json 파일을 고르세요.<br>같은 회차는 중복 저장되지 않습니다.</p>' +
+    '</div><button class="panel-x" data-act="bk:close" aria-label="닫기">' + ICO.x + '</button></div>' +
+    '<textarea class="ta" id="impTa" placeholder="여기에 백업 코드를 붙여넣으세요"></textarea>' +
+    '<div class="bkbtns" style="margin-top:10px">' +
+      '<button data-act="imp:pick">파일 선택</button>' +
+      '<button class="navy" data-act="imp:merge">불러와서 합치기</button>' +
+    '</div>' +
+    '<div class="bkbtns" style="margin-top:7px">' +
+      '<button data-act="imp:over">이 기기 기록을 덮어쓰기</button>' +
+    '</div>' +
+    '<p class="hint"><b>합치기</b> = 지금 기록은 그대로 두고 새 회차만 추가<br><b>덮어쓰기</b> = 이 기기의 기록을 지우고 파일 기록으로 교체(확인 한 번 더)</p>' +
+    '<input type="file" id="impFile" accept=".json,application/json,text/plain" style="display:none">' +
+  '</div></div>';
+  document.body.insertAdjacentHTML('beforeend', html);
+}
+function doImport(mode){
+  var ta = document.getElementById('impTa');
+  var parsed;
+  try{ parsed = bkParse(ta ? ta.value : ''); }
+  catch(e){ toast(e && e.message ? e.message : '기록을 읽지 못했어요.'); if(ta) ta.focus(); return; }
+  var res = bkApply(parsed, mode);
+  closePanel();
+  A = null; stopTick();
+  var msg;
+  if(mode === 'overwrite') msg = '기록을 덮어썼어요 · ' + res.total + '회';
+  else if(res.added) msg = res.added + '회 기록을 불러왔어요' + (res.skipped ? ' · 중복 ' + res.skipped + '회 제외' : '');
+  else msg = '새로 추가할 기록이 없어요 · 이미 있는 ' + res.skipped + '회';
+  render();
+  toast(msg);
+}
+function bkCopyAction(){
+  var ta = document.getElementById('bkTa');
+  if(!ta) return;
+  ta.focus();
+  try{ ta.setSelectionRange(0, ta.value.length); }catch(e){}
+  copyText(ta.value, function(ok){
+    toast(ok ? '기록 코드를 복사했어요. 다른 기기 불러오기에 붙여넣으세요.'
+             : '복사가 막혀 있어요. 코드를 길게 눌러 직접 복사해 주세요.');
+  });
+}
+function bkSaveAction(){
+  var ok = downloadText(bkFileName(), bkText());
+  toast(ok ? '기록 파일을 저장했어요' : '저장이 막혀 있어요. 코드 복사를 이용해 주세요.');
+}
+function askOverwrite(){
+  modal('기존 기록을 덮어쓸까요?',
+    '이 기기에 저장된 응시 기록 ' + S.attempts.length + '회가 파일의 기록으로 바뀝니다. 되돌릴 수 없으니 먼저 <b>내보내기</b>로 백업해 두세요.',
+    '덮어쓰기', function(){ doImport('overwrite'); }, true);
+}
+function askRetry(attId, scope){
+  var src = findAttemptById(attId);
+  if(!src){ toast('기록을 찾지 못했어요'); return; }
+  var qids = reviewQids(src, scope);
+  if(!qids.length){ toast(scope === 'wrong' ? '틀린 문항이 없어요. 전체 다시 풀기로 복습해 보세요.' : '다시 풀 문항이 없어요.'); return; }
+  var u = UM[src.univ];
+  var mins = reviewMinutes(src, qids.length);
+  var prog = readProg();
+  var warn = prog ? '<br><b>지금 이어서 풀던 시험이 있으면 그 진행 상태는 이 복습으로 덮어쓰입니다</b>(완료한 회차 기록은 남습니다).' : '';
+  modal(u.name + ' ' + modeName(src.mode) + ' ' + src.round + '차 복습',
+    (scope === 'wrong' ? '틀린 ' + qids.length + '문항만' : qids.length + '문항 전체를') + ' 같은 순서로 다시 풉니다.<br>' +
+    mins + '분 타이머로 시작하고, 제출하면 새 복습 기록으로 저장됩니다. 지금 결과와 누적 점수는 그대로입니다.' + warn,
+    '다시 풀기', function(){ if(startReview(attId, scope)) go('exam'); });
+}
+
 
 /* =========================================================
    ✏️ 애플펜슬 필기 레이어
@@ -1515,6 +1952,15 @@ document.addEventListener('click', function(e){
     if(el){ A.ink[el.getAttribute('data-ink')] = []; inkRepaint(el); saveProg(); toast('이 문항의 필기를 지웠어요'); }
     return;
   }
+  if(act === 'retry'){ askRetry(t.getAttribute('data-a'), t.getAttribute('data-v')); return; }
+  if(act === 'bk:open'){ openBackup(); return; }
+  if(act === 'bk:restore'){ openRestore(); return; }
+  if(act === 'bk:close'){ closePanel(); return; }
+  if(act === 'bk:copy'){ bkCopyAction(); return; }
+  if(act === 'bk:save'){ bkSaveAction(); return; }
+  if(act === 'imp:pick'){ var fi = document.getElementById('impFile'); if(fi) fi.click(); return; }
+  if(act === 'imp:merge'){ doImport('merge'); return; }
+  if(act === 'imp:over'){ askOverwrite(); return; }
   if(act === 'modal:close'){ closeModal(); return; }
   if(act === 'modal:confirm'){ var fn = window.__modalFn; closeModal(); if(fn) fn(); return; }
 }, false);
@@ -1525,6 +1971,22 @@ document.addEventListener('input', function(e){
     var box = document.getElementById('ulist');
     if(box) box.innerHTML = univListHTML();
   }
+}, false);
+
+/* 불러오기 — .json 파일 선택 */
+document.addEventListener('change', function(e){
+  if(!e.target || e.target.id !== 'impFile') return;
+  var f = e.target.files && e.target.files[0];
+  if(!f) return;
+  try{
+    var r = new FileReader();
+    r.onload = function(){
+      var ta = document.getElementById('impTa');
+      if(ta){ ta.value = String(r.result || ''); toast('파일을 읽었어요. 합치기 또는 덮어쓰기를 골라 주세요.'); }
+    };
+    r.onerror = function(){ toast('파일을 읽지 못했어요.'); };
+    r.readAsText(f, 'utf-8');
+  }catch(err){ toast('이 브라우저에서는 파일을 읽을 수 없어요. 코드를 붙여넣어 주세요.'); }
 }, false);
 
 function closeModal(){
