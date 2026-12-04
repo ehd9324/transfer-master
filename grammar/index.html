@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#F7F9FB">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="12단원 · O/X 180 · 5지선다 240 · 구문 뼈대 40 · 대학 기출 142 · 14개 대학 맞춤 세트. 인서울 편입영어 문법 최종본.">
+<meta name="description" content="12단원 · O/X 180 · 4·5지선다 240 · 구문 뼈대 40 · 대학 기출 142 · 14개 대학 맞춤 세트. 인서울 편입영어 문법 최종본.">
 <style>*,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 :root{
@@ -468,7 +468,7 @@ h1,h2,h3{margin:0;font-weight:750;letter-spacing:-.03em}
     var html = '<section class="hero">' +
       '<p class="kicker">2027 인서울 편입영어 · 문법 전용</p>' +
       '<h1>편입문법 <em>마스터</em><br>최종본</h1>' +
-      '<p class="sub">12단원 개념 + O/X 180 + 5지선다 240 + 구문 뼈대 40<br>대학 기출 142 · 14개 대학 맞춤 세트</p>' +
+      '<p class="sub">12단원 개념 + O/X 180 + 4·5지선다 240 + 구문 뼈대 40<br>대학 기출 142 · 14개 대학 맞춤 세트</p>' +
       '<div class="stats">' +
       '<div class="stat"><b>' + st.seen + '</b><span>푼 문항</span></div>' +
       '<div class="stat"><b>' + (st.n ? st.acc + '%' : '—') + '</b><span>정답률</span></div>' +
@@ -512,9 +512,10 @@ h1,h2,h3{margin:0;font-weight:750;letter-spacing:-.03em}
   function schoolCard(s) {
     var n = 0, c = 0;
     s.items.forEach(function (q) { var r = recOf(q.id); if (r) { n += r.n; c += r.c; } });
+    var sub = s.spec.slice(0, 2).map(function (x) { return x[1]; }).join(' · ');
     return '<button class="school" data-act="school" data-v="' + s.key + '">' +
       '<span class="mk" style="background:' + s.color + '">' + esc(s.mark) + '</span>' +
-      '<span class="st"><b>' + esc(s.name) + '</b><i>' + esc(s.spec) + '</i></span>' +
+      '<span class="st"><b>' + esc(s.name) + '</b><i>' + esc(sub) + '</i></span>' +
       '<span class="pc">' + (n ? pct(c, n) + '%' : s.items.length + '문항') + '</span></button>';
   }
 
