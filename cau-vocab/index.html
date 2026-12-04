@@ -207,6 +207,7 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
 @keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:translateY(0);opacity:1}}
 .sheet .grip{width:38px;height:4px;border-radius:99px;background:var(--line);margin:2px auto 12px}
 
+@media(max-width:719px){.vside{display:none}}
 @media(min-width:720px){
   main{padding-top:22px}
   .study-cols{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
@@ -445,13 +446,13 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
   }
   function sideHTML(list) {
     var idx = list.indexOf(BY[list[0] && list[0].w]);
-    var rows = list.slice(0, 120).map(function (x, k) {
+    var rows = list.slice(0, 60).map(function (x, k) {
       var st = S.status[x.w];
       var b = st === 'known' ? '<span class="st k">앎</span>' : st === 'unsure' ? '<span class="st u">모름</span>' : '<span class="st n">—</span>';
       return '<button class="vrow" data-open="' + x.i + '"><b>' + esc(x.w) + '</b><span class="m">' + esc(x.mean) + '</span>' + b + '</button>';
     }).join('');
     return '<div class="card pad"><div class="row wrapf"><h2 style="margin:0;font-size:14px">' + list.length + '단어 목록</h2><span class="spacer"></span><span class="tiny muted">눌러서 자세히</span></div>' +
-      '<div class="list" style="max-height:520px;overflow:auto">' + rows + '</div>' + (list.length>120?'<div class="tiny muted" style="padding-top:8px">목록 모드에서 600개 전체를 볼 수 있습니다.</div>':'') + '</div>';
+      '<div class="list" style="max-height:520px;overflow:auto">' + rows + '</div>' + (list.length>60?'<div class="tiny muted" style="padding-top:8px">목록 모드에서 600개 전체를 볼 수 있습니다.</div>':'') + '</div>';
   }
   function renderOneWord(x) {
     var syn = x.syn || [], ant = x.ant || [], st = S.status[x.w];
@@ -800,7 +801,7 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
 </script>
 <script>
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
-  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { }); });
+  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () { }); });
 }
 </script>
 </body>
