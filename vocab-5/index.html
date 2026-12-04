@@ -133,6 +133,10 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   .sounds{grid-template-columns:1fr 1fr 1fr}
   .timebig{font-size:46px}
 }
+@media(min-width:900px){
+  /* 사운드 5종을 한 줄에 — 아래 타이머 판과 폭을 맞춘다 */
+  .sounds{grid-template-columns:repeat(5,1fr)}
+}
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
