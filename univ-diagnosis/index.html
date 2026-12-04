@@ -1078,7 +1078,7 @@ function histRow(a, showUniv){
   var u = UM[a.univ] || { name:a.univ };
   var mn = modeName(a.mode);
   var cls = a.mode === 'quick' ? '' : (a.mode === 'full' ? ' full' : ' review');
-  var title = (showUniv ? esc(u.name) + ' · ' : '') + mn + ' ' + a.round + '차';
+  var title = showUniv ? (esc(u.name) + ' · ' + a.round + '차') : (a.round + '차');
   var meta = dateStr(a.ts) + ' · ' + a.correct + '/' + a.total + ' · ' + fmtTime(a.elapsed);
   if(a.reviewScope === 'wrong') meta = '틀린 문항만 · ' + meta;
   return '<div class="hitem">' +
@@ -1318,6 +1318,7 @@ function screenResult(id){
   var u = UM[att.univ];
   var an = analyze(u, att);
   var g = an.g;
+  var isRev = att.mode === 'review';
   var gap = Math.round((u.bar - g.score)*10)/10;
   var pass = g.score >= u.bar;
   var html = '';
@@ -1325,13 +1326,18 @@ function screenResult(id){
     '<h1>' + esc(u.name) + ' ' + modeName(att.mode) + ' ' + att.round + '차 결과</h1></div></header>';
 
   // 점수
-  html += '<div class="scorecard ' + (pass?'pass':'') + '">' +
-    '<div class="lab">' + esc(u.name) + ' 기준 환산 점수 · 기준선 ' + u.bar + '점</div>' +
-    '<div class="score-big"><b>' + Math.round(g.score) + '</b><span>/ 100</span></div>' +
-    '<div class="verdict">' + (pass
+  var verdict = isRev
+    ? (att.reviewScope === 'wrong'
+      ? '<b>틀렸던 ' + att.total + '문항을 다시 풀었습니다.</b> 복습 점수는 전체 회차 점수와 바로 비교하기 어렵습니다. 틀린 문항을 지금 맞히는지로 보세요.'
+      : '<b>같은 ' + att.total + '문항을 다시 풀었습니다.</b> 원래 회차와 나란히 비교해 보세요. 기존 기록과 누적 점수는 그대로입니다.')
+    : (pass
       ? '<b>기준선 +' + Math.round((g.score-u.bar)*10)/10 + '점.</b> ' + u.name + ' 합격선 위에 있습니다. 이 점수를 4차까지 유지하는 것이 목표입니다.'
       : '<b>기준선까지 ' + gap + '점.</b> ' + esc(u.name) + ' 기준으로 ' + (gap > 10 ? '보완이 필요한 구간입니다.' : '접전 구간입니다.') +
-        ' 아래 ' + josa(an.weak ? an.weak.name : '약점', '을') + ' 잡으면 가장 빨리 올라갑니다.') + '</div>' +
+        ' 아래 ' + josa(an.weak ? an.weak.name : '약점', '을') + ' 잡으면 가장 빨리 올라갑니다.');
+  html += '<div class="scorecard ' + (pass && !isRev?'pass':'') + '">' +
+    '<div class="lab">' + esc(u.name) + (isRev ? ' 복습 ' + g.total + '문항 기준' : ' 기준 환산 점수') + ' · 기준선 ' + u.bar + '점</div>' +
+    '<div class="score-big"><b>' + Math.round(g.score) + '</b><span>/ 100</span></div>' +
+    '<div class="verdict">' + verdict + '</div>' +
     '<div class="gauge"><i style="width:' + clamp(g.score,0,100) + '%"></i><u style="left:' + clamp(u.bar,0,100) + '%"></u></div>' +
     '<div class="score-sub">' +
       '<span>정답 <b>' + g.correct + '/' + g.total + '</b></span>' +
@@ -1340,16 +1346,23 @@ function screenResult(id){
     '</div></div>';
 
   // 복습 결과 — 원 회차와 비교
-  if(att.mode === 'review'){
+  if(isRev){
     var srcA = findAttemptById(att.reviewOf);
-    var dlt = srcA ? Math.round((g.score - srcA.score)*10)/10 : null;
+    var line;
+    if(srcA && att.reviewScope === 'wrong'){
+      line = '원래 ' + modeName(srcA.mode) + ' ' + srcA.round + '차에서 틀렸던 ' + att.total + '문항 중 <b>' + g.correct + '문항</b>을 맞혔습니다.';
+    } else if(srcA){
+      var dlt = Math.round((g.score - srcA.score)*10)/10;
+      line = '같은 ' + g.total + '문항 · 원래 ' + Math.round(srcA.score) + '점(' + srcA.correct + '/' + srcA.total + ') → 이번 복습 <b>' +
+        Math.round(g.score) + '점(' + g.correct + '/' + g.total + ')</b>' +
+        (dlt > 0 ? ' · <b>+' + dlt + '점</b>' : (dlt < 0 ? ' · ' + dlt + '점' : ' · 같은 점수'));
+    } else {
+      line = '복습 응시 결과입니다.';
+    }
     html += '<div class="sectioncard" style="margin-top:12px"><div class="sc-h"><b>복습 결과</b><span>' +
       (att.reviewScope === 'wrong' ? '틀린 문항만' : '같은 문항 전체') + '</span></div>' +
-      '<div class="cumsum">' +
-        (srcA ? '원래 ' + modeName(srcA.mode) + ' ' + srcA.round + '차 ' + Math.round(srcA.score) + '점(' + srcA.correct + '/' + srcA.total + ') → 이번 복습 <b>' +
-          Math.round(g.score) + '점(' + g.correct + '/' + g.total + ')</b>' +
-          (dlt == null ? '' : (dlt > 0 ? ' · <b>+' + dlt + '점</b> 올랐습니다.' : (dlt < 0 ? ' · ' + dlt + '점' : ' · 같은 점수입니다.'))) : '') +
-        (srcA ? '<br>' : '') + '복습은 별도 기록으로 저장됩니다. 기존 진단·실전 기록과 누적 점수·회차는 바뀌지 않습니다.</div></div>';
+      '<div class="cumsum">' + line +
+        '<br>복습은 별도 기록으로 저장됩니다. 기존 진단·실전 기록과 누적 점수·회차는 바뀌지 않습니다.</div></div>';
   }
 
   // 영역 분석
