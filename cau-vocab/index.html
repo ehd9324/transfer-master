@@ -68,6 +68,7 @@ a{color:var(--blue)}
 
 /* ---------- generic ---------- */
 main{padding:16px 0 60px}
+.stats-card{padding:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
 .pad{padding:18px}
 .sec-h{display:flex;align-items:baseline;gap:8px;margin:22px 0 10px}
@@ -207,7 +208,19 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
 @keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:translateY(0);opacity:1}}
 .sheet .grip{width:38px;height:4px;border-radius:99px;background:var(--line);margin:2px auto 12px}
 
-@media(max-width:719px){.vside{display:none}}
+@media(max-width:719px){
+  .vside{display:none}
+  main{padding:12px 0 60px}
+  .chapgrid{display:flex;overflow-x:auto;gap:6px;padding:2px 0 4px;scrollbar-width:none}
+  .chapgrid::-webkit-scrollbar{display:none}
+  .chapgrid button{flex:0 0 auto;padding:9px 12px;border-radius:10px}
+  .chapgrid b{display:inline;font-size:13px;margin-right:5px}
+  .chapgrid span{font-size:11px}
+  .study-top{gap:7px}
+  .study-top .seg{order:0}
+  .search{order:2;flex:1 1 100%}
+  .stats-card{padding:12px 14px}
+}
 @media(min-width:720px){
   main{padding-top:22px}
   .study-cols{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
@@ -393,7 +406,7 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
         return '<button data-chap="' + n + '" class="' + (String(s.chap) === String(n) ? 'on' : '') + '"><b>' + n + '구간</b><span>' + a + '–' + b + '</span></button>';
       }).join('') + '</div>';
 
-    h += '<div class="card pad" style="margin-top:12px"><div class="row wrapf">' +
+    h += '<div class="card pad stats-card" style="margin-top:12px"><div class="row wrapf">' +
       '<span class="chip">' + list.length + '단어</span>' +
       '<span class="chip ok">앎 ' + known + '</span><span class="chip gold">모름 ' + unsure + '</span>' +
       '<span class="spacer"></span><span class="tiny muted">' + pct(known, list.length) + '%</span></div>' +
@@ -410,7 +423,7 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
         '<span class="vcount">' + (s.idx + 1) + ' / ' + list.length + '</span>' +
         '<button class="btn sm" data-nav="1"' + (s.idx >= list.length - 1 ? ' disabled' : '') + '>다음 →</button></div>' +
         '<div class="tiny muted center" style="margin-top:9px">카드를 누르면 뒤집힙니다 · 좌우로 밀어 넘기기 · 키보드 ← →, Space</div>' +
-        '</div><div>' + sideHTML(list) + '</div></div>';
+        '</div><div class="vside">' + sideHTML(list) + '</div></div>';
     } else {
       h += '<div class="card pad" style="margin-top:12px"><div class="list">' + list.map(function (x) {
         var st = S.status[x.w];
