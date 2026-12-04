@@ -1172,8 +1172,8 @@ function screenResult(id){
     '<button class="' + (revScope==='all'?'on':'') + '" data-act="rev" data-v="all">전체 ' + g.total + '</button>' +
     '<button class="' + (revScope==='wrong'?'on':'') + '" data-act="rev" data-v="wrong">틀린 문항 ' + nWrong + '</button>' +
     '<button class="' + (revScope==='right'?'on':'') + '" data-act="rev" data-v="right">맞힌 문항 ' + nRight + '</button></div>';
-  html += '<div class="revtools"><span class="tiny muted">' + (revScope==='all' ? '정답·내 답·근거를 먼저 읽고, 펼쳐서 전체 해석과 선지별 해설을 확인하세요.' :
-      revScope==='wrong' ? '틀린 문항만 모았습니다. 선지별 오답 소거까지 펼쳐 보세요.' : '맞힌 문항도 근거가 맞았는지 펼쳐 확인하세요.') + '</span>' +
+  html += '<div class="revtools"><span class="tiny muted">' + (revScope==='all' ? '근거를 먼저 읽고, 펼쳐서 해석·선지 해설까지.' :
+      revScope==='wrong' ? '틀린 문항만 모았습니다. 오답 소거까지 펼쳐 보세요.' : '맞힌 문항도 근거가 맞았는지 펼쳐 확인하세요.') + '</span>' +
     '<button class="mini2" data-act="rev:all" data-v="' + revScope + '">' + (allOpen(att, revScope) ? '모두 접기' : '모두 펼치기') + '</button></div>';
   html += '<div id="revlist">' + reviewList(att, revScope) + '</div>';
   html += '<div class="wrap" style="margin-top:18px"><p class="note">모든 문항에 <b>전체 해석 · 정답 근거 · 선지별 오답 소거</b>가 붙어 있습니다. ' +
