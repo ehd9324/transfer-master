@@ -1171,7 +1171,10 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   function cycleFs() {
     S.ui.fsIdx = (S.ui.fsIdx || 1) % 3 + 1;
     save(); applyFs();
-    toast('글자 크기 — ' + FS_LABEL[S.ui.fsIdx], 1300);
+    var inkN = 0;
+    try { for (var ik in INK.strokes) inkN += (INK.strokes[ik] || []).length; } catch (e) { }
+    if (inkN) toast('글자 크기를 바꾸면 기존 필기 위치가 어긋날 수 있어요 · ' + FS_LABEL[S.ui.fsIdx], 2800);
+    else toast('글자 크기 — ' + FS_LABEL[S.ui.fsIdx], 1300);
   }
 
   /* ---------------- 🎨 화면 테마 (기본 · 미색 · 다크) ----------------
@@ -1556,13 +1559,13 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   }
 
   function passageHTML(u) {
-    var wc = u.wc ? '<span class="tiny muted">' + u.wc + '단어</span>' : '';
+    var wc = u.wc ? '<span class="tiny muted">' + String(u.wc).replace(/단어\s*$/, '') + '단어</span>' : '';
     return '<aside class="pp sticky" id="pp">' +
       '<div class="ph"><span class="tag">지문</span><span>' + esc(u.label) + '</span>' + wc +
       '<span class="spacer"></span>' +
       '<button class="btn sm ghost" data-act="fs-cycle" title="글자 크기">가<i style="font-style:normal;font-size:10px">±</i></button>' +
       '</div>' +
-      '<div class="pb serif" id="ppBody">' + paras(u.passage) + '</div>' +
+      '<div class="pb serif" id="ppBody" data-ink="pp-' + S.examNo + '-' + S.exam.unit + '">' + paras(u.passage) + '</div>' +
       '</aside>';
   }
 
@@ -1660,9 +1663,9 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<button class="btn sm primary" data-act="submit">제출</button>' +
       '</div>' +
       '<div class="qstrip">' + chipsHTML(false) + '</div>' +
-      '<div class="exambody ' + (two ? 'two' : '') + '" data-ink="ex-' + S.examNo + '-' + S.exam.unit + '">' +
+      '<div class="exambody ' + (two ? 'two' : '') + '">' +
       (two ? passageHTML(u) : '') +
-      '<div class="qcol">' +
+      '<div class="qcol" data-ink="qc-' + S.examNo + '-' + S.exam.unit + '">' +
       '<div class="card pad" style="padding:12px 14px;background:var(--tint)">' +
       '<div class="row wrapf"><span class="chip">' + esc(u.label) + '</span><span class="chip">' + esc(u.kind_label) + '</span><span class="chip gold">' + esc(u.points) + '</span></div>' +
       (u.instr ? '<div class="' + (u.kr_instr ? 'small' : 'serif') + '" style="margin-top:7px;color:var(--ink2)">' + fmt(u.instr) + '</div>' : '') +
@@ -2020,7 +2023,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<span class="spacer"></span><span class="small muted">' + (R.i + 1) + ' / ' + R.qs.length + ' · 정답 ' + R.ok + '</span></div>' +
       '<div class="qcard"><div class="qhead"><span class="qno">' + it.no + '</span><span class="pts">' + pts(it.points) + '</span><span class="chip">' + esc(u.kind_label) + '</span></div>' +
       (it.stem ? '<div class="stem">' + fmt(it.stem) + '</div>' : '') +
-      (u.passage ? '<details style="margin:6px 0 8px"' + (R.picked == null ? ' open' : '') + '><summary class="small" style="cursor:pointer;font-weight:700">지문 ' + esc(u.label) + '</summary><div class="qtext serif" style="margin-top:6px;max-height:42vh;overflow:auto">' + paras(u.passage) + '</div></details>' : '') +
+      (u.passage ? '<details style="margin:6px 0 8px"' + (R.picked == null ? ' open' : '') + '><summary class="small" style="cursor:pointer;font-weight:700">지문 ' + esc(u.label) + '</summary><div class="qtext serif" style="margin-top:6px">' + paras(u.passage) + '</div></details>' : '') +
       (it.text ? '<div class="qtext serif">' + paras(it.text) + '</div>' : '') +
       '<div class="opts' + (it.letter_only ? ' letters' : '') + '">' + opts + '</div>' +
       (R.picked != null ? reviewBody(it, R.picked, u) : '') + '</div>' +
@@ -2346,7 +2349,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<div class="qcard" data-ink="dr-' + esc(DD.label) + '-' + it.no + '"><div class="qhead"><span class="qno">' + it.no + '</span><span class="pts">' + pts(it.points) + '</span>' +
       '<span class="chip">' + esc(q.ex.name) + '</span><span class="chip">' + esc(u.kind_label) + '</span></div>' +
       (it.stem ? '<div class="stem">' + fmt(it.stem) + '</div>' : '') +
-      (u.passage ? '<details style="margin:6px 0 8px"' + (DD.picked == null ? ' open' : '') + '><summary class="small" style="cursor:pointer;font-weight:700">지문 ' + esc(u.label) + '</summary><div class="qtext serif" style="margin-top:6px;max-height:42vh;overflow:auto">' + paras(u.passage) + '</div></details>' : '') +
+      (u.passage ? '<details style="margin:6px 0 8px"' + (DD.picked == null ? ' open' : '') + '><summary class="small" style="cursor:pointer;font-weight:700">지문 ' + esc(u.label) + '</summary><div class="qtext serif" style="margin-top:6px">' + paras(u.passage) + '</div></details>' : '') +
       (it.text ? '<div class="qtext serif">' + paras(it.text) + '</div>' : '') +
       '<div class="opts' + (it.letter_only ? ' letters' : '') + '">' + opts + '</div>' +
       (DD.picked != null ? reviewBody(it, DD.picked, u) : '') + '</div>' +
@@ -3027,7 +3030,12 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   function inkCanvas(el) {
     var cv = el.querySelector('canvas.inkcv');
     if (!cv) { cv = document.createElement('canvas'); cv.className = 'inkcv'; el.appendChild(cv); }
-    var w = Math.max(1, el.clientWidth), h = Math.max(1, el.scrollHeight), dpr = Math.min(2, window.devicePixelRatio || 1);
+    var w = Math.max(1, el.clientWidth), dpr = Math.min(2, window.devicePixelRatio || 1);
+    /* 캔버스 자신의 높이가 scrollHeight에 합산되지 않도록 측정 동안만 높이를 0으로 둡니다.
+       (글자 크기를 바꿨어도 빈 스크롤 공간이 생기지 않게) */
+    var keepH = cv.style.height; cv.style.height = '0px';
+    var h = Math.max(1, el.scrollHeight);
+    cv.style.height = keepH;
     if (cv._w !== w || cv._h !== h || cv._dpr !== dpr) {
       cv._w = w; cv._h = h; cv._dpr = dpr;
       cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
@@ -3116,9 +3124,11 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     INK.bar = bar; return bar;
   }
   function inkSync() {
-    var el = inkTargets()[0] || null, bar = inkBar();
+    var tg = inkTargets(), el = tg[0] || null, bar = inkBar();
     if (!el) { if (bar.parentNode) bar.parentNode.removeChild(bar); return; }
-    if (bar.parentNode !== el.parentNode || bar.nextElementSibling !== el) el.parentNode.insertBefore(bar, el);
+    /* 툴바는 화면 영역(.exambody) 앞에 한 번만 — 지문·문제 각각의 필기 면 안으로 들어가지 않게 */
+    var anchor = document.querySelector('.exambody') || el;
+    if (bar.parentNode !== anchor.parentNode || bar.nextElementSibling !== anchor) anchor.parentNode.insertBefore(bar, anchor);
     bar.classList.toggle('on', INK.on);
     [].forEach.call(bar.querySelectorAll('[data-ink-t]'), function (b) {
       var k = b.getAttribute('data-ink-t');
@@ -3132,8 +3142,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     [].forEach.call(bar.querySelectorAll('[data-ink-s]'), function (b) {
       b.classList.toggle('on', b.getAttribute('data-ink-s') === (INK_SIZE[INK.size] ? INK.size : 'm'));
     });
-    inkBind(el);
-    inkCanvas(el);
+    tg.forEach(function (t) { t.style.touchAction = 'pan-y'; inkBind(t); inkCanvas(t); });
   }
   function inkWatch() {
     if (window.MutationObserver) {
