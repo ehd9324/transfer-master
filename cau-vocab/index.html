@@ -105,14 +105,17 @@ main{padding:16px 0 60px}
 .search input::placeholder{color:var(--faint)}
 .search svg{flex:0 0 auto;opacity:.45}
 
-.flip{perspective:1400px;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.flip .inner{position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.22,.61,.24,1);min-height:396px}
-.flip.flipped .inner{transform:rotateY(180deg)}
-.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;overflow:auto}
-.flip .face.back{transform:rotateY(180deg)}
+.flip{perspective:1200px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flip .inner{position:relative;display:flex;flex-direction:column;min-height:360px}
+.flip .face{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;flex:1 1 auto}
+.flip .face.back{display:none}
+.flip.flipped .face.front{display:none}
+.flip.flipped .face.back{display:flex;animation:flipIn .26s cubic-bezier(.22,.61,.24,1)}
+@keyframes flipIn{from{transform:rotateY(-82deg);opacity:.35}to{transform:rotateY(0);opacity:1}}
 .flip .word{font-family:var(--serif);font-size:var(--word);line-height:1.08;letter-spacing:-.02em;color:var(--ink)}
 .flip .pos{font-size:11.5px;font-weight:800;color:var(--blue);background:var(--blue-l);border-radius:7px;padding:3px 7px;letter-spacing:.02em}
-.flip .front-ex{flex:0 0 auto;margin-top:12px;font-family:var(--serif);font-size:15.5px;line-height:1.75;color:var(--ink2);border-top:1px solid var(--line2);padding:12px 0 6px;overflow:visible}
+.flip .front-ex{flex:0 0 auto;margin-top:12px;font-family:var(--serif);font-size:15.5px;line-height:1.75;color:var(--ink2);border-top:1px solid var(--line2);padding:12px 0 4px}
+.flip .front-ex b{color:var(--blue);letter-spacing:.06em}
 .flip .front-ex b{color:var(--blue);letter-spacing:.06em}
 .hint{font-size:11.5px;color:var(--faint)}
 .mean{font-size:20px;font-weight:750;line-height:1.42;letter-spacing:-.02em;color:var(--ink)}
@@ -375,12 +378,7 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
     var f = $('#flip');
     if (!f) return;
     f.classList.toggle('flipped', !!S.study.flip);
-    var inner = f.querySelector('.inner'), bk = f.querySelector('.face.back'), fr = f.querySelector('.face.front');
-    if (inner) {
-      var face = S.study.flip ? bk : fr;
-      var base = window.innerWidth < 720 ? 320 : 396;
-      inner.style.minHeight = face ? Math.max(base, face.scrollHeight + 8) + 'px' : '';
-    }
+    f.setAttribute('aria-pressed', S.study.flip ? 'true' : 'false');
   }
 
   /* ================= 암기장 ================= */
