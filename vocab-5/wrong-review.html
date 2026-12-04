@@ -118,6 +118,7 @@ html[data-theme="eye"] .btn small{color:#8C9AA5}
 .fb b{color:var(--ink);font-weight:800}
 .fb .ev{display:block;margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--card);border:1px dashed var(--line);
   font-family:var(--serif);font-size:12.6px;line-height:1.6;color:var(--ink2)}
+.fb .ev em{font-style:normal;font-family:var(--sans);font-size:10px;font-weight:800;color:var(--gold);display:block;margin-bottom:3px;letter-spacing:.06em}
 .qact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .qact.one{grid-template-columns:1fr}
 /* ---------- 카드 모드 ---------- */
@@ -171,8 +172,7 @@ html[data-theme="eye"] .fbtns .yes{color:#08150F}
 }
 @media(min-width:1024px){
   .wrap{max-width:1010px}
-  .qwrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
-  .qwrap .qc{position:sticky;top:calc(env(safe-area-inset-top) + 108px)}
+  .qwrap{max-width:780px;margin:0 auto}
 }
 html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none}
 </style>
@@ -291,7 +291,7 @@ html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none}
         var n = COUNTS[d.id] || 0;
         return '<span class="dpill' + (n ? '' : ' zero') + '" style="--c:' + d.color + '"><i></i>' + esc(d.name) + '<em>' + n + '</em></span>';
       }).join('') + '</div>' +
-      '<div class="chips">' + [['all', '모르는 + 별표', POOL.length], ['wrong', '모르는 단어만', tw], ['star', '별표만', ts]].map(function (c) {
+      '<div class="chips">' + [['all', '전체', POOL.length], ['wrong', '모르는 단어', tw], ['star', '별표', ts]].map(function (c) {
         return '<button class="chip' + (FILTER === c[0] ? ' on' : '') + '" data-filter="' + c[0] + '">' + c[1] + '<b>' + c[2] + '</b></button>';
       }).join('') + '</div>';
     var n = poolBy(FILTER).length;
@@ -435,7 +435,7 @@ html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none}
         (q.kind === 'blank'
           ? ' 빈칸 문장: ' + esc(q.x[K] || '')
           : ' 밑줄 친 <b>' + esc(q.w) + '</b>의 뜻은 ' + esc(gloss(q.x)) + '입니다.') +
-        (q.x[T] ? '<span class="ev">💡 ' + esc(q.x[T]) + '</span>' : '') + '</div>' +
+        (q.x[T] ? '<span class="ev"><em>암기 팁</em>' + esc(q.x[T]) + '</span>' : '') + '</div>' +
         '<div class="qact one"><button class="btn" data-next="1">' + (i + 1 >= n ? '결과 보기' : '다음 문항') + '</button></div>';
     }
     h += '</div></div></div>';

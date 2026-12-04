@@ -56,10 +56,11 @@ main.wrap{padding-top:13px}
 .stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
 .stats div{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:9px 10px}
 .stats b{display:block;white-space:nowrap;font-size:19px;font-weight:800;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+.stats b i{font-style:normal;font-size:12px;color:var(--faint);font-weight:700;margin-left:1px;letter-spacing:0}
 .stats span{display:block;font-size:10.5px;color:var(--muted);font-weight:700;margin-top:1px;letter-spacing:-.1px}
 .bar{height:6px;border-radius:99px;background:var(--line2);overflow:hidden;margin-top:12px}
 .bar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .45s}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:12px 0 2px;margin:0 -2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0 2px;margin:0 -2px}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);
   border-radius:999px;padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
@@ -309,7 +310,7 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
       '<div class="eyebrow">READING ANATOMY · 3단계 훈련</div>' +
       '<h2>긴 문장의 뼈대를 잡고,<br>연결의 방향을 읽고, 함정을 지운다</h2>' +
       '<p>편입 인문·철학·사회·과학·심리 지문 ' + tot + '세트. 지문마다 ①뼈대 ②논리 방향 ③함정 소거를 차례로 풉니다. 틀리면 근거 문장이 지문 안에서 바로 표시됩니다.</p>' +
-      '<div class="stats"><div><b>' + done + '<span style="font-size:12px;color:var(--faint)"> / ' + tot + '</span></b><span>마친 지문</span></div>' +
+      '<div class="stats"><div><b>' + done + '<i> / ' + tot + '</i></b><span>마친 지문</span></div>' +
       '<div><b>' + (all ? acc + '%' : '—') + '</b><span>정답률 (' + all + '문항)</span></div>' +
       '<div><b>' + trapTotal() + '</b><span>걸린 함정</span></div></div>' +
       '<div class="bar"><i style="width:' + Math.round(done / tot * 100) + '%"></i></div>';
