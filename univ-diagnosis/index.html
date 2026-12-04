@@ -946,15 +946,16 @@ function analyze(u, att){
 function prescriptions(u, att, an){
   var out = [];
   var g = an.g;
+  var rev = att.mode === 'review';
   // 1) 배점 가중 약점
   var wp = an.weak;
   if(wp && wp.acc != null && wp.acc < 0.72){
     var wrongN = wp.n - wp.c;
     var gapN = Math.max(0, Math.round((u.bar - g.score) * 10)/10);
     out.push({
-      t: wp.name + ' ' + wrongN + '문항이 점수를 깎았습니다',
-      d: '이 대학의 ' + wp.name + ' 비중은 ' + Math.round(wp.w) + '%입니다. ' + wp.name + ' 정답률 ' + Math.round(wp.acc*100) +
-         '%로 목표(' + Math.round(Math.min(95, u.bar)) + '%)에 못 미쳐, 합격선까지 ' + gapN + '점이 남았습니다. ' +
+      t: rev ? (wp.name + '에서 ' + wrongN + '문항을 놓쳤습니다') : (wp.name + ' ' + wrongN + '문항이 점수를 깎았습니다'),
+      d: '이 대학의 ' + wp.name + ' 비중은 ' + Math.round(wp.w) + '%입니다. ' + wp.name + ' 정답률 ' + Math.round(wp.acc*100) + '%' +
+         (rev ? '입니다. ' : '로 목표(' + Math.round(Math.min(95, u.bar)) + '%)에 못 미쳐, 합격선까지 ' + gapN + '점이 남았습니다. ') +
          (SUB_TIP[defaultSubForPart(att, wp.key)] || '') + ' 이번 주에는 ' + wp.name + '만 따로 20문항씩 3회 풀어 보세요.'
     });
   }
@@ -1333,14 +1334,17 @@ function screenResult(id){
     : (pass
       ? '<b>기준선 +' + Math.round((g.score-u.bar)*10)/10 + '점.</b> ' + u.name + ' 합격선 위에 있습니다. 이 점수를 4차까지 유지하는 것이 목표입니다.'
       : '<b>기준선까지 ' + gap + '점.</b> ' + esc(u.name) + ' 기준으로 ' + (gap > 10 ? '보완이 필요한 구간입니다.' : '접전 구간입니다.') +
-        ' 아래 ' + josa(an.weak ? an.weak.name : '약점', '을') + ' 잡으면 가장 빨리 올라갑니다.');
-  html += '<div class="scorecard ' + (pass && !isRev?'pass':'') + '">' +
-    '<div class="lab">' + esc(u.name) + (isRev ? ' 복습 ' + g.total + '문항 기준' : ' 기준 환산 점수') + ' · 기준선 ' + u.bar + '점</div>' +
-    '<div class="score-big"><b>' + Math.round(g.score) + '</b><span>/ 100</span></div>' +
+        ' 아래 ' + josa(an.weak ? an.weak.name : '약점', '을') + ' 잡으면 가장 빨리 올라갑니다.');  html += '<div class="scorecard ' + (pass && !isRev?'pass':'') + '">' +
+    '<div class="lab">' + esc(u.name) + (isRev
+      ? ' 복습 · ' + (att.reviewScope === 'wrong' ? '틀린 ' + g.total + '문항' : '같은 ' + g.total + '문항')
+      : ' 기준 환산 점수 · 기준선 ' + u.bar + '점') + '</div>' +
+    (isRev
+      ? '<div class="score-big"><b>' + g.correct + '</b><span>/ ' + g.total + '</span></div>'
+      : '<div class="score-big"><b>' + Math.round(g.score) + '</b><span>/ 100</span></div>') +
     '<div class="verdict">' + verdict + '</div>' +
-    '<div class="gauge"><i style="width:' + clamp(g.score,0,100) + '%"></i><u style="left:' + clamp(u.bar,0,100) + '%"></u></div>' +
+    (isRev ? '' : '<div class="gauge"><i style="width:' + clamp(g.score,0,100) + '%"></i><u style="left:' + clamp(u.bar,0,100) + '%"></u></div>') +
     '<div class="score-sub">' +
-      '<span>정답 <b>' + g.correct + '/' + g.total + '</b></span>' +
+      (isRev ? '<span>정답률 <b>' + Math.round(g.score) + '%</b></span>' : '<span>정답 <b>' + g.correct + '/' + g.total + '</b></span>') +
       '<span>소요 <b>' + fmtTime(att.elapsed) + '</b> / ' + (att.duration/60) + '분</span>' +
       '<span>문항당 <b>' + Math.round(an.time.avg) + '초</b></span>' +
     '</div></div>';
