@@ -161,6 +161,11 @@ html[data-theme="eye"] .xcard .tline .k.hot{background:#2A2118;border-color:#443
   border:1px solid #DCE8FB;background:linear-gradient(155deg,#F3F8FF 0%,#FFFFFF 62%);box-shadow:var(--shadow);min-width:0}
 html[data-theme="eye"] .hcard{border-color:#22364D;background:linear-gradient(155deg,#152232 0%,#181F23 64%)}
 .hcard:active{transform:scale(.994)}
+.hcard.warm{border-color:#F6E3CE;background:linear-gradient(155deg,#FFF8EF 0%,#FFFFFF 62%)}
+html[data-theme="eye"] .hcard.warm{border-color:#3D2C1B;background:linear-gradient(155deg,#241C14 0%,#181F23 64%)}
+.hcard.warm .hct .badge{background:linear-gradient(140deg,#F59E0B,#C2410C);box-shadow:0 8px 20px -12px rgba(194,65,12,.9)}
+.hcard.warm .steps3 div{background:rgba(255,255,255,.72);border-color:#F3E3D0}
+html[data-theme="eye"] .hcard.warm .steps3 div{background:rgba(255,255,255,.05);border-color:#3A2B1D}
 .hct{display:flex;align-items:flex-start;gap:12px}
 .hct .badge{flex:0 0 auto;width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:21px;
   background:linear-gradient(140deg,#2B7CF7,#1550BE);color:#fff;box-shadow:0 8px 20px -12px rgba(21,80,190,.9)}
@@ -203,11 +208,104 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
   /* 사운드 5종을 한 줄에 — 아래 타이머 판과 폭을 맞춘다 */
   .sounds{grid-template-columns:repeat(5,1fr)}
 }
+
+/* ---------- 오늘의 플랜 카드 ---------- */
+.plcard{margin-top:12px;display:block;background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:15px 16px 14px;box-shadow:var(--shadow);text-decoration:none;color:inherit}
+.plcard:active{transform:scale(.994)}
+.plcard .ph{display:flex;align-items:center;gap:8px}
+.plcard .ph b{font-size:14.5px;font-weight:800;letter-spacing:-.4px}
+.plcard .ph .tag{margin-left:auto}
+.plcard .now{margin-top:9px;font-size:12.5px;color:var(--ink2);line-height:1.6;letter-spacing:-.2px}
+.plcard .now i{font-style:normal;color:var(--faint)}
+.plcard .pb{margin-top:10px;display:flex;align-items:center;gap:9px}
+.plcard .pb .bar{flex:1;height:6px;border-radius:99px;background:var(--line2);overflow:hidden}
+.plcard .pb .bar i{display:block;height:100%;border-radius:99px;background:var(--ok);transition:width .3s}
+.plcard .pb span{font-size:11.5px;color:var(--muted);font-weight:800;font-variant-numeric:tabular-nums}
+/* ---------- 대학별 기출 그리드 ---------- */
+.egrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+@media(min-width:720px){.egrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}}
+@media(min-width:1024px){.egrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.ecard{position:relative;display:flex;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:11px 12px 10px;text-decoration:none;color:inherit;box-shadow:var(--shadow);min-width:0}
+.ecard:active{transform:scale(.99)}
+.ecard .eb{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:22px;padding:0 7px;border-radius:7px;
+  background:var(--c,#33445A);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:-.1px;align-self:flex-start}
+.ecard b{font-size:13.5px;font-weight:800;letter-spacing:-.35px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ecard i{font-style:normal;font-size:10.5px;color:var(--muted);letter-spacing:-.1px;line-height:1.45}
+.ecard .dd2{margin-top:5px;font-size:10px;font-weight:800;color:var(--accent);letter-spacing:-.1px}
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <meta name="apple-mobile-web-app-title" content="편입 집중어휘">
+
+
+
+
+
+
+
+
+
+<style id="polish">
+/* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
+:root{
+  --ink:#111827; --ink2:#27313F; --muted:#3F4654; --faint:#5F6B7A;
+  --line:#E3E8EF; --line2:#EFF2F6; --radius:20px; --radius-s:14px;
+  --sans:'Pretendard Variable','Pretendard','SUIT',-apple-system,BlinkMacSystemFont,
+         'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,sans-serif;
+  --serif:'Times New Roman',Georgia,'Noto Serif KR','Nanum Myeongjo',serif;
+}
+html[data-theme="eye"]{
+  --ink:#EDF1F5; --ink2:#CBD6E1; --muted:#AAB7C4; --faint:#8B98A6;
+}
+body{
+  font-family:var(--sans) !important;
+  font-weight:500; letter-spacing:-.015em; line-height:1.6;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+b,strong,h1,h2,h3,h4,.btn,button{letter-spacing:-.02em}
+h1,h2,h3{font-weight:800}
+/* ── 영어는 단어 중간에서 끊지 않는다 ── */
+.stem,.stem *,.opt .tx,.qask,.quote,.qstem,.passage,.sent,.en,.wordbig,
+.pair .w,.ecard b,.ecard i,.rowline .w,.expl p,.why,.tip,.trap span,.trap b,
+.ucard .t b,.xcard .t b,.hct .tt b,.opt,.inktip,em,u,i{
+  word-break:normal; overflow-wrap:break-word;
+}
+/* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
+.quote,.passage,.stem.serif,.qstem,.readtext{
+  font-family:var(--serif) !important;
+  line-height:1.78; max-width:65ch; margin-bottom:14px;
+  font-size:16.5px;
+}
+.stem{font-size:16px}
+.opt{font-size:14px; line-height:1.62}
+.opt .tx i{font-size:12px; color:var(--muted)}
+/* ── 카드 톤: 테두리 대신 부드러운 그림자, 둥근 모서리 ── */
+.card,.panel,.ucard,.xcard,.hcard,.ecard,.pair,.qcard,.goal,.plcard{
+  border-radius:20px !important;
+  box-shadow:0 2px 6px rgba(16,24,40,.045), 0 14px 30px -26px rgba(16,24,40,.5) !important;
+}
+.xcard,.ucard{border-color:var(--line2) !important}
+/* ── 상단 헤더 정돈: 중복 배지 제거·진행률 칩 ── */
+h1 .kub{display:none !important}
+.hbar{display:flex; align-items:center; gap:8px; flex-wrap:nowrap; padding:8px 0 11px}
+.hbar h1{flex:1 1 auto; min-width:0; font-size:18px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hbar .cnt{
+  flex:0 0 auto; max-width:112px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-size:10.5px; font-weight:700; color:var(--muted);
+  background:var(--surf); border:1px solid var(--line2); border-radius:99px; padding:3px 9px;
+}
+.hbar .iconbtn{width:33px; height:33px; font-size:14px}
+@media(max-width:400px){
+  .hbar h1{font-size:16.5px}
+  .hbar .cnt{max-width:88px; font-size:10px; padding:2px 7px}
+  .hbar .iconbtn{width:31px; height:31px}
+  .stem{font-size:15.5px}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -240,6 +338,19 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     </div>
   </section>
 
+
+  <a class="plcard" href="plan.html" id="planCard" aria-label="오늘의 플랜">
+    <div class="ph"><b>📅 오늘의 플랜</b><span class="tag" id="planTag">평일</span></div>
+    <div class="now" id="planNow">시간표를 불러오는 중…</div>
+    <div class="pb"><div class="bar"><i id="planBar" style="width:0%"></i></div><span id="planCnt">0 / 0</span></div>
+  </a>
+
+  <a class="plcard" href="plan.html" id="planCard" aria-label="오늘의 플랜">
+    <div class="ph"><b>📅 오늘의 플랜</b><span class="tag" id="planTag">평일</span></div>
+    <div class="now" id="planNow">시간표를 불러오는 중…</div>
+    <div class="pb"><div class="bar"><i id="planBar" style="width:0%"></i></div><span id="planCnt">0 / 0</span></div>
+  </a>
+
   <div class="duo">
   <section class="sec" aria-label="성·한·중·경·외 고난도 어휘">
     <div class="sechd"><h2>📗 성·한·중·경·외 고난도 어휘</h2><span>755단어 · 중복·기초어 제외</span></div>
@@ -257,21 +368,32 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     <div class="cards" id="cards"></div>
   </section>
 
+
+  <section class="sec" aria-label="대학별 실전 기출과 진단">
+    <div class="sechd"><h2>🏛️ 대학별 실전 기출 · 진단</h2><span>11개 대학 · 22개 대학 진단 · 오프라인</span></div>
+    <div class="egrid" id="exams"></div>
+  </section>
+
+  <section class="sec" aria-label="대학별 실전 기출과 진단">
+    <div class="sechd"><h2>🏛️ 대학별 실전 기출 · 진단</h2><span>11개 대학 + 22개 대학 진단 · 오프라인</span></div>
+    <div class="egrid" id="exams"></div>
+  </section>
+
   <section class="sec" aria-label="실전 도구">
-    <div class="sechd"><h2>실전 도구</h2><span>지문 해부 · 오답 복습 · 문법 마스터</span></div>
+    <div class="sechd"><h2>실전 도구</h2><span>워밍업 · 지문 해부 · 오답 · 심화 · 시제 · 문법</span></div>
     <div class="cards" id="tools"></div>
   </section>
 
   <section class="sec" id="sound" aria-label="집중 사운드">
-    <div class="sechd"><h2>🎧 집중 사운드</h2><span>가사 없는 배경음 5종</span></div>
+    <div class="sechd"><h2>🎧 집중 사운드</h2><span>실제 녹음 5종 · 저작권 프리</span></div>
     <div class="panel">
-      <p class="sdesc">공부할 때 틀어 두는 소리 · 타이머가 끝나면 서서히 작아지며 멈춥니다</p>
+      <p class="sdesc">공부할 때 틀어 두는 소리 · 실제 CC0·퍼블릭도메인 녹음과 생성 노이즈를 이음새 없이 반복합니다 · 타이머가 끝나면 서서히 작아지며 멈춥니다</p>
       <div class="sounds" role="radiogroup" aria-label="사운드 선택">
-        <button class="snd on" data-s="0" role="radio" aria-checked="true"><span class="sic">🎹</span><b>로파이 피아노</b><i>잔잔한 코드 · 패드</i></button>
-        <button class="snd" data-s="1" role="radio" aria-checked="false"><span class="sic">🌧</span><b>빗소리</b><i>차분한 비 · 잔잔한 빗방울</i></button>
-        <button class="snd" data-s="2" role="radio" aria-checked="false"><span class="sic">☕</span><b>브라운 노이즈</b><i>도서관 공기 · 낮은 소음</i></button>
-        <button class="snd" data-s="3" role="radio" aria-checked="false"><span class="sic">🌌</span><b>딥 포커스</b><i>따뜻한 드론 · 앰비언트</i></button>
-        <button class="snd" data-s="4" role="radio" aria-checked="false"><span class="sic">😈</span><b>시험장 빌런</b><i>펜 딸깍 · 시험지 · 기침</i></button>
+        <button class="snd on" data-s="0" role="radio" aria-checked="true"><span class="sic">🎹</span><b>클래식 피아노</b><i>Satie Gymnopédie · 실제 연주</i></button>
+        <button class="snd" data-s="1" role="radio" aria-checked="false"><span class="sic">🌧</span><b>실제 빗소리</b><i>창가의 비 · 실내 녹음</i></button>
+        <button class="snd" data-s="2" role="radio" aria-checked="false"><span class="sic">🟤</span><b>핑크·브라운 노이즈</b><i>대화·소음 차폐 · 도서관 공기</i></button>
+        <button class="snd" data-s="3" role="radio" aria-checked="false"><span class="sic">🔬</span><b>40Hz 감마 집중</b><i>앰비언트 패드 · 이어폰 권장</i></button>
+        <button class="snd" data-s="4" role="radio" aria-checked="false"><span class="sic">📝</span><b>실제 시험장</b><i>교실 앰비언스 · 종이·연필</i></button>
       </div>
       <div class="timer">
         <div class="tchips" role="radiogroup" aria-label="재생 시간">
@@ -365,6 +487,65 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
   var WORDS_ALL = DECKS.reduce(function (n, u) { return n + (u.total || TOTAL); }, 0);
   var GOAL = 100, READ_TOTAL = 32;
 
+  /* ---------- 대학별 실전 기출 · 진단 ---------- */
+  var EXAMS = [
+    { k: 'kau', name: '한국항공대', b: 'KAU', spec: '30문항 · 60분 · 4지선다', date: '2026-12-12', c: '#0F766E' },
+    { k: 'kyonggi', name: '경기대', b: 'KGU', spec: '40문항 · 60분 · 4지선다', date: '2026-12-19', c: '#12406B' },
+    { k: 'kku', name: '건국대', b: 'KU', spec: '40문항 · 60분 · 5지선다', date: '2026-12-24', c: '#B01B2E' },
+    { k: 'khu', name: '경희대', b: 'KHU', spec: '40문항 · 90분 · 5지선다', date: '2026-12-25', c: '#8A1B2B' },
+    { k: 'gachon', name: '가천대', b: 'GC', spec: '40문항 · 60분 · 4지선다', date: '2026-12-28', c: '#0B5C8A' },
+    { k: 'hongik', name: '홍익대', b: 'HU', spec: '40문항 · 70분 · 75점', date: '2026-12-31', c: '#8A1D2B' },
+    { k: 'sejong', name: '세종대', b: 'SJU', spec: '60문항 · 100분 · 감점제', date: '2027-01-02', c: '#1B365D' },
+    { k: 'ssu', name: '숭실대', b: 'SSU', spec: '50문항 · 90분 · 4지선다', date: '2027-01-05', c: '#0F4C81' },
+    { k: 'inha', name: '인하대', b: 'INHA', spec: '40문항 · 80분 · 70점', date: '2027-01-08', c: '#0A4D8C' },
+    { k: 'dongguk', name: '동국대', b: 'DU', spec: '40문항 · 70분 · 5지선다', date: '2027-01-10', c: '#C2410C' },
+    { k: 'cau', name: '중앙대', b: 'CAU', spec: '40문항 · 60분 · 5지선다', date: '2027-01-10', c: '#0B4EA2' },
+    { k: 'diag', name: '22개 대학 진단', b: '진단', spec: '20문항 맞춤 진단 · 4회', date: '', c: '#5B4CB8' }
+  ];
+  function examDday(iso) {
+    if (!iso) return '진단 · 22개 대학';
+    var d = new Date(iso + 'T00:00:00+09:00'), n = new Date();
+    var a = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    var b = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+    var k = Math.round((b - a) / 86400000);
+    return (k > 0 ? 'D-' + k : (k === 0 ? 'D-DAY' : 'D+' + (-k))) + ' · ' + iso.slice(5).replace('-', '.');
+  }
+  function renderExams() {
+    var el = $('#exams');
+    if (!el) return;
+    el.innerHTML = EXAMS.map(function (e) {
+      return '<a class="ecard" href="exams/' + e.k + '/index.html" style="--c:' + e.c + '">' +
+        '<span class="eb">' + e.b + '</span><b>' + e.name + '</b><i>' + e.spec + '</i>' +
+        '<span class="dd2">' + examDday(e.date) + '</span></a>';
+    }).join('');
+  }
+  function planCard() {
+    var t = 'auto';
+    try { t = localStorage.getItem('plan_mode') || 'auto'; } catch (e) { }
+    var d = new Date(), wd = d.getDay();
+    var kind = (t === 'weekend' || (t === 'auto' && (wd === 0 || wd === 6))) ? 'weekend' : 'week';
+    var labels = {
+      w1: '5분 워밍업 + 고난도 어휘', w2: '기출 1회분 실전', w3: '독해 지문 해부 2세트',
+      w4: '기출 2회분 실전', w5: '다중 동의어 + 어휘 정리', w6: '학원 수업', w7: '통합 오답 · 심화 유형 · 문법',
+      e1: '5분 워밍업 + 고난도 어휘', e2: '기출 1회분 실전', e3: '독해 지문 해부 2세트',
+      e4: '기출 2회분 실전', e5: '다중 동의어 + 어휘 정리', e6: '기출 3회분 실전',
+      e7: '지문 해부 · 심화 유형', e8: '통합 오답 · 문법 마무리'
+    };
+    var ids = kind === 'weekend' ? ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8'] : ['w1', 'w2', 'w3', 'w4', 'w5', 'w6', 'w7'];
+    var all = {};
+    try { all = JSON.parse(localStorage.getItem('plan_checks_v1') || '{}') || {}; } catch (e) { all = {}; }
+    var key = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    var day = all[key] || {};
+    var done = ids.filter(function (i) { return day[i]; }).length;
+    var next = null;
+    for (var i = 0; i < ids.length; i++) { if (!day[ids[i]]) { next = ids[i]; break; } }
+    var tag = $('#planTag'), now = $('#planNow'), bar = $('#planBar'), cnt = $('#planCnt');
+    if (tag) tag.textContent = kind === 'weekend' ? '주말 플랜' : '평일 플랜';
+    if (now) now.innerHTML = next ? '다음 <i>·</i> <b>' + labels[next] + '</b>' : '오늘 플랜을 모두 마쳤습니다 · 수고했어요';
+    if (bar) bar.style.width = Math.round(done / ids.length * 100) + '%';
+    if (cnt) cnt.textContent = done + ' / ' + ids.length;
+  }
+
   function todayStart() { var d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); }
   function deckStats(key) {
     var s = null;
@@ -445,6 +626,16 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     DECKS.forEach(function (u) { unsure += deckStats(u.key).unsure; });
     var rd = readReading();
     var h = '';
+    /* 5분 워밍업 — 히어로 */
+    h += '<a class="hcard warm" href="warmup.html">' +
+      '<span class="hct"><span class="badge">☀️</span><span class="tt"><b>시험장 5분 워밍업</b>' +
+      '<i>고난도 어휘 5 · 독해 뼈대 2 · 전치사·수동 함정 3 — 매번 새 조합 10문항</i></span>' +
+      '<span class="chev">›</span></span>' +
+      '<span class="steps3"><div><b>STEP 1</b><span>어휘 5</span></div>' +
+      '<div><b>STEP 2</b><span>뼈대 2</span></div>' +
+      '<div><b>STEP 3</b><span>함정 3</span></div></span>' +
+      '<span class="hcf"><span>5분 · 10문항 · 시간 초과 시 자동 채점</span>' +
+      '<span class="cta soft">워밍업 시작 ›</span></span></a>';
     /* 지문 해부 — 2열 전체 폭 */
     h += '<a class="hcard" href="reading.html">' +
       '<span class="hct"><span class="badge">📖</span><span class="tt"><b>독해 지문 해부</b>' +
@@ -461,6 +652,36 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
       '<span class="t"><b>통합 오답 복습</b><i>7개 단어장의 모르는 단어·별표를 한데 모아</i></span>' +
       '<span class="chev">›</span>' +
       '<span class="tline"><span class="k hot">틀린 단어 ' + unsure + '개</span><span class="k">5지선다</span><span class="k">카드</span></span></a>';
+    /* 다중 동의어 */
+    h += '<a class="xcard" href="synonym-multi.html" style="--c:#0E7490">' +
+      '<span class="badge">🔍</span>' +
+      '<span class="t"><b>다중 동의어 다 찾기</b><i>표제어와 뜻이 같은 보기를 전부 체크 · 영→영 / 한→영</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k">160세트</span><span class="k">반의어 함정</span><span class="k">뜻 힌트</span></span></a>';
+    /* 접두사 */
+    h += '<a class="xcard" href="prefix-lab.html" style="--c:#7C3AED">' +
+      '<span class="badge">🧩</span>' +
+      '<span class="t"><b>접두사 헷갈림 정복</b><i>inhibit/exhibit 대조 65쌍 + in- 두 얼굴 드릴</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k">65쌍</span><span class="k">in- 62문항</span><span class="k">어원 한 줄</span></span></a>';
+    /* 시제 집중 */
+    h += '<a class="xcard" href="tense-lab.html" style="--c:#0E7490">' +
+      '<span class="badge">⏱️</span>' +
+      '<span class="t"><b>시제 집중 정복</b><i>부사절 현재·과거완료·제안 동사·상태동사 55문항</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k">5포인트</span><span class="k">55문항</span><span class="k">O/X + 4지선다</span></span></a>';
+    /* 심화 유형 */
+    h += '<a class="xcard" href="pattern-deep.html" style="--c:#B45309">' +
+      '<span class="badge">🎯</span>' +
+      '<span class="t"><b>심화 학교별 유형</b><i>10개 대학 킬러 유형 100문항 · 구간별 시간·배점 공략</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k">10개 대학</span><span class="k">100문항</span><span class="k">근거 먼저</span></span></a>';
+    /* 논문 비법 */
+    h += '<a class="xcard" href="research-lab.html" style="--c:#0F766E">' +
+      '<span class="badge">🧪</span>' +
+      '<span class="t"><b>논문 기반 실전 비법</b><i>동료심사 4편 — 어휘·모니터링·전략 훈련·연상+인출</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k">어휘 r=.526</span><span class="k">모니터링 z=.63</span><span class="k">g=0.91</span></span></a>';
     /* 문법 */
     h += '<a class="xcard" href="grammar.html" style="--c:#0B5CD5">' +
       '<span class="badge">📐</span>' +
@@ -484,6 +705,8 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     if (t5) t5.innerHTML = cardHTML(TOP5);
     var tools = $('#tools');
     if (tools) tools.innerHTML = toolCards();
+    renderExams();
+    planCard();
     renderGoal();
   }
 
@@ -510,11 +733,11 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
      ============================================================ */
   var SOUND_KEY = 'shell_sound';
   var SOUNDS = [
-    { id: 0, name: '로파이 피아노' },
-    { id: 1, name: '빗소리' },
-    { id: 2, name: '브라운 노이즈' },
-    { id: 3, name: '딥 포커스' },
-    { id: 4, name: '시험장 빌런' }
+    { id: 0, name: '클래식 피아노' },
+    { id: 1, name: '실제 빗소리' },
+    { id: 2, name: '핑크·브라운 노이즈' },
+    { id: 3, name: '40Hz 감마 집중' },
+    { id: 4, name: '실제 시험장' }
   ];
   var NATIVE = !!(window.AndroidBGM && typeof window.AndroidBGM.start === 'function');
   var B = {
@@ -622,139 +845,58 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     return true;
   }
 
-  /* ----- 웹 폴백 엔진 (Chromium 검수용 · 실제 앱에서는 네이티브가 담당) ----- */
-  var Web = { ctx: null, master: null, nodes: [], timer: null, endAt: 0, sound: -1, pausedRemainMs: 0 };
-  function webNoiseBuffer(ctx, kind) {
-    var len = Math.floor(ctx.sampleRate * 3);
-    var buf = ctx.createBuffer(2, len, ctx.sampleRate);
-    for (var ch = 0; ch < 2; ch++) {
-      var d = buf.getChannelData(ch), b = 0, last = 0;
-      for (var i = 0; i < len; i++) {
-        var w = Math.random() * 2 - 1;
-        if (kind === 'brown') { b = (last + 0.02 * w) / 1.02; last = b; d[i] = b * 3.4; }
-        else d[i] = w;
-      }
-    }
-    return buf;
-  }
-  function webStop(fadeSec) {
-    if (Web.examTimer) { clearTimeout(Web.examTimer); Web.examTimer = null; }
-    var ctx = Web.ctx;
-    if (!ctx) return;
-    var t = ctx.currentTime;
-    var fade = fadeSec == null ? 0.8 : fadeSec;
-    try { Web.master.gain.cancelScheduledValues(t); } catch (e) { }
-    try {
-      Web.master.gain.setValueAtTime(Math.max(0.0001, Web.master.gain.value), t);
-      Web.master.gain.linearRampToValueAtTime(0.0001, t + fade);
-    } catch (e) { }
-    var nodes = Web.nodes.slice();
-    Web.nodes = [];
-    setTimeout(function () {
-      nodes.forEach(function (n) { try { n.stop ? n.stop(0) : n.disconnect(); } catch (e) { } });
-      try { if (Web.master) Web.master.disconnect(); } catch (e) { }
-      Web.master = null;
-    }, Math.round(fade * 1000) + 60);
-  }
-  function webPlay(sound, volume) {
-    var AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) { toast('이 브라우저는 소리를 지원하지 않습니다'); return false; }
-    if (!Web.ctx) Web.ctx = new AC();
-    var ctx = Web.ctx;
-    if (ctx.state === 'suspended') ctx.resume();
-    webStop(0.05);
-    Web.sound = sound;
-    var master = ctx.createGain();
-    master.gain.value = 0.0001;
-    master.connect(ctx.destination);
-    Web.master = master;
-    master.gain.linearRampToValueAtTime(Math.max(0.0002, volume * 0.5), ctx.currentTime + 1.4);
+  /* ----- 웹 엔진 (HTMLAudioElement 루프 · 앱에서는 네이티브가 담당) ----- */
+  /* assets/audio/focus-N.wav — 실제 CC0·퍼블릭도메인 녹음(피아노·빗소리·교실)과 생성 노이즈.
+     제작 단계에서 꼬리 크로스페이드해 이음새가 없고, 클리핑 0(-3~-5dBFS)으로 정규화했습니다. */
+  var Web = { el: null, sound: -1, endAt: 0, timer: null, pausedRemainMs: 0, fadeT: null };
 
-    if (sound === 1) {
-      var src = ctx.createBufferSource(); src.buffer = webNoiseBuffer(ctx, 'white'); src.loop = true;
-      var lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600; lp.Q.value = 0.4;
-      var hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 260;
-      var g = ctx.createGain(); g.gain.value = 0.42;
-      src.connect(lp); lp.connect(hp); hp.connect(g); g.connect(master);
-      src.start(); Web.nodes.push(src);
-    } else if (sound === 2) {
-      var src2 = ctx.createBufferSource(); src2.buffer = webNoiseBuffer(ctx, 'brown'); src2.loop = true;
-      var lp2 = ctx.createBiquadFilter(); lp2.type = 'lowpass'; lp2.frequency.value = 900; lp2.Q.value = 0.3;
-      var g2 = ctx.createGain(); g2.gain.value = 0.36;
-      src2.connect(lp2); lp2.connect(g2); g2.connect(master);
-      src2.start(); Web.nodes.push(src2);
-    } else if (sound === 3) {
-      [55, 82.5, 110, 164.8].forEach(function (f, i) {
-        var o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = f;
-        var g3 = ctx.createGain(); g3.gain.value = 0.075 / (1 + i * 0.7);
-        var lfo = ctx.createOscillator(); lfo.frequency.value = 0.028 + i * 0.017;
-        var lg = ctx.createGain(); lg.gain.value = 0.05 / (1 + i);
-        lfo.connect(lg); lg.connect(g3.gain);
-        o.connect(g3); g3.connect(master);
-        o.start(); lfo.start(); Web.nodes.push(o, lfo);
+  function webFadeTo(target, seconds, done) {
+    if (!Web.el) return;
+    clearInterval(Web.fadeT);
+    var el = Web.el, from = el.volume || 0, t0 = Date.now(), ms = Math.max(40, seconds * 1000);
+    Web.fadeT = setInterval(function () {
+      var k = Math.min(1, (Date.now() - t0) / ms);
+      var v = from + (target - from) * k;
+      try { el.volume = Math.max(0, Math.min(1, v)); } catch (e) { }
+      if (k >= 1) {
+        clearInterval(Web.fadeT); Web.fadeT = null;
+        if (done) done();
+      }
+    }, 40);
+  }
+
+  function webStop(fadeSec) {
+    var el = Web.el;
+    if (!el) return;
+    var fade = fadeSec == null ? 0.8 : fadeSec;
+    webFadeTo(0, fade, function () {
+      try { el.pause(); } catch (e) { }
+      try { el.src = ''; } catch (e) { }
+    });
+    Web.el = null;
+    Web.sound = -1;
+  }
+
+  function webPlay(sound, volume) {
+    if (!window.Audio) { toast('이 브라우저는 소리를 지원하지 않습니다'); return false; }
+    if (Web.el) { try { Web.el.pause(); } catch (e) { } Web.el = null; }
+    clearInterval(Web.fadeT); Web.fadeT = null;
+    var el = new Audio('audio/focus-' + (sound + 1) + '.wav');
+    el.loop = true;
+    el.preload = 'auto';
+    el.volume = 0;
+    Web.el = el;
+    Web.sound = sound;
+    var played = el.play();
+    if (played && played.catch) {
+      played.catch(function () {
+        toast('소리를 재생하려면 한 번 더 눌러 주세요');
       });
-    } else if (sound === 4) {
-      webExamHall(ctx, master);
-    } else {
-      var chords = [[174.6, 220, 261.6, 329.6], [220, 261.6, 329.6, 392], [146.8, 174.6, 220, 261.6], [196, 246.9, 293.7, 349.2]];
-      chords.forEach(function (ch, ci) {
-        ch.forEach(function (f, ni) {
-          var o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = f;
-          var g4 = ctx.createGain(); g4.gain.value = 0.0001;
-          var t0 = ctx.currentTime + ci * 8 + ni * 0.02;
-          g4.gain.setValueAtTime(0.0001, t0);
-          g4.gain.linearRampToValueAtTime(0.05, t0 + 2.4);
-          g4.gain.linearRampToValueAtTime(0.0001, t0 + 8.2);
-          o.connect(g4); g4.connect(master);
-          o.start(t0); o.stop(t0 + 8.6); Web.nodes.push(o);
-        });
-      });
-      var loop = ctx.createOscillator(); loop.type = 'triangle'; loop.frequency.value = 0.06;
-      var loopG = ctx.createGain(); loopG.gain.value = 0.12;
-      loop.connect(loopG); loopG.connect(master.gain); loop.start(); Web.nodes.push(loop);
     }
+    webFadeTo(Math.max(0, Math.min(1, volume * 0.85)), 1.6);
     return true;
   }
-  /* 😈 시험장 빌런 — 강의실 공기음 위에 펜 딸깍·시험지 바스락·작은 기침·다리 떨림 */
-  function webExamHall(ctx, master) {
-    var noise = ctx.createBufferSource(); noise.buffer = webNoiseBuffer(ctx, 'brown'); noise.loop = true;
-    var roomLp = ctx.createBiquadFilter(); roomLp.type = 'lowpass'; roomLp.frequency.value = 640; roomLp.Q.value = 0.5;
-    var roomG = ctx.createGain(); roomG.gain.value = 0.22;
-    noise.connect(roomLp); roomLp.connect(roomG); roomG.connect(master);
-    noise.start(); Web.nodes.push(noise);
-    var hum = ctx.createOscillator(); hum.type = 'sine'; hum.frequency.value = 55;
-    var humG = ctx.createGain(); humG.gain.value = 0.02;
-    hum.connect(humG); humG.connect(master); hum.start(); Web.nodes.push(hum);
-    var shake = ctx.createOscillator(); shake.type = 'triangle'; shake.frequency.value = 4.6;
-    var shakeG = ctx.createGain(); shakeG.gain.value = 0.006;
-    var shakeLp = ctx.createBiquadFilter(); shakeLp.type = 'lowpass'; shakeLp.frequency.value = 90;
-    shake.connect(shakeG); shakeG.connect(shakeLp); shakeLp.connect(master); shake.start(); Web.nodes.push(shake);
-    if (Web.examTimer) clearTimeout(Web.examTimer);
-    function burst(type) {
-      var now = ctx.currentTime;
-      var b = ctx.createBufferSource(); b.buffer = webNoiseBuffer(ctx, 'white');
-      var f = ctx.createBiquadFilter(), g = ctx.createGain();
-      if (type === 'pen') { f.type = 'bandpass'; f.frequency.value = 2400; f.Q.value = 7; }
-      else if (type === 'paper') { f.type = 'bandpass'; f.frequency.value = 3800; f.Q.value = 1.1; }
-      else { f.type = 'lowpass'; f.frequency.value = 420; }
-      var dur = type === 'pen' ? 0.05 : type === 'paper' ? 0.33 : 0.42;
-      var peak = type === 'pen' ? 0.16 : type === 'paper' ? 0.085 : 0.10;
-      b.connect(f); f.connect(g); g.connect(master);
-      g.gain.setValueAtTime(0.0001, now);
-      g.gain.linearRampToValueAtTime(peak, now + 0.006);
-      g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-      b.start(now); b.stop(now + dur + 0.02);
-      Web.nodes.push(b);
-    }
-    function sched() {
-      var r = Math.random();
-      if (r < 0.55) { burst('pen'); setTimeout(function () { if (Math.random() < 0.5) burst('pen'); }, 160 + Math.random() * 260); }
-      else if (r < 0.84) burst('paper');
-      else burst('cough');
-      Web.examTimer = setTimeout(sched, 1300 + Math.random() * 3800);
-    }
-    Web.examTimer = setTimeout(sched, 900);
-  }
+
   function webTimerLoop() {
     clearInterval(Web.timer);
     Web.timer = setInterval(function () {
@@ -812,7 +954,7 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
       B.pendingUntil = Date.now() + 1500;
       if (NATIVE) { try { window.AndroidBGM.resume(); } catch (e) { } }
       else {
-        try { if (Web.ctx && Web.ctx.state === 'suspended') Web.ctx.resume(); } catch (e) { }
+        try { if (Web.el) Web.el.play(); } catch (e) { }
         Web.pausedRemainMs = remainMs;
         Web.endAt = B.minutes === 0 ? 0 : B.endAtMs;
         webTimerLoop();
@@ -831,7 +973,7 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
         Web.pausedRemainMs = Math.max(0, Web.endAt - Date.now());
         Web.endAt = 0;
         clearInterval(Web.timer); Web.timer = null;
-        try { if (Web.ctx) Web.ctx.suspend(); } catch (e) { }
+        try { if (Web.el) Web.el.pause(); } catch (e) { }
       }
     }
     paint();
@@ -866,7 +1008,7 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     B.volume = Number(e.target.value) / 100;
     saveSound();
     if (NATIVE) { try { window.AndroidBGM.setVolume(B.volume); } catch (e2) { } }
-    else if (Web.master) { try { Web.master.gain.value = Math.max(0.0002, B.volume * 0.5); } catch (e3) { } }
+    else if (Web.el) { try { Web.el.volume = Math.max(0, Math.min(1, B.volume * 0.85)); } catch (e3) { } }
   });
   $('#vol').value = Math.round(B.volume * 100);
 

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>접두사 헷갈림 정복 — 편입 집중어휘</title>
+<meta name="theme-color" content="#FAFBFC">
+<script>try{if(localStorage.getItem('pfx_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --accent:#0B4EA2; --accent-l:#EAF1FA; --ok:#0F7A5A; --okbg:#E9F6F0; --bad:#A93326; --badbg:#FBEDEA;
+  --gold:#8A6A16; --goldbg:#FBF3DC;
+  --dark:#191F28; --radius:20px; --radius-s:13px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif; --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --accent:#7FB2FF; --accent-l:#16222F; --ok:#54D69B; --okbg:#16281F; --bad:#FF9C93; --badbg:#2A1B19;
+  --gold:#E9C46A; --goldbg:#2A2416;
+  --dark:#E9EEF1; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;line-height:1.5;
+  -webkit-tap-highlight-color:transparent;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:30;background:rgba(250,251,252,.92);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.92)}
+.subbar{display:flex;align-items:center;gap:8px;padding:6px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.2px;padding:5px 1px;text-decoration:none;cursor:pointer}
+.sublink:active{opacity:.7}
+.sublink .sep{color:var(--faint);font-weight:600}
+.hbar{display:flex;align-items:center;gap:9px;padding:5px 0 10px}
+.hbar h1{margin:0;font-size:18.5px;letter-spacing:-.5px;font-weight:800;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .cnt{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.iconbtn{flex:0 0 auto;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:15px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.iconbtn.ml{margin-left:auto}
+main.wrap{padding-top:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;box-shadow:var(--shadow);min-width:0}
+.card+.card{margin-top:10px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.hero{padding:17px 16px 15px}
+.hero h2{margin:5px 0 0;font-size:19px;letter-spacing:-.5px;font-weight:800;line-height:1.35}
+.hero p{margin:7px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px;line-height:1.62}
+.big{display:flex;align-items:flex-end;gap:8px;margin-top:13px}
+.big b{font-size:34px;font-weight:800;letter-spacing:-1.2px;line-height:1;font-variant-numeric:tabular-nums}
+.big span{font-size:12px;color:var(--muted);font-weight:700;padding-bottom:3px}
+.facts{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}
+.facts div{font-size:12px;color:var(--muted)}
+.facts b{display:block;font-size:16px;color:var(--ink);font-weight:800;letter-spacing:-.4px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 2px;margin:0 -2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;
+  padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.chip.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .chip.on{color:#12171A}
+.chip b{font-weight:800;margin-left:4px}
+.chip.sm{padding:5px 10px;font-size:11.5px}
+.acts{display:grid;gap:8px;margin-top:12px}
+.btn{min-height:48px;border-radius:14px;border:0;background:var(--dark);color:var(--bg);font-family:var(--sans);
+  font-size:14.5px;font-weight:800;letter-spacing:-.3px;cursor:pointer;padding:11px 14px}
+html[data-theme="eye"] .btn{color:#12171A}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn:active{transform:scale(.99)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn small{display:block;font-size:11px;font-weight:700;color:var(--faint);margin-top:2px;letter-spacing:0}
+.tipbox{margin-top:12px;padding:11px 13px;border-radius:13px;background:var(--surf);border:1px solid var(--line);
+  font-size:12px;color:var(--muted);line-height:1.65;letter-spacing:-.1px}
+.tipbox b{color:var(--ink2);font-weight:800}
+.qbar{display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--muted);font-weight:800}
+.qbar .sp{flex:1}
+.qbar .tm{font-variant-numeric:tabular-nums;font-weight:800;color:var(--ink2)}
+.pbar{height:5px;border-radius:99px;background:var(--line2);overflow:hidden;margin:9px 0 13px}
+.pbar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .3s}
+.qmeta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.tag{font-size:10.5px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);
+  border-radius:99px;padding:3px 8px;letter-spacing:-.1px}
+.tag.k{color:var(--accent);background:var(--accent-l);border-color:transparent}
+.tag.w{color:var(--gold);background:var(--goldbg);border-color:transparent}
+.stem{font-size:15.5px;line-height:1.72;letter-spacing:-.2px;white-space:pre-wrap}
+.stem.serif{font-family:var(--serif);font-size:16.5px;line-height:1.8}
+.stem b{font-weight:800}
+.stem u{text-decoration:underline;text-underline-offset:3px}
+.stem .blank{display:inline-block;min-width:78px;border-bottom:2px solid var(--ink2);vertical-align:baseline}
+.opts{display:grid;gap:7px;margin-top:13px}
+.opt{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;background:var(--card);
+  border:1px solid var(--line);border-radius:13px;padding:11px 12px;color:var(--ink);font-family:var(--sans);
+  font-size:13.5px;line-height:1.55;letter-spacing:-.2px;cursor:pointer}
+.opt:active{transform:scale(.995)}
+.opt .num{flex:0 0 auto;width:20px;height:20px;border-radius:7px;background:var(--surf);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--muted);margin-top:1px}
+.opt .tx{min-width:0}
+.opt .tx i{font-style:normal;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.opt.sel{border-color:var(--accent);background:var(--accent-l)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt.miss{border-color:var(--ok);background:transparent;border-style:dashed}
+.opt.dim{opacity:.62}
+.opt[disabled]{cursor:default}
+.expl{margin-top:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf);padding:13px}
+.expl h4{margin:0 0 6px;font-size:12.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink2)}
+.expl p{margin:0;font-size:12.5px;line-height:1.72;color:var(--ink2);letter-spacing:-.15px}
+.expl p+p{margin-top:6px}
+.expl .why{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);line-height:1.68}
+.expl .why b{color:var(--ink2)}
+.verdict{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;margin-bottom:7px}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--bad)}
+.rowline+.rowline{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.rowline .w{font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:-.1px}
+.rowline .m{font-size:12.5px;color:var(--ink2);margin-top:2px}
+.rowline .t{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.6}
+.grid2{display:grid;gap:10px}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:26px;padding:0 8px;
+  border-radius:9px;background:var(--accent-l);color:var(--accent);font-size:11.5px;font-weight:800;letter-spacing:-.2px}
+.mono{font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(min-width:720px){
+  .wrap{max-width:960px;padding:0 24px}
+  main.wrap{padding-top:16px}
+  .grid2{grid-template-columns:1fr 1fr;gap:12px}
+  .grid2.tight{gap:10px}
+  .acts{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:1fr 1fr;gap:9px}
+  .opts.one{grid-template-columns:1fr}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1040px}
+}
+
+
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:2px 0 12px}
+.tabs::-webkit-scrollbar{display:none}
+.pair{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:12px 13px;cursor:pointer}
+.pair.open{border-color:var(--accent)}
+.pair .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pair .w{font-family:var(--serif);font-size:16px;font-weight:800;letter-spacing:-.2px}
+.pair .ar{color:var(--faint);font-weight:800;font-size:12px}
+.pair .m{font-size:11.5px;color:var(--muted);font-weight:700}
+.pair .tip{display:none;margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--ink2);line-height:1.7}
+.pair.open .tip{display:block}
+.pgrid{display:grid;gap:9px}
+@media(min-width:720px){.pgrid{grid-template-columns:1fr 1fr}}
+.drill .prog{display:flex;gap:4px;flex-wrap:wrap;margin-top:10px}
+.drill .prog i{width:9px;height:9px;border-radius:99px;background:var(--line);display:block}
+.drill .prog i.ok{background:var(--ok)}
+.drill .prog i.no{background:var(--bad)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.two button{min-height:86px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font-family:var(--sans);font-size:15px;font-weight:800;cursor:pointer;line-height:1.5}
+.two button small{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-top:4px}
+.two button.ok{border-color:var(--ok);background:var(--okbg)}
+.two button.no{border-color:var(--bad);background:var(--badbg)}
+.wordbig{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:-.8px;margin-top:4px}
+.meanbig{font-size:14px;color:var(--ink2);margin-top:4px}
+</style>
+
+
+<style id="polish">
+/* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
+:root{
+  --ink:#111827; --ink2:#27313F; --muted:#3F4654; --faint:#5F6B7A;
+  --line:#E3E8EF; --line2:#EFF2F6; --radius:20px; --radius-s:14px;
+  --sans:'Pretendard Variable','Pretendard','SUIT',-apple-system,BlinkMacSystemFont,
+         'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,sans-serif;
+  --serif:'Times New Roman',Georgia,'Noto Serif KR','Nanum Myeongjo',serif;
+}
+html[data-theme="eye"]{
+  --ink:#EDF1F5; --ink2:#CBD6E1; --muted:#AAB7C4; --faint:#8B98A6;
+}
+body{
+  font-family:var(--sans) !important;
+  font-weight:500; letter-spacing:-.015em; line-height:1.6;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+b,strong,h1,h2,h3,h4,.btn,button{letter-spacing:-.02em}
+h1,h2,h3{font-weight:800}
+/* ── 영어는 단어 중간에서 끊지 않는다 ── */
+.stem,.stem *,.opt .tx,.qask,.quote,.qstem,.passage,.sent,.en,.wordbig,
+.pair .w,.ecard b,.ecard i,.rowline .w,.expl p,.why,.tip,.trap span,.trap b,
+.ucard .t b,.xcard .t b,.hct .tt b,.opt,.inktip,em,u,i{
+  word-break:normal; overflow-wrap:break-word;
+}
+/* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
+.quote,.passage,.stem.serif,.qstem,.readtext{
+  font-family:var(--serif) !important;
+  line-height:1.78; max-width:65ch; margin-bottom:14px;
+  font-size:16.5px;
+}
+.stem{font-size:16px}
+.opt{font-size:14px; line-height:1.62}
+.opt .tx i{font-size:12px; color:var(--muted)}
+/* ── 카드 톤: 테두리 대신 부드러운 그림자, 둥근 모서리 ── */
+.card,.panel,.ucard,.xcard,.hcard,.ecard,.pair,.qcard,.goal,.plcard{
+  border-radius:20px !important;
+  box-shadow:0 2px 6px rgba(16,24,40,.045), 0 14px 30px -26px rgba(16,24,40,.5) !important;
+}
+.xcard,.ucard{border-color:var(--line2) !important}
+/* ── 상단 헤더 정돈: 중복 배지 제거·진행률 칩 ── */
+h1 .kub{display:none !important}
+.hbar{display:flex; align-items:center; gap:8px; flex-wrap:nowrap; padding:8px 0 11px}
+.hbar h1{flex:1 1 auto; min-width:0; font-size:18px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hbar .cnt{
+  flex:0 0 auto; max-width:112px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-size:10.5px; font-weight:700; color:var(--muted);
+  background:var(--surf); border:1px solid var(--line2); border-radius:99px; padding:3px 9px;
+}
+.hbar .iconbtn{width:33px; height:33px; font-size:14px}
+@media(max-width:400px){
+  .hbar h1{font-size:16.5px}
+  .hbar .cnt{max-width:88px; font-size:10px; padding:2px 7px}
+  .hbar .iconbtn{width:31px; height:31px}
+  .stem{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <div class="subbar"><a class="sublink" href="index.html">&larr; 홈</a></div>
+  <div class="hbar">
+    <h1>접두사 헷갈림 정복</h1>
+    <span class="cnt">65쌍 · in- 62문항</span>
+    <button class="iconbtn ml" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+  </div>
+  <div id="inkbar"></div>
+</div></div>
+<main class="wrap">
+
+<section class="card hero">
+  <div class="eyebrow">PREFIX LAB · in- · con- · ex- · inter- · over- · under-</div>
+  <h2>철자 하나로 뜻이 뒤집히는 단어들 — 대조로 외웁니다</h2>
+  <p>같은 어근에 접두사만 바뀐 쌍을 나란히 놓고, 어원 한 줄로 구별합니다. 그다음 <b>in- 두 얼굴</b>(안으로 / 아님)을 60문항으로 즉시 판별하세요.</p>
+  <div class="facts"><div><b>65</b>대조 쌍</div><div><b>62</b>in- 드릴</div><div><b>3</b>훈련 모드</div></div>
+  <div class="tabs" id="tabs" style="margin-top:13px">
+    <button class="chip on" data-t="card">① 대조 쌍 카드</button>
+    <button class="chip" data-t="quiz">② 대조 퀴즈</button>
+    <button class="chip" data-t="in">③ in- 두 얼굴</button>
+  </div>
+</section>
+<div id="pv"></div>
+
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="ink-lab.js"></script>
+<script>
+
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function toast(m) {
+  var t = $('#toast'); if (!t) return;
+  t.textContent = m; t.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('on'); }, 1700);
+}
+var THEME_KEY = 'pfx_theme';
+function applyTheme(t) {
+  if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+  else document.documentElement.removeAttribute('data-theme');
+  var b = $('#themeBtn');
+  if (b) {
+    b.textContent = t === 'eye' ? '☀️' : '🌙';
+    b.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+    b.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+  }
+}
+function curTheme() { return document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light'; }
+function bindTheme() {
+  var b = $('#themeBtn'); if (!b) return;
+  b.addEventListener('click', function () {
+    var n = curTheme() === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem(THEME_KEY, n); } catch (e) { }
+    applyTheme(n); toast(n === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
+  });
+  applyTheme(curTheme());
+}
+function loadJSON(k, dflt) {
+  try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return (v && typeof v === 'object') ? v : dflt; }
+  catch (e) { return dflt; }
+}
+function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+function shuffle(a) {
+  a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function todayKey() {
+  var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+
+
+var PAIRS = [["inhibit", "억제하다", "exhibit", "전시하다", "in-(안에)+hibit(잡다)=안에서 붙잡다 ↔ ex-(밖으로)+hibit=밖에 내놓다"], ["implicit", "암시적인", "explicit", "명시적인", "im-(안에) 접힌 뜻 ↔ ex-(밖으로) 펼친 뜻"], ["include", "포함하다", "exclude", "배제하다", "in-(안으로) 닫다 ↔ ex-(밖으로) 닫다"], ["infer", "추론하다", "refer", "언급하다·참조하다", "in-(안으로) 끌어들여 결론 ↔ re-(뒤로) 돌려 가리킴"], ["import", "수입하다", "export", "수출하다", "in-(안으로) 들이다 ↔ ex-(밖으로) 내보내다"], ["invade", "침입하다", "evade", "회피하다", "in-(안으로) 들어가다 ↔ e-(밖으로) 빠져나가다"], ["incline", "기울다·마음이 쏠리다", "decline", "줄다·거절하다", "in-(안으로) 기울다 ↔ de-(아래로) 내려가다"], ["increase", "증가하다", "decrease", "감소하다", "in-(위로) ↔ de-(아래로)"], ["inflate", "부풀리다", "deflate", "바람을 빼다", "in-(안으로) 불어넣다 ↔ de-(빼내다)"], ["influx", "유입", "efflux", "유출", "in-(안으로) 흐름 ↔ ef-(밖으로) 흐름"], ["inscribe", "새기다", "describe", "묘사하다", "in-(안에) 새기다 ↔ de-(아래로) 써 내려가다"], ["impress", "감명을 주다", "express", "표현하다", "im-(안에) 눌러 새기다 ↔ ex-(밖으로) 짜내다"], ["invoke", "불러내다·원용하다", "revoke", "취소하다", "in-(안으로) 불러들이다 ↔ re-(되돌려) 부르다"], ["incur", "초래하다", "recur", "재발하다", "in-(~에) 들어가게 하다 ↔ re-(다시) 돌아오다"], ["induce", "유도하다", "deduce", "연역하다", "in-(안으로) 이끌다 ↔ de-(아래로) 끌어내다"], ["inject", "주입하다", "eject", "내쫓다", "in-(안으로) 던지다 ↔ e-(밖으로) 던지다"], ["inhale", "들이마시다", "exhale", "내쉬다", "in-(안으로) 숨 ↔ ex-(밖으로) 숨"], ["interior", "내부", "exterior", "외부", "inter-(사이·안) ↔ exter-(밖)"], ["internal", "내부의", "external", "외부의", "intern-(안) ↔ extern-(밖)"], ["introvert", "내향적인 사람", "extrovert", "외향적인 사람", "intro-(안으로) ↔ extro-(밖으로)"], ["impose", "부과하다", "expose", "드러내다", "im-(위에) 얹다 ↔ ex-(밖에) 놓다"], ["impulse", "충동", "expulsion", "추방", "im-(안에서) 밀다 ↔ ex-(밖으로) 밀다"], ["inclusive", "포함하는", "exclusive", "배타적인", "in-(안에) 넣는 ↔ ex-(밖에) 두는"], ["converge", "한 점으로 모이다", "diverge", "갈라지다", "con-(함께) 모이다 ↔ di-(따로) 나뉘다"], ["conceive", "착상하다", "deceive", "속이다", "con-(완전히) 받아들이다 ↔ de-(아래로) 떨어뜨리다"], ["confirm", "확인하다", "disconfirm", "반증하다", "con-(강하게) 굳히다 ↔ dis-(반대로)"], ["conform", "순응하다", "deform", "변형시키다", "con-(같은) 형태로 ↔ de-(형태를) 무너뜨리다"], ["compress", "압축하다", "decompress", "압축을 풀다", "com-(함께) 눌러 모으다 ↔ de-(풀어) 내보내다"], ["construct", "건설하다", "destruct", "파괴하다", "con-(함께) 쌓다 ↔ de-(아래로) 무너뜨리다"], ["context", "문맥", "pretext", "구실", "con-(함께) 엮인 글 ↔ pre-(앞에) 붙인 구실"], ["concede", "인정하다·양보하다", "recede", "물러나다", "con-(완전히) 넘겨주다 ↔ re-(뒤로) 물러나다"], ["consume", "소비하다", "presume", "추정하다", "con-(완전히) 다 쓰다 ↔ pre-(미리) 잡다"], ["convene", "소집하다", "intervene", "개입하다", "con-(함께) 모이다 ↔ inter-(사이에) 들어가다"], ["conscript", "징집하다", "proscribe", "금지하다", "con-(함께) 명부에 올리다 ↔ pro-(앞에) 공고해 막다"], ["conspire", "공모하다", "inspire", "고무하다", "con-(함께) 숨쉬다 ↔ in-(안으로) 숨 불어넣다"], ["concur", "동의하다·동시에 일어나다", "incur", "초래하다", "con-(함께) 달리다 ↔ in-(~에) 들어가다"], ["overrate", "과대평가하다", "underrate", "과소평가하다", "over-(지나치게) ↔ under-(모자라게)"], ["overestimate", "과대평가하다", "underestimate", "과소평가하다", "over-(위로 넘게) ↔ under-(아래로 모자라게)"], ["overstate", "과장하다", "understate", "축소해 말하다", "over-(넘게) 말하다 ↔ under-(덜) 말하다"], ["oversee", "감독하다", "overlook", "간과하다", "over-(위에서) 보다 ↔ over-(그냥) 넘겨보다"], ["overwhelm", "압도하다", "underwhelm", "실망시키다", "over-(위에서) 덮치다 ↔ under-(기대에 못 미치다)"], ["overdo", "지나치게 하다", "undo", "되돌리다·풀다", "over-(넘게) 하다 ↔ un-(반대로) 되돌리다"], ["overcharge", "바가지 씌우다", "undercharge", "싸게 받다", "over-(더) 받다 ↔ under-(덜) 받다"], ["intervene", "개입하다", "circumvent", "우회하다·피하다", "inter-(사이에) 들어가다 ↔ circum-(둘레로) 돌아가다"], ["intercept", "가로채다", "concept", "개념", "inter-(사이에서) 잡다 ↔ con-(함께) 잡아 담다"], ["intersect", "교차하다", "dissect", "해부하다", "inter-(서로) 자르다 ↔ dis-(따로) 자르다"], ["interject", "끼어들다", "eject", "내쫓다", "inter-(사이에) 던지다 ↔ e-(밖으로) 던지다"], ["interpose", "사이에 끼워 넣다", "impose", "부과하다", "inter-(사이에) 놓다 ↔ im-(위에) 놓다"], ["precede", "앞서다", "proceed", "진행하다", "pre-(앞) 가다 ↔ pro-(앞으로) 나아가다"], ["prescribe", "처방하다·규정하다", "proscribe", "금지하다", "pre-(미리) 쓰다 ↔ pro-(앞에) 공고해 막다"], ["prevent", "막다", "invent", "발명하다", "pre-(앞질러) 오다 ↔ in-(안으로) 찾아내다"], ["prospect", "전망", "retrospect", "회고", "pro-(앞을) 봄 ↔ retro-(뒤를) 봄"], ["progress", "진보", "regress", "퇴보", "pro-(앞으로) ↔ re-(뒤로)"], ["project", "계획·투영하다", "reject", "거부하다", "pro-(앞으로) 던지다 ↔ re-(되돌려) 던지다"], ["protrude", "튀어나오다", "intrude", "침입하다", "pro-(앞으로) 밀다 ↔ in-(안으로) 밀다"], ["subscribe", "구독하다", "prescribe", "처방하다", "sub-(아래에) 쓰다 ↔ pre-(미리) 쓰다"], ["subvert", "전복시키다", "avert", "피하다", "sub-(아래에서) 뒤집다 ↔ a-(멀리) 돌리다"], ["supervise", "감독하다", "subsidize", "보조금을 주다", "super-(위에서) 보다 ↔ sub-(아래에서) 돕다"], ["transmit", "전송하다", "submit", "제출하다·복종하다", "trans-(가로질러) 보내다 ↔ sub-(아래로) 보내다"], ["indoor", "실내의", "outdoor", "야외의", "in-(안) ↔ out-(밖)"], ["inside", "안쪽", "outside", "바깥쪽", "in-(안) ↔ out-(밖)"], ["input", "입력", "output", "출력", "in-(넣다) ↔ out-(내보내다)"], ["inward", "안으로의", "outward", "밖으로의", "in-(안) ↔ out-(밖)"], ["exclude", "배제하다", "preclude", "미리 막다", "ex-(밖으로) 닫다 ↔ pre-(미리) 닫다"], ["subordinate", "종속시키다", "superordinate", "상위의", "sub-(아래) ↔ super-(위)"]];
+var DRILL = [["include", "포함하다", "in", "in-(안으로)+claudere(닫다) → 안으로 닫아 넣다"], ["inject", "주입하다", "in", "in-(안으로)+jacere(던지다) → 안으로 던져 넣다"], ["inhale", "들이마시다", "in", "in-(안으로)+halare(숨쉬다)"], ["influx", "유입", "in", "in-(안으로)+fluere(흐르다)"], ["impose", "부과하다", "in", "im-(위에)+ponere(놓다) → 위에 얹다"], ["import", "수입하다", "in", "im-(안으로)+portare(운반하다)"], ["invade", "침입하다", "in", "in-(안으로)+vadere(가다)"], ["inquire", "묻다, 조사하다", "in", "in-(안으로)+quaerere(찾다) → 속을 캐묻다"], ["inspire", "고무하다", "in", "in-(안으로)+spirare(숨쉬다) → 숨을 불어넣다"], ["inhabit", "거주하다", "in", "in-(안에)+habitare(살다)"], ["inherent", "내재하는", "in", "in-(안에)+haerere(붙다) → 안에 붙어 있는"], ["immerse", "담그다, 몰두시키다", "in", "im-(안으로)+mergere(잠그다)"], ["immigrate", "이민 오다", "in", "im-(안으로)+migrare(이동하다)"], ["imprint", "각인하다", "in", "im-(안에)+primere(누르다)"], ["inflate", "부풀리다", "in", "in-(안으로)+flare(불다)"], ["inflict", "가하다(고통을)", "in", "in-(~에)+fligere(치다)"], ["incorporate", "통합하다", "in", "in-(안으로)+corpus(몸) → 한 몸에 넣다"], ["incubate", "부화시키다", "in", "in-(위에)+cubare(눕다) → 알 위에 눕다"], ["induce", "유도하다", "in", "in-(안으로)+ducere(이끌다)"], ["incur", "초래하다", "in", "in-(~에)+currere(달리다) → 제 몸에 들어오게 하다"], ["invisible", "보이지 않는", "not", "in-(아님)+visible(보이는)"], ["inaccurate", "부정확한", "not", "in-(아님)+accurate(정확한)"], ["incorrect", "틀린", "not", "in-(아님)+correct(옳은)"], ["incompetent", "무능한", "not", "in-(아님)+competent(유능한)"], ["incomplete", "불완전한", "not", "in-(아님)+complete(완전한)"], ["inconsiderate", "배려 없는", "not", "in-(아님)+considerate(배려 있는)"], ["indefinite", "무기한의", "not", "in-(아님)+definite(확정된)"], ["independent", "독립한", "not", "in-(아님)+dependent(의존하는)"], ["indifferent", "무관심한", "not", "in-(아님)+different(구별하는) → 구별하지 않는"], ["inefficient", "비효율적인", "not", "in-(아님)+efficient(효율적인)"], ["inevitable", "피할 수 없는", "not", "in-(아님)+evitable(피할 수 있는)"], ["infinite", "무한한", "not", "in-(아님)+finite(유한한)"], ["informal", "비공식의", "not", "in-(아님)+formal(격식의)"], ["invalid", "무효의", "not", "in-(아님)+valid(유효한)"], ["irrational", "비이성적인", "not", "ir-(아님)+rational(이성적인)"], ["irregular", "불규칙한", "not", "ir-(아님)+regular(규칙적인)"], ["irrelevant", "무관한", "not", "ir-(아님)+relevant(관련 있는)"], ["irreversible", "되돌릴 수 없는", "not", "ir-(아님)+reversible(되돌릴 수 있는)"], ["illegal", "불법의", "not", "il-(아님)+legal(합법의)"], ["illegible", "읽기 어려운", "not", "il-(아님)+legible(읽을 수 있는)"], ["immature", "미성숙한", "not", "im-(아님)+mature(성숙한)"], ["immobile", "움직이지 않는", "not", "im-(아님)+mobile(움직이는)"], ["impartial", "공정한", "not", "im-(아님)+partial(편파적인)"], ["impossible", "불가능한", "not", "im-(아님)+possible(가능한)"], ["imprecise", "부정확한", "not", "im-(아님)+precise(정확한)"], ["impure", "불순한", "not", "im-(아님)+pure(순수한)"], ["inactive", "활동하지 않는", "not", "in-(아님)+active(활동적인)"], ["incapable", "할 수 없는", "not", "in-(아님)+capable(할 수 있는)"], ["incoherent", "일관성 없는", "not", "in-(아님)+coherent(일관된)"], ["inconsistent", "모순된", "not", "in-(아님)+consistent(일관된)"], ["indecisive", "우유부단한", "not", "in-(아님)+decisive(결단력 있는)"], ["indiscreet", "분별없는", "not", "in-(아님)+discreet(분별 있는)"], ["inexpensive", "값이 싼", "not", "in-(아님)+expensive(비싼)"], ["infamous", "악명 높은", "not", "in-(아님)+famous(명성 있는) → 좋은 명성이 아님"], ["insensitive", "둔감한", "not", "in-(아님)+sensitive(민감한)"], ["inseparable", "분리할 수 없는", "not", "in-(아님)+separable(분리 가능한)"], ["insincere", "진실하지 않은", "not", "in-(아님)+sincere(진실한)"], ["insufficient", "불충분한", "not", "in-(아님)+sufficient(충분한)"], ["intolerable", "견딜 수 없는", "not", "in-(아님)+tolerable(견딜 수 있는)"], ["involuntary", "비자발적인", "not", "in-(아님)+voluntary(자발적인)"], ["impatient", "조급한", "not", "im-(아님)+patient(참을성 있는)"], ["imperfect", "불완전한", "not", "im-(아님)+perfect(완전한)"]];
+var T = 'card';
+var V = { quiz: null, in: null };
+
+$$('#tabs .chip').forEach(function (b) {
+  b.addEventListener('click', function () {
+    T = b.getAttribute('data-t');
+    $$('#tabs .chip').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-t') === T); });
+    render();
+  });
+});
+
+function cards() {
+  var h = '<div class="pgrid">';
+  PAIRS.forEach(function (p, i) {
+    h += '<div class="pair" data-p="' + i + '"><div class="hd">' +
+      '<span class="w">' + esc(p[0]) + '</span><span class="m">' + esc(p[1]) + '</span>' +
+      '<span class="ar">↔</span>' +
+      '<span class="w">' + esc(p[2]) + '</span><span class="m">' + esc(p[3]) + '</span></div>' +
+      '<div class="tip">' + esc(p[4]) + '</div></div>';
+  });
+  h += '</div>';
+  return '<section class="card" style="padding:12px"><div class="tipbox" style="margin:0 0 11px">카드를 누르면 어원 한 줄이 열립니다. 접두사만 바뀐 두 단어를 항상 한 쌍으로 기억하세요.</div>' + h + '</section>';
+}
+function bindCards() {
+  $$('.pair').forEach(function (el) {
+    el.addEventListener('click', function () { el.classList.toggle('open'); });
+  });
+}
+
+/* ── 대조 퀴즈: 한 단어의 뜻 고르기(상대 단어 뜻이 함정) ── */
+function qStart() {
+  var uniq = {};
+  PAIRS.forEach(function (p) { uniq[p[0]] = (uniq[p[0]] || 0) + 1; uniq[p[2]] = (uniq[p[2]] || 0) + 1; });
+  var pool = [];
+  PAIRS.forEach(function (p) {
+    if (uniq[p[0]] === 1) pool.push([p[0], p[1], p[2], p[3], p[4]]);
+    if (uniq[p[2]] === 1) pool.push([p[2], p[3], p[0], p[1], p[4]]);
+  });
+  V.quiz = { qs: shuffle(pool).slice(0, 12), i: 0, picked: -1, correct: 0, all: pool.length };
+  render();
+}
+function qRender() {
+  if (!V.quiz) { qStart(); return ''; }
+  var Q = V.quiz;
+  if (Q.i >= Q.qs.length) {
+    return '<section class="card" style="text-align:center"><div class="eyebrow">대조 퀴즈</div>' +
+      '<div class="big" style="justify-content:center"><b>' + Q.correct + '</b><span>/ ' + Q.qs.length + ' 정답</span></div>' +
+      '<p style="font-size:13px;color:var(--muted);margin-top:12px">틀린 단어는 ① 카드에서 어원을 다시 보세요.</p>' +
+      '<div class="acts" style="margin-top:14px"><button class="btn" id="qAgain">12문항 다시</button></div></section>';
+  }
+  var q = Q.qs[Q.i];
+  var opts = [q[1], q[3], q[4].indexOf('↔') >= 0 ? '관련 없는 뜻' : '관련 없는 뜻'];
+  // 오답 보기: 상대 단어 뜻 + 다른 쌍의 뜻 2개
+  var others = [];
+  PAIRS.forEach(function (p) {
+    if (p[0] !== q[0] && p[2] !== q[0]) { others.push(p[1]); others.push(p[3]); }
+  });
+  var rnd = shuffle(others).filter(function (m) { return m !== q[1] && m !== q[3]; }).slice(0, 2);
+  opts = [q[1], q[3]].concat(rnd);
+  var order = shuffle([0, 1, 2, 3]);
+  var view = order.map(function (k) { return { t: opts[k], ok: k === 0 }; });
+  var ansIdx = view.map(function (v) { return v.ok; }).indexOf(true);
+  var html = '<section class="card"><div class="qbar"><span>대조 퀴즈</span><span class="sp"></span><span>' + (Q.i + 1) + ' / ' + Q.qs.length + '</span></div>' +
+    '<div class="pbar"><i style="width:' + Math.round(Q.i / Q.qs.length * 100) + '%"></i></div>' +
+    '<div class="wordbig" data-ink="pfx:q' + Q.i + '">' + esc(q[0]) + '</div>' +
+    '<div class="tipbox" style="margin-top:8px">이 단어의 뜻으로 가장 적절한 것은? <b>' + esc(q[4]) + '</b></div>' +
+    '<div class="opts one">' + view.map(function (v, i) {
+      var cls = 'opt';
+      if (Q.picked >= 0) cls += v.ok ? ' ok' : (i === Q.picked ? ' no' : ' dim');
+      return '<button class="' + cls + '" data-i="' + i + '"' + (Q.picked >= 0 ? ' disabled' : '') + '>' +
+        '<span class="num">' + '①②③④'.charAt(i) + '</span><span class="tx">' + esc(v.t) + '</span></button>';
+    }).join('') + '</div>' +
+    (Q.picked >= 0 ? '<div class="expl"><div class="verdict ' + (Q.picked === ansIdx ? 'ok' : 'no') + '">' +
+      (Q.picked === ansIdx ? '✓ 정답' : '✕ 정답은 ' + '①②③④'.charAt(ansIdx) + '번') + '</div>' +
+      '<p>' + esc(q[4]) + '</p><div class="why"><b>짝 단어</b> · ' + esc(q[2]) + ' = ' + esc(q[3]) + '</div></div>' : '') +
+    '<div class="acts">' + (Q.picked >= 0 ? '<button class="btn" id="qNext">' + (Q.i + 1 < Q.qs.length ? '다음 ›' : '결과 ›') + '</button>' : '') + '</div></section>';
+  return html;
+}
+function qBind() {
+  var Q = V.quiz; if (!Q) return;
+  $$('.opt[data-i]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (Q.picked >= 0) return;
+      Q.picked = Number(b.getAttribute('data-i'));
+      render();
+    });
+  });
+  var n = $('#qNext');
+  if (n) n.addEventListener('click', function () {
+    var q = Q.qs[Q.i];
+    if (Q.picked >= 0) {
+      // 정답 여부는 렌더 시 계산한 ansIdx와 비교
+      var ok = document.querySelector('.opt.ok') && document.querySelector('.opt[data-i="' + Q.picked + '"].ok');
+      if (ok) Q.correct++;
+    }
+    Q.i++; Q.picked = -1; render();
+  });
+  var ag = $('#qAgain');
+  if (ag) ag.addEventListener('click', qStart);
+}
+
+/* ── in- 두 얼굴 드릴 ── */
+function inStart() {
+  V.in = { qs: shuffle(DRILL).slice(0, 20), i: 0, pick: null, correct: 0, marks: [] };
+  render();
+}
+function inRender() {
+  if (!V.in) { inStart(); return ''; }
+  var D = V.in;
+  if (D.i >= D.qs.length) {
+    return '<section class="card" style="text-align:center"><div class="eyebrow">in- 두 얼굴</div>' +
+      '<div class="big" style="justify-content:center"><b>' + D.correct + '</b><span>/ ' + D.qs.length + ' 정답</span></div>' +
+      '<p style="font-size:13px;color:var(--muted);margin-top:12px">60문항 전체를 돌리려면 「다시」를 누르세요. 매번 새 20문항이 나옵니다.</p>' +
+      '<div class="acts" style="margin-top:14px"><button class="btn" id="inAgain">20문항 다시</button></div></section>';
+  }
+  var d = D.qs[D.i];
+  var isIn = d[2] === 'in';
+  var marks = D.marks.map(function (m) { return '<i class="' + m + '"></i>'; }).join('');
+  var html = '<section class="card drill"><div class="qbar"><span>in- 두 얼굴</span><span class="sp"></span><span>' + (D.i + 1) + ' / ' + D.qs.length + '</span></div>' +
+    '<div class="prog">' + marks + '</div>' +
+    '<div class="wordbig" data-ink="pfx:in' + D.i + '">' + esc(d[0]) + '</div>' +
+    '<div class="meanbig">' + esc(d[1]) + '</div>' +
+    '<div class="two">' +
+    '<button data-v="in" class="' + (D.pick === 'in' ? (isIn ? 'ok' : 'no') : '') + '">in- = 안으로<small>안에 넣다 · 안으로 들어가다</small></button>' +
+    '<button data-v="not" class="' + (D.pick === 'not' ? (isIn ? 'no' : 'ok') : '') + '">in- = 아님<small>부정 · 반대</small></button>' +
+    '</div>' +
+    (D.pick ? '<div class="expl"><div class="verdict ' + (D.pick === d[2] ? 'ok' : 'no') + '">' +
+      (D.pick === d[2] ? '✓ 맞습니다 — ' : '✕ 정답은 「' + (isIn ? '안으로' : '아님') + '」 — ') + esc(d[3]) + '</div>' +
+      '<div class="why"><b>구별법</b> · ' + (isIn ? '뒤에 오는 어근이 「넣다·들어가다」라면 in-은 방향(안으로)입니다.' : '어근만으로 뜻이 완성되고 in-이 그것을 뒤집으면 부정(아님)입니다.') + '</div></div>' : '') +
+    '<div class="acts">' + (D.pick ? '<button class="btn" id="inNext">' + (D.i + 1 < D.qs.length ? '다음 ›' : '결과 ›') + '</button>' : '') + '</div></section>';
+  return html;
+}
+function inBind() {
+  var D = V.in; if (!D) return;
+  $$('.two button[data-v]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (D.pick) return;
+      D.pick = b.getAttribute('data-v');
+      var d = D.qs[D.i];
+      var ok = D.pick === d[2];
+      if (ok) D.correct++;
+      D.marks.push(ok ? 'ok' : 'no');
+      render();
+    });
+  });
+  var n = $('#inNext');
+  if (n) n.addEventListener('click', function () { D.i++; D.pick = null; render(); });
+  var ag = $('#inAgain');
+  if (ag) ag.addEventListener('click', inStart);
+}
+
+function render() {
+  if (T === 'card') { $('#pv').innerHTML = cards(); bindCards(); return; }
+  if (T === 'quiz') { $('#pv').innerHTML = qRender(); qBind(); return; }
+  $('#pv').innerHTML = inRender(); inBind();
+}
+render();
+
+InkLab.init({key: 'prefix-lab'});
+
+</script>
+</body>
+</html>

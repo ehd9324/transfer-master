@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>시험장 5분 워밍업 — 편입 집중어휘</title>
+<meta name="theme-color" content="#FAFBFC">
+<script>try{if(localStorage.getItem('warmup_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --accent:#0B4EA2; --accent-l:#EAF1FA; --ok:#0F7A5A; --okbg:#E9F6F0; --bad:#A93326; --badbg:#FBEDEA;
+  --gold:#8A6A16; --goldbg:#FBF3DC;
+  --dark:#191F28; --radius:20px; --radius-s:13px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif; --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --accent:#7FB2FF; --accent-l:#16222F; --ok:#54D69B; --okbg:#16281F; --bad:#FF9C93; --badbg:#2A1B19;
+  --gold:#E9C46A; --goldbg:#2A2416;
+  --dark:#E9EEF1; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;line-height:1.5;
+  -webkit-tap-highlight-color:transparent;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:30;background:rgba(250,251,252,.92);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.92)}
+.subbar{display:flex;align-items:center;gap:8px;padding:6px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.2px;padding:5px 1px;text-decoration:none;cursor:pointer}
+.sublink:active{opacity:.7}
+.sublink .sep{color:var(--faint);font-weight:600}
+.hbar{display:flex;align-items:center;gap:9px;padding:5px 0 10px}
+.hbar h1{margin:0;font-size:18.5px;letter-spacing:-.5px;font-weight:800;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .cnt{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.iconbtn{flex:0 0 auto;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:15px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.iconbtn.ml{margin-left:auto}
+main.wrap{padding-top:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;box-shadow:var(--shadow);min-width:0}
+.card+.card{margin-top:10px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.hero{padding:17px 16px 15px}
+.hero h2{margin:5px 0 0;font-size:19px;letter-spacing:-.5px;font-weight:800;line-height:1.35}
+.hero p{margin:7px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px;line-height:1.62}
+.big{display:flex;align-items:flex-end;gap:8px;margin-top:13px}
+.big b{font-size:34px;font-weight:800;letter-spacing:-1.2px;line-height:1;font-variant-numeric:tabular-nums}
+.big span{font-size:12px;color:var(--muted);font-weight:700;padding-bottom:3px}
+.facts{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}
+.facts div{font-size:12px;color:var(--muted)}
+.facts b{display:block;font-size:16px;color:var(--ink);font-weight:800;letter-spacing:-.4px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 2px;margin:0 -2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;
+  padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.chip.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .chip.on{color:#12171A}
+.chip b{font-weight:800;margin-left:4px}
+.chip.sm{padding:5px 10px;font-size:11.5px}
+.acts{display:grid;gap:8px;margin-top:12px}
+.btn{min-height:48px;border-radius:14px;border:0;background:var(--dark);color:var(--bg);font-family:var(--sans);
+  font-size:14.5px;font-weight:800;letter-spacing:-.3px;cursor:pointer;padding:11px 14px}
+html[data-theme="eye"] .btn{color:#12171A}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn:active{transform:scale(.99)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn small{display:block;font-size:11px;font-weight:700;color:var(--faint);margin-top:2px;letter-spacing:0}
+.tipbox{margin-top:12px;padding:11px 13px;border-radius:13px;background:var(--surf);border:1px solid var(--line);
+  font-size:12px;color:var(--muted);line-height:1.65;letter-spacing:-.1px}
+.tipbox b{color:var(--ink2);font-weight:800}
+.qbar{display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--muted);font-weight:800}
+.qbar .sp{flex:1}
+.qbar .tm{font-variant-numeric:tabular-nums;font-weight:800;color:var(--ink2)}
+.pbar{height:5px;border-radius:99px;background:var(--line2);overflow:hidden;margin:9px 0 13px}
+.pbar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .3s}
+.qmeta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.tag{font-size:10.5px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);
+  border-radius:99px;padding:3px 8px;letter-spacing:-.1px}
+.tag.k{color:var(--accent);background:var(--accent-l);border-color:transparent}
+.tag.w{color:var(--gold);background:var(--goldbg);border-color:transparent}
+.stem{font-size:15.5px;line-height:1.72;letter-spacing:-.2px;white-space:pre-wrap}
+.stem.serif{font-family:var(--serif);font-size:16.5px;line-height:1.8}
+.stem b{font-weight:800}
+.stem u{text-decoration:underline;text-underline-offset:3px}
+.stem .blank{display:inline-block;min-width:78px;border-bottom:2px solid var(--ink2);vertical-align:baseline}
+.opts{display:grid;gap:7px;margin-top:13px}
+.opt{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;background:var(--card);
+  border:1px solid var(--line);border-radius:13px;padding:11px 12px;color:var(--ink);font-family:var(--sans);
+  font-size:13.5px;line-height:1.55;letter-spacing:-.2px;cursor:pointer}
+.opt:active{transform:scale(.995)}
+.opt .num{flex:0 0 auto;width:20px;height:20px;border-radius:7px;background:var(--surf);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--muted);margin-top:1px}
+.opt .tx{min-width:0}
+.opt .tx i{font-style:normal;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.opt.sel{border-color:var(--accent);background:var(--accent-l)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt.miss{border-color:var(--ok);background:transparent;border-style:dashed}
+.opt.dim{opacity:.62}
+.opt[disabled]{cursor:default}
+.expl{margin-top:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf);padding:13px}
+.expl h4{margin:0 0 6px;font-size:12.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink2)}
+.expl p{margin:0;font-size:12.5px;line-height:1.72;color:var(--ink2);letter-spacing:-.15px}
+.expl p+p{margin-top:6px}
+.expl .why{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);line-height:1.68}
+.expl .why b{color:var(--ink2)}
+.verdict{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;margin-bottom:7px}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--bad)}
+.rowline+.rowline{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.rowline .w{font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:-.1px}
+.rowline .m{font-size:12.5px;color:var(--ink2);margin-top:2px}
+.rowline .t{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.6}
+.grid2{display:grid;gap:10px}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:26px;padding:0 8px;
+  border-radius:9px;background:var(--accent-l);color:var(--accent);font-size:11.5px;font-weight:800;letter-spacing:-.2px}
+.mono{font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(min-width:720px){
+  .wrap{max-width:960px;padding:0 24px}
+  main.wrap{padding-top:16px}
+  .grid2{grid-template-columns:1fr 1fr;gap:12px}
+  .grid2.tight{gap:10px}
+  .acts{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:1fr 1fr;gap:9px}
+  .opts.one{grid-template-columns:1fr}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1040px}
+}
+
+</style>
+
+
+<style id="polish">
+/* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
+:root{
+  --ink:#111827; --ink2:#27313F; --muted:#3F4654; --faint:#5F6B7A;
+  --line:#E3E8EF; --line2:#EFF2F6; --radius:20px; --radius-s:14px;
+  --sans:'Pretendard Variable','Pretendard','SUIT',-apple-system,BlinkMacSystemFont,
+         'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,sans-serif;
+  --serif:'Times New Roman',Georgia,'Noto Serif KR','Nanum Myeongjo',serif;
+}
+html[data-theme="eye"]{
+  --ink:#EDF1F5; --ink2:#CBD6E1; --muted:#AAB7C4; --faint:#8B98A6;
+}
+body{
+  font-family:var(--sans) !important;
+  font-weight:500; letter-spacing:-.015em; line-height:1.6;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+b,strong,h1,h2,h3,h4,.btn,button{letter-spacing:-.02em}
+h1,h2,h3{font-weight:800}
+/* ── 영어는 단어 중간에서 끊지 않는다 ── */
+.stem,.stem *,.opt .tx,.qask,.quote,.qstem,.passage,.sent,.en,.wordbig,
+.pair .w,.ecard b,.ecard i,.rowline .w,.expl p,.why,.tip,.trap span,.trap b,
+.ucard .t b,.xcard .t b,.hct .tt b,.opt,.inktip,em,u,i{
+  word-break:normal; overflow-wrap:break-word;
+}
+/* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
+.quote,.passage,.stem.serif,.qstem,.readtext{
+  font-family:var(--serif) !important;
+  line-height:1.78; max-width:65ch; margin-bottom:14px;
+  font-size:16.5px;
+}
+.stem{font-size:16px}
+.opt{font-size:14px; line-height:1.62}
+.opt .tx i{font-size:12px; color:var(--muted)}
+/* ── 카드 톤: 테두리 대신 부드러운 그림자, 둥근 모서리 ── */
+.card,.panel,.ucard,.xcard,.hcard,.ecard,.pair,.qcard,.goal,.plcard{
+  border-radius:20px !important;
+  box-shadow:0 2px 6px rgba(16,24,40,.045), 0 14px 30px -26px rgba(16,24,40,.5) !important;
+}
+.xcard,.ucard{border-color:var(--line2) !important}
+/* ── 상단 헤더 정돈: 중복 배지 제거·진행률 칩 ── */
+h1 .kub{display:none !important}
+.hbar{display:flex; align-items:center; gap:8px; flex-wrap:nowrap; padding:8px 0 11px}
+.hbar h1{flex:1 1 auto; min-width:0; font-size:18px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hbar .cnt{
+  flex:0 0 auto; max-width:112px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-size:10.5px; font-weight:700; color:var(--muted);
+  background:var(--surf); border:1px solid var(--line2); border-radius:99px; padding:3px 9px;
+}
+.hbar .iconbtn{width:33px; height:33px; font-size:14px}
+@media(max-width:400px){
+  .hbar h1{font-size:16.5px}
+  .hbar .cnt{max-width:88px; font-size:10px; padding:2px 7px}
+  .hbar .iconbtn{width:31px; height:31px}
+  .stem{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <div class="subbar"><a class="sublink" href="index.html">&larr; 홈</a></div>
+  <div class="hbar">
+    <h1>시험장 5분 워밍업</h1>
+    <span class="cnt">10문항 · 5분</span>
+    <button class="iconbtn ml" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+  </div>
+  <div id="inkbar"></div>
+</div></div>
+<main class="wrap">
+<section class="card hero">
+  <div class="eyebrow">5-MINUTE WARM-UP · 매번 새 조합</div>
+  <h2>머리를 깨우는 5분 — 어휘 5 · 독해 뼈대 2 · 함정 3</h2>
+  <p>시험장에 앉기 전, 또는 하루 첫 5분. 고난도 어휘와 독해 뼈대, 전치사·수동 함정을 매번 다른 조합으로 섞어 냅니다. 5분이 지나면 자동으로 채점됩니다.</p>
+  <div class="facts">
+    <div><b id="wStat">0</b>오늘 푼 세트</div>
+    <div><b>10</b>문항</div>
+    <div><b>5:00</b>제한</div>
+  </div>
+  <div class="acts"><button class="btn" id="wStart">워밍업 시작 <small>5분 · 10문항</small></button></div>
+</section>
+
+<div id="wView"></div>
+
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="ink-lab.js"></script>
+<script>
+
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function toast(m) {
+  var t = $('#toast'); if (!t) return;
+  t.textContent = m; t.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('on'); }, 1700);
+}
+var THEME_KEY = 'warmup_theme';
+function applyTheme(t) {
+  if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+  else document.documentElement.removeAttribute('data-theme');
+  var b = $('#themeBtn');
+  if (b) {
+    b.textContent = t === 'eye' ? '☀️' : '🌙';
+    b.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+    b.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+  }
+}
+function curTheme() { return document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light'; }
+function bindTheme() {
+  var b = $('#themeBtn'); if (!b) return;
+  b.addEventListener('click', function () {
+    var n = curTheme() === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem(THEME_KEY, n); } catch (e) { }
+    applyTheme(n); toast(n === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
+  });
+  applyTheme(curTheme());
+}
+function loadJSON(k, dflt) {
+  try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return (v && typeof v === 'object') ? v : dflt; }
+  catch (e) { return dflt; }
+}
+function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+function shuffle(a) {
+  a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function todayKey() {
+  var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+
+var BANK = {"vocab":[{"kind":"어휘","stem":"Withdrawal from the drug must be supervised.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["layperson","consecutive interpretation","retreat","flexible"],"ans":2,"why":"withdrawal = 금단 증상, 철회, 인출","note":"중독 물질을 끊을 때 생기는 반응, 또는 군대·자금을 빼는 일.","ko":"그 약의 금단은 감독 아래에서 해야 한다."},{"kind":"어휘","stem":"withdrawal","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["전문가, 시사평론가","동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":3,"why":"withdrawal = 금단 증상, 철회, 인출","note":"중독 물질을 끊을 때 생기는 반응, 또는 군대·자금을 빼는 일.","ko":""},{"kind":"어휘","stem":"Simultaneous interpretation requires years of practice.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["real-time interpreting","flexible","layperson","engagement"],"ans":0,"why":"simultaneous interpretation = 동시통역","note":"말하는 사람의 발화가 끝나기 전에 거의 같은 속도로 옮기는 통역.","ko":"동시통역은 수년의 훈련이 필요하다."},{"kind":"어휘","stem":"simultaneous interpretation","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","관료주의적인, 절차에 매인","동시통역","전문가, 시사평론가"],"ans":2,"why":"simultaneous interpretation = 동시통역","note":"말하는 사람의 발화가 끝나기 전에 거의 같은 속도로 옮기는 통역.","ko":""},{"kind":"어휘","stem":"Approval took eight <u>bureaucratic</u> steps and one phone call that solved it.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["layperson","consecutive interpretation","engagement","administrative"],"ans":3,"why":"bureaucratic = 관료주의적인, 절차에 매인","note":"서류와 규칙이 목적보다 앞서는. 조직 운영 비판에 쓴다.","ko":"승인에 여덟 단계가 걸렸고 실제로는 전화 한 통이면 됐다."},{"kind":"어휘","stem":"bureaucratic","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출","전문가, 시사평론가"],"ans":1,"why":"bureaucratic = 관료주의적인, 절차에 매인","note":"서류와 규칙이 목적보다 앞서는. 조직 운영 비판에 쓴다.","ko":""},{"kind":"어휘","stem":"Political <u>pundit</u>s predicted the result wrong for three cycles.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["commentator","consecutive interpretation","engagement","flexible"],"ans":0,"why":"pundit = 전문가, 시사평론가","note":"미디어에서 의견을 말하는 전문가. 때로 '아는 척하는 사람'의 비꼼.","ko":"정치 평론가들은 세 번의 선거에서 결과를 틀리게 예측했다."},{"kind":"어휘","stem":"pundit","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","전문가, 시사평론가","동시통역"],"ans":2,"why":"pundit = 전문가, 시사평론가","note":"미디어에서 의견을 말하는 전문가. 때로 '아는 척하는 사람'의 비꼼.","ko":""},{"kind":"어휘","stem":"The fund may <u>fall short</u> of its target by a third.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","consecutive interpretation","engagement","come up short"],"ans":3,"why":"fall short = 미치지 못하다, 부족하다","note":"기준·기대에 닿지 못하고 모자라다. 수치·성과·노력 모두에 쓴다.","ko":"그 기금은 목표에 3분의 1가량 미치지 못할 수 있다."},{"kind":"어휘","stem":"fall short","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","동시통역","미치지 못하다, 부족하다","관료주의적인, 절차에 매인"],"ans":2,"why":"fall short = 미치지 못하다, 부족하다","note":"기준·기대에 닿지 못하고 모자라다. 수치·성과·노력 모두에 쓴다.","ko":""},{"kind":"어휘","stem":"Her <u>intellectual pursuits</u> began with a borrowed dictionary.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","engagement","consecutive interpretation","scholarship"],"ans":3,"why":"intellectual pursuits = 지적 탐구, 학문적 활동","note":"지식을 넓히고 이해를 깊게 하는 활동 전반. 취미로서의 독서·연구도 포함.","ko":"그녀의 지적 탐구는 빌린 사전 한 권에서 시작되었다."},{"kind":"어휘","stem":"intellectual pursuits","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","지적 탐구, 학문적 활동","금단 증상, 철회, 인출","동시통역"],"ans":1,"why":"intellectual pursuits = 지적 탐구, 학문적 활동","note":"지식을 넓히고 이해를 깊게 하는 활동 전반. 취미로서의 독서·연구도 포함.","ko":""},{"kind":"어휘","stem":"The report described a press <u>subservient</u> to the ruling party.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","obsequious","engagement","flexible"],"ans":1,"why":"subservient = 굴종적인, 복종하는","note":"스스로 판단하지 않고 권력에 무조건 따르는 태도.","ko":"그 보고서는 집권당에 굴종적인 언론을 묘사했다."},{"kind":"어휘","stem":"subservient","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["굴종적인, 복종하는","관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역"],"ans":0,"why":"subservient = 굴종적인, 복종하는","note":"스스로 판단하지 않고 권력에 무조건 따르는 태도.","ko":""},{"kind":"어휘","stem":"The bridge's <u>solidity</u> came from a design nobody praised.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","flexible","engagement","firmness"],"ans":3,"why":"solidity = 견고함, 단단함, 확실성","note":"흔들리지 않고 단단한 상태. 물리적 강도와 논리·재정의 견실함 모두.","ko":"그 다리의 견고함은 아무도 칭찬하지 않은 설계에서 나왔다."},{"kind":"어휘","stem":"solidity","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역","견고함, 단단함, 확실성"],"ans":3,"why":"solidity = 견고함, 단단함, 확실성","note":"흔들리지 않고 단단한 상태. 물리적 강도와 논리·재정의 견실함 모두.","ko":""},{"kind":"어휘","stem":"The party's <u>alienating</u> language lost it the young vote.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","flexible","estranging","engagement"],"ans":2,"why":"alienating = 소외시키는, 마음을 멀어지게 하는","note":"사람을 끌어들이지 못하고 오히려 밀어내는. 예술·정책·말투 평가에 쓴다.","ko":"그 정당의 소외시키는 언어는 청년 표를 잃게 했다."},{"kind":"어휘","stem":"alienating","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["소외시키는, 마음을 멀어지게 하는","금단 증상, 철회, 인출","동시통역","관료주의적인, 절차에 매인"],"ans":0,"why":"alienating = 소외시키는, 마음을 멀어지게 하는","note":"사람을 끌어들이지 못하고 오히려 밀어내는. 예술·정책·말투 평가에 쓴다.","ko":""},{"kind":"어휘","stem":"Bach's <u>contrapuntal</u> writing rewards a second listening.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["counterpoint","consecutive interpretation","flexible","engagement"],"ans":0,"why":"contrapuntal = 대위법의, 대위법적인","note":"서로 다른 선율이 동시에 얽히는 음악 짜임새에 관한. 비유적으로 '대위법적 구성'.","ko":"바흐의 대위법적 작법은 두 번 들으면 더 좋다."},{"kind":"어휘","stem":"contrapuntal","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역","대위법의, 대위법적인"],"ans":3,"why":"contrapuntal = 대위법의, 대위법적인","note":"서로 다른 선율이 동시에 얽히는 음악 짜임새에 관한. 비유적으로 '대위법적 구성'.","ko":""},{"kind":"어휘","stem":"Two species can be so <u>interdependent</u> that one cannot survive alone.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","mutually reliant","consecutive interpretation","engagement"],"ans":1,"why":"interdependent = 상호 의존적인","note":"서로에게 기대어야만 작동하는 관계. 생태계·경제·가족 모두에 쓴다.","ko":"두 종은 너무 상호 의존적이어서 하나가 혼자 살 수 없을 수 있다."},{"kind":"어휘","stem":"interdependent","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역","상호 의존적인"],"ans":3,"why":"interdependent = 상호 의존적인","note":"서로에게 기대어야만 작동하는 관계. 생태계·경제·가족 모두에 쓴다.","ko":""},{"kind":"어휘","stem":"An <u>industrious</u> clerk can hold a small office together.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["engagement","hardworking","consecutive interpretation","flexible"],"ans":1,"why":"industrious = 근면한, 부지런한","note":"꾸준히 성실하게 일하는. 칭찬이지만 때로 '일만 하는' 뉘앙스.","ko":"근면한 직원 하나가 작은 사무실을 지탱할 수 있다."},{"kind":"어휘","stem":"industrious","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","근면한, 부지런한","금단 증상, 철회, 인출","동시통역"],"ans":1,"why":"industrious = 근면한, 부지런한","note":"꾸준히 성실하게 일하는. 칭찬이지만 때로 '일만 하는' 뉘앙스.","ko":""},{"kind":"어휘","stem":"The paper's <u>methodology</u> is sound and its conclusion is not.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","flexible","approach","engagement"],"ans":2,"why":"methodology = 방법론, 연구 방법 체계","note":"어떤 연구·작업이 자료를 모으고 분석하는 원칙과 절차 전체.","ko":"그 논문의 방법론은 건실하고 결론은 그렇지 않다."},{"kind":"어휘","stem":"methodology","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["방법론, 연구 방법 체계","동시통역","금단 증상, 철회, 인출","관료주의적인, 절차에 매인"],"ans":0,"why":"methodology = 방법론, 연구 방법 체계","note":"어떤 연구·작업이 자료를 모으고 분석하는 원칙과 절차 전체.","ko":""},{"kind":"어휘","stem":"The club's <u>exclusivity</u> is its whole product.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["selectivity","flexible","engagement","consecutive interpretation"],"ans":0,"why":"exclusivity = 독점성, 배타성, 전용권","note":"오직 한쪽만 쓰거나 들어갈 수 있는 성질. 명품 브랜드의 핵심 판매 요소.","ko":"그 클럽의 상품은 배타성 그 자체다."},{"kind":"어휘","stem":"exclusivity","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","독점성, 배타성, 전용권","동시통역","관료주의적인, 절차에 매인"],"ans":1,"why":"exclusivity = 독점성, 배타성, 전용권","note":"오직 한쪽만 쓰거나 들어갈 수 있는 성질. 명품 브랜드의 핵심 판매 요소.","ko":""},{"kind":"어휘","stem":"The waxy <u>cuticle</u> keeps the leaf from drying out.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["epidermis","flexible","engagement","consecutive interpretation"],"ans":0,"why":"cuticle = 표피층, 큐티클, (손톱의) 각피","note":"식물·곤충·손톱을 덮는 얇은 보호층.","ko":"왁스 같은 표피층이 잎이 마르지 않게 지켜 준다."},{"kind":"어휘","stem":"cuticle","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","동시통역","관료주의적인, 절차에 매인","표피층, 큐티클, (손톱의) 각피"],"ans":3,"why":"cuticle = 표피층, 큐티클, (손톱의) 각피","note":"식물·곤충·손톱을 덮는 얇은 보호층.","ko":""},{"kind":"어휘","stem":"The company's <u>rosy</u> forecast ignored two weak quarters.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","engagement","flexible","promising"],"ans":3,"why":"rosy = 장밋빛의, 낙관적인","note":"앞날이 밝고 좋을 것 같다는 뜻. 실제보다 좋게 포장했다는 비아냥도 담는다. 색 그대로 '장밋빛'도 된다.","ko":"그 회사의 장밋빛 전망은 두 분기의 부진을 무시했다."},{"kind":"어휘","stem":"rosy","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["장밋빛의, 낙관적인","동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":0,"why":"rosy = 장밋빛의, 낙관적인","note":"앞날이 밝고 좋을 것 같다는 뜻. 실제보다 좋게 포장했다는 비아냥도 담는다. 색 그대로 '장밋빛'도 된다.","ko":""},{"kind":"어휘","stem":"She <u>conscientiously</u> recorded every objection in the minutes.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","diligently","engagement","flexible"],"ans":1,"why":"conscientiously = 양심적으로, 성실하게, 꼼꼼히","note":"자기 기준과 책임을 다하며 빈틈없이 하는 모양.","ko":"그녀는 모든 반대 의견을 회의록에 성실히 기록했다."},{"kind":"어휘","stem":"conscientiously","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","동시통역","양심적으로, 성실하게, 꼼꼼히","금단 증상, 철회, 인출"],"ans":2,"why":"conscientiously = 양심적으로, 성실하게, 꼼꼼히","note":"자기 기준과 책임을 다하며 빈틈없이 하는 모양.","ko":""},{"kind":"어휘","stem":"Cougars <u>lurk</u> near the trail at dawn.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","skulk","flexible","engagement"],"ans":1,"why":"lurk = 숨어 있다, 잠복하다","note":"보이지 않게 숨어 기회를 엿보다. 위험이 드러나지 않고 도사리는 뜻도.","ko":"퓨마는 새벽에 산책로 근처에 숨어 있다."},{"kind":"어휘","stem":"lurk","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","숨어 있다, 잠복하다","동시통역"],"ans":2,"why":"lurk = 숨어 있다, 잠복하다","note":"보이지 않게 숨어 기회를 엿보다. 위험이 드러나지 않고 도사리는 뜻도.","ko":""},{"kind":"어휘","stem":"Readers noticed a political <u>slant</u> in the paper's coverage.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["engagement","bias","flexible","consecutive interpretation"],"ans":1,"why":"slant = 편향, 치우친 관점","note":"같은 사실도 어느 쪽으로 기울여 서술하느냐. 동사로는 '기울게 하다, 편향되게 쓰다'.","ko":"독자들은 그 신문 보도의 정치적 편향을 알아챘다."},{"kind":"어휘","stem":"slant","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역","편향, 치우친 관점"],"ans":3,"why":"slant = 편향, 치우친 관점","note":"같은 사실도 어느 쪽으로 기울여 서술하느냐. 동사로는 '기울게 하다, 편향되게 쓰다'.","ko":""},{"kind":"어휘","stem":"Night shifts fight the <u>circadian rhythm</u> and usually win.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","body clock","engagement","flexible"],"ans":1,"why":"circadian rhythm = 생체 리듬, 일주기 리듬","note":"약 24시간을 주기로 반복되는 몸의 활동 주기. 수면·체온·호르몬에 나타난다.","ko":"야간 근무는 생체 리듬과 싸워 대개 이긴다."},{"kind":"어휘","stem":"circadian rhythm","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["생체 리듬, 일주기 리듬","동시통역","금단 증상, 철회, 인출","관료주의적인, 절차에 매인"],"ans":0,"why":"circadian rhythm = 생체 리듬, 일주기 리듬","note":"약 24시간을 주기로 반복되는 몸의 활동 주기. 수면·체온·호르몬에 나타난다.","ko":""},{"kind":"어휘","stem":"A <u>biocentric</u> ethic grants rivers and insects moral weight.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","consecutive interpretation","engagement","ecocentric"],"ans":3,"why":"biocentric = 생명중심적인, 생명을 중심에 두는","note":"인간이 아니라 모든 생명체를 가치의 중심에 두는 관점.","ko":"생명중심 윤리는 강과 곤충에도 도덕적 무게를 준다."},{"kind":"어휘","stem":"biocentric","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","관료주의적인, 절차에 매인","생명중심적인, 생명을 중심에 두는","동시통역"],"ans":2,"why":"biocentric = 생명중심적인, 생명을 중심에 두는","note":"인간이 아니라 모든 생명체를 가치의 중심에 두는 관점.","ko":""},{"kind":"어휘","stem":"He entered the <u>conservatory</u> at fourteen and left at thirty.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","flexible","engagement","music school"],"ans":3,"why":"conservatory = 음악학교, 온실","note":"전문 음악 교육 기관. 식물을 기르는 유리 온실의 뜻도 있다.","ko":"그는 열네 살에 음악학교에 들어가 서른에 나왔다."},{"kind":"어휘","stem":"conservatory","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["음악학교, 온실","동시통역","금단 증상, 철회, 인출","관료주의적인, 절차에 매인"],"ans":0,"why":"conservatory = 음악학교, 온실","note":"전문 음악 교육 기관. 식물을 기르는 유리 온실의 뜻도 있다.","ko":""},{"kind":"어휘","stem":"The proof is <u>deductive</u> and says nothing about the real world.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","inferential","engagement","flexible"],"ans":1,"why":"deductive = 연역적인, 일반에서 특수로 이끄는","note":"보편 원리에서 개별 결론을 끌어내는 추론 방식. 귀납(inductive)의 반대.","ko":"그 증명은 연역적이어서 현실 세계에 관해 아무것도 말하지 않는다."},{"kind":"어휘","stem":"deductive","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","관료주의적인, 절차에 매인","연역적인, 일반에서 특수로 이끄는","금단 증상, 철회, 인출"],"ans":2,"why":"deductive = 연역적인, 일반에서 특수로 이끄는","note":"보편 원리에서 개별 결론을 끌어내는 추론 방식. 귀납(inductive)의 반대.","ko":""},{"kind":"어휘","stem":"In the village, <u>kin</u> decide who gets the water first.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["relatives","engagement","consecutive interpretation","flexible"],"ans":0,"why":"kin = 친족, 혈족","note":"혈연·혼인으로 이어진 사람들. 형용사로는 '친족의'.","ko":"그 마을에서는 친족이 누가 물을 먼저 받을지 정한다."},{"kind":"어휘","stem":"kin","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","금단 증상, 철회, 인출","관료주의적인, 절차에 매인","친족, 혈족"],"ans":3,"why":"kin = 친족, 혈족","note":"혈연·혼인으로 이어진 사람들. 형용사로는 '친족의'.","ko":""},{"kind":"어휘","stem":"Oil <u>dependency</u> shaped the country's foreign policy for decades.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","reliance","engagement","flexible"],"ans":1,"why":"dependency = 의존, 의존 관계, 피보호 상태","note":"스스로 서지 못하고 다른 것에 기대는 상태. 약물 의존에도 쓴다.","ko":"석유 의존이 수십 년간 그 나라 외교를 규정했다."},{"kind":"어휘","stem":"dependency","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","동시통역","관료주의적인, 절차에 매인","의존, 의존 관계, 피보호 상태"],"ans":3,"why":"dependency = 의존, 의존 관계, 피보호 상태","note":"스스로 서지 못하고 다른 것에 기대는 상태. 약물 의존에도 쓴다.","ko":""},{"kind":"어휘","stem":"Vandals took the bronze letters from the memorial in one night.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","destroyer","consecutive interpretation","engagement"],"ans":1,"why":"vandal = (공공물) 파괴자, 훼손자","note":"공공 재산·예술품을 고의로 망가뜨리는 사람.","ko":"훼손자들이 하룻밤에 기념비의 청동 글자를 떼어 갔다."},{"kind":"어휘","stem":"vandal","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","동시통역","(공공물) 파괴자, 훼손자","관료주의적인, 절차에 매인"],"ans":2,"why":"vandal = (공공물) 파괴자, 훼손자","note":"공공 재산·예술품을 고의로 망가뜨리는 사람.","ko":""},{"kind":"어휘","stem":"His <u>irreverence</u> toward the canon made the lecture memorable.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["engagement","consecutive interpretation","flexible","disrespect"],"ans":3,"why":"irreverence = 불손함, 불경함, 신성 모독","note":"존경받는 대상·관습을 가볍게 다루는 태도. 예술에서는 창조적 무례함으로 칭찬되기도.","ko":"정전에 대한 그의 불손함이 그 강의를 기억에 남게 했다."},{"kind":"어휘","stem":"irreverence","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역","불손함, 불경함, 신성 모독"],"ans":3,"why":"irreverence = 불손함, 불경함, 신성 모독","note":"존경받는 대상·관습을 가볍게 다루는 태도. 예술에서는 창조적 무례함으로 칭찬되기도.","ko":""},{"kind":"어휘","stem":"Morbidity rose while mortality fell: people live sicker, longer.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["illness rate","flexible","consecutive interpretation","engagement"],"ans":0,"why":"morbidity = 질병 발생률, 유병률, 병적 상태","note":"인구에서 질병이 나타나는 비율. 사망률(mortality)과 구분된다.","ko":"사망률은 줄고 유병률은 늘었다. 사람들은 더 오래 아프게 산다."},{"kind":"어휘","stem":"morbidity","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","질병 발생률, 유병률, 병적 상태","동시통역","관료주의적인, 절차에 매인"],"ans":1,"why":"morbidity = 질병 발생률, 유병률, 병적 상태","note":"인구에서 질병이 나타나는 비율. 사망률(mortality)과 구분된다.","ko":""},{"kind":"어휘","stem":"The valley looks like an <u>idyll</u> until you read the water bill.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","engagement","flexible","pastoral scene"],"ans":3,"why":"idyll = 목가적 풍경, 평화로운 전원 생활","note":"시골의 조용하고 아름다운 생활을 그린 그림 같은 상태. 단수·복수 모두.","ko":"그 골짜기는 수도 요금서를 보기 전까지는 목가처럼 보인다."},{"kind":"어휘","stem":"idyll","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["목가적 풍경, 평화로운 전원 생활","동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":0,"why":"idyll = 목가적 풍경, 평화로운 전원 생활","note":"시골의 조용하고 아름다운 생활을 그린 그림 같은 상태. 단수·복수 모두.","ko":""},{"kind":"어휘","stem":"Gastrointestinal illness closed two schools for a week.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","digestive","consecutive interpretation","engagement"],"ans":1,"why":"gastrointestinal = 위장관의, 소화관의","note":"입에서 항문까지 이어지는 소화 관에 관한. GI로 줄여 쓴다.","ko":"위장관 질환으로 두 학교가 일주일 문을 닫았다."},{"kind":"어휘","stem":"gastrointestinal","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역","위장관의, 소화관의"],"ans":3,"why":"gastrointestinal = 위장관의, 소화관의","note":"입에서 항문까지 이어지는 소화 관에 관한. GI로 줄여 쓴다.","ko":""},{"kind":"어휘","stem":"Nineteenth-century <u>revivalism</u> reshaped American town life.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["resurgence","consecutive interpretation","engagement","flexible"],"ans":0,"why":"revivalism = 부흥 운동, 종교적 열광의 재점화","note":"신앙·이념·양식을 다시 불붙이려는 집단 운동. 종교사에서 자주 쓴다.","ko":"19세기 부흥 운동은 미국 소도시 생활을 바꾸어 놓았다."},{"kind":"어휘","stem":"revivalism","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","부흥 운동, 종교적 열광의 재점화","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":1,"why":"revivalism = 부흥 운동, 종교적 열광의 재점화","note":"신앙·이념·양식을 다시 불붙이려는 집단 운동. 종교사에서 자주 쓴다.","ko":""},{"kind":"어휘","stem":"The <u>dynamics</u> of the household changed when the eldest left.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","flexible","interplay","engagement"],"ans":2,"why":"dynamics = 역학, 상호작용 양상","note":"힘·영향이 서로 주고받으며 만들어 내는 움직임. 집단·시장·가족 관계에 쓴다.","ko":"맏이가 떠나자 집안의 역학이 달라졌다."},{"kind":"어휘","stem":"dynamics","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","관료주의적인, 절차에 매인","역학, 상호작용 양상","동시통역"],"ans":2,"why":"dynamics = 역학, 상호작용 양상","note":"힘·영향이 서로 주고받으며 만들어 내는 움직임. 집단·시장·가족 관계에 쓴다.","ko":""},{"kind":"어휘","stem":"The <u>incidence</u> of the disease doubled in five years.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["occurrence rate","consecutive interpretation","flexible","engagement"],"ans":0,"why":"incidence = 발생률, 빈도, 입사각","note":"일정 기간 새로 생긴 사례의 비율. 물리에서는 빛이 닿는 각도.","ko":"그 질병의 발생률은 5년 만에 두 배가 되었다."},{"kind":"어휘","stem":"incidence","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출","발생률, 빈도, 입사각"],"ans":3,"why":"incidence = 발생률, 빈도, 입사각","note":"일정 기간 새로 생긴 사례의 비율. 물리에서는 빛이 닿는 각도.","ko":""},{"kind":"어휘","stem":"He wrote the book in two years of <u>seclusion</u>.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","isolation","engagement","flexible"],"ans":1,"why":"seclusion = 은둔, 격리","note":"사람들과의 접촉을 끊고 물러나 있는 상태. 수도·연구·질병 격리에 쓴다.","ko":"그는 2년의 은둔 생활 동안 그 책을 썼다."},{"kind":"어휘","stem":"seclusion","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","금단 증상, 철회, 인출","은둔, 격리","관료주의적인, 절차에 매인"],"ans":2,"why":"seclusion = 은둔, 격리","note":"사람들과의 접촉을 끊고 물러나 있는 상태. 수도·연구·질병 격리에 쓴다.","ko":""},{"kind":"어휘","stem":"A <u>pluralistic</u> society survives by negotiating its disagreements.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["diverse","consecutive interpretation","engagement","flexible"],"ans":0,"why":"pluralistic = 다원적인, 여러 갈래를 인정하는","note":"여러 집단·가치·의견이 공존하는 것을 원리로 삼는.","ko":"다원적 사회는 의견 차이를 협상해 가며 유지된다."},{"kind":"어휘","stem":"pluralistic","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","관료주의적인, 절차에 매인","다원적인, 여러 갈래를 인정하는","금단 증상, 철회, 인출"],"ans":2,"why":"pluralistic = 다원적인, 여러 갈래를 인정하는","note":"여러 집단·가치·의견이 공존하는 것을 원리로 삼는.","ko":""},{"kind":"어휘","stem":"The city is <u>notoriously</u> slow to issue building permits.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","engagement","flexible","infamously"],"ans":3,"why":"notoriously = 악명 높게, 소문날 정도로","note":"나쁜 점이 널리 알려질 만큼 심하게. 나쁜 성질을 강조하는 완곡한 수사.","ko":"그 도시는 건축 허가가 소문날 정도로 느리다."},{"kind":"어휘","stem":"notoriously","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","악명 높게, 소문날 정도로","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":1,"why":"notoriously = 악명 높게, 소문날 정도로","note":"나쁜 점이 널리 알려질 만큼 심하게. 나쁜 성질을 강조하는 완곡한 수사.","ko":""},{"kind":"어휘","stem":"The <u>cohort</u> born in 1950 was tracked for fifty years.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","generation","flexible","engagement"],"ans":1,"why":"cohort = 집단, 동년배 집단, (연구) 코호트","note":"같은 시기에 태어났거나 같은 경험을 한 집단. 연구에서 추적 단위.","ko":"1950년에 태어난 집단이 50년간 추적되었다."},{"kind":"어휘","stem":"cohort","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["관료주의적인, 절차에 매인","집단, 동년배 집단, (연구) 코호트","금단 증상, 철회, 인출","동시통역"],"ans":1,"why":"cohort = 집단, 동년배 집단, (연구) 코호트","note":"같은 시기에 태어났거나 같은 경험을 한 집단. 연구에서 추적 단위.","ko":""},{"kind":"어휘","stem":"The storm's <u>toll</u> was counted in roofs and in years.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["engagement","cost in lives","consecutive interpretation","flexible"],"ans":1,"why":"toll = 피해, 손실, 통행료, (종의) 울림","note":"사고·전쟁이 남긴 사상자·손실, 또는 다리·도로의 통행료.","ko":"그 폭풍의 피해는 지붕과 세월로 헤아려졌다."},{"kind":"어휘","stem":"toll","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["피해, 손실, 통행료, (종의) 울림","동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":0,"why":"toll = 피해, 손실, 통행료, (종의) 울림","note":"사고·전쟁이 남긴 사상자·손실, 또는 다리·도로의 통행료.","ko":""},{"kind":"어휘","stem":"An <u>undercurrent</u> of anger ran through the cheerful meeting.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["engagement","flexible","consecutive interpretation","hidden tendency"],"ans":3,"why":"undercurrent = 저류, 숨은 경향, 밑도는 감정","note":"겉으로 드러나지 않는 흐름. 물의 아래 흐름에서 온 비유.","ko":"명랑한 회의 아래에 분노의 저류가 흘렀다."},{"kind":"어휘","stem":"undercurrent","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","동시통역","저류, 숨은 경향, 밑도는 감정","관료주의적인, 절차에 매인"],"ans":2,"why":"undercurrent = 저류, 숨은 경향, 밑도는 감정","note":"겉으로 드러나지 않는 흐름. 물의 아래 흐름에서 온 비유.","ko":""},{"kind":"어휘","stem":"The payments <u>cease</u>d in March without explanation.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["engagement","flexible","consecutive interpretation","stop"],"ans":3,"why":"cease = 중단되다, 끝나다, 그치다","note":"하던 일이나 상태가 멈추다. 격식체이며 cease to exist처럼 쓴다.","ko":"지급은 설명 없이 3월에 중단되었다."},{"kind":"어휘","stem":"cease","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","동시통역","중단되다, 끝나다, 그치다","관료주의적인, 절차에 매인"],"ans":2,"why":"cease = 중단되다, 끝나다, 그치다","note":"하던 일이나 상태가 멈추다. 격식체이며 cease to exist처럼 쓴다.","ko":""},{"kind":"어휘","stem":"Interlingual translation loses what intralingual rewriting keeps.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["between languages","consecutive interpretation","flexible","engagement"],"ans":0,"why":"interlingual = 언어 간의, 다른 언어 사이의","note":"서로 다른 언어 사이에서 옮기는 것. 번역 일반을 가리킨다.","ko":"언어 간 번역은 같은 언어 안에서 다시 쓰는 방식이 지키는 것을 잃는다."},{"kind":"어휘","stem":"interlingual","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["금단 증상, 철회, 인출","언어 간의, 다른 언어 사이의","관료주의적인, 절차에 매인","동시통역"],"ans":1,"why":"interlingual = 언어 간의, 다른 언어 사이의","note":"서로 다른 언어 사이에서 옮기는 것. 번역 일반을 가리킨다.","ko":""},{"kind":"어휘","stem":"He treated a decade of low pay as <u>penance</u> for one bad decision.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["consecutive interpretation","engagement","flexible","atonement"],"ans":3,"why":"penance = 속죄, 참회의 행위","note":"잘못을 인정하고 그 대가로 스스로 지는 고행·의무. 종교적 뉘앙스.","ko":"그는 10년의 낮은 임금을 한 번의 잘못된 결정에 대한 속죄로 여겼다."},{"kind":"어휘","stem":"penance","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","관료주의적인, 절차에 매인","속죄, 참회의 행위","금단 증상, 철회, 인출"],"ans":2,"why":"penance = 속죄, 참회의 행위","note":"잘못을 인정하고 그 대가로 스스로 지는 고행·의무. 종교적 뉘앙스.","ko":""},{"kind":"어휘","stem":"The port was a <u>seedbed</u> of radical politics.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","consecutive interpretation","engagement","breeding ground"],"ans":3,"why":"seedbed = 온상, 발상지","note":"씨를 뿌려 싹을 틔우는 밭. 비유적으로 사상·인재가 자라는 환경.","ko":"그 항구는 급진 정치의 온상이었다."},{"kind":"어휘","stem":"seedbed","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["온상, 발상지","관료주의적인, 절차에 매인","금단 증상, 철회, 인출","동시통역"],"ans":0,"why":"seedbed = 온상, 발상지","note":"씨를 뿌려 싹을 틔우는 밭. 비유적으로 사상·인재가 자라는 환경.","ko":""},{"kind":"어휘","stem":"Extreme event attribution lets scientists say how much climate change raised the odds of a heat wave.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","consecutive interpretation","climate attribution","engagement"],"ans":2,"why":"extreme event attribution = 극한 기후 사건 귀속 연구","note":"폭염·홍수 같은 극한 사건이 기후변화 때문에 얼마나 더 일어나게 되었는지 통계로 따지는 연구.","ko":"극한 사건 귀속 연구 덕분에 과학자들은 기후변화가 폭염 확률을 얼마나 높였는지 말할 수 있다."},{"kind":"어휘","stem":"extreme event attribution","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출","극한 기후 사건 귀속 연구"],"ans":3,"why":"extreme event attribution = 극한 기후 사건 귀속 연구","note":"폭염·홍수 같은 극한 사건이 기후변화 때문에 얼마나 더 일어나게 되었는지 통계로 따지는 연구.","ko":""},{"kind":"어휘","stem":"The <u>clergy</u> split over the reform and lost half its influence.","q":"밑줄 친 단어와 의미가 가장 가까운 것은?","opts":["flexible","priesthood","engagement","consecutive interpretation"],"ans":1,"why":"clergy = 성직자 계층, 성직자들","note":"교회·종교에서 공식 임무를 맡은 사람들의 집단. 복수 취급.","ko":"성직자들은 개혁을 두고 갈라져 영향력의 절반을 잃었다."},{"kind":"어휘","stem":"clergy","q":"다음 단어의 뜻으로 가장 적절한 것은?","opts":["성직자 계층, 성직자들","동시통역","관료주의적인, 절차에 매인","금단 증상, 철회, 인출"],"ans":0,"why":"clergy = 성직자 계층, 성직자들","note":"교회·종교에서 공식 임무를 맡은 사람들의 집단. 복수 취급.","ko":""}],"reading":[{"field":"인문","topic":"기억은 녹음이 아니라 매번의 재구성이다","sent":"Because the same reconstructive process supplies the sense of confidence that accompanies a memory, the most fluent recollections are not necessarily the most accurate.","opts":["주어 = the same reconstructive process / 동사 = supplies","주어 = the most fluent recollections / 동사 = are not (necessarily the most accurate)","주어 = people / 동사 = tell","주어 = confidence / 동사 = accompanies"],"ans":1,"why":"Because로 시작하는 절은 이유를 붙이는 종속절입니다. 종속절을 걷어 내면 주절은 The most fluent recollections are not necessarily the most accurate이고, 뒤의 which is why ...는 앞 절 전체를 받는 관계절이라 주절의 뼈대에 들어가지 않습니다. 즉 뼈대는 주어 the most fluent recollections + 동사 are not입니다.","optWhy":["Because절(이유) 안의 주어·동사 — 문장 전체의 뼈대가 아닙니다.","종속절을 걷어 낸 뒤 남는 첫 주절의 주어·동사 — 정확합니다.","관계절 who tell a story의 동사 — 주절 동사가 아닙니다.","that절 안 관계절(that accompanies a memory)의 주어·동사입니다."]},{"field":"인문","topic":"전시를 바꾸는 일은 물건이 아니라 말할 권리를 바꾸는 일이다","sent":"In practice, however, reordering a collection redistributes authority: the wall text that once explained an object as a curiosity now presents it as evidence of a civilization's achievement, and the hand that wrote that text has moved from the margin of the display to its centre.","opts":["주어 = the wall text / 동사 = presents","주어 = reordering a collection / 동사 = redistributes","주어 = the hand / 동사 = has moved","주어 = curators / 동사 = describe"],"ans":1,"why":"In practice, however는 문장 전체를 수식하는 부사어입니다. 콜론 앞이 본문장이고 콜론 뒤는 그 내용을 풀어 주는 설명입니다. 따라서 뼈대는 Reordering a collection redistributes authority이며, 콜론 뒤에는 and로 이어진 두 번째 주절이 하나 더 있습니다.","optWhy":["콜론 뒤 설명절의 주어·동사 — 본문장의 뼈대가 아닙니다.","부사어를 걷어 낸 콜론 앞 본문장의 주어·동사 — 정확합니다.","and 뒤 두 번째 주절만 본 것 — 문장 전체의 첫 뼈대가 아닙니다.","3번 문장의 주어·동사를 가져온 오답입니다."]},{"field":"인문","topic":"언어가 시간 감각을 결정한다는 주장은 방향을 다시 따져야 한다","sent":"A more cautious reading is that language offers speakers a default frame that can be overridden whenever a task supplies a stronger one, which would make the effect real but far narrower than the headlines implied.","opts":["주어 = language / 동사 = offers","주어 = a more cautious reading / 동사 = is","주어 = the effect / 동사 = would make","주어 = the direction of influence / 동사 = is settled"],"ans":1,"why":"A more cautious reading is that ... 구조입니다. that절(language offers ...)은 주격 보어로 붙은 종속절이고, which would make ...는 그 절 전체를 받는 관계절입니다. 주절의 뼈대는 주어 a more cautious reading + 동사 is입니다.","optWhy":["that절 안의 주어·동사 — 보어절이므로 주절 뼈대가 아닙니다.","주어 a more cautious reading + 동사 is — 정확합니다.","관계절 which 안의 주어·동사입니다.","5번 문장의 주어·동사로, 대상을 바꿔치기한 오답입니다."]},{"field":"인문","topic":"번역의 손실은 실력의 문제가 아니라 구조의 문제다","sent":"To preserve the rhythm of a sentence is frequently to sacrifice its ambiguity, and to explain a pun is to replace a joke with a footnote; the loss is not an accident of insufficient skill but a structural feature of moving meaning between languages.","opts":["주어 = the loss / 동사 = is","주어 = a pun / 동사 = is","주어 = the rhythm / 동사 = is","주어 = the loss / 동사 = moving"],"ans":0,"why":"세미콜론 앞의 두 절은 부수적 예시이고, 세미콜론 뒤가 이 문장의 논점입니다. not A but B 구문에서 주어 the loss에 동사 is가 붙고, moving은 전치사 of 뒤의 동명사이므로 동사로 쓰이지 않았습니다.","optWhy":["세미콜론 뒤 주절의 주어·동사 — 정확합니다.","to explain a pun is ...에서 to부정사구의 일부를 주어로 본 오답입니다.","to preserve the rhythm에서 to부정사구의 일부를 주어로 본 오답입니다.","moving은 of 뒤 동명사 — 동사 자리에 올 수 없습니다."]},{"field":"인문","topic":"원근법은 기법이 아니라 보는 자의 자리를 정하는 장치였다","sent":"Paintings that adopt this device therefore do more than depict a room; they install a subject at the centre of the world they show, and that subject is not one observer among many but the observer whose position defines the scene.","opts":["주어 = paintings that adopt this device / 동사 = do (more than depict)","주어 = they / 동사 = install","주어 = that subject / 동사 = is","주어 = the technique / 동사 = carried"],"ans":0,"why":"do more than depict는 조동사처럼 보이지만 여기서 do는 본동사입니다. that adopt this device는 주어 paintings를 꾸미는 관계절이므로 주어는 paintings 전체입니다. 세미콜론 뒤 and 이하에 they install ...이라는 두 번째 주절이 하나 더 이어집니다.","optWhy":["관계절을 걷어 낸 주어 paintings + 본동사 do — 정확합니다.","and 뒤 두 번째 주절의 주어·동사만 본 것 — 첫 뼈대가 아닙니다.","관계절 whose position defines the scene 안의 주어·동사입니다.","2번 문장의 주어·동사로, 문장을 바꿔치기한 오답입니다."]},{"field":"인문","topic":"고전을 다시 읽는 일은 과거를 지키는 것이 아니라 질문을 바꾸는 일이다","sent":"A text survives not because it has preserved a fixed message through the centuries but because successive generations have found in it answers to questions it could not have been written to address.","opts":["주어 = a text / 동사 = survives","주어 = successive generations / 동사 = have found","주어 = a fixed message / 동사 = has preserved","주어 = it / 동사 = could (have been written)"],"ans":0,"why":"not because A but because B 구문에서 A·B는 모두 이유를 붙이는 종속절입니다. 종속절을 모두 걷어 내면 A text survives만 남습니다. 뒤의 it could not have been written to address는 questions를 꾸미는 관계절입니다.","optWhy":["종속절을 걷어 낸 뒤 남는 주절의 주어·동사 — 정확합니다.","but because절(이유) 안의 주어·동사입니다.","not because절(이유) 안의 주어·동사입니다.","관계절 안의 주어·동사입니다."]},{"field":"인문","topic":"풍경은 자연이 아니라 자연을 보는 방식이다","sent":"The land was there before anyone looked at it; the landscape comes into being when a viewer selects, frames, and orders what is seen, and it is thus a convention as much as a place.","opts":["주어 = the land / 동사 = was","주어 = the landscape / 동사 = comes (into being)","주어 = a viewer / 동사 = selects","주어 = what is seen / 동사 = comes"],"ans":1,"why":"when a viewer selects ...는 시간 부사절이므로 주어·동사를 그 안에서 찾으면 안 됩니다. 세미콜론 뒤 첫 주절의 뼈대는 the landscape comes into being이고, and 이하 it is thus a convention ...이 두 번째 주절입니다.","optWhy":["세미콜론 앞 주절의 주어·동사 — 뒤 문장의 뼈대가 아닙니다.","시간 부사절을 걷어 낸 첫 주절의 주어·동사 — 정확합니다.","when절 안의 주어·동사입니다.","what is seen은 부사절 안의 목적어절이며 주어가 아닙니다."]},{"field":"철학","topic":"선택과 운의 경계는 어디까지 그을 수 있는가","sent":"Yet the position is harder to hold than it looks: talents are not chosen, but neither are ambitions, and the effort a person is praised for may itself depend on a temperament and an upbringing that were never up to that person.","opts":["주어 = the position / 동사 = is","주어 = talents / 동사 = are not (chosen)","주어 = the effort / 동사 = may depend","주어 = a person / 동사 = is praised"],"ans":0,"why":"콜론 앞이 본문장입니다. Yet the position is harder to hold than it looks가 뼈대이고, 콜론 뒤는 그 이유를 풀어 놓은 절들입니다. and 뒤의 the effort ... may itself depend가 또 하나의 주절이지만 전체 문장의 첫 뼈대는 the position is입니다.","optWhy":["콜론 앞 본문장의 주어·동사 — 정확합니다.","콜론 뒤 첫 절의 주어·동사입니다.","and 뒤 주절의 주어·동사 — 첫 뼈대가 아닙니다.","관계절 a person is praised for 안의 주어·동사입니다."]},{"field":"철학","topic":"자유는 원인의 부재인가, 구속의 부재인가","sent":"That staging obscures a third position, which holds that freedom consists not in the absence of causes but in the absence of constraint: an action is free when it flows from the agent's own settled dispositions rather than from external interference.","opts":["주어 = that staging / 동사 = obscures","주어 = freedom / 동사 = consists","주어 = an action / 동사 = is","주어 = which(관계대명사) / 동사 = holds"],"ans":0,"why":"which holds that ...는 a third position을 꾸미는 관계절이고, 콜론 뒤 an action is free ...는 앞의 정의를 풀어 주는 설명입니다. 본문장은 That staging obscures a third position이며 목적어 뒤에 관계절이 붙은 구조입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","관계절 안 that절의 주어·동사입니다.","콜론 뒤 설명절의 주어·동사입니다.","관계대명사 which를 주어로 본 관계절 내부의 주어·동사입니다."]},{"field":"철학","topic":"정당화된 참인 믿음만으로는 지식이 되지 않는다","sent":"The standard counterexamples describe a person who believes something true, has excellent evidence for it, and yet owes the truth of the belief to luck rather than to the evidence.","opts":["주어 = the standard counterexamples / 동사 = describe","주어 = a person / 동사 = believes","주어 = a person / 동사 = owes","주어 = the standard counterexamples / 동사 = are described"],"ans":0,"why":"who believes ..., has ..., and yet owes ...는 모두 a person을 꾸미는 관계절입니다. 관계절 안에 동사가 세 개나 이어져도 본문장의 뼈대는 The standard counterexamples describe (a person ...)입니다.","optWhy":["관계절을 걷어 낸 본문장의 주어·동사 — 정확합니다.","관계절 안 첫 동사입니다.","관계절 안 세 번째 동사입니다.","본문장을 수동태로 바꿔 주어·동사의 관계를 뒤집은 오답입니다."]},{"field":"철학","topic":"규칙은 해석이 아니라 실천 속에서 의미를 얻는다","sent":"Wittgenstein's response is to move the question away from interpretation and toward training: we are taught to continue a series in a particular way, corrected when we deviate, and gradually we come to find some continuations natural and others absurd.","opts":["주어 = Wittgenstein's response / 동사 = is","주어 = we / 동사 = are taught","주어 = we / 동사 = come","주어 = Wittgenstein's response / 동사 = move"],"ans":0,"why":"Wittgenstein's response is to move ...는 주어 + be동사 + to부정사(주격 보어) 구조입니다. move는 동사가 아니라 to부정사이므로 주절 동사로 쓸 수 없습니다. 콜론 뒤 we are taught ...는 그 내용을 풀어 주는 절입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","콜론 뒤 설명절의 주어·동사입니다.","콜론 뒤 and로 이어진 두 번째 절의 주어·동사입니다.","to부정사 move를 주절 동사로 착각한 오답입니다."]},{"field":"철학","topic":"결과에 따라 달라지는 책임, 도덕적 운","sent":"One response is to purge the practices of luck, to praise and blame only the will, but such a purge would leave us unable to say what is wrong with the careless driver who happened to be lucky.","opts":["주어 = one response / 동사 = is","주어 = such a purge / 동사 = would leave","주어 = we / 동사 = judge","주어 = the careless driver / 동사 = happened"],"ans":0,"why":"but 앞뒤로 두 개의 주절이 있습니다. 첫 뼈대는 One response is (to purge ..., to praise ...)이고, to purge·to praise는 주격 보어인 to부정사입니다. but 이하의 such a purge would leave ...가 두 번째 주절입니다.","optWhy":["본문장 첫 주절의 주어·동사 — 정확합니다.","but 뒤 두 번째 주절의 주어·동사입니다.","1번 문장의 주어·동사로, 문장을 바꿔치기한 오답입니다.","관계절 who happened to be lucky 안의 주어·동사입니다."]},{"field":"철학","topic":"취향은 주관적인데 왜 모두의 동의를 요구하는가","sent":"Kant's answer is that the pleasure arises from the free play of imagination and understanding, a harmony that is felt rather than known, and that because the cognitive faculties are shared, what pleases one exerciser of them may reasonably be expected to please another.","opts":["주어 = Kant's answer / 동사 = is","주어 = the pleasure / 동사 = arises","주어 = the cognitive faculties / 동사 = are (shared)","주어 = what pleases one exerciser of them / 동사 = may be expected"],"ans":0,"why":"Kant's answer is that ... and that ... 구조입니다. 두 that절은 모두 주격 보어로 이어지고, because절은 두 번째 that절 안에 들어 있습니다. 주절의 뼈대는 Kant's answer is입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","첫 that절 안의 주어·동사입니다.","because절 안의 주어·동사입니다.","두 번째 that절 안 주어절(what ...)과 그 동사입니다."]},{"field":"사회","topic":"알고리즘 관리는 통제를 없애지 않고 책임을 흐린다","sent":"What changes with this arrangement is less the amount of control than its visibility: a decision that would once have required a person to look a worker in the face is now made by a system that presents its output as a neutral calculation.","opts":["주어 = what changes with this arrangement / 동사 = is","주어 = a decision / 동사 = is (made)","주어 = a system / 동사 = presents","주어 = the amount of control / 동사 = changes"],"ans":0,"why":"What changes with this arrangement는 주어절입니다. 이 절 전체가 주어이고 동사는 is이며, less the amount of control than its visibility가 보어입니다. 콜론 뒤 a decision ... is now made ...는 설명절입니다.","optWhy":["주어절 전체 + be동사 — 정확합니다.","콜론 뒤 주절의 주어·동사입니다.","관계절 that presents ... 안의 주어·동사입니다.","비교 대상(the amount of control)을 주어로 착각한 오답입니다."]},{"field":"사회","topic":"창조도시 정책이 예술가를 밀어내는 방식","sent":"Yet the same logic contains its own undoing: the attractiveness that artists generate is precisely what makes their own space unaffordable, so the policy that celebrates them also displaces them.","opts":["주어 = the same logic / 동사 = contains","주어 = the attractiveness / 동사 = is","주어 = the policy / 동사 = displaces","주어 = artists / 동사 = generate"],"ans":0,"why":"콜론 앞 주절이 본문장입니다. Yet은 접속부사이므로 주어·동사에 영향이 없고, 뼈대는 the same logic contains (its own undoing)입니다. 콜론 뒤에는 관계절·so절이 이어집니다.","optWhy":["콜론 앞 본문장의 주어·동사 — 정확합니다.","콜론 뒤 관계절의 주어·동사입니다.","so절의 주어·동사입니다.","관계절 that artists generate 안의 주어·동사입니다."]},{"field":"사회","topic":"관광객 수를 줄이는 것만으로는 지속가능하지 않다","sent":"When housing is converted into accommodation, the population that sustains a district's ordinary life declines before any visitor notices, and by the time the decline is visible in visitor numbers it is usually too late to reverse.","opts":["주어 = the population (that sustains a district's ordinary life) / 동사 = declines","주어 = housing / 동사 = is converted","주어 = any visitor / 동사 = notices","주어 = the decline / 동사 = is (visible)"],"ans":0,"why":"When절·before절·by the time절은 모두 종속절입니다. 종속절을 걷어 내면 주절은 the population that sustains a district's ordinary life declines이고, and 뒤에 by the time ... it is usually too late가 이어집니다.","optWhy":["종속절을 걷어 낸 주절의 주어·동사 — 정확합니다.","When절(시간) 안의 주어·동사입니다.","before절 안의 주어·동사입니다.","by the time절 안의 주어·동사입니다."]},{"field":"사회","topic":"연결은 늘었는데 공론장은 왜 파편화되었나","sent":"The mechanism is not simply that people seek out agreeable news; it is that the platforms reward engagement, and the content that generates engagement most reliably is content that confirms a group's sense of injury.","opts":["주어 = the mechanism / 동사 = is","주어 = people / 동사 = seek out","주어 = the platforms / 동사 = reward","주어 = the content / 동사 = is"],"ans":0,"why":"세미콜론 뒤 it is that ...에서 it은 the mechanism을 받습니다. 뼈대는 The mechanism is (not simply that ..., but that ...)이고, that절 두 개가 보어로 이어집니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","첫 that절 안의 주어·동사입니다.","두 번째 that절 안의 주어·동사입니다.","and 뒤 주절의 주어·동사로, 뼈대의 첫 부분이 아닙니다."]},{"field":"사회","topic":"규제를 미루면 비용은 사라지지 않고 옮겨진다","sent":"That assumption hides a distributional question: a delay in regulation does not remove the costs of a technology, it transfers them to whoever is harmed while the evidence accumulates.","opts":["주어 = that assumption / 동사 = hides","주어 = a delay in regulation / 동사 = does (not remove)","주어 = it / 동사 = transfers","주어 = the evidence / 동사 = accumulates"],"ans":0,"why":"콜론 앞이 본문장입니다. That assumption hides a distributional question이 뼈대이고, 콜론 뒤에는 a delay ... does not remove ..., it transfers ...라는 두 개의 주절이 설명으로 이어집니다.","optWhy":["콜론 앞 본문장의 주어·동사 — 정확합니다.","콜론 뒤 첫 주절의 주어·동사입니다.","콜론 뒤 두 번째 주절의 주어·동사입니다.","while절 안의 주어·동사입니다."]},{"field":"사회","topic":"데이터를 재산으로 부르면 무엇이 보이지 않는가","sent":"Yet property is a poor fit for something that is generated in relationships rather than produced in isolation, since the value of a record often depends on the records of others with whom I share a category.","opts":["주어 = property / 동사 = is","주어 = something / 동사 = is generated","주어 = the value / 동사 = depends","주어 = I / 동사 = share"],"ans":0,"why":"Yet property is a poor fit for something ... 구조입니다. that is generated는 something을 꾸미는 관계절, since절은 이유를 붙이는 종속절입니다. 주절의 뼈대는 property is입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","관계절 that is generated 안의 주어·동사입니다.","since절 안의 주어·동사입니다.","관계절 with whom I share 안의 주어·동사입니다."]},{"field":"사회","topic":"학위는 실력의 증명인가, 배제의 신호인가","sent":"The signalling account holds that employers cannot observe the traits they value, such as persistence and the capacity to finish difficult tasks, and that completing a demanding programme is a credible signal of those traits because it is costly for people who lack them.","opts":["주어 = the signalling account / 동사 = holds","주어 = employers / 동사 = cannot observe","주어 = completing a demanding programme / 동사 = is","주어 = it / 동사 = is (costly)"],"ans":0,"why":"The signalling account holds that ... and that ... 구조입니다. 두 that절은 holds의 목적어이고, because절은 두 번째 that절 안에 들어 있습니다. 주절의 뼈대는 The signalling account holds입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","첫 that절 안의 주어·동사입니다.","두 번째 that절 안의 주어(동명사구)·동사입니다.","because절 안의 주어·동사입니다."]},{"field":"과학","topic":"유전체 편집의 쟁점은 정확도가 아니라 결정의 자리다","sent":"Somatic editing, which alters only the patient, raises a different set of problems, and the fact that it is often discussed in the same breath as heritable editing obscures the distinction that matters most.","opts":["주어 = somatic editing / 동사 = raises","주어 = which(관계대명사) / 동사 = alters","주어 = the fact / 동사 = obscures","주어 = it / 동사 = is discussed"],"ans":0,"why":"Somatic editing, which alters only the patient, raises ... 구조입니다. 콤마 사이의 which절은 삽입된 관계절이므로 주어·동사를 그 안에서 찾으면 안 됩니다. and 뒤 the fact ... obscures ...는 두 번째 주절입니다.","optWhy":["삽입된 관계절을 걷어 낸 주어 + 동사 — 정확합니다.","삽입 관계절 안의 주어·동사입니다.","and 뒤 두 번째 주절의 주어·동사입니다.","that절 안의 주어·동사입니다."]},{"field":"과학","topic":"결어긋남은 실용적 수수께끼만 지운다","sent":"What decoherence does not explain is why one outcome rather than another is realized, since the combined state of system and environment remains a superposition of branches, each of which contains an observer who will report a definite result.","opts":["주어 = what decoherence does not explain / 동사 = is","주어 = one outcome / 동사 = is realized","주어 = the combined state / 동사 = remains","주어 = each / 동사 = contains"],"ans":0,"why":"What decoherence does not explain은 주어절입니다. 이 절 전체가 주어이고 동사는 is이며, why one outcome ... is realized가 보어절입니다. since절은 이유를 붙이는 종속절입니다.","optWhy":["주어절 전체 + be동사 — 정확합니다.","보어절(why ...) 안의 주어·동사입니다.","since절 안의 주어·동사입니다.","관계절 each of which contains 안의 주어·동사입니다."]},{"field":"과학","topic":"미생물군집 연구에서 상관과 인과를 가르는 일","sent":"The difficulty is compounded by the fact that the microbiome is extraordinarily variable between individuals, so a difference that looks large in one sample may fall within ordinary variation in another.","opts":["주어 = the difficulty / 동사 = is compounded","주어 = the microbiome / 동사 = is (variable)","주어 = a difference / 동사 = may fall","주어 = that (관계대명사) / 동사 = looks"],"ans":0,"why":"The difficulty is compounded by the fact that ... 구조입니다. that절은 the fact의 동격절이고, so 이하 a difference ... may fall ...은 결과절입니다. 주절의 뼈대는 the difficulty is compounded입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","동격 that절 안의 주어·동사입니다.","so(결과)절 안의 주어·동사입니다.","관계절 that looks large 안의 주어·동사입니다."]},{"field":"과학","topic":"기후 모델의 불확실성은 무지가 아니라 구조다","sent":"Models that differ in their treatment of clouds may disagree about whether warming will be three degrees or four, while agreeing that it will occur and that its consequences will be severe.","opts":["주어 = models (that differ in their treatment of clouds) / 동사 = may disagree","주어 = warming / 동사 = will be","주어 = it / 동사 = will occur","주어 = its consequences / 동사 = will be"],"ans":0,"why":"that differ in their treatment of clouds는 주어 models를 꾸미는 관계절입니다. 본문장은 Models may disagree about whether ...이고, while agreeing ...은 분사구(양보)입니다.","optWhy":["관계절을 걷어 낸 주어 + 동사 — 정확합니다.","whether절 안의 주어·동사입니다.","that절 안의 주어·동사입니다.","that절 안의 주어·동사입니다."]},{"field":"과학","topic":"유의성 검정은 발견의 기계가 아니라 절차의 규율이다","sent":"The confusion is not merely statistical pedantry, since it licenses a practice in which many hypotheses are tested, only the significant ones are reported, and the resulting literature appears to contain far more effects than the world does.","opts":["주어 = the confusion / 동사 = is","주어 = it / 동사 = licenses","주어 = many hypotheses / 동사 = are tested","주어 = the resulting literature / 동사 = appears"],"ans":0,"why":"The confusion is not merely statistical pedantry가 본문장이고, since절 안에 in which절이 겹겹이 들어 있습니다. since·in which 안의 주어·동사를 본문장의 뼈대로 착각하지 않아야 합니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","since절 안의 주어·동사입니다.","in which절 안의 주어·동사입니다.","and로 이어진 in which절의 세 번째 주어·동사입니다."]},{"field":"과학","topic":"저장 기술의 비용은 시간 축에서 결정된다","sent":"Because the sun sets and the wind drops, a grid that relies on these sources must either keep conventional plants ready to fill the gap or build storage capable of moving energy from noon to evening.","opts":["주어 = a grid (that relies on these sources) / 동사 = must keep (or build)","주어 = the sun / 동사 = sets","주어 = conventional plants / 동사 = fill","주어 = that (관계대명사) / 동사 = relies"],"ans":0,"why":"Because로 시작하는 절은 이유를 붙이는 종속절입니다. 주절은 a grid that relies on these sources must either keep ... or build ...이고, must의 뒤에 동사원형 keep과 build가 either ... or로 이어집니다. to fill은 plants를 꾸미는 to부정사입니다.","optWhy":["종속절을 걷어 낸 주절의 주어·동사 — 정확합니다.","Because절 안의 주어·동사입니다.","to부정사 fill을 동사로 착각한 오답입니다.","관계절 안의 주어·동사입니다."]},{"field":"심리","topic":"배우기 쉽게 만든 자료가 기억을 방해한다","sent":"Experiments that compare rereading with retrieval practice find the opposite pattern: students who test themselves remember more a week later, even though they predict that they will remember less.","opts":["주어 = experiments (that compare rereading with retrieval practice) / 동사 = find","주어 = students / 동사 = remember","주어 = they / 동사 = predict","주어 = retrieval practice / 동사 = find"],"ans":0,"why":"that compare ...는 주어 Experiments를 꾸미는 관계절입니다. 콜론 뒤 students ... remember ...는 설명절이고, even though절은 양보 종속절입니다. 본문장은 Experiments find (the opposite pattern)입니다.","optWhy":["관계절을 걷어 낸 주어 + 동사 — 정확합니다.","콜론 뒤 설명절의 주어·동사입니다.","even though절 안의 주어·동사입니다.","with구의 목적어를 주어로 착각한 오답입니다."]},{"field":"심리","topic":"증거가 약한 발견은 왜 오래 살아남는가","sent":"The standard experiment asked participants to resist temptation and then measured persistence on an unrelated task, and the difference between depleted and rested groups was treated as evidence of a common fuel.","opts":["주어 = the standard experiment / 동사 = asked (and measured)","주어 = the difference / 동사 = was treated","주어 = participants / 동사 = resist","주어 = a common fuel / 동사 = treated"],"ans":0,"why":"and 앞의 주절은 The standard experiment asked (participants to resist ...) and then measured ...입니다. to resist는 목적격 보어인 to부정사이고, and 뒤의 the difference ... was treated ...는 두 번째 주절입니다.","optWhy":["첫 주절의 주어·동사 — 정확합니다.","and 뒤 두 번째 주절의 주어·동사입니다.","to부정사 resist를 동사로 착각한 오답입니다.","전치사 of의 목적어를 주어로 착각한 오답입니다."]},{"field":"심리","topic":"확증 편향은 게으름이 아니라 의미를 지키려는 시도다","sent":"When a belief is bound up with a community's sense of who it is, evidence against the belief is not merely inconvenient; it threatens the relationships that make the belief worth holding, and the cost of revising it is therefore paid by the person and by those around them.","opts":["주어 = evidence (against the belief) / 동사 = is","주어 = a belief / 동사 = is bound up","주어 = it / 동사 = threatens","주어 = the cost / 동사 = is paid"],"ans":0,"why":"When으로 시작하는 절은 시간·조건을 붙이는 종속절입니다. 세미콜론 뒤 첫 주절은 evidence against the belief is not merely inconvenient이고, it threatens ...와 the cost ... is paid ...가 이어집니다.","optWhy":["종속절을 걷어 낸 첫 주절의 주어·동사 — 정확합니다.","When절 안의 주어·동사입니다.","세미콜론 뒤 두 번째 절의 주어·동사입니다.","and 뒤 세 번째 절의 주어·동사입니다."]},{"field":"심리","topic":"사회적 배제의 통증은 은유가 아니다","sent":"Yet the finding has also been overread, since activation of a region is not the same as the experience of pain, and the same regions respond to many salient events.","opts":["주어 = the finding / 동사 = has been overread","주어 = activation / 동사 = is","주어 = the same regions / 동사 = respond","주어 = the experience / 동사 = is"],"ans":0,"why":"Yet the finding has also been overread가 본문장입니다. since절은 이유를 붙이고, 그 안에서 and로 또 하나의 절이 이어집니다. since 안의 주어·동사를 본문장의 뼈대로 보면 안 됩니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","since절 첫 절의 주어·동사입니다.","since절 and 뒤 절의 주어·동사입니다.","전치사 as의 목적어를 주어로 착각한 오답입니다."]},{"field":"심리","topic":"성장 마인드셋, 효과가 없음이 아니라 크기의 문제다","sent":"Later meta-analyses found much smaller average effects, concentrated among students at risk of falling behind, and several large trials found no effect at all in ordinary classrooms.","opts":["주어 = meta-analyses / 동사 = found","주어 = several large trials / 동사 = found","주어 = average effects / 동사 = found","주어 = students / 동사 = falling"],"ans":0,"why":"Later meta-analyses found ...가 첫 주절이고, and 뒤 several large trials found ...가 두 번째 주절입니다. concentrated among ...은 effects를 꾸미는 분사구이며 동사가 아닙니다.","optWhy":["첫 주절의 주어·동사 — 정확합니다.","and 뒤 두 번째 주절의 주어·동사입니다.","목적어를 주어로 바꿔 치환한 오답입니다.","분사구 falling behind를 동사로 착각한 오답입니다."]},{"field":"심리","topic":"수면은 기억을 보관하는 시간이 아니라 편집하는 시간이다","sent":"The evidence suggests something more active: during sleep, newly formed memories are replayed, integrated with existing knowledge, and in some cases weakened.","opts":["주어 = the evidence / 동사 = suggests","주어 = newly formed memories / 동사 = are replayed","주어 = something more active / 동사 = suggests","주어 = the evidence / 동사 = are replayed"],"ans":0,"why":"The evidence suggests는 주어 + 타동사 + 목적어 구조입니다. 콜론 뒤 during sleep, newly formed memories are replayed ...는 목적어를 풀어 주는 설명절이고, 그 안의 주어·동사가 본문장의 뼈대가 아닙니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","콜론 뒤 설명절의 주어·동사입니다.","목적어(something more active)를 주어로 바꿔 치환한 오답입니다.","주어·동사의 수를 맞추지 않은 오답입니다."]}],"trap":[{"kind":"함정","stem":"The committee insisted ______ reviewing every application in person.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["for","on","with","to"],"ans":1,"why":"insist on + 동명사(~을 주장하다). insist to/for는 쓰지 않습니다.","note":"","ko":""},{"kind":"함정","stem":"The results are consistent ______ the earlier findings.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["to","with","of","for"],"ans":1,"why":"be consistent with = ~와 일치하다. consistent to는 틀린 결합입니다.","note":"","ko":""},{"kind":"함정","stem":"She was reluctant ______ accept the offer at first.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["of","about","for","to"],"ans":3,"why":"be reluctant to + 동사원형. reluctant for/about은 명사와만部分 결합합니다.","note":"","ko":""},{"kind":"함정","stem":"The new rule applies ______ all students, regardless of year.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["with","for","to","on"],"ans":2,"why":"apply to = ~에 적용되다. apply for는 「지원하다」입니다.","note":"","ko":""},{"kind":"함정","stem":"He was accused ______ leaking the document.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["with","about","of","for"],"ans":2,"why":"accuse A of B = A를 B로 고발하다. charged with와 짝으로 외웁니다.","note":"","ko":""},{"kind":"함정","stem":"The manager was charged ______ negligence.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["by","for","of","with"],"ans":3,"why":"charge A with B = A에게 B 혐의를 씌우다.","note":"","ko":""},{"kind":"함정","stem":"The proposal is subject ______ approval by the board.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["of","by","for","to"],"ans":3,"why":"be subject to = ~을 받아야 하는. to는 전치사입니다.","note":"","ko":""},{"kind":"함정","stem":"The findings were attributed ______ a flaw in the sampling method.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["for","to","by","with"],"ans":1,"why":"attribute A to B = A를 B의 탓으로 돌리다.","note":"","ko":""},{"kind":"함정","stem":"The two theories are incompatible ______ each other.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["with","of","for","to"],"ans":0,"why":"be incompatible with = ~와 양립할 수 없다.","note":"","ko":""},{"kind":"함정","stem":"The students were prohibited ______ using calculators.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["for","of","to","from"],"ans":3,"why":"prohibit A from -ing = A가 ~하지 못하게 하다.","note":"","ko":""},{"kind":"함정","stem":"The decision was met ______ widespread criticism.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["to","with","in","by"],"ans":1,"why":"be met with = ~을 받다(반응). 「만나다」의 meet과 다른 결합입니다.","note":"","ko":""},{"kind":"함정","stem":"The policy is aimed ______ reducing waiting times.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["to","at","for","on"],"ans":1,"why":"be aimed at -ing = ~을 겨냥하다. at 뒤에는 동명사가 옵니다.","note":"","ko":""},{"kind":"함정","stem":"The experiment was carried ______ under strict conditions.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["out","on","off","up"],"ans":0,"why":"carry out = 수행하다. carry on(계속하다), carry off(해내다), carry up은 다릅니다.","note":"","ko":""},{"kind":"함정","stem":"The committee will look ______ the complaint before deciding.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["for","after","into","up"],"ans":2,"why":"look into = 조사하다. look after(돌보다), look for(찾다), look up(찾아보다).","note":"","ko":""},{"kind":"함정","stem":"The plan fell ______ because the funding was withdrawn.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["through","out","off","over"],"ans":0,"why":"fall through = (계획이) 무산되다. fall off(떨어지다), fall out(다투다).","note":"","ko":""},{"kind":"함정","stem":"The two sides finally came ______ an agreement.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["at","for","with","to"],"ans":3,"why":"come to an agreement = 합의에 이르다. reach an agreement로도 씁니다.","note":"","ko":""},{"kind":"함정","stem":"The remark was taken ______ of context and widely condemned.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["from","off","away","out"],"ans":3,"why":"take A out of context = A를 문맥에서 떼어 내다.","note":"","ko":""},{"kind":"함정","stem":"The staff were held ______ for the delay in processing.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["accounting","accountable","account","accounted"],"ans":1,"why":"be held accountable for = ~에 책임이 있다. 사전의 account를 그대로 쓰면 틀립니다.","note":"","ko":""},{"kind":"함정","stem":"The virus is transmitted ______ contact with bodily fluids.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["through","with","from","by"],"ans":0,"why":"전염 경로는 through contact입니다. by contact도 쓰이나, 「매개체」는 through가 표준입니다.","note":"","ko":""},{"kind":"함정","stem":"The proposal was turned ______ because it exceeded the budget.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["away","out","down","off"],"ans":2,"why":"turn down = 거절하다. turn off(끄다), turn out(밝혀지다).","note":"","ko":""},{"kind":"함정","stem":"The results were ______ by an independent laboratory.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["verified","verification","verify","verifying"],"ans":0,"why":"be verified by = ~에 의해 검증되다. 수동태 뒤에는 과거분사가 옵니다.","note":"","ko":""},{"kind":"함정","stem":"The problem ______ during routine maintenance.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["was arisen","has been arisen","arose","was arose"],"ans":2,"why":"arise는 자동사라 수동태가 불가능합니다. arose가 맞습니다.","note":"","ko":""},{"kind":"함정","stem":"The lecture ______ by more than three hundred people.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["attended","has attended","was attended","was attending"],"ans":2,"why":"be attended by = ~이 참석하다. 주어 The lecture는 참석하는 쪽이 아닙니다.","note":"","ko":""},{"kind":"함정","stem":"The manuscript is said ______ in the thirteenth century.","q":"빈칸에 들어갈 말로 가장 적절한 것은?","opts":["to write","to be writing","to have written","to have been written"],"ans":3,"why":"is said to have been written = 쓰였다고 한다. 수동 + 완료 부정사입니다.","note":"","ko":""}]};
+var W = { on: false, i: 0, qs: [], picked: -1, correct: 0, t0: 0, left: 300, timer: null };
+var WS = 'warmup_state_v1';
+function todayN() { var o = loadJSON(WS, {}); return (o[todayKey()] || 0); }
+function bumpToday() { var o = loadJSON(WS, {}); o[todayKey()] = (o[todayKey()] || 0) + 1; saveJSON(WS, o); }
+$('#wStat').textContent = todayN();
+$('#wStart').addEventListener('click', function () { startSet(); });
+
+function pick(a, n) { return shuffle(a).slice(0, n); }
+function startSet() {
+  var qs = pick(BANK.vocab, 5).concat(pick(BANK.reading, 2)).concat(pick(BANK.trap, 3));
+  W.qs = shuffle(qs);
+  W.on = true; W.i = 0; W.picked = -1; W.correct = 0; W.left = 300; W.t0 = Date.now();
+  clearInterval(W.timer);
+  W.timer = setInterval(function () {
+    W.left--;
+    if (W.left <= 0) { clearInterval(W.timer); finish(true); return; }
+    paintBar();
+  }, 1000);
+  render();
+}
+function paintBar() {
+  var tm = $('#wTime');
+  if (tm) tm.textContent = Math.floor(W.left / 60) + ':' + ('0' + (W.left % 60)).slice(-2);
+}
+function render() {
+  if (!W.on) { $('#wView').innerHTML = ''; return; }
+  var q = W.qs[W.i];
+  var stemHtml = esc(q.stem).replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>') + '<br><span style="font-size:12.5px;color:var(--muted)">' + esc(q.q) + '</span>';
+  var opts = q.opts.map(function (o, i) {
+    var cls = 'opt';
+    if (W.picked >= 0) {
+      if (i === q.ans) cls += ' ok';
+      else if (i === W.picked) cls += ' no';
+      else cls += ' dim';
+    }
+    return '<button class="' + cls + '" data-i="' + i + '"' + (W.picked >= 0 ? ' disabled' : '') + '>' +
+      '<span class="num">' + '①②③④⑤'.charAt(i) + '</span><span class="tx">' + esc(o) + '</span></button>';
+  }).join('');
+  var fb = '';
+  if (W.picked >= 0) {
+    var ok = W.picked === q.ans;
+    fb = '<div class="expl"><div class="verdict ' + (ok ? 'ok' : 'no') + '">' +
+      (ok ? '✓ 정답' : '✕ 정답은 ' + '①②③④⑤'.charAt(q.ans) + '번') + '</div><p>' + esc(q.why) + '</p>' +
+      (q.note ? '<div class="why"><b>한 줄</b> · ' + esc(q.note) + '</div>' : '') +
+      (q.ko ? '<div class="why">' + esc(q.ko) + '</div>' : '') + '</div>';
+  }
+  $('#wView').innerHTML = '<section class="card"><div class="qbar"><span>' + esc(q.kind) + '</span>' +
+    '<span class="sp"></span><span class="tm" id="wTime">' + Math.floor(W.left / 60) + ':' + ('0' + (W.left % 60)).slice(-2) + '</span>' +
+    '<span class="sp"></span><span>' + (W.i + 1) + ' / 10</span></div>' +
+    '<div class="pbar"><i style="width:' + Math.round(W.i / 10 * 100) + '%"></i></div>' +
+    '<div class="stem' + (q.kind === '독해' ? ' serif' : '') + '" data-ink="warmup:q' + W.i + '">' + stemHtml + '</div>' +
+    '<div class="opts' + (q.opts.some(function (o) { return o.length > 30; }) ? ' one' : '') + '">' + opts + '</div>' +
+    fb +
+    '<div class="acts">' + (W.picked >= 0 ?
+      '<button class="btn" id="wNext">' + (W.i < 9 ? '다음 ›' : '결과 보기 ›') + '</button>' +
+      '<button class="btn ghost" id="wQuit">그만두기</button>'
+      : '<button class="btn ghost" id="wQuit">그만두기</button>') + '</div></section>';
+  $$('.opt[data-i]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (W.picked >= 0) return;
+      W.picked = Number(b.getAttribute('data-i'));
+      if (W.picked === q.ans) W.correct++;
+      render();
+    });
+  });
+  var n = $('#wNext');
+  if (n) n.addEventListener('click', function () {
+    if (W.i < 9) { W.i++; W.picked = -1; render(); }
+    else { clearInterval(W.timer); finish(false); }
+  });
+  $('#wQuit').addEventListener('click', function () {
+    clearInterval(W.timer); W.on = false; $('#wView').innerHTML = '';
+  });
+}
+function finish(timeout) {
+  W.on = false;
+  var used = Math.max(1, Math.round((Date.now() - W.t0) / 1000));
+  if (!timeout) bumpToday();
+  $('#wStat').textContent = todayN();
+  var msg = timeout ? '5분이 지나 자동 채점했습니다.' :
+    (W.correct >= 9 ? '감각이 살아 있습니다. 이 속도로 실제 시험에 들어가세요.' :
+      W.correct >= 7 ? '좋습니다. 틀린 문항의 「한 줄」만 다시 읽으세요.' :
+        '오늘은 워밍업이 더 필요합니다. 한 세트 더 돌리세요.');
+  $('#wView').innerHTML = '<section class="card" style="text-align:center">' +
+    '<div class="eyebrow">5분 워밍업 결과</div>' +
+    '<div class="big" style="justify-content:center"><b>' + W.correct + '</b><span>/ 10 정답 · ' + used + '초</span></div>' +
+    '<div class="pbar" style="margin-top:14px"><i style="width:' + (W.correct * 10) + '%"></i></div>' +
+    '<p style="font-size:13px;color:var(--muted);margin-top:12px;line-height:1.7">' + esc(msg) + '</p>' +
+    '<div class="acts" style="margin-top:14px"><button class="btn" id="wAgain">한 세트 더</button>' +
+    '<a class="btn ghost" href="index.html" style="display:grid;place-items:center;text-decoration:none">홈으로</a></div></section>';
+  $('#wAgain').addEventListener('click', function () { startSet(); });
+}
+
+InkLab.init({key: 'warmup'});
+
+</script>
+</body>
+</html>

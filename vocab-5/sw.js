@@ -1,7 +1,8 @@
 /* 편입 집중어휘 7종 — 오프라인 캐시 */
-const CACHE = 'vocab5-v13';
+const CACHE = 'vocab5-v15';
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
-const ASSETS = ['./','./index.html','./konkuk.html','./cau.html','./khu.html','./sejong.html','./dongguk.html','./academy.html','./top5.html','./phrases.html','./grammar.html','./reading.html','./wrong-review.html','./wq-data.js','./manifest.json','./icon-192.png','./icon-512.png','./icon-180.png'];
+const ASSETS = ['./','./index.html','./konkuk.html','./cau.html','./khu.html','./sejong.html','./dongguk.html','./academy.html','./top5.html','./phrases.html','./grammar.html','./reading.html','./wrong-review.html','./wq-data.js','./plan.html','./pattern-deep.html','./warmup.html','./synonym-multi.html','./prefix-lab.html','./research-lab.html','./tense-lab.html','./ink-lab.js','./audio/focus-1.wav','./audio/focus-2.wav','./audio/focus-3.wav','./audio/focus-4.wav','./audio/focus-5.wav','./manifest.json','./icon-192.png','./icon-512.png','./icon-180.png'];
+/* 대학 기출 12개(exams/)는 8.8MB라 미리 받지 않고, 처음 열 때 캐시에 담습니다(fetch 핸들러). */
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).catch(() => {})); });
 self.addEventListener('activate', (e) => { e.waitUntil((async () => { const ks = await caches.keys(); await Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))); await self.clients.claim(); })()); });
 self.addEventListener('fetch', (e) => {
