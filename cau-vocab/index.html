@@ -354,9 +354,15 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
     window.scrollTo(0, 0);
   }
   function after() {
-    // 카드 뒤집기 요소의 상태 동기화
+    // 카드 뒤집기 상태 동기화 + 뒷면 길이에 맞춰 카드 높이 조정
     var f = $('#flip');
-    if (f) f.classList.toggle('flipped', !!S.study.flip);
+    if (!f) return;
+    f.classList.toggle('flipped', !!S.study.flip);
+    var inner = f.querySelector('.inner'), bk = f.querySelector('.face.back');
+    if (inner) {
+      if (S.study.flip && bk) inner.style.minHeight = Math.max(396, bk.scrollHeight + 8) + 'px';
+      else inner.style.minHeight = '';
+    }
   }
 
   /* ================= 암기장 ================= */
