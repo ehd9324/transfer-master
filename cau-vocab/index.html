@@ -375,10 +375,11 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
     var f = $('#flip');
     if (!f) return;
     f.classList.toggle('flipped', !!S.study.flip);
-    var inner = f.querySelector('.inner'), bk = f.querySelector('.face.back');
+    var inner = f.querySelector('.inner'), bk = f.querySelector('.face.back'), fr = f.querySelector('.face.front');
     if (inner) {
-      if (S.study.flip && bk) inner.style.minHeight = Math.max(396, bk.scrollHeight + 8) + 'px';
-      else inner.style.minHeight = '';
+      var face = S.study.flip ? bk : fr;
+      var base = window.innerWidth < 720 ? 320 : 396;
+      inner.style.minHeight = face ? Math.max(base, face.scrollHeight + 8) + 'px' : '';
     }
   }
 
