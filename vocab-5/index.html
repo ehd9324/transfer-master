@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>편입 집중어휘 4종</title>
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>try{if(localStorage.getItem('shell_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --green:#036B3F; --blue:#0B4EA2; --crimson:#9E1B32; --navy:#1B365D;
+  --dark:#191F28; --radius:20px; --radius-s:14px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --dark:#E9EEF1; --shadow:0 1px 2px rgba(0,0,0,.3),0 16px 34px -26px rgba(0,0,0,.8);
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;
+  -webkit-tap-highlight-color:transparent;line-height:1.5;
+  padding-bottom:calc(28px + env(safe-area-inset-bottom));transition:background .25s,color .25s}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.hd{padding:calc(20px + env(safe-area-inset-top)) 0 6px}
+.hdrow{display:flex;align-items:flex-start;gap:12px}
+h1{margin:0;font-size:24px;letter-spacing:-.6px;font-weight:800}
+h1 .n{color:var(--faint);font-weight:800}
+.hd p{margin:6px 0 0;font-size:13px;color:var(--muted);letter-spacing:-.2px}
+.iconbtn{margin-left:auto;flex:0 0 auto;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:17px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.sec{margin-top:22px}
+.sechd{display:flex;align-items:baseline;gap:8px;margin:0 2px 10px}
+.sechd h2{margin:0;font-size:15px;letter-spacing:-.4px;font-weight:800}
+.sechd span{font-size:12px;color:var(--muted);letter-spacing:-.2px}
+.cards{display:grid;gap:10px}
+.ucard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:13px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 12px;
+  text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .12s,border-color .2s;position:relative}
+.ucard:active{transform:scale(.988)}
+.ucard .badge{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;color:#fff;
+  font-size:13px;font-weight:800;letter-spacing:-.3px;background:var(--c,#33445A)}
+.ucard .t{min-width:0}
+.ucard .t b{display:block;font-size:16.5px;letter-spacing:-.5px;font-weight:800}
+.ucard .t i{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:2px;letter-spacing:-.2px}
+.ucard .chev{color:var(--faint);font-size:20px;line-height:1;padding-left:2px}
+.ucard .row2{grid-column:1/-1;display:flex;align-items:center;gap:9px;margin-top:11px}
+.ucard .bar{flex:1;height:5px;border-radius:99px;background:var(--line2);overflow:hidden}
+.ucard .bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--c,#33445A);transition:width .4s}
+.ucard .st{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:-.1px;white-space:nowrap}
+.ucard .st b{color:var(--ink2);font-weight:800}
+.tags{display:flex;gap:5px;margin-top:9px;flex-wrap:wrap;grid-column:1/-1}
+.tag{font-size:10.5px;font-weight:700;color:var(--muted);background:var(--surf);border:1px solid var(--line);
+  border-radius:99px;padding:3px 8px;letter-spacing:-.1px}
+.pcard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:13px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;
+  text-decoration:none;color:inherit;box-shadow:var(--shadow)}
+.pcard:active{transform:scale(.988)}
+.pcard .badge{background:linear-gradient(140deg,#8B5CF6,#6366F1);font-size:18px}
+.pcard .t b{font-size:15.5px}
+.pcard .t i{font-size:12px;color:var(--muted);display:block;margin-top:2px}
+.pcard .chev{color:var(--faint);font-size:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.sdesc{margin:-2px 0 12px;font-size:12.5px;color:var(--muted);letter-spacing:-.2px}
+.sounds{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.snd{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:11px 12px;border-radius:var(--radius-s);
+  border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-align:left;
+  transition:border-color .18s,background .18s,transform .1s}
+.snd:active{transform:scale(.985)}
+.snd .sic{font-size:17px;line-height:1.25}
+.snd b{font-size:13px;letter-spacing:-.3px;font-weight:800;margin-top:1px}
+.snd i{font-style:normal;font-size:11px;color:var(--muted);letter-spacing:-.1px}
+.snd.on{border-color:var(--ink);background:var(--surf)}
+html[data-theme="eye"] .snd.on{background:#20292E}
+.timer{margin-top:14px;padding-top:13px;border-top:1px solid var(--line2)}
+.tchips{display:flex;gap:6px}
+.tchips button{flex:1;padding:8px 0;border-radius:11px;border:1px solid var(--line);background:var(--card);
+  color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.tchips button.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .tchips button.on{color:#12171A}
+.timebig{margin:16px 0 8px;text-align:center;font-family:var(--sans);font-size:40px;font-weight:800;
+  letter-spacing:-1.2px;color:var(--ink)}
+.timebig.small{font-size:15px;letter-spacing:-.3px;color:var(--muted);font-weight:700}
+.timebar{height:4px;border-radius:99px;background:var(--line2);overflow:hidden}
+.timebar i{display:block;height:100%;width:100%;border-radius:99px;background:var(--ink);opacity:.72;transition:width .5s linear}
+.ctrlrow{display:flex;align-items:center;gap:12px;margin-top:15px}
+.play{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;height:48px;border:0;border-radius:15px;
+  background:var(--dark);color:var(--bg);font-family:var(--sans);font-size:15px;font-weight:800;letter-spacing:-.3px;cursor:pointer}
+html[data-theme="eye"] .play{color:#12171A}
+.play:active{transform:scale(.985)}
+.play.playing{background:#2B333D}
+html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
+.vol{display:flex;align-items:center;gap:7px;flex:0 0 108px}
+.vol span{font-size:13px;opacity:.75}
+.vol input{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent}
+.vol input::-webkit-slider-runnable-track{height:4px;border-radius:99px;background:var(--line)}
+.vol input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:99px;background:var(--ink);
+  border:2px solid var(--card);margin-top:-6px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.vol input::-moz-range-track{height:4px;border-radius:99px;background:var(--line)}
+.vol input::-moz-range-thumb{width:14px;height:14px;border:2px solid var(--card);border-radius:99px;background:var(--ink)}
+.hint{margin:11px 0 0;font-size:11.5px;color:var(--faint);letter-spacing:-.1px;line-height:1.55}
+.foot{margin:24px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.6;letter-spacing:-.1px}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+@media(min-width:560px){
+  .cards{grid-template-columns:1fr 1fr}
+  .ucard{grid-template-columns:auto minmax(0,1fr)}
+  .ucard .chev{display:none}
+}
+</style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="편입 집중어휘">
+</head>
+<body>
+<div class="wrap">
+  <header class="hd">
+    <div class="hdrow">
+      <div>
+        <h1>편입 집중어휘 <span class="n">5</span></h1>
+        <p>건국대 · 중앙대 · 경희대 · 세종대 · 동국대 · 각 600단어</p>
+      </div>
+      <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false" title="눈 편한 모드">🌙</button>
+    </div>
+  </header>
+
+  <section class="sec" aria-label="대학별 집중어휘">
+    <div class="sechd"><h2>대학별 집중 어휘</h2><span>600단어 · 뇌각인 · 5지선다</span></div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="sec" aria-label="독해 빈출 표현">
+    <div class="sechd"><h2>독해 빈출 표현</h2><span>논리 전환 · 전치사 · 구동사 280</span></div>
+    <a class="pcard" href="phrases.html">
+      <span class="badge">📖</span>
+      <span class="t"><b>독해 빈출 표현·전치사</b><i>논리 신호어 · 전치사구 · 구동사 · 주장 시그널</i></span>
+      <span class="chev">›</span>
+    </a>
+  </section>
+
+  <section class="sec" id="sound" aria-label="집중 사운드">
+    <div class="sechd"><h2>🎧 집중 사운드</h2><span>가사 없는 배경음 5종</span></div>
+    <div class="panel">
+      <p class="sdesc">공부할 때 틀어 두는 소리 · 타이머가 끝나면 서서히 작아지며 멈춥니다</p>
+      <div class="sounds" role="radiogroup" aria-label="사운드 선택">
+        <button class="snd on" data-s="0" role="radio" aria-checked="true"><span class="sic">🎹</span><b>로파이 피아노</b><i>잔잔한 코드 · 패드</i></button>
+        <button class="snd" data-s="1" role="radio" aria-checked="false"><span class="sic">🌧</span><b>빗소리</b><i>차분한 비 · 잔잔한 빗방울</i></button>
+        <button class="snd" data-s="2" role="radio" aria-checked="false"><span class="sic">☕</span><b>브라운 노이즈</b><i>도서관 공기 · 낮은 소음</i></button>
+        <button class="snd" data-s="3" role="radio" aria-checked="false"><span class="sic">🌌</span><b>딥 포커스</b><i>따뜻한 드론 · 앰비언트</i></button>
+        <button class="snd" data-s="4" role="radio" aria-checked="false"><span class="sic">😈</span><b>시험장 빌런</b><i>펜 딸깍 · 시험지 · 기침</i></button>
+      </div>
+      <div class="timer">
+        <div class="tchips" role="radiogroup" aria-label="재생 시간">
+          <button data-m="30">30분</button>
+          <button data-m="60" class="on">1시간</button>
+          <button data-m="120">2시간</button>
+          <button data-m="0">무제한</button>
+        </div>
+        <div class="timebig" id="timeBig">1:00:00</div>
+        <div class="timebar"><i id="timeBar" style="width:100%"></i></div>
+      </div>
+      <div class="ctrlrow">
+        <button class="play" id="playBtn">▶ 재생</button>
+        <label class="vol"><span>🔈</span><input id="vol" type="range" min="0" max="100" value="45" aria-label="볼륨"></label>
+      </div>
+      <p class="hint" id="soundHint">재생을 누르면 타이머가 시작됩니다 · 재생 중에는 화면을 꺼도 계속 들립니다</p>
+    </div>
+  </section>
+
+  <p class="foot">완전 오프라인 앱입니다. 학습 기록은 이 기기 안에만 저장되고 어디로도 전송되지 않습니다.</p>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   홈 — 4개 대학 카드 · 독해 표현 · 집중 사운드
+   ============================================================ */
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var toastT = null;
+  function toast(msg) {
+    var t = $('#toast'); if (!t) return;
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1900);
+  }
+
+  /* ---------- 대학 카드 ---------- */
+  var UNIV = [
+    { id: 'konkuk', key: 'konkuk_vocab_v1', href: 'konkuk.html', mark: 'KU', name: '건국대', color: '#036B3F',
+      sub: '기출 205 · 고난도 395' },
+    { id: 'cau', key: 'cau_vocab_v1', href: 'cau.html', mark: 'CAU', name: '중앙대', color: '#0B4EA2',
+      sub: '기출 242 · 고난도 358' },
+    { id: 'khu', key: 'khu_vocab_v1', href: 'khu.html', mark: 'KHU', name: '경희대', color: '#9E1B32',
+      sub: '기출 204 · 고난도 396' },
+    { id: 'sejong', key: 'sejong_vocab_v1', href: 'sejong.html', mark: 'SJU', name: '세종대', color: '#1B365D',
+      sub: '기출 286 · 고난도 314' },
+    { id: 'dongguk', key: 'dongguk_vocab_v1', href: 'dongguk.html', mark: 'DU', name: '동국대', color: '#C2410C',
+      sub: '기출·모의 173 · 고난도 예상 427' }
+  ];
+  var TOTAL = 600;
+
+  function readProgress(key) {
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) { s = null; }
+    if (!s || typeof s !== 'object') return { seen: 0, known: 0, star: 0, none: true };
+    var status = s.status || {}, star = s.star || {};
+    var seen = 0, known = 0, fav = 0, k;
+    for (k in status) {
+      if (!Object.prototype.hasOwnProperty.call(status, k)) continue;
+      seen++;
+      if (status[k] === 'known') known++;
+    }
+    for (k in star) { if (star[k]) fav++; }
+    return { seen: seen, known: known, star: fav, none: false };
+  }
+
+  function renderCards() {
+    var host = $('#cards');
+    host.innerHTML = UNIV.map(function (u) {
+      var p = readProgress(u.key);
+      var pct = Math.min(100, Math.round(p.seen / TOTAL * 100));
+      var st = p.none ? '아직 시작 전 · 600단어' :
+        '<b>' + p.seen + '</b>/600 학습 · <b>★ ' + p.star + '</b>';
+      return '<a class="ucard" href="' + u.href + '" style="--c:' + u.color + '">' +
+        '<span class="badge">' + u.mark + '</span>' +
+        '<span class="t"><b>' + u.name + '</b><i>' + u.sub + '</i></span>' +
+        '<span class="chev">›</span>' +
+        '<span class="row2"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
+        '<span class="st">' + st + '</span></span>' +
+        '<span class="tags"><span class="tag">🔥 실전 함정</span><span class="tag">🌙 눈 편한 모드</span>' +
+        '<span class="tag">🔊 자동 발음</span></span>' +
+        '</a>';
+    }).join('');
+  }
+
+  /* ---------- 눈 편한 모드 ---------- */
+  var themeBtn = $('#themeBtn');
+  function applyTheme(t) {
+    if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+    else document.documentElement.removeAttribute('data-theme');
+    themeBtn.textContent = t === 'eye' ? '☀️' : '🌙';
+    themeBtn.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+  }
+  themeBtn.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light';
+    var nxt = cur === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem('shell_theme', nxt); } catch (e) { }
+    applyTheme(nxt);
+    toast(nxt === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
+  });
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light');
+
+  /* ============================================================
+     집중 사운드 — 네이티브(AndroidBGM) 우선, 웹은 Web Audio 폴백
+     ============================================================ */
+  var SOUND_KEY = 'shell_sound';
+  var SOUNDS = [
+    { id: 0, name: '로파이 피아노' },
+    { id: 1, name: '빗소리' },
+    { id: 2, name: '브라운 노이즈' },
+    { id: 3, name: '딥 포커스' },
+    { id: 4, name: '시험장 빌런' }
+  ];
+  var NATIVE = !!(window.AndroidBGM && typeof window.AndroidBGM.start === 'function');
+  var B = {
+    sound: 0, minutes: 60, volume: 0.45,
+    playing: false, paused: false, remaining: 3600, total: 3600
+  };
+  try {
+    var saved = JSON.parse(localStorage.getItem(SOUND_KEY) || 'null');
+    if (saved && typeof saved === 'object') {
+      if (typeof saved.sound === 'number' && saved.sound >= 0 && saved.sound < 5) B.sound = saved.sound;
+      if ([30, 60, 120, 0].indexOf(saved.minutes) >= 0) B.minutes = saved.minutes;
+      if (typeof saved.volume === 'number') B.volume = Math.min(1, Math.max(0, saved.volume));
+    }
+  } catch (e) { }
+
+  B.remaining = B.minutes * 60;
+
+  function saveSound() {
+    try { localStorage.setItem(SOUND_KEY, JSON.stringify({ sound: B.sound, minutes: B.minutes, volume: B.volume })); } catch (e) { }
+  }
+
+  function fmt(sec) {
+    sec = Math.max(0, Math.round(sec));
+    var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return h > 0 ? h + ':' + p(m) + ':' + p(s) : m + ':' + p(s);
+  }
+
+  function paint() {
+    var btns = document.querySelectorAll('.snd');
+    for (var i = 0; i < btns.length; i++) {
+      var on = Number(btns[i].dataset.s) === B.sound;
+      btns[i].classList.toggle('on', on);
+      btns[i].setAttribute('aria-checked', on ? 'true' : 'false');
+    }
+    var tc = document.querySelectorAll('.tchips button');
+    for (var j = 0; j < tc.length; j++) {
+      tc[j].classList.toggle('on', Number(tc[j].dataset.m) === B.minutes);
+    }
+    var big = $('#timeBig'), bar = $('#timeBar'), play = $('#playBtn');
+    var remain = B.minutes === 0 ? 0 : B.remaining;
+    big.textContent = B.minutes === 0 ? '무제한 재생' : fmt(remain);
+    big.classList.toggle('small', B.minutes === 0 && !B.playing);
+    bar.style.width = (B.minutes === 0 ? 100 : Math.max(0, Math.min(100, remain / (B.minutes * 60) * 100))) + '%';
+    bar.style.opacity = B.playing ? '.72' : '.28';
+    play.classList.toggle('playing', B.playing);
+    play.textContent = B.playing ? '⏸ 일시정지' : (B.paused ? '▶ 이어서 재생' : '▶ 재생');
+  }
+
+  function setRemainingFromNative(st) {
+    var active = !!st.playing || !!st.paused;
+    B.playing = !!st.playing;
+    B.paused = !!st.paused;
+    // 서비스가 실제로 재생 중일 때만 네이티브 상태를 따른다.
+    // (정지 상태에서 사용자가 고른 사운드·타이머를 서비스의 옛 값으로 덮어쓰지 않도록)
+    if (active) {
+      if (typeof st.sound === 'number') B.sound = st.sound;
+      if (typeof st.minutes === 'number') B.minutes = st.minutes;
+      if (typeof st.remainingSec === 'number') B.remaining = st.remainingSec;
+      if (typeof st.volume === 'number') B.volume = st.volume;
+    }
+    paint();
+  }
+
+  /* ----- 웹 폴백 엔진 (Chromium 검수용 · 실제 앱에서는 네이티브가 담당) ----- */
+  var Web = { ctx: null, master: null, nodes: [], timer: null, endAt: 0, sound: -1 };
+  function webNoiseBuffer(ctx, kind) {
+    var len = Math.floor(ctx.sampleRate * 3);
+    var buf = ctx.createBuffer(2, len, ctx.sampleRate);
+    for (var ch = 0; ch < 2; ch++) {
+      var d = buf.getChannelData(ch), b = 0, last = 0;
+      for (var i = 0; i < len; i++) {
+        var w = Math.random() * 2 - 1;
+        if (kind === 'brown') { b = (last + 0.02 * w) / 1.02; last = b; d[i] = b * 3.4; }
+        else d[i] = w;
+      }
+    }
+    return buf;
+  }
+  function webStop(fadeSec) {
+    if (Web.examTimer) { clearTimeout(Web.examTimer); Web.examTimer = null; }
+    var ctx = Web.ctx;
+    if (!ctx) return;
+    var t = ctx.currentTime;
+    var fade = fadeSec == null ? 0.8 : fadeSec;
+    try { Web.master.gain.cancelScheduledValues(t); } catch (e) { }
+    try {
+      Web.master.gain.setValueAtTime(Math.max(0.0001, Web.master.gain.value), t);
+      Web.master.gain.linearRampToValueAtTime(0.0001, t + fade);
+    } catch (e) { }
+    var nodes = Web.nodes.slice();
+    Web.nodes = [];
+    setTimeout(function () {
+      nodes.forEach(function (n) { try { n.stop ? n.stop(0) : n.disconnect(); } catch (e) { } });
+      try { if (Web.master) Web.master.disconnect(); } catch (e) { }
+      Web.master = null;
+    }, Math.round(fade * 1000) + 60);
+  }
+  function webPlay(sound, volume) {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) { toast('이 브라우저는 소리를 지원하지 않습니다'); return false; }
+    if (!Web.ctx) Web.ctx = new AC();
+    var ctx = Web.ctx;
+    if (ctx.state === 'suspended') ctx.resume();
+    webStop(0.05);
+    Web.sound = sound;
+    var master = ctx.createGain();
+    master.gain.value = 0.0001;
+    master.connect(ctx.destination);
+    Web.master = master;
+    master.gain.linearRampToValueAtTime(Math.max(0.0002, volume * 0.5), ctx.currentTime + 1.4);
+
+    if (sound === 1) {
+      var src = ctx.createBufferSource(); src.buffer = webNoiseBuffer(ctx, 'white'); src.loop = true;
+      var lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600; lp.Q.value = 0.4;
+      var hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 260;
+      var g = ctx.createGain(); g.gain.value = 0.42;
+      src.connect(lp); lp.connect(hp); hp.connect(g); g.connect(master);
+      src.start(); Web.nodes.push(src);
+    } else if (sound === 2) {
+      var src2 = ctx.createBufferSource(); src2.buffer = webNoiseBuffer(ctx, 'brown'); src2.loop = true;
+      var lp2 = ctx.createBiquadFilter(); lp2.type = 'lowpass'; lp2.frequency.value = 900; lp2.Q.value = 0.3;
+      var g2 = ctx.createGain(); g2.gain.value = 0.36;
+      src2.connect(lp2); lp2.connect(g2); g2.connect(master);
+      src2.start(); Web.nodes.push(src2);
+    } else if (sound === 3) {
+      [55, 82.5, 110, 164.8].forEach(function (f, i) {
+        var o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = f;
+        var g3 = ctx.createGain(); g3.gain.value = 0.075 / (1 + i * 0.7);
+        var lfo = ctx.createOscillator(); lfo.frequency.value = 0.028 + i * 0.017;
+        var lg = ctx.createGain(); lg.gain.value = 0.05 / (1 + i);
+        lfo.connect(lg); lg.connect(g3.gain);
+        o.connect(g3); g3.connect(master);
+        o.start(); lfo.start(); Web.nodes.push(o, lfo);
+      });
+    } else if (sound === 4) {
+      webExamHall(ctx, master);
+    } else {
+      var chords = [[174.6, 220, 261.6, 329.6], [220, 261.6, 329.6, 392], [146.8, 174.6, 220, 261.6], [196, 246.9, 293.7, 349.2]];
+      chords.forEach(function (ch, ci) {
+        ch.forEach(function (f, ni) {
+          var o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = f;
+          var g4 = ctx.createGain(); g4.gain.value = 0.0001;
+          var t0 = ctx.currentTime + ci * 8 + ni * 0.02;
+          g4.gain.setValueAtTime(0.0001, t0);
+          g4.gain.linearRampToValueAtTime(0.05, t0 + 2.4);
+          g4.gain.linearRampToValueAtTime(0.0001, t0 + 8.2);
+          o.connect(g4); g4.connect(master);
+          o.start(t0); o.stop(t0 + 8.6); Web.nodes.push(o);
+        });
+      });
+      var loop = ctx.createOscillator(); loop.type = 'triangle'; loop.frequency.value = 0.06;
+      var loopG = ctx.createGain(); loopG.gain.value = 0.12;
+      loop.connect(loopG); loopG.connect(master.gain); loop.start(); Web.nodes.push(loop);
+    }
+    return true;
+  }
+  /* 😈 시험장 빌런 — 강의실 공기음 위에 펜 딸깍·시험지 바스락·작은 기침·다리 떨림 */
+  function webExamHall(ctx, master) {
+    var noise = ctx.createBufferSource(); noise.buffer = webNoiseBuffer(ctx, 'brown'); noise.loop = true;
+    var roomLp = ctx.createBiquadFilter(); roomLp.type = 'lowpass'; roomLp.frequency.value = 640; roomLp.Q.value = 0.5;
+    var roomG = ctx.createGain(); roomG.gain.value = 0.22;
+    noise.connect(roomLp); roomLp.connect(roomG); roomG.connect(master);
+    noise.start(); Web.nodes.push(noise);
+    var hum = ctx.createOscillator(); hum.type = 'sine'; hum.frequency.value = 55;
+    var humG = ctx.createGain(); humG.gain.value = 0.02;
+    hum.connect(humG); humG.connect(master); hum.start(); Web.nodes.push(hum);
+    var shake = ctx.createOscillator(); shake.type = 'triangle'; shake.frequency.value = 4.6;
+    var shakeG = ctx.createGain(); shakeG.gain.value = 0.006;
+    var shakeLp = ctx.createBiquadFilter(); shakeLp.type = 'lowpass'; shakeLp.frequency.value = 90;
+    shake.connect(shakeG); shakeG.connect(shakeLp); shakeLp.connect(master); shake.start(); Web.nodes.push(shake);
+    if (Web.examTimer) clearTimeout(Web.examTimer);
+    function burst(type) {
+      var now = ctx.currentTime;
+      var b = ctx.createBufferSource(); b.buffer = webNoiseBuffer(ctx, 'white');
+      var f = ctx.createBiquadFilter(), g = ctx.createGain();
+      if (type === 'pen') { f.type = 'bandpass'; f.frequency.value = 2400; f.Q.value = 7; }
+      else if (type === 'paper') { f.type = 'bandpass'; f.frequency.value = 3800; f.Q.value = 1.1; }
+      else { f.type = 'lowpass'; f.frequency.value = 420; }
+      var dur = type === 'pen' ? 0.05 : type === 'paper' ? 0.33 : 0.42;
+      var peak = type === 'pen' ? 0.16 : type === 'paper' ? 0.085 : 0.10;
+      b.connect(f); f.connect(g); g.connect(master);
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.linearRampToValueAtTime(peak, now + 0.006);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      b.start(now); b.stop(now + dur + 0.02);
+      Web.nodes.push(b);
+    }
+    function sched() {
+      var r = Math.random();
+      if (r < 0.55) { burst('pen'); setTimeout(function () { if (Math.random() < 0.5) burst('pen'); }, 160 + Math.random() * 260); }
+      else if (r < 0.84) burst('paper');
+      else burst('cough');
+      Web.examTimer = setTimeout(sched, 1300 + Math.random() * 3800);
+    }
+    Web.examTimer = setTimeout(sched, 900);
+  }
+  function webTimerLoop() {
+    clearInterval(Web.timer);
+    Web.timer = setInterval(function () {
+      if (!B.playing || B.paused) return;
+      B.remaining = B.minutes === 0 ? 0 : Math.max(0, (Web.endAt - Date.now()) / 1000);
+      if (B.minutes > 0 && B.remaining <= 0) { webStop(3); B.playing = false; B.paused = false; toast('타이머가 끝나 사운드를 멈췄습니다'); }
+      paint();
+    }, 500);
+  }
+
+  /* ----- 공개 동작 ----- */
+  function start() {
+    B.total = B.minutes * 60;
+    B.remaining = B.total;
+    B.playing = true; B.paused = false;
+    saveSound();
+    if (NATIVE) {
+      try { window.AndroidBGM.start(B.sound, B.minutes, B.volume); } catch (e) { }
+    } else {
+      if (!webPlay(B.sound, B.volume)) { B.playing = false; paint(); return; }
+      Web.endAt = Date.now() + B.total * 1000;
+      webTimerLoop();
+    }
+    paint();
+  }
+  function stopAll() {
+    B.playing = false; B.paused = false;
+    if (NATIVE) { try { window.AndroidBGM.stop(); } catch (e) { } }
+    else { webStop(0.6); clearInterval(Web.timer); }
+    B.remaining = B.minutes * 60;
+    paint();
+  }
+  function toggle() {
+    if (!B.playing) { start(); return; }
+    if (B.paused) {
+      B.paused = false;
+      if (NATIVE) { try { window.AndroidBGM.resume(); } catch (e) { } }
+      else { try { if (Web.ctx && Web.ctx.state === 'suspended') Web.ctx.resume(); } catch (e) { } }
+      B.playing = true;
+    } else {
+      B.paused = true;
+      if (NATIVE) { try { window.AndroidBGM.pause(); } catch (e) { } }
+      else { try { if (Web.ctx) Web.ctx.suspend(); } catch (e) { } }
+    }
+    paint();
+  }
+
+  document.querySelectorAll('.snd').forEach(function (b) {
+    b.addEventListener('click', function () {
+      B.sound = Number(b.dataset.s);
+      saveSound();
+      if (B.playing) start();      // 재생 중 사운드를 바꾸면 즉시 교체
+      else paint();
+      toast(SOUNDS[B.sound].name);
+    });
+  });
+  document.querySelectorAll('.tchips button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      B.minutes = Number(b.dataset.m);
+      B.remaining = B.minutes * 60;
+      saveSound();
+      if (B.playing) start();
+      else paint();
+    });
+  });
+  $('#playBtn').addEventListener('click', toggle);
+  $('#vol').addEventListener('input', function (e) {
+    B.volume = Number(e.target.value) / 100;
+    saveSound();
+    if (NATIVE) { try { window.AndroidBGM.setVolume(B.volume); } catch (e2) { } }
+    else if (Web.master) { try { Web.master.gain.value = Math.max(0.0002, B.volume * 0.5); } catch (e3) { } }
+  });
+  $('#vol').value = Math.round(B.volume * 100);
+
+  if (NATIVE) {
+    var poll = function () {
+      try {
+        var st = JSON.parse(window.AndroidBGM.status());
+        if (st) {
+          var wasPlaying = B.playing;
+          setRemainingFromNative(st);
+          if (wasPlaying && !st.playing) { B.remaining = B.minutes * 60; paint(); }
+        }
+      } catch (e) { }
+    };
+    poll();
+    setInterval(poll, 700);
+  } else {
+    var hint = $('#soundHint');
+    if (hint) hint.textContent = '재생을 누르면 타이머가 시작됩니다 · 앱(APK)에서는 화면을 꺼도 계속 들립니다';
+  }
+
+  renderCards();
+  paint();
+  if (location.hash === '#sound') {
+    var el = document.getElementById('sound');
+    if (el && el.scrollIntoView) setTimeout(function () { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120);
+  }
+  window.addEventListener('hashchange', function () {
+    if (location.hash === '#sound') {
+      var e2 = document.getElementById('sound');
+      if (e2 && e2.scrollIntoView) e2.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+  // 학습 화면을 다녀오면 진행률을 다시 읽는다
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) renderCards(); });
+})();
+</script>
+</body>
+</html>

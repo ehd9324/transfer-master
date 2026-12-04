@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>독해 빈출 표현·전치사 — 편입 집중어휘</title>
+<meta name="theme-color" content="#FFFFFF">
+<script>try{if(localStorage.getItem('phrases_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --accent:#5B5BD6; --ok:#0F7A5A; --okbg:#E9F6F0; --bad:#A93326; --badbg:#FBEDEA;
+  --dark:#191F28; --radius:18px; --radius-s:12px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --okbg:#16281F; --badbg:#2A1B19; --dark:#E9EEF1; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;line-height:1.5;
+  -webkit-tap-highlight-color:transparent;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.92)}
+.subbar{display:flex;align-items:center;gap:8px;padding:6px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.2px;padding:5px 1px;text-decoration:none}
+.sublink:active{opacity:.7}
+.hbar{display:flex;align-items:center;gap:10px;padding:6px 0 10px}
+.hbar h1{margin:0;font-size:18px;letter-spacing:-.5px;font-weight:800}
+.hbar .cnt{font-size:11.5px;color:var(--muted);font-weight:700}
+.iconbtn{margin-left:auto;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:16px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.toolbar{padding:0 0 10px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;flex:1 1 100%;padding-bottom:2px}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);
+  border-radius:999px;padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.seg button.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .seg button.on{color:#12171A}
+.search{flex:1 1 170px;display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:0 12px;height:38px}
+.search input{border:0;background:transparent;outline:0;font-family:var(--sans);font-size:13px;color:var(--ink);width:100%}
+.search input::placeholder{color:var(--faint)}
+.togglebtn{flex:0 0 auto;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:700;padding:0 13px;cursor:pointer;letter-spacing:-.2px}
+.togglebtn.on{background:var(--surf);color:var(--ink);border-color:var(--ink)}
+.quizbtn{flex:0 0 auto;height:38px;border-radius:999px;border:0;background:var(--dark);color:var(--bg);
+  font-family:var(--sans);font-size:12.5px;font-weight:800;padding:0 14px;cursor:pointer}
+html[data-theme="eye"] .quizbtn{color:#12171A}
+main{padding-top:12px}
+.list{display:grid;gap:9px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px;
+  box-shadow:var(--shadow)}
+.card .chd{display:flex;align-items:center;gap:8px}
+.en{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:-.2px;color:var(--ink);
+  background:none;border:0;padding:0;text-align:left;cursor:pointer;display:inline-flex;align-items:baseline;gap:7px}
+.en .spk{font-family:var(--sans);font-size:12px;opacity:.45}
+.cat{margin-left:auto;font-size:10.5px;font-weight:800;letter-spacing:-.1px;color:var(--muted);
+  background:var(--surf);border:1px solid var(--line);border-radius:99px;padding:3px 8px;white-space:nowrap}
+.ko{margin-top:7px;font-size:14px;font-weight:700;color:var(--ink2);letter-spacing:-.2px}
+.ko.hidden{color:var(--muted);font-weight:600;cursor:pointer}
+.ex{margin-top:8px;font-size:13.5px;color:var(--ink2);letter-spacing:-.1px;line-height:1.55}
+.ex .ko2{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.pt{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);letter-spacing:-.15px}
+.pt b{color:var(--ink2);font-weight:800}
+.empty{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
+/* 퀴즈 */
+.qz{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.qz .qhd{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);font-weight:700}
+.qz .qhd .sp{flex:1}
+.qz .qbar{height:5px;border-radius:99px;background:var(--line2);overflow:hidden;margin:9px 0 14px}
+.qz .qbar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
+.qz .qen{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:-.3px}
+.qz .qhint{font-size:12px;color:var(--faint);margin-top:3px}
+.opts{display:grid;gap:8px;margin-top:14px}
+.opt{text-align:left;padding:12px 13px;border-radius:var(--radius-s);border:1px solid var(--line);background:var(--card);
+  color:var(--ink);font-family:var(--sans);font-size:13.5px;font-weight:600;letter-spacing:-.2px;cursor:pointer}
+.opt:active{transform:scale(.99)}
+.opt.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok);font-weight:800}
+.opt.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.opt[disabled]{cursor:default;opacity:.92}
+.qfeed{margin-top:13px;font-size:12.5px;color:var(--ink2);line-height:1.6;letter-spacing:-.15px}
+.qfeed b{color:var(--ink)}
+.qact{display:flex;gap:8px;margin-top:13px}
+.btn{flex:1;height:44px;border-radius:13px;border:0;background:var(--dark);color:var(--bg);
+  font-family:var(--sans);font-size:14px;font-weight:800;cursor:pointer}
+html[data-theme="eye"] .btn{color:#12171A}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.result{text-align:center;padding:26px 8px 10px}
+.result .score{font-size:44px;font-weight:800;letter-spacing:-1.5px}
+.result p{color:var(--muted);font-size:13px;margin:6px 0 0}
+.foot{margin:22px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.6}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+</style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="편입 집중어휘">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="subbar"><a class="sublink" href="index.html">← 대학 목록</a></div>
+    <div class="hbar">
+      <h1>📖 독해 빈출 표현·전치사</h1>
+      <span class="cnt" id="cnt"></span>
+      <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+    </div>
+    <div class="toolbar">
+      <div class="seg" id="seg" role="tablist" aria-label="분류">
+        <button data-c="all" class="on" role="tab" aria-selected="true">전체</button>
+        <button data-c="logic" role="tab" aria-selected="false">논리 전환</button>
+        <button data-c="prep" role="tab" aria-selected="false">전치사</button>
+        <button data-c="verb" role="tab" aria-selected="false">구동사</button>
+        <button data-c="flow" role="tab" aria-selected="false">흐름 신호</button>
+      </div>
+      <label class="search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <input id="q" type="search" placeholder="표현·뜻 검색" autocomplete="off">
+      </label>
+      <button class="togglebtn" id="hideBtn" aria-pressed="false">뜻 가리기</button>
+      <button class="quizbtn" id="quizBtn">4지선다</button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+window.PHRASES = [
+{en:"nonetheless",ko:"그럼에도 불구하고",c:"logic",ex:"The evidence was thin; nonetheless, the claim was accepted.",exKo:"증거는 빈약했다. 그럼에도 그 주장은 받아들여졌다.",pt:"앞 내용과 반대 결론으로 돌릴 때 쓰는 역접 신호. 세미콜론 뒤에 자주 옵니다."},
+{en:"nevertheless",ko:"그럼에도 불구하고",c:"logic",ex:"He was exhausted; nevertheless, he finished the draft.",exKo:"그는 지쳐 있었다. 그럼에도 초안을 끝냈다.",pt:"nonetheless와 같은 뜻. 격식체에서 however보다 강한 역접입니다."},
+{en:"notwithstanding",ko:"~에도 불구하고",c:"logic",ex:"Notwithstanding the objections, the plan moved ahead.",exKo:"반대에도 불구하고 그 계획은 진행됐다.",pt:"명사구를 그대로 받는 전치사. in spite of의 문어체입니다."},
+{en:"albeit",ko:"비록 ~이긴 하지만",c:"logic",ex:"The reform, albeit costly, was approved.",exKo:"그 개혁은 비록 값비싸지만 승인됐다.",pt:"형용사·구를 짧게 받는 양보. 절을 받지 못하므로 although로 바꿔 쓸 수 없습니다."},
+{en:"conversely",ko:"반대로",c:"logic",ex:"Cities grew richer; conversely, rural areas lost jobs.",exKo:"도시는 부유해졌다. 반대로 농촌은 일자리를 잃었다.",pt:"대조의 두 방향을 뒤집어 제시합니다. in contrast보다 논리상 '반대 방향'에 가깝습니다."},
+{en:"thereby",ko:"그리하여, 그 결과",c:"logic",ex:"It cut costs, thereby freeing funds for research.",exKo:"비용을 줄여 연구 자금을 확보했다.",pt:"앞 절의 결과를 분사구로 이어 붙입니다. '~함으로써'라는 수단-결과 관계입니다."},
+{en:"hence",ko:"따라서",c:"logic",ex:"Demand rose; hence the price increase.",exKo:"수요가 늘었다. 따라서 가격이 올랐다.",pt:"인과의 결론. therefore보다 격식적이고 짧습니다."},
+{en:"by the same token",ko:"마찬가지로",c:"logic",ex:"He values honesty; by the same token, he expects it.",exKo:"그는 정직을 중시한다. 마찬가지로 정직을 기대한다.",pt:"앞의 논리를 같은 기준으로 확장합니다. equally로 바꿔 읽으면 쉽습니다."},
+{en:"on the contrary",ko:"그와 반대로",c:"logic",ex:"The policy did not help; on the contrary, it hurt.",exKo:"그 정책은 도움이 안 됐다. 반대로 해가 됐다.",pt:"앞의 부정 진술을 정면으로 뒤집는 강한 반박입니다."},
+{en:"rather",ko:"오히려",c:"logic",ex:"It is not a defect but rather a feature.",exKo:"결함이 아니라 오히려 특징이다.",pt:"not A but rather B 구문에서 A를 부정하고 B를 강조합니다."},
+{en:"whereas",ko:"~인 반면에",c:"logic",ex:"The north is wet, whereas the south is dry.",exKo:"북쪽은 습하고 남쪽은 건조하다.",pt:"두 절을 정면 대조합니다. 수치·지역 비교 지문의 신호어입니다."},
+{en:"while",ko:"~인 반면 (대조)",c:"logic",ex:"While the theory is elegant, it lacks evidence.",exKo:"이론은 우아하지만 증거가 부족하다.",pt:"시간('~하는 동안')과 대조 두 뜻이 있습니다. 두 절의 성격이 다르면 대조입니다."},
+{en:"even so",ko:"그렇다고 해도",c:"logic",ex:"The costs are high. Even so, the project continues.",exKo:"비용이 높다. 그래도 사업은 계속된다.",pt:"양보 후에도 결론이 유지됨을 표시합니다."},
+{en:"still",ko:"그래도",c:"logic",ex:"He failed twice. Still, he kept trying.",exKo:"그는 두 번 실패했다. 그래도 계속 시도했다.",pt:"문장 첫 Still,은 역접입니다. yet과 호환됩니다."},
+{en:"in contrast",ko:"대조적으로",c:"logic",ex:"In contrast, the control group improved.",exKo:"대조적으로 통제군은 좋아졌다.",pt:"두 집단·두 시점 비교를 도입합니다. 뒤에 to/with로 대상을 지정할 수 있습니다."},
+{en:"on the other hand",ko:"반면에",c:"logic",ex:"Online sales rose; on the other hand, stores closed.",exKo:"온라인 판매는 늘었다. 반면 매장은 문을 닫았다.",pt:"양면 제시. on the one hand와 짝을 이룹니다."},
+{en:"accordingly",ko:"그에 따라",c:"logic",ex:"The rules changed; accordingly, we revised the plan.",exKo:"규칙이 바뀌었다. 그에 따라 계획을 고쳤다.",pt:"조건·상황 변화에 따른 대응을 표시합니다."},
+{en:"consequently",ko:"결과적으로",c:"logic",ex:"The bridge closed; consequently, traffic doubled.",exKo:"다리가 닫혀 교통량이 두 배가 됐다.",pt:"명백한 인과. as a result로 치환됩니다."},
+{en:"thus",ko:"따라서",c:"logic",ex:"The sample was small; thus the findings are tentative.",exKo:"표본이 작아 결과는 잠정적이다.",pt:"결론 도출. thus + -ing 분사구로도 자주 쓰입니다."},
+{en:"moreover",ko:"게다가",c:"logic",ex:"The plan is cheap; moreover, it is quick.",exKo:"그 계획은 저렴하다. 게다가 빠르다.",pt:"같은 방향의 근거를 하나 더 쌓을 때 씁니다."},
+{en:"furthermore",ko:"더욱이",c:"logic",ex:"Furthermore, the data were never verified.",exKo:"더욱이 그 자료는 검증된 적이 없다.",pt:"moreover보다 격식. 근거를 세 번째 이후로 이어 붙일 때 흔합니다."},
+{en:"in addition",ko:"게다가",c:"logic",ex:"In addition, the study covered three cities.",exKo:"게다가 그 연구는 세 도시를 다뤘다.",pt:"정보를 추가합니다. besides보다 중립적입니다."},
+{en:"likewise",ko:"마찬가지로",c:"logic",ex:"The first trial succeeded; likewise, the second.",exKo:"첫 시험은 성공했다. 마찬가지로 두 번째도.",pt:"유사성을 표시합니다. similarly와 호환됩니다."},
+{en:"similarly",ko:"비슷하게",c:"logic",ex:"Similarly, wages stagnated in the 1990s.",exKo:"비슷하게 1990년대 임금은 정체됐다.",pt:"두 사례의 공통 패턴을 묶을 때 씁니다."},
+{en:"in other words",ko:"다시 말해",c:"logic",ex:"He is risk-averse; in other words, he avoids bets.",exKo:"그는 위험을 싫어한다. 다시 말해 내기를 피한다.",pt:"앞 문장을 바꿔 말해 이해를 돕는 재진술 신호입니다."},
+{en:"that is",ko:"즉",c:"logic",ex:"The sample is biased, that is, not random.",exKo:"표본은 편향됐다. 즉 무작위가 아니다.",pt:"앞말을 정확히 규정합니다. i.e.의 풀어쓰기입니다."},
+{en:"instead",ko:"대신에",c:"logic",ex:"They did not cut staff; they retrained them instead.",exKo:"감원 대신 재교육을 했다.",pt:"앞의 부정 내용을 대체합니다. instead of는 전치사입니다."},
+{en:"otherwise",ko:"그렇지 않으면",c:"logic",ex:"Back up the data; otherwise, it will be lost.",exKo:"자료를 백업해라. 그렇지 않으면 잃는다.",pt:"조건이 충족되지 않을 때의 결과. if not으로 치환됩니다."},
+{en:"after all",ko:"결국, 어쨌든",c:"logic",ex:"It was, after all, a compromise.",exKo:"그것은 결국 타협이었다.",pt:"이유를 제시하거나 기대를 수정합니다. 문장 끝 after all은 '결국'입니다."},
+{en:"admittedly",ko:"인정하건대",c:"logic",ex:"Admittedly, the sample was small, but the effect was clear.",exKo:"인정하건대 표본은 작았지만 효과는 분명했다.",pt:"양보한 뒤 반론을 펴는 신호. 뒤에 but이 오는 패턴이 흔합니다."},
+{en:"in light of",ko:"~을 고려하여",c:"prep",ex:"In light of the new data, the theory was revised.",exKo:"새 자료를 고려해 이론을 수정했다.",pt:"근거·상황을 반영합니다. considering과 치환됩니다."},
+{en:"by virtue of",ko:"~덕분에, ~에 힘입어",c:"prep",ex:"She was admitted by virtue of her research.",exKo:"그녀는 연구 실적 덕에 입학했다.",pt:"원인·자격을 격식 있게 표시합니다."},
+{en:"at the expense of",ko:"~을 희생하여",c:"prep",ex:"Growth came at the expense of the environment.",exKo:"성장은 환경을 희생해 이뤄졌다.",pt:"대가·부작용을 지적하는 비판 신호입니다."},
+{en:"irrespective of",ko:"~와 상관없이",c:"prep",ex:"The rule applies irrespective of age.",exKo:"그 규칙은 나이와 무관하게 적용된다.",pt:"regardless of와 같은 뜻. 조건을 배제합니다."},
+{en:"in the wake of",ko:"~의 여파로",c:"prep",ex:"In the wake of the flood, prices soared.",exKo:"홍수 여파로 물가가 치솟았다.",pt:"사건 직후의 결과를 말합니다. 뒤에는 이미 일어난 사건이 옵니다."},
+{en:"prior to",ko:"~ 전에",c:"prep",ex:"Prior to 1900, the city had no sewer.",exKo:"1900년 전에는 하수도가 없었다.",pt:"before의 격식체. 명사·동명사를 받습니다."},
+{en:"subject to",ko:"~을 받는, ~에 달린",c:"prep",ex:"The offer is subject to approval.",exKo:"제안은 승인을 조건으로 한다.",pt:"조건·제약을 표시합니다. subject to change가 대표 표현입니다."},
+{en:"far from",ko:"결코 ~이 아닌",c:"prep",ex:"The results are far from conclusive.",exKo:"결과는 결코 결정적이지 않다.",pt:"강한 부정. far from + 형용사/명사 형태로 씁니다."},
+{en:"short of",ko:"~이 없으면, ~에 못 미쳐",c:"prep",ex:"Short of new funds, the project will stall.",exKo:"새 자금이 없으면 사업은 멈춘다.",pt:"조건의 부족. nothing short of는 '~에 다름없는'입니다."},
+{en:"on the verge of",ko:"~ 직전에",c:"prep",ex:"The firm was on the verge of collapse.",exKo:"그 회사는 붕괴 직전이었다.",pt:"임박을 표시합니다. on the brink of와 호환됩니다."},
+{en:"in terms of",ko:"~의 관점에서",c:"prep",ex:"In terms of cost, the plan wins.",exKo:"비용 면에서 그 계획이 낫다.",pt:"비교 기준을 명시합니다. 뒤에 명사가 옵니다."},
+{en:"for the sake of",ko:"~을 위해",c:"prep",ex:"They compromised for the sake of peace.",exKo:"평화를 위해 타협했다.",pt:"목적·명분을 제시합니다. for the sake of clarity처럼도 씁니다."},
+{en:"in favor of",ko:"~에 찬성하여",c:"prep",ex:"He argued in favor of the merger.",exKo:"그는 합병에 찬성했다.",pt:"찬반 지문의 찬성 신호. 반대는 against입니다."},
+{en:"at the mercy of",ko:"~에 좌우되어",c:"prep",ex:"Farmers are at the mercy of the weather.",exKo:"농민은 날씨에 좌우된다.",pt:"통제할 수 없는 힘을 강조합니다. 수동적 상황에 씁니다."},
+{en:"in the face of",ko:"~에 직면하여",c:"prep",ex:"In the face of criticism, she held her ground.",exKo:"비판 앞에서도 그녀는 물러서지 않았다.",pt:"어려움에도 불구하고라는 뉘앙스를 담습니다."},
+{en:"in the absence of",ko:"~이 없을 때",c:"prep",ex:"In the absence of evidence, the claim fails.",exKo:"증거가 없으면 주장은 성립하지 않는다.",pt:"조건의 결여. 반대는 in the presence of입니다."},
+{en:"on behalf of",ko:"~을 대신하여",c:"prep",ex:"She spoke on behalf of the residents.",exKo:"그녀는 주민을 대표해 발언했다.",pt:"대표성을 표시합니다. on behalf of the company처럼 씁니다."},
+{en:"with respect to",ko:"~에 관하여",c:"prep",ex:"With respect to cost, no decision was made.",exKo:"비용에 관해서는 결정이 없었다.",pt:"화제 전환·한정. regarding과 호환됩니다."},
+{en:"regarding",ko:"~에 관하여",c:"prep",ex:"Questions regarding the data remain.",exKo:"자료에 관한 의문이 남아 있다.",pt:"화제를 표시하는 격식체 전치사입니다."},
+{en:"aside from",ko:"~을 제외하고",c:"prep",ex:"Aside from one error, the report is sound.",exKo:"한 오류를 빼면 보고서는 탄탄하다.",pt:"예외를 제시합니다. except for와 호환됩니다."},
+{en:"apart from",ko:"~과 별개로",c:"prep",ex:"Apart from cost, there is a legal issue.",exKo:"비용과 별개로 법적 문제가 있다.",pt:"추가 논점을 도입할 때도 씁니다(영국식)."},
+{en:"in accordance with",ko:"~에 따라",c:"prep",ex:"The audit was done in accordance with the rules.",exKo:"감사는 규정에 따라 이뤄졌다.",pt:"규정·기준 준수. according to보다 엄격한 느낌입니다."},
+{en:"in proportion to",ko:"~에 비례하여",c:"prep",ex:"Costs rose in proportion to output.",exKo:"비용은 생산량에 비례해 늘었다.",pt:"비율 관계. 반대는 in inverse proportion to입니다."},
+{en:"at odds with",ko:"~와 상충하여",c:"prep",ex:"The findings are at odds with the theory.",exKo:"결과는 이론과 상충한다.",pt:"모순·불일치. 대조 지문의 핵심 신호입니다."},
+{en:"in conjunction with",ko:"~와 함께",c:"prep",ex:"The drug was used in conjunction with therapy.",exKo:"그 약은 치료와 함께 쓰였다.",pt:"결합·협력. along with보다 격식적입니다."},
+{en:"on account of",ko:"~ 때문에",c:"prep",ex:"The flight was delayed on account of fog.",exKo:"안개 때문에 출발이 늦어졌다.",pt:"이유를 표시합니다. because of의 격식체입니다."},
+{en:"owing to",ko:"~ 때문에",c:"prep",ex:"Owing to the strike, production stopped.",exKo:"파업 때문에 생산이 멈췄다.",pt:"이유 표시. 문두에서 특히 흔합니다."},
+{en:"thanks to",ko:"~ 덕분에",c:"prep",ex:"Thanks to early warning, no one was hurt.",exKo:"조기 경보 덕에 다치지 않았다.",pt:"긍정적 원인. 부정적 결과에는 잘 쓰지 않습니다."},
+{en:"regardless of",ko:"~에 관계없이",c:"prep",ex:"The policy applies regardless of income.",exKo:"소득과 무관하게 적용된다.",pt:"조건을 무시합니다. irrespective of와 같은 뜻입니다."},
+{en:"in return for",ko:"~의 대가로",c:"prep",ex:"They offered tax cuts in return for investment.",exKo:"투자 대가로 감세를 제안했다.",pt:"교환 관계. in exchange for와 호환됩니다."},
+{en:"account for",ko:"설명하다 / 차지하다",c:"verb",ex:"Rising rents account for most of the increase.",exKo:"상승분의 대부분은 임대료 상승으로 설명된다.",pt:"비율('~를 차지하다')과 원인 설명 두 뜻. 수치 지문 단골입니다."},
+{en:"attribute A to B",ko:"A를 B의 탓으로 돌리다",c:"verb",ex:"Researchers attribute the decline to pollution.",exKo:"연구자들은 감소를 오염 탓으로 본다.",pt:"원인을 귀속시킵니다. 수동형 be attributed to도 빈출입니다."},
+{en:"stem from",ko:"~에서 비롯되다",c:"verb",ex:"The dispute stems from a mistranslation.",exKo:"분쟁은 오역에서 비롯됐다.",pt:"원인의 출처를 표시합니다. arise from과 호환됩니다."},
+{en:"hinge on",ko:"~에 달려 있다",c:"verb",ex:"The outcome hinges on turnout.",exKo:"결과는 투표율에 달려 있다.",pt:"결정적 조건을 강조합니다. depend on의 강조형입니다."},
+{en:"grapple with",ko:"~와 씨름하다",c:"verb",ex:"Cities grapple with rising waste.",exKo:"도시들은 늘어나는 쓰레기와 씨름한다.",pt:"어려운 문제에 대응하는 모습. wrestle with와 호환됩니다."},
+{en:"conform to",ko:"~에 따르다",c:"verb",ex:"The design conforms to safety standards.",exKo:"설계는 안전 기준을 따른다.",pt:"규범 준수. 반대는 deviate from입니다."},
+{en:"resort to",ko:"~에 의존하다, ~을 쓰다",c:"verb",ex:"They resorted to legal action.",exKo:"그들은 소송에 의존했다.",pt:"최후의 수단이라는 부정적 뉘앙스가 흔합니다."},
+{en:"dispense with",ko:"~없이 지내다",c:"verb",ex:"The new system dispenses with paper forms.",exKo:"새 시스템은 종이 서식이 필요 없다.",pt:"불필요해져 제거함을 뜻합니다. do away with와 유사합니다."},
+{en:"give rise to",ko:"~을 일으키다",c:"verb",ex:"The ruling gave rise to protests.",exKo:"그 판결이 시위를 일으켰다.",pt:"결과를 유발합니다. cause의 격식체입니다."},
+{en:"bring about",ko:"~을 초래하다",c:"verb",ex:"The reform brought about a sharp decline.",exKo:"개혁이 급격한 감소를 초래했다.",pt:"변화를 유발합니다. bring about change가 대표적입니다."},
+{en:"amount to",ko:"~에 이르다, 결국 ~이다",c:"verb",ex:"The evidence amounts to a weak case.",exKo:"증거는 결국 빈약한 사건이다.",pt:"총계와 본질 두 뜻. amount to nothing은 헛수고입니다."},
+{en:"call for",ko:"~을 요구하다",c:"verb",ex:"The report calls for stricter rules.",exKo:"보고서는 더 엄격한 규정을 요구한다.",pt:"필요·요청을 표시합니다. call for action이 대표적입니다."},
+{en:"carry out",ko:"수행하다",c:"verb",ex:"They carried out a nationwide survey.",exKo:"전국 조사를 수행했다.",pt:"계획을 실행합니다. conduct와 호환됩니다."},
+{en:"come up with",ko:"생각해내다",c:"verb",ex:"She came up with a cheaper method.",exKo:"그녀는 더 싼 방법을 생각해냈다.",pt:"해결책을 제시합니다. 구어적이지만 지문에도 흔합니다."},
+{en:"cope with",ko:"대처하다",c:"verb",ex:"Hospitals struggled to cope with the surge.",exKo:"병원은 환자 급증에 대처하느라 애먹었다.",pt:"감당·대응. deal with와 호환됩니다."},
+{en:"cut down on",ko:"~을 줄이다",c:"verb",ex:"The city cut down on car use.",exKo:"시는 차 사용을 줄였다.",pt:"소비를 감축합니다. cut back on과 같은 뜻입니다."},
+{en:"embark on",ko:"~에 착수하다",c:"verb",ex:"The firm embarked on a risky expansion.",exKo:"회사는 위험한 확장에 착수했다.",pt:"큰 사업을 시작합니다. embark upon으로도 씁니다."},
+{en:"fall short of",ko:"~에 미치지 못하다",c:"verb",ex:"Sales fell short of forecasts.",exKo:"판매는 예상에 못 미쳤다.",pt:"기대에 미달함. 반대는 exceed입니다."},
+{en:"get rid of",ko:"없애다",c:"verb",ex:"The city got rid of its old buses.",exKo:"시는 낡은 버스를 없앴다.",pt:"제거합니다. dispose of보다 구어적입니다."},
+{en:"keep up with",ko:"따라가다",c:"verb",ex:"Wages failed to keep up with prices.",exKo:"임금이 물가를 따라가지 못했다.",pt:"속도·수준을 유지합니다. keep pace with와 같습니다."},
+{en:"look into",ko:"조사하다",c:"verb",ex:"Officials will look into the complaint.",exKo:"당국이 민원을 조사할 것이다.",pt:"사실을 확인합니다. investigate의 구어체입니다."},
+{en:"make up for",ko:"보상하다",c:"verb",ex:"Nothing can make up for the loss.",exKo:"어떤 것도 그 손실을 보상할 수 없다.",pt:"결손을 보충합니다. compensate for와 호환됩니다."},
+{en:"put up with",ko:"참다",c:"verb",ex:"Residents put up with noise for years.",exKo:"주민들은 수년간 소음을 참았다.",pt:"불편을 감수합니다. tolerate와 같습니다."},
+{en:"rule out",ko:"배제하다",c:"verb",ex:"The study ruled out a genetic cause.",exKo:"연구는 유전적 원인을 배제했다.",pt:"가능성을 제거합니다. 반대는 point to입니다."},
+{en:"single out",ko:"지목하다",c:"verb",ex:"The report singles out two firms.",exKo:"보고서는 두 회사를 지목한다.",pt:"특정 대상을 부각합니다. single out A for B로도 씁니다."},
+{en:"take on",ko:"(책임을) 맡다",c:"verb",ex:"She took on the role of director.",exKo:"그녀는 이사직을 맡았다.",pt:"책임·역할을 수임합니다. take on a challenge도 흔합니다."},
+{en:"turn out",ko:"판명되다",c:"verb",ex:"The rumor turned out to be false.",exKo:"소문은 거짓으로 판명됐다.",pt:"결과가 밝혀짐. it turns out that 구문과 이어집니다."},
+{en:"yield to",ko:"~에 굴복하다",c:"verb",ex:"The government yielded to pressure.",exKo:"정부는 압력에 굴복했다.",pt:"양보를 표시합니다. give in to와 호환됩니다."},
+{en:"dwell on",ko:"곱씹다",c:"verb",ex:"The report dwells on past failures.",exKo:"보고서는 과거 실패를 곱씹는다.",pt:"특정 주제에 오래 머뭅니다. 대개 부정적 뉘앙스입니다."},
+{en:"break down",ko:"세분화하다 / 고장 나다",c:"verb",ex:"The data break down by region.",exKo:"자료는 지역별로 나뉜다.",pt:"분류와 기능 정지 두 뜻. 문맥으로 판별합니다."},
+{en:"contrary to popular belief",ko:"통념과 달리",c:"flow",ex:"Contrary to popular belief, fat is not always harmful.",exKo:"통념과 달리 지방이 항상 해로운 것은 아니다.",pt:"상식을 뒤집는 도입. 반전의 신호입니다."},
+{en:"at first glance",ko:"언뜻 보기에는",c:"flow",ex:"At first glance, the two cases look identical.",exKo:"언뜻 보면 두 사례는 같아 보인다.",pt:"뒤에 반전이 올 것을 예고합니다."},
+{en:"upon closer inspection",ko:"자세히 보면",c:"flow",ex:"Upon closer inspection, the numbers disagree.",exKo:"자세히 보면 수치가 어긋난다.",pt:"표면과 실제의 차이를 드러냅니다."},
+{en:"paradoxically",ko:"역설적으로",c:"flow",ex:"Paradoxically, aid sometimes prolongs conflict.",exKo:"역설적으로 원조가 갈등을 늘리기도 한다.",pt:"상식과 반대되는 결과를 강조합니다."},
+{en:"it turns out that",ko:"알고 보니",c:"flow",ex:"It turns out that the sample was contaminated.",exKo:"알고 보니 표본이 오염돼 있었다.",pt:"밝혀진 사실을 도입하며 결론을 제시합니다."},
+{en:"be prone to",ko:"~하기 쉽다",c:"flow",ex:"Dense cities are prone to heat waves.",exKo:"밀집 도시는 폭염에 취약하다.",pt:"부정적 경향을 표시합니다. be prone to error가 대표적입니다."},
+{en:"be bound to",ko:"반드시 ~할 것이다",c:"flow",ex:"Any fix is bound to create new problems.",exKo:"어떤 해결책도 새 문제를 낳기 마련이다.",pt:"확신·필연을 나타냅니다. be sure to보다 강합니다."},
+{en:"it is worth noting that",ko:"주목할 만하다",c:"flow",ex:"It is worth noting that costs fell first.",exKo:"비용이 먼저 줄었다는 점은 주목할 만하다.",pt:"중요한 단서를 표시합니다. 세부 근거를 강조합니다."},
+{en:"there is growing evidence that",ko:"~라는 증거가 늘고 있다",c:"flow",ex:"There is growing evidence that sleep aids memory.",exKo:"수면이 기억을 돕는다는 증거가 늘고 있다.",pt:"최근 연구 흐름을 근거로 제시합니다."},
+{en:"little wonder that",ko:"~는 당연하다",c:"flow",ex:"Little wonder that trust collapsed.",exKo:"신뢰가 무너진 것도 당연하다.",pt:"당연한 결과임을 강조합니다. no wonder와 같습니다."},
+{en:"not necessarily",ko:"반드시 ~인 것은 아니다",c:"flow",ex:"Popular is not necessarily correct.",exKo:"대중적이라고 반드시 옳은 것은 아니다.",pt:"부분 부정. 필자의 유보를 표시합니다."},
+{en:"hardly",ko:"거의 ~아니다",c:"flow",ex:"The claim is hardly new.",exKo:"그 주장은 결코 새롭지 않다.",pt:"강한 부정. hardly any는 '거의 없는'입니다."},
+{en:"scarcely",ko:"거의 ~않다",c:"flow",ex:"Scarcely had he spoken when the line died.",exKo:"그가 말하자마자 전화가 끊겼다.",pt:"scarcely ~ when 도치 구문으로 시간을 강조합니다."},
+{en:"no sooner ~ than",ko:"~하자마자",c:"flow",ex:"No sooner had the ban begun than prices rose.",exKo:"금지가 시작되자마자 가격이 올랐다.",pt:"도치가 필수입니다. 과거 사건의 즉시성을 나타냅니다."},
+{en:"only to",ko:"결과적으로 ~했다 (반전)",c:"flow",ex:"They raised output, only to face a glut.",exKo:"생산을 늘렸지만 결국 과잉에 직면했다.",pt:"기대와 반대되는 결과를 붙일 때 콤마 뒤에 씁니다."},
+{en:"if anything",ko:"오히려",c:"flow",ex:"The second study, if anything, is weaker.",exKo:"두 번째 연구는 오히려 더 약하다.",pt:"앞 진술을 강화하거나 완곡하게 수정합니다."},
+{en:"all the more",ko:"더욱 더",c:"flow",ex:"The delay is all the more damaging now.",exKo:"그 지연은 지금 더 치명적이다.",pt:"이유·정도를 강조합니다. all the more ~ because 형태도 흔합니다."},
+{en:"be liable to",ko:"~하기 쉽다",c:"flow",ex:"Such plans are liable to fail.",exKo:"그런 계획은 실패하기 쉽다.",pt:"경향·위험을 표시합니다. be likely to와 유사하나 부정적입니다."},
+{en:"be indicative of",ko:"~을 보여주는",c:"flow",ex:"The drop is indicative of deeper trouble.",exKo:"그 하락은 더 깊은 문제를 보여준다.",pt:"증거에서 의미를 해석합니다. suggest로 바꿔 읽으면 쉽습니다."},
+{en:"be credited with",ko:"~의 공으로 여겨지다",c:"flow",ex:"She is credited with coining the term.",exKo:"그 용어를 만든 것은 그녀의 공으로 여겨진다.",pt:"공로를 인정합니다. 반대는 be blamed for입니다."},
+{en:"be confined to",ko:"~에 국한되다",c:"flow",ex:"The effect is confined to coastal areas.",exKo:"효과는 해안 지역에 국한된다.",pt:"범위를 한정하고 예외를 배제합니다."},
+{en:"be exposed to",ko:"~에 노출되다",c:"flow",ex:"Children are exposed to constant noise.",exKo:"아이들은 끊임없는 소음에 노출된다.",pt:"위험·영향에 노출됨을 나타내는 수동태입니다."},
+{en:"be inclined to",ko:"~하는 경향이 있다",c:"flow",ex:"People are inclined to trust numbers.",exKo:"사람들은 숫자를 믿는 경향이 있다.",pt:"성향을 표시합니다. tend to와 호환됩니다."},
+{en:"be reluctant to",ko:"~하기를 꺼리다",c:"flow",ex:"Firms are reluctant to disclose data.",exKo:"기업은 자료 공개를 꺼린다.",pt:"주저·반항. be unwilling to와 같습니다."},
+{en:"be apt to",ko:"~하기 쉽다",c:"flow",ex:"Rare events are apt to be dismissed.",exKo:"드문 사건은 대수롭지 않게 여겨지기 쉽다.",pt:"경향을 문어체로 표시합니다."},
+{en:"as a rule",ko:"대개",c:"flow",ex:"As a rule, the tests take two hours.",exKo:"대개 시험은 두 시간 걸린다.",pt:"일반화를 표시하며 예외가 있음을 함축합니다."},
+{en:"for the most part",ko:"대체로",c:"flow",ex:"For the most part, the data hold up.",exKo:"대체로 자료는 견고하다.",pt:"전체 중 대부분. 부분적 예외를 인정합니다."},
+{en:"in the long run",ko:"장기적으로",c:"flow",ex:"In the long run, automation creates jobs.",exKo:"장기적으로 자동화는 일자리를 만든다.",pt:"장기 관점으로 전환합니다. in the short run과 짝입니다."},
+{en:"on balance",ko:"모든 것을 고려하면",c:"flow",ex:"On balance, the reform helped.",exKo:"모든 것을 고려하면 개혁은 도움이 됐다.",pt:"종합 판단. 필자의 최종 평가를 표시합니다."},
+{en:"to say the least",ko:"조금 말해서 (상당히)",c:"flow",ex:"The results were surprising, to say the least.",exKo:"그 결과는 조금 말해 상당히 놀라웠다.",pt:"완곡한 강조. 실제 의미는 '매우'입니다."},
+{en:"therefore",ko:"그러므로",c:"logic",ex:"The data were incomplete; therefore, no conclusion was drawn.",exKo:"자료가 불완전했다. 그러므로 결론을 내리지 않았다.",pt:"논리적 결론의 기본 표지. 격식문에서 가장 흔합니다."},
+{en:"as a result",ko:"그 결과",c:"logic",ex:"As a result of the strike, the port closed for a week.",exKo:"파업의 결과로 항구가 일주일 닫혔다.",pt:"'as a result of + 명사'로 원인을 받습니다."},
+{en:"in turn",ko:"그 결과, 차례로",c:"logic",ex:"Prices rose, which in turn reduced demand.",exKo:"가격이 올랐고, 그 결과 수요가 줄었다.",pt:"연쇄의 고리를 이어 줍니다. '차례로'로도 읽힙니다."},
+{en:"thereafter",ko:"그 후로",c:"logic",ex:"The rule was changed in 2019; thereafter, filings doubled.",exKo:"그 규정은 2019년에 바뀌었다. 그 후로 신고가 두 배가 되었다.",pt:"이후 시점을 표시하는 문어체 부사입니다."},
+{en:"meanwhile",ko:"그동안, 한편",c:"logic",ex:"The audit continued; meanwhile, staff kept working.",exKo:"감사가 계속되었다. 그동안 직원들은 일을 계속했다.",pt:"두 사건이 동시에 진행됨을 표시합니다."},
+{en:"simultaneously",ko:"동시에",c:"logic",ex:"The two alarms rang simultaneously.",exKo:"두 경보가 동시에 울렸다.",pt:"정확히 같은 시각을 말할 때. at the same time의 격식체입니다."},
+{en:"subsequently",ko:"그 뒤에, 이후에",c:"logic",ex:"The firm was fined and subsequently closed two plants.",exKo:"그 회사는 벌금을 물고 이후 두 공장을 닫았다.",pt:"시간 순서의 '그 다음'을 표시합니다. consequently와 혼동 주의."},
+{en:"previously",ko:"이전에",c:"logic",ex:"The site was previously used as a depot.",exKo:"그 자리는 이전에 차고로 쓰였다.",pt:"과거의 앞선 시점을 가리킵니다."},
+{en:"formerly",ko:"예전에는",c:"logic",ex:"The street was formerly a canal.",exKo:"그 거리는 예전에 운하였다.",pt:"이름·상태가 바뀌었음을 알립니다."},
+{en:"hereafter",ko:"이하에서는",c:"logic",ex:"Hereafter, the term 'agency' means the local office.",exKo:"이하에서 '기관'은 지역 사무소를 뜻한다.",pt:"문서에서 이하 규정을 정할 때 씁니다."},
+{en:"namely",ko:"즉",c:"logic",ex:"One group, namely the night shift, refused.",exKo:"한 집단, 즉 야간 근무조가 거부했다.",pt:"앞의 말을 구체적으로 풀어 줍니다. i.e.와 비슷합니다."},
+{en:"to put it differently",ko:"달리 말하면",c:"logic",ex:"To put it differently, the risk was never priced.",exKo:"달리 말하면 그 위험은 값이 매겨진 적이 없었다.",pt:"설명을 한 번 더 바꿔 강조할 때."},
+{en:"for instance",ko:"예를 들어",c:"logic",ex:"For instance, two of the five samples failed.",exKo:"예를 들어 다섯 시료 중 둘이 실패했다.",pt:"예시의 기본 표지. e.g.와 같습니다."},
+{en:"above all",ko:"무엇보다도",c:"logic",ex:"Above all, the report lacks a control group.",exKo:"무엇보다도 그 보고서에는 대조군이 없다.",pt:"여럿 중 가장 중요한 것을 앞세웁니다."},
+{en:"in particular",ko:"특히",c:"logic",ex:"The coastal towns, in particular, depend on the ferry.",exKo:"특히 해안 마을들은 그 여객선에 의존한다.",pt:"범위를 좁혀 강조합니다."},
+{en:"notably",ko:"특히, 눈에 띄게",c:"logic",ex:"Two members, notably the treasurer, objected.",exKo:"두 위원, 특히 회계가 반대했다.",pt:"눈에 띄는 예를 들어 강조합니다."},
+{en:"indeed",ko:"실로, 게다가",c:"logic",ex:"The plan is costly; indeed, it may be unaffordable.",exKo:"그 계획은 값이 비싸다. 실로 감당 못 할 수도 있다.",pt:"앞말을 더 강하게 확인해 줍니다."},
+{en:"in fact",ko:"사실은",c:"logic",ex:"He seemed calm; in fact, he had already lost.",exKo:"그는 침착해 보였다. 사실은 이미 진 상태였다.",pt:"겉보기와 다른 사실을 꺼낼 때."},
+{en:"as a matter of fact",ko:"실은",c:"logic",ex:"As a matter of fact, the order was never sent.",exKo:"실은 그 주문은 보내진 적이 없다.",pt:"상대의 전제를 부드럽게 바로잡습니다."},
+{en:"in short",ko:"요컨대",c:"logic",ex:"In short, the reform failed on cost alone.",exKo:"요컨대 그 개혁은 비용 하나로 실패했다.",pt:"앞의 긴 설명을 한 줄로 압축합니다."},
+{en:"in sum",ko:"요약하면",c:"logic",ex:"In sum, the evidence points one way.",exKo:"요약하면 증거는 한쪽을 가리킨다.",pt:"결론 직전의 요약 표지입니다."},
+{en:"to sum up",ko:"정리하면",c:"logic",ex:"To sum up, three risks remain unresolved.",exKo:"정리하면 세 가지 위험이 남아 있다.",pt:"글의 마무리 요약에 씁니다."},
+{en:"all things considered",ko:"여러모로 따져",c:"logic",ex:"All things considered, the delay was worth it.",exKo:"여러모로 따져 그 지연은 값어치가 있었다.",pt:"조건을 모두 감안한 판단을 이끕니다."},
+{en:"in principle",ko:"원칙상",c:"logic",ex:"In principle, the rule applies to everyone.",exKo:"원칙상 그 규칙은 모두에게 적용된다.",pt:"실제와 다를 수 있는 원칙적 진술입니다."},
+{en:"in practice",ko:"실제로는",c:"logic",ex:"In practice, few clinics follow the guidance.",exKo:"실제로는 그 지침을 따르는 진료소가 거의 없다.",pt:"원칙과 현실의 간격을 드러냅니다."},
+{en:"in theory",ko:"이론상",c:"logic",ex:"In theory, the market corrects itself quickly.",exKo:"이론상 시장은 스스로 빨리 조정된다.",pt:"이론과 실제를 대조할 때 짝을 이룹니다."},
+{en:"for that matter",ko:"그건 그렇고",c:"logic",ex:"He never called; for that matter, nobody did.",exKo:"그는 전화하지 않았다. 그건 그렇고 아무도 하지 않았다.",pt:"앞말을 더 넓은 범위로 확장합니다."},
+{en:"by contrast",ko:"이와 대조적으로",c:"logic",ex:"By contrast, the second group improved.",exKo:"이와 대조적으로 두 번째 집단은 나아졌다.",pt:"두 집단·두 시점을 마주 세웁니다."},
+{en:"rather than",ko:"~보다는",c:"logic",ex:"They blamed the weather rather than the schedule.",exKo:"그들은 일정보다 날씨를 탓했다.",pt:"A rather than B: B가 아니라 A."},
+{en:"alternatively",ko:"그렇지 않으면, 아니면",c:"logic",ex:"Alternatively, the two labs could share one machine.",exKo:"아니면 두 실험실이 기계 하나를 함께 쓸 수도 있다.",pt:"다른 선택지를 제시합니다."},
+{en:"in the meantime",ko:"그동안에",c:"logic",ex:"The repair is scheduled; in the meantime, use the side door.",exKo:"수리는 예정되어 있다. 그동안에는 옆문을 쓰세요.",pt:"두 시점 사이의 공백을 채웁니다."},
+{en:"on the one hand",ko:"한편으로는",c:"logic",ex:"On the one hand, the rule is fair; on the other, it is slow.",exKo:"한편으로 그 규칙은 공정하고, 다른 한편으로는 느리다.",pt:"두 면을 나란히 놓는 짝 표현입니다."},
+{en:"first and foremost",ko:"무엇보다 먼저",c:"logic",ex:"First and foremost, the water must be tested.",exKo:"무엇보다 먼저 물을 검사해야 한다.",pt:"우선순위 1위를 못 박습니다."},
+{en:"last but not least",ko:"마지막이지만 중요한",c:"logic",ex:"Last but not least, the night shift held the line.",exKo:"마지막이지만 중요한 것은 야간조가 버텼다는 점이다.",pt:"나열의 끝에서 중요도를 다시 강조합니다."},
+{en:"in essence",ko:"본질적으로는",c:"logic",ex:"In essence, the two proposals are the same.",exKo:"본질적으로 두 제안은 같다.",pt:"겉포장을 벗긴 핵심을 말합니다."},
+{en:"by extension",ko:"확대 해석하면",c:"logic",ex:"The rule covers trucks and, by extension, vans.",exKo:"그 규칙은 트럭과, 확대 해석하면 밴에도 적용된다.",pt:"같은 논리를 옆으로 넓힙니다."},
+{en:"more precisely",ko:"더 정확히 말하면",c:"logic",ex:"More precisely, only two of the four samples failed.",exKo:"더 정확히 말하면 네 시료 중 둘만 실패했다.",pt:"앞 진술을 정밀하게 다듬습니다."},
+{en:"in that",ko:"~라는 점에서",c:"logic",ex:"The plan is unusual in that it costs nothing.",exKo:"그 계획은 비용이 들지 않는다는 점에서 이례적이다.",pt:"because와 달리 이유를 '점'으로 한정합니다."},
+{en:"so to speak",ko:"이른바, 말하자면",c:"logic",ex:"The office is, so to speak, a second home.",exKo:"그 사무실은 말하자면 두 번째 집이다.",pt:"비유임을 알리는 표지입니다."},
+{en:"in hindsight",ko:"돌이켜 보면",c:"logic",ex:"In hindsight, the warning signs were obvious.",exKo:"돌이켜 보면 경고 신호는 뻔했다.",pt:"사후 평가의 시점을 표시합니다."},
+{en:"in view of",ko:"~을 감안하면",c:"prep",ex:"In view of the delays, the deadline moved.",exKo:"지연을 감안해 기한이 옮겨졌다.",pt:"in light of와 거의 같습니다."},
+{en:"due to",ko:"~로 인한",c:"prep",ex:"The closure was due to a burst pipe.",exKo:"폐쇄는 터진 관 때문이었다.",pt:"be due to 구문에서 원인을 말합니다."},
+{en:"in response to",ko:"~에 대응하여",c:"prep",ex:"The agency acted in response to two complaints.",exKo:"그 기관은 두 건의 민원에 대응해 조치했다.",pt:"자극과 대응의 관계를 표시합니다."},
+{en:"as regards",ko:"~에 관해서는",c:"prep",ex:"As regards staffing, no decision has been made.",exKo:"인력에 관해서는 아직 결정이 없다.",pt:"regarding보다 격식적입니다."},
+{en:"in compliance with",ko:"~을 준수하여",c:"prep",ex:"The plant operates in compliance with the permit.",exKo:"그 공장은 허가 조건을 준수해 가동된다.",pt:"법·규정 준수를 강조합니다."},
+{en:"pursuant to",ko:"~에 의거하여",c:"prep",ex:"Pursuant to the order, the files were sealed.",exKo:"그 명령에 의거해 파일이 봉인되었다.",pt:"법률 문서의 '~에 따라'입니다."},
+{en:"by means of",ko:"~을 통해",c:"prep",ex:"The gap was measured by means of a laser.",exKo:"틈은 레이저로 측정되었다.",pt:"수단을 표시합니다."},
+{en:"in the course of",ko:"~하는 동안에",c:"prep",ex:"Two errors surfaced in the course of the audit.",exKo:"감사 도중 두 가지 오류가 드러났다.",pt:"기간·과정 안에서 일어난 일입니다."},
+{en:"in the midst of",ko:"~의 한복판에",c:"prep",ex:"She resigned in the midst of the inquiry.",exKo:"그녀는 조사 한복판에서 사임했다.",pt:"혼란스러운 상황의 한가운데를 강조합니다."},
+{en:"with a view to",ko:"~할 목적으로",c:"prep",ex:"The survey was run with a view to cutting waste.",exKo:"낭비를 줄일 목적으로 조사가 실시되었다.",pt:"뒤에 동명사가 옵니다."},
+{en:"in exchange for",ko:"~와 교환하여",c:"prep",ex:"They released the files in exchange for access.",exKo:"그들은 접근권을 받는 대신 파일을 공개했다.",pt:"맞교환의 관계입니다."},
+{en:"but for",ko:"~이 없었다면",c:"prep",ex:"But for the warning, the crew would have drowned.",exKo:"경고가 없었다면 선원들은 익사했을 것이다.",pt:"가정법의 원인을 표시합니다."},
+{en:"subsequent to",ko:"~ 이후에",c:"prep",ex:"Subsequent to the hearing, two rules changed.",exKo:"청문회 이후 두 규칙이 바뀌었다.",pt:"after의 문어체입니다."},
+{en:"in the event of",ko:"~이 발생하면",c:"prep",ex:"In the event of a power cut, the alarm runs on battery.",exKo:"정전이 발생하면 경보는 배터리로 작동한다.",pt:"조건·재난 상황을 도입합니다."},
+{en:"in case of",ko:"~의 경우에는",c:"prep",ex:"In case of fire, use the stairs.",exKo:"화재 시에는 계단을 이용하세요.",pt:"비상 상황 안내문의 정형입니다."},
+{en:"as of",ko:"~ 현재로는",c:"prep",ex:"As of June, the rule no longer applies.",exKo:"6월 현재로는 그 규칙이 더는 적용되지 않는다.",pt:"기준 시점을 표시합니다."},
+{en:"by the time",ko:"~할 무렵에는",c:"prep",ex:"By the time the ferry arrived, the market had closed.",exKo:"여객선이 도착할 무렵 시장은 닫혔다.",pt:"완료 시점을 이끄는 접속사구입니다."},
+{en:"to the extent that",ko:"~할 정도로",c:"prep",ex:"Costs fell to the extent that the fee was cut.",exKo:"비용이 줄어 요금을 낮출 정도였다.",pt:"정도의 한계를 제시합니다."},
+{en:"on the grounds that",ko:"~라는 이유로",c:"prep",ex:"The appeal was rejected on the grounds that it was late.",exKo:"늦었다는 이유로 항소가 기각되었다.",pt:"판단의 근거를 절로 받습니다."},
+{en:"in contrast to",ko:"~와 대조적으로",c:"prep",ex:"In contrast to last year, demand has fallen.",exKo:"작년과 대조적으로 수요가 줄었다.",pt:"by contrast의 전치사구 형태입니다."},
+{en:"in comparison with",ko:"~와 비교하면",c:"prep",ex:"In comparison with the old model, this one is lighter.",exKo:"옛 모형과 비교하면 이것은 더 가볍다.",pt:"비교의 기준을 명시합니다."},
+{en:"as opposed to",ko:"~와는 달리",c:"prep",ex:"They chose to repair, as opposed to replace, the roof.",exKo:"그들은 지붕을 교체하는 대신 수리하기로 했다.",pt:"대조되는 선택을 분명히 합니다."},
+{en:"as distinct from",ko:"~와는 구별되는",c:"prep",ex:"Profit, as distinct from revenue, stayed flat.",exKo:"매출과 구별되는 이익은 그대로였다.",pt:"혼동하기 쉬운 두 개념을 갈라 줍니다."},
+{en:"with the exception of",ko:"~을 제외하고",c:"prep",ex:"All shifts ran, with the exception of the night one.",exKo:"야간조를 제외하고 모든 조가 돌았다.",pt:"예외를 명시하는 격식체입니다."},
+{en:"in place of",ko:"~대신에",c:"prep",ex:"A pump was used in place of the broken valve.",exKo:"고장 난 밸브 대신 펌프를 썼다.",pt:"대체 관계를 표시합니다."},
+{en:"in addition to",ko:"~에 더하여",c:"prep",ex:"In addition to the fine, the firm lost its licence.",exKo:"벌금에 더해 그 회사는 면허를 잃었다.",pt:"항목을 덧붙이는 기본 표현입니다."},
+{en:"coupled with",ko:"~와 맞물려",c:"prep",ex:"High rents, coupled with low wages, emptied the town.",exKo:"높은 월세가 낮은 임금과 맞물려 마을을 비웠다.",pt:"두 원인이 함께 작용함을 말합니다."},
+{en:"in line with",ko:"~에 맞춰",c:"prep",ex:"Fees rose in line with inflation.",exKo:"수수료는 물가에 맞춰 올랐다.",pt:"기준에 맞춤을 나타냅니다."},
+{en:"in keeping with",ko:"~에 부합하여",c:"prep",ex:"The design is in keeping with the old quarter.",exKo:"그 설계는 옛 구역에 부합한다.",pt:"조화·일관성을 말합니다."},
+{en:"by way of",ko:"~을 통해, ~으로서",c:"prep",ex:"By way of apology, they waived the fee.",exKo:"사과의 뜻으로 그들은 수수료를 면제했다.",pt:"수단과 명목을 함께 나타냅니다."},
+{en:"in the name of",ko:"~의 이름으로",c:"prep",ex:"The land was taken in the name of progress.",exKo:"그 땅은 발전이라는 이름으로 빼앗겼다.",pt:"명분을 드러내며 비판적으로 쓰이기도 합니다."},
+{en:"on the part of",ko:"~쪽에서의",c:"prep",ex:"There was no objection on the part of the tenants.",exKo:"세입자 쪽에서는 이의가 없었다.",pt:"행위의 주체 쪽을 지정합니다."},
+{en:"in the presence of",ko:"~이 있는 자리에서",c:"prep",ex:"The samples were sealed in the presence of two witnesses.",exKo:"시료는 증인 두 명이 있는 자리에서 봉인되었다.",pt:"목격자가 있음을 밝힙니다."},
+{en:"under the guise of",ko:"~을 구실로",c:"prep",ex:"Fees rose under the guise of maintenance.",exKo:"유지비라는 구실로 요금이 올랐다.",pt:"겉포장과 실제를 갈라 보게 합니다."},
+{en:"for fear of",ko:"~할까 봐",c:"prep",ex:"They said nothing for fear of losing the contract.",exKo:"계약을 잃을까 봐 그들은 말하지 않았다.",pt:"회피하는 두려움의 이유입니다."},
+{en:"to the detriment of",ko:"~을 해치면서까지",c:"prep",ex:"Costs were cut to the detriment of safety.",exKo:"안전을 해치면서까지 비용이 줄었다.",pt:"손실이 가는 대상을 밝힙니다."},
+{en:"put forward",ko:"제안하다",c:"verb",ex:"Two members put forward a compromise.",exKo:"두 위원이 타협안을 제안했다.",pt:"안·주장을 공식 자리에 내놓습니다."},
+{en:"set out",ko:"시작하다, 서술하다",c:"verb",ex:"The report sets out three options.",exKo:"그 보고서는 세 가지 선택지를 서술한다.",pt:"목적을 밝히고 시작하거나 차례대로 적을 때."},
+{en:"point out",ko:"지적하다",c:"verb",ex:"She pointed out that the sample was too small.",exKo:"그녀는 표본이 너무 작다고 지적했다.",pt:"상대가 놓친 것을 짚습니다."},
+{en:"point to",ko:"가리키다, 시사하다",c:"verb",ex:"All the evidence points to a single cause.",exKo:"모든 증거가 한 가지 원인을 가리킨다.",pt:"증거가 방향을 제시함을 나타냅니다."},
+{en:"result in",ko:"~을 낳다",c:"verb",ex:"The cut resulted in longer waits.",exKo:"그 삭감은 더 긴 대기를 낳았다.",pt:"result from과 방향이 반대입니다."},
+{en:"result from",ko:"~에서 생기다",c:"verb",ex:"The wait resulted from a staffing gap.",exKo:"그 대기는 인력 공백에서 생겼다.",pt:"결과가 원인을 받습니다."},
+{en:"lead to",ko:"이끌다, 초래하다",c:"verb",ex:"Cheap credit led to a housing bubble.",exKo:"값싼 신용이 주택 거품을 초래했다.",pt:"연쇄의 방향을 표시합니다."},
+{en:"refrain from",ko:"~을 삼가다",c:"verb",ex:"Please refrain from smoking on the platform.",exKo:"승강장에서는 흡연을 삼가 주세요.",pt:"행동을 자제하라는 안내문 정형입니다."},
+{en:"abide by",ko:"준수하다",c:"verb",ex:"Members must abide by the ruling.",exKo:"회원은 그 결정을 준수해야 한다.",pt:"규칙·판정을 따르는 것을 말합니다."},
+{en:"comply with",ko:"따르다",c:"verb",ex:"The tank complies with the safety code.",exKo:"그 탱크는 안전 규정을 따른다.",pt:"규정 준수를 나타내는 격식체입니다."},
+{en:"adhere to",ko:"고수하다",c:"verb",ex:"The lab adheres to a strict protocol.",exKo:"그 실험실은 엄격한 절차를 고수한다.",pt:"원칙·절차를 굽히지 않음입니다."},
+{en:"carry over",ko:"이월되다",c:"verb",ex:"Unused leave carries over to March.",exKo:"쓰지 않은 휴가는 3월로 이월된다.",pt:"다음 기간으로 넘어감입니다."},
+{en:"take over",ko:"인수하다, 이어받다",c:"verb",ex:"A rival took over the failing chain.",exKo:"경쟁사가 기우는 체인을 인수했다.",pt:"지배권이 넘어감입니다."},
+{en:"phase out",ko:"단계적으로 없애다",c:"verb",ex:"The city will phase out the old buses by 2028.",exKo:"시는 2028년까지 옛 버스를 단계적으로 없앨 것이다.",pt:"갑자기가 아니라 차츰 폐지함입니다."},
+{en:"carry on",ko:"계속하다",c:"verb",ex:"They carried on as if nothing had changed.",exKo:"그들은 아무 일도 없던 듯 계속했다.",pt:"중단 없이 이어 감입니다."},
+{en:"account to",ko:"~에게 책임을 지다",c:"verb",ex:"The board accounts to the members once a year.",exKo:"이사회는 1년에 한 번 회원에게 책임을 진다.",pt:"보고·책임의 대상을 밝힙니다."},
+{en:"allow for",ko:"고려에 넣다",c:"verb",ex:"The schedule allows for two days of delay.",exKo:"그 일정은 이틀의 지연을 고려에 넣고 있다.",pt:"여유를 계산에 넣음을 말합니다."},
+{en:"guard against",ko:"대비하다, 막다",c:"verb",ex:"The coating guards against rust.",exKo:"그 코팅은 녹을 막는다.",pt:"위험을 미리 막는 예방입니다."},
+{en:"stand for",ko:"의미하다, 대표하다",c:"verb",ex:"The initials stand for the union's full name.",exKo:"그 머리글자는 노조의 정식 이름을 뜻한다.",pt:"약자·상징이 뜻하는 바를 말합니다."},
+{en:"draw on",ko:"활용하다",c:"verb",ex:"The study draws on sixty years of records.",exKo:"그 연구는 60년의 기록을 활용한다.",pt:"자원·경험을 끌어 씁니다."},
+{en:"build on",ko:"토대로 확장하다",c:"verb",ex:"The new rule builds on the 2019 framework.",exKo:"새 규칙은 2019년 틀을 토대로 확장한다.",pt:"기존 성과를 딛고 나아감입니다."},
+{en:"account for oneself",ko:"설명하다, 해명하다",c:"verb",ex:"The manager had to account for the missing funds.",exKo:"관리자는 사라진 자금을 해명해야 했다.",pt:"행동의 이유를 밝히라는 뜻입니다."},
+{en:"hold back",ko:"막다, 숨기다",c:"verb",ex:"He held back the second half of the story.",exKo:"그는 이야기의 뒷부분을 감췄다.",pt:"진행·공개를 멈추는 뜻입니다."},
+{en:"put off",ko:"미루다",c:"verb",ex:"They put off the vote until spring.",exKo:"그들은 표결을 봄으로 미뤘다.",pt:"postpone의 구어체입니다."},
+{en:"bring up",ko:"꺼내다, 언급하다",c:"verb",ex:"She brought up the safety record twice.",exKo:"그녀는 안전 기록을 두 번 꺼냈다.",pt:"화제로 올리는 뜻입니다."},
+{en:"follow through",ko:"끝까지 밀고 나가다",c:"verb",ex:"Good plans fail when nobody follows through.",exKo:"아무도 끝까지 밀고 나가지 않으면 좋은 계획도 실패한다.",pt:"약속한 일을 완수함입니다."},
+{en:"look forward to",ko:"기대하다",c:"verb",ex:"Staff look forward to the shorter winter hours.",exKo:"직원들은 짧아진 겨울 근무시간을 기대한다.",pt:"뒤에 명사·동명사가 옵니다."},
+{en:"come across",ko:"우연히 만나다",c:"verb",ex:"She came across the letter while cleaning.",exKo:"그녀는 청소하다 그 편지를 우연히 발견했다.",pt:"뜻은 '인상을 주다'로도 쓰입니다."},
+{en:"hold up",ko:"지연시키다, 버티다",c:"verb",ex:"Fog held up the morning flights.",exKo:"안개가 아침 항공편을 지연시켰다.",pt:"지연과 견딤 두 뜻이 있습니다."},
+{en:"take up",ko:"차지하다, 시작하다",c:"verb",ex:"The tables take up half the hall.",exKo:"탁자가 홀의 절반을 차지한다.",pt:"공간·시간·취미를 맡는 뜻입니다."},
+{en:"go through",ko:"겪다, 검토하다",c:"verb",ex:"The firm went through two audits last year.",exKo:"그 회사는 작년에 두 번의 감사를 겪었다.",pt:"경험과 훑어보기 두 뜻입니다."},
+{en:"set off",ko:"출발시키다, 촉발하다",c:"verb",ex:"One spark set off the whole store.",exKo:"불꽃 하나가 창고 전체를 태웠다.",pt:"출발과 폭발 두 방향이 있습니다."},
+{en:"work out",ko:"해결하다, 운동하다",c:"verb",ex:"They worked out a cheaper schedule.",exKo:"그들은 더 싼 일정을 짜 냈다.",pt:"계산·해결·운동의 세 뜻입니다."},
+{en:"figure out",ko:"알아내다",c:"verb",ex:"No one could figure out why the alarm rang.",exKo:"아무도 경보가 왜 울렸는지 알아내지 못했다.",pt:"생각해서 답을 찾는 구어체입니다."},
+{en:"stand out",ko:"두드러지다",c:"verb",ex:"Two figures stand out in the report.",exKo:"보고서에서 두 수치가 두드러진다.",pt:"주변과 달라 눈에 띔입니다."},
+{en:"lay off",ko:"해고하다",c:"verb",ex:"The plant laid off forty workers in March.",exKo:"그 공장은 3월에 노동자 40명을 해고했다.",pt:"경기 때문에 일자리를 끊는 것입니다."},
+{en:"back up",ko:"뒷받침하다, 백업하다",c:"verb",ex:"Two emails back up the oral agreement.",exKo:"이메일 두 통이 구두 합의를 뒷받침한다.",pt:"지지와 자료 복사 두 뜻입니다."},
+{en:"the crux of the matter is",ko:"문제의 핵심은",c:"flow",ex:"The crux of the matter is who holds the data.",exKo:"문제의 핵심은 누가 자료를 쥐고 있느냐다.",pt:"논의의 중심으로 독자를 끌어들입니다."},
+{en:"one possible explanation is",ko:"한 가지 가능한 설명은",c:"flow",ex:"One possible explanation is the change in diet.",exKo:"한 가지 가능한 설명은 식생활의 변화다.",pt:"인과 설명을 도입하는 정형입니다."},
+{en:"this suggests that",ko:"이는 ~을 시사한다",c:"flow",ex:"This suggests that the second factor matters more.",exKo:"이는 두 번째 요인이 더 중요함을 시사한다.",pt:"증거에서 해석으로 넘어갑니다."},
+{en:"it follows that",ko:"따라서 ~이다",c:"flow",ex:"It follows that the earlier conclusion was wrong.",exKo:"따라서 앞선 결론은 틀렸다는 것이 된다.",pt:"논리적 귀결을 표시합니다."},
+{en:"by the same logic",ko:"같은 논리로",c:"flow",ex:"By the same logic, both firms should have failed.",exKo:"같은 논리로 두 회사 모두 실패했어야 한다.",pt:"논리를 확장해 검증합니다."},
+{en:"in that case",ko:"그렇다면",c:"flow",ex:"In that case, the deadline must move.",exKo:"그렇다면 기한을 옮겨야 한다.",pt:"조건이 참일 때의 결론입니다."},
+{en:"if so",ko:"그렇다면",c:"flow",ex:"If so, the data are irrelevant.",exKo:"그렇다면 그 자료는 무관하다.",pt:"앞의 조건을 받아 결론으로 갑니다."},
+{en:"if not",ko:"그렇지 않다면, 아니면",c:"flow",ex:"The plan is costly, if not impossible.",exKo:"그 계획은 값이 비싸고, 어쩌면 불가능하다.",pt:"더 강한 쪽으로 밀어 올립니다."},
+{en:"at best",ko:"기껏해야",c:"flow",ex:"The evidence is suggestive at best.",exKo:"그 증거는 기껏해야 시사적일 뿐이다.",pt:"기대를 낮추는 평가입니다."},
+{en:"at worst",ko:"최악의 경우",c:"flow",ex:"At worst, the error affects two shipments.",exKo:"최악의 경우 그 오류는 두 선적에 영향을 준다.",pt:"최악의 범위를 제시합니다."},
+{en:"to some extent",ko:"어느 정도는",c:"flow",ex:"To some extent, both sides are right.",exKo:"어느 정도는 양쪽 모두 옳다.",pt:"주장을 부분적으로 인정합니다."},
+{en:"in large part",ko:"상당 부분",c:"flow",ex:"The drop is due in large part to one client.",exKo:"그 감소는 상당 부분 한 고객 탓이다.",pt:"원인의 큰 비중을 표시합니다."},
+{en:"on the whole",ko:"전체적으로",c:"flow",ex:"On the whole, the second edition is better.",exKo:"전체적으로 두 번째 판이 낫다.",pt:"총평을 이끄는 표지입니다."},
+{en:"generally speaking",ko:"일반적으로 말해",c:"flow",ex:"Generally speaking, smaller clinics adapt faster.",exKo:"일반적으로 작은 진료소가 더 빨리 적응한다.",pt:"일반화의 범위를 밝힙니다."},
+{en:"broadly speaking",ko:"대체로",c:"flow",ex:"Broadly speaking, the two models agree.",exKo:"대체로 두 모형은 일치한다.",pt:"엄밀함을 잠시 내려놓는 표지입니다."},
+{en:"strictly speaking",ko:"엄밀히 말하면",c:"flow",ex:"Strictly speaking, the figure is an estimate.",exKo:"엄밀히 말하면 그 수치는 추정이다.",pt:"정확성을 강조하며 정정합니다."},
+{en:"in a sense",ko:"어떤 의미에서는",c:"flow",ex:"In a sense, the reform has already failed.",exKo:"어떤 의미에서는 그 개혁은 이미 실패했다.",pt:"한정된 의미의 주장을 도입합니다."},
+{en:"needless to say",ko:"말할 것도 없이",c:"flow",ex:"Needless to say, the deadline was missed.",exKo:"말할 것도 없이 기한은 지켜지지 않았다.",pt:"자명한 내용을 강조합니다."},
+{en:"it goes without saying",ko:"당연한 말이지만",c:"flow",ex:"It goes without saying that the data must be sealed.",exKo:"자료는 봉인되어야 한다는 것은 당연한 말이다.",pt:"전제를 못 박습니다."},
+{en:"to be sure",ko:"물론이지만",c:"flow",ex:"To be sure, the costs are high; still, the risk is higher.",exKo:"물론 비용은 높다. 그래도 위험이 더 크다.",pt:"양보를 먼저 인정하고 반론으로 갑니다."},
+{en:"granted that",ko:"~을 인정하더라도",c:"flow",ex:"Granted that the data are old, the pattern is clear.",exKo:"자료가 오래되었음을 인정하더라도 패턴은 분명하다.",pt:"양보절을 이끕니다."},
+{en:"even if",ko:"설령 ~하더라도",c:"flow",ex:"Even if the rule changes, the backlog remains.",exKo:"설령 규칙이 바뀌어도 적체는 남는다.",pt:"조건이 성립해도 결론이 유지됨을 말합니다."},
+{en:"provided that",ko:"~라는 조건이라면",c:"flow",ex:"The grant continues provided that results are reported.",exKo:"결과를 보고한다는 조건이라면 지원금은 계속된다.",pt:"조건을 분명히 붙입니다."},
+{en:"unless",ko:"~하지 않는 한",c:"flow",ex:"The fund cannot be used unless the board agrees.",exKo:"이사회가 동의하지 않는 한 그 기금은 쓸 수 없다.",pt:"예외 조건을 표시합니다."},
+{en:"as long as",ko:"~하는 한",c:"flow",ex:"The licence holds as long as the tests pass.",exKo:"시험이 통과되는 한 그 면허는 유효하다.",pt:"지속 조건을 말합니다."},
+{en:"only if",ko:"~일 때만",c:"flow",ex:"The alarm sounds only if two sensors fail.",exKo:"센서 두 개가 고장 날 때만 경보가 울린다.",pt:"필요조건을 강조합니다."},
+{en:"rather than simply",ko:"단순히 ~가 아니라",c:"flow",ex:"The task is to explain, rather than simply describe.",exKo:"과제는 단순히 묘사하는 것이 아니라 설명하는 것이다.",pt:"대조로 논지를 또렷하게 합니다."},
+{en:"not so much A as B",ko:"A라기보다는 B",c:"flow",ex:"It is not so much a failure as a warning.",exKo:"그것은 실패라기보다 경고다.",pt:"비교의 무게를 B로 옮깁니다."},
+{en:"anything but",ko:"결코 ~이 아닌",c:"flow",ex:"The result is anything but certain.",exKo:"그 결과는 결코 확실하지 않다.",pt:"강한 부정입니다."},
+{en:"all but",ko:"거의",c:"flow",ex:"The work is all but finished.",exKo:"그 일은 거의 끝났다.",pt:"almost의 문어체 표현입니다."},
+{en:"more often than not",ko:"대개는",c:"flow",ex:"More often than not, the first estimate is too low.",exKo:"대개 첫 추정치는 너무 낮다.",pt:"빈도를 부드럽게 표현합니다."},
+{en:"the more so because",ko:"특히 ~이기 때문에 더욱",c:"flow",ex:"The rule is odd, the more so because it is new.",exKo:"그 규칙은 이상하다. 특히 새로 생긴 것이어서 더욱 그렇다.",pt:"이유를 덧붙여 강조를 키웁니다."},
+{en:"that said",ko:"그렇긴 하지만",c:"flow",ex:"That said, the second option is cheaper.",exKo:"그렇긴 하지만 두 번째 선택지가 더 싸다.",pt:"앞의 인정을 유지한 채 반론을 폅니다."},
+{en:"having said that",ko:"그렇게 말했지만",c:"flow",ex:"Having said that, I would still wait.",exKo:"그렇게 말했지만 나는 여전히 기다리겠다.",pt:"that said와 같은 기능입니다."},
+{en:"be that as it may",ko:"그렇다 하더라도",c:"flow",ex:"Be that as it may, the deadline stands.",exKo:"그렇다 하더라도 기한은 그대로다.",pt:"양보 후에도 결론을 유지합니다."},
+{en:"the point is that",ko:"요점은 ~이라는 것",c:"flow",ex:"The point is that the cost falls on the tenants.",exKo:"요점은 비용이 세입자에게 간다는 것이다.",pt:"논지를 한 문장으로 좁힙니다."},
+{en:"what matters is",ko:"중요한 것은",c:"flow",ex:"What matters is not speed but accuracy.",exKo:"중요한 것은 속도가 아니라 정확성이다.",pt:"기준을 바꿔 논의를 재정렬합니다."},
+{en:"it stands to reason that",ko:"~은 당연하다",c:"flow",ex:"It stands to reason that demand falls as prices rise.",exKo:"가격이 오르면 수요가 준다는 것은 당연하다.",pt:"상식적 추론을 이끕니다."},
+{en:"there is little doubt that",ko:"~은 거의 확실하다",c:"flow",ex:"There is little doubt that the rule will change.",exKo:"그 규칙이 바뀔 것은 거의 확실하다.",pt:"강한 확신을 완곡하게 표현합니다."},
+{en:"this is not to say that",ko:"그렇다고 ~라는 것은 아니다",c:"flow",ex:"This is not to say that the plan failed.",exKo:"그렇다고 그 계획이 실패했다는 것은 아니다.",pt:"오해를 미리 막는 장치입니다."}
+];
+
+(function () {
+  var PH = window.PHRASES;
+  var CATS = { all: '전체', logic: '논리 전환', prep: '전치사', verb: '구동사', flow: '흐름 신호' };
+  var KEY = 'phrases_v2';
+  var $ = function (s) { return document.querySelector(s); };
+  var Q = { c: 'all', q: '', hide: false };
+  var P = { seen: {}, ok: {}, wrong: {}, best: 0 };
+  try {
+    var raw = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (raw && typeof raw === 'object') {
+      P.seen = raw.seen || {}; P.ok = raw.ok || {}; P.wrong = raw.wrong || {}; P.best = raw.best || 0;
+    }
+  } catch (e) { }
+  function saveP() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) { } }
+  var toastT = null;
+  function toast(m) {
+    var t = $('#toast'); if (!t) return;
+    t.textContent = m; t.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1700);
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  var lastSpoken = '';
+  function speak(text, force) {
+    var w = String(text || '').replace(/[{}]/g, '').trim();
+    if (!w) return;
+    if (!force && w === lastSpoken) return;
+    lastSpoken = w;
+    try { if (window.AndroidTTS && window.AndroidTTS.speak) { window.AndroidTTS.speak(w); return; } } catch (e) { }
+    try {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(w);
+      u.lang = 'en-US'; u.rate = 0.92;
+      var vs = window.speechSynthesis.getVoices() || [];
+      for (var i = 0; i < vs.length; i++) { if (/en[-_]US/i.test(vs[i].lang)) { u.voice = vs[i]; break; } }
+      window.speechSynthesis.speak(u);
+    } catch (e) { }
+  }
+  var themeBtn = $('#themeBtn');
+  function applyTheme(t) {
+    if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+    else document.documentElement.removeAttribute('data-theme');
+    themeBtn.textContent = t === 'eye' ? '☀️' : '🌙';
+    themeBtn.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+  }
+  themeBtn.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light';
+    var nxt = cur === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem('phrases_theme', nxt); } catch (e) { }
+    applyTheme(nxt);
+  });
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light');
+
+  function filtered() {
+    var q = Q.q.trim().toLowerCase();
+    return PH.filter(function (p) {
+      if (Q.c !== 'all' && p.c !== Q.c) return false;
+      if (!q) return true;
+      return p.en.toLowerCase().indexOf(q) >= 0 || p.ko.indexOf(Q.q.trim()) >= 0 ||
+        p.ex.toLowerCase().indexOf(q) >= 0 || p.pt.indexOf(Q.q.trim()) >= 0;
+    });
+  }
+  function listHTML() {
+    var arr = filtered();
+    if (!arr.length) return '<div class="empty">조건에 맞는 표현이 없습니다.<br>검색어나 분류를 바꿔 보세요.</div>';
+    return '<div class="list">' + arr.map(function (p) {
+      var known = P.ok[p.en];
+      var hideOne = Q.hide && !known;
+      return '<article class="card" data-en="' + esc(p.en) + '">' +
+        '<div class="chd"><button class="en" data-say="' + esc(p.en) + '" aria-label="발음 듣기">' + esc(p.en) +
+        '<span class="spk">🔊</span></button><span class="cat">' + CATS[p.c] + '</span></div>' +
+        '<div class="ko' + (hideOne ? ' hidden' : '') + '" data-ko="1">' + (hideOne ? '▨ 눌러서 뜻 보기' : esc(p.ko)) + '</div>' +
+        '<div class="ex">' + esc(p.ex) + '<span class="ko2">' + esc(p.exKo) + '</span></div>' +
+        '<div class="pt"><b>독해 포인트</b> · ' + (hideOne ? '▨ 뜻을 보면 함께 열립니다' : esc(p.pt)) + '</div>' +
+        '</article>';
+    }).join('') + '</div>';
+  }
+
+  var MODE = { view: 'list', quiz: null };
+  var SET = { c: 'all', n: 15, type: 'mix' };
+
+  function render() {
+    $('#cnt').textContent = PH.length + '개';
+    document.querySelectorAll('#seg button').forEach(function (b) {
+      var on = b.dataset.c === Q.c;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    $('#hideBtn').classList.toggle('on', Q.hide);
+    $('#hideBtn').setAttribute('aria-pressed', Q.hide ? 'true' : 'false');
+    $('#hideBtn').textContent = Q.hide ? '뜻 가림 ON' : '뜻 가리기';
+    if (MODE.view === 'quiz') { renderQuiz(); return; }
+    if (MODE.view === 'setup') { $('#main').innerHTML = setupHTML(); bindSetup(); return; }
+    $('#main').innerHTML = listHTML();
+  }
+
+  /* ---------------- 퀴즈 설정 ---------------- */
+  function wrongList() {
+    return PH.filter(function (p) { return P.wrong[p.en]; });
+  }
+  function setupHTML() {
+    var counts = {};
+    PH.forEach(function (p) { (counts[p.c] = counts[p.c] || []).push(p); });
+    var src = SET.c === 'wrong' ? wrongList() : (SET.c === 'all' ? PH : (counts[SET.c] || []));
+    return '<div class="qz"><div class="qhd"><span>퀴즈 설정</span><span class="sp"></span><span>' + src.length + '개 중 출제</span></div>' +
+      '<div class="qbar"><i style="width:100%"></i></div>' +
+      '<div class="qhint" style="margin-top:14px">범위</div>' +
+      '<div class="opts" style="grid-template-columns:1fr 1fr">' +
+      [['all', '전체'], ['logic', '논리 전환'], ['prep', '전치사'], ['verb', '구동사'], ['flow', '흐름 신호'], ['wrong', '틀린 것만 (' + wrongList().length + ')']]
+        .map(function (o) {
+          return '<button class="opt' + (SET.c === o[0] ? ' ok' : '') + '" data-set="' + o[0] + '">' + o[1] + '</button>';
+        }).join('') + '</div>' +
+      '<div class="qhint" style="margin-top:12px">문항 수</div>' +
+      '<div class="opts" style="grid-template-columns:repeat(3,1fr)">' +
+      [10, 15, 20].map(function (n) {
+        return '<button class="opt' + (SET.n === n ? ' ok' : '') + '" data-num="' + n + '">' + n + '문항</button>';
+      }).join('') + '</div>' +
+      '<div class="qhint" style="margin-top:12px">유형</div>' +
+      '<div class="opts" style="grid-template-columns:1fr 1fr">' +
+      [['mix', '뜻+빈칸 섞기'], ['meaning', '뜻 고르기'], ['blank', '빈칸 채우기']].map(function (o) {
+        return '<button class="opt' + (SET.type === o[0] ? ' ok' : '') + '" data-type="' + o[0] + '">' + o[1] + '</button>';
+      }).join('') + '</div>' +
+      '<div class="qact" style="margin-top:16px"><button class="btn" id="qStart">퀴즈 시작</button>' +
+      '<button class="btn ghost" id="qCancel">목록으로</button></div></div>';
+  }
+  function bindSetup() {
+    document.querySelectorAll('[data-set]').forEach(function (b) {
+      b.onclick = function () { SET.c = b.dataset.set; render(); };
+    });
+    document.querySelectorAll('[data-num]').forEach(function (b) {
+      b.onclick = function () { SET.n = Number(b.dataset.num); render(); };
+    });
+    document.querySelectorAll('[data-type]').forEach(function (b) {
+      b.onclick = function () { SET.type = b.dataset.type; render(); };
+    });
+    $('#qStart').onclick = startQuiz;
+    $('#qCancel').onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
+  }
+
+  /* ---------------- 퀴즈 ---------------- */
+  function shuffled(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function blankOf(p) {
+    var re = new RegExp('\\b' + p.en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*', 'i');
+    var m = re.exec(p.ex);
+    if (!m) return p.ex;
+    return p.ex.slice(0, m.index) + '____' + p.ex.slice(m.index + m[0].length);
+  }
+  function makeQ(p, type) {
+    if (type === 'meaning') {
+      var others = shuffled(PH.filter(function (x) { return x.en !== p.en && x.ko !== p.ko; })).slice(0, 3);
+      var opts = shuffled(others.map(function (o) { return o.ko; }).concat([p.ko]));
+      return { p: p, type: type, prompt: p.en, sub: CATS[p.c] + ' · 뜻을 고르세요', opts: opts, ans: opts.indexOf(p.ko), pick: null };
+    }
+    var pool = PH.filter(function (x) { return x.en !== p.en && x.c === p.c; });
+    if (pool.length < 3) pool = PH.filter(function (x) { return x.en !== p.en; });
+    var ds = shuffled(pool).slice(0, 3).map(function (o) { return o.en; });
+    var o2 = shuffled(ds.concat([p.en]));
+    return { p: p, type: 'blank', prompt: blankOf(p), sub: CATS[p.c] + ' · 빈칸에 들어갈 표현을 고르세요', opts: o2, ans: o2.indexOf(p.en), pick: null };
+  }
+  function startQuiz() {
+    var counts = {};
+    PH.forEach(function (p) { (counts[p.c] = counts[p.c] || []).push(p); });
+    var src = SET.c === 'wrong' ? wrongList() : (SET.c === 'all' ? PH : (counts[SET.c] || []));
+    if (src.length < 4) { toast('4개 이상 필요합니다'); return; }
+    var n = Math.min(SET.n, src.length);
+    var picked = shuffled(src).slice(0, n);
+    var qs = picked.map(function (p) {
+      var t = SET.type === 'mix' ? (Math.random() < 0.5 ? 'meaning' : 'blank') : SET.type;
+      return makeQ(p, t);
+    });
+    P.wrong = {};
+    MODE = { view: 'quiz', quiz: { qs: qs, i: 0, ok: 0, wrongSet: {} } };
+    render();
+  }
+  function renderQuiz() {
+    var z = MODE.quiz;
+    if (!z) return;
+    if (z.i >= z.qs.length) {
+      var pct = Math.round(z.ok / z.qs.length * 100);
+      if (pct > (P.best || 0)) { P.best = pct; }
+      saveP();
+      var wrongN = Object.keys(z.wrongSet).length;
+      $('#main').innerHTML = '<div class="qz"><div class="result"><div class="score">' + z.ok + ' / ' + z.qs.length + '</div>' +
+        '<p>' + pct + '% · 최고 기록 ' + P.best + '%</p></div>' +
+        '<div class="qact"><button class="btn" id="qAgain">같은 설정으로 다시</button>' +
+        (wrongN ? '<button class="btn" id="qWrong">틀린 ' + wrongN + '개만 다시</button>' : '') +
+        '<button class="btn ghost" id="qSetup">설정으로</button>' +
+        '<button class="btn ghost" id="qBack">목록으로</button></div></div>';
+      $('#qAgain').onclick = startQuiz;
+      if (wrongN) $('#qWrong').onclick = function () {
+        SET.c = 'wrong'; render();
+      };
+      $('#qSetup').onclick = function () { MODE = { view: 'setup', quiz: null }; render(); };
+      $('#qBack').onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
+      return;
+    }
+    var cur = z.qs[z.i];
+    var done = cur.pick !== null;
+    $('#main').innerHTML = '<div class="qz">' +
+      '<div class="qhd"><span>퀴즈 ' + (z.i + 1) + ' / ' + z.qs.length + '</span><span class="sp"></span>' +
+      '<span>정답 ' + z.ok + '</span></div>' +
+      '<div class="qbar"><i style="width:' + Math.round(z.i / z.qs.length * 100) + '%"></i></div>' +
+      (cur.type === 'blank'
+        ? '<div class="qen" style="font-size:17px;line-height:1.8">' + esc(cur.prompt) + '</div>'
+        : '<div class="qen" id="qen">' + esc(cur.prompt) + '</div>') +
+      '<div class="qhint">' + cur.sub + (cur.type === 'meaning' ? ' <button class="en" data-say="' + esc(cur.p.en) + '" style="font-size:12px;color:var(--muted)">🔊</button>' : '') + '</div>' +
+      '<div class="opts">' + cur.opts.map(function (o, k) {
+        var cls = 'opt';
+        if (done) { if (k === cur.ans) cls += ' ok'; else if (k === cur.pick) cls += ' bad'; }
+        return '<button class="' + cls + '" data-opt="' + k + '"' + (done ? ' disabled' : '') + '>' + esc(o) + '</button>';
+      }).join('') + '</div>' +
+      (done ? '<div class="qfeed">' + (cur.pick === cur.ans ? '<b>정답</b> · ' : '<b>정답은 ' + esc(cur.opts[cur.ans]) + '</b> · ') +
+        esc(cur.p.ko) + ' — ' + esc(cur.p.pt) + '</div>' +
+        '<div class="qact"><button class="btn" id="qNext">' + (z.i + 1 === z.qs.length ? '결과 보기' : '다음 문제') + '</button></div>' : '') +
+      '<div class="qact" style="margin-top:10px"><button class="btn ghost" id="qQuit">목록으로</button></div>' +
+      '</div>';
+    document.querySelectorAll('[data-opt]').forEach(function (b) {
+      b.onclick = function () {
+        if (cur.pick !== null) return;
+        cur.pick = Number(b.dataset.opt);
+        if (cur.pick === cur.ans) { z.ok++; P.ok[cur.p.en] = 1; delete P.wrong[cur.p.en]; }
+        else { P.wrong[cur.p.en] = 1; z.wrongSet[cur.p.en] = 1; }
+        P.seen[cur.p.en] = 1; saveP();
+        renderQuiz();
+      };
+    });
+    var nx = $('#qNext');
+    if (nx) nx.onclick = function () { z.i++; renderQuiz(); };
+    var qt = $('#qQuit');
+    if (qt) qt.onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
+  }
+
+  /* ---------------- 이벤트 ---------------- */
+  document.addEventListener('click', function (e) {
+    var say = e.target.closest('[data-say]');
+    if (say) { e.preventDefault(); speak(say.dataset.say, true); return; }
+    var ko = e.target.closest('[data-ko]');
+    if (ko && ko.classList.contains('hidden')) {
+      var art = ko.closest('.card');
+      var en = art ? art.dataset.en : '';
+      var rec = PH.filter(function (x) { return x.en === en; })[0];
+      if (rec) {
+        ko.textContent = rec.ko;
+        ko.classList.remove('hidden');
+        var pt = art ? art.querySelector('.pt') : null;
+        if (pt) pt.innerHTML = '<b>독해 포인트</b> · ' + esc(rec.pt);
+      }
+      return;
+    }
+  });
+  document.querySelectorAll('#seg button').forEach(function (b) {
+    b.addEventListener('click', function () { Q.c = b.dataset.c; Q.q = $('#q').value; MODE = { view: 'list', quiz: null }; render(); });
+  });
+  $('#q').addEventListener('input', function (e) { Q.q = e.target.value; render(); });
+  $('#hideBtn').addEventListener('click', function () { Q.hide = !Q.hide; render(); });
+  $('#quizBtn').addEventListener('click', function () { Q.q = $('#q').value; MODE = { view: 'setup', quiz: null }; render(); });
+
+  render();
+  window.__phrases = { count: PH.length, speak: speak, state: Q, mode: function () { return MODE; }, set: SET };
+})();
+</script>
+</body>
+</html>
