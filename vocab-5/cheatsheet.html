@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>시험장 대기실 5분 치트시트 — 편입 집중어휘</title>
+<meta name="theme-color" content="#FAFBFC">
+<script>try{if(localStorage.getItem('cheat_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --accent:#0B4EA2; --accent-l:#EAF1FA; --ok:#0F7A5A; --okbg:#E9F6F0; --bad:#A93326; --badbg:#FBEDEA;
+  --gold:#8A6A16; --goldbg:#FBF3DC;
+  --dark:#191F28; --radius:20px; --radius-s:13px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif; --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --accent:#7FB2FF; --accent-l:#16222F; --ok:#54D69B; --okbg:#16281F; --bad:#FF9C93; --badbg:#2A1B19;
+  --gold:#E9C46A; --goldbg:#2A2416;
+  --dark:#E9EEF1; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;line-height:1.5;
+  -webkit-tap-highlight-color:transparent;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:30;background:rgba(250,251,252,.92);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.92)}
+.subbar{display:flex;align-items:center;gap:8px;padding:6px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.2px;padding:5px 1px;text-decoration:none;cursor:pointer}
+.sublink:active{opacity:.7}
+.sublink .sep{color:var(--faint);font-weight:600}
+.hbar{display:flex;align-items:center;gap:9px;padding:5px 0 10px}
+.hbar h1{margin:0;font-size:18.5px;letter-spacing:-.5px;font-weight:800;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .cnt{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.iconbtn{flex:0 0 auto;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:15px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.iconbtn.ml{margin-left:auto}
+main.wrap{padding-top:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;box-shadow:var(--shadow);min-width:0}
+.card+.card{margin-top:10px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.hero{padding:17px 16px 15px}
+.hero h2{margin:5px 0 0;font-size:19px;letter-spacing:-.5px;font-weight:800;line-height:1.35}
+.hero p{margin:7px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px;line-height:1.62}
+.big{display:flex;align-items:flex-end;gap:8px;margin-top:13px}
+.big b{font-size:34px;font-weight:800;letter-spacing:-1.2px;line-height:1;font-variant-numeric:tabular-nums}
+.big span{font-size:12px;color:var(--muted);font-weight:700;padding-bottom:3px}
+.facts{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}
+.facts div{font-size:12px;color:var(--muted)}
+.facts b{display:block;font-size:16px;color:var(--ink);font-weight:800;letter-spacing:-.4px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 2px;margin:0 -2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;
+  padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.chip.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .chip.on{color:#12171A}
+.chip b{font-weight:800;margin-left:4px}
+.chip.sm{padding:5px 10px;font-size:11.5px}
+.acts{display:grid;gap:8px;margin-top:12px}
+.btn{min-height:48px;border-radius:14px;border:0;background:var(--dark);color:var(--bg);font-family:var(--sans);
+  font-size:14.5px;font-weight:800;letter-spacing:-.3px;cursor:pointer;padding:11px 14px}
+html[data-theme="eye"] .btn{color:#12171A}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn:active{transform:scale(.99)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn small{display:block;font-size:11px;font-weight:700;color:var(--faint);margin-top:2px;letter-spacing:0}
+.tipbox{margin-top:12px;padding:11px 13px;border-radius:13px;background:var(--surf);border:1px solid var(--line);
+  font-size:12px;color:var(--muted);line-height:1.65;letter-spacing:-.1px}
+.tipbox b{color:var(--ink2);font-weight:800}
+.qbar{display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--muted);font-weight:800}
+.qbar .sp{flex:1}
+.qbar .tm{font-variant-numeric:tabular-nums;font-weight:800;color:var(--ink2)}
+.pbar{height:5px;border-radius:99px;background:var(--line2);overflow:hidden;margin:9px 0 13px}
+.pbar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .3s}
+.qmeta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.tag{font-size:10.5px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);
+  border-radius:99px;padding:3px 8px;letter-spacing:-.1px}
+.tag.k{color:var(--accent);background:var(--accent-l);border-color:transparent}
+.tag.w{color:var(--gold);background:var(--goldbg);border-color:transparent}
+.stem{font-size:15.5px;line-height:1.72;letter-spacing:-.2px;white-space:pre-wrap}
+.stem.serif{font-family:var(--serif);font-size:16.5px;line-height:1.8}
+.stem b{font-weight:800}
+.stem u{text-decoration:underline;text-underline-offset:3px}
+.stem .blank{display:inline-block;min-width:78px;border-bottom:2px solid var(--ink2);vertical-align:baseline}
+.opts{display:grid;gap:7px;margin-top:13px}
+.opt{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;background:var(--card);
+  border:1px solid var(--line);border-radius:13px;padding:11px 12px;color:var(--ink);font-family:var(--sans);
+  font-size:13.5px;line-height:1.55;letter-spacing:-.2px;cursor:pointer}
+.opt:active{transform:scale(.995)}
+.opt .num{flex:0 0 auto;width:20px;height:20px;border-radius:7px;background:var(--surf);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--muted);margin-top:1px}
+.opt .tx{min-width:0}
+.opt .tx i{font-style:normal;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.opt.sel{border-color:var(--accent);background:var(--accent-l)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt.miss{border-color:var(--ok);background:transparent;border-style:dashed}
+.opt.dim{opacity:.62}
+.opt[disabled]{cursor:default}
+.expl{margin-top:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf);padding:13px}
+.expl h4{margin:0 0 6px;font-size:12.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink2)}
+.expl p{margin:0;font-size:12.5px;line-height:1.72;color:var(--ink2);letter-spacing:-.15px}
+.expl p+p{margin-top:6px}
+.expl .why{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);line-height:1.68}
+.expl .why b{color:var(--ink2)}
+.verdict{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;margin-bottom:7px}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--bad)}
+.rowline+.rowline{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.rowline .w{display:block;font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:-.1px}
+.rowline .m{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+.rowline .t{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.6}
+.grid2{display:grid;gap:10px}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:26px;padding:0 8px;
+  border-radius:9px;background:var(--accent-l);color:var(--accent);font-size:11.5px;font-weight:800;letter-spacing:-.2px}
+.mono{font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(min-width:720px){
+  .wrap{max-width:960px;padding:0 24px}
+  main.wrap{padding-top:16px}
+  .grid2{grid-template-columns:1fr 1fr;gap:12px}
+  .grid2.tight{gap:10px}
+  .acts{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:1fr 1fr;gap:9px}
+  .opts.one{grid-template-columns:1fr}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1040px}
+}
+
+.timerbox{margin-top:13px;border:1px solid var(--line);border-radius:16px;background:var(--surf);padding:13px 14px}
+.tmb{display:flex;align-items:baseline;gap:10px}
+.tmb b{font-size:38px;font-weight:800;letter-spacing:-1.6px;font-variant-numeric:tabular-nums;line-height:1}
+.tmb b.warn{color:var(--bad)}
+.tmb span{font-size:11.5px;color:var(--muted);font-weight:700}
+.tmbar{height:6px;border-radius:99px;background:var(--line2);overflow:hidden;margin:10px 0 11px}
+.tmbar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+.tmbtns{display:flex;gap:7px}
+.tmbtns button{flex:1 1 0;height:38px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+  font-family:var(--sans);font-size:12.5px;font-weight:800;cursor:pointer;letter-spacing:-.2px}
+.tmbtns button.main{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .tmbtns button.main{color:#12171A}
+.fsrow{display:flex;align-items:center;gap:6px;margin-top:10px}
+.fsrow span{font-size:11px;color:var(--muted);font-weight:800;margin-right:2px}
+.fsrow button{height:30px;min-width:38px;padding:0 9px;border-radius:9px;border:1px solid var(--line);background:var(--card);
+  color:var(--muted);font-family:var(--sans);font-size:11.5px;font-weight:800;cursor:pointer}
+.fsrow button.on{background:var(--accent-l);border-color:transparent;color:var(--accent)}
+.fsrow button[data-fs="0.92"]{font-size:10px}
+.fsrow button[data-fs="1"]{font-size:13px}
+.fsrow button[data-fs="1.14"]{font-size:16px}
+.clist{counter-reset:ci}
+.ci{display:flex;gap:10px;padding:11px 0;border-top:1px solid var(--line2)}
+.ci:first-child{border-top:0}
+.ci .no{flex:0 0 22px;height:22px;border-radius:7px;background:var(--surf);border:1px solid var(--line);display:grid;place-items:center;
+  font-size:10.5px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:2px}
+.ci .bd{min-width:0;flex:1 1 auto}
+.ci .bd b{display:block;font-weight:800;letter-spacing:-.3px;line-height:1.45;
+  font-size:calc(14px * var(--cs,1));word-break:normal}
+.ci .bd b.en{font-family:var(--serif);font-weight:700;letter-spacing:0}
+.ci .bd p{margin:3px 0 0;color:var(--ink2);line-height:1.62;letter-spacing:-.1px;
+  font-size:calc(12px * var(--cs,1));word-break:normal}
+.ci .bd p .ex{color:var(--muted)}
+.ci .src{flex:0 0 auto;font-size:9.5px;font-weight:800;border-radius:6px;padding:2px 6px;height:18px;line-height:14px;
+  background:var(--surf);color:var(--muted);margin-top:3px;letter-spacing:-.2px}
+.ci .src.voice{background:var(--accent-l);color:var(--accent)}
+.ci .src.grm{background:var(--goldbg);color:var(--gold)}
+.ci .src.def{background:var(--line2);color:var(--faint)}
+.empty{font-size:12.5px;color:var(--muted);line-height:1.7;padding:6px 0}
+.sumline{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 2px}
+.sumline .k{font-size:11px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);
+  border-radius:99px;padding:4px 9px}
+.sumline .k b{color:var(--ink2);margin-left:3px}
+@media(min-width:720px){
+  .tmb b{font-size:44px}
+}
+</style>
+
+
+<style id="polish">
+/* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
+:root{
+  --ink:#111827; --ink2:#27313F; --muted:#3F4654; --faint:#5F6B7A;
+  --line:#E3E8EF; --line2:#EFF2F6; --radius:20px; --radius-s:14px;
+  --sans:'Pretendard Variable','Pretendard','SUIT',-apple-system,BlinkMacSystemFont,
+         'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,sans-serif;
+  --serif:'Times New Roman',Georgia,'Noto Serif KR','Nanum Myeongjo',serif;
+}
+html[data-theme="eye"]{
+  --ink:#EDF1F5; --ink2:#CBD6E1; --muted:#AAB7C4; --faint:#8B98A6;
+}
+body{
+  font-family:var(--sans) !important;
+  font-weight:500; letter-spacing:-.015em; line-height:1.6;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+b,strong,h1,h2,h3,h4,.btn,button{letter-spacing:-.02em}
+h1,h2,h3{font-weight:800}
+/* ── 영어는 단어 중간에서 끊지 않는다 ── */
+.stem,.stem *,.opt .tx,.qask,.quote,.qstem,.passage,.sent,.en,.wordbig,
+.pair .w,.ecard b,.ecard i,.rowline .w,.expl p,.why,.tip,.trap span,.trap b,
+.ucard .t b,.xcard .t b,.hct .tt b,.opt,.inktip,em,u,i{
+  word-break:normal; overflow-wrap:break-word;
+}
+/* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
+.quote,.passage,.stem.serif,.qstem,.readtext{
+  font-family:var(--serif) !important;
+  line-height:1.78; max-width:65ch; margin-bottom:14px;
+  font-size:16.5px;
+}
+.stem{font-size:16px}
+.opt{font-size:14px; line-height:1.62}
+.opt .tx i{font-size:12px; color:var(--muted)}
+/* ── 카드 톤: 테두리 대신 부드러운 그림자, 둥근 모서리 ── */
+.card,.panel,.ucard,.xcard,.hcard,.ecard,.pair,.qcard,.goal,.plcard{
+  border-radius:20px !important;
+  box-shadow:0 2px 6px rgba(16,24,40,.045), 0 14px 30px -26px rgba(16,24,40,.5) !important;
+}
+.xcard,.ucard{border-color:var(--line2) !important}
+/* ── 상단 헤더 정돈: 중복 배지 제거·진행률 칩 ── */
+h1 .kub{display:none !important}
+.hbar{display:flex; align-items:center; gap:8px; flex-wrap:nowrap; padding:8px 0 11px}
+.hbar h1{flex:1 1 auto; min-width:0; font-size:18px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hbar .cnt{
+  flex:0 0 auto; max-width:112px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-size:10.5px; font-weight:700; color:var(--muted);
+  background:var(--surf); border:1px solid var(--line2); border-radius:99px; padding:3px 9px;
+}
+.hbar .iconbtn{width:33px; height:33px; font-size:14px}
+@media(max-width:400px){
+  .hbar h1{font-size:16.5px}
+  .hbar .cnt{max-width:88px; font-size:10px; padding:2px 7px}
+  .hbar .iconbtn{width:31px; height:31px}
+  .stem{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <div class="subbar"><a class="sublink" href="index.html">&larr; 홈</a></div>
+  <div class="hbar">
+    <h1>대기실 5분 치트시트</h1>
+    <span class="cnt">TOP 20</span>
+    <button class="iconbtn ml" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+  </div>
+  <div id="inkbar"></div>
+</div></div>
+<main class="wrap">
+
+<section class="card hero" data-ink-auto="cs:hero">
+  <div class="eyebrow">WAITING ROOM · 5 MIN</div>
+  <h2>입실 전 마지막 한 화면</h2>
+  <p>내가 틀렸거나 별표 친 것만 모았습니다. 3분 30초에 다 훑고, 남은 시간은 손목시계만 보세요.</p>
+  <div class="timerbox">
+    <div class="tmb"><b id="tmBig">5:00</b><span id="tmMsg">대기실 5분 타이머</span></div>
+    <div class="tmbar"><i id="tmBar" style="width:100%"></i></div>
+    <div class="tmbtns">
+      <button class="main" id="tmStart">시작</button>
+      <button id="tmReset">되돌리기</button>
+    </div>
+    <div class="fsrow"><span>글자</span>
+      <button data-fs="0.92">가</button><button data-fs="1" class="on">가</button><button data-fs="1.14">가</button>
+    </div>
+  </div>
+</section>
+
+<div class="chips" id="tabs">
+  <button class="chip on" data-t="mine">내 TOP 20<em id="nMine"></em></button>
+  <button class="chip" data-t="base">기본 20선</button>
+</div>
+
+<div id="view"></div>
+
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="wq-data.js"></script>
+<script src="ink-lab.js"></script>
+<script>
+
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function toast(m) {
+  var t = $('#toast'); if (!t) return;
+  t.textContent = m; t.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('on'); }, 1700);
+}
+var THEME_KEY = 'cheat_theme';
+function applyTheme(t) {
+  if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+  else document.documentElement.removeAttribute('data-theme');
+  var b = $('#themeBtn');
+  if (b) {
+    b.textContent = t === 'eye' ? '☀️' : '🌙';
+    b.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+    b.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+  }
+}
+function curTheme() { return document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light'; }
+function bindTheme() {
+  var b = $('#themeBtn'); if (!b) return;
+  b.addEventListener('click', function () {
+    var n = curTheme() === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem(THEME_KEY, n); } catch (e) { }
+    applyTheme(n); toast(n === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
+  });
+  applyTheme(curTheme());
+}
+function loadJSON(k, dflt) {
+  try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return (v && typeof v === 'object') ? v : dflt; }
+  catch (e) { return dflt; }
+}
+function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+function shuffle(a) {
+  a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function todayKey() {
+  var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+
+var DEFLIST = [{"t": "시간·조건 부사절은 현재시제", "d": "when · if · before · until · as soon as 뒤에는 will을 쓰지 않습니다. I will call you when I arrive.", "tag": "when/if", "src": "시제"}, {"t": "명백한 과거 + 현재완료 금지", "d": "yesterday · ago · last week · in 2015가 있으면 과거시제. I met him yesterday (× have met).", "tag": "ago·yesterday", "src": "시제"}, {"t": "by the time + 과거 → had p.p.", "d": "By the time we arrived, the movie had started. 현재절이면 will have p.p.", "tag": "had p.p.", "src": "시제"}, {"t": "제안·요구 동사 + (should) 원형", "d": "suggest · insist · demand · recommend + that + 동사원형. The doctor suggested that he rest.", "tag": "suggest that", "src": "시제"}, {"t": "상태동사는 진행형 금지", "d": "know · belong · own · contain · weigh(무게) · taste(맛)는 진행형을 쓰지 않습니다. (× am knowing)", "tag": "상태동사", "src": "시제"}, {"t": "불변의 진리는 시제 일치 예외", "d": "He said that water boils at 100°C. 주절이 과거여도 현재시제.", "tag": "불변의 진리", "src": "시제"}, {"t": "in- = 안으로 / 아님", "d": "inhabit(안에 살다) vs inhibit(안으로 잡아 억제) — 어근이 「넣다·들어가다」면 방향, 아니면 부정.", "tag": "in-", "src": "접두사"}, {"t": "im- · ir- · il- 동화", "d": "어근 첫 자음에 맞춰 바뀝니다. impossible · irregular · illegal · ignite(예외).", "tag": "im-/ir-/il-", "src": "접두사"}, {"t": "e-/ex- = 밖으로", "d": "exhibit(밖으로 내보이다) ↔ inhibit(안으로 잡다). exit · exclude · emit도 같은 방향.", "tag": "ex-", "src": "접두사"}, {"t": "dis- = 반대·분리", "d": "dismiss(내보내다) · disperse(흩어지게) · disparage(격을 떨어뜨리다).", "tag": "dis-", "src": "접두사"}, {"t": "sub- = 아래 / 대체", "d": "subordinate(하위의) · submarine · substitute(아래에 세워 대신함).", "tag": "sub-", "src": "접두사"}, {"t": "pre- = 미리 / pro- = 앞으로", "d": "precede(앞서다) vs proceed(앞으로 나아가다). 예측·선행은 pre, 전진·찬성은 pro.", "tag": "pre-/pro-", "src": "접두사"}, {"t": "happen · occur · arise · take place", "d": "자동사라 수동태가 없습니다. The accident happened (× was happened).", "tag": "자동사", "src": "수동불가"}, {"t": "consist of · belong to · resemble", "d": "전치사가 붙은 동사·상태동사는 수동 불가. It consists of three parts (× is consisted).", "tag": "consist of", "src": "수동불가"}, {"t": "lack · suit · fit", "d": "타동사지만 수동으로 쓰지 않습니다. He lacks experience (× is lacked).", "tag": "lack", "src": "수동불가"}, {"t": "be made of / from / into", "d": "of=재료가 보임, from=화학적 변화, into=다른 것으로 변함.", "tag": "make", "src": "수동불가"}, {"t": "by 아닌 전치사", "d": "be interested in · be covered with · be known for · be filled with · be satisfied with.", "tag": "by 이외", "src": "수동불가"}, {"t": "the number of 단수 / a number of 복수", "d": "The number of applicants has increased. A number of students have complained.", "tag": "number of", "src": "문법"}, {"t": "관계대명사 주어 중복 금지", "d": "The book which I bought it (×) — which가 목적어이므로 it을 넣지 않습니다.", "tag": "관계사", "src": "문법"}, {"t": "each · every · everyone + 단수동사", "d": "Each of the students has a copy. 부정대명사는 단수 취급.", "tag": "수일치", "src": "문법"}];
+var GRM = {"units": ["주어·동사 수일치", "시제·가정법", "태 — 수동태와 수동 불가", "준동사 — to V / V-ing / 분사구문", "관계사 — 관계대명사·관계부사", "접속사·전치사", "비교·도치·강조", "대명사·형용사·부사", "병치·생략", "동사 문형·짝짓기", "구문 뼈대 — 주어+동사 찾기", "🔥 실전 고난도 함정 종합"], "ids": {"u01-ox-01": [1, "the number of", "have increased → has increased"], "u01-ox-02": [1, "a number of", "정문 — a number of = many"], "u01-ox-03": [1, "each of", "were → was"], "u01-ox-04": [1, "상관접속사 수일치", "정문 — nor 뒤 명사에 일치"], "u01-ox-05": [1, "along with", "are → is"], "u01-ox-06": [1, "one of + 관계절", "정문 — 주절 is / 관계절 make"], "u01-ox-07": [1, "there be", "is → are"], "u01-ox-08": [1, "부분 표현", "정문 — half of + 복수 → 복수동사"], "u01-ox-09": [1, "단수 취급 명사", "were → was"], "u01-ox-10": [1, "수량 단위", "정문 — 거리 = 단수"], "u01-ox-11": [1, "every one of", "belong → belongs"], "u01-ox-12": [1, "상관접속사 수일치", "정문 — but also 뒤 명사에 일치"], "u01-ox-13": [1, "주어의 핵", "have → has"], "u01-ox-14": [1, "단수 취급 명사", "정문 — 학문명 = 단수"], "u01-ox-15": [1, "neither", "have → has"], "u01-q-01": [1, "주어의 핵", ""], "u01-q-02": [1, "neither", ""], "u01-q-03": [1, "주어의 핵", ""], "u01-q-04": [1, "each of", ""], "u01-q-05": [1, "주어의 핵", ""], "u01-q-06": [1, "a variety of", ""], "u01-q-07": [1, "불가산 명사", ""], "u01-q-08": [1, "the number of", ""], "u01-q-09": [1, "neither", ""], "u01-q-10": [1, "along with", ""], "u01-q-11": [1, "many of", ""], "u01-q-12": [1, "together with", ""], "u01-q-13": [1, "the amount of", ""], "u01-q-14": [1, "상관접속사 수일치", ""], "u01-q-15": [1, "each of", ""], "u01-q-16": [1, "there be", ""], "u01-q-17": [1, "the percentage of", ""], "u01-q-18": [1, "one of", ""], "u01-q-19": [1, "both A and B", ""], "u01-q-20": [1, "수량 단위", ""], "u02-ox-01": [2, "시간 부사절", "will be announced → are announced"], "u02-ox-02": [2, "가정법 과거완료", "정문 — 가정법 과거완료"], "u02-ox-03": [2, "I wish", "have studied → had studied"], "u02-ox-04": [2, "by the time", "정문 — by the time + 과거 → had p.p."], "u02-ox-05": [2, "현재완료와 과거", "has visited → visited"], "u02-ox-06": [2, "It is time", "정문 — It is time + 과거"], "u02-ox-07": [2, "가정법 과거", "would have joined → would join"], "u02-ox-08": [2, "But for", "정문 — But for + 명사"], "u02-ox-09": [2, "현재완료와 과거", "have seen → saw"], "u02-ox-10": [2, "제안·요구 that절", "정문 — 제안·요구의 that절"], "u02-ox-11": [2, "would rather", "goes → went"], "u02-ox-12": [2, "도치", "정문 — Hardly + had + 주어"], "u02-ox-13": [2, "조건 부사절", "will rain → rains"], "u02-ox-14": [2, "현재완료진행", "정문 — 현재완료진행 + for"], "u02-ox-15": [2, "시제 일치", "has finished → had finished"], "u02-q-01": [2, "시간 부사절", ""], "u02-q-02": [2, "가정법 과거완료", ""], "u02-q-03": [2, "I wish", ""], "u02-q-04": [2, "현재완료", ""], "u02-q-05": [2, "시제 일치", ""], "u02-q-06": [2, "제안·요구 that절", ""], "u02-q-07": [2, "I wish", ""], "u02-q-08": [2, "시제 일치", ""], "u02-q-09": [2, "It is time", ""], "u02-q-10": [2, "도치", ""], "u02-q-11": [2, "시제 일치", ""], "u02-q-12": [2, "가정법 과거완료", ""], "u02-q-13": [2, "미래완료", ""], "u02-q-14": [2, "과거완료", ""], "u02-q-15": [2, "가정법 과거완료", ""], "u02-q-16": [2, "I wish", ""], "u02-q-17": [2, "제안·요구 that절", ""], "u02-q-18": [2, "by the time", ""], "u02-q-19": [2, "would rather", ""], "u02-q-20": [2, "as if", ""], "u03-ox-01": [3, "수동 불가 자동사", "was occurred → occurred"], "u03-ox-02": [3, "수동태 기본", "정문 — oppose의 수동태"], "u03-ox-03": [3, "수동 불가 자동사", "is belonged to → belongs to"], "u03-ox-04": [3, "4형식 수동태", "정문 — 4형식의 수동태"], "u03-ox-05": [3, "수동 불가 자동사", "was consisted of → consisted of"], "u03-ox-06": [3, "진행 수동", "정문 — 진행 수동"], "u03-ox-07": [3, "수동태 형태", "be hold → be held"], "u03-ox-08": [3, "사역동사 수동", "정문 — be made to do"], "u03-ox-09": [3, "수동 불가 타동사", "are resembled → resemble"], "u03-ox-10": [3, "by vs with", "정문 — with + 도구"], "u03-ox-11": [3, "전치사 잔류", "was discussed about → was discussed"], "u03-ox-12": [3, "수동 부정사", "정문 — be expected to be p.p."], "u03-ox-13": [3, "수동 불가 자동사", "was died → died"], "u03-ox-14": [3, "감정분사", "정문 — -ed 감정분사"], "u03-ox-15": [3, "수동 불가 자동사", "were appeared → appeared"], "u03-q-01": [3, "수동태 형태", ""], "u03-q-02": [3, "수동 불가 자동사", ""], "u03-q-03": [3, "4형식 수동태", ""], "u03-q-04": [3, "수동 불가 자동사", ""], "u03-q-05": [3, "수동 불가 자동사", ""], "u03-q-06": [3, "사역동사 수동", ""], "u03-q-07": [3, "수동 불가 타동사", ""], "u03-q-08": [3, "수동태 기본", ""], "u03-q-09": [3, "감정분사", ""], "u03-q-10": [3, "수동태 기본", ""], "u03-q-11": [3, "수동 불가 자동사", ""], "u03-q-12": [3, "수동태 기본", ""], "u03-q-13": [3, "수동태 기본", ""], "u03-q-14": [3, "수동 불가 자동사", ""], "u03-q-15": [3, "4형식 수동태", ""], "u03-q-16": [3, "수동 불가 자동사", ""], "u03-q-17": [3, "수동태 기본", ""], "u03-q-18": [3, "수동 불가 타동사", ""], "u03-q-19": [3, "과거완료 수동", ""], "u03-q-20": [3, "수동태 기본", ""], "u04-ox-01": [4, "동명사 목적어", "suggested to go → suggested going"], "u04-ox-02": [4, "동명사 목적어", "정문 — avoid + V-ing"], "u04-ox-03": [4, "전치사 to", "to meet → to meeting"], "u04-ox-04": [4, "분사구문", "정문 — 완료 분사구문"], "u04-ox-05": [4, "분사 형용사", "writing → written"], "u04-ox-06": [4, "분사 형용사", "정문 — 현재분사 수식"], "u04-ox-07": [4, "전치사 to", "to get up → to getting up"], "u04-ox-08": [4, "to부정사 목적어", "정문 — decide not to do"], "u04-ox-09": [4, "전치사 + 동명사", "capable to solve → capable of solving"], "u04-ox-10": [4, "분사구문", "정문 — Not + 분사"], "u04-ox-11": [4, "감정분사", "I was boring → I was bored"], "u04-ox-12": [4, "부대상황", "정문 — with + O + 분사"], "u04-ox-13": [4, "remember", "to lock → locking"], "u04-ox-14": [4, "부정사 형용사", "정문 — to be p.p."], "u04-ox-15": [4, "동명사 주어", "to cry → crying"], "u04-q-01": [4, "감정분사", ""], "u04-q-02": [4, "to부정사 목적어", ""], "u04-q-03": [4, "동명사 목적어", ""], "u04-q-04": [4, "부사 수식", ""], "u04-q-05": [4, "분사구문", ""], "u04-q-06": [4, "전치사 to", ""], "u04-q-07": [4, "사역동사 수동", ""], "u04-q-08": [4, "분사구문", ""], "u04-q-09": [4, "분사구문", ""], "u04-q-10": [4, "전치사 + 동명사", ""], "u04-q-11": [4, "동명사 목적어", ""], "u04-q-12": [4, "동명사 목적어", ""], "u04-q-13": [4, "전치사 to", ""], "u04-q-14": [4, "to부정사 목적어", ""], "u04-q-15": [4, "동명사 목적어", ""], "u04-q-16": [4, "분사 형용사", ""], "u04-q-17": [4, "동명사 주어", ""], "u04-q-18": [4, "목적격보어", ""], "u04-q-19": [4, "분사구문", ""], "u04-q-20": [4, "forget", ""], "u05-ox-01": [5, "관계대명사 격", "who → which"], "u05-ox-02": [5, "관계부사", "정문 — where + 완전절"], "u05-ox-03": [5, "관계대명사 격", "which → who"], "u05-ox-04": [5, "what", "정문 — what = the thing that"], "u05-ox-05": [5, "whose", "who → whose"], "u05-ox-06": [5, "전치사 + 관계대명사", "정문 — 전치사 + which"], "u05-ox-07": [5, "that만 쓰는 경우", "which → that"], "u05-ox-08": [5, "전치사 + 관계대명사", "정문 — most of whom"], "u05-ox-09": [5, "관계부사 vs 관계대명사", "where → which"], "u05-ox-10": [5, "that만 쓰는 경우", "정문 — nothing that"], "u05-ox-11": [5, "that만 쓰는 경우", "All what → All that"], "u05-ox-12": [5, "계속적 용법", "정문 — which = 앞 절"], "u05-ox-13": [5, "관계부사 어순", "when does the train leave → when the train leaves"], "u05-ox-14": [5, "복합관계사", "정문 — whoever"], "u05-ox-15": [5, "whose", "which roof → whose roof"], "u05-q-01": [5, "관계대명사 격", ""], "u05-q-02": [5, "관계부사", ""], "u05-q-03": [5, "whose", ""], "u05-q-04": [5, "관계부사 vs 관계대명사", ""], "u05-q-05": [5, "what", ""], "u05-q-06": [5, "관계부사", ""], "u05-q-07": [5, "전치사 + 관계대명사", ""], "u05-q-08": [5, "관계부사", ""], "u05-q-09": [5, "관계대명사 격", ""], "u05-q-10": [5, "what", ""], "u05-q-11": [5, "계속적 용법", ""], "u05-q-12": [5, "간접의문문 어순", ""], "u05-q-13": [5, "whose", ""], "u05-q-14": [5, "관계부사", ""], "u05-q-15": [5, "what", ""], "u05-q-16": [5, "전치사 + 관계대명사", ""], "u05-q-17": [5, "관계대명사 격", ""], "u05-q-18": [5, "that만 쓰는 경우", ""], "u05-q-19": [5, "관계부사", ""], "u05-q-20": [5, "복합관계사", ""], "u06-ox-01": [6, "양보 접속사", "Although → Despite"], "u06-ox-02": [6, "양보 전치사", "정문 — Despite + 명사"], "u06-ox-03": [6, "이유 접속사", "Because of → Because"], "u06-ox-04": [6, "이유 전치사", "정문 — due to + 명사"], "u06-ox-05": [6, "상관접속사 도치", "Not only he sings well → Not only does he sing well"], "u06-ox-06": [6, "전치사 결합", "정문 — responsible for"], "u06-ox-07": [6, "전치사 결합", "depend of → depend on"], "u06-ox-08": [6, "양보 전치사", "정문 — In spite of + 명사"], "u06-ox-09": [6, "전치사 결합", "accused for → accused of"], "u06-ox-10": [6, "전치사 결합", "정문 — result from"], "u06-ox-11": [6, "상관접속사", "or → nor"], "u06-ox-12": [6, "전치사 결합", "정문 — comply with"], "u06-ox-13": [6, "이유 접속사", "because → because of"], "u06-ox-14": [6, "전치사 결합", "정문 — According to"], "u06-ox-15": [6, "전치사 결합", "composed with → composed of"], "u06-q-01": [6, "양보 접속사", ""], "u06-q-02": [6, "이유 접속사", ""], "u06-q-03": [6, "상관접속사 도치", ""], "u06-q-04": [6, "전치사 결합", ""], "u06-q-05": [6, "양보 접속사", ""], "u06-q-06": [6, "전치사 결합", ""], "u06-q-07": [6, "전치사 결합", ""], "u06-q-08": [6, "상관접속사", ""], "u06-q-09": [6, "이유 접속사", ""], "u06-q-10": [6, "계속적 용법", ""], "u06-q-11": [6, "전치사 결합", ""], "u06-q-12": [6, "전치사 결합", ""], "u06-q-13": [6, "양보 전치사", ""], "u06-q-14": [6, "이유 전치사", ""], "u06-q-15": [6, "전치사 결합", ""], "u06-q-16": [6, "전치사 결합", ""], "u06-q-17": [6, "양보 접속사", ""], "u06-q-18": [6, "전치사 결합", ""], "u06-q-19": [6, "전치사 결합", ""], "u06-q-20": [6, "전치사 결합", ""], "u07-ox-01": [7, "비교급 형태", "more taller → taller"], "u07-ox-02": [7, "최상급", "정문 — 최상급"], "u07-ox-03": [7, "원급 비교", "as faster as → as fast as"], "u07-ox-04": [7, "도치", "정문 — Never + have + 주어"], "u07-ox-05": [7, "the 비교급", "the best → the better"], "u07-ox-06": [7, "강조구문", "정문 — It ~ that 강조"], "u07-ox-07": [7, "도치", "Little he knew → Little did he know"], "u07-ox-08": [7, "도치", "정문 — Hardly ~ when"], "u07-ox-09": [7, "배수 비교", "as larger as → as large as"], "u07-ox-10": [7, "비교급 강조", "정문 — far + 비교급"], "u07-ox-11": [7, "비교급 강조", "very better → much better"], "u07-ox-12": [7, "도치", "정문 — Under no circumstances + 조동사 도치"], "u07-ox-13": [7, "도치", "he apologized → did he apologize"], "u07-ox-14": [7, "강조구문", "정문 — It was not until ~ that"], "u07-ox-15": [7, "비교 대상 일치", "than Busan → than that of Busan"], "u07-q-01": [7, "도치", ""], "u07-q-02": [7, "원급 비교", ""], "u07-q-03": [7, "도치", ""], "u07-q-04": [7, "도치", ""], "u07-q-05": [7, "강조구문", ""], "u07-q-06": [7, "비교 대상 일치", ""], "u07-q-07": [7, "도치", ""], "u07-q-08": [7, "최상급", ""], "u07-q-09": [7, "도치", ""], "u07-q-10": [7, "배수 비교", ""], "u07-q-11": [7, "강조구문", ""], "u07-q-12": [7, "최상급", ""], "u07-q-13": [7, "원급 비교", ""], "u07-q-14": [7, "도치", ""], "u07-q-15": [7, "배수 비교", ""], "u07-q-16": [7, "강조구문", ""], "u07-q-17": [7, "도치", ""], "u07-q-18": [7, "the 비교급", ""], "u07-q-19": [7, "최상급", ""], "u07-q-20": [7, "강조", ""], "u08-ox-01": [8, "지시대명사 that", "than Japan → than that of Japan"], "u08-ox-02": [8, "소유대명사", "정문 — 소유대명사"], "u08-ox-03": [8, "hard vs hardly", "can hard pass → can hardly pass"], "u08-ox-04": [8, "late vs lately", "정문 — late = 늦게"], "u08-ox-05": [8, "fewer vs less", "less students → fewer students"], "u08-ox-06": [8, "a little", "정문 — a little + 불가산"], "u08-ox-07": [8, "the + 형용사", "The rich is → The rich are"], "u08-ox-08": [8, "재귀대명사", "정문 — devote oneself to V-ing"], "u08-ox-09": [8, "the same that", "what → that"], "u08-ox-10": [8, "재귀대명사", "정문 — 재귀대명사"], "u08-ox-11": [8, "enough 어순", "enough old → old enough"], "u08-ox-12": [8, "감정분사", "정문 — 감정분사"], "u08-ox-13": [8, "형용사 vs 부사", "good → well"], "u08-ox-14": [8, "지시대명사 those", "정문 — those = cars"], "u08-ox-15": [8, "so 어순", "so a difficult problem → so difficult a problem"], "u08-q-01": [8, "지시대명사 that", ""], "u08-q-02": [8, "대명사 일치", ""], "u08-q-03": [8, "fewer vs less", ""], "u08-q-04": [8, "the + 형용사", ""], "u08-q-05": [8, "enough 어순", ""], "u08-q-06": [8, "감정분사", ""], "u08-q-07": [8, "the same that", ""], "u08-q-08": [8, "형용사 vs 부사", ""], "u08-q-09": [8, "many vs much", ""], "u08-q-10": [8, "전치사 to", ""], "u08-q-11": [8, "재귀대명사 vs each other", ""], "u08-q-12": [8, "so 어순", ""], "u08-q-13": [8, "지시대명사 that", ""], "u08-q-14": [8, "fewer vs less", ""], "u08-q-15": [8, "대명사 일치", ""], "u08-q-16": [8, "감정분사", ""], "u08-q-17": [8, "enough 어순", ""], "u08-q-18": [8, "재귀대명사", ""], "u08-q-19": [8, "a little", ""], "u08-q-20": [8, "the + 형용사", ""], "u09-ox-01": [9, "병렬 구조", "to cook → cooking"], "u09-ox-02": [9, "병렬 구조", "정문 — 명사 병렬"], "u09-ox-03": [9, "상관 병렬", "but also writes novels → but also a successful novelist"], "u09-ox-04": [9, "병렬 구조", "정문 — 형용사 병렬"], "u09-ox-05": [9, "병렬 구조", "applying → to apply"], "u09-ox-06": [9, "병렬 구조", "정문 — 전치사구 병렬"], "u09-ox-07": [9, "병렬 구조", "increasing → to increase"], "u09-ox-08": [9, "상관 병렬", "정문 — neither A nor B"], "u09-ox-09": [9, "상관 병렬", "it was sad → sad"], "u09-ox-10": [9, "상관 병렬", "정문 — either A or B"], "u09-ox-11": [9, "병렬 구조", "writing → to write"], "u09-ox-12": [9, "병렬 구조", "정문 — to부정사 병렬"], "u09-ox-13": [9, "병렬 구조", "to evaluate → evaluating"], "u09-ox-14": [9, "상관 병렬", "정문 — both A and B"], "u09-ox-15": [9, "상관 병렬", "but the shareholders also → but also by the shareholders"], "u09-q-01": [9, "병렬 구조", ""], "u09-q-02": [9, "상관 병렬", ""], "u09-q-03": [9, "병렬 구조", ""], "u09-q-04": [9, "병렬 구조", ""], "u09-q-05": [9, "상관 병렬", ""], "u09-q-06": [9, "상관 병렬", ""], "u09-q-07": [9, "병렬 구조", ""], "u09-q-08": [9, "병렬 구조", ""], "u09-q-09": [9, "병렬 구조", ""], "u09-q-10": [9, "병렬 구조", ""], "u09-q-11": [9, "상관 병렬", ""], "u09-q-12": [9, "상관 병렬", ""], "u09-q-13": [9, "병렬 구조", ""], "u09-q-14": [9, "병렬 구조", ""], "u09-q-15": [9, "상관 병렬", ""], "u09-q-16": [9, "상관 병렬", ""], "u09-q-17": [9, "상관 병렬", ""], "u09-q-18": [9, "병렬 구조", ""], "u09-q-19": [9, "병렬 구조", ""], "u09-q-20": [9, "상관 병렬", ""], "u10-ox-01": [10, "사역동사", "to wait → wait"], "u10-ox-02": [10, "사역동사", "정문 — have + O + 원형"], "u10-ox-03": [10, "4형식 불가 동사", "suggested me a good restaurant → suggested a good restaurant to me"], "u10-ox-04": [10, "4형식 대체 구문", "정문 — provide A with B"], "u10-ox-05": [10, "4형식 대체 구문", "for uniforms → with uniforms"], "u10-ox-06": [10, "동사 + 전치사", "정문 — accuse A of B"], "u10-ox-07": [10, "동사 + 전치사", "insisted to pay → insisted on paying"], "u10-ox-08": [10, "사역동사", "정문 — let + O + 원형"], "u10-ox-09": [10, "동사 + 전치사", "about → of"], "u10-ox-10": [10, "동사 + 전치사", "정문 — be charged with"], "u10-ox-11": [10, "4형식 불가 동사", "explain me the rules → explain the rules to me"], "u10-ox-12": [10, "동사 + 전치사", "정문 — put up with"], "u10-ox-13": [10, "동사 + 전치사", "from → of"], "u10-ox-14": [10, "동사 + 전치사", "정문 — congratulate A on B"], "u10-ox-15": [10, "지각동사", "to sing → sing"], "u10-q-01": [10, "사역동사", ""], "u10-q-02": [10, "4형식 불가 동사", ""], "u10-q-03": [10, "4형식 대체 구문", ""], "u10-q-04": [10, "동사 + 전치사", ""], "u10-q-05": [10, "사역동사", ""], "u10-q-06": [10, "동사 + 전치사", ""], "u10-q-07": [10, "동사 + 전치사", ""], "u10-q-08": [10, "동사 + 전치사", ""], "u10-q-09": [10, "동사 + 전치사", ""], "u10-q-10": [10, "5형식", ""], "u10-q-11": [10, "동사 + 전치사", ""], "u10-q-12": [10, "지각동사 수동", ""], "u10-q-13": [10, "사역동사", ""], "u10-q-14": [10, "사역동사", ""], "u10-q-15": [10, "4형식 대체 구문", ""], "u10-q-16": [10, "동사 + 전치사", ""], "u10-q-17": [10, "동사 + 전치사", ""], "u10-q-18": [10, "동사 + 전치사", ""], "u10-q-19": [10, "5형식", ""], "u10-q-20": [10, "동사 + 전치사", ""], "u11-ox-01": [11, "주어 찾기", "정문 — 주어 The number / 동사 has increased"], "u11-ox-02": [11, "주어 찾기", "주어 The book / 동사 was (bought는 관계절 동사)"], "u11-ox-03": [11, "주어 찾기", "정문 — 주어 What절 / 동사 was"], "u11-ox-04": [11, "there 구문", "정문 — there are + 주어 many reasons"], "u11-ox-05": [11, "동사 찾기", "주어 The man / 동사 looks (standing은 분사)"], "u11-ox-06": [11, "분사구문", "정문 — 주어 she / 동사 submitted"], "u11-ox-07": [11, "동격절", "정문 — 주어 The idea / 동사 has been disproved"], "u11-ox-08": [11, "도치", "정문 — 도치: sat + 주어 an old man"], "u11-ox-09": [11, "주어 찾기", "정문 — to부정사 주어"], "u11-ox-10": [11, "동사 찾기", "정문 — 주어 The students / 동사 went"], "u11-ox-11": [11, "주어 찾기", "주어 Neither / 동사 addresses"], "u11-ox-12": [11, "주어 찾기", "정문 — 주어 The company's decision / 동사 surprised"], "u11-ox-13": [11, "도치", "정문 — 도치: did + 주어 + arrive"], "u11-ox-14": [11, "동사 찾기", "주어 The evidence / 동사 suggests"], "u11-ox-15": [11, "가주어", "정문 — 가주어 It / 동사 is"], "u11-q-01": [11, "주어 찾기", ""], "u11-q-02": [11, "주어 찾기", ""], "u11-q-03": [11, "주어 찾기", ""], "u11-q-04": [11, "주어 찾기", ""], "u11-q-05": [11, "도치", ""], "u11-q-06": [11, "주어 찾기", ""], "u11-q-07": [11, "동사 찾기", ""], "u11-q-08": [11, "상관접속사 수일치", ""], "u11-q-09": [11, "분사구문", ""], "u11-q-10": [11, "동격절", ""], "u11-q-11": [11, "there 구문", ""], "u11-q-12": [11, "도치", ""], "u11-q-13": [11, "주어 찾기", ""], "u11-q-14": [11, "주어 찾기", ""], "u11-q-15": [11, "가주어", ""], "u11-q-16": [11, "주어 찾기", ""], "u11-q-17": [11, "동사 찾기", ""], "u11-q-18": [11, "주어 찾기", ""], "u11-q-19": [11, "주어 찾기", ""], "u11-q-20": [11, "시간 부사절", ""], "u12-ox-01": [12, "수일치 함정", "have decided → has decided"], "u12-ox-02": [12, "강조구문", "정문 — not until 강조"], "u12-ox-03": [12, "dangling 수식어", "the engineer's license → the engineer had his license revoked"], "u12-ox-04": [12, "도치", "정문 — So + 형용사 + 동사 + 주어"], "u12-ox-05": [12, "주어 중복", "it revealed → revealed"], "u12-ox-06": [12, "상관접속사 수일치", "정문 — nor 뒤 명사에 일치"], "u12-ox-07": [12, "fewer vs less", "the less mistakes → the fewer mistakes"], "u12-ox-08": [12, "제안·요구 that절", "정문 — 제안·요구 that절"], "u12-ox-09": [12, "관계절 수일치", "who works → who work"], "u12-ox-10": [12, "병렬", "정문 — not A but B 병렬"], "u12-ox-11": [12, "분사구문", "Comparing → Compared"], "u12-ox-12": [12, "도치", "정문 — Only + 부사구 도치"], "u12-ox-13": [12, "주어 중복", ", he donated → donated"], "u12-ox-14": [12, "동명사 목적어", "정문 — deny + V-ing"], "u12-ox-15": [12, "도치", "Hardly the meeting had begun → Hardly had the meeting begun"], "u12-q-01": [12, "dangling 수식어", ""], "u12-q-02": [12, "주어 중복", ""], "u12-q-03": [12, "도치", ""], "u12-q-04": [12, "제안·요구 that절", ""], "u12-q-05": [12, "수일치 함정", ""], "u12-q-06": [12, "전치사 함정", ""], "u12-q-07": [12, "fewer vs less", ""], "u12-q-08": [12, "주어 중복", ""], "u12-q-09": [12, "도치", ""], "u12-q-10": [12, "수일치 함정", ""], "u12-q-11": [12, "도치", ""], "u12-q-12": [12, "원급 비교", ""], "u12-q-13": [12, "강조구문", ""], "u12-q-14": [12, "도치", ""], "u12-q-15": [12, "수일치 함정", ""], "u12-q-16": [12, "제안·요구 that절", ""], "u12-q-17": [12, "fewer vs less", ""], "u12-q-18": [12, "분사구문", ""], "u12-q-19": [12, "도치", ""], "u12-q-20": [12, "도치", ""], "r-건국대-2023-11": [1, "‘주어 + 분사 + 전치사구’로 문장이 끝나면 정동사가 빠진 것을 먼저 의심합니다. the extent to which ... varies는 건국대에 반복되는 틀입니다.", ""], "r-건국대-2026-22": [3, "despite / in spite of / although의 짝을 외우세요. despite of는 오류입니다.", ""], "r-중앙대-2026-10": [4, "and 앞뒤를 같은 형태로 맞추는 병렬 원칙이 이 문항의 전부다. 준동사가 to부정사로 시작했으면 and 뒤도 원형이다.", ""], "r-중앙대-2026-11": [3, "관계사절 안에서 'they + 동사 + (목적어 생략)' 구조를 보면 태를 먼저 의심한다. 주어 zealots가 스스로 풀어놓은 힘이므로 능동이다.", ""], "r-중앙대-2026-12": [1, "콤마로 둘러싼 관계사절이 주어와 동사 사이에 끼어들면 동사 수를 흔든다. 주어·동사를 먼저 붙여 읽는 습관이 필요하다.", ""], "r-중앙대-2025-10": [8, "병렬 구조에서 품사를 바꾸는 것이 이 유형의 단골 정답이다. and 앞이 -ing 형용사 stimulating이면 뒤도 형용사다.", ""], "r-중앙대-2025-11": [1, "neither ~ nor만 보고 끝내면 놓친다. nor 뒤에 또 다른 비교 대상이 오면 'neither A nor B but C'의 확장 구조다.", ""], "r-중앙대-2025-12": [3, "능동/수동 분사를 가르는 기준은 명사와의 관계다. 양식이 팔레스트리나를 '본뜬' 것이므로 수동이다.", ""], "r-중앙대-2024-10": [4, "-ing 분사를 쓸 수 있는 경우는 명사가 '스스로 하는' 주체일 때다. software는 전문화되는 대상이므로 수동이다.", ""], "r-중앙대-2024-11": [0, "in the 1970s / in the 1970’s 표기는 모두 가능하지만 in the 1970은 틀린다. 연대는 반드시 복수다.", ""], "r-중앙대-2024-12": [6, "measure(조치)와 measurement(측정)를 구분한다. for the ___ of photographs는 '측정'이다.", ""], "r-동국대-2026-5": [3, "the first celebrity to use as the model은 '연예인이 모델을 사용했다'가 되어 의미가 뒤집힌다. 사람이 '모델로 쓰이다'이므로 수동 to be used다.", ""], "r-동국대-2026-6": [7, "바로 앞의 explanations(복수)에 끌려 those를 고르기 쉽다. 비교의 기준은 'historians의 설명의 위상'이라는 단수 명사구다.", ""], "r-동국대-2026-7": [1, "주어와 동사 사이에 of actors and singers가 끼어들어 복수로 착각하게 만든다. 주어·동사를 붙여 읽는 것이 수일치의 기본이다.", ""], "r-동국대-2026-8": [0, "two가 명시되면 one … the other, 불특정 다수면 one … another다. 셋 이상을 나열할 때 another가 쓰인다.", ""], "r-동국대-2025-5": [3, "by는 수동태 표지로 보이지만 committed는 여기서 '얽매인'이라는 형용사다. little committed to는 '거의 얽매이지 않은'이다.", ""], "r-동국대-2025-6": [8, "뒤에 나오는 복수 명사 bonds가 단서다. 지시대명사는 '가리키는 명사의 수'를 따른다.", ""], "r-동국대-2025-7": [1, "문장이 길어 set off의 주어를 놓치기 쉽다. 주어는 the impact이고 'a gigantic meteor crashed into the Earth'는 그 impact를 설명하는 부분이다.", ""], "r-동국대-2025-8": [5, "that절 안에 대명사 they가 또 주어로 들어오면 선행사와 역할이 겹친다. 관계사절의 주어 자리를 확인한다.", ""], "r-가천대-2026-9": [3, "수동 판정의 신호: 주어가 사람이고 뒤에 by 없이 전치사(upon/with/at)가 붙은 동사 → 수동태 의심. an inmate was smiled upon by the staff.", ""], "r-가천대-2026-10": [5, "관계대명사 whose는 선행사가 사람·사물이라도 ‘소유 관계’가 성립해야 합니다. 경쟁(race)이 self-promotion을 소유한다는 관계가 성립하지 않으니 in which입니다.", ""], "r-가천대-2026-11": [4, "접속사 없이 동사가 둘 나오면 → 뒤 동사를 준동사로 바꿉니다. sales jumped, easily outselling(~하며 앞질렀다)에서 주어 sales는 능동이므로 -ing입니다.", ""], "r-가천대-2026-12": [6, "빈칸 뒤가 ‘동사 없는 명사구’이면 전치사·분사를 먼저 봅니다: given / considering / owing to / because of.", ""], "r-가천대-2026-13": [0, "for all + 명사 = despite. 뒤 절이 ‘~가 아니다’라는 부정·양보 내용이면 for all을 먼저 의심하세요.", ""], "r-가천대-2025-9": [6, "전치사+관계대명사는 뒤에 남은 구조로 판정합니다: an answer __ the question → to which. ‘in which’는 장소·상황을 나타낼 때입니다.", ""], "r-가천대-2025-10": [1, "주어가 길어지면 동사 바로 앞 명사에 끌립니다. A and B → 복수 동사. 삽입절(which Barker co-leads)은 주어 수에 영향이 없습니다.", ""], "r-가천대-2025-11": [4, "which 뒤에는 정동사가 하나만 올 수 있습니다. 이미 is as complete as가 있으므로 뒤는 준동사(containing)로 바꿔야 합니다.", ""], "r-가천대-2025-12": [7, "nowhere·never·not until이 문두면 조동사+주어 도치. 뒤의 a fact(동격)가 ‘섬 어디서나 바다와 가깝다’는 내용을 받습니다.", ""], "r-가천대-2025-13": [6, "앞뒤 문장이 같은 결론의 반복이면 In other words / That is. 반대 방향이면 In contrast입니다.", ""], "r-가천대-2025-14": [7, "let alone + (동사)원형/명사 = ‘~은 고사하고’. 앞의 부정·강조 표현(inconceivable)과 짝을 이룹니다.", ""], "r-가천대-2024-9": [3, "have + 목적어 + 목적격 보어: 능동이면 -ing/원형, 수동이면 p.p. image-makers는 ‘붙임’을 당하는 쪽입니다.", ""], "r-가천대-2024-10": [0, "회사·단체명은 단수 취급합니다: Netflix → its. 앞의 its subscriber base와도 짝이 맞지 않는 흔들림입니다.", ""], "r-가천대-2024-11": [5, "what절의 동사는 뒤에 오는 명사의 수를 따릅니다: what were yesterday the bare branches. yesterday에 끌리지 마세요.", ""], "r-가천대-2024-12": [0, "to be able to ~ 앞의 주관적 판단이면 must have p.p.(강한 추정)입니다. ‘~할 수 있다는 것은 ~가 있었음이 틀림없다’.", ""], "r-가천대-2024-13": [7, "not so much A as B = A라기보다 B. 뒤에 or never seen이 붙는 구조를 보세요.", ""], "r-가천대-2024-14": [3, "not A but rather B에서 B가 ‘반대 방향’을 뜻하는 자리면 the other way around입니다.", ""], "r-가천대-2023-7": [8, "형용사가 명사를 수식할 때는 관사 뒤·명사 앞입니다: as a serious figure. ‘serious as’는 어순 오류의 전형입니다.", ""], "r-가천대-2023-8": [4, "for + 대명사 + to부정사 = ‘~이 ~하려면’. 대명사 뒤에 동명사가 오면 오류입니다.", ""], "r-가천대-2023-9": [6, "as much due to A as B — B도 to를 받아야 짝이 맞습니다. 전치사의 반복 생략은 대등 항목이 같은 구조일 때만 가능합니다.", ""], "r-가천대-2023-10": [2, "건국의 아버지들이 ‘밝힌’ 사실은 과거 사건입니다. 현재완료는 현재와의 연결을 요구하므로 이 자리에는 과거형이 맞습니다.", ""], "r-가천대-2023-11": [1, "주어가 길고 쉼표로 나열되면 동사 직전의 단수명사(depression)에 끌립니다. A, B, and C → 복수 동사.", ""], "r-가천대-2023-12": [4, "its objective ~, its ultimate goal ~ 은 모두 명사구 + 분사 구조입니다(동사 없음). 두 번째만 정동사로 바뀌면 문장이 무너집니다.", ""], "r-가천대-2023-13": [0, "shows ___ any serious discussion : 목적어절이 필요한 자리입니다. how far(정도)가 ‘논의와의 거리’를 나타냅니다.", ""], "r-가천대-2023-14": [0, "can see no point in ~ ___ it subserves thought : 부정문 + 예외의 의미가 필요합니다 = except in so far as.", ""], "r-가천대-2023-15": [0, "즐거움을 얻는다 → 그 대가로 지불한다. give-and-take 구조에는 In return입니다.", ""], "r-가천대-2023-16": [2, "가정법적 추측(would have permitted) + otherwise = ‘그렇지 않았다면’. 문장 끝에 홀로 오는 otherwise의 전형입니다.", ""], "r-가천대-2023-17": [8, "so + 형용사 + a(n) + 명사 = so fine a fellow. such는 such a fine fellow 어순입니다.", ""], "r-한국항공대-2026-11": [4, "case 뒤 전치사는 뜻을 가릅니다. **a case for(찬성 논거) / a case against(반대 논거) / a case of(사례)**. 뒤에 ‘switching now’라는 동명사가 오면 for가 답입니다.", ""], "r-한국항공대-2026-12": [10, "in time / on time / at times / in no time을 한 묶음으로 구별하세요. **on time = 정시에**, in time = 때맞춰(겨우 늦지 않게), at times = 때때로.", ""], "r-한국항공대-2025-11": [5, "관계사 뒤 동사를 볼 때는 **바로 앞 명사**가 아니라 의미상 선행사를 찾아야 합니다. 여기서는 the retina's cone cells가 선행사이고, a part of / one of 뒤에서도 자주 나오는 함정입니다.", ""], "r-한국항공대-2025-12": [3, "불가산명사 묶음을 정리하세요: evidence, information, advice, furniture, equipment, luggage, research. 모두 앞에 a/an을 쓰지 않습니다.", ""], "r-한국항공대-2024-11": [0, "may well / may as well은 한 글자 차이로 뜻이 완전히 다릅니다. **may well = 아마 ~일 것**, may as well = ~하는 게 낫겠다. 뒤에 동사원형 be가 오는 추측 문맥이면 may well입니다.", ""], "r-한국항공대-2024-12": [8, "수사(three, ten, hundred) 뒤 명사는 **복수형**입니다. 3 inches, 9 pounds, 800 gorillas처럼 복수로 쓰였는지 확인하세요. 단위 명사가 복수로 안 바뀐 자리가 정답입니다.", ""], "r-한국항공대-2023-11": [5, "관계대명사는 **선행사가 사람인지 사물인지**로 갈립니다. the pinnacle of American power에 끌리면 which를 고르지만, has no moral compass의 주체는 사람 someone입니다.", ""], "r-한국항공대-2023-12": [0, "**replace A with B / substitute B for A**를 구별하세요. replace 뒤에 for가 오면 오류입니다. 같은 동사 구조 문제로 provide A with B, charge A for B도 함께 정리하세요.", ""], "r-경기대-2026-21": [3, "분사구문은 **주절 주어와의 태(능동/수동)**로 고릅니다. 주어 the employees가 초대를 ‘받는’ 쪽이면 과거분사(Invited)입니다.", ""], "r-경기대-2026-22": [4, "목적어로 to부정사만 받는 동사: offer, decide, refuse, promise, hope, plan, agree. 동명사만 받는 동사: enjoy, avoid, stop, mind, consider.", ""], "r-경기대-2026-23": [7, "Only + 부사(구/절)가 문두에 오면 반드시 조동사 도치입니다: Only then did I realize / Only after ~ did he leave. 부정어(Never, Rarely, Under no circumstances)도 같습니다.", ""], "r-경기대-2026-24": [2, "시간·조건 부사절(by the time, when, before, after, if, unless)에서는 미래라도 현재시제를 씁니다. 주절이 미래완료면 부사절은 현재완료(find → have found)도 가능하지만, 선지에는 현재형만 있습니다.", ""], "r-경기대-2026-25": [1, "The lack of A / The number of A / One of A — of 뒤 명사에 끌리지 말고 **앞의 핵심 명사**로 수일치하세요.", ""], "r-경기대-2026-26": [6, "전치사 + 관계대명사(from which, in which, to whom)에서 **동사가 요구하는 전치사**를 찾는 것이 핵심입니다. earn A from B, live in B, belong to B.", ""], "r-경기대-2026-27": [0, "stop -ing(그만두다) vs stop to -V(하기 위해 멈추다)는 편입 문법 단골입니다. 뒤에 목적어(his music)가 있으면 -ing입니다.", ""], "r-경기대-2026-28": [8, "speak for itself / in itself / by itself / of itself — 재귀대명사 관용구는 형태로 외워야 합니다. ‘그 자체로’라는 뜻이면 itself입니다.", ""], "r-경기대-2026-29": [6, "beyond repair / beyond doubt / beyond control / beyond description — beyond는 ‘~을 넘어서는, ~할 수 없는’의 관용 전치사입니다.", ""], "r-경기대-2026-30": [1, "Despite / In spite of + **명사(구)** vs Although / Though + **절**. despite 뒤에 동명사가 오면 주절 주어와 같은 주어여야 하고, utter 같은 강조 형용사는 강조할 명사 바로 앞에 둡니다.", ""], "r-경기대-2025-21": [2, "could hardly / can hardly = ‘거의 ~할 수 없다’. hardly는 준부정어라서 긍정 형태로 부정을 만듭니다.", ""], "r-경기대-2025-22": [4, "2026학년도 22번(offered to participate)과 같은 유형입니다. offer/refuse/decide/promise는 to부정사만 목적어로 받습니다.", ""], "r-경기대-2025-23": [2, "when + 과거 사건이 나오면 그 시점에 **진행 중이던 배경**은 과거진행(was -ing)입니다. ‘발견되었다’와 ‘일하고 있었다’가 동시에 일어난 사건입니다.", ""], "r-경기대-2025-24": [6, "관계사 뒤 절이 **불완전**하면 전치사 + which를 의심합니다. have been exaggerated 뒤에 ‘in the depiction’이 빠져 있다고 보세요.", ""], "r-경기대-2025-25": [4, "동명사만 받는 동사: consider, enjoy, avoid, mind, suggest, postpone, admit. ‘고려하다’ 문맥의 consider 뒤에는 항상 -ing입니다.", ""], "r-경기대-2025-26": [6, "in memory of / in honor of / in celebration of — ‘~을 기려’의 전치사는 in입니다.", ""], "r-경기대-2025-27": [4, "prevent/stop/keep/deter A from -ing. 어순은 **목적어 → from → 동명사**로 고정입니다.", ""], "r-경기대-2025-28": [4, "분사구문의 태는 **주절 주어와 분사의 관계**로 결정합니다. the actor ← selected(수동) → 과거분사.", ""], "r-경기대-2025-29": [9, "demand/insist/require/mandate/order/suggest/propose + that + S + (should) 동사원형. 2023학년도 29번(demanded that protected areas be established)과 같은 유형입니다.", ""], "r-경기대-2025-30": [4, "do everything in one’s power to -V = ~하기 위해 할 수 있는 모든 것을 하다. to부정사가 마지막에 오는 어순을 통째로 외워 두세요.", ""], "r-경기대-2023-21": [2, "by the time + 현재시제, 주절 + will have p.p.(미래완료). 2026학년도 24번(By the time scientists find ~)과 같은 유형입니다.", ""], "r-경기대-2023-22": [6, "divide/separate/categorize A into B. 전치사는 into로 고정입니다.", ""], "r-경기대-2023-23": [4, "finish/enjoy/avoid/mind/quit + -ing. finish는 목적어로 to부정사를 받지 않습니다.", ""], "r-경기대-2023-24": [8, "few(거의 없는) / a few(조금 있는), little(거의 없는) / a little(조금 있는) — 관사 유무가 뜻을 뒤집습니다. so it has had to lay off가 부정 수량의 단서입니다.", ""], "r-경기대-2023-25": [1, "The shortage of A / The number of A — of 뒤 명사에 끌리지 말고 앞의 핵심 명사로 수일치하세요(2026학년도 25번 The lack ~ has been과 동일).", ""], "r-경기대-2023-26": [1, "Under no circumstances / Never / Rarely / Only then + **조동사 + 주어 + 동사**. 2026학년도 23번(Only after ~ did Mark discover)과 같은 유형입니다.", ""], "r-경기대-2023-27": [6, "Despite/In spite of + 명사구, Although + 절. there 구문을 전치사 뒤에 쓰려면 **there being**입니다.", ""], "r-경기대-2023-28": [4, "be convinced that 절의 분사구문은 **Convinced that ~**입니다. 사람이 주어일 때 감정·판단의 분사는 과거분사입니다.", ""], "r-경기대-2023-29": [3, "demand/insist/require/order/mandate + that + S + (should) **동사원형**. 수동이면 be + p.p.입니다(2025학년도 29번과 동일).", ""], "r-경기대-2023-30": [4, "명사 + 분사 수식에서 **능동·진행이면 -ing, 수동·완료면 -ed**입니다. 주절 동사(have been posted)가 이미 있으므로 빈칸은 준동사 자리입니다.", ""], "r-세종대-2026-16": [0, "'수백만 점 중 일부만'은 only a fraction of the millions이며, 복수 동사 are는 of 뒤 명사에 맞춘다.", ""], "r-세종대-2026-17": [11, "'so ~ that …' 구문으로 '너무 불안정해져 지지율이 20%로 떨어졌다'가 알맞다.", ""], "r-세종대-2026-18": [0, "not only to students ~ but also to 뒤에 명사가 와야 하므로 those who demonstrate(~을 보여 주는 사람들).", ""], "r-세종대-2026-19": [7, "'It was ~ who …' 강조 구문으로 영국에서 초콜릿을 대중화한 사람이 Sloane임을 강조한다.", ""], "r-세종대-2026-20": [2, "cannot help but+동사원형(~하지 않을 수 없다), wish 뒤 가정법 과거 she were가 알맞다.", ""], "r-세종대-2026-21": [4, "other+분사 noted+형용사 contemporary literary+명사 figures 어순이 자연스럽다.", ""], "r-세종대-2026-22": [0, "'북극을 제외한 모든 곳에서 발견되는'이므로 found everywhere except the Arctic.", ""], "r-세종대-2026-23": [0, "'흔한 가정과는 반대로'는 contrary to이다. in contrast는 뒤에 to가 와야 한다.", ""], "r-세종대-2026-24": [0, "almost가 your last chance를 수식해 '거의 마지막 기회'가 된다.", ""], "r-세종대-2026-25": [1, "앞 절의 varies를 받아 '감정 경험도 그렇다'는 so+대동사+주어 도치, so does the experience of emotion.", ""], "r-세종대-2026-26": [7, "최상급 the prettiest와 '그들 모두 중에서'의 of them all.", ""], "r-세종대-2026-27": [7, "be comfortable -ing(~하는 것을 편하게 여기다)의 비교급 more comfortable positioning themselves.", ""], "r-세종대-2026-28": [0, "'그들이 누구든'은 no matter who they are(= whoever they are).", ""], "r-세종대-2026-29": [0, "'수십만 년'은 hundreds of thousands of years다.", ""], "r-세종대-2026-30": [9, "'Most are harmless, and a few (are) helpful'로 반복되는 are가 생략된 구조다.", ""], "r-세종대-2026-31": [0, "목적어 her tiny body가 있으므로 타동사 lay(눕히다)가 필요하다. to lie → to lay.", ""], "r-세종대-2026-32": [0, "가리키는 대상은 단수 Pitcairn이므로 their → its.", ""], "r-세종대-2026-33": [4, "introverts가 자기 감정에 '몰두하는' 능동 관계의 분사구문이므로 dwelled → dwelling.", ""], "r-세종대-2026-34": [5, "'그녀가 시를 낭독한 연단'으로 뒤 절이 완전하므로 관계부사가 필요하다. that → from which(또는 where).", ""], "r-세종대-2026-35": [0, "가리키는 대상이 복수 spools이므로 one → ones.", ""], "r-세종대-2026-36": [4, "get closer to의 to는 전치사이므로 동명사가 온다. understand → understanding.", ""], "r-세종대-2026-37": [2, "Two thousand years ago라는 과거 시점이 있으므로 현재완료진행을 쓸 수 없다. have been living → lived.", ""], "r-세종대-2026-38": [1, "주어는 What이 이끄는 명사절로 단수 취급하므로 are → is.", ""], "r-세종대-2026-40": [6, "'이 투쟁을 통해'라는 뜻이므로 접속사 Though → 전치사 Through.", ""], "r-세종대-2026-41": [7, "최상급 the most 뒤 명사 앞에는 형용사가 와야 하므로 emotion → emotional(moment).", ""], "r-세종대-2026-42": [3, "emerge는 자동사로 수동태가 불가능하다. has been emerged → has emerged.", ""], "r-세종대-2026-43": [4, "저항이 '오래 계속된' 것이므로 과거분사 형용사 prolonged가 알맞다.", ""], "r-세종대-2026-44": [0, "콤마 뒤 계속적 용법에는 that을 쓸 수 없으므로 that → which.", ""], "r-세종대-2026-45": [8, "동사 choose를 수식하므로 형용사 voluntary → 부사 voluntarily.", ""], "r-세종대-2025-16": [3, "경비견의 일이 공장 '보호'로까지 '확대된' 것이므로 수동 has been extended와 to protection (of factories)가 알맞다.", ""], "r-세종대-2025-17": [8, "부사 innately가 형용사 aggressive를 수식하는 비교급 more innately aggressive than이 알맞다.", ""], "r-세종대-2025-18": [11, "not only A but (also) B 구문으로 '엄청난 에너지뿐 아니라 놀라운 협응력'을 요구한다.", ""], "r-세종대-2025-19": [1, "'질문에 대한 답'은 answer to, 주어 My answer가 단수이므로 is.", ""], "r-세종대-2025-20": [0, "'그들은 갈 수 있는 한 빠르게 달리고 있었다'이므로 were running as fast as.", ""], "r-세종대-2025-21": [11, "waste no time (in) ~ 구문에 맞게 in her pursuit of knowledge가 알맞다.", ""], "r-세종대-2025-22": [3, "주어 Things(복수)와 자동사 happen, 부사 fast가 알맞다. fastly라는 단어는 없고 happen은 수동태가 불가능하다.", ""], "r-세종대-2025-23": [3, "vary는 자동사로 능동이며 depending on(~에 따라)이 이어진다.", ""], "r-세종대-2025-24": [7, "비교 대상을 맞추기 위해 the population을 대명사 that으로 받아 that of San Diego.", ""], "r-세종대-2025-25": [1, "전치사 about의 목적어인 간접의문문은 '의문사+주어+동사' 어순이므로 what work-life balance should be.", ""], "r-세종대-2025-26": [0, "'수천 명의 지원자 중에서 선발된' 것이므로 from thousands of applicants.", ""], "r-세종대-2025-27": [2, "feel at home(편안하다)이며 과거 시제 felt가 알맞다.", ""], "r-세종대-2025-28": [0, "제안 동사 suggest 뒤 that절에는 (should) 동사원형이 오므로 she sit down.", ""], "r-세종대-2025-29": [1, "주어 he가 소식에 '놀란' 것이므로 수동 의미의 과거분사 Surprised.", ""], "r-세종대-2025-30": [4, "cause+목적어+to부정사 구조이므로 our eardrums to vibrate.", ""], "r-세종대-2025-31": [9, "acquire a mix of의 목적어로 기술(skills)과 병렬되는 '전문 지식'이 와야 하므로 experts → expertise.", ""], "r-세종대-2025-32": [6, "명사 inquiry를 수식해 '~에 관한'이라는 뜻이 되어야 하므로 동사 concerns → 전치사 concerning.", ""], "r-세종대-2025-34": [0, "as가 이끄는 절에 동사가 필요하므로 emerging → emerged.", ""], "r-세종대-2025-35": [8, "see it through(끝까지 해내다)이므로 형용사 thorough → 부사 through.", ""], "r-세종대-2025-36": [6, "'도시적 세련미와 융합된' 생활 방식이 되려면 전치사가 필요하다. fused → fused with.", ""], "r-세종대-2025-37": [0, "remember의 목적어가 빠진 불완전한 절을 이끌어야 하므로 that → what.", ""], "r-세종대-2025-38": [11, "regard A as B 구문이므로 upon을 없앤다. regarded upon → regarded.", ""], "r-세종대-2025-40": [1, "부정어 few가 문두에 와 도치된 구조이며 주어 the tension이 단수이므로 are → is.", ""], "r-세종대-2025-41": [1, "주어 Ragtime 뒤에서 수식하는 분사구가 필요하므로 is popularized → popularized.", ""], "r-세종대-2025-42": [2, "가정법 과거완료의 조건절이 필요하므로 she had → if she had(또는 had she).", ""], "r-세종대-2025-43": [8, "being의 보어로 형용사가 와야 하므로 frugality → frugal.", ""], "r-세종대-2025-44": [0, "FOMO는 fear of missing out(소외에 대한 두려움)이므로 out → of.", ""], "r-세종대-2025-45": [5, "background를 수식하는 소유격 관계대명사가 필요하므로 who is poor → whose poor.", ""], "s-konkuk-01": [9, "", ""], "s-konkuk-02": [6, "", ""], "s-konkuk-03": [1, "", ""], "s-konkuk-04": [7, "", ""], "s-konkuk-05": [0, "", ""], "s-konkuk-06": [12, "", ""], "s-konkuk-07": [4, "", ""], "s-konkuk-08": [4, "", ""], "s-konkuk-09": [9, "", ""], "s-konkuk-10": [5, "", ""], "s-konkuk-11": [1, "", ""], "s-konkuk-12": [0, "", ""], "s-konkuk-13": [0, "", ""], "s-cau-01": [4, "", ""], "s-cau-02": [1, "", ""], "s-cau-03": [5, "", ""], "s-cau-04": [1, "", ""], "s-cau-05": [6, "", ""], "s-cau-06": [1, "", ""], "s-khu-01": [6, "", ""], "s-khu-02": [0, "", ""], "s-khu-03": [11, "", ""], "s-khu-04": [6, "", ""], "s-khu-05": [0, "", ""], "s-khu-06": [0, "", ""], "s-khu-07": [0, "", ""], "s-khu-08": [0, "", ""], "s-khu-09": [6, "", ""], "s-khu-10": [0, "", ""], "s-khu-11": [0, "", ""], "s-khu-12": [1, "", ""], "s-khu-13": [8, "", ""], "s-khu-14": [0, "", ""], "s-khu-15": [5, "", ""], "s-dongguk-01": [3, "", ""], "s-dongguk-02": [7, "", ""], "s-dongguk-03": [1, "", ""], "s-dongguk-04": [0, "", ""], "s-dongguk-05": [1, "", ""], "s-dongguk-06": [3, "", ""], "s-dongguk-07": [0, "", ""], "s-inha-01": [1, "", ""], "s-inha-02": [0, "", ""], "s-inha-03": [11, "", ""], "s-inha-04": [3, "", ""], "s-inha-05": [1, "", ""], "s-inha-06": [0, "", ""], "s-inha-07": [5, "", ""], "s-inha-08": [1, "", ""], "s-inha-09": [0, "", ""], "s-inha-10": [1, "", ""], "s-inha-11": [8, "", ""], "s-inha-12": [1, "", ""], "s-inha-13": [1, "", ""], "s-inha-14": [1, "", ""], "s-inha-15": [0, "", ""], "s-ssu-01": [9, "", ""], "s-ssu-02": [5, "", ""], "s-ssu-03": [1, "", ""], "s-ssu-04": [4, "", ""], "s-ssu-05": [1, "", ""], "s-ssu-06": [1, "", ""], "s-ssu-07": [4, "", ""], "s-ssu-08": [4, "", ""], "s-ssu-09": [0, "", ""], "s-ssu-10": [1, "", ""], "s-ssu-11": [4, "", ""], "s-ssu-12": [6, "", ""], "s-ssu-13": [8, "", ""], "s-ssu-14": [1, "", ""], "s-ssu-15": [4, "", ""], "s-hongik-01": [6, "", ""], "s-hongik-02": [1, "", ""], "s-hongik-03": [0, "", ""], "s-hongik-04": [1, "", ""], "s-hongik-05": [1, "", ""], "s-hongik-06": [6, "", ""], "s-hongik-07": [7, "", ""], "s-hongik-08": [5, "", ""], "s-hongik-09": [1, "", ""], "s-hongik-10": [0, "", ""], "s-hongik-11": [0, "", ""], "s-hongik-12": [0, "", ""], "s-hongik-13": [0, "", ""], "s-hongik-14": [1, "", ""], "s-hongik-15": [5, "", ""], "s-kau-01": [1, "", ""], "s-kau-02": [1, "", ""], "s-kau-03": [0, "", ""], "s-kau-04": [1, "", ""], "s-kau-05": [11, "", ""], "s-kau-06": [0, "", ""], "s-kau-07": [0, "", ""], "s-dankook-01": [1, "", ""], "s-dankook-02": [4, "", ""], "s-dankook-03": [8, "", ""], "s-dankook-04": [1, "", ""], "s-dankook-05": [4, "", ""], "s-dankook-06": [1, "", ""], "s-dankook-07": [0, "", ""], "s-dankook-08": [0, "", ""], "s-dankook-09": [3, "", ""], "s-dankook-10": [1, "", ""], "s-dankook-11": [4, "", ""], "s-dankook-12": [8, "", ""], "s-dankook-13": [3, "", ""], "s-dankook-14": [1, "", ""], "s-dankook-15": [0, "", ""], "s-kookmin-01": [1, "", ""], "s-kookmin-02": [3, "", ""], "s-kookmin-03": [0, "", ""], "s-kookmin-04": [4, "", ""], "s-kookmin-05": [0, "", ""], "s-kookmin-06": [0, "", ""], "s-kookmin-07": [6, "", ""], "s-kookmin-08": [1, "", ""], "s-kookmin-09": [1, "", ""], "s-kookmin-10": [1, "", ""], "s-kookmin-11": [6, "", ""], "s-kookmin-12": [5, "", ""], "s-kookmin-13": [1, "", ""], "s-kookmin-14": [8, "", ""], "s-kookmin-15": [4, "", ""], "s-hufs-01": [1, "", ""], "s-hufs-02": [7, "", ""], "s-hufs-03": [3, "", ""], "s-hufs-04": [6, "", ""], "s-hufs-05": [0, "", ""], "s-hufs-06": [6, "", ""], "s-hufs-07": [10, "", ""], "s-hufs-08": [1, "", ""], "s-hufs-09": [1, "", ""], "s-hufs-10": [3, "", ""], "s-hufs-11": [7, "", ""], "s-hufs-12": [3, "", ""], "s-hufs-13": [1, "", ""], "s-hufs-14": [1, "", ""], "s-hufs-15": [6, "", ""]}};
+var KEY_FS = 'cheat_fs_v1', KEY_TAB = 'cheat_tab_v1';
+var TAB = (function () { try { return localStorage.getItem(KEY_TAB) || 'mine'; } catch (e) { return 'mine'; } })();
+var FS = 1;
+try { FS = parseFloat(localStorage.getItem(KEY_FS) || '1') || 1; } catch (e) { FS = 1; }
+
+function mark(v) { return '<b class="mk">' + esc(v) + '</b>'; }
+
+/* ── 내 기록 모으기 ── */
+function pull() {
+  var items = [];
+  var W = window.__WQ__ || { decks: [] };
+  (W.decks || []).forEach(function (d) {
+    var st = loadJSON(d.key, null);
+    if (!st || typeof st !== 'object') return;
+    var status = st.status || {}, star = st.star || {}, seen = st.seen || {};
+    (d.words || []).forEach(function (w) {
+      var word = w[0], mean = w[1] || '';
+      var s = status[word], f = !!star[word];
+      if (s !== 'unsure' && !f) return;
+      items.push({
+        t: word, d: mean, en: true, src: '어휘', tag: d.name,
+        w: (f ? 4 : 3) + (s === 'unsure' ? 1 : 0), at: seen[word] || 0
+      });
+    });
+  });
+  var gm = loadJSON('gm_v1', null);
+  if (gm && gm.wrong) {
+    Object.keys(gm.wrong).forEach(function (id) {
+      var q = GRM.ids[id];
+      if (!q) return;
+      items.push({
+        t: GRM.units[q[0] - 1] || '문법', d: (q[1] ? q[1] + ' — ' : '') + (q[2] || ''), en: true,
+        src: '문법', tag: '', w: 2.5, at: gm.wrong[id] || 0
+      });
+    });
+  }
+  var tl = loadJSON('tense_lab_v1', null);
+  ((tl && tl.wrong) || []).forEach(function (x) {
+    if (!x || !x.t) return;
+    items.push({ t: x.t, d: (x.a ? '정답 ' + x.a + ' — ' : '') + (x.w || ''), en: true, src: '시제', tag: '', w: 2, at: x.at || 0 });
+  });
+  var pf = loadJSON('pfx_log_v1', []);
+  (Array.isArray(pf) ? pf : []).forEach(function (x) {
+    if (!x || !x.t) return;
+    items.push({ t: x.t, d: (x.m ? x.m + ' — ' : '') + (x.w || ''), en: true, src: '접두사', tag: '', w: 2, at: x.at || 0 });
+  });
+  /* 같은 표제어는 한 번만 — 점수 높은 쪽 유지 */
+  var seen = {}, out = [];
+  items.sort(function (a, b) { return b.w - a.w || (b.at || 0) - (a.at || 0); });
+  items.forEach(function (it) {
+    var k = String(it.t).toLowerCase();
+    if (seen[k]) return;
+    seen[k] = 1;
+    out.push(it);
+  });
+  return out;
+}
+
+function esc2(s) { return String(s == null ? '' : s); }
+
+function renderList(list, isMine) {
+  var h = '<section class="card" data-ink-auto="cs:list">';
+  if (!list.length) {
+    h += '<div class="empty">아직 모인 기록이 없습니다. 단어장에서 <b>★별표</b>나 <b>모름</b>을 누르거나, 문법·시제·접두사 드릴을 틀리면 여기로 모입니다.</div>';
+    h += '</section>';
+    return h;
+  }
+  h += '<div class="clist">' + list.map(function (it, i) {
+    var cls = it.src === '어휘' ? 'voice' : (it.src === '문법' ? 'grm' : (it.def ? 'def' : ''));
+    return '<div class="ci"><span class="no">' + (i + 1) + '</span>' +
+      '<div class="bd"><b class="' + (it.en ? 'en' : '') + '">' + esc(it.t) + '</b>' +
+      '<p>' + esc(it.d) + (it.tag ? ' <span class="ex">· ' + esc(it.tag) + '</span>' : '') + '</p></div>' +
+      '<span class="src ' + cls + '">' + esc(it.src) + '</span></div>';
+  }).join('') + '</div>';
+  h += '</section>';
+  return h;
+}
+
+function render() {
+  var mine = pull();
+  var mineTop = mine.slice(0, 20);
+  var fill = DEFLIST.slice(0);
+  if (TAB === 'mine') {
+    var used = mineTop.map(function (x) { return String(x.t).toLowerCase(); });
+    var extra = [];
+    for (var i = 0; i < fill.length && mineTop.length + extra.length < 20; i++) {
+      if (used.indexOf(String(fill[i].t).toLowerCase()) >= 0) continue;
+      extra.push({ t: fill[i].t, d: fill[i].d, src: '기본', tag: fill[i].tag, en: false, def: true });
+    }
+    var list = mineTop.concat(extra);
+    var h = '';
+    h += '<div class="sumline">' +
+      '<span class="k">내 기록<b>' + mine.length + '</b></span>' +
+      (extra.length ? '<span class="k">기본으로 채움<b>' + extra.length + '</b></span>' : '') +
+      '</div>';
+    h += renderList(list, true);
+    if (extra.length) {
+      h += '<div class="note" style="margin-top:8px">기록이 20개가 안 되면 빈출 킬러로 채웁니다. <b>기본</b> 표시가 그 부분입니다.</div>';
+    }
+    $('#view').innerHTML = h;
+  } else {
+    $('#view').innerHTML = renderList(DEFLIST.map(function (d) {
+      return { t: d.t, d: d.d, src: d.src, tag: '', en: false };
+    }), false);
+  }
+  $$('#tabs .chip').forEach(function (b) {
+    var on = b.getAttribute('data-t') === TAB;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  $('#nMine').textContent = mine.length ? '(' + Math.min(20, mine.length) + ')' : '';
+  if (window.InkLab) InkLab.rescan();
+}
+
+/* ── 5분 타이머 ── */
+var T = { total: 300, left: 300, on: false, endAt: 0, timer: null, done: false };
+function paintTm() {
+  var m = Math.floor(Math.max(0, T.left) / 60), s = Math.max(0, T.left) % 60;
+  var big = $('#tmBig');
+  big.textContent = m + ':' + (s < 10 ? '0' : '') + s;
+  big.classList.toggle('warn', T.left <= 60);
+  $('#tmBar').style.width = Math.max(0, Math.min(100, T.left / T.total * 100)) + '%';
+  $('#tmMsg').textContent = T.done ? '시간 종료 · 입실 준비' : (T.on ? '남은 대기 시간' : '대기실 5분 타이머');
+  $('#tmStart').textContent = T.on ? '일시정지' : (T.left < T.total ? '이어서' : '시작');
+}
+function tickTm() {
+  if (!T.on) return;
+  T.left = Math.max(0, Math.ceil((T.endAt - Date.now()) / 1000));
+  paintTm();
+  if (T.left <= 0) {
+    T.on = false; T.done = true;
+    clearInterval(T.timer); T.timer = null;
+    paintTm();
+    try { navigator.vibrate && navigator.vibrate([70, 60, 70]); } catch (e) { }
+    toast('5분 끝 · 입실 준비');
+  }
+}
+$('#tmStart').addEventListener('click', function () {
+  if (T.on) {
+    T.on = false; clearInterval(T.timer); T.timer = null; paintTm(); return;
+  }
+  if (T.left <= 0) { T.left = T.total; T.done = false; }
+  T.on = true; T.endAt = Date.now() + T.left * 1000;
+  clearInterval(T.timer); T.timer = setInterval(tickTm, 250);
+  paintTm();
+});
+$('#tmReset').addEventListener('click', function () {
+  T.on = false; T.done = false; T.left = T.total;
+  clearInterval(T.timer); T.timer = null; paintTm();
+});
+
+/* ── 탭 · 글자 크기 ── */
+document.addEventListener('click', function (e) {
+  var t = e.target.closest('[data-t],[data-fs]');
+  if (!t) return;
+  if (t.getAttribute('data-t')) {
+    TAB = t.getAttribute('data-t');
+    try { localStorage.setItem(KEY_TAB, TAB); } catch (err) { }
+    render();
+    return;
+  }
+  var fs = t.getAttribute('data-fs');
+  if (fs) {
+    FS = parseFloat(fs);
+    document.documentElement.style.setProperty('--cs', FS);
+    try { localStorage.setItem(KEY_FS, String(FS)); } catch (err) { }
+    $$('[data-fs]').forEach(function (b) { b.classList.toggle('on', parseFloat(b.getAttribute('data-fs')) === FS); });
+    if (window.InkLab) InkLab.rescan();
+  }
+});
+
+document.documentElement.style.setProperty('--cs', FS);
+$$('[data-fs]').forEach(function (b) { b.classList.toggle('on', parseFloat(b.getAttribute('data-fs')) === FS); });
+paintTm();
+bindTheme();
+render();
+
+InkLab.init({key: 'cheatsheet'});
+
+</script>
+</body>
+</html>

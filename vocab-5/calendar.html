@@ -161,6 +161,11 @@ html[data-theme="eye"] .toast{color:#12171A}
   .day .mini{display:none}
   .hstats{gap:7px}
 }
+.apmark{font-size:9.5px;font-weight:800;color:#0F7A5A;background:#E9F6F0;border-radius:6px;padding:2px 5px;margin-left:2px;letter-spacing:-.2px}
+html[data-theme="eye"] .apmark{background:#16281F;color:#54D69B}
+.apbtn{display:block;width:100%;margin:9px 0 2px;height:40px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--ink2);font-family:var(--sans);font-size:12.5px;font-weight:800;cursor:pointer}
+.apbtn.on{background:var(--okbg);border-color:transparent;color:var(--ok)}
+.apdone{color:#0F7A5A;font-weight:800}
 </style>
 
 
@@ -247,6 +252,7 @@ h1 .kub{display:none !important}
         <div class="hstat"><b id="hsNext">—</b><span>가장 가까운 마감</span></div>
         <div class="hstat"><b id="hsExam">—</b><span>가장 가까운 시험</span></div>
         <div class="hstat"><b id="hsCnt">12</b><span>수록 대학</span></div>
+        <div class="hstat"><b id="hsApply">0/12</b><span>원서접수 완료</span></div>
       </div>
     </section>
 
@@ -422,6 +428,20 @@ var EXTRA = [
 var TYPE_LABEL = { apply:'접수 마감', exam:'시험', result:'발표', applyStart:'접수 시작', etc:'서류·등록' };
 var TYPE_CLASS = { apply:'a', exam:'e', result:'r', applyStart:'s', etc:'r' };
 
+/* v3.2 — 원서접수 완료 (scores.html 과 같은 키 'apply_done_v1') */
+function applyMap() {
+  try { return JSON.parse(localStorage.getItem('apply_done_v1') || '{}') || {}; } catch (e) { return {}; }
+}
+function applyOn(k) { return !!(applyMap()[k]); }
+function applyToggle(k) {
+  var o = applyMap();
+  if (o[k]) delete o[k]; else o[k] = Date.now();
+  try { localStorage.setItem('apply_done_v1', JSON.stringify(o)); } catch (e) { }
+  renderHero(); renderSchools();
+  if (SHEET_K === k) openSheet(k);
+  toast(applyOn(k) ? '✓ ' + schoolOf(k).n + ' 접수 완료' : schoolOf(k).n + ' 접수 표시를 지웠습니다');
+}
+var SHEET_K = null;
 function schoolOf(k) {
   for (var i = 0; i < S.length; i++) if (S[i].k === k) return S[i];
   return null;
@@ -467,6 +487,10 @@ function renderHero() {
   $('#hsNext').textContent = nextApply ? (schoolOf(nextApply.k).n + ' ' + nextApply.d.slice(5).replace('-', '.')) : '—';
   $('#hsExam').textContent = nextExam ? (schoolOf(nextExam.k).n + ' ' + nextExam.d.slice(5).replace('-', '.')) : '—';
   $('#hsCnt').textContent = String(S.length);
+  var ap = applyMap(), apn = 0;
+  for (var k in ap) { if (Object.prototype.hasOwnProperty.call(ap, k) && ap[k]) apn++; }
+  var apEl = $('#hsApply');
+  if (apEl) apEl.textContent = apn + '/' + S.length;
 }
 
 /* ── 월 탭 ── */
@@ -523,7 +547,8 @@ function eventRow(e) {
   return '<div class="ev"><span class="tm">' + esc(e.t || '—') + '</span>' +
     '<div class="bd"><b><span class="slink" data-k="' + esc(e.k) + '">' + esc(s ? s.n : '') + '</span> · ' + esc(TYPE_LABEL[e.type] || '') +
     '<span class="badge ' + (TYPE_CLASS[e.type] === 's' ? 'a' : TYPE_CLASS[e.type]) + '">' + esc(TYPE_LABEL[e.type] || '') + '</span></b>' +
-    '<span>' + esc(e.txt) + (e.type === 'exam' ? ' · ' + esc(s.spec) : '') + '</span></div></div>';
+    '<span>' + esc(e.txt) + (e.type === 'exam' ? ' · ' + esc(s.spec) : '') +
+    (e.type === 'apply' && applyOn(e.k) ? ' <b class="apdone">✓ 접수 완료</b>' : '') + '</span></div></div>';
 }
 
 function renderDayDetail() {
@@ -567,7 +592,8 @@ function renderTimeline() {
 function renderSchools() {
   $('#schoolList').innerHTML = S.map(function (s) {
     return '<button class="srow" data-k="' + s.k + '"><span class="c" style="background:' + s.c + '"></span>' +
-      '<b>' + esc(s.n) + '</b><span class="sp"></span>' +
+      '<b>' + esc(s.n) + '</b>' + (applyOn(s.k) ? '<span class="apmark">✓ 접수</span>' : '') +
+      '<span class="sp"></span>' +
       '<span>' + esc(s.exam.slice(5).replace('-', '.')) + ' 시험 · ' + ddayTxt(dday(s.exam)) + '</span></button>';
   }).join('');
 }
@@ -578,12 +604,15 @@ function row(k, a, b, badge) {
 }
 function openSheet(k) {
   var s = schoolOf(k); if (!s) return;
+  SHEET_K = k;
   var est = '<span class="pill est">추정·비공식</span>';
   var na = '<span class="pill na">공식 미공개</span>';
   var html = '<div class="grab"></div>' +
     '<div class="shead"><div><div class="eyebrow" style="color:' + s.c + '">' + esc(s.n) + ' · ' + s.exam.slice(5).replace('-', '.') + '</div>' +
     '<h2>' + esc(s.n) + ' 2026 ↔ 2027 비교</h2></div>' +
     '<button class="x" id="sheetX" aria-label="닫기">✕</button></div>' +
+    '<button class="apbtn' + (applyOn(k) ? ' on' : '') + '" data-apply="' + k + '" aria-pressed="' + (applyOn(k) ? 'true' : 'false') + '">' +
+    (applyOn(k) ? '✓ 원서접수 완료' : '원서접수 완료로 표시') + '</button>' +
     '<div class="tiny muted" style="margin-top:6px">' + esc(s.spec) + ' · 접수 마감 ' + s.apply.slice(5).replace('-', '.') + ' ' + esc(s.applyT) + ' · 시험 ' + esc(s.examT) + '</div>' +
 
     '<div class="sec-h"><b>① 작년(2026) vs 올해(2027) 요강</b><span class="ln"></span></div>' +
@@ -629,6 +658,8 @@ function applyTheme(t) {
 
 /* ── 이벤트 ── */
 document.addEventListener('click', function (ev) {
+  var ap = ev.target.closest ? ev.target.closest('[data-apply]') : null;
+  if (ap) { applyToggle(ap.getAttribute('data-apply')); return; }
   var t = ev.target.closest ? ev.target.closest('[data-d],[data-m],[data-k],.srow') : null;
   if (!t) return;
   if (t.getAttribute('data-m') != null) {

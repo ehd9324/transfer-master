@@ -141,7 +141,6 @@ html[data-theme="eye"] .btn{color:#12171A}
   .wrap{max-width:1040px}
 }
 
-
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:2px 0 12px}
 .tabs::-webkit-scrollbar{display:none}
 .pair{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:12px 13px;cursor:pointer}
@@ -167,8 +166,6 @@ html[data-theme="eye"] .btn{color:#12171A}
 .wordbig{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:-.8px;margin-top:4px}
 .meanbig{font-size:14px;color:var(--ink2);margin-top:4px}
 </style>
-
-
 
 
 <style id="polish">
@@ -307,7 +304,6 @@ function todayKey() {
   return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
 }
 
-
 var PAIRS = [["inhibit", "억제하다", "exhibit", "전시하다", "in-(안에)+hibit(잡다)=안에서 붙잡다 ↔ ex-(밖으로)+hibit=밖에 내놓다"], ["implicit", "암시적인", "explicit", "명시적인", "im-(안에) 접힌 뜻 ↔ ex-(밖으로) 펼친 뜻"], ["include", "포함하다", "exclude", "배제하다", "in-(안으로) 닫다 ↔ ex-(밖으로) 닫다"], ["infer", "추론하다", "refer", "언급하다·참조하다", "in-(안으로) 끌어들여 결론 ↔ re-(뒤로) 돌려 가리킴"], ["import", "수입하다", "export", "수출하다", "in-(안으로) 들이다 ↔ ex-(밖으로) 내보내다"], ["invade", "침입하다", "evade", "회피하다", "in-(안으로) 들어가다 ↔ e-(밖으로) 빠져나가다"], ["incline", "기울다·마음이 쏠리다", "decline", "줄다·거절하다", "in-(안으로) 기울다 ↔ de-(아래로) 내려가다"], ["increase", "증가하다", "decrease", "감소하다", "in-(위로) ↔ de-(아래로)"], ["inflate", "부풀리다", "deflate", "바람을 빼다", "in-(안으로) 불어넣다 ↔ de-(빼내다)"], ["influx", "유입", "efflux", "유출", "in-(안으로) 흐름 ↔ ef-(밖으로) 흐름"], ["inscribe", "새기다", "describe", "묘사하다", "in-(안에) 새기다 ↔ de-(아래로) 써 내려가다"], ["impress", "감명을 주다", "express", "표현하다", "im-(안에) 눌러 새기다 ↔ ex-(밖으로) 짜내다"], ["invoke", "불러내다·원용하다", "revoke", "취소하다", "in-(안으로) 불러들이다 ↔ re-(되돌려) 부르다"], ["incur", "초래하다", "recur", "재발하다", "in-(~에) 들어가게 하다 ↔ re-(다시) 돌아오다"], ["induce", "유도하다", "deduce", "연역하다", "in-(안으로) 이끌다 ↔ de-(아래로) 끌어내다"], ["inject", "주입하다", "eject", "내쫓다", "in-(안으로) 던지다 ↔ e-(밖으로) 던지다"], ["inhale", "들이마시다", "exhale", "내쉬다", "in-(안으로) 숨 ↔ ex-(밖으로) 숨"], ["interior", "내부", "exterior", "외부", "inter-(사이·안) ↔ exter-(밖)"], ["internal", "내부의", "external", "외부의", "intern-(안) ↔ extern-(밖)"], ["introvert", "내향적인 사람", "extrovert", "외향적인 사람", "intro-(안으로) ↔ extro-(밖으로)"], ["impose", "부과하다", "expose", "드러내다", "im-(위에) 얹다 ↔ ex-(밖에) 놓다"], ["impulse", "충동", "expulsion", "추방", "im-(안에서) 밀다 ↔ ex-(밖으로) 밀다"], ["inclusive", "포함하는", "exclusive", "배타적인", "in-(안에) 넣는 ↔ ex-(밖에) 두는"], ["converge", "한 점으로 모이다", "diverge", "갈라지다", "con-(함께) 모이다 ↔ di-(따로) 나뉘다"], ["conceive", "착상하다", "deceive", "속이다", "con-(완전히) 받아들이다 ↔ de-(아래로) 떨어뜨리다"], ["confirm", "확인하다", "disconfirm", "반증하다", "con-(강하게) 굳히다 ↔ dis-(반대로)"], ["conform", "순응하다", "deform", "변형시키다", "con-(같은) 형태로 ↔ de-(형태를) 무너뜨리다"], ["compress", "압축하다", "decompress", "압축을 풀다", "com-(함께) 눌러 모으다 ↔ de-(풀어) 내보내다"], ["construct", "건설하다", "destruct", "파괴하다", "con-(함께) 쌓다 ↔ de-(아래로) 무너뜨리다"], ["context", "문맥", "pretext", "구실", "con-(함께) 엮인 글 ↔ pre-(앞에) 붙인 구실"], ["concede", "인정하다·양보하다", "recede", "물러나다", "con-(완전히) 넘겨주다 ↔ re-(뒤로) 물러나다"], ["consume", "소비하다", "presume", "추정하다", "con-(완전히) 다 쓰다 ↔ pre-(미리) 잡다"], ["convene", "소집하다", "intervene", "개입하다", "con-(함께) 모이다 ↔ inter-(사이에) 들어가다"], ["conscript", "징집하다", "proscribe", "금지하다", "con-(함께) 명부에 올리다 ↔ pro-(앞에) 공고해 막다"], ["conspire", "공모하다", "inspire", "고무하다", "con-(함께) 숨쉬다 ↔ in-(안으로) 숨 불어넣다"], ["concur", "동의하다·동시에 일어나다", "incur", "초래하다", "con-(함께) 달리다 ↔ in-(~에) 들어가다"], ["overrate", "과대평가하다", "underrate", "과소평가하다", "over-(지나치게) ↔ under-(모자라게)"], ["overestimate", "과대평가하다", "underestimate", "과소평가하다", "over-(위로 넘게) ↔ under-(아래로 모자라게)"], ["overstate", "과장하다", "understate", "축소해 말하다", "over-(넘게) 말하다 ↔ under-(덜) 말하다"], ["oversee", "감독하다", "overlook", "간과하다", "over-(위에서) 보다 ↔ over-(그냥) 넘겨보다"], ["overwhelm", "압도하다", "underwhelm", "실망시키다", "over-(위에서) 덮치다 ↔ under-(기대에 못 미치다)"], ["overdo", "지나치게 하다", "undo", "되돌리다·풀다", "over-(넘게) 하다 ↔ un-(반대로) 되돌리다"], ["overcharge", "바가지 씌우다", "undercharge", "싸게 받다", "over-(더) 받다 ↔ under-(덜) 받다"], ["intervene", "개입하다", "circumvent", "우회하다·피하다", "inter-(사이에) 들어가다 ↔ circum-(둘레로) 돌아가다"], ["intercept", "가로채다", "concept", "개념", "inter-(사이에서) 잡다 ↔ con-(함께) 잡아 담다"], ["intersect", "교차하다", "dissect", "해부하다", "inter-(서로) 자르다 ↔ dis-(따로) 자르다"], ["interject", "끼어들다", "eject", "내쫓다", "inter-(사이에) 던지다 ↔ e-(밖으로) 던지다"], ["interpose", "사이에 끼워 넣다", "impose", "부과하다", "inter-(사이에) 놓다 ↔ im-(위에) 놓다"], ["precede", "앞서다", "proceed", "진행하다", "pre-(앞) 가다 ↔ pro-(앞으로) 나아가다"], ["prescribe", "처방하다·규정하다", "proscribe", "금지하다", "pre-(미리) 쓰다 ↔ pro-(앞에) 공고해 막다"], ["prevent", "막다", "invent", "발명하다", "pre-(앞질러) 오다 ↔ in-(안으로) 찾아내다"], ["prospect", "전망", "retrospect", "회고", "pro-(앞을) 봄 ↔ retro-(뒤를) 봄"], ["progress", "진보", "regress", "퇴보", "pro-(앞으로) ↔ re-(뒤로)"], ["project", "계획·투영하다", "reject", "거부하다", "pro-(앞으로) 던지다 ↔ re-(되돌려) 던지다"], ["protrude", "튀어나오다", "intrude", "침입하다", "pro-(앞으로) 밀다 ↔ in-(안으로) 밀다"], ["subscribe", "구독하다", "prescribe", "처방하다", "sub-(아래에) 쓰다 ↔ pre-(미리) 쓰다"], ["subvert", "전복시키다", "avert", "피하다", "sub-(아래에서) 뒤집다 ↔ a-(멀리) 돌리다"], ["supervise", "감독하다", "subsidize", "보조금을 주다", "super-(위에서) 보다 ↔ sub-(아래에서) 돕다"], ["transmit", "전송하다", "submit", "제출하다·복종하다", "trans-(가로질러) 보내다 ↔ sub-(아래로) 보내다"], ["indoor", "실내의", "outdoor", "야외의", "in-(안) ↔ out-(밖)"], ["inside", "안쪽", "outside", "바깥쪽", "in-(안) ↔ out-(밖)"], ["input", "입력", "output", "출력", "in-(넣다) ↔ out-(내보내다)"], ["inward", "안으로의", "outward", "밖으로의", "in-(안) ↔ out-(밖)"], ["exclude", "배제하다", "preclude", "미리 막다", "ex-(밖으로) 닫다 ↔ pre-(미리) 닫다"], ["subordinate", "종속시키다", "superordinate", "상위의", "sub-(아래) ↔ super-(위)"]];
 var DRILL = [["include", "포함하다", "in", "in-(안으로)+claudere(닫다) → 안으로 닫아 넣다"], ["inject", "주입하다", "in", "in-(안으로)+jacere(던지다) → 안으로 던져 넣다"], ["inhale", "들이마시다", "in", "in-(안으로)+halare(숨쉬다)"], ["influx", "유입", "in", "in-(안으로)+fluere(흐르다)"], ["impose", "부과하다", "in", "im-(위에)+ponere(놓다) → 위에 얹다"], ["import", "수입하다", "in", "im-(안으로)+portare(운반하다)"], ["invade", "침입하다", "in", "in-(안으로)+vadere(가다)"], ["inquire", "묻다, 조사하다", "in", "in-(안으로)+quaerere(찾다) → 속을 캐묻다"], ["inspire", "고무하다", "in", "in-(안으로)+spirare(숨쉬다) → 숨을 불어넣다"], ["inhabit", "거주하다", "in", "in-(안에)+habitare(살다)"], ["inherent", "내재하는", "in", "in-(안에)+haerere(붙다) → 안에 붙어 있는"], ["immerse", "담그다, 몰두시키다", "in", "im-(안으로)+mergere(잠그다)"], ["immigrate", "이민 오다", "in", "im-(안으로)+migrare(이동하다)"], ["imprint", "각인하다", "in", "im-(안에)+primere(누르다)"], ["inflate", "부풀리다", "in", "in-(안으로)+flare(불다)"], ["inflict", "가하다(고통을)", "in", "in-(~에)+fligere(치다)"], ["incorporate", "통합하다", "in", "in-(안으로)+corpus(몸) → 한 몸에 넣다"], ["incubate", "부화시키다", "in", "in-(위에)+cubare(눕다) → 알 위에 눕다"], ["induce", "유도하다", "in", "in-(안으로)+ducere(이끌다)"], ["incur", "초래하다", "in", "in-(~에)+currere(달리다) → 제 몸에 들어오게 하다"], ["invisible", "보이지 않는", "not", "in-(아님)+visible(보이는)"], ["inaccurate", "부정확한", "not", "in-(아님)+accurate(정확한)"], ["incorrect", "틀린", "not", "in-(아님)+correct(옳은)"], ["incompetent", "무능한", "not", "in-(아님)+competent(유능한)"], ["incomplete", "불완전한", "not", "in-(아님)+complete(완전한)"], ["inconsiderate", "배려 없는", "not", "in-(아님)+considerate(배려 있는)"], ["indefinite", "무기한의", "not", "in-(아님)+definite(확정된)"], ["independent", "독립한", "not", "in-(아님)+dependent(의존하는)"], ["indifferent", "무관심한", "not", "in-(아님)+different(구별하는) → 구별하지 않는"], ["inefficient", "비효율적인", "not", "in-(아님)+efficient(효율적인)"], ["inevitable", "피할 수 없는", "not", "in-(아님)+evitable(피할 수 있는)"], ["infinite", "무한한", "not", "in-(아님)+finite(유한한)"], ["informal", "비공식의", "not", "in-(아님)+formal(격식의)"], ["invalid", "무효의", "not", "in-(아님)+valid(유효한)"], ["irrational", "비이성적인", "not", "ir-(아님)+rational(이성적인)"], ["irregular", "불규칙한", "not", "ir-(아님)+regular(규칙적인)"], ["irrelevant", "무관한", "not", "ir-(아님)+relevant(관련 있는)"], ["irreversible", "되돌릴 수 없는", "not", "ir-(아님)+reversible(되돌릴 수 있는)"], ["illegal", "불법의", "not", "il-(아님)+legal(합법의)"], ["illegible", "읽기 어려운", "not", "il-(아님)+legible(읽을 수 있는)"], ["immature", "미성숙한", "not", "im-(아님)+mature(성숙한)"], ["immobile", "움직이지 않는", "not", "im-(아님)+mobile(움직이는)"], ["impartial", "공정한", "not", "im-(아님)+partial(편파적인)"], ["impossible", "불가능한", "not", "im-(아님)+possible(가능한)"], ["imprecise", "부정확한", "not", "im-(아님)+precise(정확한)"], ["impure", "불순한", "not", "im-(아님)+pure(순수한)"], ["inactive", "활동하지 않는", "not", "in-(아님)+active(활동적인)"], ["incapable", "할 수 없는", "not", "in-(아님)+capable(할 수 있는)"], ["incoherent", "일관성 없는", "not", "in-(아님)+coherent(일관된)"], ["inconsistent", "모순된", "not", "in-(아님)+consistent(일관된)"], ["indecisive", "우유부단한", "not", "in-(아님)+decisive(결단력 있는)"], ["indiscreet", "분별없는", "not", "in-(아님)+discreet(분별 있는)"], ["inexpensive", "값이 싼", "not", "in-(아님)+expensive(비싼)"], ["infamous", "악명 높은", "not", "in-(아님)+famous(명성 있는) → 좋은 명성이 아님"], ["insensitive", "둔감한", "not", "in-(아님)+sensitive(민감한)"], ["inseparable", "분리할 수 없는", "not", "in-(아님)+separable(분리 가능한)"], ["insincere", "진실하지 않은", "not", "in-(아님)+sincere(진실한)"], ["insufficient", "불충분한", "not", "in-(아님)+sufficient(충분한)"], ["intolerable", "견딜 수 없는", "not", "in-(아님)+tolerable(견딜 수 있는)"], ["involuntary", "비자발적인", "not", "in-(아님)+voluntary(자발적인)"], ["impatient", "조급한", "not", "im-(아님)+patient(참을성 있는)"], ["imperfect", "불완전한", "not", "im-(아님)+perfect(완전한)"]];
 var T = 'card';
@@ -372,6 +368,7 @@ function qRender() {
   var order = shuffle([0, 1, 2, 3]);
   var view = order.map(function (k) { return { t: opts[k], ok: k === 0 }; });
   var ansIdx = view.map(function (v) { return v.ok; }).indexOf(true);
+  Q.ansIdx = ansIdx;
   var html = '<section class="card"><div class="qbar"><span>대조 퀴즈</span><span class="sp"></span><span>' + (Q.i + 1) + ' / ' + Q.qs.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(Q.i / Q.qs.length * 100) + '%"></i></div>' +
     '<div class="wordbig" data-ink="pfx:q' + Q.i + '">' + esc(q[0]) + '</div>' +
@@ -394,6 +391,8 @@ function qBind() {
     b.addEventListener('click', function () {
       if (Q.picked >= 0) return;
       Q.picked = Number(b.getAttribute('data-i'));
+      var q0 = Q.qs[Q.i];
+      if (Q.picked !== Q.ansIdx) logWrongP({ t: q0[0], m: q0[1], w: q0[4] });
       render();
     });
   });
@@ -451,6 +450,7 @@ function inBind() {
       var d = D.qs[D.i];
       var ok = D.pick === d[2];
       if (ok) D.correct++;
+      else logWrongP({ t: d[0], m: d[1], w: d[3] });
       D.marks.push(ok ? 'ok' : 'no');
       render();
     });
@@ -461,9 +461,22 @@ function inBind() {
   if (ag) ag.addEventListener('click', inStart);
 }
 
+/* v3.2 — 틀린 단어를 남겨 대기실 치트시트가 끌어가게 한다 */
+function logWrongP(o) {
+  var arr = loadJSON('pfx_log_v1', []);
+  if (!Array.isArray(arr)) arr = [];
+  arr = arr.filter(function (x) { return x && x.t !== o.t; });
+  arr.unshift({ t: o.t, m: o.m || '', w: o.w || '', at: Date.now() });
+  if (arr.length > 40) arr.length = 40;
+  saveJSON('pfx_log_v1', arr);
+}
 function render() {
   if (T === 'card') { $('#pv').innerHTML = cards(); bindCards(); return; }
-  if (T === 'quiz') { $('#pv').innerHTML = qRender(); qBind(); return; }
+  if (T === 'quiz') {
+    if (!V.quiz) { qStart(); return; }      /* qStart 가 render 를 다시 부른다 */
+    $('#pv').innerHTML = qRender(); qBind(); return;
+  }
+  if (!V.in) { inStart(); return; }
   $('#pv').innerHTML = inRender(); inBind();
 }
 render();

@@ -229,6 +229,8 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
 .ecard{position:relative;display:flex;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--line);
   border-radius:16px;padding:11px 12px 10px;text-decoration:none;color:inherit;box-shadow:var(--shadow);min-width:0}
 .ecard:active{transform:scale(.99)}
+.ecard .apd{position:absolute;top:7px;right:7px;font-size:9.5px;font-weight:800;color:#0F7A5A;background:#E9F6F0;border-radius:6px;padding:2px 5px;letter-spacing:-.2px}
+html[data-theme="eye"] .ecard .apd{background:#16281F;color:#54D69B}
 .ecard .eb{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:22px;padding:0 7px;border-radius:7px;
   background:var(--c,#33445A);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:-.1px;align-self:flex-start}
 .ecard b{font-size:13.5px;font-weight:800;letter-spacing:-.35px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -239,18 +241,6 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <meta name="apple-mobile-web-app-title" content="편입 집중어휘">
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <style id="polish">
@@ -343,7 +333,6 @@ h1 .kub{display:none !important}
     </div>
   </section>
 
-
   <a class="plcard" href="plan.html" id="planCard" aria-label="오늘의 플랜">
     <div class="ph"><b>📅 오늘의 플랜</b><span class="tag" id="planTag">평일</span></div>
     <div class="now" id="planNow">시간표를 불러오는 중…</div>
@@ -372,7 +361,6 @@ h1 .kub{display:none !important}
     <div class="sechd"><h2>대학별 집중 어휘</h2><span>600단어 · 뇌각인 · 5지선다 · 독해 표현 596</span></div>
     <div class="cards" id="cards"></div>
   </section>
-
 
   <section class="sec" aria-label="대학별 실전 기출과 진단">
     <div class="sechd"><h2>🏛️ 대학별 실전 기출 · 진단</h2><span>12개 대학 + 22개 대학 진단 · 오프라인</span></div>
@@ -514,11 +502,19 @@ h1 .kub{display:none !important}
   function renderExams() {
     var el = $('#exams');
     if (!el) return;
+    var am = applyDone();
     el.innerHTML = EXAMS.map(function (e) {
-      return '<a class="ecard" href="exams/' + e.k + '/index.html" style="--c:' + e.c + '">' +
+      return '<a class="ecard' + (am[e.k] ? ' done' : '') + '" href="exams/' + e.k + '/index.html" style="--c:' + e.c + '">' +
+        (am[e.k] ? '<span class="apd">✓ 접수</span>' : '') +
         '<span class="eb">' + e.b + '</span><b>' + e.name + '</b><i>' + e.spec + '</i>' +
         '<span class="dd2">' + examDday(e.date) + '</span></a>';
     }).join('');
+    var cc = $('#calCnt');
+    if (cc) {
+      var n = 0;
+      for (var k in am) { if (Object.prototype.hasOwnProperty.call(am, k) && am[k]) n++; }
+      cc.textContent = '접수 ' + n + ' / 12';
+    }
   }
   function planCard() {
     var t = 'auto';
@@ -622,11 +618,87 @@ h1 .kub{display:none !important}
     if (rc) rc.textContent = rd.done ? '이어서 풀기 ›' : READ_TOTAL + '지문 시작 ›';
   }
 
+  /* v3.2 — 원서접수 완료·최근 점수 (scores.html 과 같은 저장 키를 읽는다) */
+  function applyDone() {
+    var o = {};
+    try { o = JSON.parse(localStorage.getItem('apply_done_v1') || '{}') || {}; } catch (e) { o = {}; }
+    return o;
+  }
+  function applyN() {
+    var o = applyDone(), n = 0;
+    for (var k in o) { if (Object.prototype.hasOwnProperty.call(o, k) && o[k]) n++; }
+    return n;
+  }
+  function prepN() {
+    var o = {}, total = 18, n = 0;
+    try { o = (JSON.parse(localStorage.getItem('examday_v1') || '{}') || {}).chk || {}; } catch (e) { o = {}; }
+    for (var k in o) { if (Object.prototype.hasOwnProperty.call(o, k) && o[k]) n++; }
+    return { n: n, total: total };
+  }
+  function lastScore() {
+    var best = null;
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var key = localStorage.key(i);
+        if (!key) continue;
+        var st = null;
+        try { st = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) { continue; }
+        if (!st || typeof st !== 'object') continue;
+        if (key.indexOf('pkl.') === 0 && st.exams) {
+          for (var no in st.exams) {
+            var e = st.exams[no] || {}, r = e.result;
+            if (!r || typeof r.score !== 'number') continue;
+            var at = e.submittedAt || 0;
+            if (!best || at > best.at) best = { pct: Math.round(r.score / (r.max || 100) * 1000) / 10, at: at };
+          }
+        } else if (key === 'hongik_prep_v1' && st.sets) {
+          for (var sid in st.sets) {
+            var h = (st.sets[sid] || {}).history || [];
+            for (var j = 0; j < h.length; j++) {
+              var a = h[j];
+              if (!a || typeof a.score75 !== 'number') continue;
+              var at2 = a.at || 0;
+              if (!best || at2 > best.at) best = { pct: Math.round(a.score75 / 75 * 1000) / 10, at: at2 };
+            }
+          }
+        }
+      }
+    } catch (e) { }
+    return best;
+  }
   function toolCards() {
     var unsure = 0;
     DECKS.forEach(function (u) { unsure += deckStats(u.key).unsure; });
     var rd = readReading();
     var h = '';
+    /* v3.2 ① 대기실 5분 치트시트 — 실전 도구 맨 앞 */
+    h += '<a class="xcard" href="cheatsheet.html" style="--c:#B01B2E">' +
+      '<span class="badge">🚪</span>' +
+      '<span class="t"><b>대기실 5분 치트시트</b><i>내가 틀린 어휘 · 문법 · 시제 · 접두사 TOP 20을 한 화면에</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k hot">입실 전 5분</span><span class="k">가 크기</span><span class="k">야간</span></span></a>';
+    /* ② 내 기출 점수 기록장 */
+    var sc = lastScore(), an = applyN();
+    h += '<a class="xcard" href="scores.html" style="--c:#0B4EA2">' +
+      '<span class="badge">📊</span>' +
+      '<span class="t"><b>내 기출 점수 기록장</b><i>12개 대학 점수·목표까지 남은 점수·원서접수 완료를 한 판에</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k hot">' + (sc ? '최근 ' + sc.pct + '%' : '아직 기록 없음') + '</span>' +
+      '<span class="k">접수 ' + an + '/12</span><span class="k">추이</span></span></a>';
+    /* ③ 시험 당일 준비물·동선 */
+    var pp = prepN();
+    h += '<a class="xcard" href="exam-day.html" style="--c:#0B3D2E">' +
+      '<span class="badge">🎒</span>' +
+      '<span class="t"><b>시험 당일 준비물 · 동선</b><i>수험표·신분증·사인펜 18개 체크 + 학교별 출발 시각 계산</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k hot">준비 ' + pp.n + '/' + pp.total + '</span><span class="k">출발 시각</span><span class="k">고사장 메모</span></span></a>';
+    /* ④ 지문 페이스 3:30 */
+    h += '<a class="xcard" href="reading.html" style="--c:#0E7490">' +
+      '<span class="badge">⏱</span>' +
+      '<span class="t"><b>지문 페이스 3분 30초</b><i>독해 한 지문을 3:30에 끊는 연습 — 넘기면 조용히 알려 줍니다</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k hot">3:30</span><span class="k">강제 종료 없음</span><span class="k">켜고 끄기</span></span></a>';
+
     /* 원서·시험 캘린더 — 2026.12 / 2027.01 */
     h += '<a class="hcard" href="calendar.html" style="--hc:#0B3D2E">' +
       '<span class="hct"><span class="badge">🗓</span><span class="tt"><b>원서·시험 캘린더</b>' +

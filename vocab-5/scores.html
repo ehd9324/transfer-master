@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 기출 점수 기록장 — 편입 집중어휘</title>
+<meta name="theme-color" content="#FAFBFC">
+<script>try{if(localStorage.getItem('score_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --accent:#0B4EA2; --accent-l:#EAF1FA; --ok:#0F7A5A; --okbg:#E9F6F0; --bad:#A93326; --badbg:#FBEDEA;
+  --gold:#8A6A16; --goldbg:#FBF3DC;
+  --dark:#191F28; --radius:20px; --radius-s:13px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif; --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --accent:#7FB2FF; --accent-l:#16222F; --ok:#54D69B; --okbg:#16281F; --bad:#FF9C93; --badbg:#2A1B19;
+  --gold:#E9C46A; --goldbg:#2A2416;
+  --dark:#E9EEF1; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;line-height:1.5;
+  -webkit-tap-highlight-color:transparent;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:30;background:rgba(250,251,252,.92);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.92)}
+.subbar{display:flex;align-items:center;gap:8px;padding:6px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.2px;padding:5px 1px;text-decoration:none;cursor:pointer}
+.sublink:active{opacity:.7}
+.sublink .sep{color:var(--faint);font-weight:600}
+.hbar{display:flex;align-items:center;gap:9px;padding:5px 0 10px}
+.hbar h1{margin:0;font-size:18.5px;letter-spacing:-.5px;font-weight:800;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .cnt{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.iconbtn{flex:0 0 auto;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:15px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.iconbtn.ml{margin-left:auto}
+main.wrap{padding-top:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;box-shadow:var(--shadow);min-width:0}
+.card+.card{margin-top:10px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.hero{padding:17px 16px 15px}
+.hero h2{margin:5px 0 0;font-size:19px;letter-spacing:-.5px;font-weight:800;line-height:1.35}
+.hero p{margin:7px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px;line-height:1.62}
+.big{display:flex;align-items:flex-end;gap:8px;margin-top:13px}
+.big b{font-size:34px;font-weight:800;letter-spacing:-1.2px;line-height:1;font-variant-numeric:tabular-nums}
+.big span{font-size:12px;color:var(--muted);font-weight:700;padding-bottom:3px}
+.facts{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}
+.facts div{font-size:12px;color:var(--muted)}
+.facts b{display:block;font-size:16px;color:var(--ink);font-weight:800;letter-spacing:-.4px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 2px;margin:0 -2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;
+  padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.chip.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .chip.on{color:#12171A}
+.chip b{font-weight:800;margin-left:4px}
+.chip.sm{padding:5px 10px;font-size:11.5px}
+.acts{display:grid;gap:8px;margin-top:12px}
+.btn{min-height:48px;border-radius:14px;border:0;background:var(--dark);color:var(--bg);font-family:var(--sans);
+  font-size:14.5px;font-weight:800;letter-spacing:-.3px;cursor:pointer;padding:11px 14px}
+html[data-theme="eye"] .btn{color:#12171A}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn:active{transform:scale(.99)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn small{display:block;font-size:11px;font-weight:700;color:var(--faint);margin-top:2px;letter-spacing:0}
+.tipbox{margin-top:12px;padding:11px 13px;border-radius:13px;background:var(--surf);border:1px solid var(--line);
+  font-size:12px;color:var(--muted);line-height:1.65;letter-spacing:-.1px}
+.tipbox b{color:var(--ink2);font-weight:800}
+.qbar{display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--muted);font-weight:800}
+.qbar .sp{flex:1}
+.qbar .tm{font-variant-numeric:tabular-nums;font-weight:800;color:var(--ink2)}
+.pbar{height:5px;border-radius:99px;background:var(--line2);overflow:hidden;margin:9px 0 13px}
+.pbar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .3s}
+.qmeta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.tag{font-size:10.5px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);
+  border-radius:99px;padding:3px 8px;letter-spacing:-.1px}
+.tag.k{color:var(--accent);background:var(--accent-l);border-color:transparent}
+.tag.w{color:var(--gold);background:var(--goldbg);border-color:transparent}
+.stem{font-size:15.5px;line-height:1.72;letter-spacing:-.2px;white-space:pre-wrap}
+.stem.serif{font-family:var(--serif);font-size:16.5px;line-height:1.8}
+.stem b{font-weight:800}
+.stem u{text-decoration:underline;text-underline-offset:3px}
+.stem .blank{display:inline-block;min-width:78px;border-bottom:2px solid var(--ink2);vertical-align:baseline}
+.opts{display:grid;gap:7px;margin-top:13px}
+.opt{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;background:var(--card);
+  border:1px solid var(--line);border-radius:13px;padding:11px 12px;color:var(--ink);font-family:var(--sans);
+  font-size:13.5px;line-height:1.55;letter-spacing:-.2px;cursor:pointer}
+.opt:active{transform:scale(.995)}
+.opt .num{flex:0 0 auto;width:20px;height:20px;border-radius:7px;background:var(--surf);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--muted);margin-top:1px}
+.opt .tx{min-width:0}
+.opt .tx i{font-style:normal;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.opt.sel{border-color:var(--accent);background:var(--accent-l)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt.miss{border-color:var(--ok);background:transparent;border-style:dashed}
+.opt.dim{opacity:.62}
+.opt[disabled]{cursor:default}
+.expl{margin-top:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf);padding:13px}
+.expl h4{margin:0 0 6px;font-size:12.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink2)}
+.expl p{margin:0;font-size:12.5px;line-height:1.72;color:var(--ink2);letter-spacing:-.15px}
+.expl p+p{margin-top:6px}
+.expl .why{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);line-height:1.68}
+.expl .why b{color:var(--ink2)}
+.verdict{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;margin-bottom:7px}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--bad)}
+.rowline+.rowline{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.rowline .w{display:block;font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:-.1px}
+.rowline .m{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+.rowline .t{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.6}
+.grid2{display:grid;gap:10px}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:26px;padding:0 8px;
+  border-radius:9px;background:var(--accent-l);color:var(--accent);font-size:11.5px;font-weight:800;letter-spacing:-.2px}
+.mono{font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(min-width:720px){
+  .wrap{max-width:960px;padding:0 24px}
+  main.wrap{padding-top:16px}
+  .grid2{grid-template-columns:1fr 1fr;gap:12px}
+  .grid2.tight{gap:10px}
+  .acts{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:1fr 1fr;gap:9px}
+  .opts.one{grid-template-columns:1fr}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1040px}
+}
+
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;
+  padding:8px 13px;font-family:var(--sans);font-size:12.5px;font-weight:800;letter-spacing:-.2px;cursor:pointer}
+.tab.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .tab.on{color:#12171A}
+.spark{margin-top:4px}
+.spark svg{display:block;width:100%;height:58px;overflow:visible}
+.spark .ln{fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.spark .ar{fill:var(--accent-l)}
+.spark .goal{stroke:var(--gold);stroke-width:1.2;stroke-dasharray:4 4;opacity:.8}
+.spark .dot{fill:var(--accent)}
+.spark .lb{font-size:10px;fill:var(--faint);font-weight:700}
+.herogrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+.herogrid>div{background:var(--surf);border:1px solid var(--line);border-radius:13px;padding:9px 10px}
+.herogrid b{display:block;font-size:18px;font-weight:800;letter-spacing:-.6px;font-variant-numeric:tabular-nums;line-height:1.15;white-space:nowrap}
+.herogrid b i{font-style:normal;font-size:10.5px;color:var(--muted);font-weight:800;margin-left:1px}
+.herogrid span{display:block;font-size:10.5px;color:var(--muted);font-weight:700;margin-top:3px;letter-spacing:-.1px}
+.srow{display:grid;grid-template-columns:38px minmax(0,1fr) auto;grid-template-areas:"mk nm rt" "pr pr apd";
+  gap:7px 10px;align-items:center;padding:12px 0;border-top:1px solid var(--line2)}
+.srow:first-child{border-top:0}
+.srow .mk{grid-area:mk;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:var(--c);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:-.2px}
+.srow .nm{grid-area:nm;min-width:0}
+.srow .nm b{display:block;font-size:14px;font-weight:800;letter-spacing:-.35px}
+.srow .nm .meta{display:block;font-size:11.5px;color:var(--muted);margin-top:2px;letter-spacing:-.1px;word-break:normal;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srow .nm .meta em{font-style:normal;color:var(--ink2);font-weight:800}
+.srow .rt{grid-area:rt;text-align:right;min-width:48px}
+.srow .rt b{font-size:18px;font-weight:800;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+.srow .rt b.nod{font-size:12px;color:var(--faint);letter-spacing:-.2px}
+.srow .rt span{display:block;font-size:10px;color:var(--muted);font-weight:800;margin-top:1px}
+.srow .pr{grid-area:pr;min-width:0}
+.srow .apd{grid-area:apd;justify-self:end}
+.tline{position:relative;height:6px;border-radius:99px;background:var(--line2);margin:1px 0 4px;overflow:visible}
+.tline u{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--accent);text-decoration:none}
+.tline u.ok{background:var(--ok)}
+.tline u.no{background:var(--bad)}
+.tline em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--gold);border-radius:2px}
+.gap{font-size:11px;color:var(--muted);letter-spacing:-.1px}
+.gap b{color:var(--ink2);font-weight:800}
+.gap.pass{color:var(--ok);font-weight:800}
+.apd{flex:0 0 auto;height:30px;padding:0 9px;border-radius:9px;border:1px solid var(--line);background:var(--card);
+  color:var(--muted);font-family:var(--sans);font-size:11px;font-weight:800;cursor:pointer;letter-spacing:-.2px}
+.apd.on{background:var(--okbg);border-color:transparent;color:var(--ok)}
+.rec{display:flex;align-items:flex-start;gap:9px;padding:10px 0;border-top:1px dashed var(--line)}
+.rec:first-child{border-top:0}
+.rec .dt{flex:0 0 40px;font-size:11px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.rec .bd{flex:1 1 auto;min-width:0}
+.rec .bd b{display:block;font-size:13px;font-weight:800;letter-spacing:-.3px;word-break:normal}
+.rec .bd span{display:block;font-size:11px;color:var(--muted);margin-top:2px;word-break:normal}
+.rec .sc{flex:0 0 auto;text-align:right}
+.rec .sc b{font-size:15.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.4px}
+.rec .sc b.pass{color:var(--ok)}
+.rec .sc span{display:block;font-size:10px;color:var(--faint);font-weight:700;margin-top:1px}
+.dlt{display:inline-block;font-size:10px;font-weight:800;border-radius:6px;padding:1px 5px;margin-left:4px;
+  background:var(--surf);color:var(--muted);font-variant-numeric:tabular-nums}
+.dlt.up{background:var(--okbg);color:var(--ok)}
+.dlt.dn{background:var(--badbg);color:var(--bad)}
+.del,.edt{border:0;background:none;color:var(--faint);font-family:var(--sans);font-size:11px;font-weight:800;
+  padding:4px 2px;cursor:pointer;text-decoration:underline}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.fgrid label{display:block;font-size:11px;font-weight:800;color:var(--muted);letter-spacing:-.1px}
+.fgrid input,.fgrid select,.fgrid textarea{width:100%;margin-top:4px;height:38px;border-radius:11px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-family:var(--sans);font-size:13px;font-weight:700;padding:0 10px}
+.fgrid textarea{height:64px;padding:9px 10px;line-height:1.5}
+.fgrid .wide{grid-column:1/-1}
+.aprow{display:flex;align-items:center;gap:9px;padding:11px 0;border-top:1px solid var(--line2)}
+.aprow:first-child{border-top:0}
+.aprow .nm{flex:1 1 auto;min-width:0}
+.aprow .nm b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.3px}
+.aprow .nm span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.aprow .dd{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--accent)}
+.aprow .dl{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--muted)}
+.toggle{flex:0 0 auto;width:46px;height:27px;border-radius:99px;border:1px solid var(--line);background:var(--line2);
+  position:relative;cursor:pointer;padding:0}
+.toggle:after{content:'';position:absolute;left:3px;top:2.5px;width:20px;height:20px;border-radius:99px;background:#fff;
+  box-shadow:0 1px 3px rgba(0,0,0,.18);transition:left .16s}
+.toggle.on{background:var(--ok);border-color:var(--ok)}
+.toggle.on:after{left:22px}
+.note{font-size:11.5px;color:var(--muted);line-height:1.65;margin-top:9px;letter-spacing:-.1px}
+.mini{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.mini a{font-size:11px;font-weight:800;color:var(--accent);text-decoration:none;border:1px solid var(--line);
+  border-radius:99px;padding:5px 9px;background:var(--card)}
+@media(min-width:720px){
+  .herogrid{grid-template-columns:repeat(4,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr 1fr}
+}
+</style>
+
+
+<style id="polish">
+/* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
+:root{
+  --ink:#111827; --ink2:#27313F; --muted:#3F4654; --faint:#5F6B7A;
+  --line:#E3E8EF; --line2:#EFF2F6; --radius:20px; --radius-s:14px;
+  --sans:'Pretendard Variable','Pretendard','SUIT',-apple-system,BlinkMacSystemFont,
+         'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,sans-serif;
+  --serif:'Times New Roman',Georgia,'Noto Serif KR','Nanum Myeongjo',serif;
+}
+html[data-theme="eye"]{
+  --ink:#EDF1F5; --ink2:#CBD6E1; --muted:#AAB7C4; --faint:#8B98A6;
+}
+body{
+  font-family:var(--sans) !important;
+  font-weight:500; letter-spacing:-.015em; line-height:1.6;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+b,strong,h1,h2,h3,h4,.btn,button{letter-spacing:-.02em}
+h1,h2,h3{font-weight:800}
+/* ── 영어는 단어 중간에서 끊지 않는다 ── */
+.stem,.stem *,.opt .tx,.qask,.quote,.qstem,.passage,.sent,.en,.wordbig,
+.pair .w,.ecard b,.ecard i,.rowline .w,.expl p,.why,.tip,.trap span,.trap b,
+.ucard .t b,.xcard .t b,.hct .tt b,.opt,.inktip,em,u,i{
+  word-break:normal; overflow-wrap:break-word;
+}
+/* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
+.quote,.passage,.stem.serif,.qstem,.readtext{
+  font-family:var(--serif) !important;
+  line-height:1.78; max-width:65ch; margin-bottom:14px;
+  font-size:16.5px;
+}
+.stem{font-size:16px}
+.opt{font-size:14px; line-height:1.62}
+.opt .tx i{font-size:12px; color:var(--muted)}
+/* ── 카드 톤: 테두리 대신 부드러운 그림자, 둥근 모서리 ── */
+.card,.panel,.ucard,.xcard,.hcard,.ecard,.pair,.qcard,.goal,.plcard{
+  border-radius:20px !important;
+  box-shadow:0 2px 6px rgba(16,24,40,.045), 0 14px 30px -26px rgba(16,24,40,.5) !important;
+}
+.xcard,.ucard{border-color:var(--line2) !important}
+/* ── 상단 헤더 정돈: 중복 배지 제거·진행률 칩 ── */
+h1 .kub{display:none !important}
+.hbar{display:flex; align-items:center; gap:8px; flex-wrap:nowrap; padding:8px 0 11px}
+.hbar h1{flex:1 1 auto; min-width:0; font-size:18px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hbar .cnt{
+  flex:0 0 auto; max-width:112px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-size:10.5px; font-weight:700; color:var(--muted);
+  background:var(--surf); border:1px solid var(--line2); border-radius:99px; padding:3px 9px;
+}
+.hbar .iconbtn{width:33px; height:33px; font-size:14px}
+@media(max-width:400px){
+  .hbar h1{font-size:16.5px}
+  .hbar .cnt{max-width:88px; font-size:10px; padding:2px 7px}
+  .hbar .iconbtn{width:31px; height:31px}
+  .stem{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <div class="subbar"><a class="sublink" href="index.html">&larr; 홈</a></div>
+  <div class="hbar">
+    <h1>내 기출 점수 기록장</h1>
+    <span class="cnt">12개 대학</span>
+    <button class="iconbtn ml" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+  </div>
+  <div id="inkbar"></div>
+</div></div>
+<main class="wrap">
+
+<section class="card hero" data-ink-auto="sc:hero">
+  <div class="eyebrow">MY SCORE BOARD · 12개 대학</div>
+  <h2>내 기출 점수 한 판에</h2>
+  <p>12개 대학 기출·동형 앱에서 채점한 점수가 여기로 자동으로 모입니다. 손으로 넣은 기록도 함께 봅니다. 목표는 각 앱의 안정권 기준입니다.</p>
+  <div id="heroNums"></div>
+  <div class="spark" id="spark"></div>
+</section>
+
+<div class="tabs" id="tabs" role="tablist">
+  <button class="tab on" data-t="sum" role="tab" aria-selected="true">요약</button>
+  <button class="tab" data-t="schools" role="tab" aria-selected="false">대학별 목표</button>
+  <button class="tab" data-t="recs" role="tab" aria-selected="false">기록</button>
+  <button class="tab" data-t="apply" role="tab" aria-selected="false">원서접수</button>
+</div>
+
+<div id="view"></div>
+
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="ink-lab.js"></script>
+<script>
+
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function toast(m) {
+  var t = $('#toast'); if (!t) return;
+  t.textContent = m; t.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('on'); }, 1700);
+}
+var THEME_KEY = 'score_theme';
+function applyTheme(t) {
+  if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+  else document.documentElement.removeAttribute('data-theme');
+  var b = $('#themeBtn');
+  if (b) {
+    b.textContent = t === 'eye' ? '☀️' : '🌙';
+    b.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+    b.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+  }
+}
+function curTheme() { return document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light'; }
+function bindTheme() {
+  var b = $('#themeBtn'); if (!b) return;
+  b.addEventListener('click', function () {
+    var n = curTheme() === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem(THEME_KEY, n); } catch (e) { }
+    applyTheme(n); toast(n === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
+  });
+  applyTheme(curTheme());
+}
+function loadJSON(k, dflt) {
+  try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return (v && typeof v === 'object') ? v : dflt; }
+  catch (e) { return dflt; }
+}
+function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+function shuffle(a) {
+  a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function todayKey() {
+  var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+
+var EXMETA = [{"k": "kau", "key": "pkl.kau.v1", "fmt": "pkl", "name": "한국항공대", "mark": "KAU", "color": "#0F766E", "spec": "30문항 · 60분 · 4지선다", "date": "2026-12-12", "start": "15:00", "target": 80, "exams": [{"no": 1, "name": "동형 제1회", "kind": "mock", "max": 100.0}, {"no": 2, "name": "동형 제2회", "kind": "mock", "max": 100.0}, {"no": 3, "name": "동형 제3회", "kind": "mock", "max": 100.0}, {"no": 4, "name": "2026학년도", "kind": "real", "max": 100.0}, {"no": 5, "name": "2025학년도", "kind": "real", "max": 100.0}, {"no": 6, "name": "2024학년도", "kind": "real", "max": 100.0}, {"no": 7, "name": "2023학년도", "kind": "real", "max": 100.0}]}, {"k": "kyonggi", "key": "pkl.kg.v1", "fmt": "pkl", "name": "경기대", "mark": "KGU", "color": "#12406B", "spec": "40문항 · 60분 · 4지선다", "date": "2026-12-19", "start": null, "target": 80, "exams": [{"no": 1, "name": "동형 제1회", "kind": "mock", "max": 100.0}, {"no": 2, "name": "동형 제2회", "kind": "mock", "max": 100.0}, {"no": 3, "name": "동형 제3회", "kind": "mock", "max": 100.0}, {"no": 4, "name": "2026학년도", "kind": "real", "max": 100.0}, {"no": 5, "name": "2025학년도", "kind": "real", "max": 100.0}, {"no": 6, "name": "2023학년도", "kind": "real", "max": 100.0}]}, {"k": "kku", "key": "pkl.kku.v1", "fmt": "pkl", "name": "건국대", "mark": "KU", "color": "#B01B2E", "spec": "40문항 · 60분 · 5지선다", "date": "2026-12-24", "start": "10:00", "target": 90, "exams": [{"no": 1, "name": "동형 제1회", "kind": "mock", "max": 100.0}, {"no": 2, "name": "동형 제2회", "kind": "mock", "max": 100.0}, {"no": 3, "name": "동형 제3회", "kind": "mock", "max": 100.0}, {"no": 4, "name": "2023학년도", "kind": "real", "max": 100.0}, {"no": 5, "name": "2024학년도", "kind": "real", "max": 100.0}, {"no": 7, "name": "2025학년도", "kind": "real", "max": 100.0}, {"no": 6, "name": "2026학년도", "kind": "real", "max": 100.0}]}, {"k": "khu", "key": "pkl.khu.v1", "fmt": "pkl", "name": "경희대", "mark": "KHU", "color": "#8A1B2B", "spec": "40문항 · 90분 · 5지선다", "date": "2026-12-25", "start": "10:00", "target": 80, "exams": [{"no": 1, "name": "동형 제1회", "kind": "mock", "max": 100.0}, {"no": 2, "name": "동형 제2회", "kind": "mock", "max": 100.0}, {"no": 3, "name": "동형 제3회", "kind": "mock", "max": 100.0}, {"no": 4, "name": "2026학년도", "kind": "real", "max": 100.0}, {"no": 5, "name": "2025학년도", "kind": "real", "max": 100.0}, {"no": 6, "name": "2024학년도", "kind": "real", "max": 100.0}, {"no": 7, "name": "2023학년도", "kind": "real", "max": 100.0}]}, {"k": "dankook", "key": "pkl.dku.v1", "fmt": "pkl", "name": "단국대", "mark": "DKU", "color": "#0B3D2E", "spec": "40문항 · 60분 · 4지선다", "date": "2026-12-27", "start": "10:30", "target": 83, "exams": [{"no": 1, "name": "2026학년도 기출", "kind": "real", "max": 100.0}, {"no": 2, "name": "2027 동형 모의고사", "kind": "mock", "max": 100.0}]}, {"k": "gachon", "key": "pkl.gc.v1", "fmt": "pkl", "name": "가천대", "mark": "GC", "color": "#0B5C8A", "spec": "40문항 · 60분 · 4지선다", "date": "2026-12-28", "start": null, "target": 80, "exams": [{"no": 1, "name": "동형 제1회", "kind": "mock", "max": 100.0}, {"no": 2, "name": "동형 제2회", "kind": "mock", "max": 100.0}, {"no": 3, "name": "동형 제3회", "kind": "mock", "max": 100.0}, {"no": 4, "name": "2026학년도", "kind": "real", "max": 100.0}, {"no": 5, "name": "2025학년도", "kind": "real", "max": 100.0}, {"no": 6, "name": "2024학년도", "kind": "real", "max": 100.0}, {"no": 7, "name": "2023학년도", "kind": "real", "max": 100.0}]}, {"k": "hongik", "key": "hongik_prep_v1", "fmt": "hongik", "name": "홍익대", "mark": "HU", "color": "#8A1D2B", "spec": "40문항 · 70분 · 75점", "date": "2026-12-31", "start": null, "target": 73, "exams": [{"no": "1", "name": "제1회", "kind": "mock", "max": 75}, {"no": "2", "name": "제2회", "kind": "mock", "max": 75}, {"no": "3", "name": "제3회", "kind": "mock", "max": 75}, {"no": "g2023", "name": "2023", "kind": "real", "max": 75}, {"no": "g2024", "name": "2024", "kind": "real", "max": 75}, {"no": "g2025", "name": "2025", "kind": "real", "max": 75}, {"no": "g2026", "name": "2026", "kind": "real", "max": 75}]}, {"k": "sejong", "key": "pkl.sejong.v1", "fmt": "pkl", "name": "세종대", "mark": "SJU", "color": "#1B365D", "spec": "60문항 · 100분 · 감점제", "date": "2027-01-02", "start": "14:00", "target": 140, "exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind": "real", "max": 200.0}, {"no": 2, "name": "2025 기출 (60문항)", "kind": "real", "max": 200.0}, {"no": 3, "name": "2027 개편 동형 (45문항)", "kind": "mock", "max": 200.0}]}, {"k": "ssu", "key": "pkl.ssu.v1", "fmt": "pkl", "name": "숭실대", "mark": "SSU", "color": "#0F4C81", "spec": "50문항 · 90분 · 4지선다", "date": "2027-01-05", "start": "14:00", "target": 78, "exams": [{"no": 1, "name": "제1회", "kind": "mock", "max": 100.0}, {"no": 2, "name": "제2회", "kind": "mock", "max": 100.0}, {"no": 3, "name": "제3회", "kind": "mock", "max": 100.0}]}, {"k": "inha", "key": "pkl.inha.v1", "fmt": "pkl", "name": "인하대", "mark": "INHA", "color": "#0A4D8C", "spec": "40문항 · 80분 · 5지선다 · 70점", "date": "2027-01-08", "start": "15:00", "target": 50, "exams": [{"no": 1, "name": "동형 제1회", "kind": "mock", "max": 70.0}, {"no": 2, "name": "동형 제2회", "kind": "mock", "max": 70.0}, {"no": 3, "name": "동형 제3회", "kind": "mock", "max": 70.0}, {"no": 4, "name": "2026학년도", "kind": "real", "max": 70.0}, {"no": 5, "name": "2025학년도", "kind": "real", "max": 70.0}]}, {"k": "dongguk", "key": "pkl.dgu.v1", "fmt": "pkl", "name": "동국대", "mark": "DU", "color": "#C2410C", "spec": "40문항 · 70분 · 5지선다", "date": "2027-01-10", "start": "13:30", "target": 68, "exams": [{"no": 1, "name": "2026학년도 기출", "kind": "real", "max": 100.0}, {"no": 2, "name": "2025학년도 기출", "kind": "real", "max": 100.0}, {"no": 3, "name": "2027 동형 모의고사", "kind": "mock", "max": 100.0}]}, {"k": "cau", "key": "pkl.cau.v1", "fmt": "pkl", "name": "중앙대", "mark": "CAU", "color": "#0B4EA2", "spec": "40문항 · 60분 · 5지선다", "date": "2027-01-10", "start": "10:00", "target": 70, "exams": [{"no": 1, "name": "2026학년도 기출", "kind": "real", "max": 100.0}, {"no": 2, "name": "2025학년도 기출", "kind": "real", "max": 100.0}, {"no": 3, "name": "2024학년도 기출", "kind": "real", "max": 100.0}, {"no": 4, "name": "2027 동형 모의고사", "kind": "mock", "max": 100.0}, {"no": 5, "name": "논리완성 특강", "kind": "mock", "max": 24.0}]}];
+var APPLY_KEY = 'apply_done_v1', MAN_KEY = 'score_manual_v1', TAB_KEY = 'score_tab_v1';
+var TAB = (function () { try { return localStorage.getItem(TAB_KEY) || 'sum'; } catch (e) { return 'sum'; } })();
+
+function School(k) {
+  for (var i = 0; i < EXMETA.length; i++) if (EXMETA[i].k === k) return EXMETA[i];
+  return null;
+}
+function num(v, d) { return typeof v === 'number' && isFinite(v) ? v : d; }
+function one(v) { var r = Math.round(v * 10) / 10; return (r % 1 === 0 ? String(r) : r.toFixed(1)); }
+function pct(score, max) { return max > 0 ? Math.max(0, Math.min(100, score / max * 100)) : 0; }
+function dstr(ms) {
+  if (!ms) return '—';
+  var d = new Date(ms), p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return p(d.getMonth() + 1) + '.' + p(d.getDate());
+}
+function dday(iso) {
+  if (!iso) return '';
+  var p = iso.split('-'), t = new Date(), a = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+  var u = Date.UTC(t.getFullYear(), t.getMonth(), t.getDate());
+  var v = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+  var k = Math.round((v - u) / 86400000);
+  return k > 0 ? 'D-' + k : (k === 0 ? 'D-DAY' : 'D+' + (-k));
+}
+function examMeta(s, no) {
+  for (var i = 0; i < (s.exams || []).length; i++) if (String(s.exams[i].no) === String(no)) return s.exams[i];
+  return null;
+}
+
+/* ── 1) 자동 수집 — 각 기출 앱의 저장 상태를 그대로 읽는다 ── */
+function collect() {
+  var out = [];
+  EXMETA.forEach(function (s) {
+    if (!s.key) return;
+    var st = loadJSON(s.key, null);
+    if (!st || typeof st !== 'object') return;
+    if (s.fmt === 'pkl') {
+      var ex = st.exams || {};
+      if (st.exam && !st.exams) ex = { '1': st.exam };
+      Object.keys(ex).forEach(function (no) {
+        var e = ex[no] || {}, r = e.result;
+        if (!r || typeof r.score !== 'number') return;
+        var m = examMeta(s, no) || {};
+        out.push({
+          k: s.k, school: s.name, mark: s.mark, color: s.color, no: String(no),
+          name: m.name || (no + '회'), kind: m.kind || 'mock',
+          score: r.score, max: num(r.max, num(m.max, 100)),
+          right: num(r.correctN, null), wrong: num(r.wrongN, null), blank: num(r.blankN, null),
+          at: num(e.submittedAt, 0), auto: true
+        });
+      });
+    } else if (s.fmt === 'hongik') {
+      var sets = st.sets || {};
+      Object.keys(sets).forEach(function (id) {
+        var rec = sets[id] || {}, h = rec.history || [];
+        var m = examMeta(s, id) || {};
+        h.forEach(function (a) {
+          if (!a || typeof a.score75 !== 'number') return;
+          out.push({
+            k: s.k, school: s.name, mark: s.mark, color: s.color, no: String(id),
+            name: m.name || String(id), kind: m.kind || 'mock',
+            score: a.score75, max: 75,
+            right: num(a.right, null), wrong: (a.n && typeof a.right === 'number') ? a.n - a.right : null, blank: null,
+            at: num(a.at, 0), auto: true
+          });
+        });
+      });
+    }
+  });
+  var man = loadJSON(MAN_KEY, []);
+  if (Array.isArray(man)) {
+    man.forEach(function (m) {
+      if (!m || typeof m.score !== 'number') return;
+      var s = School(m.k) || {};
+      out.push({
+        id: m.id, k: m.k, school: s.name || m.school || '기타', mark: s.mark || 'ETC', color: s.color || '#5B6472',
+        name: m.name || '직접 입력', kind: m.kind || 'manual',
+        score: m.score, max: num(m.max, 100), right: null, wrong: null, blank: null,
+        at: m.at || 0, auto: false, memo: m.memo || ''
+      });
+    });
+  }
+  out.sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
+  return out;
+}
+
+function bySchool(recs) {
+  var map = {};
+  recs.forEach(function (r) {
+    var b = map[r.k] || (map[r.k] = { last: null, prev: null, n: 0, best: null });
+    b.n++;
+    if (!b.last) { b.last = r; b.prev = recs.filter(function (x) { return x.k === r.k && x !== r; })[0] || null; }
+    if (!b.best || pct(r.score, r.max) > pct(b.best.score, b.best.max)) b.best = r;
+  });
+  return map;
+}
+
+/* ── 2) 원서접수 완료 ── */
+function applyMap() { return loadJSON(APPLY_KEY, {}) || {}; }
+function setApply(k, on) {
+  var o = applyMap();
+  if (on) o[k] = Date.now(); else delete o[k];
+  saveJSON(APPLY_KEY, o);
+  try { document.dispatchEvent(new CustomEvent('apply-done-changed')); } catch (e) { }
+}
+
+/* ── 3) 요약 ── */
+function targetOf(s) { return num(s.target, 80); }
+function renderSum(recs) {
+  var latest = recs[0] || null;
+  var map = bySchool(recs);
+  var done = 0, hit = 0, taken = 0, sum = 0, n = 0;
+  EXMETA.forEach(function (s) {
+    var b = map[s.k];
+    if (!b || !b.last) return;
+    taken++;
+    var p = pct(b.last.score, b.last.max);
+    sum += p; n++;
+    if (p >= targetPct(s)) hit++;
+  });
+  Object.keys(applyMap()).forEach(function (k) { if (School(k)) done++; });
+  var avg = n ? Math.round(sum / n * 10) / 10 : 0;
+  var next = null;
+  EXMETA.forEach(function (s) {
+    if (!s.date) return;
+    var dd = dday(s.date).replace('D-', '');
+    if (dday(s.date).indexOf('D-') !== 0) return;
+    if (!next || Number(dd) < Number(dday(next.date).replace('D-', ''))) next = s;
+  });
+  var h = '<div class="herogrid">' +
+    '<div><b>' + (latest ? one(pct(latest.score, latest.max)) : '—') + '<i>' + (latest ? '%' : '') + '</i></b><span>최근 점수' +
+    (latest ? ' · ' + esc(latest.school) : '') + '</span></div>' +
+    '<div><b>' + (n ? one(avg) : '—') + '<i>' + (n ? '%' : '') + '</i></b><span>응시 대학 평균</span></div>' +
+    '<div><b>' + (taken ? hit + '<i>/' + taken + '</i>' : '—') + '</b><span>목표 도달 대학</span></div>' +
+    '<div><b>' + done + '<i>/12</i></b><span>원서접수 완료</span></div>' +
+    '</div>';
+  if (!recs.length) {
+    h += '<div class="tipbox">아직 모인 점수가 없습니다. 아래 <b>대학별 목표</b>에서 기출 앱을 열어 한 회차를 채점하면, 점수·오답 수·소요 시간이 여기로 바로 넘어옵니다.<br>학원 모의고사처럼 앱 밖에서 본 점수는 <b>기록</b> 탭에서 직접 넣을 수 있습니다.</div>';
+  } else {
+    h += '<div class="mini"><a href="exams/kku/index.html">건국대 기출 ›</a><a href="exams/khu/index.html">경희대 기출 ›</a>' +
+      '<a href="exam-day.html">시험 당일 준비물 ›</a><a href="cheatsheet.html">대기실 5분 치트시트 ›</a></div>';
+  }
+  $('#heroNums').innerHTML = h;
+
+  /* 최근 12회 추이 — 목표선(대학별 목표 %의 평균)과 함께 */
+  var last = recs.slice(0, 12).slice().reverse();
+  if (last.length < 2) { $('#spark').innerHTML = ''; return; }
+  var W = 320, H = 54, pad = 6;
+  var pts = last.map(function (r, i) {
+    var x = pad + (W - pad * 2) * (last.length === 1 ? .5 : i / (last.length - 1));
+    var y = H - pad - (H - pad * 2) * pct(r.score, r.max) / 100;
+    return [x, y];
+  });
+  var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' ');
+  var gy = H - pad - (H - pad * 2) * 80 / 100;
+  var area = d + ' L' + pts[pts.length - 1][0].toFixed(1) + ' ' + (H - pad) + ' L' + pts[0][0].toFixed(1) + ' ' + (H - pad) + ' Z';
+  $('#spark').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-label="최근 점수 추이">' +
+    '<line class="goal" x1="' + pad + '" y1="' + gy.toFixed(1) + '" x2="' + (W - pad) + '" y2="' + gy.toFixed(1) + '"></line>' +
+    '<path class="ar" d="' + area + '" opacity=".18"></path>' +
+    '<path class="ln" d="' + d + '"></path>' +
+    pts.map(function (p) { return '<circle class="dot" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="2.4"></circle>'; }).join('') +
+    '</svg>' +
+    '<div class="note">최근 ' + last.length + '회 · 왼쪽이 오래된 기록입니다. 점선은 80% 목표선.</div>';
+}
+function baseMax(s) { return s.fmt === 'hongik' ? 75 : num((s.exams[0] || {}).max, 100); }
+function targetPct(s) { return s.fmt === 'hongik' ? targetOf(s) : pct(targetOf(s), baseMax(s)); }
+
+/* ── 4) 대학별 목표 ── */
+function renderSchools(recs) {
+  var map = bySchool(recs), am = applyMap();
+  var h = '<section class="card" data-ink-auto="sc:schools">';
+  h += '<div class="eyebrow">SCHOOL BY SCHOOL</div><h2 style="margin:5px 0 2px;font-size:16.5px;letter-spacing:-.45px">목표까지 남은 점수</h2>';
+  h += '<div class="note" style="margin-top:2px">목표 = 그 대학 앱의 안정권 기준(예: 경희대 80점 · 세종대 140/200점). 채점 기록이 없으면 목표만 보여 줍니다.</div>';
+  EXMETA.forEach(function (s) {
+    var b = map[s.k], tg = targetOf(s), tgPct = targetPct(s), bm = baseMax(s);
+    var p = b && b.last ? pct(b.last.score, b.last.max) : null;
+    var gap = p === null ? null : tgPct - p;
+    var cls = p === null ? '' : (gap <= 0 ? 'ok' : (gap <= 5 ? '' : 'no'));
+    var tgTxt = s.k === 'hongik' ? '목표 ' + tg + '%(100점 환산)' : '목표 ' + tg + '점';
+    h += '<div class="srow" data-k="' + s.k + '">' +
+      '<span class="mk" style="background:' + s.color + '">' + esc(s.mark) + '</span>' +
+      '<div class="nm"><b>' + esc(s.name) + '</b>' +
+      '<span class="meta">' + (b && b.last
+        ? '<em>' + one(b.last.score) + '</em> / ' + one(b.last.max) + '점 · ' + esc(b.last.name) + ' · ' + dstr(b.last.at) + ' · ' + b.n + '회'
+        : '아직 기록 없음 · ' + esc(s.spec)) + '</span></div>' +
+      '<div class="rt">' + (p === null ? '<b class="nod">—</b>' : '<b>' + one(p) + '</b><span>%</span>') + '</div>' +
+      '<div class="pr"><div class="tline"><u class="' + cls + '" style="width:' + (p === null ? 0 : p.toFixed(1)) + '%"></u>' +
+      '<em style="left:' + Math.min(99, tgPct).toFixed(1) + '%" title="' + tgTxt + '"></em></div>' +
+      '<span class="gap' + (gap !== null && gap <= 0 ? ' pass' : '') + '">' +
+      (gap === null ? tgTxt
+        : (gap <= 0 ? '✓ 목표 도달 · +' + one(-gap / 100 * bm) + '점 여유' : tgTxt + ' · <b>' + one(gap / 100 * bm) + '점</b> 남음')) +
+      ' · ' + dday(s.date) + '</span></div>' +
+      '<button class="apd' + (am[s.k] ? ' on' : '') + '" data-apply="' + s.k + '" aria-pressed="' + (am[s.k] ? 'true' : 'false') + '">' +
+      (am[s.k] ? '✓ 접수' : '접수') + '</button>' +
+      '</div>';
+  });
+  h += '<div class="note">접수 버튼을 누르면 캘린더와 홈에도 <b>접수 완료</b>로 표시됩니다. 앱 안의 기록은 지우지 않으니, 다시 풀어도 회차별로 쌓입니다.</div>';
+  h += '</section>';
+  return h;
+}
+
+/* ── 5) 기록 ── */
+function renderRecs(recs) {
+  var h = '<section class="card" data-ink-auto="sc:recs">';
+  h += '<div class="eyebrow">ALL ATTEMPTS</div><h2 style="margin:5px 0 2px;font-size:16.5px;letter-spacing:-.45px">최근 점수 추이 · 전체 기록</h2>';
+  if (!recs.length) {
+    h += '<div class="note">기록이 없습니다. 기출 앱에서 한 회차를 채점하거나, 아래에서 직접 넣어 주세요.</div>';
+  } else {
+    var lastK = null, prevByK = {};
+    h += '<div style="margin-top:6px">';
+    recs.forEach(function (r) {
+      var p = pct(r.score, r.max);
+      var prev = prevByK[r.k] || null;
+      var d = prev ? p - prev : null;
+      prevByK[r.k] = p;
+      h += '<div class="rec">' +
+        '<span class="dt">' + dstr(r.at) + '</span>' +
+        '<div class="bd"><b>' + esc(r.school) + ' · ' + esc(r.name) + '</b>' +
+        '<span>' + (r.auto ? '앱 채점' : '직접 입력') +
+        (r.right !== null ? ' · 정답 ' + r.right : '') +
+        (r.wrong !== null ? ' · 오답 ' + r.wrong : '') +
+        (r.blank !== null && r.blank > 0 ? ' · 미응답 ' + r.blank : '') +
+        (r.memo ? ' · ' + esc(r.memo) : '') + '</span></div>' +
+        '<div class="sc"><b class="' + (p >= 80 ? 'pass' : '') + '">' + one(r.score) + '</b>' +
+        '<span>/' + one(r.max) + ' · ' + one(p) + '%' +
+        (d === null ? '' : '<i class="dlt ' + (d > 0 ? 'up' : (d < 0 ? 'dn' : '')) + '">' + (d > 0 ? '+' : '') + one(d) + '%p</i>') +
+        '</span>' +
+        (r.auto ? '' : '<button class="del" data-del="' + r.id + '">삭제</button>') +
+        '</div></div>';
+    });
+    h += '</div>';
+  }
+  h += '<div class="note" style="margin-top:12px"><b>직접 입력</b> — 앱에 없는 모의고사·학원 성적도 같은 표에 넣어 추이를 볼 수 있습니다.</div>';
+  h += '<div class="fgrid">' +
+    '<label>대학<select id="mK">' + EXMETA.map(function (s) { return '<option value="' + s.k + '">' + esc(s.name) + '</option>'; }).join('') +
+    '<option value="etc">기타·학원</option></select></label>' +
+    '<label>회차·이름<input id="mName" type="text" placeholder="예: 학원 모의 3회" maxlength="30"></label>' +
+    '<label>점수<input id="mScore" type="number" inputmode="decimal" step="0.1" placeholder="예: 78"></label>' +
+    '<label>만점<input id="mMax" type="number" inputmode="decimal" step="1" placeholder="100"></label>' +
+    '<label>날짜<input id="mDate" type="date"></label>' +
+    '<label>메모<input id="mMemo" type="text" placeholder="선택" maxlength="40"></label>' +
+    '</div>' +
+    '<div class="acts"><button class="btn" id="mAdd">기록 추가</button></div>';
+  h += '</section>';
+  return h;
+}
+
+/* ── 6) 원서접수 ── */
+function renderApply() {
+  var am = applyMap();
+  var n = 0;
+  EXMETA.forEach(function (s) { if (am[s.k]) n++; });
+  var h = '<section class="card" data-ink-auto="sc:apply">';
+  h += '<div class="eyebrow">APPLICATION STATUS</div><h2 style="margin:5px 0 2px;font-size:16.5px;letter-spacing:-.45px">원서접수 완료 ' + n + ' / 12</h2>';
+  h += '<div class="note" style="margin-top:2px">접수까지 끝낸 대학을 켜 두면 캘린더와 홈에서도 <b>✓ 접수</b> 배지로 보입니다. 마감일이 지난 대학은 회색으로 표시합니다.</div>';
+  h += '<div style="margin-top:8px">';
+  EXMETA.slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); }).forEach(function (s) {
+    var on = !!am[s.k];
+    var past = dday(s.date).indexOf('D+') === 0;
+    h += '<div class="aprow">' +
+      '<div class="nm"><b>' + esc(s.name) + (past ? ' <span class="dlt">마감</span>' : '') + '</b>' +
+      '<span>' + esc(s.spec) + ' · 시험 ' + s.date.slice(5).replace('-', '.') + ' ' + esc(s.start || '시간 미확인') + '</span></div>' +
+      '<span class="dd">' + dday(s.date) + '</span>' +
+      '<button class="toggle' + (on ? ' on' : '') + '" data-apply="' + s.k + '" role="switch" aria-checked="' + (on ? 'true' : 'false') + '" aria-label="' + esc(s.name) + ' 원서접수 완료"></button>' +
+      '</div>';
+  });
+  h += '</div>';
+  h += '<div class="note">접수 마감·시험 일정은 <a href="calendar.html" style="color:var(--accent);font-weight:800;text-decoration:none">원서·시험 캘린더</a>의 2027 모집요강 기준입니다.</div>';
+  h += '</section>';
+  return h;
+}
+
+/* ── 렌더 ── */
+function render() {
+  var recs = collect();
+  renderSum(recs);
+  var v = $('#view');
+  if (TAB === 'schools') v.innerHTML = renderSchools(recs);
+  else if (TAB === 'recs') v.innerHTML = renderRecs(recs);
+  else if (TAB === 'apply') v.innerHTML = renderApply();
+  else v.innerHTML = renderSchools(recs);
+  $$('#tabs .tab').forEach(function (b) {
+    var on = b.getAttribute('data-t') === TAB;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  if (window.InkLab) InkLab.rescan();
+}
+
+document.addEventListener('click', function (e) {
+  var t = e.target.closest('[data-t],[data-apply],[data-del],#mAdd');
+  if (!t) return;
+  if (t.getAttribute('data-t')) {
+    TAB = t.getAttribute('data-t');
+    try { localStorage.setItem(TAB_KEY, TAB); } catch (err) { }
+    render();
+    return;
+  }
+  var k = t.getAttribute('data-apply');
+  if (k) {
+    var on = !applyMap()[k];
+    setApply(k, on);
+    render();
+    toast(on ? '✓ ' + School(k).name + ' 접수 완료로 표시' : School(k).name + ' 접수 표시를 지웠습니다');
+    return;
+  }
+  var id = t.getAttribute('data-del');
+  if (id) {
+    var list = loadJSON(MAN_KEY, []) || [];
+    saveJSON(MAN_KEY, list.filter(function (m) { return String(m.id) !== String(id); }));
+    render();
+    toast('직접 입력한 기록을 지웠습니다');
+    return;
+  }
+  if (t.id === 'mAdd') {
+    var k2 = $('#mK').value, sc = parseFloat($('#mScore').value), mx = parseFloat($('#mMax').value);
+    if (!isFinite(sc)) { toast('점수를 입력해 주세요'); return; }
+    if (!isFinite(mx) || mx <= 0) mx = 100;
+    if (sc > mx) { toast('점수가 만점보다 큽니다'); return; }
+    var dv = $('#mDate').value;
+    var at = dv ? new Date(dv + 'T12:00:00').getTime() : Date.now();
+    var list2 = loadJSON(MAN_KEY, []);
+    if (!Array.isArray(list2)) list2 = [];
+    list2.push({
+      id: 'm' + Date.now(), k: k2, school: (School(k2) || {}).name || '기타',
+      name: $('#mName').value.trim() || '직접 입력', score: sc, max: mx, at: at,
+      memo: $('#mMemo').value.trim()
+    });
+    saveJSON(MAN_KEY, list2);
+    render();
+    toast('기록을 추가했습니다');
+    return;
+  }
+});
+
+(function initForm() {
+  var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+  var el = $('#mDate');
+  if (el) el.value = d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  var sel = $('#mK');
+  if (sel) sel.addEventListener('change', function () {
+    var s = School(sel.value);
+    var mx = $('#mMax');
+    if (s && mx && !mx.value) mx.value = s.fmt === 'hongik' ? 75 : 100;
+  });
+})();
+
+bindTheme();
+render();
+
+InkLab.init({key: 'scores'});
+
+</script>
+</body>
+</html>

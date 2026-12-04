@@ -1363,7 +1363,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       var parts = '';
       if (r) {
         doneN++; sum += r.score;
-        var pk = Object.keys(r.byPart);
+        var pk = Object.keys(r.byPart || {});
         pk.forEach(function (k) {
           var v = r.byPart[k]; if (!v) return;
           var p = Math.round(v.got / v.max * 100);
@@ -1818,12 +1818,12 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var band = bandFor(r.score);
     var gap = Math.max(0, Math.round((CFG.safeScore - r.score) * 10) / 10);
 
-    var rowsPart = Object.keys(r.byPart).map(function (k) {
+    var rowsPart = Object.keys(r.byPart || {}).map(function (k) {
       var v = r.byPart[k], p = (v.got / v.max) * 100;
       return '<div class="progrow"><span class="l">' + esc(k) + '</span>' + bar(p) +
         '<span class="r">' + v.c + '/' + v.n + ' · ' + Math.round(p) + '%</span></div>';
     }).join('');
-    var rowsPts = Object.keys(r.byPoints).map(function (k) {
+    var rowsPts = Object.keys(r.byPoints || {}).map(function (k) {
       var v = r.byPoints[k], p = (v.got / v.max) * 100;
       return '<div class="progrow"><span class="l">' + esc(k) + '</span>' + bar(p) +
         '<span class="r">' + (Math.round(v.got * 10) / 10) + '/' + (Math.round(v.max * 10) / 10) + ' · ' + v.c + '/' + v.n + '</span></div>';
@@ -1853,7 +1853,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
 
     // 파트 최약점
     var weak = null;
-    Object.keys(r.byPart).forEach(function (k) {
+    Object.keys(r.byPart || {}).forEach(function (k) {
       var v = r.byPart[k], pp = v.got / v.max;
       if (!weak || pp < weak.pp) weak = { k: k, pp: pp, v: v };
     });
@@ -3201,5 +3201,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
 
 </script>
 <script>if(false && location.protocol.indexOf('http')===0){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').then(function(r){r.update();}).catch(function(){});});}</script>
+<script src="../../pace-lab.js"></script>
+<script>if (window.PaceLab) PaceLab.mountExam();</script>
 </body>
 </html>
