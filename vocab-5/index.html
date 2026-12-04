@@ -407,12 +407,12 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
     var pct = Math.min(100, Math.round(seen / WORDS_ALL * 100));
     var t = $('#gToday'), a = $('#gAll'), w = $('#gWrong'), bar = $('#gBar'), note = $('#gNote');
     var tag = $('#goalTag'), cta = $('#gCta'), box = $('#gWrongBox'), dt = $('#goalDate');
-    if (t) t.innerHTML = today + '<i>/' + GOAL + '</i>';
+    if (t) t.innerHTML = today + '<i>' + (today >= GOAL ? '단어' : '/' + GOAL) + '</i>';
     if (a) a.innerHTML = pct + '<i>%</i>';
     if (w) w.innerHTML = unsure + '<i>개</i>';
     if (box) box.className = unsure ? 'warn' : '';
     if (bar) bar.style.width = Math.min(100, today / GOAL * 100) + '%';
-    if (tag) tag.textContent = today + ' / ' + GOAL;
+    if (tag) tag.textContent = today >= GOAL ? '목표 달성' : today + ' / ' + GOAL;
     if (note) {
       note.innerHTML = today === 0
         ? '아직 시작 전 · 7개 단어장 ' + WORDS_ALL.toLocaleString() + '단어'
