@@ -127,12 +127,17 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   <header class="hd">
     <div class="hdrow">
       <div>
-        <h1>편입 집중어휘 <span class="n">6</span></h1>
-        <p>학원 예상 677 · 건국대·중앙대·경희대·세종대·동국대 각 600단어</p>
+        <h1>편입 집중어휘 <span class="n">7</span></h1>
+        <p>성·한·중·경·외 755 · 학원 예상 677 · 대학별 각 600단어</p>
       </div>
       <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false" title="눈 편한 모드">🌙</button>
     </div>
   </header>
+
+  <section class="sec" aria-label="성·한·중·경·외 고난도 어휘">
+    <div class="sechd"><h2>📗 성·한·중·경·외 고난도 어휘</h2><span>755단어 · 중복·기초어 제외</span></div>
+    <div class="cards" id="top5"></div>
+  </section>
 
   <section class="sec" aria-label="학원 예상 어휘">
     <div class="sechd"><h2>📘 학원 예상 어휘</h2><span>677단어 · 대학 어휘와 겹치지 않는 신규</span></div>
@@ -214,6 +219,8 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   ];
   var ACAD = { id: 'academy', key: 'academy_vocab_v1', href: 'academy.html', mark: 'AC', name: '학원 예상 어휘', color: '#6D28D9',
     sub: '학원 자료 1,400 중 새 단어 677 · 예문 2 · 함정 5지선다', total: 677 };
+  var TOP5 = { id: 'top5', key: 'top5_vocab_v1', href: 'top5.html', mark: 'T5', name: '성·한·중·경·외 고난도 어휘', color: '#0F766E',
+    sub: '성·한·중·경·외 44쪽 → 755 · 기출 아님 · 예문 2 · 함정 5지선다', total: 755 };
   var TOTAL = 600;
 
   function readProgress(key) {
@@ -252,6 +259,8 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     $('#cards').innerHTML = UNIV.map(cardHTML).join('');
     var acad = $('#acad');
     if (acad) acad.innerHTML = cardHTML(ACAD);
+    var t5 = $('#top5');
+    if (t5) t5.innerHTML = cardHTML(TOP5);
   }
 
   /* ---------- 눈 편한 모드 ---------- */
