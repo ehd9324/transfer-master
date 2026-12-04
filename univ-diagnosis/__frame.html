@@ -8,18 +8,32 @@ iframe{border:0;display:block;background:#FBFBF9}
 <div class="col"><div class="lbl">MOBILE 390 × 844</div><iframe id="fm" src="./index.html?f=m" width="390" height="844"></iframe></div>
 <div class="col"><div class="lbl">TABLET 834 × 1112</div><iframe id="ft" src="./index.html?f=t" width="834" height="1112"></iframe></div>
 <script>
-var q=new URLSearchParams(location.search), sc=Number(q.get('scroll')||0), goRes=q.get('res')==='1';
-setTimeout(function(){
+var q=new URLSearchParams(location.search), sc=q.get('scroll')||'', goRes=q.get('res')==='1', expN=Number(q.get('exp')||0);
+function ready(w){ return w && w.document && w.document.getElementById('app') && w.document.getElementById('app').innerHTML.length>1000 && typeof w.go==='function'; }
+var tries=0;
+function tick(){
+  tries++;
+  var all=true;
   ['fm','ft'].forEach(function(id){
     var w=document.getElementById(id).contentWindow;
+    if(!ready(w)){ all=false; return; }
+    if(w.__done) return;
     try{
       if(goRes){
         var S=JSON.parse(w.localStorage.getItem('univ_dx_v1')||'{}');
-        var a=(S.attempts||[]).filter(function(x){return x.univ==='konkuk'})[0];
-        if(a && w.go){ w.go('result',{id:a.id}); }
+        var a=(S.attempts||[]).filter(function(x){return x.univ==='konkuk'}).sort(function(x,y){return y.ts-x.ts})[0];
+        if(a){ w.go('result',{id:a.id}); }
       }
-      if(sc) w.scrollTo(0,sc);
+      if(expN && w.revOpen){
+        var att=w.findAttempt(w.view.id);
+        if(att){ att.qids.slice(0,expN).forEach(function(qid){ w.revOpen[qid]=true; }); w.render(); }
+      }
+      if(sc==='review'){ var el=w.document.getElementById('revlist'); if(el) el.scrollIntoView(); }
+      else if(Number(sc)) w.scrollTo(0, Number(sc));
+      w.__done=1;
     }catch(e){ document.title='ERR '+e; }
   });
-},500);
+  if(tries<60 && !all) setTimeout(tick,300);
+}
+setTimeout(tick,400);
 </script></body></html>
