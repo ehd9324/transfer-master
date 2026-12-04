@@ -721,7 +721,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     var h = '';
     h += '<div class="study-top">' +
       '<div class="seg" role="group" aria-label="어휘 범위">' +
-      [['all', '전체'], ['past', '기출 ' + D.meta.past], ['hard', '고난도 ' + D.meta.hard], ['star', '★ 별표']].map(function (x) {
+      [['all', '전체']].concat(D.meta.past ? [['past', '기출 ' + D.meta.past]] : []).concat([['hard', '고난도 ' + D.meta.hard], ['star', '★ 별표']]).map(function (x) {
         return '<button data-f="' + x[0] + '" class="' + (s.filter === x[0] ? 'on' : '') + '">' + x[1] + '</button>';
       }).join('') + '</div>' +
       '<div class="seg" role="group" aria-label="보기 방식">' +
@@ -734,9 +734,9 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       '</div>';
 
     h += '<div class="chapgrid" aria-label="구간">' +
-      '<button data-chap="all" class="' + (s.chap === 'all' ? 'on' : '') + '"><b>전체</b><span>600단어</span></button>' +
-      [1, 2, 3, 4, 5, 6].map(function (n) {
-        var a = (n - 1) * 100 + 1, b = n * 100;
+      '<button data-chap="all" class="' + (s.chap === 'all' ? 'on' : '') + '"><b>전체</b><span>' + W.length + '단어</span></button>' +
+      Array.from({ length: Math.ceil(W.length / 100) }, function (_, k) { return k + 1; }).map(function (n) {
+        var a = (n - 1) * 100 + 1, b = Math.min(n * 100, W.length);
         return '<button data-chap="' + n + '" class="' + (String(s.chap) === String(n) ? 'on' : '') + '"><b>' + n + '구간</b><span>' + a + '–' + b + '</span></button>';
       }).join('') + '</div>';
 
@@ -792,7 +792,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       (x.ms && x.ms.length ? '<div class="msrow">' + x.ms.map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' : '') +
       (x.nz ? '<div class="nzrow"><b>어감</b><span>' + esc(x.nz) + '</span></div>' : '') +
       '<div class="vlbl">연상 암기</div><div class="mnemo">' + esc(x.tip) + '</div>' +
-      '<div class="vlbl">' + SCH + '식 동의어</div><div class="syn">' + (syn.length ? syn.map(function (s) {
+      '<div class="vlbl">같이 외울 동의어</div><div class="syn">' + (syn.length ? syn.map(function (s) {
         return '<span>' + esc(s[0]) + '<i> ' + esc(s[1]) + '</i></span>';
       }).join('') : '<span>—</span>') + '</div>' +
       (ant.length ? '<div class="vlbl">반의어</div><div class="syn ant">' + ant.map(function (s) {
@@ -827,7 +827,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       (x.ms && x.ms.length ? '<div class="msrow">' + x.ms.map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' : '') +
       (x.nz ? '<div class="nzrow"><b>어감</b><span>' + esc(x.nz) + '</span></div>' : '') +
       '<div class="vlbl">연상 암기</div><div class="mnemo">' + esc(x.tip) + '</div>' +
-      '<div class="vlbl">' + SCH + '식 동의어</div><div class="syn">' + syn.map(function (s) { return '<span>' + esc(s[0]) + '<i> ' + esc(s[1]) + '</i></span>'; }).join('') + '</div>' +
+      '<div class="vlbl">같이 외울 동의어</div><div class="syn">' + syn.map(function (s) { return '<span>' + esc(s[0]) + '<i> ' + esc(s[1]) + '</i></span>'; }).join('') + '</div>' +
       '<div class="vlbl">반의어</div><div class="syn ant">' + ant.map(function (s) { return '<span>' + esc(s[0]) + '<i> ' + esc(s[1]) + '</i></span>'; }).join('') + '</div>' +
       '<div class="vlbl">파생어 · 혼동</div><div class="deriv">' + esc(x.der) + '</div>' +
       '<div class="vlbl">예문 1</div><div class="exs"><div class="en">' + esc(x.ex) + '</div><div class="ko">' + esc(x.ko) + '</div></div>' +
@@ -887,11 +887,12 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     (x.ms || []).forEach(function () { });
     return set;
   }
-  function distractors(x, n, hard) {
+  function distractors(x, n, hard, banGloss) {
     var avoid = avoidSet(x), out = [], used = {}, i;
+    var myGloss = banGloss || glossOf(x);   /* 정답과 같은 한국어 뜻의 보기는 함정이 아니라 중복이다 */
     var pool = posWords(x.pos).filter(function (j) {
       var y = W[j];
-      return j !== x.i && !avoid[String(y.w).toLowerCase()];
+      return j !== x.i && !avoid[String(y.w).toLowerCase()] && glossOf(y) !== myGloss;
     });
     if (hard) {
       var close = pool.filter(function (j) {
@@ -911,7 +912,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       var all = shuffle(W.map(function (y3) { return y3.i; }));
       for (i = 0; i < all.length && out.length < n; i++) {
         var y4 = W[all[i]], g4 = glossOf(y4);
-        if (avoid[String(y4.w).toLowerCase()] || used[g4]) continue;
+        if (avoid[String(y4.w).toLowerCase()] || used[g4] || g4 === myGloss) continue;
         used[g4] = 1; out.push(y4.i);
       }
     }
@@ -946,7 +947,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       stem = underlineText(sen, useS ? (x.mk2 || x.mk || x.w) : (x.mk || x.w));
       tr = (ev === 1 && x.ex2) ? (x.ko2 || x.ko) : x.ko;
       answerWord = pick[0]; answerGloss = pick[1];
-      var ds = distractors(x, NOPT - 1, hard);
+      var ds = distractors(x, NOPT - 1, hard, pick[1]);
       ds.forEach(function (j) {
         var y = W[j];
         opts.push([y.w, glossOf(y), hard ? '의미장이 가까운 함정 선지' : '문맥과 다른 뜻']);
@@ -990,7 +991,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     if (idx.length < st.n) st.n = Math.max(5, Math.min(40, idx.length));
     var picks = shuffle(idx).slice(0, st.n);
     var hard = st.diff === 'hard';
-    var fixedKind = kind === 'syn' ? kindForTab(st) : null;
+    var fixedKind = kind === 'syn' ? kindForTab(st) : 'blank';   /* 빈칸 드릴은 빈칸 문항만 낸다 */
     var items = picks.map(function (i) {
       var k = fixedKind;
       if (!k) k = rotOf(W[i].w, 't', 2) ? 'ant' : 'syn';
@@ -1010,7 +1011,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
         '<span class="spacer"></span><span class="tiny muted">' + total + '단어에서 즉석 출제</span></div>' +
         '<div class="setup" style="margin-top:14px">' +
         '<div class="field"><label>범위</label><div class="optsrow">' +
-        [['all', '전체 ' + W.length], ['past', '기출 ' + D.meta.past], ['hard', '고난도 ' + D.meta.hard], ['weak', '모름·별표']].map(function (x) {
+        [['all', '전체 ' + W.length]].concat(D.meta.past ? [['past', '기출 ' + D.meta.past]] : []).concat([['hard', '고난도 ' + D.meta.hard], ['weak', '모름·별표']]).map(function (x) {
           return '<button class="chip ' + (st.range === x[0] ? 'on' : '') + '" data-range="' + x[0] + '">' + x[1] + '</button>';
         }).join('') + '</div></div>' +
         (isSyn ? '<div class="field"><label>유형</label><div class="optsrow">' +
@@ -1169,7 +1170,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       '<p class="tiny muted" style="margin:10px 0 0">공부 기록은 이 브라우저에만 저장됩니다. 기기를 바꾸거나 브라우저 기록을 지우기 전에 코드를 복사해 두세요.</p></div>';
 
     h += '<div class="sec-h"><h2>앱 정보</h2><span class="sub">v' + D.meta.version + '</span></div>' +
-      '<div class="card pad small muted" style="line-height:1.8">' + D.meta.count + '단어 · 기출 ' + D.meta.past + ' + 고난도 ' + D.meta.hard + ' · 100단어씩 6구간<br>' +
+      '<div class="card pad small muted" style="line-height:1.8">' + D.meta.count + '단어 · ' + (D.meta.past ? ('기출 ' + D.meta.past + ' + 고난도 ' + D.meta.hard) : ('고난도 예상 ' + D.meta.hard)) + ' · 100단어씩 ' + Math.ceil(D.meta.count / 100) + '구간<br>' +
       '문항은 단어·예문에서 즉석 출제(동의어 순환 · 예문 2종) · ' + esc(D.meta.built) + ' 제작<br>' +
       '뇌각인 10단어 루틴 · 간격 10분·1일·3일·7일·21일 · 정답 2연속이면 졸업<br>' +
       '예문·해석·동의어는 ' + SCH + ' 편입영어 기출 유형(' + NOPT + '지선다 어휘·문맥)에 맞춰 작성했습니다.</div>';
@@ -1375,11 +1376,11 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
 
     h += '<div class="sec-h"><h2>학습 범위</h2><span class="sub">' + brainPool().length + '단어</span></div>' +
       '<div class="optsrow">' +
-      [['all', '전체 ' + W.length], ['past', '기출 ' + D.meta.past], ['hard', '고난도 ' + D.meta.hard], ['weak', '모름·별표']].map(function (x) {
+      [['all', '전체 ' + W.length]].concat(D.meta.past ? [['past', '기출 ' + D.meta.past]] : []).concat([['hard', '고난도 ' + D.meta.hard], ['weak', '모름·별표']]).map(function (x) {
         return '<button class="chip ' + (b.range === x[0] ? 'on' : '') + '" data-brange="' + x[0] + '">' + x[1] + '</button>';
       }).join('') + '</div>' +
       '<div class="optsrow" style="margin-top:7px">' +
-      [['all', '전체 구간']].concat([[1, '1'], [2, '2'], [3, '3'], [4, '4'], [5, '5'], [6, '6']]).map(function (x) {
+      [['all', '전체 구간']].concat(Array.from({ length: Math.ceil(W.length / 100) }, function (_, i) { return [i + 1, String(i + 1)]; })).map(function (x) {
         return '<button class="chip ' + (String(b.chap) === String(x[0]) ? 'on' : '') + '" data-bchap="' + x[0] + '">' + x[1] + (x[0] === 'all' ? '' : '구간') + '</button>';
       }).join('') + '</div>';
 
@@ -1466,7 +1467,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       (x.nz ? '<div class="nzrow"><b>어감</b><span>' + esc(x.nz) + '</span></div>' : '');
     if (key) h += '<div class="bkey">' + esc(key) + '</div>';
     h += '<div class="vlbl">장면 훅</div><div class="mnemo">' + esc(hook) + '</div>';
-    if (syn.length) h += '<div class="vlbl">' + SCH + '식 동의어</div><div class="syn">' + syn.map(function (s) {
+    if (syn.length) h += '<div class="vlbl">같이 외울 동의어</div><div class="syn">' + syn.map(function (s) {
       return '<span>' + esc(s[0]) + '<i> ' + esc(s[1]) + '</i></span>';
     }).join('') + '</div>';
     if (ant.length) h += '<div class="vlbl">반의어 대비</div><div class="syn ant">' + ant.map(function (s) {

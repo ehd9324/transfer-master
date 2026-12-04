@@ -127,12 +127,17 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   <header class="hd">
     <div class="hdrow">
       <div>
-        <h1>편입 집중어휘 <span class="n">5</span></h1>
-        <p>건국대 · 중앙대 · 경희대 · 세종대 · 동국대 · 각 600단어</p>
+        <h1>편입 집중어휘 <span class="n">6</span></h1>
+        <p>학원 예상 677 · 건국대·중앙대·경희대·세종대·동국대 각 600단어</p>
       </div>
       <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false" title="눈 편한 모드">🌙</button>
     </div>
   </header>
+
+  <section class="sec" aria-label="학원 예상 어휘">
+    <div class="sechd"><h2>📘 학원 예상 어휘</h2><span>677단어 · 대학 어휘와 겹치지 않는 신규</span></div>
+    <div class="cards" id="acad"></div>
+  </section>
 
   <section class="sec" aria-label="대학별 집중어휘">
     <div class="sechd"><h2>대학별 집중 어휘</h2><span>600단어 · 뇌각인 · 5지선다</span></div>
@@ -207,6 +212,8 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     { id: 'dongguk', key: 'dongguk_vocab_v1', href: 'dongguk.html', mark: 'DU', name: '동국대', color: '#C2410C',
       sub: '기출·모의 173 · 고난도 예상 427' }
   ];
+  var ACAD = { id: 'academy', key: 'academy_vocab_v1', href: 'academy.html', mark: 'AC', name: '학원 예상 어휘', color: '#6D28D9',
+    sub: '학원 자료 1,400 중 새 단어 677 · 예문 2 · 함정 5지선다', total: 677 };
   var TOTAL = 600;
 
   function readProgress(key) {
@@ -224,23 +231,27 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     return { seen: seen, known: known, star: fav, none: false };
   }
 
+  function cardHTML(u) {
+    var total = u.total || TOTAL;
+    var p = readProgress(u.key);
+    var pct = Math.min(100, Math.round(p.seen / total * 100));
+    var st = p.none ? '아직 시작 전 · ' + total + '단어' :
+      '<b>' + p.seen + '</b>/' + total + ' 학습 · <b>★ ' + p.star + '</b>';
+    return '<a class="ucard" href="' + u.href + '" style="--c:' + u.color + '">' +
+      '<span class="badge">' + u.mark + '</span>' +
+      '<span class="t"><b>' + u.name + '</b><i>' + u.sub + '</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="row2"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
+      '<span class="st">' + st + '</span></span>' +
+      '<span class="tags"><span class="tag">🔥 실전 함정</span><span class="tag">🌙 눈 편한 모드</span>' +
+      '<span class="tag">🔊 자동 발음</span></span>' +
+      '</a>';
+  }
+
   function renderCards() {
-    var host = $('#cards');
-    host.innerHTML = UNIV.map(function (u) {
-      var p = readProgress(u.key);
-      var pct = Math.min(100, Math.round(p.seen / TOTAL * 100));
-      var st = p.none ? '아직 시작 전 · 600단어' :
-        '<b>' + p.seen + '</b>/600 학습 · <b>★ ' + p.star + '</b>';
-      return '<a class="ucard" href="' + u.href + '" style="--c:' + u.color + '">' +
-        '<span class="badge">' + u.mark + '</span>' +
-        '<span class="t"><b>' + u.name + '</b><i>' + u.sub + '</i></span>' +
-        '<span class="chev">›</span>' +
-        '<span class="row2"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
-        '<span class="st">' + st + '</span></span>' +
-        '<span class="tags"><span class="tag">🔥 실전 함정</span><span class="tag">🌙 눈 편한 모드</span>' +
-        '<span class="tag">🔊 자동 발음</span></span>' +
-        '</a>';
-    }).join('');
+    $('#cards').innerHTML = UNIV.map(cardHTML).join('');
+    var acad = $('#acad');
+    if (acad) acad.innerHTML = cardHTML(ACAD);
   }
 
   /* ---------- 눈 편한 모드 ---------- */
