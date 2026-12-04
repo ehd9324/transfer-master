@@ -3030,7 +3030,12 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   function inkCanvas(el) {
     var cv = el.querySelector('canvas.inkcv');
     if (!cv) { cv = document.createElement('canvas'); cv.className = 'inkcv'; el.appendChild(cv); }
-    var w = Math.max(1, el.clientWidth), h = Math.max(1, el.scrollHeight), dpr = Math.min(2, window.devicePixelRatio || 1);
+    var w = Math.max(1, el.clientWidth), dpr = Math.min(2, window.devicePixelRatio || 1);
+    /* 캔버스 자신의 높이가 scrollHeight에 합산되지 않도록 측정 동안만 높이를 0으로 둡니다.
+       (글자 크기를 바꿨어도 빈 스크롤 공간이 생기지 않게) */
+    var keepH = cv.style.height; cv.style.height = '0px';
+    var h = Math.max(1, el.scrollHeight);
+    cv.style.height = keepH;
     if (cv._w !== w || cv._h !== h || cv._dpr !== dpr) {
       cv._w = w; cv._h = h; cv._dpr = dpr;
       cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
