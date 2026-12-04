@@ -1236,7 +1236,7 @@ function reviewCard(q, i, mine, ok){
        '<span class="atxt">' + (isMark(ansTxt) ? '' : esc(ansTxt)) + '</span></div>';
   if(!ok){
     if(mine == null) h += '<div class="ansrow mine"><span class="lab">내 답</span><span class="ab">–</span><span class="atxt">응답하지 않았습니다.</span></div>';
-    else h += '<div class="ansrow mine"><span class="lab">내 답</span><span class="ab">' + MK(mine) + '</span><span class="atxt">' + esc(q.options[mine]||'') + '</span></div>';
+    else h += '<div class="ansrow mine"><span class="lab">내 답</span><span class="ab">' + MK(mine) + '</span><span class="atxt">' + (isMark(q.options[mine]) ? '' : esc(q.options[mine]||'')) + '</span></div>';
   }
   if(why) h += '<div class="whybox"><b>정답 근거</b>' + richText(why) + '</div>';
   h += '<button class="rev-more ' + (open?'on':'') + '" data-act="rev:exp" data-v="' + q.id + '"><span>' +
