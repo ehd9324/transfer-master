@@ -97,6 +97,11 @@ html[data-theme="eye"] .play{color:#12171A}
 .play:active{transform:scale(.985)}
 .play.playing{background:#2B333D}
 html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
+.stop{flex:0 0 auto;display:none;align-items:center;justify-content:center;height:48px;padding:0 13px;cursor:pointer;
+  border:1px solid var(--line);border-radius:15px;background:var(--card);color:var(--ink);
+  font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:-.3px}
+.stop.on{display:inline-flex}
+.stop:active{transform:scale(.985)}
 .vol{display:flex;align-items:center;gap:7px;flex:0 0 108px}
 .vol span{font-size:13px;opacity:.75}
 .vol input{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent}
@@ -190,6 +195,7 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
       </div>
       <div class="ctrlrow">
         <button class="play" id="playBtn">▶ 재생</button>
+        <button class="stop" id="stopBtn" aria-label="정지">■ 정지</button>
         <label class="vol"><span>🔈</span><input id="vol" type="range" min="0" max="100" value="45" aria-label="볼륨"></label>
       </div>
       <p class="hint" id="soundHint">재생을 누르면 타이머가 시작됩니다 · 재생 중에는 화면을 꺼도 계속 들립니다</p>
@@ -304,7 +310,10 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   var NATIVE = !!(window.AndroidBGM && typeof window.AndroidBGM.start === 'function');
   var B = {
     sound: 0, minutes: 60, volume: 0.45,
-    playing: false, paused: false, remaining: 3600, total: 3600
+    playing: false, paused: false, remaining: 3600, total: 3600,
+    // 시작·일시정지·재개 직후 서비스가 상태를 올리기까지의 유예 윈도우.
+    // 이 사이에 poll()이 서비스의 옛 상태를 읽어 버튼/시간을 되돌리는 레이스 컨디션을 막는다.
+    pendingUntil: 0
   };
   try {
     var saved = JSON.parse(localStorage.getItem(SOUND_KEY) || 'null');
@@ -347,6 +356,8 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     bar.style.opacity = B.playing ? '.72' : '.28';
     play.classList.toggle('playing', B.playing);
     play.textContent = B.playing ? '⏸ 일시정지' : (B.paused ? '▶ 이어서 재생' : '▶ 재생');
+    var stopBtn = $('#stopBtn');
+    if (stopBtn) stopBtn.classList.toggle('on', !!(B.playing || B.paused));
   }
 
   function setRemainingFromNative(st) {
@@ -365,7 +376,7 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   }
 
   /* ----- 웹 폴백 엔진 (Chromium 검수용 · 실제 앱에서는 네이티브가 담당) ----- */
-  var Web = { ctx: null, master: null, nodes: [], timer: null, endAt: 0, sound: -1 };
+  var Web = { ctx: null, master: null, nodes: [], timer: null, endAt: 0, sound: -1, pausedRemainMs: 0 };
   function webNoiseBuffer(ctx, kind) {
     var len = Math.floor(ctx.sampleRate * 3);
     var buf = ctx.createBuffer(2, len, ctx.sampleRate);
@@ -512,34 +523,55 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     B.total = B.minutes * 60;
     B.remaining = B.total;
     B.playing = true; B.paused = false;
+    B.pendingUntil = Date.now() + 1500;   // 서비스가 sPlaying 을 올리기 전 poll() 이 끄지 않도록
     saveSound();
     if (NATIVE) {
       try { window.AndroidBGM.start(B.sound, B.minutes, B.volume); } catch (e) { }
     } else {
-      if (!webPlay(B.sound, B.volume)) { B.playing = false; paint(); return; }
+      if (!webPlay(B.sound, B.volume)) { B.playing = false; B.pendingUntil = 0; paint(); return; }
       Web.endAt = Date.now() + B.total * 1000;
+      Web.pausedRemainMs = B.total * 1000;
       webTimerLoop();
     }
     paint();
   }
   function stopAll() {
     B.playing = false; B.paused = false;
+    B.pendingUntil = 0;
     if (NATIVE) { try { window.AndroidBGM.stop(); } catch (e) { } }
-    else { webStop(0.6); clearInterval(Web.timer); }
+    else { webStop(0.6); clearInterval(Web.timer); Web.timer = null; Web.pausedRemainMs = 0; }
     B.remaining = B.minutes * 60;
     paint();
   }
   function toggle() {
-    if (!B.playing) { start(); return; }
+    // 정지 상태에서만 새로 시작한다. 일시정지는 B.playing=false 로 두므로 여기서 걸러야
+    // '▶ 이어서 재생' 이 60:00 리셋(start)으로 새지 않는다.
+    if (!B.playing && !B.paused) { start(); return; }
     if (B.paused) {
+      /* ▶ 이어서 재생 — 멈춰 둔 남은 시간에서 그대로 이어간다 */
+      var remainMs = Math.max(0, B.remaining * 1000);
       B.paused = false;
-      if (NATIVE) { try { window.AndroidBGM.resume(); } catch (e) { } }
-      else { try { if (Web.ctx && Web.ctx.state === 'suspended') Web.ctx.resume(); } catch (e) { } }
       B.playing = true;
+      B.pendingUntil = Date.now() + 1500;
+      if (NATIVE) { try { window.AndroidBGM.resume(); } catch (e) { } }
+      else {
+        try { if (Web.ctx && Web.ctx.state === 'suspended') Web.ctx.resume(); } catch (e) { }
+        Web.pausedRemainMs = remainMs;
+        if (B.minutes > 0) Web.endAt = Date.now() + remainMs;
+        webTimerLoop();
+      }
     } else {
+      /* ⏸ 일시정지 — 남은 시간을 그 자리에서 고정한다(뒤에서 흐르지 않게) */
       B.paused = true;
+      B.playing = false;
+      B.pendingUntil = Date.now() + 1500;
       if (NATIVE) { try { window.AndroidBGM.pause(); } catch (e) { } }
-      else { try { if (Web.ctx) Web.ctx.suspend(); } catch (e) { } }
+      else {
+        Web.pausedRemainMs = Math.max(0, Web.endAt - Date.now());
+        if (B.minutes > 0) B.remaining = Web.pausedRemainMs / 1000;
+        clearInterval(Web.timer); Web.timer = null;
+        try { if (Web.ctx) Web.ctx.suspend(); } catch (e) { }
+      }
     }
     paint();
   }
@@ -558,11 +590,17 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
       B.minutes = Number(b.dataset.m);
       B.remaining = B.minutes * 60;
       saveSound();
-      if (B.playing) start();
+      // 재생·일시정지 중에 시간을 바꾸면 고른 시간으로 새로 시작한다
+      // (일시정지 중에 시간만 바꾸면 화면 표시와 실제 남은 시간이 어긋나므로)
+      if (B.playing || B.paused) start();
       else paint();
     });
   });
   $('#playBtn').addEventListener('click', toggle);
+  $('#stopBtn').addEventListener('click', function () {
+    stopAll();
+    toast('타이머를 멈췄습니다');
+  });
   $('#vol').addEventListener('input', function (e) {
     B.volume = Number(e.target.value) / 100;
     saveSound();
@@ -575,11 +613,22 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     var poll = function () {
       try {
         var st = JSON.parse(window.AndroidBGM.status());
-        if (st) {
-          var wasPlaying = B.playing;
-          setRemainingFromNative(st);
-          if (wasPlaying && !st.playing) { B.remaining = B.minutes * 60; paint(); }
+        if (!st) return;
+        // 시작·일시정지·재개 직후 1.5초는 서비스가 아직 상태를 못 올린 구간이다.
+        // 이때 서비스의 옛 상태(playing=false)로 로컬 상태를 덮어쓰면 시간이 튀고
+        // 버튼이 '▶ 재생' 으로 되돌아가므로, 로컬 상태를 유지하고 남은 시간만 받아 둔다.
+        if (Date.now() < B.pendingUntil) {
+          if (!B.paused && typeof st.remainingSec === 'number' && st.remainingSec > 0 && st.remainingSec <= (B.total || 7200)) {
+            B.remaining = st.remainingSec;
+          }
+          paint();
+          return;
         }
+        var wasPlaying = B.playing;
+        setRemainingFromNative(st);
+        // 서비스가 완전히 멈춘 경우(타이머 종료·정지)에만 시간을 처음으로 되돌린다.
+        // 일시정지(st.paused) 중에는 남은 시간을 그대로 둔다.
+        if (wasPlaying && !st.playing && !st.paused) { B.remaining = B.minutes * 60; paint(); }
       } catch (e) { }
     };
     poll();
