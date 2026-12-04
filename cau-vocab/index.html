@@ -52,7 +52,7 @@ a{color:var(--blue)}
 
 /* ---------- header ---------- */
 .top{position:sticky;top:0;z-index:30;background:rgba(250,251,252,.92);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
-.top .bar{display:flex;align-items:center;gap:11px;padding:10px 0 8px}
+.top .hbar{display:flex;align-items:center;gap:11px;padding:10px 0 8px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .brand img{width:34px;height:34px;border-radius:9px}
 .brand h1{margin:0;font-size:16px;font-weight:750;letter-spacing:-.02em;line-height:1.2}
@@ -224,7 +224,7 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
 </head>
 <body>
 <header class="top">
-  <div class="wrap bar">
+  <div class="wrap hbar">
     <div class="brand">
       <img src="icons/icon-192.png" alt="" width="34" height="34">
       <div><h1>중앙대 집중 어휘</h1><p>고난도 편입영어 · 600단어</p></div>
@@ -445,13 +445,13 @@ textarea.io{width:100%;min-height:120px;border:1px solid var(--line);border-radi
   }
   function sideHTML(list) {
     var idx = list.indexOf(BY[list[0] && list[0].w]);
-    var rows = list.slice(0, 400).map(function (x, k) {
+    var rows = list.slice(0, 120).map(function (x, k) {
       var st = S.status[x.w];
       var b = st === 'known' ? '<span class="st k">앎</span>' : st === 'unsure' ? '<span class="st u">모름</span>' : '<span class="st n">—</span>';
       return '<button class="vrow" data-open="' + x.i + '"><b>' + esc(x.w) + '</b><span class="m">' + esc(x.mean) + '</span>' + b + '</button>';
     }).join('');
     return '<div class="card pad"><div class="row wrapf"><h2 style="margin:0;font-size:14px">' + list.length + '단어 목록</h2><span class="spacer"></span><span class="tiny muted">눌러서 자세히</span></div>' +
-      '<div class="list" style="max-height:520px;overflow:auto">' + rows + '</div></div>';
+      '<div class="list" style="max-height:520px;overflow:auto">' + rows + '</div>' + (list.length>120?'<div class="tiny muted" style="padding-top:8px">목록 모드에서 600개 전체를 볼 수 있습니다.</div>':'') + '</div>';
   }
   function renderOneWord(x) {
     var syn = x.syn || [], ant = x.ant || [], st = S.status[x.w];
