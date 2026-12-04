@@ -116,10 +116,77 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
   pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
 .toast.on{opacity:.96;transform:translate(-50%,0)}
+/* ---------- 오늘 목표 · 진도 배너 ---------- */
+.goal{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 16px 14px;box-shadow:var(--shadow)}
+.gh{display:flex;align-items:center;gap:7px}
+.gh b{font-size:12.5px;font-weight:800;letter-spacing:-.25px}
+.gh .tag{font-size:10.5px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);border-radius:99px;padding:2.5px 8px;font-variant-numeric:tabular-nums}
+.gh .sp{flex:1}
+.gh .dt{font-size:11px;color:var(--faint);font-weight:700;font-variant-numeric:tabular-nums}
+.gnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.gnums>div{background:var(--surf);border:1px solid var(--line);border-radius:15px;padding:9px 10px;min-width:0}
+.gnums b{display:block;font-size:20px;font-weight:800;letter-spacing:-.7px;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gnums b i{font-style:normal;font-size:11.5px;color:var(--faint);font-weight:700;margin-left:2px;letter-spacing:0}
+.gnums span{display:block;font-size:10.5px;color:var(--muted);font-weight:700;margin-top:2px;letter-spacing:-.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gnums .warn b{color:var(--crimson)}
+html[data-theme="eye"] .gnums .warn b{color:#FF9C93}
+.gbar{height:6px;border-radius:99px;background:var(--line2);overflow:hidden;margin-top:12px}
+.gbar i{display:block;height:100%;width:0;border-radius:99px;background:var(--ink);opacity:.82;transition:width .5s}
+.gfoot{display:flex;align-items:center;gap:8px;margin-top:11px;flex-wrap:wrap}
+.gfoot .w{font-size:11.8px;color:var(--muted);font-weight:700;letter-spacing:-.1px;min-width:0}
+.gfoot .w b{color:var(--ink2);font-weight:800}
+.cta{margin-left:auto;display:inline-flex;align-items:center;gap:5px;background:var(--dark);color:var(--bg);
+  text-decoration:none;font-size:12px;font-weight:800;letter-spacing:-.2px;padding:9px 13px;border-radius:12px;white-space:nowrap}
+html[data-theme="eye"] .cta{color:#12171A}
+.cta:active{transform:scale(.97)}
+.cta.soft{background:var(--surf);color:var(--ink);border:1px solid var(--line)}
+.cta i{font-style:normal;opacity:.7;font-size:13px;line-height:1}
+/* ---------- 도구 카드(표현·오답·문법) ---------- */
+.xcard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:13px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 12px;
+  text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .12s;position:relative;min-width:0}
+.xcard:active{transform:scale(.988)}
+.xcard .badge{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;color:#fff;
+  font-size:19px;line-height:1;font-weight:800;background:var(--c,#33445A)}
+.xcard .t{min-width:0}
+.xcard .t b{display:block;font-size:16px;letter-spacing:-.45px;font-weight:800}
+.xcard .t i{display:block;font-style:normal;font-size:12.2px;color:var(--muted);margin-top:2px;letter-spacing:-.15px;line-height:1.45}
+.xcard .chev{color:var(--faint);font-size:20px;line-height:1;padding-left:2px}
+.xcard .tline{grid-column:1/-1;display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:10px;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:-.1px}
+.xcard .tline .k{background:var(--surf);border:1px solid var(--line);border-radius:99px;padding:3px 8px;white-space:nowrap}
+.xcard .tline .k.hot{background:#FDF0E6;border-color:#F6DCC9;color:#B4470F}
+html[data-theme="eye"] .xcard .tline .k.hot{background:#2A2118;border-color:#44301F;color:#FFA45C}
+/* ---------- 지문 해부 히어로 ---------- */
+.hcard{grid-column:1/-1;display:grid;gap:12px;padding:17px 16px 15px;border-radius:22px;text-decoration:none;color:inherit;
+  border:1px solid #DCE8FB;background:linear-gradient(155deg,#F3F8FF 0%,#FFFFFF 62%);box-shadow:var(--shadow);min-width:0}
+html[data-theme="eye"] .hcard{border-color:#22364D;background:linear-gradient(155deg,#152232 0%,#181F23 64%)}
+.hcard:active{transform:scale(.994)}
+.hct{display:flex;align-items:flex-start;gap:12px}
+.hct .badge{flex:0 0 auto;width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:21px;
+  background:linear-gradient(140deg,#2B7CF7,#1550BE);color:#fff;box-shadow:0 8px 20px -12px rgba(21,80,190,.9)}
+.hct .tt{min-width:0;flex:1}
+.hct .tt b{display:block;font-size:17.5px;letter-spacing:-.55px;font-weight:800}
+.hct .tt i{display:block;font-style:normal;font-size:12.3px;color:var(--muted);margin-top:3px;line-height:1.55;letter-spacing:-.15px}
+.hct .chev{color:var(--faint);font-size:20px;line-height:1;padding-top:12px}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.steps3 div{background:rgba(255,255,255,.72);border:1px solid #E2EBF8;border-radius:12px;padding:8px 9px;min-width:0}
+html[data-theme="eye"] .steps3 div{background:#1B2836;border-color:#243449}
+.steps3 b{display:block;font-size:10px;color:var(--blue);font-weight:800;letter-spacing:.03em}
+html[data-theme="eye"] .steps3 b{color:#7FB3FF}
+.steps3 span{display:block;font-size:11.3px;font-weight:800;color:var(--ink2);margin-top:2px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hcf{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);font-weight:700;flex-wrap:wrap}
+.hcf .cta{margin-left:auto}
 @media(min-width:560px){
   .cards{grid-template-columns:1fr 1fr}
   .ucard{grid-template-columns:auto minmax(0,1fr)}
   .ucard .chev{display:none}
+  .xcard{grid-template-columns:auto minmax(0,1fr)}
+  .xcard .chev{display:none}
+}
+@media(min-width:720px){
+  .goal{padding:17px 18px 15px}
+  .gnums b{font-size:22px}
+  .steps3 span{font-size:12px}
 }
 /* 아이패드·태블릿 가로: 컨테이너를 넓히고 상단 두 카드도 2열로 나란히 */
 @media(min-width:720px){
@@ -155,6 +222,25 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
     </div>
   </header>
 
+  <section class="goal" id="goal" aria-label="오늘 목표와 진도">
+    <div class="gh">
+      <b>오늘 목표 · 진도</b>
+      <span class="tag" id="goalTag">0 / 100</span>
+      <span class="sp"></span>
+      <span class="dt" id="goalDate"></span>
+    </div>
+    <div class="gnums">
+      <div><b id="gToday">0<i>/100</i></b><span>오늘 본 단어</span></div>
+      <div><b id="gAll">0<i>%</i></b><span>7단어장 진도</span></div>
+      <div id="gWrongBox"><b id="gWrong">0<i>개</i></b><span>틀린 단어</span></div>
+    </div>
+    <div class="gbar"><i id="gBar" style="width:0%"></i></div>
+    <div class="gfoot">
+      <span class="w" id="gNote">아직 시작 전 · 7개 단어장 4,432단어</span>
+      <a class="cta" id="gCta" href="wrong-review.html">오답 복습 <i>›</i></a>
+    </div>
+  </section>
+
   <div class="duo">
   <section class="sec" aria-label="성·한·중·경·외 고난도 어휘">
     <div class="sechd"><h2>📗 성·한·중·경·외 고난도 어휘</h2><span>755단어 · 중복·기초어 제외</span></div>
@@ -167,27 +253,14 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
   </section>
   </div>
 
-  <section class="sec" aria-label="대학별 집중어휘">
-    <div class="sechd"><h2>대학별 집중 어휘</h2><span>600단어 · 뇌각인 · 5지선다</span></div>
+  <section class="sec" aria-label="대학별 집중어휘와 독해 표현">
+    <div class="sechd"><h2>대학별 집중 어휘</h2><span>600단어 · 뇌각인 · 5지선다 · 독해 표현 596</span></div>
     <div class="cards" id="cards"></div>
   </section>
 
-  <section class="sec" aria-label="편입문법 마스터">
-    <div class="sechd"><h2>📐 편입문법 마스터</h2><span>최종본 · 12단원 420 + 기출 142</span></div>
-    <a class="pcard" href="grammar.html">
-      <span class="badge" style="background:linear-gradient(140deg,#0B5CD5,#0A47A6)">📐</span>
-      <span class="t"><b>편입문법 마스터 (최종본)</b><i>O/X 180 · 4·5지선다 240 · 구문 뼈대 40 · 대학별 14개 세트 · 약점 분석</i></span>
-      <span class="chev">›</span>
-    </a>
-  </section>
-
-  <section class="sec" aria-label="독해 빈출 표현">
-    <div class="sechd"><h2>독해 표현·짝짓기</h2><span>짝짓기 포함 596개</span></div>
-    <a class="pcard" href="phrases.html">
-      <span class="badge">📖</span>
-      <span class="t"><b>독해 표현·전치사 짝짓기</b><i>논리 신호어 · 짝짓기 193 · to V vs ~ing 83 · 수동·진행·혼동 함정 69</i></span>
-      <span class="chev">›</span>
-    </a>
+  <section class="sec" aria-label="실전 도구">
+    <div class="sechd"><h2>실전 도구</h2><span>지문 해부 · 오답 복습 · 문법 마스터</span></div>
+    <div class="cards" id="tools"></div>
   </section>
 
   <section class="sec" id="sound" aria-label="집중 사운드">
@@ -288,12 +361,131 @@ html[data-theme="eye"] .play.playing{background:#D7DEE4;color:#12171A}
       '</a>';
   }
 
+  /* ---------- 오늘 목표 · 진도 · 도구 카드 ---------- */
+  var DECKS = UNIV.concat([ACAD, TOP5]);
+  var WORDS_ALL = DECKS.reduce(function (n, u) { return n + (u.total || TOTAL); }, 0);
+  var GOAL = 100, READ_TOTAL = 32;
+
+  function todayStart() { var d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); }
+  function deckStats(key) {
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) { s = null; }
+    var r = { seen: 0, known: 0, unsure: 0, star: 0, today: 0 };
+    if (!s || typeof s !== 'object') return r;
+    var st = s.status || {}, star = s.star || {}, seenMap = s.seen || {};
+    var cards = (s.brain && s.brain.cards) || {};
+    var t0 = todayStart(), today = {}, k;
+    for (k in st) {
+      if (!Object.prototype.hasOwnProperty.call(st, k)) continue;
+      r.seen++;
+      if (st[k] === 'known') r.known++;
+      else if (st[k] === 'unsure') r.unsure++;
+    }
+    for (k in star) { if (star[k]) r.star++; }
+    for (k in seenMap) { if (typeof seenMap[k] === 'number' && seenMap[k] >= t0) today[k] = 1; }
+    for (k in cards) { var c = cards[k]; if (c && typeof c.last === 'number' && c.last >= t0) today[k] = 1; }
+    r.today = Object.keys(today).length;
+    return r;
+  }
+  function readReading() {
+    var o = null;
+    try { o = JSON.parse(localStorage.getItem('reading_progress_v1') || 'null'); } catch (e) { o = null; }
+    if (!o || typeof o !== 'object' || !o.steps) return { done: 0, ok: 0, no: 0 };
+    var done = 0;
+    Object.keys(o.steps).forEach(function (k) {
+      var s = o.steps[k]; if (s && s[1] && s[2] && s[3]) done++;
+    });
+    var ok = (o.total && o.total.ok) || 0, no = (o.total && o.total.no) || 0;
+    return { done: done, ok: ok, no: no };
+  }
+
+  function renderGoal() {
+    var seen = 0, unsure = 0, today = 0;
+    DECKS.forEach(function (u) {
+      var s = deckStats(u.key);
+      seen += s.seen; unsure += s.unsure; today += s.today;
+    });
+    var pct = Math.min(100, Math.round(seen / WORDS_ALL * 100));
+    var t = $('#gToday'), a = $('#gAll'), w = $('#gWrong'), bar = $('#gBar'), note = $('#gNote');
+    var tag = $('#goalTag'), cta = $('#gCta'), box = $('#gWrongBox'), dt = $('#goalDate');
+    if (t) t.innerHTML = today + '<i>/' + GOAL + '</i>';
+    if (a) a.innerHTML = pct + '<i>%</i>';
+    if (w) w.innerHTML = unsure + '<i>개</i>';
+    if (box) box.className = unsure ? 'warn' : '';
+    if (bar) bar.style.width = Math.min(100, today / GOAL * 100) + '%';
+    if (tag) tag.textContent = today + ' / ' + GOAL;
+    if (note) {
+      note.innerHTML = today === 0
+        ? '아직 시작 전 · 7개 단어장 ' + WORDS_ALL.toLocaleString() + '단어'
+        : (today >= GOAL
+          ? '오늘 목표 달성 · ' + today + '단어 봤어요'
+          : '오늘 <b>' + today + '</b>단어 · 목표까지 <b>' + (GOAL - today) + '</b>');
+    }
+    if (cta) {
+      cta.innerHTML = (unsure ? '틀린 단어 ' + unsure + '개 복습' : '오답 복습') + ' <i>›</i>';
+      cta.className = unsure ? 'cta' : 'cta soft';
+    }
+    if (dt) {
+      var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+      dt.textContent = p(d.getMonth() + 1) + '.' + p(d.getDate());
+    }
+    /* 지문 해부 진행 */
+    var rd = readReading();
+    var rp = $('#rdProg'), rc = $('#rdCta');
+    if (rp) {
+      var all = rd.ok + rd.no;
+      rp.textContent = rd.done
+        ? rd.done + ' / ' + READ_TOTAL + '지문 완료' + (all ? ' · 정답률 ' + Math.round(rd.ok / all * 100) + '%' : '')
+        : READ_TOTAL + '지문 · ' + (READ_TOTAL * 3) + '문항 · 아직 시작 전';
+    }
+    if (rc) rc.textContent = rd.done ? '이어서 풀기 ›' : READ_TOTAL + '지문 시작 ›';
+  }
+
+  function toolCards() {
+    var unsure = 0;
+    DECKS.forEach(function (u) { unsure += deckStats(u.key).unsure; });
+    var rd = readReading();
+    var h = '';
+    /* 지문 해부 — 2열 전체 폭 */
+    h += '<a class="hcard" href="reading.html">' +
+      '<span class="hct"><span class="badge">📖</span><span class="tt"><b>독해 지문 해부</b>' +
+      '<i>편입 인문·철학·사회·과학·심리 지문 ' + READ_TOTAL + '세트 — 긴 문장 뼈대 · 논리 방향 · 함정 선지 소거</i></span>' +
+      '<span class="chev">›</span></span>' +
+      '<span class="steps3"><div><b>STEP 1</b><span>뼈대 잡기</span></div>' +
+      '<div><b>STEP 2</b><span>논리 방향 +/−</span></div>' +
+      '<div><b>STEP 3</b><span>함정 소거</span></div></span>' +
+      '<span class="hcf"><span id="rdProg">' + (rd.done ? rd.done + ' / ' + READ_TOTAL + '지문 완료' : READ_TOTAL + '지문 · ' + (READ_TOTAL * 3) + '문항 · 아직 시작 전') + '</span>' +
+      '<span class="cta soft" id="rdCta">' + (rd.done ? '이어서 풀기 ›' : READ_TOTAL + '지문 시작 ›') + '</span></span></a>';
+    /* 통합 오답 */
+    h += '<a class="xcard" href="wrong-review.html" style="--c:#C2410C">' +
+      '<span class="badge">⚡</span>' +
+      '<span class="t"><b>통합 오답 복습</b><i>7개 단어장의 모르는 단어·별표를 한데 모아</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k hot">틀린 단어 ' + unsure + '개</span><span class="k">5지선다</span><span class="k">카드</span></span></a>';
+    /* 문법 */
+    h += '<a class="xcard" href="grammar.html" style="--c:#0B5CD5">' +
+      '<span class="badge">📐</span>' +
+      '<span class="t"><b>문법 마스터</b><i>12단원 O/X·5지선다 · 대학별 14개 세트</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k">822문항</span><span class="k">14개 대학</span><span class="k">구문 뼈대 40</span></span></a>';
+    return h;
+  }
+
+  var PHRASES_CARD = '<a class="xcard" href="phrases.html" style="--c:#6D28D9">' +
+    '<span class="badge">📖</span>' +
+    '<span class="t"><b>독해 표현 · 짝짓기</b><i>논리 신호어 · 전치사 짝짓기 · 수동·진행 함정</i></span>' +
+    '<span class="chev">›</span>' +
+    '<span class="tline"><span class="k">596개</span><span class="k">짝짓기 193</span><span class="k">to V vs ~ing 83</span><span class="k">수동불가 69</span></span></a>';
+
   function renderCards() {
-    $('#cards').innerHTML = UNIV.map(cardHTML).join('');
+    $('#cards').innerHTML = UNIV.map(cardHTML).join('') + PHRASES_CARD;
     var acad = $('#acad');
     if (acad) acad.innerHTML = cardHTML(ACAD);
     var t5 = $('#top5');
     if (t5) t5.innerHTML = cardHTML(TOP5);
+    var tools = $('#tools');
+    if (tools) tools.innerHTML = toolCards();
+    renderGoal();
   }
 
   /* ---------- 눈 편한 모드 ---------- */

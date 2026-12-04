@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko" data-fs="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>독해 지문 해부 — 편입 집중어휘</title>
+<meta name="theme-color" content="#FAFBFC">
+<script>try{if(localStorage.getItem('reading_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F7F9FB; --ink:#0E1720; --ink2:#33445A;
+  --muted:#6B7A8C; --faint:#96A3B2; --line:#E9EEF4; --line2:#F1F5F9;
+  --accent:#1D6FE0; --accent-l:#EAF2FE; --ok:#0F7A5A; --okbg:#E9F6F0; --bad:#A93326; --badbg:#FBEDEA;
+  --gold:#8A5A05; --goldbg:#FDF4E3; --hl:#FFF3C4; --hl2:#FFE69A;
+  --dark:#191F28; --radius:20px; --radius-s:13px;
+  --sans:-apple-system,BlinkMacSystemFont,Roboto,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,'Liberation Sans',system-ui,sans-serif;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Nanum Myeongjo','AppleMyungjo','Noto Serif KR',serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+  --q:15.5px; --qh:1.78;
+}
+html[data-fs="0"]{--q:14.5px}
+html[data-fs="2"]{--q:17px}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#8C9AA5; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --accent:#6FA8FF; --accent-l:#16283C; --ok:#54D69B; --okbg:#16281F; --bad:#FF9C93; --badbg:#2A1B19;
+  --gold:#E9BE72; --goldbg:#2A2313; --hl:#3A3418; --hl2:#4A411C; --dark:#E9EEF1; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;
+  line-height:1.5;-webkit-tap-highlight-color:transparent;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.wrap{max-width:700px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.92)}
+.subbar{display:flex;align-items:center;gap:8px;padding:6px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.2px;padding:5px 1px;text-decoration:none;cursor:pointer}
+.sublink:active{opacity:.7}
+.sublink .sep{color:var(--faint);font-weight:600}
+.hbar{display:flex;align-items:center;gap:9px;padding:5px 0 10px}
+.hbar h1{margin:0;font-size:18.5px;letter-spacing:-.5px;font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .cnt{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.iconbtn{flex:0 0 auto;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:15px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.iconbtn:active{transform:scale(.96)}
+.iconbtn.ml{margin-left:auto}
+main.wrap{padding-top:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;
+  box-shadow:var(--shadow);min-width:0}
+.hero{padding:17px 16px 15px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.hero h2{margin:5px 0 0;font-size:19px;letter-spacing:-.5px;font-weight:800;line-height:1.35}
+.hero p{margin:7px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px;line-height:1.6}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+.stats div{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:9px 10px}
+.stats b{display:block;white-space:nowrap;font-size:19px;font-weight:800;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:10.5px;color:var(--muted);font-weight:700;margin-top:1px;letter-spacing:-.1px}
+.bar{height:6px;border-radius:99px;background:var(--line2);overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .45s}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:12px 0 2px;margin:0 -2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);
+  border-radius:999px;padding:7px 12px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:-.2px;cursor:pointer}
+.chip.on{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+html[data-theme="eye"] .chip.on{color:#12171A}
+.chip .n{opacity:.6;font-weight:700;margin-left:3px}
+.list{display:grid;gap:9px;margin-top:10px}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:11px;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 13px;cursor:pointer;
+  text-align:left;color:inherit;font-family:var(--sans);box-shadow:var(--shadow);width:100%}
+.row:active{transform:scale(.99)}
+.row .no{width:34px;height:34px;border-radius:11px;background:var(--surf);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:12.5px;font-weight:800;color:var(--ink2);font-variant-numeric:tabular-nums}
+.row.done .no{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.row .t{min-width:0}
+.row .t b{display:block;font-size:13.8px;font-weight:800;letter-spacing:-.35px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .t i{display:block;font-style:normal;font-size:11px;color:var(--muted);margin-top:2px;letter-spacing:-.1px}
+.dots{display:flex;gap:4px}
+.dots i{width:7px;height:7px;border-radius:99px;background:var(--line2);border:1px solid var(--line)}
+.dots i.on{background:var(--accent);border-color:var(--accent)}
+.dots i.half{background:var(--hl2);border-color:var(--gold)}
+.trapstat{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.trapstat .hd{display:flex;align-items:baseline;gap:7px;font-size:12px;color:var(--muted);font-weight:700}
+.trapstat .hd b{color:var(--ink);font-size:12.5px}
+.trow{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tpill{font-size:11px;font-weight:800;border-radius:99px;padding:4px 9px;border:1px solid var(--line);background:var(--surf);color:var(--ink2)}
+.tpill.zero{opacity:.45}
+.tpill em{font-style:normal;color:var(--muted);font-weight:700;margin-left:3px}
+/* ---------- 지문 · 문항 ---------- */
+.sethead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.sethead .back{border:1px solid var(--line);background:var(--card);border-radius:11px;width:34px;height:34px;
+  display:grid;place-items:center;font-size:16px;cursor:pointer;color:var(--ink)}
+.sethead .mid{min-width:0;flex:1}
+.sethead .mid b{display:block;font-size:12px;color:var(--muted);font-weight:800;letter-spacing:.02em}
+.sethead .mid span{display:block;font-size:14px;font-weight:800;letter-spacing:-.35px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sethead .ctl{display:flex;gap:5px}
+.passage{padding:16px 16px 14px}
+.passage .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.tag{font-size:10.5px;font-weight:800;letter-spacing:-.1px;border-radius:99px;padding:3px 8px;
+  background:var(--surf);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tag.f{background:var(--accent-l);border-color:transparent;color:var(--accent)}
+.tag.lv{color:var(--muted)}
+.passage .ttl{font-family:var(--sans);font-size:15px;font-weight:800;letter-spacing:-.4px;margin:0 0 9px;line-height:1.4}
+.passage .ttl em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;margin-top:3px;letter-spacing:0}
+.para font, .para span{font-family:var(--serif);font-size:var(--q);line-height:var(--qh);letter-spacing:-.1px;color:var(--ink2)}
+.para{margin:0 0 11px;font-family:var(--serif);font-size:var(--q);line-height:var(--qh);color:var(--ink2);letter-spacing:-.15px}
+.para:last-child{margin-bottom:0}
+.sn{font-family:var(--sans);font-size:9.5px;font-weight:800;color:var(--faint);vertical-align:super;margin-right:5px;letter-spacing:0;padding-left:1px}
+.sent.hl{background:linear-gradient(transparent 58%,var(--hl) 58%);box-shadow:inset 0 -2px 0 var(--hl2)}
+.sent.hl.on{background:var(--hl);border-radius:3px}
+.conn{font-weight:700;color:var(--accent);font-family:var(--sans);font-size:.94em}
+.gist{margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--surf);border:1px solid var(--line);
+  font-size:12.5px;color:var(--ink2);line-height:1.65;letter-spacing:-.15px;font-family:var(--sans)}
+.gist b{color:var(--accent);font-weight:800;margin-right:4px}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:13px 0 10px}
+.steps button{border:1px solid var(--line);background:var(--card);border-radius:13px;padding:8px 6px;cursor:pointer;
+  font-family:var(--sans);color:var(--muted);text-align:center;letter-spacing:-.2px}
+.steps button b{display:block;font-size:11.5px;font-weight:800}
+.steps button span{display:block;font-size:9.5px;font-weight:700;margin-top:1px;opacity:.75}
+.steps button.on{border-color:var(--accent);background:var(--accent-l);color:var(--accent)}
+.steps button.done{border-color:var(--ok);color:var(--ok)}
+.steps button.done.on{background:var(--okbg)}
+.steps button:disabled{opacity:.45;cursor:default}
+.qcard{padding:15px 15px 14px}
+.qhd{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--muted)}
+.qhd .sp{flex:1}
+.qhd .badge{background:var(--accent-l);color:var(--accent);border-radius:99px;padding:3px 8px;font-size:10.5px}
+.qask{margin:8px 0 0;font-size:14.5px;font-weight:800;letter-spacing:-.4px;line-height:1.5}
+.qask em{font-style:normal;color:var(--accent)}
+.quote{margin:10px 0 0;padding:11px 12px;border-radius:12px;background:var(--surf);border:1px solid var(--line);
+  font-family:var(--serif);font-size:14.5px;line-height:1.7;color:var(--ink2)}
+.quote .lbl{display:block;font-family:var(--sans);font-size:10px;font-weight:800;color:var(--faint);letter-spacing:.06em;margin-bottom:4px}
+.opts{display:grid;gap:7px;margin-top:12px}
+.opt{text-align:left;padding:11px 12px;border-radius:var(--radius-s);border:1px solid var(--line);background:var(--card);
+  color:var(--ink);font-family:var(--sans);font-size:13.2px;font-weight:600;letter-spacing:-.2px;cursor:pointer;line-height:1.5}
+.opt:active{transform:scale(.994)}
+.opt .n{font-weight:800;color:var(--faint);margin-right:6px}
+.opt.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok);font-weight:700}
+.opt.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.opt .why{display:block;margin-top:5px;font-size:11.8px;font-weight:600;color:var(--ink2);line-height:1.55}
+.opt.bad .why{color:var(--bad)}
+.opt .kind{display:inline-block;margin-right:5px;font-size:10px;font-weight:800;border-radius:99px;padding:2px 7px;
+  background:var(--goldbg);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 25%,transparent)}
+.opt[disabled]{cursor:default}
+.dir{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.dir button{padding:15px 10px;border-radius:14px;border:1px solid var(--line);background:var(--card);cursor:pointer;
+  font-family:var(--sans);color:var(--ink);letter-spacing:-.2px}
+.dir button b{display:block;font-size:19px;font-weight:800;line-height:1.1}
+.dir button span{display:block;font-size:11.5px;font-weight:700;color:var(--muted);margin-top:3px}
+.dir button.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.dir button.ok span{color:var(--ok)}
+.dir button.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.dir button.bad span{color:var(--bad)}
+.fb{margin-top:12px;border-radius:13px;padding:12px 13px;border:1px solid var(--line);background:var(--surf);
+  font-size:12.8px;color:var(--ink2);line-height:1.68;letter-spacing:-.15px}
+.fb.ok{background:var(--okbg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.fb.bad{background:var(--badbg);border-color:color-mix(in srgb,var(--bad) 30%,transparent)}
+.fb .hd{font-size:13px;font-weight:800;letter-spacing:-.3px;margin-bottom:5px;color:var(--ink)}
+.fb.ok .hd{color:var(--ok)}
+.fb.bad .hd{color:var(--bad)}
+.fb b{color:var(--ink);font-weight:800}
+.fb .ev{display:block;margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--card);border:1px dashed var(--line);
+  font-family:var(--serif);font-size:12.6px;line-height:1.6;color:var(--ink2)}
+.fb .ev em{font-style:normal;font-family:var(--sans);font-size:10px;font-weight:800;color:var(--gold);display:block;margin-bottom:3px;letter-spacing:.04em}
+.qact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.btn{min-height:46px;border-radius:13px;border:0;background:var(--dark);color:var(--bg);font-family:var(--sans);
+  font-size:14px;font-weight:800;letter-spacing:-.3px;cursor:pointer;padding:10px}
+html[data-theme="eye"] .btn{color:#12171A}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn.wide{grid-column:1/-1}
+.btn:active{transform:scale(.99)}
+.donebox{text-align:center;padding:22px 10px 8px}
+.donebox .ico{font-size:30px;line-height:1}
+.donebox h2{margin:8px 0 0;font-size:17px;font-weight:800;letter-spacing:-.45px}
+.donebox p{margin:6px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+.donebox .qact{margin-top:14px}
+.foot{margin:22px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.6}
+.emptybox{padding:30px 8px;text-align:center;color:var(--muted);font-size:13px}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+  background:#101418;color:#fff;font-size:12.5px;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:82vw;text-align:center}
+.toast.on{opacity:.96;transform:translate(-50%,0)}
+@media(min-width:560px){
+  .list{grid-template-columns:1fr 1fr}
+  .sethead .mid span{font-size:15px}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1010px;padding:0 24px}
+  .setgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+  .setgrid .left{position:sticky;top:calc(env(safe-area-inset-top) + 108px)}
+  .passage{padding:19px 20px 17px}
+  .para{font-size:16.5px}
+  .qcard{padding:18px 19px 16px}
+  .qask{font-size:15.5px}
+  .hero h2{font-size:21px}
+  .steps{gap:8px}
+}
+@media(min-width:900px) and (max-width:1023px){
+  .wrap{max-width:860px}
+}
+html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="wrap">
+    <div class="subbar">
+      <a class="sublink" href="index.html">‹ 집중어휘 홈</a>
+      <span class="sublink sep">·</span>
+      <a class="sublink" href="phrases.html">독해 표현</a>
+    </div>
+    <div class="hbar">
+      <h1 id="htitle">독해 지문 해부</h1>
+      <span class="cnt" id="hcount"></span>
+      <button class="iconbtn ml" id="fsBtn" aria-label="글자 크기" title="글자 크기">가</button>
+      <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false" title="눈 편한 모드">🌙</button>
+    </div>
+  </div>
+</div>
+<main class="wrap" id="main"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아니라 매번의 재구성이다","title_en":"Memory Is Not a Recording but a Reconstruction","level":"경희·중앙 인문","paras":[3,3],"sentences":["For most of the twentieth century, memory was imagined as a kind of storage, a vault in which the past lay waiting to be retrieved intact.","That metaphor conceals what remembering actually involves.","In one series of now-classic experiments, participants who were asked to recall a story gradually straightened its irregularities and replaced unfamiliar details with familiar ones, and, when they were tested again a week later, they insisted that the altered version was what they had originally heard.","What looked like forgetting was, in other words, not a failure to retrieve the past but the mind's steady effort to make the past coherent with what it already believed.","Because the same reconstructive process supplies the sense of confidence that accompanies a memory, the most fluent recollections are not necessarily the most accurate.","Indeed, people who tell a story often become more certain of it the more often they tell it, which is why a witness's confidence tells us less about what happened than courts have long assumed."],"gist":"기억은 저장된 기록의 재생이 아니라 현재의 믿음에 맞추어 매번 다시 짓는 과정이며, 그 과정이 확신감까지 만들어 내므로 유창함과 정확도는 비례하지 않는다.","s1":{"target":4,"opts":["주어 = the same reconstructive process / 동사 = supplies","주어 = the most fluent recollections / 동사 = are not (necessarily the most accurate)","주어 = people / 동사 = tell","주어 = confidence / 동사 = accompanies"],"ans":1,"why":"Because로 시작하는 절은 이유를 붙이는 종속절입니다. 종속절을 걷어 내면 주절은 The most fluent recollections are not necessarily the most accurate이고, 뒤의 which is why ...는 앞 절 전체를 받는 관계절이라 주절의 뼈대에 들어가지 않습니다. 즉 뼈대는 주어 the most fluent recollections + 동사 are not입니다.","optWhy":["Because절(이유) 안의 주어·동사 — 문장 전체의 뼈대가 아닙니다.","종속절을 걷어 낸 뒤 남는 첫 주절의 주어·동사 — 정확합니다.","관계절 who tell a story의 동사 — 주절 동사가 아닙니다.","that절 안 관계절(that accompanies a memory)의 주어·동사입니다."]},"s2":{"a":4,"b":5,"conn":"Indeed,","ans":"+","why":"Indeed는 앞에서 내린 판단(유창한 기억이 정확하다는 보장은 없다)을 구체적 사례로 밀어 주는 첨가·강조 신호입니다. 방향을 뒤집는 신호는 However, Rather, By contrast, On the contrary 쪽입니다."},"s3":{"opts":[{"t":"기억이 유창하고 확신에 차 있다는 사실은 정확도의 보증이 아니다.","k":"정답","why":"5번 문장이 같은 재구성 과정이 확신감까지 공급한다고 말합니다."},{"t":"기억은 언제나 틀리므로 목격자의 증언은 법정에서 모두 배제해야 한다.","k":"과장","why":"지문은 정확도와 확신이 비례하지 않는다고만 했고, 증언의 전면 배제는 말하지 않았습니다."},{"t":"실험실에서 이야기를 회상하는 과정에서 발견된 성질은 기술적 기억이나 신체적 기억에도 그대로 적용된다.","k":"범위 확대","why":"지문의 실험은 이야기 회상에 한정되며 다른 기억 유형으로 넓히지 않았습니다."},{"t":"기억은 저장된 기록을 그대로 재생하는 능력이므로, 반복해서 말할수록 원래 내용에 가까워진다.","k":"반대","why":"6번 문장은 반복해서 말할수록 확신이 커질 뿐이라고 말합니다. 지문과 방향이 반대입니다."}],"ans":0,"ev":4,"why":"근거는 5번 문장입니다. 재구성 과정이 확신감을 만들어 주기 때문에 유창한 기억이 정확하다고 보장할 수 없다는 것이 지문의 결론이고, 6번 문장이 그 사례를 덧붙입니다."}},{"id":"r02","field":"인문","topic":"전시를 바꾸는 일은 물건이 아니라 말할 권리를 바꾸는 일이다","title_en":"Reordering the Museum","level":"서강·성균관 인문","paras":[2,4],"sentences":["When a museum rearranges its galleries, the change is usually announced as a matter of lighting, chronology, or label text, as though only the setting of the objects were at stake.","In practice, however, reordering a collection redistributes authority: the wall text that once explained an object as a curiosity now presents it as evidence of a civilization's achievement, and the hand that wrote that text has moved from the margin of the display to its centre.","Curators who have undertaken such revisions describe the difficulty less in terms of space than in terms of voice, since every object arrives with a history of the words used to describe it, and those words carry the assumptions of the collectors who first catalogued it.","To give an object back its own vocabulary is therefore not to add information but to remove an inherited frame.","Consequently, the most contested objects in contemporary museums are rarely those that are hardest to interpret; they are those whose interpretation has been settled for so long that the settlement looks like fact.","What visitors experience as a neutral arrangement of things is thus a decision about who is entitled to speak, made visible."],"gist":"전시의 재배치는 조명이나 연대기의 문제가 아니라 누가 설명할 권리를 갖는지의 문제이며, 가장 첨예한 논란은 해석이 어려운 대상이 아니라 해석이 오래전에 사실처럼 굳어 버린 대상에서 생긴다.","s1":{"target":1,"opts":["주어 = the wall text / 동사 = presents","주어 = reordering a collection / 동사 = redistributes","주어 = the hand / 동사 = has moved","주어 = curators / 동사 = describe"],"ans":1,"why":"In practice, however는 문장 전체를 수식하는 부사어입니다. 콜론 앞이 본문장이고 콜론 뒤는 그 내용을 풀어 주는 설명입니다. 따라서 뼈대는 Reordering a collection redistributes authority이며, 콜론 뒤에는 and로 이어진 두 번째 주절이 하나 더 있습니다.","optWhy":["콜론 뒤 설명절의 주어·동사 — 본문장의 뼈대가 아닙니다.","부사어를 걷어 낸 콜론 앞 본문장의 주어·동사 — 정확합니다.","and 뒤 두 번째 주절만 본 것 — 문장 전체의 첫 뼈대가 아닙니다.","3번 문장의 주어·동사를 가져온 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Consequently,","ans":"+","why":"Consequently는 앞 문장(낡은 틀을 걷어 내는 일)에서 논리적으로 따라오는 결과를 이끄는 인과·순접 신호입니다. 앞의 내용을 뒤집는 역접이 아닙니다."},"s3":{"opts":[{"t":"가장 첨예한 논란은 해석하기 어려운 대상이 아니라, 해석이 오랫동안 사실처럼 굳어 버린 대상에서 생긴다.","k":"정답","why":"5번 문장이 이 내용을 거의 그대로 말합니다."},{"t":"박물관은 소장품을 모두 원소유국에 돌려주어야 한다.","k":"지문 외","why":"지문은 해석의 권한을 다룰 뿐 반환 정책을 주장하지 않습니다."},{"t":"모든 전시 설명문은 권력의 의도를 숨긴 채 작성된다.","k":"과장","why":"설명문이 수집가의 전제를 담는다고 했지, 모든 설명문이 의도를 숨긴다고 단정하지 않았습니다."},{"t":"전시를 재배치하더라도 관람객이 받는 인상은 조명과 배치에만 좌우된다.","k":"반대","why":"지문은 관람객이 중립적으로 느끼는 배치 자체가 누가 말할 권리를 가졌는지에 대한 결정이라고 말합니다."}],"ans":0,"ev":4,"why":"5번 문장이 결론을 가장 직접적으로 뒷받침합니다. 해석이 오래전에 굳어 사실처럼 보이는 대상이 논란의 중심이라는 진술입니다."}},{"id":"r03","field":"인문","topic":"언어가 시간 감각을 결정한다는 주장은 방향을 다시 따져야 한다","title_en":"Language and the Sense of Time","level":"경희·중앙 인문","paras":[3,3],"sentences":["Claims that a language's tense system determines how its speakers experience time have travelled far beyond the studies that first suggested them.","The best-known experiments asked speakers of languages with vertical time metaphors to arrange photographs of events in sequence, and they reported that the participants laid the photographs out from top to bottom rather than from left to right.","Such findings are striking, but they establish a correlation between habitual linguistic practice and a preferred spatial arrangement, not a causal chain running from grammar to experience.","A more cautious reading is that language offers speakers a default frame that can be overridden whenever a task supplies a stronger one, which would make the effect real but far narrower than the headlines implied.","Nor is the direction of influence settled: communities that already organize time spatially may simply have coined the metaphors that now look like their cause.","In short, the evidence supports the modest claim that language shapes habits of attention, while the grand claim that it builds the categories of thought remains unproven."],"gist":"언어와 시간 감각의 관계는 상관관계까지만 확인되었고, 언어가 주의의 습관을 형성한다는 소박한 주장은 지지되지만 사고의 범주를 결정한다는 주장은 아직 입증되지 않았다.","s1":{"target":3,"opts":["주어 = language / 동사 = offers","주어 = a more cautious reading / 동사 = is","주어 = the effect / 동사 = would make","주어 = the direction of influence / 동사 = is settled"],"ans":1,"why":"A more cautious reading is that ... 구조입니다. that절(language offers ...)은 주격 보어로 붙은 종속절이고, which would make ...는 그 절 전체를 받는 관계절입니다. 주절의 뼈대는 주어 a more cautious reading + 동사 is입니다.","optWhy":["that절 안의 주어·동사 — 보어절이므로 주절 뼈대가 아닙니다.","주어 a more cautious reading + 동사 is — 정확합니다.","관계절 which 안의 주어·동사입니다.","5번 문장의 주어·동사로, 대상을 바꿔치기한 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Nor","ans":"+","why":"Nor는 앞의 부정(영향의 방향이 확정되지 않았다)에 또 하나의 부정을 더하는 첨가입니다. 부정 + 부정이므로 같은 방향(+)으로 읽어야 하며, 역접(−)으로 착각하기 쉬운 자리입니다."},"s3":{"opts":[{"t":"언어는 주의의 습관을 형성한다는 소박한 주장은 지지되지만, 사고의 범주를 결정한다는 주장은 아직 입증되지 않았다.","k":"정답","why":"6번 문장이 두 주장을 정확히 이렇게 구분합니다."},{"t":"언어가 시간 감각을 결정한다는 것은 이제 확립된 사실이다.","k":"반대","why":"3번 문장이 인과 사슬을 입증하지 못했다고 말합니다. 지문과 반대입니다."},{"t":"언어와 시간 감각 사이에는 아무런 관련이 없다.","k":"과장","why":"지문은 상관관계는 인정하고 효과가 실재한다고 말합니다. 무관하다고 하지 않았습니다."},{"t":"시제 체계가 없는 언어를 쓰는 사람은 시간 개념 자체를 갖지 못한다.","k":"범위 확대","why":"지문은 시제와 공간 은유의 선호를 다룰 뿐, 시간 개념의 유무로 넓히지 않았습니다."}],"ans":0,"ev":5,"why":"결론 문장인 6번이 두 주장을 나누어 정확히 진술합니다. 앞의 3·4번은 그 근거이고, 5번은 인과 방향이 반대일 수도 있다는 보충입니다."}},{"id":"r04","field":"인문","topic":"번역의 손실은 실력의 문제가 아니라 구조의 문제다","title_en":"The Structural Loss of Translation","level":"성균관·서강 인문","paras":[2,4],"sentences":["World literature has always depended on a paradox: a work becomes visible to readers beyond its own language only by ceasing to be exactly what it was.","Translators are often asked to resolve this paradox by being faithful, as if fidelity were a single quality rather than a choice among several that cannot be satisfied at once.","To preserve the rhythm of a sentence is frequently to sacrifice its ambiguity, and to explain a pun is to replace a joke with a footnote; the loss is not an accident of insufficient skill but a structural feature of moving meaning between languages.","What follows from this is not that translation should be abandoned but that its failures should be made visible, since a translation that hides its own compromises teaches readers to mistake fluency for equivalence.","Indeed, the works that circulate most widely are rarely those that translate most smoothly; they are those whose foreignness survives the journey and continues to be felt as foreignness.","A literature that could be fully translated would no longer need to be read in translation, and the desire for such transparency is less a compliment to the original than a wish to be spared the effort of meeting it."],"gist":"번역에서 생기는 손실은 번역가의 실력 부족이 아니라 언어 사이에서 의미를 옮기는 구조적 조건이며, 번역은 그 손실을 감추지 않고 드러낼 때 독자를 유창함과 등가성의 혼동에서 구해 낸다.","s1":{"target":2,"opts":["주어 = the loss / 동사 = is","주어 = a pun / 동사 = is","주어 = the rhythm / 동사 = is","주어 = the loss / 동사 = moving"],"ans":0,"why":"세미콜론 앞의 두 절은 부수적 예시이고, 세미콜론 뒤가 이 문장의 논점입니다. not A but B 구문에서 주어 the loss에 동사 is가 붙고, moving은 전치사 of 뒤의 동명사이므로 동사로 쓰이지 않았습니다.","optWhy":["세미콜론 뒤 주절의 주어·동사 — 정확합니다.","to explain a pun is ...에서 to부정사구의 일부를 주어로 본 오답입니다.","to preserve the rhythm에서 to부정사구의 일부를 주어로 본 오답입니다.","moving은 of 뒤 동명사 — 동사 자리에 올 수 없습니다."]},"s2":{"a":3,"b":4,"conn":"Indeed,","ans":"+","why":"Indeed는 앞 문장의 주장(번역의 손실을 드러내야 한다)을 널리 읽히는 작품의 사례로 강화하는 첨가 신호입니다. 같은 방향입니다."},"s3":{"opts":[{"t":"번역에서 생기는 손실은 실력 부족이 아니라 언어 사이에서 의미를 옮기는 구조적 조건이다.","k":"정답","why":"3번 문장이 not an accident of insufficient skill but a structural feature라고 명시합니다."},{"t":"번역은 원작의 의미를 완전히 보존할 수 없으므로 문학 작품은 번역본으로 읽어서는 안 된다.","k":"과장","why":"지문은 번역을 포기하자는 것이 아니라 손실을 드러내자고 말합니다."},{"t":"유창하게 읽히는 번역일수록 원작과의 등가성이 더 높다.","k":"반대","why":"4번 문장은 유창함을 등가성과 혼동하게 만드는 번역을 비판합니다."},{"t":"번역 불가능성은 주로 번역가의 보수와 같은 제도적 조건 때문에 생긴다.","k":"지문 외","why":"지문은 언어 간 의미 이동의 구조를 말하며 보수 같은 제도적 조건은 다루지 않습니다."}],"ans":0,"ev":2,"why":"3번 문장의 not A but B 구문이 결론의 근거입니다. 손실의 원인을 실력이 아니라 구조로 규정한 부분을 그대로 확인해야 합니다."}},{"id":"r05","field":"인문","topic":"원근법은 기법이 아니라 보는 자의 자리를 정하는 장치였다","title_en":"Perspective and the Position of the Viewer","level":"서강·성균관 인문","paras":[2,4],"sentences":["It is often said that Renaissance perspective was a technical advance in the representation of space, a method for making a flat surface yield the illusion of depth.","But the technique carried a claim about knowledge as well: it fixed the viewer at a single point and treated what could be seen from that point as the measure of what was real.","Paintings that adopt this device therefore do more than depict a room; they install a subject at the centre of the world they show, and that subject is not one observer among many but the observer whose position defines the scene.","Hence the convention's authority was strongest at the moment it became invisible, for a convention that no longer announces itself as a choice cannot easily be argued with.","Modern artists who abandoned single-point perspective were thus not merely changing a style; they were contesting a settlement about who counts as the one who sees.","The history of perspective is, in this sense, less a history of optics than a history of authority."],"gist":"원근법은 깊이를 그리는 기술인 동시에 한 명의 관찰자를 세계의 중심에 세우는 장치였고, 그 장치가 관습임을 감출수록 더 강력해졌기 때문에 이를 버리는 일은 곧 누가 보는 주체인가를 다시 정하는 일이었다.","s1":{"target":2,"opts":["주어 = paintings that adopt this device / 동사 = do (more than depict)","주어 = they / 동사 = install","주어 = that subject / 동사 = is","주어 = the technique / 동사 = carried"],"ans":0,"why":"do more than depict는 조동사처럼 보이지만 여기서 do는 본동사입니다. that adopt this device는 주어 paintings를 꾸미는 관계절이므로 주어는 paintings 전체입니다. 세미콜론 뒤 and 이하에 they install ...이라는 두 번째 주절이 하나 더 이어집니다.","optWhy":["관계절을 걷어 낸 주어 paintings + 본동사 do — 정확합니다.","and 뒤 두 번째 주절의 주어·동사만 본 것 — 첫 뼈대가 아닙니다.","관계절 whose position defines the scene 안의 주어·동사입니다.","2번 문장의 주어·동사로, 문장을 바꿔치기한 오답입니다."]},"s2":{"a":2,"b":3,"conn":"Hence,","ans":"+","why":"Hence는 앞에서 말한 성질(한 명의 관찰자를 장면의 중심에 세운다)에서 따라오는 결론을 이끄는 인과 신호입니다. 같은 방향입니다."},"s3":{"opts":[{"t":"원근법은 공간을 그리는 기법인 동시에, 누가 보는 주체인지를 정하는 권한의 문제였다.","k":"정답","why":"5번 문장이 원근법 포기가 누가 보는 자인가에 대한 합의에 도전한 일이라고 말합니다."},{"t":"원근법을 쓰지 않은 그림은 공간을 표현할 수 없다.","k":"과장","why":"지문은 원근법이 공간 표현의 한 관습이라고 했지, 유일한 수단이라고 하지 않았습니다."},{"t":"원근법은 관찰자의 위치를 여러 개로 늘려 시각을 민주화했다.","k":"반대","why":"2번 문장은 관찰자를 단일한 한 점에 고정했다고 말합니다. 정반대입니다."},{"t":"원근법은 사진술이 발명되면서 곧바로 대체되었다.","k":"지문 외","why":"지문은 원근법의 권위와 그에 대한 도전만 다루며 사진술은 언급하지 않습니다."}],"ans":0,"ev":4,"why":"5번 문장이 결론입니다. 단일 소실점을 버린 것은 화풍의 변화가 아니라 누가 보는 자인가에 대한 합의에 대한 이의 제기라는 진술이 근거입니다."}},{"id":"r06","field":"인문","topic":"고전을 다시 읽는 일은 과거를 지키는 것이 아니라 질문을 바꾸는 일이다","title_en":"Why Read the Classics Again","level":"경희·중앙 인문","paras":[3,3],"sentences":["The case for reading old books is usually made in the language of preservation: we are told that the classics contain wisdom we are in danger of losing.","This defence has the merit of urgency, but it mistakes the kind of thing a classic is.","A text survives not because it has preserved a fixed message through the centuries but because successive generations have found in it answers to questions it could not have been written to address.","When a nineteenth-century novel is read by a reader concerned with colonial violence, the novel does not change; the reader's attention does, and the text becomes legible in a way it was not before.","Hence the most fruitful readings are often those that make the book argue with its own moment, and the least fruitful are those that ask it only to confirm ours.","To keep a classic alive is therefore not to guard its meaning but to keep posing to it questions it can still be made to answer."],"gist":"고전은 고정된 메시지를 보존해서 살아남는 것이 아니라, 이후 세대가 저자가 의도하지 않은 질문에 대한 답을 발견해 왔기 때문에 살아남는다. 그래서 고전을 살리는 일은 의미를 지키는 것이 아니라 계속 질문을 던지는 일이다.","s1":{"target":2,"opts":["주어 = a text / 동사 = survives","주어 = successive generations / 동사 = have found","주어 = a fixed message / 동사 = has preserved","주어 = it / 동사 = could (have been written)"],"ans":0,"why":"not because A but because B 구문에서 A·B는 모두 이유를 붙이는 종속절입니다. 종속절을 모두 걷어 내면 A text survives만 남습니다. 뒤의 it could not have been written to address는 questions를 꾸미는 관계절입니다.","optWhy":["종속절을 걷어 낸 뒤 남는 주절의 주어·동사 — 정확합니다.","but because절(이유) 안의 주어·동사입니다.","not because절(이유) 안의 주어·동사입니다.","관계절 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 사례(독자의 관심이 바뀌면 텍스트가 새로 읽힌다)에서 끌어낸 결론을 이끄는 인과 신호입니다. 같은 방향으로 밀어 줍니다."},"s3":{"opts":[{"t":"고전을 살아 있게 하는 것은 고정된 의미를 지키는 일이 아니라, 여전히 답할 수 있는 질문을 계속 던지는 일이다.","k":"정답","why":"6번 문장의 not ... but ... 구문과 정확히 일치합니다."},{"t":"고전은 어떤 시대에 읽혀도 동일한 해석을 낳는다.","k":"반대","why":"지문은 세대마다 새로운 질문에 답해 왔다고 말합니다. 정반대입니다."},{"t":"고전의 가치는 과거의 지혜를 손상 없이 보존하는 데 있다.","k":"반대","why":"1번 문장의 통념을 지문이 2번에서 오해라고 지적합니다."},{"t":"고전 읽기는 반드시 식민주의 같은 현재의 정치적 의제와 결합되어야 한다.","k":"범위 확대","why":"지문은 한 사례를 들었을 뿐 모든 독법에 그 의제를 요구하지 않습니다."}],"ans":0,"ev":5,"why":"6번 문장이 결론입니다. not to guard its meaning but to keep posing ... questions라는 대조가 근거이며, 3번 문장에서 그 이유를 설명합니다."}},{"id":"r07","field":"인문","topic":"풍경은 자연이 아니라 자연을 보는 방식이다","title_en":"Landscape as a Way of Seeing","level":"성균관·경희 인문","paras":[2,4],"sentences":["A landscape is not the same thing as a stretch of country, though the two are constantly confused.","The land was there before anyone looked at it; the landscape comes into being when a viewer selects, frames, and orders what is seen, and it is thus a convention as much as a place.","For instance, eighteenth-century travellers who praised the Alps as sublime were not describing a scenery that had always been admired; they were learning to see according to a vocabulary that made height, darkness, and irregularity into sources of pleasure.","Peasants who crossed the same passes saw weather, danger, and pasture, and their testimony rarely appears in the accounts that later generations treat as records of what the mountains are like.","In consequence, the history of landscape is inseparable from the history of who is entitled to describe, and the apparently innocent pleasure of a view carries with it the question of whose labour made the viewing possible.","Nature may be given, but landscape is made, and it is made differently by those who own it, those who work it, and those who merely look."],"gist":"풍경은 눈앞의 땅이 아니라 무엇을 어떻게 볼지 고르고 틀 짓는 관습이며, 누가 그것을 묘사할 자격을 갖는지의 역사와 분리할 수 없다. 같은 산을 두고도 소유한 자, 일하는 자, 바라보는 자가 서로 다른 풍경을 만든다.","s1":{"target":1,"opts":["주어 = the land / 동사 = was","주어 = the landscape / 동사 = comes (into being)","주어 = a viewer / 동사 = selects","주어 = what is seen / 동사 = comes"],"ans":1,"why":"when a viewer selects ...는 시간 부사절이므로 주어·동사를 그 안에서 찾으면 안 됩니다. 세미콜론 뒤 첫 주절의 뼈대는 the landscape comes into being이고, and 이하 it is thus a convention ...이 두 번째 주절입니다.","optWhy":["세미콜론 앞 주절의 주어·동사 — 뒤 문장의 뼈대가 아닙니다.","시간 부사절을 걷어 낸 첫 주절의 주어·동사 — 정확합니다.","when절 안의 주어·동사입니다.","what is seen은 부사절 안의 목적어절이며 주어가 아닙니다."]},"s2":{"a":1,"b":2,"conn":"For instance,","ans":"+","why":"For instance는 앞의 정의(풍경은 관습이다)를 사례로 풀어 주는 첨가 신호입니다. 예시는 언제나 같은 방향(+)입니다."},"s3":{"opts":[{"t":"풍경은 자연 그 자체가 아니라 무엇을 어떻게 볼지 정하는 관습이며, 그것을 설명할 자격이 누구에게 있는지와 분리할 수 없다.","k":"정답","why":"4번 문장이 풍경의 역사를 묘사 자격의 역사와 분리할 수 없다고 말합니다."},{"t":"풍경을 그림으로 그리는 행위는 언제나 노동 착취를 숨긴다.","k":"과장","why":"지문은 누구의 노동으로 보는 것이 가능했는지 묻는다고 했지, 언제나 착취를 숨긴다고 단정하지 않았습니다."},{"t":"풍경화는 자연을 있는 그대로 기록한 객관적 자료다.","k":"반대","why":"지문은 풍경이 선택과 틀 짓기를 거친 관습이라고 말합니다."},{"t":"풍경화의 발전은 산업혁명의 기술 발전과 직접 맞물려 있다.","k":"지문 외","why":"지문에 산업혁명이나 기술에 대한 언급은 없습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론을 직접 진술합니다. 풍경의 역사가 묘사할 자격의 역사와 분리될 수 없다는 문장이 근거입니다."}},{"id":"r08","field":"철학","topic":"선택과 운의 경계는 어디까지 그을 수 있는가","title_en":"Choice, Circumstance, and Distributive Justice","level":"서강·성균관 철학","paras":[3,3],"sentences":["If two people work equally hard and end up with unequal rewards because one of them was born with a talent that the market happens to value, most of us feel that something has gone wrong.","The intuition is that people should be answerable for their choices but not for their circumstances, and that a distribution which tracks the former while ignoring the latter is unjust.","Yet the position is harder to hold than it looks: talents are not chosen, but neither are ambitions, and the effort a person is praised for may itself depend on a temperament and an upbringing that were never up to that person.","Critics therefore charge that the theory cannot draw the line it promises, since the moment it tries to separate choice from circumstance it finds that the two are woven together in almost every case it examines.","By contrast, defenders reply that the line need not be drawn perfectly to be worth drawing, and that a society which compensates for bad luck while still holding people to their commitments is more defensible than one that does neither.","What remains unresolved is whether the theory is a blueprint for institutions or only a standard against which to measure them."],"gist":"선택에는 책임을 묻고 처지에는 묻지 말아야 한다는 직관은 매력적이지만, 재능뿐 아니라 야망과 노력까지 처지에 닿아 있어 경계를 긋기 어렵다. 옹호자는 경계가 완벽할 필요는 없다고 답한다.","s1":{"target":2,"opts":["주어 = the position / 동사 = is","주어 = talents / 동사 = are not (chosen)","주어 = the effort / 동사 = may depend","주어 = a person / 동사 = is praised"],"ans":0,"why":"콜론 앞이 본문장입니다. Yet the position is harder to hold than it looks가 뼈대이고, 콜론 뒤는 그 이유를 풀어 놓은 절들입니다. and 뒤의 the effort ... may itself depend가 또 하나의 주절이지만 전체 문장의 첫 뼈대는 the position is입니다.","optWhy":["콜론 앞 본문장의 주어·동사 — 정확합니다.","콜론 뒤 첫 절의 주어·동사입니다.","and 뒤 주절의 주어·동사 — 첫 뼈대가 아닙니다.","관계절 a person is praised for 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"By contrast,","ans":"-","why":"By contrast는 앞의 비판(critics)에 반대편 입장(defenders)을 세우는 역접 신호입니다. 앞의 방향을 뒤집습니다."},"s3":{"opts":[{"t":"선택과 처지의 경계를 완벽히 긋기는 어려워도, 불운을 보상하면서 책임은 묻는 사회가 그 둘을 모두 하지 않는 사회보다 옹호 가능하다.","k":"정답","why":"4번 문장이 the line need not be drawn perfectly to be worth drawing이라고 말합니다."},{"t":"재능에 따른 보상은 어떤 경우에도 정당화될 수 없다.","k":"과장","why":"지문은 시장이 재능에 값을 매긴 상황에 대한 직관을 소개할 뿐, 모든 보상을 금지하지 않습니다."},{"t":"노력은 모두 스스로 선택한 것이므로 운은 분배에서 고려할 필요가 없다.","k":"반대","why":"3번 문장은 노력조차 기질과 양육에 닿아 있다고 말합니다."},{"t":"행운 평등주의는 모든 재산의 완전한 균등 분배를 요구한다.","k":"범위 확대","why":"지문은 불운 보상과 책임 추궁의 결합을 말하며 전면 균등 분배를 주장하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장의 defenders reply가 결론의 근거입니다. 경계가 완벽하지 않아도 그을 가치가 있다는 진술을 그대로 확인해야 합니다."}},{"id":"r09","field":"철학","topic":"자유는 원인의 부재인가, 구속의 부재인가","title_en":"Freedom Without Causes or Without Constraints","level":"서강·성균관 철학","paras":[2,4],"sentences":["The dispute over free will is often staged as a contest between science and common sense, with determinism on one side and the experience of choosing on the other.","That staging obscures a third position, which holds that freedom consists not in the absence of causes but in the absence of constraint: an action is free when it flows from the agent's own settled dispositions rather than from external interference.","On this account, a person who is caused by temperament and history to act honestly is no less honest for being caused, any more than a river is less a river for following the only channel it could take.","Yet critics reply that the analogy proves too much, since we do not hold rivers responsible for the fields they flood, and the compatibilist must therefore explain what it is about the agent, rather than the action, that licenses praise and blame.","Defenders answer that responsibility is a practice rather than a metaphysical fact, and that holding one another to reasons is what makes the practice intelligible regardless of how the causal story is told.","Whether that reply satisfies anyone depends less on the argument than on what one wanted from the concept of freedom in the first place."],"gist":"양립가능론은 자유를 원인의 부재가 아니라 구속의 부재로 본다. 비판은 강물에 책임을 묻지 않는다고 반박하고, 옹호자는 책임을 형이상학적 사실이 아니라 이유를 주고받는 실천으로 설명한다.","s1":{"target":1,"opts":["주어 = that staging / 동사 = obscures","주어 = freedom / 동사 = consists","주어 = an action / 동사 = is","주어 = which(관계대명사) / 동사 = holds"],"ans":0,"why":"which holds that ...는 a third position을 꾸미는 관계절이고, 콜론 뒤 an action is free ...는 앞의 정의를 풀어 주는 설명입니다. 본문장은 That staging obscures a third position이며 목적어 뒤에 관계절이 붙은 구조입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","관계절 안 that절의 주어·동사입니다.","콜론 뒤 설명절의 주어·동사입니다.","관계대명사 which를 주어로 본 관계절 내부의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Yet","ans":"-","why":"Yet은 앞의 비유(원인으로 행동해도 자유롭다)를 곧바로 뒤집는 역접입니다. 뒤따르는 비판이 앞의 논지를 반대 방향에서 겨눕니다."},"s3":{"opts":[{"t":"자유는 원인의 부재가 아니라 구속의 부재이며, 행위가 행위자 자신의 성향에서 나올 때 자유롭다.","k":"정답","why":"2번 문장이 정의를 그대로 진술합니다."},{"t":"결정론이 참이라면 우리는 어떤 행동에도 책임을 질 수 없다.","k":"반대","why":"지문의 양립가능론은 결정론이 참이어도 책임이 성립한다고 주장합니다."},{"t":"자유로운 행동은 외부의 간섭을 받을 때 비로소 성립한다.","k":"반대","why":"2번 문장은 구속의 부재를 자유의 조건으로 말합니다. 정반대입니다."},{"t":"양립가능론은 신경과학의 실험 결과로 이미 반증되었다.","k":"지문 외","why":"지문은 신경과학적 반증을 언급하지 않습니다."}],"ans":0,"ev":1,"why":"2번 문장의 정의(freedom consists not in the absence of causes but in the absence of constraint)가 결론의 근거입니다."}},{"id":"r10","field":"철학","topic":"정당화된 참인 믿음만으로는 지식이 되지 않는다","title_en":"Knowledge and Epistemic Luck","level":"경희·서강 철학","paras":[2,4],"sentences":["For centuries philosophers defined knowledge as justified true belief, and the definition seemed so secure that objections to it were treated as puzzles rather than refutations.","The standard counterexamples describe a person who believes something true, has excellent evidence for it, and yet owes the truth of the belief to luck rather than to the evidence.","In one such case, a traveller in a country of fake barns looks at the single real barn on the horizon, forms the belief that there is a barn before him, and is right, but only because he happened to look at the one that was not a facade.","What the case isolates is the difference between being right and being in touch with what makes one right, and it is the second that knowledge seems to require.","Accordingly, some philosophers have concluded that no analysis in terms of belief, truth, and justification will ever succeed, while others have added a fourth condition, such as safety or the absence of relevant alternatives, in order to rule the luck out.","Either way, the example shows that a definition can be extensionally adequate in ordinary cases and still fail at exactly the point where philosophy wants it to work."],"gist":"참인 믿음에 훌륭한 근거가 있어도 그 참됨이 근거가 아니라 우연에서 왔다면 지식이 아니다. 이 사례는 옳은 것과 옳게 만드는 것에 닿아 있는 것의 차이를 드러낸다.","s1":{"target":1,"opts":["주어 = the standard counterexamples / 동사 = describe","주어 = a person / 동사 = believes","주어 = a person / 동사 = owes","주어 = the standard counterexamples / 동사 = are described"],"ans":0,"why":"who believes ..., has ..., and yet owes ...는 모두 a person을 꾸미는 관계절입니다. 관계절 안에 동사가 세 개나 이어져도 본문장의 뼈대는 The standard counterexamples describe (a person ...)입니다.","optWhy":["관계절을 걷어 낸 본문장의 주어·동사 — 정확합니다.","관계절 안 첫 동사입니다.","관계절 안 세 번째 동사입니다.","본문장을 수동태로 바꿔 주어·동사의 관계를 뒤집은 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Accordingly,","ans":"+","why":"Accordingly는 앞의 진단(옳은 것과 옳게 만드는 것에 닿는 것은 다르다)에서 따라오는 학계의 결론을 이끄는 인과·순접 신호입니다."},"s3":{"opts":[{"t":"참인 믿음에 대한 훌륭한 근거가 있어도, 그 믿음이 참인 것이 근거 덕분이 아니라 우연이라면 지식이 아니다.","k":"정답","why":"3번 문장이 being right와 being in touch with what makes one right의 차이를 말합니다."},{"t":"지식은 원리상 불가능하므로 우리는 아무것도 알 수 없다.","k":"과장","why":"지문은 일부 분석이 실패한다고 했지 지식 자체의 불가능을 말하지 않습니다."},{"t":"정당화된 참인 믿음이면 언제나 지식이다.","k":"반대","why":"지문 전체가 이 정의에 대한 반례를 제시합니다."},{"t":"헛간 사례는 지각적 지식에만 적용되고 추론적 지식과는 무관하다.","k":"범위 확대","why":"지문은 사례의 교훈을 정의 일반의 문제로 확장해 말합니다."}],"ans":0,"ev":3,"why":"3번 문장이 결론의 근거입니다. 옳은 것과 옳게 만드는 것에 닿아 있는 것의 차이라는 진술이 우연에 기댄 참인 믿음을 지식에서 배제합니다."}},{"id":"r11","field":"철학","topic":"규칙은 해석이 아니라 실천 속에서 의미를 얻는다","title_en":"Rules and the Practice of Following Them","level":"성균관·서강 철학","paras":[3,3],"sentences":["A rule cannot determine its own application, since any formulation of a rule is compatible with some interpretation that would extend it in an unexpected direction.","If every action could be made to accord with a rule by adding a suitable clause, then the rule by itself seems to tell us nothing about what to do next.","Wittgenstein's response is to move the question away from interpretation and toward training: we are taught to continue a series in a particular way, corrected when we deviate, and gradually we come to find some continuations natural and others absurd.","On this view, agreement in judgment is not the result of shared definitions but their precondition, and the fact that we usually go on in the same way is what makes the notion of a correct continuation intelligible at all.","This does not mean that anything goes; it means that the standard against which a move is judged is sustained by a practice rather than by a formula standing outside it.","Hence the search for a foundation for rules leads back, again and again, to the shared life in which rules are used."],"gist":"규칙은 그 자체로 다음 행동을 결정하지 못하며, 무엇이 올바른 적용인지는 공유된 훈련과 실천이 뒷받침한다. 그래서 규칙의 토대를 찾는 일은 규칙이 쓰이는 공동의 삶으로 되돌아온다.","s1":{"target":2,"opts":["주어 = Wittgenstein's response / 동사 = is","주어 = we / 동사 = are taught","주어 = we / 동사 = come","주어 = Wittgenstein's response / 동사 = move"],"ans":0,"why":"Wittgenstein's response is to move ...는 주어 + be동사 + to부정사(주격 보어) 구조입니다. move는 동사가 아니라 to부정사이므로 주절 동사로 쓸 수 없습니다. 콜론 뒤 we are taught ...는 그 내용을 풀어 주는 절입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","콜론 뒤 설명절의 주어·동사입니다.","콜론 뒤 and로 이어진 두 번째 절의 주어·동사입니다.","to부정사 move를 주절 동사로 착각한 오답입니다."]},"s2":{"a":3,"b":4,"conn":"On this view,","ans":"+","why":"On this view는 앞의 훈련 설명을 전제로 그 결론을 이어 가는 신호입니다. 같은 방향(+)입니다."},"s3":{"opts":[{"t":"규칙이 무엇을 요구하는지는 해석이 아니라 공유된 훈련과 실천에 의해 정해진다.","k":"정답","why":"3번 문장이 훈련과 교정을 통해 규칙 적용이 자리 잡는다고 설명합니다."},{"t":"규칙은 어떤 경우에도 옳고 그름을 정할 수 없으므로 규칙은 무의미하다.","k":"과장","why":"5번 문장이 anything goes가 아니라고 못 박습니다."},{"t":"규칙의 적용은 규칙 자체의 명백한 문구에 의해 결정된다.","k":"반대","why":"1·2번 문장이 바로 그 생각을 반박합니다."},{"t":"이 논의는 수학의 기초 문제에만 해당하고 일상 언어와는 무관하다.","k":"범위 확대","why":"지문은 규칙 일반과 공동의 삶을 말합니다."}],"ans":0,"ev":2,"why":"3번 문장이 결론의 근거입니다. 해석이 아니라 훈련으로 질문을 옮긴다는 진술이 핵심입니다."}},{"id":"r12","field":"철학","topic":"결과에 따라 달라지는 책임, 도덕적 운","title_en":"Moral Luck and the Practices of Blame","level":"경희·중앙 철학","paras":[2,4],"sentences":["Two drivers leave a party equally drunk; one reaches home without incident, the other kills a child who runs into the road.","We judge the second more harshly, and we do so even when we concede that the difference between them lay entirely in what neither controlled.","Williams called this moral luck, and the puzzle it poses is that our practices of blame appear to depend on outcomes while our theories insist that blame should track what the agent chose.","One response is to purge the practices of luck, to praise and blame only the will, but such a purge would leave us unable to say what is wrong with the careless driver who happened to be lucky.","Another response is to accept that responsibility is ascribed to persons who act in a world they do not control, and to treat the discomfort we feel as evidence that our concept of responsibility is doing more than one job at once.","The disagreement, then, is not about whether luck affects judgment, which it plainly does, but about whether that fact should be corrected or acknowledged."],"gist":"우리의 비난 관행은 결과에 따라 달라지지만 이론은 선택에만 책임을 묶으려 한다. 이 불일치를 없애야 할 오류로 볼지, 책임 개념이 여러 일을 동시에 한다는 증거로 볼지가 쟁점이다.","s1":{"target":3,"opts":["주어 = one response / 동사 = is","주어 = such a purge / 동사 = would leave","주어 = we / 동사 = judge","주어 = the careless driver / 동사 = happened"],"ans":0,"why":"but 앞뒤로 두 개의 주절이 있습니다. 첫 뼈대는 One response is (to purge ..., to praise ...)이고, to purge·to praise는 주격 보어인 to부정사입니다. but 이하의 such a purge would leave ...가 두 번째 주절입니다.","optWhy":["본문장 첫 주절의 주어·동사 — 정확합니다.","but 뒤 두 번째 주절의 주어·동사입니다.","1번 문장의 주어·동사로, 문장을 바꿔치기한 오답입니다.","관계절 who happened to be lucky 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Another response","ans":"+","why":"Another response는 앞의 대응책에 또 하나의 대응책을 더하는 첨가 신호입니다. 대안을 제시하지만 앞의 내용을 뒤집지는 않으므로 순접(+)입니다."},"s3":{"opts":[{"t":"도덕적 책임은 우리가 통제하지 못하는 결과와 함께 작동하며, 그 불편함은 책임 개념이 한 가지 일만 하는 것이 아님을 보여 준다.","k":"정답","why":"4번 문장이 책임이 통제 밖의 세계에서 행동하는 사람에게 부여된다고 말합니다."},{"t":"우리는 오직 결과만 보고 모든 도덕적 평가를 내려야 한다.","k":"과장","why":"지문은 결과 의존을 진단할 뿐 그것을 규범으로 삼자고 하지 않습니다."},{"t":"도덕적 평가는 행위자의 의지만 보므로 운과는 무관하다.","k":"반대","why":"2·3번 문장이 관행이 결과에 의존한다고 말합니다."},{"t":"이 사례는 모든 법적 책임이 도덕적 운에 좌우된다는 것을 입증한다.","k":"범위 확대","why":"지문은 도덕적 비난의 관행을 다루며 법적 책임 일반으로 넓히지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 책임을 통제 밖의 세계에서 행동하는 사람에게 부여하는 관행을 인정하자는 진술입니다."}},{"id":"r13","field":"철학","topic":"취향은 주관적인데 왜 모두의 동의를 요구하는가","title_en":"The Universal Claim of Taste","level":"서강·성균관 철학","paras":[2,4],"sentences":["When I say that a wine is good, I mean only that it pleases me; when I say that a landscape is beautiful, I mean something more, for I expect others to agree and am surprised when they do not.","Kant built an entire aesthetics on this asymmetry: judgments of beauty are subjective in that they rest on a feeling of pleasure rather than on a concept, yet they claim universal assent, as though the pleasure were demanded of everyone.","The difficulty is to explain how a feeling that belongs to one person can carry a claim on others without borrowing the authority of a rule.","Kant's answer is that the pleasure arises from the free play of imagination and understanding, a harmony that is felt rather than known, and that because the cognitive faculties are shared, what pleases one exerciser of them may reasonably be expected to please another.","Hence taste is neither arbitrary nor demonstrable: it cannot be settled by argument, since no concept determines it, and it is not merely private, since it speaks in a voice that assumes an audience.","Whether this solves the problem or only restates it is still disputed, but the shape of the question, how a first-person feeling becomes a claim about what anyone ought to feel, remains the centre of aesthetics."],"gist":"취향 판단은 개념이 아니라 감정에 근거하므로 증명할 수 없지만, 동시에 모든 사람의 동의를 요구한다. 칸트는 인식 능력이 공유된다는 점에서 그 보편적 요구의 근거를 찾는다.","s1":{"target":3,"opts":["주어 = Kant's answer / 동사 = is","주어 = the pleasure / 동사 = arises","주어 = the cognitive faculties / 동사 = are (shared)","주어 = what pleases one exerciser of them / 동사 = may be expected"],"ans":0,"why":"Kant's answer is that ... and that ... 구조입니다. 두 that절은 모두 주격 보어로 이어지고, because절은 두 번째 that절 안에 들어 있습니다. 주절의 뼈대는 Kant's answer is입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","첫 that절 안의 주어·동사입니다.","because절 안의 주어·동사입니다.","두 번째 that절 안 주어절(what ...)과 그 동사입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 설명(공유된 인식 능력에서 오는 쾌)에서 끌어낸 결론을 이끄는 인과 신호입니다. 같은 방향입니다."},"s3":{"opts":[{"t":"취향 판단은 개념으로 증명할 수 없지만 사적 감정에 머물지도 않으며, 보편적 동의를 요구하는 독특한 주장이다.","k":"정답","why":"4번 문장이 취향이 임의적이지도 증명 가능하지도 않다고 정리합니다."},{"t":"아름다움은 모든 사람이 반드시 느껴야 하는 객관적 성질이다.","k":"과장","why":"지문은 개념이 아니라 감정에 근거한다고 했으므로 객관적 성질이 아닙니다."},{"t":"취향 판단은 개인의 기분을 보고하는 것일 뿐이다.","k":"반대","why":"1번 문장이 아름다움 판단은 다른 사람의 동의를 기대한다고 말합니다."},{"t":"칸트의 미학은 오늘날 예술 비평에서 완전히 폐기되었다.","k":"지문 외","why":"지문은 논쟁이 계속된다고만 말합니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론입니다. neither arbitrary nor demonstrable이라는 정리가 근거입니다."}},{"id":"r14","field":"사회","topic":"알고리즘 관리는 통제를 없애지 않고 책임을 흐린다","title_en":"Algorithmic Management and the Location of Discretion","level":"경희·중앙 사회","paras":[2,4],"sentences":["Delivery platforms are often praised for freeing workers from the foreman, since no supervisor stands over a rider to assign the next order.","The foreman has not disappeared, however; his instructions have been distributed into an application that ranks, times, and reassigns work according to data the worker cannot inspect.","What changes with this arrangement is less the amount of control than its visibility: a decision that would once have required a person to look a worker in the face is now made by a system that presents its output as a neutral calculation.","Consequently, when riders complain that a route is impossible in the time allowed, the platform can answer that the estimate is what the data show, and no individual can be asked why the estimate was set where it was.","Scholars describe this as a shift in the locus of discretion rather than its elimination, and they note that discretion which cannot be located is discretion for which no one can be held to account.","The question for regulation is therefore not whether the algorithm is biased, which it always is in the sense that it encodes some priorities, but who is answerable when those priorities injure someone."],"gist":"플랫폼 노동은 감독을 없앤 것이 아니라 감독의 자리를 앱 안으로 옮겼다. 결정이 중립적 계산처럼 제시되면 그 결정에 아무도 책임을 물을 수 없게 된다.","s1":{"target":2,"opts":["주어 = what changes with this arrangement / 동사 = is","주어 = a decision / 동사 = is (made)","주어 = a system / 동사 = presents","주어 = the amount of control / 동사 = changes"],"ans":0,"why":"What changes with this arrangement는 주어절입니다. 이 절 전체가 주어이고 동사는 is이며, less the amount of control than its visibility가 보어입니다. 콜론 뒤 a decision ... is now made ...는 설명절입니다.","optWhy":["주어절 전체 + be동사 — 정확합니다.","콜론 뒤 주절의 주어·동사입니다.","관계절 that presents ... 안의 주어·동사입니다.","비교 대상(the amount of control)을 주어로 착각한 오답입니다."]},"s2":{"a":2,"b":3,"conn":"Consequently,","ans":"+","why":"Consequently는 앞의 구조적 변화(결정이 시스템 출력으로 제시됨)에서 따라오는 결과를 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"알고리즘 관리는 통제를 없앤 것이 아니라 통제의 자리를 옮겨, 아무도 책임을 물을 수 없는 재량을 만든다.","k":"정답","why":"4번 문장이 discretion which cannot be located ...라고 말합니다."},{"t":"플랫폼 노동자는 감독 없이 완전히 자유롭게 일한다.","k":"반대","why":"2번 문장이 감독이 앱 안으로 분산되었을 뿐이라고 말합니다."},{"t":"알고리즘은 편향되지 않으므로 규제할 필요가 없다.","k":"반대","why":"5번 문장은 알고리즘이 언제나 어떤 우선순위를 담는다고 말합니다."},{"t":"모든 알고리즘 기반 서비스는 폐지되어야 한다.","k":"과장","why":"지문은 누구에게 책임을 물을지 묻지, 폐지를 주장하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 재량이 통제의 소재를 옮겼고, 소재를 알 수 없는 재량에는 책임을 물을 수 없다는 진술입니다."}},{"id":"r15","field":"사회","topic":"창조도시 정책이 예술가를 밀어내는 방식","title_en":"The Creative City and Its Own Undoing","level":"성균관·경희 사회","paras":[2,4],"sentences":["The creative-city playbook, which spread from one consultant to another in the 2000s, promised that galleries, studios, and cafes would revive districts abandoned by manufacturing.","Its logic was that artists would move into cheap space and make an area attractive, and that the resulting visitors and rents would fund the city's renewal.","Yet the same logic contains its own undoing: the attractiveness that artists generate is precisely what makes their own space unaffordable, so the policy that celebrates them also displaces them.","Municipal evaluations rarely report this displacement, because they measure what is easy to count, such as new businesses, visitor numbers, and property values, and what is hard to count is the network that made the district worth visiting.","In short, the metrics are not neutral instruments that happen to miss the problem; they are the reason the problem remains invisible.","A policy that took the network seriously would have to protect the conditions of making, not merely the commerce that follows making."],"gist":"창조도시 정책은 예술가가 만든 매력이 곧 예술가의 공간을 비싸게 만들어 그들을 밀어낸다. 지표는 이 이주를 측정하지 않는데, 그 지표가 문제를 보이지 않게 만드는 원인이다.","s1":{"target":2,"opts":["주어 = the same logic / 동사 = contains","주어 = the attractiveness / 동사 = is","주어 = the policy / 동사 = displaces","주어 = artists / 동사 = generate"],"ans":0,"why":"콜론 앞 주절이 본문장입니다. Yet은 접속부사이므로 주어·동사에 영향이 없고, 뼈대는 the same logic contains (its own undoing)입니다. 콜론 뒤에는 관계절·so절이 이어집니다.","optWhy":["콜론 앞 본문장의 주어·동사 — 정확합니다.","콜론 뒤 관계절의 주어·동사입니다.","so절의 주어·동사입니다.","관계절 that artists generate 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"In short,","ans":"+","why":"In short는 앞의 진단(지표가 이주를 보고하지 않는다)을 한 문장으로 압축하는 요약 신호입니다. 같은 방향입니다."},"s3":{"opts":[{"t":"지표는 문제를 놓치는 중립적 도구가 아니라, 문제가 보이지 않게 만드는 원인 자체다.","k":"정답","why":"4번 문장이 not neutral instruments ... they are the reason이라고 말합니다."},{"t":"창조도시 정책은 언제나 실패한다.","k":"과장","why":"지문은 특정 논리의 자기 모순을 지적할 뿐 모든 사례의 실패를 말하지 않습니다."},{"t":"예술가들은 임대료 상승의 피해자가 아니라 수혜자다.","k":"반대","why":"2번 문장은 정책이 예술가를 밀어낸다고 말합니다."},{"t":"모든 도시 재생은 예술가를 배제해야 성공한다.","k":"범위 확대","why":"지문은 예술가를 보호하는 정책을 오히려 제안합니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 지표가 중립적 도구가 아니라 문제를 보이지 않게 만드는 이유라는 진술입니다."}},{"id":"r16","field":"사회","topic":"관광객 수를 줄이는 것만으로는 지속가능하지 않다","title_en":"Overtourism and the Question of Residency","level":"경희·중앙 사회","paras":[3,3],"sentences":["Cities that suffer from overtourism usually reach for the same instruments: caps on cruise arrivals, fees for day visitors, and restrictions on short-term rentals.","Such measures can reduce the number of people in a square, but they leave untouched the arrangement that made the square worth photographing in the first place, namely the residents who kept shops, repaired buildings, and used the place for something other than visiting it.","When housing is converted into accommodation, the population that sustains a district's ordinary life declines before any visitor notices, and by the time the decline is visible in visitor numbers it is usually too late to reverse.","Hence the debate over tourist numbers is often a debate about a symptom, while the underlying question concerns who is allowed to live in the places that others come to see.","A destination that manages arrivals but not residency has protected its scenery and spent its society.","This is why the most credible sustainability plans now speak of residents' rights rather than of carrying capacity, a shift that treats the local population not as an obstacle to tourism but as its condition."],"gist":"관광객 수를 줄이는 조치는 증상을 다룰 뿐이며, 주거가 숙소로 바뀌면 지역의 일상을 지탱하던 주민이 먼저 사라진다. 그래서 지속가능성은 수용력이 아니라 거주 권리의 문제다.","s1":{"target":2,"opts":["주어 = the population (that sustains a district's ordinary life) / 동사 = declines","주어 = housing / 동사 = is converted","주어 = any visitor / 동사 = notices","주어 = the decline / 동사 = is (visible)"],"ans":0,"why":"When절·before절·by the time절은 모두 종속절입니다. 종속절을 걷어 내면 주절은 the population that sustains a district's ordinary life declines이고, and 뒤에 by the time ... it is usually too late가 이어집니다.","optWhy":["종속절을 걷어 낸 주절의 주어·동사 — 정확합니다.","When절(시간) 안의 주어·동사입니다.","before절 안의 주어·동사입니다.","by the time절 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 진단(주민이 먼저 줄어든다)에서 끌어낸 결론을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"관광객 수를 관리하면서 거주를 관리하지 않는 목적지는 경관은 지키고 사회는 잃는다.","k":"정답","why":"5번 문장이 protected its scenery and spent its society라고 말합니다."},{"t":"관광객을 전면 금지해야만 지속가능한 도시가 된다.","k":"과장","why":"지문은 수용력이 아니라 거주 권리를 말합니다."},{"t":"단기 임대 규제는 주민의 삶에 아무런 영향을 주지 않는다.","k":"반대","why":"2번 문장은 주거가 숙소로 바뀌는 문제를 핵심으로 봅니다."},{"t":"크루즈 관광은 다른 관광 형태보다 환경 부담이 크다.","k":"지문 외","why":"지문은 크루즈 상한을 예로 들 뿐 환경 부담을 비교하지 않습니다."}],"ans":0,"ev":4,"why":"5번 문장이 결론을 압축합니다. 도착은 관리하지만 거주는 관리하지 않는 목적지의 결과에 대한 진술입니다."}},{"id":"r17","field":"사회","topic":"연결은 늘었는데 공론장은 왜 파편화되었나","title_en":"Fragmentation and the Public Sphere","level":"경희·중앙 사회","paras":[2,4],"sentences":["The early internet was expected to widen the public sphere by giving everyone access to the same arguments.","What emerged instead is a landscape in which the same event is described in incompatible vocabularies, and in which exposure to the other side's description is often experienced as an attack rather than as information.","The mechanism is not simply that people seek out agreeable news; it is that the platforms reward engagement, and the content that generates engagement most reliably is content that confirms a group's sense of injury.","Hence the fragmentation is not a failure of the technology to connect people but a consequence of what the technology was designed to maximize.","This matters because a public sphere is not merely a space in which opinions are exchanged; it is a space in which the exchange is supposed to make a common judgment possible.","If the infrastructure rewards the assertion of grievance over the testing of claims, then more speech will not produce more understanding, and the remedy must touch the incentives rather than the volume."],"gist":"공론장의 파편화는 사람을 연결하지 못한 기술의 실패가 아니라, 플랫폼이 참여를 극대화하도록 설계된 결과다. 그래서 해법은 발언의 양이 아니라 유인 구조에 닿아야 한다.","s1":{"target":2,"opts":["주어 = the mechanism / 동사 = is","주어 = people / 동사 = seek out","주어 = the platforms / 동사 = reward","주어 = the content / 동사 = is"],"ans":0,"why":"세미콜론 뒤 it is that ...에서 it은 the mechanism을 받습니다. 뼈대는 The mechanism is (not simply that ..., but that ...)이고, that절 두 개가 보어로 이어집니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","첫 that절 안의 주어·동사입니다.","두 번째 that절 안의 주어·동사입니다.","and 뒤 주절의 주어·동사로, 뼈대의 첫 부분이 아닙니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 진단(플랫폼이 참여를 보상한다)에서 끌어낸 결론을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"파편화는 기술이 사람을 연결하지 못한 실패가 아니라, 기술이 무엇을 극대화하도록 설계되었는지의 결과다.","k":"정답","why":"4번 문장이 not a failure ... but a consequence라고 말합니다."},{"t":"사람들은 자기와 다른 의견을 적극적으로 찾아 읽는다.","k":"반대","why":"3번 문장은 사람들이 동조하는 뉴스를 찾는다고 말합니다."},{"t":"인터넷은 공론장을 영구히 파괴했으므로 되돌릴 수 없다.","k":"과장","why":"지문은 유인 구조를 바꾸는 처방을 남겨 둡니다."},{"t":"모든 플랫폼은 광고 수익을 위해 설계되므로 규제가 원리상 불가능하다.","k":"범위 확대","why":"지문은 유인 구조에 손대야 한다고 말할 뿐 규제 불가능을 주장하지 않습니다."}],"ans":0,"ev":3,"why":"4번 문장이 결론입니다. 파편화의 원인을 기술의 설계 목표로 돌리는 진술이 근거입니다."}},{"id":"r18","field":"사회","topic":"규제를 미루면 비용은 사라지지 않고 옮겨진다","title_en":"The Distributional Cost of Waiting","level":"서강·성균관 사회","paras":[2,4],"sentences":["Arguments against regulating a new technology usually begin with the claim that rules written before the technology existed would freeze it in its earliest form.","The claim has force where regulators mistake today's design for the only possible one, but it is often used to postpone rules indefinitely, on the assumption that innovation and protection are traded against each other.","That assumption hides a distributional question: a delay in regulation does not remove the costs of a technology, it transfers them to whoever is harmed while the evidence accumulates.","Consider a device whose long-term effects are uncertain; the manufacturer captures the benefit of selling it now, while the injured bear the cost of waiting for proof.","Therefore the sensible question is not whether to regulate but when the burden of proof should shift, and to whom.","A regime that requires evidence of harm before acting protects the innovator by default, whereas a regime that requires evidence of safety places the burden on the party best placed to produce it."],"gist":"혁신과 보호를 맞바꾸는 것처럼 말하는 규제 유예는 비용이 누구에게 가는지의 문제를 감춘다. 규제를 미루면 이익은 지금 파는 쪽이, 비용은 증거를 기다리는 피해자가 진다.","s1":{"target":2,"opts":["주어 = that assumption / 동사 = hides","주어 = a delay in regulation / 동사 = does (not remove)","주어 = it / 동사 = transfers","주어 = the evidence / 동사 = accumulates"],"ans":0,"why":"콜론 앞이 본문장입니다. That assumption hides a distributional question이 뼈대이고, 콜론 뒤에는 a delay ... does not remove ..., it transfers ...라는 두 개의 주절이 설명으로 이어집니다.","optWhy":["콜론 앞 본문장의 주어·동사 — 정확합니다.","콜론 뒤 첫 주절의 주어·동사입니다.","콜론 뒤 두 번째 주절의 주어·동사입니다.","while절 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Therefore,","ans":"+","why":"Therefore는 앞의 사례(제조사는 이익을, 피해자는 비용을 진다)에서 결론을 끌어내는 인과 신호입니다."},"s3":{"opts":[{"t":"규제를 미루면 비용이 사라지는 것이 아니라, 증거가 쌓이는 동안 피해를 입는 사람에게 옮겨진다.","k":"정답","why":"3번 문장이 transfers them to whoever is harmed while the evidence accumulates라고 말합니다."},{"t":"신기술은 항상 규제되어야 한다.","k":"과장","why":"지문은 규제 여부가 아니라 입증 책임의 시점과 대상이 쟁점이라고 말합니다."},{"t":"규제를 미루면 혁신의 이익과 비용이 모두 소비자에게 돌아간다.","k":"반대","why":"4번 문장은 이익은 제조사가, 비용은 피해자가 진다고 말합니다."},{"t":"규제 기관은 산업계의 로비로 포획되어 있다.","k":"지문 외","why":"지문은 포획 이론을 다루지 않습니다."}],"ans":0,"ev":2,"why":"3번 문장이 결론의 근거입니다. 규제 유예가 비용을 제거하지 않고 옮긴다는 진술입니다."}},{"id":"r19","field":"사회","topic":"데이터를 재산으로 부르면 무엇이 보이지 않는가","title_en":"Personal Data as Property","level":"성균관·경희 사회","paras":[2,4],"sentences":["Policymakers increasingly describe personal data as property that individuals own and may sell, a framing meant to strengthen their bargaining position.","The metaphor has an obvious appeal: if my data is mine, then taking it without consent is theft, and the wrong is easy to name.","Yet property is a poor fit for something that is generated in relationships rather than produced in isolation, since the value of a record often depends on the records of others with whom I share a category.","A single person's shopping history is nearly worthless; the same history inside a dataset of millions is a commercial asset, and the person who supplied it has no share in the increase.","Consequently, treating data as individual property may entrench the very asymmetry it was meant to correct, because ownership awards the strongest claims to those who can aggregate.","What the metaphor obscures is the collective character of the asset, and with it the possibility of a claim held by a group rather than by a person."],"gist":"데이터를 개인 재산으로 규정하면 문제를 이름 붙이기 쉽지만, 데이터 가치는 집계에서 생기므로 재산 은유는 오히려 집계할 수 있는 쪽의 권한을 강화하고 집단적 성격을 가린다.","s1":{"target":2,"opts":["주어 = property / 동사 = is","주어 = something / 동사 = is generated","주어 = the value / 동사 = depends","주어 = I / 동사 = share"],"ans":0,"why":"Yet property is a poor fit for something ... 구조입니다. that is generated는 something을 꾸미는 관계절, since절은 이유를 붙이는 종속절입니다. 주절의 뼈대는 property is입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","관계절 that is generated 안의 주어·동사입니다.","since절 안의 주어·동사입니다.","관계절 with whom I share 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Consequently,","ans":"+","why":"Consequently는 앞의 관찰(집계된 데이터에만 상업적 가치가 생긴다)에서 따라오는 결론을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"데이터를 개인 재산으로 다루면, 집계할 수 있는 쪽에 더 강한 권리를 주어 바로잡으려던 비대칭을 오히려 굳힐 수 있다.","k":"정답","why":"4번 문장이 may entrench the very asymmetry it was meant to correct라고 말합니다."},{"t":"개인은 자신의 데이터에 대해 어떤 권리도 주장할 수 없다.","k":"과장","why":"지문은 재산 은유의 한계를 말할 뿐 권리 자체를 부정하지 않습니다."},{"t":"데이터의 가치는 개인의 기록 홀로 만들어 내는 것이다.","k":"반대","why":"3번 문장은 기록의 가치가 관계 속에서 생긴다고 말합니다."},{"t":"데이터 판매는 법으로 금지되어야 한다.","k":"지문 외","why":"지문은 권리의 형식(개인 소유 대 집단적 청구)을 논할 뿐 금지를 주장하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 소유권이 집계 능력자에게 가장 강한 청구를 준다는 진술입니다."}},{"id":"r20","field":"사회","topic":"학위는 실력의 증명인가, 배제의 신호인가","title_en":"Degrees as Signals","level":"경희·서강 사회","paras":[2,4],"sentences":["If a degree merely certified skills acquired in the course of study, then the content of the curriculum should predict later earnings, and the prestige of the institution should not.","The evidence points the other way: earnings rise with selectivity even when the curriculum is similar, which suggests that a degree signals something other than what was taught.","The signalling account holds that employers cannot observe the traits they value, such as persistence and the capacity to finish difficult tasks, and that completing a demanding programme is a credible signal of those traits because it is costly for people who lack them.","On this reading, the social value of education includes a sorting function that adds nothing to anyone's abilities, and the private value of a degree consists partly in the exclusion of those who do not hold one.","This does not make education worthless; it makes the question of who is admitted a question about the distribution of a positional good rather than about the transmission of knowledge.","Hence debates about tuition and access are also debates about how much of a society's resources should be spent on a competition whose prize is relative rather than absolute."],"gist":"학위의 수익이 교육 내용보다 선발의 엄격함을 따라간다면, 학위는 배운 것의 증명이 아니라 성실성 같은 자질의 신호이며, 그 사적 가치의 일부는 학위 없는 사람의 배제에서 나온다.","s1":{"target":2,"opts":["주어 = the signalling account / 동사 = holds","주어 = employers / 동사 = cannot observe","주어 = completing a demanding programme / 동사 = is","주어 = it / 동사 = is (costly)"],"ans":0,"why":"The signalling account holds that ... and that ... 구조입니다. 두 that절은 holds의 목적어이고, because절은 두 번째 that절 안에 들어 있습니다. 주절의 뼈대는 The signalling account holds입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","첫 that절 안의 주어·동사입니다.","두 번째 that절 안의 주어(동명사구)·동사입니다.","because절 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 결론(학위의 가치에는 배제가 포함된다)에서 이어지는 함의를 정리하는 인과 신호입니다."},"s3":{"opts":[{"t":"학위의 사적 가치는 능력의 향상만이 아니라, 그 학위를 갖지 못한 사람을 배제하는 데서도 나온다.","k":"정답","why":"3번 문장이 the private value ... consists partly in the exclusion이라고 말합니다."},{"t":"교육은 아무런 가치도 없으므로 공적 투자를 줄여야 한다.","k":"반대","why":"4번 문장이 does not make education worthless라고 명시합니다."},{"t":"학위는 오직 교과 과정에서 배운 지식만을 인증한다.","k":"반대","why":"1·2번 문장이 바로 그 가정을 반박합니다."},{"t":"모든 고용주는 지원자의 성실성을 측정할 방법이 없다.","k":"범위 확대","why":"지문은 고용주가 관찰하기 어려운 자질이 있다고 했지 모든 고용주가 측정 불가능하다고 하지 않았습니다."}],"ans":0,"ev":3,"why":"3번 문장이 결론의 근거입니다. 학위의 사적 가치 일부가 학위 없는 사람의 배제에서 나온다는 진술입니다."}},{"id":"r21","field":"과학","topic":"유전체 편집의 쟁점은 정확도가 아니라 결정의 자리다","title_en":"Precision Is Not Legitimacy","level":"중앙·경희 과학","paras":[2,4],"sentences":["Discussions of genome editing tend to concentrate on precision, as though the ethical difficulty would disappear once the technique stopped making mistakes.","Precision matters, but it answers a technical question, and the hardest questions concern who is entitled to decide which traits should be edited out of a lineage.","Consider a heritable change that would spare a child a severe disease; the child cannot consent, and neither can the generations that inherit the change, so the decision is made by people whose interests are not identical with those of the persons it will affect.","Somatic editing, which alters only the patient, raises a different set of problems, and the fact that it is often discussed in the same breath as heritable editing obscures the distinction that matters most.","Hence the ethical debate cannot be settled by improving the tool; it requires institutions that are accountable to those who cannot speak in the decision, including future persons.","A technology that becomes safer does not thereby become legitimate, and the confusion of the two is the characteristic mistake of the field."],"gist":"정확도 향상은 기술적 질문에 답할 뿐, 누가 어떤 형질을 후손에서 지울지 결정할 자격이 있는지는 답하지 못한다. 그래서 논쟁은 도구 개선이 아니라 결정에 말할 수 없는 사람에게 책임지는 제도를 요구한다.","s1":{"target":3,"opts":["주어 = somatic editing / 동사 = raises","주어 = which(관계대명사) / 동사 = alters","주어 = the fact / 동사 = obscures","주어 = it / 동사 = is discussed"],"ans":0,"why":"Somatic editing, which alters only the patient, raises ... 구조입니다. 콤마 사이의 which절은 삽입된 관계절이므로 주어·동사를 그 안에서 찾으면 안 됩니다. and 뒤 the fact ... obscures ...는 두 번째 주절입니다.","optWhy":["삽입된 관계절을 걷어 낸 주어 + 동사 — 정확합니다.","삽입 관계절 안의 주어·동사입니다.","and 뒤 두 번째 주절의 주어·동사입니다.","that절 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 구분(체세포 편집과 생식세포 편집은 다르다)에서 끌어낸 결론을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"유전체 편집의 정당성은 도구의 안전성 향상만으로 확보되지 않으며, 결정에 말할 수 없는 사람에게 책임지는 제도가 필요하다.","k":"정답","why":"5번 문장이 institutions that are accountable to those who cannot speak을 말합니다."},{"t":"유전체 편집은 어떤 경우에도 허용될 수 없다.","k":"과장","why":"지문은 금지가 아니라 결정 구조의 문제를 제기합니다."},{"t":"기술이 더 정확해지면 윤리적 문제는 자연히 사라진다.","k":"반대","why":"1번 문장이 바로 그 가정을 문제 삼습니다."},{"t":"체세포 편집과 생식세포 편집은 동일한 문제를 제기하므로 함께 다뤄야 한다.","k":"반대","why":"3번 문장은 둘을 함께 논의하는 것이 핵심 구분을 흐린다고 말합니다."}],"ans":0,"ev":4,"why":"5번 문장이 결론입니다. 도구 개선으로 해결되지 않고 제도적 책임이 필요하다는 진술이 근거입니다."}},{"id":"r22","field":"과학","topic":"결어긋남은 실용적 수수께끼만 지운다","title_en":"Decoherence and the Measurement Problem","level":"서강·성균관 과학","paras":[2,4],"sentences":["Quantum mechanics describes a system as a superposition until an observation forces a single outcome, and the theory is silent about what an observation is.","Decoherence explains why interference disappears once a system interacts with its environment: the phase relations that would produce interference leak into degrees of freedom that no laboratory can track.","What decoherence does not explain is why one outcome rather than another is realized, since the combined state of system and environment remains a superposition of branches, each of which contains an observer who will report a definite result.","Hence the theory removes the practical puzzle of why we never see interference in everyday objects while leaving the interpretive puzzle untouched.","Some physicists regard the remaining question as metaphysical and therefore not the business of physics; others reply that a theory which cannot say why this outcome occurred has not finished describing the world.","The disagreement is not about the mathematics, which both sides accept, but about what counts as an explanation."],"gist":"결어긋남은 일상적 물체에서 간섭이 사라지는 이유를 설명하지만, 왜 이 결과가 실현되는지는 설명하지 못한다. 남는 논쟁은 수학이 아니라 무엇을 설명으로 볼지에 대한 것이다.","s1":{"target":2,"opts":["주어 = what decoherence does not explain / 동사 = is","주어 = one outcome / 동사 = is realized","주어 = the combined state / 동사 = remains","주어 = each / 동사 = contains"],"ans":0,"why":"What decoherence does not explain은 주어절입니다. 이 절 전체가 주어이고 동사는 is이며, why one outcome ... is realized가 보어절입니다. since절은 이유를 붙이는 종속절입니다.","optWhy":["주어절 전체 + be동사 — 정확합니다.","보어절(why ...) 안의 주어·동사입니다.","since절 안의 주어·동사입니다.","관계절 each of which contains 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 진단(결어긋남은 결과의 실현을 설명하지 못한다)에서 정리되는 결론을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"결어긋남은 일상에서 간섭을 볼 수 없는 이유는 설명하지만, 왜 이 결과가 실현되는지는 설명하지 못한다.","k":"정답","why":"4번 문장이 practical puzzle은 지우고 interpretive puzzle은 그대로 둔다고 말합니다."},{"t":"결어긋남은 양자역학의 해석 문제를 완전히 해결했다.","k":"반대","why":"3번 문장이 여전히 설명하지 못한다고 말합니다."},{"t":"결어긋남 이론은 실험으로 반증되었다.","k":"과장","why":"5번 문장은 양측이 수학은 인정한다고 말합니다."},{"t":"다세계 해석은 실험으로 검증되었다.","k":"지문 외","why":"지문은 해석 문제의 성격만 다루며 다세계 해석의 검증을 언급하지 않습니다."}],"ans":0,"ev":3,"why":"4번 문장이 결론을 압축합니다. 실용적 수수께끼는 지우고 해석적 수수께끼는 남긴다는 진술입니다."}},{"id":"r23","field":"과학","topic":"미생물군집 연구에서 상관과 인과를 가르는 일","title_en":"The Microbiome and the Trouble with Correlation","level":"경희·중앙 과학","paras":[3,3],"sentences":["Studies of the human microbiome routinely report that people with a given condition carry a different community of bacteria from people without it.","Such correlations are easy to obtain and hard to interpret, because the community may cause the condition, result from it, or share a cause with it, such as diet or antibiotic use.","The difficulty is compounded by the fact that the microbiome is extraordinarily variable between individuals, so a difference that looks large in one sample may fall within ordinary variation in another.","Hence the field has moved toward interventions, such as faecal transplants, that can test causation rather than merely describe association.","Even these are hard to interpret, since a transplant carries not only bacteria but the donor's recent history, and recipients know whether they received a treatment, which makes expectation a plausible rival explanation.","What the episode illustrates is a general lesson: a correlation that is robust across populations is still not a mechanism, and the language of the microbiome sometimes blurs the two."],"gist":"미생물군집과 질병의 상관은 원인·결과·공통 원인의 어느 쪽일 수도 있고 개인 간 변이도 커서 해석이 어렵다. 개입 실험조차 공여자 이력과 기대 효과라는 경쟁 설명을 남긴다.","s1":{"target":2,"opts":["주어 = the difficulty / 동사 = is compounded","주어 = the microbiome / 동사 = is (variable)","주어 = a difference / 동사 = may fall","주어 = that (관계대명사) / 동사 = looks"],"ans":0,"why":"The difficulty is compounded by the fact that ... 구조입니다. that절은 the fact의 동격절이고, so 이하 a difference ... may fall ...은 결과절입니다. 주절의 뼈대는 the difficulty is compounded입니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","동격 that절 안의 주어·동사입니다.","so(결과)절 안의 주어·동사입니다.","관계절 that looks large 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Even","ans":"+","why":"Even은 앞의 한계를 인정한 뒤 그 한계가 개입 실험에도 그대로 적용된다고 밀어 붙이는 첨가·강조입니다. 앞의 방향을 뒤집는 역접이 아닙니다."},"s3":{"opts":[{"t":"인과를 살피려는 개입도 공여자의 이력과 기대 효과 같은 경쟁 설명을 배제하기 어렵다.","k":"정답","why":"4번 문장이 donor's recent history와 expectation을 경쟁 설명으로 듭니다."},{"t":"미생물군집은 질병과 아무런 관련이 없다.","k":"반대","why":"1번 문장이 상관이 반복적으로 보고된다고 말합니다."},{"t":"미생물군집의 차이는 개인 간 변이보다 언제나 크다.","k":"과장","why":"2번 문장은 큰 차이가 정상 변이 안에 들 수 있다고 말할 뿐입니다."},{"t":"분변 이식은 모든 질환에 효과가 입증되었다.","k":"범위 확대","why":"지문은 한 가지 개입의 해석 문제를 다룰 뿐 효과 일반을 주장하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 이식이 세균만이 아니라 공여자의 최근 이력을 함께 옮긴다는 진술입니다."}},{"id":"r24","field":"과학","topic":"기후 모델의 불확실성은 무지가 아니라 구조다","title_en":"Two Kinds of Uncertainty","level":"성균관·경희 과학","paras":[2,4],"sentences":["Sceptics often argue that because climate models disagree about the details of future warming, their projections cannot support policy.","The argument confuses two kinds of uncertainty: uncertainty about the magnitude of a change and uncertainty about its direction, only the second of which would undermine the case for acting.","Models that differ in their treatment of clouds may disagree about whether warming will be three degrees or four, while agreeing that it will occur and that its consequences will be severe.","Moreover, the disagreement is itself informative, since the spread among models can be used to estimate how much confidence a given projection deserves, rather than to dismiss projection altogether.","Consequently, the honest statement of the science is not a single number but a range with reasons attached, and a policy that treats the range as a licence to wait has misread what the range means.","Uncertainty about how much is an argument for acting sooner rather than later, because the costs of being wrong rise with the delay."],"gist":"모델 간 불일치는 변화의 방향이 아니라 크기에 대한 불확실성이며, 그 폭은 회의의 근거가 아니라 행동을 미룰수록 비용이 커진다는 근거가 된다.","s1":{"target":2,"opts":["주어 = models (that differ in their treatment of clouds) / 동사 = may disagree","주어 = warming / 동사 = will be","주어 = it / 동사 = will occur","주어 = its consequences / 동사 = will be"],"ans":0,"why":"that differ in their treatment of clouds는 주어 models를 꾸미는 관계절입니다. 본문장은 Models may disagree about whether ...이고, while agreeing ...은 분사구(양보)입니다.","optWhy":["관계절을 걷어 낸 주어 + 동사 — 정확합니다.","whether절 안의 주어·동사입니다.","that절 안의 주어·동사입니다.","that절 안의 주어·동사입니다."]},"s2":{"a":4,"b":5,"conn":"Consequently,","ans":"+","why":"Consequently는 앞의 정리(정직한 진술은 범위다)에서 따라오는 정책적 함의를 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"불확실성의 폭은 기다릴 이유가 아니라 더 일찍 행동할 이유가 된다.","k":"정답","why":"5번 문장이 Uncertainty about how much is an argument for acting sooner라고 말합니다."},{"t":"기후 모델은 모두 틀렸으므로 과학은 정책에 기여할 수 없다.","k":"과장","why":"지문은 방향에 대해서는 모델들이 일치한다고 말합니다."},{"t":"모델 간 차이는 변화의 방향에 대한 불확실성 때문에 생긴다.","k":"반대","why":"1번 문장이 크기에 대한 불확실성이라고 구분합니다."},{"t":"구름 처리 방식만이 유일한 불확실성의 원인이다.","k":"범위 확대","why":"지문은 구름을 한 예로 들 뿐 유일한 원인이라고 하지 않습니다."}],"ans":0,"ev":5,"why":"5번 문장이 결론입니다. 크기에 대한 불확실성이 더 이른 행동의 근거라는 진술입니다."}},{"id":"r25","field":"과학","topic":"유의성 검정은 발견의 기계가 아니라 절차의 규율이다","title_en":"What a p-value Cannot Do","level":"중앙·서강 과학","paras":[2,4],"sentences":["A p-value answers a question almost nobody asks: how likely would these data be if there were no effect at all?","What researchers usually want to know is the reverse, how likely is an effect given these data, and the two quantities diverge most sharply when the prior probability of an effect is low.","The confusion is not merely statistical pedantry, since it licenses a practice in which many hypotheses are tested, only the significant ones are reported, and the resulting literature appears to contain far more effects than the world does.","Accordingly, reforms that require pre-registration and the reporting of all outcomes target the incentive to publish selectively rather than the arithmetic of the test itself.","Hence the problem is not that significance testing is mathematically wrong; it is that a procedure designed to control error in a single decision has been used as a machine for producing discoveries.","A statistic cannot repair a practice, and the most useful reform may be the least technical: report what you did, and report what happened."],"gist":"p값은 대부분의 연구자가 묻지 않는 질문에 답하며, 이를 발견의 증거로 쓰면 선택적 출판이 문헌을 부풀린다. 문제는 검정의 수학이 아니라 절차가 쓰이는 방식이다.","s1":{"target":2,"opts":["주어 = the confusion / 동사 = is","주어 = it / 동사 = licenses","주어 = many hypotheses / 동사 = are tested","주어 = the resulting literature / 동사 = appears"],"ans":0,"why":"The confusion is not merely statistical pedantry가 본문장이고, since절 안에 in which절이 겹겹이 들어 있습니다. since·in which 안의 주어·동사를 본문장의 뼈대로 착각하지 않아야 합니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","since절 안의 주어·동사입니다.","in which절 안의 주어·동사입니다.","and로 이어진 in which절의 세 번째 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Accordingly,","ans":"+","why":"Accordingly는 앞의 진단(선택적 출판이 문헌을 부풀린다)에서 따라오는 개혁 방향을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"문제는 검정의 수학이 아니라, 단일 결정의 오류를 통제하려던 절차가 발견을 찍어 내는 기계로 쓰인 데 있다.","k":"정답","why":"4번 문장이 a procedure ... has been used as a machine for producing discoveries라고 말합니다."},{"t":"유의성 검정은 수학적으로 틀렸으므로 폐기해야 한다.","k":"반대","why":"4번 문장이 mathematically wrong이 아니라고 명시합니다."},{"t":"선택적 출판은 연구 문헌에 거의 영향을 주지 않는다.","k":"반대","why":"2번 문장이 문헌이 실제보다 많은 효과를 담게 된다고 말합니다."},{"t":"사전등록만 하면 재현 위기가 완전히 해결된다.","k":"과장","why":"지문은 개혁의 표적을 설명할 뿐 완전한 해결을 주장하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론입니다. 문제를 수학이 아니라 절차의 용법으로 규정하는 진술이 근거입니다."}},{"id":"r26","field":"과학","topic":"저장 기술의 비용은 시간 축에서 결정된다","title_en":"Cheap Generation, Expensive System","level":"경희·성균관 과학","paras":[2,4],"sentences":["The falling cost of solar panels is often taken as proof that the transition to clean electricity is nearly complete.","But electricity is not a fuel that can be stored in a tank; it must be consumed at the moment it is produced, unless it is converted into something that can wait.","Because the sun sets and the wind drops, a grid that relies on these sources must either keep conventional plants ready to fill the gap or build storage capable of moving energy from noon to evening.","Therefore the relevant comparison is not the price of a panel but the cost of a system that can deliver power when it is demanded, and that cost includes storage, transmission, and the capacity that sits idle most of the year.","Hence the cheapness of generation has shifted the bottleneck rather than removed it, and the next decade of energy policy will be decided by questions of time and place rather than by questions of price per kilowatt-hour.","A technology can be cheap and still fail to solve the problem it is said to solve, if the problem was never the price of the device in the first place."],"gist":"태양광 패널 가격이 싸진 것은 발전 단가의 문제를 줄였을 뿐, 수요 시각에 전력을 공급하는 시스템 비용이라는 병목을 남겼다. 정책의 쟁점은 가격이 아니라 시간과 장소다.","s1":{"target":2,"opts":["주어 = a grid (that relies on these sources) / 동사 = must keep (or build)","주어 = the sun / 동사 = sets","주어 = conventional plants / 동사 = fill","주어 = that (관계대명사) / 동사 = relies"],"ans":0,"why":"Because로 시작하는 절은 이유를 붙이는 종속절입니다. 주절은 a grid that relies on these sources must either keep ... or build ...이고, must의 뒤에 동사원형 keep과 build가 either ... or로 이어집니다. to fill은 plants를 꾸미는 to부정사입니다.","optWhy":["종속절을 걷어 낸 주절의 주어·동사 — 정확합니다.","Because절 안의 주어·동사입니다.","to부정사 fill을 동사로 착각한 오답입니다.","관계절 안의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Therefore","ans":"+","why":"Therefore는 앞의 시스템 비용 논의에서 끌어낸 결론을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"발전 단가가 싸져도 수요 시각에 전력을 공급하는 시스템 비용이 남으면 문제는 해결되지 않는다.","k":"정답","why":"4번 문장이 비교 대상이 패널 가격이 아니라 시스템 비용이라고 말합니다."},{"t":"태양광은 전기를 공급할 수 없으므로 청정 에너지 전환은 불가능하다.","k":"과장","why":"지문은 저장과 송전을 갖춘 시스템의 비용을 말합니다."},{"t":"저장 기술의 발달로 전력망 문제는 이미 해결되었다.","k":"반대","why":"5번 문장이 병목이 옮겨졌을 뿐이라고 말합니다."},{"t":"모든 재생에너지는 저장 비용이 화력발전보다 비싸다.","k":"범위 확대","why":"지문은 특정 시스템 비용의 구조를 말할 뿐 모든 재생에너지의 비교를 제시하지 않습니다."}],"ans":0,"ev":3,"why":"3번 문장이 결론의 근거입니다. 비교의 대상이 패널 가격이 아니라 수요 시각에 전력을 공급하는 시스템의 비용이라는 진술입니다."}},{"id":"r27","field":"심리","topic":"배우기 쉽게 만든 자료가 기억을 방해한다","title_en":"Desirable Difficulties","level":"경희·중앙 심리","paras":[2,4],"sentences":["Materials designed to make learning feel smooth, such as neatly organized summaries and repeated rereading, reliably raise the learner's confidence and unreliably raise the learner's retention.","Experiments that compare rereading with retrieval practice find the opposite pattern: students who test themselves remember more a week later, even though they predict that they will remember less.","The explanation is that difficulty during learning is not always an obstacle; when the difficulty comes from having to reconstruct knowledge rather than from noise, it strengthens the route by which the knowledge can later be found.","That is why interleaving problems from different topics, spacing study sessions, and generating answers before being shown them all feel worse and work better.","The practical implication is uncomfortable: a learner cannot use the feeling of fluency as a guide, since the methods that feel least productive are often the ones that produce durable learning.","Hence the design of study materials should be judged by what learners can do a month later, not by how competent they feel while using them."],"gist":"반복 읽기보다 스스로 꺼내는 연습이 오래 남는데도 학습자는 그 효과를 거꾸로 예측한다. 어려움이 재구성에서 올 때 기억을 강화하므로, 유창함은 좋은 학습의 지표가 아니다.","s1":{"target":1,"opts":["주어 = experiments (that compare rereading with retrieval practice) / 동사 = find","주어 = students / 동사 = remember","주어 = they / 동사 = predict","주어 = retrieval practice / 동사 = find"],"ans":0,"why":"that compare ...는 주어 Experiments를 꾸미는 관계절입니다. 콜론 뒤 students ... remember ...는 설명절이고, even though절은 양보 종속절입니다. 본문장은 Experiments find (the opposite pattern)입니다.","optWhy":["관계절을 걷어 낸 주어 + 동사 — 정확합니다.","콜론 뒤 설명절의 주어·동사입니다.","even though절 안의 주어·동사입니다.","with구의 목적어를 주어로 착각한 오답입니다."]},"s2":{"a":2,"b":3,"conn":"That is why","ans":"+","why":"That is why는 앞의 원리(재구성에서 오는 어려움이 기억을 강화한다)를 구체적 학습법으로 이어 붙이는 인과 신호입니다. 같은 방향입니다."},"s3":{"opts":[{"t":"학습 중의 어려움은 때로 기억을 강화하며, 그래서 유창함은 좋은 학습의 지표가 될 수 없다.","k":"정답","why":"4번 문장이 feeling of fluency as a guide를 쓸 수 없다고 말합니다."},{"t":"어려운 자료일수록 언제나 더 좋은 학습 효과를 낸다.","k":"과장","why":"2번 문장은 잡음에서 오는 어려움은 예외라고 말합니다."},{"t":"반복 읽기는 스스로 시험 보는 것보다 오래 기억에 남는다.","k":"반대","why":"1번 문장이 retrieval practice가 더 오래 남는다고 말합니다."},{"t":"인출 연습은 모든 연령과 모든 교과에서 효과가 입증되었다.","k":"범위 확대","why":"지문은 실험 결과를 일반화해 말하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 느껴지는 유창함을 지표로 쓸 수 없다는 진술입니다."}},{"id":"r28","field":"심리","topic":"증거가 약한 발견은 왜 오래 살아남는가","title_en":"The Afterlife of a Weak Finding","level":"서강·경희 심리","paras":[2,4],"sentences":["The idea that willpower is a limited resource, depleted by use like a muscle, became one of the most cited findings in psychology.","The standard experiment asked participants to resist temptation and then measured persistence on an unrelated task, and the difference between depleted and rested groups was treated as evidence of a common fuel.","Yet a large multi-lab replication found an effect close to zero, and subsequent analyses suggested that the original estimates had been inflated by small samples and by selective reporting.","The interesting question is not whether the effect is real but why a finding with such weak support became so influential, and part of the answer is that it flattered a cultural preference for explanations in terms of self-control.","Hence the episode is often cited in arguments for reforming research practice, since it shows that a plausible mechanism and a memorable metaphor can outrun the evidence for years.","What survives is narrower than the original claim: certain beliefs about willpower may affect behaviour, but the image of a single fuel tank has not held up."],"gist":"의지력 고갈 가설은 대규모 재현에서 효과가 거의 없었지만 오랫동안 영향력을 행사했다. 그 이유를 묻는 것이 더 흥미로운 질문이며, 이 사례는 연구 관행 개혁의 근거로 인용된다.","s1":{"target":1,"opts":["주어 = the standard experiment / 동사 = asked (and measured)","주어 = the difference / 동사 = was treated","주어 = participants / 동사 = resist","주어 = a common fuel / 동사 = treated"],"ans":0,"why":"and 앞의 주절은 The standard experiment asked (participants to resist ...) and then measured ...입니다. to resist는 목적격 보어인 to부정사이고, and 뒤의 the difference ... was treated ...는 두 번째 주절입니다.","optWhy":["첫 주절의 주어·동사 — 정확합니다.","and 뒤 두 번째 주절의 주어·동사입니다.","to부정사 resist를 동사로 착각한 오답입니다.","전치사 of의 목적어를 주어로 착각한 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Hence","ans":"+","why":"Hence는 앞의 분석(약한 증거가 문화적 선호를 타고 영향력을 얻었다)에서 끌어낸 함의를 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"증거가 약한 발견이 오래 영향력을 행사한 이유를 묻는 것이 더 흥미로운 질문이며, 자기통제를 선호하는 문화가 그 이유의 일부다.","k":"정답","why":"3번 문장이 why a finding with such weak support became so influential을 핵심 질문으로 놓습니다."},{"t":"의지력 고갈 가설은 완전히 반증되었으므로 심리학 전체를 신뢰할 수 없다.","k":"과장","why":"지문은 한 가설의 재현 실패를 말할 뿐 학문 전체로 넓히지 않습니다."},{"t":"다중 연구실 재현 결과 원래 효과가 확인되었다.","k":"반대","why":"2번 문장이 효과가 거의 0이었다고 말합니다."},{"t":"의지력은 당분 섭취로 직접 보충된다.","k":"지문 외","why":"지문은 포도당이나 영양 섭취를 다루지 않습니다."}],"ans":0,"ev":3,"why":"3번 문장이 결론의 근거입니다. 실재 여부보다 영향력의 이유를 묻는 질문이 핵심이라는 진술입니다."}},{"id":"r29","field":"심리","topic":"확증 편향은 게으름이 아니라 의미를 지키려는 시도다","title_en":"Confirmation Bias as Social Protection","level":"경희·서강 심리","paras":[2,4],"sentences":["Confirmation bias is usually described as a failure of reasoning, a tendency to notice evidence that supports what one already believes.","That description is accurate but incomplete, because it treats the bias as a defect in the individual rather than as a response to a social situation.","When a belief is bound up with a community's sense of who it is, evidence against the belief is not merely inconvenient; it threatens the relationships that make the belief worth holding, and the cost of revising it is therefore paid by the person and by those around them.","Seen this way, the refusal to consider contrary evidence can be a way of protecting a shared world rather than a simple error of logic.","This does not excuse the refusal, but it changes what would be required to overcome it, since information alone cannot compensate for a cost that is social in kind.","Hence interventions that work through trusted members of a community often succeed where argument fails, and the most effective correction is sometimes a change in the company one keeps."],"gist":"확증 편향을 개인의 추론 결함으로만 보면 왜 정보가 통하지 않는지 설명하지 못한다. 신념이 공동체의 정체성과 얽혀 있으면 반대 증거는 관계를 위협하므로, 교정은 정보가 아니라 신뢰를 통해 이뤄진다.","s1":{"target":2,"opts":["주어 = evidence (against the belief) / 동사 = is","주어 = a belief / 동사 = is bound up","주어 = it / 동사 = threatens","주어 = the cost / 동사 = is paid"],"ans":0,"why":"When으로 시작하는 절은 시간·조건을 붙이는 종속절입니다. 세미콜론 뒤 첫 주절은 evidence against the belief is not merely inconvenient이고, it threatens ...와 the cost ... is paid ...가 이어집니다.","optWhy":["종속절을 걷어 낸 첫 주절의 주어·동사 — 정확합니다.","When절 안의 주어·동사입니다.","세미콜론 뒤 두 번째 절의 주어·동사입니다.","and 뒤 세 번째 절의 주어·동사입니다."]},"s2":{"a":3,"b":4,"conn":"Seen this way,","ans":"+","why":"Seen this way는 앞의 해석을 전제로 같은 결론을 다른 각도에서 이어 가는 신호입니다. 같은 방향(+)입니다."},"s3":{"opts":[{"t":"반대 증거를 외면하는 것은 논리의 실수가 아니라 공유된 세계를 지키려는 시도일 수 있으며, 그래서 정보만으로는 교정되지 않는다.","k":"정답","why":"4번 문장이 information alone cannot compensate for a social cost라고 말합니다."},{"t":"확증 편향은 어떤 정보로도 고칠 수 없다.","k":"과장","why":"지문은 정보만으로는 부족하다고 했지 불가능하다고 하지 않았습니다."},{"t":"확증 편향은 개인의 추론 능력 부족에서만 생긴다.","k":"반대","why":"2번 문장이 바로 그 설명을 불완전하다고 지적합니다."},{"t":"신뢰하는 구성원을 통한 개입은 모든 정치적 갈등을 해결한다.","k":"범위 확대","why":"지문은 often succeed라고만 말합니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론의 근거입니다. 사회적 비용은 정보로 보상되지 않는다는 진술입니다."}},{"id":"r30","field":"심리","topic":"사회적 배제의 통증은 은유가 아니다","title_en":"The Sting of Exclusion","level":"중앙·경희 심리","paras":[2,4],"sentences":["Being excluded from a group hurts, and the language of hurt is not merely figurative: studies find that social exclusion activates some of the same regions as physical pain.","The overlap has been interpreted as evidence that the pain system evolved to monitor social bonds, warning an individual when separation threatened survival.","Yet the finding has also been overread, since activation of a region is not the same as the experience of pain, and the same regions respond to many salient events.","What the studies do establish is that exclusion is detected quickly and answered with a characteristic sequence: first a reflexive sting, then attempts to rejoin, and finally, if those fail, withdrawal.","Hence the practical advice that follows is not to feel less but to interrupt the sequence early, since the reflexive stage is brief and the later stages are what turn a moment of exclusion into a pattern of isolation.","A person who can name the sting for what it is has already begun the interruption."],"gist":"사회적 배제는 통증과 겹치는 신경 반응을 일으키지만 그것이 통증 경험과 같다는 뜻은 아니다. 연구가 확립한 것은 배제에 반응하는 순서이며, 그래서 조언은 순서를 일찍 끊는 것이다.","s1":{"target":2,"opts":["주어 = the finding / 동사 = has been overread","주어 = activation / 동사 = is","주어 = the same regions / 동사 = respond","주어 = the experience / 동사 = is"],"ans":0,"why":"Yet the finding has also been overread가 본문장입니다. since절은 이유를 붙이고, 그 안에서 and로 또 하나의 절이 이어집니다. since 안의 주어·동사를 본문장의 뼈대로 보면 안 됩니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","since절 첫 절의 주어·동사입니다.","since절 and 뒤 절의 주어·동사입니다.","전치사 as의 목적어를 주어로 착각한 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Hence,","ans":"+","why":"Hence는 앞의 순서(반사적 통증 → 재결합 시도 → 철수)에서 끌어낸 실용적 조언을 이끄는 인과 신호입니다."},"s3":{"opts":[{"t":"배제에 반응하는 순서를 일찍 끊는 것이 실용적 조언이며, 반사적 단계는 짧고 이후 단계가 고립을 만든다.","k":"정답","why":"4번 문장이 interrupt the sequence early와 later stages를 말합니다."},{"t":"사회적 배제는 신체적 통증과 완전히 동일하다.","k":"과장","why":"2번 문장이 activation과 experience를 구분합니다."},{"t":"사회적 배제 연구는 아무것도 입증하지 못했다.","k":"반대","why":"3번 문장이 순서를 확립했다고 말합니다."},{"t":"사회적 배제를 겪은 사람은 모두 우울증에 걸린다.","k":"범위 확대","why":"지문은 순서와 고립의 위험을 말할 뿐 임상 결과를 단정하지 않습니다."}],"ans":0,"ev":4,"why":"4번 문장이 결론입니다. 반사적 단계가 짧고 이후 단계가 고립을 만든다는 진술이 근거입니다."}},{"id":"r31","field":"심리","topic":"성장 마인드셋, 효과가 없음이 아니라 크기의 문제다","title_en":"Mindset: Conditional and Modest","level":"경희·서강 심리","paras":[2,4],"sentences":["Few ideas from psychology have travelled as far as the claim that believing intelligence is malleable improves learning.","The early studies reported large effects, and the idea was quickly incorporated into school programmes, teacher training, and national policy.","Later meta-analyses found much smaller average effects, concentrated among students at risk of falling behind, and several large trials found no effect at all in ordinary classrooms.","Therefore the honest summary is not that the intervention is worthless but that its effect is conditional and modest, which is a different claim from the one that was sold.","Part of the difficulty is that a brief intervention aimed at beliefs is easily overwhelmed by the structures in which students study: a growth mindset cannot compensate for a class without a teacher, or for a student who has never been taught to read fluently.","Hence the useful question is not whether the mindset matters but under what conditions it can matter, and the answer is likely to be less portable and less quotable than the slogan."],"gist":"성장 마인드셋 개입의 평균 효과는 작고 조건부이며, 위기에 놓인 학생에게 집중된다. 효과가 없다는 주장도 무가치하다는 주장도 아니고, 조건을 묻는 것이 유용한 질문이다.","s1":{"target":2,"opts":["주어 = meta-analyses / 동사 = found","주어 = several large trials / 동사 = found","주어 = average effects / 동사 = found","주어 = students / 동사 = falling"],"ans":0,"why":"Later meta-analyses found ...가 첫 주절이고, and 뒤 several large trials found ...가 두 번째 주절입니다. concentrated among ...은 effects를 꾸미는 분사구이며 동사가 아닙니다.","optWhy":["첫 주절의 주어·동사 — 정확합니다.","and 뒤 두 번째 주절의 주어·동사입니다.","목적어를 주어로 바꿔 치환한 오답입니다.","분사구 falling behind를 동사로 착각한 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Part of the difficulty is","ans":"+","why":"Part of the difficulty is that ...는 앞의 결론(효과는 조건부다)에 이유를 덧붙이는 설명 신호입니다. 방향을 뒤집지 않습니다."},"s3":{"opts":[{"t":"개입의 효과는 조건부이고 작다는 것이 정직한 요약이며, 이는 크게 팔린 주장과 다른 주장이다.","k":"정답","why":"3번 문장이 conditional and modest라고 정리합니다."},{"t":"성장 마인드셋 개입은 완전히 무가치하다.","k":"반대","why":"3번 문장이 not that the intervention is worthless라고 명시합니다."},{"t":"초기 연구의 큰 효과가 이후 메타분석에서 재확인되었다.","k":"반대","why":"2번 문장이 훨씬 작은 평균 효과를 보고합니다."},{"t":"믿음에 관한 개입이 학업 성취의 유일한 결정 요인이다.","k":"범위 확대","why":"4번 문장은 교실 구조가 개입을 압도한다고 말합니다."}],"ans":0,"ev":3,"why":"3번 문장이 결론입니다. 효과가 조건부이고 작다는 정리가 근거입니다."}},{"id":"r32","field":"심리","topic":"수면은 기억을 보관하는 시간이 아니라 편집하는 시간이다","title_en":"Sleep as Editor","level":"서강·중앙 심리","paras":[2,4],"sentences":["Sleep is often described as a period in which memories are preserved, as though the sleeping brain were a shelf on which the day's events are stored.","The evidence suggests something more active: during sleep, newly formed memories are replayed, integrated with existing knowledge, and in some cases weakened.","What is consolidated is therefore not a copy of experience but a version of it that has been fitted to what the organism already knows, which is why sleep can improve performance on a task without preserving the details of the training session.","Indeed, studies that test memory for the surface features of a story find that sleepers retain the gist and lose the particulars, while wakefulness preserves both, if less stably.","Hence the sleeping brain is better described as an editor than as a shelf, and the metaphor matters because it predicts what sleep should be good for: abstraction rather than transcription.","This is why a night's sleep before an exam can help more than an extra hour of rereading, and why the details one reviews at midnight may not be the ones that survive."],"gist":"수면은 경험의 사본을 보관하는 시간이 아니라 기존 지식에 맞추어 기억을 다시 쓰는 시간이다. 그래서 수면은 세부를 잃고 요지를 남기며, 시험 전 수면이 추가 암기보다 나을 수 있다.","s1":{"target":1,"opts":["주어 = the evidence / 동사 = suggests","주어 = newly formed memories / 동사 = are replayed","주어 = something more active / 동사 = suggests","주어 = the evidence / 동사 = are replayed"],"ans":0,"why":"The evidence suggests는 주어 + 타동사 + 목적어 구조입니다. 콜론 뒤 during sleep, newly formed memories are replayed ...는 목적어를 풀어 주는 설명절이고, 그 안의 주어·동사가 본문장의 뼈대가 아닙니다.","optWhy":["본문장의 주어·동사 — 정확합니다.","콜론 뒤 설명절의 주어·동사입니다.","목적어(something more active)를 주어로 바꿔 치환한 오답입니다.","주어·동사의 수를 맞추지 않은 오답입니다."]},"s2":{"a":3,"b":4,"conn":"Indeed,","ans":"+","why":"Indeed는 앞의 주장(수면은 세부를 잃고 요지를 남긴다)을 실험 증거로 강화하는 첨가 신호입니다."},"s3":{"opts":[{"t":"수면은 경험의 사본이 아니라 기존 지식에 맞춘 버전을 공고화하며, 그래서 세부보다 요지를 남긴다.","k":"정답","why":"3번 문장이 sleepers retain the gist and lose the particulars라고 말합니다."},{"t":"수면은 기억의 세부를 완벽하게 보존한다.","k":"반대","why":"3번 문장은 세부를 잃는다고 말합니다."},{"t":"수면 중 뇌는 아무것도 하지 않고 기억을 그대로 보관한다.","k":"반대","why":"2번 문장이 재생·통합·약화라는 능동적 과정을 말합니다."},{"t":"수면 부족은 면역력을 떨어뜨린다.","k":"지문 외","why":"지문은 기억과 수면의 관계만 다룹니다."}],"ans":0,"ev":3,"why":"3번 문장이 결론의 근거입니다. 공고화되는 것은 경험의 사본이 아니라 기존 지식에 맞춘 버전이라는 진술입니다."}}];
+</script>
+<script>
+(function () {
+  'use strict';
+  var D = window.__READ__ || [];
+  var KEY = 'reading_progress_v1';
+  var FIELDS = ['전체', '인문', '철학', '사회', '과학', '심리'];
+  var TRAPS = ['과장', '범위 확대', '반대', '지문 외'];
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  };
+  var toastT = null;
+  function toast(msg) {
+    var t = $('#toast'); if (!t) return;
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1800);
+  }
+  function load() {
+    var o = null;
+    try { o = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { o = null; }
+    if (!o || typeof o !== 'object') o = {};
+    o.steps = o.steps || {}; o.trap = o.trap || {}; o.total = o.total || { ok: 0, no: 0 };
+    o.last = o.last || '';
+    return o;
+  }
+  var S = load();
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+
+  var VIEW = { mode: 'home', id: D.length ? D[0].id : '', step: 1, field: '전체' };
+  var A = { pick: null, dir: null };      // 현재 문항에서 고른 답(세션 한정)
+  A.pick = null; A.dir = null;
+  var byId = {};
+  D.forEach(function (p, i) { p.no = i + 1; byId[p.id] = p; });
+
+  function setOf(id) { return S.steps[id] || (S.steps[id] = {}); }
+  function doneCount() { return D.filter(function (p) { var s = S.steps[p.id]; return s && s[1] && s[2] && s[3]; }).length; }
+  function stepDone(id, k) { var s = S.steps[id]; return !!(s && s[k]); }
+  function setDone(k) {
+    var s = setOf(VIEW.id), p = byId[VIEW.id];
+    return !!(s && s[1] && s[2] && s[3]);
+  }
+  function trapTotal() {
+    var n = 0; TRAPS.forEach(function (k) { n += S.trap[k] || 0; }); return n;
+  }
+
+  /* ---------- 지문 렌더 ---------- */
+  function passageHTML(p, hl) {
+    var out = '<div class="card passage"><div class="meta">' +
+      '<span class="tag f">' + esc(p.field) + '</span>' +
+      '<span class="tag lv">' + esc(p.level) + '</span>' +
+      '<span class="tag">' + p.sentences.length + '문장</span></div>' +
+      '<h2 class="ttl">' + esc(p.topic) + '<em>' + esc(p.title_en || '') + '</em></h2>';
+    var n = 0;
+    p.paras.forEach(function (cnt) {
+      out += '<p class="para">';
+      for (var i = 0; i < cnt; i++) {
+        var idx = n++;
+        var on = hl.indexOf(idx) >= 0 ? ' hl' : '';
+        out += '<span class="sent' + on + '" data-si="' + idx + '"><span class="sn">' + (idx + 1) + '</span>' + sentHTML(p.sentences[idx], p.s2.conn, idx) + ' </span>';
+      }
+      out += '</p>';
+    });
+    out += '</div>';
+    return out;
+  }
+  function sentHTML(text, conn, idx) {
+    var t = esc(text);
+    if (conn && idx !== undefined) {
+      var c = esc(conn);
+      if (t.indexOf(c) === 0) t = '<span class="conn">' + c + '</span>' + t.slice(c.length);
+    }
+    return t;
+  }
+
+  /* ---------- 홈 ---------- */
+  function homeHTML() {
+    var done = doneCount(), tot = D.length;
+    var all = S.total.ok + S.total.no;
+    var acc = all ? Math.round(S.total.ok / all * 100) : 0;
+    var list = D.filter(function (p) { return VIEW.field === '전체' || p.field === VIEW.field; });
+    var h = '<div class="card hero">' +
+      '<div class="eyebrow">READING ANATOMY · 3단계 훈련</div>' +
+      '<h2>긴 문장의 뼈대를 잡고,<br>연결의 방향을 읽고, 함정을 지운다</h2>' +
+      '<p>편입 인문·철학·사회·과학·심리 지문 ' + tot + '세트. 지문마다 ①뼈대 ②논리 방향 ③함정 소거를 차례로 풉니다. 틀리면 근거 문장이 지문 안에서 바로 표시됩니다.</p>' +
+      '<div class="stats"><div><b>' + done + '<span style="font-size:12px;color:var(--faint)"> / ' + tot + '</span></b><span>마친 지문</span></div>' +
+      '<div><b>' + (all ? acc + '%' : '—') + '</b><span>정답률 (' + all + '문항)</span></div>' +
+      '<div><b>' + trapTotal() + '</b><span>걸린 함정</span></div></div>' +
+      '<div class="bar"><i style="width:' + Math.round(done / tot * 100) + '%"></i></div>';
+    if (done < tot) {
+      var nxt = null;
+      for (var i = 0; i < D.length; i++) { if (!(S.steps[D[i].id] && S.steps[D[i].id][1] && S.steps[D[i].id][2] && S.steps[D[i].id][3])) { nxt = D[i]; break; } }
+      h += '<div class="qact" style="grid-template-columns:1fr"><button class="btn" data-open="' + (nxt ? nxt.id : D[0].id) + '">' +
+        (done ? '이어서 하기 · ' + (nxt ? nxt.no + '번 ' + esc(nxt.topic) : '') : '1번 지문부터 시작') + '</button></div>';
+    } else {
+      h += '<div class="qact" style="grid-template-columns:1fr"><button class="btn" data-open="' + D[0].id + '">전체 다시 풀기</button></div>';
+    }
+    if (trapTotal()) {
+      h += '<div class="trapstat"><div class="hd"><b>내가 걸린 함정</b> — 유형별로 다시 보기</div><div class="trow">' +
+        TRAPS.map(function (k) {
+          return '<span class="tpill' + (S.trap[k] ? '' : ' zero') + '">' + k + '<em>' + (S.trap[k] || 0) + '</em></span>';
+        }).join('') + '</div></div>';
+    }
+    h += '</div>';
+    h += '<div class="chips">' + FIELDS.map(function (f) {
+      var n = f === '전체' ? D.length : D.filter(function (p) { return p.field === f; }).length;
+      return '<button class="chip' + (VIEW.field === f ? ' on' : '') + '" data-field="' + f + '">' + f + '<span class="n">' + n + '</span></button>';
+    }).join('') + '</div>';
+    h += '<div class="list">' + list.map(function (p) {
+      var s = S.steps[p.id] || {};
+      var dn = s[1] && s[2] && s[3];
+      var dots = [1, 2, 3].map(function (k) {
+        return '<i class="' + (s[k] === 'ok' ? 'on' : (s[k] ? 'half' : '')) + '"></i>';
+      }).join('');
+      return '<button class="row' + (dn ? ' done' : '') + '" data-open="' + p.id + '">' +
+        '<span class="no">' + (dn ? '✓' : p.no) + '</span>' +
+        '<span class="t"><b>' + esc(p.topic) + '</b><i>' + esc(p.field) + ' · ' + esc(p.level) + ' · ' + p.sentences.length + '문장</i></span>' +
+        '<span class="dots">' + dots + '</span></button>';
+    }).join('') + '</div>';
+    if (!list.length) h += '<div class="emptybox">이 분야 지문이 아직 없습니다.</div>';
+    h += '<p class="foot">지문 본문은 편입 인문·철학·사회·과학·심리 독해 수준으로 새로 쓴 것입니다(기출 원문 복제 아님). 학습 기록은 이 기기에만 저장됩니다.</p>';
+    return h;
+  }
+
+  /* ---------- 세트 ---------- */
+  function stepHTML(p, k) {
+    var s = S.steps[p.id] || {};
+    var rec = s[k];                       // 'ok' | 'bad' | undefined
+    var h = '';
+    if (k === 1) {
+      var q = p.s1, answered = A.pick !== null;
+      h += '<div class="card qcard"><div class="qhd"><span class="badge">STEP 1</span> 뼈대 잡기<span class="sp"></span><span>' + esc(p.level) + '</span></div>' +
+        '<p class="qask">가장 긴 복문의 <em>핵심 주어 + 동사(또는 핵심 주장)</em>로 가장 알맞은 것은?</p>' +
+        '<div class="quote"><span class="lbl">' + (q.target + 1) + '번 문장</span>' + esc(p.sentences[q.target]) + '</div>' +
+        '<div class="opts">' + q.opts.map(function (o, i) {
+          var cls = 'opt', why = '';
+          var mine = (A.pick === i);
+          if (answered) {
+            if (i === q.ans) cls += ' ok';
+            else if (mine) cls += ' bad';
+            if (mine || i === q.ans) why = '<span class="why">' + esc(q.optWhy && q.optWhy[i] ? q.optWhy[i] : '') + '</span>';
+          }
+          return '<button class="' + cls + '" data-pick="' + i + '"' + (answered ? ' disabled' : '') + '>' +
+            '<span class="n">' + '①②③④'.charAt(i) + '</span>' + esc(o) + why + '</button>';
+        }).join('') + '</div>';
+      if (answered) {
+        var right = A.pick === q.ans;
+        h += '<div class="fb ' + (right ? 'ok' : 'bad') + '"><div class="hd">' + (right ? '정답 — 뼈대를 정확히 잡았습니다' : '오답 — 정답은 ' + '①②③④'.charAt(q.ans) + '번') + '</div>' +
+          esc(q.why) +
+          '<span class="ev"><em>근거 문장 · ' + (q.target + 1) + '번</em>' + esc(p.sentences[q.target]) + '</span></div>' +
+          '<div class="qact"><button class="btn ghost" data-back="1">목록</button><button class="btn" data-next="1">' +
+          (s[2] ? '2단계 다시 보기' : '2단계 · 논리 방향') + '</button></div>';
+      }
+      h += '</div>';
+      return h;
+    }
+    if (k === 2) {
+      var q2 = p.s2, ans2 = A.dir !== null;
+      h += '<div class="card qcard"><div class="qhd"><span class="badge">STEP 2</span> 논리 방향<span class="sp"></span><span>' + esc(p.level) + '</span></div>' +
+        '<p class="qask">밑줄 친 연결어가 이끄는 문장은 앞 문장과 <em>같은 방향(+)</em>인가, <em>뒤집는 방향(−)</em>인가?</p>' +
+        '<div class="quote"><span class="lbl">' + (q2.a + 1) + '번 → ' + (q2.b + 1) + '번</span>' + esc(p.sentences[q2.a]) +
+        '<br><br><span class="conn">' + esc(q2.conn) + '</span> ' + esc(restAfter(p.sentences[q2.b], q2.conn)) + '</div>' +
+        '<div class="dir">' + [['+', '순접', '같은 방향으로 밀어 준다'], ['-', '역접', '앞의 내용을 뒤집는다']].map(function (o) {
+          var cls = '';
+          if (ans2) {
+            if (o[0] === q2.ans) cls = ' ok';
+            else if (o[0] === A.dir) cls = ' bad';
+          }
+          return '<button class="' + cls + '" data-dir="' + o[0] + '"' + (ans2 ? ' disabled' : '') + '><b>' + o[0] + '</b><span>' + o[1] + ' · ' + o[2] + '</span></button>';
+        }).join('') + '</div>';
+      if (ans2) {
+        var right2 = A.dir === q2.ans;
+        h += '<div class="fb ' + (right2 ? 'ok' : 'bad') + '"><div class="hd">' + (right2 ? '정답 — 방향을 맞게 읽었습니다' : '오답 — 이 연결어는 ' + (q2.ans === '+' ? '순접(+)' : '역접(−)') + '입니다') + '</div>' +
+          esc(q2.why) +
+          '<span class="ev"><em>근거 · ' + (q2.a + 1) + '·' + (q2.b + 1) + '번</em>' + esc(p.sentences[q2.b]) + '</span></div>' +
+          '<div class="qact"><button class="btn ghost" data-back="1">목록</button><button class="btn" data-next="1">' +
+          (s[3] ? '3단계 다시 보기' : '3단계 · 함정 소거') + '</button></div>';
+      }
+      h += '</div>';
+      return h;
+    }
+    var q3 = p.s3, answered3 = A.pick !== null;
+    h += '<div class="card qcard"><div class="qhd"><span class="badge">STEP 3</span> 함정 소거<span class="sp"></span><span>' + esc(p.level) + '</span></div>' +
+      '<p class="qask">지문의 결론과 <em>근거 문장에 1:1로 맞는</em> 것은? (과장·범위 확대·반대 방향 함정을 지우세요)</p>' +
+      '<div class="opts">' + q3.opts.map(function (o, i) {
+        var cls = 'opt', tag = '', why = '';
+        var mine = (A.pick === i);
+        if (answered3) {
+          if (i === q3.ans) cls += ' ok';
+          else if (mine) cls += ' bad';
+          if (o.k !== '정답') tag = '<span class="kind">' + esc(o.k) + '</span>';
+          why = '<span class="why">' + esc(o.why) + '</span>';
+        }
+        return '<button class="' + cls + '" data-pick="' + i + '"' + (answered3 ? ' disabled' : '') + '>' +
+          '<span class="n">' + '①②③④'.charAt(i) + '</span>' + tag + esc(o.t) + why + '</button>';
+      }).join('') + '</div>';
+    if (answered3) {
+      var right3 = A.pick === q3.ans, mine3 = q3.opts[A.pick];
+      h += '<div class="fb ' + (right3 ? 'ok' : 'bad') + '"><div class="hd">' +
+        (right3 ? '정답 — 근거와 정확히 맞는 선지를 골랐습니다'
+          : '오답 — 고른 선지는 ' + (mine3.k === '정답' ? '정답' : '「' + mine3.k + '」 함정') + '입니다') + '</div>' +
+        esc(q3.why) +
+        '<span class="ev"><em>근거 문장 · ' + (q3.ev + 1) + '번</em>' + esc(p.sentences[q3.ev]) + '</span></div>' +
+        '<div class="qact"><button class="btn ghost" data-back="1">목록</button><button class="btn" data-open2="1">다음 지문</button></div>';
+    }
+    h += '</div>';
+    return h;
+  }
+  function restAfter(text, conn) {
+    var t = String(text || '');
+    if (conn && t.indexOf(conn) === 0) return t.slice(conn.length).trim();
+    return t;
+  }
+
+  function setHTML() {
+    var p = byId[VIEW.id] || D[0], s = S.steps[p.id] || {};
+    var hl = [];
+    if (VIEW.step === 1 && A.pick !== null) hl = [p.s1.target];
+    if (VIEW.step === 2 && A.dir !== null) hl = [p.s2.a, p.s2.b];
+    if (VIEW.step === 3 && A.pick !== null) hl = [p.s3.ev];
+    var h = '<div class="sethead"><button class="back" data-back="1" aria-label="목록">‹</button>' +
+      '<div class="mid"><b>지문 ' + p.no + ' / ' + D.length + ' · ' + esc(p.field) + '</b><span>' + esc(p.topic) + '</span></div>' +
+      '<div class="ctl">' + (VIEW.step > 1 ? '<button class="back" data-step="' + (VIEW.step - 1) + '" aria-label="이전 단계">‹</button>' : '') +
+      '<button class="back" data-reset="1" aria-label="이 지문 다시 풀기" title="다시 풀기">↻</button></div></div>' +
+      '<div class="setgrid"><div class="left">' + passageHTML(p, hl) + '</div><div class="right">' +
+      '<div class="steps">' + [1, 2, 3].map(function (k) {
+        var name = k === 1 ? '뼈대' : (k === 2 ? '논리 방향' : '함정 소거');
+        var cls = (VIEW.step === k ? ' on' : '') + (s[k] ? ' done' : '');
+        return '<button class="' + cls.trim() + '" data-step="' + k + '"' + (k > 1 && !s[k - 1] ? ' disabled' : '') + '><b>' + k + '단계</b><span>' + name + '</span></button>';
+      }).join('') + '</div>';
+    h += stepHTML(p, VIEW.step);
+    if (s[1] && s[2] && s[3]) {
+      h += '<div class="card donebox" style="margin-top:12px"><div class="ico">🧭</div>' +
+        '<h2>이 지문 완료</h2><p>' + esc(p.gist) + '</p>' +
+        '<div class="qact"><button class="btn ghost" data-reset="1">다시 풀기</button><button class="btn" data-open2="1">다음 지문</button></div></div>';
+    }
+    h += '</div></div>';
+    return h;
+  }
+
+  function render() {
+    var m = $('#main');
+    if (VIEW.mode === 'set') {
+      var p = byId[VIEW.id] || D[0];
+      $('#htitle').textContent = p ? '지문 ' + p.no : '독해 지문 해부';
+      $('#hcount').textContent = p ? p.sentences.length + '문장 · 3단계' : '';
+      m.innerHTML = setHTML();
+    } else {
+      $('#htitle').textContent = '독해 지문 해부';
+      $('#hcount').textContent = D.length + '지문 · ' + (D.length * 3) + '문항';
+      m.innerHTML = homeHTML();
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function openSet(id) {
+    VIEW.mode = 'set'; VIEW.id = id; VIEW.step = 1;
+    A.pick = null; A.dir = null;
+    var s = S.steps[id] || {};
+    if (s[1] && !s[2]) VIEW.step = 2;
+    else if (s[1] && s[2] && !s[3]) VIEW.step = 3;
+    S.last = id; save();
+    render();
+  }
+
+  function mark(step, ok) {
+    var s = setOf(VIEW.id);
+    if (!s[step]) s[step] = ok ? 'ok' : 'bad';
+    else if (ok) s[step] = 'ok';         // 다시 풀어 맞히면 정답으로 올린다
+    S.total[ok ? 'ok' : 'no']++;
+    save();
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-open],[data-field],[data-step],[data-pick],[data-dir],[data-next],[data-back],[data-reset],[data-open2]');
+    if (!t) return;
+    var d = t.dataset, p = byId[VIEW.id];
+    if (d.open) { openSet(d.open); return; }
+    if (d.field) { VIEW.field = d.field; render(); return; }
+    if (d.back) { VIEW.mode = 'home'; A.pick = null; A.dir = null; render(); return; }
+    if (d.step) {
+      var k = Number(d.step);
+      if (k > 1 && !stepDone(VIEW.id, k - 1)) return;
+      VIEW.step = k; A.pick = null; A.dir = null; render(); return;
+    }
+    if (d.reset) {
+      S.steps[VIEW.id] = {};
+      A.pick = null; A.dir = null; VIEW.step = 1; save(); render();
+      toast('이 지문을 처음부터 다시 풉니다'); return;
+    }
+    if (d.pick !== undefined && d.pick !== null && d.pick !== '') {
+      if (A.pick !== null) return;
+      var i = Number(d.pick);
+      A.pick = i;
+      var q = VIEW.step === 1 ? p.s1 : p.s3;
+      var ok = i === q.ans;
+      if (VIEW.step === 3 && !ok && q.opts[i] && q.opts[i].k !== '정답') {
+        S.trap[q.opts[i].k] = (S.trap[q.opts[i].k] || 0) + 1;
+      }
+      mark(VIEW.step, ok);
+      var y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
+    if (d.dir) {
+      if (A.dir !== null) return;
+      A.dir = d.dir;
+      mark(2, A.dir === p.s2.ans);
+      var y2 = window.scrollY;
+      render();
+      window.scrollTo(0, y2);
+      return;
+    }
+    if (d.next) {
+      var nk = VIEW.step + 1;
+      if (nk <= 3) { VIEW.step = nk; A.pick = null; A.dir = null; render(); }
+      return;
+    }
+    if (d.open2) {
+      var idx = D.indexOf(p);
+      var nx = D[(idx + 1) % D.length];
+      S.last = nx.id; save(); openSet(nx.id); return;
+    }
+  });
+
+  /* ---------- 테마 · 글자 크기 ---------- */
+  function applyTheme(t) {
+    if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+    else document.documentElement.removeAttribute('data-theme');
+    var b = $('#themeBtn');
+    if (b) {
+      b.textContent = t === 'eye' ? '☀️' : '🌙';
+      b.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+      b.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+    }
+  }
+  var tb = $('#themeBtn');
+  if (tb) tb.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light';
+    var nxt = cur === 'eye' ? 'light' : 'eye';
+    try { localStorage.setItem('reading_theme', nxt); } catch (e) { }
+    applyTheme(nxt);
+  });
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light');
+
+  var FS = 1;
+  try { FS = Number(localStorage.getItem('reading_fs') || '1'); } catch (e) { }
+  if (!(FS >= 0 && FS <= 2)) FS = 1;
+  document.documentElement.setAttribute('data-fs', String(FS));
+  var fsb = $('#fsBtn');
+  function paintFs() {
+    if (!fsb) return;
+    fsb.textContent = FS === 0 ? '가' : (FS === 1 ? '가+' : '가++');
+    document.documentElement.setAttribute('data-fs', String(FS));
+  }
+  if (fsb) fsb.addEventListener('click', function () {
+    FS = (FS + 1) % 3;
+    try { localStorage.setItem('reading_fs', String(FS)); } catch (e) { }
+    paintFs();
+  });
+  paintFs();
+
+  render();
+  window.addEventListener('hashchange', function () {
+    var m = /#s=([\w-]+)/.exec(location.hash);
+    if (m && byId[m[1]]) openSet(m[1]);
+  });
+  var h0 = /#s=([\w-]+)/.exec(location.hash);
+  if (h0 && byId[h0[1]]) openSet(h0[1]);
+})();
+</script>
+</body>
+</html>
