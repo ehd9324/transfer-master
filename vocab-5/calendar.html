@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>원서·시험 캘린더 — 2027 편입 12개 대학</title>
+<meta name="theme-color" content="#FAFBFC">
+<script>try{if(localStorage.getItem('cal_theme')==='eye')document.documentElement.setAttribute('data-theme','eye');}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FAFBFC; --card:#FFFFFF; --surf:#F6F8FA; --ink:#0E1720; --ink2:#2C3A4A;
+  --muted:#5F6D7C; --faint:#8B98A6; --line:#E7EDF3; --line2:#F0F4F8;
+  --accent:#0B3D2E; --accent-l:#E9F4EF; --red:#C0392B; --redbg:#FBEDEA;
+  --purple:#5B3FA8; --purplebg:#F1ECFC; --green:#0F7A5A; --greenbg:#E8F6F0;
+  --gold:#8A6A16; --goldbg:#FBF3DC;
+  --radius:20px; --radius-s:14px;
+  --sans:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --shadow:0 1px 2px rgba(14,23,32,.04),0 14px 34px -28px rgba(14,23,32,.5);
+}
+html[data-theme="eye"]{
+  --bg:#12171A; --card:#181F23; --surf:#1C2428; --ink:#E9EEF1; --ink2:#C3CED6;
+  --muted:#9AA8B3; --faint:#6F7D88; --line:#263136; --line2:#212A2E;
+  --accent:#7FD3B4; --accent-l:#16302A; --red:#FF9C93; --redbg:#2C1B19;
+  --purple:#B9A7F2; --purplebg:#241E36; --green:#54D69B; --greenbg:#16281F;
+  --gold:#E9C46A; --goldbg:#2A2416; --shadow:none;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);word-break:keep-all;line-height:1.5;
+  -webkit-tap-highlight-color:transparent;padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:40;background:rgba(250,251,252,.93);border-bottom:1px solid var(--line);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px)}
+html[data-theme="eye"] .top{background:rgba(18,23,26,.93)}
+.subbar{display:flex;align-items:center;gap:7px;padding:7px 0 0}
+.sublink{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;padding:5px 1px;text-decoration:none;cursor:pointer}
+.sublink:active{opacity:.7}
+.sublink .sep{color:var(--faint)}
+.hbar{display:flex;align-items:center;gap:8px;padding:5px 0 11px}
+.hbar h1{margin:0;font-size:18px;letter-spacing:-.5px;font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .cnt{flex:0 0 auto;font-size:10.5px;font-weight:700;color:var(--muted);background:var(--surf);
+  border:1px solid var(--line2);border-radius:99px;padding:3px 9px}
+.iconbtn{margin-left:auto;flex:0 0 auto;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:15px;display:grid;place-items:center;cursor:pointer}
+main{padding-top:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px;box-shadow:var(--shadow)}
+.card+.card{margin-top:10px}
+.eyebrow{font-size:10.5px;font-weight:800;letter-spacing:.09em;color:var(--muted)}
+h2{font-size:17px;margin:4px 0 0;letter-spacing:-.4px;font-weight:800}
+h3{font-size:14px;margin:0;letter-spacing:-.3px;font-weight:800}
+.muted{color:var(--muted)}
+.tiny{font-size:11.5px}
+.small{font-size:12.5px}
+.hero{background:linear-gradient(160deg,#0B3D2E 0%,#135C45 58%,#1C7A5B 100%);color:#fff;border:0}
+.hero .eyebrow{color:rgba(255,255,255,.72)}
+.hero h2{color:#fff;font-size:19px}
+.hero p{margin:7px 0 0;font-size:12.5px;color:rgba(255,255,255,.82);line-height:1.65}
+.hstats{display:flex;gap:10px;margin-top:13px;flex-wrap:wrap}
+.hstat{flex:1 1 88px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:13px;padding:9px 10px}
+.hstat b{display:block;font-size:16px;font-weight:800;letter-spacing:-.4px}
+.hstat span{font-size:10.5px;color:rgba(255,255,255,.75)}
+.mtabs{display:flex;gap:6px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
+.mtabs::-webkit-scrollbar{display:none}
+.mtab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;
+  padding:7px 13px;font-family:var(--sans);font-size:12.5px;font-weight:800;cursor:pointer}
+.mtab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+html[data-theme="eye"] .mtab.on{color:#0F1A16}
+.mhead{display:flex;align-items:center;gap:8px;margin:10px 0 8px}
+.mhead b{font-size:16.5px;letter-spacing:-.4px}
+.mhead .sp{flex:1}
+.navbtn{width:30px;height:30px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.wd{text-align:center;font-size:10.5px;font-weight:800;color:var(--faint);padding:4px 0}
+.wd.sun{color:var(--red)}
+.wd.sat{color:#2A66B8}
+html[data-theme="eye"] .wd.sat{color:#8FB6FF}
+.day{position:relative;min-height:52px;border-radius:11px;border:1px solid transparent;background:var(--surf);
+  padding:4px 3px 3px;text-align:center;cursor:pointer;font-family:var(--sans);color:var(--ink);display:flex;flex-direction:column;gap:3px}
+.day.empty{background:transparent;cursor:default;border:0}
+.day .n{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
+.day.today{outline:2px solid var(--accent);outline-offset:-2px}
+.day.sel{border-color:var(--accent);background:var(--accent-l)}
+.day .dots{display:flex;gap:2px;justify-content:center;flex-wrap:wrap;margin-top:auto}
+.dot{width:5px;height:5px;border-radius:99px}
+.dot.a{background:var(--red)} .dot.e{background:var(--purple)} .dot.r{background:var(--green)} .dot.s{background:#2A66B8}
+.day .mini{font-size:8.5px;font-weight:800;color:var(--muted);line-height:1.2;letter-spacing:-.2px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:11px;color:var(--muted)}
+.legend i{display:inline-block;width:7px;height:7px;border-radius:99px;margin-right:4px}
+.detail{margin-top:10px}
+.ev{display:flex;gap:9px;padding:10px 0;border-top:1px solid var(--line2)}
+.ev:first-child{border-top:0;padding-top:2px}
+.ev .tm{flex:0 0 58px;font-size:11.5px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.ev .bd{min-width:0;flex:1}
+.ev .bd b{display:block;font-size:13px;letter-spacing:-.2px}
+.ev .bd span{display:block;font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.55}
+.badge{display:inline-block;font-size:9.5px;font-weight:800;border-radius:99px;padding:2px 7px;margin-left:5px;vertical-align:1px}
+.badge.a{color:var(--red);background:var(--redbg)}
+.badge.e{color:var(--purple);background:var(--purplebg)}
+.badge.r{color:var(--green);background:var(--greenbg)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:flex;gap:10px;padding:10px 0;border-top:1px dashed var(--line)}
+.tl li:first-child{border-top:0;padding-top:2px}
+.tl .d{flex:0 0 62px}
+.tl .d b{display:block;font-size:13px;letter-spacing:-.3px}
+.tl .d span{display:block;font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl .c{flex:1;min-width:0}
+.tl .c b{font-size:12.5px;display:block}
+.tl .c span{font-size:11px;color:var(--muted);display:block;margin-top:1px}
+.dday{flex:0 0 auto;align-self:flex-start;font-size:10.5px;font-weight:800;color:var(--accent);background:var(--accent-l);
+  border-radius:99px;padding:3px 8px;font-variant-numeric:tabular-nums}
+.dday.soon{color:var(--red);background:var(--redbg)}
+.sch{display:flex;gap:6px;overflow-x:auto;padding:2px 0 2px;scrollbar-width:none}
+.sch::-webkit-scrollbar{display:none}
+.schip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:7px 11px;font-family:var(--sans);font-size:12px;font-weight:800;color:var(--ink);cursor:pointer}
+.schip i{width:8px;height:8px;border-radius:99px;display:inline-block}
+.schip:active{transform:scale(.98)}
+.slink{font-weight:800;text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--line);cursor:pointer}
+.slist{margin-top:10px;display:grid;gap:7px}
+.srow{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);
+  border-radius:13px;padding:10px 11px;font-family:var(--sans);color:var(--ink);cursor:pointer}
+.srow .c{width:8px;height:8px;border-radius:99px;flex:0 0 auto}
+.srow b{font-size:13px}
+.srow .sp{flex:1}
+.srow span{font-size:11px;color:var(--muted);font-weight:700}
+.sheetbg{position:fixed;inset:0;background:rgba(10,16,22,.45);opacity:0;pointer-events:none;transition:opacity .18s;z-index:60}
+.sheetbg.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:70;max-height:92vh;overflow:auto;background:var(--card);
+  border-radius:22px 22px 0 0;transform:translateY(102%);transition:transform .22s ease;box-shadow:0 -10px 40px rgba(10,16,22,.25)}
+.sheet.on{transform:translateY(0)}
+.sheet .inner{max-width:720px;margin:0 auto;padding:14px 16px calc(20px + env(safe-area-inset-bottom))}
+.grab{width:38px;height:4px;border-radius:99px;background:var(--line);margin:2px auto 10px}
+.shead{display:flex;align-items:flex-start;gap:10px}
+.shead h2{font-size:18px}
+.shead .x{margin-left:auto;width:32px;height:32px;border-radius:99px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);font-size:15px;cursor:pointer}
+.sec-h{display:flex;align-items:center;gap:7px;margin:16px 0 7px}
+.sec-h b{font-size:12.5px;letter-spacing:-.2px}
+.sec-h .ln{flex:1;height:1px;background:var(--line)}
+table.t{width:100%;border-collapse:collapse;font-size:12px}
+table.t th,table.t td{border-bottom:1px solid var(--line2);padding:7px 6px;text-align:left;vertical-align:top}
+table.t thead th{font-size:10.5px;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--line)}
+table.t td.k{width:31%;color:var(--muted);font-weight:700}
+table.t td.p25{color:var(--ink2)}
+table.t td.p26{color:var(--ink2)}
+.pill{display:inline-block;font-size:10px;font-weight:800;border-radius:99px;padding:2px 7px}
+.pill.est{color:var(--gold);background:var(--goldbg)}
+.pill.na{color:var(--muted);background:var(--surf)}
+.pill.ok{color:var(--green);background:var(--greenbg)}
+.note{margin-top:9px;padding:10px 12px;border-radius:12px;background:var(--surf);border:1px solid var(--line);
+  font-size:11.5px;color:var(--muted);line-height:1.65}
+.note b{color:var(--ink2)}
+.foot{margin-top:14px;font-size:11px;color:var(--faint);line-height:1.7}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);
+  font-size:12.5px;font-weight:700;padding:10px 15px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:90}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+html[data-theme="eye"] .toast{color:#12171A}
+@media(max-width:380px){
+  .day{min-height:46px}
+  .day .mini{display:none}
+  .hstats{gap:7px}
+}
+</style>
+
+
+<style id="polish">
+/* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
+:root{
+  --ink:#111827; --ink2:#27313F; --muted:#3F4654; --faint:#5F6B7A;
+  --line:#E3E8EF; --line2:#EFF2F6; --radius:20px; --radius-s:14px;
+  --sans:'Pretendard Variable','Pretendard','SUIT',-apple-system,BlinkMacSystemFont,
+         'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Helvetica Neue',Arial,sans-serif;
+  --serif:'Times New Roman',Georgia,'Noto Serif KR','Nanum Myeongjo',serif;
+}
+html[data-theme="eye"]{
+  --ink:#EDF1F5; --ink2:#CBD6E1; --muted:#AAB7C4; --faint:#8B98A6;
+}
+body{
+  font-family:var(--sans) !important;
+  font-weight:500; letter-spacing:-.015em; line-height:1.6;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+b,strong,h1,h2,h3,h4,.btn,button{letter-spacing:-.02em}
+h1,h2,h3{font-weight:800}
+/* ── 영어는 단어 중간에서 끊지 않는다 ── */
+.stem,.stem *,.opt .tx,.qask,.quote,.qstem,.passage,.sent,.en,.wordbig,
+.pair .w,.ecard b,.ecard i,.rowline .w,.expl p,.why,.tip,.trap span,.trap b,
+.ucard .t b,.xcard .t b,.hct .tt b,.opt,.inktip,em,u,i{
+  word-break:normal; overflow-wrap:break-word;
+}
+/* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
+.quote,.passage,.stem.serif,.qstem,.readtext{
+  font-family:var(--serif) !important;
+  line-height:1.78; max-width:65ch; margin-bottom:14px;
+  font-size:16.5px;
+}
+.stem{font-size:16px}
+.opt{font-size:14px; line-height:1.62}
+.opt .tx i{font-size:12px; color:var(--muted)}
+/* ── 카드 톤: 테두리 대신 부드러운 그림자, 둥근 모서리 ── */
+.card,.panel,.ucard,.xcard,.hcard,.ecard,.pair,.qcard,.goal,.plcard{
+  border-radius:20px !important;
+  box-shadow:0 2px 6px rgba(16,24,40,.045), 0 14px 30px -26px rgba(16,24,40,.5) !important;
+}
+.xcard,.ucard{border-color:var(--line2) !important}
+/* ── 상단 헤더 정돈: 중복 배지 제거·진행률 칩 ── */
+h1 .kub{display:none !important}
+.hbar{display:flex; align-items:center; gap:8px; flex-wrap:nowrap; padding:8px 0 11px}
+.hbar h1{flex:1 1 auto; min-width:0; font-size:18px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hbar .cnt{
+  flex:0 0 auto; max-width:112px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-size:10.5px; font-weight:700; color:var(--muted);
+  background:var(--surf); border:1px solid var(--line2); border-radius:99px; padding:3px 9px;
+}
+.hbar .iconbtn{width:33px; height:33px; font-size:14px}
+@media(max-width:400px){
+  .hbar h1{font-size:16.5px}
+  .hbar .cnt{max-width:88px; font-size:10px; padding:2px 7px}
+  .hbar .iconbtn{width:31px; height:31px}
+  .stem{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="subbar">
+      <a class="sublink" href="index.html">&larr; 홈</a><span class="sep">·</span>
+      <a class="sublink" href="plan.html">오늘의 플랜</a>
+    </div>
+    <div class="hbar">
+      <h1>🗓 원서·시험 캘린더</h1>
+      <span class="cnt">12개 대학</span>
+      <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+    </div>
+    <div id="inkbar"></div>
+  </header>
+
+  <main>
+    <section class="card hero">
+      <div class="eyebrow">2027학년도 인서울·수도권 인문계</div>
+      <h2>접수 마감 · 시험일 · 합격 발표를 한 장에</h2>
+      <p>확정된 2027 모집요강 날짜만 넣었습니다. 2026년 12월 5일 기준, 접수 마감이 가장 가까운 곳은 <b>홍익대 12.9</b>입니다.</p>
+      <div class="hstats">
+        <div class="hstat"><b id="hsNext">—</b><span>가장 가까운 마감</span></div>
+        <div class="hstat"><b id="hsExam">—</b><span>가장 가까운 시험</span></div>
+        <div class="hstat"><b id="hsCnt">12</b><span>수록 대학</span></div>
+      </div>
+    </section>
+
+    <div class="mtabs" id="mtabs"></div>
+
+    <section class="card" style="margin-top:10px">
+      <div class="mhead">
+        <button class="navbtn" id="prevM" aria-label="이전 달">‹</button>
+        <b id="mLabel">2026년 12월</b>
+        <span class="sp"></span>
+        <button class="navbtn" id="nextM" aria-label="다음 달">›</button>
+      </div>
+      <div class="grid" id="wdRow"></div>
+      <div class="grid" id="dayGrid" data-ink="calendar-grid" style="margin-top:4px"></div>
+      <div class="legend">
+        <span><i style="background:var(--red)"></i>접수 마감</span>
+        <span><i style="background:var(--purple)"></i>시험일</span>
+        <span><i style="background:var(--green)"></i>합격·서류 발표</span>
+        <span><i style="background:#2A66B8"></i>접수 시작</span>
+      </div>
+      <div class="detail" id="dayDetail"></div>
+    </section>
+
+    <section class="card">
+      <div class="mhead" style="margin:0 0 4px"><b>⏱ 다가오는 일정</b><span class="sp"></span><span class="tiny muted">오늘(12.5) 기준</span></div>
+      <ul class="tl" id="timeline"></ul>
+    </section>
+
+    <section class="card">
+      <div class="mhead" style="margin:0 0 4px"><b>🏫 학교별 상세</b><span class="sp"></span><span class="tiny muted">누르면 2026↔2027 비교</span></div>
+      <div class="tiny muted">작년(2026) 요강과 올해(2027) 요강을 나란히 비교하고, 작년 충원(예비)·경쟁률과 목표 점수를 함께 봅니다. 공식 미공개 항목은 그대로 표시했습니다.</div>
+      <div class="slist" id="schoolList"></div>
+    </section>
+
+    <p class="foot">
+      출처: 각 대학 2027학년도 편입학 모집요강(건국·국민·가천·경기·홍익·숭실·단국·경희·세종·서강·인하·동국·중앙·한양·가톨릭·광운·아주), 단국대 2026 A형 기출·정답표, 김영편입 SMART 다이어리. 2026 경쟁률·예비순위는 각 대학 입학처 공개 자료와 학원 집계를 인용했으며, 공식 미공개 항목은 「공식 미공개」로 표기했습니다. 일정은 대학 사정으로 바뀔 수 있으니 원서접수 전 입학처 공지를 다시 확인하세요.
+    </p>
+  </main>
+</div>
+
+<div class="sheetbg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="학교 상세"><div class="inner" id="sheetInner"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="ink-lab.js"></script>
+<script>
+var $ = function (s, r) { return (r || document).querySelector(s); };
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function toast(m) {
+  var t = $('#toast'); if (!t) return;
+  t.textContent = m; t.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('on'); }, 1600);
+}
+var CAL = { today: new Date(2026, 11, 5), month: 0 };   /* 0 = 2026-12, 1 = 2027-01, 2 = 2027-02 */
+
+/* ── 대학 데이터 ─────────────────────────────────────────────
+   q27/q26 = 모집인원, adm27/adm26 = 전형요소, mul27/mul26 = 1단계 배수
+   comp = 작년(2026) 경쟁률, wait = 작년 충원(예비), cut = 목표 점수 */
+var S = [
+  { k:'kku', n:'건국대', c:'#B01C2E', apply:'2026-12-03', applyT:'17:00', exam:'2026-12-24', examT:'10:00~11:00',
+    spec:'40문항 · 60분 · 5지선다', q27:'일반 123 · 학사 24', q26:'공식 미공개',
+    adm27:'1단계 필기 100% → 2단계 1단계 70% + 서류 30%', adm26:'1단계 필기 100% → 2단계 필기 70% + 서류 30%',
+    mul27:'일반 5배수 · 학사 8배수', mul26:'공식 미공개',
+    comp:'2026 사학과 학사 53.00:1 (1명/53명) · 2027 접수 첫날 전체 일반 8.22:1, 학사 6.53:1',
+    wait:'공식 미공개', cut:'공식 비공개 · 기출/학원 기준 목표권 85점+ (2026 기출 60점 → 어법 보강 시 70점대)',
+    note:'12.24 시험이 12월 넷째 주의 시작입니다. 경희(12.25)·단국(12.27)과 사흘 연속이라 체력 배분이 중요합니다.' },
+  { k:'cau', n:'중앙대', c:'#0B4EA2', apply:'2026-12-10', applyT:'18:00', exam:'2027-01-10', examT:'10:00~11:00',
+    spec:'40문항 · 60분 · 5지선다(2027 개편)', q27:'인문계 영어 총 45 (경영 학사 15·공공인재 4·영문 4 등)', q26:'공식 미공개',
+    adm27:'1단계 필기 100%(5배수) → 2단계 1단계 60% + 서류 40%', adm26:'1단계 필기 100% → 2단계 1단계 60% + 서류 40%',
+    mul27:'5배수', mul26:'공식 미공개',
+    comp:'공식 미공개', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 70점+ (인문 중위권 60후반~70초)',
+    note:'2026까지 4지선다였는데 2027은 5지선다로 바뀝니다. 같은 날 10:00 시험이라 동국대(13:30)와 연속 응시가 가능합니다.' },
+  { k:'khu', n:'경희대', c:'#8A1B2B', apply:'2026-12-10', applyT:'17:00', exam:'2026-12-25', examT:'10:00~11:30',
+    spec:'40문항 · 90분 · 5지선다', q27:'인문 일반 57 · 학사 37', q26:'공식 미공개',
+    adm27:'필답 90% + 공인영어 10% (일괄합산)', adm26:'필답 90% + 공인영어 10%',
+    mul27:'1단계 5배수 내외', mul26:'공식 미공개',
+    comp:'2026 사학과 학사 25.00:1 (1명/25명)', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 78점+ (동국·국민·홍익·세종 70후반~80중반)',
+    note:'서류 제출이 12.8~12.11로 접수와 거의 동시에 끝납니다. 토익 540은 공인영어 10%에서 반영됩니다.' },
+  { k:'dankook', n:'단국대', c:'#0B3D2E', apply:'2026-12-10', applyT:'17:00', exam:'2026-12-27', examT:'10:30~11:30 / 15:30~16:30',
+    spec:'40문항 · 60분 · 4지선다', q27:'인문 일반 145(우선선발 9·야간 3 포함) · 학사 18', q26:'공식 미공개 (2026 A/B형 40문항·60분 동일 구조)',
+    adm27:'1단계 필기 100% → 2단계 1단계 90% + 전적대 10%, 서류 P/F', adm26:'1단계 필기 100% → 2단계 1단계 90% + 전적대 10%',
+    mul27:'일반 6배수 · 학사 8배수', mul26:'공식 미공개',
+    comp:'공식 미공개 (2027 접수는 12.7~12.10)', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 83점+ (2026 입결 학사 83~93, 비공식)',
+    note:'오전·오후 두 차례로 나뉘어 시험을 봅니다. 배정 시간은 고사 2일 전 공지되고 변경 불가입니다. 1단계 발표 1.8, 최초합격 2.10.' },
+  { k:'gachon', n:'가천대', c:'#0B5C8A', apply:'2026-12-04', applyT:'18:00', exam:'2026-12-28', examT:'시간 미확인(입학처 공지)',
+    spec:'40문항 · 60분 · 4지선다', q27:'일반 132 · 학사 30 (인문 기준)', q26:'공식 미공개',
+    adm27:'필기 영어 100% · GPA 미반영', adm26:'필기 영어 100% · GPA 미반영',
+    mul27:'공식 미공개', mul26:'공식 미공개',
+    comp:'공식 미공개 (2027 접수 첫날 전체 일반 1.72:1 · 학사 1.32:1)',
+    wait:'2026 최종 예비 — 경영 일반 118번·학사 41번, 법학 일반 33번',
+    cut:'2026 학사 등록자 평균 경영 66.04 · 영미영문 68.60 · 관광경영 49.05 (입학처 검증)',
+    note:'접수가 12.4에 이미 마감됐습니다. 시험은 12.28, 단국(12.27) 다음 날입니다.' },
+  { k:'kyonggi', n:'경기대', c:'#12406B', apply:'2026-12-04', applyT:'17:00', exam:'2026-12-19', examT:'필기(시간 미확인)',
+    spec:'40문항 · 60분 · 4지선다', q27:'인문 일반 161 · 학사 32 (전체 일반 360·학사 57)', q26:'공식 미공개',
+    adm27:'1단계 필기 100% → 2단계 필기 + 전적대', adm26:'공식 미공개',
+    mul27:'공식 미공개', mul26:'공식 미공개',
+    comp:'공식 미공개 (2027 접수 첫날 전체 일반 2.03:1 · 학사 1.82:1)',
+    wait:'공식 미공개', cut:'공식 비공개 · 최종등록 기준 60후반~70중반(비공식)',
+    note:'12월 셋째 주 유일한 시험. 접수는 마감됐고 시험만 남았습니다.' },
+  { k:'kau', n:'한국항공대', c:'#0F766E', apply:'2026-12-04', applyT:'18:00', exam:'2026-12-12', examT:'15:00~16:00',
+    spec:'30문항 · 60분 · 4지선다 · 3.1→3.8점 계단식', q27:'항공·경영 일반 13 · 학사 5 / 자유전공 일반 14', q26:'공식 미공개',
+    adm27:'영어 100%', adm26:'영어 100%',
+    mul27:'공식 미공개', mul26:'공식 미공개',
+    comp:'2026 경영 45.23:1 · 항공교통물류 37.13:1 · 자유전공 28.67:1 · 학사 30.75:1 · 일반 23.74:1',
+    wait:'2022 공식 예비 — 일반 경영 10명 모집에 25번, 항공교통물류 4명에 7번, 학사 경영·항공교통물류 각 2명에 4번',
+    cut:'공식 비공개 · 체감 70후반~80초, 추합권 70초(30문항 중 21~22개)',
+    note:'12월 12일 첫 시험이라 다른 대학 동시 합격자의 이탈로 실질 경쟁률이 명목의 절반 이하로 내려간다고 봅니다.' },
+  { k:'hongik', n:'홍익대', c:'#8A1D2B', apply:'2026-12-09', applyT:'17:00', exam:'2026-12-31', examT:'필기(시간 미확인)',
+    spec:'40문항 · 70분 · 75점', q27:'서울 인문 일반 78 · 학사 47 (서울 전체 일반·학사 172)', q26:'공식 미공개',
+    adm27:'1단계 필기 100%(8배수) → 2단계 서류 25% + 필기 75%', adm26:'공식 미공개',
+    mul27:'8배수 (모집 1명 단위는 10배수)', mul26:'공식 미공개',
+    comp:'2026 서울 자율전공 4명 · 24.00:1', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 78점+',
+    note:'서류 대상자 발표 1.7, 서류 1.8~1.12(우편), 최초합격 2.15 19:00. 사학과는 없습니다.' },
+  { k:'sejong', n:'세종대', c:'#1B365D', apply:'2026-12-17', applyT:'17:00', exam:'2027-01-02', examT:'14:00~15:20 (입실 13:00)',
+    spec:'45문항 내외 · 80분 · 오답감점제', q27:'인문 일반 41 · 학사 20', q26:'공식 미공개',
+    adm27:'학사 필답 100% / 일반 1단계 100%(6배수) → 2단계 80% + 서류 20%', adm26:'공식 미공개',
+    mul27:'일반 6배수', mul26:'공식 미공개',
+    comp:'2026 학사 전체 평균 20.43:1 (역사학과 학사 단독 모집 없음)', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 75점+ (오답감점 주의)',
+    note:'접수 마감이 12.17로 늦은 편입니다. 1.2 시험은 새해 첫 시험입니다.' },
+  { k:'ssu', n:'숭실대', c:'#0F4C81', apply:'2026-12-10', applyT:'18:00', exam:'2027-01-05', examT:'14:00~15:30 (입실 13:20)',
+    spec:'50문항 · 90분 · 4지선다', q27:'인문 일반 143 · 학사 53', q26:'2026 일반 158명 · 학사 53명 모집',
+    adm27:'1단계 필답 100%(일반 11배수·첨단 7배수) → 2단계 90% + 전적대 10%', adm26:'1단계 필답 100% → 2단계 90% + 전적대 10%',
+    mul27:'일반 11배수 · 첨단 7배수', mul26:'공식 미공개',
+    comp:'2026 학사 27.28:1', wait:'2026 일반 158명 모집·예비순위 합 503(충원율 318%), 학사 53명·220(415%)',
+    cut:'공식 비공개 · 2020 학사 인문 합격 평균 75.0~86.3 · 목표권 72점+',
+    note:'2026 기출 62점을 받은 학교입니다. 서류 1.8~1.12, 최초합격 2.5 14:00.' },
+  { k:'inha', n:'인하대', c:'#0A4D8C', apply:'2026-12-11', applyT:'18:00', exam:'2027-01-08', examT:'15:00~16:20',
+    spec:'40문항 · 80분 · 5지선다 · 70점 만점', q27:'인문 일반 72 · 학사 70', q26:'공식 미공개',
+    adm27:'1단계 필기 100%(10배수) → 2단계 필기 70% + 전적대 30%', adm26:'공식 미공개',
+    mul27:'10배수', mul26:'공식 미공개',
+    comp:'공식 미공개', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 50점+/70 (전적대 30% 포함)',
+    note:'학점 3.47은 전적대 3등급으로 30점 만점에 29.00점 수준입니다. 토익은 반영하지 않습니다.' },
+  { k:'dongguk', n:'동국대', c:'#C2410C', apply:'2026-12-23', applyT:'17:00', exam:'2027-01-10', examT:'13:30~14:40',
+    spec:'40문항 · 70분 · 5지선다', q27:'인문 일반 7 · 학사 30', q26:'공식 미공개',
+    adm27:'1단계 필답 100%(일반 5배수·학사 8배수) → 2단계 필답 70% + 전적대 30%', adm26:'공식 미공개',
+    mul27:'일반 5배수 · 학사 8배수', mul26:'공식 미공개',
+    comp:'공식 미공개', wait:'공식 미공개',
+    cut:'공식 비공개 · 기출/학원 기준 목표권 72점+',
+    note:'접수 마감이 12.23으로 가장 늦습니다. 서류는 1단계 합격자만 1.13~1.16. 같은 날 중앙대(10:00)와 연속 응시가 가능합니다.' }
+];
+
+/* 시험일 외 일정(접수 시작·서류·발표) */
+var EXTRA = [
+  { d:'2026-12-07', t:'10:00', k:'hongik', type:'applyStart', txt:'홍익대 원서접수 시작' },
+  { d:'2026-12-07', t:'10:00', k:'dankook', type:'applyStart', txt:'단국대 원서접수 시작' },
+  { d:'2026-12-07', t:'10:00', k:'ssu', type:'applyStart', txt:'숭실대 원서접수 시작' },
+  { d:'2026-12-07', t:'10:00', k:'inha', type:'applyStart', txt:'인하대 원서접수 시작' },
+  { d:'2026-12-08', t:'10:00', k:'khu', type:'applyStart', txt:'경희대 원서접수 시작' },
+  { d:'2026-12-08', t:'10:00', k:'cau', type:'applyStart', txt:'중앙대 원서접수 시작' },
+  { d:'2026-12-14', t:'10:00', k:'sejong', type:'applyStart', txt:'세종대 원서접수 시작' },
+  { d:'2026-12-21', t:'10:00', k:'dongguk', type:'applyStart', txt:'동국대 원서접수 시작' },
+  { d:'2026-12-11', t:'18:00', k:'khu', type:'etc', txt:'경희대 서류 제출 마감' },
+  { d:'2027-01-07', t:'18:00', k:'hongik', type:'result', txt:'홍익대 서류제출 대상자 발표' },
+  { d:'2027-01-08', t:'18:00', k:'dankook', type:'result', txt:'단국대 1단계 합격자 발표' },
+  { d:'2027-01-08', t:'10:00', k:'ssu', type:'etc', txt:'숭실대 서류 제출 시작(~1.12)' },
+  { d:'2027-01-13', t:'10:00', k:'dongguk', type:'etc', txt:'동국대 1단계 합격자 서류(~1.16)' },
+  { d:'2027-01-15', t:'10:00', k:'cau', type:'etc', txt:'중앙대 1단계 합격자 서류(~1.16)' },
+  { d:'2027-02-05', t:'14:00', k:'ssu', type:'result', txt:'숭실대 최초합격자 발표' },
+  { d:'2027-02-10', t:'18:00', k:'dankook', type:'result', txt:'단국대 최초합격자 발표' },
+  { d:'2027-02-11', t:'10:00', k:'dankook', type:'etc', txt:'단국대 등록금 납부(~2.12 16:00)' },
+  { d:'2027-02-15', t:'19:00', k:'hongik', type:'result', txt:'홍익대 최종합격자 발표' }
+];
+
+var TYPE_LABEL = { apply:'접수 마감', exam:'시험', result:'발표', applyStart:'접수 시작', etc:'서류·등록' };
+var TYPE_CLASS = { apply:'a', exam:'e', result:'r', applyStart:'s', etc:'r' };
+
+function schoolOf(k) {
+  for (var i = 0; i < S.length; i++) if (S[i].k === k) return S[i];
+  return null;
+}
+function ymd(d) {
+  var p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+function parseYMD(s) { var a = s.split('-'); return new Date(Number(a[0]), Number(a[1]) - 1, Number(a[2])); }
+function dday(iso) {
+  var a = CAL.today, b = parseYMD(iso);
+  var t = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+  var u = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+  return Math.round((u - t) / 86400000);
+}
+function ddayTxt(n) { return n > 0 ? 'D-' + n : (n === 0 ? 'D-DAY' : 'D+' + (-n)); }
+var WD = ['일', '월', '화', '수', '목', '금', '토'];
+
+/* 모든 일정을 하나의 배열로 */
+function allEvents() {
+  var out = [];
+  S.forEach(function (s) {
+    out.push({ d: s.apply, t: s.applyT, k: s.k, type: 'apply', txt: s.n + ' 원서접수 마감' });
+    out.push({ d: s.exam, t: s.examT, k: s.k, type: 'exam', txt: s.n + ' 필기시험' });
+  });
+  EXTRA.forEach(function (e) { out.push(e); });
+  out.sort(function (a, b) { return (a.d + a.t).localeCompare(b.d + b.t); });
+  return out;
+}
+var EV = allEvents();
+
+function eventsOn(iso) {
+  return EV.filter(function (e) { return e.d === iso; });
+}
+
+/* ── 헤더 통계 ── */
+function renderHero() {
+  var nextApply = null, nextExam = null;
+  EV.forEach(function (e) {
+    if (e.type === 'apply' && !nextApply && dday(e.d) >= 0) nextApply = e;
+    if (e.type === 'exam' && !nextExam && dday(e.d) >= 0) nextExam = e;
+  });
+  $('#hsNext').textContent = nextApply ? (schoolOf(nextApply.k).n + ' ' + nextApply.d.slice(5).replace('-', '.')) : '—';
+  $('#hsExam').textContent = nextExam ? (schoolOf(nextExam.k).n + ' ' + nextExam.d.slice(5).replace('-', '.')) : '—';
+  $('#hsCnt').textContent = String(S.length);
+}
+
+/* ── 월 탭 ── */
+var MONTHS = [[2026, 11, '2026년 12월'], [2027, 0, '2027년 1월'], [2027, 1, '2027년 2월']];
+function renderTabs() {
+  $('#mtabs').innerHTML = MONTHS.map(function (m, i) {
+    return '<button class="mtab' + (CAL.month === i ? ' on' : '') + '" data-m="' + i + '">' + m[2] + '</button>';
+  }).join('');
+}
+
+/* ── 달력 ── */
+function renderGrid() {
+  var y = MONTHS[CAL.month][0], mo = MONTHS[CAL.month][1];
+  $('#mLabel').textContent = MONTHS[CAL.month][2];
+  var wd = '';
+  WD.forEach(function (w, i) {
+    wd += '<div class="wd ' + (i === 0 ? 'sun' : i === 6 ? 'sat' : '') + '">' + w + '</div>';
+  });
+  $('#wdRow').innerHTML = wd;
+
+  var first = new Date(y, mo, 1);
+  var last = new Date(y, mo + 1, 0).getDate();
+  var start = first.getDay();
+  var cells = '';
+  for (var i = 0; i < start; i++) cells += '<div class="day empty"></div>';
+  for (var d = 1; d <= last; d++) {
+    var iso = ymd(new Date(y, mo, d));
+    var evs = eventsOn(iso);
+    var dots = '', mini = '';
+    var seen = {};
+    evs.forEach(function (e) {
+      var cls = TYPE_CLASS[e.type];
+      if (!seen[cls]) { dots += '<span class="dot ' + cls + '"></span>'; seen[cls] = 1; }
+    });
+    var examEv = evs.filter(function (e) { return e.type === 'exam'; })[0];
+    var applyEv = evs.filter(function (e) { return e.type === 'apply'; })[0];
+    if (examEv) mini = schoolOf(examEv.k).n;
+    else if (applyEv) mini = schoolOf(applyEv.k).n + ' 마감';
+    else if (evs.length) mini = schoolOf(evs[0].k).n;
+    var cls2 = 'day';
+    if (iso === ymd(CAL.today)) cls2 += ' today';
+    if (CAL.sel === iso) cls2 += ' sel';
+    cells += '<button class="' + cls2 + '" data-d="' + iso + '">' +
+      '<span class="n">' + d + '</span>' +
+      (mini ? '<span class="mini">' + esc(mini) + '</span>' : '') +
+      '<span class="dots">' + dots + '</span></button>';
+  }
+  $('#dayGrid').innerHTML = cells;
+  renderDayDetail();
+}
+
+function eventRow(e) {
+  var s = schoolOf(e.k);
+  return '<div class="ev"><span class="tm">' + esc(e.t || '—') + '</span>' +
+    '<div class="bd"><b><span class="slink" data-k="' + esc(e.k) + '">' + esc(s ? s.n : '') + '</span> · ' + esc(TYPE_LABEL[e.type] || '') +
+    '<span class="badge ' + (TYPE_CLASS[e.type] === 's' ? 'a' : TYPE_CLASS[e.type]) + '">' + esc(TYPE_LABEL[e.type] || '') + '</span></b>' +
+    '<span>' + esc(e.txt) + (e.type === 'exam' ? ' · ' + esc(s.spec) : '') + '</span></div></div>';
+}
+
+function renderDayDetail() {
+  if (!CAL.sel) {
+    var t = ymd(CAL.today);
+    var todayEv = eventsOn(t);
+    if (!todayEv.length) {
+      var next = EV.filter(function (e) { return dday(e.d) >= 0; }).slice(0, 3);
+      $('#dayDetail').innerHTML = '<div class="sec-h"><b>오늘 이후 가장 가까운 일정</b><span class="ln"></span></div>' +
+        next.map(eventRow).join('') +
+        '<div class="note">날짜를 누르면 그날 일정이 여기에 표시됩니다. 학교 이름을 누르면 작년·올해 요강 비교가 열립니다.</div>';
+      return;
+    }
+    CAL.sel = t;
+  }
+  var evs = eventsOn(CAL.sel);
+  var d = parseYMD(CAL.sel);
+  var head = '<div class="sec-h"><b>' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + WD[d.getDay()] + ')</b>' +
+    '<span class="ln"></span><span class="tiny muted">' + ddayTxt(dday(CAL.sel)) + '</span></div>';
+  if (!evs.length) {
+    $('#dayDetail').innerHTML = head + '<div class="note">확정된 일정이 없습니다. (요강 미공개 대학은 발표 후 반영)</div>';
+    return;
+  }
+  $('#dayDetail').innerHTML = head + evs.map(eventRow).join('');
+}
+
+/* ── 타임라인 ── */
+function renderTimeline() {
+  var list = EV.filter(function (e) { return dday(e.d) >= -1; }).slice(0, 16);
+  $('#timeline').innerHTML = list.map(function (e) {
+    var s = schoolOf(e.k);
+    var n = dday(e.d);
+    return '<li><div class="d"><b>' + e.d.slice(5).replace('-', '.') + '</b><span>' + esc(e.t || '') + '</span></div>' +
+      '<div class="c"><b>' + esc(s.n) + ' · ' + esc(TYPE_LABEL[e.type]) + '</b>' +
+      '<span>' + esc(e.txt) + '</span></div>' +
+      '<span class="dday' + (n <= 3 ? ' soon' : '') + '">' + ddayTxt(n) + '</span></li>';
+  }).join('');
+}
+
+/* ── 학교 목록 ── */
+function renderSchools() {
+  $('#schoolList').innerHTML = S.map(function (s) {
+    return '<button class="srow" data-k="' + s.k + '"><span class="c" style="background:' + s.c + '"></span>' +
+      '<b>' + esc(s.n) + '</b><span class="sp"></span>' +
+      '<span>' + esc(s.exam.slice(5).replace('-', '.')) + ' 시험 · ' + ddayTxt(dday(s.exam)) + '</span></button>';
+  }).join('');
+}
+
+/* ── 학교 상세 시트 ── */
+function row(k, a, b, badge) {
+  return '<tr><td class="k">' + esc(k) + '</td><td class="p26">' + a + '</td><td class="p25">' + b + '</td></tr>';
+}
+function openSheet(k) {
+  var s = schoolOf(k); if (!s) return;
+  var est = '<span class="pill est">추정·비공식</span>';
+  var na = '<span class="pill na">공식 미공개</span>';
+  var html = '<div class="grab"></div>' +
+    '<div class="shead"><div><div class="eyebrow" style="color:' + s.c + '">' + esc(s.n) + ' · ' + s.exam.slice(5).replace('-', '.') + '</div>' +
+    '<h2>' + esc(s.n) + ' 2026 ↔ 2027 비교</h2></div>' +
+    '<button class="x" id="sheetX" aria-label="닫기">✕</button></div>' +
+    '<div class="tiny muted" style="margin-top:6px">' + esc(s.spec) + ' · 접수 마감 ' + s.apply.slice(5).replace('-', '.') + ' ' + esc(s.applyT) + ' · 시험 ' + esc(s.examT) + '</div>' +
+
+    '<div class="sec-h"><b>① 작년(2026) vs 올해(2027) 요강</b><span class="ln"></span></div>' +
+    '<table class="t"><thead><tr><th>항목</th><th>2026 (작년)</th><th>2027 (올해)</th></tr></thead><tbody>' +
+    row('모집인원', s.q26 === '공식 미공개' ? na : esc(s.q26), esc(s.q27)) +
+    row('전형요소', esc(s.adm26) + (s.adm26 === '공식 미공개' ? ' ' + na : ''), esc(s.adm27)) +
+    row('1단계 배수', s.mul26 === '공식 미공개' ? na : esc(s.mul26), esc(s.mul27)) +
+    row('시험 규격', esc(s.spec), esc(s.spec) + ' <span class="pill na">동일</span>') +
+    '</tbody></table>' +
+
+    '<div class="sec-h"><b>② 작년(2026) 충원·경쟁률</b><span class="ln"></span></div>' +
+    '<table class="t"><tbody>' +
+    row('경쟁률', esc(s.comp), '—') +
+    row('충원(예비)', esc(s.wait), '—') +
+    '</tbody></table>' +
+    '<div class="note">2026 수치는 입학처 공개 자료·학원 집계를 인용했습니다. 「공식 미공개」는 학교가 순위·점수를 공개하지 않은 경우입니다.</div>' +
+
+    '<div class="sec-h"><b>③ 합격권 예상 점수</b><span class="ln"></span></div>' +
+    '<div class="note" style="margin-top:0">' + esc(s.cut) + (s.cut.indexOf('공식 비공개') >= 0 ? ' ' + est : '') + '</div>' +
+
+    '<div class="sec-h"><b>메모</b><span class="ln"></span></div>' +
+    '<div class="small muted">' + esc(s.note) + '</div>' +
+    '<div class="foot">출처: 2027학년도 모집요강 · 2026학년도 기출/입결 자료. 확정 전 입학처 공지를 다시 확인하세요.</div>';
+  $('#sheetInner').innerHTML = html;
+  $('#sheetBg').classList.add('on');
+  $('#sheet').classList.add('on');
+  $('#sheetX').addEventListener('click', closeSheet);
+}
+function closeSheet() {
+  $('#sheetBg').classList.remove('on');
+  $('#sheet').classList.remove('on');
+}
+
+/* ── 테마 ── */
+function applyTheme(t) {
+  if (t === 'eye') document.documentElement.setAttribute('data-theme', 'eye');
+  else document.documentElement.removeAttribute('data-theme');
+  var b = $('#themeBtn');
+  b.textContent = t === 'eye' ? '☀️' : '🌙';
+  b.setAttribute('aria-pressed', t === 'eye' ? 'true' : 'false');
+  b.setAttribute('aria-label', t === 'eye' ? '밝은 모드로' : '눈 편한 모드');
+}
+
+/* ── 이벤트 ── */
+document.addEventListener('click', function (ev) {
+  var t = ev.target.closest ? ev.target.closest('[data-d],[data-m],[data-k],.srow') : null;
+  if (!t) return;
+  if (t.getAttribute('data-m') != null) {
+    CAL.month = Number(t.getAttribute('data-m'));
+    CAL.sel = null;
+    renderTabs(); renderGrid();
+    return;
+  }
+  if (t.getAttribute('data-d')) {
+    CAL.sel = t.getAttribute('data-d');
+    renderGrid();
+    var evs = eventsOn(CAL.sel);
+    if (evs.length) toast((CAL.sel.slice(5).replace('-', '.')) + ' · ' + evs.length + '건');
+    return;
+  }
+  var k2 = t.getAttribute('data-k');
+  if (k2) openSheet(k2);
+});
+$('#prevM').addEventListener('click', function () {
+  CAL.month = Math.max(0, CAL.month - 1); CAL.sel = null; renderTabs(); renderGrid();
+});
+$('#nextM').addEventListener('click', function () {
+  CAL.month = Math.min(2, CAL.month + 1); CAL.sel = null; renderTabs(); renderGrid();
+});
+$('#sheetBg').addEventListener('click', closeSheet);
+$('#themeBtn').addEventListener('click', function () {
+  var n = document.documentElement.getAttribute('data-theme') === 'eye' ? 'light' : 'eye';
+  try { localStorage.setItem('cal_theme', n); } catch (e) { }
+  applyTheme(n);
+  toast(n === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
+});
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSheet(); });
+
+/* ── 시작 ── */
+applyTheme((function () { try { return localStorage.getItem('cal_theme') === 'eye' ? 'eye' : 'light'; } catch (e) { return 'light'; } })());
+renderHero();
+renderTabs();
+renderGrid();
+renderTimeline();
+renderSchools();
+if (window.InkLab) { InkLab.init({ key: 'calendar', slot: '#inkbar' }); }
+</script>
+</body>
+</html>

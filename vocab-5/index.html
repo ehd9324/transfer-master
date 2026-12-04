@@ -250,6 +250,9 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
 
 
 
+
+
+
 <style id="polish">
 /* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
 :root{
@@ -347,10 +350,10 @@ h1 .kub{display:none !important}
     <div class="pb"><div class="bar"><i id="planBar" style="width:0%"></i></div><span id="planCnt">0 / 0</span></div>
   </a>
 
-  <a class="plcard" href="plan.html" id="planCard" aria-label="오늘의 플랜">
-    <div class="ph"><b>📅 오늘의 플랜</b><span class="tag" id="planTag">평일</span></div>
-    <div class="now" id="planNow">시간표를 불러오는 중…</div>
-    <div class="pb"><div class="bar"><i id="planBar" style="width:0%"></i></div><span id="planCnt">0 / 0</span></div>
+  <a class="plcard" href="calendar.html" id="calCard" aria-label="원서·시험 캘린더">
+    <div class="ph"><b>🗓 원서 · 시험 캘린더</b><span class="tag" id="calTag">12월 · 1월</span></div>
+    <div class="now" id="calNow">접수 마감 · 시험일 · 합격 발표를 한눈에</div>
+    <div class="pb"><div class="bar"><i id="calBar" style="width:100%"></i></div><span id="calCnt">12개 대학</span></div>
   </a>
 
   <div class="duo">
@@ -372,12 +375,7 @@ h1 .kub{display:none !important}
 
 
   <section class="sec" aria-label="대학별 실전 기출과 진단">
-    <div class="sechd"><h2>🏛️ 대학별 실전 기출 · 진단</h2><span>11개 대학 · 22개 대학 진단 · 오프라인</span></div>
-    <div class="egrid" id="exams"></div>
-  </section>
-
-  <section class="sec" aria-label="대학별 실전 기출과 진단">
-    <div class="sechd"><h2>🏛️ 대학별 실전 기출 · 진단</h2><span>11개 대학 + 22개 대학 진단 · 오프라인</span></div>
+    <div class="sechd"><h2>🏛️ 대학별 실전 기출 · 진단</h2><span>12개 대학 + 22개 대학 진단 · 오프라인</span></div>
     <div class="egrid" id="exams"></div>
   </section>
 
@@ -495,6 +493,7 @@ h1 .kub{display:none !important}
     { k: 'kyonggi', name: '경기대', b: 'KGU', spec: '40문항 · 60분 · 4지선다', date: '2026-12-19', c: '#12406B' },
     { k: 'kku', name: '건국대', b: 'KU', spec: '40문항 · 60분 · 5지선다', date: '2026-12-24', c: '#B01B2E' },
     { k: 'khu', name: '경희대', b: 'KHU', spec: '40문항 · 90분 · 5지선다', date: '2026-12-25', c: '#8A1B2B' },
+    { k: 'dankook', name: '단국대', b: 'DKU', spec: '40문항 · 60분 · 4지선다', date: '2026-12-27', c: '#0B3D2E' },
     { k: 'gachon', name: '가천대', b: 'GC', spec: '40문항 · 60분 · 4지선다', date: '2026-12-28', c: '#0B5C8A' },
     { k: 'hongik', name: '홍익대', b: 'HU', spec: '40문항 · 70분 · 75점', date: '2026-12-31', c: '#8A1D2B' },
     { k: 'sejong', name: '세종대', b: 'SJU', spec: '60문항 · 100분 · 감점제', date: '2027-01-02', c: '#1B365D' },
@@ -628,6 +627,16 @@ h1 .kub{display:none !important}
     DECKS.forEach(function (u) { unsure += deckStats(u.key).unsure; });
     var rd = readReading();
     var h = '';
+    /* 원서·시험 캘린더 — 2026.12 / 2027.01 */
+    h += '<a class="hcard" href="calendar.html" style="--hc:#0B3D2E">' +
+      '<span class="hct"><span class="badge">🗓</span><span class="tt"><b>원서·시험 캘린더</b>' +
+      '<i>12월·1월 달력 · 접수 마감 · 시험일 · 합격 발표 · 학교별 2026↔2027 요강 비교</i></span>' +
+      '<span class="chev">›</span></span>' +
+      '<span class="steps3"><div><b>12월</b><span>접수·시험</span></div>' +
+      '<div><b>1월</b><span>시험·발표</span></div>' +
+      '<div><b>2월</b><span>합격·충원</span></div></span>' +
+      '<span class="hcf"><span>단국대 12.27 · 경희 12.25 · 동국 1.10 포함 12개 대학</span>' +
+      '<span class="cta soft">캘린더 열기 ›</span></span></a>';
     /* 5분 워밍업 — 히어로 */
     h += '<a class="hcard warm" href="warmup.html">' +
       '<span class="hct"><span class="badge">☀️</span><span class="tt"><b>시험장 5분 워밍업</b>' +

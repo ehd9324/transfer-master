@@ -170,6 +170,9 @@ html[data-theme="eye"] .btn{color:#12171A}
 .reset{margin-top:12px;font-size:12px;color:var(--muted);text-decoration:underline;background:none;border:0;cursor:pointer;padding:4px 0}
 </style>
 
+
+
+
 <style id="polish">
 /* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
 :root{
@@ -231,7 +234,7 @@ h1 .kub{display:none !important}
 </head>
 <body>
 <div class="top"><div class="wrap">
-  <div class="subbar"><a class="sublink" href="index.html">&larr; 홈</a></div>
+  <div class="subbar"><a class="sublink" href="index.html">&larr; 홈</a><span class="sep">·</span><a class="sublink" href="calendar.html">🗓 원서·시험 캘린더</a></div>
   <div class="hbar">
     <h1>주중·주말 데일리 플랜</h1>
     <span class="cnt">오늘 체크</span>
@@ -309,7 +312,7 @@ function todayKey() {
 }
 
 
-var EXAMS = [{"k": "kau", "name": "한국항공대", "date": "2026-12-12", "label": "12.12(토)"}, {"k": "kyonggi", "name": "경기대", "date": "2026-12-19", "label": "12.19(토)"}, {"k": "kku", "name": "건국대", "date": "2026-12-24", "label": "12.24(목)"}, {"k": "khu", "name": "경희대", "date": "2026-12-25", "label": "12.25(금)"}, {"k": "gachon", "name": "가천대", "date": "2026-12-28", "label": "12.28(월)"}, {"k": "hongik", "name": "홍익대", "date": "2026-12-31", "label": "12.31(목)"}, {"k": "sejong", "name": "세종대", "date": "2027-01-02", "label": "1.2(토)"}, {"k": "ssu", "name": "숭실대", "date": "2027-01-05", "label": "1.5(화)"}, {"k": "inha", "name": "인하대", "date": "2027-01-08", "label": "1.8(금)"}, {"k": "dongguk", "name": "동국대", "date": "2027-01-10", "label": "1.10(일) 13:30"}, {"k": "cau", "name": "중앙대", "date": "2027-01-10", "label": "1.10(일) 10:00"}, {"k": "diag", "name": "22개 대학 진단", "date": "", "label": "진단"}];
+var EXAMS = [{"k": "kau", "name": "한국항공대", "date": "2026-12-12", "label": "12.12(토)"}, {"k": "kyonggi", "name": "경기대", "date": "2026-12-19", "label": "12.19(토)"}, {"k": "kku", "name": "건국대", "date": "2026-12-24", "label": "12.24(목)"}, {"k": "khu", "name": "경희대", "date": "2026-12-25", "label": "12.25(금)"}, {"k": "dankook", "name": "단국대", "date": "2026-12-27", "label": "12.27(일)"}, {"k": "gachon", "name": "가천대", "date": "2026-12-28", "label": "12.28(월)"}, {"k": "hongik", "name": "홍익대", "date": "2026-12-31", "label": "12.31(목)"}, {"k": "sejong", "name": "세종대", "date": "2027-01-02", "label": "1.2(토)"}, {"k": "ssu", "name": "숭실대", "date": "2027-01-05", "label": "1.5(화)"}, {"k": "inha", "name": "인하대", "date": "2027-01-08", "label": "1.8(금)"}, {"k": "dongguk", "name": "동국대", "date": "2027-01-10", "label": "1.10(일) 13:30"}, {"k": "cau", "name": "중앙대", "date": "2027-01-10", "label": "1.10(일) 10:00"}, {"k": "diag", "name": "22개 대학 진단", "date": "", "label": "진단"}];
 var PLAN = {
   week: [
     { id: 'w1', tm: '08:00', tt: '☀️ 5분 워밍업 + 고난도 어휘 100 · 접두사', ds: '머리 깨우기 → 어휘 6장 → 헷갈리는 접두사 대조',
