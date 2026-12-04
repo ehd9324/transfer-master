@@ -1,39 +1,29 @@
 <!doctype html><html><head><meta charset="utf-8"><title>layout check</title>
-<style>
-body{margin:0;background:#DDE1E6;font-family:-apple-system,sans-serif;display:flex;gap:14px;padding:8px}
-.col{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25)}
-.lbl{font-size:12px;font-weight:700;padding:5px 8px;background:#222;color:#fff}
-iframe{border:0;display:block;background:#FBFBF9}
-</style></head><body>
-<div class="col"><div class="lbl">MOBILE 390 × 844</div><iframe id="fm" src="./index.html?f=m&cb=7" width="390" height="844"></iframe></div>
-<div class="col"><div class="lbl">TABLET 834 × 1112</div><iframe id="ft" src="./index.html?f=t&cb=7" width="834" height="1112"></iframe></div>
+<style>body{margin:0;background:#DDE1E6;font-family:-apple-system,sans-serif}
+#lbl{font-size:12px;font-weight:700;padding:5px 8px;background:#222;color:#fff}
+iframe{border:0;display:block;background:#FBFBF9}</style></head><body>
+<div id="lbl"></div><iframe id="f"></iframe>
 <script>
-var q=new URLSearchParams(location.search), sc=q.get('scroll')||'', goRes=q.get('res')==='1', expN=Number(q.get('exp')||0);
-function ready(w){ return w && w.document && w.document.getElementById('app') && w.document.getElementById('app').innerHTML.length>1000 && typeof w.go==='function'; }
+var q=new URLSearchParams(location.search), w=Number(q.get('w')||390), h=Number(q.get('h')||844),
+    sc=q.get('scroll')||'', goRes=q.get('res')==='1', expN=Number(q.get('exp')||0);
+document.getElementById('lbl').textContent=(w+' × '+h);
+var f=document.getElementById('f'); f.width=w; f.height=h; f.src='./index.html?lay='+w+'&cb='+Date.now();
 var tries=0;
+function ready(c){ return c && c.document && c.document.getElementById('app') && c.document.getElementById('app').innerHTML.length>1000 && typeof c.go==='function'; }
 function tick(){
   tries++;
-  var all=true;
-  ['fm','ft'].forEach(function(id){
-    var w=document.getElementById(id).contentWindow;
-    if(!ready(w)){ all=false; return; }
-    if(w.__done) return;
-    try{
-      if(goRes){
-        var S=JSON.parse(w.localStorage.getItem('univ_dx_v1')||'{}');
-        var a=(S.attempts||[]).filter(function(x){return x.univ==='konkuk'}).sort(function(x,y){return y.ts-x.ts})[0];
-        if(a){ w.go('result',{id:a.id}); }
-      }
-      if(expN && w.revOpen){
-        var att=w.findAttempt(w.view.id);
-        if(att){ att.qids.slice(0,expN).forEach(function(qid){ w.revOpen[qid]=true; }); w.render(); }
-      }
-      if(sc==='review'){ var el=w.document.getElementById('revlist'); if(el) el.scrollIntoView(); }
-      else if(Number(sc)) w.scrollTo(0, Number(sc));
-      w.__done=1;
-    }catch(e){ document.title='ERR '+e; }
-  });
-  if(tries<60 && !all) setTimeout(tick,300);
+  var c=f.contentWindow;
+  if(!ready(c)){ if(tries<80) setTimeout(tick,300); return; }
+  try{
+    if(goRes){
+      var S=JSON.parse(c.localStorage.getItem('univ_dx_v1')||'{}');
+      var a=(S.attempts||[]).filter(function(x){return x.univ==='konkuk'}).sort(function(x,y){return y.ts-x.ts})[0];
+      if(a) c.go('result',{id:a.id});
+    }
+    if(expN && c.revOpen){ var att=c.findAttempt(c.view.id); if(att){ att.qids.slice(0,expN).forEach(function(id){c.revOpen[id]=true;}); c.render(); } }
+    if(sc==='review'){ var el=c.document.getElementById('revlist'); if(el) el.scrollIntoView(); }
+    else if(Number(sc)) c.scrollTo(0,Number(sc));
+  }catch(e){ document.getElementById('lbl').textContent='ERR '+e; }
 }
-setTimeout(tick,400);
+setTimeout(tick,300);
 </script></body></html>
