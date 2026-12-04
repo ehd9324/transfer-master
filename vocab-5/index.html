@@ -248,6 +248,7 @@ html[data-theme="eye"] .steps3 b{color:#7FB3FF}
 
 
 
+
 <style id="polish">
 /* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
 :root{
@@ -818,6 +819,9 @@ h1 .kub{display:none !important}
       : (typeof st.remainingSec === 'number' ? st.remainingSec * 1000 : null);
 
     if (st.paused) {
+      // 방금 보낸 재개·시작 명령이 서비스에 반영되기 전(유예 1.5초)에는 화면 상태를 지킨다.
+      // (그 사이 폴링이 옛 '일시정지' 스냅숏을 물고 와 버튼이 ▶로 깜빡이는 것을 막는다)
+      if (Date.now() < B.pendingUntil) return true;
       B.playing = false; B.paused = true; B.endAtMs = 0;
       if (stMin !== null) { B.minutes = stMin; B.total = B.minutes * 60; }
       if (rm !== null && B.minutes > 0) B.remaining = Math.max(0, Math.ceil(rm / 1000));
