@@ -212,6 +212,7 @@ html[data-theme="eye"] .krow .no{color:#12171A}
 .wtag.star{background:var(--goldbg);color:var(--gold)}
 .wtag.wrong{background:var(--badbg);color:var(--bad)}
 .wtag.past{background:var(--accent-l);color:var(--accent)}
+html[data-theme="eye"] .schhead .badge{background:rgba(255,255,255,.10) !important;color:var(--ink) !important}
 </style>
 
 
@@ -516,7 +517,7 @@ function renderSchool() {
       return '<div class="krow"><span class="no">' + (i + 1) + '</span><div><b>' + esc(k.h) + '</b><p>' + esc(k.d) + '</p></div></div>';
     }).join('') + '</div></section>';
   h += '<section class="card"><div class="qbar"><span>' + esc(s.name) + ' 핵심 어휘 12</span><span class="sp"></span>' +
-    '<span class="tm">' + (mine ? '내 별표·오답 ' + mine + ' 우선' : '기출 빈출') + '</span></div>' +
+    '<span class="tm">' + (mine ? '내 별표·오답 ' + mine + ' 우선' : '핵심 어휘 12') + '</span></div>' +
     '<div class="clist">' + words.map(function (w, i) {
       var tag = w.star ? '<span class="wtag star">★</span>' : '';
       if (w.wrong) tag += '<span class="wtag wrong">모름</span>';
@@ -525,7 +526,7 @@ function renderSchool() {
         '<p>' + esc(w.d) + '</p></div></div>';
     }).join('') + '</div>' +
     (mine ? '<div class="tipbox"><b>내 기록 우선</b> · 이 학교 단어장에서 ★별표·모름으로 남긴 단어를 먼저 올렸습니다. 나머지는 그 학교 기출에 나온 어휘입니다.</div>'
-      : '<div class="tipbox"><b>아직 기록이 없습니다</b> · 그 학교 기출에 실제로 나온 어휘 12개입니다. 단어장에서 ★를 누르면 다음부터 내 기록이 먼저 나옵니다.</div>') +
+      : '<div class="tipbox"><b>아직 기록이 없습니다</b> · 그 학교 시험 앱의 핵심 어휘 12개입니다. <b>기출</b> 표시는 그 학교 기출 지문에 실제로 나온 단어입니다. 단어장에서 ★를 누르면 다음부터 내 기록이 먼저 나옵니다.</div>') +
     '</section>';
   $('#view').innerHTML = h;
   var tabs = $('#tabs'); if (tabs) tabs.style.display = 'none';
