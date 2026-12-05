@@ -187,9 +187,16 @@ html[data-theme="eye"] .btn{color:#12171A}
   .list{grid-template-columns:1fr 1fr}
   .sethead .mid span{font-size:15px}
 }
-@media(min-width:1024px){
-  .wrap{max-width:1010px;padding:0 24px}
-  .setgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+/* iPad 세로(768~1023)도 지문 칸을 화면 폭에 꽉 채운다 — 오른쪽 빈 여백 제거 */
+@media(min-width:768px){
+  .wrap{max-width:940px;padding:0 22px}
+  .passage{padding:18px 22px 16px}
+  .para{font-size:16.2px}
+  .card.passage{width:100%}
+}
+@media(min-width:1180px){
+  .wrap{max-width:1080px;padding:0 26px}
+  .setgrid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;align-items:start}
   .setgrid .left{position:sticky;top:calc(env(safe-area-inset-top) + 108px)}
   .passage{padding:19px 20px 17px}
   .para{font-size:16.5px}
@@ -198,9 +205,15 @@ html[data-theme="eye"] .btn{color:#12171A}
   .hero h2{font-size:21px}
   .steps{gap:8px}
 }
-@media(min-width:900px) and (max-width:1023px){
-  .wrap{max-width:860px}
-}
+/* 단어 톡 → 뜻 미니 팝업 */
+.wpop{position:fixed;z-index:120;max-width:min(340px,84vw);background:var(--card);color:var(--ink);
+  border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 34px -10px rgba(16,24,40,.35);
+  padding:10px 12px;font-size:13px;line-height:1.5;letter-spacing:-.2px}
+.wpop b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.3px;margin-bottom:2px}
+.wpop i{display:block;font-style:normal;font-weight:700;color:var(--ink2);font-size:12.5px}
+.wpop .miss{color:var(--muted);font-weight:600}
+.wpop .tip{display:block;margin-top:5px;font-size:11.5px;color:var(--faint);font-weight:600}
+.passage .sent{cursor:text}
 html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none}
 
 .inktip{margin:8px 0 0;padding:9px 11px;border-radius:11px;background:var(--surf,#F7F9FB);border:1px solid var(--line,#E9EEF4);
@@ -236,11 +249,12 @@ h1,h2,h3{font-weight:800}
   word-break:normal; overflow-wrap:break-word;
 }
 /* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
-.quote,.passage,.stem.serif,.qstem,.readtext{
+.quote,.stem.serif,.qstem,.readtext{
   font-family:var(--serif) !important;
   line-height:1.78; max-width:65ch; margin-bottom:14px;
   font-size:16.5px;
 }
+.passage{max-width:none}
 .stem{font-size:16px}
 .opt{font-size:14px; line-height:1.62}
 .opt .tx i{font-size:12px; color:var(--muted)}
@@ -661,6 +675,81 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
   if (h0 && byId[h0[1]]) openSet(h0[1]);
 })();
 </script>
+<script src="word-dict.js"></script>
+<script>
+/* 지문 단어 톡 → 뜻 미니 팝업 (펜슬은 필기, 손가락 탭은 사전) */
+(function () {
+  var pop = null, hideT = null;
+  function dict() { return window.WORDDICT || {}; }
+  function lookup(w) {
+    var d = dict(), k = String(w || '').toLowerCase().replace(/^[^a-z]+|[^a-z'-]+$/g, '');
+    if (!k) return null;
+    if (d[k]) return { w: k, m: d[k] };
+    var tries = [k.replace(/[’']s$/, '')];
+    var stem = k.replace(/(ies)$/, 'y').replace(/(es|ed|ing|ly|er|est|s)$/, '');
+    tries.push(stem, k.replace(/e$/, ''), stem.replace(/e$/, ''));
+    if (/(tion|sion)$/.test(k)) tries.push(k.replace(/(tion|sion)$/, 't'));
+    for (var i = 0; i < tries.length; i++) {
+      var t = tries[i];
+      if (t && t.length >= 3 && d[t]) return { w: t, m: d[t] };
+    }
+    return null;
+  }
+  function wordAt(x, y) {
+    var r = null;
+    if (document.caretRangeFromPoint) r = document.caretRangeFromPoint(x, y);
+    else if (document.caretPositionFromPoint) {
+      var p = document.caretPositionFromPoint(x, y);
+      if (p && p.offsetNode) { r = document.createRange(); r.setStart(p.offsetNode, p.offset); }
+    }
+    if (!r || !r.startContainer || r.startContainer.nodeType !== 3) return '';
+    var t = r.startContainer.textContent, o = r.startOffset;
+    var a = o, b = o;
+    while (a > 0 && /[A-Za-z'\u2019-]/.test(t.charAt(a - 1))) a--;
+    while (b < t.length && /[A-Za-z'\u2019-]/.test(t.charAt(b))) b++;
+    return t.slice(a, b);
+  }
+  function close() { if (pop) { pop.remove(); pop = null; } }
+  function show(word, x, y) {
+    close();
+    var hit = lookup(word);
+    pop = document.createElement('div');
+    pop.className = 'wpop';
+    if (hit) {
+      pop.innerHTML = '<b>' + hit.w + '</b><i>' + hit.m + '</i><span class="tip">톡 닫기 · 펜슬로 바로 필기</span>';
+    } else {
+      pop.innerHTML = '<b>' + (word || '?') + '</b><span class="miss">사전 미등록 단어</span>' +
+        '<span class="tip">앞뒤 문맥(+/−)으로 추론해 보세요</span>';
+    }
+    document.body.appendChild(pop);
+    var r = pop.getBoundingClientRect();
+    var left = Math.min(Math.max(10, x - r.width / 2), window.innerWidth - r.width - 10);
+    var top = y - r.height - 12;
+    if (top < 70) top = y + 26;
+    pop.style.left = left + 'px';
+    pop.style.top = top + 'px';
+    clearTimeout(hideT);
+    hideT = setTimeout(function () { /* 자동으로 닫지 않음 — 다음 탭에서 닫힘 */ }, 1);
+  }
+  document.addEventListener('click', function (ev) {
+    var p = ev.target.closest ? ev.target.closest('.passage') : null;
+    if (!p) { close(); return; }
+    if (ev.target.closest('button,a')) return;
+    var w = wordAt(ev.clientX, ev.clientY);
+    if (!w) { close(); return; }
+    show(w, ev.clientX, ev.clientY);
+  });
+  document.addEventListener('touchend', function (ev) {
+    var t = ev.target.closest ? ev.target.closest('.passage') : null;
+    if (!t || !ev.changedTouches || !ev.changedTouches.length) return;
+    var x = ev.changedTouches[0].clientX, y = ev.changedTouches[0].clientY;
+    var w = wordAt(x, y);
+    if (w) show(w, x, y);
+  }, { passive: true });
+  window.addEventListener('scroll', function () { if (pop) close(); }, { passive: true });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
 <script src="ink-lab.js"></script>
 <script>
 (function () {
@@ -680,7 +769,7 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
     }
   }
   function mark() {
-    var els = document.querySelectorAll('.card.qcard');
+    var els = document.querySelectorAll('.card.qcard, .card.passage');
     for (var i = 0; i < els.length; i++) els[i].setAttribute('data-ink-auto', '');
     if (window.InkLab) InkLab.rescan();
     addTip();

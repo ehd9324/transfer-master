@@ -242,6 +242,16 @@ html[data-theme="eye"] .ecard .apd{background:#16281F;color:#54D69B}
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <meta name="apple-mobile-web-app-title" content="편입 집중어휘">
 
+<style id="shell-css">
+/* v3.3 — 웹(아이패드)에서 사운드를 켠 채 페이지를 옮겨도 <audio> 가 살아 있게 하는 전체화면 뷰어 */
+#appShell{position:fixed;inset:0;z-index:70;background:var(--bg);display:none;overscroll-behavior:contain}
+#appShell.on{display:block}
+#appFrame{width:100%;height:100vh;height:100dvh;border:0;display:block;background:var(--bg)}
+html[data-theme="eye"] #appShell{background:#12171A}
+body.shelling{overflow:hidden}
+.iconbtn.syncbtn{font-size:14px}
+</style>
+
 
 <style id="polish">
 /* ── 가독성: 부드러운 고딕 + 고대비 + 넉넉한 행간 ── */
@@ -270,11 +280,12 @@ h1,h2,h3{font-weight:800}
   word-break:normal; overflow-wrap:break-word;
 }
 /* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
-.quote,.passage,.stem.serif,.qstem,.readtext{
+.quote,.stem.serif,.qstem,.readtext{
   font-family:var(--serif) !important;
   line-height:1.78; max-width:65ch; margin-bottom:14px;
   font-size:16.5px;
 }
+.passage{max-width:none}
 .stem{font-size:16px}
 .opt{font-size:14px; line-height:1.62}
 .opt .tx i{font-size:12px; color:var(--muted)}
@@ -300,15 +311,6 @@ h1 .kub{display:none !important}
   .hbar .iconbtn{width:31px; height:31px}
   .stem{font-size:15.5px}
 }
-</style>
-<style id="shell-css">
-/* v3.3 — 웹(아이패드)에서 사운드를 켠 채 페이지를 옮겨도 <audio> 가 살아 있게 하는 전체화면 뷰어 */
-#appShell{position:fixed;inset:0;z-index:70;background:var(--bg);display:none;overscroll-behavior:contain}
-#appShell.on{display:block}
-#appFrame{width:100%;height:100vh;height:100dvh;border:0;display:block;background:var(--bg)}
-html[data-theme="eye"] #appShell{background:#12171A}
-body.shelling{overflow:hidden}
-.iconbtn.syncbtn{font-size:14px}
 </style>
 </head>
 <body>

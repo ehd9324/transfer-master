@@ -116,6 +116,16 @@ html[data-theme="eye"] .pph{border-color:var(--muted);color:var(--muted)}
   border:1px solid var(--line);font-size:12.5px;color:var(--ink2);line-height:1.65;letter-spacing:-.15px}
 .qfeed2 b{color:var(--ink);font-weight:800}
 .qfeed2 .okline{color:var(--ok);font-weight:700}
+.formline{margin:4px 0 2px;font-size:11.5px;color:var(--faint);font-weight:600;letter-spacing:-.15px;line-height:1.55}
+.formline b{color:var(--ink2);font-weight:800}
+.qfeed2 .tr{display:block;margin:0 0 6px;color:var(--ink2);font-weight:600}
+.qfeed2 .fbchip{display:inline-block;margin:0 0 6px;padding:2px 8px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:11px;font-weight:800;color:var(--ink2)}
+.qfeed2 ul.whylist{list-style:none;margin:0;padding:0}
+.qfeed2 ul.whylist li{padding:4px 0;border-top:1px solid var(--line2);font-size:12px;line-height:1.55}
+.qfeed2 ul.whylist li:first-child{border-top:0}
+.qfeed2 ul.whylist li b{color:var(--ink);font-weight:800}
+.qfeed2 ul.whylist li.ok b{color:var(--ok)}
+.qfeed2 ul.whylist li.bad b{color:var(--bad)}
 .result .qact{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .btn{min-height:44px;height:auto;padding:10px 10px;line-height:1.25}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
@@ -167,11 +177,12 @@ h1,h2,h3{font-weight:800}
   word-break:normal; overflow-wrap:break-word;
 }
 /* ── 긴 지문은 시험지 세리프 + 넉넉한 줄간격 ── */
-.quote,.passage,.stem.serif,.qstem,.readtext{
+.quote,.stem.serif,.qstem,.readtext{
   font-family:var(--serif) !important;
   line-height:1.78; max-width:65ch; margin-bottom:14px;
   font-size:16.5px;
 }
+.passage{max-width:none}
 .stem{font-size:16px}
 .opt{font-size:14px; line-height:1.62}
 .opt .tx i{font-size:12px; color:var(--muted)}
@@ -218,6 +229,7 @@ h1 .kub{display:none !important}
         <button data-c="colloc" role="tab" aria-selected="false">🔗 짝짓기</button>
         <button data-c="infin" role="tab" aria-selected="false">부정사·동명사</button>
         <button data-c="trap" role="tab" aria-selected="false">🚫 수동·진행 불가</button>
+        <button data-c="ed" role="tab" aria-selected="false">🔀 생략·도치</button>
       </div>
       <div class="trow"><label class="search">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
@@ -298,7 +310,7 @@ window.PHRASES = [
 {en:"bring about",ko:"~을 초래하다",c:"verb",ex:"The reform brought about a sharp decline.",exKo:"개혁이 급격한 감소를 초래했다.",pt:"변화를 유발합니다. bring about change가 대표적입니다."},
 {en:"amount to",ko:"~에 이르다, 결국 ~이다",c:"verb",ex:"The evidence amounts to a weak case.",exKo:"증거는 결국 빈약한 사건이다.",pt:"총계와 본질 두 뜻. amount to nothing은 헛수고입니다."},
 {en:"call for",ko:"~을 요구하다",c:"verb",ex:"The report calls for stricter rules.",exKo:"보고서는 더 엄격한 규정을 요구한다.",pt:"필요·요청을 표시합니다. call for action이 대표적입니다."},
-{en:"carry out",ko:"수행하다",c:"verb",ex:"They carried out a nationwide survey.",exKo:"전국 조사를 수행했다.",pt:"계획을 실행합니다. conduct와 호환됩니다."},
+{en:"carry out",pv:"The survey was ____ by a team of students.",pvKo:"그 조사는 학생 팀에 의해 수행되었다.",ko:"수행하다",c:"verb",ex:"They carried out a nationwide survey.",exKo:"전국 조사를 수행했다.",pt:"계획을 실행합니다. conduct와 호환됩니다."},
 {en:"come up with",ko:"생각해내다",c:"verb",ex:"She came up with a cheaper method.",exKo:"그녀는 더 싼 방법을 생각해냈다.",pt:"해결책을 제시합니다. 구어적이지만 지문에도 흔합니다."},
 {en:"cut down on",ko:"~을 줄이다",c:"verb",ex:"The city cut down on car use.",exKo:"시는 차 사용을 줄였다.",pt:"소비를 감축합니다. cut back on과 같은 뜻입니다."},
 {en:"fall short of",ko:"~에 미치지 못하다",c:"verb",ex:"Sales fell short of forecasts.",exKo:"판매는 예상에 못 미쳤다.",pt:"기대에 미달함. 반대는 exceed입니다."},
@@ -306,9 +318,9 @@ window.PHRASES = [
 {en:"keep up with",ko:"따라가다",c:"verb",ex:"Wages failed to keep up with prices.",exKo:"임금이 물가를 따라가지 못했다.",pt:"속도·수준을 유지합니다. keep pace with와 같습니다."},
 {en:"make up for",ko:"보상하다",c:"verb",ex:"Nothing can make up for the loss.",exKo:"어떤 것도 그 손실을 보상할 수 없다.",pt:"결손을 보충합니다. compensate for와 호환됩니다."},
 {en:"put up with",ko:"참다",c:"verb",ex:"Residents put up with noise for years.",exKo:"주민들은 수년간 소음을 참았다.",pt:"불편을 감수합니다. tolerate와 같습니다."},
-{en:"rule out",ko:"배제하다",c:"verb",ex:"The study ruled out a genetic cause.",exKo:"연구는 유전적 원인을 배제했다.",pt:"가능성을 제거합니다. 반대는 point to입니다."},
-{en:"single out",ko:"지목하다",c:"verb",ex:"The report singles out two firms.",exKo:"보고서는 두 회사를 지목한다.",pt:"특정 대상을 부각합니다. single out A for B로도 씁니다."},
-{en:"take on",ko:"(책임을) 맡다",c:"verb",ex:"She took on the role of director.",exKo:"그녀는 이사직을 맡았다.",pt:"책임·역할을 수임합니다. take on a challenge도 흔합니다."},
+{en:"rule out",pv:"A genetic cause was ____ by the tests.",pvKo:"유전적 원인은 검사로 배제되었다.",ko:"배제하다",c:"verb",ex:"The study ruled out a genetic cause.",exKo:"연구는 유전적 원인을 배제했다.",pt:"가능성을 제거합니다. 반대는 point to입니다."},
+{en:"single out",pv:"The firm was ____ for praise.",pvKo:"그 회사는 칭찬 대상으로 singled out되었다.",ko:"지목하다",c:"verb",ex:"The report singles out two firms.",exKo:"보고서는 두 회사를 지목한다.",pt:"특정 대상을 부각합니다. single out A for B로도 씁니다."},
+{en:"take on",pv:"The role was ____ by a junior editor.",pvKo:"그 역할은 후배 편집자가 맡았다.",ko:"(책임을) 맡다",c:"verb",ex:"She took on the role of director.",exKo:"그녀는 이사직을 맡았다.",pt:"책임·역할을 수임합니다. take on a challenge도 흔합니다."},
 {en:"turn out",ko:"판명되다",c:"verb",ex:"The rumor turned out to be false.",exKo:"소문은 거짓으로 판명됐다.",pt:"결과가 밝혀짐. it turns out that 구문과 이어집니다."},
 {en:"break down",ko:"세분화하다 / 고장 나다",c:"verb",ex:"The data break down by region.",exKo:"자료는 지역별로 나뉜다.",pt:"분류와 기능 정지 두 뜻. 문맥으로 판별합니다."},
 {en:"contrary to popular belief",ko:"통념과 달리",c:"flow",ex:"Contrary to popular belief, fat is not always harmful.",exKo:"통념과 달리 지방이 항상 해로운 것은 아니다.",pt:"상식을 뒤집는 도입. 반전의 신호입니다."},
@@ -414,16 +426,16 @@ window.PHRASES = [
 {en:"under the guise of",ko:"~을 구실로",c:"prep",ex:"Fees rose under the guise of maintenance.",exKo:"유지비라는 구실로 요금이 올랐다.",pt:"겉포장과 실제를 갈라 보게 합니다."},
 {en:"for fear of",ko:"~할까 봐",c:"prep",ex:"They said nothing for fear of losing the contract.",exKo:"계약을 잃을까 봐 그들은 말하지 않았다.",pt:"회피하는 두려움의 이유입니다."},
 {en:"to the detriment of",ko:"~을 해치면서까지",c:"prep",ex:"Costs were cut to the detriment of safety.",exKo:"안전을 해치면서까지 비용이 줄었다.",pt:"손실이 가는 대상을 밝힙니다."},
-{en:"put forward",ko:"제안하다",c:"verb",ex:"Two members put forward a compromise.",exKo:"두 위원이 타협안을 제안했다.",pt:"안·주장을 공식 자리에 내놓습니다."},
+{en:"put forward",pv:"A compromise was ____ by two members.",pvKo:"두 위원이 타협안을 제시했다.",ko:"제안하다",c:"verb",ex:"Two members put forward a compromise.",exKo:"두 위원이 타협안을 제안했다.",pt:"안·주장을 공식 자리에 내놓습니다."},
 {en:"set out",ko:"시작하다, 서술하다",c:"verb",ex:"The report sets out three options.",exKo:"그 보고서는 세 가지 선택지를 서술한다.",pt:"목적을 밝히고 시작하거나 차례대로 적을 때."},
-{en:"point out",ko:"지적하다",c:"verb",ex:"She pointed out that the sample was too small.",exKo:"그녀는 표본이 너무 작다고 지적했다.",pt:"상대가 놓친 것을 짚습니다."},
+{en:"point out",pv:"The error was ____ by a reader.",pvKo:"그 오류는 한 독자에 의해 지적되었다.",ko:"지적하다",c:"verb",ex:"She pointed out that the sample was too small.",exKo:"그녀는 표본이 너무 작다고 지적했다.",pt:"상대가 놓친 것을 짚습니다."},
 {en:"point to",ko:"가리키다, 시사하다",c:"verb",ex:"All the evidence points to a single cause.",exKo:"모든 증거가 한 가지 원인을 가리킨다.",pt:"증거가 방향을 제시함을 나타냅니다."},
 {en:"result from",ko:"~에서 생기다",c:"verb",ex:"The wait resulted from a staffing gap.",exKo:"그 대기는 인력 공백에서 생겼다.",pt:"결과가 원인을 받습니다."},
 {en:"lead to",ko:"이끌다, 초래하다",c:"verb",ex:"Cheap credit led to a housing bubble.",exKo:"값싼 신용이 주택 거품을 초래했다.",pt:"연쇄의 방향을 표시합니다."},
 {en:"abide by",ko:"준수하다",c:"verb",ex:"Members must abide by the ruling.",exKo:"회원은 그 결정을 준수해야 한다.",pt:"규칙·판정을 따르는 것을 말합니다."},
 {en:"carry over",ko:"이월되다",c:"verb",ex:"Unused leave carries over to March.",exKo:"쓰지 않은 휴가는 3월로 이월된다.",pt:"다음 기간으로 넘어감입니다."},
 {en:"take over",ko:"인수하다, 이어받다",c:"verb",ex:"A rival took over the failing chain.",exKo:"경쟁사가 기우는 체인을 인수했다.",pt:"지배권이 넘어감입니다."},
-{en:"phase out",ko:"단계적으로 없애다",c:"verb",ex:"The city will phase out the old buses by 2028.",exKo:"시는 2028년까지 옛 버스를 단계적으로 없앨 것이다.",pt:"갑자기가 아니라 차츰 폐지함입니다."},
+{en:"phase out",pv:"The old buses were ____ over three years.",pvKo:"낡은 버스들은 3년에 걸쳐 단계적으로 없어졌다.",ko:"단계적으로 없애다",c:"verb",ex:"The city will phase out the old buses by 2028.",exKo:"시는 2028년까지 옛 버스를 단계적으로 없앨 것이다.",pt:"갑자기가 아니라 차츰 폐지함입니다."},
 {en:"carry on",ko:"계속하다",c:"verb",ex:"They carried on as if nothing had changed.",exKo:"그들은 아무 일도 없던 듯 계속했다.",pt:"중단 없이 이어 감입니다."},
 {en:"account to",ko:"~에게 책임을 지다",c:"verb",ex:"The board accounts to the members once a year.",exKo:"이사회는 1년에 한 번 회원에게 책임을 진다.",pt:"보고·책임의 대상을 밝힙니다."},
 {en:"stand for",ko:"의미하다, 대표하다",c:"verb",ex:"The initials stand for the union's full name.",exKo:"그 머리글자는 노조의 정식 이름을 뜻한다.",pt:"약자·상징이 뜻하는 바를 말합니다."},
@@ -431,20 +443,20 @@ window.PHRASES = [
 {en:"build on",ko:"토대로 확장하다",c:"verb",ex:"The new rule builds on the 2019 framework.",exKo:"새 규칙은 2019년 틀을 토대로 확장한다.",pt:"기존 성과를 딛고 나아감입니다."},
 {en:"account for oneself",ko:"설명하다, 해명하다",c:"verb",ex:"The manager had to account for the missing funds.",exKo:"관리자는 사라진 자금을 해명해야 했다.",pt:"행동의 이유를 밝히라는 뜻입니다."},
 {en:"hold back",ko:"막다, 숨기다",c:"verb",ex:"He held back the second half of the story.",exKo:"그는 이야기의 뒷부분을 감췄다.",pt:"진행·공개를 멈추는 뜻입니다."},
-{en:"put off",ko:"미루다",c:"verb",ex:"They put off the vote until spring.",exKo:"그들은 표결을 봄으로 미뤘다.",pt:"postpone의 구어체입니다."},
-{en:"bring up",ko:"꺼내다, 언급하다",c:"verb",ex:"She brought up the safety record twice.",exKo:"그녀는 안전 기록을 두 번 꺼냈다.",pt:"화제로 올리는 뜻입니다."},
+{en:"put off",pv:"The meeting was ____ until Friday.",pvKo:"회의는 금요일로 연기되었다.",ko:"미루다",c:"verb",ex:"They put off the vote until spring.",exKo:"그들은 표결을 봄으로 미뤘다.",pt:"postpone의 구어체입니다."},
+{en:"bring up",pv:"The issue was ____ at the last meeting.",pvKo:"그 문제는 지난 회의에서 꺼내졌다.",ko:"꺼내다, 언급하다",c:"verb",ex:"She brought up the safety record twice.",exKo:"그녀는 안전 기록을 두 번 꺼냈다.",pt:"화제로 올리는 뜻입니다."},
 {en:"follow through",ko:"끝까지 밀고 나가다",c:"verb",ex:"Good plans fail when nobody follows through.",exKo:"아무도 끝까지 밀고 나가지 않으면 좋은 계획도 실패한다.",pt:"약속한 일을 완수함입니다."},
 {en:"look forward to",ko:"기대하다",c:"verb",ex:"Staff look forward to the shorter winter hours.",exKo:"직원들은 짧아진 겨울 근무시간을 기대한다.",pt:"뒤에 명사·동명사가 옵니다."},
 {en:"come across",ko:"우연히 만나다",c:"verb",ex:"She came across the letter while cleaning.",exKo:"그녀는 청소하다 그 편지를 우연히 발견했다.",pt:"뜻은 '인상을 주다'로도 쓰입니다."},
 {en:"hold up",ko:"지연시키다, 버티다",c:"verb",ex:"Fog held up the morning flights.",exKo:"안개가 아침 항공편을 지연시켰다.",pt:"지연과 견딤 두 뜻이 있습니다."},
-{en:"take up",ko:"차지하다, 시작하다",c:"verb",ex:"The tables take up half the hall.",exKo:"탁자가 홀의 절반을 차지한다.",pt:"공간·시간·취미를 맡는 뜻입니다."},
+{en:"take up",pv:"The offer was ____ without debate.",pvKo:"그 제안은 논의 없이 받아들여졌다.",ko:"차지하다, 시작하다",c:"verb",ex:"The tables take up half the hall.",exKo:"탁자가 홀의 절반을 차지한다.",pt:"공간·시간·취미를 맡는 뜻입니다."},
 {en:"go through",ko:"겪다, 검토하다",c:"verb",ex:"The firm went through two audits last year.",exKo:"그 회사는 작년에 두 번의 감사를 겪었다.",pt:"경험과 훑어보기 두 뜻입니다."},
 {en:"set off",ko:"출발시키다, 촉발하다",c:"verb",ex:"One spark set off the whole store.",exKo:"불꽃 하나가 창고 전체를 태웠다.",pt:"출발과 폭발 두 방향이 있습니다."},
 {en:"work out",ko:"해결하다, 운동하다",c:"verb",ex:"They worked out a cheaper schedule.",exKo:"그들은 더 싼 일정을 짜 냈다.",pt:"계산·해결·운동의 세 뜻입니다."},
 {en:"figure out",ko:"알아내다",c:"verb",ex:"No one could figure out why the alarm rang.",exKo:"아무도 경보가 왜 울렸는지 알아내지 못했다.",pt:"생각해서 답을 찾는 구어체입니다."},
 {en:"stand out",ko:"두드러지다",c:"verb",ex:"Two figures stand out in the report.",exKo:"보고서에서 두 수치가 두드러진다.",pt:"주변과 달라 눈에 띔입니다."},
-{en:"lay off",ko:"해고하다",c:"verb",ex:"The plant laid off forty workers in March.",exKo:"그 공장은 3월에 노동자 40명을 해고했다.",pt:"경기 때문에 일자리를 끊는 것입니다."},
-{en:"back up",ko:"뒷받침하다, 백업하다",c:"verb",ex:"Two emails back up the oral agreement.",exKo:"이메일 두 통이 구두 합의를 뒷받침한다.",pt:"지지와 자료 복사 두 뜻입니다."},
+{en:"lay off",pv:"Two hundred workers were ____ in the merger.",pvKo:"합병 과정에서 노동자 200명이 해고되었다.",ko:"해고하다",c:"verb",ex:"The plant laid off forty workers in March.",exKo:"그 공장은 3월에 노동자 40명을 해고했다.",pt:"경기 때문에 일자리를 끊는 것입니다."},
+{en:"back up",pv:"The claim was ____ by two emails.",pvKo:"그 주장은 이메일 두 통으로 뒷받침되었다.",ko:"뒷받침하다, 백업하다",c:"verb",ex:"Two emails back up the oral agreement.",exKo:"이메일 두 통이 구두 합의를 뒷받침한다.",pt:"지지와 자료 복사 두 뜻입니다."},
 {en:"the crux of the matter is",ko:"문제의 핵심은",c:"flow",ex:"The crux of the matter is who holds the data.",exKo:"문제의 핵심은 누가 자료를 쥐고 있느냐다.",pt:"논의의 중심으로 독자를 끌어들입니다."},
 {en:"one possible explanation is",ko:"한 가지 가능한 설명은",c:"flow",ex:"One possible explanation is the change in diet.",exKo:"한 가지 가능한 설명은 식생활의 변화다.",pt:"인과 설명을 도입하는 정형입니다."},
 {en:"this suggests that",ko:"이는 ~을 시사한다",c:"flow",ex:"This suggests that the second factor matters more.",exKo:"이는 두 번째 요인이 더 중요함을 시사한다.",pt:"증거에서 해석으로 넘어갑니다."},
@@ -829,17 +841,45 @@ window.PHRASES = [
 {en:"despite vs although (전치사 despite)",ko:"~에도 불구하고 (전치사)",c:"trap",ex:"Despite the heavy rain, the match continued.",exKo:"폭우에도 불구하고 경기는 계속되었다.",pt:"despite는 전치사, although는 접속사. 뒤에 명사구가 오면 despite입니다.",g:"conjprep",bex:"____ the heavy rain, the match continued.",opts:["Despite", "Although", "Even though", "While"],ans:"Despite",wrong_ex:"Although the heavy rain, the match continued.",fix:"although는 접속사라 명사구 the heavy rain 앞에 쓸 수 없고, 전치사 Despite가 맞습니다."},
 {en:"although vs despite (접속사 although)",ko:"~에도 불구하고 (접속사)",c:"trap",ex:"Although it rained heavily, the match continued.",exKo:"비가 많이 왔음에도 불구하고 경기는 계속되었다.",pt:"뒤에 '주어+동사'가 오면 although, 명사구가 오면 despite입니다.",g:"conjprep",bex:"____ it rained heavily, the match continued.",opts:["Although", "Despite", "Because of", "During"],ans:"Although",wrong_ex:"Despite it rained heavily, the match continued.",fix:"뒤에 절(it rained heavily)이 오므로 전치사 Despite가 아니라 접속사 Although가 맞습니다."},
 {en:"because of vs because (전치사구)",ko:"~ 때문에 (전치사구)",c:"trap",ex:"The flight was canceled because of the storm.",exKo:"그 항공편은 폭풍 때문에 취소되었다.",pt:"because of는 전치사구로 명사구를, because는 접속사로 절을 이끕니다.",g:"conjprep",bex:"The flight was canceled ____ the storm.",opts:["because of", "because", "so that", "as if"],ans:"because of",wrong_ex:"The flight was canceled because the storm.",fix:"because는 접속사라 명사구 the storm 앞에 쓸 수 없고, 전치사구 because of가 맞습니다."},
-{en:"because vs because of (접속사 because)",ko:"~ 때문에 (접속사)",c:"trap",ex:"The game was postponed because the field was flooded.",exKo:"경기장이 물에 잠겨서 경기가 연기되었다.",pt:"뒤에 절이 오면 because, 명사구가 오면 because of입니다.",g:"conjprep",bex:"The game was postponed ____ the field was flooded.",opts:["because", "because of", "despite", "during"],ans:"because",wrong_ex:"The game was postponed because of the field was flooded.",fix:"뒤에 절(the field was flooded)이 오므로 전치사구 because of가 아니라 접속사 because가 맞습니다."}
+{en:"because vs because of (접속사 because)",ko:"~ 때문에 (접속사)",c:"trap",ex:"The game was postponed because the field was flooded.",exKo:"경기장이 물에 잠겨서 경기가 연기되었다.",pt:"뒤에 절이 오면 because, 명사구가 오면 because of입니다.",g:"conjprep",bex:"The game was postponed ____ the field was flooded.",opts:["because", "because of", "despite", "during"],ans:"because",wrong_ex:"The game was postponed because of the field was flooded.",fix:"뒤에 절(the field was flooded)이 오므로 전치사구 because of가 아니라 접속사 because가 맞습니다."},
+{en:"that 생략 (think/believe)",ko:"~라고 생각하다 — 목적절 that 생략",c:"ed",ex:"Most experts think the policy will succeed.",exKo:"대부분의 전문가는 그 정책이 성공할 것이라고 생각한다.",pt:"think·believe·say 뒤 목적절의 that은 생략할 수 있습니다. that이 없어도 뒤에는 주어+동사의 완전한 절이 옵니다.",g:"ed",wrong_ex:"Most experts think the policy to succeed.",fix:"think 뒤에는 (that)절이 오며, to부정사로 바꿀 수 없습니다."},
+{en:"목적격 관계대명사 생략",ko:"(which/whom) 생략",c:"ed",ex:"The book I borrowed last week is overdue.",exKo:"지난주에 빌린 그 책은 반납 기한이 지났다.",pt:"목적격 관계대명사 which·whom은 생략할 수 있습니다 — The book (which) I borrowed.",g:"ed",wrong_ex:"The book what I borrowed last week is overdue.",fix:"선행사가 있으면 what을 쓰지 않고 (which)를 쓰거나 생략합니다."},
+{en:"시간 부사절 주어+be 생략",ko:"while/when + (주어+be) 생략",c:"ed",ex:"While reading the report, she noticed a gap.",exKo:"보고서를 읽으면서 그녀는 빈틈을 발견했다.",pt:"while·when 뒤에서 주어+be를 생략하면 -ing만 남습니다 — While (she was) reading.",g:"ed",wrong_ex:"While read the report, she noticed a gap.",fix:"주어+be를 생략할 때 남는 것은 -ing 형태입니다."},
+{en:"조건 부사절 생략 (If possible)",ko:"if (it is) possible → If possible",c:"ed",ex:"If possible, submit the form by Friday.",exKo:"가능하면 금요일까지 서식을 내세요.",pt:"If (it is) possible처럼 주어+be가 굳어져 생략된 관용 표현입니다.",g:"ed",wrong_ex:"If possibly, submit the form by Friday.",fix:"관용 표현은 If possible로 굳어져 있습니다."},
+{en:"than 대동사",ko:"than + do/does/did",c:"ed",ex:"She works harder than she did last year.",exKo:"그녀는 작년보다 더 열심히 일한다.",pt:"than·as 뒤에서 반복되는 동사는 do/does/did로 대신합니다(대동사).",g:"ed",wrong_ex:"She works harder than she done last year.",fix:"than절 대동사는 did — done은 조동사 없이 쓰지 않습니다."},
+{en:"Not only 도치",ko:"Not only + 조동사 + 주어",c:"ed",ex:"Not only did the firm lose money, but it also lost trust.",exKo:"그 회사는 돈을 잃었을 뿐 아니라 신뢰도 잃었다.",pt:"부정어 Not only가 문두에 오면 조동사가 주어 앞으로 나옵니다(did + 주어 + 동사원형).",g:"ed",wrong_ex:"Not only the firm lost money, but it also lost trust.",fix:"부정어가 문두에 오면 조동사 도치가 필요합니다 — Not only did the firm lose …",bex:"Not only ____ the firm lose money, but it also lost trust.",opts:["did", "does", "has", "was"],ans:"did"},
+{en:"Never 도치",ko:"Never + 조동사 + 주어",c:"ed",ex:"Never have I seen such a crowd.",exKo:"그런 인파는 본 적이 없다.",pt:"Never·Rarely 같은 부정 부사가 문두에 오면 조동사 도치 — Never have I seen.",g:"ed",wrong_ex:"Never I have seen such a crowd.",fix:"Never가 문두에 오면 have가 주어 앞으로 나옵니다.",bex:"Never ____ I seen such a crowd.",opts:["have", "has", "did", "was"],ans:"have"},
+{en:"Seldom 도치",ko:"Seldom + 조동사 + 주어",c:"ed",ex:"Seldom does he miss a deadline.",exKo:"그는 마감을 거의 놓치지 않는다.",pt:"Seldom·Hardly·Little이 문두에 오면 조동사 도치 — Seldom does he miss.",g:"ed",wrong_ex:"Seldom he misses a deadline.",fix:"Seldom이 문두에 오면 does가 주어 앞으로 나오고 동사는 원형이 됩니다.",bex:"Seldom ____ he miss a deadline.",opts:["does", "do", "did", "has"],ans:"does"},
+{en:"Only + 부사구 도치",ko:"Only after/when + 조동사 + 주어",c:"ed",ex:"Only after the audit did the board act.",exKo:"감사가 있은 뒤에야 이사회는 움직였다.",pt:"Only + 부사구가 문두에 오면 주절에서 조동사 도치 — Only after the audit did the board act.",g:"ed",wrong_ex:"Only after the audit the board acted.",fix:"Only 부사구 뒤 주절은 도치가 필요합니다.",bex:"Only after the audit ____ the board act.",opts:["did", "does", "has", "was"],ans:"did"},
+{en:"Hardly ~ when 도치",ko:"Hardly had + 주어 + p.p. ~ when",c:"ed",ex:"Hardly had he arrived when the meeting began.",exKo:"그가 도착하자마자 회의가 시작됐다.",pt:"Hardly가 문두에 오면 had가 주어 앞으로 — Hardly had he arrived when …(~하자마자).",g:"ed",wrong_ex:"Hardly he had arrived when the meeting began.",fix:"Hardly 문두에서는 조동사 had가 주어 앞에 옵니다.",bex:"Hardly ____ he arrived when the meeting began.",opts:["had", "has", "did", "was"],ans:"had"},
+{en:"No sooner ~ than 도치",ko:"No sooner had + 주어 + p.p. ~ than",c:"ed",ex:"No sooner had the ban begun than prices rose.",exKo:"금지가 시작되자마자 가격이 올랐다.",pt:"No sooner가 문두에 오면 had 도치, 짝은 than입니다(when 아님).",g:"ed",wrong_ex:"No sooner the ban had begun than prices rose.",fix:"No sooner 문두에서는 had가 주어 앞으로 나옵니다.",bex:"No sooner ____ the ban begun than prices rose.",opts:["had", "has", "did", "was"],ans:"had"},
+{en:"가정법 Were 도치",ko:"Were + 주어 ~ (if 생략)",c:"ed",ex:"Were I in your position, I would wait.",exKo:"내가 네 처지라면 기다리겠다.",pt:"if를 생략하면 Were + 주어 + 보어 순서로 도치됩니다. be동사는 항상 were.",g:"ed",wrong_ex:"Were I am in your position, I would wait.",fix:"도치 가정법에서는 Were I ~처럼 were를 씁니다.",bex:"____ I in your position, I would wait.",opts:["Were", "Was", "Had", "Should"],ans:"Were"},
+{en:"가정법 Had 도치",ko:"Had + 주어 + p.p. ~",c:"ed",ex:"Had she known, she would have called.",exKo:"그녀가 알았더라면 전화했을 것이다.",pt:"if를 생략한 과거완료 가정법 — Had + 주어 + p.p., 주절은 would have p.p.",g:"ed",wrong_ex:"Had she knew, she would have called.",fix:"Had 뒤에는 과거분사가 옵니다(knew ✗ → known)."},
+{en:"가정법 Should 도치",ko:"Should + 주어 + 동사원형",c:"ed",ex:"Should you need help, call the office.",exKo:"도움이 필요하면 사무실로 전화하세요.",pt:"if를 생략한 Should 도치 — Should + 주어 + 동사원형(~한다면).",g:"ed",wrong_ex:"Should you needed help, call the office.",fix:"Should 뒤에는 동사원형이 옵니다(needed ✗)."},
+{en:"So 도치 (동의)",ko:"So + 조동사 + 주어 — …도 그렇다",c:"ed",ex:"The north is wet; so is the south.",exKo:"북쪽은 습하고 남쪽도 그렇다.",pt:"앞 문장과 같은 상태임을 나타낼 때 So + 조동사 + 주어 — so is the south.",g:"ed",wrong_ex:"The north is wet; so the south is.",fix:"So가 '…도 그렇다'일 때는 So + 조동사 + 주어 순서로 도치합니다.",bex:"The north is wet; so ____ the south.",opts:["is", "does", "has", "was"],ans:"is"},
+{en:"Neither/Nor 도치",ko:"nor + 조동사 + 주어",c:"ed",ex:"He never complained, nor did he explain.",exKo:"그는 불평하지 않았고 설명도 하지 않았다.",pt:"부정 동의는 nor/neither + 조동사 + 주어 — nor did he explain.",g:"ed",wrong_ex:"He never complained, nor he did explain.",fix:"nor 뒤에서도 조동사가 주어 앞으로 나옵니다."},
+{en:"장소 부사구 도치",ko:"부사구 + 동사 + 주어",c:"ed",ex:"On the wall hung a large map.",exKo:"벽에는 큰 지도가 걸려 있었다.",pt:"장소 부사구가 문두에 오면 동사가 주어보다 먼저 옵니다 — On the wall hung a map.",g:"ed",wrong_ex:"On the wall a large map hung.",fix:"부사구 문두에서는 주어-동사가 도치됩니다(hung a map)."},
+{en:"Such 보어 도치",ko:"Such + be + 주어 + that",c:"ed",ex:"Such was the damage that the road closed.",exKo:"피해가 워낙 커서 도로가 폐쇄됐다.",pt:"Such + be + 주어 + that ~ — '너무 ~해서 …하다'의 도치형입니다.",g:"ed",wrong_ex:"Such the damage was that the road closed.",fix:"Such가 문두에 오면 be동사가 주어 앞으로 나옵니다."},
+{en:"명령문 주어 생략",ko:"(You) + 동사원형",c:"ed",ex:"Turn off the lights before leaving.",exKo:"떠나기 전에 불을 끄세요.",pt:"명령문은 주어 You를 생략하고 동사원형으로 시작합니다.",g:"ed",wrong_ex:"Turns off the lights before leaving.",fix:"명령문은 주어를 생략하므로 3인칭 -s를 붙이지 않습니다."},
+{en:"동격 that 생략 불가",ko:"the idea that ~ (that 생략 ✗)",c:"ed",ex:"The idea that prices always rise is false.",exKo:"가격이 늘 오른다는 생각은 틀렸다.",pt:"동격 that은 생략할 수 없습니다(목적절의 that과 다름).",g:"ed",wrong_ex:"The idea prices always rise is false.",fix:"동격 that은 생략할 수 없어 주어와 동사가 붙으면 문장이 깨집니다."},
+{en:"관계부사 생략",ko:"the year (when) we moved",c:"ed",ex:"The year we moved here was 2019.",exKo:"우리가 이사 온 해는 2019년이었다.",pt:"관계부사 when·where는 선행사가 분명하면 생략할 수 있습니다.",g:"ed",wrong_ex:"The year when we moved here it was 2019.",fix:"관계부사절 뒤에 주어 it을 또 쓰면 안 됩니다."},
+{en:"전치사 + 관계대명사",ko:"the rate at which ~",c:"ed",ex:"The rate at which data travel is rising.",exKo:"데이터가 이동하는 속도가 빨라지고 있다.",pt:"전치사가 관계사 앞에 오면 which를 씁니다 — at which. that은 올 수 없습니다.",g:"ed",wrong_ex:"The rate at that data travel is rising.",fix:"전치사 바로 뒤에는 that을 쓸 수 없습니다(at which)."},
+{en:"대부정사 to 생략",ko:"refuse to (leave) — to만 남김",c:"ed",ex:"I asked him to leave, but he refused to.",exKo:"그에게 떠나라고 했지만 그는 거절했다.",pt:"반복되는 to부정사는 동사원형을 지우고 to만 남깁니다(대부정사).",g:"ed",wrong_ex:"I asked him to leave, but he refused it.",fix:"앞의 to부정사를 받을 때는 to만 남깁니다(refused to).",bex:"I asked him to leave, but he refused ____.",opts:["to", "it", "so", "that"],ans:"to"},
+{en:"분사구문 주어 일치",ko:"Walking home, 주어가 같아야",c:"ed",ex:"Walking home, she found a wallet.",exKo:"집으로 걸어가다가 그녀는 지갑을 발견했다.",pt:"분사구문의 생략된 주어는 주절 주어와 같아야 합니다(현 dangling).",g:"ed",wrong_ex:"Walking home, the rain started.",fix:"분사구문의 주어(Walking 하는 사람)와 주절 주어가 달라 문장이 깨집니다."},
+{en:"Not until 도치",ko:"Not until + 부사구 + 조동사 + 주어",c:"ed",ex:"Not until midnight did the results appear.",exKo:"자정이 되어서야 결과가 나왔다.",pt:"Not until + 부사구가 문두에 오면 주절에서 조동사 도치 — did the results appear.",g:"ed",wrong_ex:"Not until midnight the results appeared.",fix:"Not until 문두에서는 주절에 조동사 도치가 필요합니다.",bex:"Not until midnight ____ the results appear.",opts:["did", "does", "has", "was"],ans:"did"},
+{en:"Little did 도치",ko:"Little did + 주어 + 동사",c:"ed",ex:"Little did he know that the deal had failed.",exKo:"그는 그 거래가 실패했음을 거의 알지 못했다.",pt:"Little이 문두에 오면 조동사 도치 — Little did he know that …",g:"ed",wrong_ex:"Little he knew that the deal had failed.",fix:"Little 문두에서는 did가 주어 앞으로 나옵니다."}
 ];
 
 (function () {
   var PH = window.PHRASES;
   var CATS = { all: '전체', logic: '논리 전환', prep: '전치사', verb: '구동사', flow: '흐름 신호',
-               colloc: '🔗 짝짓기', infin: '부정사·동명사', trap: '🚫 수동·진행 불가' };
+               colloc: '🔗 짝짓기', infin: '부정사·동명사', trap: '🚫 수동·진행 불가',
+               ed: '🔀 생략·도치' };
   var SUBS = { v: '동사+전치사', a: '형용사+전치사', t: '전치사 X 함정',
                to: '전치사 to+~ing', ger: '동명사만', inf: 'to부정사만', diff: 'to V vs ~ing', need: '~ing = 수동',
                nopass: '수동태 불가', noprog: '진행형 불가',
-               confuse: '자·타동사 혼동', conjprep: '전치사 vs 접속사' };
+               confuse: '자·타동사 혼동', conjprep: '전치사 vs 접속사',
+               ed: '생략·도치' };
   var KEY = 'phrases_v2';
   var $ = function (s) { return document.querySelector(s); };
   var Q = { c: 'all', q: '', hide: false, hideP: false };
@@ -894,7 +934,7 @@ window.PHRASES = [
 
   function isColl(p) { return p.c === 'colloc'; }
   function isInf(p) { return p.c === 'infin'; }
-  function isTrap(p) { return p.c === 'trap'; }
+  function isTrap(p) { return p.c === 'trap' || (p.c === 'ed' && !!p.wrong_ex); }
   function ptLabel(p) { return (isColl(p) || isInf(p) || isTrap(p)) ? '함정 포인트' : '독해 포인트'; }
   function chipOf(p) { return SUBS[p.g] || CATS[p.c] || ''; }
 
@@ -926,6 +966,7 @@ window.PHRASES = [
         '<div class="chd"><button class="en" data-say="' + esc(p.ex) + '" aria-label="예문 듣기"><span class="pat">' + enHTML(p, hideOne) +
         '</span><span class="spk">🔊</span></button><span class="cat">' + esc(chipOf(p)) + '</span></div>' +
         '<div class="ko' + (hideOne ? ' hidden' : '') + '" data-ko="1">' + (hideOne ? '▨ 눌러서 뜻 보기' : esc(p.ko)) + '</div>' +
+        (hideOne ? '' : (formInfo(p) ? '<div class="formline">' + formInfo(p) + '</div>' : '')) +
         '<div class="ex">' + esc(p.ex) + '<span class="ko2">' + esc(p.exKo) + '</span>' +
         (isTrap(p) && p.wrong_ex ? '<span class="w2">❌ ' + esc(p.wrong_ex) + '</span>' : '') + '</div>' +
         '<div class="pt"><b>' + ptLabel(p) + '</b> · ' +
@@ -962,7 +1003,7 @@ window.PHRASES = [
   }
   function ranges() {
     return [['all', '전체'], ['colloc', '🔗 전치사 짝짓기'], ['infin', '부정사·동명사'],
-            ['trap', '🚫 수동·진행 불가'],
+            ['trap', '🚫 수동·진행 불가'], ['ed', '🔀 생략·도치'],
             ['logic', '논리 전환'], ['prep', '전치사'], ['verb', '구동사'], ['flow', '흐름 신호'],
             ['wrong', '틀린 것만 (' + wrongList().length + ')']];
   }
@@ -970,6 +1011,7 @@ window.PHRASES = [
     if (SET.c === 'colloc') return [['mix', '뜻+전치사 섞기'], ['prep', '전치사 빈칸'], ['meaning', '뜻 고르기']];
     if (SET.c === 'infin') return [['mix', '뜻+형태 섞기'], ['form', 'to V / ~ing 고르기'], ['meaning', '뜻 고르기']];
     if (SET.c === 'trap') return [['mix', 'O/X + 4지선다 섞기'], ['ox', '⭕/❌ O·X'], ['trap4', '4지선다']];
+    if (SET.c === 'ed') return [['mix', 'O/X + 빈칸 섞기'], ['ox', '⭕/❌ O·X'], ['trap4', '빈칸 4지선다']];
     return [['mix', '뜻+빈칸 섞기'], ['meaning', '뜻 고르기'], ['blank', '빈칸 채우기']];
   }
   function curType() {
@@ -1022,38 +1064,258 @@ window.PHRASES = [
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
   }
+  /* ── 동사 활용형(과거·과거분사·3인칭·진행) ─────────────────── */
+  var IRREG = {
+    be: ['was', 'were', 'been', 'being', 'is', 'are', 'am'],
+    go: ['went', 'gone', 'goes', 'going'],
+    have: ['had', 'has', 'having'], do: ['did', 'done', 'does', 'doing'],
+    bring: ['brought'], take: ['took', 'taken'], come: ['came', 'come'], get: ['got', 'gotten'],
+    give: ['gave', 'given'], make: ['made'], put: ['put'], putt: ['put'],
+    set: ['set'], let: ['let'], cut: ['cut'], hit: ['hit'], shut: ['shut'], spread: ['spread'],
+    break: ['broke', 'broken'], fall: ['fell', 'fallen'], rise: ['rose', 'risen'],
+    arise: ['arose', 'arisen'], raise: ['raised'], lie: ['lay', 'lain', 'lying'],
+    lay: ['laid', 'laying'], find: ['found'], hold: ['held'], keep: ['kept'],
+    leave: ['left'], lose: ['lost'], meet: ['met'], pay: ['paid'], say: ['said'],
+    see: ['saw', 'seen'], sell: ['sold'], send: ['sent'], spend: ['spent'],
+    stand: ['stood'], teach: ['taught'], tell: ['told'], think: ['thought'],
+    understand: ['understood'], wear: ['wore', 'worn'], win: ['won'], write: ['wrote', 'written'],
+    drive: ['drove', 'driven'], eat: ['ate', 'eaten'], feel: ['felt'], fight: ['fought'],
+    grow: ['grew', 'grown'], hear: ['heard'], lead: ['led'], mean: ['meant'],
+    run: ['ran', 'run'], seek: ['sought'], seek_out: ['sought'], show: ['showed', 'shown'],
+    speak: ['spoke', 'spoken'], seekk: [], stick: ['stuck'], strike: ['struck'],
+    bear: ['bore', 'borne'], beat: ['beat', 'beaten'], begin: ['began', 'begun'],
+    bind: ['bound'], bite: ['bit', 'bitten'], blow: ['blew', 'blown'], build: ['built'],
+    burn: ['burnt', 'burned'], buy: ['bought'], catch: ['caught'], choose: ['chose', 'chosen'],
+    deal: ['dealt'], dig: ['dug'], draw: ['drew', 'drawn'], drink: ['drank', 'drunk'],
+    forget: ['forgot', 'forgotten'], forgive: ['forgave', 'forgiven'], freeze: ['froze', 'frozen'],
+    hang: ['hung'], hide: ['hid', 'hidden'], know: ['knew', 'known'], lend: ['lent'],
+    ride: ['rode', 'ridden'], ring: ['rang', 'rung'], shake: ['shook', 'shaken'],
+    shine: ['shone', 'shined'], shoot: ['shot'], sing: ['sang', 'sung'], sink: ['sank', 'sunk'],
+    sit: ['sat'], sleep: ['slept'], slide: ['slid'], sow: ['sowed', 'sown'],
+    spit: ['spat', 'spit'], split: ['split'], spoil: ['spoilt', 'spoiled'],
+    spring: ['sprang', 'sprung'], steal: ['stole', 'stolen'], sting: ['stung'],
+    stink: ['stank', 'stunk'], sweep: ['swept'], swim: ['swam', 'swum'],
+    swing: ['swung'], tear: ['tore', 'torn'], throw: ['threw', 'thrown'],
+    wake: ['woke', 'woken'], weep: ['wept'], wind: ['wound'], withdraw: ['withdrew', 'withdrawn'],
+    withstand: ['withstood'], forgivee: [], flee: ['fled'], feed: ['fed'],
+    forbid: ['forbade', 'forbidden'], become: ['became', 'become'], overcome: ['overcame', 'overcome'],
+    undergo: ['underwent', 'undergone'], undertake: ['undertook', 'undertaken'],
+    mistake: ['mistook', 'mistaken'], overtake: ['overtook', 'overtaken'],
+    foresee: ['foresaw', 'foreseen'], rebuild: ['rebuilt'], uphold: ['upheld'],
+    set_aside: ['set']
+  };
+  function isCVC(b) { return /^[a-z]*[aeiou][bdgklmnprstvz]$/.test(b); }
+  function pastOf(v) {
+    var b = String(v).toLowerCase(), irr = IRREG[b] || [];
+    if (irr.length) return irr[0];
+    if (/e$/.test(b)) return b + 'd';
+    if (/[^aeiou]y$/.test(b)) return b.slice(0, -1) + 'ied';
+    if (isCVC(b)) return b + b.slice(-1) + 'ed';
+    return b + 'ed';
+  }
+  function ppOf(v) {
+    var b = String(v).toLowerCase(), irr = IRREG[b] || [];
+    if (irr.length) return irr[1] || irr[0];
+    return pastOf(b);
+  }
+  function ingOf(v) {
+    var b = String(v).toLowerCase();
+    if (/ie$/.test(b)) return b.slice(0, -2) + 'ying';
+    if (/e$/.test(b) && !/ee$/.test(b)) return b.slice(0, -1) + 'ing';
+    if (isCVC(b)) return b + b.slice(-1) + 'ing';
+    return b + 'ing';
+  }
+  function formsOf(w) {
+    var b = String(w || '').toLowerCase(), out = [b, pastOf(b), ppOf(b), ingOf(b)];
+    if (IRREG[b]) out = out.concat(IRREG[b]);
+    out.push(b + 's');
+    if (/[^aeiou]y$/.test(b)) out.push(b.slice(0, -1) + 'ies');
+    else if (/(s|x|z|ch|sh)$/.test(b)) out.push(b + 'es');
+    var seen = {}; return out.filter(function (x) { if (seen[x]) return false; seen[x] = 1; return true; });
+  }
+  /* 수동태로 잘 쓰지 않는 표현 — 카드에 '수동 불가'로 표시 */
+  var NOPASS = {
+    'amount to': 1, 'come across': 1, 'fall short of': 1, 'turn out': 1, 'break down': 1,
+    'go through': 1, 'run into': 1, 'look forward to': 1, 'hinge on': 1, 'follow through': 1,
+    'come up with': 1, 'get rid of': 1, 'keep up with': 1, 'make up for': 1, 'cut down on': 1,
+    'draw on': 1, 'account for oneself': 1, 'inherent in': 1, 'alien to': 1
+  };
+  var FORM = {};
+  PH.forEach(function (q) { formsOf(q.en.split(' ')[0]).forEach(function (f) { FORM[f] = 1; }); });
+  function isForm(tok, base) {
+    tok = tok.toLowerCase();
+    if (tok === String(base).toLowerCase()) return true;
+    return formsOf(base).indexOf(tok) >= 0;
+  }
+  var GAPW = /^(A|B|V|sb|sth|someone|something|one's|oneself|~|~ing|∼)$/;
+  function phraseTokens(en) {
+    return String(en).replace(/\s+/g, ' ').trim().split(' ').map(function (t) {
+      return GAPW.test(t) ? null : t.replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, '');
+    });
+  }
+  /* 문장에서 표현(굴절형 포함)이 차지하는 구간을 찾는다 */
+  function findSpan(p) {
+    var toks = phraseTokens(p.en).filter(function (t) { return t; });
+    if (!toks.length) return null;
+    var ex = p.ex || '';
+    var map = [], re = /[A-Za-z][A-Za-z'’-]*/g, m;
+    while ((m = re.exec(ex))) map.push({ t: m[0], a: m.index, b: m.index + m[0].length });
+    var best = null;
+    for (var s = 0; s < map.length; s++) {
+      if (!isForm(map[s].t, toks[0])) continue;
+      var at = s, ok = true, last = s;
+      for (var k = 1; k < toks.length; k++) {
+        var found = -1;
+        var limit = k === 1 ? 1 : 4;            /* 필요하면 사이에 목적어 허용 */
+        for (var j = at + 1; j < map.length && j <= at + limit; j++) {
+          if (isForm(map[j].t, toks[k])) { found = j; break; }
+        }
+        if (found < 0) { ok = false; break; }
+        at = found; last = found;
+      }
+      if (ok) { best = { a: map[s].a, b: map[last].b }; break; }
+    }
+    return best;
+  }
   function blankOf(p) {
-    var re = new RegExp('\\b' + p.en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*', 'i');
-    var m = re.exec(p.ex);
-    if (!m) return p.ex;
-    return p.ex.slice(0, m.index) + '____' + p.ex.slice(m.index + m[0].length);
+    if (p.bex && p.bex.indexOf('____') >= 0) return p.bex;
+    var sp = findSpan(p);
+    if (!sp) {
+      /* 마지막 안전장치: 표제어 첫 단어라도 뚫는다 */
+      var head = phraseTokens(p.en)[0];
+      if (head) {
+        var re2 = new RegExp('\\b' + head.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*', 'i');
+        var m2 = re2.exec(p.ex || '');
+        if (m2) return p.ex.slice(0, m2.index) + '____' + p.ex.slice(m2.index + m2[0].length);
+      }
+      return p.ex;
+    }
+    return p.ex.slice(0, sp.a) + '____' + p.ex.slice(sp.b);
+  }
+  /* 표제어의 시제·태 표기 — 카드·해설에 함께 보여 준다 */
+  function formInfo(p) {
+    if (p.c !== 'verb' && p.c !== 'colloc') return '';
+    if (p.g === 'a') return '';                       /* 형용사구는 시제 없음 */
+    var en = p.c === 'colloc' ? String(p.enA || '').replace(/\s*A\s*$/, '').trim() : p.en;
+    var toks = phraseTokens(en).filter(function (t) { return t; });
+    if (!toks.length) return '';
+    var head = toks[0];
+    var rest = toks.slice(1).join(' ');
+    if (p.c === 'colloc' && p.prep && p.prep !== '(없음)' && rest.indexOf(p.prep) < 0) rest = (rest + ' ' + p.prep).trim();
+    var past = pastOf(head) + (rest ? ' ' + rest : '');
+    var pp = ppOf(head) + (rest ? ' ' + rest : '');
+    var ing = ingOf(head) + (rest ? ' ' + rest : '');
+    var noPass = /수동\s*(태)?\s*(X|불가)/.test(p.en + ' ' + p.pt) || p.g === 'nopass' || NOPASS[String(p.en).toLowerCase()];
+    var s = '과거 <b>' + esc(past) + '</b> · 과거분사 <b>' + esc(pp) + '</b> · 진행 <b>' + esc(ing) + '</b>';
+    s += noPass ? ' · <b>수동 불가</b>' : ' · 수동 <b>be ' + esc(pp) + '</b>';
+    return s;
   }
   function qType(p, t) {
-    if (isTrap(p)) return t === 'ox' ? 'ox' : 'trap4';
+    if (isTrap(p)) {
+      if (t === 'ox') return 'ox';
+      if (t === 'trap4' && p.opts && p.ans) return 'trap4';
+      return p.opts ? 'trap4' : 'ox';
+    }
     if (t === 'meaning') return 'meaning';
     if (isColl(p)) return 'prep';
     if (isInf(p)) return 'form';
     return 'blank';
   }
+  var BYEN = {};
+  PH.forEach(function (x) { BYEN[String(x.en).toLowerCase()] = x; });
+  function koOf(en) { var x = BYEN[String(en).toLowerCase()]; return x ? x.ko : ''; }
+  function shortEx(ex, n) { ex = String(ex || '').replace(/\s+/g, ' '); return ex.length > (n || 64) ? ex.slice(0, (n || 64) - 1) + '…' : ex; }
+  function whyOpts(p, type, opts, ans) {
+    var out = [];
+    opts.forEach(function (o, k) {
+      var right = (k === ans), why = '';
+      if (type === 'blank') {
+        var ko = koOf(o);
+        why = right ? '‘' + p.ko + '’ — 이 문장에 들어갈 표현입니다.'
+          : (ko ? '‘' + ko + '’라는 뜻이라 「' + shortEx(p.ex) + '」의 ‘' + p.ko + '’ 자리에 맞지 않습니다.'
+                : '이 문장의 ‘' + p.ko + '’ 자리에 맞지 않습니다.');
+      } else if (type === 'prep') {
+        var X = /✕|없음/.test(o);
+        var head = String(p.enA || p.en).trim().split(' ')[0];
+        why = right ? (X ? '이 동사는 전치사 없이 씁니다.' : '‘' + p.ko + '’ — ' + head + '와 고정으로 붙는 전치사입니다.')
+          : (X ? '전치사를 빼면 문장이 성립하지 않습니다.' : '‘' + o + '’는 ' + head + '와 짝을 이루지 않습니다.');
+      } else if (type === 'form') {
+        why = right ? '‘' + p.ko + '’ — 이 구문이 요구하는 형태입니다.'
+          : '‘' + o + '’ 형태는 ' + String(p.en).replace(/\s*~?ing|\s*to V/g, '').trim() + ' 뒤에 올 수 없습니다.';
+      } else if (type === 'meaning') {
+        var owner = PH.filter(function (x) { return x.ko === o; })[0];
+        why = right ? '‘' + p.en + '’의 뜻입니다.'
+          : ('‘' + (owner ? owner.en : o) + '’라는 다른 표현의 뜻입니다.');
+      }
+      out.push(why);
+    });
+    return out;
+  }
+  function headPast(head) { return pastOf(head); }
+  function headPP(head) { return ppOf(head); }
+  function conjPhrase(en, tense) {
+    if (tense === 'base') return en;
+    var toks = String(en).split(' ');
+    var head = toks[0], rest = toks.slice(1).join(' ');
+    if (/^(be|have|do)$/i.test(head)) return en;
+    if (tense === 'passive') return 'be ' + ppOf(head) + (rest ? ' ' + rest : '');
+    if (tense === 'pp') return ppOf(head) + (rest ? ' ' + rest : '');
+    return pastOf(head) + (rest ? ' ' + rest : '');
+  }
+  function spanTense(p) {
+    var sp = findSpan(p);
+    if (!sp) return 'base';
+    var seg = String(p.ex).slice(sp.a, sp.b).split(/\s+/);
+    if (/^(is|are|was|were|be|been|being)$/i.test(seg[0])) return 'passive';
+    var head = phraseTokens(p.en)[0] || '';
+    if (head && seg[0].toLowerCase() === headPast(head).toLowerCase()) return 'past';
+    if (head && seg[0].toLowerCase() === headPP(head).toLowerCase()) return 'past';
+    return 'base';
+  }
+  /* 문장 구조 팁 — that 생략, 수동+to, 가주어 it 등 해설에 함께 보여 준다 */
+  function structTip(p) {
+    var ex = String(p.ex || ''), tip = '';
+    var pt = String(p.pt || '') + ' ' + String(p.fix || '');
+    if (/that/.test(pt)) return '';                       /* 이미 설명에 있으면 중복 방지 */
+    if (/\b(think|believe|say|know|suppose|expect|hope|find|assume|claim|report|suggest|agree|feel|guess|imagine|realize|recognise|recognize|mention|note|hear)\b\s+(?!that\b|to\b|of\b|about\b|for\b|with\b|on\b|in\b|at\b)[^.;]{0,60}\b(will|would|can|could|is|are|was|were|has|have|had|does|do|did|should|may|might|must)\b/i.test(ex)) {
+      return '문장 구조 · ‘think (that) ~’처럼 목적절 앞의 접속사 that은 생략할 수 있습니다.';
+    }
+    if (/\b(is|are|was|were)\s+\w+ed\s+to\b/i.test(ex) || /\b(is|are|was|were)\s+(said|believed|thought|reported|known|expected|considered)\s+to\b/i.test(ex)) {
+      return '문장 구조 · ‘is said to ~’는 that절을 to부정사로 바꾼 수동 구문입니다.';
+    }
+    if (/^It\s+(is|was)\s+\w+\s+that\b/i.test(ex)) {
+      return '문장 구조 · ‘It is ~ that …’은 가주어 it 또는 강조 구문입니다.';
+    }
+    if (/\b(the fact that|so that|such that|now that|given that|provided that)\b/i.test(ex)) {
+      return '문장 구조 · that절이 명사·부사 역할을 하는 구문입니다.';
+    }
+    return tip;
+  }
   function makeQ(p, type) {
     if (isTrap(p)) {
-      if (type === 'ox') {
+      if (type === 'ox' || !p.opts) {
         var truth = Math.random() < 0.5;
-        return { p: p, type: 'ox', prompt: truth ? p.ex : p.wrong_ex,
-                 sub: chipOf(p) + ' · 문법에 맞으면 ⭕, 틀리면 ❌',
+        return { p: p, type: 'ox', prompt: truth ? p.ex : p.wrong_ex, chip: chipOf(p),
+                 sub: '문법적으로 옳은 문장이면 O, 틀리면 X',
                  opts: ['⭕ 맞다', '❌ 틀리다'], ans: truth ? 0 : 1, pick: null,
+                 exKo: p.exKo, formLine: formInfo(p), tip: structTip(p),
                  note: '<b>올바른 문장</b> · <span class="okline">' + esc(p.ex) + '</span><br>' +
                        '<b>이유</b> · ' + esc(p.fix) + '<br><b>함정 포인트</b> · ' + esc(p.pt) };
       }
       var o4 = shuffled(p.opts);
-      return { p: p, type: 'trap4', prompt: p.bex, sub: chipOf(p) + ' · 빈칸에 알맞은 동사 형태',
-               opts: o4, ans: o4.indexOf(p.ans), pick: null,
+      return { p: p, type: 'trap4', prompt: p.bex, chip: chipOf(p), sub: '빈칸에 알맞은 동사 형태를 고르세요',
+               opts: o4, ans: o4.indexOf(p.ans), pick: null, exKo: p.exKo, formLine: formInfo(p), tip: structTip(p),
+               optInfo: o4.map(function (o) {
+                 return o === p.ans ? '정답 — 이 문장에 맞는 형태입니다.' : '‘' + o + '’는 이 문장에 맞지 않는 형태입니다.';
+               }),
                note: '<b>함정 포인트</b> · ' + esc(p.pt) };
     }
     if (type === 'meaning') {
       var others = shuffled(PH.filter(function (x) { return x.en !== p.en && x.ko !== p.ko; })).slice(0, 3);
       var opts = shuffled(others.map(function (o) { return o.ko; }).concat([p.ko]));
-      return { p: p, type: type, prompt: p.en, sub: chipOf(p) + ' · 뜻을 고르세요', opts: opts, ans: opts.indexOf(p.ko), pick: null };
+      var mi = opts.indexOf(p.ko);
+      return { p: p, type: type, prompt: p.en, chip: chipOf(p), sub: '표현의 뜻을 고르세요', opts: opts, ans: mi,
+               pick: null, exKo: p.exKo, formLine: formInfo(p), tip: structTip(p), optInfo: whyOpts(p, 'meaning', opts, mi) };
     }
     if (type === 'prep') {
       var XOPT = '✕ (전치사 없음)';
@@ -1066,17 +1328,33 @@ window.PHRASES = [
       }
       var o1 = preps.slice(0, 4).concat([XOPT]);
       var ansText = (p.ans === '(전치사 없음)' || p.ans === XOPT) ? XOPT : p.ans;
-      return { p: p, type: 'prep', prompt: p.bex, sub: chipOf(p) + ' · 전치사 빈칸', opts: o1, ans: o1.indexOf(ansText), pick: null };
+      var pi = o1.indexOf(ansText);
+      return { p: p, type: 'prep', prompt: p.bex, chip: chipOf(p), sub: '빈칸에 알맞은 전치사를 고르세요', opts: o1, ans: pi,
+               pick: null, exKo: p.exKo, formLine: formInfo(p), tip: structTip(p), optInfo: whyOpts(p, 'prep', o1, pi) };
     }
     if (type === 'form') {
       var o2 = shuffled(p.opts);
-      return { p: p, type: 'form', prompt: p.bex, sub: chipOf(p) + ' · to V / ~ing 고르기', opts: o2, ans: o2.indexOf(p.ans), pick: null };
+      var fi = o2.indexOf(p.ans);
+      return { p: p, type: 'form', prompt: p.bex, chip: chipOf(p), sub: '빈칸에 알맞은 형태를 고르세요', opts: o2, ans: fi,
+               pick: null, exKo: p.exKo, formLine: formInfo(p), tip: structTip(p), optInfo: whyOpts(p, 'form', o2, fi) };
     }
     var pool = PH.filter(function (x) { return x.en !== p.en && x.c === p.c; });
     if (pool.length < 3) pool = PH.filter(function (x) { return x.en !== p.en; });
     var ds = shuffled(pool).slice(0, 3).map(function (o) { return o.en; });
-    var o3 = shuffled(ds.concat([p.en]));
-    return { p: p, type: 'blank', prompt: blankOf(p), sub: chipOf(p) + ' · 빈칸에 들어갈 표현을 고르세요', opts: o3, ans: o3.indexOf(p.en), pick: null };
+    var tense = spanTense(p);
+    var prompt = blankOf(p);
+    var exKo = p.exKo;
+    /* 일부는 수동태 실제 문장으로 출제 (보기도 같은 태로) */
+    if (p.pv && Math.random() < 0.45) { prompt = p.pv; exKo = p.pvKo; tense = 'pp'; }
+    var src = ds.concat([p.en]);
+    var infos = whyOpts(p, 'blank', src, src.length - 1);
+    var order = shuffled(src.map(function (_, k) { return k; }));
+    var o3 = order.map(function (k) { return conjPhrase(src[k], tense); });
+    var ai = order.indexOf(src.length - 1);
+    return { p: p, type: 'blank', prompt: blankOf(p), chip: chipOf(p), sub: '문맥에 알맞은 표현을 고르세요',
+             opts: o3, ans: ai, pick: null, exKo: exKo, formLine: formInfo(p), tip: structTip(p),
+             optInfo: order.map(function (k) { return infos[k]; }), tense: tense,
+             prompt: prompt };
   }
   function startQuiz() {
     var counts = {};
@@ -1129,7 +1407,7 @@ window.PHRASES = [
       (wide
         ? '<div class="qen" style="font-size:17px;line-height:1.8">' + esc(cur.prompt) + '</div>'
         : '<div class="qen" id="qen">' + esc(cur.prompt) + '</div>') +
-      '<div class="qhint">' + cur.sub + (cur.type === 'meaning' ? ' <button class="en" data-say="' + esc(cur.p.ex) + '" style="font-size:12px;color:var(--muted)">🔊</button>' : '') + '</div>' +
+      (cur.type === 'meaning' ? '<div class="qhint" style="margin-top:4px"><button class="en" data-say="' + esc(cur.p.ex) + '" style="font-size:13px;color:var(--muted)">🔊 예문 듣기</button></div>' : '') +
       '<div class="opts">' + cur.opts.map(function (o, k) {
         var cls = 'opt';
         if (done) { if (k === cur.ans) cls += ' ok'; else if (k === cur.pick) cls += ' bad'; }
@@ -1137,7 +1415,17 @@ window.PHRASES = [
       }).join('') + '</div>' +
       (done ? '<div class="qfeed">' + (cur.pick === cur.ans ? '<b>정답</b> · ' : '<b>정답은 ' + esc(cur.opts[cur.ans]) + '</b> · ') +
         esc(cur.p.ko) + ' — ' + esc(cur.p.pt) + '</div>' +
-        (done && cur.note ? '<div class="qfeed2">' + cur.note + '</div>' : '') +
+        '<div class="qfeed2">' +
+        (cur.chip ? '<div class="fbchip">' + esc(cur.chip) + '</div>' : '') +
+        (cur.exKo ? '<span class="tr">해석 · ' + esc(cur.exKo) + '</span>' : '') +
+        (cur.optInfo ? '<ul class="whylist">' + cur.opts.map(function (o, k) {
+          var cls = k === cur.ans ? 'ok' : (k === cur.pick ? 'bad' : '');
+          return '<li class="' + cls + '"><b>' + '①②③④⑤'.charAt(k) + ' ' + esc(o) + '</b> — ' + esc(cur.optInfo[k] || '') + '</li>';
+        }).join('') + '</ul>' : '') +
+        (cur.tip ? '<div class="tr" style="color:var(--accent)">' + esc(cur.tip) + '</div>' : '') +
+        (cur.note || '') +
+        (cur.formLine ? '<div class="formline" style="margin-top:7px">' + cur.formLine + '</div>' : '') +
+        '</div>' +
         '<div class="qact"><button class="btn" id="qNext">' + (z.i + 1 === z.qs.length ? '결과 보기' : '다음 문제') + '</button></div>' : '') +
       '<div class="qact" style="margin-top:10px"><button class="btn ghost" id="qQuit">목록으로</button></div>' +
       '</div>';
@@ -1157,6 +1445,7 @@ window.PHRASES = [
     if (qt) qt.onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
   }
 
+  window.__PHQ__ = { makeQ: makeQ, blankOf: blankOf, findSpan: findSpan, formInfo: formInfo, qType: qType, PH: PH };
   /* ---------------- 이벤트 ---------------- */
   document.addEventListener('click', function (e) {
     var pph = e.target.closest('[data-pp]');
