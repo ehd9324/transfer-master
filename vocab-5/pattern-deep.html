@@ -400,11 +400,11 @@ function qcard(s) {
   var gate = (S.picked < 0 && S.gate && !S.open) ?
     '<div class="gate"><b>근거 먼저 찾기</b><p>선지부터 보면 얄팍한 요령(단어 겹침·길이)으로 끌려갑니다. 본문·문장에서 근거를 찾은 뒤에 선지를 여세요.</p>' +
     '<button class="btn ghost" id="openOpts">근거를 찾았습니다 · 선지 보기 ›</button></div>' : '';
-  return '<section class="card"><div class="qbar"><span>' + esc(s.name) + '</span><span class="sp"></span>' +
+  return '<section class="card" data-ink="pd:' + s.key + ':q' + S.i + '"><div class="qbar"><span>' + esc(s.name) + '</span><span class="sp"></span>' +
     '<span>' + (S.i + 1) + ' / ' + s.questions.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
     '<div class="qmeta"><span class="tag k">' + esc(q.tag) + '</span></div>' +
-    '<div class="stem' + (/[A-Za-z]{40}/.test(q.stem) && /[.!?]/.test(q.stem.split('\n')[0]) ? ' serif' : '') + '" data-ink="pd:' + s.key + ':q' + S.i + '">' +
+    '<div class="stem' + (/[A-Za-z]{40}/.test(q.stem) && /[.!?]/.test(q.stem.split('\n')[0]) ? ' serif' : '') + '">' +
     esc(q.stem).replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>') + '</div>' +
     (S.picked < 0 ? ((S.gate && !S.open) ? gate : '<div class="opts' + (q.opts.some(function (o) { return o[0].length > 34; }) ? ' one' : '') + '">' + opts + '</div>') : '') +
     (S.picked >= 0 ? '<div class="opts one">' + opts + '</div>' : '') +

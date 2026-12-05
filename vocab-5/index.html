@@ -301,6 +301,15 @@ h1 .kub{display:none !important}
   .stem{font-size:15.5px}
 }
 </style>
+<style id="shell-css">
+/* v3.3 — 웹(아이패드)에서 사운드를 켠 채 페이지를 옮겨도 <audio> 가 살아 있게 하는 전체화면 뷰어 */
+#appShell{position:fixed;inset:0;z-index:70;background:var(--bg);display:none;overscroll-behavior:contain}
+#appShell.on{display:block}
+#appFrame{width:100%;height:100vh;height:100dvh;border:0;display:block;background:var(--bg)}
+html[data-theme="eye"] #appShell{background:#12171A}
+body.shelling{overflow:hidden}
+.iconbtn.syncbtn{font-size:14px}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -310,6 +319,7 @@ h1 .kub{display:none !important}
         <h1>편입 집중어휘 <span class="n">7</span></h1>
         <p>성·한·중·경·외 755 · 학원 예상 677 · 대학별 각 600단어</p>
       </div>
+      <button class="iconbtn syncbtn" id="syncBtn" aria-label="학습 기록 복사·동기화" title="기록 동기화">🔄</button>
       <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false" title="눈 편한 모드">🌙</button>
     </div>
   </header>
@@ -405,7 +415,9 @@ h1 .kub{display:none !important}
   <p class="foot">완전 오프라인 앱입니다. 학습 기록은 이 기기 안에만 저장되고 어디로도 전송되지 않습니다.</p>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="appShell" aria-hidden="true"><iframe id="appFrame" title="앱 화면" src="about:blank"></iframe></div>
 
+<script src="study-sync.js"></script>
 <script>
 /* ============================================================
    홈 — 5개 대학 카드 · 독해 표현 · 집중 사운드
@@ -677,6 +689,14 @@ h1 .kub{display:none !important}
       '<span class="t"><b>대기실 5분 치트시트</b><i>내가 틀린 어휘 · 문법 · 시제 · 접두사 TOP 20을 한 화면에</i></span>' +
       '<span class="chev">›</span>' +
       '<span class="tline"><span class="k hot">입실 전 5분</span><span class="k">가 크기</span><span class="k">야간</span></span></a>';
+    /* ①-2 논리 훈련장 (v3.3) */
+    var lw = 0;
+    try { lw = (JSON.parse(localStorage.getItem('logic_wrong_v1') || '[]') || []).length; } catch (e) { lw = 0; }
+    h += '<a class="xcard" href="logic-lab.html" style="--c:#6D28D9">' +
+      '<span class="badge">🧩</span>' +
+      '<span class="t"><b>논리 훈련장 · 이중 빈칸</b><i>신호어 3초 드릴 · 단일 22 + 이중 40 · A/B 동시 소거 · 유추 40</i></span>' +
+      '<span class="chev">›</span>' +
+      '<span class="tline"><span class="k hot">논리 오답 ' + lw + '개</span><span class="k">방향 +/−</span><span class="k">선지별 소거</span></span></a>';
     /* ② 내 기출 점수 기록장 */
     var sc = lastScore(), an = applyN();
     h += '<a class="xcard" href="scores.html" style="--c:#0B4EA2">' +
@@ -1116,6 +1136,99 @@ h1 .kub{display:none !important}
     var hint = $('#soundHint');
     if (hint) hint.textContent = '재생을 누르면 타이머가 시작됩니다 · 앱(APK)에서는 화면을 꺼도 계속 들립니다';
   }
+
+  /* ============================================================
+     v3.3 — 웹 셸: 사운드가 켜져 있으면 내부 페이지를 iframe 으로 열어
+     index.html 의 <audio> 가 언마운트되지 않게 한다(iOS 사파리 포함).
+     ============================================================ */
+  var SHELL = { open: false, url: '' };
+  function webShellOK() {
+    return !NATIVE && /^https?:$/.test(location.protocol);
+  }
+  function internalHref(a) {
+    if (!a) return '';
+    var href = a.getAttribute('href') || '';
+    if (!href || href.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(href)) return '';
+    if (a.target && a.target !== '_self') return '';
+    if (!/\.html([?#].*)?$/.test(href) && !/^exams\//.test(href)) return '';
+    return href;
+  }
+  function openShell(href) {
+    var shell = $('#appShell'), fr = $('#appFrame');
+    if (!shell || !fr) return false;
+    fr.src = href;
+    shell.classList.add('on');
+    shell.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('shelling');
+    SHELL.open = true; SHELL.url = href;
+    try { history.pushState({ shell: href }, ''); } catch (e) { }
+    return true;
+  }
+  function closeShell(pop) {
+    var shell = $('#appShell'), fr = $('#appFrame');
+    if (!shell || !fr) return;
+    shell.classList.remove('on');
+    shell.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('shelling');
+    try { fr.src = 'about:blank'; } catch (e) { }
+    SHELL.open = false; SHELL.url = '';
+    if (pop) { try { if (history.state && history.state.shell) history.back(); } catch (e) { } }
+    renderCards();
+  }
+  window.closeSubFrame = function () { closeShell(true); };
+  window.goHome = window.closeSubFrame;
+  window.openSubFrame = openShell;
+
+  /* 링크 클릭 가로채기 — 사운드가 켜져 있을 때만 셸로 연다 */
+  document.addEventListener('click', function (e) {
+    if (SHELL.open) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = internalHref(a);
+    if (!href) return;
+    if (!webShellOK() || !(B.playing || B.paused)) return;
+    if (openShell(href)) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }, true);
+
+  /* iframe 안에서 ← 홈 을 누르면 중첩되지 않게 부모 셸을 닫는다 */
+  (function () {
+    var fr = $('#appFrame');
+    if (!fr) return;
+    fr.addEventListener('load', function () {
+      var d = null;
+      try { d = fr.contentDocument; } catch (e) { return; }
+      if (!d) return;
+      d.addEventListener('click', function (ev) {
+        var a = ev.target.closest && ev.target.closest('a[href]');
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (/(^|\/)index\.html([?#].*)?$/.test(h) || h === './' || h === '.') {
+          ev.preventDefault();
+          ev.stopPropagation();
+          closeShell(true);
+        }
+      }, true);
+    });
+  })();
+
+  window.addEventListener('popstate', function () {
+    if (SHELL.open) closeShell(false);
+  });
+
+  /* 테스트·디버그용 읽기 전용 사운드 상태 (v3.3) */
+  window.__AUDIO__ = function () {
+    return { playing: !!B.playing, paused: !!B.paused, native: NATIVE,
+      el: Web.el ? { paused: !!Web.el.paused, t: Web.el.currentTime, src: Web.el.currentSrc || Web.el.src } : null };
+  };
+
+  var syncBtn = $('#syncBtn');
+  if (syncBtn) syncBtn.addEventListener('click', function () {
+    if (window.StudySync) StudySync.open();
+    else toast('기록 동기화를 불러오지 못했습니다');
+  });
 
   renderCards();
   paint();

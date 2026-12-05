@@ -296,7 +296,8 @@ h1 .kub{display:none !important}
   <div class="hbar">
     <h1>내 기출 점수 기록장</h1>
     <span class="cnt">12개 대학</span>
-    <button class="iconbtn ml" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
+    <button class="iconbtn ml" id="syncBtn" aria-label="학습 기록 복사·동기화" title="기록 동기화" style="font-size:14px">🔄</button>
+    <button class="iconbtn" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
   </div>
   <div id="inkbar"></div>
 </div></div>
@@ -322,6 +323,7 @@ h1 .kub{display:none !important}
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="ink-lab.js"></script>
+<script src="study-sync.js"></script>
 <script>
 
 var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -348,6 +350,11 @@ function applyTheme(t) {
 }
 function curTheme() { return document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light'; }
 function bindTheme() {
+  var sbtn = $('#syncBtn');
+  if (sbtn) sbtn.addEventListener('click', function () {
+    if (window.StudySync) StudySync.open();
+    else toast('기록 동기화를 불러오지 못했습니다');
+  });
   var b = $('#themeBtn'); if (!b) return;
   b.addEventListener('click', function () {
     var n = curTheme() === 'eye' ? 'light' : 'eye';

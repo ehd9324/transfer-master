@@ -228,7 +228,7 @@ h1 .kub{display:none !important}
       <button class="togglebtn" id="ppBtn" aria-pressed="false">전치사 가리기</button></div>
     </div>
   </div>
-</header>
+<div class="wrap" id="inkbar"></div></header>
 <main class="wrap" id="main"></main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1195,6 +1195,34 @@ window.PHRASES = [
   PH.forEach(function (p) { counts[p.c] = (counts[p.c] || 0) + 1; });
   window.__phrases = { count: PH.length, counts: counts, speak: speak, state: Q,
     mode: function () { return MODE; }, set: SET };
+})();
+</script>
+<script src="ink-lab.js"></script>
+<script>
+/* v3.3 — 단어장·표현 카드 전체에 애플펜슬/손 필기 */
+(function () {
+  var KEY = 'phrases';
+  function mark() {
+    var els = document.querySelectorAll('#main .card, #main .stage, #main .qcard, #main .pair, #main .ecard, #main .hcard, #main .card.fcard');
+    for (var i = 0; i < els.length; i++) {
+      if (els[i].getAttribute('data-ink') || els[i].hasAttribute('data-ink-auto')) continue;
+      els[i].setAttribute('data-ink-auto', '');
+    }
+    if (window.InkLab) InkLab.rescan();
+  }
+  function boot() {
+    if (!window.InkLab) return;
+    InkLab.init({ key: KEY });
+    mark();
+    if (window.MutationObserver) {
+      var t = null;
+      new MutationObserver(function () {
+        clearTimeout(t); t = setTimeout(mark, 80);
+      }).observe(document.getElementById('main') || document.body, { childList: true, subtree: true });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();
 </script>
 </body>

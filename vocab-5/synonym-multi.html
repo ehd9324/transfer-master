@@ -359,10 +359,10 @@ function render() {
       ' 입니다. 같은 뜻 묶음으로 기억하세요: ' + esc(set.opts[set.ans[0]]) + ' = ' + esc(set.w) + ' = ' + esc(set.opts[set.ans[set.ans.length - 1]]) + '</p>' +
       '<div class="why"><b>간섭 방지</b> · 반의어·철자 유사어는 뜻으로 구별하고, 예문 속에서 어감을 확인하세요.</div></div>';
   }
-  $('#sView').innerHTML = '<section class="card"><div class="qbar"><span>세트 ' + (S.i + 1) + ' / ' + SETS.length + '</span>' +
+  $('#sView').innerHTML = '<section class="card" data-ink="syn:' + set.w + '"><div class="qbar"><span>세트 ' + (S.i + 1) + ' / ' + SETS.length + '</span>' +
     '<span class="sp"></span><span>정답 ' + set.ans.length + '개</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(S.i / SETS.length * 100) + '%"></i></div>' +
-    '<div data-ink="syn:' + set.w + '">' + prompt(set) + '</div>' +
+    '<div>' + prompt(set) + '</div>' +
     '<div class="opts' + (set.opts.some(function (o) { return o.length > 16; }) ? ' one' : '') + '">' + opts + '</div>' + fb +
     '<div class="acts">' + (S.graded ?
       '<button class="btn" id="sNext">다음 세트 ›</button><button class="btn ghost" id="sSkip">건너뛰기</button>'

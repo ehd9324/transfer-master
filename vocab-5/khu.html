@@ -636,7 +636,7 @@ h1 .kub{display:none !important}
     <button class="tab" role="tab" data-tab="blank" aria-selected="false" aria-label="문맥 빈칸 드릴">빈칸</button>
     <button class="tab" role="tab" data-tab="review" aria-selected="false" aria-label="복습·기록">복습</button>
   </nav>
-</header>
+<div class="wrap" id="inkbar"></div></header>
 <main class="wrap" id="main"></main>
 <div class="sheet" id="sheet" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -2056,6 +2056,34 @@ if (document.querySelector('link[rel="manifest"]')) {
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () { });
   });
 }
+</script>
+<script src="ink-lab.js"></script>
+<script>
+/* v3.3 — 단어장·표현 카드 전체에 애플펜슬/손 필기 */
+(function () {
+  var KEY = 'khu';
+  function mark() {
+    var els = document.querySelectorAll('#main .card, #main .stage, #main .qcard, #main .pair, #main .ecard, #main .hcard, #main .card.fcard');
+    for (var i = 0; i < els.length; i++) {
+      if (els[i].getAttribute('data-ink') || els[i].hasAttribute('data-ink-auto')) continue;
+      els[i].setAttribute('data-ink-auto', '');
+    }
+    if (window.InkLab) InkLab.rescan();
+  }
+  function boot() {
+    if (!window.InkLab) return;
+    InkLab.init({ key: KEY });
+    mark();
+    if (window.MutationObserver) {
+      var t = null;
+      new MutationObserver(function () {
+        clearTimeout(t); t = setTimeout(mark, 80);
+      }).observe(document.getElementById('main') || document.body, { childList: true, subtree: true });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
 </script>
 </body>
 </html>

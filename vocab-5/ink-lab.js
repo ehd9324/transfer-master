@@ -32,9 +32,12 @@
   }
 
   var CSS = '' +
-    '[data-ink]{position:relative}' +
+    '[data-ink],[data-ink-auto]{position:relative}' +
     '.inkcv{position:absolute;left:0;top:0;pointer-events:none;z-index:3;border-radius:14px;' +
     'max-width:100%;touch-action:pan-y}' +
+    /* 필기 켜짐: 펜슬 전용일 땐 세로 스크롤 허용(pan-y), 손으로도 그리기일 땐 스크롤을 막고 획만 */
+    'body.ink-on [data-ink],body.ink-on [data-ink-auto]{touch-action:pan-y}' +
+    'body.ink-touch-on [data-ink],body.ink-touch-on [data-ink-auto]{touch-action:none}' +
     '#inkbar{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;' +
     'padding:4px 2px 7px;margin:0;max-width:100%}' +
     '#inkbar::-webkit-scrollbar{display:none}' +
@@ -159,23 +162,46 @@
   function bind(el) {
     if (el.__inked) return; el.__inked = true;
     if (S.on) canvas(el);
+    function begin(el, ev, x, y) {
+      el.__pen = true;
+      var cv = canvas(el), ctx = cv.getContext('2d');
+      ctx.setTransform(cv._dpr, 0, 0, cv._dpr, 0, 0);
+      var r = cv.getBoundingClientRect(), t = TOOLS[S.tool] || TOOLS.pen;
+      var s = { k: t.k, w: width(t), er: t.er, pts: [[x - r.left, y - r.top]] };
+      list(el).push(s);
+      S.cur = { s: s, ctx: ctx, id: ev.pointerId, el: el };
+      path(ctx, s);
+      try { el.setPointerCapture(ev.pointerId); } catch (e) { }
+      return cv;
+    }
     el.addEventListener('pointerdown', function (ev) {
       if (!S.on) return;
       var ty = ev.pointerType || '';
       var drawable = ty === 'pen' || (S.touch && (ty === 'touch' || ty === 'mouse'));
       if (!drawable) return;                       /* 손가락 → 스크롤·탭 그대로 */
+      /* 손가락으로 그리기 모드에서 버튼 위에서 시작하면 '탭인지 드래그인지' 먼저 본다.
+         탭이면 클릭이 그대로 살고, 6px 넘게 움직이면 그때 획을 시작한다. */
+      var onControl = ty !== 'pen' && ev.target && ev.target.closest &&
+        ev.target.closest('button,a,input,textarea,select,label');
+      if (onControl) {
+        S.pending = { x: ev.clientX, y: ev.clientY, id: ev.pointerId, el: el };
+        return;
+      }
       ev.preventDefault();
-      el.__pen = true;
-      var cv = canvas(el), ctx = cv.getContext('2d');
-      ctx.setTransform(cv._dpr, 0, 0, cv._dpr, 0, 0);
-      var r = cv.getBoundingClientRect(), t = TOOLS[S.tool] || TOOLS.pen;
-      var s = { k: t.k, w: width(t), er: t.er, pts: [[ev.clientX - r.left, ev.clientY - r.top]] };
-      list(el).push(s);
-      S.cur = { s: s, ctx: ctx, id: ev.pointerId, el: el };
-      path(ctx, s);
-      try { el.setPointerCapture(ev.pointerId); } catch (e) { }
+      begin(el, ev, ev.clientX, ev.clientY);
     }, { passive: false });
     el.addEventListener('pointermove', function (ev) {
+      if (S.pending && S.pending.id === ev.pointerId && S.pending.el === el) {
+        var dx = ev.clientX - S.pending.x, dy = ev.clientY - S.pending.y;
+        if (Math.abs(dx) + Math.abs(dy) < 6) return;
+        var pd = S.pending; S.pending = null;
+        if (ev.cancelable) ev.preventDefault();
+        var cv0 = begin(el, ev, pd.x, pd.y);
+        var r0 = cv0.getBoundingClientRect();
+        var p0 = [ev.clientX - r0.left, ev.clientY - r0.top];
+        S.cur.s.pts.push(p0); seg(S.cur.ctx, S.cur.s, S.cur.s.pts[0], p0);
+        return;
+      }
       if (!S.cur || S.cur.id !== ev.pointerId) return;
       var cv = S.cur.el.querySelector('canvas.inkcv'); if (!cv) return;
       var r = cv.getBoundingClientRect();
@@ -186,6 +212,7 @@
       if (ev.cancelable) ev.preventDefault();
     }, { passive: false });
     function end(ev) {
+      if (S.pending && (!ev || S.pending.id === ev.pointerId)) S.pending = null;
       if (S.cur && (!ev || S.cur.id === ev.pointerId)) { S.cur = null; el.__pen = false; save(); }
     }
     el.addEventListener('pointerup', end);
@@ -199,8 +226,7 @@
   function targets() { return hosts(); }
   function syncBar() {
     var bar = S.bar; if (!bar) return;
-    bar.classList.toggle('active', S.on);
-    var tg = bar.querySelector('[data-t="toggle"]');
+    bar.classList.toggle('active', S.on);    var tg = bar.querySelector('[data-t="toggle"]');
     if (tg) tg.setAttribute('aria-pressed', S.on ? 'true' : 'false');
     [].slice.call(bar.querySelectorAll('[data-tool]')).forEach(function (b) {
       var k = b.getAttribute('data-tool');
@@ -216,8 +242,16 @@
   }
   function renderBar(slot) {
     if (S.bar) return S.bar;
-    var bar = document.createElement('div');
-    bar.id = 'inkbar';
+    /* 페이지에 이미 <div id="inkbar"> 슬롯이 있으면 그것을 그대로 툴바로 쓴다
+       (새로 만들면 id 가 중복되고, 검사·접근성 도구가 첫 요소만 잡는다) */
+    var bar;
+    if (slot && slot.id === 'inkbar') {
+      bar = slot;
+      bar.innerHTML = '';
+    } else {
+      bar = document.createElement('div');
+      bar.id = 'inkbar';
+    }
     bar.setAttribute('role', 'toolbar');
     bar.setAttribute('aria-label', '애플펜슬 필기');
     bar.innerHTML =
@@ -235,8 +269,8 @@
     bar.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-t],[data-tool],[data-size]'); if (!b) return;
       var t = b.getAttribute('data-t');
-      if (t === 'toggle') { S.on = !S.on; persist(true); if (S.on) canvasAll(); else b.blur(); syncBar(); return; }
-      if (t === 'touch') { S.touch = !S.touch; persist(true); syncBar(); return; }
+      if (t === 'toggle') { S.on = !S.on; persist(true); if (S.on) canvasAll(); else b.blur(); syncBar(); syncBody(); return; }
+      if (t === 'touch') { S.touch = !S.touch; persist(true); syncBar(); syncBody(); return; }
       if (t === 'clear') {
         targets().forEach(function (el) { S.strokes[el.getAttribute('data-ink')] = []; repaint(el); });
         persist(true); return;
@@ -244,12 +278,20 @@
       if (b.hasAttribute('data-tool')) { S.tool = b.getAttribute('data-tool'); persist(true); syncBar(); return; }
       if (b.hasAttribute('data-size')) { S.size = b.getAttribute('data-size'); persist(true); syncBar(); return; }
     });
-    slot.appendChild(bar);
+    if (bar !== slot) slot.appendChild(bar);
     S.bar = bar;
     syncBar();
     return bar;
   }
   function canvasAll() { targets().forEach(function (el) { canvas(el); }); }
+
+  /* 페이지 본문에 필기 상태 클래스를 걸어 touch-action 을 실제로 바꿉니다.
+     (스타일시트만으로는 iOS 사파리에서 손가락 드래그가 스크롤로 먹혀 획이 끊깁니다) */
+  function syncBody() {
+    var b = document.body; if (!b) return;
+    b.classList.toggle('ink-on', !!S.on);
+    b.classList.toggle('ink-touch-on', !!(S.on && S.touch));
+  }
 
   function rescan() {
     targets().forEach(function (el) {
@@ -258,6 +300,7 @@
       if (S.on) { canvas(el); repaint(el); }
     });
     syncBar();
+    syncBody();
   }
 
   var MO = null;

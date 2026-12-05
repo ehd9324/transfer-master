@@ -156,6 +156,7 @@ html[data-theme="eye"] .fbtns .yes{color:#08150F}
 .wlist{display:grid;gap:0;margin-top:6px}
 .wrow{display:flex;align-items:baseline;gap:8px;padding:8px 2px;border-bottom:1px solid var(--line2)}
 .wrow:last-child{border-bottom:0}
+.wrow em{font-style:normal;font-size:10.5px;font-weight:800;color:var(--muted);background:var(--surf);border:1px solid var(--line);border-radius:6px;padding:1px 5px;margin-left:auto;flex:0 0 auto}
 .wrow b{font-family:var(--serif);font-size:14px;font-weight:700}
 .wrow span{font-size:12px;color:var(--muted);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .wrow em{font-style:normal;font-size:10.5px;color:var(--faint);font-weight:700}
@@ -250,11 +251,13 @@ h1 .kub{display:none !important}
       <span class="cnt" id="hcount"></span>
       <button class="iconbtn ml" id="themeBtn" aria-label="눈 편한 모드" aria-pressed="false">🌙</button>
     </div>
+    <div id="inkbar"></div>
   </div>
 </div>
 <main class="wrap" id="main"></main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="wq-data.js"></script>
+<script src="ink-lab.js"></script>
 <script>
 (function () {
   'use strict';
@@ -334,6 +337,24 @@ h1 .kub{display:none !important}
   function totalStar() {
     var n = 0; DECKS.forEach(function (d) { n += STARS[d.id] || 0; }); return n;
   }
+  /* v3.3 — 논리 훈련장(logic-lab.html) 오답도 같은 화면에서 */
+  function logicWrongs() {
+    try {
+      var a = JSON.parse(localStorage.getItem('logic_wrong_v1') || '[]');
+      return Array.isArray(a) ? a : [];
+    } catch (e) { return []; }
+  }
+  function logicBlock() {
+    var a = logicWrongs();
+    if (!a.length) return '';
+    var h = '<div class="card" style="margin-top:10px"><div class="eyebrow">🧩 논리 · 유추 오답 ' + a.length + '</div>' +
+      '<div class="wlist">' + a.slice(0, 8).map(function (x) {
+        var md = x.mode === 'analog' ? '유추' : (x.mode === 'warm' ? '신호어' : '빈칸');
+        return '<div class="wrow"><b>' + esc(x.t) + '</b><span>' + esc(x.d) + '</span><em>' + md + '</em></div>';
+      }).join('') + '</div>' +
+      '<div class="acts" style="margin-top:10px"><a class="btn ghost" href="logic-lab.html" style="display:grid;place-items:center;text-decoration:none">논리 훈련장에서 다시 풀기<small>빈칸 · 유추 · 신호어</small></a></div></div>';
+    return h;
+  }
 
   /* ---------- 상태 ---------- */
   var VIEW = { mode: 'home' };      // home | quiz | card | res
@@ -365,6 +386,7 @@ h1 .kub{display:none !important}
     } else {
       h += '<div class="tipbox"><b>복습 뒤에는 원래 단어장에 반영됩니다.</b> 카드에서 ‘알겠어요’를 누르면 그 단어장의 모르는 단어에서 빠지고, 5지선다에서 틀리면 모르는 단어로 남습니다.</div>';
     }
+    h += logicBlock();
     h += '</div>';
     h += '<p class="foot">기록은 이 기기(localStorage)에만 저장됩니다. 각 단어장의 기록 백업(JSON)과는 별개로, 오답 복습은 판정만 고칩니다.</p>';
     return h;
@@ -566,8 +588,13 @@ h1 .kub{display:none !important}
     else if (VIEW.mode === 'res') { m.innerHTML = resHTML(); $('#htitle').textContent = '복습 결과'; }
     else { m.innerHTML = homeHTML(); $('#htitle').textContent = '통합 오답 복습'; }
     $('#hcount').textContent = VIEW.mode === 'home'
-      ? (totalWrong() + '개 오답 · ' + DECKS.length + '단어장')
+      ? ((totalWrong() + logicWrongs().length) + '개 오답 · 단어장 ' + DECKS.length + ' + 논리')
       : (RUN ? (RUN.i + 1) + ' / ' + RUN.items.length : '');
+    /* 카드 전체(문제 + 보기 + 해설)에 필기 레이어 */
+    [].slice.call(document.querySelectorAll('#main .card')).forEach(function (c) {
+      c.setAttribute('data-ink-auto', '');
+    });
+    if (window.InkLab) InkLab.rescan();
     window.scrollTo(0, 0);
   }
 
@@ -664,6 +691,7 @@ h1 .kub{display:none !important}
 
   scan();
   render();
+  if (window.InkLab) InkLab.init({ key: 'wrong' });
   // 다른 화면에서 돌아올 때 오답 수를 새로 센다
   document.addEventListener('visibilitychange', function () { if (!document.hidden && VIEW.mode === 'home') { scan(); render(); } });
 })();

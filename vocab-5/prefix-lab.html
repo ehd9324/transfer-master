@@ -369,9 +369,9 @@ function qRender() {
   var view = order.map(function (k) { return { t: opts[k], ok: k === 0 }; });
   var ansIdx = view.map(function (v) { return v.ok; }).indexOf(true);
   Q.ansIdx = ansIdx;
-  var html = '<section class="card"><div class="qbar"><span>대조 퀴즈</span><span class="sp"></span><span>' + (Q.i + 1) + ' / ' + Q.qs.length + '</span></div>' +
+  var html = '<section class="card" data-ink="pfx:q' + Q.i + '"><div class="qbar"><span>대조 퀴즈</span><span class="sp"></span><span>' + (Q.i + 1) + ' / ' + Q.qs.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(Q.i / Q.qs.length * 100) + '%"></i></div>' +
-    '<div class="wordbig" data-ink="pfx:q' + Q.i + '">' + esc(q[0]) + '</div>' +
+    '<div class="wordbig">' + esc(q[0]) + '</div>' +
     '<div class="tipbox" style="margin-top:8px">이 단어의 뜻으로 가장 적절한 것은? <b>' + esc(q[4]) + '</b></div>' +
     '<div class="opts one">' + view.map(function (v, i) {
       var cls = 'opt';
@@ -427,9 +427,9 @@ function inRender() {
   var d = D.qs[D.i];
   var isIn = d[2] === 'in';
   var marks = D.marks.map(function (m) { return '<i class="' + m + '"></i>'; }).join('');
-  var html = '<section class="card drill"><div class="qbar"><span>in- 두 얼굴</span><span class="sp"></span><span>' + (D.i + 1) + ' / ' + D.qs.length + '</span></div>' +
+  var html = '<section class="card drill" data-ink="pfx:in' + D.i + '"><div class="qbar"><span>in- 두 얼굴</span><span class="sp"></span><span>' + (D.i + 1) + ' / ' + D.qs.length + '</span></div>' +
     '<div class="prog">' + marks + '</div>' +
-    '<div class="wordbig" data-ink="pfx:in' + D.i + '">' + esc(d[0]) + '</div>' +
+    '<div class="wordbig">' + esc(d[0]) + '</div>' +
     '<div class="meanbig">' + esc(d[1]) + '</div>' +
     '<div class="two">' +
     '<button data-v="in" class="' + (D.pick === 'in' ? (isIn ? 'ok' : 'no') : '') + '">in- = 안으로<small>안에 넣다 · 안으로 들어가다</small></button>' +

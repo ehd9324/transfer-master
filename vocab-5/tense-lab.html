@@ -370,11 +370,11 @@ function drill() {
   }
   var marks = T.marks.map(function (m) { return '<i class="' + m + '" style="display:inline-block;width:9px;height:9px;border-radius:99px;margin-right:3px;background:' +
     (m === 'ok' ? 'var(--ok)' : 'var(--bad)') + '"></i>'; }).join('');
-  return '<section class="card"><div class="qbar"><span>시제 드릴 · ' + q[0] + '유형</span><span class="sp"></span>' +
+  return '<section class="card" data-ink="tense:q' + T.i + '"><div class="qbar"><span>시제 드릴 · ' + q[0] + '유형</span><span class="sp"></span>' +
     '<span>' + (T.i + 1) + ' / ' + T.qs.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(T.i / T.qs.length * 100) + '%"></i></div>' +
     '<div style="margin-bottom:8px">' + marks + '</div>' +
-    '<div class="qsent" data-ink="tense:q' + T.i + '">' + esc(q[2]).replace(/______/g, '<span class="blank"></span>') + '</div>' +
+    '<div class="qsent">' + esc(q[2]).replace(/______/g, '<span class="blank"></span>') + '</div>' +
     '<div class="tag" style="margin-top:2px">' + (isOx ? 'O / X' : '가장 알맞은 것') + '</div>' +
     body + fb +
     '<div class="acts">' + (T.pick !== null ? '<button class="btn" id="tNext">' + (T.i + 1 < T.qs.length ? '다음 ›' : '결과 ›') + '</button>' : '') + '</div></section>';
