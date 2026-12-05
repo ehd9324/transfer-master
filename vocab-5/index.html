@@ -173,12 +173,12 @@ html[data-theme="eye"] .hcard.warm .steps3 div{background:rgba(255,255,255,.05);
 .hct .tt b{display:block;font-size:17.5px;letter-spacing:-.55px;font-weight:800}
 .hct .tt i{display:block;font-style:normal;font-size:12.3px;color:var(--muted);margin-top:3px;line-height:1.55;letter-spacing:-.15px}
 .hct .chev{color:var(--faint);font-size:20px;line-height:1;padding-top:12px}
-.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.steps3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
 .steps3 div{background:rgba(255,255,255,.72);border:1px solid #E2EBF8;border-radius:12px;padding:8px 9px;min-width:0}
 html[data-theme="eye"] .steps3 div{background:#1B2836;border-color:#243449}
-.steps3 b{display:block;font-size:10px;color:var(--blue);font-weight:800;letter-spacing:.03em}
+.steps3 b{display:block;font-size:9.5px;color:var(--blue);font-weight:800;letter-spacing:.03em}
 html[data-theme="eye"] .steps3 b{color:#7FB3FF}
-.steps3 span{display:block;font-size:11.3px;font-weight:800;color:var(--ink2);margin-top:2px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.steps3 span{display:block;font-size:10.4px;font-weight:800;color:var(--ink2);margin-top:2px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hcf{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);font-weight:700;flex-wrap:wrap}
 .hcf .cta{margin-left:auto}
 @media(min-width:560px){
@@ -487,7 +487,7 @@ h1 .kub{display:none !important}
   /* ---------- 오늘 목표 · 진도 · 도구 카드 ---------- */
   var DECKS = UNIV.concat([ACAD, TOP5]);
   var WORDS_ALL = DECKS.reduce(function (n, u) { return n + (u.total || TOTAL); }, 0);
-  var GOAL = 100, READ_TOTAL = 32;
+  var GOAL = 100, READ_TOTAL = 60;
 
   /* ---------- 대학별 실전 기출 · 진단 ---------- */
   var EXAMS = [
@@ -584,7 +584,7 @@ h1 .kub{display:none !important}
     if (!o || typeof o !== 'object' || !o.steps) return { done: 0, ok: 0, no: 0 };
     var done = 0;
     Object.keys(o.steps).forEach(function (k) {
-      var s = o.steps[k]; if (s && s[1] && s[2] && s[3]) done++;
+      var s = o.steps[k]; if (s && s[1] && s[2] && s[3] && s[4]) done++;
     });
     var ok = (o.total && o.total.ok) || 0, no = (o.total && o.total.no) || 0;
     return { done: done, ok: ok, no: no };
@@ -627,7 +627,7 @@ h1 .kub{display:none !important}
       var all = rd.ok + rd.no;
       rp.textContent = rd.done
         ? rd.done + ' / ' + READ_TOTAL + '지문 완료' + (all ? ' · 정답률 ' + Math.round(rd.ok / all * 100) + '%' : '')
-        : READ_TOTAL + '지문 · ' + (READ_TOTAL * 3) + '문항 · 아직 시작 전';
+        : READ_TOTAL + '지문 · ' + (READ_TOTAL * 4) + '문항 · 아직 시작 전';
     }
     if (rc) rc.textContent = rd.done ? '이어서 풀기 ›' : READ_TOTAL + '지문 시작 ›';
   }
@@ -744,12 +744,13 @@ h1 .kub{display:none !important}
     /* 지문 해부 — 2열 전체 폭 */
     h += '<a class="hcard" href="reading.html">' +
       '<span class="hct"><span class="badge">📖</span><span class="tt"><b>독해 지문 해부</b>' +
-      '<i>편입 인문·철학·사회·과학·심리 지문 ' + READ_TOTAL + '세트 — 긴 문장 뼈대 · 논리 방향 · 함정 선지 소거</i></span>' +
+      '<i>편입 인문·철학·사회·과학·심리 지문 ' + READ_TOTAL + '세트 — 긴 문장 뼈대 · 논리 방향 · 함정 소거 · 오역 찾기</i></span>' +
       '<span class="chev">›</span></span>' +
       '<span class="steps3"><div><b>STEP 1</b><span>뼈대 잡기</span></div>' +
       '<div><b>STEP 2</b><span>논리 방향 +/−</span></div>' +
-      '<div><b>STEP 3</b><span>함정 소거</span></div></span>' +
-      '<span class="hcf"><span id="rdProg">' + (rd.done ? rd.done + ' / ' + READ_TOTAL + '지문 완료' : READ_TOTAL + '지문 · ' + (READ_TOTAL * 3) + '문항 · 아직 시작 전') + '</span>' +
+      '<div><b>STEP 3</b><span>함정 소거</span></div>' +
+      '<div><b>STEP 4</b><span>오역 찾기</span></div></span>' +
+      '<span class="hcf"><span id="rdProg">' + (rd.done ? rd.done + ' / ' + READ_TOTAL + '지문 완료' : READ_TOTAL + '지문 · ' + (READ_TOTAL * 4) + '문항 · 아직 시작 전') + '</span>' +
       '<span class="cta soft" id="rdCta">' + (rd.done ? '이어서 풀기 ›' : READ_TOTAL + '지문 시작 ›') + '</span></span></a>';
     /* 통합 오답 */
     h += '<a class="xcard" href="wrong-review.html" style="--c:#C2410C">' +

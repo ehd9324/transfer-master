@@ -119,6 +119,7 @@ html[data-theme="eye"] .pph{border-color:var(--muted);color:var(--muted)}
 .formline{margin:4px 0 2px;font-size:11.5px;color:var(--faint);font-weight:600;letter-spacing:-.15px;line-height:1.55}
 .formline b{color:var(--ink2);font-weight:800}
 .qfeed2 .tr{display:block;margin:0 0 6px;color:var(--ink2);font-weight:600}
+.qfeed2 .tr.ex{font-family:var(--serif);font-size:14px;color:var(--ink);letter-spacing:-.1px}
 .qfeed2 .fbchip{display:inline-block;margin:0 0 6px;padding:2px 8px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:11px;font-weight:800;color:var(--ink2)}
 .qfeed2 ul.whylist{list-style:none;margin:0;padding:0}
 .qfeed2 ul.whylist li{padding:4px 0;border-top:1px solid var(--line2);font-size:12px;line-height:1.55}
@@ -993,7 +994,7 @@ window.PHRASES = [
     $('#ppBtn').setAttribute('aria-pressed', Q.hideP ? 'true' : 'false');
     $('#ppBtn').textContent = Q.hideP ? '전치사 가림 ON' : '전치사 가리기';
     if (MODE.view === 'quiz') { renderQuiz(); return; }
-    if (MODE.view === 'setup') { $('#main').innerHTML = setupHTML(); bindSetup(); return; }
+    if (MODE.view === 'setup') { $('#main').innerHTML = setupHTML(); bindSetup(); inkMount('setup'); return; }
     $('#main').innerHTML = listHTML();
   }
 
@@ -1273,14 +1274,30 @@ window.PHRASES = [
     return 'base';
   }
   /* 문장 구조 팁 — that 생략, 수동+to, 가주어 it 등 해설에 함께 보여 준다 */
+  /* 목적어절 that 생략: 보고·인지 동사 뒤에 '주어 + 정동사'가 실제로 이어질 때만 인정한다.
+     (예: think (that) the plan will work / said (that) he was tired)
+     'are accustomed to' 같은 형용사구를 수동 구문으로 오인하지 않도록 전치사·to가 오면 즉시 제외. */
+  function hasThatClause(ex) {
+    var verbs = /\b(think|believe|say|know|suppose|expect|hope|find|assume|claim|report|suggest|agree|feel|guess|imagine|realize|realise|recognize|recognise|mention|note|hear)\b/gi, m;
+    while ((m = verbs.exec(ex))) {
+      var rest = ex.slice(m.index + m[0].length).trim();
+      if (/^(that|to|of|about|for|with|on|in|at|from|by|as|into|over|upon)\b/i.test(rest)) continue;
+      if (rest.charAt(0) === ',') continue;
+      /* 목적어절 = (한정사) 명사구 주어 + 조동사/be/정동사 */
+      if (/^(?:(?:the|a|an|this|that|these|those|his|her|their|our|my|your|its|many|most|some|all|few|no)\s+)?(?:[A-Za-z][\w'-]*)(?:\s+[A-Za-z][\w'-]*){0,3}\s+(?:will|would|can|could|is|are|was|were|has|have|had|does|do|did|should|may|might|must|seems?|remains?|works?|matters?|comes?|goes?|turns?|proves?)\b/i.test(rest)) return true;
+    }
+    return false;
+  }
+  /* 수동+to부정사: 보고·인지 동사의 과거분사만. (accustomed to, used to, addicted to 등은 제외) */
+  var PASS2TO = /\b(is|are|was|were|has been|have been|had been)\s+(said|believed|thought|reported|known|expected|considered|claimed|understood|supposed|alleged|estimated|found|seen|regarded|held|deemed|assumed|argued|acknowledged|shown|proven|proved)\s+to\b/i;
   function structTip(p) {
     var ex = String(p.ex || ''), tip = '';
     var pt = String(p.pt || '') + ' ' + String(p.fix || '');
     if (/that/.test(pt)) return '';                       /* 이미 설명에 있으면 중복 방지 */
-    if (/\b(think|believe|say|know|suppose|expect|hope|find|assume|claim|report|suggest|agree|feel|guess|imagine|realize|recognise|recognize|mention|note|hear)\b\s+(?!that\b|to\b|of\b|about\b|for\b|with\b|on\b|in\b|at\b)[^.;]{0,60}\b(will|would|can|could|is|are|was|were|has|have|had|does|do|did|should|may|might|must)\b/i.test(ex)) {
+    if (hasThatClause(ex)) {
       return '문장 구조 · ‘think (that) ~’처럼 목적절 앞의 접속사 that은 생략할 수 있습니다.';
     }
-    if (/\b(is|are|was|were)\s+\w+ed\s+to\b/i.test(ex) || /\b(is|are|was|were)\s+(said|believed|thought|reported|known|expected|considered)\s+to\b/i.test(ex)) {
+    if (PASS2TO.test(ex)) {
       return '문장 구조 · ‘is said to ~’는 that절을 to부정사로 바꾼 수동 구문입니다.';
     }
     if (/^It\s+(is|was)\s+\w+\s+that\b/i.test(ex)) {
@@ -1374,6 +1391,15 @@ window.PHRASES = [
     MODE = { view: 'quiz', quiz: { qs: qs, i: 0, ok: 0, wrongSet: {} } };
     render();
   }
+  /* v3.3.3 — 퀴즈 화면도 필기 대상: #main 재렌더 직후 .qz 에 안정 키를 붙이고 InkLab을 다시 스캔.
+     문항 번호를 키로 써서 채점 후 다시 그려져도 그 문항의 획이 살아남는다. */
+  function inkMount(tag) {
+    var host = document.querySelector('#main .qz');
+    if (!host) return;
+    if (!host.getAttribute('data-ink')) host.setAttribute('data-ink', 'phrases:ink:' + tag);
+    if (window.InkLab) InkLab.rescan();
+  }
+
   function renderQuiz() {
     var z = MODE.quiz;
     if (!z) return;
@@ -1394,6 +1420,7 @@ window.PHRASES = [
       };
       $('#qSetup').onclick = function () { MODE = { view: 'setup', quiz: null }; render(); };
       $('#qBack').onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
+      inkMount('result');
       return;
     }
     var cur = z.qs[z.i];
@@ -1417,6 +1444,7 @@ window.PHRASES = [
         esc(cur.p.ko) + ' — ' + esc(cur.p.pt) + '</div>' +
         '<div class="qfeed2">' +
         (cur.chip ? '<div class="fbchip">' + esc(cur.chip) + '</div>' : '') +
+        (cur.p && cur.p.ex ? '<span class="tr ex">예문 · ' + esc(cur.p.ex) + '</span>' : '') +
         (cur.exKo ? '<span class="tr">해석 · ' + esc(cur.exKo) + '</span>' : '') +
         (cur.optInfo ? '<ul class="whylist">' + cur.opts.map(function (o, k) {
           var cls = k === cur.ans ? 'ok' : (k === cur.pick ? 'bad' : '');
@@ -1443,9 +1471,16 @@ window.PHRASES = [
     if (nx) nx.onclick = function () { z.i++; renderQuiz(); };
     var qt = $('#qQuit');
     if (qt) qt.onclick = function () { MODE = { view: 'list', quiz: null }; render(); };
+    inkMount('q' + (z.i + 1));
   }
 
-  window.__PHQ__ = { makeQ: makeQ, blankOf: blankOf, findSpan: findSpan, formInfo: formInfo, qType: qType, PH: PH };
+  window.__PHQ__ = { makeQ: makeQ, blankOf: blankOf, findSpan: findSpan, formInfo: formInfo, structTip: structTip, qType: qType, PH: PH,
+    /* 검수용: 특정 표제어 한 문항만 띄운다(전수 오탐 확인·스크린샷) */
+    quizFor: function (en, type) {
+      var p = BYEN[String(en).toLowerCase()]; if (!p) return false;
+      MODE = { view: 'quiz', quiz: { qs: [makeQ(p, type || qType(p, ''))], i: 0, ok: 0, wrongSet: {} } };
+      render(); return true;
+    } };
   /* ---------------- 이벤트 ---------------- */
   document.addEventListener('click', function (e) {
     var pph = e.target.closest('[data-pp]');
@@ -1492,7 +1527,7 @@ window.PHRASES = [
 (function () {
   var KEY = 'phrases';
   function mark() {
-    var els = document.querySelectorAll('#main .card, #main .stage, #main .qcard, #main .pair, #main .ecard, #main .hcard, #main .card.fcard');
+    var els = document.querySelectorAll('#main .card, #main .stage, #main .qcard, #main .pair, #main .ecard, #main .hcard, #main .card.fcard, #main .qz');
     for (var i = 0; i < els.length; i++) {
       if (els[i].getAttribute('data-ink') || els[i].hasAttribute('data-ink-auto')) continue;
       els[i].setAttribute('data-ink-auto', '');
