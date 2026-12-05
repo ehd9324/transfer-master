@@ -294,7 +294,8 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
   /* ---------- 지문 렌더 ---------- */
   function passageHTML(p, hl, opt) {
     opt = opt || {};
-    var out = '<div class="card passage"><div class="meta">' +
+    /* 필기 키를 지문 id로 고정 — 단계·해석 토글로 다시 그려도 획이 이어진다 */
+    var out = '<div class="card passage" data-ink="reading:' + esc(p.id) + '"><div class="meta">' +
       '<span class="tag f">' + esc(p.field) + '</span>' +
       '<span class="tag lv">' + esc(p.level) + '</span>' +
       '<span class="tag">' + p.sentences.length + '문장 · ' + p.paras.length + '문단</span>' +
@@ -691,5 +692,120 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
   if (h0 && byId[h0[1]]) openSet(h0[1]);
 })();
 </script>
+<script src="word-dict.js"></script>
+<script>
+/* 지문 단어 톡 → 뜻 미니 팝업 (펜슬은 필기, 손가락 탭은 사전) */
+(function () {
+  var pop = null, hideT = null;
+  function dict() { return window.WORDDICT || {}; }
+  function lookup(w) {
+    var d = dict(), k = String(w || '').toLowerCase().replace(/^[^a-z]+|[^a-z'-]+$/g, '');
+    if (!k) return null;
+    if (d[k]) return { w: k, m: d[k] };
+    var tries = [k.replace(/[’']s$/, '')];
+    var stem = k.replace(/(ies)$/, 'y').replace(/(es|ed|ing|ly|er|est|s)$/, '');
+    tries.push(stem, k.replace(/e$/, ''), stem.replace(/e$/, ''));
+    if (/(tion|sion)$/.test(k)) tries.push(k.replace(/(tion|sion)$/, 't'));
+    for (var i = 0; i < tries.length; i++) {
+      var t = tries[i];
+      if (t && t.length >= 3 && d[t]) return { w: t, m: d[t] };
+    }
+    return null;
+  }
+  function wordAt(x, y) {
+    var r = null;
+    if (document.caretRangeFromPoint) r = document.caretRangeFromPoint(x, y);
+    else if (document.caretPositionFromPoint) {
+      var p = document.caretPositionFromPoint(x, y);
+      if (p && p.offsetNode) { r = document.createRange(); r.setStart(p.offsetNode, p.offset); }
+    }
+    if (!r || !r.startContainer || r.startContainer.nodeType !== 3) return '';
+    var t = r.startContainer.textContent, o = r.startOffset;
+    var a = o, b = o;
+    while (a > 0 && /[A-Za-z'\u2019-]/.test(t.charAt(a - 1))) a--;
+    while (b < t.length && /[A-Za-z'\u2019-]/.test(t.charAt(b))) b++;
+    return t.slice(a, b);
+  }
+  function close() { if (pop) { pop.remove(); pop = null; } }
+  function show(word, x, y) {
+    close();
+    var hit = lookup(word);
+    pop = document.createElement('div');
+    pop.className = 'wpop';
+    if (hit) {
+      pop.innerHTML = '<b>' + hit.w + '</b><i>' + hit.m + '</i><span class="tip">톡 닫기 · 펜슬로 바로 필기</span>';
+    } else {
+      pop.innerHTML = '<b>' + (word || '?') + '</b><span class="miss">사전 미등록 단어</span>' +
+        '<span class="tip">앞뒤 문맥(+/−)으로 추론해 보세요</span>';
+    }
+    document.body.appendChild(pop);
+    var r = pop.getBoundingClientRect();
+    var left = Math.min(Math.max(10, x - r.width / 2), window.innerWidth - r.width - 10);
+    var top = y - r.height - 12;
+    if (top < 70) top = y + 26;
+    pop.style.left = left + 'px';
+    pop.style.top = top + 'px';
+    clearTimeout(hideT);
+    hideT = setTimeout(function () { /* 자동으로 닫지 않음 — 다음 탭에서 닫힘 */ }, 1);
+  }
+  document.addEventListener('click', function (ev) {
+    var p = ev.target.closest ? ev.target.closest('.passage') : null;
+    if (!p) { close(); return; }
+    if (ev.target.closest('button,a')) return;
+    var w = wordAt(ev.clientX, ev.clientY);
+    if (!w) { close(); return; }
+    show(w, ev.clientX, ev.clientY);
+  });
+  document.addEventListener('touchend', function (ev) {
+    var t = ev.target.closest ? ev.target.closest('.passage') : null;
+    if (!t || !ev.changedTouches || !ev.changedTouches.length) return;
+    var x = ev.changedTouches[0].clientX, y = ev.changedTouches[0].clientY;
+    var w = wordAt(x, y);
+    if (w) show(w, x, y);
+  }, { passive: true });
+  window.addEventListener('scroll', function () { if (pop) close(); }, { passive: true });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+<script src="ink-lab.js"></script>
+<script>
+(function () {
+
+  function addTip() {
+    var cards = document.querySelectorAll('.card.qcard');
+    for (var i = 0; i < cards.length; i++) {
+      var hd = cards[i].querySelector('.qhd');
+      if (!hd || hd.textContent.indexOf('STEP 1') < 0) continue;
+      if (cards[i].querySelector('.inktip')) continue;
+      var ask = cards[i].querySelector('.qask');
+      if (!ask) continue;
+      var p = document.createElement('p');
+      p.className = 'inktip';
+      p.innerHTML = '<p class="inktip"><b>모니터링</b> · 문단이 끝날 때마다 <b>5글자 메모</b>(예: 원인→결과, 반박)와 <b>+/−</b>를 먼저 적으세요. 메타분석에서 모니터링 전략이 가장 큰 상관(L2 z=0.63)을 보였습니다.</p>';
+      ask.parentNode.insertBefore(p, ask.nextSibling);
+    }
+  }
+  function mark() {
+    var els = document.querySelectorAll('.card.qcard, .card.passage');
+    for (var i = 0; i < els.length; i++) els[i].setAttribute('data-ink-auto', '');
+    if (window.InkLab) InkLab.rescan();
+    addTip();
+  }
+  function mount() {
+    var w = document.querySelector('.top .wrap');
+    if (!w) return;
+    if (!document.getElementById('inkbar')) {
+      var d = document.createElement('div'); d.id = 'inkbar'; w.appendChild(d);
+    }
+    InkLab.init({ key: 'reading' });
+    mark();
+  }
+  mount();
+  var root = document.getElementById('main') || document.body;
+  new MutationObserver(mark).observe(root, { childList: true, subtree: true });
+})();
+</script>
+<script src="pace-lab.js"></script>
+<script>if (window.PaceLab) PaceLab.mountReading();</script>
 </body>
 </html>
