@@ -612,6 +612,18 @@ h1 .kub{display:none !important}
   .stem{font-size:15.5px}
 }
 </style>
+
+<style id="dockpad">
+/* ── 하단 고정 판정 버튼(모르겠어요·알겠어요) 뒤로 마지막 줄이 숨지 않게 ──
+   고정 버튼 70px + 그라데이션 86px + 여유 24px ≈ 180px.
+   iOS 바운스로 손을 뗀 뒤에도 마지막 줄이 버튼 위에 남는다. */
+main#main, main.wrap, #main{padding-bottom:calc(180px + env(safe-area-inset-bottom))}
+body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+/* 넓은 화면(≥1024)은 판정 버튼이 카드 옆 sticky 라 하단을 덮지 않는다 — 과한 여백만 남기지 않는다 */
+@media(min-width:1024px){
+  main#main, main.wrap, #main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+}
+</style>
 </head>
 <body>
 <header class="top">
