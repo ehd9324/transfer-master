@@ -85,7 +85,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 /* 레이아웃: 넓은 화면은 공부 카드 옆에 연습장, 좁은 화면은 아래에 */
 #layout{display:flex;gap:16px;max-width:1240px;margin:0 auto;align-items:flex-start;justify-content:center}
 #layout main{flex:1 1 auto;min-width:0;max-width:760px;margin:0}
-#pad{flex:0 0 400px;width:400px;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:14px;box-shadow:var(--shadow);position:sticky;top:76px}
+#pad{flex:0 0 400px;width:400px;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:14px;box-shadow:var(--shadow);position:sticky;top:var(--pad-top,76px)}
 .pad-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
 .pad-tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .ptool{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:36px;min-width:36px;padding:6px 10px;font-size:0.875rem;font-weight:600;cursor:pointer}
@@ -177,6 +177,13 @@ function applyFontScale(){
   const v=FS_STEPS.indexOf(S.fontScale)>=0?S.fontScale:1;
   document.documentElement.style.setProperty('--fs',String(v));
   const el=$('fsVal');if(el)el.textContent=Math.round(v*100)+'%';
+  if(typeof syncPadTop==='function')syncPadTop();
+}
+/* 연습장 sticky 상단을 헤더 실제 높이에 맞춰 글씨 크기·줄바꿈이 바뀌어도 가리지 않게 */
+function syncPadTop(){
+  const hd=document.querySelector('header');
+  if(!hd)return;
+  document.documentElement.style.setProperty('--pad-top',Math.round(hd.getBoundingClientRect().height+8)+'px');
 }
 function fontStep(d){
   let i=FS_STEPS.indexOf(S.fontScale);if(i<0)i=1;
@@ -416,7 +423,7 @@ function initPad(){
   cv.addEventListener('pointerup',padUp);
   cv.addEventListener('pointercancel',padUp);
   if(typeof ResizeObserver!=='undefined'){new ResizeObserver(function(){if(PAD.open)sizePadCanvas();}).observe(cv);}
-  window.addEventListener('resize',function(){if(PAD.open)sizePadCanvas();});
+  window.addEventListener('resize',function(){if(PAD.open)sizePadCanvas();syncPadTop();});
 }
 function touchToday(){
   const t=todayStr();
@@ -1655,6 +1662,7 @@ function boot(){
       $('headSub').textContent='고유 '+UNIQ.length.toLocaleString()+'단어 · 8덱 수록 '+WORDS.length.toLocaleString()+' · 진도는 이 기기에 저장';
       DIAGDECK=S.diag.deck||'konkuk';
       renderHome();
+      syncPadTop();
     }).catch(function(err){
       $('app').innerHTML='<div class="err"><b>단어 파일(words-*.json)을 불러오지 못했어요.</b><p>이 파일(index.html)과 words-*.json 파일들이 같은 폴더에 있어야 해요. 로컬에서 열 때는 간단한 웹서버로 열어주세요. (예: 폴더에서 <code>python3 -m http.server</code> 후 브라우저로 접속)</p><p class="small">오류: '+esc(err.message||err)+'</p></div>';
     });
