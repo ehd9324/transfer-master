@@ -1,5 +1,7 @@
 /* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
-const CACHE = 'transfer-master-v1';
+const CACHE = 'transfer-master-v9';
+// 이 서비스워커가 서빙하는 기준 경로 (예: '/transfer-master/')
+const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
@@ -10,8 +12,9 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
+    // 루트 캐시만 정리한다. khu-/cau- 캐시는 각 앱의 서비스워커가 관리한다.
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
+    await Promise.all(keys.filter((k) => k.startsWith('transfer-master-') && k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
 });
@@ -19,6 +22,22 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  // /diagnosis/ 는 이 앱과 별도로 배포되는 페이지다. 탐색·캐시를 가로채지 않는다.
+  const reqPath = new URL(req.url).pathname;
+  if (reqPath.startsWith(BASE + 'diagnosis/')) return;
+  // /vocab-lab/ 은 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
+  if (reqPath.startsWith(BASE + 'vocab-lab/')) return;
+  // /univ-diagnosis/ 는 독립 앱이다. 루트 SW가 탐색을 가로채지 않는다.
+  if (reqPath.startsWith(BASE + 'univ-diagnosis/')) return;
+    // /kau/ 는 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
+  if (reqPath.startsWith(BASE + 'kau/')) return;
+// /gachon/ 은 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
+  if (reqPath.startsWith(BASE + 'gachon/')) return;
+  // /inha/, /khu/ 는 독립 앱이다. 루트 SW가 탐색을 가로채지 않는다.
+  if (reqPath.startsWith(BASE + 'inha/')) return;
+  if (reqPath.startsWith(BASE + 'khu/')) return;
+  // /cau/ 는 자체 서비스워커(cau/sw.js)를 쓴다. 루트 SW가 탐색을 가로채 cau 화면을 루트 캐시에 넣지 않게 한다.
+  if (reqPath.startsWith(BASE + 'cau/')) return;
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
