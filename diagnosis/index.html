@@ -354,6 +354,8 @@ function loadState(){
     const o=JSON.parse(localStorage.getItem(LS));
     if(o&&Array.isArray(o.attempts)){
       o.profile=Object.assign({}, defP, o.profile||{});
+      o.attempts=o.attempts.filter(a=>a&&Array.isArray(a.qids)&&a.qids.length);
+      o.attempts.forEach(a=>{ a.answers=a.answers||{}; a.qsec=a.qsec||{}; a.elapsed=Number(a.elapsed)||0; a.ts=Number(a.ts)||Date.now(); a.label=String(a.label||'진단 기록'); });
       return o;
     }
   }catch(e){}
@@ -462,7 +464,7 @@ function partAcc(cells,p,emph,k){ let a=0; [1,2,3].forEach((d,i)=>a+=emph[i]*cel
 function speedOf(scope){
   let sec=0,n=0;
   const list = scope==='last' ? (latestAttempt()?[latestAttempt()]:[]) : S.attempts;
-  list.forEach(a=>a.qids.forEach(qid=>{ if(a.answers[qid]==null) return; sec += a.qsec[qid]||0; n++; }));
+  list.forEach(a=>a.qids.forEach(qid=>{ if(a.answers[qid]==null) return; sec += (a.qsec&&a.qsec[qid])||0; n++; }));
   return n? sec/n : 0;
 }
 function fitFor(s, st, secPerQ){
@@ -1087,7 +1089,7 @@ function screenResult(){
   const ranked=DATA.schools.filter(s=>s.items>0).map(s=>{ const r=fitFor(s,cst,spd); return {s,...r,judge:judge(r.fit,s.bar,r)}; }).filter(r=>!r.blocked).sort((x,y)=>y.prob-x.prob || y.fit-x.fit);
   const top=ranked.slice(0,5);
   const comment = score>=80?'상위권 라인에서 충분히 겨룰 수 있는 점수대입니다.':score>=65?'중상위권 대학의 소신~적정 구간입니다. 약한 파트 하나를 잡으면 판이 바뀝니다.':score>=50?'중위권 대학부터 안정권이 형성됩니다. 어휘·문법 기본을 먼저 채우세요.':'기본기 구간입니다. 어휘와 문법 정확도를 먼저 끌어올리는 것이 효율적입니다.';
-  const slowPart=(()=>{ let worst=null; PARTS.forEach(([p,nm])=>{ const qs=a.qids.filter(q=>QMAP[q].part===p&&a.answers[q]!=null); if(!qs.length) return; const s=qs.reduce((t,q)=>t+(a.qsec[q]||0),0)/qs.length; if(!worst||s>worst.s) worst={nm,s}; }); return worst; })();
+  const slowPart=(()=>{ let worst=null; PARTS.forEach(([p,nm])=>{ const qs=a.qids.filter(q=>QMAP[q].part===p&&a.answers[q]!=null); if(!qs.length) return; const s=qs.reduce((t,q)=>t+((a.qsec&&a.qsec[q])||0),0)/qs.length; if(!worst||s>worst.s) worst={nm,s}; }); return worst; })();
   return `
   <header class="topbar solid"><div class="tb"><button class="iconbtn" id="back">${ICO.back}</button><h1>${esc(a.label)} 결과</h1><span style="width:42px"></span></div></header>
   <div class="screen">
