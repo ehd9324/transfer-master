@@ -381,13 +381,15 @@ function exposure(){
   return {seen,wrong};
 }
 function attemptNo(){ return S.attempts.filter(a=>a.mode!=='focus').length+1; }
-function pickBalanced(pool, part, mode, seen, wrong){
+function pickBalanced(pool, part, mode, seen, wrong, seed){
   const need = BP[mode][part]; const out=[];
   for(let d=1; d<=3; d++){
     const n = need[d-1];
     const cand = pool.filter(q=>q.part===part && q.diff===d)
       .sort((x,y)=>((seen[x.id]||0)-(seen[y.id]||0)) || ((wrong[y.id]||0)-(wrong[x.id]||0)) || (x.id<y.id?-1:1));
-    out.push(...cand.slice(0,n));
+    const off = seed ? ((seed*7+d*3) % Math.max(1,cand.length)) : 0;
+    const rot = off ? cand.slice(off).concat(cand.slice(0,off)) : cand;
+    out.push(...rot.slice(0,n));
   }
   return out;
 }
@@ -396,12 +398,12 @@ function buildSet(mode){
   if(mode==='full' && n<=3) return { label:`${n}차 종합 진단`, mode, qs: DATA.rounds[n-1].questions.slice() };
   if(mode==='quick'){
     const base = DATA.rounds[(n-1)%3].questions;
-    let qs=[]; PARTS.forEach(([p])=>qs.push(...pickBalanced(base,p,'quick',{},{})));
-    return { label:`${n}차 빠른 진단`, mode, qs: shuffle(qs, n*17+3).slice(0,24) };
+    let qs=[]; PARTS.forEach(([p])=>qs.push(...pickBalanced(base,p,'quick',{}, {}, n)));
+    return { label:`${n}차 빠른 진단`, mode, qs };
   }
   const {seen,wrong}=exposure();
-  let qs=[]; PARTS.forEach(([p])=>qs.push(...pickBalanced(ALLQ,p,'full',seen,wrong)));
-  return { label:`${n}차 종합 진단 (미출제·오답 우선)`, mode:'full', qs: shuffle(qs, n*31+7) };
+  let qs=[]; PARTS.forEach(([p])=>qs.push(...pickBalanced(ALLQ,p,'full',seen,wrong,n)));
+  return { label:`${n}차 종합 진단 (미출제·오답 우선)`, mode:'full', qs };
 }
 function startAttempt(mode){
   const set=buildSet(mode);
@@ -529,14 +531,14 @@ function scopeAttempts(scope){
   if(scope && scope!=='cum'){ const a=findAttempt(scope); return a?[a]:[]; }
   return S.attempts;
 }
-function blankAgg(){ return {total:0,correct:0,blank:0,parts:{},types:{}}; }
+function blankAgg(){ return {total:0,correct:0,blank:0,answered:0,parts:{},types:{}}; }
 function addAnalysis(agg,a){
   if(!a||!a.qids) return agg;
   a.qids.forEach(qid=>{
     const q=QMAP[qid]; if(!q) return;
     const ch=a.answers? a.answers[qid] : null;
     const ok = ch!=null && ch===q.ans;
-    agg.total++; if(ok) agg.correct++; if(ch==null) agg.blank++;
+    agg.total++; if(ok) agg.correct++; if(ch==null) agg.blank++; else agg.answered++;
     const p=agg.parts[q.part]||(agg.parts[q.part]={n:0,c:0});
     p.n++; if(ok) p.c++;
     const key=q.part+'|'+q.sub;
@@ -592,7 +594,8 @@ function timeStats(scope){
     const s=Number(a.qsec&&a.qsec[qid])||0;
     sec+=s; n++; rows.push({qid,q,s,ok:a.answers[qid]===q.ans});
   });
-  const avg=n?sec/n:0, target=a.qids.length? a.duration/a.qids.length : 0;
+  const dur=Number(a.duration)|| (a.mode==='quick'?30*60:a.mode==='focus'?15*60:65*60);
+  const avg=n?sec/n:0, target=a.qids.length? dur/a.qids.length : 0;
   const slow=rows.filter(r=>!r.ok && r.s>=Math.max(40,avg*1.35)).sort((x,y)=>y.s-x.s).slice(0,5);
   return {a,avg,target,rows,slow,n,sec};
 }
@@ -652,7 +655,7 @@ function screenWeak(){
   const ts=timeStats(scope);
   const rows=typeRows(agg);
   const totalLoss=lossPoints(agg.correct,agg.total);
-  const scopeLabel = scope==='cum' ? `누적 ${S.attempts.length}회 · 응답 ${agg.total}건` : '최근 회차';
+  const scopeLabel = scope==='cum' ? `누적 ${S.attempts.length}회 · ${agg.total}문항 기준` : '최근 회차';
   const alertHTML = cmp && cmp.alerts.length ? cmp.alerts.slice(0,3).map(x=>{
     const cls=x.kind==='rise'?'ok':'';
     return `<div class="wk-alert ${cls}"><b>${x.kind==='rise'?'▲ 상승':'▼ 급락'} · ${esc(x.name)} ${x.d>0?'+':''}${x.d}%p</b><span class="ln">${x.bp}% → ${x.ap}% (직전 회차 대비)</span></div>`;
@@ -802,7 +805,7 @@ function screenHome(){
       ${PARTS.map(([p,nm])=>{ const st=attemptPartStats(last).part[p]; const pc=Math.round(st.acc*100); return `
         <div class="partrow"><div class="top">${nm}<span>${st.c}/${st.n} · ${pc}%</span></div><div class="mini"><i style="width:${pc}%;background:${p==='vocab'?'var(--red)':p==='grammar'?'var(--amber)':p==='logic'?'var(--violet)':'var(--navy)'}"></i></div></div>`; }).join('')}
       <div class="row" style="border-top:1px solid var(--line2)"><div class="grow"><b>대학 배치 보기</b><p>누적·이번 회차 기준 24개 대학 비교</p></div><button class="fbtn" style="height:38px" data-go="schools">보기</button></div>
-      <div class="row"><div class="grow"><b>틀린 문항 해설</b><p>${last.qids.filter(q=>last.answers[q]!=null&&last.answers[q]!==QMAP[q].ans).length}문항 다시 보기</p></div><button class="fbtn" style="height:38px" data-go="review" data-id="${last.id}">열기</button></div>
+      <div class="row"><div class="grow"><b>틀린 문항 해설</b><p>${last.qids.filter(q=>!QMAP[q]||last.answers[q]!==QMAP[q].ans).length}문항 다시 보기 <span style="color:var(--sub2)">(미응답 포함)</span></p></div><button class="fbtn" style="height:38px" data-go="review" data-id="${last.id}">열기</button></div>
     </div>`:''}
 
     <div class="sec-h" style="margin-top:24px"><h2>이 진단이 계산하는 것</h2></div>
@@ -1066,6 +1069,7 @@ function finishAttempt(auto){
             answers:{...A.answers}, qsec:{...A.qsec}, elapsed:A.elapsed, done:true, auto:!!auto };
   if(A.focus) a.focus=A.focus;
   S.attempts.push(a); save(); localStorage.removeItem(LSP); A=null;
+  $$('.modal,.sheet').forEach(x=>x.remove());
   go('result',{ id:a.id, scope:'cum', auto });
 }
 
