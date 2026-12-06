@@ -871,7 +871,7 @@ window.__DATA__ = {"meta":{"school":"중앙대","key":"cau_vocab_v1","tts":"cau_
   }
   function dupBadge() {
     var b = document.querySelector('.dupbadge'); if (!b) return;
-    b.textContent = dupOn() ? ('중복 ' + dupCount() + '개 숨김') : 'OFF';
+    b.textContent = dupOn() ? (dupCount() + '개 숨김') : 'OFF';
   }
   function deck() {
     var s = S.study, list = filterWords(s.filter, s.chap, s.q);
@@ -994,7 +994,7 @@ window.__DATA__ = {"meta":{"school":"중앙대","key":"cau_vocab_v1","tts":"cau_
       '<input id="q" type="search" placeholder="단어·뜻·동의어 검색" value="' + esc(s.q) + '" autocomplete="off"></label>' +
       '</div>';
     panel += '<div class="duprow"><button data-dup="1" class="dupbtn' + (dupOn() ? ' on' : '') + '" aria-pressed="' + (dupOn() ? 'true' : 'false') + '" title="다른 단어장에서 알겠어요로 체크했거나 학습한 겹치는 단어를 이 단어장에서 숨깁니다">' +
-      '<span class="duptxt">다른 단어장 중복 자동 숨김</span><span class="dupbadge">' + (dupOn() ? ('중복 ' + dupCount() + '개 숨김') : 'OFF') + '</span></button></div>';
+      '<span class="duptxt">다른 단어장 중복 자동 숨김</span><span class="dupbadge">' + (dupOn() ? (dupCount() + '개 숨김') : 'OFF') + '</span></button></div>';
 
     panel += '<div class="chapgrid" aria-label="구간">' +
       '<button data-chap="all" class="' + (s.chap === 'all' ? 'on' : '') + '"><b>전체</b><span>' + W.length + '단어</span></button>' +
