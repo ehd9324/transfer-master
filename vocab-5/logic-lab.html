@@ -447,7 +447,7 @@ function warmHTML() {
     '<div class="qbar"><span>신호어 방향</span><span class="sp"></span><span class="tm">' + Math.max(0, S.warmLeft) + '초</span>' +
     '<span class="sp"></span><span>' + (S.i + 1) + ' / ' + n + '</span></div>' +
     '<div class="tmbar2"><i id="warmbar" style="width:' + Math.max(0, S.warmLeft / 3 * 100) + '%"></i></div>' +
-    '<div class="qmeta" style="margin-top:12px"><span class="tag k">' + esc(q.kind) + '</span><span class="tag">' + esc(q.ko) + '</span></div>' +
+    '<div class="qmeta" style="margin-top:12px">' + (S.pick !== null ? '<span class="tag k">' + esc(q.kind) + '</span><span class="tag">' + esc(q.ko) + '</span>' : '<span class="tag">신호어</span>') + '</div>' +
     '<div class="warmword en">' + esc(q.w) + '</div>' +
     '<div class="warmko">빈칸은 앞과 같은 방향일까, 반대 방향일까?</div>';
   var done = S.pick !== null;
@@ -495,9 +495,9 @@ function quizHTML() {
     '<div class="qbar"><span>' + esc(q.theme) + ' · ' + (isD ? '이중 빈칸' : '단일 빈칸') + '</span><span class="sp"></span>' +
     '<span>' + (S.i + 1) + ' / ' + n + '</span><button class="sublink" data-quit="1" style="padding:0">그만</button></div>' +
     '<div class="pbar"><i style="width:' + Math.round((S.i + (S.pick !== null ? 1 : 0)) / n * 100) + '%"></i></div>' +
-    '<div class="qmeta"><span class="tag k">' + esc(q.tag) + '</span><span class="tag">' + esc(q.sigLabel || (isD ? 'A/B 동시 소거' : '방향 판단')) + '</span><span class="tag w">' + esc(q.id) + '</span></div>' +
+    '<div class="qmeta">' + (S.pick !== null ? '<span class="tag k">' + esc(q.tag) + '</span>' : '') + '<span class="tag">' + esc(q.sigLabel || (isD ? 'A/B 동시 소거' : '방향 판단')) + '</span><span class="tag w">' + esc(q.id) + '</span></div>' +
     '<div class="stem">' + qtext(q.text) + '</div>' +
-    '<div class="hintrow"><button class="hintbtn" data-hint="1" aria-pressed="' + S.hint + '">방향 힌트 ' + (q.dir === '+' ? '+' : (q.dir === '-' ? '−' : '+/−')) + '</button></div>' +
+    '<div class="hintrow"><button class="hintbtn" data-hint="1" aria-pressed="' + S.hint + '">방향 힌트 보기' + (S.hint ? '' : '') + '</button></div>' +
     (S.hint ? '<div class="hintbox"><span class="dir ' + (q.dir === '+' ? 'plus' : 'minus') + '">' + q.dir + '</span>' + esc(q.hint) + '</div>' : '');
   var done = S.pick !== null;
   h += '<div class="opts' + (isD ? ' one' : '') + '">' + q.opts.map(function (o, k) {
@@ -511,6 +511,7 @@ function quizHTML() {
     var ok = S.pick === q.ans;
     h += '<div class="expl"><div class="verdict ' + (ok ? 'ok' : 'no') + '">' + (ok ? '✓ 정답' : '✕ 오답 — 정답은 ' + '①②③④⑤'.charAt(q.ans) + '번') + '</div>' +
       '<p><b>정답</b> ' + optText(q.opts[q.ans], isD) + ' — ' + esc(q.opts[q.ans].ko) + '</p>' +
+      '<div class="ko"><b>유형</b> ' + esc(q.tag) + '</div>' +
       '<div class="ko"><b>해석</b> ' + esc(q.ko) + '</div></div>' +
       '<div class="expl"><h4>선지별 소거 근거</h4>' + q.opts.map(function (o, k) {
         return '<p style="margin-top:' + (k ? '7px' : '0') + '"><b>' + '①②③④⑤'.charAt(k) + '</b> ' + esc(o.why) + '</p>';
@@ -532,8 +533,7 @@ function analogHTML() {
     '<div class="qmeta"><span class="tag k">' + (done ? esc(q.rel) : '관계 ?') + '</span><span class="tag w">' + esc(q.id) + '</span></div>' +
     '<div class="ana">' + anaWord(q.a) + '<i>:</i>' + anaWord(q.b) +
     '<i>=</i>' + anaWord(q.c) + '<i>:</i><span class="q">?</span></div>' +
-    '<div class="hintrow"><button class="hintbtn" data-hint="1" aria-pressed="' + S.hint + '">관계 보기</button></div>' +
-    (S.hint ? '<div class="hintbox"><b>' + esc(q.rel) + '</b> — ' + esc(RELDEF[q.rel]) + '</div>' : '') +
+
     '<div class="opts one">' + q.opts.map(function (o, k) {
       var cls = 'opt';
       if (done) { if (k === q.ans) cls += ' ok'; else if (k === S.pick) cls += ' no'; else cls += ' dim'; }
@@ -544,7 +544,8 @@ function analogHTML() {
     var ok = S.pick === q.ans;
     h += '<div class="expl"><div class="verdict ' + (ok ? 'ok' : 'no') + '">' + (ok ? '✓ 정답' : '✕ 오답 — 정답은 ' + '①②③④⑤'.charAt(q.ans) + '번') + '</div>' +
       '<p><b>' + esc(q.rel) + '</b> — ' + esc(RELDEF[q.rel]) + '</p>' +
-      '<div class="ko"><b>완성</b> <span class="en">' + esc(q.a) + ' : ' + esc(q.b) + ' = ' + esc(q.c) + ' : ' + esc(q.opts[q.ans].t) + '</span> — ' + esc(q.opts[q.ans].ko) + '</div></div>' +
+      '<div class="ko"><b>완성</b> <span class="en">' + esc(q.a) + '(' + esc(ANA_KO[String(q.a).toLowerCase()] || '') + ') : ' + esc(q.b) + '(' + esc(ANA_KO[String(q.b).toLowerCase()] || '') + ') = ' + esc(q.c) + '(' + esc(ANA_KO[String(q.c).toLowerCase()] || '') + ') : ' + esc(q.opts[q.ans].t) + '(' + esc(q.opts[q.ans].ko) + ')</span></div>' +
+      '<div class="ko"><b>정답</b> ' + esc(q.opts[q.ans].t) + ' — ' + esc(q.opts[q.ans].ko) + '</div></div>' +
       '<div class="expl"><h4>보기별 소거 근거</h4>' + q.opts.map(function (o, k) {
         return '<p style="margin-top:' + (k ? '7px' : '0') + '"><b>' + '①②③④⑤'.charAt(k) + ' ' + esc(o.t) + '</b> — ' + esc(o.why) + '</p>';
       }).join('') + '</div>' +

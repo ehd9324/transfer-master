@@ -359,7 +359,8 @@ function render() {
       }).join('') + '</div>';
     }
     fb = '<div class="expl"><div class="verdict ' + (ok ? 'ok' : 'no') + '">' +
-      (ok ? '✓ 정답' : '✕ 정답은 ' + '①②③④⑤'.charAt(q.ans) + '번') + '</div><p>' + esc(q.why) + '</p>' +
+      (ok ? '✓ 정답' : '✕ 정답은 ' + '①②③④⑤'.charAt(q.ans) + '번') + '</div>' +
+      '<p><b>정답</b> ' + '①②③④⑤'.charAt(q.ans) + ' <b>' + esc(q.opts[q.ans]) + '</b></p><p>' + esc(q.why) + '</p>' +
       (q.note ? '<div class="why"><b>한 줄</b> · ' + esc(q.note) + '</div>' : '') +
       (q.ko ? '<div class="why">' + esc(q.ko) + '</div>' : '') + rows + '</div>';
   }

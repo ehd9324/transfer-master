@@ -394,6 +394,7 @@ function qcard(s) {
     fb = '<div class="expl"><div class="verdict ' + (ok ? 'ok' : 'no') + '">' +
       (ok ? '✓ 정답입니다' : '✕ 정답은 ' + '①②③④⑤'.charAt(q.ans) + '번') + '</div>' +
       '<p>' + esc(q.why) + '</p>' +
+      '<div class="why"><b>유형</b> · ' + esc(q.tag) + '</div>' +
       (q.note ? '<div class="why"><b>한 줄 정리</b> · ' + esc(q.note) + '</div>' : '') +
       (why ? '<div class="why"><b>선지별 판정</b>' + why + '</div>' : '') +
       '</div>';
@@ -404,7 +405,7 @@ function qcard(s) {
   return '<section class="card" data-ink="pd:' + s.key + ':q' + S.i + '"><div class="qbar"><span>' + esc(s.name) + '</span><span class="sp"></span>' +
     '<span>' + (S.i + 1) + ' / ' + s.questions.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
-    '<div class="qmeta"><span class="tag k">' + esc(q.tag) + '</span></div>' +
+    '<div class="qmeta">' + (S.picked >= 0 ? '<span class="tag k">' + esc(q.tag) + '</span>' : '') + '</div>' +
     '<div class="stem' + (/[A-Za-z]{40}/.test(q.stem) && /[.!?]/.test(q.stem.split('\n')[0]) ? ' serif' : '') + '">' +
     esc(q.stem).replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>') + '</div>' +
     (S.picked < 0 ? ((S.gate && !S.open) ? gate : '<div class="opts' + (q.opts.some(function (o) { return o[0].length > 34; }) ? ' one' : '') + '">' + opts + '</div>') : '') +

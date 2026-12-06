@@ -667,7 +667,7 @@ h1 .kub{display:none !important}
     var n = ss.i + 1, tot = ss.ids.length;
     var html = '<div class="qhead"><button class="back" data-act="quit" aria-label="나가기">✕</button>' +
       '<span class="qp">' + n + ' / ' + tot + '</span>' +
-      '<span class="badges">' + badge(q) + '</span></div>' +
+      '<span class="badges">' + badge(q, !!(ss.cur && ss.cur.done)) + '</span></div>' +
       '<div class="pbar"><i style="width:' + Math.round((ss.i) / tot * 100) + '%"></i></div>';
     html += '<div class="qcard">' +
       '<div class="qinstr">' + instr(q) + '</div>' +
@@ -678,12 +678,16 @@ h1 .kub{display:none !important}
     app.innerHTML = html;
     paintBar();
   }
-  function badge(q) {
+  function paintBadge(solved) {
+    var q = curQ(), el = document.querySelector('.badges');
+    if (q && el) el.innerHTML = badge(q, solved);
+  }
+  function badge(q, solved) {
     var h = '';
     if (q.origin === '기출') h += '<span class="tag g">' + esc(q.src || '기출') + '</span>';
     else h += '<span class="tag">2027 예상</span>';
     if (q.lvl === 'hard') h += '<span class="tag r">고난도</span>';
-    if (q.point) h += '<span class="tag b">' + esc(q.point) + '</span>';
+    if (q.point && solved) h += '<span class="tag b">' + esc(q.point) + '</span>';   /* 문법 포인트명은 채점 후에만 */
     return h;
   }
   function instr(q) {
@@ -762,6 +766,7 @@ h1 .kub{display:none !important}
       '<div class="fix"><b>바른 문장</b> ' + esc(q.fix) + '</div>' +
       '<div class="exps"><div class="exp"><span class="en">해</span><span>' + esc(q.ko) + '</span></div></div>' +
       '</div></div>';
+    paintBadge(true);
     paintBar();
     f.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
@@ -785,6 +790,7 @@ h1 .kub{display:none !important}
       '<div class="fbody"><p class="why">' + esc(q.why) + '</p>' +
       (q.ko ? '<div class="fix"><b>해석</b> ' + esc(q.ko) + '</div>' : '') +
       '<div class="exps">' + exps + '</div></div></div>';
+    paintBadge(true);
     paintBar();
     $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
@@ -821,6 +827,7 @@ h1 .kub{display:none !important}
     $('#fb').innerHTML = '<div class="fb ' + (ok ? 'ok' : 'no') + '"><div class="fhd">' + (ok ? '정답' : '오답') + '</div><div class="fbody">' +
       '<div class="fix"><b>뼈대</b> 주어 <b>' + esc(q.subj) + '</b> + 동사 <b>' + esc(q.verb) + '</b></div>' +
       '<p class="why">' + esc(q.why) + '</p></div></div>';
+    paintBadge(true);
     paintBar();
     $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }

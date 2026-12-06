@@ -373,7 +373,7 @@ function qRender() {
   var html = '<section class="card" data-ink="pfx:q' + Q.i + '"><div class="qbar"><span>대조 퀴즈</span><span class="sp"></span><span>' + (Q.i + 1) + ' / ' + Q.qs.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(Q.i / Q.qs.length * 100) + '%"></i></div>' +
     '<div class="wordbig">' + esc(q[0]) + '</div>' +
-    '<div class="tipbox" style="margin-top:8px">이 단어의 뜻으로 가장 적절한 것은? <b>' + esc(q[4]) + '</b></div>' +
+    '<div class="tipbox" style="margin-top:8px">이 단어의 뜻으로 가장 적절한 것은?</div>' +
     '<div class="opts one">' + view.map(function (v, i) {
       var cls = 'opt';
       if (Q.picked >= 0) cls += v.ok ? ' ok' : (i === Q.picked ? ' no' : ' dim');
@@ -382,7 +382,9 @@ function qRender() {
     }).join('') + '</div>' +
     (Q.picked >= 0 ? '<div class="expl"><div class="verdict ' + (Q.picked === ansIdx ? 'ok' : 'no') + '">' +
       (Q.picked === ansIdx ? '✓ 정답' : '✕ 정답은 ' + '①②③④'.charAt(ansIdx) + '번') + '</div>' +
-      '<p>' + esc(q[4]) + '</p><div class="why"><b>짝 단어</b> · ' + esc(q[2]) + ' = ' + esc(q[3]) + '</div></div>' : '') +
+      '<p><b>정답</b> ' + esc(q[0]) + ' — ' + esc(q[1]) + '</p>' +
+      '<div class="why"><b>어원</b> · ' + esc(q[4]) + '</div>' +
+      '<div class="why"><b>짝 단어</b> · ' + esc(q[2]) + ' = ' + esc(q[3]) + '</div></div>' : '') +
     '<div class="acts">' + (Q.picked >= 0 ? '<button class="btn" id="qNext">' + (Q.i + 1 < Q.qs.length ? '다음 ›' : '결과 ›') + '</button>' : '') + '</div></section>';
   return html;
 }

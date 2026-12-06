@@ -500,7 +500,7 @@ h1 .kub{display:none !important}
       '<div class="qmeta"><span class="tag d">' + esc(q.d.name) + '</span>' +
       (q.kind === 'blank' ? '<span class="tag t">문맥 빈칸</span>' : (q.kind === 'ant' ? '<span class="tag t">반의어</span>' : '<span class="tag t">동의어</span>')) +
       (r.mode === 'sample' ? '<span class="tag">맛보기</span>' : '') +
-      '<span class="tag">' + esc(q.x[P] || 'word') + '</span></div>' +
+      '<span class="tag">' + (answered ? esc(q.x[P] || 'word') : '어휘') + '</span></div>' +
       '<p class="stem">' + q.stem + '</p>' +
       (q.tr && q.kind === 'blank' ? '<p class="qask">' + esc(q.tr) + '</p>' : '') +
       '<p class="qask">' + q.ask + '</p>' +

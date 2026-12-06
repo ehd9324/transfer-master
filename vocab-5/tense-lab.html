@@ -367,11 +367,13 @@ function drill() {
     var ok = String(T.pick) === String(q[4]);
     fb = '<div class="expl"><div class="verdict ' + (ok ? 'ok' : 'no') + '">' +
       (ok ? '✓ 정답' : '✕ 정답은 ' + (isOx ? q[4] : '①②③④'.charAt(q[4]) + '번')) + '</div>' +
+      '<p><b>정답</b> ' + (isOx ? esc(q[4]) + ' — ' + (q[4] === 'O' ? '문법적으로 맞는 문장' : '문법적으로 틀린 문장')
+        : '①②③④'.charAt(q[4]) + ' <b>' + esc(q[3][q[4]]) + '</b>') + '</p>' +
       '<p>' + esc(q[5]) + '</p></div>';
   }
   var marks = T.marks.map(function (m) { return '<i class="' + m + '" style="display:inline-block;width:9px;height:9px;border-radius:99px;margin-right:3px;background:' +
     (m === 'ok' ? 'var(--ok)' : 'var(--bad)') + '"></i>'; }).join('');
-  return '<section class="card" data-ink="tense:q' + T.i + '"><div class="qbar"><span>시제 드릴 · ' + q[0] + '유형</span><span class="sp"></span>' +
+  return '<section class="card" data-ink="tense:q' + T.i + '"><div class="qbar"><span>시제 드릴' + (T.pick !== null ? ' · ' + esc(q[0]) + '유형' : '') + '</span><span class="sp"></span>' +
     '<span>' + (T.i + 1) + ' / ' + T.qs.length + '</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(T.i / T.qs.length * 100) + '%"></i></div>' +
     '<div style="margin-bottom:8px">' + marks + '</div>' +
