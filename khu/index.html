@@ -164,6 +164,8 @@ ul.clean li{margin:.22em 0}
 .tile .th .ic{width:32px; height:32px; border-radius:9px; display:grid; place-items:center; background:color-mix(in srgb,var(--a) 9%, var(--card)); color:var(--accent-text); font-size:16px}
 .tile .num{font-size:13px; color:var(--muted); margin-top:8px}
 .tile .bar{margin-top:10px}
+.tile.off{opacity:.58; box-shadow:none}   /* 제출한 회차에 해당 유형이 5문항 미만일 때 */
+.tile.off .num{color:var(--bad)}
 .stat3{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px}
 .stat3 div{background:var(--tint3); border:1px solid var(--line2); border-radius:12px; padding:9px 10px}
 .stat3 b{display:block; font-size:18px; letter-spacing:-.02em}
@@ -2410,9 +2412,17 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     { g: 'gram', label: '논리·구조', min: 3, hint: '논리·구조 5문항을 3분에' },
     { g: 'read', label: '독해', min: 6, hint: '지문 5문항을 6분에' }
   ];
-  function ddPool(g) {
+  /* 드릴 출제 풀 — 이미 제출(status 'done')한 회차의 문항만 넣습니다.
+     아직 풀지 않은 회차의 문항·정답이 드릴로 미리 새지 않게 하기 위해서입니다. */
+  function ddDone() {
+    return EXAMS.filter(function (e) {
+      var st = S.exams[String(e.no)];
+      return !!(st && st.status === 'done');
+    });
+  }
+  function ddPool(g, exams) {
     var out = [];
-    EXAMS.forEach(function (e) {
+    (exams || ddDone()).forEach(function (e) {
       e.blocks.forEach(function (b) {
         if (nbGroup(b.part) !== g) return;
         b.items.forEach(function (it) { out.push({ ex: e, u: b, it: it }); });
@@ -2435,21 +2445,41 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   function renderDrill() {
     if (DD) { if (!DD.done) startDdTick(); renderDrillRun(); return; }
     var host = $('#drillRoot'); if (!host) return;
+    var dlim = drillLimitSecs();
+    var dones = ddDone();
+    if (!dones.length) {
+      /* 제출한 회차가 아직 0개 — 빈 풀로 출제하지 않고 안내만 보여 줍니다. */
+      host.innerHTML =
+        '<div class="card pad"><div class="row wrapf"><h3 style="font-size:16px">⚡ 5문제 컷 미니 드릴</h3><span class="spacer"></span>' +
+        '<span class="chip">5문항</span></div>' +
+        '<div class="note" style="margin-top:10px"><span class="t">먼저 한 회차를 제출하세요</span>' +
+        '먼저 모의고사나 기출을 1회 이상 풀고 <b>제출</b>하면, 푼 회차의 문항으로 5문제 드릴이 열립니다. ' +
+        '아직 제출하지 않은 회차의 문항은 드릴에 나오지 않습니다 — 정답이 미리 새지 않도록 하기 위해서입니다.</div>' +
+        '<div class="row wrapf" style="gap:6px;margin-top:11px">' + EXAMS.map(function (e) {
+          var s = S.exams[String(e.no)] || {};
+          var lbl = s.status === 'done' ? '제출 완료' : s.status === 'running' ? '진행 중' : s.status === 'paused' ? '일시정지' : '미응시';
+          return '<span class="chip' + (s.status === 'done' ? ' ok' : '') + '">' + esc(e.name) + ' · ' + lbl + '</span>';
+        }).join('') + '</div>' +
+        '<button class="btn primary big" style="margin-top:12px" data-goto="exam">모의고사·기출 풀러 가기</button>' +
+        '<div class="tiny muted" style="margin-top:8px">제출을 마치면 이 화면에 동의어·빈칸·독해 5문항 드릴이 열립니다.</div>' +
+        '</div>';
+      return;
+    }
+    var srcs = dones.map(function (e) { return e.name; }).join(' · ');
     var cards = DRILL.map(function (d, i) {
       var st = S.drill.stats[d.g] || { n: 0, ok: 0 };
-      var pool = ddPool(d.g).length;
-      return '<button class="tile" data-act="dd-start" data-g="' + d.g + '">' +
+      var pool = ddPool(d.g, dones).length, ready = pool >= 5;
+      return '<button class="tile' + (ready ? '' : ' off') + '" data-act="dd-start" data-g="' + d.g + '">' +
         '<div class="th"><span class="ic">' + ['🔤', '🧩', '✏️', '📖'][i] + '</span>' + d.label + '</div>' +
-        '<div class="num">5문항 · ' + drillLimitText(dlim) + '</div>' +
+        '<div class="num">5문항 · ' + (ready ? drillLimitText(dlim) : (pool ? '문항 부족' : '해당 유형 없음')) + '</div>' +
         '<div class="bar"><i style="width:' + (st.n ? Math.round(st.ok / st.n * 100) : 0) + '%"></i></div>' +
-        '<div class="row" style="margin-top:9px"><span class="tiny muted">' + (st.n ? '누적 ' + st.n + '문항 · ' + Math.round(st.ok / st.n * 100) + '%' : '출제 풀 ' + pool + '문항') + '</span></div>' +
+        '<div class="row" style="margin-top:9px"><span class="tiny muted">' + (ready ? '출제 풀 ' + pool + '문항' : (pool ? '제출한 회차에 ' + pool + '문항' : '제출 회차에 문항 없음')) + (st.n ? ' · 누적 ' + st.n + '문항 ' + Math.round(st.ok / st.n * 100) + '%' : '') + '</span></div>' +
         '</button>';
     }).join('');
-    var dlim = drillLimitSecs();
     host.innerHTML =
       '<div class="card pad"><div class="row wrapf"><h3 style="font-size:16px">⚡ 5문제 컷 미니 드릴</h3><span class="spacer"></span>' +
       '<span class="chip">5문항</span></div>' +
-      '<div class="tiny muted" style="margin:5px 0 4px">유형을 고르면 모의고사·기출 전체에서 <b>5문항</b>을 뽑아 시간을 재고, 5문항을 다 풀면 해설이 열립니다. 짧게 끊어 취약 유형만 반복하세요.</div>' +
+      '<div class="tiny muted" style="margin:5px 0 4px">제출을 마친 회차(<b>' + esc(srcs) + '</b>)의 문항에서만 <b>5문항</b>을 뽑아 시간을 재고, 5문항을 다 풀면 해설이 열립니다. 아직 제출하지 않은 회차의 문항은 나오지 않습니다.</div>' +
       '<div class="row wrapf" style="gap:6px;margin:8px 0 4px"><span class="small" style="font-weight:800">제한 시간</span>' +
         [300, 600, 900, 0].map(function (s) {
           return '<button class="chip' + (dlim === s ? ' on' : '') + '" data-act="dd-secs" data-sec="' + s + '">' + drillLimitText(s) + '</button>';
@@ -2460,9 +2490,14 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<div class="note small" style="margin-top:12px"><span class="t">활용법</span>이동 시간·쉬는 시간에 고른 제한 시간만큼(기본 10분). 오답은 자동으로 복습장에 들어가지 않으므로, 계속 틀리는 유형은 ‘오답 복습장’에서 그 유형만 골라 다시 푸세요.</div>';
   }
   function ddStart(g) {
-    var pool = ddPool(g), d = null;
+    var dones = ddDone(), pool = ddPool(g, dones), d = null;
     DRILL.forEach(function (x) { if (x.g === g) d = x; });
-    if (pool.length < 5) { toast('출제 풀이 부족합니다', 2000); return; }
+    if (!dones.length) { toast('먼저 모의고사나 기출을 1회 풀고 제출하면 드릴이 열립니다', 2800); return; }
+    if (pool.length < 5) {
+      toast(pool.length ? '제출한 회차에 ' + d.label + ' 문항이 ' + pool.length + '개뿐입니다 · 그 유형이 5문항 이상인 회차를 제출하면 열립니다'
+        : '제출한 회차에 ' + d.label + ' 문항이 없습니다', 3200);
+      return;
+    }
     var idx = pool.map(function (_, i) { return i; });
     for (var i = idx.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
     var qs = idx.slice(0, 5).map(function (k) { return pool[k]; });
