@@ -690,8 +690,10 @@ h1 .kub{display:none !important}
     if (q.point && solved) h += '<span class="tag b">' + esc(q.point) + '</span>';   /* 문법 포인트명은 채점 후에만 */
     return h;
   }
+  function claimOX(q) { return q.kind === 'ox' && q.unit === 11; }
   function instr(q) {
     if (q.ask) return q.ask;
+    if (claimOX(q)) return '제시된 주어·동사 분석이 맞으면 ○, 틀리면 ✕';
     if (q.kind === 'ox') return '다음 문장이 문법적으로 맞으면 ○, 틀리면 ✕';
     if (q.kind === 'fill') return '빈칸에 들어갈 가장 알맞은 것을 고르시오.';
     if (q.kind === 'err') return '밑줄 친 ' + CIRC.slice(0, q.opts.length).split('').join('·') + ' 중 어법상 옳지 않은 것을 고르시오.';
@@ -738,8 +740,9 @@ h1 .kub{display:none !important}
     bar.hidden = false;
     if (!c || !c.done) {
       if (q.kind === 'ox') {
-        barin.innerHTML = '<button class="bb x" data-act="ansox" data-v="0"><span class="k">✕</span> 틀린 문장</button>' +
-          '<button class="bb o" data-act="ansox" data-v="1"><span class="k">○</span> 맞는 문장</button>';
+        var T0 = claimOX(q) ? '틀린 분석' : '틀린 문장', T1 = claimOX(q) ? '맞는 분석' : '맞는 문장';
+        barin.innerHTML = '<button class="bb x" data-act="ansox" data-v="0"><span class="k">✕</span> ' + T0 + '</button>' +
+          '<button class="bb o" data-act="ansox" data-v="1"><span class="k">○</span> ' + T1 + '</button>';
       } else if (q.kind === 'skel') {
         barin.innerHTML = '<button class="bb next" data-act="skcheck">확인</button>';
       } else {
@@ -763,7 +766,7 @@ h1 .kub{display:none !important}
     var f = $('#fb');
     f.innerHTML = '<div class="fb ' + (ok ? 'ok' : 'no') + '"><div class="fhd">' + (ok ? '○ 정답' : '✕ 오답') + '</div>' +
       '<div class="fbody"><p class="why">' + esc(q.why) + '</p>' +
-      '<div class="fix"><b>바른 문장</b> ' + esc(q.fix) + '</div>' +
+      '<div class="fix"><b>' + (claimOX(q) ? '바른 분석' : '바른 문장') + '</b> ' + esc(claimOX(q) ? String(q.fix).replace(/^정문 — /, '') : q.fix) + '</div>' +
       '<div class="exps"><div class="exp"><span class="en">해</span><span>' + esc(q.ko) + '</span></div></div>' +
       '</div></div>';
     paintBadge(true);
