@@ -654,6 +654,7 @@ function screenWeak(){
   const agg=analyzeScope(scope);
   const cmp=roundCompare();
   const top=weakTop(agg,3);
+  const weakest=Object.values(agg.types).filter(t=>t.n>=2).sort((a,b)=>(a.c/a.n)-(b.c/b.n))[0]||null;
   const ts=timeStats(scope);
   const rows=typeRows(agg);
   const totalLoss=lossPoints(agg.correct,agg.total);
@@ -680,7 +681,7 @@ function screenWeak(){
 
     <div class="sec" style="margin-top:12px"><div class="card wk-sum">
       <div><div class="big">${pctOf(agg.correct,agg.total)}<small>%</small></div><div class="reli-label">${scopeLabel}</div></div>
-      <div class="meta">정답 <b>${agg.correct}</b> / ${agg.total}<br>미응답 <b>${agg.blank}</b> · 환산 손실 <b>${totalLoss}점</b><br>가장 약한 유형 <b>${top.length&&top[0].lost?esc(subLabel(top[0].part,top[0].sub)):'—'}</b></div>
+      <div class="meta">정답 <b>${agg.correct}</b> / ${agg.total}<br>미응답 <b>${agg.blank}</b> · 환산 손실 <b>${totalLoss}점</b><br>가장 약한 유형 <b>${weakest&&weakest.n-weakest.c>0?esc(subLabel(weakest.part,weakest.sub)):'—'}</b></div>
     </div></div>
 
     ${alertHTML}
