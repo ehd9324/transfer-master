@@ -512,6 +512,19 @@ html[data-theme="eye"] .stats-card{background:var(--card)}
 html[data-theme="eye"] .nzrow{background:#1B2225;border-color:#2A3438}
 .seg button[data-shuf]{white-space:nowrap}
 .seg button[data-shuf].on{color:var(--ku-d)}
+/* ── v3.4.2: 다른 단어장 중복 자동 숨김 ── */
+.duprow{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.dupbtn{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid var(--line, #e5e7eb);
+  border-radius:999px;background:var(--card, #fff);color:var(--muted, #6b7280);font-size:12.5px;font-weight:600;
+  letter-spacing:-.01em;cursor:pointer;line-height:1.2;max-width:100%}
+.dupbtn .duptxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dupbtn .dupbadge{flex:none;padding:2px 7px;border-radius:999px;background:rgba(0,0,0,.05);font-size:11px;font-weight:700}
+.dupbtn.on{color:var(--ku-d, #036B3F);border-color:currentColor}
+.dupbtn.on .dupbadge{background:currentColor;color:#fff}
+html[data-theme="eye"] .dupbtn{background:#2a2f36;border-color:#3a4149;color:#c7ccd3}
+html[data-theme="eye"] .dupbtn.on{color:#7fd6a8}
+@media (max-width:380px){.dupbtn{font-size:12px;padding:7px 10px}}
+
 .qz .opt .bl,.dq .bl,.q .bl{min-width:80px}
 </style>
 
@@ -749,6 +762,7 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
     };
   }
   var S = load();
+  try { xseed(); } catch (e) { }
 
   function load() {
     try {
@@ -825,8 +839,47 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
       return ha - hb;
     });
   }
+  /* ── v3.4.2: 다른 단어장에서 이미 학습한 중복 단어 숨기기 ── */
+  var XKEY = 'vocab5_learned_v1', DUPKEY = 'vocab5_duphide_v1';
+  function deckId() { return (D.meta && (D.meta.app || D.meta.key)) || 'deck'; }
+  function xload() {
+    try { var o = JSON.parse(localStorage.getItem(XKEY) || '{}'); return (o && typeof o === 'object') ? o : {}; }
+    catch (e) { return {}; }
+  }
+  function xsave(o) { try { localStorage.setItem(XKEY, JSON.stringify(o)); } catch (e) { } }
+  function xmark(w) {
+    if (!w) return;
+    var o = xload(), id = deckId(), s = o[id] || (o[id] = {}), k = String(w).toLowerCase();
+    if (s[k]) { dupBadge(); return; }
+    s[k] = 1; xsave(o); dupBadge();
+  }
+  function xseed() {
+    var o = xload(), id = deckId(), s = o[id] || (o[id] = {}), ch = false;
+    Object.keys(S.status || {}).forEach(function (k) {
+      var v = String(k).toLowerCase();
+      if (!s[v]) { s[v] = 1; ch = true; }
+    });
+    if (ch) xsave(o);
+  }
+  function dupOn() { try { return localStorage.getItem(DUPKEY) === '1'; } catch (e) { return false; } }
+  function dupSet(v) { try { localStorage.setItem(DUPKEY, v ? '1' : '0'); } catch (e) { } }
+  function hiddenDup(x) {
+    if (!dupOn()) return false;
+    var o = xload(), k = String(x.w).toLowerCase();
+    for (var id in o) { if (id !== deckId() && o[id] && o[id][k]) return true; }
+    return false;
+  }
+  function dupCount() {
+    if (!dupOn()) return 0;
+    var c = 0; W.forEach(function (x) { if (hiddenDup(x)) c++; }); return c;
+  }
+  function dupBadge() {
+    var b = document.querySelector('.dupbadge'); if (!b) return;
+    b.textContent = dupOn() ? ('중복 ' + dupCount() + '개 숨김') : 'OFF';
+  }
   function deck() {
     var s = S.study, list = filterWords(s.filter, s.chap, s.q);
+    if (dupOn()) list = list.filter(function (x) { return !hiddenDup(x); });
     return s.shuf ? ordered(list, s.seed || 1) : list;
   }
 
@@ -922,7 +975,10 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
       '</div>';
   }
   function viewStudy() {
-    var s = S.study, list = deck(), cur = list[s.idx];
+    var s = S.study, list = deck();
+    if (s.idx >= list.length) s.idx = Math.max(0, list.length - 1);
+    if (s.idx < 0) s.idx = 0;
+    var cur = list[s.idx];
     var known = list.filter(function (x) { return S.status[x.w] === 'known'; }).length;
     var unsure = list.filter(function (x) { return S.status[x.w] === 'unsure'; }).length;
     var h = '', fold = !!s.fold;
@@ -941,6 +997,8 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
       '<label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>' +
       '<input id="q" type="search" placeholder="단어·뜻·동의어 검색" value="' + esc(s.q) + '" autocomplete="off"></label>' +
       '</div>';
+    panel += '<div class="duprow"><button data-dup="1" class="dupbtn' + (dupOn() ? ' on' : '') + '" aria-pressed="' + (dupOn() ? 'true' : 'false') + '" title="다른 단어장에서 알겠어요로 체크했거나 학습한 겹치는 단어를 이 단어장에서 숨깁니다">' +
+      '<span class="duptxt">다른 단어장 중복 자동 숨김</span><span class="dupbadge">' + (dupOn() ? ('중복 ' + dupCount() + '개 숨김') : 'OFF') + '</span></button></div>';
 
     panel += '<div class="chapgrid" aria-label="구간">' +
       '<button data-chap="all" class="' + (s.chap === 'all' ? 'on' : '') + '"><b>전체</b><span>' + W.length + '단어</span></button>' +
@@ -2107,6 +2165,7 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
     var b = S.brain, item = b.queue.shift();
     if (!item) return finishBrain();
     var x = W[item.i], c = cardOf(x.w), box = c.box < 0 ? 0 : c.box, nb = box;
+    xmark(x.w);
     if (g === 'again') {
       nb = Math.max(0, box - 1);
       c.due = Date.now() + BOX_GAP[0];
@@ -2257,7 +2316,7 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
 
   /* ================= 이벤트 ================= */
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-tab],[data-f],[data-mode],[data-shuf],[data-chap],[data-nav],[data-mark],[data-star],[data-flip],[data-open],[data-close],[data-start],[data-range],[data-kind],[data-diff],[data-n],[data-pick],[data-next],[data-exit],[data-again],[data-imp],[data-impsubmit],[data-exp],[data-reset],[data-gostudy],[data-quickdrill],[data-bstart],[data-bhome],[data-bmark],[data-bpick],[data-bnext],[data-bgrade],[data-brange],[data-bchap],[data-speak],[data-fold]');
+    var t = e.target.closest('[data-tab],[data-f],[data-mode],[data-shuf],[data-chap],[data-nav],[data-mark],[data-star],[data-flip],[data-open],[data-close],[data-start],[data-range],[data-kind],[data-diff],[data-n],[data-pick],[data-next],[data-exit],[data-again],[data-imp],[data-impsubmit],[data-exp],[data-reset],[data-gostudy],[data-quickdrill],[data-bstart],[data-bhome],[data-bmark],[data-bpick],[data-bnext],[data-bgrade],[data-brange],[data-bchap],[data-speak],[data-fold],[data-dup]');
     if (!t) return;
     var d = t.dataset;
 
@@ -2278,6 +2337,11 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
     if (d.bchap) { S.brain.chap = d.bchap; save(); render(); return; }
     if (d.speak) { speak(W[Number(d.speak)].w); return; }
     if (d.fold) { S.study.fold = !S.study.fold; save(); render(); return; }
+    if (d.dup) {
+      dupSet(!dupOn()); S.study.idx = 0; S.study.flip = false; save(); render();
+      toast(dupOn() ? ('다른 단어장에서 학습한 중복 ' + dupCount() + '개를 숨깁니다') : '중복 숨김을 껐습니다');
+      return;
+    }
     if (d.f) { S.study.filter = d.f; S.study.idx = 0; S.study.flip = false; save(); render(); return; }
     if (d.mode) { S.study.mode = d.mode; S.study.flip = false; save(); render(); return; }
     if (d.shuf) {
@@ -2300,7 +2364,7 @@ window.__DATA__ = {"meta":{"school":"세종대","key":"sejong_vocab_v1","tts":"s
     if (d.mark) {
       var cur = deck()[S.study.idx]; if (!cur) return;
       S.status[cur.w] = d.mark === 'known' ? 'known' : 'unsure';
-      S.seen[cur.w] = Date.now();
+      S.seen[cur.w] = Date.now(); xmark(cur.w);
       var l2 = deck();
       if (S.study.idx < l2.length - 1) S.study.idx++;
       S.study.flip = false; save(); render(true);   /* 판정 후에도 보던 자리를 유지 — 카드가 맨 위로 튀지 않게 */
