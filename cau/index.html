@@ -1273,6 +1273,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
     return { agg: agg, c: c, n: n, cnt: cnt, ansN: ansN, rows: rows };
   }
   function msWeak(a) {
+    if (!a.c || a.ansN < 8) return null;
     var weak = null;
     MYSKILL_PARTS.forEach(function (k) {
       var v = a.agg[k.key];
