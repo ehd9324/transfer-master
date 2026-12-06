@@ -122,19 +122,36 @@
     ctx.strokeStyle = colorOf(s); ctx.fillStyle = colorOf(s); ctx.lineWidth = s.w;
     if (s.pts.length === 1) {
       ctx.beginPath(); ctx.arc(s.pts[0][0], s.pts[0][1], s.w / 2, 0, 6.2832); ctx.fill();
+    } else if (s.pts.length === 2) {
+      ctx.beginPath(); ctx.moveTo(s.pts[0][0], s.pts[0][1]); ctx.lineTo(s.pts[1][0], s.pts[1][1]); ctx.stroke();
     } else {
       ctx.beginPath(); ctx.moveTo(s.pts[0][0], s.pts[0][1]);
-      for (var i = 1; i < s.pts.length; i++) ctx.lineTo(s.pts[i][0], s.pts[i][1]);
+      var i;
+      for (i = 1; i < s.pts.length - 1; i++) {
+        var mx = (s.pts[i][0] + s.pts[i + 1][0]) * 0.5;
+        var my = (s.pts[i][1] + s.pts[i + 1][1]) * 0.5;
+        ctx.quadraticCurveTo(s.pts[i][0], s.pts[i][1], mx, my);
+      }
+      ctx.lineTo(s.pts[i][0], s.pts[i][1]);
       ctx.stroke();
     }
     ctx.restore();
   }
-  function seg(ctx, s, a, b) {
+  function seg(ctx, s, a, b, c) {
     ctx.save();
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     ctx.globalCompositeOperation = s.er ? 'destination-out' : 'source-over';
     ctx.strokeStyle = colorOf(s); ctx.lineWidth = s.w;
-    ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+    ctx.beginPath();
+    if (c) {
+      var m1x = (a[0] + b[0]) * 0.5, m1y = (a[1] + b[1]) * 0.5;
+      var m2x = (b[0] + c[0]) * 0.5, m2y = (b[1] + c[1]) * 0.5;
+      ctx.moveTo(m1x, m1y);
+      ctx.quadraticCurveTo(b[0], b[1], m2x, m2y);
+    } else {
+      ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]);
+    }
+    ctx.stroke();
     ctx.restore();
   }
   function repaint(el) {
@@ -162,16 +179,23 @@
   function bind(el) {
     if (el.__inked) return; el.__inked = true;
     if (S.on) canvas(el);
+    function getCtx(cv) {
+      try { return cv.getContext('2d', { desynchronized: true }) || cv.getContext('2d'); }
+      catch (e) { return cv.getContext('2d'); }
+    }
     function begin(el, ev, x, y) {
       el.__pen = true;
       /* v3.3.6 — 획을 그린 뒤 브라우저가 보내는 click 이 카드 뒤집기·버튼 동작을 실행하지 않게 */
       window.__inkSkipClick = Date.now() + 500;
-      var cv = canvas(el), ctx = cv.getContext('2d');
+      var cv = canvas(el), ctx = getCtx(cv);
       ctx.setTransform(cv._dpr, 0, 0, cv._dpr, 0, 0);
       var r = cv.getBoundingClientRect(), t = TOOLS[S.tool] || TOOLS.pen;
       var s = { k: t.k, w: width(t), er: t.er, pts: [[x - r.left, y - r.top]] };
       list(el).push(s);
-      S.cur = { s: s, ctx: ctx, id: ev.pointerId, el: el };
+      S.cur = {
+        s: s, ctx: ctx, id: ev.pointerId, el: el,
+        rectLeft: r.left, rectTop: r.top, sx: window.scrollX, sy: window.scrollY
+      };
       path(ctx, s);
       try { el.setPointerCapture(ev.pointerId); } catch (e) { }
       return cv;
@@ -198,24 +222,42 @@
         if (Math.abs(dx) + Math.abs(dy) < 6) return;
         var pd = S.pending; S.pending = null;
         if (ev.cancelable) ev.preventDefault();
-        var cv0 = begin(el, ev, pd.x, pd.y);
-        var r0 = cv0.getBoundingClientRect();
-        var p0 = [ev.clientX - r0.left, ev.clientY - r0.top];
+        begin(el, ev, pd.x, pd.y);
+        var p0 = [ev.clientX - S.cur.rectLeft, ev.clientY - S.cur.rectTop];
         S.cur.s.pts.push(p0); seg(S.cur.ctx, S.cur.s, S.cur.s.pts[0], p0);
         return;
       }
       if (!S.cur || S.cur.id !== ev.pointerId) return;
-      var cv = S.cur.el.querySelector('canvas.inkcv'); if (!cv) return;
-      var r = cv.getBoundingClientRect();
-      var p = [ev.clientX - r.left, ev.clientY - r.top];
-      var s = S.cur.s, last = s.pts[s.pts.length - 1];
-      if (Math.abs(p[0] - last[0]) + Math.abs(p[1] - last[1]) < 1.2) return;
-      s.pts.push(p); seg(S.cur.ctx, s, last, p);
+      var cur = S.cur, s = cur.s;
+      var ox = cur.rectLeft - (window.scrollX - cur.sx);
+      var oy = cur.rectTop - (window.scrollY - cur.sy);
+      var evs = (ev.getCoalescedEvents && ev.getCoalescedEvents()) || [ev];
+      if (!evs.length) evs = [ev];
+      for (var k = 0; k < evs.length; k++) {
+        var e = evs[k];
+        var p = [e.clientX - ox, e.clientY - oy];
+        var len = s.pts.length, last = s.pts[len - 1];
+        if (Math.abs(p[0] - last[0]) + Math.abs(p[1] - last[1]) < 0.7) continue;
+        s.pts.push(p);
+        if (len === 1) seg(cur.ctx, s, last, p);
+        else seg(cur.ctx, s, s.pts[len - 2], last, p);
+      }
       if (ev.cancelable) ev.preventDefault();
     }, { passive: false });
+    var saveTimer = 0;
     function end(ev) {
       if (S.pending && (!ev || S.pending.id === ev.pointerId)) S.pending = null;
-      if (S.cur && (!ev || S.cur.id === ev.pointerId)) { S.cur = null; el.__pen = false; save(); }
+      if (S.cur && (!ev || S.cur.id === ev.pointerId)) {
+        var s = S.cur.s, len = s.pts.length;
+        if (len >= 3) {
+          var mx = (s.pts[len - 2][0] + s.pts[len - 1][0]) * 0.5;
+          var my = (s.pts[len - 2][1] + s.pts[len - 1][1]) * 0.5;
+          seg(S.cur.ctx, s, [mx, my], s.pts[len - 1]);
+        }
+        S.cur = null; el.__pen = false;
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(save, 0);
+      }
     }
     el.addEventListener('pointerup', end);
     el.addEventListener('pointercancel', end);
