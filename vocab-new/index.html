@@ -331,6 +331,29 @@ html.dark .exambtn.btn-p{color:#06101F}
 .srow b{font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .srow b.none{color:var(--mut);font-weight:500}
 
+/* ============ 메뉴 리스트 (퀴즈·동의어·연어·비교) ============ */
+.mgroup{margin-top:20px}
+.mgroup:first-of-type{margin-top:14px}
+.mgroup h3{display:flex;align-items:center;gap:7px;margin:0 0 8px;font-size:.8125rem;font-weight:700;color:var(--mut);letter-spacing:0}
+.mtag{display:inline-block;font-size:.6875rem;font-weight:600;color:var(--acc-text);background:var(--acc-soft);border-radius:6px;padding:2px 7px;letter-spacing:-.01em}
+.mitem{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  width:100%;text-align:left;border:1px solid var(--line);background:var(--card);
+  border-radius:14px;padding:13px 14px;margin-top:8px;cursor:pointer;color:var(--ink);font-family:inherit;
+  transition:background .15s var(--ease),border-color .15s var(--ease),transform .1s var(--ease);
+}
+.mitem:hover{background:var(--card-2);border-color:var(--line-strong)}
+.mitem:active{transform:scale(.995)}
+.mitem .mtext{display:block;min-width:0}
+.mitem .mt{display:block;font-size:.9375rem;font-weight:700;letter-spacing:-.02em}
+.mitem .ms{display:block;font-size:.75rem;color:var(--mut);margin-top:2px;line-height:1.45}
+.mitem .mn{flex:none;font-size:.75rem;font-weight:700;color:var(--acc-text);background:var(--acc-soft);border-radius:999px;padding:5px 10px;font-variant-numeric:tabular-nums}
+.mitem.pri{background:var(--acc-soft);border-color:transparent}
+.mitem.pri .mt{color:var(--acc-text)}
+.mitem.pri .ms{color:var(--acc-text);opacity:.75}
+.mitem.pri .mn{background:var(--card);color:var(--acc-text)}
+html.dark .mitem.pri .ms{color:#A8CCFF;opacity:.9}
+
 /* ============ 암기카드·퀴즈 집중 화면 ============ */
 .focus{max-width:760px;margin:0 auto}
 .fhead{padding:2px 4px 0}
@@ -1974,24 +1997,27 @@ function quizNext(){
   else renderQuizQ();
 }
 function renderQuizMenu(){
-  $('app').innerHTML='<div class="card"><h2>퀴즈 — 직접 떠올리기</h2><p class="mut">카드만 뒤집는 것보다 직접 답을 떠올리는 게 훨씬 오래 남아요.</p>'
-  +'<h3>✍️ 직접 써보기 — 타이핑 회상 (기본 학습 모드)</h3><p class="mut">뜻을 보고 영어 단어를 직접 쓰는 게 제일 잘 외워져요. 평소 학습은 이걸로 해요.</p>'
-  +'<button class="btn btn-p" onclick="startQuiz(\'type\',\'today\',20)">직접 써보기 — 오늘 분량 (20)</button>'
-  +'<button class="btn btn-p" onclick="startQuiz(\'type\',\'all\',20)">직접 써보기 — 모르는 단어 전체 (20)</button>'
-  +'<h3>객관식 (시험 시뮬레이션)</h3><p class="mut">객관식은 시험 막바지 연습용이에요. 평소에는 타이핑 회상이 기본이에요.</p>'
-  +'<div class="row"><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'today\',20)">오늘 분량 (20)</button><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'all\',20)">모르는 단어 전체 (20)</button></div>'
-  +'<button class="btn btn-p" onclick="startQuiz(\'wordMean\',\'today\',20)">단어 → 뜻 고르기 (20)</button>'
-  +'<button class="btn btn-p" onclick="startQuiz(\'meanWord\',\'today\',20)">뜻 → 단어 고르기 (20)</button>'
-  +'<button class="btn btn-p" onclick="startQuiz(\'blank\',\'today\',20)">예문 빈칸 채우기 (20)</button>'
-  +'<button class="btn btn-g" onclick="startQuiz(\'mixed\',\'today\',30)">종합 30문제</button></div>';
+  $('app').innerHTML='<div class="card"><h2>퀴즈 — 직접 떠올리기</h2><p class="mut">카드만 뒤집는 것보다 직접 답을 떠올리는 게 훨씬 오래 남아요. 평소 학습은 타이핑 회상으로, 객관식은 시험 막바지에 써요.</p>'
+  +'<div class="mgroup"><h3>직접 써보기 <span class="mtag">기본 학습</span></h3>'
+  +'<button class="mitem pri" onclick="startQuiz(\'type\',\'today\',20)"><span class="mtext"><span class="mt">오늘 분량</span><span class="ms">뜻을 보고 영어 단어를 직접 써요</span></span><span class="mn">20문제</span></button>'
+  +'<button class="mitem" onclick="startQuiz(\'type\',\'all\',20)"><span class="mtext"><span class="mt">모르는 단어 전체</span><span class="ms">진단에서 걸러낸 단어로 시작해요</span></span><span class="mn">20문제</span></button>'
+  +'</div>'
+  +'<div class="mgroup"><h3>객관식 <span class="mtag">시험 시뮬레이션</span></h3>'
+  +'<button class="mitem" onclick="startQuiz(\'mixed\',\'today\',20)"><span class="mtext"><span class="mt">종합 20문제</span><span class="ms">단어→뜻 · 뜻→단어 · 빈칸을 섞어서</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startQuiz(\'wordMean\',\'today\',20)"><span class="mtext"><span class="mt">단어 → 뜻 고르기</span><span class="ms">영어 단어를 보고 뜻을 골라요</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startQuiz(\'meanWord\',\'today\',20)"><span class="mtext"><span class="mt">뜻 → 단어 고르기</span><span class="ms">한국어 뜻을 보고 단어를 골라요</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startQuiz(\'blank\',\'today\',20)"><span class="mtext"><span class="mt">예문 빈칸 채우기</span><span class="ms">기출 문장 그대로, 빈칸에 들어갈 단어</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startQuiz(\'mixed\',\'all\',20)"><span class="mtext"><span class="mt">모르는 단어 전체</span><span class="ms">종합 20문제로 한 번에</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startQuiz(\'mixed\',\'today\',30)"><span class="mtext"><span class="mt">종합 30문제</span><span class="ms">시험 직전 실전 세트</span></span><span class="mn">30</span></button>'
+  +'</div></div>';
 }
 
 /* ============ 동의어 찾기 ============ */
 function renderSynMenu(){
-  $('app').innerHTML='<div class="card"><h2>동의어 찾기</h2><p class="mut">기출 동의어 문제는 이 유형 그대로 나와요. 단어의 뜻을 보고 가장 가까운 동의어를 골라요.</p><p class="mut">객관식 (시험 시뮬레이션) — 시험 막바지 연습용이에요.</p>'
-  +'<button class="btn btn-p" onclick="startSyn(\'today\',20)">오늘 분량 (20)</button>'
-  +'<button class="btn btn-p" onclick="startSyn(\'all\',20)">모르는 단어 전체 (20)</button>'
-  +'<button class="btn btn-g" onclick="startSyn(\'today\',30)">동의어 30문제</button></div>';
+  $('app').innerHTML='<div class="card"><h2>동의어 찾기</h2><p class="mut">기출 동의어 문제는 이 유형 그대로 나와요. 단어의 뜻을 보고 가장 가까운 동의어를 골라요.</p>'
+  +'<button class="mitem pri" onclick="startSyn(\'today\',20)"><span class="mtext"><span class="mt">오늘 분량</span><span class="ms">오늘 외우는 단어에서 20문제</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startSyn(\'all\',20)"><span class="mtext"><span class="mt">모르는 단어 전체</span><span class="ms">진단에서 걸러낸 단어에서 20문제</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startSyn(\'today\',30)"><span class="mtext"><span class="mt">동의어 30문제</span><span class="ms">한 번에 더 길게</span></span><span class="mn">30</span></button></div>';
 }
 function startSyn(poolKind,count){
   const rng=Math.random;
@@ -2039,8 +2065,8 @@ function renderDisc(){
     return;
   }
   $('app').innerHTML='<div class="card"><h2>헷갈리는 단어 비교</h2><p class="mut">뜻이 비슷해서 헷갈리는 단어 쌍을 나란히 비교해요. 뜻이나 예문을 보고 어느 단어인지 골라요. 같은 단어장의 단어 2개가 오답 보기로 나와요.</p>'
-  +'<button class="btn btn-p" onclick="startDisc(20)">비교 퀴즈 시작 (20)</button>'
-  +'<button class="btn btn-g" onclick="startDisc(30)">비교 퀴즈 (30)</button></div>';
+  +'<button class="mitem pri" onclick="startDisc(20)"><span class="mtext"><span class="mt">비교 퀴즈 20문제</span><span class="ms">헷갈리는 쌍을 나란히 놓고 구분해요</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startDisc(30)"><span class="mtext"><span class="mt">비교 퀴즈 30문제</span><span class="ms">Day 11 이후 실전 점검</span></span><span class="mn">30</span></button></div>';
 }
 function startDisc(count){
   const rng=Math.random;
@@ -2088,8 +2114,8 @@ function discAnswer(i){
 /* ============ 전치사·연어 고르기 ============ */
 function renderPrepMenu(){
   $('app').innerHTML='<div class="card"><h2>전치사·연어 고르기</h2><p class="mut">예문에 실제로 있는 연어만 나와요. <b>'+COLLOC.length+'개</b>의 검증된 연어 문제예요. (impervious to, indifferent to, rely on 식으로 시험에 그대로 나오는 패턴)</p>'
-  +'<button class="btn btn-p" onclick="startPrep(20)">연어 퀴즈 (20)</button>'
-  +'<button class="btn btn-g" onclick="startPrep(30)">연어 퀴즈 (30)</button></div>';
+  +'<button class="mitem pri" onclick="startPrep(20)"><span class="mtext"><span class="mt">연어 퀴즈 20문제</span><span class="ms">검증된 연어에서 골라요</span></span><span class="mn">20</span></button>'
+  +'<button class="mitem" onclick="startPrep(30)"><span class="mtext"><span class="mt">연어 퀴즈 30문제</span><span class="ms">한 번에 더 길게</span></span><span class="mn">30</span></button></div>';
 }
 function startPrep(count){
   const rng=Math.random;
