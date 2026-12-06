@@ -113,13 +113,13 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 <button class="hbtn" onclick="fontStep(1)" aria-label="글씨 크게">A+</button>
 <button class="hbtn" id="padBtn" onclick="togglePad()">✏️ 연습장</button>
 </div></div>
-<div class="sub" id="headSub">4,942단어 · 검수 완료본 · 오프라인 저장</div>
+<div class="sub" id="headSub">4,942단어 · 검수 완료본 · 진도는 이 기기에 저장</div>
 </header>
 <nav id="nav"></nav>
 <div id="layout">
 <main id="app"><div class="card"><p>단어를 불러오는 중…</p></div></main>
 <aside id="pad" hidden>
-<div class="pad-head"><b>✏️ 연습장</b><span class="mut">Apple Pencil로만 써요</span></div>
+<div class="pad-head"><b>✏️ 연습장</b><span class="mut">펜으로만 써요</span></div>
 <div class="pad-tools">
 <button class="ptool sw on" id="padColBlack" style="background:#1d2433" onclick="padColor('black')" aria-label="검정펜"></button>
 <button class="ptool sw" id="padColBlue" style="background:#2563eb" onclick="padColor('blue')" aria-label="파랑펜"></button>
@@ -131,10 +131,10 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 <button class="ptool" onclick="padClear()">전체 지우기</button>
 </div>
 <canvas id="padCanvas"></canvas>
-<p class="mut pad-hint">펜(Apple Pencil)으로만 그려져요. 손가락으로 문지르면 페이지가 스크롤돼요. 연습장은 저장되지 않는 메모예요.</p>
+<p class="mut pad-hint">펜(스타일러스)으로만 그려져요. 손가락으로 문지르면 페이지가 스크롤되고, 마우스로는 그려지지 않아요. 연습장은 저장되지 않는 메모예요.</p>
 </aside>
 </div>
-<footer>진도는 이 기기에만 저장돼요(로컬 저장). 다른 기기에서는 이어지지 않아요. 단어는 검수 완료된 뜻·예문을 그대로 씁니다.</footer>
+<footer>진도는 이 기기에만 저장돼요 (로컬 저장). 다른 기기에서는 이어지지 않아요. 단어는 검수 완료된 뜻·예문을 그대로 씁니다.</footer>
 <script>
 'use strict';
 /* ============ 데이터 ============ */
@@ -739,17 +739,17 @@ function renderHome(){
   '<div class="card"><h2>오늘 할 일'+(day?' · 플랜 '+day+'일차':'')+'</h2>'
   +'<div class="grid"><div class="stat"><b>'+todayNew+'</b><span>오늘 새 단어</span></div>'
   +'<div class="stat"><b>'+dueN+'</b><span>오늘 복습</span></div>'
-  +'<div class="stat"><b>'+td.studied+'</b><span>오늘 공부한 문제</span></div>'
+  +'<div class="stat"><b>'+td.studied+'</b><span>오늘 공부한 카드·문제</span></div>'
   +'<div class="stat"><b>'+(S.streak.n||0)+'일</b><span>연속 공부</span></div></div>'
   +'<div class="bar"><i style="width:'+(goal?Math.min(100,Math.round(td.studied/goal*100)):0)+'%"></i></div>'
   +'<p class="mut">오늘 목표 '+goal+'개 중 '+td.studied+'개 했어요'+(td.total?' · 정답률 '+acc+'%':'')+'</p>'
-  +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기</button>'
+  +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기 ('+dueN.toLocaleString()+'개)</button>'
   +'<button class="btn btn-w" onclick="go(\'cards\')">암기카드로 외우기</button></div>'
   +'<div class="card"><h2>내 단어 현황</h2>'
   +'<div class="grid"><div class="stat"><b>'+total.toLocaleString()+'</b><span>전체 단어</span></div>'
   +'<div class="stat"><b>'+knownN.toLocaleString()+'</b><span>아는 단어</span></div>'
-  +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>모르는 단어</span></div>'
-  +'<div class="stat"><b>'+learnedCount().toLocaleString()+'</b><span>외운 단어(3일 이상 맞힘+아는 단어)</span></div></div>'
+  +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>'+(S.diag.done?'모르는 단어':'아직 안 푼 단어')+'</span></div>'
+  +'<div class="stat"><b>'+learnedCount().toLocaleString()+'</b><span>외운 단어(서로 다른 날 3번 맞힘+아는 단어)</span></div></div>'
   +(S.diag.done
     ?'<p class="mut">진단 완료 ✅ · 모르는 단어 '+unknownN.toLocaleString()+'개'+(unsureN?' (애매해요 '+unsureN.toLocaleString()+'개 포함)':'')+'를 플랜에 나눠 외워요.</p>'
     :'<p class="mut">아직 진단을 안 했어요. 진단에서 아는 단어를 먼저 걸러내면 외울 양이 확 줄어요.</p><button class="btn btn-g" onclick="go(\'diag\')">진단 시작하기 (아는 단어 걸러내기)</button>')
@@ -757,14 +757,14 @@ function renderHome(){
   +'<div class="card"><h2>모드별 정답률</h2><table>'
   +'<tr><th>모드</th><th>정답률</th></tr>'
   +'<tr><td>암기카드</td><td>'+accOf('cards')+'</td></tr>'
-  +'<tr><td>직접 써보기 (타이핑 회상)</td><td>'+accOf('type')+'</td></tr>'
-  +'<tr><td>퀴즈(뜻·단어·빈칸)</td><td>'+accOf('quiz')+'</td></tr>'
+  +'<tr><td>직접 써보기</td><td>'+accOf('type')+'</td></tr>'
+  +'<tr><td>퀴즈</td><td>'+accOf('quiz')+'</td></tr>'
   +'<tr><td>동의어 찾기</td><td>'+accOf('syn')+'</td></tr>'
   +'<tr><td>헷갈리는 단어 비교</td><td>'+accOf('disc')+'</td></tr>'
   +'<tr><td>전치사·연어</td><td>'+accOf('prep')+'</td></tr>'
   +'<tr><td>오늘 복습</td><td>'+accOf('review')+'</td></tr>'
   +'</table></div>'
-  +'<div class="card"><h2>시험까지</h2><p><b>'+esc(ex.name)+' '+ex.date+'</b> · '+(dLeft>=0?('D-'+dLeft):'시험이 지났어요')+'</p><p class="mut">경희대 12/25 · 숭실대 1/5 · 인하대 1/8 — 플랜에서 시험을 바꾸면 복습 일정이 그 시험에 맞춰져요. 기출에 나온 단어(src 표시)는 플랜에서 먼저 외워요.</p><button class="btn btn-w" onclick="go(\'plan\')">플랜에서 시험 바꾸기</button></div>';
+  +'<div class="card"><h2>시험까지</h2><p><b>'+esc(ex.name)+' '+ex.date+'</b> · '+(dLeft>=0?('D-'+dLeft):'시험이 지났어요')+'</p><p class="mut">경희대 12/25 · 숭실대 1/5 · 인하대 1/8 — 플랜에서 시험을 바꾸면 복습 일정이 그 시험에 맞춰져요. 기출에 나온 단어(기출 표시)는 플랜에서 먼저 외워요.</p><button class="btn btn-w" onclick="go(\'plan\')">플랜에서 시험 바꾸기</button></div>';
 }
 /* ============ 진단 ============ */
 function diagDeckList(deck){
@@ -878,10 +878,10 @@ function renderPlan(){
       const b=batches[d];
       const doneN=b.filter(function(i){return S.seen[i];}).length;
       label='Day '+dn+' · 저녁: 새 단어 '+b.length+'개 학습';
-      sub='기출 '+b.filter(function(i){return WORDS[i].src;}).length+'개 포함 · 공부한 단어 '+doneN+'/'+b.length+'<br>다음 아침: 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 '+b.length+'개 = 총 '+(rev+b.length)+'개';
+      sub='기출 '+b.filter(function(i){return WORDS[i].src;}).length+'개 포함 · 공부한 단어 '+doneN+'/'+b.length+'<br>아침 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 '+b.length+'개 = 총 '+(rev+b.length)+'개';
     }else{
       label='Day '+dn+' · 복습 + 시험 전 최종 점검';
-      sub='그동안 외운 단어 전체 복습 · 시험 전날 스윕<br>다음 아침: 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 0개 = 총 '+rev+'개';
+      sub='그동안 외운 단어 전체 복습 · 시험 전날 스윕<br>아침 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 0개 = 총 '+rev+'개';
     }
     rows+='<tr style="'+(isToday?'background:var(--today-bg)':'')+'"><td><b>'+label+'</b><br><span class="mut">'+sub+'</span></td><td>'+(isToday?'<span class="chip">오늘</span>':isPast?'<span class="chip g">지난날</span>':'')+'</td></tr>';
   }
@@ -900,13 +900,13 @@ function renderPlan(){
   +'<p class="mut">💤 <b>저녁에 외우고, 자고 나서 아침에 복습</b>하면 더 오래 남아요. 잠자는 동안 배운 게 굳어지거든요. 시간대를 강제하지는 않아요 — 저녁 학습 → 다음 아침 복습 순서만 지키면 돼요.</p>'
   +'<button class="btn btn-p" onclick="go(\'cards\')">오늘 분량 외우러 가기</button></div>'
   +'<div class="card"><h2>플랜 원칙 (연구 기반)</h2>'
-  +'<p>· <b>간격 복습</b>: 맞힌 단어는 10분 → 1일 → 3일 → 7일 뒤에 다시 나오고, 시험 전날 전체를 한 번 더 훑어요. 까먹기 직전에 복습하는 게 제일 오래 남아요.</p>'
+  +'<p>· <b>간격 복습</b>: 맞힌 단어는 10분 → 1일 → 3일 → 7일 뒤에 다시 나오고, 시험 전날, 마지막 단계까지 간 단어를 한 번 더 훑어요. 까먹기 직전에 복습하는 게 제일 오래 남아요.</p>'
   +'<p>· <b>3번은 다른 날에</b>: 한 번 맞혔다고 외운 게 아니에요. 서로 다른 날 3번 맞혀야 외운 단어로 쳐요.</p>'
   +'<p>· <b>직접 떠올리기</b>: 카드만 뒤집지 말고 뜻을 보고 단어를 직접 써봐야 진짜 외워져요. 객관식은 시험 막바지 시뮬레이션용이에요.</p>'
   +'<p>· <b>한 뜻씩</b>: 뜻이 여러 개인 단어는 1차 뜻 카드부터 따로 외워요. 두 번째 뜻은 나중에 별도 카드로 나와요.</p>'
   +'<p>· <b>헷갈리는 단어는 따로</b>: 뜻이 비슷한 단어는 같은 날에 안 외워요. Day 11부터 비교 퀴즈로 구분해요.</p>'
-  +'<p>· <b>기출 우선</b>: 기출에 나온 단어·뜻부터 외워요. 시험에 나올 확률이 제일 높아요.</p>'
-  +'<p>· <b>짧게 자주</b>: 하루 2~3번, 15분씩 나누는 게 한 번에 2시간 하는 것보다 훨씬 잘 외워져요.</p></div>';
+  +'<p>· <b>기출 우선</b>: 기출에 나온 단어·뜻부터 외워요. 시험에 다시 나올 가능성이 높아요.</p>'
+  +'<p>· <b>짧게 자주</b>: 하루에 몇 번 나눠서 하는 게 한 번에 오래 하는 것보다 나아요. 나누는 것 자체가 중요하고, 한 번에 몇 분이 제일 좋은지는 정해진 연구 결과가 없어요.</p></div>';
 }
 
 /* ============ 내 어휘 분석 (저장된 내 데이터로만 계산) ============ */
@@ -949,7 +949,7 @@ function renderAnalysis(){
   let h='<div class="card"><h2>내 어휘 분석</h2>'
   +'<p class="mut">여기 숫자는 전부 내 기록(진단·복습·퀴즈 결과)에서만 계산해요. 푼 문제 총 <b>'+solvedN.toLocaleString()+'개</b> 기준이에요. 한 번 푼 결과만으로는 정확하지 않아요 — 문제를 더 풀수록 이 분석이 더 믿을 만해져요. <a href="#guide">외우는 법 보기 ↓</a></p></div>';
   if(!diagDone){
-    h+='<div class="card"><h2>진단을 먼저 하면 분석이 나와요</h2><p>아직 진단을 안 해서 아는 단어·모르는 단어를 구분할 수 없어요. 진단에서 아는 단어를 걸러내면, 단어장별·품사별 분석이 여기에 나와요.</p><button class="btn btn-g" onclick="go(\'diag\')">진단 시작하기</button></div>';
+    h+='<div class="card"><h2>진단을 먼저 하면 분석이 나와요</h2><p>진단을 마치면 단어장별·품사별 분석까지 여기에 나와요. 복습 단계와 정답률은 지금 푼 기록만으로 아래에 나와 있어요.</p><button class="btn btn-g" onclick="go(\'diag\')">진단 시작하기</button></div>';
   }else{
     /* 전체 현황 */
     h+='<div class="card"><h2>전체 현황</h2>'
@@ -959,8 +959,8 @@ function renderAnalysis(){
     +'<div class="stat"><b>'+total.toLocaleString()+'</b><span>전체 단어</span></div>'
     +'<div class="stat"><b>'+knownN.toLocaleString()+'</b><span>아는 단어(진단)</span></div>'
     +'<div class="stat"><b>'+unsureN.toLocaleString()+'</b><span>애매해요</span></div>'
-    +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>모르는 단어</span></div>'
-    +'<div class="stat"><b>'+masteredN.toLocaleString()+'</b><span>외움(3일 이상 맞힘+아는 단어)</span></div>'
+    +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>'+(S.diag.done?'모르는 단어':'아직 안 푼 단어')+'</span></div>'
+    +'<div class="stat"><b>'+masteredN.toLocaleString()+'</b><span>외운 단어(서로 다른 날 3번 맞힘+아는 단어)</span></div>'
     +'<div class="stat"><b>'+(S.streak.n||0)+'일</b><span>연속 공부</span></div>'
     +'</div></div>';
     /* 단어장별 */
@@ -990,14 +990,14 @@ function renderAnalysis(){
     }
     const posRows=Object.keys(posTot).map(function(p){return {pos:p,weak:posWeak[p]||0,total:posTot[p]};}).sort(function(a,b){return b.weak-a.weak;});
     h+='<div class="card"><h2>약한 단어가 몰려 있는 곳</h2>'
-    +'<p class="mut">약한 단어 = 자주 틀리는 단어 + 모르는 단어 + 마지막 시도가 틀린 단어예요. 푼 문제 '+solvedN.toLocaleString()+'개 기준이라, 문제를 많이 풀수록 이 표가 정확해져요.</p>'
+    +'<p class="mut">약한 단어 = 틀린 적 있는 단어 + 모르는 단어 + 마지막 시도가 틀린 단어예요. 푼 문제 '+solvedN.toLocaleString()+'개 기준이라, 문제를 많이 풀수록 이 표가 정확해져요.</p>'
     +'<table><tr><th>품사</th><th>약한 단어</th><th>전체</th><th>비율</th></tr>'
     +posRows.map(function(r){return '<tr><td>'+esc(r.pos)+'</td><td><b>'+r.weak.toLocaleString()+'</b></td><td>'+r.total.toLocaleString()+'</td><td>'+(r.total?Math.round(r.weak/r.total*100):0)+'%</td></tr>';}).join('')
     +'</table>'
     +'<p style="margin-top:12px">기출 단어: 약한 단어 <b>'+srcWeak.toLocaleString()+'</b>개 / 전체 '+srcTot.toLocaleString()+'개 ('+(srcTot?Math.round(srcWeak/srcTot*100):0)+'%)</p>'
     +'<p>기출이 아닌 단어: 약한 단어 <b>'+nonWeak.toLocaleString()+'</b>개 / 전체 '+nonTot.toLocaleString()+'개 ('+(nonTot?Math.round(nonWeak/nonTot*100):0)+'%)</p>'
     +(srcTot&&srcWeak/srcTot>nonWeak/Math.max(1,nonTot)
-      ?'<p class="mut">⚠️ 기출 단어 쪽이 더 약해요. 기출 단어가 시험에 그대로 나올 확률이 제일 높으니까, 기출 약한 단어부터 잡아요.</p>'
+      ?'<p class="mut">⚠️ 기출 단어 쪽이 더 약해요. 기출 단어가 시험에 다시 나올 가능성이 높아서, 기출 약한 단어부터 잡아요.</p>'
       :'<p class="mut">기출 단어 쪽 약한 비율이 비기출보다 낮아요. 지금처럼 기출을 우선으로 외우면 돼요.</p>')
     +'</div>';
     /* 약한 단어 (leeches) */
@@ -1006,7 +1006,7 @@ function renderAnalysis(){
       h+='<p>아직 틀린 단어가 없어요. 퀴즈나 복습에서 틀리면 여기에 모여요.</p>';
     }else{
       h+='<p class="mut">틀린 횟수가 많은 순이에요. 이 단어들은 따로 시간을 들여서 잡는 게 좋아요.</p>'
-      +leeches.slice(0,10).map(function(i){const e=WORDS[i];return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀림 '+S.wrong[i]+'회</span></div>';}).join('')
+      +leeches.slice(0,10).map(function(i){const e=WORDS[i];return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span></div>';}).join('')
       +'<div class="row" style="margin-top:12px"><button class="btn btn-p" onclick="leechCards()">이 단어들로 카드 보기</button><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'wrong\',20)">오답 다시 풀기</button></div>';
     }
     h+='</div>';
@@ -1027,8 +1027,8 @@ function renderAnalysis(){
   +'<tr><td>4단계</td><td>'+boxCount[4].toLocaleString()+'</td><td>7일 뒤</td></tr>'
   +'<tr><td>5단계</td><td>'+boxCount[5].toLocaleString()+'</td><td>시험 전날 최종 점검</td></tr>'
   +'<tr><td>아직 시작 안 함</td><td>'+(total-boxSum).toLocaleString()+'</td><td>한 번도 안 외운 단어</td></tr></table>'
-  +'<p style="margin-top:10px">오늘 복습할 단어 <b>'+dueTodayN.toLocaleString()+'개</b> · 내일 추가로 들어오는 복습 <b>'+dueTmrN.toLocaleString()+'개</b></p>'
-  +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기</button></div>';
+  +'<p style="margin-top:10px">오늘 복습할 단어 <b>'+dueTodayN.toLocaleString()+'개</b> · 내일까지 추가로 들어오는 복습 <b>'+dueTmrN.toLocaleString()+'개</b></p>'
+  +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기 ('+dueTodayN.toLocaleString()+'개)</button></div>';
   /* 모드별 정답률 + 연속 공부 */
   const modes=[['cards','암기카드'],['type','직접 써보기'],['quiz','퀴즈'],['syn','동의어 찾기'],['disc','헷갈리는 단어 비교'],['prep','전치사·연어'],['review','오늘 복습']];
   h+='<div class="card"><h2>모드별 정답률</h2><table><tr><th>모드</th><th>정답률</th></tr>'
@@ -1042,7 +1042,7 @@ function renderAnalysis(){
   const todayNew=(day>=1&&day<=build.info.newDays)?build.batches[day-1].length:0;
   h+='<div class="card"><h2>오늘 할 일 ('+esc(ex.name)+' '+ex.date+' · '+(dLeft>=0?('D-'+dLeft):'시험이 지났어요')+')</h2>'
   +'<p>① <b>복습 먼저</b> — 오늘 복습할 단어 '+dueTodayN.toLocaleString()+'개. 새 단어보다 복습이 먼저예요. 까먹기 직전에 다시 보는 게 제일 오래 남아요.</p>'
-  +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 ('+dueTodayN.toLocaleString()+'개)</button>'
+  +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기 ('+dueTodayN.toLocaleString()+'개)</button>'
   +'<p>② <b>새 단어</b> — 오늘 분량 '+todayNew.toLocaleString()+'개 (하루 최대 '+NEW_CAP+'개). 저녁에 외우고, 자고 나서 아침에 복습해요.</p>'
   +'<button class="btn btn-w" onclick="go(\'cards\')">암기카드로 외우기</button>'
   +(build.overflow.length
@@ -1050,7 +1050,7 @@ function renderAnalysis(){
     :'')
   +(day>=11
     ?'<p>③ <b>헷갈리는 단어 비교</b> — Day '+day+'일차라 비교 퀴즈가 열려 있어요. 뜻이 비슷한 단어들을 나란히 놓고 구분해요.</p><button class="btn btn-w" onclick="go(\'disc\')">비교 퀴즈 풀기</button>'
-    :'<p>③ <b>헷갈리는 단어 비교</b> — Day 11부터 열려요 (지금 Day '+day+'일차). 비슷한 단어는 따로 외운 뒤에 비교하는 게 헷갈림을 줄여줘요.</p>')
+    :'<p>③ <b>헷갈리는 단어 비교</b> — Day 11부터 열려요 '+(day>0?('(지금 Day '+day+'일차).'):'(아직 플랜이 시작되지 않았어요).')+' 비슷한 단어는 따로 외운 뒤에 비교하는 게 헷갈림을 줄여줘요.</p>')
   +(leeches.length
     ?'<p>④ <b>자주 틀리는 단어</b> — 가장 많이 틀린 단어 '+Math.min(10,leeches.length)+'개부터 다시 외워요.</p><button class="btn btn-w" onclick="leechCards()">자주 틀리는 단어로 카드 보기</button>'
     :'<p>④ <b>자주 틀리는 단어</b> — 아직 틀린 단어가 없어요.</p>')
@@ -1066,12 +1066,12 @@ function guideHTML(){
   +'<p><b>2. 나눠서 외우기</b> — Cepeda et al. 2006: 271번 비교 중 259번, 나눠 외우기가 몰아서 외우기보다 좋았어요. 이 앱의 간격(10분 → 1일 → 3일 → 7일 → 시험 전날)이 바로 그거예요.</p>'
   +'<p><b>3. 테스트 3번이 공부 4번을 이겨요</b> — Roediger &amp; Karpicke 2006: 일주일 뒤 기억, 공부만 4번 40% vs 공부 1번 + 테스트 3번 61%.</p>'
   +'<p><b>4. 한 번 맞혔다고 외운 게 아니에요</b> — Karpicke &amp; Roediger 2008: 계속 테스트한 단어는 일주일 뒤 80% 기억, 한 번 맞히고 테스트에서 빼버린 단어는 33~36%만 기억했어요. 이 앱은 다른 날 3번 맞아야 ‘외움’으로 쳐요.</p>'
-  +'<p><b>5. 자고 일어나서 복습하기</b> — Mazza et al. 2016: 잠을 자고 다시 외우니 필요한 연습이 절반으로 줄었어요. 저녁에 외우고 아침에 복습하는 게 제일 좋아요.</p>'
-  +'<p><b>6. 비슷한 단어는 처음엔 따로, 나중에 비교</b> — Brunmair &amp; Richter 2019: 단어는 비슷한 것끼리 묶어 외우면 오히려 방해가 돼요. 이 앱은 비슷한 단어를 다른 날에 배치하고, Day 11부터 비교 퀴즈로 구분해요.</p>'
+  +'<p><b>5. 자고 일어나서 복습하기</b> — Mazza et al. 2016: 잠을 자고 다시 외우니 필요한 연습이 절반으로 줄었어요. 저녁에 외우고 아침에 복습하면 도움이 돼요.</p>'
+  +'<p><b>6. 비슷한 단어는 처음엔 따로, 나중에 비교</b> — Brunmair &amp; Richter 2019: 단어는 비슷한 것끼리 묶어 외우면 서로 헷갈리기 쉬워요. 이 앱은 비슷한 단어를 다른 날에 배치하고, Day 11부터 비교 퀴즈로 구분해요.</p>'
   +'<p><b>7. 한 뜻씩 외우기</b> — González-Fernández &amp; Webb 2024: 두 번째 뜻을 외우는 건 새 단어를 외우는 것만큼 어려워요. 1차 뜻부터 외우고, 두 번째 뜻은 나중에 별도 카드로 나와요.</p>'
   +'<p><b>8. 틀리면 바로 정답 보기</b> — Pashler et al. 2005: 틀린 뒤 바로 정답을 보여주면 일주일 뒤 기억이 크게 올랐어요. 이 앱은 틀리면 바로 뜻과 예문을 보여줘요.</p>'
-  +'<p><b>9. 객관식은 시험 연습용</b> — 객관식은 ‘알아보기’라서 직접 써보는 것보다 외우는 효과가 약해요. 객관식은 시험 막바지 시뮬레이션으로 쓰고, 평소엔 직접 써보기가 기본이에요.</p>'
-  +'<p class="mut">솔직한 얘기: 4,000개를 2주 만에 완벽히 외우는 건 연구상으로도 무리예요. 아는 단어는 걸러내고, 기출 단어부터, 자주 틀리는 단어부터 — 외울 양을 줄이는 게 먼저예요.</p></div>';
+  +'<p><b>9. 객관식은 시험 연습용</b> — Roediger & Marsh 2005; Rowland 2014: 객관식은 ‘알아보기’라서 직접 써보는 것보다 외우는 효과가 약해요. 객관식은 시험 막바지 시뮬레이션으로 쓰고, 평소 학습은 직접 써보기를 먼저 해요.</p>'
+  +'<p class="mut">솔직한 얘기: 4,942개를 2주 만에 완벽히 외우는 건 연구상으로도 무리예요. 아는 단어는 걸러내고, 기출 단어부터, 자주 틀리는 단어부터 — 외울 양을 줄이는 게 먼저예요.</p></div>';
 }
 
 /* ============ 암기카드 (한 뜻씩) ============ */
@@ -1137,7 +1137,7 @@ function renderReview(){
     REVIEW=null;
     let list=expandUnits(dueIdx());
     if(!list.length){
-      $('app').innerHTML='<div class="card"><h2>오늘 복습</h2><p>오늘 복습할 단어가 없어요. 🎉</p><p class="mut">새 단어를 외우면 10분 뒤, 그다음 1일 → 3일 → 7일 뒤에 복습 큐에 들어오고, 시험 전날 전체를 한 번 더 훑어요.</p><button class="btn btn-p" onclick="go(\'cards\')">암기카드로 외우기</button></div>';
+      $('app').innerHTML='<div class="card"><h2>오늘 복습</h2><p>오늘 복습할 단어가 없어요. 🎉</p><p class="mut">새 단어를 외우면 10분 뒤, 그다음 1일 → 3일 → 7일 뒤에 복습 큐에 들어오고, 시험 전날, 마지막 단계까지 간 단어를 한 번 더 훑어요.</p><button class="btn btn-p" onclick="go(\'cards\')">암기카드로 외우기</button></div>';
       return;
     }
     REVIEW={list:list,qi:0,flipped:false,waiting:false};
@@ -1153,7 +1153,7 @@ function renderReview(){
   }else{
     buttons='<div class="row"><button class="btn btn-g" onclick="reviewAnswer(true)">맞았어요</button><button class="btn btn-p" onclick="reviewAnswer(false)">틀렸어요</button></div>';
   }
-  $('app').innerHTML='<div class="card"><h2>오늘 복습</h2><p class="mut">'+(REVIEW.qi+1)+' / '+REVIEW.list.length+' · 복습 '+(box+1)+'단계 · '+senseLabel+' · 단어를 보고 뜻을 떠올린 뒤 눌러요</p></div>'
+  $('app').innerHTML='<div class="card"><h2>오늘 복습</h2><p class="mut">'+(REVIEW.qi+1)+' / '+REVIEW.list.length+' · 복습 '+box+'단계 · '+senseLabel+' · 단어를 보고 뜻을 떠올린 뒤 눌러요</p></div>'
   +'<div class="card flash" onclick="reviewTap()">'
   +(REVIEW.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+'</div><div class="mut">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
   +'</div>'
@@ -1277,7 +1277,7 @@ function renderQuizMenu(){
   +'<h3>✍️ 직접 써보기 — 타이핑 회상 (기본 학습 모드)</h3><p class="mut">뜻을 보고 영어 단어를 직접 쓰는 게 제일 잘 외워져요. 평소 학습은 이걸로 해요.</p>'
   +'<button class="btn btn-p" onclick="startQuiz(\'type\',\'today\',20)">직접 써보기 — 오늘 분량 (20)</button>'
   +'<button class="btn btn-p" onclick="startQuiz(\'type\',\'all\',20)">직접 써보기 — 모르는 단어 전체 (20)</button>'
-  +'<h3>객관식 (시험 시뮬레이션)</h3><p class="mut">객관식은 시험 막바지·시험 시뮬레이션용이에요. 평소에는 타이핑 회상이 기본이에요.</p>'
+  +'<h3>객관식 (시험 시뮬레이션)</h3><p class="mut">객관식은 시험 막바지 연습용이에요. 평소에는 타이핑 회상이 기본이에요.</p>'
   +'<div class="row"><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'today\',20)">오늘 분량 (20)</button><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'all\',20)">모르는 단어 전체 (20)</button></div>'
   +'<button class="btn btn-p" onclick="startQuiz(\'wordMean\',\'today\',20)">단어 → 뜻 고르기 (20)</button>'
   +'<button class="btn btn-p" onclick="startQuiz(\'meanWord\',\'today\',20)">뜻 → 단어 고르기 (20)</button>'
@@ -1287,10 +1287,10 @@ function renderQuizMenu(){
 
 /* ============ 동의어 찾기 ============ */
 function renderSynMenu(){
-  $('app').innerHTML='<div class="card"><h2>동의어 찾기</h2><p class="mut">기출 동의어 문제는 이 유형 그대로 나와요. 단어의 뜻을 보고 가장 가까운 동의어를 골라요.</p><p class="mut">객관식 (시험 시뮬레이션) — 시험 막바지·시험 시뮬레이션용이에요.</p>'
+  $('app').innerHTML='<div class="card"><h2>동의어 찾기</h2><p class="mut">기출 동의어 문제는 이 유형 그대로 나와요. 단어의 뜻을 보고 가장 가까운 동의어를 골라요.</p><p class="mut">객관식 (시험 시뮬레이션) — 시험 막바지 연습용이에요.</p>'
   +'<button class="btn btn-p" onclick="startSyn(\'today\',20)">오늘 분량 (20)</button>'
   +'<button class="btn btn-p" onclick="startSyn(\'all\',20)">모르는 단어 전체 (20)</button>'
-  +'<button class="btn btn-g" onclick="startSyn(\'today\',30)">종합 30문제</button></div>';
+  +'<button class="btn btn-g" onclick="startSyn(\'today\',30)">동의어 30문제</button></div>';
 }
 function startSyn(poolKind,count){
   const rng=Math.random;
@@ -1331,7 +1331,7 @@ function synAnswer(i){
 function renderDisc(){
   const day=planDay();
   if(day<11){
-    $('app').innerHTML='<div class="card"><h2>헷갈리는 단어 비교</h2><p>이 모드는 플랜 <b>Day 11</b>부터 열려요. 지금은 Day '+day+'일차예요.</p><p class="mut">뜻이 비슷한 단어들은 따로 외운 뒤, 마지막에 나란히 비교하면서 구분하는 게 헷갈림을 줄여줘요. Day 11이 되면 여기서 열려요.</p><button class="btn btn-p" onclick="go(\'plan\')">플랜 보기</button></div>';
+    $('app').innerHTML='<div class="card"><h2>헷갈리는 단어 비교</h2><p>이 모드는 플랜 <b>Day 11</b>부터 열려요. '+(day>0?('지금은 Day '+day+'일차예요.'):'아직 플랜이 시작되지 않았어요. 진단을 마치면 플랜이 시작돼요.')+'</p><p class="mut">뜻이 비슷한 단어들은 따로 외운 뒤, 마지막에 나란히 비교하면서 구분하는 게 헷갈림을 줄여줘요. Day 11이 되면 여기서 열려요.</p><button class="btn btn-p" onclick="go(\'plan\')">플랜 보기</button></div>';
     return;
   }
   $('app').innerHTML='<div class="card"><h2>헷갈리는 단어 비교</h2><p class="mut">뜻이 비슷해서 헷갈리는 단어 쌍을 나란히 비교해요. 뜻이나 예문을 보고 어느 단어인지 골라요. 같은 단어장의 단어 2개가 오답 보기로 나와요.</p>'
@@ -1436,7 +1436,7 @@ function renderWrong(){
   +'<button class="btn btn-w" onclick="startSyn(\'wrong\',20)">오답 동의어 (20)</button></div>'
   +'<div class="card">'+keys.slice(0,100).map(function(i){
     const e=WORDS[i];
-    return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀림 '+S.wrong[i]+'회</span></div>';
+    return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span></div>';
   }).join('')+(keys.length>100?'<p class="mut">외 '+ (keys.length-100) +'개 더 있어요.</p>':'')+'</div>';
 }
 /* ============ 단어장 (전체 보기) ============ */
@@ -1465,7 +1465,7 @@ function renderBrowse(){
   +'<p class="mut">검색 결과 '+list.length.toLocaleString()+'개 · '+(BROWSE.page+1)+' / '+pages+'쪽</p></div>'
   +'<div class="card" id="blist">'+page.map(function(i){
     const e=WORDS[i];
-    return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+(S.diag.known[i]?' <span class="chip g">암</span>':'')+'</span><span class="m">'+esc(e.mean)+'</span></div>';
+    return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+(S.diag.known[i]?' <span class="chip g">아는 단어</span>':'')+'</span><span class="m">'+esc(e.mean)+'</span></div>';
   }).join('')+'</div>'
   +'<div class="row"><button class="btn btn-n" '+(BROWSE.page<=0?'disabled':'')+' onclick="BROWSE.page--;renderBrowse()">← 이전</button><button class="btn btn-n" '+(BROWSE.page>=pages-1?'disabled':'')+' onclick="BROWSE.page++;renderBrowse()">다음 →</button></div>';
 }
@@ -1474,7 +1474,7 @@ function showWord(idx){
   const e=WORDS[idx];
   const succN=S.succ[idx]?new Set(S.succ[idx]).size:0;
   $('app').innerHTML='<div class="card">'+entryHTML(e,true)
-  +'<p class="mut">복습 단계: '+(S.box[idx]||0)+'단계 · 맞힌 날짜 '+succN+'일'+(isLearned(idx)?' · ✅ 외움 완료 (3일 이상 맞힘)':'')+' · '+(S.wrong[idx]?('틀린 횟수 '+S.wrong[idx]+'회'):'틀린 적 없음')+'</p>'
+  +'<p class="mut">복습 단계: '+((S.box[idx]===undefined&&!S.due[idx]&&!S.succ[idx]&&!S.wrong[idx])?'아직 시작 안 함':((S.box[idx]||0)+'단계'))+' · 맞힌 날짜 '+succN+'일'+(isLearned(idx)?' · ✅ 외움 완료 (서로 다른 날 3번 맞힘)':'')+' · '+(S.wrong[idx]?('틀린 횟수 '+S.wrong[idx]+'회'):'틀린 적 없음')+'</p>'
   +'<button class="btn btn-p" onclick="go(\'browse\')">단어장으로 돌아가기</button></div>';
   window.scrollTo(0,0);
 }
@@ -1490,7 +1490,7 @@ function boot(){
     Promise.all(PARTS.map(function(f){return fetch(f).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' '+f);return r.json();});})).then(function(parts){
       var data=[];parts.forEach(function(p){data=data.concat(p);});
       WORDS=data;
-      $('headSub').textContent=WORDS.length.toLocaleString()+'단어 · 검수 완료본 · 오프라인 저장';
+      $('headSub').textContent=WORDS.length.toLocaleString()+'단어 · 검수 완료본 · 진도는 이 기기에 저장';
       DIAGDECK=S.diag.deck||'konkuk';
       renderHome();
     }).catch(function(err){
