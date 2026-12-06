@@ -176,6 +176,8 @@ ul.clean li{margin:.22em 0}
 .exam-intro{display:grid; gap:12px; grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.exam-intro{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); align-items:start}}
 .exam-intro>.card{min-width:0}
+#analysisRoot .tbl td.num{white-space:nowrap}
+#analysisRoot .progrow .l{max-width:96px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 table.tbl{width:100%; border-collapse:collapse; font-size:13.5px}
 table.tbl th,table.tbl td{padding:8px; border-bottom:1px solid var(--line2); text-align:left; vertical-align:top}
 table.tbl th{font-size:12px; color:var(--muted); font-weight:700; background:var(--tint); white-space:nowrap}
@@ -2795,6 +2797,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
      오답감점(-1/4)이 있는 회차는 '감점 반영 실점'으로 계산합니다. */
   var AN_PARTS = ['어휘', '어휘관계', '빈칸문법', '밑줄문법', '독해'];
   var AN_PART_NAME = { '어휘': '어휘 (Part I)', '어휘관계': '어휘관계 (Part II)', '빈칸문법': '빈칸 문법·구문 (Part III)', '밑줄문법': '밑줄 문법 오류 (Part IV)', '독해': '장문 독해 (Part V)' };
+  var AN_SHORT = { '어휘': '어휘', '어휘관계': '어휘관계', '빈칸문법': '빈칸문법', '밑줄문법': '밑줄문법', '독해': '독해' };
   function anR1(n) { return Math.round(n * 10) / 10; }
   function anPct(n) { return Math.round(n * 100) + '%'; }
   function anPartOf(it, b) { return it.part || b.part; }
@@ -3037,7 +3040,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
     Object.keys(partTime).forEach(function (p) { ptMax = Math.max(ptMax, partTime[p].ms / partTime[p].n); });
     var partTimeRows = Object.keys(partTime).map(function (p) {
       var v = partTime[p], per = v.ms / v.n;
-      return '<div class="progrow"><span class="l">' + esc(AN_PART_NAME[p] || p) + '</span>' + bar(ptMax ? per / ptMax * 100 : 0) + '<span class="r">' + Math.round(per / 1000) + '초/문항</span></div>';
+      return '<div class="progrow"><span class="l">' + esc(AN_SHORT[p] || AN_PART_NAME[p] || p) + '</span>' + bar(ptMax ? per / ptMax * 100 : 0) + '<span class="r">' + Math.round(per / 1000) + '초/문항</span></div>';
     }).join('');
 
     var bestScore = null, bestName = '';
