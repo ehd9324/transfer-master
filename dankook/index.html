@@ -8,8 +8,6 @@
 <meta name="theme-color" content="#0B3D2E">
 <script>/* 테마 선적용 — 새로고침 때 흰 화면이 번쩍이지 않게 */try{var _t=localStorage.getItem("theme.dku");if(_t==="sepia"||_t==="dark")document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
 <meta name="format-detection" content="telephone=no">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icons/icon-180.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="단국대 편입영어">
@@ -768,11 +766,12 @@ html[data-theme="dark"] .whylist li.isok .b{color:#0f1712}
   .hero .sub{font-size:13.5px}
 }
 </style>
-</head>
+<style id="ihome-css">a.ihome{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 10px;margin:0 2px 0 0;border-radius:99px;border:1px solid currentColor;opacity:.72;color:inherit;background:transparent;text-decoration:none;font-family:inherit;font-size:12px;font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap}a.ihome:active{opacity:1}</style></head>
 <body>
 
 <header class="topbar">
   <div class="in">
+    <a class="ihome" href="../vocab-5/index.html" aria-label="통합 홈으로">&larr; 홈</a>
     <div class="logo">
       <span class="badge" style="font-size:11px;font-weight:800;letter-spacing:-.02em">DKU</span>
       <div>
@@ -2488,10 +2487,17 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
       return { x: x, type: type, sub: sub, prompt: prompt, hint: hint, opts: opts, ai: opts.indexOf(ans), ans: ans };
     });
   }
+  /* 생성한 문제를 저장 가능한 형태로 — 다시 들어와도 같은 문제가 나오게 */
+  function vqStore(list) {
+    return list.map(function (v) {
+      return { type: v.type, sub: v.sub, prompt: v.prompt, hint: v.hint, opts: v.opts.slice(), ai: v.ai, ans: v.ans };
+    });
+  }
   function vqStart() {
     var q = vqDefault(), pool = vqPool();
     if (!pool.length) { toast('헷갈려요로 표시된 단어가 없습니다. 카드에서 단어를 먼저 표시해 두세요.'); return; }
     VQ = vqMake(pool, q.n);
+    q.qs = vqStore(VQ);
     q.on = true; q.stage = 'run'; q.items = VQ.map(function (v) { return v.x.key; }); q.i = 0; q.picked = null; q.ok = 0; q.wrong = [];
     save(); renderVocab(); window.scrollTo(0, 0);
   }
@@ -2518,6 +2524,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
     var pool = vqList().filter(function (x) { return q.wrong.indexOf(x.key) >= 0; });
     if (!pool.length) { toast('틀린 단어가 없습니다.'); return; }
     VQ = vqMake(pool, pool.length);
+    q.qs = vqStore(VQ);
     q.on = true; q.stage = 'run'; q.items = VQ.map(function (v) { return v.x.key; }); q.i = 0; q.picked = null; q.ok = 0; q.wrong = [];
     save(); renderVocab(); window.scrollTo(0, 0);
   }
@@ -2528,6 +2535,15 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
     var all = vqList(), map = {}; all.forEach(function (x) { map[x.key] = x; });
     var items = q.items.map(function (k) { return map[k]; }).filter(Boolean);
     if (items.length !== q.items.length) return false;
+    /* v3.4 — 저장해 둔 문제를 그대로 되살린다. 예전에는 vqMake를 다시 돌려
+       같은 단어인데 문제 유형과 보기 순서가 매번 바뀌었다. */
+    if (Array.isArray(q.qs) && q.qs.length === items.length) {
+      VQ = q.qs.map(function (s2, i) {
+        return { x: items[i], type: s2.type, sub: s2.sub, prompt: s2.prompt, hint: s2.hint,
+                 opts: (s2.opts || []).slice(), ai: s2.ai, ans: s2.ans };
+      });
+      q.picked = null; save(); return true;
+    }
     VQ = vqMake(items, items.length, true);
     q.picked = null; save();
     return true;
@@ -3266,7 +3282,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
   window.__flushSave = function () {
     try { clearTimeout(saveT); store(JSON.stringify(snapObj())); } catch (e) { }
   };
-  if ('serviceWorker' in navigator) {
+  if (false) {
     var swHadCtrl = !!navigator.serviceWorker.controller, swReloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', function () {
       if (!swHadCtrl) { swHadCtrl = true; return; }
@@ -3306,5 +3322,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
 
 </script>
 
+<script src="../../pace-lab.js"></script>
+<script>if (window.PaceLab) PaceLab.mountExam();</script>
 </body>
 </html>

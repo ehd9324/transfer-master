@@ -81,6 +81,11 @@ main{padding-top:12px}
 .qz .qbar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
 .qz .qen{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:-.3px}
 .qz .qhint{font-size:12px;color:var(--faint);margin-top:3px}
+/* v3.4 — 전치사 빈칸은 풀기 전에도 문장 뜻을 보여 준다(정답 전치사는 한국어 문장에 영어로 나오지 않음) */
+.qz .qko{margin-top:10px;padding:9px 11px;border-radius:11px;background:var(--surf);border:1px solid var(--line);
+  font-size:12.5px;color:var(--ink2);line-height:1.62;letter-spacing:-.15px}
+.qz .qko b{display:block;margin-bottom:3px;color:var(--faint);font-size:11px;font-weight:800;letter-spacing:.04em}
+.qz .qko .qko-sub{margin-top:4px;font-size:11.5px;color:var(--faint)}
 .opts{display:grid;gap:8px;margin-top:14px}
 .opt{text-align:left;padding:12px 13px;border-radius:var(--radius-s);border:1px solid var(--line);background:var(--card);
   color:var(--ink);font-family:var(--sans);font-size:13.5px;font-weight:600;letter-spacing:-.2px;cursor:pointer}
@@ -1254,6 +1259,14 @@ window.PHRASES = [
   }
   function headPast(head) { return pastOf(head); }
   function headPP(head) { return ppOf(head); }
+  /* v3.4 — 3인칭 단수(-s)도 예문 형태에 맞춰 보기를 만든다(주어가 단수라 -s가 빠지던 문제) */
+  function thirdOf(v) {
+    var b = String(v).toLowerCase();
+    if (/(s|x|z|ch|sh)$/.test(b)) return b + 'es';
+    if (/[^aeiou]y$/.test(b)) return b.slice(0, -1) + 'ies';
+    if (/o$/.test(b)) return b + 'es';
+    return b + 's';
+  }
   function conjPhrase(en, tense) {
     if (tense === 'base') return en;
     var toks = String(en).split(' ');
@@ -1261,6 +1274,8 @@ window.PHRASES = [
     if (/^(be|have|do)$/i.test(head)) return en;
     if (tense === 'passive') return 'be ' + ppOf(head) + (rest ? ' ' + rest : '');
     if (tense === 'pp') return ppOf(head) + (rest ? ' ' + rest : '');
+    if (tense === 's') return thirdOf(head) + (rest ? ' ' + rest : '');
+    if (tense === 'ing') return ingOf(head) + (rest ? ' ' + rest : '');
     return pastOf(head) + (rest ? ' ' + rest : '');
   }
   function spanTense(p) {
@@ -1269,6 +1284,8 @@ window.PHRASES = [
     var seg = String(p.ex).slice(sp.a, sp.b).split(/\s+/);
     if (/^(is|are|was|were|be|been|being)$/i.test(seg[0])) return 'passive';
     var head = phraseTokens(p.en)[0] || '';
+    if (head && seg[0].toLowerCase() === ingOf(head).toLowerCase()) return 'ing';
+    if (head && seg[0].toLowerCase() === thirdOf(head).toLowerCase()) return 's';
     if (head && seg[0].toLowerCase() === headPast(head).toLowerCase()) return 'past';
     if (head && seg[0].toLowerCase() === headPP(head).toLowerCase()) return 'past';
     return 'base';
@@ -1346,8 +1363,8 @@ window.PHRASES = [
       var o1 = preps.slice(0, 4).concat([XOPT]);
       var ansText = (p.ans === '(전치사 없음)' || p.ans === XOPT) ? XOPT : p.ans;
       var pi = o1.indexOf(ansText);
-      return { p: p, type: 'prep', prompt: p.bex, chip: chipOf(p), sub: '빈칸에 알맞은 전치사를 고르세요', opts: o1, ans: pi,
-               pick: null, exKo: p.exKo, formLine: formInfo(p), tip: structTip(p), optInfo: whyOpts(p, 'prep', o1, pi) };
+      return { p: p, type: 'prep', prompt: p.bex || blankOf(p), chip: chipOf(p), sub: '빈칸에 알맞은 전치사를 고르세요', opts: o1, ans: pi,
+               pick: null, exKo: p.exKo, koBefore: p.exKo, formLine: formInfo(p), tip: structTip(p), optInfo: whyOpts(p, 'prep', o1, pi) };
     }
     if (type === 'form') {
       var o2 = shuffled(p.opts);
@@ -1369,7 +1386,8 @@ window.PHRASES = [
     var o3 = order.map(function (k) { return conjPhrase(src[k], tense); });
     var ai = order.indexOf(src.length - 1);
     return { p: p, type: 'blank', prompt: blankOf(p), chip: chipOf(p), sub: '문맥에 알맞은 표현을 고르세요',
-             opts: o3, ans: ai, pick: null, exKo: exKo, formLine: formInfo(p), tip: structTip(p),
+             opts: o3, ans: ai, pick: null, exKo: exKo, koBefore: (p.c === 'prep' ? exKo : ''),
+             formLine: formInfo(p), tip: structTip(p),
              optInfo: order.map(function (k) { return infos[k]; }), tense: tense,
              prompt: prompt };
   }
@@ -1398,6 +1416,18 @@ window.PHRASES = [
     if (!host) return;
     if (!host.getAttribute('data-ink')) host.setAttribute('data-ink', 'phrases:ink:' + tag);
     if (window.InkLab) InkLab.rescan();
+  }
+
+  /* v3.4 — 풀기 전 보여 주는 문장 뜻. 정답 전치사·형태가 한국어 문장에 영어로 섞여 있으면 가린다. */
+  function koHint(ko, type, p) {
+    var s = String(ko || '');
+    var ans = (p && p.ans) ? String(p.ans) : '';
+    if (ans && ans !== '(전치사 없음)') {
+      var re = new RegExp(ans.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig');
+      s = s.replace(re, '________');
+    }
+    if (!/[가-힣]/.test(s)) return '';
+    return s;
   }
 
   function renderQuiz() {
@@ -1434,6 +1464,10 @@ window.PHRASES = [
       (wide
         ? '<div class="qen" style="font-size:17px;line-height:1.8">' + esc(cur.prompt) + '</div>'
         : '<div class="qen" id="qen">' + esc(cur.prompt) + '</div>') +
+      (!done && cur.koBefore && koHint(cur.koBefore, cur.type, cur.p)
+        ? '<div class="qko"><b>문장 뜻 · 정답 표현은 가림</b>' + esc(koHint(cur.koBefore, cur.type, cur.p)) +
+          '<div class="qko-sub">' + (cur.type === 'prep' ? '이 뜻에 맞는 전치사를 고르세요.' : '이 뜻에 맞는 표현을 고르세요.') + '</div></div>'
+        : '') +
       (cur.type === 'meaning' ? '<div class="qhint" style="margin-top:4px"><button class="en" data-say="' + esc(cur.p.ex) + '" style="font-size:13px;color:var(--muted)">🔊 예문 듣기</button></div>' : '') +
       '<div class="opts">' + cur.opts.map(function (o, k) {
         var cls = 'opt';

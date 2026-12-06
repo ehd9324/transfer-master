@@ -621,6 +621,35 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   main#main, main.wrap, #main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
 }
 </style>
+
+<style id="v34-css">
+/* v3.4 — 판정 버튼(모르겠어요/알겠어요)을 폰·태블릿에서 항상 화면 아래에 고정.
+   cau처럼 폰 규칙이 빠져 있던 단어장까지 같은 규칙으로 맞춘다. */
+@media (max-width:639.98px){
+  .markzone>.sidemark{position:fixed!important;z-index:46!important;top:auto!important;
+    bottom:calc(14px + env(safe-area-inset-bottom) + var(--pin,0px))!important;
+    width:calc(50% - 19px)!important;max-width:calc(50% - 19px)!important;min-height:56px!important;
+    flex-direction:row!important;gap:7px!important;padding:13px 10px!important;font-size:15.5px!important;
+    border-radius:999px!important;box-shadow:0 8px 24px -10px rgba(14,23,32,.45)!important}
+  .markzone>.sidemark .sm-i{font-size:16px!important}
+  .markzone>.sidemark.bad{left:14px!important;right:auto!important;grid-column:auto!important}
+  .markzone>.sidemark.ok{right:14px!important;left:auto!important;grid-column:auto!important}
+  main{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
+}
+@media (min-width:640px) and (max-width:1023.98px){
+  .markzone{display:block!important}
+  .markzone>.flip,.markzone>.bcard{grid-column:auto!important;grid-row:auto!important;min-width:0}
+  .markzone>.sidemark{position:fixed!important;z-index:46!important;top:auto!important;
+    bottom:calc(16px + env(safe-area-inset-bottom) + var(--pin,0px))!important;
+    width:290px!important;max-width:calc(50% - 20px)!important;min-height:58px!important;
+    flex-direction:row!important;gap:8px!important;padding:14px 12px!important;font-size:16px!important;
+    border-radius:999px!important;box-shadow:0 10px 26px -12px rgba(14,23,32,.5)!important;align-self:auto!important}
+  .markzone>.sidemark .sm-i{font-size:18px!important}
+  .markzone>.sidemark.bad{left:calc(50% - 306px)!important;right:auto!important}
+  .markzone>.sidemark.ok{right:calc(50% - 306px)!important;left:auto!important}
+  main{padding-bottom:112px!important}
+}
+</style>
 </head>
 <body>
 <header class="top">
@@ -805,6 +834,7 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     after();
     ttsSync();
     window.scrollTo(0, 0);
+    if (window.__pinMarkBar) window.__pinMarkBar();
   }
   function after() {
     // 카드 뒤집기 상태 동기화 + 뒷면 길이에 맞춰 카드 높이 조정
@@ -1146,26 +1176,146 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     return out;
   }
   var TYPE_LABEL = { syn: '동의어', ant: '반의어', blank: '빈칸' };
+
+  /* ── v3.4: 예문에 실제로 쓰인 형태(과거·3인칭 -s·복수·-ing)에 보기를 맞춘다.
+     예전에는 표제어 원형만 보기로 나와, 주어가 단수이거나 과거 서술인 문장에서
+     정답을 넣어도 ‘The tax code incentivize …’처럼 틀린 문장이 됐다. ── */
+  var V34_IRR = {
+    be:['was','been'],have:['had','had'],do:['did','done'],go:['went','gone'],make:['made','made'],
+    take:['took','taken'],give:['gave','given'],get:['got','gotten'],come:['came','come'],see:['saw','seen'],
+    know:['knew','known'],think:['thought','thought'],find:['found','found'],tell:['told','told'],say:['said','said'],
+    become:['became','become'],show:['showed','shown'],leave:['left','left'],feel:['felt','felt'],
+    bring:['brought','brought'],begin:['began','begun'],keep:['kept','kept'],hold:['held','held'],
+    write:['wrote','written'],stand:['stood','stood'],hear:['heard','heard'],let:['let','let'],
+    mean:['meant','meant'],set:['set','set'],meet:['met','met'],run:['ran','run'],pay:['paid','paid'],
+    sit:['sat','sat'],speak:['spoke','spoken'],lie:['lay','lain'],lead:['led','led'],read:['read','read'],
+    grow:['grew','grown'],lose:['lost','lost'],fall:['fell','fallen'],send:['sent','sent'],build:['built','built'],
+    understand:['understood','understood'],draw:['drew','drawn'],break:['broke','broken'],spend:['spent','spent'],
+    cut:['cut','cut'],rise:['rose','risen'],drive:['drove','driven'],buy:['bought','bought'],wear:['wore','worn'],
+    choose:['chose','chosen'],seek:['sought','sought'],throw:['threw','thrown'],catch:['caught','caught'],
+    deal:['dealt','dealt'],win:['won','won'],forget:['forgot','forgotten'],fight:['fought','fought'],
+    teach:['taught','taught'],eat:['ate','eaten'],strike:['struck','struck'],bear:['bore','borne'],
+    hide:['hid','hidden'],shake:['shook','shaken'],ride:['rode','ridden'],sing:['sang','sung'],
+    swim:['swam','swum'],fly:['flew','flown'],freeze:['froze','frozen'],steal:['stole','stolen'],
+    wake:['woke','woken'],withdraw:['withdrew','withdrawn'],undertake:['undertook','undertaken'],
+    overcome:['overcame','overcome'],uphold:['upheld','upheld'],foresee:['foresaw','foreseen'],
+    rebuild:['rebuilt','rebuilt'],flee:['fled','fled'],feed:['fed','fed'],forbid:['forbade','forbidden'],
+    mistake:['mistook','mistaken'],overtake:['overtook','overtaken'],undergo:['underwent','undergone'],
+    arise:['arose','arisen'],awake:['awoke','awoken'],bind:['bound','bound'],bite:['bit','bitten'],
+    bleed:['bled','bled'],blow:['blew','blown'],breed:['bred','bred'],burst:['burst','burst'],
+    cast:['cast','cast'],cling:['clung','clung'],creep:['crept','crept'],dig:['dug','dug'],
+    dwell:['dwelt','dwelt'],hang:['hung','hung'],hurt:['hurt','hurt'],lend:['lent','lent'],
+    light:['lit','lit'],quit:['quit','quit'],shine:['shone','shone'],shoot:['shot','shot'],
+    shrink:['shrank','shrunk'],shut:['shut','shut'],sink:['sank','sunk'],slide:['slid','slid'],
+    sow:['sowed','sown'],spit:['spat','spit'],split:['split','split'],spread:['spread','spread'],
+    spring:['sprang','sprung'],sting:['stung','stung'],stink:['stank','stunk'],sweep:['swept','swept'],
+    swing:['swung','swung'],tear:['tore','torn'],weep:['wept','wept'],wind:['wound','wound'],
+    withstand:['withstood','withstood']
+  };
+  function v34Head(w) { return String(w == null ? '' : w).trim().split(/\s+/)[0] || ''; }
+  function v34Rest(w) { var t = String(w == null ? '' : w).trim().split(/\s+/); return t.slice(1).join(' '); }
+  /* 마지막 자음을 두 번 쓰는 조건 — 한 음절짜리(또는 강세가 끝에 오는 알려진 동사)만.
+     embitter → embitterred 같은 과잉 중복을 막는다. */
+  var V34_DBL = { aver:1, abhor:1, acquit:1, excel:1, extol:1, impel:1, instil:1, demur:1, dispel:1, expel:1, compel:1, compel:1, prefer:1, refer:1, confer:1, defer:1, infer:1, transfer:1, occur:1, incur:1, recur:1,
+    deter:1, abet:1, regret:1, commit:1, admit:1, omit:1, permit:1, submit:1, compel:1, expel:1,
+    propel:1, repel:1, rebel:1, control:1, patrol:1, equip:1, upset:1, allot:1, rebut:1, embed:1 };
+  function v34CVC(b) {
+    if (!/[bdgklmnprstvz]$/.test(b)) return false;
+    if (!/[aeiou]/.test(b.slice(-2, -1))) return false;
+    if (/[aeiou]{2}[bdgklmnprstvz]$/.test(b)) return false;
+    var groups = b.replace(/[^aeiouy]+/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+    if (groups > 1) return !!V34_DBL[b];
+    return true;
+  }
+  function v34Third(v) {
+    var b = String(v).toLowerCase();
+    if (/(s|x|z|ch|sh)$/.test(b)) return b + 'es';
+    if (/[^aeiou]y$/.test(b)) return b.slice(0, -1) + 'ies';
+    if (/o$/.test(b)) return b + 'es';
+    return b + 's';
+  }
+  function v34Past(v) {
+    var b = String(v).toLowerCase(), irr = V34_IRR[b];
+    if (irr) return irr[0];
+    if (/e$/.test(b)) return b + 'd';
+    if (/[^aeiou]y$/.test(b)) return b.slice(0, -1) + 'ied';
+    if (v34CVC(b)) return b + b.slice(-1) + 'ed';
+    return b + 'ed';
+  }
+  function v34PP(v) {
+    var b = String(v).toLowerCase(), irr = V34_IRR[b];
+    if (irr) return irr[1] || irr[0];
+    return v34Past(b);
+  }
+  function v34Ing(v) {
+    var b = String(v).toLowerCase();
+    if (/ie$/.test(b)) return b.slice(0, -2) + 'ying';
+    if (/e$/.test(b) && !/ee$/.test(b)) return b.slice(0, -1) + 'ing';
+    if (v34CVC(b)) return b + b.slice(-1) + 'ing';
+    return b + 'ing';
+  }
+  function v34NoForm(pos) { return false; }   /* 예문 표면형으로 판단하므로 품사 제한 없음 */
+  function formKindOf(x, surface) {
+    if (v34NoForm(x.pos)) return 'base';
+    var base = v34Head(x.w).toLowerCase(), surf = v34Head(surface).toLowerCase();
+    if (!surf || surf === base) return 'base';
+    if (v34PP(base) !== v34Past(base) && surf === v34PP(base)) return 'pp';
+    if (surf === v34Past(base)) return 'past';
+    if (surf === v34Third(base)) return 's';
+    if (surf === v34Ing(base)) return 'ing';
+    if (/[^aeiou]ies$/.test(surf) && /[^aeiou]y$/.test(base)) return 's';
+    if (/s$/.test(surf) && surf.slice(0, -1) === base) return 's';
+    if (/ed$/.test(surf)) return 'past';
+    if (/ing$/.test(surf)) return 'ing';
+    return 'base';
+  }
+  function inflectTo(phrase, kind, pos) {
+    if (kind === 'base' || v34NoForm(pos)) return phrase;
+    var head = v34Head(phrase), rest = v34Rest(phrase);
+    if (!head || /^(be|have|do)$/i.test(head)) return phrase;
+    var out = head;
+    if (kind === 's') out = v34Third(head);
+    else if (kind === 'ing') out = v34Ing(head);
+    else if (kind === 'pp') out = v34PP(head);
+    else out = v34Past(head);
+    return out + (rest ? ' ' + rest : '');
+  }
   function mkQ(kind, i, hard) {
     var x = W[i], opts = [], ans = 0, stem = '', tr = '', answerWord = '', answerGloss = '', why = '';
     if (kind === 'blank') {
-      var side = blankSide(x);
-      var useB = (side === 2 && x.ex2);
-      var en = useB ? x.ex2 : x.ex, ko = useB ? (x.ko2 || x.ko) : x.ko;
-      var form = useB ? (x.mk2 || x.mk || x.w) : (x.mk || x.w);
+      /* 예문에 쓰인 형태를 그대로 재현할 수 있는 쪽을 고른다.
+         (mk가 표제어의 활용형이 아니라 다른 품사인 예문은 빈칸으로 내지 않는다) */
+      var s1 = { b: false, en: x.ex, mk: x.mk || x.w, ko: x.ko };
+      var s2 = x.ex2 ? { b: true, en: x.ex2, mk: x.mk2 || x.mk || x.w, ko: x.ko2 || x.ko } : null;
+      var okSide = function (c) {
+        if (!c) return false;
+        if (formKindOf(x, c.mk) !== 'base') return true;
+        return v34Head(c.mk).toLowerCase() === v34Head(x.w).toLowerCase();
+      };
+      var chosen = (blankSide(x) === 2 && s2) ? s2 : s1;
+      if (!okSide(chosen)) { var alt = (chosen === s2) ? s1 : s2; if (okSide(alt)) chosen = alt; }
+      var useB = chosen.b;
+      var en = chosen.en, ko = chosen.ko;
+      var form = chosen.mk;
       stem = maskStem(en, form); tr = ko;
       answerWord = x.w; answerGloss = glossOf(x);
       var clue = clueOf(en, form);
       var slot = (x.pos === '명사' && x.cl) ? x.cl : answerGloss;
       var d = blankDistractors(x, NOPT - 1, hard);
+      var fk = formKindOf(x, form);              /* 예문에 실제로 쓰인 형태 */
+      var surf = inflectTo(x.w, fk, x.pos);
+      var atStart = /^\s*<span class="bl">/.test(stem);
+      var capFirst = function (w) { return atStart && w ? w.charAt(0).toUpperCase() + w.slice(1) : w; };
+      var surfShown = capFirst(surf);
       d.forEach(function (j) {
         var y = W[j];
-        opts.push([y.w, glossOf(y), wrongNote(y, x, clue, slot)]);
+        opts.push([capFirst(inflectTo(y.w, fk, y.pos)), glossOf(y), wrongNote(y, x, clue, slot)]);
       });
-      opts.push([x.w, glossOf(x), (clue ? '「' + clue + '」가 요구하는 ' : '') + '‘' + slot + '’ 자리에 맞습니다.']);
+      opts.push([surfShown, glossOf(x), (clue ? '「' + clue + '」가 요구하는 ' : '') + '‘' + slot + '’ 자리에 맞습니다.']);
       ans = opts.length - 1;
       var sdesc = senseLine(x, 52);
-      why = '빈칸에는 <b>' + esc(x.w) + '</b>(' + esc(answerGloss) + ')가 들어갑니다. ' +
+      why = '빈칸에는 <b>' + esc(surfShown) + '</b>(' + esc(answerGloss) + ')가 들어갑니다.' +
+        (fk !== 'base' ? ' 표제어 <b>' + esc(x.w) + '</b>가 예문에서 ‘' + esc(surf) + '’로 쓰였습니다.' : '') + ' ' +
         (clue ? '「' + esc(clue) + '」가 ‘' + esc(slot) + '’ 자리를 정하는 단서입니다. ' : '') +
         (sdesc ? '<br>' + esc(sdesc) : '') +
         (ko ? '<br>해석: ' + esc(ko) : '');
@@ -1209,8 +1359,13 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     if (st.kind === 'ant') return 'ant';
     return null;
   }
+  /* 빈칸으로 낼 수 없는 표제어 — oneself/someone/one's처럼 예문에서 대명사가 바뀌는 표현 */
+  function blankable(x) {
+    return !/oneself|someone|somebody|one's|A and B/i.test(String(x.w || ''));
+  }
   function pool(drill) {
     var idx = rangeIdx(S[drill].range);
+    if (drill === 'blank') idx = idx.filter(function (i) { return blankable(W[i]); });
     if (drill === 'syn') {
       var k = kindForTab(S.syn);
       if (k === 'ant') idx = idx.filter(function (i) { return (W[i].ant || []).length; });
@@ -1235,7 +1390,8 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
       if (!k) k = rotOf(W[i].w, 't', 2) ? 'ant' : 'syn';
       var x = W[i];
       if (k === 'ant' && !(x.ant || []).length) k = 'syn';
-      if (k === 'syn' && !(x.syn || []).length) k = 'blank';
+      if (k === 'blank' && !blankable(x)) k = ((x.ant || []).length ? 'ant' : 'syn');
+      if (k === 'syn' && !(x.syn || []).length) k = (blankable(x) ? 'blank' : 'ant');
       return mkQ(k, i, hard);
     });
     st.items = items; st.i = 0; st.ok = 0; st.wrong = []; st.pick = null; st.on = true; st.stage = 'run'; st.done = false;
@@ -2055,11 +2211,15 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     }
     if (d.mark) {
       var cur = deck()[S.study.idx]; if (!cur) return;
+      var keepY = window.scrollY || window.pageYOffset || 0;
       S.status[cur.w] = d.mark === 'known' ? 'known' : 'unsure';
       S.seen[cur.w] = Date.now();
       var l2 = deck();
       if (S.study.idx < l2.length - 1) S.study.idx++;
-      S.study.flip = false; save(); render(); return;
+      S.study.flip = false; save(); render();
+      window.scrollTo(0, keepY);          /* 판정 후에도 보던 자리를 유지 — 버튼·카드가 튀지 않게 */
+      if (window.__pinMarkBar) window.__pinMarkBar();
+      return;
     }
     if (d.star) {
       var x = W[Number(d.star)]; if (!x) return;
@@ -2184,6 +2344,33 @@ window.__DATA__ = {"meta":{"school":"동국대","key":"dongguk_vocab_v1","tts":"
     toast(nxt === 'eye' ? '🌙 눈 편한 모드' : '☀️ 밝은 모드');
   });
   applyTheme(document.documentElement.getAttribute('data-theme') === 'eye' ? 'eye' : 'light');
+
+
+  /* v3.4 — visualViewport 기준으로 판정 버튼을 다시 고정.
+     iOS 주소창·안드로이드 WebView 인셋·#appFrame(iframe) 안에서도 화면 밖으로 밀리지 않게 한다. */
+  function pinMarkBar() {
+    var bars = document.querySelectorAll('.markzone > .sidemark');
+    if (!bars.length) return;
+    var vv = window.visualViewport, gap = 0;
+    if (vv && vv.height) {
+      gap = Math.max(0, Math.round((window.innerHeight || 0) - (vv.height + (vv.offsetTop || 0))));
+    }
+    for (var i = 0; i < bars.length; i++) {
+      var b = bars[i];
+      try {
+        if (getComputedStyle(b).position !== 'fixed') { b.style.removeProperty('--pin'); continue; }
+      } catch (e) { continue; }
+      b.style.setProperty('--pin', gap + 'px');
+    }
+  }
+  window.__pinMarkBar = pinMarkBar;
+  window.addEventListener('scroll', pinMarkBar, { passive: true });
+  window.addEventListener('resize', pinMarkBar, { passive: true });
+  window.addEventListener('orientationchange', function () { setTimeout(pinMarkBar, 260); });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', pinMarkBar, { passive: true });
+    window.visualViewport.addEventListener('scroll', pinMarkBar, { passive: true });
+  }
 
   window.__VOCAB__ = {
     D: D, W: W, S: S, makeQ: mkQ, deck: deck, rotOf: rotOf,
