@@ -1249,5 +1249,13 @@ h1 .kub{display:none !important}
   document.addEventListener('visibilitychange', function () { if (!document.hidden) renderCards(); });
 })();
 </script>
+<script>
+/* 오프라인 캐시: 8개 페이지 모두에서 서비스워커 자동 등록 (v350) */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () { });
+  });
+}
+</script>
 </body>
 </html>

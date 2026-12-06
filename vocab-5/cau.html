@@ -2530,10 +2530,9 @@ window.__DATA__ = {"meta":{"school":"중앙대","key":"cau_vocab_v1","tts":"cau_
 })();
 </script>
 <script>
-if (document.querySelector('link[rel="manifest"]')) {
+/* 오프라인 캐시: 8개 페이지 모두에서 서비스워커 자동 등록 (v350) */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener('load', function () {
-    if (!('serviceWorker' in navigator)) return;
-    if (!/^https?:$/.test(location.protocol)) return;
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () { });
   });
 }
