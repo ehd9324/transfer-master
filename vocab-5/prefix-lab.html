@@ -487,5 +487,34 @@ render();
 InkLab.init({key: 'prefix-lab'});
 
 </script>
+
+<script id="v336-hd-js">
+(function () {
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) { }
+  /* 새로고침·재방문 시 이전 스크롤이 복원되면 첫 카드 제목이 헤더에 가려진 채 열린다 → 맨 위에서 시작 */
+  window.addEventListener('pageshow', function () { try { if (!location.hash) window.scrollTo(0, 0); } catch (e) { } });
+  function boot() {
+    var hd = document.querySelector('.top'); if (!hd) return;
+    var last = window.pageYOffset || 0, hide = false;
+    function apply(v) { if (v === hide) return; hide = v; hd.classList.toggle('hd-hide', v); }
+    function onScroll() {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (y < 96) { apply(false); last = y; return; }
+      if (Math.abs(y - last) < 8) return;
+      apply(y > last);
+      last = y;
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', function () { apply(false); });
+    /* 화면 안에서 포커스가 이동해 브라우저가 스크롤할 때도 헤더가 가리지 않게 */
+    document.addEventListener('focusin', function (e) {
+      var el = e.target; if (!el.getBoundingClientRect) return;
+      if (el.getBoundingClientRect().top < hd.offsetHeight) apply(false);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
 </body>
 </html>

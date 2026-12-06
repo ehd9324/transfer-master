@@ -164,6 +164,8 @@
     if (S.on) canvas(el);
     function begin(el, ev, x, y) {
       el.__pen = true;
+      /* v3.3.6 — 획을 그린 뒤 브라우저가 보내는 click 이 카드 뒤집기·버튼 동작을 실행하지 않게 */
+      window.__inkSkipClick = Date.now() + 500;
       var cv = canvas(el), ctx = cv.getContext('2d');
       ctx.setTransform(cv._dpr, 0, 0, cv._dpr, 0, 0);
       var r = cv.getBoundingClientRect(), t = TOOLS[S.tool] || TOOLS.pen;

@@ -703,5 +703,46 @@ renderTimeline();
 renderSchools();
 if (window.InkLab) { InkLab.init({ key: 'calendar', slot: '#inkbar' }); }
 </script>
+
+<style id="v336-hd">
+/* v3.3.6 — 상단 헤더가 본문을 덮어 글자가 잘려 보이던 문제.
+   스크롤을 내리면 헤더가 접혀 본문을 가리지 않고, 올리면 다시 나타난다. */
+.top{background:var(--bg,#FAFBFC)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  transition:transform .22s cubic-bezier(.22,.61,.24,1);will-change:transform}
+.top::after{content:"";position:absolute;left:0;right:0;top:100%;height:1px;background:var(--line,#E9EEF4);pointer-events:none}
+.top.hd-hide{transform:translateY(-100%)}
+html{scroll-padding-top:9rem}
+main .card,main section{scroll-margin-top:9.5rem}
+@media(prefers-reduced-motion:reduce){.top{transition:none}}
+</style>
+
+<script id="v336-hd-js">
+(function () {
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) { }
+  /* 새로고침·재방문 시 이전 스크롤이 복원되면 첫 카드 제목이 헤더에 가려진 채 열린다 → 맨 위에서 시작 */
+  window.addEventListener('pageshow', function () { try { if (!location.hash) window.scrollTo(0, 0); } catch (e) { } });
+  function boot() {
+    var hd = document.querySelector('.top'); if (!hd) return;
+    var last = window.pageYOffset || 0, hide = false;
+    function apply(v) { if (v === hide) return; hide = v; hd.classList.toggle('hd-hide', v); }
+    function onScroll() {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (y < 96) { apply(false); last = y; return; }
+      if (Math.abs(y - last) < 8) return;
+      apply(y > last);
+      last = y;
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', function () { apply(false); });
+    /* 화면 안에서 포커스가 이동해 브라우저가 스크롤할 때도 헤더가 가리지 않게 */
+    document.addEventListener('focusin', function (e) {
+      var el = e.target; if (!el.getBoundingClientRect) return;
+      if (el.getBoundingClientRect().top < hd.offsetHeight) apply(false);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
 </body>
 </html>

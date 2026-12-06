@@ -651,6 +651,34 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   main{padding-bottom:112px!important}
 }
 </style>
+
+<style id="v336-css">
+/* v3.3.6 — 암기장 상단 접기/펼치기 + 직접 적는 메모장 */
+.panelbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.foldbtn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);
+  background:var(--surf);color:var(--ink2);border-radius:999px;padding:7px 12px;
+  font-family:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.foldbtn .fb-ic{font-size:9.5px;font-style:normal;opacity:.7;line-height:1}
+.foldbtn:active{transform:scale(.985)}
+.foldsum{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:-.01em}
+.study-panel{display:block}
+@media(min-width:1024px){
+  .panelbar{margin-top:12px}
+  .foldbtn{font-size:13px;padding:8px 14px}
+  .foldsum{font-size:12.5px}
+}
+/* 단어별 필기 메모장 — 점선 테두리 + 노트 줄, data-ink 로 그 단어에 획이 저장된다 */
+.memopad{position:relative;margin-top:10px;min-height:136px;padding:9px 11px 12px;
+  border:1.5px dashed #C7D3E1;border-radius:15px;background-color:var(--card);
+  background-image:repeating-linear-gradient(to bottom,transparent 0 25px,rgba(120,140,160,.20) 25px 26px);
+  background-position:0 36px}
+.memopad .mp-h{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;font-size:12px;color:var(--muted);font-weight:700}
+.memopad .mp-h b{font-size:12.5px;font-weight:800;color:var(--ink2);letter-spacing:-.01em}
+html[data-theme="eye"] .memopad{border-color:#37464F;
+  background-image:repeating-linear-gradient(to bottom,transparent 0 25px,rgba(175,195,210,.16) 25px 26px)}
+@media(min-width:1024px){.memopad{min-height:158px}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -708,7 +736,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     return {
       v: 1, fs: 1, tab: 'brain',
       status: {}, star: {}, seen: {},
-      study: { filter: 'all', chap: 'all', mode: 'card', idx: 0, flip: false, q: '', open: null, shuf: false, seed: 1 },
+      study: { filter: 'all', chap: 'all', mode: 'card', idx: 0, flip: false, q: '', open: null, shuf: false, seed: 1, fold: false },
       rot: {},
       syn: { on: false, stage: 'setup', range: 'all', n: 20, kind: 'mix', diff: 'std', items: [], i: 0, pick: null, ok: 0, wrong: [], done: false },
       blank: { on: false, stage: 'setup', range: 'all', n: 20, diff: 'std', items: [], i: 0, pick: null, ok: 0, wrong: [], done: false },
@@ -823,34 +851,85 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
   /* ---------- tabs ---------- */
   function go(tab) { S.tab = tab; S.study.flip = false; save(); render(); }
 
-  function render() {
+  /* ── v3.3.6: iOS 사파리(특히 아이패드 가로모드) 스크롤 튐 방지 ──
+     html{scroll-behavior:smooth} 때문에 scrollTo가 애니메이션으로 먼저 먹고,
+     innerHTML 교체 순간 #main 높이가 0이 되면 브라우저가 스크롤을 맨 위로 클램핑한다.
+     → smooth를 잠시 끄고 'instant'로 되돌리고, 교체 동안 이전 높이를 붙잡아 둔다. */
+  function scrollInstant(y) {
+    var de = document.documentElement, prev = de.style.scrollBehavior;
+    de.style.scrollBehavior = 'auto';
+    try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); }
+    catch (e) { try { window.scrollTo(0, y); } catch (e2) { } }
+    if (Math.abs((window.pageYOffset || window.scrollY || 0) - y) > 1) {
+      try { window.scrollTo({ top: y, left: 0, behavior: 'auto' }); } catch (e3) { window.scrollTo(0, y); }
+    }
+    de.style.scrollBehavior = prev;
+  }
+
+  function render(keepScroll) {
     renderHead();
     var m = $('#main');
+    var keepY = (keepScroll === true) ? (window.pageYOffset || window.scrollY || 0) : null;
+    var hold = (keepY !== null && m.offsetHeight > 0);
+    if (hold) m.style.minHeight = m.offsetHeight + 'px';
     if (S.tab === 'brain') m.innerHTML = viewBrain();
     else if (S.tab === 'study') m.innerHTML = viewStudy();
     else if (S.tab === 'syn') m.innerHTML = viewDrill('syn');
     else if (S.tab === 'blank') m.innerHTML = viewDrill('blank');
     else m.innerHTML = viewReview();
+    if (hold) m.style.minHeight = '';
     after();
     ttsSync();
-    window.scrollTo(0, 0);
+    if (keepY === null) window.scrollTo(0, 0);
+    else if (Math.abs((window.pageYOffset || window.scrollY || 0) - keepY) > 1) scrollInstant(keepY);
     if (window.__pinMarkBar) window.__pinMarkBar();
   }
   function after() {
     // 카드 뒤집기 상태 동기화 + 뒷면 길이에 맞춰 카드 높이 조정
     var f = $('#flip');
-    if (!f) return;
+    if (!f) { if (window.InkLab) window.InkLab.rescan(); return; }
     f.classList.toggle('flipped', !!S.study.flip);
     f.setAttribute('aria-pressed', S.study.flip ? 'true' : 'false');
+    if (window.InkLab) window.InkLab.rescan();   /* 앞/뒷면 높이가 달라져도 필기 캔버스를 다시 맞춘다 */
   }
 
   /* ================= 암기장 ================= */
+  /* v3.3.6 — 암기장 상단(범위·보기·검색 + 1~8구간) 접기/펼치기.
+     가로모드에서 이 영역이 카드를 화면 밖으로 밀어내던 문제를 없앤다. */
+  function foldBarHTML(s) {
+    var fold = !!s.fold;
+    var rn = s.filter === 'past' ? '기출' : s.filter === 'hard' ? '고난도' : s.filter === 'star' ? '★ 별표' : '전체';
+    var ch = '전체 구간';
+    if (String(s.chap) !== 'all') {
+      var n = Number(s.chap) || 1;
+      ch = n + '구간 ' + ((n - 1) * 100 + 1) + '–' + Math.min(n * 100, W.length);
+    }
+    var h = '<div class="panelbar">' +
+      '<button type="button" class="foldbtn" data-fold="1" aria-expanded="' + (fold ? 'false' : 'true') + '" aria-controls="studyPanel">' +
+      (fold ? '구간·검색 펼치기 <i class="fb-ic">▾</i>' : '구간·검색 접기 <i class="fb-ic">▲</i>') +
+      '</button>';
+    if (fold) {
+      var bits = [rn, ch];
+      if (s.q) bits.push('검색 “' + esc(s.q) + '”');
+      h += '<span class="foldsum">' + bits.join(' · ') + '</span>';
+    }
+    h += '</div>';
+    return h;
+  }
+  function memoPadHTML(x) {
+    if (!x) return '';
+    return '<div class="memopad" data-ink="' + KEY + ':memo:' + x.i + '" aria-label="직접 적는 메모장">' +
+      '<div class="mp-h"><b>✏️ 직접 적는 메모장</b><span>이 단어만의 필기는 여기 — 뜻·연상·헷갈린 점</span></div>' +
+      '</div>';
+  }
   function viewStudy() {
     var s = S.study, list = deck(), cur = list[s.idx];
     var known = list.filter(function (x) { return S.status[x.w] === 'known'; }).length;
     var unsure = list.filter(function (x) { return S.status[x.w] === 'unsure'; }).length;
-    var h = '';
-    h += '<div class="study-top">' +
+    var h = '', fold = !!s.fold;
+    h += foldBarHTML(s);
+    var panel = '<div id="studyPanel" class="study-panel">';
+    panel += '<div class="study-top">' +
       '<div class="seg" role="group" aria-label="어휘 범위">' +
       [['all', '전체']].concat(D.meta.past ? [['past', '기출 ' + D.meta.past]] : []).concat([['hard', '고난도 ' + D.meta.hard], ['star', '★ 별표']]).map(function (x) {
         return '<button data-f="' + x[0] + '" class="' + (s.filter === x[0] ? 'on' : '') + '">' + x[1] + '</button>';
@@ -864,12 +943,14 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
       '<input id="q" type="search" placeholder="단어·뜻·동의어 검색" value="' + esc(s.q) + '" autocomplete="off"></label>' +
       '</div>';
 
-    h += '<div class="chapgrid" aria-label="구간">' +
+    panel += '<div class="chapgrid" aria-label="구간">' +
       '<button data-chap="all" class="' + (s.chap === 'all' ? 'on' : '') + '"><b>전체</b><span>' + W.length + '단어</span></button>' +
       Array.from({ length: Math.ceil(W.length / 100) }, function (_, k) { return k + 1; }).map(function (n) {
         var a = (n - 1) * 100 + 1, b = Math.min(n * 100, W.length);
         return '<button data-chap="' + n + '" class="' + (String(s.chap) === String(n) ? 'on' : '') + '"><b>' + n + '구간</b><span>' + a + '–' + b + '</span></button>';
       }).join('') + '</div>';
+    panel += '</div>';
+    if (!fold) h += panel;
 
     h += '<div class="card pad stats-card" style="margin-top:12px"><div class="row wrapf">' +
       '<span class="chip">' + list.length + '단어</span>' +
@@ -888,6 +969,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
         cardHTML(cur) +
         '<button class="sidemark ok" data-mark="known" aria-label="알겠어요"><span class="sm-i">✓</span><span class="sm-t">알겠어요</span></button>' +
         '</div>' +
+        memoPadHTML(cur) +
         '<div class="vnav"><button class="btn sm" data-nav="-1"' + (s.idx === 0 ? ' disabled' : '') + '>← 이전</button>' +
         '<span class="vcount">' + (s.idx + 1) + ' / ' + list.length + '</span>' +
         '<button class="btn sm" data-nav="1"' + (s.idx >= list.length - 1 ? ' disabled' : '') + '>다음 →</button></div>' +
@@ -905,7 +987,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
   }
   function cardHTML(x) {
     var st = S.status[x.w], syn = x.syn || [], ant = x.ant || [];
-    var front = '<div class="face front" aria-hidden="' + (S.study.flip ? 'true' : 'false') + '">' +
+    var front = '<div class="face front" data-ink="' + KEY + ':card:' + x.i + ':f" aria-hidden="' + (S.study.flip ? 'true' : 'false') + '">' +
       '<div class="row wrapf"><span class="pos">' + esc(x.pos) + '</span>' +
       (x.ch === 'past' ? '<span class="vsrc" style="margin:0">기출</span>' : '<span class="chip" style="padding:2px 7px;font-size:11px">고난도</span>') +
       '<span class="spacer"></span><button class="star ' + (S.star[x.w] ? 'on' : '') + '" data-star="' + x.i + '" aria-label="별표">★</button></div>' +
@@ -917,7 +999,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
       '<div class="front-ex">' + x.exBlank + '</div>' +
       '<div class="tiny muted center" style="margin-top:9px">눌러서 뜻 보기</div></div>';
 
-    var back = '<div class="face back" aria-hidden="' + (S.study.flip ? 'false' : 'true') + '">' +
+    var back = '<div class="face back" data-ink="' + KEY + ':card:' + x.i + ':b" aria-hidden="' + (S.study.flip ? 'false' : 'true') + '">' +
       '<div class="row wrapf"><span class="pos">' + esc(x.pos) + '</span><span class="spacer"></span><span class="tiny muted">' + esc(x.w) + '</span></div>' +
       '<div class="mean" style="margin-top:9px">' + esc(x.mean) + (x.nu ? '<span class="nu">' + esc(x.nu) + '</span>' : '') + '</div>' +
       (x.ms && x.ms.length ? '<div class="msrow">' + x.ms.map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' : '') +
@@ -1503,16 +1585,19 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     if (k !== q.ans && S.status[q.w] !== 'known') S.status[q.w] = 'unsure';
     save();
     // 화면 갱신 (스크롤 유지)
-    var m = $('#main'), y = window.scrollY;
+    var m = $('#main'), y = window.pageYOffset || window.scrollY || 0;
+    var holdH = m.offsetHeight;
+    if (holdH > 0) m.style.minHeight = holdH + 'px';
     m.innerHTML = viewDrill(kind);
+    m.style.minHeight = '';
     var ex = $('#expl'); if (ex) ex.classList.add('show');
-    window.scrollTo(0, y);
+    scrollInstant(y);
   }
   function nextQ(kind) {
     var st = S[kind];
     if (st.i + 1 >= st.items.length) { st.stage = 'done'; st.pick = null; save(); render(); return; }
     st.i++; st.pick = null; save();
-    var m = $('#main'); m.innerHTML = viewDrill(kind); window.scrollTo(0, 0);
+    var m = $('#main'); m.innerHTML = viewDrill(kind); scrollInstant(0);
   }
 
   /* ================= 복습·기록 ================= */
@@ -1743,7 +1828,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     if (v === 'unsure') { b.unsure[b.words[b.idx]] = 1; toast('헷갈린 단어는 세션 안에서 다시 나옵니다'); }
     b.idx++;
     if (b.idx >= b.words.length) { buildQueue(); b.stage = 'quiz'; }
-    save(); render();
+    save(); render(true);
   }
 
   function brainHome() {
@@ -1884,7 +1969,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
       '<div class="bar" style="margin:7px 0 12px"><i style="width:' + pct(b.idx, b.words.length) + '%"></i></div>';
     h += '<div class="markzone">' +
       '<button class="sidemark bad" data-bmark="unsure" aria-label="모르겠어요"><span class="sm-i">🙈</span><span class="sm-t">모르겠어요</span></button>' +
-      '<div class="card bcard">' + imprintBody(x) + '</div>' +
+      '<div class="card bcard" data-ink="' + KEY + ':brain:' + x.i + '">' + imprintBody(x) + '</div>' +
       '<button class="sidemark ok" data-bmark="known" aria-label="알겠어요"><span class="sm-i">✓</span><span class="sm-t">알겠어요</span></button>' +
       '</div>';
     h += '<div class="tiny muted center" style="margin-top:10px">왼쪽 = 모르겠어요 · 오른쪽 = 알겠어요 · 헷갈린 단어는 세션 안에서 다시 나옵니다</div>';
@@ -1967,8 +2052,11 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
 
   function repaint(y) {
     var m = $('#main'); if (!m) return;
+    var holdH = m.offsetHeight;
+    if (y !== undefined && holdH > 0) m.style.minHeight = holdH + 'px';
     m.innerHTML = viewBrain();
-    if (y !== undefined) window.scrollTo(0, y);
+    m.style.minHeight = '';
+    if (y !== undefined) scrollInstant(y);
   }
 
   function brainAnswer(k) {
@@ -2013,7 +2101,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     }
     b.answered = false; b.chosen = null; b.lastGood = false;
     if (!b.queue.length) { finishBrain(); return; }
-    save(); render();
+    save(); render(true);
   }
 
   function brainGrade(g) {
@@ -2038,7 +2126,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     b.graduated[item.i] = 1;
     b.answered = false; b.chosen = null; b.lastGood = false;
     if (!b.queue.length) { finishBrain(); return; }
-    save(); render();
+    save(); render(true);
   }
 
   function finishBrain() {
@@ -2170,7 +2258,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
 
   /* ================= 이벤트 ================= */
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-tab],[data-f],[data-mode],[data-shuf],[data-chap],[data-nav],[data-mark],[data-star],[data-flip],[data-open],[data-close],[data-start],[data-range],[data-kind],[data-diff],[data-n],[data-pick],[data-next],[data-exit],[data-again],[data-imp],[data-impsubmit],[data-exp],[data-reset],[data-gostudy],[data-quickdrill],[data-bstart],[data-bhome],[data-bmark],[data-bpick],[data-bnext],[data-bgrade],[data-brange],[data-bchap],[data-speak]');
+    var t = e.target.closest('[data-tab],[data-f],[data-mode],[data-shuf],[data-chap],[data-nav],[data-mark],[data-star],[data-flip],[data-open],[data-close],[data-start],[data-range],[data-kind],[data-diff],[data-n],[data-pick],[data-next],[data-exit],[data-again],[data-imp],[data-impsubmit],[data-exp],[data-reset],[data-gostudy],[data-quickdrill],[data-bstart],[data-bhome],[data-bmark],[data-bpick],[data-bnext],[data-bgrade],[data-brange],[data-bchap],[data-speak],[data-fold]');
     if (!t) return;
     var d = t.dataset;
 
@@ -2190,6 +2278,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     if (d.brange) { S.brain.range = d.brange; save(); render(); return; }
     if (d.bchap) { S.brain.chap = d.bchap; save(); render(); return; }
     if (d.speak) { speak(W[Number(d.speak)].w); return; }
+    if (d.fold) { S.study.fold = !S.study.fold; save(); render(); return; }
     if (d.f) { S.study.filter = d.f; S.study.idx = 0; S.study.flip = false; save(); render(); return; }
     if (d.mode) { S.study.mode = d.mode; S.study.flip = false; save(); render(); return; }
     if (d.shuf) {
@@ -2203,21 +2292,19 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     if (d.nav) {
       var list = deck(), ni = S.study.idx + Number(d.nav);
       if (ni < 0 || ni >= list.length) return;
-      S.study.idx = ni; S.study.flip = false; save(); render(); return;
+      S.study.idx = ni; S.study.flip = false; save(); render(true); return;
     }
     if (d.flip) {
-      if (Date.now() < window.__skipClick) return;
+      if (Date.now() < window.__skipClick || Date.now() < (window.__inkSkipClick || 0)) return;
       S.study.flip = !S.study.flip; save(); after(); return;
     }
     if (d.mark) {
       var cur = deck()[S.study.idx]; if (!cur) return;
-      var keepY = window.scrollY || window.pageYOffset || 0;
       S.status[cur.w] = d.mark === 'known' ? 'known' : 'unsure';
       S.seen[cur.w] = Date.now();
       var l2 = deck();
       if (S.study.idx < l2.length - 1) S.study.idx++;
-      S.study.flip = false; save(); render();
-      window.scrollTo(0, keepY);          /* 판정 후에도 보던 자리를 유지 — 버튼·카드가 튀지 않게 */
+      S.study.flip = false; save(); render(true);   /* 판정 후에도 보던 자리를 유지 — 카드가 맨 위로 튀지 않게 */
       if (window.__pinMarkBar) window.__pinMarkBar();
       return;
     }
@@ -2225,10 +2312,9 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
       var x = W[Number(d.star)]; if (!x) return;
       if (S.star[x.w]) delete S.star[x.w]; else S.star[x.w] = 1;
       save();
-      var y = window.scrollY;
       renderHead();
       if (!$('#sheet').hidden && S.study.open !== null) { openSheet(W[S.study.open]); }
-      else { render(); window.scrollTo(0, y); }
+      else { render(true); }
       return;
     }
     if (d.open) { openSheet(W[Number(d.open)]); return; }
@@ -2264,10 +2350,13 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     if (e.target && e.target.id === 'q') {
       S.study.q = e.target.value; S.study.idx = 0; S.study.flip = false;
       save();
-      var box = $('#main'), y = window.scrollY;
+      var box = $('#main'), y = window.pageYOffset || window.scrollY || 0;
+      var holdH = box.offsetHeight;
+      if (holdH > 0) box.style.minHeight = holdH + 'px';
       box.innerHTML = viewStudy();
+      box.style.minHeight = '';
       var inp = $('#q'); if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
-      window.scrollTo(0, y);
+      scrollInstant(y);
     }
   });
 
@@ -2290,11 +2379,11 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
     }
     if (S.tab !== 'study' || S.study.mode !== 'card') return;
     var list = deck();
-    if (e.key === 'ArrowRight') { if (S.study.idx < list.length - 1) { S.study.idx++; S.study.flip = false; save(); render(); } }
-    else if (e.key === 'ArrowLeft') { if (S.study.idx > 0) { S.study.idx--; S.study.flip = false; save(); render(); } }
+    if (e.key === 'ArrowRight') { if (S.study.idx < list.length - 1) { S.study.idx++; S.study.flip = false; save(); render(true); } }
+    else if (e.key === 'ArrowLeft') { if (S.study.idx > 0) { S.study.idx--; S.study.flip = false; save(); render(true); } }
     else if (e.key === ' ') { e.preventDefault(); S.study.flip = !S.study.flip; save(); after(); }
-    else if (e.key === '1') { var c = list[S.study.idx]; if (c) { S.status[c.w] = 'unsure'; save(); render(); } }
-    else if (e.key === '2') { var c2 = list[S.study.idx]; if (c2) { S.status[c2.w] = 'known'; save(); render(); } }
+    else if (e.key === '1') { var c = list[S.study.idx]; if (c) { S.status[c.w] = 'unsure'; save(); render(true); } }
+    else if (e.key === '2') { var c2 = list[S.study.idx]; if (c2) { S.status[c2.w] = 'known'; save(); render(true); } }
   });
 
   // 스와이프 (카드)
@@ -2312,7 +2401,7 @@ window.__DATA__ = {"meta":{"school":"경희대","key":"khu_vocab_v1","tts":"khu_
       if (dx < 0 && S.study.idx < list.length - 1) S.study.idx++;
       else if (dx > 0 && S.study.idx > 0) S.study.idx--;
       else return;
-      S.study.flip = false; save(); render();
+      S.study.flip = false; save(); render(true);
     }
   }, { passive: true });
 

@@ -781,7 +781,7 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
       if (!ask) continue;
       var p = document.createElement('p');
       p.className = 'inktip';
-      p.innerHTML = '<p class="inktip"><b>모니터링</b> · 문단이 끝날 때마다 <b>5글자 메모</b>(예: 원인→결과, 반박)와 <b>+/−</b>를 먼저 적으세요. 메타분석에서 모니터링 전략이 가장 큰 상관(L2 z=0.63)을 보였습니다.</p>';
+      p.innerHTML = '<p class="inktip"><b>모니터링</b> · 문단이 끝날 때마다 <b>5글자 메모</b>와 <b>+/−</b>를 먼저 적어 보세요. 예: 원인→결과, 반박, 근거 없음.</p>';
       ask.parentNode.insertBefore(p, ask.nextSibling);
     }
   }
@@ -807,5 +807,34 @@ window.__READ__ = [{"id":"r01","field":"인문","topic":"기억은 녹음이 아
 </script>
 <script src="pace-lab.js"></script>
 <script>if (window.PaceLab) PaceLab.mountReading();</script>
+
+<script id="v336-hd-js">
+(function () {
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) { }
+  /* 새로고침·재방문 시 이전 스크롤이 복원되면 첫 카드 제목이 헤더에 가려진 채 열린다 → 맨 위에서 시작 */
+  window.addEventListener('pageshow', function () { try { if (!location.hash) window.scrollTo(0, 0); } catch (e) { } });
+  function boot() {
+    var hd = document.querySelector('.top'); if (!hd) return;
+    var last = window.pageYOffset || 0, hide = false;
+    function apply(v) { if (v === hide) return; hide = v; hd.classList.toggle('hd-hide', v); }
+    function onScroll() {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (y < 96) { apply(false); last = y; return; }
+      if (Math.abs(y - last) < 8) return;
+      apply(y > last);
+      last = y;
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', function () { apply(false); });
+    /* 화면 안에서 포커스가 이동해 브라우저가 스크롤할 때도 헤더가 가리지 않게 */
+    document.addEventListener('focusin', function (e) {
+      var el = e.target; if (!el.getBoundingClientRect) return;
+      if (el.getBoundingClientRect().top < hd.offsetHeight) apply(false);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
 </body>
 </html>
