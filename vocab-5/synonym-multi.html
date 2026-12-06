@@ -376,13 +376,13 @@ function render() {
       '<div class="why" style="margin-top:8px"><b>간섭 방지</b> · 반의어·철자 유사어는 뜻으로 구별하고, 예문 속에서 어감을 확인하세요.</div></div>';
   }
   $('#sView').innerHTML = '<section class="card" data-ink="syn:' + set.w + '"><div class="qbar"><span>세트 ' + (S.i + 1) + ' / ' + SETS.length + '</span>' +
-    '<span class="sp"></span><span>정답 ' + set.ans.length + '개</span></div>' +
+    '<span class="sp"></span><span>' + (S.graded ? '정답 ' + set.ans.length + '개' : '모두 고르기') + '</span></div>' +
     '<div class="pbar"><i style="width:' + Math.round(S.i / SETS.length * 100) + '%"></i></div>' +
     '<div>' + prompt(set) + '</div>' +
     '<div class="opts' + (set.opts.some(function (o) { return o.length > 16; }) ? ' one' : '') + '">' + opts + '</div>' + fb +
     '<div class="acts">' + (S.graded ?
       '<button class="btn" id="sNext">다음 세트 ›</button><button class="btn ghost" id="sSkip">건너뛰기</button>'
-      : '<button class="btn" id="sCheck" disabled>확인 <small>정답 ' + set.ans.length + '개</small></button>' +
+      : '<button class="btn" id="sCheck" disabled>확인 <small>고른 보기 채점</small></button>' +
         '<button class="btn ghost" id="sSkip">건너뛰기</button>') + '</div></section>';
 
   $$('.opt[data-i]').forEach(function (b) {
