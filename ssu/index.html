@@ -1815,6 +1815,16 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     }
     return b;
   }
+  /* v3.4 — 회차마다 43~50번 배점 합이 다르다(2023~2025 27.5점, 2026 27점).
+     처방 문구의 고정 숫자를 현재 회차 실제 배점으로 바꾼다. */
+  function curHighTotal() {
+    var e = EXAM, tot = 0;
+    (e.blocks || []).forEach(function (b) {
+      (b.items || []).forEach(function (it) { if (it.no >= 43) tot += Number(it.points) || 0; });
+    });
+    return Math.round(tot * 10) / 10;
+  }
+
   function renderResult() {
     var r = S.exam.result;
     if (!r) { renderStart(); return; }
@@ -1866,7 +1876,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     var rx = [];
     if (r.blankN > 0) rx.push({ t: '미응답 ' + r.blankN + '문항부터 정리', d: 'OMR에서 미응답 번호를 확인하고, 모르는 문항은 30초 안에 소거 후 찍고 넘어가는 규칙을 정하세요.', a: 'omr', b: 'OMR 보기' });
     if (weak && weak.pp < 0.999) rx.push({ t: '가장 약한 파트 — ' + weak.k + ' (' + Math.round(weak.pp * 100) + '%)', d: partAdvice(weak.k, weak.pp), a: partAction(weak.k), b: partActionLabel(weak.k) });
-    if (r.high.lost >= 3) rx.push({ t: '고배점 문항에서 ' + (Math.round(r.high.lost * 10) / 10) + '점 손실', d: CFG.highAdvice + ' 지금은 ' + CFG.highPoint + '점 이상 문항에서 ' + (Math.round(r.high.got * 10) / 10) + '/' + r.high.max + '점을 얻었습니다.', a: 'retry-high', b: '고배점 오답 다시 풀기' });
+    if (r.high.lost >= 3) rx.push({ t: '고배점 문항에서 ' + (Math.round(r.high.lost * 10) / 10) + '점 손실', d: CFG.highAdvice.replace(/[\d.]+점이 걸려/, curHighTotal() + '점이 걸려') + ' 지금은 ' + CFG.highPoint + '점 이상 문항에서 ' + (Math.round(r.high.got * 10) / 10) + '/' + r.high.max + '점을 얻었습니다.', a: 'retry-high', b: '고배점 오답 다시 풀기' });
     if (avg > CFG.secPerQ * 1000 * 1.05) rx.push({ t: '문항당 평균 ' + Math.round(avg / 1000) + '초 — 목표 ' + CFG.secPerQ + '초보다 느림', d: '시간이 모자라면 뒤의 고배점 구간을 통째로 잃습니다. 지문당 상한을 정하고, 상한을 넘긴 세트는 표시만 하고 넘어가세요.', a: 'review', b: '세트별 시간 확인' });
     if (gap > 0) rx.push({ t: '안정권까지 +' + gap + '점', d: '목표 ' + CFG.safeScore + '점까지 ' + gap + '점입니다. 아래 구간별 목표에서 가장 차이가 큰 구간부터 채우세요.', a: 'retry', b: '틀린 문제 다시 풀기' });
     if (!rx.length) rx.push({ t: '이번 회차는 실수가 거의 없습니다', d: '다음 회차에서는 시간을 5분 줄여 풀어 보세요. 실전에서는 검토 시간이 남아야 마킹 사고를 막을 수 있습니다.', a: 'start-fresh', b: '한 번 더 풀기' });
