@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>단어 암기 — 편입영어 4,942</title>
+<title>단어 암기 — 편입영어 고유 3,649단어</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="단어 암기">
+<link rel="apple-touch-icon" href="../icon-192.png">
 <style>
 :root{--bg:#f5f2ec;--card:#fff;--ink:#1d2433;--mut:#6b7280;--line:#e8e3d9;--acc:#4f46e5;--acc-soft:#eef0fe;--acc-text:#4f46e5;--acc2:#0d7a4f;--acc2-soft:#e2f4ea;--acc2-ink:#0b6b43;--warn:#b45309;--warn-soft:#fdf0da;--warn-ink:#92400e;--bad:#dc2626;--bad-soft:#fdecec;--bad-ink:#991b1b;--good:#15803d;--good-soft:#e8f7ee;--chip:#eef0fe;--chip-ink:#3730a3;--btn-n:#efeadf;--ex-bg:#f8f6f1;--ex-ink:#374151;--bar-bg:#e9e4d9;--flash1:#ffffff;--flash2:#f7f8ff;--row-act:#f4f1ea;--today-bg:#eff6ff;--err-line:#fecaca;--bg-head:rgba(245,242,236,.94);--pad-bg:#fffdf8;--rad:20px;--shadow:0 1px 2px rgba(29,36,51,.05),0 10px 28px rgba(29,36,51,.08);--shadow-sm:0 1px 3px rgba(29,36,51,.08)}
 html{font-size:calc(16px * var(--fs,1))}
@@ -35,11 +40,11 @@ p{margin:8px 0}
 .btn:disabled{opacity:.45}
 .row{display:flex;gap:10px}
 .row .btn{margin-top:0}
-.opt{display:block;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:15px 16px;font-size:1.0625rem;cursor:pointer;min-height:64px;margin-top:10px;line-height:1.45;transition:border-color .15s ease,background .15s ease}
-.opt:disabled{cursor:default}
-.opt.correct{border-color:var(--good);background:var(--good-soft)}
-.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
-.opt.dim{opacity:.55}
+.opt{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;padding:15px 16px;font-size:1.0625rem;cursor:pointer;min-height:64px;margin-top:10px;line-height:1.45;transition:border-color .15s ease,background .15s ease}
+.opt:disabled{cursor:default;color:var(--ink);opacity:1}
+.opt.correct{border-color:var(--good);background:var(--good-soft);color:var(--ink)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--ink)}
+.opt.dim{color:var(--mut)}
 .chip{display:inline-block;background:var(--chip);color:var(--chip-ink);border-radius:999px;padding:3px 11px;font-size:0.8125rem;font-weight:600;margin:2px 4px 2px 0}
 .chip.g{background:var(--acc2-soft);color:var(--acc2-ink)}
 .chip.o{background:var(--warn-soft);color:var(--warn-ink)}
@@ -50,7 +55,7 @@ p{margin:8px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:center;box-shadow:var(--shadow-sm)}
 .stat b{font-size:1.5rem;display:block;letter-spacing:-.3px}
 .stat span{font-size:0.8125rem;color:var(--mut)}
-.word{font-size:2rem;font-weight:800;letter-spacing:.2px;line-height:1.25}
+.word{font-size:clamp(1.5rem,5.5vw,2rem);font-weight:800;letter-spacing:.2px;line-height:1.25;overflow-wrap:anywhere;word-break:break-word;hyphens:auto}
 .mean{font-size:1.25rem;font-weight:700;color:var(--acc-text);line-height:1.5}
 .ex{font-size:1rem;color:var(--ex-ink);background:var(--ex-bg);border-radius:12px;padding:10px 12px}
 .ex b{color:var(--acc-text)}
@@ -86,7 +91,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 .ptool{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:36px;min-width:36px;padding:6px 10px;font-size:0.875rem;font-weight:600;cursor:pointer}
 .ptool.on{outline:2px solid var(--acc);outline-offset:1px}
 .ptool.sw{padding:6px;border-radius:50%;width:36px}
-#padCanvas{display:block;width:100%;height:440px;background:var(--pad-bg);border:1px solid var(--line);border-radius:12px;touch-action:pan-y}
+#padCanvas{display:block;width:100%;height:440px;background:var(--pad-bg);border:1px solid var(--line);border-radius:12px;touch-action:none;overscroll-behavior:contain;-webkit-user-select:none;user-select:none}
 .pad-hint{margin:10px 0 0}
 /* 내 어휘 분석 */
 .segbar{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:10px 0;background:var(--bar-bg)}
@@ -95,10 +100,19 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 .legend b{color:var(--ink)}
 .guide p{margin:10px 0}
 .guide b{color:var(--acc-text)}
-@media (max-width:1080px){
+/* 아이패드 가로(1024)까지는 카드 옆에 연습장, 그보다 좁으면 아래로 */
+@media (max-width:1180px){
+#pad{flex:0 0 340px;width:340px}
+#padCanvas{height:min(440px,calc(100vh - 380px));min-height:300px}
+}
+@media (min-width:601px) and (max-width:1080px){
+nav{flex-wrap:wrap;overflow:visible}
+}
+@media (max-width:900px){
 #layout{flex-direction:column;align-items:stretch}
 #layout main{max-width:760px;margin:0 auto;width:100%}
 #pad{flex:none;width:100%;position:static}
+#padCanvas{height:max(260px,calc(100vh - 430px))}
 }
 </style>
 
@@ -113,13 +127,13 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 <button class="hbtn" onclick="fontStep(1)" aria-label="글씨 크게">A+</button>
 <button class="hbtn" id="padBtn" onclick="togglePad()">✏️ 연습장</button>
 </div></div>
-<div class="sub" id="headSub">4,942단어 · 검수 완료본 · 진도는 이 기기에 저장</div>
+<div class="sub" id="headSub">고유 3,649단어 · 8덱 수록 4,942 · 진도는 이 기기에 저장</div>
 </header>
 <nav id="nav"></nav>
 <div id="layout">
 <main id="app"><div class="card"><p>단어를 불러오는 중…</p></div></main>
 <aside id="pad" hidden>
-<div class="pad-head"><b>✏️ 연습장</b><span class="mut">펜으로만 써요</span></div>
+<div class="pad-head"><b>✏️ 연습장</b><span class="mut" id="padMode">펜·손가락·마우스로 써요</span></div>
 <div class="pad-tools">
 <button class="ptool sw on" id="padColBlack" style="background:#1d2433" onclick="padColor('black')" aria-label="검정펜"></button>
 <button class="ptool sw" id="padColBlue" style="background:#2563eb" onclick="padColor('blue')" aria-label="파랑펜"></button>
@@ -127,11 +141,12 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 44px;color:var(--mut);font-s
 <button class="ptool" id="padEraser" onclick="padEraser()">지우개</button>
 <button class="ptool on" id="padWThin" onclick="padWidth(3)">얇게</button>
 <button class="ptool" id="padWThick" onclick="padWidth(6)">굵게</button>
+<button class="ptool" id="padPenOnly" onclick="padPenOnlyToggle()" aria-pressed="false">펜만</button>
 <button class="ptool" onclick="padUndo()">↩ 되돌리기</button>
 <button class="ptool" onclick="padClear()">전체 지우기</button>
 </div>
 <canvas id="padCanvas"></canvas>
-<p class="mut pad-hint">펜(스타일러스)으로만 그려져요. 손가락으로 문지르면 페이지가 스크롤되고, 마우스로는 그려지지 않아요. 연습장은 저장되지 않는 메모예요.</p>
+<p class="mut pad-hint">펜·손가락·마우스 모두로 그려져요. 스타일러스로 쓸 때는 <b>펜만</b>을 켜면 손바닥에 그려지지 않아요. 연습장은 저장되지 않는 메모예요.</p>
 </aside>
 </div>
 <footer>진도는 이 기기에만 저장돼요 (로컬 저장). 다른 기기에서는 이어지지 않아요. 단어는 검수 완료된 뜻·예문을 그대로 씁니다.</footer>
@@ -220,7 +235,7 @@ function meaningOverlapsEntry(target, cand){
 }
 
 /* ============ 상태 ============ */
-function blankState(){return {theme:defaultTheme(),fontScale:1,exam:defaultExam(),diag:{done:false,deck:'konkuk',idx:0,known:{},unsure:[],unknown:[]},plan:{start:null},box:{},due:{},succ:{},wrong:{},seen:{},stats:{cards:{c:0,n:0},quiz:{c:0,n:0},syn:{c:0,n:0},prep:{c:0,n:0},blank:{c:0,n:0},review:{c:0,n:0},type:{c:0,n:0},disc:{c:0,n:0}},streak:{last:null,n:0},today:{}};}
+function blankState(){return {theme:defaultTheme(),fontScale:1,exam:defaultExam(),diag:{done:false,deck:'konkuk',idx:0,known:{},unsure:[],unknown:[]},plan:{start:null,mix:false},box:{},due:{},succ:{},wrong:{},seen:{},stats:{cards:{c:0,n:0},quiz:{c:0,n:0},syn:{c:0,n:0},prep:{c:0,n:0},blank:{c:0,n:0},review:{c:0,n:0},type:{c:0,n:0},disc:{c:0,n:0}},streak:{last:null,n:0},today:{}};}
 let S=blankState();
 function save(){try{localStorage.setItem(LSKEY,JSON.stringify(S));}catch(e){}}
 function load(){try{const raw=localStorage.getItem(LSKEY);if(raw){const p=JSON.parse(raw);if(p&&p.diag){S=p;
@@ -228,6 +243,8 @@ function load(){try{const raw=localStorage.getItem(LSKEY);if(raw){const p=JSON.p
   if(!S.diag.unsure)S.diag.unsure=[];
   if(!S.succ)S.succ={};
   if(!S.exam||!EXAMS[S.exam])S.exam=defaultExam();
+  if(!S.plan)S.plan={start:null,mix:false};
+  if(typeof S.plan.mix!=='boolean')S.plan.mix=false;
   if(!S.theme||(S.theme!=='dark'&&S.theme!=='light'))S.theme=defaultTheme();
   if(typeof S.fontScale!=='number'||FS_STEPS.indexOf(S.fontScale)<0)S.fontScale=1;
   if(!S.stats)S.stats={};
@@ -235,8 +252,66 @@ function load(){try{const raw=localStorage.getItem(LSKEY);if(raw){const p=JSON.p
   /* due: 예전 날짜 문자열(YYYY-MM-DD)은 그 날짜 00:00(ms epoch)로 변환 */
   for(const k in S.due){if(typeof S.due[k]==='string'){const m=/^\d{4}-\d{2}-\d{2}$/.exec(S.due[k]);S.due[k]=m?new Date(S.due[k]+'T00:00:00').getTime():Date.now();}}
 }}}catch(e){}}
-/* ============ 연습장 (펜 전용 · 세션 메모, 저장 안 함) ============ */
-let PAD={open:false,color:'black',width:3,erase:false,strokes:[],drawing:false,cur:null};
+/* ============ 표제어 색인 (덱 간 중복 1,293건 → 한 단어로) ============
+   덱별 학습·진단 분모는 그대로 두고, 플랜·카드·복습·퀴즈의 통합 큐에서만
+   표제어(소문자 정규화) 1회로 묶는다. 대표 항목은 기출 표시가 있는 것 →
+   추가 뜻이 많은 것 → 팁이 긴 것 → 앞 순서 순으로 고른다. */
+let UNIQ=[];      /* 대표 인덱스 목록 (고유 표제어 1개당 1) */
+let GROUP={};     /* 대표 인덱스 → {idxs:[...], src:bool} */
+let CANON=[];     /* 임의 인덱스 → 대표 인덱스 */
+function buildIndex(){
+  GROUP={};UNIQ=[];CANON=new Array(WORDS.length);
+  const map={};
+  for(let i=0;i<WORDS.length;i++){
+    const k=String(WORDS[i].w||'').trim().toLowerCase();
+    if(!(k in map)){map[k]=i;GROUP[i]={idxs:[]};UNIQ.push(i);}
+    CANON[i]=map[k];
+    GROUP[map[k]].idxs.push(i);
+  }
+  for(const k in GROUP){
+    const g=GROUP[k];
+    g.src=g.idxs.some(function(j){return !!WORDS[j].src;});
+    /* 대표를 더 나은 항목으로 교체 (같은 그룹 안에서만) */
+    let best=g.idxs[0];
+    const score=function(j){return (WORDS[j].src?8:0)+((WORDS[j].ms||[]).length?4:0)+(WORDS[j].nu?2:0)+Math.min(2,Math.floor((WORDS[j].tip||'').length/60));};
+    for(const j of g.idxs){if(score(j)>score(best))best=j;}
+    g.rep=best;
+    if(String(best)!==k){
+      const at=UNIQ.indexOf(g.idxs[0]);
+      if(at>=0)UNIQ[at]=best;
+      GROUP[best]=g;
+      delete GROUP[k];
+    }
+    g.idxs.forEach(function(j){CANON[j]=best;});
+  }
+}
+function canonOf(i){return (CANON[i]===undefined)?i:CANON[i];}
+function groupOf(i){return GROUP[canonOf(i)]||{idxs:[i],src:!!WORDS[i].src,rep:i};}
+function wordIsKnown(i){return groupOf(i).idxs.some(function(j){return !!S.diag.known[j];});}
+function wordIsUnsure(i){const u=S.diag.unsure||[];return groupOf(i).idxs.some(function(j){return u.indexOf(j)>=0;});}
+function wordIsUnknown(i){return groupOf(i).idxs.some(function(j){return S.diag.unknown.indexOf(j)>=0;});}
+function srcFlag(i){return !!groupOf(i).src;}
+/* 기존 진행 상태를 대표 인덱스로 합치기 (중복 덱에서 따로 쌓인 기록 보존) */
+function migrateSrs(){
+  ['box','succ','wrong','seen'].forEach(function(p){
+    const o=S[p]||{};const n={};
+    for(const k in o){
+      const c=canonOf(+k);
+      if(p==='succ')n[c]=Array.from(new Set([].concat(n[c]||[],o[k]||[])));
+      else if(p==='box')n[c]=Math.max(n[c]||0,o[k]);
+      else if(p==='wrong')n[c]=(n[c]||0)+(o[k]||0);
+      else n[c]=1;
+    }
+    S[p]=n;
+  });
+  const o=S.due||{};const n={};
+  for(const k in o){const c=canonOf(+k);const v=o[k];n[c]=(n[c]===undefined||v<n[c])?v:n[c];}
+  S.due=n;
+  /* 카드·복습 중이던 목록도 대표 인덱스로 */
+  [CARD,REVIEW].forEach(function(x){if(x&&x.list)x.list.forEach(function(u){if(u&&u.idx!==undefined)u.idx=canonOf(u.idx);});});
+}
+/* ============ 연습장 (셈·손가락·마우스 · 세션 메모, 저장 안 함) ============ */
+let PAD={open:false,color:'black',width:3,erase:false,penOnly:false,strokes:[],drawing:false,cur:null};
 function padInk(){
   if(PAD.color==='blue')return '#2563eb';
   if(PAD.color==='red')return '#dc2626';
@@ -246,7 +321,22 @@ function togglePad(){
   PAD.open=!PAD.open;
   const a=$('pad');if(a)a.hidden=!PAD.open;
   const b=$('padBtn');if(b)b.textContent=PAD.open?'✏️ 연습장 닫기':'✏️ 연습장';
-  if(PAD.open)sizePadCanvas();
+  if(PAD.open){
+    sizePadCanvas();
+    /* 좁은 화면에서 연습장이 본문 아래로 내려가 있으면 바로 보이게 끌어온다.
+       상단 고정 헤더에 제목·도구가 가리지 않도록 헤더 높이만큼 여유를 준다. */
+    requestAnimationFrame(function(){
+      const el=$('pad');if(!el)return;
+      const r=el.getBoundingClientRect();
+      const vh=window.innerHeight||document.documentElement.clientHeight;
+      const hd=document.querySelector('header');
+      const hh=hd?hd.getBoundingClientRect().height:0;
+      if(r.top<hh||r.top>vh-120){
+        el.style.scrollMarginTop=Math.round(hh+8)+'px';
+        el.scrollIntoView({block:'start',behavior:'smooth'});
+      }
+    });
+  }
 }
 function padToolUI(){
   const set=function(id,on){const el=$(id);if(!el)return;if(on)el.classList.add('on');else el.classList.remove('on');};
@@ -256,7 +346,11 @@ function padToolUI(){
   set('padEraser',PAD.erase);
   set('padWThin',PAD.width===3);
   set('padWThick',PAD.width===6);
+  set('padPenOnly',PAD.penOnly);
+  const m=$('padMode');if(m)m.textContent=PAD.penOnly?'스타일러스(펜)로만 써요':'펜·손가락·마우스로 써요';
+  const p=$('padPenOnly');if(p)p.setAttribute('aria-pressed',PAD.penOnly?'true':'false');
 }
+function padPenOnlyToggle(){PAD.penOnly=!PAD.penOnly;padToolUI();}
 function padColor(c){PAD.color=c;PAD.erase=false;padToolUI();}
 function padEraser(){PAD.erase=true;padToolUI();}
 function padWidth(w){PAD.width=w;padToolUI();}
@@ -296,7 +390,7 @@ function padPos(e){
   return [e.clientX-r.left,e.clientY-r.top];
 }
 function padDown(e){
-  if(e.pointerType!=='pen')return; /* 손가락·마우스는 그리지 않음 — 스크롤은 그대로 */
+  if(PAD.penOnly&&e.pointerType!=='pen')return; /* 펜 전용을 켜면 손바닥·손가락 무시 */
   e.preventDefault();
   const cv=$('padCanvas');
   try{if(e.pointerId!==undefined)cv.setPointerCapture(e.pointerId);}catch(err){}
@@ -307,7 +401,7 @@ function padDown(e){
 }
 function padMove(e){
   if(!PAD.drawing||!PAD.cur)return;
-  if(e.pointerType!=='pen')return;
+  if(PAD.penOnly&&e.pointerType!=='pen')return;
   e.preventDefault();
   PAD.cur.pts.push(padPos(e));
   redrawPad();
@@ -339,9 +433,10 @@ function record(mode,correct){
   S.stats[mode].n+=1;if(correct)S.stats[mode].c+=1;
   save();
 }
-function markSeen(idx){S.seen[idx]=1;}
+function markSeen(idx){S.seen[canonOf(idx)]=1;}
 /* 간격 복습: box 0=바로, 1=+10분, 2=+1일, 3=+3일, 4=+7일, 5=시험 전날 스윕. 모든 due는 시험 스윕일을 넘기지 않음. */
 function srsUpdate(idx,correct){
+  idx=canonOf(idx); /* 같은 단어는 덱이 달라도 복습 상태 하나 */
   let b=S.box[idx]||0;
   if(correct){
     const t=todayStr();
@@ -358,23 +453,45 @@ function srsUpdate(idx,correct){
   S.box[idx]=b;save();
 }
 function unknownIdx(){
-  if(S.diag.done)return S.diag.unknown.slice();
-  return WORDS.map(function(_,i){return i;});
+  /* 통합 큐는 고유 표제어 1회만 (덱별 진단 화면은 따로 원래 레코드를 쓴다) */
+  if(!S.diag.done)return UNIQ.slice();
+  const out=[];
+  for(const i of UNIQ){
+    if(wordIsKnown(i))continue;
+    if(!wordIsUnknown(i))continue;
+    out.push(i);
+  }
+  return out;
 }
 function planOrder(){
   /* 우선순위: 기출(src) → 애매해요(unsure) → 완전 모름 → 단어장 순서 */
   const arr=unknownIdx();
-  const unsureSet=new Set(S.diag.unsure||[]);
   const deckRank={konkuk:0,cau:1,khu:2,sejong:3,dongguk:4,academy:5,top5:6,extra:7};
   arr.sort(function(a,b){
-    const sa=WORDS[a].src?0:1,sb=WORDS[b].src?0:1;
+    const sa=srcFlag(a)?0:1,sb=srcFlag(b)?0:1;
     if(sa!==sb)return sa-sb;
-    const ua=unsureSet.has(a)?0:1,ub=unsureSet.has(b)?0:1;
+    const ua=wordIsUnsure(a)?0:1,ub=wordIsUnsure(b)?0:1;
     if(ua!==ub)return ua-ub;
     const da=deckRank[WORDS[a].deck],db=deckRank[WORDS[b].deck];
     if(da!==db)return da-db;
     return a-b;
   });
+  if(S.plan.mix){
+    /* 균형 모드: 기출 7 : 비기출 3 으로 섞어 학원·성한중경외 단어도 플랜에 들어오게 한다.
+       비기출은 덱별로 번갈아 뽑아, 기출이 없는 학원·성한중경외 덱이 밀리지 않게 한다. */
+    const srcs=arr.filter(function(i){return srcFlag(i);});
+    const nons=arr.filter(function(i){return !srcFlag(i);});
+    const buckets={};const deckOrder=['academy','top5','konkuk','cau','khu','sejong','dongguk','extra'];
+    nons.forEach(function(i){const d=WORDS[i].deck;(buckets[d]=buckets[d]||[]).push(i);});
+    const fair=[];let added=true;
+    while(added){added=false;for(const d of deckOrder){const bk=buckets[d];if(bk&&bk.length){fair.push(bk.shift());added=true;}}}
+    const out=[];let si=0,ni=0;
+    while(si<srcs.length||ni<fair.length){
+      for(let k=0;k<7&&si<srcs.length;k++)out.push(srcs[si++]);
+      for(let k=0;k<3&&ni<fair.length;k++)out.push(fair[ni++]);
+    }
+    return out;
+  }
   return arr;
 }
 /* 플랜 길이: 새 단어 일수 = min(12, 시험까지 남은 일수 − 2). 0 이하면 복습 전용. */
@@ -433,14 +550,16 @@ function dueIdx(){
 }
 /* 외운 단어 = 진단에서 아는 단어 + 서로 다른 3일 이상 맞힌 단어 (Karpicke & Roediger 2008: 한 번 맞힌 걸로는 외운 게 아님) */
 function learnedCount(){
-  const seen=new Set();
-  Object.keys(S.diag.known).forEach(function(k){seen.add(+k);});
-  for(const k in S.succ){if(S.succ[k]&&new Set(S.succ[k]).size>=3)seen.add(+k);}
-  return seen.size;
+  let n=0;
+  for(const i of UNIQ){if(isLearned(i))n++;}
+  return n;
 }
 function isLearned(idx){
-  if(S.diag.known[idx])return true;
-  return !!(S.succ[idx]&&new Set(S.succ[idx]).size>=3);
+  const g=groupOf(idx);
+  return g.idxs.some(function(j){
+    if(S.diag.known[j])return true;
+    return !!(S.succ[j]&&new Set(S.succ[j]).size>=3);
+  });
 }
 
 /* ============ 문제 출제 (정답은 반드시 1개) ============ */
@@ -492,18 +611,32 @@ function makeQMeanWord(idx,rng){
   if(!distinctStrings(opts))return null;
   return {type:'meanWord',idx:idx,q:t.mean||'',pos:t.pos,opts:opts,ans:t.w,explain:t.w+' · '+meanLine(t)};
 }
-/* 예문 빈칸 채우기: exBlank/exBlank2 사용 (이미 빈칸 처리된 예문) */
+/* 빈칸 문장과 빈칸 틀을 비교해 그 자리에 실제로 있던 단어(형태)를 그대로 뽑는다.
+   데이터의 mk/mk2가 비어 있거나 틀려도 문장과 채점이 어긋나지 않게 하는 안전장치. */
+function blankFormOf(sent,tmpl){
+  if(!sent||!tmpl)return '';
+  const mk='<b>____________</b>';
+  const at=tmpl.indexOf(mk);
+  if(at<0)return '';
+  const pre=tmpl.slice(0,at),post=tmpl.slice(at+mk.length);
+  if(sent.length<=pre.length+post.length)return '';
+  if(sent.slice(0,pre.length).toLowerCase()!==pre.toLowerCase())return '';
+  if(post&&sent.slice(sent.length-post.length).toLowerCase()!==post.toLowerCase())return '';
+  return sent.slice(pre.length,sent.length-post.length).trim();
+}
+/* 예문 빈칸 채우기: 정답형은 그 예문에 실제로 쓰인 형태 (2번 예문이면 mk2) */
 function makeQBlank(idx,rng){
   const t=WORDS[idx];
   const use2=rng()<0.5;
   const blank=use2?t.exBlank2:t.exBlank;
   const sent=use2?t.ex2:t.ex;
   if(!blank||!sent)return null;
-  const ansForm=t.mk||t.w;
+  const ansForm=blankFormOf(sent,blank)||(use2?(t.mk2||t.mk||t.w):(t.mk||t.w));
+  if(!ansForm)return null;
   const pool=sameDeckPool(idx);
   const ds=pickDistractors(idx,pool,3,function(c){
     const f=WORDS[c].mk||WORDS[c].w;
-    if(f===ansForm)return false;
+    if(String(f).toLowerCase()===String(ansForm).toLowerCase())return false;
     if(WORDS[c].pos===t.pos)return false; /* 다른 품사만: 빈칸에 문법적으로 들어갈 수 없게 */
     return true;
   },rng);
@@ -721,10 +854,11 @@ function setExam(k){
 function renderHome(){
   const t=todayStr();
   const td=S.today[t]||{studied:0,correct:0,total:0};
-  const total=WORDS.length;
-  const knownN=Object.keys(S.diag.known).length;
-  const unsureN=(S.diag.unsure||[]).length;
-  const unknownN=S.diag.done?S.diag.unknown.length:total-knownN;
+  const total=WORDS.length; /* 8덱 수록 레코드 */
+  const uniqN=UNIQ.length;  /* 고유 표제어 */
+  const knownN=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
+  const unsureN=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
+  const unknownN=unknownIdx().length;
   const dueN=dueIdx().length;
   const day=planDay();
   const build=planBuild();
@@ -746,10 +880,11 @@ function renderHome(){
   +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기 ('+dueN.toLocaleString()+'개)</button>'
   +'<button class="btn btn-w" onclick="go(\'cards\')">암기카드로 외우기</button></div>'
   +'<div class="card"><h2>내 단어 현황</h2>'
-  +'<div class="grid"><div class="stat"><b>'+total.toLocaleString()+'</b><span>전체 단어</span></div>'
+  +'<div class="grid"><div class="stat"><b>'+uniqN.toLocaleString()+'</b><span>고유 단어</span></div>'
   +'<div class="stat"><b>'+knownN.toLocaleString()+'</b><span>아는 단어</span></div>'
   +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>'+(S.diag.done?'모르는 단어':'아직 안 푼 단어')+'</span></div>'
   +'<div class="stat"><b>'+learnedCount().toLocaleString()+'</b><span>외운 단어(서로 다른 날 3번 맞힘+아는 단어)</span></div></div>'
+  +'<p class="mut">8개 덱에 <b>'+total.toLocaleString()+'개</b>가 수록돼 있는데, 같은 단어가 여러 덱에 겹쳐 있어서 실제로 외울 단어는 <b>'+uniqN.toLocaleString()+'개</b>예요. 덱별 진단은 수록 그대로 세고, 플랜·카드·복습은 고유 단어로 한 번만 나와요.</p>'
   +(S.diag.done
     ?'<p class="mut">진단 완료 ✅ · 모르는 단어 '+unknownN.toLocaleString()+'개'+(unsureN?' (애매해요 '+unsureN.toLocaleString()+'개 포함)':'')+'를 플랜에 나눠 외워요.</p>'
     :'<p class="mut">아직 진단을 안 했어요. 진단에서 아는 단어를 먼저 걸러내면 외울 양이 확 줄어요.</p><button class="btn btn-g" onclick="go(\'diag\')">진단 시작하기 (아는 단어 걸러내기)</button>')
@@ -804,15 +939,15 @@ function renderDiag(){
     +'<div class="row"><button class="btn btn-g" onclick="diagAnswer(true)">알아요</button><button class="btn btn-n" onclick="diagUnsure()">애매해요</button><button class="btn btn-p" onclick="diagAnswer(false)">몰라요</button></div>'
     +'<p class="hint" style="text-align:center">뜻을 보고 솔직하게 눌러요. 알아요는 플랜에서 빠지고, 애매해요는 모르는 단어보다 먼저 나와요.</p></div>';
   }
-  const allKnown=Object.keys(S.diag.known).length;
-  const allUnsure=(S.diag.unsure||[]).length;
-  const allUnknown=S.diag.unknown.length-allUnsure;
+  const allKnown=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
+  const allUnsure=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
+  const allUnknown=unknownIdx().length;
   $('app').innerHTML='<div class="card"><h2>진단 — 아는 단어 걸러내기</h2>'
-  +'<p class="mut">단어와 뜻을 보고 알아요/애매해요/몰라요를 눌러요. 모르는 단어만 플랜에 들어가요. 중간에 나가도 이어서 할 수 있어요.</p>'
+  +'<p class="mut">단어와 뜻을 보고 알아요/애매해요/몰라요를 눌러요. 모르는 단어만 플랜에 들어가요. 중간에 나가도 이어서 할 수 있어요. (단어장별 분모는 수록 그대로, 진단 현황은 고유 단어 기준)</p>'
   +'<div class="grid">'+decks+'</div>'
   +'<div class="row" style="margin-top:10px"><button class="btn btn-n" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(false)">이 단어장 전부 몰라요</button><button class="btn btn-n" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(true)">이 단어장 전부 알아요</button></div>'
   +'</div>'+body
-  +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+(WORDS.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
+  +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+(UNIQ.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
   +'<button class="btn btn-w" onclick="finishDiag()">진단 마치고 플랜 보기</button></div>';
 }
 function diagRemoveUnsure(idx){
@@ -856,10 +991,20 @@ function finishDiag(){
 }
 
 /* ============ 플랜 ============ */
+function setPlanMix(v){
+  S.plan.mix=!!v;save();
+  CARD=null;REVIEW=null; /* 새 플랜 순서로 다시 짜이게 */
+  if(VIEW==='plan')renderPlan();else renderHome();
+}
 function renderPlan(){
-  const unknownN=unknownIdx().length;
-  const srcN=unknownIdx().filter(function(i){return WORDS[i].src;}).length;
+  const pool=unknownIdx();
+  const unknownN=pool.length;
+  const srcN=pool.filter(function(i){return srcFlag(i);}).length;
+  const nonSrcN=unknownN-srcN;
+  const academyN=UNIQ.filter(function(i){return !wordIsKnown(i)&&groupOf(i).idxs.some(function(j){return WORDS[j].deck==='academy';});}).length;
+  const top5N=UNIQ.filter(function(i){return !wordIsKnown(i)&&groupOf(i).idxs.some(function(j){return WORDS[j].deck==='top5';});}).length;
   const build=planBuild();
+  const cap=build.info.newDays*NEW_CAP;
   const info=build.info;
   const batches=build.batches;
   const day=planDay();
@@ -878,7 +1023,7 @@ function renderPlan(){
       const b=batches[d];
       const doneN=b.filter(function(i){return S.seen[i];}).length;
       label='Day '+dn+' · 저녁: 새 단어 '+b.length+'개 학습';
-      sub='기출 '+b.filter(function(i){return WORDS[i].src;}).length+'개 포함 · 공부한 단어 '+doneN+'/'+b.length+'<br>아침 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 '+b.length+'개 = 총 '+(rev+b.length)+'개';
+      sub='기출 '+b.filter(function(i){return srcFlag(i);}).length+'개 포함 · 공부한 단어 '+doneN+'/'+b.length+'<br>아침 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 '+b.length+'개 = 총 '+(rev+b.length)+'개';
     }else{
       label='Day '+dn+' · 복습 + 시험 전 최종 점검';
       sub='그동안 외운 단어 전체 복습 · 시험 전날 스윕<br>아침 복습 (예상 '+rev+'개)<br>예상 복습 '+rev+'개 + 새 단어 0개 = 총 '+rev+'개';
@@ -888,7 +1033,8 @@ function renderPlan(){
   $('app').innerHTML='<div class="card"><h2>플랜 ('+esc(EXAMS[S.exam].name)+' '+EXAMS[S.exam].date+' 기준)</h2>'
   +'<p class="mut">목표 시험을 골라요. 플랜 길이와 복습 일정이 그 시험에 맞춰져요.</p>'
   +'<div class="grid">'+examBtns+'</div>'
-  +'<p style="margin-top:12px">모르는 단어 <b>'+unknownN.toLocaleString()+'개</b> 중 기출 단어 <b>'+srcN.toLocaleString()+'개</b>가 먼저 나와요. 하루 새 단어는 최대 <b>'+NEW_CAP+'개</b>까지만 — 한 번에 너무 많이 외우면 복습량이 감당이 안 돼서, 나머지는 대기해요.</p>'
+  +'<p style="margin-top:12px">모르는 단어 <b>'+unknownN.toLocaleString()+'개</b>(고유 단어 기준) 중 기출 단어 <b>'+srcN.toLocaleString()+'개</b>가 먼저 나와요. 하루 새 단어는 최대 <b>'+NEW_CAP+'개</b>까지만 — 한 번에 너무 많이 외우면 복습량이 감당이 안 돼서, 나머지는 대기해요.</p>'
+  +'<p class="mut">고유 단어 기준이에요: 8덱에 '+WORDS.length.toLocaleString()+'개가 수록됐지만 같은 단어가 겹쳐 '+ (WORDS.length-UNIQ.length).toLocaleString() +'개가 중복이라, 실제로 외울 단어는 <b>'+UNIQ.length.toLocaleString()+'개</b>예요. 12일 × 150칸 = 1,800칸은 모두 서로 다른 단어로 채워지고, 같은 단어는 두 번 나오지 않아요.</p>'
   +(info.reviewOnly
     ?'<p class="mut">⚠️ 시험까지 '+info.daysLeft+'일밖에 안 남아서 <b>복습 전용 플랜</b>이에요. 새 단어는 없고, 그동안 외운 단어를 복습하고 시험 전날 최종 점검해요.</p>'
     :'<p class="mut">새 단어 '+info.newDays+'일 + 마지막 '+Math.max(0,info.totalDays-info.newDays)+'일 복습·최종 점검 = 총 '+info.totalDays+'일 플랜이에요.</p>')
@@ -896,6 +1042,16 @@ function renderPlan(){
     ?'<p style="color:var(--warn)"><b>⚠️ 추가 대기 (이번 플랜에 못 들어간 단어 '+build.overflow.length.toLocaleString()+'개)</b> — 하루 '+NEW_CAP+'개 × '+info.newDays+'일 용량을 넘어서, 기출·애매한 단어부터 먼저 들어가고 나머지는 대기 중이에요. 플랜이 끝나면 이어서 외워요.</p>'
     :'')
   +(!S.diag.done?'<p class="mut">⚠️ 아직 진단을 안 했어요. 지금은 전체 '+WORDS.length.toLocaleString()+'개를 모른다고 가정한 플랜이에요. 진단을 먼저 하면 플랜이 확 줄어요.</p><button class="btn btn-g" onclick="go(\'diag\')">진단 먼저 하기</button>':'')
+  +'<div style="border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0;background:var(--ex-bg)">'
+  +'<b>어떤 덱이 들어가나요?</b>'
+  +'<p class="mut" style="margin:6px 0">기본은 <b>기출 우선</b>이에요. '+(cap<=0?'시험이 임박해서 새 단어 칸이 없어요 — 복습 전용 플랜이에요.':('이 설정에서는 기출 표시가 있는 고유 단어 '+srcN.toLocaleString()+'개가 먼저 나오고, '+(srcN>=cap
+      ? ('12일 × 150칸 = '+cap.toLocaleString()+'칸이 기출로 다 차서 나머지 '+(unknownN-cap).toLocaleString()+'개(기출 '+(srcN-cap).toLocaleString()+'개 + 비기출 '+nonSrcN.toLocaleString()+'개)는 <b>대기</b>로 남아요.')
+      : ('12일 × 150칸 = '+cap.toLocaleString()+'칸 중 기출이 다 들어가고, 남는 '+(cap-srcN).toLocaleString()+'칸에 비기출이 들어와요.'))))+'</p>'
+  +'<p class="mut" style="margin:6px 0"><b>학원 덱('+academyN.toLocaleString()+'개)·성한중경외 덱('+top5N.toLocaleString()+'개)은 기출 표시가 0개예요.</b> 그래서 기출 우선 기본 설정에서는 진단을 안 했거나 기출 단어를 \'알아요\'로 충분히 걸러내지 않으면, 이 두 덱은 이번 12일 플랜에 <b>한 개도 들어가지 않고 대기</b>로 남아요.</p>'
+  +'<p class="mut" style="margin:6px 0">두 덱까지 같이 외우려면 <b>균형(기출 70%)</b>을 고르세요. 1,800칸이 기출 약 70% + 비기출 약 30%('+ (Math.round(Math.min(unknownN,info.newDays*NEW_CAP)*0.3)).toLocaleString()+'칸)로 섞이고, 학원·성한중경외 단어가 그 30% 안에서 덱별로 골고루 들어와요.</p>'
+  +'<div class="row"><button class="btn '+(S.plan.mix?'btn-n':'btn-p')+'" style="min-height:52px;font-size:0.9375rem" onclick="setPlanMix(false)">기출 우선 (기본)</button><button class="btn '+(S.plan.mix?'btn-p':'btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="setPlanMix(true)">균형 — 기출 70%</button></div>'
+  +'<p class="small mut" style="margin:8px 0 0">지금: <b>'+(S.plan.mix?'균형(기출 70%)':'기출 우선')+'</b> · 이번 플랜에 들어가는 단어 '+Math.min(unknownN,build.info.newDays*NEW_CAP).toLocaleString()+'개'+(build.overflow.length?' (대기 '+build.overflow.length.toLocaleString()+'개)':'')+'</p>'
+  +'</div>'
   +'<table>'+rows+'</table>'
   +'<p class="mut">💤 <b>저녁에 외우고, 자고 나서 아침에 복습</b>하면 더 오래 남아요. 잠자는 동안 배운 게 굳어지거든요. 시간대를 강제하지는 않아요 — 저녁 학습 → 다음 아침 복습 순서만 지키면 돼요.</p>'
   +'<button class="btn btn-p" onclick="go(\'cards\')">오늘 분량 외우러 가기</button></div>'
@@ -925,18 +1081,19 @@ function leechCards(){
   go('cards');
 }
 function renderAnalysis(){
-  const total=WORDS.length;
+  const total=WORDS.length;      /* 8덱 수록 */
+  const uniqN=UNIQ.length;       /* 고유 표제어 */
   const diagDone=!!S.diag.done;
   const knownSet={};Object.keys(S.diag.known).forEach(function(k){knownSet[+k]=1;});
   const unsureSet=new Set(S.diag.unsure||[]);
   const unknownSet=new Set(S.diag.unknown||[]);
-  const knownN=Object.keys(S.diag.known).length;
-  const unsureN=unsureSet.size;
-  const unknownN=Math.max(0,unknownSet.size-unsureN);
-  /* 외움 / 진행 중 / 아직 안 시작 (isLearned = 아는 단어 + 다른 날 3번 이상 맞힘) */
+  const knownN=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
+  const unsureN=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
+  const unknownN=unknownIdx().length;
+  /* 외움 / 진행 중 / 아직 안 시작 (isLearned = 아는 단어 + 다른 날 3번 이상 맞힘) — 고유 단어 기준 */
   let masteredN=0,inProgN=0,notStartN=0;
   const boxCount=[0,0,0,0,0,0];
-  for(let i=0;i<total;i++){
+  for(const i of UNIQ){
     const b=S.box[i];
     if(typeof b==='number'&&b>=0&&b<=5)boxCount[b]++;
     if(isLearned(i)){masteredN++;continue;}
@@ -944,7 +1101,7 @@ function renderAnalysis(){
     else notStartN++;
   }
   const solvedN=totalSolved();
-  const pct=function(n){return total?Math.round(n/total*100):0;};
+  const pct=function(n){return uniqN?Math.round(n/uniqN*100):0;};
   const leeches=Object.keys(S.wrong).map(function(k){return +k;}).sort(function(a,b){return S.wrong[b]-S.wrong[a];});
   let h='<div class="card"><h2>내 어휘 분석</h2>'
   +'<p class="mut">여기 숫자는 전부 내 기록(진단·복습·퀴즈 결과)에서만 계산해요. 푼 문제 총 <b>'+solvedN.toLocaleString()+'개</b> 기준이에요. 한 번 푼 결과만으로는 정확하지 않아요 — 문제를 더 풀수록 이 분석이 더 믿을 만해져요. <a href="#guide">외우는 법 보기 ↓</a></p></div>';
@@ -956,7 +1113,8 @@ function renderAnalysis(){
     +'<div class="segbar"><i style="width:'+pct(masteredN)+'%;background:var(--acc2)"></i><i style="width:'+pct(inProgN)+'%;background:var(--warn)"></i></div>'
     +'<div class="legend"><span><b style="color:var(--acc2)">■</b> 외움 '+masteredN.toLocaleString()+'개 ('+pct(masteredN)+'%)</span><span><b style="color:var(--warn)">■</b> 외우는 중 '+inProgN.toLocaleString()+'개 ('+pct(inProgN)+'%)</span><span><b>■</b> 아직 안 시작 '+notStartN.toLocaleString()+'개 ('+pct(notStartN)+'%)</span></div>'
     +'<div class="grid" style="margin-top:12px">'
-    +'<div class="stat"><b>'+total.toLocaleString()+'</b><span>전체 단어</span></div>'
+    +'<div class="stat"><b>'+uniqN.toLocaleString()+'</b><span>고유 단어</span></div>'
+    +'<div class="stat"><b>'+total.toLocaleString()+'</b><span>8덱 수록</span></div>'
     +'<div class="stat"><b>'+knownN.toLocaleString()+'</b><span>아는 단어(진단)</span></div>'
     +'<div class="stat"><b>'+unsureN.toLocaleString()+'</b><span>애매해요</span></div>'
     +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>'+(S.diag.done?'모르는 단어':'아직 안 푼 단어')+'</span></div>'
@@ -1026,7 +1184,7 @@ function renderAnalysis(){
   +'<tr><td>3단계</td><td>'+boxCount[3].toLocaleString()+'</td><td>3일 뒤</td></tr>'
   +'<tr><td>4단계</td><td>'+boxCount[4].toLocaleString()+'</td><td>7일 뒤</td></tr>'
   +'<tr><td>5단계</td><td>'+boxCount[5].toLocaleString()+'</td><td>시험 전날 최종 점검</td></tr>'
-  +'<tr><td>아직 시작 안 함</td><td>'+(total-boxSum).toLocaleString()+'</td><td>한 번도 안 외운 단어</td></tr></table>'
+  +'<tr><td>아직 시작 안 함</td><td>'+(uniqN-boxSum).toLocaleString()+'</td><td>한 번도 안 외운 단어</td></tr></table>'
   +'<p style="margin-top:10px">오늘 복습할 단어 <b>'+dueTodayN.toLocaleString()+'개</b> · 내일까지 추가로 들어오는 복습 <b>'+dueTmrN.toLocaleString()+'개</b></p>'
   +'<button class="btn btn-p" onclick="go(\'review\')">오늘 복습 시작하기 ('+dueTodayN.toLocaleString()+'개)</button></div>';
   /* 모드별 정답률 + 연속 공부 */
@@ -1090,8 +1248,9 @@ function cardPool(){
   if(day>=1&&day<=build.info.newDays)list=list.concat(build.batches[day-1]);
   list=list.concat(dueIdx());
   if(!list.length)list=unknownIdx();
+  if(!list.length)list=UNIQ.slice(); /* 진단에서 아무것도 안 골랐어도 빈 화면이 되지 않게 */
   const seen=new Set();const out=[];
-  list.forEach(function(i){if(!seen.has(i)){seen.add(i);out.push(i);}});
+  list.forEach(function(i){const c=canonOf(i);if(!seen.has(c)){seen.add(c);out.push(c);}});
   return out;
 }
 function renderCards(){
@@ -1456,7 +1615,7 @@ function renderBrowse(){
   const per=50,pages=Math.max(1,Math.ceil(list.length/per));
   if(BROWSE.page>=pages)BROWSE.page=pages-1;
   const page=list.slice(BROWSE.page*per,(BROWSE.page+1)*per);
-  $('app').innerHTML='<div class="card"><h2>단어장 — 전체 '+WORDS.length.toLocaleString()+'개</h2>'
+  $('app').innerHTML='<div class="card"><h2>단어장 — 8덱 수록 '+WORDS.length.toLocaleString()+'개 · 고유 '+UNIQ.length.toLocaleString()+'</h2>'
   +'<input type="search" id="bq" placeholder="단어 또는 뜻 검색" value="'+esc(BROWSE.q)+'" oninput="BROWSE.q=this.value;BROWSE.page=0;renderBrowseList()">'
   +'<div style="margin-top:10px">'+DECKS.map(function(d){return '<button class="chip'+(BROWSE.deck===d[0]?' g':'')+'" style="cursor:pointer;border:0" onclick="BROWSE.deck=\''+d[0]+'\';BROWSE.page=0;renderBrowse()">'+d[1]+'</button>';}).join('')
   +'<button class="chip'+(BROWSE.deck==='all'?' g':'')+'" style="cursor:pointer;border:0" onclick="BROWSE.deck=\'all\';BROWSE.page=0;renderBrowse()">전체</button> '
@@ -1472,9 +1631,10 @@ function renderBrowse(){
 function renderBrowseList(){ /* 검색 입력 시 전체 다시 그리기 (간단하게) */ renderBrowse(); const bq=$('bq'); if(bq){bq.focus();const v=bq.value;bq.value='';bq.value=v;} }
 function showWord(idx){
   const e=WORDS[idx];
-  const succN=S.succ[idx]?new Set(S.succ[idx]).size:0;
+  const c=canonOf(idx); /* 겹치는 덱의 같은 단어는 복습 상태를 공유 */
+  const succN=S.succ[c]?new Set(S.succ[c]).size:0;
   $('app').innerHTML='<div class="card">'+entryHTML(e,true)
-  +'<p class="mut">복습 단계: '+((S.box[idx]===undefined&&!S.due[idx]&&!S.succ[idx]&&!S.wrong[idx])?'아직 시작 안 함':((S.box[idx]||0)+'단계'))+' · 맞힌 날짜 '+succN+'일'+(isLearned(idx)?' · ✅ 외움 완료 (서로 다른 날 3번 맞힘)':'')+' · '+(S.wrong[idx]?('틀린 횟수 '+S.wrong[idx]+'회'):'틀린 적 없음')+'</p>'
+  +'<p class="mut">복습 단계: '+((S.box[c]===undefined&&!S.due[c]&&!S.succ[c]&&!S.wrong[c])?'아직 시작 안 함':((S.box[c]||0)+'단계'))+' · 맞힌 날짜 '+succN+'일'+(isLearned(idx)?' · ✅ 외움 완료 (서로 다른 날 3번 맞힘)':'')+' · '+(S.wrong[c]?('틀린 횟수 '+S.wrong[c]+'회'):'틀린 적 없음')+'</p>'
   +'<button class="btn btn-p" onclick="go(\'browse\')">단어장으로 돌아가기</button></div>';
   window.scrollTo(0,0);
 }
@@ -1490,7 +1650,9 @@ function boot(){
     Promise.all(PARTS.map(function(f){return fetch(f).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' '+f);return r.json();});})).then(function(parts){
       var data=[];parts.forEach(function(p){data=data.concat(p);});
       WORDS=data;
-      $('headSub').textContent=WORDS.length.toLocaleString()+'단어 · 검수 완료본 · 진도는 이 기기에 저장';
+      buildIndex();
+      migrateSrs();
+      $('headSub').textContent='고유 '+UNIQ.length.toLocaleString()+'단어 · 8덱 수록 '+WORDS.length.toLocaleString()+' · 진도는 이 기기에 저장';
       DIAGDECK=S.diag.deck||'konkuk';
       renderHome();
     }).catch(function(err){
@@ -1499,6 +1661,12 @@ function boot(){
   }
 }
 boot();
+/* ============ 오프라인·홈 화면 설치 (vocab-new 서버스워커, 루트 sw.js와 별도 스코프) ============ */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('sw.js',{scope:'./'}).catch(function(){});
+  });
+}
 </script>
 </body>
 </html>
