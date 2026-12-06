@@ -1,5 +1,5 @@
 /* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
-const CACHE = 'transfer-master-v7';
+const CACHE = 'transfer-master-v8';
 // 이 서비스워커가 서빙하는 기준 경로 (예: '/transfer-master/')
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
@@ -12,8 +12,9 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
+    // 루트 캐시만 정리한다. khu-/cau- 캐시는 각 앱의 서비스워커가 관리한다.
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
+    await Promise.all(keys.filter((k) => k.startsWith('transfer-master-') && k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
 });
