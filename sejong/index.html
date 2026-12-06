@@ -177,7 +177,14 @@ ul.clean li{margin:.22em 0}
 @media(min-width:900px){.exam-intro{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); align-items:start}}
 .exam-intro>.card{min-width:0}
 #analysisRoot .tbl td.num{white-space:nowrap}
-@media(max-width:560px){.logo .t2{display:none}}
+@media(max-width:560px){
+  .logo .t2{display:none}
+  .hero .htop{flex-wrap:wrap}
+  .hero .kick{flex:1 1 100%}
+  .hero .dday{margin-left:0; text-align:left; padding-left:0; display:flex; align-items:baseline; gap:10px; flex:1 1 100%}
+  .hero .dday b{font-size:26px}
+  .hero .dday span{white-space:normal}
+}
 #analysisRoot .progrow .l{max-width:96px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 table.tbl{width:100%; border-collapse:collapse; font-size:13.5px}
 table.tbl th,table.tbl td{padding:8px; border-bottom:1px solid var(--line2); text-align:left; vertical-align:top}
