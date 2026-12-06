@@ -2554,10 +2554,16 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       return { x: x, type: type, sub: sub, prompt: prompt, hint: hint, opts: opts, ai: opts.indexOf(ans), ans: ans };
     });
   }
+  function vqStore(list) {
+    return list.map(function (v) {
+      return { type: v.type, sub: v.sub, prompt: v.prompt, hint: v.hint, opts: v.opts.slice(), ai: v.ai, ans: v.ans };
+    });
+  }
   function vqStart() {
     var q = vqDefault(), pool = vqPool();
     if (!pool.length) { toast('헷갈려요로 표시된 단어가 없습니다. 카드에서 단어를 먼저 표시해 두세요.'); return; }
     VQ = vqMake(pool, q.n);
+    q.qs = vqStore(VQ);
     q.on = true; q.stage = 'run'; q.items = VQ.map(function (v) { return v.x.key; }); q.i = 0; q.picked = null; q.ok = 0; q.wrong = [];
     save(); renderVocab(); window.scrollTo(0, 0);
   }
@@ -2584,6 +2590,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var pool = vqList().filter(function (x) { return q.wrong.indexOf(x.key) >= 0; });
     if (!pool.length) { toast('틀린 단어가 없습니다.'); return; }
     VQ = vqMake(pool, pool.length);
+    q.qs = vqStore(VQ);
     q.on = true; q.stage = 'run'; q.items = VQ.map(function (v) { return v.x.key; }); q.i = 0; q.picked = null; q.ok = 0; q.wrong = [];
     save(); renderVocab(); window.scrollTo(0, 0);
   }
@@ -2594,6 +2601,15 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var all = vqList(), map = {}; all.forEach(function (x) { map[x.key] = x; });
     var items = q.items.map(function (k) { return map[k]; }).filter(Boolean);
     if (items.length !== q.items.length) return false;
+    /* v3.4 — 저장해 둔 문제를 그대로 되살린다. 예전에는 vqMake를 다시 돌려
+       같은 단어인데 문제 유형과 보기 순서가 매번 바뀌었다. */
+    if (Array.isArray(q.qs) && q.qs.length === items.length) {
+      VQ = q.qs.map(function (s2, i) {
+        return { x: items[i], type: s2.type, sub: s2.sub, prompt: s2.prompt, hint: s2.hint,
+                 opts: (s2.opts || []).slice(), ai: s2.ai, ans: s2.ans };
+      });
+      q.picked = null; save(); return true;
+    }
     VQ = vqMake(items, items.length, true);
     q.picked = null; save();
     return true;
