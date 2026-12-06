@@ -253,6 +253,7 @@ html.dark .opt.dim::before{opacity:.85}
   border-radius:8px;padding:3px 8px;font-size:.75rem;font-weight:600;
   margin:2px 4px 2px 0;line-height:1.5;vertical-align:middle;letter-spacing:-.01em;
 }
+button.chip{min-height:32px;padding:6px 12px;font-size:.8125rem}
 .chip.g{background:var(--acc2-soft);color:var(--acc2-ink)}
 .chip.o{background:var(--warn-soft);color:var(--warn-ink)}
 .chip.r{background:var(--bad-soft);color:var(--bad-ink)}
@@ -261,6 +262,20 @@ html.dark .opt.dim::before{opacity:.85}
 .bar.sm{height:6px;margin:8px 0 0}
 .bar.lg{height:12px;margin:14px 0 6px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.exambtn{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  min-width:0;min-height:58px;padding:9px 8px;border-radius:var(--rad-sm);cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--btn-n-ink);
+  font-family:inherit;font-size:.9375rem;font-weight:700;letter-spacing:-.02em;
+  transition:background .15s var(--ease),border-color .15s var(--ease),transform .1s var(--ease);
+}
+.exambtn:hover{background:var(--card-2)}
+.exambtn:active{transform:scale(.985)}
+.exambtn.btn-p{border-color:transparent;background:var(--acc);color:#fff;box-shadow:0 6px 16px rgba(49,130,246,.24)}
+html.dark .exambtn.btn-p{color:#06101F}
+.ex-name{display:block;white-space:nowrap}
+.ex-sub{display:block;font-size:.75rem;font-weight:500;opacity:.85;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin-top:1px}
 .grid .btn{min-height:50px;font-size:.9375rem;border-radius:12px;padding:10px 12px;margin-top:0}
 .stat{
   background:var(--tile);border:0;border-radius:16px;padding:16px 12px;
@@ -470,7 +485,11 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
   .kpi b{font-size:1.25rem}
   .kpi span{font-size:.6875rem}
   .grid{gap:8px}
+  .grid.three{grid-template-columns:1fr 1fr}
   .grid .btn{font-size:.875rem;padding:8px 8px;min-height:48px}
+  .listrow{flex-direction:column;align-items:stretch;gap:3px;padding:13px 6px}
+  .listrow .m{text-align:left;max-width:100%}
+  .listrow .w{font-size:1.125rem}
   nav{
     position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;
     padding:5px 6px calc(5px + env(safe-area-inset-bottom));
@@ -1523,7 +1542,7 @@ function renderPlan(){
   const day=planDay();
   const examBtns=Object.keys(EXAMS).map(function(k){
     const e=EXAMS[k];
-    return '<button class="'+(S.exam===k?'btn btn-p':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="setExam(\''+k+'\')">'+e.name+' '+e.date+'<br><span style="font-size:0.8125rem;font-weight:400">D-'+Math.max(0,daysUntilExam(k))+'</span></button>';
+    return '<button class="exambtn '+(S.exam===k?'btn-p':'btn-n')+'" onclick="setExam(\''+k+'\')"><span class="ex-name">'+e.name+'</span><span class="ex-sub">'+e.date+' · D-'+Math.max(0,daysUntilExam(k))+'</span></button>';
   }).join('');
   let rows='';
   for(let d=0;d<info.totalDays;d++){
@@ -1545,7 +1564,7 @@ function renderPlan(){
   }
   $('app').innerHTML='<div class="card"><h2>플랜 ('+esc(EXAMS[S.exam].name)+' '+EXAMS[S.exam].date+' 기준)</h2>'
   +'<p class="mut">목표 시험을 골라요. 플랜 길이와 복습 일정이 그 시험에 맞춰져요.</p>'
-  +'<div class="grid">'+examBtns+'</div>'
+  +'<div class="grid three">'+examBtns+'</div>'
   +'<p style="margin-top:12px">모르는 단어 <b>'+unknownN.toLocaleString()+'개</b>(고유 단어 기준) 중 기출 단어 <b>'+srcN.toLocaleString()+'개</b>가 먼저 나와요. 하루 새 단어는 최대 <b>'+NEW_CAP+'개</b>까지만 — 한 번에 너무 많이 외우면 복습량이 감당이 안 돼서, 나머지는 대기해요.</p>'
   +'<p class="mut">고유 단어 기준이에요: 8덱에 '+WORDS.length.toLocaleString()+'개가 수록됐지만 같은 단어가 겹쳐 '+ (WORDS.length-UNIQ.length).toLocaleString() +'개가 중복이라, 실제로 외울 단어는 <b>'+UNIQ.length.toLocaleString()+'개</b>예요. 12일 × 150칸 = 1,800칸은 모두 서로 다른 단어로 채워지고, 같은 단어는 두 번 나오지 않아요.</p>'
   +(info.reviewOnly
