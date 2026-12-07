@@ -169,6 +169,10 @@ html[data-theme="dark"] .blank.focus{background:#4A3A00;border-color:#B08A00}
 .gate p{margin:0 0 12px;font-size:13.5px;color:var(--ink2);line-height:1.6}
 .gate p b{color:var(--ink)}
 .gate .btn{padding:14px}
+.gatehint{font-size:12px;color:var(--muted);font-weight:600}
+.poslabel{font-family:var(--sans);font-size:14px;font-weight:700}
+.insprev{display:inline;background:#FFF1B8;box-shadow:inset 0 -2px 0 #E0A800;border-radius:4px;padding:1px 4px;margin:0 3px}
+html[data-theme="dark"] .insprev{background:#4A3A00;box-shadow:inset 0 -2px 0 #B08A00}
 .sheet{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:16px;margin-top:10px}
 .sheet h4{margin:0 0 4px;font-size:14px}
 .sheet .hint{font-size:12px;color:var(--muted);margin:0 0 12px;line-height:1.6}
@@ -212,9 +216,9 @@ html[data-theme="dark"] .blank.focus{background:#4A3A00;border-color:#B08A00}
 .score{display:grid;place-items:center;padding:8px 0 4px}
 .ring{position:relative;width:150px;height:150px}
 .ring svg{transform:rotate(-90deg)}
-.ring .val{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
-.ring .val b{font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1}
-.ring .val span{font-size:12px;color:var(--muted);font-weight:600;margin-top:4px}
+.ring .ringval{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ring .ringval b{font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1}
+.ring .ringval span{font-size:12px;color:var(--muted);font-weight:600;margin-top:4px}
 .brk{display:grid;gap:8px;margin-top:16px}
 .brkrow{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:13px;padding:11px 13px;box-shadow:var(--shadow);font-size:13.5px}
 .brkrow .nm{flex:1;font-weight:700}
@@ -412,7 +416,7 @@ function renderHome() {
   </section>
 
   <section class="sec">
-    <div class="sec-head"><h3>한 번에</h3><span>${m.length}문항 선택됨</span></div>
+    <div class="sec-head"><h3>한 번에</h3><span>${m.length}문항 중</span></div>
     <div class="chipwrap">${sizeChips}</div>
   </section>
 
@@ -564,15 +568,15 @@ function renderTools() {
   el.querySelectorAll('[data-dir]').forEach(b => {
     b.onclick = () => {
       state.quiz.dir = b.dataset.dir;
-      if (b.dataset.dir !== 'skip') { state.quiz.showOpts = true; renderTools(); renderOptions(); }
-      else { state.quiz.showOpts = true; renderTools(); renderOptions(); }
+      state.quiz.showOpts = true;
+      renderTools(); renderOptions(); renderBottom();
     };
   });
   const eb = $('#elimBtn');
   if (eb) eb.onclick = () => {
     const box = $('#elim');
     box.innerHTML = box.innerHTML ? '' : elimHTML();
-    if (box.innerHTML) bindElim();
+    if (box.innerHTML) { bindElim(); box.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
     eb.setAttribute('aria-pressed', box.innerHTML ? 'true' : 'false');
   };
 }
@@ -610,8 +614,9 @@ function passageHTML(item, q) {
         const sel = q.done && item.answer === (item.options.findIndex(o => o.replace(/[()]/g, '') === L) + 1);
         const miss = q.done && q.picked === (item.options.findIndex(o => o.replace(/[()]/g, '') === L) + 1) && !sel;
         para.push(`<button class="pos${sel ? ' ans' : ''}${miss ? ' miss' : ''}" data-pos="${L}" aria-label="위치 ${L}">${L}</button>`);
+        if (sel && item.insertSentence) para.push(`<span class="insprev">${esc(item.insertSentence)}</span>`);
       } else {
-        para.push(`<b class="blank lbl">${L}</b>`);
+        para.push(`<b class="blank lbl">(${L})</b>`);
       }
     } else if (m[3]) {
       para.push('<b class="blank"></b>');
@@ -710,8 +715,7 @@ function renderOptions() {
   if (!q.showOpts) {
     area.innerHTML = `<div class="gate" style="margin-top:14px">
       <p>선지를 보기 전에 <b>방향</b>을 먼저 잡으세요.<br>빈칸 앞뒤의 연결어와 지시어가 + / − 를 정합니다.</p>
-      <button class="btn" id="revealBtn">선지 보기</button></div>`;
-    $('#revealBtn').onclick = () => { q.showOpts = true; renderTools(); renderOptions(); };
+      <div class="gatehint">아래 <b>선지 보기</b>를 누르면 선지가 열립니다</div></div>`;
     return;
   }
   const alive = aliveIndexes();
@@ -720,7 +724,9 @@ function renderOptions() {
     let body;
     if (item.type === 'double' && item.pairs && item.pairs[i]) {
       body = item.pairs[i].map(v => esc(v)).join('<span class="sep">—</span>');
-    } else if (item.type === 'single' || item.type === 'insert' || item.type === 'order') {
+    } else if (item.type === 'insert') {
+      body = `<span class="poslabel">위치 ${esc(o)}</span>`;
+    } else if (item.type === 'single' || item.type === 'order') {
       body = esc(o);
     } else body = esc(o);
     return `<button class="opt${struck ? ' struck' : ''}" data-opt="${i + 1}"><span class="num">${NUM[i] || i + 1}</span><span class="ot">${body}</span></button>`;
@@ -750,7 +756,7 @@ function choose(i) {
   record(item.id, ok);
   state.session.answers.push({ id: item.id, ok, type: item.type });
   if (!q.showOpts) q.showOpts = true;
-  renderTools(); renderOptions(); paintAnswers(); renderFeedback(ok);
+  renderTools(); renderOptions(); renderPassage(); paintAnswers(); renderFeedback(ok);
   const fb = $('#fb'); if (fb) fb.scrollIntoView({ behavior: 'smooth', block: 'start' });
   renderBottom();
 }
@@ -856,7 +862,7 @@ function renderResult() {
           <circle cx="75" cy="75" r="62" fill="none" stroke="${color}" stroke-width="12" stroke-linecap="round"
             stroke-dasharray="${circ}" stroke-dashoffset="${circ * (1 - r / 100)}"/>
         </svg>
-        <div class="val"><b>${r}%</b><span>${c} / ${n} 정답</span></div>
+        <div class="ringval"><b>${r}%</b><span>${c} / ${n} 정답</span></div>
       </div>
     </div>
     ${rows ? `<div class="brk"><div class="sec-head" style="margin:4px 4px 2px"><h3>유형별</h3><span>틀린 유형만 다시 풀 수 있어요</span></div>${rows}</div>` : ''}
