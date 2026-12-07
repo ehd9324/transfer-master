@@ -460,6 +460,10 @@
     }
     if (!school) return;
     stopTimer();
+    // 새 시험이면 연습장을 닫고 비운다 (저장하지 않는 메모).
+    closePad();
+    PAD.strokes = [];
+    redrawPad();
     state.school = school;
     state.questions = [];
     state.answers = {};
@@ -567,6 +571,191 @@
     t.textContent = fmtClock(state.remainingSec);
     // 5분 남으면 경고 모양
     t.classList.toggle('warn', state.remainingSec <= WARN_SEC && state.remainingSec > 0);
+  }
+
+  /* ================= 연습장 (애플펜슬 필기) ================= */
+
+  // 펜으로만 쓰는 연습장. 애플펜슬(pointerType 'pen')은 그리고,
+  // 손가락·손바닥(pointerType 'touch')은 펜만 모드에서 그리지 않는다.
+  // 마우스는 그릴 수 있다. 별도 패널이라 문제·답안 버튼을 가리지 않고,
+  // 풀이를 막지 않는다. 저장하지 않는 메모라 새 시험을 시작하면 비운다.
+  // vocab-new 앱의 #pad 패턴을 이 앱 방식(var, bindClick)에 맞게 가져왔다.
+  var PAD = {
+    open: false,
+    color: 'black',
+    width: 3,
+    erase: false,
+    penOnly: true, // 기본 켜짐: 손으로는 그릴 수 없다
+    strokes: [],
+    drawing: false,
+    cur: null
+  };
+
+  function padInk() {
+    if (PAD.color === 'blue') return '#2563eb';
+    if (PAD.color === 'red') return '#dc2626';
+    return '#1d2433';
+  }
+
+  function togglePad() {
+    PAD.open = !PAD.open;
+    var panel = $('diag-pad');
+    if (panel) panel.hidden = !PAD.open;
+    var btn = $('diag-pad-toggle-btn');
+    if (btn) {
+      btn.textContent = PAD.open ? '✏️ 연습장 닫기' : '✏️ 연습장 열기';
+      btn.classList.toggle('on', PAD.open);
+      btn.setAttribute('aria-pressed', PAD.open ? 'true' : 'false');
+    }
+    if (PAD.open) {
+      sizePadCanvas();
+      // 연습장이 화면 밖에 있으면 보이게 끌어온다.
+      // 상단 고정 헤더에 가리지 않도록 헤더 높이만큼 여유를 준다.
+      var scrollFn = function () {
+        if (!panel) return;
+        var head = document.querySelector('header');
+        var hh = head ? head.getBoundingClientRect().height : 0;
+        panel.style.scrollMarginTop = Math.round(hh + 8) + 'px';
+        try { panel.scrollIntoView({ block: 'start' }); } catch (e) {}
+      };
+      if (typeof window.requestAnimationFrame === 'function') {
+        window.requestAnimationFrame(scrollFn);
+      } else {
+        scrollFn();
+      }
+    }
+  }
+
+  function closePad() {
+    if (!PAD.open) return;
+    PAD.open = false;
+    var panel = $('diag-pad');
+    if (panel) panel.hidden = true;
+    var btn = $('diag-pad-toggle-btn');
+    if (btn) {
+      btn.textContent = '✏️ 연습장 열기';
+      btn.classList.toggle('on', false);
+      btn.setAttribute('aria-pressed', 'false');
+    }
+  }
+
+  function padToolUI() {
+    var set = function (id, on) {
+      var el = $(id);
+      if (!el) return;
+      if (on) el.classList.add('on'); else el.classList.remove('on');
+    };
+    set('diag-pad-col-black', !PAD.erase && PAD.color === 'black');
+    set('diag-pad-col-blue', !PAD.erase && PAD.color === 'blue');
+    set('diag-pad-col-red', !PAD.erase && PAD.color === 'red');
+    set('diag-pad-eraser', PAD.erase);
+    set('diag-pad-w-thin', PAD.width === 3);
+    set('diag-pad-w-thick', PAD.width === 6);
+    set('diag-pad-pen-only', PAD.penOnly);
+    var m = $('diag-pad-mode');
+    if (m) m.textContent = PAD.penOnly ? '펜으로만 써요' : '펜·손가락·마우스로 써요';
+    var p = $('diag-pad-pen-only');
+    if (p) p.setAttribute('aria-pressed', PAD.penOnly ? 'true' : 'false');
+  }
+
+  function padPenOnlyToggle() { PAD.penOnly = !PAD.penOnly; padToolUI(); }
+  function padColor(c) { PAD.color = c; PAD.erase = false; padToolUI(); }
+  function padEraser() { PAD.erase = true; padToolUI(); }
+  function padWidth(w) { PAD.width = w; padToolUI(); }
+  function padUndo() { PAD.strokes.pop(); redrawPad(); }
+  function padClear() { PAD.strokes = []; redrawPad(); }
+
+  function sizePadCanvas() {
+    var cv = $('diag-pad-canvas');
+    if (!cv) return;
+    var dpr = window.devicePixelRatio || 1;
+    var r = cv.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    cv.width = Math.round(r.width * dpr);
+    cv.height = Math.round(r.height * dpr);
+    var ctx = cv.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    redrawPad();
+  }
+
+  function redrawPad() {
+    var cv = $('diag-pad-canvas');
+    if (!cv) return;
+    var ctx = cv.getContext('2d');
+    if (!ctx) return;
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    PAD.strokes.forEach(function (s) { drawPadStroke(ctx, s); });
+  }
+
+  function drawPadStroke(ctx, s) {
+    if (!s.pts.length) return;
+    ctx.save();
+    ctx.globalCompositeOperation = s.erase ? 'destination-out' : 'source-over';
+    ctx.strokeStyle = s.color;
+    ctx.fillStyle = s.color;
+    ctx.lineWidth = s.erase ? Math.max(14, s.width * 4) : s.width;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.beginPath();
+    if (s.pts.length === 1) {
+      ctx.arc(s.pts[0][0], s.pts[0][1], Math.max(1.5, s.width / 2), 0, Math.PI * 2);
+      ctx.fill();
+    } else {
+      ctx.moveTo(s.pts[0][0], s.pts[0][1]);
+      for (var i = 1; i < s.pts.length; i++) ctx.lineTo(s.pts[i][0], s.pts[i][1]);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function padPos(e) {
+    var cv = $('diag-pad-canvas');
+    var r = cv.getBoundingClientRect();
+    if (typeof e.offsetX === 'number') return [e.offsetX, e.offsetY];
+    return [e.clientX - r.left, e.clientY - r.top];
+  }
+
+  // 펜만 모드에서는 손가락·손바닥(pointerType 'touch')을 무시한다.
+  // 이때 preventDefault()도 부르지 않아, 손가락 탭·스크롤은 그대로 동작한다.
+  function padDown(e) {
+    if (PAD.penOnly && e.pointerType === 'touch') return;
+    e.preventDefault();
+    var cv = $('diag-pad-canvas');
+    try {
+      if (e.pointerId !== undefined) cv.setPointerCapture(e.pointerId);
+    } catch (err) {}
+    PAD.drawing = true;
+    PAD.cur = { color: PAD.erase ? '#000000' : padInk(), width: PAD.width, erase: PAD.erase, pts: [padPos(e)] };
+    PAD.strokes.push(PAD.cur);
+    redrawPad();
+  }
+
+  function padMove(e) {
+    if (!PAD.drawing || !PAD.cur) return;
+    if (PAD.penOnly && e.pointerType === 'touch') return;
+    e.preventDefault();
+    PAD.cur.pts.push(padPos(e));
+    redrawPad();
+  }
+
+  function padUp() {
+    PAD.drawing = false;
+    PAD.cur = null;
+  }
+
+  function initPad() {
+    var cv = $('diag-pad-canvas');
+    if (!cv) return;
+    cv.addEventListener('pointerdown', padDown);
+    cv.addEventListener('pointermove', padMove);
+    cv.addEventListener('pointerup', padUp);
+    cv.addEventListener('pointercancel', padUp);
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(function () { if (PAD.open) sizePadCanvas(); }).observe(cv);
+    }
+    window.addEventListener('resize', function () { if (PAD.open) sizePadCanvas(); });
+    padToolUI();
   }
 
   /* ================= 채점 ================= */
@@ -909,6 +1098,17 @@
     bindClick('submit-test-btn', function () { submitTest(false); });
     bindClick('exit-test-btn', exitTest);
     bindClick('reset-all-btn', resetAll);
+    // 연습장 (시험 화면 전용)
+    bindClick('diag-pad-toggle-btn', togglePad);
+    bindClick('diag-pad-col-black', function () { padColor('black'); });
+    bindClick('diag-pad-col-blue', function () { padColor('blue'); });
+    bindClick('diag-pad-col-red', function () { padColor('red'); });
+    bindClick('diag-pad-eraser', padEraser);
+    bindClick('diag-pad-w-thin', function () { padWidth(3); });
+    bindClick('diag-pad-w-thick', function () { padWidth(6); });
+    bindClick('diag-pad-pen-only', padPenOnlyToggle);
+    bindClick('diag-pad-undo', padUndo);
+    bindClick('diag-pad-clear', padClear);
     bindClick('result-home-btn', function () { renderHome(); showView('home'); });
     bindClick('result-retake-btn', function () {
       if (state.school) startTest(state.school.id);
@@ -918,6 +1118,7 @@
   function init() {
     try {
       bindEvents();
+      initPad();
       fetch('config.json')
         .then(function (res) {
           if (!res.ok) throw new Error('config fetch failed: ' + res.status);

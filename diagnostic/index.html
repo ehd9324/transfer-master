@@ -8,6 +8,30 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
 <link rel="apple-touch-icon" href="../icon-192.png">
 <link rel="stylesheet" href="style.css">
+<style>
+/* ============ 연습장 (애플펜슬 필기 · 시험 화면 전용) ============ */
+/* 별도 패널이라 문제·답안 버튼을 가리지 않는다. */
+.pad-toggle-row{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.pad-toggle-row .pad-toggle{flex:0 0 auto;margin-top:0;min-height:44px;padding:10px 16px;font-size:.9375rem}
+.pad-toggle-row .pad-toggle.on{background:var(--acc-soft);color:var(--acc-text);border-color:transparent}
+.pad-toggle-note{font-size:.8125rem;color:var(--mut)}
+.diag-pad{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:18px;margin-bottom:14px;box-shadow:var(--shadow)}
+.pad-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.pad-head b{font-size:.9375rem;font-weight:700;letter-spacing:-.02em}
+.pad-head .mut{font-size:.75rem}
+.pad-tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.ptool{border:1px solid var(--line);background:var(--card-2);color:var(--ink);border-radius:10px;min-height:32px;min-width:32px;padding:4px 9px;font-size:.75rem;font-weight:600;cursor:pointer}
+.ptool.on{background:var(--acc-soft);border-color:transparent;color:var(--acc-text)}
+.ptool.sw{padding:0;width:28px;height:28px;min-width:28px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.ptool.sw.on{box-shadow:0 0 0 2px var(--acc)}
+#diag-pad-canvas{display:block;width:100%;height:320px;background:var(--card-2);border:1px solid var(--line);border-radius:14px;touch-action:none;overscroll-behavior:contain;-webkit-user-select:none;user-select:none}
+.pad-hint{margin:10px 0 0;font-size:.75rem}
+@media (max-width:720px){
+  .diag-pad{padding:14px}
+  #diag-pad-canvas{height:260px}
+  .pad-toggle-note{display:none}
+}
+</style>
 </head>
 <body>
 <header>
@@ -114,6 +138,31 @@
          - 세종 밑줄 문법의 [1][2][3][4] 표시는 <span class="uline-num">1</span> 로 렌더링한다.
          - 선택지 앞의 ①②③④⑤ 표시는 버튼 글자에 그대로 넣는다.
          - 고른 선택지에는 .selected 클래스를 붙인다. -->
+    <!-- 연습장: 시험 화면 전용 별도 패널. 문제·답안 버튼을 가리지 않는다.
+         펜만 모드가 기본 켜짐이라 애플펜슬로만 그리고 손가락은 그리지 않는다.
+         <aside id="diag-pad" hidden> 안에 도구 + <canvas id="diag-pad-canvas">.
+         로직은 app.js의 PAD 섹션이 맡는다. -->
+    <div class="pad-toggle-row">
+      <button class="btn btn-n pad-toggle" id="diag-pad-toggle-btn" type="button" aria-pressed="false">✏️ 연습장 열기</button>
+      <span class="mut pad-toggle-note">애플펜슬로만 써요 · 손가락은 안 그려져요</span>
+    </div>
+    <aside id="diag-pad" class="diag-pad" hidden>
+      <div class="pad-head"><b>연습장</b><span class="mut" id="diag-pad-mode">펜으로만 써요</span></div>
+      <div class="pad-tools">
+        <button class="ptool sw on" id="diag-pad-col-black" type="button" style="background:#1d2433" aria-label="검정펜"></button>
+        <button class="ptool sw" id="diag-pad-col-blue" type="button" style="background:#2563eb" aria-label="파랑펜"></button>
+        <button class="ptool sw" id="diag-pad-col-red" type="button" style="background:#dc2626" aria-label="빨강펜"></button>
+        <button class="ptool" id="diag-pad-eraser" type="button">지우개</button>
+        <button class="ptool on" id="diag-pad-w-thin" type="button">얇게</button>
+        <button class="ptool" id="diag-pad-w-thick" type="button">굵게</button>
+        <button class="ptool on" id="diag-pad-pen-only" type="button" aria-pressed="true">펜만</button>
+        <button class="ptool" id="diag-pad-undo" type="button">↩ 되돌리기</button>
+        <button class="ptool" id="diag-pad-clear" type="button">전체 지우기</button>
+      </div>
+      <canvas id="diag-pad-canvas"></canvas>
+      <p class="mut pad-hint">애플펜슬(펜)로만 그려져요. <b>펜만</b>을 끄면 손가락·마우스로도 그릴 수 있어요. 연습장은 저장되지 않는 메모예요.</p>
+    </aside>
+
     <div id="question-list"></div>
 
     <div class="test-actions">
