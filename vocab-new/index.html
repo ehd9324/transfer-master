@@ -657,29 +657,10 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
 }
 .pad-hint{margin:10px 0 0;font-size:.75rem}
 
-/* ============ 논리 드릴 필기 (논리 풀이 화면 전용 — 펜만 기본 켜짐, #pad와 같은 별도 패널) ============ */
-#logicPad{
-  flex:0 0 400px;width:400px;
-  background:var(--card);border:1px solid var(--line);border-radius:20px;
-  padding:16px;box-shadow:var(--shadow);
-  position:sticky;top:var(--pad-top,132px);
-  margin-left:18px;
-}
-#logicPad[hidden]{display:none}
-#logicPadBtn{display:none}
-body.logicview #logicPadBtn{display:inline-flex}
-#logicPadCanvas{
-  display:block;width:100%;height:440px;background:var(--pad-bg);
-  border:1px solid var(--line);border-radius:14px;
-  touch-action:none;overscroll-behavior:contain;-webkit-user-select:none;user-select:none;
-}
-
 /* ============ 반응형 ============ */
 @media (max-width:1180px){
   #pad{flex:0 0 340px;width:340px}
   #padCanvas{height:min(440px,calc(100vh - 400px));min-height:300px}
-  #logicPad{flex:0 0 340px;width:340px}
-  #logicPadCanvas{height:min(440px,calc(100vh - 400px));min-height:300px}
   .deckgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:960px){
@@ -690,8 +671,6 @@ body.logicview #logicPadBtn{display:inline-flex}
   #layout main,#layout main#app{max-width:760px;margin:0 auto;width:100%}
   #pad{flex:none;width:100%;position:static}
   #padCanvas{height:max(260px,calc(100vh - 460px))}
-  #logicPad{flex:none;width:100%;position:static;margin-left:0;margin-top:14px}
-  #logicPadCanvas{height:max(260px,calc(100vh - 460px))}
 }
 @media (max-width:720px){
   header{border-bottom:1px solid var(--line)}
@@ -798,7 +777,6 @@ body.logicview #logicPadBtn{display:inline-flex}
       <button class="fbtn" onclick="fontStep(1)" aria-label="글씨 크게" title="글씨 크게">A+</button>
     </div>
     <button class="hbtn" id="padBtn" onclick="togglePad()" aria-label="연습장 열기" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4.2-1 9.6-9.6a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="M13.6 5.2l3.2 3.2"/></svg><span class="btxt">연습장</span></button>
-    <button class="hbtn" id="logicPadBtn" onclick="toggleLogicPad()" aria-label="논리 필기 열기" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4.2-1 9.6-9.6a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="M13.6 5.2l3.2 3.2"/></svg><span class="btxt">필기</span></button>
   </div>
 </div>
 </header>
@@ -806,22 +784,6 @@ body.logicview #logicPadBtn{display:inline-flex}
 <div id="layout">
 <main id="app"><div class="card"><p>단어를 불러오는 중…</p></div></main>
 <div id="logicHost" hidden><iframe id="logicFrame" title="논리 드릴 — 빈칸·삽입·순서"></iframe></div>
-<aside id="logicPad" hidden>
-<div class="pad-head"><b>논리 필기</b><span class="mut" id="logicPadMode">펜으로만 써요</span></div>
-<div class="pad-tools">
-<button class="ptool sw on" id="logicPadColBlack" style="background:#1d2433" onclick="logicPadColor('black')" aria-label="검정펜"></button>
-<button class="ptool sw" id="logicPadColBlue" style="background:#2563eb" onclick="logicPadColor('blue')" aria-label="파랑펜"></button>
-<button class="ptool sw" id="logicPadColRed" style="background:#dc2626" onclick="logicPadColor('red')" aria-label="빨강펜"></button>
-<button class="ptool" id="logicPadEraser" onclick="logicPadEraser()">지우개</button>
-<button class="ptool on" id="logicPadWThin" onclick="logicPadWidth(3)">얇게</button>
-<button class="ptool" id="logicPadWThick" onclick="logicPadWidth(6)">굵게</button>
-<button class="ptool on" id="logicPadPenOnly" onclick="logicPadPenOnlyToggle()" aria-pressed="true">펜만</button>
-<button class="ptool" onclick="logicPadUndo()">↩ 되돌리기</button>
-<button class="ptool" onclick="logicPadClear()">전체 지우기</button>
-</div>
-<canvas id="logicPadCanvas"></canvas>
-<p class="mut pad-hint">Apple Pencil(펜)로만 그려져요. 손가락·손바닥은 무시돼요. <b>펜만</b>을 끄면 손가락·마우스로도 쓸 수 있어요. 필기는 저장되지 않는 메모예요.</p>
-</aside>
 <aside id="pad" hidden>
 <div class="pad-head"><b>연습장</b><span class="mut" id="padMode">펜·손가락·마우스로 써요</span></div>
 <div class="pad-tools">
@@ -1448,122 +1410,6 @@ function initPad(){
   if(typeof ResizeObserver!=='undefined'){new ResizeObserver(function(){if(PAD.open)sizePadCanvas();}).observe(cv);}
   window.addEventListener('resize',function(){if(PAD.open)sizePadCanvas();syncPadTop();});
 }
-/* ============ 논리 드릴 필기 (logic-view 전용 연습장 — #pad와 같은 별도 패널, 펜만 기본 켜짐, 저장 안 함) ============ */
-let LPAD={open:false,color:'black',width:3,erase:false,penOnly:true,strokes:[],drawing:false,cur:null};
-function logicPadInk(){
-  if(LPAD.color==='blue')return '#2563eb';
-  if(LPAD.color==='red')return '#dc2626';
-  return '#1d2433';
-}
-function toggleLogicPad(){
-  LPAD.open=!LPAD.open;
-  const a=$('logicPad');if(a)a.hidden=!LPAD.open;
-  const b=$('logicPadBtn');if(b){b.innerHTML=ICON.pen+'<span class="btxt">'+(LPAD.open?'필기 닫기':'필기')+'</span>';b.classList.toggle('on',LPAD.open);b.setAttribute('aria-pressed',LPAD.open?'true':'false');}
-  if(LPAD.open){
-    /* 논리 화면은 한 장만 — 일반 연습장이 열려 있으면 닫는다 (#pad 자체의 동작은 그대로) */
-    if(PAD.open)togglePad();
-    sizeLogicPadCanvas();
-    /* 좁은 화면에서 필기장이 본문 아래로 내려가 있으면 바로 보이게 끌어온다.
-       상단 고정 헤더에 제목·도구가 가리지 않도록 헤더 높이만큼 여유를 준다. */
-    requestAnimationFrame(function(){
-      const el=$('logicPad');if(!el)return;
-      const r=el.getBoundingClientRect();
-      const vh=window.innerHeight||document.documentElement.clientHeight;
-      const hd=document.querySelector('header');
-      const hh=hd?hd.getBoundingClientRect().height:0;
-      if(r.top<hh||r.top>vh-120){
-        el.style.scrollMarginTop=Math.round(hh+8)+'px';
-        el.scrollIntoView({block:'start',behavior:'smooth'});
-      }
-    });
-  }
-}
-function closeLogicPad(){
-  if(!LPAD.open)return;
-  LPAD.open=false;
-  const a=$('logicPad');if(a)a.hidden=true;
-  const b=$('logicPadBtn');if(b){b.innerHTML=ICON.pen+'<span class="btxt">필기</span>';b.classList.remove('on');b.setAttribute('aria-pressed','false');}
-}
-function logicPadToolUI(){
-  const set=function(id,on){const el=$(id);if(!el)return;if(on)el.classList.add('on');else el.classList.remove('on');};
-  set('logicPadColBlack',!LPAD.erase&&LPAD.color==='black');
-  set('logicPadColBlue',!LPAD.erase&&LPAD.color==='blue');
-  set('logicPadColRed',!LPAD.erase&&LPAD.color==='red');
-  set('logicPadEraser',LPAD.erase);
-  set('logicPadWThin',LPAD.width===3);
-  set('logicPadWThick',LPAD.width===6);
-  set('logicPadPenOnly',LPAD.penOnly);
-  const m=$('logicPadMode');if(m)m.textContent=LPAD.penOnly?'펜으로만 써요':'펜·손가락·마우스로 써요';
-  const p=$('logicPadPenOnly');if(p)p.setAttribute('aria-pressed',LPAD.penOnly?'true':'false');
-}
-function logicPadPenOnlyToggle(){LPAD.penOnly=!LPAD.penOnly;logicPadToolUI();}
-function logicPadColor(c){LPAD.color=c;LPAD.erase=false;logicPadToolUI();}
-function logicPadEraser(){LPAD.erase=true;logicPadToolUI();}
-function logicPadWidth(w){LPAD.width=w;logicPadToolUI();}
-function logicPadUndo(){LPAD.strokes.pop();redrawLogicPad();}
-function logicPadClear(){LPAD.strokes=[];redrawLogicPad();}
-function sizeLogicPadCanvas(){
-  const cv=$('logicPadCanvas');if(!cv)return;
-  const dpr=(window.devicePixelRatio||1);
-  const r=cv.getBoundingClientRect();
-  if(!r.width||!r.height)return;
-  cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);
-  const ctx=cv.getContext('2d');
-  ctx.setTransform(dpr,0,0,dpr,0,0);
-  redrawLogicPad();
-}
-function redrawLogicPad(){
-  const cv=$('logicPadCanvas');if(!cv)return;
-  const ctx=cv.getContext('2d');
-  ctx.clearRect(0,0,cv.width,cv.height);
-  LPAD.strokes.forEach(function(s){drawLogicPadStroke(ctx,s);});
-}
-function drawLogicPadStroke(ctx,s){
-  if(!s.pts.length)return;
-  ctx.save();
-  ctx.globalCompositeOperation=s.erase?'destination-out':'source-over';
-  ctx.strokeStyle=s.color;ctx.fillStyle=s.color;
-  ctx.lineWidth=s.erase?Math.max(14,s.width*4):s.width;
-  ctx.lineCap='round';ctx.lineJoin='round';
-  ctx.beginPath();
-  if(s.pts.length===1){ctx.arc(s.pts[0][0],s.pts[0][1],Math.max(1.5,s.width/2),0,Math.PI*2);ctx.fill();}
-  else{ctx.moveTo(s.pts[0][0],s.pts[0][1]);for(let i=1;i<s.pts.length;i++)ctx.lineTo(s.pts[i][0],s.pts[i][1]);ctx.stroke();}
-  ctx.restore();
-}
-function logicPadPos(e){
-  const cv=$('logicPadCanvas');const r=cv.getBoundingClientRect();
-  if(typeof e.offsetX==='number')return [e.offsetX,e.offsetY];
-  return [e.clientX-r.left,e.clientY-r.top];
-}
-function logicPadDown(e){
-  if(LPAD.penOnly&&e.pointerType!=='pen')return; /* 펜만 기본 켜짐 — 손바닥·손가락 무시 */
-  e.preventDefault();
-  const cv=$('logicPadCanvas');
-  try{if(e.pointerId!==undefined)cv.setPointerCapture(e.pointerId);}catch(err){}
-  LPAD.drawing=true;
-  LPAD.cur={color:LPAD.erase?'#000000':logicPadInk(),width:LPAD.width,erase:LPAD.erase,pts:[logicPadPos(e)]};
-  LPAD.strokes.push(LPAD.cur);
-  redrawLogicPad();
-}
-function logicPadMove(e){
-  if(!LPAD.drawing||!LPAD.cur)return;
-  if(LPAD.penOnly&&e.pointerType!=='pen')return;
-  e.preventDefault();
-  LPAD.cur.pts.push(logicPadPos(e));
-  redrawLogicPad();
-}
-function logicPadUp(){
-  LPAD.drawing=false;LPAD.cur=null;
-}
-function initLogicPad(){
-  const cv=$('logicPadCanvas');if(!cv)return;
-  cv.addEventListener('pointerdown',logicPadDown);
-  cv.addEventListener('pointermove',logicPadMove);
-  cv.addEventListener('pointerup',logicPadUp);
-  cv.addEventListener('pointercancel',logicPadUp);
-  if(typeof ResizeObserver!=='undefined'){new ResizeObserver(function(){if(LPAD.open)sizeLogicPadCanvas();}).observe(cv);}
-  window.addEventListener('resize',function(){if(LPAD.open)sizeLogicPadCanvas();});
-}
 function touchToday(){
   const t=todayStr();
   if(!S.today[t])S.today[t]={studied:0,correct:0,total:0};
@@ -2171,7 +2017,6 @@ function go(v,opts){
   VIEW=v;nav();
   document.body.classList.toggle('focusview',v==='cards'||v==='review');
   document.body.classList.toggle('logicview',v==='logic');
-  if(v!=='logic')closeLogicPad(); /* 논리 필기는 논리 화면 전용 — 다른 화면으로 나가면 닫는다 */
   const appEl=$('app'),hostEl=$('logicHost');
   if(hostEl)hostEl.hidden=v!=='logic';
   if(appEl){if(v==='logic')appEl.setAttribute('hidden','');else appEl.removeAttribute('hidden');}
@@ -3356,7 +3201,6 @@ function boot(){
   applyTheme();
   applyFontScale();
   initPad();
-  initLogicPad();
   nav();
   if(!WORDS.length){
     var PARTS=['words-konkuk.json','words-cau.json','words-khu.json','words-sejong.json','words-dongguk.json','words-academy.json','words-top5.json','words-extra.json','words-ssu.json','words-inha.json'];
