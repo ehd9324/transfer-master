@@ -1654,6 +1654,7 @@ function tipDerHTML(e){
   let h='';
   if(e.tip)h+='<p class="mut">💡 '+esc(e.tip)+'</p>';
   if(e.der)h+='<p class="mut">📖 '+esc(e.der)+'</p>';
+  if(e.assoc)h+='<p class="mut">💭 '+esc(e.assoc)+'</p>';
   return h;
 }
 function entryHTML(e,showAll){
@@ -1738,6 +1739,7 @@ function cardHTML(e){
   if(nu)h+='<p class="mut cardnu">'+esc(nu)+'</p>';
   if(e.tip)h+='<p class="cardnote"><b>💡 암기팁</b> '+esc(e.tip)+'</p>';
   if(e.der)h+='<p class="cardnote"><b>📖 파생어</b> '+esc(e.der)+'</p>';
+    if(e.assoc)h+='<p class="cardnote"><b>💭 연상</b> '+esc(e.assoc)+'</p>';
   if(e.syn&&e.syn.length)h+='<p class="cardnote"><b>유의어</b> '+pairText(e.syn)+'</p>';
   if(e.ant&&e.ant.length)h+='<p class="cardnote"><b>반의어</b> '+pairText(e.ant)+'</p>';
   if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
