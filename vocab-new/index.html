@@ -456,6 +456,16 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit3 .ko{font-size:.75rem;margin-top:2px}
 .focus .flash.fit3 .exmore{margin-top:3px;font-size:.7rem;padding:3px 7px}
 .focus .flash.fit3 .senses .snex{font-size:.7rem}
+.focus .flash.fit4{padding:9px 10px}
+.focus .flash.fit4 .senses{margin-top:6px;gap:1px}
+.focus .flash.fit4 .senses>li{font-size:.8125rem;line-height:1.34}
+.focus .flash.fit4 .cardnote{font-size:.66rem;line-height:1.28;margin-top:1px}
+.focus .flash.fit4 .cardnu{font-size:.66rem;margin-top:1px}
+.focus .flash.fit4 .ex{font-size:.8125rem;line-height:1.4;padding:5px 8px;margin-top:5px}
+.focus .flash.fit4 .ko{font-size:.7rem;margin-top:1px}
+.focus .flash.fit4 .word{font-size:clamp(1.4rem,3.2vw,1.8rem)}
+.focus .flash.fit4 .exmore{margin-top:2px;font-size:.66rem;padding:2px 6px}
+.focus .flash.fit4 .senses .snex{font-size:.66rem;line-height:1.3}
 .exmore{align-self:flex-start;margin:6px 2px 0;border:0;background:var(--tile);color:var(--acc-text);font-family:var(--font-sans);font-weight:700;font-size:.75rem;padding:4px 9px;border-radius:8px;cursor:pointer}
 .ex2wrap{width:100%}
 @media(min-width:721px){
@@ -1675,7 +1685,8 @@ function toggleEx2(btn,ev){
   box.hidden=!box.hidden;
   btn.textContent=box.hidden?'+ 예문 1개 더':'− 예문 접기';
 }
-/* 한 단어의 뜻을 모두 모은다 (기본 뜻 + 다의어 뜻, 중복 제거) */
+/* 한 단어의 뜻을 모두 모은다 (기본 뜻 + 이 항목의 다의어 뜻, 중복 제거).
+   카드에는 대표 항목(대개 기출 덱)의 뜻을 그대로 쓴다 — 예전에 카드를 만들던 기준과 같다. */
 function sensesOf(e){
   const out=[];
   const key=function(v){return String(v==null?'':v).replace(/\s+/g,' ').trim().replace(/[.。]$/,'');};
@@ -1708,7 +1719,9 @@ function senseHTML(e,cls){
 function nuNote(e){
   let nu=String((e&&e.nu)||'').replace(/^다의어\s*·\s*/,'').trim();
   if(!nu)return '';
-  const norm=function(x){return String(x).replace(/\s+/g,' ').trim().replace(/[.。]$/,'');};
+  const norm=function(x){
+    return String(x).split(/ — | – |예\) |\.\s*예\)/)[0].replace(/\s+/g,' ').trim().replace(/[.。]$/,'');
+  };
   const ss=sensesOf(e).map(norm);
   const parts=nu.split(/\s*\/\s*/).filter(Boolean);
   if(ss.indexOf(norm(nu))>=0)return '';
@@ -2466,7 +2479,7 @@ function cardFits(c){
 function fitCard(){
   const c=document.querySelector('.card.flash');
   if(!c)return;
-  const steps=['','fit1','fit2','fit3'];
+  const steps=['','fit1','fit2','fit3','fit4'];
   for(let i=0;i<steps.length;i++){
     c.className='card flash'+(steps[i]?' '+steps[i]:'');
     void c.offsetHeight;
