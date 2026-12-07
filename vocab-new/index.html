@@ -426,12 +426,14 @@ html.dark .ansbtn{color:#08110C}
 .cardfacts{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:4px;width:100%;max-width:58ch;margin:9px 0 0;text-align:left;align-items:start}
 .cardfacts .cfl{font-size:.8125rem;font-weight:800;color:var(--ink);white-space:nowrap;line-height:1.5;letter-spacing:-.01em}
 .cardfacts .cfv{margin:0;color:var(--mut);font-size:.8125rem;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
-.cardfacts .cfv.assoc{font-size:.95rem;line-height:1.5;color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.cardfacts .cfv.assoc{font-size:1rem;line-height:1.5;color:var(--ink);font-weight:600;letter-spacing:-.01em}
 /* 예문 — 본문은 왼쪽, 🔊는 오른쪽 위에 붙여 줄바꿈 방지 */
 .exrow{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .exrow .ext{flex:1 1 auto;min-width:0}
 .exrow .spk{flex:0 0 auto;margin-top:1px}
 .cardnu{font-size:.8125rem;margin:2px 0 0}
+/* 카드·복습 화면은 한 화면에: 아래 안내 footer는 숨긴다 */
+body.focusview footer{display:none}
 /* ============ 다의어 뜻 목록 (한 카드 = 한 단어, 뜻은 1·2·3 번호로 합침) ============ */
 .senses{list-style:none;margin:10px auto 0;padding:0;display:inline-flex;flex-direction:column;gap:3px;max-width:58ch;text-align:left;counter-reset:sn}
 .senses>li{display:flex;gap:7px;align-items:baseline;font-family:var(--font-sans);font-size:1.0625rem;font-weight:700;letter-spacing:-.02em;line-height:1.45;color:var(--ink);word-break:keep-all;overflow-wrap:break-word;text-align:left}
@@ -447,7 +449,7 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit1 .cardnote{font-size:.78rem;line-height:1.4;margin-top:3px}
 .focus .flash.fit1 .cardfacts{margin-top:6px;row-gap:3px}
 .focus .flash.fit1 .cardfacts .cfl,.focus .flash.fit1 .cardfacts .cfv{font-size:.78rem;line-height:1.4}
-.focus .flash.fit1 .cardfacts .cfv.assoc{font-size:.875rem;line-height:1.42}
+.focus .flash.fit1 .cardfacts .cfv.assoc{font-size:.975rem;line-height:1.42}
 .focus .flash.fit1 .cardnu{font-size:.78rem;margin-top:3px}
 .focus .flash.fit1 .ex{font-size:.9375rem;line-height:1.5;padding:8px 11px;margin-top:8px}
 .focus .flash.fit1 .ko{font-size:.85rem;margin-top:3px}
@@ -458,7 +460,7 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit2 .cardnote{font-size:.75rem;line-height:1.38;margin-top:3px}
 .focus .flash.fit2 .cardfacts{margin-top:5px;row-gap:2px}
 .focus .flash.fit2 .cardfacts .cfl,.focus .flash.fit2 .cardfacts .cfv{font-size:.75rem;line-height:1.38}
-.focus .flash.fit2 .cardfacts .cfv.assoc{font-size:.84rem;line-height:1.4}
+.focus .flash.fit2 .cardfacts .cfv.assoc{font-size:.94rem;line-height:1.4}
 .focus .flash.fit2 .cardnu{font-size:.75rem}
 .focus .flash.fit2 .ex{font-size:.9375rem;padding:8px 11px;margin-top:8px}
 .focus .flash.fit2 .ko{font-size:.8125rem;margin-top:3px}
@@ -468,7 +470,7 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit3 .cardnote{font-size:.7rem;line-height:1.34;margin-top:2px}
 .focus .flash.fit3 .cardfacts{margin-top:4px;row-gap:1px}
 .focus .flash.fit3 .cardfacts .cfl,.focus .flash.fit3 .cardfacts .cfv{font-size:.7rem;line-height:1.34}
-.focus .flash.fit3 .cardfacts .cfv.assoc{font-size:.78rem;line-height:1.36}
+.focus .flash.fit3 .cardfacts .cfv.assoc{font-size:.9rem;line-height:1.38}
 .focus .flash.fit3 .cardnu{font-size:.7rem;margin-top:2px}
 .focus .flash.fit3 .ex{font-size:.875rem;padding:6px 9px;margin-top:6px}
 .focus .flash.fit3 .ko{font-size:.75rem;margin-top:2px}
@@ -480,7 +482,7 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit4 .cardnote{font-size:.66rem;line-height:1.28;margin-top:1px}
 .focus .flash.fit4 .cardfacts{margin-top:3px;row-gap:1px;column-gap:8px}
 .focus .flash.fit4 .cardfacts .cfl,.focus .flash.fit4 .cardfacts .cfv{font-size:.66rem;line-height:1.28}
-.focus .flash.fit4 .cardfacts .cfv.assoc{font-size:.74rem;line-height:1.3}
+.focus .flash.fit4 .cardfacts .cfv.assoc{font-size:.86rem;line-height:1.32}
 .focus .flash.fit4 .cardnu{font-size:.66rem;margin-top:1px}
 .focus .flash.fit4 .ex{font-size:.8125rem;line-height:1.4;padding:5px 8px;margin-top:5px}
 .focus .flash.fit4 .ko{font-size:.7rem;margin-top:1px}
@@ -493,7 +495,7 @@ html.dark .ansbtn{color:#08110C}
   .focus .flash .cardnote{font-size:.78rem;line-height:1.42;margin-top:4px}
   .focus .flash .cardfacts{margin-top:7px;row-gap:3px}
   .focus .flash .cardfacts .cfl,.focus .flash .cardfacts .cfv{font-size:.78rem;line-height:1.45}
-  .focus .flash .cardfacts .cfv.assoc{font-size:.9rem;line-height:1.45}
+  .focus .flash .cardfacts .cfv.assoc{font-size:1rem;line-height:1.45}
   .focus .flash .mean{margin:6px 0 0;font-size:1.1rem}
 }
 @media(min-width:721px){
@@ -1876,6 +1878,7 @@ function go(v,opts){
   SHOWWORD=null;
   if(v==='quiz'||v==='syn'||v==='disc'||v==='prep')QUIZ=null; /* 메뉴로 돌아오면 진행 중 퀴즈 상태를 비운다 */
   VIEW=v;nav();
+  document.body.classList.toggle('focusview',v==='cards'||v==='review');
   if(v==='home')renderHome();
   else if(v==='diag')renderDiag();
   else if(v==='plan')renderPlan();
