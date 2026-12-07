@@ -1489,6 +1489,12 @@ function meanLine(e){
   if(ms.length)m+=' · '+ms.join(' · ');
   return m;
 }
+function tipDerHTML(e){
+  let h='';
+  if(e.tip)h+='<p class="mut">💡 '+esc(e.tip)+'</p>';
+  if(e.der)h+='<p class="mut">📖 '+esc(e.der)+'</p>';
+  return h;
+}
 function entryHTML(e,showAll){
   let h='';
   h+='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
@@ -1502,8 +1508,7 @@ function entryHTML(e,showAll){
   if(showAll){
     if(e.syn&&e.syn.length)h+='<p><b>동의어</b> '+e.syn.map(function(s){return esc(s[0])+'('+esc(s[1]||'')+')';}).join(' · ')+'</p>';
     if(e.ant&&e.ant.length)h+='<p><b>반의어</b> '+e.ant.map(function(s){return esc(s[0])+'('+esc(s[1]||'')+')';}).join(' · ')+'</p>';
-    if(e.tip)h+='<p class="mut">💡 '+esc(e.tip)+'</p>';
-    if(e.der)h+='<p class="mut">📖 '+esc(e.der)+'</p>';
+    h+=tipDerHTML(e);
   }
   return h;
 }
@@ -1518,6 +1523,7 @@ function cardHTML(e,s){
     if(e.nu)h+='<p class="mut">'+esc(e.nu)+'</p>';
     if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
     if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
+    h+=tipDerHTML(e);
     return h;
   }
   const sense=(e.ms||[])[s-1];
@@ -1745,7 +1751,7 @@ function renderDiag(){
     if(DIAGLAST!==idx){DIAGMEAN=false;DIAGLAST=idx;}
     let diagEntry='';
     if(DIAGMEAN){
-      diagEntry=entryHTML(e,false)+'<button class="btn btn-n" onclick="DIAGMEAN=false;renderDiag()">뜻 숨기기</button>';
+      diagEntry=entryHTML(e,false)+tipDerHTML(e)+'<button class="btn btn-n" onclick="DIAGMEAN=false;renderDiag()">뜻 숨기기</button>';
     }else{
       diagEntry='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span></div>'
       +'<div class="chiprow">'
