@@ -361,6 +361,15 @@ html.dark .exambtn.btn-p{color:#06101F}
 .logic-tx b{display:block;font-size:1rem;font-weight:800;letter-spacing:-.03em;line-height:1.35}
 .logic-tx span{display:block;font-size:.8125rem;color:var(--mut);margin-top:2px;line-height:1.35}
 .logic-go{flex:none;font-size:.8125rem;font-weight:700;color:var(--acc-text);white-space:nowrap}
+/* 2027 예상 문제 바로가기 — 기출 논리 드릴과 구분되는 강조 카드 */
+.logic-card.c27{
+  background:linear-gradient(135deg,var(--acc) 0%,#1B4FBF 100%);border:0;color:#fff;
+  box-shadow:0 8px 22px rgba(27,100,218,.26);
+}
+.logic-card.c27 .logic-ico{background:rgba(255,255,255,.2);color:#fff}
+.logic-card.c27 .logic-tx b{color:#fff}
+.logic-card.c27 .logic-tx span{color:rgba(255,255,255,.85)}
+.logic-card.c27 .logic-go{color:#fff}
 .card-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
 .card-head h2{margin:0}
 .card-head .mut{font-size:.75rem}
@@ -1969,11 +1978,12 @@ function go(v,opts){
 /* ============ 논리 드릴 (logic-drill 임베드) ============
    iframe은 한 번 만들면 계속 살려 둔다 — 다른 탭을 다녀와도 풀던 드릴이 이어진다. */
 const LOGIC_SRC='../logic-drill/?embed=1';
+let logicLoaded=false, pending2027=false;
 function mountLogic(){
   const fr=$('logicFrame');if(!fr)return;
   if(!fr.getAttribute('src')){
     fr.setAttribute('src',LOGIC_SRC);
-    fr.addEventListener('load',function(){syncLogicTheme();sizeLogic();});
+    fr.addEventListener('load',function(){logicLoaded=true;syncLogicTheme();sizeLogic();});
   }
   syncLogicTheme();sizeLogic();
   requestAnimationFrame(sizeLogic);
@@ -1999,8 +2009,18 @@ window.addEventListener('orientationchange',function(){setTimeout(function(){if(
 window.addEventListener('message',function(e){
   if(e.origin!==location.origin)return;
   const d=e.data||{};
-  if(d.type==='logic-ready')syncLogicTheme();
+  if(d.type==='logic-ready'){syncLogicTheme();if(pending2027){pending2027=false;postOpen2027();}}
 });
+/* 🎯 2027 예상 문제로 바로 들어가기 — iframe을 새로 만들지 않고 메시지로 화면만 바꾼다(풀던 드릴 유지) */
+function postOpen2027(){
+  const fr=$('logicFrame');if(!fr)return;
+  try{if(fr.contentWindow)fr.contentWindow.postMessage({type:'open-2027'},location.origin);}catch(e){}
+}
+function go2027(){
+  go('logic');
+  if(logicLoaded)postOpen2027();
+  else pending2027=true;
+}
 /* 덱 필터로 들어가기 — 뒤로가기로 직전 화면에 돌아온다 */
 function openDeck(key){
   pushScreen(screenNow());
@@ -2076,6 +2096,11 @@ function renderHome(){
   +'<button class="logic-card" onclick="go(\'logic\')">'
     +'<span class="logic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.4 17.6h5.2M10.4 20.4h3.2"/><path d="M12 3.2a6.2 6.2 0 0 0-3.8 11.1c.5.4.8.9.9 1.5l.1.8h5.6l.1-.8c.1-.6.4-1.1.9-1.5A6.2 6.2 0 0 0 12 3.2Z"/></svg></span>'
     +'<span class="logic-tx"><b>논리 드릴</b><span>빈칸·삽입·순서 499문항 · 단서로 푸는 훈련</span></span>'
+    +'<span class="logic-go"><span class="lbl">바로 풀기 </span>→</span>'
+  +'</button>'
+  +'<button class="logic-card c27" onclick="go2027()">'
+    +'<span class="logic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/></svg></span>'
+    +'<span class="logic-tx"><b>🎯 2027 예상 문제</b><span>독해·어휘·논리 30문항 · 5개 주제별 6문항</span></span>'
     +'<span class="logic-go"><span class="lbl">바로 풀기 </span>→</span>'
   +'</button>'
   +'<section class="card"><div class="card-head"><h2>내 단어 현황</h2><span class="mut">고유 단어 기준</span></div>'

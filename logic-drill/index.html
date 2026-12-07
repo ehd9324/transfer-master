@@ -137,6 +137,7 @@ html[data-theme="dark"] .w.hl{background:#6B5A16;color:#FFF3C4}
   vertical-align:.06em;border-style:solid}
 .blank.focus{background:#FFE58F;border-color:#E0A800}
 .blank.dim{opacity:.45}
+.vhl{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;font-weight:600}
 html[data-theme="dark"] .blank.focus{background:#4A3A00;border-color:#B08A00}
 .pos{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:26px;padding:0 6px;margin:0 3px;
   border-radius:8px;background:var(--card2);border:1.5px solid var(--line);font-family:var(--sans);font-size:12px;font-weight:800;color:var(--ink2);vertical-align:.08em}
@@ -260,6 +261,30 @@ html[data-theme="dark"] .insprev{background:#4A3A00;box-shadow:inset 0 -2px 0 #B
 .toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,10px);z-index:80;
   background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:11px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;max-width:calc(100vw - 40px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+/* ---------- 2027 예상 문제 ---------- */
+.card2027{display:block;width:100%;text-align:left;margin-top:12px;padding:18px 18px 16px;border-radius:22px;
+  background:linear-gradient(140deg,#3182F6 0%,#1B64DA 62%,#1B4FBF 100%);color:#fff;
+  box-shadow:0 8px 22px rgba(27,100,218,.26);position:relative;overflow:hidden;transition:transform .12s}
+.card2027:active{transform:scale(.99)}
+.card2027::after{content:'';position:absolute;right:-34px;top:-46px;width:132px;height:132px;border-radius:50%;background:rgba(255,255,255,.13);pointer-events:none}
+.c27-top{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+.c27-badge{font-size:11px;font-weight:800;letter-spacing:.2px;background:rgba(255,255,255,.22);padding:4px 9px;border-radius:999px}
+.c27-n{font-size:11.5px;font-weight:700;color:rgba(255,255,255,.82)}
+.c27-t{display:block;font-size:20px;font-weight:800;letter-spacing:-.4px;line-height:1.3}
+.c27-s{display:block;font-size:12.5px;color:rgba(255,255,255,.88);margin-top:5px;font-weight:600;line-height:1.5}
+.c27-go{display:inline-block;margin-top:13px;font-size:13px;font-weight:800;background:#fff;color:#1B64DA;padding:8px 14px;border-radius:11px}
+.topiclist{display:grid;gap:9px}
+.topicitem{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border-radius:16px;
+  box-shadow:var(--shadow);padding:13px 14px;transition:transform .12s}
+.topicitem:active{transform:scale(.99)}
+.topicitem .temoji{flex:0 0 38px;height:38px;border-radius:12px;background:var(--card2);display:grid;place-items:center;font-size:19px}
+.topicitem .ttx{flex:1;min-width:0}
+.topicitem .ttx b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.2px;line-height:1.35}
+.topicitem .ttx span{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:2px}
+.topicitem .tprog{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--accent-ink);background:var(--accent-soft);border-radius:9px;padding:5px 9px;font-variant-numeric:tabular-nums}
+.topicitem .tprog.done{color:var(--ok);background:var(--ok-soft)}
+.grp{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.grp span{font-size:11.5px;font-weight:700;color:var(--ink2);background:var(--card);box-shadow:var(--shadow);padding:5px 9px;border-radius:8px}
 /* ---------- embed: vocab-new 안에서 열릴 때 (헤더는 부모 앱이 이미 있다) ---------- */
 html.embed #app{max-width:820px;padding:0 0 20px;min-height:0}
 html.embed body[data-view="drill"] #app{padding-bottom:112px}
@@ -278,7 +303,8 @@ html.embed .bottombar{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 <div class="bottombar" id="bottombar" hidden><div class="inner" id="bottominner"></div></div>
 <div class="modal" id="modal"><div class="panel" id="panel"></div></div>
 <div class="toast" id="toast"></div>
-<script src="data.js?v=6"></script>
+<script src="data.js?v=7"></script>
+<script src="data-2027.js?v=1"></script>
 <script>
 "use strict";
 /* ============================================================
@@ -286,12 +312,19 @@ html.embed .bottombar{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
    - 데이터: data.js (window.LD_DATA) — 검수 완료 기출 앱에서 추출
    ============================================================ */
 const DATA = window.LD_DATA;
-const ITEMS = DATA.items;
+const EXP_DATA = window.LD_2027 || { meta: { topics: [] }, items: [] };
+const REAL = DATA.items;
+const EXP = EXP_DATA.items;
+EXP.forEach(i => { i.set = '2027'; });
+const ITEMS = REAL.concat(EXP);
 const META = DATA.meta;
 const BY_ID = new Map(ITEMS.map(i => [i.id, i]));
-const TYPES = META.types;
-const TYPE_NAME = META.typeNames;
-const SCHOOL_NAME = META.schoolNames;
+const TYPES = META.types;                                  // 기출 논리 4유형
+const ALL_TYPES = EXP_DATA.meta.types || ['single', 'double', 'insert', 'order'];
+const TYPE_NAME = Object.assign({}, META.typeNames, EXP_DATA.meta.typeNames);
+const SCHOOL_NAME = Object.assign({ MOCK: '2027 예상' }, META.schoolNames);
+const TOPICS = EXP_DATA.meta.topics || [];
+const EXP_COUNT = EXP.length;
 const NUM = ['①','②','③','④','⑤','⑥','⑦','⑧'];
 
 /* ---------- storage ---------- */
@@ -316,7 +349,7 @@ const state = {
 const $ = (s, r) => (r || document).querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function md(s) {
-  return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
+  return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*([^*\n]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
 }
 function pct(a, b) { return b ? Math.round(a / b * 100) : 0; }
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -348,6 +381,7 @@ if (EMBED) {
     if (e.origin !== location.origin) return;
     const d = e.data || {};
     if (d.type === 'vocab-theme') applyThemeName(d.dark ? 'dark' : 'light', false);
+    if (d.type === 'open-2027') render2027();
   });
   try { parent.postMessage({ type: 'logic-ready' }, location.origin); } catch (e) {}
 }
@@ -369,7 +403,7 @@ function record(id, ok) {
   prog[id] = p; saveProg();
 }
 function matchItems() {
-  return ITEMS.filter(i => (pref.type === 'all' || i.type === pref.type) && (pref.school === 'all' || i.schoolEn === pref.school));
+  return ITEMS.filter(i => i.set !== '2027' && (pref.type === 'all' || i.type === pref.type) && (pref.school === 'all' || i.schoolEn === pref.school));
 }
 
 /* ---------- clue engine ---------- */
@@ -407,16 +441,16 @@ function renderHome() {
   $('#bottombar').hidden = true;
   const acc = accuracy();
   const wrong = wrongIds().length;
-  const total = ITEMS.length;
+  const total = REAL.length;
   const m = matchItems();
   const canStart = m.length > 0;
 
   const typeChips = ['all', ...TYPES].map(t => {
-    const n = t === 'all' ? ITEMS.length : META.counts[t] || 0;
+    const n = t === 'all' ? REAL.length : META.counts[t] || 0;
     return `<button class="chip" data-filter="type" data-val="${t}" aria-pressed="${pref.type === t}">${t === 'all' ? '전체 혼합' : TYPE_NAME[t]}<small>${n}</small></button>`;
   }).join('');
   const schoolChips = ['all', ...META.schools].map(s => {
-    const n = s === 'all' ? ITEMS.length : META.bySchool[s] || 0;
+    const n = s === 'all' ? REAL.length : META.bySchool[s] || 0;
     const off = n === 0 ? ' style="opacity:.45"' : '';
     return `<button class="chip ghost" data-filter="school" data-val="${s}" aria-pressed="${pref.school === s}"${off}>${s === 'all' ? '전체 학교' : SCHOOL_NAME[s]}<small>${n}</small></button>`;
   }).join('');
@@ -428,9 +462,16 @@ function renderHome() {
   $('#view').innerHTML = `
   <section class="hero">
     <h2>문장의 <span style="color:var(--accent)">단서</span>만 보고<br>답을 좁히는 훈련</h2>
-    <p>검수 끝난 7개 대학 기출에서 논리 유형만 뽑았습니다. 선지를 보기 전에 방향을 잡고, 연결어·지시어를 표시한 뒤 푸세요.</p>
+    <p>검수 끝난 7개 대학 기출 논리 ${REAL.length}문항, 그리고 2027 예상 주제로 새로 만든 독해·어휘·논리 ${EXP_COUNT}문항. 선지를 보기 전에 방향을 잡고, 연결어·지시어를 표시한 뒤 푸세요.</p>
     <div class="kinds">${TYPES.map(t => `<span>${TYPE_NAME[t]} ${META.counts[t]}</span>`).join('')}</div>
   </section>
+
+  <button class="card2027" id="open2027">
+    <span class="c27-top"><span class="c27-badge">2027 예상 주제</span><span class="c27-n">${EXP_COUNT}문항 · 5개 주제</span></span>
+    <b class="c27-t">🎯 2027 예상 문제</b>
+    <span class="c27-s">독해 10 · 어휘 10 · 논리 10<br>실전 길이 지문 + 전 문항 한국어 전체 해석</span>
+    <span class="c27-go">바로 풀기 →</span>
+  </button>
 
   <div class="stats">
     <div class="stat"><b>${acc.s}</b><span>푼 문항</span></div>
@@ -439,17 +480,17 @@ function renderHome() {
   </div>
 
   <section class="sec">
-    <div class="sec-head"><h3>유형</h3><span>기계적 단서가 다른 유형</span></div>
+    <div class="sec-head"><h3>기출 유형</h3><span>기계적 단서가 다른 유형</span></div>
     <div class="chipwrap">${typeChips}</div>
   </section>
 
   <section class="sec">
-    <div class="sec-head"><h3>학교</h3><span>기출 그대로</span></div>
+    <div class="sec-head"><h3>기출 학교</h3><span>기출 그대로</span></div>
     <div class="chipwrap">${schoolChips}</div>
   </section>
 
   <section class="sec">
-    <div class="sec-head"><h3>한 번에</h3><span>${m.length}문항 중</span></div>
+    <div class="sec-head"><h3>기출 한 번에</h3><span>${m.length}문항 중</span></div>
     <div class="chipwrap">${sizeChips}</div>
   </section>
 
@@ -464,11 +505,13 @@ function renderHome() {
   </div>
 
   <p class="note">
-    <b>${total}문항</b> = 단일 빈칸 ${META.counts.single} · 이중 빈칸 ${META.counts.double} · 문장 삽입 ${META.counts.insert} · 순서 ${META.counts.order}.<br>
-    중앙·경희·세종·동국·인하·숭실·건국대 앱에 이미 PDF 대조·검수를 마친 기출에서 논리 유형만 그대로 옮겼습니다. 지문·선지·정답·해설은 원문 그대로이고, 일부 문항은 원본에 전체 해석이 없어 핵심 단서 해설만 표시됩니다.
+    <b>기출 ${total}문항</b> = 단일 빈칸 ${META.counts.single} · 이중 빈칸 ${META.counts.double} · 문장 삽입 ${META.counts.insert} · 순서 ${META.counts.order}.<br>
+    중앙·경희·세종·동국·인하·숭실·건국대 앱에 이미 PDF 대조·검수를 마친 기출에서 논리 유형만 그대로 옮겼습니다. 지문·선지·정답·해설은 원문 그대로이고, 일부 문항은 원본에 전체 해석이 없어 핵심 단서 해설만 표시됩니다.<br>
+    <b>🎯 2027 예상 ${EXP_COUNT}문항</b>은 이 앱을 위해 새로 쓴 모의 문항으로, 전 문항에 전체 해석·정답 근거·오답 소거가 들어 있습니다.
   </p>`;
 
   $('#themeBtn').onclick = toggleTheme;
+  $('#open2027').onclick = render2027;
   document.querySelectorAll('[data-filter]').forEach(b => {
     b.onclick = () => {
       const f = b.dataset.filter, v = b.dataset.val;
@@ -496,17 +539,105 @@ function renderPreview(m) {
 }
 
 /* ============================================================
+   2027 예상 주제 — 독해 · 어휘 · 논리 30문항
+   ============================================================ */
+const LOGIC4 = ['single', 'double', 'insert', 'order'];
+function expPool(f) {
+  if (f === 'all') return EXP.slice();
+  if (f === 'logic') return EXP.filter(i => LOGIC4.indexOf(i.type) >= 0);
+  return EXP.filter(i => i.type === f);
+}
+function expProgress(items) {
+  let s = 0, c = 0, done = 0;
+  items.forEach(i => { const p = prog[i.id]; if (!p) return; done++; s += p.s || 0; c += p.c || 0; });
+  return { s, c, done, r: pct(c, s) };
+}
+function render2027() {
+  state.view = 'p2027'; document.body.setAttribute('data-view', 'p2027');
+  $('#bottombar').hidden = true;
+  const f = state.p27 || 'all';
+  const pool = expPool(f);
+  const st = expProgress(EXP);
+  const g = { all: EXP.length, reading: 0, vocab: 0, logic: 0 };
+  EXP.forEach(i => { if (i.type === 'reading') g.reading++; else if (i.type === 'vocab') g.vocab++; else g.logic++; });
+
+  $('#topbar').innerHTML = `<button class="iconbtn" id="backBtn" aria-label="홈">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg>
+    </button><h1>🎯 2027 예상 문제<div class="sub">독해 · 어휘 · 논리 — 5개 주제 ${EXP_COUNT}문항</div></h1>${themeBtnHTML()}`;
+  $('#themeBtn').onclick = toggleTheme;
+  $('#backBtn').onclick = renderHome;
+
+  const chips = [['all', '전체'], ['reading', '독해'], ['vocab', '어휘'], ['logic', '논리']].map(([k, l]) =>
+    `<button class="chip" data-p27="${k}" aria-pressed="${f === k}">${l}<small>${g[k]}</small></button>`).join('');
+
+  const rows = TOPICS.map(t => {
+    const its = EXP.filter(i => i.topic === t.key);
+    const p = expProgress(its);
+    const n = { reading: 0, vocab: 0, logic: 0 };
+    its.forEach(i => { if (i.type === 'reading') n.reading++; else if (i.type === 'vocab') n.vocab++; else n.logic++; });
+    return `<button class="topicitem" data-topic="${t.key}">
+      <span class="temoji" aria-hidden="true">${t.emoji}</span>
+      <span class="ttx"><b>${esc(t.name)}</b><span>독해 ${n.reading} · 어휘 ${n.vocab} · 논리 ${n.logic}</span></span>
+      <span class="tprog${p.done === its.length ? ' done' : ''}">${p.done}/${its.length}</span>
+    </button>`;
+  }).join('');
+
+  const label = f === 'all' ? '전체' : f === 'logic' ? '논리' : TYPE_NAME[f];
+  $('#view').innerHTML = `
+  <section class="hero">
+    <h2>2027 편입영어<br><span style="color:var(--accent)">예상 주제</span>로 만든 ${EXP_COUNT}문항</h2>
+    <p>실제 인서울 편입과 같은 길이의 아카데믹 지문, 편입 고빈출 어휘, 통념 → 반전 → 진짜 원인의 논리 구조. 전 문항에 한국어 전체 해석·정답 근거·오답 소거가 들어 있습니다.</p>
+    <div class="grp"><span>독해 ${g.reading}</span><span>어휘 ${g.vocab}</span><span>논리 ${g.logic}</span><span>5개 주제 × 6문항</span></div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><b>${st.done}<span style="font-size:13px;color:var(--muted);font-weight:700"> / ${EXP_COUNT}</span></b><span>푼 문항</span></div>
+    <div class="stat"><b style="color:var(--accent)">${st.s ? st.r + '%' : '—'}</b><span>정답률</span></div>
+    <div class="stat"><b>${EXP_COUNT - st.done}</b><span>남은 문항</span></div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head"><h3>유형</h3><span>골라서 풀기</span></div>
+    <div class="chipwrap">${chips}</div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h3>주제</h3><span>주제당 6문항</span></div>
+    <div class="topiclist">${rows}</div>
+  </section>
+
+  <div class="btns">
+    <button class="btn" id="p27start">${label} ${pool.length}문항 시작 <span class="n">→</span></button>
+  </div>
+
+  <p class="note">
+    문항은 <b>독해 → 어휘 → 논리</b> 순서로 나옵니다(전체로 풀 때는 모의고사처럼 출제 순서 유지). 주제 카드를 누르면 그 주제 6문항만, 유형 칩을 고르면 그 유형만 풀 수 있습니다.<br>
+    정답·오답 기록은 기출 드릴과 같은 오답 노트에 쌓입니다.
+  </p>`;
+
+  $('#p27start').onclick = () => startSession(pool, false, { all: true, keepOrder: true, from2027: true });
+  document.querySelectorAll('[data-p27]').forEach(b => b.onclick = () => { state.p27 = b.dataset.p27; render2027(); });
+  document.querySelectorAll('[data-topic]').forEach(b => b.onclick = () => {
+    startSession(EXP.filter(i => i.topic === b.dataset.topic), false, { all: true, keepOrder: true, from2027: true });
+    window.scrollTo({ top: 0 });
+  });
+}
+
+/* ============================================================
    DRILL
    ============================================================ */
-function startSession(items, isReview) {
+function startSession(items, isReview, opt) {
   if (!items.length) { toast('문항이 없습니다'); return; }
+  opt = opt || {};
   const pool = items.slice();
-  shuffle(pool);
-  const n = pref.size ? Math.min(pref.size, pool.length) : pool.length;
+  if (!opt.keepOrder) shuffle(pool);
+  const n = opt.all ? pool.length : (pref.size ? Math.min(pref.size, pool.length) : pool.length);
   state.queue = pool.slice(0, n);
   state.qi = 0;
   state.reviewAll = !!isReview;
-  state.session = { answers: [], isReview: !!isReview, total: n };
+  state.lastPool = items.slice();
+  state.lastOpt = opt;
+  state.session = { answers: [], isReview: !!isReview, total: n, from2027: !!opt.from2027 };
   renderDrill();
   window.scrollTo({ top: 0 });
 }
@@ -516,7 +647,7 @@ function currentItem() { return state.queue[state.qi]; }
 function newQuiz(item) {
   const avgLen = item.options.reduce((a, o) => a + o.length, 0) / item.options.length;
   return {
-    showOpts: item.type === 'insert' || item.type === 'order',
+    showOpts: item.type === 'insert' || item.type === 'order' || item.type === 'reading' || item.type === 'vocab',
     dir: null,
     dirApplicable: (item.type === 'single' || item.type === 'double') && avgLen < 46,
     clues: false,
@@ -546,12 +677,14 @@ function renderDrill() {
   $('#themeBtn').onclick = toggleTheme;
   $('#backBtn').onclick = () => confirmExit();
 
+  const tp = item.topic ? TOPICS.filter(t => t.key === item.topic)[0] : null;
   const tags = `
     <span class="tag school">${SCHOOL_NAME[item.schoolEn]}</span>
     <span class="tag">${esc(item.examName || '모의')}</span>
     <span class="tag">${item.no}번</span>
     <span class="tag">${fmtPoint(item.points)}점</span>
     <span class="tag type">${TYPE_NAME[item.type]}</span>
+    ${tp ? `<span class="tag">${tp.emoji} ${esc(tp.name)}</span>` : ''}
     ${item.type === 'double' && item.pairs && item.pairs[0].length > 2 ? `<span class="tag">${item.pairs[0].length}칸</span>` : ''}`;
 
   const stemRaw = item.type === 'insert' && item.stem ? item.stem
@@ -643,12 +776,15 @@ function passageHTML(item, q) {
     }
   }
   const store = [];
+  // 어휘 문항의 밑줄 대상 [[word]]을 먼저 보호한다
+  const vstore = [];
+  t = t.replace(/\[\[(.+?)\]\]/g, (m, p) => { vstore.push(p); return '\uE100' + (vstore.length - 1) + '\uE101'; });
   // protect multi-word clues
   PHRASES.forEach(([p, k]) => {
     const re = new RegExp('\\b' + p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'gi');
     t = t.replace(re, m => { store.push({ m, k }); return '\uE000' + (store.length - 1) + '\uE001'; });
   });
-  const re = /(\uE000\d+\uE001)|(\([A-E]\))|(_{2,})|([A-Za-z][A-Za-z'’\-]*)|(\n)|(\s+)|([^\s])/g;
+  const re = /(\uE000\d+\uE001)|(\([A-E]\))|(_{2,})|([A-Za-z][A-Za-z'’\-]*)|(\n)|(\s+)|(\uE100\d+\uE101)|([^\s])/g;
   let out = '', m, depth = 0, para = [];
   const pushPara = () => { if (para.length) { out += '<p>' + para.join('') + '</p>'; para = []; } };
   const ansLetter = item.type === 'insert' ? item.options[item.answer - 1].replace(/[()]/g, '') : null;
@@ -680,6 +816,9 @@ function passageHTML(item, q) {
       pushPara();
     } else if (m[6]) {
       para.push(m[6]);
+    } else if (m[7]) {
+      const w = vstore[Number(m[7].slice(1, -1))];
+      para.push(`<u class="vhl">${esc(w)}</u>`);
     } else {
       para.push(esc(tok));
     }
@@ -887,6 +1026,7 @@ function renderResult() {
   const ans = s ? s.answers : [];
   const c = ans.filter(a => a.ok).length, n = ans.length;
   const r = pct(c, n);
+  const backTo = s && s.from2027 ? render2027 : renderHome;
   const byType = {};
   ans.forEach(a => { const t = byType[a.type] = byType[a.type] || { c: 0, n: 0 }; t.n++; if (a.ok) t.c++; });
   const circ = 2 * Math.PI * 62;
@@ -894,9 +1034,9 @@ function renderResult() {
 
   $('#topbar').innerHTML = `<button class="iconbtn" id="backBtn" aria-label="홈"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><h1>드릴 결과</h1>${themeBtnHTML()}`;
   $('#themeBtn').onclick = toggleTheme;
-  $('#backBtn').onclick = renderHome;
+  $('#backBtn').onclick = backTo;
 
-  const rows = TYPES.filter(t => byType[t]).map(t => {
+  const rows = ALL_TYPES.filter(t => byType[t]).map(t => {
     const v = byType[t];
     const p = pct(v.c, v.n);
     const wrongType = ans.filter(a => a.type === t && !a.ok).length;
@@ -936,9 +1076,9 @@ function renderResult() {
     if (sub.length) startSession(sub, true);
   });
   const as = $('#againSame');
-  if (as) as.onclick = () => startSession(matchItems(), false);
+  if (as) as.onclick = () => startSession(state.lastPool || matchItems(), false, state.lastOpt);
   $('#toWrong').onclick = renderWrong;
-  $('#toHome').onclick = renderHome;
+  $('#toHome').onclick = backTo;
 }
 
 /* ============================================================
@@ -961,7 +1101,7 @@ function renderWrong() {
     $('#view').innerHTML = `<div class="empty"><b>오답이 없습니다</b>드릴을 풀면 틀린 문항이 여기에 쌓입니다.</div>`;
     return;
   }
-  const chips = ['all', ...TYPES.filter(t => byType[t])].map(t =>
+  const chips = ['all', ...ALL_TYPES.filter(t => byType[t])].map(t =>
     `<button class="chip ghost" data-wt="${t}" aria-pressed="${tf === t}">${t === 'all' ? '전체' : TYPE_NAME[t]}${t === 'all' ? '' : `<small>${byType[t]}</small>`}</button>`).join('');
   const list = items.map(i => {
     const snippet = (i.type === 'insert' ? (i.insertSentence || i.text) : i.text).replace(/\s+/g, ' ').slice(0, 70);
@@ -1003,7 +1143,7 @@ function openManage() {
     </div>
     <div class="sec-head" style="margin-top:20px"><h3>초기화</h3><span>되돌릴 수 없어요</span></div>
     <div class="chipwrap">
-      ${TYPES.filter(t => byType[t]).map(t => `<button class="chip" data-reset="${t}">${TYPE_NAME[t]} ${byType[t]}</button>`).join('')}
+      ${ALL_TYPES.filter(t => byType[t]).map(t => `<button class="chip" data-reset="${t}">${TYPE_NAME[t]} ${byType[t]}</button>`).join('')}
       <button class="chip" data-reset="all" style="color:var(--bad)">전체 기록</button>
     </div>
     <p class="mh" style="margin-top:14px">시험 전날에는 ‘전체 기록’으로 초기화하고, 틀린 유형만 남겨 다시 도는 편이 좋습니다.</p>
