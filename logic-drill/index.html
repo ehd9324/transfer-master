@@ -626,8 +626,10 @@ function passageHTML(item, q) {
         const miss = q.done && q.picked === (item.options.findIndex(o => o.replace(/[()]/g, '') === L) + 1) && !sel;
         para.push(`<button class="pos${sel ? ' ans' : ''}${miss ? ' miss' : ''}" data-pos="${L}" aria-label="위치 ${L}">${L}</button>`);
         if (sel && item.insertSentence) para.push(`<span class="insprev">${esc(item.insertSentence)}</span>`);
+      } else if (focusSet && !focusSet.has(L)) {
+        para.push(`(${L})`);
       } else {
-        const cls = focusSet ? (focusSet.has(L) ? ' focus' : ' dim') : '';
+        const cls = focusSet ? ' focus' : '';
         para.push(`<b class="blank lbl${cls}">(${L})</b>`);
       }
     } else if (m[3]) {
