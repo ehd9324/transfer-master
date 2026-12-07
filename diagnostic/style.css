@@ -1,0 +1,386 @@
+/* =====================================================================
+   7개교 진단 — style.css
+   vocab-new 앱과 같은 디자인 토큰 (토스·애플 스타일, 둥근 카드, 다크 모드)
+   ===================================================================== */
+:root{
+  --bg:#F2F4F6;--bg-head:rgba(242,244,246,.78);
+  --card:#FFFFFF;--card-2:#F7F9FB;--tile:#F5F7F9;--seg:#EBEEF1;
+  --ink:#191F28;--mut:#61707F;
+  --line:rgba(17,24,39,.07);--line-strong:rgba(17,24,39,.12);
+  --acc:#3182F6;--acc-strong:#1B64DA;--acc-text:#1B64DA;--acc-soft:#E8F3FF;
+  --acc2:#0E9F6E;--acc2-soft:#E6F7F0;--acc2-ink:#0B7A52;
+  --good:#0E9F6E;--good-soft:#E9F8F1;--good-ink:#0A7350;
+  --bad:#F04452;--bad-soft:#FEF0F1;--bad-ink:#C4293B;
+  --warn:#B25A00;--warn-soft:#FFF6E5;--warn-ink:#8A5A00;
+  --chip:#F2F4F6;--chip-ink:#4E5968;
+  --btn-n:#F2F4F6;--btn-n-ink:#333D4B;
+  --ex-bg:#F7F9FB;--ex-ink:#333D4B;
+  --bar-bg:#E5E8EB;--bar-fill:linear-gradient(90deg,#4C9AFF,#3182F6);
+  --row-act:#F2F4F6;--today-bg:#EAF3FF;
+  --rad:20px;--rad-sm:14px;
+  --shadow:0 2px 12px rgba(17,24,39,.04);
+  --shadow-sm:0 1px 2px rgba(17,24,39,.04),0 2px 12px rgba(17,24,39,.04);
+  --shadow-lg:0 16px 40px rgba(17,24,39,.14);
+  --font-sans:"Pretendard",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  --font-serif:Georgia,"Times New Roman","Iowan Old Style","Nanum Myeongjo",serif;
+  --ease:cubic-bezier(.2,.75,.3,1);
+}
+html.dark{
+  --bg:#0B0D12;--bg-head:rgba(11,13,18,.78);
+  --card:#171923;--card-2:#1E212C;--tile:#1E212C;--seg:#1B1F2B;
+  --ink:#F3F5F9;--mut:#BEC7D6;
+  --line:rgba(255,255,255,.09);--line-strong:rgba(255,255,255,.16);
+  --acc:#4C9AFF;--acc-strong:#3182F6;--acc-text:#A8CCFF;--acc-soft:#16233B;
+  --acc2:#34D399;--acc2-soft:#10281F;--acc2-ink:#8FEBC4;
+  --good:#34D399;--good-soft:#10281F;--good-ink:#B6F5DA;
+  --bad:#FF6B76;--bad-soft:#2E1418;--bad-ink:#FFC2C7;
+  --warn:#FFC24B;--warn-soft:#2A2010;--warn-ink:#FFD98F;
+  --chip:#222634;--chip-ink:#CBD3E0;
+  --btn-n:#232734;--btn-n-ink:#E8ECF3;
+  --ex-bg:#1C2030;--ex-ink:#E2E7EF;
+  --bar-bg:#2A2F3C;--bar-fill:linear-gradient(90deg,#6FB0FF,#4C9AFF);
+  --row-act:#1E212C;--today-bg:#152139;
+  --shadow:0 2px 12px rgba(0,0,0,.45);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 2px 12px rgba(0,0,0,.32);
+  --shadow-lg:0 20px 48px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{font-size:16px;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{
+  margin:0;color:var(--ink);font-family:var(--font-sans);
+  font-size:1.0625rem;line-height:1.6;letter-spacing:-.012em;
+  background-color:var(--bg);
+  background-image:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,0) 320px);
+  -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;
+}
+html.dark body{background-image:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0) 320px)}
+button{font-family:inherit;color:inherit}
+a{color:var(--acc-text);text-decoration:none}
+::selection{background:var(--acc-soft);color:var(--acc-text)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:8px}
+
+/* ============ 앱 바 ============ */
+header{
+  position:sticky;top:0;z-index:60;
+  background:var(--bg-head);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);
+  border-bottom:1px solid var(--line);
+}
+.bar-inner{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:11px 20px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0;flex:1 1 auto}
+.logo{
+  flex:none;width:32px;height:32px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,#4C9AFF,#1B64DA);
+  color:#fff;font-size:1rem;font-weight:800;letter-spacing:-.04em;
+  box-shadow:0 4px 10px rgba(49,130,246,.28);
+}
+.brandtext{min-width:0}
+header h1{font-size:1.0625rem;font-weight:800;margin:0;letter-spacing:-.03em;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .sub{color:var(--mut);font-size:.75rem;margin-top:2px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hctl{display:flex;align-items:center;gap:6px;flex:none}
+.hbtn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:36px;min-width:36px;padding:0 11px;
+  border:1px solid var(--line);border-radius:10px;
+  background:var(--card);color:var(--ink);
+  font-size:.8125rem;font-weight:600;cursor:pointer;
+  box-shadow:0 1px 2px rgba(17,24,39,.03);
+  transition:background .15s var(--ease),transform .1s var(--ease);
+}
+.hbtn:hover{background:var(--card-2)}
+.hbtn:active{transform:scale(.96)}
+
+/* ============ 레이아웃 · 뷰 ============ */
+#app{max-width:760px;margin:0 auto;padding:18px 20px 40px}
+.view{display:none}
+.view.active{display:block}
+footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center}
+
+/* ============ 카드 ============ */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--rad);
+  padding:22px;margin-bottom:14px;box-shadow:var(--shadow);
+}
+h2{font-size:1.0625rem;font-weight:800;margin:0 0 8px;letter-spacing:-.03em;line-height:1.4}
+p{margin:8px 0}
+.mut{color:var(--mut);font-size:.875rem}
+.small{font-size:.8125rem}
+.hint{font-size:.8125rem;color:var(--mut);line-height:1.5}
+.card-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+.card-head h2{margin:0}
+.card-head .mut{font-size:.75rem}
+
+/* ============ 버튼 ============ */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  width:100%;border:0;border-radius:var(--rad-sm);padding:14px 16px;
+  font-size:1rem;font-weight:700;letter-spacing:-.02em;cursor:pointer;
+  min-height:54px;margin-top:10px;color:var(--ink);background:var(--btn-n);
+  transition:background .16s var(--ease),box-shadow .18s var(--ease),transform .1s var(--ease),filter .16s;
+}
+.btn:active{transform:scale(.985)}
+.btn-p{background:var(--acc);color:#fff;box-shadow:0 6px 16px rgba(49,130,246,.24)}
+.btn-p:hover{background:var(--acc-strong)}
+.btn-n{background:var(--card);border:1px solid var(--line);color:var(--btn-n-ink)}
+.btn-n:hover{filter:brightness(.97)}
+.btn:disabled{opacity:.4;cursor:default;box-shadow:none;transform:none}
+html.dark .btn-p{color:#06101F}
+.row{display:flex;gap:8px}
+.row .btn{flex:1 1 0;margin-top:0;min-width:0;padding-left:10px;padding-right:10px}
+
+/* ============ 칩 · 막대 ============ */
+.chip{
+  display:inline-flex;align-items:center;gap:4px;
+  background:var(--chip);color:var(--chip-ink);
+  border-radius:8px;padding:3px 8px;font-size:.75rem;font-weight:600;
+  margin:2px 4px 2px 0;line-height:1.5;vertical-align:middle;letter-spacing:-.01em;
+}
+.chip.g{background:var(--acc2-soft);color:var(--acc2-ink)}
+.chip.o{background:var(--warn-soft);color:var(--warn-ink)}
+.chip.r{background:var(--bad-soft);color:var(--bad-ink)}
+.chip.b{background:var(--acc-soft);color:var(--acc-text)}
+.bar{height:10px;background:var(--bar-bg);border-radius:999px;overflow:hidden;margin:10px 0}
+.bar>i{display:block;height:100%;background:var(--bar-fill);border-radius:999px;transition:width .4s var(--ease)}
+.bar.sm{height:6px;margin:8px 0 0}
+.bar.bad>i{background:linear-gradient(90deg,#FF8A94,#F04452)}
+.bar.good>i{background:linear-gradient(90deg,#4ADE80,#0E9F6E)}
+
+/* ============ 홈 히어로 ============ */
+.hero{padding:22px 24px 20px}
+.hero .eyebrow{font-size:.8125rem;font-weight:600;color:var(--mut);margin:0 0 6px;letter-spacing:-.01em}
+.hero-num{display:flex;align-items:flex-end;gap:6px 12px;flex-wrap:wrap}
+.hero-num b{font-size:clamp(2.5rem,6vw,3.25rem);font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.hero-num p{margin:0 0 7px;font-size:.9375rem;color:var(--mut);letter-spacing:-.01em}
+.hero-num p b{font-size:inherit;font-weight:700;color:var(--ink);letter-spacing:inherit}
+.hero-kpis{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.kpi{text-align:center;position:relative}
+.kpi+.kpi::before{content:"";position:absolute;left:0;top:8%;height:84%;width:1px;background:var(--line)}
+.kpi b{display:block;font-size:1.375rem;font-weight:800;letter-spacing:-.035em;line-height:1.2;font-variant-numeric:tabular-nums}
+.kpi span{display:block;font-size:.75rem;color:var(--mut);margin-top:3px;letter-spacing:-.01em}
+.kbhint{font-size:.75rem;color:var(--mut);text-align:center;margin-top:10px;line-height:1.5}
+
+/* ============ 학교 카드 ============ */
+.school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.school-card{
+  display:flex;flex-direction:column;align-items:flex-start;gap:5px;
+  width:100%;text-align:left;min-height:132px;
+  background:var(--card-2);border:1px solid var(--line);border-radius:18px;
+  padding:16px;cursor:pointer;color:var(--ink);font-family:inherit;
+  transition:background .15s var(--ease),border-color .15s var(--ease),transform .1s var(--ease);
+}
+.school-card:hover{background:var(--card);border-color:var(--acc)}
+.school-card:active{transform:scale(.99)}
+.sc-name{display:block;font-size:1.0625rem;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+.sc-dept{display:block;font-size:.8125rem;color:var(--mut);line-height:1.4}
+.sc-meta{display:flex;flex-wrap:wrap;margin-top:4px}
+.sc-meta .chip{margin:2px 4px 2px 0}
+.sc-status{display:block;margin-top:auto;padding-top:6px;font-size:.8125rem;font-weight:700;color:var(--acc-text)}
+.sc-status.done{color:var(--good-ink)}
+.sc-status.none{color:var(--mut);font-weight:500}
+
+/* ============ 누적 프로필 ============ */
+.profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.profile-item{
+  background:var(--tile);border-radius:14px;padding:12px 14px;
+}
+.profile-item .pi-name{font-size:.875rem;font-weight:700;letter-spacing:-.02em}
+.profile-item .pi-line{font-size:.8125rem;color:var(--mut);margin-top:3px;line-height:1.45;font-variant-numeric:tabular-nums}
+.profile-item .pi-line b{color:var(--ink)}
+.profile-weak{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.profile-weak h3{font-size:.875rem;font-weight:700;margin:0 0 6px;letter-spacing:-.02em}
+
+/* ============ 시험 상단 (학교명 · 타이머 · 진행률) ============ */
+.test-head{
+  position:sticky;top:57px;z-index:50;
+  background:var(--bg-head);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);
+  border:1px solid var(--line);border-radius:18px;
+  padding:14px 16px 12px;margin-bottom:14px;box-shadow:var(--shadow);
+}
+.test-head-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.test-school{font-size:1.0625rem;font-weight:800;letter-spacing:-.03em}
+.timer{
+  font-size:1.25rem;font-weight:800;letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;color:var(--acc-text);
+  background:var(--acc-soft);border-radius:10px;padding:4px 12px;white-space:nowrap;
+}
+.timer.warn{
+  color:var(--bad-ink);background:var(--bad-soft);
+  animation:timerBlink 1s ease-in-out infinite;
+}
+@keyframes timerBlink{0%,100%{opacity:1}50%{opacity:.55}}
+.test-head-sub{margin-top:8px}
+.test-progress{font-size:.8125rem;color:var(--mut);font-variant-numeric:tabular-nums}
+.test-progress-bar{margin:6px 0 0}
+
+/* ============ 문항 카드 ============ */
+.q-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--rad);
+  padding:22px;margin-bottom:14px;box-shadow:var(--shadow);
+}
+.q-num{
+  display:inline-flex;align-items:center;
+  background:var(--acc-soft);color:var(--acc-text);
+  border-radius:999px;padding:4px 12px;
+  font-size:.8125rem;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;
+}
+.q-passage{
+  margin:14px 0 0;padding:14px 16px;
+  background:var(--ex-bg);color:var(--ex-ink);
+  border-radius:var(--rad-sm);border:1px solid var(--line);
+  font-size:.9375rem;line-height:1.7;
+}
+.q-stem{margin:14px 0 0;font-size:1.0625rem;font-weight:700;line-height:1.6;letter-spacing:-.02em}
+.q-choices{margin-top:12px}
+/* 세종 밑줄 문법: 지문 속 [1][2][3][4] → 밑줄 친 숫자 */
+.uline-num{
+  display:inline-block;min-width:1.35em;text-align:center;
+  font-weight:800;color:var(--ink);
+  border-bottom:2px solid var(--ink);
+  padding:0 2px;margin:0 1px;line-height:1.4;
+  font-variant-numeric:tabular-nums;
+}
+
+/* ============ 선택지 ============ */
+.choice{
+  display:flex;align-items:flex-start;gap:10px;
+  width:100%;text-align:left;background:var(--card-2);color:var(--ink);
+  border:1.5px solid var(--line);border-radius:var(--rad-sm);
+  padding:13px 16px;font-size:1rem;line-height:1.55;cursor:pointer;
+  min-height:56px;margin-top:8px;
+  transition:border-color .15s var(--ease),background .15s var(--ease),transform .1s var(--ease);
+}
+.choice:hover{border-color:var(--acc);background:var(--card)}
+.choice:active{transform:scale(.995)}
+.choice.selected{border-color:var(--acc);background:var(--acc-soft);color:var(--acc-text)}
+.choice.selected .cnum{background:var(--acc);border-color:var(--acc);color:#fff}
+html.dark .choice.selected{color:var(--ink)}
+html.dark .choice.selected .cnum{color:#06101F}
+/* 선택지 앞 동그라미 번호 (JS가 <span class="cnum">①</span> 로 넣을 때) */
+.cnum{
+  flex:none;width:26px;height:26px;border-radius:8px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--card);border:1px solid var(--line);
+  font-size:.8125rem;font-weight:700;color:var(--mut);line-height:1;
+}
+/* 복습에서 쓰는 선택지 상태 */
+.choice.correct{border-color:var(--good);background:var(--good-soft);color:var(--good-ink)}
+.choice.correct .cnum{background:var(--good);border-color:var(--good);color:#fff}
+.choice.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad-ink)}
+.choice.wrong .cnum{background:var(--bad);border-color:var(--bad);color:#fff}
+.choice.dim{color:var(--mut);opacity:.62}
+html.dark .choice.correct .cnum,html.dark .choice.wrong .cnum{color:#08110C}
+html.dark .choice.dim{color:#D6DDE9;opacity:1}
+
+/* ============ 시험 하단 버튼 ============ */
+.test-actions{
+  position:sticky;bottom:0;z-index:50;
+  display:flex;gap:8px;
+  padding:12px 0 calc(12px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,var(--bg) 30%);
+}
+.test-actions .btn{margin-top:0}
+.test-actions .btn-n{flex:0 0 110px}
+.test-actions .btn-p{flex:1 1 auto}
+
+/* ============ 결과 ============ */
+.result-hero{padding:22px 24px 20px}
+#result-score-100{font-weight:700;color:var(--ink)}
+/* 유형별 정답률 */
+.wrow{display:flex;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:.9375rem}
+.wrow:last-child{border-bottom:0}
+.w-label{flex:0 0 92px;font-weight:700;letter-spacing:-.02em}
+.wrow .bar{flex:1 1 auto;margin:0}
+.w-pct{flex:0 0 44px;text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.wrow .chip{flex:none;margin:0}
+.weak-line{
+  margin:14px 0 0;padding:12px 14px;
+  background:var(--warn-soft);color:var(--warn-ink);
+  border-radius:var(--rad-sm);font-size:.9375rem;font-weight:700;line-height:1.5;
+}
+/* 합격 가능성 박스 */
+.prob-card{border-color:var(--acc)}
+.prob-big{
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+}
+.prob-big b{font-size:clamp(2.25rem,8vw,3rem);font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.prob-big span{font-size:.9375rem;color:var(--mut)}
+.prob-lines{margin-top:14px;display:grid;gap:8px}
+.prob-line{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:var(--card-2);border:1px solid var(--line);border-radius:12px;
+  padding:11px 14px;font-size:.9375rem;
+}
+.prob-line b{font-variant-numeric:tabular-nums}
+.prob-line .ok{color:var(--good-ink);font-weight:800}
+.prob-line .no{color:var(--bad-ink);font-weight:800}
+.prob-note{margin:12px 0 0;font-size:.8125rem;color:var(--mut);line-height:1.5}
+/* 문항별 복습 카드 */
+.review-card{
+  background:var(--card-2);border:1px solid var(--line);border-radius:18px;
+  padding:18px;margin-bottom:12px;
+}
+.review-card.wrong{border-color:var(--bad)}
+.review-card.correct{border-color:var(--good)}
+.review-card.unanswered{border-color:var(--warn)}
+.rv-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rv-num{font-size:.9375rem;font-weight:800;letter-spacing:-.02em}
+.rv-head .chip{margin:0}
+.rv-passage{
+  margin:12px 0 0;padding:12px 14px;
+  background:var(--ex-bg);color:var(--ex-ink);
+  border-radius:12px;border:1px solid var(--line);
+  font-size:.875rem;line-height:1.65;
+}
+.rv-stem{margin:12px 0 0;font-size:1rem;font-weight:700;line-height:1.6}
+.rv-ans{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.rv-mine,.rv-right{
+  display:inline-flex;align-items:center;gap:6px;
+  border-radius:10px;padding:7px 12px;font-size:.875rem;font-weight:700;line-height:1.4;
+}
+.rv-mine{background:var(--bad-soft);color:var(--bad-ink)}
+.rv-mine.ok{background:var(--good-soft);color:var(--good-ink)}
+.rv-right{background:var(--good-soft);color:var(--good-ink)}
+.rv-expl{
+  margin:12px 0 0;padding:12px 14px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  font-size:.9375rem;line-height:1.6;
+}
+.rv-trans{margin:10px 0 0;font-size:.875rem;color:var(--mut);line-height:1.6}
+.rv-trans b{color:var(--ink)}
+
+/* ============ 반응형 ============ */
+@media (max-width:720px){
+  .bar-inner{padding:9px 14px;gap:8px}
+  .logo{width:28px;height:28px;border-radius:9px;font-size:.875rem}
+  header h1{font-size:15.5px}
+  header .sub{font-size:11px}
+  .hbtn{height:34px;min-width:34px;padding:0 9px}
+  #app{padding:14px 14px 32px}
+  .card{padding:18px;border-radius:18px;margin-bottom:12px}
+  .hero{padding:20px 18px 18px}
+  .hero-kpis{margin-top:16px}
+  .kpi b{font-size:1.25rem}
+  .kpi span{font-size:.6875rem}
+  .school-grid{grid-template-columns:1fr}
+  .school-card{min-height:0}
+  .profile-grid{grid-template-columns:1fr}
+  .q-card{padding:18px}
+  .choice{font-size:.9375rem;min-height:52px}
+  .test-head{top:53px;padding:12px 14px 10px}
+  .timer{font-size:1.125rem}
+  .test-actions .btn-n{flex-basis:96px}
+  .w-label{flex-basis:76px;font-size:.875rem}
+  .w-pct{flex-basis:40px}
+  .row{gap:6px}
+  .row .btn{font-size:.9375rem;padding:12px 8px;min-height:50px}
+  footer{padding:0 16px 32px}
+}
+@media (max-width:420px){
+  .hero-num b{font-size:2.375rem}
+  .prob-big b{font-size:2.125rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
