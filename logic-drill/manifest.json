@@ -1,0 +1,17 @@
+{
+  "name": "논리 집중 드릴 — 빈칸·삽입·순서",
+  "short_name": "논리 드릴",
+  "description": "편입영어 단일·이중 빈칸, 문장 삽입, 순서 맞추기 집중 드릴. 방향 예측·단서 표시·1칸 소거·핵심 단서 해설.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F4F6",
+  "theme_color": "#F2F4F6",
+  "lang": "ko",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
