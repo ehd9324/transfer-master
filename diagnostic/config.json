@@ -1,5 +1,5 @@
 {
-  "CAU_DEPT": "영어영문학과",
+  "CAU_DEPT": "심리학과",
   "_CAU_DEPT_NOTE": "중앙대 지원 학과는 김 확인 전이라 이 단일 설정값 하나로 관리한다. 김이 다른 학과를 고르면 이 값만 바꾸면 된다. 다른 학교 학과는 아래 schools 항목 안에 고정.",
   "probability_note": "합격 가능성은 연습 점수만으로 계산한 추정치(estimate)이며, 실제 합격 보장·공식 커트라인이 아니다. 최초합격선과 최종등록선(충원 포함)을 구분해 표시한다. 공식/추정치/미확인 구분은 각 학교 admission 항목의 source 필드를 따른다.",
   "questions_per_school": 40,
@@ -150,12 +150,12 @@
     },
     {
       "admission": {
-        "competition_ratio": 17.0,
+        "competition_ratio": 26.5,
         "competition_source": "official",
         "competition_year": 2026,
         "cutoff_source": "unknown",
-        "note": "영어 유지 학과 중 낮은 순: 경영학 16.73 → 영어영문 17.00 → 도시계획·부동산 19.00 (2026 학사). 국제물류학과는 2027부터 수학 전형이라 영어 응시자 제외.",
-        "quota_bachelor_2026": 4
+        "note": "심리학과 2026 학사 경쟁률 26.50:1 (2명 모집, 53명 지원). 영어 유지 학과 (2027부터 수학 전형인 국제물류학과·경제학부·응용통계·산업보안은 영어 응시자 제외).",
+        "quota_bachelor_2026": 2
       },
       "choices": 4,
       "dept": null,
