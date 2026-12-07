@@ -403,7 +403,9 @@ html.dark .mitem.pri .ms{color:#A8CCFF;opacity:.9}
 .minibtn{width:30px;height:30px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-weight:800;font-size:.875rem;cursor:pointer;line-height:1}
 .minibtn:hover{background:var(--card-2)}
 .stage{display:grid;grid-template-columns:118px minmax(0,1fr) 118px;gap:14px;align-items:center;margin-top:12px}
-.stage .flash{margin-top:0;width:100%}
+.stage.waiting{grid-template-columns:minmax(0,1fr)}
+.stage>*{min-width:0}
+.stage .flash{margin-top:0;width:100%;min-width:0}
 .ansbtn{
   display:flex;align-items:center;justify-content:center;gap:6px;
   min-height:74px;border:0;border-radius:16px;font-family:inherit;
@@ -2213,7 +2215,7 @@ function renderCards(){
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">암기카드 · '+senseLabel+'</span><span class="fmeta-r"><button class="minibtn" onclick="cardBack()" aria-label="이전 카드" title="이전 카드">←</button><button class="minibtn" onclick="cardNext()" aria-label="다음 카드" title="다음 카드">→</button><span class="fcount">'+(CARD.qi+1)+' / '+CARD.list.length+'</span></span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
   +waitHtml
-  +'<div class="stage">'+leftBtn
+  +'<div class="stage'+(CARD.waiting?' waiting':'')+'">'+leftBtn
   +'<div class="card flash" onclick="cardTap()">'
   +(CARD.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
   +'</div>'+rightBtn+'</div>'
@@ -2301,7 +2303,7 @@ function renderReview(){
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">오늘 복습</span><span class="fcount">'+(REVIEW.qi+1)+' / '+REVIEW.list.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">복습 '+box+'단계 · '+senseLabel+' · 단어를 보고 뜻을 떠올린 뒤 눌러요</div></div>'
   +waitHtml
-  +'<div class="stage">'+leftBtn
+  +'<div class="stage'+(REVIEW.waiting?' waiting':'')+'">'+leftBtn
   +'<div class="card flash" onclick="reviewTap()">'
   +(REVIEW.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
   +'</div>'+rightBtn+'</div>'
