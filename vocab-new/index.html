@@ -165,7 +165,7 @@ nav{
 .more-item{
   display:flex;flex-direction:column;align-items:flex-start;gap:2px;
   text-align:left;border:0;background:transparent;border-radius:11px;
-  padding:9px 11px;cursor:pointer;color:var(--ink);
+  padding:9px 11px;cursor:pointer;color:var(--ink);text-decoration:none;
   transition:background .14s var(--ease);
 }
 .more-item:hover{background:var(--card-2)}
@@ -1880,7 +1880,7 @@ let DIAGALL_CONFIRM=null; /* 'known' | 'unknown' — 전부 알아요/몰라요 
 let DIAGREDO_CONFIRM=false; /* 단어장 진단 다시 하기 확인 */
 let DIAGRESET_CONFIRM=false; /* 진단 전체 다시 하기 확인 */
 const NAV_MAIN=[['home','홈'],['plan','플랜'],['cards','암기카드'],['quiz','퀴즈'],['review','복습'],['logic','논리']];
-const NAV_MORE=[['diag','진단','아는 단어 걸러내기'],['analysis','내 어휘 분석','외움·약한 단어'],['syn','동의어','동의어 찾기 20·30'],['disc','헷갈리는 단어','Day 11부터'],['prep','전치사·연어','검증된 48문항'],['wrong','오답노트','틀린 단어 모아보기'],['browse','단어장',DECKS.length+'덱 전체 검색']];
+const NAV_MORE=[['diag','진단','아는 단어 걸러내기'],['diag7','7개교 진단','학교별 모의고사 40문항'],['analysis','내 어휘 분석','외움·약한 단어'],['syn','동의어','동의어 찾기 20·30'],['disc','헷갈리는 단어','Day 11부터'],['prep','전치사·연어','검증된 48문항'],['wrong','오답노트','틀린 단어 모아보기'],['browse','단어장',DECKS.length+'덱 전체 검색']];
 const NAV_ICON={
   home:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.4 12 4l8 6.4V19a1.6 1.6 0 0 1-1.6 1.6h-3.2v-6H8.8v6H5.6A1.6 1.6 0 0 1 4 19v-8.6Z"/></svg>',
   plan:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="3"/><path d="M8.2 3.4v3.4M15.8 3.4v3.4M3.6 10h16.8"/></svg>',
@@ -1899,6 +1899,7 @@ function nav(){
   const moreOn=NAV_MORE.some(function(v){return v[0]===VIEW;});
   const items=NAV_MORE.map(function(v){
     const on=VIEW===v[0];
+    if(v[0]==='diag7')return '<a class="more-item" href="../diagnostic/"><span class="mi-t">'+v[1]+'</span><span class="mi-d">'+v[2]+'</span></a>';
     return '<button class="more-item'+(on?' on':'')+'" onclick="go(\''+v[0]+'\')" aria-current="'+(on?'page':'false')+'"><span class="mi-t">'+v[1]+'</span><span class="mi-d">'+v[2]+'</span></button>';
   }).join('');
   $('nav').innerHTML='<div class="nav-row">'+main
