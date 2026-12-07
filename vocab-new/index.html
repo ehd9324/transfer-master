@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>단어 암기 — 편입영어 고유 3,649단어</title>
+<title>단어 암기 — 편입영어 고유 3,822단어</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F2F4F6">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -245,6 +245,39 @@ html.dark .btn-g{color:#04120B}
 html.dark .opt.correct::before,html.dark .opt.wrong::before{color:#08110C}
 html.dark .opt.dim{color:#D6DDE9;opacity:1}
 html.dark .opt.dim::before{opacity:.85}
+.opt.kbf{outline:2px solid var(--acc);outline-offset:2px}
+
+/* ============ 발음 듣기 · 뒤로 · 확인 배너 ============ */
+.spk{
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;background:transparent;color:var(--mut);cursor:pointer;
+  font-size:.9em;line-height:1;padding:4px 6px;margin-left:4px;border-radius:8px;
+  vertical-align:middle;opacity:.62;transition:opacity .15s,background .15s;
+}
+.spk:hover,.spk:focus-visible{opacity:1;background:var(--tile)}
+.listrow .spk{flex:none;margin-left:2px}
+.backbar{display:flex;align-items:center;gap:10px;margin:0 auto 10px;max-width:760px;padding:0 2px}
+.backbtn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;
+  font-size:.875rem;font-weight:700;cursor:pointer;min-height:40px;
+}
+.backbtn:hover{background:var(--card-2)}
+.confirm{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  border-radius:12px;padding:11px 14px;margin:0 0 10px;font-size:.9375rem;font-weight:700;
+  background:var(--good-soft);color:var(--good-ink);border:1px solid var(--good);
+}
+.confirm.n{background:var(--warn-soft);color:var(--warn-ink);border-color:var(--warn)}
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:200;
+  background:var(--ink);color:var(--bg);border-radius:12px;padding:11px 16px;
+  font-size:.875rem;font-weight:600;box-shadow:var(--shadow-lg);max-width:calc(100vw - 32px);
+  text-align:center;line-height:1.45;
+}
+.toast.hide{opacity:0;transition:opacity .25s}
+.kbhint{font-size:.75rem;color:var(--mut);text-align:center;margin-top:10px;line-height:1.5}
+@media (max-width:520px){.kbhint{display:none}}
 
 /* ============ 칩·바·통계 ============ */
 .chip{
@@ -570,7 +603,7 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
     <span class="logo" aria-hidden="true">Aa</span>
     <div class="brandtext">
       <h1>편입영어 단어 암기</h1>
-      <div class="sub" id="headSub">고유 3,649단어 · 8덱 수록 4,942 · 진도는 이 기기에 저장</div>
+      <div class="sub" id="headSub">고유 3,822단어 · 10덱 수록 5,542 · 진도는 이 기기에 저장</div>
     </div>
   </div>
   <div class="hctl">
@@ -609,8 +642,8 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
 'use strict';
 /* ============ 데이터 ============ */
 let WORDS=[];
-const DECKS=[['konkuk','건국대'],['cau','중앙대'],['khu','경희대'],['sejong','세종대'],['dongguk','동국대'],['academy','학원'],['top5','성·한·중·경·외'],['extra','필수 추가 어휘']];
-const DECKNAME={konkuk:'건국대',cau:'중앙대',khu:'경희대',sejong:'세종대',dongguk:'동국대',academy:'학원',top5:'성·한·중·경·외',extra:'필수 추가 어휘'};
+const DECKS=[['konkuk','건국대'],['cau','중앙대'],['khu','경희대'],['sejong','세종대'],['dongguk','동국대'],['academy','학원'],['top5','성·한·중·경·외'],['extra','필수 추가 어휘'],['ssu','숭실대'],['inha','인하대']];
+const DECKNAME={konkuk:'건국대',cau:'중앙대',khu:'경희대',sejong:'세종대',dongguk:'동국대',academy:'학원',top5:'성·한·중·경·외',extra:'필수 추가 어휘',ssu:'숭실대',inha:'인하대'};
 const COLLOC=[[12,"to",0],[12,"to",1],[18,"to",0],[18,"to",1],[100,"to",1],[189,"to",0],[217,"about",0],[217,"about",1],[259,"to",0],[259,"to",1],[423,"of",0],[423,"of",1],[487,"to",0],[710,"to",0],[710,"to",1],[800,"about",0],[800,"about",1],[845,"at",1],[1642,"about",0],[1642,"about",1],[1694,"to",0],[1694,"to",1],[1696,"about",1],[1794,"to",1],[1855,"to",0],[1855,"to",1],[1931,"about",0],[2202,"to",0],[2208,"to",0],[2208,"to",1],[2215,"to",0],[2215,"to",1],[2292,"about",0],[2295,"to",0],[2402,"to",0],[2446,"to",1],[2533,"at",0],[2533,"at",1],[2535,"to",0],[2546,"to",0],[3002,"by",1],[3011,"to",0],[3011,"to",1],[3016,"to",0],[3026,"to",0],[3033,"from",0],[4110,"at",0],[4110,"at",1]];
 const PREP_POOL=['on','to','for','with','of','in','at','from','against','toward','upon','into','about','over','by','between','among','under','through','after','before','without','within'];
 /* 시험 일정 (연구 기반 플랜의 기준일) */
@@ -709,6 +742,147 @@ function meaningOverlapsEntry(target, cand){
   return false;
 }
 
+/* ============ 발음 듣기 (TTS, en-US · 지원 안 하면 조용히 무시) ============ */
+let TTS_VOICE=null;
+function ttsPickVoice(){
+  try{
+    if(!window.speechSynthesis)return;
+    const vs=speechSynthesis.getVoices()||[];
+    TTS_VOICE=vs.filter(function(v){return /^en[-_]US/i.test(v.lang||'');})[0]||vs.filter(function(v){return /^en/i.test(v.lang||'');})[0]||null;
+  }catch(e){TTS_VOICE=null;}
+}
+if(window.speechSynthesis){
+  ttsPickVoice();
+  try{speechSynthesis.addEventListener('voiceschanged',ttsPickVoice);}catch(e){try{speechSynthesis.onvoiceschanged=ttsPickVoice;}catch(e2){}}
+}
+function speak(text){
+  try{
+    if(!window.speechSynthesis||typeof SpeechSynthesisUtterance!=='function')return;
+    const s=String(text==null?'':text).replace(/<[^>]*>/g,'').trim();
+    if(!s)return;
+    speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(s);
+    u.lang='en-US';u.rate=.95;
+    if(TTS_VOICE)u.voice=TTS_VOICE;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function speakEl(el,ev){
+  if(ev){try{ev.stopPropagation();ev.preventDefault();}catch(e){}}
+  if(el)speak(el.getAttribute('data-say'));
+}
+function spkBtn(text,label){
+  const t=String(text==null?'':text).replace(/<[^>]*>/g,'').trim();
+  if(!t)return '';
+  return '<button type="button" class="spk" data-say="'+esc(t)+'" onclick="speakEl(this,event)" aria-label="'+(label||'발음 듣기')+'" title="'+(label||'발음 듣기')+'">🔊</button>';
+}
+/* ============ 토스트 ============ */
+let TOAST_T=null;
+function toast(msg){
+  try{
+    let el=document.getElementById('toastEl');
+    if(!el){el=document.createElement('div');el.id='toastEl';el.className='toast';el.setAttribute('role','status');document.body.appendChild(el);}
+    el.textContent=msg;el.classList.remove('hide');
+    if(TOAST_T)clearTimeout(TOAST_T);
+    TOAST_T=setTimeout(function(){el.classList.add('hide');},2600);
+  }catch(e){}
+}
+/* ============ 뒤로가기 (히스토리 스택 + 화면 내 뒤로 버튼) ============ */
+let STACK=[];          /* 이전 화면 상태들 — 히스토리 엔트리와 1:1 */
+let HIST_READY=false;
+function screenNow(){return {v:VIEW,deck:BROWSE.deck,page:BROWSE.page,word:(typeof SHOWWORD==='number'?SHOWWORD:null)};}
+function pushScreen(prev){
+  if(!HIST_READY)return;
+  STACK.push(prev||{v:'home'});
+  try{history.pushState({d:STACK.length},'');}catch(e){}
+}
+function applyScreen(s){
+  closeNavMore();
+  if(!s){go('home',{noPush:true});return;}
+  if(s.word!==null&&s.word!==undefined){
+    VIEW=s.v||'browse';nav();
+    showWord(+s.word,{noPush:true});
+    return;
+  }
+  if(s.v==='browse'){BROWSE.deck=s.deck||'all';BROWSE.page=s.page||0;}
+  go(s.v||'home',{noPush:true});
+}
+window.addEventListener('popstate',function(){
+  if(!STACK.length)return; /* 앱 첫 화면에서 뒤로 → 브라우저가 알아서 나감 */
+  const s=STACK.pop();
+  applyScreen(s);
+});
+function goBack(){
+  if(STACK.length){history.back();return;}
+  go('home',{noPush:true});
+}
+function backBar(label){
+  return '<div class="backbar"><button type="button" class="backbtn" onclick="goBack()" aria-label="뒤로 가기">← 뒤로</button>'+(label?'<span class="mut small">'+esc(label)+'</span>':'')+'</div>';
+}
+/* ============ 키보드 조작 ============ */
+let KBSEL=-1;
+function isTyping(e){
+  const t=e&&e.target;
+  return !!(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable));
+}
+function optButtons(){return Array.prototype.slice.call(document.querySelectorAll('.opt'));}
+function kbSelect(i){
+  const os=optButtons();if(!os.length)return;
+  KBSEL=(i+os.length)%os.length;
+  os.forEach(function(b,j){b.classList.toggle('kbf',j===KBSEL);});
+  try{os[KBSEL].scrollIntoView({block:'nearest'});}catch(e){}
+}
+function kbClickOpt(i){
+  const os=optButtons();if(!os[i])return;
+  os[i].click();
+}
+function kbAnswered(){return !!(QUIZ&&QUIZ.answered);}
+document.addEventListener('keydown',function(e){
+  if(isTyping(e))return;
+  const k=e.key;
+  if(k==='Escape'){
+    const p=document.getElementById('navMorePanel');
+    if(p&&!p.hidden){closeNavMore();e.preventDefault();return;}
+    if(STACK.length||VIEW!=='home'){goBack();e.preventDefault();}
+    return;
+  }
+  /* 암기카드 */
+  if(VIEW==='cards'&&CARD){
+    if(k==='ArrowLeft'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(false);return;}
+    if(k==='ArrowRight'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(true);return;}
+    if(k===' '||k==='Spacebar'||k==='Enter'||k==='ArrowUp'||k==='ArrowDown'){e.preventDefault();CARD.waiting?cardNext():cardTap();return;}
+  }
+  /* 오늘 복습 */
+  if(VIEW==='review'&&REVIEW){
+    if(k==='ArrowLeft'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(false);return;}
+    if(k==='ArrowRight'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(true);return;}
+    if(k===' '||k==='Spacebar'||k==='Enter'||k==='ArrowUp'||k==='ArrowDown'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewTap();return;}
+  }
+  /* 진단: 1 알아요 · 2 애매해요 · 3 몰라요 */
+  if(VIEW==='diag'){
+    if(k==='1'){e.preventDefault();diagAnswer(true);return;}
+    if(k==='2'){e.preventDefault();diagUnsure();return;}
+    if(k==='3'){e.preventDefault();diagAnswer(false);return;}
+  }
+  /* 퀴즈·동의어·비교·전치사: 1~4, ↑↓, Enter, → */
+  const inQuiz=(VIEW==='quiz'||VIEW==='syn'||VIEW==='disc'||VIEW==='prep')&&QUIZ&&QUIZ.qs&&QUIZ.qs[QUIZ.qi];
+  if(inQuiz){
+    const os=optButtons();
+    if(os.length){
+      if(k>='1'&&k<='4'){const i=+k-1;if(i<os.length){e.preventDefault();kbClickOpt(i);}return;}
+      if(k==='ArrowDown'){e.preventDefault();kbSelect(KBSEL<0?0:KBSEL+1);return;}
+      if(k==='ArrowUp'){e.preventDefault();kbSelect(KBSEL<=0?os.length-1:KBSEL-1);return;}
+      if(k==='Enter'||k===' '||k==='Spacebar'){
+        e.preventDefault();
+        if(kbAnswered())quizNext();
+        else if(KBSEL>=0)kbClickOpt(KBSEL);
+        return;
+      }
+    }
+    if(kbAnswered()&&(k==='ArrowRight'||k==='Enter')){e.preventDefault();quizNext();return;}
+  }
+});
+
 /* ============ 상태 ============ */
 function blankState(){return {theme:defaultTheme(),fontScale:1,exam:defaultExam(),diag:{done:false,deck:'konkuk',idx:0,known:{},unsure:[],unknown:[],hist:[]},plan:{start:null,mix:false},box:{},due:{},succ:{},wrong:{},seen:{},stats:{cards:{c:0,n:0},quiz:{c:0,n:0},syn:{c:0,n:0},prep:{c:0,n:0},blank:{c:0,n:0},review:{c:0,n:0},type:{c:0,n:0},disc:{c:0,n:0}},streak:{last:null,n:0},today:{}};}
 let S=blankState();
@@ -728,6 +902,65 @@ function load(){try{const raw=localStorage.getItem(LSKEY);if(raw){const p=JSON.p
   /* due: 예전 날짜 문자열(YYYY-MM-DD)은 그 날짜 00:00(ms epoch)로 변환 */
   for(const k in S.due){if(typeof S.due[k]==='string'){const m=/^\d{4}-\d{2}-\d{2}$/.exec(S.due[k]);S.due[k]=m?new Date(S.due[k]+'T00:00:00').getTime():Date.now();}}
 }}}catch(e){}}
+/* ============ 기기 간 진도 백업 (JSON 내보내기·불러오기) ============ */
+function exportProgress(){
+  try{
+    const keys={};let n=0;
+    for(let i=0;i<localStorage.length;i++){
+      const k=localStorage.key(i);
+      if(k===LSKEY||k.indexOf('vocabNew')===0){keys[k]=localStorage.getItem(k);n++;}
+    }
+    if(!n)keys[LSKEY]=JSON.stringify(S);
+    const payload={app:'vocab-new',version:2,exportedAt:new Date().toISOString(),keys:keys};
+    const blob=new Blob([JSON.stringify(payload,null,1)],{type:'application/json'});
+    const d=new Date();
+    const ds=d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download='vocab-new-진도백업-'+ds+'.json';
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1200);
+    toast('진도 JSON을 내려받았어요');
+  }catch(e){toast('내보내기에 실패했어요');}
+}
+function importProgressPick(){
+  const f=$('importFile');if(f)f.click();
+}
+function importProgressFile(inp){
+  const file=inp&&inp.files&&inp.files[0];
+  if(!file)return;
+  if(file.size>5*1024*1024){toast('파일이 너무 커요 (5MB 이하만 불러올 수 있어요)');inp.value='';return;}
+  const rd=new FileReader();
+  rd.onload=function(){
+    try{
+      const p=JSON.parse(String(rd.result||''));
+      if(!p||p.app!=='vocab-new'||!p.keys||typeof p.keys!=='object'||Array.isArray(p.keys))throw new Error('형식');
+      const ks=Object.keys(p.keys);
+      if(!ks.length)throw new Error('빈 파일');
+      if(ks.length>50)throw new Error('키가 너무 많음');
+      for(const k of ks){
+        if(k!==LSKEY&&k.indexOf('vocabNew')!==0)throw new Error('알 수 없는 키');
+        const v=p.keys[k];
+        if(typeof v!=='string'||v.length>4*1024*1024)throw new Error('값 형식');
+        if(k===LSKEY){const st=JSON.parse(v);if(!st||typeof st!=='object'||!st.diag)throw new Error('진도 형식');}
+      }
+      const when=p.exportedAt?new Date(p.exportedAt).toLocaleString('ko-KR'):'날짜 정보 없음';
+      if(!confirm('이 기기의 진도를 백업 파일로 덮어쓸까요?\n백업: '+when+'\n지금 진도는 사라집니다.')){inp.value='';return;}
+      ks.forEach(function(k){localStorage.setItem(k,p.keys[k]);});
+      toast('진도를 복원했어요. 새로고침합니다');
+      setTimeout(function(){location.reload();},500);
+    }catch(err){toast('불러올 수 없는 파일이에요 ('+(err.message||'형식 오류')+')');}
+    inp.value='';
+  };
+  rd.onerror=function(){toast('파일을 읽지 못했어요');inp.value='';};
+  rd.readAsText(file);
+}
+function backupCardHTML(){
+  return '<section class="card"><div class="card-head"><h2>기기 간 진도 백업</h2><span class="mut">JSON 파일</span></div>'
+  +'<p class="mut">폰·아이패드·PC의 진도(간격 복습·진단·플랜·오답·설정)를 파일 하나로 옮겨요. 내보낸 파일은 이 기기 밖(드라이브·메일)에 두고, 다른 기기에서 불러오면 그 기기 진도를 덮어써요.</p>'
+  +'<div class="row"><button class="btn btn-p" type="button" onclick="exportProgress()">진도 JSON 내보내기</button><button class="btn btn-n" type="button" onclick="importProgressPick()">진도 JSON 불러오기</button></div>'
+  +'<input type="file" id="importFile" accept="application/json,.json" hidden onchange="importProgressFile(this)">'
+  +'<p class="small mut" style="margin:10px 0 0">불러오기는 형식을 검사한 뒤 확인을 한 번 받고 복원해요. 백업 파일이 없으면 지금 진도는 그대로예요.</p></section>';
+}
 /* ============ 표제어 색인 (덱 간 중복 1,293건 → 한 단어로) ============
    덱별 학습·진단 분모는 그대로 두고, 플랜·카드·복습·퀴즈의 통합 큐에서만
    표제어(소문자 정규화) 1회로 묶는다. 대표 항목은 기출 표시가 있는 것 →
@@ -942,7 +1175,7 @@ function unknownIdx(){
 function planOrder(){
   /* 우선순위: 기출(src) → 애매해요(unsure) → 완전 모름 → 단어장 순서 */
   const arr=unknownIdx();
-  const deckRank={konkuk:0,cau:1,khu:2,sejong:3,dongguk:4,academy:5,top5:6,extra:7};
+  const deckRank={konkuk:0,cau:1,khu:2,sejong:3,dongguk:4,academy:5,top5:6,extra:7,ssu:8,inha:9};
   arr.sort(function(a,b){
     const sa=srcFlag(a)?0:1,sb=srcFlag(b)?0:1;
     if(sa!==sb)return sa-sb;
@@ -957,7 +1190,7 @@ function planOrder(){
        비기출은 덱별로 번갈아 뽑아, 기출이 없는 학원·성한중경외 덱이 밀리지 않게 한다. */
     const srcs=arr.filter(function(i){return srcFlag(i);});
     const nons=arr.filter(function(i){return !srcFlag(i);});
-    const buckets={};const deckOrder=['academy','top5','konkuk','cau','khu','sejong','dongguk','extra'];
+    const buckets={};const deckOrder=['academy','top5','konkuk','cau','khu','sejong','dongguk','extra','ssu','inha'];
     nons.forEach(function(i){const d=WORDS[i].deck;(buckets[d]=buckets[d]||[]).push(i);});
     const fair=[];let added=true;
     while(added){added=false;for(const d of deckOrder){const bk=buckets[d];if(bk&&bk.length){fair.push(bk.shift());added=true;}}}
@@ -1258,14 +1491,14 @@ function meanLine(e){
 }
 function entryHTML(e,showAll){
   let h='';
-  h+='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span></div>';
+  h+='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
   h+='<div class="chiprow">';
   if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
   h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
   h+='<p class="mean">'+esc(meanLine(e))+'</p>';
   if(e.nu)h+='<p class="mut">'+esc(e.nu)+'</p>';
-  if(e.ex)h+='<p class="ex">'+esc(e.ex)+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
-  if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
+  if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
+  if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
   if(showAll){
     if(e.syn&&e.syn.length)h+='<p><b>동의어</b> '+e.syn.map(function(s){return esc(s[0])+'('+esc(s[1]||'')+')';}).join(' · ')+'</p>';
     if(e.ant&&e.ant.length)h+='<p><b>반의어</b> '+e.ant.map(function(s){return esc(s[0])+'('+esc(s[1]||'')+')';}).join(' · ')+'</p>';
@@ -1277,18 +1510,18 @@ function entryHTML(e,showAll){
 /* 한 뜻씩 카드: s=0은 1차 뜻 카드(1차 뜻+예문만), s>=1은 ms[s-1] 한 뜻만 보여주는 별도 카드 (예문 없음) */
 function cardHTML(e,s){
   if(s===0){
-    let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span></div>';
+    let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
     h+='<div class="chiprow">';
     if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
     h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
     h+='<p class="mean">'+esc(e.mean||'')+'</p>';
     if(e.nu)h+='<p class="mut">'+esc(e.nu)+'</p>';
-    if(e.ex)h+='<p class="ex">'+esc(e.ex)+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
-    if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
+    if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
+    if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
     return h;
   }
   const sense=(e.ms||[])[s-1];
-  let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span></div>';
+  let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
   h+='<div class="chiprow"><span class="chip o">'+(s+1)+'번째 뜻</span></div>';
   h+='<p class="mean">'+esc(sense||'')+'</p>';
   h+='<p class="mut">이 단어의 또 다른 뜻이에요. 첫 번째 뜻 카드와 따로 외워요.</p>';
@@ -1298,17 +1531,19 @@ function cardHTML(e,s){
 /* ============ 화면 이동 ============ */
 const VIEWS=[['home','홈'],['diag','진단'],['plan','플랜'],['analysis','내 어휘 분석'],['cards','암기카드'],['review','오늘 복습'],['quiz','퀴즈'],['syn','동의어'],['disc','헷갈리는 단어'],['prep','전치사'],['wrong','오답노트'],['browse','단어장']];
 let VIEW='home';
+let SHOWWORD=null; /* 단어 상세를 보고 있으면 그 인덱스 */
 let QUIZ=null; /* {mode,pool,qs,qi,score,answered} */
 let CARD=null; /* {list,qi,flipped} — list는 {idx,s} 단위 */
 let REVIEW=null; /* {list,qi,flipped} — list는 {idx,s} 단위 */
 let DIAGDECK='konkuk';
 let DIAGMEAN=false; /* 진단 카드 뜻 보기 여부 (세션용 — 뜻을 가리고 단어만 보여줌) */
 let DIAGLAST=-1; /* 마지막으로 본 진단 단어 idx (단어가 바뀌면 뜻 보기 초기화) */
+let DIAGPREV=null; /* 방금 답한 진단 단어 — 다음 카드 위에 뜻을 한 번 더 보여준다 */
 let DIAGALL_CONFIRM=null; /* 'known' | 'unknown' — 전부 알아요/몰라요 두 번 눌러 확인 */
 let DIAGREDO_CONFIRM=false; /* 단어장 진단 다시 하기 확인 */
 let DIAGRESET_CONFIRM=false; /* 진단 전체 다시 하기 확인 */
 const NAV_MAIN=[['home','홈'],['plan','플랜'],['cards','암기카드'],['quiz','퀴즈'],['review','복습']];
-const NAV_MORE=[['diag','진단','아는 단어 걸러내기'],['analysis','내 어휘 분석','외움·약한 단어'],['syn','동의어','동의어 찾기 20·30'],['disc','헷갈리는 단어','Day 11부터'],['prep','전치사·연어','검증된 48문항'],['wrong','오답노트','틀린 단어 모아보기'],['browse','단어장','8덱 전체 검색']];
+const NAV_MORE=[['diag','진단','아는 단어 걸러내기'],['analysis','내 어휘 분석','외움·약한 단어'],['syn','동의어','동의어 찾기 20·30'],['disc','헷갈리는 단어','Day 11부터'],['prep','전치사·연어','검증된 48문항'],['wrong','오답노트','틀린 단어 모아보기'],['browse','단어장',DECKS.length+'덱 전체 검색']];
 const NAV_ICON={
   home:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.4 12 4l8 6.4V19a1.6 1.6 0 0 1-1.6 1.6h-3.2v-6H8.8v6H5.6A1.6 1.6 0 0 1 4 19v-8.6Z"/></svg>',
   plan:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="3"/><path d="M8.2 3.4v3.4M15.8 3.4v3.4M3.6 10h16.8"/></svg>',
@@ -1356,7 +1591,11 @@ document.addEventListener('click',function(e){
   closeNavMore();
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNavMore();});
-function go(v){
+function go(v,opts){
+  const noPush=!!(opts&&opts.noPush);
+  if(!noPush&&!(v===VIEW&&SHOWWORD===null&&v!=='browse'))pushScreen(screenNow());
+  SHOWWORD=null;
+  if(v==='quiz'||v==='syn'||v==='disc'||v==='prep')QUIZ=null; /* 메뉴로 돌아오면 진행 중 퀴즈 상태를 비운다 */
   VIEW=v;nav();
   if(v==='home')renderHome();
   else if(v==='diag')renderDiag();
@@ -1372,6 +1611,12 @@ function go(v){
   else if(v==='browse')renderBrowse();
   window.scrollTo(0,0);
 }
+/* 덱 필터로 들어가기 — 뒤로가기로 직전 화면에 돌아온다 */
+function openDeck(key){
+  pushScreen(screenNow());
+  BROWSE.deck=key;BROWSE.page=0;
+  go('browse',{noPush:true});
+}
 function setExam(k){
   if(!EXAMS[k])return;
   S.exam=k;save();
@@ -1381,7 +1626,7 @@ function setExam(k){
 function renderHome(){
   const t=todayStr();
   const td=S.today[t]||{studied:0,correct:0,total:0};
-  const total=WORDS.length; /* 8덱 수록 레코드 */
+  const total=WORDS.length; /* 전체 덱 수록 레코드 */
   const uniqN=UNIQ.length;  /* 고유 표제어 */
   const knownN=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
   const unsureN=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
@@ -1444,7 +1689,7 @@ function renderHome(){
     +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>'+(S.diag.done?'모르는 단어':'아직 안 푼 단어')+'</span></div>'
     +'<div class="stat"><b>'+learnedCount().toLocaleString()+'</b><span>외운 단어 (다른 날 3번 맞힘)</span></div>'
   +'</div>'
-  +'<p class="mut">8개 덱에 <b>'+total.toLocaleString()+'개</b>가 수록돼 있고, 같은 단어가 겹쳐 실제로 외울 단어는 <b>'+uniqN.toLocaleString()+'개</b>예요. 덱별 진단은 수록 그대로 세고, 플랜·카드·복습은 고유 단어로 한 번만 나와요.</p>'
+  +'<p class="mut">'+DECKS.length+'개 덱에 <b>'+total.toLocaleString()+'개</b>가 수록돼 있고, 같은 단어가 겹쳐 실제로 외울 단어는 <b>'+uniqN.toLocaleString()+'개</b>예요. 덱별 진단은 수록 그대로 세고, 플랜·카드·복습은 고유 단어로 한 번만 나와요.</p>'
   +(S.diag.done
     ?'<p class="mut">진단 완료 · 모르는 단어 '+unknownN.toLocaleString()+'개'+(unsureN?' (애매해요 '+unsureN.toLocaleString()+'개 포함)':'')+'를 플랜에 나눠 외워요.</p>'
     :'')
@@ -1452,7 +1697,7 @@ function renderHome(){
   +'<section class="card"><div class="card-head"><h2>덱 현황</h2><span class="mut">아는 단어 / 고유 단어</span></div>'
   +'<div class="deckgrid">'+deckRows.map(function(r){
     const p=r.tot?Math.round(r.done/r.tot*100):0;
-    return '<button class="deck" onclick="BROWSE.deck=\''+r.key+'\';BROWSE.page=0;go(\'browse\')"><span class="deck-name">'+esc(r.name)+'</span><span class="deck-num"><b>'+r.done.toLocaleString()+'</b> / '+r.tot.toLocaleString()+'</span><span class="minibar"><i style="width:'+p+'%"></i></span></button>';
+    return '<button class="deck" onclick="openDeck(\''+r.key+'\')"><span class="deck-name">'+esc(r.name)+'</span><span class="deck-num"><b>'+r.done.toLocaleString()+'</b> / '+r.tot.toLocaleString()+'</span><span class="minibar"><i style="width:'+p+'%"></i></span></button>';
   }).join('')+'</div></section>'
   +'<section class="card"><div class="card-head"><h2>모드별 정답률</h2><span class="mut">푼 문제 기준</span></div>'
   +modes.map(function(m){const v=accOf(m[0]);return '<div class="srow"><span>'+m[1]+'</span><b'+(v?'':' class="none"')+'>'+(v||'—')+'</b></div>';}).join('')
@@ -1460,7 +1705,8 @@ function renderHome(){
   +'<section class="card"><h2>시험까지</h2>'
   +'<p><b>'+esc(ex.name)+' '+ex.date+'</b> · '+(dLeft>=0?('D-'+dLeft+'일'):'시험이 지났어요')+'</p>'
   +'<p class="mut">경희대 12/25 · 숭실대 1/5 · 인하대 1/8 — 플랜에서 시험을 바꾸면 복습 일정이 그 시험에 맞춰져요. 기출에 나온 단어(기출 표시)는 플랜에서 먼저 외워요.</p>'
-  +'<button class="btn btn-w" onclick="go(\'plan\')">플랜에서 시험 바꾸기</button></section>';
+  +'<button class="btn btn-w" onclick="go(\'plan\')">플랜에서 시험 바꾸기</button></section>'
+  +backupCardHTML();
 }
 /* ============ 진단 ============ */
 function diagDeckList(deck){
@@ -1508,7 +1754,7 @@ function renderDiag(){
       +'<p class="hint">뜻을 떠올려 보세요. 이미 아는 단어는 뜻을 안 보고 바로 눌러도 돼요.</p>'
       +'<button class="btn btn-n" onclick="DIAGMEAN=true;renderDiag()">뜻 보기</button>';
     }
-    body='<div class="card"><div class="mut">'+esc(DECKNAME[DIAGDECK])+' · '+(S.diag.idx+1)+' / '+list.length+' · 전체 '+(totalDone)+'개 체크됨</div>'
+    body='<div class="card">'+(DIAGPREV?'<div class="confirm'+(DIAGPREV.ok?'':' n')+'">방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(DIAGPREV.mean)+' · '+DIAGPREV.kind+' 처리됨</div>':'')+'<div class="mut">'+esc(DECKNAME[DIAGDECK])+' · '+(S.diag.idx+1)+' / '+list.length+' · 전체 '+(totalDone)+'개 체크됨</div>'
     +'<div class="bar"><i style="width:'+Math.round(totalDone/list.length*100)+'%"></i></div>'
     +diagEntry
     +'<div class="row"><button class="btn btn-g" onclick="diagAnswer(true)">알아요</button><button class="btn btn-n" onclick="diagUnsure()">애매해요</button><button class="btn btn-p" onclick="diagAnswer(false)">몰라요</button></div>'
@@ -1518,14 +1764,15 @@ function renderDiag(){
   const allKnown=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
   const allUnsure=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
   const allUnknown=unknownIdx().length;
-  $('app').innerHTML='<div class="card"><h2>진단 — 아는 단어 걸러내기</h2>'
+  $('app').innerHTML=backBar('진단')+'<div class="card"><h2>진단 — 아는 단어 걸러내기</h2>'
   +'<p class="mut">단어와 뜻을 보고 알아요/애매해요/몰라요를 눌러요. 모르는 단어만 플랜에 들어가요. 중간에 나가도 이어서 할 수 있어요. (단어장별 분모는 수록 그대로, 진단 현황은 고유 단어 기준)</p>'
   +'<div class="grid">'+decks+'</div>'
   +'<div class="row" style="margin-top:10px"><button class="'+(DIAGALL_CONFIRM==='unknown'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(false)">'+(DIAGALL_CONFIRM==='unknown'?'정말 전부 몰라요? (한 번 더 누르면 실행)':'이 단어장 전부 몰라요')+'</button><button class="'+(DIAGALL_CONFIRM==='known'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(true)">'+(DIAGALL_CONFIRM==='known'?'정말 전부 알아요? (한 번 더 누르면 실행)':'이 단어장 전부 알아요')+'</button></div>'
   +'</div>'+body
   +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+(UNIQ.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
   +'<button class="btn btn-w" onclick="finishDiag()">진단 마치고 플랜 보기</button>'
-  +'<button class="btn btn-n" style="margin-top:10px" onclick="diagResetAll()">'+(DIAGRESET_CONFIRM?'정말 진단을 처음부터 전부 다시 할까요?':'진단 전체 다시 하기')+'</button></div>';
+  +'<button class="btn btn-n" style="margin-top:10px" onclick="diagResetAll()">'+(DIAGRESET_CONFIRM?'정말 진단을 처음부터 전부 다시 할까요?':'진단 전체 다시 하기')+'</button></div>'
+  +'<p class="kbhint">키보드 1 알아요 · 2 애매해요 · 3 몰라요 · Esc 뒤로</p>';
 }
 function diagRemoveUnsure(idx){
   const u=(S.diag.unsure||[]).indexOf(idx);
@@ -1534,10 +1781,11 @@ function diagRemoveUnsure(idx){
 function diagPrevState(idx){return {k:S.diag.known[idx]?1:0,un:S.diag.unknown.indexOf(idx)>=0?1:0,us:(S.diag.unsure||[]).indexOf(idx)>=0?1:0};}
 function pushDiagHist(e){if(!S.diag.hist)S.diag.hist=[];S.diag.hist.push(e);if(S.diag.hist.length>100)S.diag.hist.splice(0,S.diag.hist.length-100);}
 function diagResetConfirms(){DIAGALL_CONFIRM=null;DIAGREDO_CONFIRM=false;DIAGRESET_CONFIRM=false;}
-function diagSwitchDeck(d){diagResetConfirms();DIAGMEAN=false;DIAGDECK=d;S.diag.deck=d;S.diag.idx=0;save();renderDiag();}
+function diagSwitchDeck(d){diagResetConfirms();DIAGMEAN=false;DIAGPREV=null;DIAGDECK=d;S.diag.deck=d;S.diag.idx=0;save();renderDiag();}
 function diagAnswer(known){
   const list=diagDeckList(DIAGDECK);
   const idx=list[S.diag.idx];
+  if(idx!==undefined)DIAGPREV={w:WORDS[idx].w,mean:meanLine(WORDS[idx]),kind:known?'알아요':'몰라요',ok:!!known};
   const p=diagPrevState(idx);
   pushDiagHist({t:0,deck:DIAGDECK,pos:S.diag.idx,idx:idx,k:p.k,un:p.un,us:p.us});
   if(known){S.diag.known[idx]=1;const u=S.diag.unknown.indexOf(idx);if(u>=0)S.diag.unknown.splice(u,1);diagRemoveUnsure(idx);}
@@ -1547,6 +1795,7 @@ function diagAnswer(known){
 function diagUnsure(){
   const list=diagDeckList(DIAGDECK);
   const idx=list[S.diag.idx];
+  if(idx!==undefined)DIAGPREV={w:WORDS[idx].w,mean:meanLine(WORDS[idx]),kind:'애매해요',ok:false};
   const p=diagPrevState(idx);
   pushDiagHist({t:0,deck:DIAGDECK,pos:S.diag.idx,idx:idx,k:p.k,un:p.un,us:p.us});
   if(S.diag.unknown.indexOf(idx)<0)S.diag.unknown.push(idx);
@@ -1604,12 +1853,12 @@ function diagResetAll(){
   diagResetConfirms();
   S.diag={done:false,deck:DIAGDECK,idx:0,known:{},unsure:[],unknown:[],hist:[]};
   S.plan.start=null;
-  DIAGMEAN=false;DIAGLAST=-1;save();renderDiag();
+  DIAGMEAN=false;DIAGLAST=-1;DIAGPREV=null;save();renderDiag();
 }
 function nextDiagDeck(){
   const order=DECKS.map(function(d){return d[0];});
   const i=order.indexOf(DIAGDECK);
-  diagResetConfirms();DIAGMEAN=false;
+  diagResetConfirms();DIAGMEAN=false;DIAGPREV=null;
   DIAGDECK=order[(i+1)%order.length];
   S.diag.deck=DIAGDECK;S.diag.idx=0;save();renderDiag();
 }
@@ -1664,7 +1913,7 @@ function renderPlan(){
   +'<p class="mut">목표 시험을 골라요. 플랜 길이와 복습 일정이 그 시험에 맞춰져요.</p>'
   +'<div class="grid three">'+examBtns+'</div>'
   +'<p style="margin-top:12px">모르는 단어 <b>'+unknownN.toLocaleString()+'개</b>(고유 단어 기준) 중 기출 단어 <b>'+srcN.toLocaleString()+'개</b>가 먼저 나와요. 하루 새 단어는 최대 <b>'+NEW_CAP+'개</b>까지만 — 한 번에 너무 많이 외우면 복습량이 감당이 안 돼서, 나머지는 대기해요.</p>'
-  +'<p class="mut">고유 단어 기준이에요: 8덱에 '+WORDS.length.toLocaleString()+'개가 수록됐지만 같은 단어가 겹쳐 '+ (WORDS.length-UNIQ.length).toLocaleString() +'개가 중복이라, 실제로 외울 단어는 <b>'+UNIQ.length.toLocaleString()+'개</b>예요. 12일 × 150칸 = 1,800칸은 모두 서로 다른 단어로 채워지고, 같은 단어는 두 번 나오지 않아요.</p>'
+  +'<p class="mut">고유 단어 기준이에요: '+DECKS.length+'덱에 '+WORDS.length.toLocaleString()+'개가 수록됐지만 같은 단어가 겹쳐 '+ (WORDS.length-UNIQ.length).toLocaleString() +'개가 중복이라, 실제로 외울 단어는 <b>'+UNIQ.length.toLocaleString()+'개</b>예요. 12일 × 150칸 = 1,800칸은 모두 서로 다른 단어로 채워지고, 같은 단어는 두 번 나오지 않아요.</p>'
   +(info.reviewOnly
     ?'<p class="mut">⚠️ 시험까지 '+info.daysLeft+'일밖에 안 남아서 <b>복습 전용 플랜</b>이에요. 새 단어는 없고, 그동안 외운 단어를 복습하고 시험 전날 최종 점검해요.</p>'
     :'<p class="mut">새 단어 '+info.newDays+'일 + 마지막 '+Math.max(0,info.totalDays-info.newDays)+'일 복습·최종 점검 = 총 '+info.totalDays+'일 플랜이에요.</p>')
@@ -1711,7 +1960,7 @@ function leechCards(){
   go('cards');
 }
 function renderAnalysis(){
-  const total=WORDS.length;      /* 8덱 수록 */
+  const total=WORDS.length;      /* 전체 덱 수록 */
   const uniqN=UNIQ.length;       /* 고유 표제어 */
   const diagDone=!!S.diag.done;
   const knownSet={};Object.keys(S.diag.known).forEach(function(k){knownSet[+k]=1;});
@@ -1744,7 +1993,7 @@ function renderAnalysis(){
     +'<div class="legend"><span><b style="color:var(--acc2)">■</b> 외움 '+masteredN.toLocaleString()+'개 ('+pct(masteredN)+'%)</span><span><b style="color:var(--warn)">■</b> 외우는 중 '+inProgN.toLocaleString()+'개 ('+pct(inProgN)+'%)</span><span><b>■</b> 아직 안 시작 '+notStartN.toLocaleString()+'개 ('+pct(notStartN)+'%)</span></div>'
     +'<div class="grid" style="margin-top:12px">'
     +'<div class="stat"><b>'+uniqN.toLocaleString()+'</b><span>고유 단어</span></div>'
-    +'<div class="stat"><b>'+total.toLocaleString()+'</b><span>8덱 수록</span></div>'
+    +'<div class="stat"><b>'+total.toLocaleString()+'</b><span>'+DECKS.length+'덱 수록</span></div>'
     +'<div class="stat"><b>'+knownN.toLocaleString()+'</b><span>아는 단어(진단)</span></div>'
     +'<div class="stat"><b>'+unsureN.toLocaleString()+'</b><span>애매해요</span></div>'
     +'<div class="stat"><b>'+unknownN.toLocaleString()+'</b><span>'+(S.diag.done?'모르는 단어':'아직 안 푼 단어')+'</span></div>'
@@ -1794,7 +2043,7 @@ function renderAnalysis(){
       h+='<p>아직 틀린 단어가 없어요. 퀴즈나 복습에서 틀리면 여기에 모여요.</p>';
     }else{
       h+='<p class="mut">틀린 횟수가 많은 순이에요. 이 단어들은 따로 시간을 들여서 잡는 게 좋아요.</p>'
-      +leeches.slice(0,10).map(function(i){const e=WORDS[i];return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span></div>';}).join('')
+      +leeches.slice(0,10).map(function(i){const e=WORDS[i];return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span>'+spkBtn(e.w)+'</div>';}).join('')
       +'<div class="row" style="margin-top:12px"><button class="btn btn-p" onclick="leechCards()">이 단어들로 카드 보기</button><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'wrong\',20)">오답 다시 풀기</button></div>';
     }
     h+='</div>';
@@ -1859,7 +2108,7 @@ function guideHTML(){
   +'<p><b>7. 한 뜻씩 외우기</b> — González-Fernández &amp; Webb 2024: 두 번째 뜻을 외우는 건 새 단어를 외우는 것만큼 어려워요. 1차 뜻부터 외우고, 두 번째 뜻은 나중에 별도 카드로 나와요.</p>'
   +'<p><b>8. 틀리면 바로 정답 보기</b> — Pashler et al. 2005: 틀린 뒤 바로 정답을 보여주면 일주일 뒤 기억이 크게 올랐어요. 이 앱은 틀리면 바로 뜻과 예문을 보여줘요.</p>'
   +'<p><b>9. 객관식은 시험 연습용</b> — Roediger & Marsh 2005; Rowland 2014: 객관식은 ‘알아보기’라서 직접 써보는 것보다 외우는 효과가 약해요. 객관식은 시험 막바지 시뮬레이션으로 쓰고, 평소 학습은 직접 써보기를 먼저 해요.</p>'
-  +'<p class="mut">솔직한 얘기: 4,942개를 2주 만에 완벽히 외우는 건 연구상으로도 무리예요. 아는 단어는 걸러내고, 기출 단어부터, 자주 틀리는 단어부터 — 외울 양을 줄이는 게 먼저예요.</p></div>';
+  +'<p class="mut">솔직한 얘기: '+WORDS.length.toLocaleString()+'개를 2주 만에 완벽히 외우는 건 연구상으로도 무리예요. 아는 단어는 걸러내고, 기출 단어부터, 자주 틀리는 단어부터 — 외울 양을 줄이는 게 먼저예요.</p></div>';
 }
 
 /* ============ 암기카드 (한 뜻씩) ============ */
@@ -1895,7 +2144,7 @@ function renderCards(){
   const pct=CARD.list.length?Math.round((CARD.qi+1)/CARD.list.length*100):0;
   let buttons='';
   if(CARD.waiting){
-    buttons='<p class="hint" style="text-align:center;margin:12px 0 0">뜻을 확인했으면 다음 단어로 가요</p><div class="row"><button class="btn btn-n" onclick="cardBack()">← 이전 카드</button><button class="btn btn-p" onclick="cardNext()">다음 단어 →</button></div>';
+    buttons='<div class="confirm'+(CARD.justKnown?'':' n')+'">'+(CARD.justKnown?'알아요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div><div class="row"><button class="btn btn-n" onclick="cardBack()">← 이전 카드</button><button class="btn btn-p" onclick="cardNext()">다음 단어 →</button></div>';
   }else{
     buttons='<div class="row"><button class="btn btn-g" onclick="cardAnswer(true)">알아요</button><button class="btn btn-p" onclick="cardAnswer(false)">몰라요</button></div>'
     +'<div class="row"><button class="btn btn-n" onclick="cardBack()">← 이전 카드</button><button class="btn btn-n" onclick="cardNext()">다음 단어 →</button></div>';
@@ -1904,16 +2153,17 @@ function renderCards(){
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">암기카드 · '+senseLabel+'</span><span class="fcount">'+(CARD.qi+1)+' / '+CARD.list.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
   +'<div class="card flash" onclick="cardTap()">'
-  +(CARD.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
+  +(CARD.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
   +'</div>'
-  +'<div class="factions">'+buttons+'</div></div>';
+  +'<div class="factions">'+buttons+'</div>'
+  +'<p class="kbhint">키보드 ← 몰라요 · → 알아요 · Space/Enter 뒤집기</p></div>';
 }
 function cardTap(){
   if(CARD.waiting){cardNext();return;}
   CARD.flipped=!CARD.flipped;renderCards();
 }
 function cardNext(){
-  CARD.qi=(CARD.qi+1)%CARD.list.length;CARD.flipped=false;CARD.waiting=false;renderCards();
+  CARD.qi=(CARD.qi+1)%CARD.list.length;CARD.flipped=false;CARD.waiting=false;CARD.justKnown=false;renderCards();
 }
 function cardSnap(idx,pos){
   const t=todayStr();
@@ -1961,10 +2211,8 @@ function cardAnswer(known){
   if(!CARD.hist)CARD.hist=[];
   CARD.hist.push(cardSnap(idx,CARD.qi));
   markSeen(idx);record('cards',known);srsUpdate(idx,known);
-  if(!known){
-    CARD.flipped=true;CARD.waiting=true;renderCards();return;
-  }
-  CARD.qi=(CARD.qi+1)%CARD.list.length;CARD.flipped=false;renderCards();
+  /* 알아요를 눌러도 바로 넘기지 않고 뜻·예문을 한 번 더 보여준다 */
+  CARD.flipped=true;CARD.waiting=true;CARD.justKnown=!!known;renderCards();
 }
 /* ============ 오늘 복습 (간격 복습, 한 뜻씩) ============ */
 function renderReview(){
@@ -1985,7 +2233,7 @@ function renderReview(){
   const pct=Math.round((REVIEW.qi+1)/REVIEW.list.length*100);
   let buttons='';
   if(REVIEW.waiting){
-    buttons='<p class="hint" style="text-align:center;margin:12px 0 0">뜻을 확인했으면 다음 단어로 가요</p><button class="btn btn-p" onclick="reviewAdvance()">다음 단어 →</button>';
+    buttons='<div class="confirm'+(REVIEW.justKnown?'':' n')+'">'+(REVIEW.justKnown?'맞았어요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div><button class="btn btn-p" onclick="reviewAdvance()">다음 단어 →</button>';
   }else{
     buttons='<div class="row"><button class="btn btn-g" onclick="reviewAnswer(true)">맞았어요</button><button class="btn btn-p" onclick="reviewAnswer(false)">틀렸어요</button></div>';
   }
@@ -1993,9 +2241,10 @@ function renderReview(){
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">오늘 복습</span><span class="fcount">'+(REVIEW.qi+1)+' / '+REVIEW.list.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">복습 '+box+'단계 · '+senseLabel+' · 단어를 보고 뜻을 떠올린 뒤 눌러요</div></div>'
   +'<div class="card flash" onclick="reviewTap()">'
-  +(REVIEW.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
+  +(REVIEW.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
   +'</div>'
-  +'<div class="factions">'+buttons+'</div></div>';
+  +'<div class="factions">'+buttons+'</div>'
+  +'<p class="kbhint">키보드 ← 틀렸어요 · → 맞았어요 · Space/Enter 뒤집기</p></div>';
 }
 function reviewTap(){
   if(REVIEW.waiting){reviewAdvance();return;}
@@ -2004,10 +2253,7 @@ function reviewTap(){
 function reviewAnswer(correct){
   const idx=REVIEW.list[REVIEW.qi].idx;
   markSeen(idx);record('review',correct);srsUpdate(idx,correct);
-  if(!correct){
-    REVIEW.flipped=true;REVIEW.waiting=true;renderReview();return;
-  }
-  reviewAdvance();
+  REVIEW.flipped=true;REVIEW.waiting=true;REVIEW.justKnown=!!correct;renderReview();
 }
 function reviewAdvance(){
   REVIEW.qi++;
@@ -2016,7 +2262,7 @@ function reviewAdvance(){
     $('app').innerHTML='<div class="card"><h2>오늘 복습 완료! 🎉</h2><p>'+done+'개 카드 복습했어요. 맞힌 단어는 더 긴 간격 뒤에 다시 나와요.</p><button class="btn btn-p" onclick="go(\'home\')">홈으로</button></div>';
     return;
   }
-  REVIEW.flipped=false;REVIEW.waiting=false;renderReview();
+  REVIEW.flipped=false;REVIEW.waiting=false;REVIEW.justKnown=false;renderReview();
 }
 
 /* ============ 퀴즈 엔진 ============ */
@@ -2030,6 +2276,7 @@ function quizPool(kind){
 }
 function startQuiz(mode,poolKind,count){
   const rng=Math.random;
+  pushScreen(screenNow());
   let pool=quizPool(poolKind);
   if(!pool.length){$('app').innerHTML='<div class="card"><p>풀 문제가 없어요. 먼저 진단을 하거나 단어를 외워요.</p><button class="btn btn-p" onclick="go(\'diag\')">진단하기</button></div>';return;}
   pool=shuffle(pool,rng);
@@ -2049,10 +2296,11 @@ function startQuiz(mode,poolKind,count){
   nav();renderQuizQ();
 }
 function renderQuizQ(){
+  KBSEL=-1;
   const q=QUIZ.qs[QUIZ.qi];
   const modeName={wordMean:'단어 → 뜻 고르기',meanWord:'뜻 → 단어 고르기',blank:'예문 빈칸 채우기',mixed:'종합 퀴즈',type:'직접 써보기 — 타이핑 회상'}[QUIZ.mode]||'퀴즈';
   let head='';
-  if(q.type==='wordMean')head='<div class="word">'+esc(q.q)+'</div><div class="mut">'+esc(q.pos||'')+' · 이 단어의 뜻은?</div>';
+  if(q.type==='wordMean')head='<div class="word">'+esc(q.q)+spkBtn(q.q)+'</div><div class="mut">'+esc(q.pos||'')+' · 이 단어의 뜻은?</div>';
   else if(q.type==='meanWord')head='<div class="mean">'+esc(q.q)+'</div><div class="mut">이 뜻의 단어는?</div>';
   else if(q.type==='blank')head='<p class="ex" style="font-size:1.1875rem">'+q.q+'</p><div class="mut">빈칸에 들어갈 단어는?</div>';
   else if(q.type==='type')head='<div class="mean">'+esc(q.q)+'</div><div class="mut">'+esc(q.pos||'')+' · 이 뜻의 영어 단어를 직접 써봐요 (원형 또는 활용형)</div>';
@@ -2063,10 +2311,11 @@ function renderQuizQ(){
     body=q.opts.map(function(o,i){return '<button class="opt" id="opt'+i+'" onclick="quizAnswer('+i+')">'+esc(o)+'</button>';}).join('');
   }
   const pct=Math.round((QUIZ.qi+1)/QUIZ.qs.length*100);
-  $('app').innerHTML='<div class="focus">'
+  $('app').innerHTML=backBar(modeName)+'<div class="focus">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">'+modeName+'</span><span class="fcount">'+(QUIZ.qi+1)+' / '+QUIZ.qs.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">맞힌 문제 '+QUIZ.score+'개</div></div>'
-  +'<div class="card qcard">'+head+body+'<div id="qexp"></div></div></div>';
+  +'<div class="card qcard">'+head+body+'<div id="qexp"></div></div>'
+  +'<p class="kbhint">키보드 1~4 보기 · ↑↓ 이동 · Enter 선택 · 채점 후 → 다음</p></div>';
   const inp=$('typeAns');if(inp)inp.focus();
 }
 function quizAnswer(i){
@@ -2083,7 +2332,7 @@ function quizAnswer(i){
     else if(j===i)b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b>')+'</p><p class="mut">'+esc(q.explain)+'</p>'
+  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b> '+spkBtn(q.ans))+'</p><p class="mut">'+esc(q.explain)+'</p>'
   +'<button class="btn btn-p" onclick="quizNext()">다음 문제 →</button>';
 }
 function typeAnswer(){
@@ -2096,7 +2345,7 @@ function typeAnswer(){
   markSeen(q.idx);record('type',correct);srsUpdate(q.idx,correct);
   if(correct)QUIZ.score++;
   inp.disabled=true;
-  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b>')+'</p><p class="mut">'+esc(q.explain)+'</p>'
+  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b> '+spkBtn(q.ans))+'</p><p class="mut">'+esc(q.explain)+'</p>'
   +'<button class="btn btn-p" onclick="quizNext()">다음 문제 →</button>';
 }
 function quizNext(){
@@ -2139,6 +2388,7 @@ function renderSynMenu(){
 }
 function startSyn(poolKind,count){
   const rng=Math.random;
+  pushScreen(screenNow());
   let pool=quizPool(poolKind).filter(function(i){return WORDS[i].syn&&WORDS[i].syn.length;});
   if(!pool.length){$('app').innerHTML='<div class="card"><p>동의어 문제가 없어요.</p></div>';return;}
   pool=shuffle(pool,rng);
@@ -2149,14 +2399,16 @@ function startSyn(poolKind,count){
   VIEW='syn';nav();renderSynQ();
 }
 function renderSynQ(){
+  KBSEL=-1;
   const q=QUIZ.qs[QUIZ.qi];
   const pct=Math.round((QUIZ.qi+1)/QUIZ.qs.length*100);
-  $('app').innerHTML='<div class="focus">'
+  $('app').innerHTML=backBar('동의어 찾기')+'<div class="focus">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">동의어 찾기</span><span class="fcount">'+(QUIZ.qi+1)+' / '+QUIZ.qs.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">맞힌 문제 '+QUIZ.score+'개</div></div>'
-  +'<div class="card qcard"><div class="word">'+esc(q.q.split(' · ')[0])+'</div><div class="mut">'+esc(q.q.split(' · ').slice(1).join(' · '))+' · 가장 가까운 동의어는?</div>'
+  +'<div class="card qcard"><div class="word">'+esc(q.q.split(' · ')[0])+spkBtn(q.q.split(' · ')[0])+'</div><div class="mut">'+esc(q.q.split(' · ').slice(1).join(' · '))+' · 가장 가까운 동의어는?</div>'
   +q.opts.map(function(o,i){return '<button class="opt" id="opt'+i+'" onclick="synAnswer('+i+')">'+esc(o)+' <span class="mut">— '+esc(q.gloss[o]||'')+'</span></button>';}).join('')
-  +'<div id="qexp"></div></div></div>';
+  +'<div id="qexp"></div></div>'
+  +'<p class="kbhint">키보드 1~4 보기 · ↑↓ 이동 · Enter 선택 · 채점 후 → 다음</p></div>';
 }
 function synAnswer(i){
   if(QUIZ.answered)return;
@@ -2172,7 +2424,7 @@ function synAnswer(i){
     else if(j===i)b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b>')+'</p><p class="mut">'+esc(q.explain)+'</p>'
+  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b> '+spkBtn(q.ans))+'</p><p class="mut">'+esc(q.explain)+'</p>'
   +'<button class="btn btn-p" onclick="quizNext()">다음 문제 →</button>';
 }
 /* ============ 헷갈리는 단어 비교 (Day 11부터) ============ */
@@ -2188,6 +2440,7 @@ function renderDisc(){
 }
 function startDisc(count){
   const rng=Math.random;
+  pushScreen(screenNow());
   const pairs=shuffle(confusablePairs(),rng);
   const qs=[];let pi=0,guard=0;
   while(qs.length<count&&guard<pairs.length*2+100){
@@ -2200,17 +2453,19 @@ function startDisc(count){
   VIEW='disc';nav();renderDiscQ();
 }
 function renderDiscQ(){
+  KBSEL=-1;
   const q=QUIZ.qs[QUIZ.qi];
   const head=q.promptKind==='ex'
     ?'<p class="ex" style="font-size:1.1875rem">'+q.q+'</p><div class="mut">빈칸에 들어갈 단어는?</div>'
     :'<div class="mean">'+esc(q.q)+'</div><div class="mut">이 뜻의 단어는?</div>';
   const pct=Math.round((QUIZ.qi+1)/QUIZ.qs.length*100);
-  $('app').innerHTML='<div class="focus">'
+  $('app').innerHTML=backBar('헷갈리는 단어 비교')+'<div class="focus">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">헷갈리는 단어 비교</span><span class="fcount">'+(QUIZ.qi+1)+' / '+QUIZ.qs.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">맞힌 문제 '+QUIZ.score+'개</div></div>'
   +'<div class="card qcard">'+head
   +q.opts.map(function(o,i){return '<button class="opt" id="opt'+i+'" onclick="discAnswer('+i+')">'+esc(o)+' <span class="mut">— '+esc(q.gloss[o]||'')+'</span></button>';}).join('')
-  +'<div id="qexp"></div></div></div>';
+  +'<div id="qexp"></div></div>'
+  +'<p class="kbhint">키보드 1~4 보기 · ↑↓ 이동 · Enter 선택 · 채점 후 → 다음</p></div>';
 }
 function discAnswer(i){
   if(QUIZ.answered)return;
@@ -2226,7 +2481,7 @@ function discAnswer(i){
     else if(j===i)b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b>')+'</p><p class="mut">'+esc(q.explain)+'</p>'
+  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b> '+spkBtn(q.ans))+'</p><p class="mut">'+esc(q.explain)+'</p>'
   +'<button class="btn btn-p" onclick="quizNext()">다음 문제 →</button>';
 }
 /* ============ 전치사·연어 고르기 ============ */
@@ -2237,6 +2492,7 @@ function renderPrepMenu(){
 }
 function startPrep(count){
   const rng=Math.random;
+  pushScreen(screenNow());
   const pool=shuffle(COLLOC,rng);
   const qs=[];let pi=0,guard=0;
   while(qs.length<count&&guard<pool.length*4+50){
@@ -2249,16 +2505,18 @@ function startPrep(count){
   VIEW='prep';nav();renderPrepQ();
 }
 function renderPrepQ(){
+  KBSEL=-1;
   const q=QUIZ.qs[QUIZ.qi];
   const e=WORDS[q.idx];
   const pct=Math.round((QUIZ.qi+1)/QUIZ.qs.length*100);
-  $('app').innerHTML='<div class="focus">'
+  $('app').innerHTML=backBar('전치사·연어 고르기')+'<div class="focus">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">전치사·연어 고르기</span><span class="fcount">'+(QUIZ.qi+1)+' / '+QUIZ.qs.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">맞힌 문제 '+QUIZ.score+'개</div></div>'
-  +'<div class="card qcard"><div class="word">'+esc(e.w)+'</div><div class="mut">'+esc(meanLine(e))+'</div>'
+  +'<div class="card qcard"><div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut">'+esc(meanLine(e))+'</div>'
   +'<p class="ex" style="font-size:1.1875rem;margin-top:12px">'+q.q+'</p>'
   +q.opts.map(function(o,i){return '<button class="opt" id="opt'+i+'" onclick="prepAnswer('+i+')">'+esc(o)+'</button>';}).join('')
-  +'<div id="qexp"></div></div></div>';
+  +'<div id="qexp"></div></div>'
+  +'<p class="kbhint">키보드 1~4 보기 · ↑↓ 이동 · Enter 선택 · 채점 후 → 다음</p></div>';
 }
 function prepAnswer(i){
   if(QUIZ.answered)return;
@@ -2274,7 +2532,7 @@ function prepAnswer(i){
     else if(j===i)b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b>')+'</p><p class="mut">'+esc(q.explain)+'</p>'
+  $('qexp').innerHTML='<p style="margin-top:14px">'+(correct?'✅ 정답!':'❌ 오답 — 정답은 <b>'+esc(q.ans)+'</b> '+spkBtn(q.ans))+'</p><p class="mut">'+esc(q.explain)+'</p>'
   +'<button class="btn btn-p" onclick="quizNext()">다음 문제 →</button>';
 }
 /* ============ 오답노트 ============ */
@@ -2290,11 +2548,16 @@ function renderWrong(){
   +'<button class="btn btn-w" onclick="startSyn(\'wrong\',20)">오답 동의어 (20)</button></div>'
   +'<div class="card">'+keys.slice(0,100).map(function(i){
     const e=WORDS[i];
-    return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span></div>';
+    return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span>'+spkBtn(e.w)+'</div>';
   }).join('')+(keys.length>100?'<p class="mut">외 '+ (keys.length-100) +'개 더 있어요.</p>':'')+'</div>';
 }
 /* ============ 단어장 (전체 보기) ============ */
 let BROWSE={q:'',deck:'all',src:false,known:'all',page:0};
+function setBrowseDeck(key){
+  if(key!==BROWSE.deck)pushScreen(screenNow());
+  BROWSE.deck=key;BROWSE.page=0;
+  go('browse',{noPush:true});
+}
 function renderBrowse(){
   const q=(BROWSE.q||'').trim().toLowerCase();
   let list=[];
@@ -2310,27 +2573,29 @@ function renderBrowse(){
   const per=50,pages=Math.max(1,Math.ceil(list.length/per));
   if(BROWSE.page>=pages)BROWSE.page=pages-1;
   const page=list.slice(BROWSE.page*per,(BROWSE.page+1)*per);
-  $('app').innerHTML='<div class="card"><h2>단어장 — 8덱 수록 '+WORDS.length.toLocaleString()+'개 · 고유 '+UNIQ.length.toLocaleString()+'</h2>'
+  $('app').innerHTML=backBar(BROWSE.deck==='all'?'단어장':DECKNAME[BROWSE.deck])+'<div class="card"><h2>단어장 — '+DECKS.length+'덱 수록 '+WORDS.length.toLocaleString()+'개 · 고유 '+UNIQ.length.toLocaleString()+'</h2>'
   +'<input type="search" id="bq" placeholder="단어 또는 뜻 검색" value="'+esc(BROWSE.q)+'" oninput="BROWSE.q=this.value;BROWSE.page=0;renderBrowseList()">'
-  +'<div style="margin-top:10px">'+DECKS.map(function(d){return '<button class="chip'+(BROWSE.deck===d[0]?' g':'')+'" style="cursor:pointer;border:0" onclick="BROWSE.deck=\''+d[0]+'\';BROWSE.page=0;renderBrowse()">'+d[1]+'</button>';}).join('')
-  +'<button class="chip'+(BROWSE.deck==='all'?' g':'')+'" style="cursor:pointer;border:0" onclick="BROWSE.deck=\'all\';BROWSE.page=0;renderBrowse()">전체</button> '
+  +'<div style="margin-top:10px">'+DECKS.map(function(d){return '<button class="chip'+(BROWSE.deck===d[0]?' g':'')+'" style="cursor:pointer;border:0" onclick="setBrowseDeck(\''+d[0]+'\')">'+d[1]+'</button>';}).join('')
+  +'<button class="chip'+(BROWSE.deck==='all'?' g':'')+'" style="cursor:pointer;border:0" onclick="setBrowseDeck(\'all\')">전체</button> '
   +'<button class="chip'+(BROWSE.src?' r':'')+'" style="cursor:pointer;border:0" onclick="BROWSE.src=!BROWSE.src;BROWSE.page=0;renderBrowse()">기출만</button> '
   +'<button class="chip'+(BROWSE.known==='unknown'?' o':'')+'" style="cursor:pointer;border:0" onclick="BROWSE.known=BROWSE.known===\'unknown\'?\'all\':\'unknown\';BROWSE.page=0;renderBrowse()">모르는 단어만</button></div>'
   +'<p class="mut">검색 결과 '+list.length.toLocaleString()+'개 · '+(BROWSE.page+1)+' / '+pages+'쪽</p></div>'
   +'<div class="card" id="blist">'+page.map(function(i){
     const e=WORDS[i];
-    return '<div class="listrow" onclick="showWord('+i+')"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+(S.diag.known[i]?' <span class="chip g">아는 단어</span>':'')+'</span><span class="m">'+esc(e.mean)+'</span></div>';
+    return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+(S.diag.known[i]?' <span class="chip g">아는 단어</span>':'')+'</span><span class="m">'+esc(e.mean)+'</span>'+spkBtn(e.w)+'</div>';
   }).join('')+'</div>'
   +'<div class="row"><button class="btn btn-n" '+(BROWSE.page<=0?'disabled':'')+' onclick="BROWSE.page--;renderBrowse()">← 이전</button><button class="btn btn-n" '+(BROWSE.page>=pages-1?'disabled':'')+' onclick="BROWSE.page++;renderBrowse()">다음 →</button></div>';
 }
 function renderBrowseList(){ /* 검색 입력 시 전체 다시 그리기 (간단하게) */ renderBrowse(); const bq=$('bq'); if(bq){bq.focus();const v=bq.value;bq.value='';bq.value=v;} }
-function showWord(idx){
+function showWord(idx,opts){
+  if(!(opts&&opts.noPush))pushScreen(screenNow());
+  SHOWWORD=idx;
   const e=WORDS[idx];
   const c=canonOf(idx); /* 겹치는 덱의 같은 단어는 복습 상태를 공유 */
   const succN=S.succ[c]?new Set(S.succ[c]).size:0;
-  $('app').innerHTML='<div class="card">'+entryHTML(e,true)
+  $('app').innerHTML=backBar('단어 상세')+'<div class="card">'+entryHTML(e,true)
   +'<p class="mut">복습 단계: '+((S.box[c]===undefined&&!S.due[c]&&!S.succ[c]&&!S.wrong[c])?'아직 시작 안 함':((S.box[c]||0)+'단계'))+' · 맞힌 날짜 '+succN+'일'+(isLearned(idx)?' · ✅ 외움 완료 (서로 다른 날 3번 맞힘)':'')+' · '+(S.wrong[c]?('틀린 횟수 '+S.wrong[c]+'회'):'틀린 적 없음')+'</p>'
-  +'<button class="btn btn-p" onclick="go(\'browse\')">단어장으로 돌아가기</button></div>';
+  +'<div class="row"><button class="btn btn-n" onclick="goBack()">← 뒤로</button><button class="btn btn-p" onclick="go(\'browse\')">단어장으로</button></div></div>';
   window.scrollTo(0,0);
 }
 /* ============ 부팅 ============ */
@@ -2341,14 +2606,17 @@ function boot(){
   initPad();
   nav();
   if(!WORDS.length){
-    var PARTS=['words-konkuk.json','words-cau.json','words-khu.json','words-sejong.json','words-dongguk.json','words-academy.json','words-top5.json','words-extra.json'];
+    var PARTS=['words-konkuk.json','words-cau.json','words-khu.json','words-sejong.json','words-dongguk.json','words-academy.json','words-top5.json','words-extra.json','words-ssu.json','words-inha.json'];
     Promise.all(PARTS.map(function(f){return fetch(f).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' '+f);return r.json();});})).then(function(parts){
       var data=[];parts.forEach(function(p){data=data.concat(p);});
       WORDS=data;
       buildIndex();
       migrateSrs();
-      $('headSub').textContent='고유 '+UNIQ.length.toLocaleString()+'단어 · 8덱 수록 '+WORDS.length.toLocaleString()+' · 진도는 이 기기에 저장';
+      $('headSub').textContent='고유 '+UNIQ.length.toLocaleString()+'단어 · '+DECKS.length+'덱 수록 '+WORDS.length.toLocaleString()+' · 진도는 이 기기에 저장';
+      try{document.title='단어 암기 — 편입영어 고유 '+UNIQ.length.toLocaleString()+'단어';}catch(e){}
       DIAGDECK=S.diag.deck||'konkuk';
+      HIST_READY=true;STACK=[];
+      try{history.replaceState({d:0},'');}catch(e){}
       renderHome();
       syncPadTop();
     }).catch(function(err){
