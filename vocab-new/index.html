@@ -1062,8 +1062,8 @@ function onKey(e){
     if(k==='Right'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(true);return;}
     if(k==='Space'||k==='Enter'||k==='Up'||k==='Down'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewTap();return;}
   }
-  /* 진단: 1 몰라요 · 2 애매해요 · 3 알아요 · Space/Enter/↑↓ 뜻 보기·숨기기 */
-  if(VIEW==='diag'){
+  /* 진단: 1 몰라요 · 2 애매해요 · 3 알아요 · Space/Enter/↑↓ 뜻 보기·숨기기 (단어 화면에서만) */
+  if(VIEW==='diag'&&DIAGWORD){
     if(k==='1'||k==='Left'){e.preventDefault();diagAnswer(false);return;}
     if(k==='2'){e.preventDefault();diagUnsure();return;}
     if(k==='3'||k==='Right'){e.preventDefault();diagAnswer(true);return;}
