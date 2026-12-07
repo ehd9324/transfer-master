@@ -1006,7 +1006,7 @@ function resetPart(kind){
   let extra='';
   if(kind==='all')extra='\n진단·플랜·복습·암기카드·퀴즈·오답·설정이 모두 지워지고 되돌릴 수 없어요.';
   if(kind==='diag')extra='\n진단 결과가 지워지고 플랜도 처음부터 다시 짜요.';
-  if(!confirm(name+'을(를) 초기화할까요?'+extra+'\n(먼저 진도 JSON을 내보내 두면 복원할 수 있어요.)'))return;
+  if(!confirm(name+' 초기화할까요?'+extra+'\n(먼저 진도 JSON을 내보내 두면 복원할 수 있어요.)'))return;
   if(kind==='all'){
     try{
       const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k===LSKEY||k.indexOf('vocabNew')===0)ks.push(k);}
@@ -1032,7 +1032,7 @@ function resetPart(kind){
   save();
   applyTheme();applyFontScale();
   go('home',{noPush:true});
-  toast(name+'을(를) 초기화했어요');
+  toast(name+' 초기화 완료');
 }
 function backupCardHTML(){
   return '<section class="card"><div class="card-head"><h2>기기 간 진도 백업</h2><span class="mut">JSON 파일</span></div>'
