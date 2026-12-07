@@ -65,6 +65,15 @@
 
     <div class="card">
       <div class="card-head">
+        <h2>학교별 풀이 팁</h2>
+        <span class="mut">시험 푸는 법만 모았어요</span>
+      </div>
+      <button class="btn btn-n" id="tips-open-btn" type="button">학교별 풀이 팁 보기</button>
+      <p class="hint">학교마다 시험 개요, 유형별 풀이법, 시간 배분, 마지막 며칠 우선순위, 주의할 점을 모았어요.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
         <h2>내 진단 기록</h2>
         <span class="mut">푼 만큼 쌓여요</span>
       </div>
@@ -173,6 +182,37 @@
     <div class="row">
       <button class="btn btn-n" id="result-home-btn" type="button">홈으로</button>
       <button class="btn btn-p" id="result-retake-btn" type="button">다시 풀기</button>
+    </div>
+  </section>
+
+  <!-- ================= 학교별 풀이 팁 ================= -->
+  <section id="view-tips" class="view">
+    <div class="card hero">
+      <p class="eyebrow">학교별 풀이 팁</p>
+      <div class="hero-num">
+        <b>푸는 법</b>
+        <p>학교마다 <b>시험 방식</b>에 맞는 풀이법을 모았어요.</p>
+      </div>
+      <div id="tips-intro"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>학교 고르기</h2><span class="mut">시험 순서대로예요</span></div>
+      <div id="tips-list" class="school-grid"></div>
+    </div>
+    <div class="card"><div class="card-head"><h2>출처</h2></div><div id="tips-sources"></div></div>
+    <div class="row"><button class="btn btn-n" id="tips-home-btn" type="button">홈으로</button></div>
+  </section>
+
+  <section id="view-tip-school" class="view">
+    <div class="card hero">
+      <p class="eyebrow" id="tip-school-exam">학교</p>
+      <div class="hero-num"><b id="tip-school-name">학교</b><p id="tip-school-dept"></p></div>
+      <p class="hint" id="tip-school-note"></p>
+    </div>
+    <div id="tip-school-sections"></div>
+    <div class="row">
+      <button class="btn btn-n" id="tip-school-list-btn" type="button">팁 목록으로</button>
+      <button class="btn btn-p" id="tip-school-home-btn" type="button">홈으로</button>
     </div>
   </section>
 

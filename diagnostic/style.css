@@ -378,3 +378,16 @@ html.dark .choice.dim{color:#D6DDE9;opacity:1}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
 }
+
+/* ============ 학교별 풀이 팁 (새 CSS 최소) ============ */
+.tip-sec h3.tip-sub{font-size:1rem;font-weight:800;margin:20px 0 4px;letter-spacing:-.02em;line-height:1.5}
+.tip-sec h3.tip-sub:first-of-type{margin-top:8px}
+.tip-sec .tip-p{margin:10px 0 0;font-size:.9375rem;line-height:1.65}
+.tip-sec ul.tip-list{margin:8px 0 0;padding-left:20px;font-size:.9375rem;line-height:1.65}
+.tip-sec ul.tip-list li{margin:5px 0}
+.tip-src{font-size:.8125rem;color:var(--mut);font-weight:400}
+.tip-intro-line{margin:8px 0 0;font-size:.9375rem;line-height:1.6;color:var(--mut)}
+.tip-sec .q-passage{margin-top:10px}
+.tip-sec .q-passage .chip{margin:0 2px 4px 0}
+.tip-sec .weak-line{margin-top:10px}
+.tip-sec .wrow .w-label{flex-basis:110px}

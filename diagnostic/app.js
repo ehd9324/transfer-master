@@ -50,6 +50,7 @@
 
   var state = {
     config: null,
+    tips: null,
     school: null,
     questions: [],
     answers: {}, // {문항번호: 고른 선택지 번호}
@@ -167,6 +168,16 @@
     return null;
   }
 
+  // 클릭한 곳에서 위로 올라가며 data-tip-school 버튼을 찾는다.
+  // (팁 목록 전용. 기존 data-school 위임과 섞이지 않게 속성명을 다르게 쓴다.)
+  function closestTipBtn(el) {
+    while (el && el !== document) {
+      if (el.nodeType === 1 && el.getAttribute && el.getAttribute('data-tip-school')) return el;
+      el = el.parentNode;
+    }
+    return null;
+  }
+
   // 클릭한 곳에서 위로 올라가며 .choice 버튼을 찾는다.
   function closestChoiceBtn(el) {
     while (el && el !== document) {
@@ -201,7 +212,7 @@
   /* ================= 화면 전환 ================= */
 
   function showView(name) {
-    ['home', 'test', 'result'].forEach(function (v) {
+    ['home', 'test', 'result', 'tips', 'tip-school'].forEach(function (v) {
       var el = $('view-' + v);
       if (el) el.classList.toggle('active', v === name);
     });
@@ -274,6 +285,168 @@
     }).filter(function (x) { return x !== ''; });
     box.innerHTML = rows.join('') +
       '<p class="hint">같은 학교를 다시 풀면 새 기록이 쌓여요. 평균과 변화가 여기에 보여요.</p>';
+  }
+
+  /* ================= 학교별 풀이 팁 ================= */
+
+  // tips.json을 가져온다. 이미 가져왔으면 다시 가져오지 않는다.
+  // 실패해도 시험 기능은 그대로 동작한다 (목록 자리에는 안내 문구를 보여준다).
+  function loadTips() {
+    if (state.tips) return Promise.resolve(state.tips);
+    return fetch('tips.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('tips fetch failed: ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        state.tips = data;
+        return data;
+      })
+      .catch(function () {
+        state.tips = null;
+        return null;
+      });
+  }
+
+  function configSchoolById(id) {
+    if (!state.config || !Array.isArray(state.config.schools)) return null;
+    var found = null;
+    state.config.schools.forEach(function (s) {
+      if (s.id === id) found = s;
+    });
+    return found;
+  }
+
+  // 팁 목록 뷰: 머리말 + 학교 7개 버튼(시험일 순서) + 출처
+  function renderTipsList() {
+    var listEl = $('tips-list');
+    var introEl = $('tips-intro');
+    var srcEl = $('tips-sources');
+    if (introEl) {
+      introEl.innerHTML = (state.tips && Array.isArray(state.tips.intro))
+        ? state.tips.intro.map(function (line) {
+            return '<p class="tip-intro-line">' + esc(line) + '</p>';
+          }).join('')
+        : '';
+    }
+    if (srcEl) {
+      srcEl.innerHTML = (state.tips && Array.isArray(state.tips.sources))
+        ? state.tips.sources.map(function (line) {
+            return '<p class="prob-note">' + esc(line) + '</p>';
+          }).join('')
+        : '';
+    }
+    if (!listEl) return;
+    if (!state.tips || !Array.isArray(state.tips.schools) || state.tips.schools.length === 0) {
+      listEl.innerHTML = '<p class="mut">풀이 팁을 불러오지 못했어요. 다시 시도해 주세요.</p>';
+      return;
+    }
+    listEl.innerHTML = state.tips.schools.map(function (s) {
+      var cfg = configSchoolById(s.id);
+      var meta = cfg
+        ? '<span class="chip">' + esc(fmtDate(cfg.exam_date)) + '</span>' +
+          '<span class="chip">' + esc(String(cfg.time_limit_min)) + '분</span>'
+        : '';
+      var dept = cfg ? esc(deptOf(cfg)) : '';
+      return '<button class="school-card" data-tip-school="' + esc(s.id) + '" type="button">' +
+        '<span class="sc-name">' + esc(s.name) + '</span>' +
+        '<span class="sc-dept">' + dept + '</span>' +
+        '<span class="sc-meta">' + meta + '</span>' +
+        '<span class="sc-status">시험 개요 · 풀이법 · 시간 배분</span>' +
+        '</button>';
+    }).join('');
+  }
+
+  function tipSrcHtml(block) {
+    return block.src ? ' <span class="tip-src">(' + esc(block.src) + ')</span>' : '';
+  }
+
+  // 팁 블록 하나를 HTML로 바꾼다. bullet은 연속된 것끼리 <ul>로 묶기 위해
+  // renderTipBlocks()에서 따로 처리하고, 여기는 bullet을 <li>로만 만든다.
+  function tipBlockHtml(block) {
+    var t = block.t;
+    if (t === 'bullet') {
+      return '<li>' + esc(block.text) + tipSrcHtml(block) + '</li>';
+    }
+    if (t === 'para') {
+      return '<p class="tip-p">' + esc(block.text) + tipSrcHtml(block) + '</p>';
+    }
+    if (t === 'note') {
+      return '<p class="weak-line">' + esc(block.text) + tipSrcHtml(block) + '</p>';
+    }
+    if (t === 'subhead') {
+      return '<h3 class="tip-sub">' + esc(block.text) + '</h3>';
+    }
+    if (t === 'example') {
+      return '<div class="q-passage"><span class="chip b">' + esc(block.label || '') +
+        '</span> ' + esc(block.text) + '</div>';
+    }
+    if (t === 'timerow') {
+      var note = block.note
+        ? '<span class="mut small">' + esc(block.note) + '</span>' : '<span></span>';
+      return '<div class="wrow"><span class="w-label">' + esc(block.label) + '</span>' +
+        note + '<b class="w-pct">' + esc(String(block.min)) + '분</b></div>';
+    }
+    return '';
+  }
+
+  // 섹션 블록들을 HTML로 바꾼다. 연속된 bullet은 하나의 <ul>로 묶는다.
+  function renderTipBlocks(blocks) {
+    var html = '';
+    var i = 0;
+    while (i < blocks.length) {
+      if (blocks[i].t === 'bullet') {
+        var items = '';
+        while (i < blocks.length && blocks[i].t === 'bullet') {
+          items += tipBlockHtml(blocks[i]);
+          i += 1;
+        }
+        html += '<ul class="tip-list">' + items + '</ul>';
+      } else {
+        html += tipBlockHtml(blocks[i]);
+        i += 1;
+      }
+    }
+    return html;
+  }
+
+  // 학교 팁 페이지: 5개 섹션을 한 페이지에 순서대로 보여준다.
+  function openTipSchool(id) {
+    if (!state.tips || !Array.isArray(state.tips.schools)) return;
+    var tip = null;
+    state.tips.schools.forEach(function (s) {
+      if (s.id === id) tip = s;
+    });
+    if (!tip) return;
+    var cfg = configSchoolById(id);
+    var nameEl = $('tip-school-name');
+    if (nameEl) nameEl.textContent = tip.name;
+    var examEl = $('tip-school-exam');
+    if (examEl) {
+      examEl.textContent = cfg
+        ? fmtDate(cfg.exam_date) + ' · ' + cfg.time_limit_min + '분 · ' + cfg.choices + '지선다'
+        : tip.name;
+    }
+    var deptEl = $('tip-school-dept');
+    if (deptEl) deptEl.textContent = cfg ? deptOf(cfg) : '';
+    var noteEl = $('tip-school-note');
+    if (noteEl) {
+      if (tip.school_note) {
+        noteEl.textContent = tip.school_note;
+        noteEl.style.display = '';
+      } else {
+        noteEl.textContent = '';
+        noteEl.style.display = 'none';
+      }
+    }
+    var box = $('tip-school-sections');
+    if (box) {
+      box.innerHTML = (tip.sections || []).map(function (sec) {
+        return '<div class="card tip-sec"><div class="card-head"><h2>' + esc(sec.title) +
+          '</h2></div>' + renderTipBlocks(sec.blocks || []) + '</div>';
+      }).join('');
+    }
+    showView('tip-school');
   }
 
   /* ================= 시험 ================= */
@@ -718,6 +891,21 @@
         );
       });
     }
+    var tipsList = $('tips-list');
+    if (tipsList) {
+      tipsList.addEventListener('click', function (ev) {
+        var btn = closestTipBtn(ev.target);
+        if (!btn) return;
+        var id = btn.getAttribute('data-tip-school');
+        if (id) openTipSchool(id);
+      });
+    }
+    bindClick('tips-open-btn', function () {
+      loadTips().then(function () { renderTipsList(); showView('tips'); });
+    });
+    bindClick('tips-home-btn', function () { renderHome(); showView('home'); });
+    bindClick('tip-school-list-btn', function () { showView('tips'); });
+    bindClick('tip-school-home-btn', function () { renderHome(); showView('home'); });
     bindClick('submit-test-btn', function () { submitTest(false); });
     bindClick('exit-test-btn', exitTest);
     bindClick('reset-all-btn', resetAll);
@@ -739,6 +927,7 @@
           state.config = cfg;
           renderHome();
           showView('home');
+          loadTips();
         })
         .catch(function () {
           var listEl = $('school-list');
