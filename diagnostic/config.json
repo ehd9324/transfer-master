@@ -1,0 +1,175 @@
+{
+  "CAU_DEPT": "영어영문학과",
+  "_CAU_DEPT_NOTE": "중앙대 지원 학과는 김 확인 전이라 이 단일 설정값 하나로 관리한다. 김이 다른 학과를 고르면 이 값만 바꾸면 된다. 다른 학교 학과는 아래 schools 항목 안에 고정.",
+  "probability_note": "합격 가능성은 연습 점수만으로 계산한 추정치(estimate)이며, 실제 합격 보장·공식 커트라인이 아니다. 최초합격선과 최종등록선(충원 포함)을 구분해 표시한다. 공식/추정치/미확인 구분은 각 학교 admission 항목의 source 필드를 따른다.",
+  "questions_per_school": 40,
+  "schools": [
+    {
+      "admission": {
+        "competition_ratio": 10.29,
+        "competition_source": "official_final",
+        "competition_year": 2027,
+        "cutoff_official_2025_final": 71.0,
+        "cutoff_official_2025_first": 87.5,
+        "cutoff_scale": "100점 만점",
+        "cutoff_source": "official",
+        "quota_bachelor_2027": 7
+      },
+      "choices": 4,
+      "dept": "경영학부 경영학전공",
+      "exam_date": "2026-12-19",
+      "id": "kyonggi",
+      "name": "경기대학교",
+      "time_limit_min": 60,
+      "type_distribution": {
+        "논리완성": 10,
+        "독해": 10,
+        "문법": 10,
+        "어휘": 10
+      }
+    },
+    {
+      "admission": {
+        "competition_ratio": 49.67,
+        "competition_source": "academy_agreement",
+        "competition_year": 2026,
+        "cutoff_estimate": 88,
+        "cutoff_estimate_bachelor": "87~88",
+        "cutoff_source": "estimate",
+        "quota_bachelor_2027": 5
+      },
+      "choices": 5,
+      "dept": "경영학과",
+      "exam_date": "2026-12-24",
+      "id": "konkuk",
+      "name": "건국대학교",
+      "time_limit_min": 60,
+      "type_distribution": {
+        "논리완성": 8,
+        "독해": 12,
+        "문법": 10,
+        "어휘/동의어": 10
+      }
+    },
+    {
+      "admission": {
+        "competition_ratio": 14.0,
+        "competition_source": "academy_agreement",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "quota_bachelor_2027": 3,
+        "school_estimate_note": "학교 추정치 백분위 약 80~85 가이드"
+      },
+      "choices": 5,
+      "dept": "Hospitality경영학과",
+      "exam_date": "2026-12-25",
+      "id": "khu",
+      "name": "경희대학교",
+      "time_limit_min": 90,
+      "type_distribution": {
+        "논리완성": 7,
+        "독해": 26,
+        "동의어": 7
+      }
+    },
+    {
+      "admission": {
+        "competition_ratio": 27.0,
+        "competition_source": "academy",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "quota_bachelor_2027": 2,
+        "second_route": {
+          "name": "경상호텔관광계열",
+          "note": "계열 선발 별도 모집단위. 학부 직접 지원과 다른 루트이므로 혼동 금지.",
+          "quota_bachelor": 5
+        }
+      },
+      "choices": 4,
+      "dept": "호텔관광외식경영학부",
+      "exam_date": "2027-01-02",
+      "id": "sejong",
+      "name": "세종대학교",
+      "penalty": {
+        "applies": true,
+        "note": "2027 요강 p.18에 오답감점제 실시만 명시되고 감점 비율은 미표기. 진단 채점 시 감점 적용 여부를 앱에서 명시할 것.",
+        "ratio_2027": "unconfirmed",
+        "rule": "오답 시 해당 문항 배점의 1/4 감점",
+        "rule_basis": "2026학년도 기준 학원 분석"
+      },
+      "time_limit_min": 80,
+      "type_distribution": {
+        "논리완성/어휘": 7,
+        "밑줄 문법": 10,
+        "빈칸 문법": 10,
+        "유추": 3,
+        "장문 독해": 10
+      }
+    },
+    {
+      "admission": {
+        "competition_range_5yr": "34~44",
+        "competition_ratio": 34.0,
+        "competition_source": "academy",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "quota_bachelor": 1,
+        "waitlist_2025": "추가합격 7번"
+      },
+      "choices": 5,
+      "dept": "사학과",
+      "exam_date": "2027-01-05",
+      "id": "ssu",
+      "name": "숭실대학교",
+      "time_limit_min": 60,
+      "type_distribution": {
+        "독해": 20,
+        "동의어": 10,
+        "문법": 10
+      }
+    },
+    {
+      "admission": {
+        "competition_ratio": 16.5,
+        "competition_source": "academy",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "note": "2027 아태물류학부는 학사편입으로만 모집 (일반 0명)",
+        "quota_bachelor_2027": 2,
+        "quota_general_2027": 0
+      },
+      "choices": 5,
+      "dept": "아태물류학부",
+      "exam_date": "2027-01-08",
+      "id": "inha",
+      "name": "인하대학교",
+      "time_limit_min": 80,
+      "type_distribution": {
+        "독해": 40
+      }
+    },
+    {
+      "admission": {
+        "competition_ratio": 17.0,
+        "competition_source": "official",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "note": "영어 유지 학과 중 낮은 순: 경영학 16.73 → 영어영문 17.00 → 도시계획·부동산 19.00 (2026 학사). 국제물류학과는 2027부터 수학 전형이라 영어 응시자 제외.",
+        "quota_bachelor_2026": 4
+      },
+      "choices": 4,
+      "dept": null,
+      "dept_source": "CAU_DEPT (최상단 단일 설정값 — 김 확인 전이라 이 값만 바꾸면 된다. schools 항목에는 고정하지 않음)",
+      "exam_date": "2027-01-10",
+      "id": "cau",
+      "name": "중앙대학교",
+      "time_limit_min": 60,
+      "type_distribution": {
+        "논리완성": 12,
+        "독해": 28
+      }
+    }
+  ],
+  "total_questions": 280,
+  "version": "2026-12-07"
+}
