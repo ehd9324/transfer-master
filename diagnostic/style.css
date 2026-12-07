@@ -233,8 +233,8 @@ html.dark .btn-p{color:#06101F}
 }
 .q-stem{margin:14px 0 0;font-size:1.0625rem;font-weight:700;line-height:1.6;letter-spacing:-.02em}
 .q-choices{margin-top:12px}
-/* 밑줄 문법: 보기(선택지) 글자에 밑줄 (지문 속 [1][2][3][4]는 동그라미 숫자로 바뀐다) */
-.q-underline .choice .ctext{text-decoration:underline;text-underline-offset:3px}
+/* [u]...[/u] 표시: 지문·보기 문장 속 밑줄 (현재 글자색 그대로 밑줄이 그어진다) */
+.uline{text-decoration:underline;text-underline-offset:3px}
 
 /* ============ 선택지 ============ */
 .choice{

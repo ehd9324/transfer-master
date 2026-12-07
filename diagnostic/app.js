@@ -75,8 +75,13 @@
 
   // [1][2][3][4] 같은 표시를 동그라미 숫자(①②③④)로 바꾼다.
   // (보기 앞 번호와 같은 기호라 지문에서 숫자가 크지 않게 보인다.)
+  // [u]...[/u] 는 밑줄(<span class="uline">)로 바꾼다.
+  // [n] 표시는 [u] 범위 밖에 있으므로 두 치환이 겹치지 않는다.
+  // (만약 [u] 안에 [n]이 들어 있어도, [u] 치환 뒤의 [n] 치환이
+  //  범위 안의 숫자를 동그라미로 바꾸어 밑줄은 유지된다.)
   function markUline(text) {
     var safe = esc(text);
+    safe = safe.replace(/\[u\](.*?)\[\/u\]/g, '<span class="uline">$1</span>');
     return safe.replace(/\[(\d+)\]/g, function (m, n) {
       var i = parseInt(n, 10) - 1;
       return (i >= 0 && i < CIRCLED.length) ? CIRCLED[i] : n;
@@ -322,16 +327,15 @@
     var box = $('question-list');
     if (!box) return;
     var html = state.questions.map(function (q) {
-      var isUline = /\[\d+\]/.test((q.stem || '') + (q.passage || ''));
       var choices = (q.choices || []).map(function (c, i) {
         var n = i + 1;
         return '<button class="choice" data-q="' + q.q + '" data-choice="' + n + '" type="button">' +
-          '<span class="cnum">' + CIRCLED[i] + '</span><span class="ctext">' + esc(c) + '</span></button>';
+          '<span class="cnum">' + CIRCLED[i] + '</span><span>' + esc(c) + '</span></button>';
       }).join('');
       var passage = (q.passage != null && String(q.passage).length > 0)
         ? '<p class="q-passage">' + markUline(q.passage) + '</p>'
         : '';
-      return '<article class="q-card' + (isUline ? ' q-underline' : '') + '">' +
+      return '<article class="q-card">' +
         '<div class="q-num">' + q.q + '번</div>' +
         passage +
         '<p class="q-stem">' + markUline(q.stem) + '</p>' +
