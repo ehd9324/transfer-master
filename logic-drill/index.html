@@ -520,7 +520,8 @@ function renderDrill() {
     <span class="tag">${esc(item.examName || '모의')}</span>
     <span class="tag">${item.no}번</span>
     <span class="tag">${fmtPoint(item.points)}점</span>
-    <span class="tag type">${TYPE_NAME[item.type]}</span>`;
+    <span class="tag type">${TYPE_NAME[item.type]}</span>
+    ${item.type === 'double' && item.pairs && item.pairs[0].length > 2 ? `<span class="tag">${item.pairs[0].length}칸</span>` : ''}`;
 
   const stemRaw = item.type === 'insert' && item.stem ? item.stem
     : item.type === 'order' ? (item.stem || '주어진 문장들/단락을 논리적 순서로 배열하세요.')
