@@ -599,9 +599,18 @@ function passageHTML(item, q) {
   let t = item.text;
   let focusSet = null;
   if (item.type === 'single' || item.type === 'double') {
-    const ls = new Set();
-    (item.stem.match(/\(([A-E])\)/g) || []).forEach(x => ls.add(x.replace(/[^A-E]/g, '')));
+    const letters = str => new Set((str.match(/\(\s*[A-E]\s*\)/g) || []).map(x => x.replace(/[^A-E]/g, '')));
+    const ls = letters(item.stem);
+    const inText = letters(t);
+    const underscores = (t.match(/_{2,}/g) || []).length;
     if (ls.size) focusSet = ls;
+    else if (item.type === 'double') {
+      const cols = item.pairs ? item.pairs[0].length : inText.size;
+      if (inText.size && inText.size === cols) focusSet = inText;
+    } else if (!underscores && inText.size) {
+      // 밑줄 빈칸이 없으면 (A)~(E)가 곧 빈칸이다 (문장 라벨이 아님)
+      focusSet = inText;
+    }
   }
   const store = [];
   // protect multi-word clues
@@ -626,11 +635,10 @@ function passageHTML(item, q) {
         const miss = q.done && q.picked === (item.options.findIndex(o => o.replace(/[()]/g, '') === L) + 1) && !sel;
         para.push(`<button class="pos${sel ? ' ans' : ''}${miss ? ' miss' : ''}" data-pos="${L}" aria-label="위치 ${L}">${L}</button>`);
         if (sel && item.insertSentence) para.push(`<span class="insprev">${esc(item.insertSentence)}</span>`);
-      } else if (focusSet && !focusSet.has(L)) {
-        para.push(`(${L})`);
+      } else if (focusSet && focusSet.has(L)) {
+        para.push(`<b class="blank lbl focus">(${L})</b>`);
       } else {
-        const cls = focusSet ? ' focus' : '';
-        para.push(`<b class="blank lbl${cls}">(${L})</b>`);
+        para.push(`(${L})`);
       }
     } else if (m[3]) {
       para.push('<b class="blank"></b>');
