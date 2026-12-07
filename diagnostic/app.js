@@ -1,8 +1,8 @@
 /**
- * 7개교 진단 — 시험 로직 (app.js)
+ * 8개교 진단 — 시험 로직 (app.js)
  *
  * HTML/CSS는 건드리지 않고, index.html의 DOM 계약에 맞춰 동작만 맡는다.
- * - 홈: config.json에서 학교 7개 카드 + 누적 프로필
+ * - 홈: config.json에서 학교 8개 카드 + 누적 프로필
  * - 시험: 문제 fetch, 타이머, OMR 답안, 제출/나가기
  * - 결과: 채점, 유형별 약점, 합격 가능성(추정치), 문항별 복습
  * - 기록: localStorage "diag-records-v1"에 누적
@@ -31,10 +31,11 @@
   };
 
   // 학교마다 한국어 유형명이 조금씩 달라서, config의 type_distribution 키와 맞춘다.
-  // 경기 어휘↔synonym, 건국 어휘/동의어↔synonym,
+  // 국민 어휘↔synonym, 동국 어휘↔synonym, 건국 어휘/동의어↔synonym,
   // 세종 논리완성/어휘↔logic, 세종 장문 독해↔reading
   var TYPE_OVERRIDE = {
-    kyonggi: { synonym: '어휘' },
+    kookmin: { synonym: '어휘' },
+    dongguk: { synonym: '어휘' },
     konkuk: { synonym: '어휘/동의어' },
     sejong: { logic: '논리완성/어휘', reading: '장문 독해' }
   };
@@ -317,7 +318,7 @@
     return found;
   }
 
-  // 팁 목록 뷰: 머리말 + 학교 7개 버튼(시험일 순서) + 출처
+  // 팁 목록 뷰: 머리말 + 학교 8개 버튼(시험일 순서) + 출처
   function renderTipsList() {
     var listEl = $('tips-list');
     var introEl = $('tips-intro');
@@ -972,21 +973,7 @@
     var lines = [];
     var notes = [];
 
-    if (school.id === 'kyonggi' && adm.cutoff_source === 'official') {
-      // 경기: 공식 입결이 있어 최초합격선과 최종등록선을 나눠 보여준다.
-      var first = adm.cutoff_official_2025_first;
-      var fin = adm.cutoff_official_2025_final;
-      if (score >= first) big = '최초합격선 위예요';
-      else if (score >= fin) big = '최종등록선 위예요';
-      else if (score >= fin - 5) big = '최종등록선 근처예요';
-      else big = '아직 부족해요';
-      lines.push(probLine('최초합격선 ' + fmtNum(first) + '점 (2025 공식 입결)', score >= first));
-      lines.push(probLine('최종등록선 ' + fmtNum(fin) + '점 (2025 공식 입결)', score >= fin));
-      lines.push(probLine('경쟁률 ' + fmtNum(adm.competition_ratio) + ':1 (' +
-        adm.competition_year + '년 ' + compSource(adm) + ')', null, quotaText(adm)));
-      notes.push('2025년 공식 입결 기준이에요. 2025년에는 25명까지 추가합격이 있었어요. ' +
-        '최종등록선은 추가합격까지 포함한 점수라, 충원이 크면 최초합격선보다 많이 낮아져요.');
-    } else if (school.id === 'konkuk' && adm.cutoff_source === 'estimate') {
+    if (school.id === 'konkuk' && adm.cutoff_source === 'estimate') {
       // 건국: 공식 합격선은 없고 학원 추정치(88점 안팎)만 있다.
       var est = adm.cutoff_estimate;
       if (score >= est) big = '추정 합격선 위예요';
@@ -999,7 +986,7 @@
       notes.push('88점은 학원 추정치예요. 공식 합격선이 아니에요. ' +
         '학사편입은 일반보다 2~3점 낮게 본다는 얘기가 있어요.');
     } else {
-      // 나머지 5개교: 확인된 합격선 자료가 없어서 점수로 판단하지 않는다.
+      // 나머지 6개교: 확인된 합격선 자료가 없어서 점수로 판단하지 않는다.
       big = '합격선 자료가 없어요';
       lines.push(probLine('경쟁률 ' + fmtNum(adm.competition_ratio) + ':1 (' +
         adm.competition_year + '년 ' + compSource(adm) + ')', null, quotaText(adm)));
