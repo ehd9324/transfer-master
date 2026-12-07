@@ -423,6 +423,39 @@ html.dark .ansbtn{color:#08110C}
 .cardnote{font-size:.8125rem;line-height:1.45;margin:5px 0 0;color:var(--mut);text-align:left;width:100%;max-width:58ch}
 .cardnote b{color:var(--ink);font-weight:800;margin-right:2px}
 .cardnu{font-size:.8125rem;margin:2px 0 0}
+/* ============ 다의어 뜻 목록 (한 카드 = 한 단어, 뜻은 1·2·3 번호로 합침) ============ */
+.senses{list-style:none;margin:10px auto 0;padding:0;display:inline-flex;flex-direction:column;gap:3px;max-width:58ch;text-align:left;counter-reset:sn}
+.senses>li{display:flex;gap:7px;align-items:baseline;font-family:var(--font-sans);font-size:1.0625rem;font-weight:700;letter-spacing:-.02em;line-height:1.45;color:var(--ink);word-break:keep-all;overflow-wrap:break-word;text-align:left}
+.senses>li::before{counter-increment:sn;content:counter(sn) ".";flex:none;min-width:1.15em;color:var(--acc-text);font-weight:800;font-variant-numeric:tabular-nums}
+.senses .st{flex:1 1 auto;min-width:0}
+.senses .snex{display:block;margin-top:1px;font-size:.75rem;font-weight:500;line-height:1.4;color:var(--mut);word-break:keep-all;overflow-wrap:break-word}
+.flash .senses{margin:12px 0 0}
+.card .senses{margin:8px 0 0}
+/* 한 화면에 들어가게: 넘칠 때만 단계적으로 조밀하게 (내용은 그대로) */
+.focus .flash.fit1{padding:20px 18px}
+.focus .flash.fit1 .senses{margin-top:9px}
+.focus .flash.fit1 .senses>li{font-size:1rem;line-height:1.4}
+.focus .flash.fit1 .cardnote{font-size:.78rem;line-height:1.4;margin-top:3px}
+.focus .flash.fit1 .cardnu{font-size:.78rem;margin-top:3px}
+.focus .flash.fit1 .ex{font-size:.9375rem;line-height:1.5;padding:8px 11px;margin-top:8px}
+.focus .flash.fit1 .ko{font-size:.85rem;margin-top:3px}
+.focus .flash.fit1 .word{font-size:clamp(1.75rem,3.6vw,2.25rem)}
+.focus .flash.fit1 .exmore{margin-top:4px}
+.focus .flash.fit2{padding:15px 13px}
+.focus .flash.fit2 .senses>li{font-size:.9375rem}
+.focus .flash.fit2 .cardnote{font-size:.75rem;line-height:1.38;margin-top:3px}
+.focus .flash.fit2 .cardnu{font-size:.75rem}
+.focus .flash.fit2 .ex{font-size:.9375rem;padding:8px 11px;margin-top:8px}
+.focus .flash.fit2 .ko{font-size:.8125rem;margin-top:3px}
+.focus .flash.fit2 .word{font-size:clamp(1.6rem,4vw,2.1rem)}
+.focus .flash.fit3{padding:12px 12px}
+.focus .flash.fit3 .senses>li{font-size:.875rem;line-height:1.4}
+.focus .flash.fit3 .cardnote{font-size:.7rem;line-height:1.34;margin-top:2px}
+.focus .flash.fit3 .cardnu{font-size:.7rem;margin-top:2px}
+.focus .flash.fit3 .ex{font-size:.875rem;padding:6px 9px;margin-top:6px}
+.focus .flash.fit3 .ko{font-size:.75rem;margin-top:2px}
+.focus .flash.fit3 .exmore{margin-top:3px;font-size:.7rem;padding:3px 7px}
+.focus .flash.fit3 .senses .snex{font-size:.7rem}
 .exmore{align-self:flex-start;margin:6px 2px 0;border:0;background:var(--tile);color:var(--acc-text);font-family:var(--font-sans);font-weight:700;font-size:.75rem;padding:4px 9px;border-radius:8px;cursor:pointer}
 .ex2wrap{width:100%}
 @media(min-width:721px){
@@ -930,6 +963,33 @@ document.addEventListener('keydown',function(e){
 });
 
 /* ============ 상태 ============ */
+/* 예전 버전이 다의어를 따로 카드로 만들며 남긴 서브키('833|2', '833|s2' 등)를
+   1번(단어) 키로 합친다. 단어 진도는 원래 단어 인덱스 기준이라 값이 겹치면 큰 쪽/합계를 남긴다. */
+function migrateSenseKeys(){
+  const maps=['box','due','succ','wrong','seen'];
+  let moved=0;
+  maps.forEach(function(name){
+    const m=S[name];
+    if(!m||typeof m!=='object')return;
+    Object.keys(m).forEach(function(k){
+      if(!/^\d+\|s?\d+$/.test(k))return;
+      const base=k.replace(/\|s?\d+$/,'');
+      const v=m[k];
+      if(name==='box')m[base]=Math.max(typeof m[base]==='number'?m[base]:0,typeof v==='number'?v:0);
+      else if(name==='wrong')m[base]=(m[base]||0)+(typeof v==='number'?v:0);
+      else if(name==='succ'){
+        const a=Array.isArray(m[base])?m[base]:[];
+        const b=Array.isArray(v)?v:[];
+        m[base]=Array.from(new Set(a.concat(b))).sort();
+      }else if(name==='due'){
+        if(m[base]===undefined)m[base]=v;else if(typeof v==='number'&&v<m[base])m[base]=v;
+      }else if(name==='seen'){m[base]=1;}
+      delete m[k];
+      moved++;
+    });
+  });
+  return moved;
+}
 function blankState(){return {theme:defaultTheme(),fontScale:1,exam:defaultExam(),diag:{done:false,deck:'konkuk',idx:0,known:{},unsure:[],unknown:[],hist:[]},plan:{start:null,mix:false},box:{},due:{},succ:{},wrong:{},seen:{},stats:{cards:{c:0,n:0},quiz:{c:0,n:0},syn:{c:0,n:0},prep:{c:0,n:0},blank:{c:0,n:0},review:{c:0,n:0},type:{c:0,n:0},disc:{c:0,n:0}},streak:{last:null,n:0},today:{}};}
 let S=blankState();
 function save(){try{localStorage.setItem(LSKEY,JSON.stringify(S));}catch(e){}}
@@ -947,6 +1007,7 @@ function load(){try{const raw=localStorage.getItem(LSKEY);if(raw){const p=JSON.p
   ['cards','quiz','syn','prep','blank','review','type','disc'].forEach(function(m){if(!S.stats[m])S.stats[m]={c:0,n:0};});
   /* due: 예전 날짜 문자열(YYYY-MM-DD)은 그 날짜 00:00(ms epoch)로 변환 */
   for(const k in S.due){if(typeof S.due[k]==='string'){const m=/^\d{4}-\d{2}-\d{2}$/.exec(S.due[k]);S.due[k]=m?new Date(S.due[k]+'T00:00:00').getTime():Date.now();}}
+  migrateSenseKeys();
 }}}catch(e){}}
 /* ============ 기기 간 진도 백업 (JSON 내보내기·불러오기) ============ */
 function exportProgress(){
@@ -1591,8 +1652,9 @@ function entryHTML(e,showAll){
   h+='<div class="chiprow">';
   if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
   h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
-  h+='<p class="mean">'+esc(meanLine(e))+'</p>';
-  if(e.nu)h+='<p class="mut">'+esc(e.nu)+'</p>';
+  h+=senseHTML(e);
+  const nu=nuNote(e);
+  if(nu)h+='<p class="mut">'+esc(nu)+'</p>';
   if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
   if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
   if(showAll){
@@ -1602,7 +1664,7 @@ function entryHTML(e,showAll){
   }
   return h;
 }
-/* 한 뜻씩 카드: s=0은 1차 뜻 카드(1차 뜻+예문만), s>=1은 ms[s-1] 한 뜻만 보여주는 별도 카드 (예문 없음) */
+/* 카드 뒷면 — 한 단어의 모든 뜻을 1. 2. 3. 번호로 합쳐 보여준다 */
 function pairText(arr){
   return (arr||[]).slice(0,4).map(function(s){return esc(s[0])+(s[1]?'('+esc(s[1])+')':'');}).join(' · ');
 }
@@ -1613,27 +1675,60 @@ function toggleEx2(btn,ev){
   box.hidden=!box.hidden;
   btn.textContent=box.hidden?'+ 예문 1개 더':'− 예문 접기';
 }
-function cardHTML(e,s){
-  if(s===0){
-    let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
-    h+='<div class="chiprow">';
-    if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
-    h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
-    h+='<p class="mean">'+esc(e.mean||'')+'</p>';
-    if(e.nu)h+='<p class="mut cardnu">'+esc(e.nu)+'</p>';
-    if(e.tip)h+='<p class="cardnote"><b>💡 암기팁</b> '+esc(e.tip)+'</p>';
-    if(e.der)h+='<p class="cardnote"><b>📖 파생어</b> '+esc(e.der)+'</p>';
-    if(e.syn&&e.syn.length)h+='<p class="cardnote"><b>유의어</b> '+pairText(e.syn)+'</p>';
-    if(e.ant&&e.ant.length)h+='<p class="cardnote"><b>반의어</b> '+pairText(e.ant)+'</p>';
-    if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
-    if(e.ex2)h+='<button type="button" class="exmore" onclick="toggleEx2(this,event)">+ 예문 1개 더</button><div class="ex2wrap" hidden><p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p></div>';
-    return h;
-  }
-  const sense=(e.ms||[])[s-1];
+/* 한 단어의 뜻을 모두 모은다 (기본 뜻 + 다의어 뜻, 중복 제거) */
+function sensesOf(e){
+  const out=[];
+  const key=function(v){return String(v==null?'':v).replace(/\s+/g,' ').trim().replace(/[.。]$/,'');};
+  const add=function(v){
+    const t=String(v==null?'':v).replace(/\s+/g,' ').trim();
+    if(!t)return;
+    if(out.some(function(x){return key(x)===key(t);}))return;
+    out.push(t);
+  };
+  add(e&&e.mean);
+  ((e&&e.ms)||[]).forEach(add);
+  return out;
+}
+/* 뜻 하나에 예) 예문이 붙어 있으면 둘째 줄로 내려 읽기 쉽게 */
+function senseParts(v){
+  const t=String(v==null?'':v).trim();
+  const i=t.indexOf('예) ');
+  if(i>4)return [t.slice(0,i).replace(/[.\s]+$/,''),t.slice(i)];
+  return [t,''];
+}
+function senseHTML(e,cls){
+  const s=sensesOf(e);
+  if(s.length<2)return '<p class="mean">'+esc(s[0]||'')+'</p>';
+  return '<ol class="senses'+(cls?' '+cls:'')+'">'+s.map(function(v){
+    const p=senseParts(v);
+    return '<li><span class="st">'+esc(p[0])+(p[1]?'<span class="snex">'+esc(p[1])+'</span>':'')+'</span></li>';
+  }).join('')+'</ol>';
+}
+/* '다의어 · ...' 설명은 이제 뜻 목록에 이미 있으므로 중복되면 숨긴다 */
+function nuNote(e){
+  let nu=String((e&&e.nu)||'').replace(/^다의어\s*·\s*/,'').trim();
+  if(!nu)return '';
+  const norm=function(x){return String(x).replace(/\s+/g,' ').trim().replace(/[.。]$/,'');};
+  const ss=sensesOf(e).map(norm);
+  const parts=nu.split(/\s*\/\s*/).filter(Boolean);
+  if(ss.indexOf(norm(nu))>=0)return '';
+  if(parts.length>1&&parts.every(function(p){return ss.indexOf(norm(p))>=0;}))return '';
+  return nu;
+}
+function cardHTML(e){
   let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
-  h+='<div class="chiprow"><span class="chip o">'+(s+1)+'번째 뜻</span></div>';
-  h+='<p class="mean">'+esc(sense||'')+'</p>';
-  h+='<p class="mut">이 단어의 또 다른 뜻이에요. 첫 번째 뜻 카드와 따로 외워요.</p>';
+  h+='<div class="chiprow">';
+  if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
+  h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
+  h+=senseHTML(e);
+  const nu=nuNote(e);
+  if(nu)h+='<p class="mut cardnu">'+esc(nu)+'</p>';
+  if(e.tip)h+='<p class="cardnote"><b>💡 암기팁</b> '+esc(e.tip)+'</p>';
+  if(e.der)h+='<p class="cardnote"><b>📖 파생어</b> '+esc(e.der)+'</p>';
+  if(e.syn&&e.syn.length)h+='<p class="cardnote"><b>유의어</b> '+pairText(e.syn)+'</p>';
+  if(e.ant&&e.ant.length)h+='<p class="cardnote"><b>반의어</b> '+pairText(e.ant)+'</p>';
+  if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
+  if(e.ex2)h+='<button type="button" class="exmore" onclick="toggleEx2(this,event)">+ 예문 1개 더</button><div class="ex2wrap" hidden><p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p></div>';
   return h;
 }
 
@@ -2047,7 +2142,7 @@ function renderPlan(){
   +'<p>· <b>간격 복습</b>: 맞힌 단어는 10분 → 1일 → 3일 → 7일 뒤에 다시 나오고, 시험 전날, 마지막 단계까지 간 단어를 한 번 더 훑어요. 까먹기 직전에 복습하는 게 제일 오래 남아요.</p>'
   +'<p>· <b>3번은 다른 날에</b>: 한 번 맞혔다고 외운 게 아니에요. 서로 다른 날 3번 맞혀야 외운 단어로 쳐요.</p>'
   +'<p>· <b>직접 떠올리기</b>: 카드만 뒤집지 말고 뜻을 보고 단어를 직접 써봐야 진짜 외워져요. 객관식은 시험 막바지 시뮬레이션용이에요.</p>'
-  +'<p>· <b>한 뜻씩</b>: 뜻이 여러 개인 단어는 1차 뜻 카드부터 따로 외워요. 두 번째 뜻은 나중에 별도 카드로 나와요.</p>'
+  +'<p>· <b>다의어는 한 카드에</b>: 뜻이 여러 개인 단어도 카드는 하나예요. 뒷면에 <b>1. 2. 3.</b> 번호로 뜻을 나란히 보여줘서 한 번에 훑어요.</p>'
   +'<p>· <b>헷갈리는 단어는 따로</b>: 뜻이 비슷한 단어는 같은 날에 안 외워요. Day 11부터 비교 퀴즈로 구분해요.</p>'
   +'<p>· <b>기출 우선</b>: 기출에 나온 단어·뜻부터 외워요. 시험에 다시 나올 가능성이 높아요.</p>'
   +'<p>· <b>짧게 자주</b>: 하루에 몇 번 나눠서 하는 게 한 번에 오래 하는 것보다 나아요. 나누는 것 자체가 중요하고, 한 번에 몇 분이 제일 좋은지는 정해진 연구 결과가 없어요.</p></div>';
@@ -2152,7 +2247,7 @@ function renderAnalysis(){
       h+='<p>아직 틀린 단어가 없어요. 퀴즈나 복습에서 틀리면 여기에 모여요.</p>';
     }else{
       h+='<p class="mut">틀린 횟수가 많은 순이에요. 이 단어들은 따로 시간을 들여서 잡는 게 좋아요.</p>'
-      +leeches.slice(0,10).map(function(i){const e=WORDS[i];return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span>'+spkBtn(e.w)+'</div>';}).join('')
+      +leeches.slice(0,10).map(function(i){const e=WORDS[i];return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(meanLine(e))+' · 틀린 횟수 '+S.wrong[i]+'회</span>'+spkBtn(e.w)+'</div>';}).join('')
       +'<div class="row" style="margin-top:12px"><button class="btn btn-p" onclick="leechCards()">이 단어들로 카드 보기</button><button class="btn btn-w" onclick="startQuiz(\'mixed\',\'wrong\',20)">오답 다시 풀기</button></div>';
     }
     h+='</div>';
@@ -2214,20 +2309,24 @@ function guideHTML(){
   +'<p><b>4. 한 번 맞혔다고 외운 게 아니에요</b> — Karpicke &amp; Roediger 2008: 계속 테스트한 단어는 일주일 뒤 80% 기억, 한 번 맞히고 테스트에서 빼버린 단어는 33~36%만 기억했어요. 이 앱은 다른 날 3번 맞아야 ‘외움’으로 쳐요.</p>'
   +'<p><b>5. 자고 일어나서 복습하기</b> — Mazza et al. 2016: 잠을 자고 다시 외우니 필요한 연습이 절반으로 줄었어요. 저녁에 외우고 아침에 복습하면 도움이 돼요.</p>'
   +'<p><b>6. 비슷한 단어는 처음엔 따로, 나중에 비교</b> — Brunmair &amp; Richter 2019: 단어는 비슷한 것끼리 묶어 외우면 서로 헷갈리기 쉬워요. 이 앱은 비슷한 단어를 다른 날에 배치하고, Day 11부터 비교 퀴즈로 구분해요.</p>'
-  +'<p><b>7. 한 뜻씩 외우기</b> — González-Fernández &amp; Webb 2024: 두 번째 뜻을 외우는 건 새 단어를 외우는 것만큼 어려워요. 1차 뜻부터 외우고, 두 번째 뜻은 나중에 별도 카드로 나와요.</p>'
+  +'<p><b>7. 다의어는 한 카드에 모아 보기</b> — González-Fernández &amp; Webb 2024: 두 번째 뜻을 외우는 건 새 단어를 외우는 것만큼 어려워요. 그래서 한 단어의 뜻을 <b>1. 2. 3.</b> 번호로 한 카드에 모아 두고, 1번 뜻부터 차례로 떠올려요. 카드를 쪼개면 같은 단어가 다른 날 또 나와 헷갈리기 쉬워요.</p>'
   +'<p><b>8. 틀리면 바로 정답 보기</b> — Pashler et al. 2005: 틀린 뒤 바로 정답을 보여주면 일주일 뒤 기억이 크게 올랐어요. 이 앱은 틀리면 바로 뜻과 예문을 보여줘요.</p>'
   +'<p><b>9. 객관식은 시험 연습용</b> — Roediger & Marsh 2005; Rowland 2014: 객관식은 ‘알아보기’라서 직접 써보는 것보다 외우는 효과가 약해요. 객관식은 시험 막바지 시뮬레이션으로 쓰고, 평소 학습은 직접 써보기를 먼저 해요.</p>'
   +'<p class="mut">솔직한 얘기: '+WORDS.length.toLocaleString()+'개를 2주 만에 완벽히 외우는 건 연구상으로도 무리예요. 아는 단어는 걸러내고, 기출 단어부터, 자주 틀리는 단어부터 — 외울 양을 줄이는 게 먼저예요.</p></div>';
 }
 
-/* ============ 암기카드 (한 뜻씩) ============ */
+/* ============ 암기카드 (한 단어 = 한 카드) ============ */
+/* 다의어도 카드를 쪼개지 않는다. 한 단어당 카드 1개, 뜻은 뒷면에 1. 2. 3. 번호로 합쳐 보여준다.
+   예전에 다의어 서브키(|2, |s2 같은 키)로 저장된 진도가 있어도 load()의 migrateSenseKeys()가 1번 키로 합친다. */
 function expandUnits(list){
-  const prim=[],ms=[];
+  const seen=new Set(),out=[];
   list.forEach(function(i){
-    prim.push({idx:i,s:0});
-    (WORDS[i].ms||[]).forEach(function(_,j){ms.push({idx:i,s:j+1});});
+    const c=canonOf(i);
+    if(seen.has(c))return;
+    seen.add(c);
+    out.push({idx:c,s:0});
   });
-  return prim.concat(ms); /* 1차 뜻 카드가 먼저, 추가 뜻 카드는 나중에 */
+  return out;
 }
 function cardPool(){
   const day=planDay();
@@ -2249,22 +2348,22 @@ function renderCards(){
   const u=CARD.list[CARD.qi];
   const idx=u.idx;
   const e=WORDS[idx];
-  const senseLabel=u.s===0?'1차 뜻':(u.s+1)+'번째 뜻';
   const pct=CARD.list.length?Math.round((CARD.qi+1)/CARD.list.length*100):0;
   const leftBtn=CARD.waiting?'':'<button class="ansbtn l" onclick="cardAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>';
   const rightBtn=CARD.waiting?'':'<button class="ansbtn r" onclick="cardAnswer(true)" aria-label="알아요">알아요<span class="ab">→</span></button>';
   const waitHtml=CARD.waiting?'<div class="confirm'+(CARD.justKnown?'':' n')+'">'+(CARD.justKnown?'알아요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div>':'';
   const nextHtml=CARD.waiting?'<button class="btn btn-p nextbtn" onclick="cardNext()">다음 단어 →</button>':'';
   $('app').innerHTML='<div class="focus wide">'
-  +'<div class="fhead"><div class="fmeta"><span class="ftitle">암기카드 · '+senseLabel+'</span><span class="fmeta-r"><button class="minibtn" onclick="cardBack()" aria-label="이전 카드" title="이전 카드">←</button><button class="minibtn" onclick="cardNext()" aria-label="다음 카드" title="다음 카드">→</button><span class="fcount">'+(CARD.qi+1)+' / '+CARD.list.length+'</span></span></div>'
+  +'<div class="fhead"><div class="fmeta"><span class="ftitle">암기카드</span><span class="fmeta-r"><button class="minibtn" onclick="cardBack()" aria-label="이전 카드" title="이전 카드">←</button><button class="minibtn" onclick="cardNext()" aria-label="다음 카드" title="다음 카드">→</button><span class="fcount">'+(CARD.qi+1)+' / '+CARD.list.length+'</span></span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
   +waitHtml
   +'<div class="stage'+(CARD.waiting?' waiting':'')+'">'+leftBtn
   +'<div class="card flash" onclick="cardTap()">'
-  +(CARD.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
+  +(CARD.flipped?cardHTML(e):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기</div>')
   +'</div>'+rightBtn+'</div>'
   +nextHtml
   +'<p class="kbhint">키보드 ← 몰라요 · → 알아요 · Space/Enter 뒤집기</p></div>';
+  fitCard();
 }
 function cardTap(){
   if(CARD.waiting){cardNext();return;}
@@ -2322,7 +2421,7 @@ function cardAnswer(known){
   /* 알아요를 눌러도 바로 넘기지 않고 뜻·예문을 한 번 더 보여준다 */
   CARD.flipped=true;CARD.waiting=true;CARD.justKnown=!!known;renderCards();
 }
-/* ============ 오늘 복습 (간격 복습, 한 뜻씩) ============ */
+/* ============ 오늘 복습 (간격 복습, 한 단어 = 한 카드) ============ */
 function renderReview(){
   if(!REVIEW||REVIEW.qi>=REVIEW.list.length){
     REVIEW=null;
@@ -2337,7 +2436,6 @@ function renderReview(){
   const idx=u.idx;
   const e=WORDS[idx];
   const box=S.box[idx]||0;
-  const senseLabel=u.s===0?'1차 뜻':(u.s+1)+'번째 뜻';
   const pct=Math.round((REVIEW.qi+1)/REVIEW.list.length*100);
   const leftBtn=REVIEW.waiting?'':'<button class="ansbtn l" onclick="reviewAnswer(false)" aria-label="틀렸어요"><span class="ab">←</span>틀렸어요</button>';
   const rightBtn=REVIEW.waiting?'':'<button class="ansbtn r" onclick="reviewAnswer(true)" aria-label="맞았어요">맞았어요<span class="ab">→</span></button>';
@@ -2345,15 +2443,38 @@ function renderReview(){
   const nextHtml=REVIEW.waiting?'<button class="btn btn-p nextbtn" onclick="reviewAdvance()">다음 단어 →</button>':'';
   $('app').innerHTML='<div class="focus wide">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">오늘 복습</span><span class="fcount">'+(REVIEW.qi+1)+' / '+REVIEW.list.length+'</span></div>'
-  +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">복습 '+box+'단계 · '+senseLabel+' · 단어를 보고 뜻을 떠올린 뒤 눌러요</div></div>'
+  +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">복습 '+box+'단계 · 단어를 보고 뜻을 떠올린 뒤 눌러요</div></div>'
   +waitHtml
   +'<div class="stage'+(REVIEW.waiting?' waiting':'')+'">'+leftBtn
   +'<div class="card flash" onclick="reviewTap()">'
-  +(REVIEW.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
+  +(REVIEW.flipped?cardHTML(e):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인</div>')
   +'</div>'+rightBtn+'</div>'
   +nextHtml
   +'<p class="kbhint">키보드 ← 틀렸어요 · → 맞았어요 · Space/Enter 뒤집기</p></div>';
+  fitCard();
 }
+/* 뒷면이 길어도(다의어 2~3개 뜻) 카드와 답 버튼이 한 화면에 들어오게: 필요할 때만 조밀하게 */
+function cardFits(c){
+  if(c.scrollHeight>c.clientHeight+1)return false; /* 데스크톱: 카드 안 스크롤이 생기면 넘친 것 */
+  const b=document.querySelector('.ansbtn.r')||document.querySelector('.ansbtn.l');
+  if(b&&getComputedStyle(b).position==='fixed'){ /* 모바일: 답 버튼은 화면 하단 고정 */
+    const cr=c.getBoundingClientRect(),br=b.getBoundingClientRect();
+    if(br.height>0&&cr.bottom>br.top-10)return false;
+  }
+  return true;
+}
+function fitCard(){
+  const c=document.querySelector('.card.flash');
+  if(!c)return;
+  const steps=['','fit1','fit2','fit3'];
+  for(let i=0;i<steps.length;i++){
+    c.className='card flash'+(steps[i]?' '+steps[i]:'');
+    void c.offsetHeight;
+    if(cardFits(c))return;
+  }
+}
+let FIT_T=null;
+window.addEventListener('resize',function(){clearTimeout(FIT_T);FIT_T=setTimeout(fitCard,120);});
 function reviewTap(){
   if(REVIEW.waiting){reviewAdvance();return;}
   REVIEW.flipped=!REVIEW.flipped;renderReview();
@@ -2656,7 +2777,7 @@ function renderWrong(){
   +'<button class="btn btn-w" onclick="startSyn(\'wrong\',20)">오답 동의어 (20)</button></div>'
   +'<div class="card">'+keys.slice(0,100).map(function(i){
     const e=WORDS[i];
-    return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(e.mean)+' · 틀린 횟수 '+S.wrong[i]+'회</span>'+spkBtn(e.w)+'</div>';
+    return '<div class="listrow" onclick="showWord('+i+',{ev:event})"><span><span class="w">'+esc(e.w)+'</span> <span class="mut">'+esc(e.pos||'')+'</span>'+(e.src?' <span class="chip r">기출</span>':'')+'</span><span class="m">'+esc(meanLine(e))+' · 틀린 횟수 '+S.wrong[i]+'회</span>'+spkBtn(e.w)+'</div>';
   }).join('')+(keys.length>100?'<p class="mut">외 '+ (keys.length-100) +'개 더 있어요.</p>':'')+'</div>';
 }
 /* ============ 단어장 (전체 보기) ============ */
