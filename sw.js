@@ -1,5 +1,5 @@
 /* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
-const CACHE = 'transfer-master-v9';
+const CACHE = 'transfer-master-v10';
 // 이 서비스워커가 서빙하는 기준 경로 (예: '/transfer-master/')
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
@@ -29,6 +29,10 @@ self.addEventListener('fetch', (e) => {
   if (reqPath.startsWith(BASE + 'vocab-lab/')) return;
   // /univ-diagnosis/ 는 독립 앱이다. 루트 SW가 탐색을 가로채지 않는다.
   if (reqPath.startsWith(BASE + 'univ-diagnosis/')) return;
+  // /vocab-new/·/logic-drill/ 도 각자 서비스워커를 쓴다. 루트 SW가 탐색을 가로채면
+  // 그 화면이 루트 index.html 캐시에 들어가므로 건드리지 않는다.
+  if (reqPath.startsWith(BASE + 'vocab-new/')) return;
+  if (reqPath.startsWith(BASE + 'logic-drill/')) return;
     // /kau/ 는 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
   if (reqPath.startsWith(BASE + 'kau/')) return;
 // /gachon/ 은 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
