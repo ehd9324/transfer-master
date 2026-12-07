@@ -1878,7 +1878,7 @@ function renderDiag(){
   +'<div class="grid">'+decks+'</div>'
   +'<div class="row" style="margin-top:10px"><button class="'+(DIAGALL_CONFIRM==='unknown'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(false)">'+(DIAGALL_CONFIRM==='unknown'?'정말 전부 몰라요? (한 번 더 누르면 실행)':'이 단어장 전부 몰라요')+'</button><button class="'+(DIAGALL_CONFIRM==='known'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(true)">'+(DIAGALL_CONFIRM==='known'?'정말 전부 알아요? (한 번 더 누르면 실행)':'이 단어장 전부 알아요')+'</button></div>'
   +'</div>'+body
-  +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+(UNIQ.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
+  +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+Math.max(0,UNIQ.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
   +'<button class="btn btn-w" onclick="finishDiag()">진단 마치고 플랜 보기</button>'
   +'<button class="btn btn-n" style="margin-top:10px" onclick="diagResetAll()">'+(DIAGRESET_CONFIRM?'정말 진단을 처음부터 전부 다시 할까요?':'진단 전체 다시 하기')+'</button></div>'
   +'<p class="kbhint">키보드 ←/1 몰라요 · 2 애매해요 · →/3 알아요 · Esc 뒤로</p>';
