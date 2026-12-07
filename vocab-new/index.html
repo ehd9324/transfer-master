@@ -422,6 +422,15 @@ html.dark .ansbtn{color:#08110C}
 .nextbtn{margin-top:12px}
 .cardnote{font-size:.8125rem;line-height:1.45;margin:5px 0 0;color:var(--mut);text-align:left;width:100%;max-width:58ch}
 .cardnote b{color:var(--ink);font-weight:800;margin-right:2px}
+/* 카드 뒷면 사실 줄 — 라벨/내용 2열 그리드(라벨칸 고정, 내용 시작선 일직선) */
+.cardfacts{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:4px;width:100%;max-width:58ch;margin:9px 0 0;text-align:left;align-items:start}
+.cardfacts .cfl{font-size:.8125rem;font-weight:800;color:var(--ink);white-space:nowrap;line-height:1.5;letter-spacing:-.01em}
+.cardfacts .cfv{margin:0;color:var(--mut);font-size:.8125rem;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
+.cardfacts .cfv.assoc{font-size:.95rem;line-height:1.5;color:var(--ink);font-weight:600;letter-spacing:-.01em}
+/* 예문 — 본문은 왼쪽, 🔊는 오른쪽 위에 붙여 줄바꿈 방지 */
+.exrow{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.exrow .ext{flex:1 1 auto;min-width:0}
+.exrow .spk{flex:0 0 auto;margin-top:1px}
 .cardnu{font-size:.8125rem;margin:2px 0 0}
 /* ============ 다의어 뜻 목록 (한 카드 = 한 단어, 뜻은 1·2·3 번호로 합침) ============ */
 .senses{list-style:none;margin:10px auto 0;padding:0;display:inline-flex;flex-direction:column;gap:3px;max-width:58ch;text-align:left;counter-reset:sn}
@@ -436,6 +445,9 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit1 .senses{margin-top:9px}
 .focus .flash.fit1 .senses>li{font-size:1rem;line-height:1.4}
 .focus .flash.fit1 .cardnote{font-size:.78rem;line-height:1.4;margin-top:3px}
+.focus .flash.fit1 .cardfacts{margin-top:6px;row-gap:3px}
+.focus .flash.fit1 .cardfacts .cfl,.focus .flash.fit1 .cardfacts .cfv{font-size:.78rem;line-height:1.4}
+.focus .flash.fit1 .cardfacts .cfv.assoc{font-size:.875rem;line-height:1.42}
 .focus .flash.fit1 .cardnu{font-size:.78rem;margin-top:3px}
 .focus .flash.fit1 .ex{font-size:.9375rem;line-height:1.5;padding:8px 11px;margin-top:8px}
 .focus .flash.fit1 .ko{font-size:.85rem;margin-top:3px}
@@ -444,6 +456,9 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit2{padding:15px 13px}
 .focus .flash.fit2 .senses>li{font-size:.9375rem}
 .focus .flash.fit2 .cardnote{font-size:.75rem;line-height:1.38;margin-top:3px}
+.focus .flash.fit2 .cardfacts{margin-top:5px;row-gap:2px}
+.focus .flash.fit2 .cardfacts .cfl,.focus .flash.fit2 .cardfacts .cfv{font-size:.75rem;line-height:1.38}
+.focus .flash.fit2 .cardfacts .cfv.assoc{font-size:.84rem;line-height:1.4}
 .focus .flash.fit2 .cardnu{font-size:.75rem}
 .focus .flash.fit2 .ex{font-size:.9375rem;padding:8px 11px;margin-top:8px}
 .focus .flash.fit2 .ko{font-size:.8125rem;margin-top:3px}
@@ -451,6 +466,9 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit3{padding:12px 12px}
 .focus .flash.fit3 .senses>li{font-size:.875rem;line-height:1.4}
 .focus .flash.fit3 .cardnote{font-size:.7rem;line-height:1.34;margin-top:2px}
+.focus .flash.fit3 .cardfacts{margin-top:4px;row-gap:1px}
+.focus .flash.fit3 .cardfacts .cfl,.focus .flash.fit3 .cardfacts .cfv{font-size:.7rem;line-height:1.34}
+.focus .flash.fit3 .cardfacts .cfv.assoc{font-size:.78rem;line-height:1.36}
 .focus .flash.fit3 .cardnu{font-size:.7rem;margin-top:2px}
 .focus .flash.fit3 .ex{font-size:.875rem;padding:6px 9px;margin-top:6px}
 .focus .flash.fit3 .ko{font-size:.75rem;margin-top:2px}
@@ -460,6 +478,9 @@ html.dark .ansbtn{color:#08110C}
 .focus .flash.fit4 .senses{margin-top:6px;gap:1px}
 .focus .flash.fit4 .senses>li{font-size:.8125rem;line-height:1.34}
 .focus .flash.fit4 .cardnote{font-size:.66rem;line-height:1.28;margin-top:1px}
+.focus .flash.fit4 .cardfacts{margin-top:3px;row-gap:1px;column-gap:8px}
+.focus .flash.fit4 .cardfacts .cfl,.focus .flash.fit4 .cardfacts .cfv{font-size:.66rem;line-height:1.28}
+.focus .flash.fit4 .cardfacts .cfv.assoc{font-size:.74rem;line-height:1.3}
 .focus .flash.fit4 .cardnu{font-size:.66rem;margin-top:1px}
 .focus .flash.fit4 .ex{font-size:.8125rem;line-height:1.4;padding:5px 8px;margin-top:5px}
 .focus .flash.fit4 .ko{font-size:.7rem;margin-top:1px}
@@ -470,10 +491,13 @@ html.dark .ansbtn{color:#08110C}
 .ex2wrap{width:100%}
 @media(min-width:721px){
   .focus .flash .cardnote{font-size:.78rem;line-height:1.42;margin-top:4px}
+  .focus .flash .cardfacts{margin-top:7px;row-gap:3px}
+  .focus .flash .cardfacts .cfl,.focus .flash .cardfacts .cfv{font-size:.78rem;line-height:1.45}
+  .focus .flash .cardfacts .cfv.assoc{font-size:.9rem;line-height:1.45}
   .focus .flash .mean{margin:6px 0 0;font-size:1.1rem}
 }
 @media(min-width:721px){
-  .focus .flash{max-height:calc(100vh - var(--hdr-h) - 240px);overflow:auto;padding:28px 24px;min-height:0}
+  .focus .flash{max-height:calc(100vh - var(--hdr-h) - 15.5rem);overflow:auto;padding:28px 24px;min-height:0}
   .focus .flash .ex{font-size:.98rem;line-height:1.6;padding:9px 12px;margin-top:10px}
   .focus .flash .ko{font-size:.875rem;margin:4px 0 0}
   .focus .flash .mean{margin:10px 0 0;font-size:1.15rem}
@@ -926,9 +950,37 @@ function kbClickOpt(i){
   os[i].click();
 }
 function kbAnswered(){return !!(QUIZ&&QUIZ.answered);}
-document.addEventListener('keydown',function(e){
+/* 키 이름 정규화 — iPadOS Safari는 e.key가 비거나 'Unidentified'로 오는 경우가 있다 */
+function keyName(e){
+  const raw=e.key||'';
+  const map={Space:'Space',NumpadEnter:'Enter',Enter:'Enter',ArrowLeft:'Left',ArrowRight:'Right',ArrowUp:'Up',ArrowDown:'Down',Escape:'Escape',Esc:'Escape'};
+  if(raw===' '||raw==='Spacebar')return 'Space';
+  if(map[raw])return map[raw];
+  if(e.code&&map[e.code])return map[e.code];
+  const kc=e.keyCode||e.which||0;
+  if(kc===32)return 'Space';
+  if(kc===13)return 'Enter';
+  if(kc===37)return 'Left';
+  if(kc===39)return 'Right';
+  if(kc===38)return 'Up';
+  if(kc===40)return 'Down';
+  if(kc===27)return 'Escape';
+  if(kc>=49&&kc<=57)return String(kc-48);
+  if(kc>=96&&kc<=105)return String(kc-96);
+  return raw;
+}
+/* 카드 화면에서 버튼에 포커스가 남아 Space/Enter가 그 버튼을 눌러 버리는 것을 막는다 */
+function blurIfNotField(){
+  const a=document.activeElement;
+  if(!a||a===document.body||a===document.documentElement)return;
+  const t=a.tagName;
+  if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT'||a.isContentEditable)return;
+  try{a.blur();}catch(err){}
+}
+function onKey(e){
+  if(e.defaultPrevented)return;
   if(isTyping(e))return;
-  const k=e.key;
+  const k=keyName(e);
   if(k==='Escape'){
     const p=document.getElementById('navMorePanel');
     if(p&&!p.hidden){closeNavMore();e.preventDefault();return;}
@@ -937,21 +989,21 @@ document.addEventListener('keydown',function(e){
   }
   /* 암기카드 */
   if(VIEW==='cards'&&CARD){
-    if(k==='ArrowLeft'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(false);return;}
-    if(k==='ArrowRight'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(true);return;}
-    if(k===' '||k==='Spacebar'||k==='Enter'||k==='ArrowUp'||k==='ArrowDown'){e.preventDefault();CARD.waiting?cardNext():cardTap();return;}
+    if(k==='Left'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(false);return;}
+    if(k==='Right'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(true);return;}
+    if(k==='Space'||k==='Enter'||k==='Up'||k==='Down'){e.preventDefault();CARD.waiting?cardNext():cardTap();return;}
   }
   /* 오늘 복습 */
   if(VIEW==='review'&&REVIEW){
-    if(k==='ArrowLeft'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(false);return;}
-    if(k==='ArrowRight'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(true);return;}
-    if(k===' '||k==='Spacebar'||k==='Enter'||k==='ArrowUp'||k==='ArrowDown'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewTap();return;}
+    if(k==='Left'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(false);return;}
+    if(k==='Right'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewAnswer(true);return;}
+    if(k==='Space'||k==='Enter'||k==='Up'||k==='Down'){e.preventDefault();REVIEW.waiting?reviewAdvance():reviewTap();return;}
   }
-  /* 진단: 1 알아요 · 2 애매해요 · 3 몰라요 */
+  /* 진단: 1 몰라요 · 2 애매해요 · 3 알아요 */
   if(VIEW==='diag'){
-    if(k==='1'||k==='ArrowLeft'){e.preventDefault();diagAnswer(false);return;}
+    if(k==='1'||k==='Left'){e.preventDefault();diagAnswer(false);return;}
     if(k==='2'){e.preventDefault();diagUnsure();return;}
-    if(k==='3'||k==='ArrowRight'){e.preventDefault();diagAnswer(true);return;}
+    if(k==='3'||k==='Right'){e.preventDefault();diagAnswer(true);return;}
   }
   /* 퀴즈·동의어·비교·전치사: 1~4, ↑↓, Enter, → */
   const inQuiz=(VIEW==='quiz'||VIEW==='syn'||VIEW==='disc'||VIEW==='prep')&&QUIZ&&QUIZ.qs&&QUIZ.qs[QUIZ.qi];
@@ -959,18 +1011,21 @@ document.addEventListener('keydown',function(e){
     const os=optButtons();
     if(os.length){
       if(k>='1'&&k<='4'){const i=+k-1;if(i<os.length){e.preventDefault();kbClickOpt(i);}return;}
-      if(k==='ArrowDown'){e.preventDefault();kbSelect(KBSEL<0?0:KBSEL+1);return;}
-      if(k==='ArrowUp'){e.preventDefault();kbSelect(KBSEL<=0?os.length-1:KBSEL-1);return;}
-      if(k==='Enter'||k===' '||k==='Spacebar'){
+      if(k==='Down'){e.preventDefault();kbSelect(KBSEL<0?0:KBSEL+1);return;}
+      if(k==='Up'){e.preventDefault();kbSelect(KBSEL<=0?os.length-1:KBSEL-1);return;}
+      if(k==='Enter'||k==='Space'){
         e.preventDefault();
         if(kbAnswered())quizNext();
         else if(KBSEL>=0)kbClickOpt(KBSEL);
         return;
       }
     }
-    if(kbAnswered()&&(k==='ArrowRight'||k==='Enter')){e.preventDefault();quizNext();return;}
+    if(kbAnswered()&&(k==='Right'||k==='Enter')){e.preventDefault();quizNext();return;}
   }
-});
+}
+/* iPadOS Safari 대비: window·document 양쪽 capture 단계에 건다 */
+try{window.addEventListener('keydown',onKey,true);}catch(err){}
+document.addEventListener('keydown',onKey,true);
 
 /* ============ 상태 ============ */
 /* 예전 버전이 다의어를 따로 카드로 만들며 남긴 서브키('833|2', '833|s2' 등)를
@@ -1651,11 +1706,24 @@ function meanLine(e){
   return m;
 }
 function tipDerHTML(e){
-  let h='';
-  if(e.tip)h+='<p class="mut">💡 '+esc(e.tip)+'</p>';
-  if(e.der)h+='<p class="mut">📖 '+esc(e.der)+'</p>';
-  if(e.assoc)h+='<p class="mut">💭 '+esc(e.assoc)+'</p>';
-  return h;
+  return factsHTML(e);
+}
+/* 카드 뒷면·단어 상세 공통 사실 줄: 💭 암기팁(연상) → 💡 어원 → 📖 파생어 → 🔗 유의어 → ↔️ 반의어 (2열 그리드) */
+function factsHTML(e){
+  const rows=[];
+  if(e.assoc)rows.push(['💭 암기팁(연상)',esc(e.assoc),'assoc']);
+  if(e.tip)rows.push(['💡 어원',esc(e.tip),'']);
+  if(e.der)rows.push(['📖 파생어',esc(e.der),'']);
+  if(e.syn&&e.syn.length)rows.push(['🔗 유의어',pairText(e.syn),'']);
+  if(e.ant&&e.ant.length)rows.push(['↔️ 반의어',pairText(e.ant),'']);
+  if(!rows.length)return '';
+  return '<div class="cardfacts">'+rows.map(function(r){
+    return '<span class="cfl">'+r[0]+'</span><p class="cfv'+(r[2]?' '+r[2]:'')+'">'+r[1]+'</p>';
+  }).join('')+'</div>';
+}
+function exRowHTML(text,ko){
+  if(!text)return '';
+  return '<p class="ex exrow"><span class="ext">'+esc(text)+'</span>'+spkBtn(text,'예문 듣기')+'</p>'+(ko?'<p class="ko">'+esc(ko)+'</p>':'');
 }
 function entryHTML(e,showAll){
   let h='';
@@ -1666,13 +1734,9 @@ function entryHTML(e,showAll){
   h+=senseHTML(e);
   const nu=nuNote(e);
   if(nu)h+='<p class="mut">'+esc(nu)+'</p>';
-  if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
-  if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
-  if(showAll){
-    if(e.syn&&e.syn.length)h+='<p><b>동의어</b> '+e.syn.map(function(s){return esc(s[0])+(s[1]?'('+esc(s[1])+')':'');}).join(' · ')+'</p>';
-    if(e.ant&&e.ant.length)h+='<p><b>반의어</b> '+e.ant.map(function(s){return esc(s[0])+(s[1]?'('+esc(s[1])+')':'');}).join(' · ')+'</p>';
-    h+=tipDerHTML(e);
-  }
+  h+=factsHTML(e);
+  h+=exRowHTML(e.ex,e.ko||'');
+  h+=exRowHTML(e.ex2,e.ko2||'');
   return h;
 }
 /* 카드 뒷면 — 한 단어의 모든 뜻을 1. 2. 3. 번호로 합쳐 보여준다 */
@@ -1737,13 +1801,9 @@ function cardHTML(e){
   h+=senseHTML(e);
   const nu=nuNote(e);
   if(nu)h+='<p class="mut cardnu">'+esc(nu)+'</p>';
-  if(e.tip)h+='<p class="cardnote"><b>💡 암기팁</b> '+esc(e.tip)+'</p>';
-  if(e.der)h+='<p class="cardnote"><b>📖 파생어</b> '+esc(e.der)+'</p>';
-    if(e.assoc)h+='<p class="cardnote"><b>💭 연상</b> '+esc(e.assoc)+'</p>';
-  if(e.syn&&e.syn.length)h+='<p class="cardnote"><b>유의어</b> '+pairText(e.syn)+'</p>';
-  if(e.ant&&e.ant.length)h+='<p class="cardnote"><b>반의어</b> '+pairText(e.ant)+'</p>';
-  if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
-  if(e.ex2)h+='<button type="button" class="exmore" onclick="toggleEx2(this,event)">+ 예문 1개 더</button><div class="ex2wrap" hidden><p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p></div>';
+  h+=factsHTML(e);
+  h+=exRowHTML(e.ex,e.ko||'');
+  if(e.ex2)h+='<button type="button" class="exmore" onclick="toggleEx2(this,event)">+ 예문 1개 더</button><div class="ex2wrap" hidden>'+exRowHTML(e.ex2,e.ko2||'')+'</div>';
   return h;
 }
 
@@ -2378,7 +2438,7 @@ function renderCards(){
   +'</div>'+rightBtn+'</div>'
   +nextHtml
   +'<p class="kbhint">키보드 ← 몰라요 · → 알아요 · Space/Enter 뒤집기</p></div>';
-  fitCard();
+  fitCard();blurIfNotField();
 }
 function cardTap(){
   if(CARD.waiting){cardNext();return;}
@@ -2466,6 +2526,7 @@ function renderReview(){
   +'</div>'+rightBtn+'</div>'
   +nextHtml
   +'<p class="kbhint">키보드 ← 틀렸어요 · → 맞았어요 · Space/Enter 뒤집기</p></div>';
+  blurIfNotField();
   fitCard();
 }
 /* 뒷면이 길어도(다의어 2~3개 뜻) 카드와 답 버튼이 한 화면에 들어오게: 필요할 때만 조밀하게 */
