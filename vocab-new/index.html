@@ -794,6 +794,9 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
 'use strict';
 /* ============ 데이터 ============ */
 let WORDS=[];
+/* words-*.json 로딩 상태 — 받는 동안에는 화면을 그리지 않는다 (빈 데이터로 그리다 TypeError) */
+let DATA_STATE='loading'; /* loading | ready | fail */
+let DATA_ERR='';
 const DECKS=[['konkuk','건국대'],['cau','중앙대'],['khu','경희대'],['sejong','세종대'],['dongguk','동국대'],['academy','학원'],['top5','성·한·중·경·외'],['extra','필수 추가 어휘'],['ssu','숭실대'],['inha','인하대']];
 const DECKNAME={konkuk:'건국대',cau:'중앙대',khu:'경희대',sejong:'세종대',dongguk:'동국대',academy:'학원',top5:'성·한·중·경·외',extra:'필수 추가 어휘',ssu:'숭실대',inha:'인하대'};
 const COLLOC=[[12,"to",0],[12,"to",1],[18,"to",0],[18,"to",1],[100,"to",1],[189,"to",0],[217,"about",0],[217,"about",1],[259,"to",0],[259,"to",1],[423,"of",0],[423,"of",1],[487,"to",0],[710,"to",0],[710,"to",1],[800,"about",0],[800,"about",1],[845,"at",1],[1642,"about",0],[1642,"about",1],[1694,"to",0],[1694,"to",1],[1696,"about",1],[1794,"to",1],[1855,"to",0],[1855,"to",1],[1931,"about",0],[2202,"to",0],[2208,"to",0],[2208,"to",1],[2215,"to",0],[2215,"to",1],[2292,"about",0],[2295,"to",0],[2402,"to",0],[2446,"to",1],[2533,"at",0],[2533,"at",1],[2535,"to",0],[2546,"to",0],[3002,"by",1],[3011,"to",0],[3011,"to",1],[3016,"to",0],[3026,"to",0],[3033,"from",0],[4110,"at",0],[4110,"at",1]];
@@ -1032,6 +1035,7 @@ function onKey(e){
     return;
   }
   if(VIEW==='logic')return;
+  if(!dataReady())return; /* 단어 파일 로딩 중에는 단어 관련 키 입력을 무시한다 */
   /* 암기카드 */
   if(VIEW==='cards'&&CARD){
     if(k==='Left'){e.preventDefault();CARD.waiting?cardNext():cardAnswer(false);return;}
@@ -1916,6 +1920,25 @@ document.addEventListener('click',function(e){
   closeNavMore();
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNavMore();});
+/* ============ 데이터 로딩 가드 ============
+   단어 파일을 받는 몇 초 사이에 탭(암기카드 등)을 먼저 누르면 WORDS가 비어 있어
+   renderCards에서 'undefined(reading idx)' 오류가 났다. 로딩 중에는 안내 화면만 그리고,
+   로딩이 끝나면 boot()가 그때 보고 있던 탭을 다시 그린다. */
+function dataReady(){return DATA_STATE==='ready'&&WORDS.length>0;}
+function loadingHTML(){
+  if(DATA_STATE==='fail'){
+    return '<div class="err"><b>단어 파일(words-*.json)을 불러오지 못했어요.</b><p>이 파일(index.html)과 words-*.json 파일들이 같은 폴더에 있어야 해요. 로컬에서 열 때는 간단한 웹서버로 열어주세요. (예: 폴더에서 <code>python3 -m http.server</code> 후 브라우저로 접속)</p><p class="small">오류: '+esc(DATA_ERR)+'</p>'
+    +'<button class="btn btn-p" onclick="location.reload()">다시 불러오기</button></div>';
+  }
+  return '<div class="card" id="loadWait"><h2>단어를 불러오는 중…</h2><p>단어 파일(words-*.json)을 받아오고 있어요. 다 받으면 지금 누른 화면이 그대로 열려요.</p><p class="mut">잠깐만 기다려 주세요.</p></div>';
+}
+function dataGuard(){ /* 로딩 중이면 안내 화면을 그리고 true를 돌려준다 */
+  if(dataReady())return false;
+  const a=$('app');
+  if(a)a.innerHTML=loadingHTML();
+  window.scrollTo(0,0);
+  return true;
+}
 function go(v,opts){
   const noPush=!!(opts&&opts.noPush);
   if(!noPush&&!(v===VIEW&&SHOWWORD===null&&v!=='browse'))pushScreen(screenNow());
@@ -1928,6 +1951,7 @@ function go(v,opts){
   if(hostEl)hostEl.hidden=v!=='logic';
   if(appEl){if(v==='logic')appEl.setAttribute('hidden','');else appEl.removeAttribute('hidden');}
   if(v==='logic'){mountLogic();window.scrollTo(0,0);return;}
+  if(dataGuard())return; /* 단어 파일 로딩 중 — 안내 화면만 */
   if(v==='home')renderHome();
   else if(v==='diag')renderDiag();
   else if(v==='plan')renderPlan();
@@ -1990,6 +2014,7 @@ function setExam(k){
 }
 /* ============ 홈 ============ */
 function renderHome(){
+  if(dataGuard())return;
   const t=todayStr();
   const td=S.today[t]||{studied:0,correct:0,total:0};
   const total=WORDS.length; /* 전체 덱 수록 레코드 */
@@ -2087,6 +2112,7 @@ function diagDeckList(deck){
 }
 function diagIsDone(i){return S.diag.known[i]||S.diag.unknown.indexOf(i)>=0;}
 function renderDiag(){
+  if(dataGuard())return;
   const decks=DECKS.map(function(d){
     const list=diagDeckList(d[0]);
     let done=0;
@@ -2247,6 +2273,7 @@ function setPlanMix(v){
   if(VIEW==='plan')renderPlan();else renderHome();
 }
 function renderPlan(){
+  if(dataGuard())return;
   const pool=unknownIdx();
   const unknownN=pool.length;
   const srcN=pool.filter(function(i){return srcFlag(i);}).length;
@@ -2331,6 +2358,7 @@ function leechCards(){
   go('cards');
 }
 function renderAnalysis(){
+  if(dataGuard())return;
   const total=WORDS.length;      /* 전체 덱 수록 */
   const uniqN=UNIQ.length;       /* 고유 표제어 */
   const diagDone=!!S.diag.done;
@@ -2508,6 +2536,7 @@ function cardPool(){
   return out;
 }
 function renderCards(){
+  if(dataGuard())return;
   if(!CARD||!CARD.list.length){
     const list=expandUnits(shuffle(cardPool(),Math.random));
     CARD={list:list,qi:0,flipped:false,waiting:false,hist:[]};
@@ -2590,6 +2619,7 @@ function cardAnswer(known){
 }
 /* ============ 오늘 복습 (간격 복습, 한 단어 = 한 카드) ============ */
 function renderReview(){
+  if(dataGuard())return;
   if(!REVIEW||REVIEW.qi>=REVIEW.list.length){
     REVIEW=null;
     let list=expandUnits(dueIdx());
@@ -2762,6 +2792,7 @@ function quizNext(){
   else renderQuizQ();
 }
 function renderQuizMenu(){
+  if(dataGuard())return;
   $('app').innerHTML='<div class="card"><h2>퀴즈 — 직접 떠올리기</h2><p class="mut">카드만 뒤집는 것보다 직접 답을 떠올리는 게 훨씬 오래 남아요. 평소 학습은 타이핑 회상으로, 객관식은 시험 막바지에 써요.</p>'
   +'<div class="mgroup"><h3>직접 써보기 <span class="mtag">기본 학습</span></h3>'
   +'<button class="mitem pri" onclick="startQuiz(\'type\',\'today\',20)"><span class="mtext"><span class="mt">오늘 분량</span><span class="ms">뜻을 보고 영어 단어를 직접 써요</span></span><span class="mn">20문제</span></button>'
@@ -2779,6 +2810,7 @@ function renderQuizMenu(){
 
 /* ============ 동의어 찾기 ============ */
 function renderSynMenu(){
+  if(dataGuard())return;
   $('app').innerHTML='<div class="card"><h2>동의어 찾기</h2><p class="mut">기출 동의어 문제는 이 유형 그대로 나와요. 단어의 뜻을 보고 가장 가까운 동의어를 골라요.</p>'
   +'<button class="mitem pri" onclick="startSyn(\'today\',20)"><span class="mtext"><span class="mt">오늘 분량</span><span class="ms">오늘 외우는 단어에서 20문제</span></span><span class="mn">20</span></button>'
   +'<button class="mitem" onclick="startSyn(\'all\',20)"><span class="mtext"><span class="mt">모르는 단어 전체</span><span class="ms">진단에서 걸러낸 단어에서 20문제</span></span><span class="mn">20</span></button>'
@@ -2827,6 +2859,7 @@ function synAnswer(i){
 }
 /* ============ 헷갈리는 단어 비교 (Day 11부터) ============ */
 function renderDisc(){
+  if(dataGuard())return;
   const day=planDay();
   if(day<11){
     $('app').innerHTML='<div class="card"><h2>헷갈리는 단어 비교</h2><p>이 모드는 플랜 <b>Day 11</b>부터 열려요. '+(day>0?('지금은 Day '+day+'일차예요.'):'아직 플랜이 시작되지 않았어요. 진단을 마치면 플랜이 시작돼요.')+'</p><p class="mut">뜻이 비슷한 단어들은 따로 외운 뒤, 마지막에 나란히 비교하면서 구분하는 게 헷갈림을 줄여줘요. Day 11이 되면 여기서 열려요.</p><button class="btn btn-p" onclick="go(\'plan\')">플랜 보기</button></div>';
@@ -2884,6 +2917,7 @@ function discAnswer(i){
 }
 /* ============ 전치사·연어 고르기 ============ */
 function renderPrepMenu(){
+  if(dataGuard())return;
   $('app').innerHTML='<div class="card"><h2>전치사·연어 고르기</h2><p class="mut">예문에 실제로 있는 연어만 나와요. <b>'+COLLOC.length+'개</b>의 검증된 연어 문제예요. (impervious to, indifferent to, rely on 식으로 시험에 그대로 나오는 패턴)</p>'
   +'<button class="mitem pri" onclick="startPrep(20)"><span class="mtext"><span class="mt">연어 퀴즈 20문제</span><span class="ms">검증된 연어에서 골라요</span></span><span class="mn">20</span></button>'
   +'<button class="mitem" onclick="startPrep(30)"><span class="mtext"><span class="mt">연어 퀴즈 30문제</span><span class="ms">한 번에 더 길게</span></span><span class="mn">30</span></button></div>';
@@ -2935,6 +2969,7 @@ function prepAnswer(i){
 }
 /* ============ 오답노트 ============ */
 function renderWrong(){
+  if(dataGuard())return;
   const keys=Object.keys(S.wrong).map(function(k){return +k;});
   keys.sort(function(a,b){return S.wrong[b]-S.wrong[a];});
   if(!keys.length){
@@ -2957,6 +2992,7 @@ function setBrowseDeck(key){
   go('browse',{noPush:true});
 }
 function renderBrowse(){
+  if(dataGuard())return;
   const q=(BROWSE.q||'').trim().toLowerCase();
   let list=[];
   for(let i=0;i<WORDS.length;i++){
@@ -2986,6 +3022,7 @@ function renderBrowse(){
 }
 function renderBrowseList(){ /* 검색 입력 시 전체 다시 그리기 (간단하게) */ renderBrowse(); const bq=$('bq'); if(bq){bq.focus();const v=bq.value;bq.value='';bq.value=v;} }
 function showWord(idx,opts){
+  if(dataGuard())return;
   if(!(opts&&opts.noPush))pushScreen(screenNow());
   SHOWWORD=idx;
   const e=WORDS[idx];
@@ -3005,21 +3042,24 @@ function boot(){
   nav();
   if(!WORDS.length){
     var PARTS=['words-konkuk.json','words-cau.json','words-khu.json','words-sejong.json','words-dongguk.json','words-academy.json','words-top5.json','words-extra.json','words-ssu.json','words-inha.json'];
-    var DATA_VER='20261207a'; /* 단어 데이터가 바뀌면 이 값만 올린다 — 예전 캐시 대신 새 파일을 받는다 */
+    var DATA_VER='20261207b'; /* 단어 데이터가 바뀌면 이 값만 올린다 — 예전 캐시 대신 새 파일을 받는다 */
     Promise.all(PARTS.map(function(f){return fetch(f+'?v='+DATA_VER).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' '+f);return r.json();});})).then(function(parts){
       var data=[];parts.forEach(function(p){data=data.concat(p);});
       WORDS=data;
       buildIndex();
       migrateSrs();
+      DATA_STATE='ready';DATA_ERR='';
       $('headSub').textContent='고유 '+UNIQ.length.toLocaleString()+'단어 · '+DECKS.length+'덱 수록 '+WORDS.length.toLocaleString()+' · 진도는 이 기기에 저장';
       try{document.title='단어 암기 — 편입영어 고유 '+UNIQ.length.toLocaleString()+'단어';}catch(e){}
       DIAGDECK=S.diag.deck||'konkuk';
       HIST_READY=true;STACK=[];
       try{history.replaceState({d:0},'');}catch(e){}
-      renderHome();
+      /* 로딩 중에 눌러 둔 탭이 있으면 그 화면을 그린다 */
+      if(VIEW==='home')renderHome();else go(VIEW,{noPush:true});
       syncPadTop();
     }).catch(function(err){
-      $('app').innerHTML='<div class="err"><b>단어 파일(words-*.json)을 불러오지 못했어요.</b><p>이 파일(index.html)과 words-*.json 파일들이 같은 폴더에 있어야 해요. 로컬에서 열 때는 간단한 웹서버로 열어주세요. (예: 폴더에서 <code>python3 -m http.server</code> 후 브라우저로 접속)</p><p class="small">오류: '+esc(err.message||err)+'</p></div>';
+      DATA_STATE='fail';DATA_ERR=(err&&err.message)?err.message:err;
+      $('app').innerHTML=loadingHTML();
     });
   }
 }
