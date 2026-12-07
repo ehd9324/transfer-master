@@ -273,10 +273,14 @@ html.dark .opt.dim::before{opacity:.85}
 .backbtn:hover{background:var(--card-2)}
 .confirm{
   display:flex;align-items:center;justify-content:center;text-align:center;
-  border-radius:12px;padding:11px 14px;margin:0 0 10px;font-size:.9375rem;font-weight:700;
+  border-radius:12px;padding:11px 14px;margin:0 0 10px;font-size:.9375rem;font-weight:700;line-height:1.45;
   background:var(--good-soft);color:var(--good-ink);border:1px solid var(--good);
+  /* 배너 자리 고정: 빈 상태에서도 같은 높이를 차지해 카드가 위아래로 밀리지 않게 (1~2줄 모두 같은 높이) */
+  min-height:4.25rem;
 }
 .confirm.n{background:var(--warn-soft);color:var(--warn-ink);border-color:var(--warn)}
+/* 배너 자리만 차지하고 보이지 않는 플레이스홀더 (display:none 쓰면 자리가 무너진다) */
+.confirm.ph{visibility:hidden}
 .toast{
   position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:200;pointer-events:none;
   background:var(--ink);color:var(--bg);border-radius:12px;padding:11px 16px;
@@ -483,57 +487,9 @@ body.focusview footer{display:none}
 .senses .snex{display:block;margin-top:1px;font-size:.8rem;font-weight:500;line-height:1.4;color:var(--mut);word-break:keep-all;overflow-wrap:break-word}
 .flash .senses{margin:12px 0 0}
 .card .senses{margin:8px 0 0}
-/* 한 화면에 들어가게: 넘칠 때만 단계적으로 조밀하게 (내용은 그대로) */
-.focus .flash.fit1{padding:20px 18px}
-.focus .flash.fit1 .senses{margin-top:9px}
-.focus .flash.fit1 .senses>li{font-size:1.38rem;line-height:1.4}
-.focus .flash.fit1 .mean{font-size:1.58rem}
-.focus .flash.fit1 .cardnote{font-size:.82rem;line-height:1.4;margin-top:3px}
-.focus .flash.fit1 .cardfacts{margin-top:6px;row-gap:3px}
-.focus .flash.fit1 .cardfacts .cfl,.focus .flash.fit1 .cardfacts .cfv{font-size:.82rem;line-height:1.4}
-.focus .flash.fit1 .cardfacts .cfv.assoc{font-size:1.22rem;line-height:1.42}
-.focus .flash.fit1 .cardnu{font-size:.82rem;margin-top:3px}
-.focus .flash.fit1 .ex{font-size:.97rem;line-height:1.5;padding:8px 11px;margin-top:8px}
-.focus .flash.fit1 .ko{font-size:.87rem;margin-top:3px}
-.focus .flash.fit1 .word{font-size:clamp(1.75rem,3.6vw,2.25rem)}
-.focus .flash.fit1 .exmore{margin-top:4px}
-.focus .flash.fit2{padding:15px 13px}
-.focus .flash.fit2 .senses>li{font-size:1.28rem}
-.focus .flash.fit2 .mean{font-size:1.48rem}
-.focus .flash.fit2 .cardnote{font-size:.79rem;line-height:1.38;margin-top:3px}
-.focus .flash.fit2 .cardfacts{margin-top:5px;row-gap:2px}
-.focus .flash.fit2 .cardfacts .cfl,.focus .flash.fit2 .cardfacts .cfv{font-size:.79rem;line-height:1.38}
-.focus .flash.fit2 .cardfacts .cfv.assoc{font-size:1.15rem;line-height:1.4}
-.focus .flash.fit2 .cardnu{font-size:.79rem}
-.focus .flash.fit2 .ex{font-size:.93rem;padding:8px 11px;margin-top:8px}
-.focus .flash.fit2 .ko{font-size:.84rem;margin-top:3px}
-.focus .flash.fit2 .word{font-size:clamp(1.6rem,4vw,2.1rem)}
-.focus .flash.fit3{padding:12px 12px}
-.focus .flash.fit3 .senses>li{font-size:1.18rem;line-height:1.4}
-.focus .flash.fit3 .mean{font-size:1.38rem}
-.focus .flash.fit3 .cardnote{font-size:.75rem;line-height:1.34;margin-top:2px}
-.focus .flash.fit3 .cardfacts{margin-top:4px;row-gap:1px}
-.focus .flash.fit3 .cardfacts .cfl,.focus .flash.fit3 .cardfacts .cfv{font-size:.75rem;line-height:1.34}
-.focus .flash.fit3 .cardfacts .cfv.assoc{font-size:1.08rem;line-height:1.38}
-.focus .flash.fit3 .cardnu{font-size:.75rem;margin-top:2px}
-.focus .flash.fit3 .ex{font-size:.88rem;padding:6px 9px;margin-top:6px}
-.focus .flash.fit3 .ko{font-size:.8rem;margin-top:2px}
-.focus .flash.fit3 .exmore{margin-top:3px;font-size:.79rem;padding:3px 7px}
-.focus .flash.fit3 .senses .snex{font-size:.71rem}
-.focus .flash.fit4{padding:9px 10px}
-.focus .flash.fit4 .senses{margin-top:6px;gap:1px}
-.focus .flash.fit4 .senses>li{font-size:1.08rem;line-height:1.34}
-.focus .flash.fit4 .mean{font-size:1.28rem}
-.focus .flash.fit4 .cardnote{font-size:.71rem;line-height:1.28;margin-top:1px}
-.focus .flash.fit4 .cardfacts{margin-top:3px;row-gap:1px;column-gap:8px}
-.focus .flash.fit4 .cardfacts .cfl,.focus .flash.fit4 .cardfacts .cfv{font-size:.71rem;line-height:1.28}
-.focus .flash.fit4 .cardfacts .cfv.assoc{font-size:1rem;line-height:1.32}
-.focus .flash.fit4 .cardnu{font-size:.71rem;margin-top:1px}
-.focus .flash.fit4 .ex{font-size:.83rem;line-height:1.4;padding:5px 8px;margin-top:5px}
-.focus .flash.fit4 .ko{font-size:.76rem;margin-top:1px}
-.focus .flash.fit4 .word{font-size:clamp(1.4rem,3.2vw,1.8rem)}
-.focus .flash.fit4 .exmore{margin-top:2px;font-size:.75rem;padding:2px 6px}
-.focus .flash.fit4 .senses .snex{font-size:.68rem;line-height:1.3}
+/* 카드 크기 고정: 단어마다 글자 크기를 줄이지 않는다 (fit1~fit4 폐지).
+   긴 내용은 .focus .flash의 고정 높이 안에서 스크롤한다. */
+.focus .flash.back{justify-content:flex-start}
 .exmore{align-self:flex-start;margin:6px 2px 0;border:0;background:var(--tile);color:var(--acc-text);font-family:var(--font-sans);font-weight:700;font-size:.8rem;padding:4px 9px;border-radius:8px;cursor:pointer}
 .ex2wrap{width:100%}
 @media(min-width:721px){
@@ -544,7 +500,9 @@ body.focusview footer{display:none}
   .focus .flash .mean{margin:6px 0 0;font-size:1.7rem}
 }
 @media(min-width:721px){
-  .focus .flash{max-height:calc(100vh - var(--hdr-h) - 15.5rem);overflow:auto;padding:28px 24px;min-height:0}
+  .focus .flash{height:calc(100vh - var(--hdr-h) - 15.5rem);overflow:auto;padding:28px 24px;min-height:0}
+  /* 진단 단어 화면은 카드 위에 뒤로가기 바가 있어 같은 높이로는 아래 버튼이 잘리므로 조금 줄인다 */
+  .focus.diagword .flash{height:calc(100vh - var(--hdr-h) - 21rem)}
   .focus .flash .ex{font-size:1rem;line-height:1.6;padding:9px 12px;margin-top:10px}
   .focus .flash .ko{font-size:.9rem;margin:4px 0 0}
   .focus .flash .mean{margin:10px 0 0;font-size:1.7rem}
@@ -739,7 +697,8 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
   .ansbtn{position:fixed;left:8px;right:auto;bottom:calc(64px + env(safe-area-inset-bottom));z-index:75;width:calc(50% - 12px);min-height:58px;border-radius:14px;font-size:1rem;box-shadow:0 6px 18px rgba(0,0,0,.18)}
   .ansbtn.r{left:auto;right:8px}
   .nextbtn{position:fixed;left:8px;right:8px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:75;margin:0;width:auto}
-  .focus .flash{padding:26px 18px;max-height:none}
+  .focus .flash{padding:26px 18px;min-height:0;height:calc(100vh - var(--hdr-h) - 16.5rem - env(safe-area-inset-bottom,0px));height:calc(100dvh - var(--hdr-h) - 16.5rem - env(safe-area-inset-bottom,0px));overflow-y:auto}
+  .focus.diagword .flash{height:calc(100vh - var(--hdr-h) - 24rem - env(safe-area-inset-bottom,0px));height:calc(100dvh - var(--hdr-h) - 24rem - env(safe-area-inset-bottom,0px))}
   .diagrow{position:fixed;left:8px;right:8px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:75;margin:0}
   .diagrow .btn{min-height:56px}
   .qcard{padding:18px}
@@ -2288,7 +2247,10 @@ function renderDiagWord(){
   const e=WORDS[idx];
   if(DIAGLAST!==idx){DIAGMEAN=false;DIAGLAST=idx;}
   const pct=list.length?Math.round(totalDone/list.length*100):0;
-  const prevHtml=DIAGPREV?'<div class="confirm'+(DIAGPREV.ok?'':' n')+'">방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(DIAGPREV.mean)+' · '+DIAGPREV.kind+' 처리됨</div>':'';
+  const prevMean=DIAGPREV?DIAGPREV.mean:'';
+  /* 배너가 3줄로 늘면 카드가 밀리므로 뜻은 20자까지만 (긴 뜻은 카드에서 본다) */
+  const prevMeanShort=prevMean.length>20?prevMean.slice(0,20)+'…':prevMean;
+  const prevHtml='<div class="confirm'+(DIAGPREV?(DIAGPREV.ok?'':' n'):' ph')+'"'+(DIAGPREV?'':' aria-hidden="true"')+'>'+(DIAGPREV?('방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(prevMeanShort)+' · '+DIAGPREV.kind+' 처리됨'):'방금: — · 처리됨')+'</div>';
   let cardInner,hideBtn='';
   if(DIAGMEAN){
     cardInner=entryHTML(e,false);
@@ -2299,12 +2261,12 @@ function renderDiagWord(){
     +'<div class="hint">눌러서 뜻 보기</div>';
   }
   $('app').innerHTML=backBar('진단 · '+esc(DECKNAME[DIAGDECK]))
-  +'<div class="focus wide">'
+  +'<div class="focus wide diagword">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">단어 진단 — '+esc(DECKNAME[DIAGDECK])+'</span><span class="fcount">'+(S.diag.idx+1)+' / '+list.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
   +prevHtml
   +'<div class="stage"><button class="ansbtn l" onclick="diagAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>'
-  +'<div class="card flash" onclick="diagTap()">'+cardInner+'</div>'
+  +'<div class="card flash'+(DIAGMEAN?' back':'')+'" onclick="diagTap()">'+cardInner+'</div>'
   +'<button class="ansbtn r" onclick="diagAnswer(true)" aria-label="알아요">알아요<span class="ab">→</span></button></div>'
   +hideBtn
   +'<div style="display:flex;justify-content:center;margin-top:12px"><button class="btn btn-n" style="width:auto;min-width:200px;min-height:48px;margin-top:0" onclick="diagUnsure()">애매해요 <span class="ab">2</span></button></div>'
@@ -2695,7 +2657,8 @@ function renderCards(){
   const pct=CARD.list.length?Math.round((CARD.qi+1)/CARD.list.length*100):0;
   const leftBtn=CARD.waiting?'':'<button class="ansbtn l" onclick="cardAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>';
   const rightBtn=CARD.waiting?'':'<button class="ansbtn r" onclick="cardAnswer(true)" aria-label="알아요">알아요<span class="ab">→</span></button>';
-  const waitHtml=CARD.waiting?'<div class="confirm'+(CARD.justKnown?'':' n')+'">'+(CARD.justKnown?'알아요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div>':'';
+  const waitMsg=CARD.waiting?(CARD.justKnown?'알아요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요'):'알아요 처리됨 · 뜻을 한 번 더 확인하세요';
+  const waitHtml='<div class="confirm'+(CARD.waiting?(CARD.justKnown?'':' n'):' ph')+'"'+(CARD.waiting?'':' aria-hidden="true"')+'>'+waitMsg+'</div>';
   const nextHtml=CARD.waiting?'<button class="btn btn-p nextbtn" onclick="cardNext()">다음 단어 →</button>':'';
   const ansRow=CARD.waiting?'':'<div class="ansrow">'+leftBtn+rightBtn+'</div>';
   $('app').innerHTML='<div class="focus wide">'
@@ -2703,7 +2666,7 @@ function renderCards(){
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
   +waitHtml
   +'<div class="stage single'+(CARD.waiting?' waiting':'')+'">'
-  +'<div class="card flash" onclick="cardTap()">'
+  +'<div class="card flash'+(CARD.flipped?' back':'')+'" onclick="cardTap()">'
   +(CARD.flipped?cardHTML(e):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기</div>')
   +'</div></div>'
   +ansRow
@@ -2786,7 +2749,8 @@ function renderReview(){
   const pct=Math.round((REVIEW.qi+1)/REVIEW.list.length*100);
   const leftBtn=REVIEW.waiting?'':'<button class="ansbtn l" onclick="reviewAnswer(false)" aria-label="틀렸어요"><span class="ab">←</span>틀렸어요</button>';
   const rightBtn=REVIEW.waiting?'':'<button class="ansbtn r" onclick="reviewAnswer(true)" aria-label="맞았어요">맞았어요<span class="ab">→</span></button>';
-  const waitHtml=REVIEW.waiting?'<div class="confirm'+(REVIEW.justKnown?'':' n')+'">'+(REVIEW.justKnown?'맞았어요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div>':'';
+  const waitMsg=REVIEW.waiting?(REVIEW.justKnown?'맞았어요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요'):'맞았어요 처리됨 · 뜻을 한 번 더 확인하세요';
+  const waitHtml='<div class="confirm'+(REVIEW.waiting?(REVIEW.justKnown?'':' n'):' ph')+'"'+(REVIEW.waiting?'':' aria-hidden="true"')+'>'+waitMsg+'</div>';
   const nextHtml=REVIEW.waiting?'<button class="btn btn-p nextbtn" onclick="reviewAdvance()">다음 단어 →</button>':'';
   const ansRow=REVIEW.waiting?'':'<div class="ansrow">'+leftBtn+rightBtn+'</div>';
   $('app').innerHTML='<div class="focus wide">'
@@ -2794,7 +2758,7 @@ function renderReview(){
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">복습 '+box+'단계 · 단어를 보고 뜻을 떠올린 뒤 눌러요</div></div>'
   +waitHtml
   +'<div class="stage single'+(REVIEW.waiting?' waiting':'')+'">'
-  +'<div class="card flash" onclick="reviewTap()">'
+  +'<div class="card flash'+(REVIEW.flipped?' back':'')+'" onclick="reviewTap()">'
   +(REVIEW.flipped?cardHTML(e):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인</div>')
   +'</div></div>'
   +ansRow
@@ -2803,26 +2767,12 @@ function renderReview(){
   blurIfNotField();
   fitCard();
 }
-/* 뒷면이 길어도(다의어 2~3개 뜻) 카드와 답 버튼이 한 화면에 들어오게: 필요할 때만 조밀하게 */
-function cardFits(c){
-  if(c.scrollHeight>c.clientHeight+1)return false; /* 데스크톱: 카드 안 스크롤이 생기면 넘친 것 */
-  if(document.documentElement.scrollHeight>window.innerHeight+1)return false; /* 페이지 자체가 넘쳐도 한 단계 더 조밀하게 */
-  const b=document.querySelector('.ansbtn.r')||document.querySelector('.ansbtn.l');
-  if(b&&getComputedStyle(b).position==='fixed'){ /* 모바일: 답 버튼은 화면 하단 고정 */
-    const cr=c.getBoundingClientRect(),br=b.getBoundingClientRect();
-    if(br.height>0&&cr.bottom>br.top-10)return false;
-  }
-  return true;
-}
+/* 카드 크기 고정: 단어마다 글자를 줄이지 않는다 (fit1~fit4 폐지).
+   긴 내용은 고정 높이 카드 안에서 스크롤한다. 남은 fit 클래스가 있으면 걷어낸다. */
 function fitCard(){
   const c=document.querySelector('.card.flash');
   if(!c)return;
-  const steps=['','fit1','fit2','fit3','fit4'];
-  for(let i=0;i<steps.length;i++){
-    c.className='card flash'+(steps[i]?' '+steps[i]:'');
-    void c.offsetHeight;
-    if(cardFits(c))return;
-  }
+  c.classList.remove('fit1','fit2','fit3','fit4');
 }
 let FIT_T=null;
 window.addEventListener('resize',function(){clearTimeout(FIT_T);FIT_T=setTimeout(fitCard,120);});
