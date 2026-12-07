@@ -1000,12 +1000,56 @@ function importProgressFile(inp){
   rd.onerror=function(){toast('파일을 읽지 못했어요');inp.value='';};
   rd.readAsText(file);
 }
+function resetPart(kind){
+  const names={plan:'플랜',cards:'암기카드·복습',quiz:'퀴즈·훈련',diag:'단어 진단',all:'전체 진도'};
+  const name=names[kind]||'진도';
+  let extra='';
+  if(kind==='all')extra='\n진단·플랜·복습·암기카드·퀴즈·오답·설정이 모두 지워지고 되돌릴 수 없어요.';
+  if(kind==='diag')extra='\n진단 결과가 지워지고 플랜도 처음부터 다시 짜요.';
+  if(!confirm(name+'을(를) 초기화할까요?'+extra+'\n(먼저 진도 JSON을 내보내 두면 복원할 수 있어요.)'))return;
+  if(kind==='all'){
+    try{
+      const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k===LSKEY||k.indexOf('vocabNew')===0)ks.push(k);}
+      ks.forEach(function(k){localStorage.removeItem(k);});
+    }catch(e){}
+    S=blankState();
+    STACK=[];try{history.replaceState({d:0},'');}catch(e){}
+  }else if(kind==='plan'){
+    S.plan={start:null,mix:false};
+    S.seen={};S.today={};S.streak={last:null,n:0};
+  }else if(kind==='cards'){
+    S.box={};S.due={};S.succ={};S.wrong={};S.seen={};
+    S.stats.cards={c:0,n:0};S.stats.review={c:0,n:0};
+  }else if(kind==='quiz'){
+    ['quiz','syn','prep','disc','type'].forEach(function(m){S.stats[m]={c:0,n:0};});
+    S.wrong={};
+  }else if(kind==='diag'){
+    S.diag={done:false,deck:DIAGDECK,idx:0,known:{},unsure:[],unknown:[],hist:[]};
+    S.plan.start=null;
+  }
+  CARD=null;REVIEW=null;QUIZ=null;
+  DIAGLAST=-1;DIAGPREV=null;DIAGMEAN=false;DIAGDECK=S.diag.deck||DIAGDECK;
+  save();
+  applyTheme();applyFontScale();
+  go('home',{noPush:true});
+  toast(name+'을(를) 초기화했어요');
+}
 function backupCardHTML(){
   return '<section class="card"><div class="card-head"><h2>기기 간 진도 백업</h2><span class="mut">JSON 파일</span></div>'
   +'<p class="mut">폰·아이패드·PC의 진도(간격 복습·진단·플랜·오답·설정)를 파일 하나로 옮겨요. 내보낸 파일은 이 기기 밖(드라이브·메일)에 두고, 다른 기기에서 불러오면 그 기기 진도를 덮어써요.</p>'
   +'<div class="row"><button class="btn btn-p" type="button" onclick="exportProgress()">진도 JSON 내보내기</button><button class="btn btn-n" type="button" onclick="importProgressPick()">진도 JSON 불러오기</button></div>'
   +'<input type="file" id="importFile" accept="application/json,.json" hidden onchange="importProgressFile(this)">'
-  +'<p class="small mut" style="margin:10px 0 0">불러오기는 형식을 검사한 뒤 확인을 한 번 받고 복원해요. 백업 파일이 없으면 지금 진도는 그대로예요.</p></section>';
+  +'<p class="small mut" style="margin:10px 0 0">불러오기는 형식을 검사한 뒤 확인을 한 번 받고 복원해요. 백업 파일이 없으면 지금 진도는 그대로예요.</p>'
+  +'<div id="resetCard" style="border-top:1px solid var(--line);margin-top:14px;padding-top:12px">'
+  +'<p style="margin:0 0 4px"><b>학습 진도 초기화</b> <span class="mut small">— 필요한 파트만 골라서</span></p>'
+  +'<p class="small mut" style="margin:0 0 8px">누르면 확인을 한 번 받고, 그 파트 기록만 지워요. 전체 진도는 진단·플랜·복습·퀴즈·설정을 모두 지워요.</p>'
+  +'<div class="grid three" style="gap:8px">'
+  +'<button class="btn btn-n" type="button" style="min-height:48px;font-size:.875rem" onclick="resetPart(\'plan\')">플랜 초기화</button>'
+  +'<button class="btn btn-n" type="button" style="min-height:48px;font-size:.875rem" onclick="resetPart(\'cards\')">암기카드·복습 초기화</button>'
+  +'<button class="btn btn-n" type="button" style="min-height:48px;font-size:.875rem" onclick="resetPart(\'quiz\')">퀴즈·훈련 초기화</button>'
+  +'<button class="btn btn-n" type="button" style="min-height:48px;font-size:.875rem" onclick="resetPart(\'diag\')">단어 진단 초기화</button>'
+  +'<button class="btn btn-n" type="button" style="min-height:48px;font-size:.875rem;color:var(--bad-ink)" onclick="resetPart(\'all\')">🗑️ 전체 진도 초기화</button>'
+  +'</div></div></section>';
 }
 /* ============ 표제어 색인 (덱 간 중복 1,293건 → 한 단어로) ============
    덱별 학습·진단 분모는 그대로 두고, 플랜·카드·복습·퀴즈의 통합 큐에서만
@@ -1632,7 +1676,7 @@ function nav(){
     +'<div class="nav-more" id="navMoreWrap">'
     +'<button class="tab more'+(moreOn?' on':'')+'" id="navMoreBtn" onclick="toggleNavMore(event)" aria-expanded="false" aria-controls="navMorePanel">'+NAV_ICON.more+'<span>더보기</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>'
     +'<div class="nav-scrim" id="navScrim" hidden onclick="closeNavMore()"></div>'
-    +'<div class="more-panel" id="navMorePanel" hidden><div class="more-head">더보기</div><div class="more-grid">'+items+'</div></div>'
+    +'<div class="more-panel" id="navMorePanel" hidden><div class="more-head">더보기</div><div class="more-grid">'+items+'<button class="more-item" onclick="closeNavMore();go(\'home\');setTimeout(function(){var el=document.getElementById(\'resetCard\');if(el)el.scrollIntoView({block:\'start\'});},80)"><span class="mi-t">학습 진도 초기화</span><span class="mi-d">파트별·전체 지우기</span></button></div></div>'
     +'</div></div>';
 }
 function toggleNavMore(e){
