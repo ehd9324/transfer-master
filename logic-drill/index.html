@@ -101,6 +101,7 @@ button:disabled{cursor:default}
 .tag{font-size:11.5px;font-weight:700;padding:5px 9px;border-radius:8px;background:var(--card);color:var(--ink2);box-shadow:var(--shadow);white-space:nowrap}
 .tag.school{background:var(--accent-soft);color:var(--accent-ink)}
 .tag.type{background:var(--ink);color:var(--bg)}
+html[data-theme="dark"] .tag.type{background:#2C3648;color:#E9EEF6}
 .stem{font-size:15px;font-weight:600;color:var(--ink);line-height:1.6;margin:0 0 12px;letter-spacing:-.1px}
 .stem .en{font-family:var(--serif)}
 .sentbox{background:var(--warn-soft);border:1px solid rgba(199,119,0,.18);border-radius:14px;padding:13px 15px;margin-bottom:12px;
@@ -125,6 +126,7 @@ html[data-theme="dark"] .w.hl{background:#6B5A16;color:#FFF3C4}
 .blank.lbl{min-width:0;height:auto;padding:1px 6px;font-family:var(--sans);font-size:.82em;font-weight:800;color:var(--accent-ink);
   vertical-align:.06em;border-style:solid}
 .blank.focus{background:#FFE58F;border-color:#E0A800}
+.blank.dim{opacity:.45}
 html[data-theme="dark"] .blank.focus{background:#4A3A00;border-color:#B08A00}
 .pos{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:26px;padding:0 6px;margin:0 3px;
   border-radius:8px;background:var(--card2);border:1.5px solid var(--line);font-family:var(--sans);font-size:12px;font-weight:800;color:var(--ink2);vertical-align:.08em}
@@ -186,7 +188,7 @@ html[data-theme="dark"] .insprev{background:#4A3A00;box-shadow:inset 0 -2px 0 #B
 .val[aria-pressed="true"]{background:var(--accent);color:#fff}
 .val[aria-pressed="true"] small{color:rgba(255,255,255,.8)}
 .elimcount{font-size:12px;color:var(--muted);margin-top:9px;font-weight:600}
-.fb{margin-top:16px;display:grid;gap:12px;animation:rise .22s ease-out}
+.fb{margin-top:16px;display:grid;gap:12px;animation:rise .22s ease-out;scroll-margin-top:84px}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .verdict{display:flex;align-items:center;gap:11px;border-radius:16px;padding:15px 16px;font-weight:800;font-size:15.5px}
 .verdict.ok{background:var(--ok-soft);color:var(--ok)}
@@ -402,7 +404,7 @@ function renderHome() {
   <div class="stats">
     <div class="stat"><b>${acc.s}</b><span>푼 문항</span></div>
     <div class="stat"><b style="color:var(--accent)">${acc.s ? acc.r + '%' : '—'}</b><span>정답률</span></div>
-    <div class="stat"><b style="color:${wrong ? 'var(--bad)' : 'var(--ink)'}">${wrong}</b><span>오답</span></div>
+    <button class="stat" id="statWrong" style="border:0;font-family:inherit"><b style="color:${wrong ? 'var(--bad)' : 'var(--ink)'}">${wrong}</b><span>오답 노트</span></button>
   </div>
 
   <section class="sec">
@@ -448,6 +450,7 @@ function renderHome() {
   $('#startBtn').onclick = () => startSession(matchItems(), false);
   $('#wrongBtn').onclick = () => startSession(wrongIds().map(id => BY_ID.get(id)), true);
   $('#manageBtn').onclick = openManage;
+  $('#statWrong').onclick = renderWrong;
   renderPreview(m);
 }
 
@@ -592,6 +595,12 @@ function renderPassage() {
 
 function passageHTML(item, q) {
   let t = item.text;
+  let focusSet = null;
+  if (item.type === 'single' || item.type === 'double') {
+    const ls = new Set();
+    (item.stem.match(/\(([A-E])\)/g) || []).forEach(x => ls.add(x.replace(/[^A-E]/g, '')));
+    if (ls.size) focusSet = ls;
+  }
   const store = [];
   // protect multi-word clues
   PHRASES.forEach(([p, k]) => {
@@ -616,7 +625,8 @@ function passageHTML(item, q) {
         para.push(`<button class="pos${sel ? ' ans' : ''}${miss ? ' miss' : ''}" data-pos="${L}" aria-label="위치 ${L}">${L}</button>`);
         if (sel && item.insertSentence) para.push(`<span class="insprev">${esc(item.insertSentence)}</span>`);
       } else {
-        para.push(`<b class="blank lbl">(${L})</b>`);
+        const cls = focusSet ? (focusSet.has(L) ? ' focus' : ' dim') : '';
+        para.push(`<b class="blank lbl${cls}">(${L})</b>`);
       }
     } else if (m[3]) {
       para.push('<b class="blank"></b>');

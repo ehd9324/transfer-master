@@ -1,5 +1,5 @@
 /* 논리 집중 드릴 오프라인 캐시 */
-const CACHE = 'logic-drill-v1';
+const CACHE = 'logic-drill-v2';
 const ASSETS = [
   './',
   './index.html',
