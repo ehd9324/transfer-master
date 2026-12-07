@@ -1852,16 +1852,46 @@ function splitGloss(v){
   out.push(cur);
   return out.map(function(s){return s.trim();}).filter(Boolean);
 }
+/* 뜻 앞 품사 표기 (동)/(형)/(명)…는 떼고, 뜻은 동사 → 형용사 → 명사 순으로 나열한다 (화면 표시용).
+   약어·풀네임 모두 뗀다. (의학) 같은 분야 표기는 품사가 아니므로 그대로 둔다.
+   라벨이 없는 뜻은 그 뜻이 나온 자리(앞 라벨·없으면 단어의 pos)의 품사를 이어받는다.
+   예) array: (동) 배열하다, 배치하다 → 배열하다 / 배치하다(동사) → 배열 / 일렬(명사) → (수많은 것의) 집합(명사).
+   데이터 파일은 건드리지 않는다. sensesOf()는 그대로 두어 nuNote·퀴즈 동작이 바뀌지 않는다. */
+var POSLBL=/^\((동사|형용사|명사|부사|전치사|감탄사|대명사|동|형|명|부|전|감|대)\)\s*/;
+function posRankOf(lbl){
+  if(lbl==='동'||lbl==='동사')return 0;
+  if(lbl==='형'||lbl==='형용사')return 1;
+  if(lbl==='명'||lbl==='명사')return 2;
+  return 3;
+}
+function entryPosRank(e){
+  var p=String((e&&e.pos)||'');
+  var i1=p.indexOf('동사'),i2=p.indexOf('형용사'),i3=p.indexOf('명사');
+  var best=3,bi=1e9;
+  if(i1>=0&&i1<bi){bi=i1;best=0;}
+  if(i2>=0&&i2<bi){bi=i2;best=1;}
+  if(i3>=0&&i3<bi){bi=i3;best=2;}
+  return best;
+}
 function senseHTML(e,cls){
   const s=[];
   const key=function(v){return String(v).replace(/\s+/g,' ').trim().replace(/[.。]$/,'');};
   sensesOf(e).forEach(function(v){
+    var cur=entryPosRank(e);
+    var m0=String(v).match(POSLBL);
+    if(m0)cur=posRankOf(m0[1]);
     splitGloss(v).forEach(function(p){
-      if(p&&!s.some(function(x){return key(x)===key(p);}))s.push(p);
+      var mm=p.match(POSLBL);
+      var r=cur;
+      if(mm){r=posRankOf(mm[1]);cur=r;p=p.slice(mm[0].length).trim();}
+      if(!p)return;
+      if(!s.some(function(x){return key(x.t)===key(p);}))s.push({t:p,r:r});
     });
   });
-  if(s.length<2)return '<p class="mean">'+esc(s[0]||'')+'</p>';
-  return '<ol class="senses'+(cls?' '+cls:'')+'">'+s.map(function(v){
+  s.sort(function(a,b){return a.r-b.r;});
+  var list=s.map(function(x){return x.t;});
+  if(list.length<2)return '<p class="mean">'+esc(list[0]||'')+'</p>';
+  return '<ol class="senses'+(cls?' '+cls:'')+'">'+list.map(function(v){
     const p=senseParts(v);
     return '<li><span class="st">'+esc(p[0])+(p[1]?'<span class="snex">'+esc(p[1])+'</span>':'')+'</span></li>';
   }).join('')+'</ol>';
