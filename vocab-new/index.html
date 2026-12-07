@@ -2457,13 +2457,13 @@ function isWeakIdx(i,unknownSet){
 function leechCards(){
   const list=Object.keys(S.wrong).map(function(k){return +k;});
   if(!list.length)return;
-  CARD={list:expandUnits(shuffle(list,Math.random)),qi:0,flipped:false,waiting:false,hist:[]};
+  CARD={list:expandUnits(shuffle(list,Math.random)),qi:0,flipped:false,waiting:false,hist:[],marks:[]};
   go('cards');
 }
 function startDeckCards(deckKey){
   const list=deckIdx(deckKey);
   if(!list.length)return;
-  CARD={list:expandUnits(shuffle(list,Math.random)),qi:0,flipped:false,waiting:false,hist:[],deck:deckKey};
+  CARD={list:expandUnits(shuffle(list,Math.random)),qi:0,flipped:false,waiting:false,hist:[],marks:[],deck:deckKey};
   go('cards');
 }
 function renderAnalysis(){
@@ -2648,8 +2648,9 @@ function renderCards(){
   if(dataGuard())return;
   if(!CARD||!CARD.list.length){
     const list=expandUnits(shuffle(cardPool(),Math.random));
-    CARD={list:list,qi:0,flipped:false,waiting:false,hist:[]};
+    CARD={list:list,qi:0,flipped:false,waiting:false,hist:[],marks:[]};
   }
+  if(CARD.ended){renderCardEnd();return;}
   const u=CARD.list[CARD.qi];
   const idx=u.idx;
   const e=WORDS[idx];
@@ -2675,11 +2676,15 @@ function renderCards(){
   fitCard();blurIfNotField();
 }
 function cardTap(){
+  if(!CARD||CARD.ended)return;
   if(CARD.waiting){cardNext();return;}
   CARD.flipped=!CARD.flipped;renderCards();
 }
 function cardNext(){
-  CARD.qi=(CARD.qi+1)%CARD.list.length;CARD.flipped=false;CARD.waiting=false;CARD.justKnown=false;renderCards();
+  if(!CARD||!CARD.list.length)return;
+  if(CARD.ended){renderCardEnd();return;}
+  if(CARD.qi+1>=CARD.list.length){renderCardEnd();return;}
+  CARD.qi++;CARD.flipped=false;CARD.waiting=false;CARD.justKnown=false;renderCards();
 }
 function cardSnap(idx,pos){
   const t=todayStr();
@@ -2706,7 +2711,7 @@ function cardRestore(s){
   save();
 }
 function cardBack(){
-  if(!CARD||!CARD.list.length)return;
+  if(!CARD||!CARD.list.length||CARD.ended)return;
   const h=CARD.hist||[];
   const target=(CARD.qi-1+CARD.list.length)%CARD.list.length;
   if(h.length&&h[h.length-1].pos===target){
@@ -2723,12 +2728,53 @@ function cardBack(){
   CARD.flipped=false;CARD.waiting=false;renderCards();
 }
 function cardAnswer(known){
+  if(!CARD||CARD.ended)return;
   const idx=CARD.list[CARD.qi].idx;
   if(!CARD.hist)CARD.hist=[];
   CARD.hist.push(cardSnap(idx,CARD.qi));
+  if(!CARD.marks)CARD.marks=[];CARD.marks[CARD.qi]=!!known;
   markSeen(idx);record('cards',known);srsUpdate(idx,known);
   /* 알아요를 눌러도 바로 넘기지 않고 뜻·예문을 한 번 더 보여준다 */
   CARD.flipped=true;CARD.waiting=true;CARD.justKnown=!!known;renderCards();
+}
+/* ============ 암기카드 세션 종료 — 자동 재시작 없이 다시 하기 / 돌아가기 선택 ============ */
+function renderCardEnd(){
+  if(!CARD||!CARD.list.length)return;
+  CARD.ended=true;
+  const total=CARD.list.length;
+  const marks=CARD.marks||[];
+  let known=0,unknown=0;
+  for(let i=0;i<marks.length;i++){if(marks[i]===true)known++;else if(marks[i]===false)unknown++;}
+  const unanswered=total-known-unknown;
+  const deckName=CARD.deck?(DECKNAME[CARD.deck]||CARD.deck):null;
+  $('app').innerHTML='<div class="focus wide">'
+  +'<div class="card"><h2>암기카드 완료! 🎉</h2>'
+  +(deckName?'<p class="mut">'+esc(deckName)+'</p>':'')
+  +'<p>총 <b>'+total+'개</b> 카드 중 알아요 <b>'+known+'개</b> · 몰라요 <b>'+unknown+'개</b>'+(unanswered?' · 안 푼 카드 '+unanswered+'개':'')+'</p>'
+  +'<div class="row" style="margin-top:14px"><button class="btn btn-p" style="min-height:56px;font-size:1.05rem;flex:1" onclick="cardRestart()">다시 하기</button>'
+  +'<button class="btn btn-n" style="min-height:56px;font-size:1.05rem;flex:1" onclick="cardExit()">돌아가기</button></div>'
+  +'</div></div>';
+  blurIfNotField();
+  window.scrollTo(0,0);
+}
+function cardRestart(){
+  /* 같은 세션을 처음부터 다시 — 단어 목록·순서는 그대로 */
+  if(!CARD||!CARD.list.length)return;
+  CARD.qi=0;CARD.flipped=false;CARD.waiting=false;CARD.justKnown=false;CARD.ended=false;CARD.marks=[];CARD.hist=[];
+  renderCards();
+}
+function cardExit(){
+  if(!CARD)return;
+  const deck=CARD.deck;
+  CARD=null;
+  if(deck){
+    /* 덱 메뉴에서 시작한 세션: 그 덱의 메뉴로 돌아간다 */
+    go('home',{noPush:true});
+    renderDeckMenu(deck);
+  }else{
+    /* 일반 세션: 왔던 화면으로 (없으면 홈) */
+    goBack();
+  }
 }
 /* ============ 오늘 복습 (간격 복습, 한 단어 = 한 카드) ============ */
 function renderReview(){
