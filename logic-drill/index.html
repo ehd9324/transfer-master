@@ -1063,7 +1063,7 @@ function renderResult() {
     ${wrongNow.length ? `<button class="btn" id="againWrong">이번 오답 ${wrongNow.length}문항 다시 풀기</button>` : `<button class="btn" id="againSame">같은 조건으로 한 번 더</button>`}
     <div class="btns two">
       <button class="btn soft small" id="toWrong">오답 노트</button>
-      <button class="btn soft small" id="toHome">홈으로</button>
+      <button class="btn soft small" id="toHome">${s && s.from2027 ? '2027 예상으로' : '홈으로'}</button>
     </div>
   </div>
   <p class="note">정답률은 이번 드릴 기준입니다. 누적 기록은 홈의 통계와 오답 노트에 쌓입니다.</p>`;
