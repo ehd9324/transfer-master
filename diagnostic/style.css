@@ -233,14 +233,8 @@ html.dark .btn-p{color:#06101F}
 }
 .q-stem{margin:14px 0 0;font-size:1.0625rem;font-weight:700;line-height:1.6;letter-spacing:-.02em}
 .q-choices{margin-top:12px}
-/* 세종 밑줄 문법: 지문 속 [1][2][3][4] → 밑줄 친 숫자 */
-.uline-num{
-  display:inline-block;min-width:1.35em;text-align:center;
-  font-weight:800;color:var(--ink);
-  border-bottom:2px solid var(--ink);
-  padding:0 2px;margin:0 1px;line-height:1.4;
-  font-variant-numeric:tabular-nums;
-}
+/* 밑줄 문법: 보기(선택지) 글자에 밑줄 (지문 속 [1][2][3][4]는 동그라미 숫자로 바뀐다) */
+.q-underline .choice .ctext{text-decoration:underline;text-underline-offset:3px}
 
 /* ============ 선택지 ============ */
 .choice{
