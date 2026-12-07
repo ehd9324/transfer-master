@@ -1,7 +1,7 @@
 /* vocab-new 전용 서비스워커 — 루트 앱(/transfer-master/sw.js)과 스코프가 다르다.
    스코프: /transfer-master/vocab-new/  ·  변경 시 CACHE 버전만 올린다. */
 'use strict';
-var CACHE='vocab-new-v8';
+var CACHE='vocab-new-v9';
 var ASSETS=[
   './',
   './index.html',

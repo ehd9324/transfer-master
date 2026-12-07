@@ -397,6 +397,33 @@ html.dark .mitem.pri .ms{color:#A8CCFF;opacity:.9}
 .factions{margin-top:14px}
 .factions .btn{margin-top:8px}
 .factions .row+.btn{margin-top:8px}
+/* 카드 양옆 답 버튼 — 한 화면에 카드+버튼 */
+.fmeta-r{display:inline-flex;align-items:center;gap:6px}
+.minibtn{width:30px;height:30px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-weight:800;font-size:.875rem;cursor:pointer;line-height:1}
+.minibtn:hover{background:var(--card-2)}
+.stage{display:grid;grid-template-columns:118px minmax(0,1fr) 118px;gap:14px;align-items:center;margin-top:12px}
+.stage .flash{margin-top:0;width:100%}
+.ansbtn{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  min-height:74px;border:0;border-radius:16px;font-family:inherit;
+  font-size:1.0625rem;font-weight:800;letter-spacing:-.02em;color:#fff;
+  cursor:pointer;box-shadow:var(--shadow-sm);
+  transition:transform .1s var(--ease),filter .15s var(--ease);
+}
+.ansbtn .ab{font-size:1.05rem;opacity:.85;font-weight:700}
+.ansbtn.l{background:var(--bad)}
+.ansbtn.r{background:var(--good)}
+.ansbtn:hover{filter:brightness(.96)}
+.ansbtn:active{transform:scale(.97)}
+html.dark .ansbtn{color:#08110C}
+.nextbtn{margin-top:12px}
+@media(min-width:721px){
+  .focus .flash{max-height:calc(100vh - var(--hdr-h) - 240px);overflow:auto;padding:28px 24px;min-height:0}
+  .focus .flash .ex{font-size:.98rem;line-height:1.6;padding:9px 12px;margin-top:10px}
+  .focus .flash .ko{font-size:.875rem;margin:4px 0 0}
+  .focus .flash .mean{margin:10px 0 0;font-size:1.15rem}
+  .focus .flash .word{font-size:clamp(1.9rem,4vw,2.6rem)}
+}
 .flash{
   min-height:320px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;
   padding:44px 24px;margin-top:14px;
@@ -576,8 +603,15 @@ footer{max-width:1240px;margin:0 auto;padding:4px 20px 48px;color:var(--mut);fon
   .more-panel{z-index:2}
   @keyframes fadeIn{from{opacity:0}to{opacity:1}}
   footer{padding:0 16px 96px}
-  .focus{max-width:none}
+  .focus{max-width:none;padding-bottom:84px}
   .flash{min-height:280px;padding:34px 18px}
+  .stage{display:block;margin-top:10px}
+  .ansbtn{position:fixed;left:8px;right:auto;bottom:calc(64px + env(safe-area-inset-bottom));z-index:75;width:calc(50% - 12px);min-height:58px;border-radius:14px;font-size:1rem;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .ansbtn.r{left:auto;right:8px}
+  .nextbtn{position:fixed;left:8px;right:8px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:75;margin:0;width:auto}
+  .focus .flash{padding:26px 18px;max-height:none}
+  .diagrow{position:fixed;left:8px;right:8px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:75;margin:0}
+  .diagrow .btn{min-height:56px}
   .qcard{padding:18px}
   .opt{font-size:.9375rem;min-height:52px}
   table{font-size:.875rem}
@@ -1763,7 +1797,7 @@ function renderDiag(){
     body='<div class="card">'+(DIAGPREV?'<div class="confirm'+(DIAGPREV.ok?'':' n')+'">방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(DIAGPREV.mean)+' · '+DIAGPREV.kind+' 처리됨</div>':'')+'<div class="mut">'+esc(DECKNAME[DIAGDECK])+' · '+(S.diag.idx+1)+' / '+list.length+' · 전체 '+(totalDone)+'개 체크됨</div>'
     +'<div class="bar"><i style="width:'+Math.round(totalDone/list.length*100)+'%"></i></div>'
     +diagEntry
-    +'<div class="row"><button class="btn btn-p" onclick="diagAnswer(false)">몰라요</button><button class="btn btn-n" onclick="diagUnsure()">애매해요</button><button class="btn btn-g" onclick="diagAnswer(true)">알아요</button></div>'
+    +'<div class="row diagrow"><button class="btn btn-p" onclick="diagAnswer(false)">몰라요</button><button class="btn btn-n" onclick="diagUnsure()">애매해요</button><button class="btn btn-g" onclick="diagAnswer(true)">알아요</button></div>'
     +'<div class="row"><button class="btn btn-n" onclick="diagBack()"'+((S.diag.hist||[]).length?'':' disabled')+'>← 이전 단어</button></div>'
     +'<p class="hint" style="text-align:center">뜻을 안 보고도 눌러요. 알아요는 플랜에서 빠지고, 애매해요는 모르는 단어보다 먼저 나와요.</p></div>';
   }
@@ -2148,20 +2182,19 @@ function renderCards(){
   const e=WORDS[idx];
   const senseLabel=u.s===0?'1차 뜻':(u.s+1)+'번째 뜻';
   const pct=CARD.list.length?Math.round((CARD.qi+1)/CARD.list.length*100):0;
-  let buttons='';
-  if(CARD.waiting){
-    buttons='<div class="confirm'+(CARD.justKnown?'':' n')+'">'+(CARD.justKnown?'알아요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div><div class="row"><button class="btn btn-n" onclick="cardBack()">← 이전 카드</button><button class="btn btn-p" onclick="cardNext()">다음 단어 →</button></div>';
-  }else{
-    buttons='<div class="row"><button class="btn btn-p" onclick="cardAnswer(false)">몰라요</button><button class="btn btn-g" onclick="cardAnswer(true)">알아요</button></div>'
-    +'<div class="row"><button class="btn btn-n" onclick="cardBack()">← 이전 카드</button><button class="btn btn-n" onclick="cardNext()">다음 단어 →</button></div>';
-  }
-  $('app').innerHTML='<div class="focus">'
-  +'<div class="fhead"><div class="fmeta"><span class="ftitle">암기카드 · '+senseLabel+'</span><span class="fcount">'+(CARD.qi+1)+' / '+CARD.list.length+'</span></div>'
+  const leftBtn=CARD.waiting?'':'<button class="ansbtn l" onclick="cardAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>';
+  const rightBtn=CARD.waiting?'':'<button class="ansbtn r" onclick="cardAnswer(true)" aria-label="알아요">알아요<span class="ab">→</span></button>';
+  const waitHtml=CARD.waiting?'<div class="confirm'+(CARD.justKnown?'':' n')+'">'+(CARD.justKnown?'알아요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div>':'';
+  const nextHtml=CARD.waiting?'<button class="btn btn-p nextbtn" onclick="cardNext()">다음 단어 →</button>':'';
+  $('app').innerHTML='<div class="focus wide">'
+  +'<div class="fhead"><div class="fmeta"><span class="ftitle">암기카드 · '+senseLabel+'</span><span class="fmeta-r"><button class="minibtn" onclick="cardBack()" aria-label="이전 카드" title="이전 카드">←</button><button class="minibtn" onclick="cardNext()" aria-label="다음 카드" title="다음 카드">→</button><span class="fcount">'+(CARD.qi+1)+' / '+CARD.list.length+'</span></span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
+  +waitHtml
+  +'<div class="stage">'+leftBtn
   +'<div class="card flash" onclick="cardTap()">'
   +(CARD.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">눌러서 뜻 보기'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
-  +'</div>'
-  +'<div class="factions">'+buttons+'</div>'
+  +'</div>'+rightBtn+'</div>'
+  +nextHtml
   +'<p class="kbhint">키보드 ← 몰라요 · → 알아요 · Space/Enter 뒤집기</p></div>';
 }
 function cardTap(){
@@ -2237,19 +2270,19 @@ function renderReview(){
   const box=S.box[idx]||0;
   const senseLabel=u.s===0?'1차 뜻':(u.s+1)+'번째 뜻';
   const pct=Math.round((REVIEW.qi+1)/REVIEW.list.length*100);
-  let buttons='';
-  if(REVIEW.waiting){
-    buttons='<div class="confirm'+(REVIEW.justKnown?'':' n')+'">'+(REVIEW.justKnown?'맞았어요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div><button class="btn btn-p" onclick="reviewAdvance()">다음 단어 →</button>';
-  }else{
-    buttons='<div class="row"><button class="btn btn-p" onclick="reviewAnswer(false)">틀렸어요</button><button class="btn btn-g" onclick="reviewAnswer(true)">맞았어요</button></div>';
-  }
-  $('app').innerHTML='<div class="focus">'
+  const leftBtn=REVIEW.waiting?'':'<button class="ansbtn l" onclick="reviewAnswer(false)" aria-label="틀렸어요"><span class="ab">←</span>틀렸어요</button>';
+  const rightBtn=REVIEW.waiting?'':'<button class="ansbtn r" onclick="reviewAnswer(true)" aria-label="맞았어요">맞았어요<span class="ab">→</span></button>';
+  const waitHtml=REVIEW.waiting?'<div class="confirm'+(REVIEW.justKnown?'':' n')+'">'+(REVIEW.justKnown?'맞았어요 처리됨 · 뜻을 한 번 더 확인하세요':'뜻을 확인했으면 다음 단어로 가요')+'</div>':'';
+  const nextHtml=REVIEW.waiting?'<button class="btn btn-p nextbtn" onclick="reviewAdvance()">다음 단어 →</button>':'';
+  $('app').innerHTML='<div class="focus wide">'
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">오늘 복습</span><span class="fcount">'+(REVIEW.qi+1)+' / '+REVIEW.list.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div><div class="fsub">복습 '+box+'단계 · '+senseLabel+' · 단어를 보고 뜻을 떠올린 뒤 눌러요</div></div>'
+  +waitHtml
+  +'<div class="stage">'+leftBtn
   +'<div class="card flash" onclick="reviewTap()">'
   +(REVIEW.flipped?cardHTML(e,u.s):'<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div><div class="hint">뜻을 떠올린 뒤 눌러서 확인'+(u.s>0?' · '+(u.s+1)+'번째 뜻':'')+'</div>')
-  +'</div>'
-  +'<div class="factions">'+buttons+'</div>'
+  +'</div>'+rightBtn+'</div>'
+  +nextHtml
   +'<p class="kbhint">키보드 ← 틀렸어요 · → 맞았어요 · Space/Enter 뒤집기</p></div>';
 }
 function reviewTap(){
