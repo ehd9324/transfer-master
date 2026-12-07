@@ -1667,24 +1667,12 @@ function makeQType(idx){
   const t=WORDS[idx];
   if(!t.w)return null;
   if(!t.mean||!String(t.mean).trim())return null; /* 뜻이 비면 쓸 단어를 알 수 없다 */
-  return {type:'type',idx:idx,q:t.mean||'',pos:t.pos,ans:t.w,accept:[t.w,t.mk].filter(function(x){return !!x;}),explain:t.w+' · '+meanLine(t)+(t.ex?' — '+t.ex:'')};
+  return {type:'type',idx:idx,q:meanLine(t),pos:t.pos,ans:t.w,accept:[t.w,t.mk].filter(function(x){return !!x;}),explain:t.w+' · '+meanLine(t)+(t.ex?' — '+t.ex:'')};
 }
 function typeAccepts(q,val){
   const v=String(val==null?'':val).trim().toLowerCase();
   if(!v)return false;
   return q.accept.some(function(a){return String(a).trim().toLowerCase()===v;});
-}
-/* 직접 써보기 힌트: 첫 글자만 보여주고 나머지는 빈칸으로 — 뜻만 보고 쓰는 연습은 유지하되, 문제 화면에 영어가 아예 안 보이는 일은 없게 한다 */
-function typeHint(ans){
-  const s=String(ans||'');
-  if(!s)return '';
-  let out='';
-  for(let i=0;i<s.length;i++){
-    const ch=s[i];
-    out+=(i===0||!/[A-Za-zÀ-ÿ]/.test(ch))?ch:'_';
-    if(i<s.length-1)out+=' ';
-  }
-  return out;
 }
 /* 헷갈리는 단어 쌍: 동의어 머리말을 공유하거나 1차 뜻이 완전히 같은 단어 쌍 */
 function confusablePairs(){
@@ -3073,7 +3061,7 @@ function renderQuizQ(){
   if(q.type==='wordMean')head='<div class="word">'+esc(q.q)+spkBtn(q.q)+'</div><div class="mut">'+esc(q.pos||'')+' · 이 단어의 뜻은?</div>';
   else if(q.type==='meanWord')head='<div class="mean">'+esc(q.q)+'</div><div class="mut">이 뜻의 단어는?</div>';
   else if(q.type==='blank')head='<p class="ex" style="font-size:1.1875rem">'+q.q+'</p><div class="mut">빈칸에 들어갈 단어는?</div>';
-  else if(q.type==='type')head='<div class="mean">'+esc(q.q)+'</div><div class="mut">'+esc(q.pos||'')+' · 이 뜻의 영어 단어를 직접 써봐요 (원형 또는 활용형)</div><p class="mut" style="margin-top:10px">힌트: <b style="letter-spacing:.18em">'+esc(typeHint(q.ans))+'</b> · '+q.ans.length+'글자</p>';
+  else if(q.type==='type')head='<div class="mean">'+esc(q.q)+'</div><div class="mut">'+esc(q.pos||'')+' · 이 뜻의 영어 단어를 직접 써봐요 (원형 또는 활용형)</div>';
   let body='';
   if(q.type==='type'){
     body='<input type="text" id="typeAns" placeholder="영어 단어를 입력하세요" autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\')typeAnswer()"><button class="btn btn-p" onclick="typeAnswer()">제출</button>';
