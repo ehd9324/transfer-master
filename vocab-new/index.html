@@ -1067,7 +1067,7 @@ function onKey(e){
     if(k==='1'||k==='Left'){e.preventDefault();diagAnswer(false);return;}
     if(k==='2'){e.preventDefault();diagUnsure();return;}
     if(k==='3'||k==='Right'){e.preventDefault();diagAnswer(true);return;}
-    if(k==='Space'||k==='Enter'||k==='Up'||k==='Down'){e.preventDefault();DIAGMEAN=!DIAGMEAN;renderDiag();return;}
+    if(k==='Space'||k==='Enter'||k==='Up'||k==='Down'){e.preventDefault();DIAGMEAN=!DIAGMEAN;renderDiagNow();return;}
   }
   /* 퀴즈·동의어·비교·전치사: 1~4, ↑↓, Enter, → */
   const inQuiz=(VIEW==='quiz'||VIEW==='syn'||VIEW==='disc'||VIEW==='prep')&&QUIZ&&QUIZ.qs&&QUIZ.qs[QUIZ.qi];
@@ -1880,6 +1880,7 @@ let QUIZ=null; /* {mode,pool,qs,qi,score,answered} */
 let CARD=null; /* {list,qi,flipped} — list는 {idx,s} 단위 */
 let REVIEW=null; /* {list,qi,flipped} — list는 {idx,s} 단위 */
 let DIAGDECK='konkuk';
+let DIAGWORD=false; /* 진단 단어 화면(암기카드식)을 보고 있으면 true, 단어장 고르는 화면이면 false */
 let DIAGMEAN=false; /* 진단 카드 뜻 보기 여부 (세션용 — 뜻을 가리고 단어만 보여줌) */
 let DIAGLAST=-1; /* 마지막으로 본 진단 단어 idx (단어가 바뀌면 뜻 보기 초기화) */
 let DIAGPREV=null; /* 방금 답한 진단 단어 — 다음 카드 위에 뜻을 한 번 더 보여준다 */
@@ -2178,14 +2179,35 @@ function diagDeckList(deck){
   return out;
 }
 function diagIsDone(i){return S.diag.known[i]||S.diag.unknown.indexOf(i)>=0;}
+/* 지금 보고 있는 진단 화면을 다시 그린다 (단어장 고르기 / 단어 카드) */
+function renderDiagNow(){if(DIAGWORD)renderDiagWord();else renderDiag();}
 function renderDiag(){
   if(dataGuard())return;
+  DIAGWORD=false; /* 단어장 고르는 화면 */
   const decks=DECKS.map(function(d){
     const list=diagDeckList(d[0]);
     let done=0;
     list.forEach(function(i){if(diagIsDone(i))done++;});
     return '<button class="'+(DIAGDECK===d[0]?'btn btn-p':'btn btn-n')+'" style="min-height:52px;font-size:1rem" onclick="diagSwitchDeck(\''+d[0]+'\')">'+d[1]+' · '+done+'/'+list.length+'</button>';
   }).join('');
+  const allKnown=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
+  const allUnsure=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
+  const allUnknown=unknownIdx().length;
+  $('app').innerHTML=backBar('진단')+'<div class="card"><h2>진단 — 아는 단어 걸러내기</h2>'
+  +'<p class="mut">단어장을 골라요. 단어 카드가 나오면 뜻을 떠올리고 알아요/애매해요/몰라요를 눌러요. 모르는 단어만 플랜에 들어가요. 중간에 나가도 이어서 할 수 있어요. (단어장별 분모는 수록 그대로, 진단 현황은 고유 단어 기준)</p>'
+  +'<div class="grid">'+decks+'</div>'
+  +'<div class="row" style="margin-top:10px"><button class="'+(DIAGALL_CONFIRM==='unknown'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(false)">'+(DIAGALL_CONFIRM==='unknown'?'정말 전부 몰라요? (한 번 더 누르면 실행)':'이 단어장 전부 몰라요')+'</button><button class="'+(DIAGALL_CONFIRM==='known'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(true)">'+(DIAGALL_CONFIRM==='known'?'정말 전부 알아요? (한 번 더 누르면 실행)':'이 단어장 전부 알아요')+'</button></div>'
+  +'</div>'
+  +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+Math.max(0,UNIQ.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
+  +'<button class="btn btn-w" onclick="finishDiag()">진단 마치고 플랜 보기</button>'
+  +'<button class="btn btn-n" style="margin-top:10px" onclick="diagResetAll()">'+(DIAGRESET_CONFIRM?'정말 진단을 처음부터 전부 다시 할까요?':'진단 전체 다시 하기')+'</button></div>'
+  +'<p class="kbhint">키보드 ←/1 몰라요 · 2 애매해요 · →/3 알아요 · Space 뜻 보기 · Esc 뒤로</p>';
+}
+function diagTap(){DIAGMEAN=!DIAGMEAN;renderDiagWord();}
+/* 진단 단어 화면 — 암기카드와 같은 .focus/.flash/.ansbtn 배치 */
+function renderDiagWord(){
+  if(dataGuard())return;
+  DIAGWORD=true;
   const list=diagDeckList(DIAGDECK);
   /* 이미 답한 단어는 건너뛰기 (단어장을 옮겨 다녀와도 이어서) */
   while(S.diag.idx<list.length){
@@ -2193,50 +2215,46 @@ function renderDiag(){
     if(diagIsDone(i))S.diag.idx++;else break;
   }
   const totalDone=list.filter(function(i){return diagIsDone(i);}).length;
-  const deckKnown=list.filter(function(i){return S.diag.known[i];}).length;
-  const deckUnsure=list.filter(function(i){return (S.diag.unsure||[]).indexOf(i)>=0;}).length;
-  const deckUnknown=list.filter(function(i){return S.diag.unknown.indexOf(i)>=0;}).length-deckUnsure;
-  let body='';
   if(S.diag.idx>=list.length){
-    body='<div class="card"><h2>'+esc(DECKNAME[DIAGDECK])+' 진단 끝!</h2><p>이 단어장 '+list.length+'개 중 아는 단어 '+deckKnown+'개, 애매해요 '+deckUnsure+'개, 모르는 단어 '+deckUnknown+'개예요.</p>'
+    const deckKnown=list.filter(function(i){return S.diag.known[i];}).length;
+    const deckUnsure=list.filter(function(i){return (S.diag.unsure||[]).indexOf(i)>=0;}).length;
+    const deckUnknown=list.filter(function(i){return S.diag.unknown.indexOf(i)>=0;}).length-deckUnsure;
+    $('app').innerHTML=backBar('진단 · '+esc(DECKNAME[DIAGDECK]))
+    +'<div class="card"><h2>'+esc(DECKNAME[DIAGDECK])+' 진단 끝!</h2><p>이 단어장 '+list.length+'개 중 아는 단어 '+deckKnown+'개, 애매해요 '+deckUnsure+'개, 모르는 단어 '+deckUnknown+'개예요.</p>'
     +'<button class="btn btn-p" onclick="nextDiagDeck()">다음 단어장 진단하기</button>'
     +'<button class="btn btn-w" onclick="finishDiag()">진단 마치고 플랜 보기</button>'
     +'<div class="row" style="margin-top:10px"><button class="btn btn-n" onclick="diagBack()"'+((S.diag.hist||[]).length?'':' disabled')+'>← 이전 단어</button>'
     +'<button class="btn btn-n" onclick="diagRedoDeck()">'+(DIAGREDO_CONFIRM?'정말 이 단어장을 처음부터 다시 할까요?':'이 단어장 진단 다시 하기')+'</button></div></div>';
-  }else{
-    const idx=list[S.diag.idx];
-    const e=WORDS[idx];
-    if(DIAGLAST!==idx){DIAGMEAN=false;DIAGLAST=idx;}
-    let diagEntry='';
-    if(DIAGMEAN){
-      diagEntry=entryHTML(e,false)+tipDerHTML(e)+'<button class="btn btn-n" onclick="DIAGMEAN=false;renderDiag()">뜻 숨기기</button>';
-    }else{
-      diagEntry='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span></div>'
-      +'<div class="chiprow">'
-      +(e.src?'<span class="chip r">기출 '+esc(e.src)+'</span>':'')
-      +'<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>'
-      +'<p class="hint">뜻을 떠올려 보세요. 이미 아는 단어는 뜻을 안 보고 바로 눌러도 돼요.</p>'
-      +'<button class="btn btn-n" onclick="DIAGMEAN=true;renderDiag()">뜻 보기 <span class="ab">Space</span></button>';
-    }
-    body='<div class="card">'+(DIAGPREV?'<div class="confirm'+(DIAGPREV.ok?'':' n')+'">방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(DIAGPREV.mean)+' · '+DIAGPREV.kind+' 처리됨</div>':'')+'<div class="mut">'+esc(DECKNAME[DIAGDECK])+' · '+(S.diag.idx+1)+' / '+list.length+' · 전체 '+(totalDone)+'개 체크됨</div>'
-    +'<div class="bar"><i style="width:'+Math.round(totalDone/list.length*100)+'%"></i></div>'
-    +diagEntry
-    +'<div class="row diagrow"><button class="btn btn-p" onclick="diagAnswer(false)"><span class="ab">1 · ←</span>몰라요</button><button class="btn btn-n" onclick="diagUnsure()">애매해요 <span class="ab">2</span></button><button class="btn btn-g" onclick="diagAnswer(true)">알아요 <span class="ab">3 · →</span></button></div>'
-    +'<div class="row"><button class="btn btn-n" onclick="diagBack()"'+((S.diag.hist||[]).length?'':' disabled')+'>← 이전 단어</button></div>'
-    +'<p class="hint" style="text-align:center">뜻을 안 보고도 눌러요. 알아요는 플랜에서 빠지고, 애매해요는 모르는 단어보다 먼저 나와요.</p></div>';
+    window.scrollTo(0,0);
+    return;
   }
-  const allKnown=UNIQ.filter(function(i){return wordIsKnown(i);}).length;
-  const allUnsure=UNIQ.filter(function(i){return wordIsUnsure(i);}).length;
-  const allUnknown=unknownIdx().length;
-  $('app').innerHTML=backBar('진단')+'<div class="card"><h2>진단 — 아는 단어 걸러내기</h2>'
-  +'<p class="mut">단어와 뜻을 보고 알아요/애매해요/몰라요를 눌러요. 모르는 단어만 플랜에 들어가요. 중간에 나가도 이어서 할 수 있어요. (단어장별 분모는 수록 그대로, 진단 현황은 고유 단어 기준)</p>'
-  +'<div class="grid">'+decks+'</div>'
-  +'<div class="row" style="margin-top:10px"><button class="'+(DIAGALL_CONFIRM==='unknown'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(false)">'+(DIAGALL_CONFIRM==='unknown'?'정말 전부 몰라요? (한 번 더 누르면 실행)':'이 단어장 전부 몰라요')+'</button><button class="'+(DIAGALL_CONFIRM==='known'?'btn btn-w':'btn btn-n')+'" style="min-height:52px;font-size:0.9375rem" onclick="diagAll(true)">'+(DIAGALL_CONFIRM==='known'?'정말 전부 알아요? (한 번 더 누르면 실행)':'이 단어장 전부 알아요')+'</button></div>'
-  +'</div>'+body
-  +'<div class="card"><h2>진단 현황</h2><p>아는 단어 <b>'+allKnown.toLocaleString()+'</b>개 · 애매해요 <b>'+allUnsure.toLocaleString()+'</b>개 · 모르는 단어 <b>'+allUnknown.toLocaleString()+'</b>개 · 남은 단어 <b>'+Math.max(0,UNIQ.length-allKnown-allUnsure-allUnknown).toLocaleString()+'</b>개</p>'
-  +'<button class="btn btn-w" onclick="finishDiag()">진단 마치고 플랜 보기</button>'
-  +'<button class="btn btn-n" style="margin-top:10px" onclick="diagResetAll()">'+(DIAGRESET_CONFIRM?'정말 진단을 처음부터 전부 다시 할까요?':'진단 전체 다시 하기')+'</button></div>'
-  +'<p class="kbhint">키보드 ←/1 몰라요 · 2 애매해요 · →/3 알아요 · Space 뜻 보기 · Esc 뒤로</p>';
+  const idx=list[S.diag.idx];
+  const e=WORDS[idx];
+  if(DIAGLAST!==idx){DIAGMEAN=false;DIAGLAST=idx;}
+  const pct=list.length?Math.round(totalDone/list.length*100):0;
+  const prevHtml=DIAGPREV?'<div class="confirm'+(DIAGPREV.ok?'':' n')+'">방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(DIAGPREV.mean)+' · '+DIAGPREV.kind+' 처리됨</div>':'';
+  let cardInner,hideBtn='';
+  if(DIAGMEAN){
+    cardInner=entryHTML(e,false)+tipDerHTML(e);
+    hideBtn='<button class="btn btn-n nextbtn" onclick="DIAGMEAN=false;renderDiagNow()">뜻 숨기기</button>';
+  }else{
+    cardInner='<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div>'
+    +'<div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div>'
+    +'<div class="hint">눌러서 뜻 보기</div>';
+  }
+  $('app').innerHTML=backBar('진단 · '+esc(DECKNAME[DIAGDECK]))
+  +'<div class="focus wide">'
+  +'<div class="fhead"><div class="fmeta"><span class="ftitle">단어 진단 — '+esc(DECKNAME[DIAGDECK])+'</span><span class="fcount">'+(S.diag.idx+1)+' / '+list.length+'</span></div>'
+  +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
+  +prevHtml
+  +'<div class="stage"><button class="ansbtn l" onclick="diagAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>'
+  +'<div class="card flash" onclick="diagTap()">'+cardInner+'</div>'
+  +'<button class="ansbtn r" onclick="diagAnswer(true)" aria-label="알아요">알아요<span class="ab">→</span></button></div>'
+  +hideBtn
+  +'<div style="display:flex;justify-content:center;margin-top:12px"><button class="btn btn-n" style="width:auto;min-width:200px;min-height:48px;margin-top:0" onclick="diagUnsure()">애매해요 <span class="ab">2</span></button></div>'
+  +'<div class="row" style="margin-top:10px"><button class="btn btn-n" onclick="diagBack()"'+((S.diag.hist||[]).length?'':' disabled')+'>← 이전 단어</button></div>'
+  +'<p class="kbhint">키보드 ←/1 몰라요 · 2 애매해요 · →/3 알아요 · Space/Enter 뒤집기 · Esc 뒤로</p></div>';
+  fitCard();blurIfNotField();window.scrollTo(0,0);
 }
 function diagRemoveUnsure(idx){
   const u=(S.diag.unsure||[]).indexOf(idx);
@@ -2245,7 +2263,7 @@ function diagRemoveUnsure(idx){
 function diagPrevState(idx){return {k:S.diag.known[idx]?1:0,un:S.diag.unknown.indexOf(idx)>=0?1:0,us:(S.diag.unsure||[]).indexOf(idx)>=0?1:0};}
 function pushDiagHist(e){if(!S.diag.hist)S.diag.hist=[];S.diag.hist.push(e);if(S.diag.hist.length>100)S.diag.hist.splice(0,S.diag.hist.length-100);}
 function diagResetConfirms(){DIAGALL_CONFIRM=null;DIAGREDO_CONFIRM=false;DIAGRESET_CONFIRM=false;}
-function diagSwitchDeck(d){diagResetConfirms();DIAGMEAN=false;DIAGPREV=null;DIAGDECK=d;S.diag.deck=d;S.diag.idx=0;save();renderDiag();}
+function diagSwitchDeck(d){pushScreen(screenNow());diagResetConfirms();DIAGMEAN=false;DIAGPREV=null;DIAGDECK=d;S.diag.deck=d;S.diag.idx=0;save();renderDiagWord();}
 function diagAnswer(known){
   const list=diagDeckList(DIAGDECK);
   const idx=list[S.diag.idx];
@@ -2254,7 +2272,7 @@ function diagAnswer(known){
   pushDiagHist({t:0,deck:DIAGDECK,pos:S.diag.idx,idx:idx,k:p.k,un:p.un,us:p.us});
   if(known){S.diag.known[idx]=1;const u=S.diag.unknown.indexOf(idx);if(u>=0)S.diag.unknown.splice(u,1);diagRemoveUnsure(idx);}
   else{if(S.diag.unknown.indexOf(idx)<0)S.diag.unknown.push(idx);delete S.diag.known[idx];diagRemoveUnsure(idx);}
-  S.diag.idx++;diagResetConfirms();DIAGMEAN=false;save();renderDiag();
+  S.diag.idx++;diagResetConfirms();DIAGMEAN=false;save();renderDiagNow();
 }
 function diagUnsure(){
   const list=diagDeckList(DIAGDECK);
@@ -2265,11 +2283,11 @@ function diagUnsure(){
   if(S.diag.unknown.indexOf(idx)<0)S.diag.unknown.push(idx);
   if((S.diag.unsure||[]).indexOf(idx)<0)S.diag.unsure.push(idx);
   delete S.diag.known[idx];
-  S.diag.idx++;diagResetConfirms();DIAGMEAN=false;save();renderDiag();
+  S.diag.idx++;diagResetConfirms();DIAGMEAN=false;save();renderDiagNow();
 }
 function diagAll(known){
   const key=known?'known':'unknown';
-  if(DIAGALL_CONFIRM!==key){DIAGALL_CONFIRM=key;renderDiag();return;}
+  if(DIAGALL_CONFIRM!==key){DIAGALL_CONFIRM=key;renderDiagNow();return;}
   DIAGALL_CONFIRM=null;
   const list=diagDeckList(DIAGDECK);
   /* 되돌리기용 스냅샷: 이 단어장 범위만 저장 (전체 진단을 통째로 저장하지 않음) */
@@ -2281,12 +2299,12 @@ function diagAll(known){
     else{if(S.diag.unknown.indexOf(idx)<0)S.diag.unknown.push(idx);delete S.diag.known[idx];}
     diagRemoveUnsure(idx);
   });
-  S.diag.idx=list.length;DIAGMEAN=false;save();renderDiag();
+  S.diag.idx=list.length;DIAGMEAN=false;save();renderDiagNow();
 }
 function diagBack(){
   const h=S.diag.hist||[];
   const e=h.pop();
-  if(!e){renderDiag();return;}
+  if(!e){renderDiagNow();return;}
   if(e.t===1){
     /* 전부 알아요/몰라요 한 번에 되돌리기: 스냅샷으로 해당 단어장만 복원 */
     const list=diagDeckList(e.deck);
@@ -2302,29 +2320,29 @@ function diagBack(){
     if(e.us){if((S.diag.unsure||[]).indexOf(idx)<0)S.diag.unsure.push(idx);}else diagRemoveUnsure(idx);
     DIAGDECK=e.deck;S.diag.deck=e.deck;S.diag.idx=e.pos;
   }
-  diagResetConfirms();DIAGMEAN=false;save();renderDiag();
+  diagResetConfirms();DIAGMEAN=false;save();renderDiagNow();
 }
 function diagRedoDeck(){
-  if(!DIAGREDO_CONFIRM){DIAGREDO_CONFIRM=true;renderDiag();return;}
+  if(!DIAGREDO_CONFIRM){DIAGREDO_CONFIRM=true;renderDiagNow();return;}
   DIAGREDO_CONFIRM=false;DIAGALL_CONFIRM=null;
   const list=diagDeckList(DIAGDECK);
   list.forEach(function(idx){delete S.diag.known[idx];const u=S.diag.unknown.indexOf(idx);if(u>=0)S.diag.unknown.splice(u,1);diagRemoveUnsure(idx);});
   S.diag.hist=(S.diag.hist||[]).filter(function(h){return h.deck!==DIAGDECK;});
-  S.diag.idx=0;DIAGMEAN=false;DIAGLAST=-1;save();renderDiag();
+  S.diag.idx=0;DIAGMEAN=false;DIAGLAST=-1;save();renderDiagNow();
 }
 function diagResetAll(){
-  if(!DIAGRESET_CONFIRM){DIAGRESET_CONFIRM=true;renderDiag();return;}
+  if(!DIAGRESET_CONFIRM){DIAGRESET_CONFIRM=true;renderDiagNow();return;}
   diagResetConfirms();
   S.diag={done:false,deck:DIAGDECK,idx:0,known:{},unsure:[],unknown:[],hist:[]};
   S.plan.start=null;
-  DIAGMEAN=false;DIAGLAST=-1;DIAGPREV=null;save();renderDiag();
+  DIAGMEAN=false;DIAGLAST=-1;DIAGPREV=null;save();renderDiagNow();
 }
 function nextDiagDeck(){
   const order=DECKS.map(function(d){return d[0];});
   const i=order.indexOf(DIAGDECK);
   diagResetConfirms();DIAGMEAN=false;DIAGPREV=null;
   DIAGDECK=order[(i+1)%order.length];
-  S.diag.deck=DIAGDECK;S.diag.idx=0;save();renderDiag();
+  S.diag.deck=DIAGDECK;S.diag.idx=0;save();renderDiagNow();
 }
 function finishDiag(){
   diagResetConfirms();
