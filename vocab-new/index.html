@@ -1791,7 +1791,7 @@ function exRowHTML(text,ko){
 }
 function entryHTML(e,showAll){
   let h='';
-  h+='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
+  h+='<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div>';
   h+='<div class="chiprow">';
   if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
   h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
@@ -1836,8 +1836,30 @@ function senseParts(v){
   if(i>4)return [t.slice(0,i).replace(/[.\s]+$/,''),t.slice(i)];
   return [t,''];
 }
+/* 뜻 문자열 속 ", "·"; "로 이어진 여러 뜻을 한 줄씩 나눈다 (화면 표시용).
+   괄호 안의 쉼표는 나누지 않는다 — 예) affinity "(~ for, with) 친화력, 유사성" → "(~ for, with) 친화력" / "유사성".
+   데이터 파일은 건드리지 않는다. sensesOf()는 그대로 두어 nuNote·퀴즈 동작이 바뀌지 않는다. */
+function splitGloss(v){
+  const out=[];
+  let cur='',depth=0;
+  for(let i=0;i<v.length;i++){
+    const ch=v[i];
+    if(ch==='(')depth++;
+    else if(ch===')')depth=Math.max(0,depth-1);
+    if(depth===0&&(v.slice(i,i+2)===', '||v.slice(i,i+2)==='; ')){out.push(cur);cur='';i++;continue;}
+    cur+=ch;
+  }
+  out.push(cur);
+  return out.map(function(s){return s.trim();}).filter(Boolean);
+}
 function senseHTML(e,cls){
-  const s=sensesOf(e);
+  const s=[];
+  const key=function(v){return String(v).replace(/\s+/g,' ').trim().replace(/[.。]$/,'');};
+  sensesOf(e).forEach(function(v){
+    splitGloss(v).forEach(function(p){
+      if(p&&!s.some(function(x){return key(x)===key(p);}))s.push(p);
+    });
+  });
   if(s.length<2)return '<p class="mean">'+esc(s[0]||'')+'</p>';
   return '<ol class="senses'+(cls?' '+cls:'')+'">'+s.map(function(v){
     const p=senseParts(v);
@@ -1858,7 +1880,7 @@ function nuNote(e){
   return nu;
 }
 function cardHTML(e){
-  let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
+  let h='<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div><div class="mut" style="margin-top:6px">'+esc(e.pos||'')+'</div>';
   h+='<div class="chiprow">';
   if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
   h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
