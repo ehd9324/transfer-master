@@ -908,24 +908,32 @@ function renderWrong() {
   state.view = 'wrong';
   $('#bottombar').hidden = true;
   const ids = wrongIds();
-  const items = ids.map(id => BY_ID.get(id));
-  $('#topbar').innerHTML = `<button class="iconbtn" id="backBtn" aria-label="홈"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><h1>오답 노트<div class="sub">${items.length}문항 · 마지막 시도 기준</div></h1>${themeBtnHTML()}`;
+  const all = ids.map(id => BY_ID.get(id));
+  const tf = state.wrongFilter || 'all';
+  const items = tf === 'all' ? all : all.filter(i => i.type === tf);
+  const byType = {};
+  all.forEach(i => byType[i.type] = (byType[i.type] || 0) + 1);
+  $('#topbar').innerHTML = `<button class="iconbtn" id="backBtn" aria-label="홈"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><h1>오답 노트<div class="sub">${all.length}문항 · 마지막 시도 기준</div></h1>${themeBtnHTML()}`;
   $('#themeBtn').onclick = toggleTheme;
   $('#backBtn').onclick = renderHome;
 
-  if (!items.length) {
+  if (!all.length) {
     $('#view').innerHTML = `<div class="empty"><b>오답이 없습니다</b>드릴을 풀면 틀린 문항이 여기에 쌓입니다.</div>`;
     return;
   }
-  const list = items.map((i, k) => {
+  const chips = ['all', ...TYPES.filter(t => byType[t])].map(t =>
+    `<button class="chip ghost" data-wt="${t}" aria-pressed="${tf === t}">${t === 'all' ? '전체' : TYPE_NAME[t]}${t === 'all' ? '' : `<small>${byType[t]}</small>`}</button>`).join('');
+  const list = items.map(i => {
     const snippet = (i.type === 'insert' ? (i.insertSentence || i.text) : i.text).replace(/\s+/g, ' ').slice(0, 70);
     return `<button class="witem" data-id="${i.id}"><span class="no">${i.no}</span><span class="tx">
       <b>${SCHOOL_NAME[i.schoolEn]} · ${TYPE_NAME[i.type]}</b><span>${esc(snippet)}…</span></span></button>`;
   }).join('');
   $('#view').innerHTML = `
-    <div class="btns" style="margin:6px 0 14px"><button class="btn" id="allWrong">틀린 유형 전체 다시 풀기 <span class="n">· ${items.length}문항</span></button></div>
+    <div class="chipwrap" style="margin:6px 0 12px">${chips}</div>
+    <div class="btns" style="margin:0 0 14px"><button class="btn" id="allWrong">${tf === 'all' ? '틀린 문항 전체' : TYPE_NAME[tf] + ' 오답'} 다시 풀기 <span class="n">· ${items.length}문항</span></button></div>
     <div class="wl">${list}</div>`;
   $('#allWrong').onclick = () => startSession(items, true);
+  document.querySelectorAll('[data-wt]').forEach(b => b.onclick = () => { state.wrongFilter = b.dataset.wt; renderWrong(); });
   document.querySelectorAll('.witem').forEach(b => b.onclick = () => {
     const it = BY_ID.get(b.dataset.id);
     state.queue = [it]; state.qi = 0;
