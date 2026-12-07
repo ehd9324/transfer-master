@@ -796,6 +796,8 @@ function applyFontScale(){
   document.documentElement.style.setProperty('--fs',String(v));
   const el=$('fsVal');if(el)el.textContent=Math.round(v*100)+'%';
   if(typeof syncPadTop==='function')syncPadTop();
+  /* 글씨 크기가 바뀌면 카드가 화면에 맞는지 다시 계산 (120%에서 배너·카드가 넘치지 않게) */
+  if(typeof fitCard==='function')requestAnimationFrame(function(){try{fitCard();}catch(err){}});
 }
 /* 연습장 sticky 상단을 헤더 실제 높이에 맞춰 글씨 크기·줄바꿈이 바뀌어도 가리지 않게 */
 function syncPadTop(){
