@@ -1,9 +1,9 @@
 /* 논리 집중 드릴 오프라인 캐시 */
-const CACHE = 'logic-drill-v4';
+const CACHE = 'logic-drill-v5';
 const ASSETS = [
   './',
   './index.html',
-  './data.js',
+  './data.js?v=5',
   './manifest.json',
   './icons/icon-180.png',
   './icons/icon-192.png',

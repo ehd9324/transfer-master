@@ -64,4 +64,4 @@ window.LD_DATA = {
 ## 배포 시
 
 `logic-drill/` 폴더만 수정한다. `vocab-new/`, `dankook/`, 루트 `sw.js`는 다른 작업이 쓰고 있다.
-데이터를 바꾸면 `sw.js`의 `CACHE` 버전을 올린다.
+데이터를 바꾸면 `index.html`의 `data.js?v=N`, `sw.js`의 같은 경로·`CACHE` 버전을 함께 올린다(캐시된 옛 데이터가 남지 않게).
