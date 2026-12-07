@@ -501,8 +501,8 @@ body.focusview footer{display:none}
 }
 @media(min-width:721px){
   .focus .flash{height:calc(100vh - var(--hdr-h) - 15.5rem);overflow:auto;padding:28px 24px;min-height:0}
-  /* 진단 단어 화면은 카드 위에 뒤로가기 바가 있어 같은 높이로는 아래 버튼이 잘리므로 조금 줄인다 */
-  .focus.diagword .flash{height:calc(100vh - var(--hdr-h) - 21rem)}
+  /* 진단 단어 화면은 카드 위에 뒤로가기 바가 있고 아래에 몰라요/알아요(ansrow)가 있어 같은 높이로는 아래 버튼이 잘리므로 조금 줄인다 */
+  .focus.diagword .flash{height:calc(100vh - var(--hdr-h) - 26.5rem)}
   .focus .flash .ex{font-size:1rem;line-height:1.6;padding:9px 12px;margin-top:10px}
   .focus .flash .ko{font-size:.9rem;margin:4px 0 0}
   .focus .flash .mean{margin:10px 0 0;font-size:1.7rem}
@@ -2265,8 +2265,9 @@ function renderDiagWord(){
   +'<div class="fhead"><div class="fmeta"><span class="ftitle">단어 진단 — '+esc(DECKNAME[DIAGDECK])+'</span><span class="fcount">'+(S.diag.idx+1)+' / '+list.length+'</span></div>'
   +'<div class="bar sm"><i style="width:'+pct+'%"></i></div></div>'
   +prevHtml
-  +'<div class="stage"><button class="ansbtn l" onclick="diagAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>'
-  +'<div class="card flash'+(DIAGMEAN?' back':'')+'" onclick="diagTap()">'+cardInner+'</div>'
+  +'<div class="stage single">'
+  +'<div class="card flash'+(DIAGMEAN?' back':'')+'" onclick="diagTap()">'+cardInner+'</div></div>'
+  +'<div class="ansrow"><button class="ansbtn l" onclick="diagAnswer(false)" aria-label="몰라요"><span class="ab">←</span>몰라요</button>'
   +'<button class="ansbtn r" onclick="diagAnswer(true)" aria-label="알아요">알아요<span class="ab">→</span></button></div>'
   +hideBtn
   +'<div style="display:flex;justify-content:center;margin-top:12px"><button class="btn btn-n" style="width:auto;min-width:200px;min-height:48px;margin-top:0" onclick="diagUnsure()">애매해요 <span class="ab">2</span></button></div>'
