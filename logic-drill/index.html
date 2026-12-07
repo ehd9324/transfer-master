@@ -460,18 +460,18 @@ function renderHome() {
   $('#topbar').innerHTML = `<h1>논리 집중 드릴<div class="sub">빈칸 · 삽입 · 순서 — 단서로 푸는 훈련</div></h1>${themeBtnHTML()}`;
 
   $('#view').innerHTML = `
-  <section class="hero">
-    <h2>문장의 <span style="color:var(--accent)">단서</span>만 보고<br>답을 좁히는 훈련</h2>
-    <p>검수 끝난 7개 대학 기출 논리 ${REAL.length}문항, 그리고 2027 예상 주제로 새로 만든 독해·어휘·논리 ${EXP_COUNT}문항. 선지를 보기 전에 방향을 잡고, 연결어·지시어를 표시한 뒤 푸세요.</p>
-    <div class="kinds">${TYPES.map(t => `<span>${TYPE_NAME[t]} ${META.counts[t]}</span>`).join('')}</div>
-  </section>
-
-  <button class="card2027" id="open2027">
+  <button class="card2027" id="open2027" style="margin:2px 0 14px">
     <span class="c27-top"><span class="c27-badge">2027 예상 주제</span><span class="c27-n">${EXP_COUNT}문항 · 5개 주제</span></span>
     <b class="c27-t">🎯 2027 예상 문제</b>
     <span class="c27-s">독해 10 · 어휘 10 · 논리 10<br>실전 길이 지문 + 전 문항 한국어 전체 해석</span>
     <span class="c27-go">바로 풀기 →</span>
   </button>
+
+  <section class="hero">
+    <h2>문장의 <span style="color:var(--accent)">단서</span>만 보고<br>답을 좁히는 훈련</h2>
+    <p>검수 끝난 7개 대학 기출 논리 ${REAL.length}문항, 그리고 2027 예상 주제로 새로 만든 독해·어휘·논리 ${EXP_COUNT}문항. 선지를 보기 전에 방향을 잡고, 연결어·지시어를 표시한 뒤 푸세요.</p>
+    <div class="kinds">${TYPES.map(t => `<span>${TYPE_NAME[t]} ${META.counts[t]}</span>`).join('')}</div>
+  </section>
 
   <div class="stats">
     <div class="stat"><b>${acc.s}</b><span>푼 문항</span></div>
