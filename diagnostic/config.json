@@ -6,26 +6,25 @@
   "schools": [
     {
       "admission": {
-        "competition_ratio": 10.29,
-        "competition_source": "official_final",
-        "competition_year": 2027,
-        "cutoff_official_2025_final": 71.0,
-        "cutoff_official_2025_first": 87.5,
-        "cutoff_scale": "100점 만점",
-        "cutoff_source": "official",
-        "quota_bachelor_2027": 7
+        "competition_ratio": 38.75,
+        "competition_source": "academy",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "note": "2026년 학사 경쟁률 38.75:1 (4명 모집, 155명 지원). 2027년 경쟁률은 아직 없음. 1단계 선발은 학사 15배수라 60명까지 뽑아요.",
+        "quota_bachelor_2027": 4,
+        "quota_general_2027": 9
       },
       "choices": 4,
       "dept": "경영학부 경영학전공",
-      "exam_date": "2026-12-19",
-      "id": "kyonggi",
-      "name": "경기대학교",
+      "exam_date": "2026-12-20",
+      "id": "kookmin",
+      "name": "국민대학교",
       "time_limit_min": 60,
       "type_distribution": {
-        "논리완성": 10,
-        "독해": 10,
-        "문법": 10,
-        "어휘": 10
+        "논리완성": 3,
+        "독해": 27,
+        "문법": 5,
+        "어휘": 5
       }
     },
     {
@@ -168,8 +167,32 @@
         "논리완성": 12,
         "독해": 28
       }
+    },
+    {
+      "admission": {
+        "competition_ratio": 26.86,
+        "competition_source": "academy",
+        "competition_year": 2026,
+        "cutoff_source": "unknown",
+        "note": "2026년 학사 경쟁률 26.86:1 (56명 모집, 1,504명 지원) — 학교 단위 수치예요. 일반 49.22:1은 공학 위주라 인문 참고가 안 돼요.",
+        "quota_bachelor_2027": 56,
+        "quota_general_2027": 69
+      },
+      "choices": 5,
+      "dept": null,
+      "dept_source": "김의 동국대 지원 학과는 아직 정해지지 않아서 학과를 고정하지 않음. 학교 단위 수치만 표시.",
+      "exam_date": "2027-01-10",
+      "id": "dongguk",
+      "name": "동국대학교",
+      "time_limit_min": 70,
+      "type_distribution": {
+        "논리완성": 8,
+        "독해": 22,
+        "문법": 5,
+        "어휘": 5
+      }
     }
   ],
-  "total_questions": 280,
+  "total_questions": 320,
   "version": "2026-12-07"
 }
