@@ -1506,8 +1506,8 @@ function entryHTML(e,showAll){
   if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
   if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
   if(showAll){
-    if(e.syn&&e.syn.length)h+='<p><b>동의어</b> '+e.syn.map(function(s){return esc(s[0])+'('+esc(s[1]||'')+')';}).join(' · ')+'</p>';
-    if(e.ant&&e.ant.length)h+='<p><b>반의어</b> '+e.ant.map(function(s){return esc(s[0])+'('+esc(s[1]||'')+')';}).join(' · ')+'</p>';
+    if(e.syn&&e.syn.length)h+='<p><b>동의어</b> '+e.syn.map(function(s){return esc(s[0])+(s[1]?'('+esc(s[1])+')':'');}).join(' · ')+'</p>';
+    if(e.ant&&e.ant.length)h+='<p><b>반의어</b> '+e.ant.map(function(s){return esc(s[0])+(s[1]?'('+esc(s[1])+')':'');}).join(' · ')+'</p>';
     h+=tipDerHTML(e);
   }
   return h;
