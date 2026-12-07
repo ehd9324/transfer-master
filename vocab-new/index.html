@@ -418,6 +418,15 @@ html.dark .mitem.pri .ms{color:#A8CCFF;opacity:.9}
 .ansbtn:active{transform:scale(.97)}
 html.dark .ansbtn{color:#08110C}
 .nextbtn{margin-top:12px}
+.cardnote{font-size:.8125rem;line-height:1.45;margin:5px 0 0;color:var(--mut);text-align:left;width:100%;max-width:58ch}
+.cardnote b{color:var(--ink);font-weight:800;margin-right:2px}
+.cardnu{font-size:.8125rem;margin:2px 0 0}
+.exmore{align-self:flex-start;margin:6px 2px 0;border:0;background:var(--tile);color:var(--acc-text);font-family:var(--font-sans);font-weight:700;font-size:.75rem;padding:4px 9px;border-radius:8px;cursor:pointer}
+.ex2wrap{width:100%}
+@media(min-width:721px){
+  .focus .flash .cardnote{font-size:.78rem;line-height:1.42;margin-top:4px}
+  .focus .flash .mean{margin:6px 0 0;font-size:1.1rem}
+}
 @media(min-width:721px){
   .focus .flash{max-height:calc(100vh - var(--hdr-h) - 240px);overflow:auto;padding:28px 24px;min-height:0}
   .focus .flash .ex{font-size:.98rem;line-height:1.6;padding:9px 12px;margin-top:10px}
@@ -1548,6 +1557,16 @@ function entryHTML(e,showAll){
   return h;
 }
 /* 한 뜻씩 카드: s=0은 1차 뜻 카드(1차 뜻+예문만), s>=1은 ms[s-1] 한 뜻만 보여주는 별도 카드 (예문 없음) */
+function pairText(arr){
+  return (arr||[]).slice(0,4).map(function(s){return esc(s[0])+(s[1]?'('+esc(s[1])+')':'');}).join(' · ');
+}
+function toggleEx2(btn,ev){
+  if(ev){try{ev.stopPropagation();ev.preventDefault();}catch(e){}}
+  const box=btn&&btn.parentNode?btn.parentNode.querySelector('.ex2wrap'):null;
+  if(!box)return;
+  box.hidden=!box.hidden;
+  btn.textContent=box.hidden?'+ 예문 1개 더':'− 예문 접기';
+}
 function cardHTML(e,s){
   if(s===0){
     let h='<div class="word">'+esc(e.w)+' <span class="mut" style="font-size:1rem">'+esc(e.pos||'')+'</span>'+spkBtn(e.w)+'</div>';
@@ -1555,10 +1574,13 @@ function cardHTML(e,s){
     if(e.src)h+='<span class="chip r">기출 '+esc(e.src)+'</span>';
     h+='<span class="chip">'+esc(DECKNAME[e.deck]||e.deck)+'</span></div>';
     h+='<p class="mean">'+esc(e.mean||'')+'</p>';
-    if(e.nu)h+='<p class="mut">'+esc(e.nu)+'</p>';
+    if(e.nu)h+='<p class="mut cardnu">'+esc(e.nu)+'</p>';
+    if(e.tip)h+='<p class="cardnote"><b>💡 암기팁</b> '+esc(e.tip)+'</p>';
+    if(e.der)h+='<p class="cardnote"><b>📖 파생어</b> '+esc(e.der)+'</p>';
+    if(e.syn&&e.syn.length)h+='<p class="cardnote"><b>유의어</b> '+pairText(e.syn)+'</p>';
+    if(e.ant&&e.ant.length)h+='<p class="cardnote"><b>반의어</b> '+pairText(e.ant)+'</p>';
     if(e.ex)h+='<p class="ex">'+esc(e.ex)+spkBtn(e.ex,'예문 듣기')+'</p><p class="ko">'+esc(e.ko||'')+'</p>';
-    if(e.ex2)h+='<p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p>';
-    h+=tipDerHTML(e);
+    if(e.ex2)h+='<button type="button" class="exmore" onclick="toggleEx2(this,event)">+ 예문 1개 더</button><div class="ex2wrap" hidden><p class="ex">'+esc(e.ex2)+spkBtn(e.ex2,'예문 듣기')+'</p><p class="ko">'+esc(e.ko2||'')+'</p></div>';
     return h;
   }
   const sense=(e.ms||[])[s-1];
