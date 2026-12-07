@@ -1769,9 +1769,6 @@ function meanLine(e){
   if(ms.length)m+=' · '+ms.join(' · ');
   return m;
 }
-function tipDerHTML(e){
-  return factsHTML(e);
-}
 /* 카드 뒷면·단어 상세 공통 사실 줄: 💭 암기팁(연상) → 💡 어원 → 📖 파생어 → 🔗 유의어 → ↔️ 반의어 (2열 그리드) */
 function factsHTML(e){
   const rows=[];
@@ -2287,7 +2284,7 @@ function renderDiagWord(){
   const prevHtml=DIAGPREV?'<div class="confirm'+(DIAGPREV.ok?'':' n')+'">방금: <b>'+esc(DIAGPREV.w)+'</b> — '+esc(DIAGPREV.mean)+' · '+DIAGPREV.kind+' 처리됨</div>':'';
   let cardInner,hideBtn='';
   if(DIAGMEAN){
-    cardInner=entryHTML(e,false)+tipDerHTML(e);
+    cardInner=entryHTML(e,false);
     hideBtn='<button class="btn btn-n nextbtn" onclick="DIAGMEAN=false;renderDiagNow()">뜻 숨기기</button>';
   }else{
     cardInner='<div class="word">'+esc(e.w)+spkBtn(e.w)+'</div>'
