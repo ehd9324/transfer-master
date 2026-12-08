@@ -217,7 +217,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .news,.exam{margin-top:14px;border-radius:var(--r-md);padding:12px 14px;font-size:13px;line-height:1.68;color:var(--text-2)}
 .news{background:var(--surface-2);border:1px solid var(--line)}
 .exam{background:var(--amber-weak);border:1px solid color-mix(in srgb,var(--amber) 18%,transparent)}
-.news b,.exam b{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:750;letter-spacing:.02em;margin-bottom:5px;color:var(--text-3)}
+.news b,.exam b{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:750;letter-spacing:.02em;margin-bottom:6px;color:var(--text-3)}
 .exam b{color:var(--amber)}
 .news .nt,.exam .nt{color:var(--text-2)}
 
