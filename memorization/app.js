@@ -607,7 +607,12 @@ var WORDS = [];
 var BY_WORD = {};
 var GROUPS = {};
 var CONFUSABLES = []; /* 헷갈리는 단어 비교 묶음 (confusables.json, 못 불러오면 빈 채로) */
+var PREFIXES = [];      /* 접두사 방향 지도 (prefixes.json) */
+var PREFIX_ROOTS = [];  /* 같은 어근 짝꿍 세트 (prefixes.json) */
 var confDrill = null; /* {group, queue:[단어], idx, correct} — 세션 전용, 저장 안 해요 */
+var prefixUi = { tab: 'map', pid: '', page: 0, rid: '' }; /* 접두사 화면 상태 (세션 전용) */
+var prefixQuiz = null; /* {queue, idx, correct, wrong, onlyId} — 세션 전용 */
+var _prefixPool = {};  /* 접두사별 수록 단어 목록 캐시 */
 var state = loadState();
 var session = null; /* {cards:[], idx:0, correct:0, total:0} */
 var diag = null;
@@ -878,6 +883,8 @@ function runBackAction() {
   var s = UI.screen;
   if (s === 'confCompare') { renderConfList(); return; }
   if (s === 'confDrill') { if (confDrill && confDrill.group) renderConfCompare(confDrill.group); else renderConfList(); return; }
+  if (s === 'prefixRoot') { renderPrefixHome('roots'); return; }
+  if (s === 'prefixQuiz' || s === 'prefixQuizResult') { renderPrefixHome(prefixUi.tab || 'map'); return; }
   if (s === 'card') { finishSession(true); return; }
   if (s === 'diag') { diagQuit(); return; }
   renderHome();
@@ -965,6 +972,8 @@ function refreshCurrentScreen() {
   else if (s === 'wrongList') renderWrongList();
   else if (s === 'knownList') renderKnownList();
   else if (s === 'confList') renderConfList();
+  else if (s === 'prefixHome') renderPrefixHome(prefixUi.tab);
+  else if (s === 'prefixRoot' && prefixRootById(prefixUi.rid)) renderPrefixRoot(prefixUi.rid);
   else setDday();
 }
 
@@ -986,6 +995,7 @@ var ICON = {
   swap: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 7.5h11"/><path d="M11.2 4.5l3 3-3 3"/><path d="M16.8 12.5h-11"/><path d="M8.8 9.5l-3 3 3 3"/></svg>',
   check: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4L16 6"/></svg>',
   list: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12"/><path d="M4 10h12"/><path d="M4 14h8"/></svg>',
+  puzzle: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.6 3.6h4.2a1.8 1.8 0 1 0 3.6 0h2.4a1.2 1.2 0 0 1 1.2 1.2v3a1.8 1.8 0 1 1 0 3.6v3a1.2 1.2 0 0 1-1.2 1.2h-3a1.8 1.8 0 1 0-3.6 0h-3.6a1.2 1.2 0 0 1-1.2-1.2v-3a1.8 1.8 0 1 1 0-3.6v-3a1.2 1.2 0 0 1 1.2-1.2Z"/></svg>',
   eye: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 10S5 4.8 10 4.8 17.8 10 17.8 10 15 15.2 10 15.2 2.2 10 2.2 10Z"/><circle cx="10" cy="10" r="2.4"/></svg>',
   reset: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.8 10a5.8 5.8 0 1 1-1.8-4.2"/><path d="M15.6 3.4v3.4h-3.4"/></svg>',
   out: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12.5V3.4"/><path d="M6.6 6.8 10 3.4l3.4 3.4"/><path d="M3.6 12.6v2.8a1.4 1.4 0 0 0 1.4 1.4h10a1.4 1.4 0 0 0 1.4-1.4v-2.8"/></svg>',
@@ -1111,6 +1121,7 @@ function renderHome() {
     html += menuRow('wrong-list', ICON.alert, '틀린 단어 모아보기', wrongs.length ? wrongs.length + '개' : '');
     if (knownN) html += menuRow('known-list', ICON.eye, '이미 아는 단어', knownN + '개');
     if (CONFUSABLES.length) html += menuRow('confusables', ICON.swap, '헷갈리는 단어 비교', '');
+    if (PREFIXES.length) html += menuRow('prefixes', ICON.puzzle, '접두사·어근 정복', '방향 지도 · 짝꿍 비교');
     html += menuRow('diag', ICON.check, '실력 확인 다시 하기', '');
     html += menuRow('reset', ICON.reset, '처음부터 다시', '', 'danger');
     html += '</div>';
@@ -1142,6 +1153,7 @@ function bindHome() {
       else if (act === 'known-list') renderKnownList();
       else if (act === 'leeches') renderWrongList('focus');
       else if (act === 'confusables') renderConfList();
+      else if (act === 'prefixes') renderPrefixHome(prefixUi.tab || 'map');
       else if (act === 'quiz-start') startQuiz(quizType(), quizCount());
       else if (act === 'export') exportProgress();
       else if (act === 'import') { var f = el('import-file'); if (f) f.click(); }
@@ -1496,6 +1508,362 @@ function renderConfDrillResult() {
   el('app').innerHTML = html;
   el('app').querySelector('[data-act="compare"]').addEventListener('click', function () { renderConfCompare(g); });
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
+}
+
+/* ---------- 접두사·어근 정복 (prefixes.json) ---------- */
+function prefixById(id) {
+  for (var i = 0; i < PREFIXES.length; i++) if (PREFIXES[i].id === id) return PREFIXES[i];
+  return null;
+}
+function prefixRootById(id) {
+  for (var i = 0; i < PREFIX_ROOTS.length; i++) if (PREFIX_ROOTS[i].id === id) return PREFIX_ROOTS[i];
+  return null;
+}
+/* 그 접두사로 '철자가 시작하는' 수록 단어 전부 (빈도 높은 순) */
+function prefixPool(p) {
+  if (!p) return [];
+  if (_prefixPool[p.id]) return _prefixPool[p.id];
+  var st = p.starts || [];
+  var ex = p.exclude || [];
+  var out = [];
+  for (var i = 0; i < WORDS.length; i++) {
+    var w = WORDS[i];
+    var k = String(w.w || '').toLowerCase();
+    var hit = false, bad = false, j;
+    for (j = 0; j < st.length; j++) { if (k.indexOf(st[j]) === 0) { hit = true; break; } }
+    if (!hit) continue;
+    for (j = 0; j < ex.length; j++) { if (k.indexOf(ex[j]) === 0) { bad = true; break; } }
+    if (bad) continue;
+    out.push(w);
+  }
+  out.sort(function (a, b) { return (a.rank || 0) - (b.rank || 0); });
+  _prefixPool[p.id] = out;
+  return out;
+}
+/* 보여 줄 목록: 손으로 고른 대표 단어를 먼저, 그 뒤에 나머지 수록 단어 */
+function prefixShowList(p) {
+  var pool = prefixPool(p);
+  var seen = {}, list = [];
+  (p.words || []).forEach(function (w) {
+    var e = BY_WORD[String(w).toLowerCase()];
+    if (e && !seen[e.w.toLowerCase()]) { seen[e.w.toLowerCase()] = 1; list.push(e); }
+  });
+  pool.forEach(function (e) {
+    var k = String(e.w).toLowerCase();
+    if (!seen[k]) { seen[k] = 1; list.push(e); }
+  });
+  return list;
+}
+function pWordRow(e) {
+  return '<div class="wrow"><div class="wrow-top"><span class="ww">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>'
+    + '<p class="wm">' + esc(e.mean) + '</p>'
+    + (e.tip ? '<p class="we">' + esc(e.tip) + '</p>' : '') + '</div>';
+}
+
+function renderPrefixHome(tab) {
+  UI.screen = 'prefixHome'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  setBack(renderHome);
+  noteNav('prefixHome');
+  setDday();
+  var t = (tab === 'roots' || tab === 'map') ? tab : (prefixUi.tab || 'map');
+  prefixUi.tab = t;
+  var html = '<section class="card">'
+    + '<p class="card-k">접두사·어근 정복</p>'
+    + '<p class="h2">접두사는 방향 하나, 어근은 짝꿍으로</p>'
+    + '<p class="muted">같은 어근에 접두사만 바뀐 단어를 나란히 놓고 봐요. <b>방향 → 함정 → 실제 단어 → 퀴즈</b> 순서로 한 묶음 3분이면 잡혀요.</p>'
+    + '<button class="btn-quiz" type="button" data-act="pquiz">🧩 접두사 짝꿍 퀴즈 풀기 (10문제)</button>'
+    + '</section>'
+    + '<div class="seg" role="group" aria-label="접두사·어근 정복 탭">'
+    + '<button type="button" data-ptab="map" aria-pressed="' + (t === 'map' ? 'true' : 'false') + '">접두사 방향 지도</button>'
+    + '<button type="button" data-ptab="roots" aria-pressed="' + (t === 'roots' ? 'true' : 'false') + '">같은 어근 짝꿍</button>'
+    + '</div>';
+  html += (t === 'map') ? prefixMapHtml() : prefixRootsHtml();
+  html += '<button class="btn-secondary" type="button" data-act="phome">홈으로</button>';
+  el('app').innerHTML = html;
+  bindSpeak();
+  el('app').querySelectorAll('[data-ptab]').forEach(function (b) {
+    b.addEventListener('click', function () { renderPrefixHome(b.getAttribute('data-ptab')); });
+  });
+  el('app').querySelectorAll('[data-ppfx]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      prefixUi.pid = b.getAttribute('data-ppfx');
+      prefixUi.page = 0;
+      renderPrefixHome('map');
+    });
+  });
+  el('app').querySelectorAll('[data-proot]').forEach(function (b) {
+    b.addEventListener('click', function () { renderPrefixRoot(b.getAttribute('data-proot')); });
+  });
+  var qb = el('app').querySelector('[data-act="pquiz"]');
+  if (qb) qb.addEventListener('click', function () { startPrefixQuiz(null, 10); });
+  var mb = el('app').querySelector('[data-act="pmore"]');
+  if (mb) mb.addEventListener('click', function () { prefixUi.page = (prefixUi.page || 0) + 1; renderPrefixHome('map'); });
+  var hb = el('app').querySelector('[data-act="phome"]');
+  if (hb) hb.addEventListener('click', renderHome);
+}
+
+function prefixMapHtml() {
+  var p = prefixById(prefixUi.pid) || PREFIXES[0];
+  if (!p) return '';
+  prefixUi.pid = p.id;
+  var html = '<div class="pchips">';
+  PREFIXES.forEach(function (x) {
+    html += '<button class="pchip" type="button" data-ppfx="' + esc(x.id) + '" aria-pressed="' + (x.id === p.id ? 'true' : 'false') + '">' + esc(x.chip) + '</button>';
+  });
+  html += '</div>';
+
+  html += '<section class="card">';
+  html += '<span class="pf-key">' + esc(p.key) + '</span>';
+  html += '<p class="pf-form">' + esc(p.form) + '</p>';
+  html += '<p class="pf-dir">' + esc(p.dir) + '</p>';
+  html += '<p class="note">' + esc(p.sense) + '</p>';
+  html += '<div class="diffbox"><b>함정 · 구별 포인트</b>' + esc(p.trap) + '</div>';
+  html += '</section>';
+
+  var list = prefixShowList(p);
+  var per = 8;
+  var pages = Math.max(1, Math.ceil(list.length / per));
+  var page = prefixUi.page || 0;
+  if (page >= pages || page < 0) page = 0;
+  prefixUi.page = page;
+  var chunk = list.slice(page * per, page * per + per);
+  html += '<section class="card tight">';
+  html += '<p class="card-k">단어장 수록 단어 <span class="cnt">' + fmt(list.length) + '개 · ' + (page + 1) + '/' + pages + '</span></p>';
+  html += '<p class="note">먼저 이 접두사로 시작하는 대표 단어를 보여 주고, 그 뒤에는 단어장에서 ' + esc(p.form) + '으로 시작하는 단어가 이어져요.</p>';
+  html += '<div class="wlist">' + chunk.map(pWordRow).join('') + '</div>';
+  if (pages > 1) html += '<button class="btn-quiet" type="button" data-act="pmore">다른 단어 보기</button>';
+  html += '</section>';
+  return html;
+}
+
+function prefixRootsHtml() {
+  var html = '<section class="card tight">';
+  html += '<p class="card-k">같은 어근 짝꿍 <span class="cnt">' + PREFIX_ROOTS.length + '세트</span></p>';
+  html += '<p class="muted">접두사만 바뀌면 뜻은 <b>방향만큼만</b> 달라져요. 한 세트를 통째로 견줘 두면 개별 암기보다 훨씬 빨리 굳어요.</p>';
+  html += '</section>';
+  html += '<div class="menu">';
+  PREFIX_ROOTS.forEach(function (r) {
+    html += '<button class="mrow" type="button" data-proot="' + esc(r.id) + '">'
+      + '<span class="ml"><span class="proot-name">' + esc(r.root) + '</span>'
+      + '<span class="mh" style="display:block;margin-top:2px">' + esc(r.rootKo) + ' · ' + r.words.length + '개 단어</span></span>'
+      + '<span class="chev">›</span></button>';
+  });
+  html += '</div>';
+  return html;
+}
+
+/* 접두사(방향) + 어근(뜻) = 최종 뜻 */
+function pDecomp(set, x) {
+  var root = x.rt || set.root;
+  var rootKo = x.rt ? '' : set.rootKo;
+  return x.pf + '(' + x.pd + ') + ' + root + (rootKo ? '(' + rootKo + ')' : '');
+}
+function prefixLine(set, x) {
+  return pDecomp(set, x) + ' → ' + x.mean;
+}
+
+function renderPrefixRoot(rid) {
+  var r = prefixRootById(rid) || PREFIX_ROOTS[0];
+  if (!r) { renderPrefixHome('roots'); return; }
+  UI.screen = 'prefixRoot'; UI.answered = false; UI.nextFn = null;
+  prefixUi.rid = r.id;
+  clearActionBar();
+  setBack(function () { renderPrefixHome('roots'); });
+  noteNav('prefixRoot');
+  setDday();
+  var html = '<section class="card">';
+  html += '<p class="card-k">같은 어근 짝꿍</p>';
+  html += '<p class="proot-big">' + esc(r.root) + '</p>';
+  html += '<span class="pf-key">' + esc(r.rootKo) + (r.origin ? ' · ' + esc(r.origin) : '') + '</span>';
+  if (r.note) html += '<div class="diffbox"><b>한 번에 잡는 법</b>' + esc(r.note) + '</div>';
+  if (r.words.length >= 4 && r.quiz !== false) {
+    html += '<button class="btn-secondary" type="button" data-act="rquiz">이 어근만 짝꿍 퀴즈 (' + Math.min(10, r.words.length) + '문제)</button>';
+  }
+  html += '</section>';
+  r.words.forEach(function (x) {
+    var e = BY_WORD[String(x.w).toLowerCase()];
+    html += '<section class="card tight">';
+    html += '<div class="word-row" style="justify-content:flex-start;min-height:0;gap:10px"><span class="comp-word">' + esc(x.w) + '</span>' + speakBtn(x.w) + '</div>';
+    html += '<div class="pdec"><span class="pp"><b>' + esc(x.pf) + '</b><i>' + esc(x.pd) + '</i></span>'
+      + '<span class="pops">+</span><span class="pp"><b>' + esc(x.rt || r.root) + '</b><i>' + esc(x.rt ? '' : r.rootKo) + '</i></span></div>';
+    html += '<p class="pmean"><span class="pops">→</span> ' + esc(x.mean) + '</p>';
+    if (x.nu) html += '<p class="pnu">' + esc(x.nu) + '</p>';
+    if (e && e.ex) {
+      html += '<div class="info">' + infoRow('예문', '<span class="en">' + esc(e.ex) + '</span>'
+        + (e.ko ? '<span class="sub">' + esc(e.ko) + '</span>' : '')) + '</div>';
+    }
+    html += '</section>';
+  });
+  html += '<button class="btn-secondary" type="button" data-act="phome">홈으로</button>';
+  el('app').innerHTML = html;
+  bindSpeak();
+  var rb = el('app').querySelector('[data-act="rquiz"]');
+  if (rb) rb.addEventListener('click', function () { startPrefixQuiz(r.id, Math.min(10, r.words.length)); });
+  var hb = el('app').querySelector('[data-act="phome"]');
+  if (hb) hb.addEventListener('click', renderHome);
+}
+
+/* ---------- 접두사 짝꿍 퀴즈 ---------- */
+function prefixQuizSets(onlyId) {
+  return PREFIX_ROOTS.filter(function (r) {
+    return r.words.length >= 4 && r.quiz !== false && (!onlyId || r.id === onlyId);
+  });
+}
+/* 퀴즈 문제에는 대표 뜻(첫 번째 뜻)만 보여 줘요 — 보기끼리 뜻이 겹쳐 보이지 않게 */
+function primaryMean(x) {
+  return String((x && x.mean) || '').split(/[;,]/)[0].trim();
+}
+/* 같은 어근에 접두사만 다른 4개를 보기로. 뜻이 겹치는 보기는 피해요. */
+function buildPrefixQuestions(count, onlyId) {
+  var sets = prefixQuizSets(onlyId);
+  var qs = [], used = {}, guard = 0;
+  while (qs.length < count && sets.length && guard++ < 800) {
+    var s = sets[Math.floor(Math.random() * sets.length)];
+    var t = s.words[Math.floor(Math.random() * s.words.length)];
+    var key = s.id + ':' + t.w;
+    if (used[key]) continue;
+    var others = shuffle(s.words.filter(function (x) { return x.w !== t.w; }));
+    var opts = [t];
+    var i, j;
+    for (i = 0; i < others.length && opts.length < 4; i++) {
+      var o = others[i];
+      if (meaningClash(o.mean, t.mean)) continue;
+      var bad = false;
+      for (j = 0; j < opts.length; j++) { if (meaningClash(opts[j].mean, o.mean)) { bad = true; break; } }
+      if (bad) continue;
+      opts.push(o);
+    }
+    for (i = 0; i < others.length && opts.length < 4; i++) {
+      if (opts.indexOf(others[i]) === -1) opts.push(others[i]);
+    }
+    if (opts.length < 4) continue;
+    used[key] = 1;
+    qs.push({ set: s, target: t, opts: shuffle(opts.slice()) });
+  }
+  return qs;
+}
+
+function startPrefixQuiz(onlyId, count) {
+  var qs = buildPrefixQuestions(count || 10, onlyId || null);
+  if (!qs.length) { toast('퀴즈를 만들 단어가 부족해요'); return; }
+  prefixQuiz = { queue: qs, idx: 0, correct: 0, wrong: [], onlyId: onlyId || null };
+  document.body.classList.add('cardview');
+  renderPrefixQuiz();
+}
+
+function renderPrefixQuiz() {
+  UI.screen = 'prefixQuiz'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  document.body.classList.add('cardview');
+  setBack(function () { renderPrefixHome(prefixUi.tab); });
+  noteNav('prefixQuiz');
+  setDday();
+  if (!prefixQuiz || prefixQuiz.idx >= prefixQuiz.queue.length) { renderPrefixQuizResult(); return; }
+  var q = prefixQuiz.queue[prefixQuiz.idx];
+  var html = topbarHtml(prefixQuiz.idx, prefixQuiz.queue.length, 'pquit');
+  html += '<section class="card">';
+  html += '<div class="study-head"><span class="kind blue">접두사 짝꿍</span><span class="kind">' + esc(q.set.root) + ' = ' + esc(q.set.rootKo) + '</span></div>';
+  html += '<p class="prompt">같은 어근에 접두사만 다릅니다.<br>이 뜻이 되는 단어를 고르세요.</p>';
+  html += '<p class="fb-answer center">‘' + esc(primaryMean(q.target)) + '’</p>';
+  html += '<div class="opts">';
+  q.opts.forEach(function (o, i) {
+    html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t"><span class="qen">' + esc(o.w) + '</span></span></button>';
+  });
+  html += '</div>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기</p>';
+  html += '<div id="fb"></div>';
+  html += '</section>';
+  el('app').innerHTML = html;
+  el('app').querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () { answerPrefixQuiz(parseInt(b.getAttribute('data-i'), 10)); });
+  });
+  var quit = el('app').querySelector('[data-act="pquit"]');
+  if (quit) quit.addEventListener('click', prefixQuizQuit);
+}
+
+function prefixQuizQuit() {
+  if (prefixQuiz && prefixQuiz.idx > 0 && !confirm('짝꿍 퀴즈를 그만두고 접두사 화면으로 갈까요? 지금까지 푼 점수는 저장되지 않아요.')) return;
+  prefixQuiz = null;
+  renderPrefixHome(prefixUi.tab);
+}
+
+function answerPrefixQuiz(i) {
+  if (UI.answered || !prefixQuiz) return;
+  var q = prefixQuiz.queue[prefixQuiz.idx];
+  var picked = q.opts[i];
+  if (!picked) return;
+  var ok = picked.w === q.target.w;
+  UI.answered = true;
+  if (ok) prefixQuiz.correct++;
+  else { if (prefixQuiz.wrong.indexOf(q.target.w) === -1) prefixQuiz.wrong.push(q.target.w); }
+  el('app').querySelectorAll('.opt').forEach(function (b, bi) {
+    b.disabled = true;
+    var o = q.opts[bi];
+    if (o.w === q.target.w) b.classList.add('correct');
+    else if (bi === i) b.classList.add('wrong');
+    else b.classList.add('dim');
+  });
+  var lines = '<div class="fb-explain">';
+  lines += '<div class="r"><span class="mk2 ok">✓</span><span><b class="qen">' + esc(q.target.w) + '</b> — ' + esc(prefixLine(q.set, q.target)) + '</span></div>';
+  if (!ok) {
+    lines += '<div class="r"><span class="mk2 no">✕</span><span><b class="qen">' + esc(picked.w) + '</b> — ' + esc(prefixLine(q.set, picked))
+      + '<br>고른 단어의 접두사는 ‘' + esc(picked.pd) + '’, 정답의 접두사는 ‘' + esc(q.target.pd) + '’ — 방향이 다릅니다.</span></div>';
+  }
+  q.opts.forEach(function (o) {
+    if (o.w === q.target.w) return;
+    if (!ok && o.w === picked.w) return;
+    lines += '<div class="r"><span class="mk2" style="color:var(--text-3)">·</span><span>' + esc(o.w) + ' — ' + esc(prefixLine(q.set, o)) + '</span></div>';
+  });
+  lines += '</div>';
+  var fb = el('fb');
+  if (fb) fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', '‘' + esc(q.target.w) + '’ · ' + esc(q.target.mean), lines);
+  showActionBar(prefixQuiz.idx + 1 >= prefixQuiz.queue.length ? '결과 보기 →' : '다음 →', function () {
+    prefixQuiz.idx++;
+    renderPrefixQuiz();
+  });
+}
+
+function renderPrefixQuizResult() {
+  UI.screen = 'prefixQuizResult'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  setBack(function () { renderPrefixHome(prefixUi.tab); });
+  noteNav('prefixQuizResult');
+  setDday();
+  var total = prefixQuiz ? prefixQuiz.queue.length : 0;
+  var correct = prefixQuiz ? prefixQuiz.correct : 0;
+  var wrong = prefixQuiz ? prefixQuiz.wrong : [];
+  var html = '<section class="card">';
+  html += '<p class="card-k">접두사 짝꿍 퀴즈</p>';
+  html += '<p class="result-num">' + correct + '<small>/ ' + total + ' 맞았어요</small></p>';
+  html += '<p class="muted">' + (correct === total
+    ? '전부 맞았어요. 접두사 방향이 잡혔다는 뜻이에요.'
+    : '틀린 건 아래 분해식으로 방향만 다시 확인해요. 같은 어근에 방향만 바뀐 것이라 금방 굳어요.') + '</p>';
+  if (wrong.length) {
+    html += '<div class="divider"></div>';
+    html += '<p class="card-k">다시 볼 짝꿍</p>';
+    html += '<div class="wlist">';
+    var seen = {};
+    PREFIX_ROOTS.forEach(function (r) {
+      r.words.forEach(function (x) {
+        if (wrong.indexOf(x.w) === -1 || seen[x.w]) return;
+        seen[x.w] = 1;
+        html += '<div class="wrow"><div class="wrow-top"><span class="ww">' + esc(x.w) + '</span>' + speakBtn(x.w) + '</div>'
+          + '<p class="wm">' + esc(x.mean) + '</p>'
+          + '<p class="we">' + esc(pDecomp(r, x)) + '</p></div>';
+      });
+    });
+    html += '</div>';
+  }
+  html += '<button class="cta" type="button" data-act="pagain">한 번 더 풀기</button>';
+  html += '<button class="btn-secondary" type="button" data-act="proots">어근 짝꿍 보기</button>';
+  html += '<button class="btn-secondary" type="button" data-act="phome">홈으로</button>';
+  html += '</section>';
+  el('app').innerHTML = html;
+  bindSpeak();
+  el('app').querySelector('[data-act="pagain"]').addEventListener('click', function () { startPrefixQuiz(prefixQuiz ? prefixQuiz.onlyId : null, 10); });
+  el('app').querySelector('[data-act="proots"]').addEventListener('click', function () { renderPrefixHome('roots'); });
+  el('app').querySelector('[data-act="phome"]').addEventListener('click', renderHome);
 }
 
 /* ---------- 빠른 객관식 퀴즈 ---------- */
@@ -2563,6 +2931,22 @@ function onKeyDown(e) {
     return;
   }
 
+  /* 접두사 짝꿍 퀴즈: 1~4 보기 · Enter 다음 */
+  if (UI.screen === 'prefixQuiz' && prefixQuiz) {
+    var pqq = prefixQuiz.queue[prefixQuiz.idx];
+    if (!pqq) return;
+    if (!UI.answered) {
+      if (k.length === 1 && k >= '1' && k <= String(pqq.opts.length)) {
+        e.preventDefault();
+        answerPrefixQuiz(parseInt(k, 10) - 1);
+      }
+    } else if (k === 'Enter' || k === 'ArrowRight') {
+      e.preventDefault();
+      if (UI.nextFn) UI.nextFn();
+    }
+    return;
+  }
+
   if (UI.screen === 'diag' && diag) {
     if (k === '.') {
       e.preventDefault();
@@ -2644,11 +3028,17 @@ function boot() {
   var wordsP = fetch('words.json').then(function (r) { return r.json(); });
   /* 헷갈리는 단어 비교: 못 불러와도 본 공부는 그대로 돌아가요 */
   var confP = fetch('confusables.json').then(function (r) { return r.json(); }).catch(function () { return []; });
-  Promise.all([wordsP, confP]).then(function (res) {
+  /* 접두사·어근 정복: 못 불러와도 나머지는 그대로 돌아가요 */
+  var preP = fetch('prefixes.json').then(function (r) { return r.json(); }).catch(function () { return null; });
+  Promise.all([wordsP, confP, preP]).then(function (res) {
     WORDS = res[0];
     WORDS.forEach(function (w) { BY_WORD[w.w.toLowerCase()] = w; });
     GROUPS = buildGroups(WORDS);
     CONFUSABLES = Array.isArray(res[1]) ? res[1] : [];
+    var pre = res[2];
+    PREFIXES = (pre && Array.isArray(pre.prefixes)) ? pre.prefixes : [];
+    PREFIX_ROOTS = (pre && Array.isArray(pre.roots)) ? pre.roots : [];
+    if (PREFIXES.length && !prefixById(prefixUi.pid)) prefixUi.pid = PREFIXES[0].id;
     renderHome();
   }).catch(function (e) {
     el('app').innerHTML = '<section class="card"><p class="h2">단어 파일을 못 불러왔어요 😢</p>'
@@ -2692,6 +3082,9 @@ if (typeof module !== 'undefined' && module.exports) {
     buildWriteQuestion: buildWriteQuestion,
     buildSynQuestion: buildSynQuestion, buildConfQuestion: buildConfQuestion,
     buildQuizQueue: buildQuizQueue, confGroupFor: confGroupFor,
+    prefixById: prefixById, prefixRootById: prefixRootById,
+    prefixPool: prefixPool, buildPrefixQuestions: buildPrefixQuestions, prefixQuizSets: prefixQuizSets,
+    prefixLine: prefixLine, pDecomp: pDecomp, primaryMean: primaryMean,
     QUIZ_TYPES: QUIZ_TYPES, QUIZ_COUNTS: QUIZ_COUNTS, QUIZ_TYPE_LABEL: QUIZ_TYPE_LABEL,
   };
 }

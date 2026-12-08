@@ -1,0 +1,1141 @@
+{
+ "v": 1,
+ "prefixes": [
+  {
+   "id": "con",
+   "chip": "con",
+   "form": "con- · com- · col- · cor-",
+   "key": "함께 · 완전히",
+   "dir": "여럿을 한데 끌어모아 완전히 뭉친다",
+   "sense": "함께(with) / 완전히(강조, completely)",
+   "trap": "뒤 자음에 따라 철자가 바뀌어요 — m·p·b 앞 com-(compose), l 앞 col-(collect), r 앞 cor-(correct), 나머지 con-. 그리고 편입 단어에서는 '함께'보다 '완전히'라는 강조로만 뜻이 서는 쪽이 더 많아요(confirm, condemn, convince). '함께'로만 읽으면 concede(완전히 물러남→양보)·condemn(완전히 단죄)에서 뜻이 안 통합니다.",
+   "starts": [
+    "con",
+    "com",
+    "col",
+    "cor"
+   ],
+   "words": [
+    "concede",
+    "conceive",
+    "concentrate",
+    "concur",
+    "confer",
+    "conform",
+    "confirm",
+    "conclude",
+    "concise",
+    "condemn"
+   ]
+  },
+  {
+   "id": "a",
+   "chip": "a",
+   "form": "a- · ab- · ad- (ac·af·ag·as·at)",
+   "key": "~로(방향) vs 없음(부정)",
+   "dir": "① ~쪽으로 ② 없음·아님 — 같은 'a'인데 뿌리가 둘",
+   "sense": "ad-(~로)의 축약 / 그리스 an-(없음)",
+   "trap": "철자는 같아도 뿌리가 둘이에요. ad-가 줄어든 a-/ac-/af-/as-는 '~로' 방향(affect, assess, appall), 그리스 an-에서 온 a-/an-은 '없음'(asymmetry, aphasia, atypical). 판별법: 동사 앞이면 대부분 방향, 형용사·명사 앞에서 '없는' 쪽으로 뜻이 서면 부정이에요. ab-만 따로 '떨어져'(abnormal, abduct)입니다.",
+   "starts": [
+    "a"
+   ],
+   "words": [
+    "affect",
+    "assess",
+    "accent",
+    "appall",
+    "abrasive",
+    "absorption",
+    "acknowledge",
+    "asymmetry",
+    "aphasia",
+    "abysmal"
+   ]
+  },
+  {
+   "id": "de",
+   "chip": "de",
+   "form": "de-",
+   "key": "아래로 · 떨어져",
+   "dir": "아래로 내려가거나, 떨어져 나간다 (감소·제거)",
+   "sense": "아래로(down) / 떨어져(away) / 완전히",
+   "trap": "de-는 '부정'이 아니라 '아래로·떨어져'예요. 그래서 뜻이 '줄어든다'로 보일 뿐입니다(decline, decrease, decay). descend는 scandere(오르다)에 de-가 붙어 '오르는 것의 반대' → 내려가다. de-가 힘을 거의 잃은 단어(depend, debate, defeat)도 있으니, 분해가 억지스러우면 쪼개지 말고 통째로 외우세요.",
+   "starts": [
+    "de"
+   ],
+   "words": [
+    "defend",
+    "descend",
+    "demonstrate",
+    "derive",
+    "detect",
+    "devote",
+    "decay",
+    "dehumanize",
+    "deforestation"
+   ]
+  },
+  {
+   "id": "in",
+   "chip": "in",
+   "form": "in- · im- · il- · ir-",
+   "key": "안으로 vs 아님(not)",
+   "dir": "① 안으로 ② 아님 — 이 접두사 하나에 뜻이 둘",
+   "sense": "안으로(in, into) / 아님(not)",
+   "trap": "★ 제일 많이 틀리는 접두사. 동사·명사 앞 in-/im-는 '안으로'(inject, immigrant, insight), 형용사·분사 앞이면 '아님'(impossible, illegal, irregular)이 많아요. 순서대로 ① 품사부터 보고 ② 뜻이 마이너스로 서면 부정 ③ 문장 톤이 +인지 -인지 확인. 예외 함정: invaluable은 '값을 매길 수 없이 귀중한'(부정 아님), inflammable은 '불이 잘 붙는'(flammable과 같은 뜻).",
+   "starts": [
+    "in",
+    "im",
+    "il",
+    "ir"
+   ],
+   "words": [
+    "initiate",
+    "insight",
+    "instinct",
+    "immigrate",
+    "impetus",
+    "inevitable",
+    "inequality",
+    "illogical",
+    "immense",
+    "intensify"
+   ],
+   "exclude": [
+    "inter",
+    "intra",
+    "intro"
+   ]
+  },
+  {
+   "id": "ob",
+   "chip": "ob",
+   "form": "ob- · oc- · of- · op-",
+   "key": "맞서 · 가로막",
+   "dir": "앞을 가로막고 맞서거나, ~쪽으로 향한다",
+   "sense": "맞서(against) / 앞에 놓여 막음 / ~로 향해(toward)",
+   "trap": "ob-는 ① 맞서다(object, obstinate, oppose) ② 앞에 놓여 막다(obstacle, obstruct) ③ ~로 향해(obtain, oblige) 세 갈래예요. 철자 변화: c 앞 oc-(occur, occupy), f 앞 of-(offend, offer), p 앞 op-(oppose, oppress). 특히 of-는 전치사 of가 아니라 ob-의 변형이에요 — offend는 'of-(맞서) + fend(밀다)'로 '맞서 밀어낸다'입니다.",
+   "starts": [
+    "ob",
+    "oc",
+    "of",
+    "op"
+   ],
+   "words": [
+    "obtain",
+    "objection",
+    "objective",
+    "obstinacy",
+    "obsolescence",
+    "oppressor",
+    "opportune",
+    "obviate",
+    "obligatory"
+   ]
+  },
+  {
+   "id": "over",
+   "chip": "over",
+   "form": "over-",
+   "key": "넘어 · 위에서 덮음",
+   "dir": "위에서 넘어 덮치고, 정도를 넘긴다",
+   "sense": "넘어(over) / 위에서 덮음 / 지나치게",
+   "trap": "over-는 ① 위에서 덮침(overwhelm, overcome) ② 넘어서 지나감(overlook = 위에서 지나쳐 봄 → 간과, overtake = 넘어 앞지름) ③ 지나침(overstate, overdo). overlook(간과)와 oversee(감독)는 같은 over-인데 '지나쳐 봄 vs 위에서 지켜봄'으로 갈려요. over-는 '넘어·지나침', up-은 '위로·끝까지'로 나눠 두면 덜 헷갈립니다.",
+   "starts": [
+    "over"
+   ],
+   "words": [
+    "overcome",
+    "overlook",
+    "overwhelm",
+    "overhaul",
+    "oversight",
+    "overdue",
+    "overstate",
+    "override"
+   ]
+  },
+  {
+   "id": "up",
+   "chip": "up",
+   "form": "up-",
+   "key": "위로 · 끝까지",
+   "dir": "위로 들어 올리고, 끝까지 올려 버린다",
+   "sense": "위로(up) / 완전히 끝까지",
+   "trap": "'위로' 하나인데 뜻은 갈라져요 — 받쳐 올림(uphold 지지), 뿌리째 뽑기(uproot), 뒤엎기(upset), 일어남(uprising). uproot를 '뿌리 위로'로만 읽으면 '뽑다'가 안 나오니 '뿌리째 들어 올린다' 이미지로 기억하세요. over-(넘어·지나침)와 up-(위로·완전히)를 짝으로 비교하면 확실해집니다.",
+   "starts": [
+    "up"
+   ],
+   "words": [
+    "uphold",
+    "uproot",
+    "uprising",
+    "up and running"
+   ]
+  },
+  {
+   "id": "ex",
+   "chip": "ex",
+   "form": "ex- · e- · ef-",
+   "key": "밖으로",
+   "dir": "밖으로 끌어내고, 다 빼낸다",
+   "sense": "밖으로(out) / 완전히 해 버림",
+   "trap": "ex-는 '밖으로'(extract, expel, emigrant)와 '완전히/다 해 버림'(exhaust) 두 결. f 앞에서는 ef-(effect, efface), 자음 앞에서는 e-(evolve, eliminate, evident). 다만 ex가 들어간 모든 단어가 ex- 접두사는 아니에요(examine, example, expect는 다른 뿌리).",
+   "starts": [
+    "ex",
+    "ef"
+   ],
+   "words": [
+    "effect",
+    "evolve",
+    "evident",
+    "elevate",
+    "eliminate",
+    "emigrant",
+    "extinction",
+    "evaluate"
+   ],
+   "exclude": []
+  },
+  {
+   "id": "re",
+   "chip": "re",
+   "form": "re-",
+   "key": "다시 · 뒤로",
+   "dir": "뒤로 되돌리거나, 다시 한다",
+   "sense": "뒤로(back) / 다시(again)",
+   "trap": "re-를 '다시'로만 외우면 recede(뒤로 물러나다)·restrain(뒤로 당겨 억제)·reject(되던져 거부)에서 무너져요. 순서는 '뒤로(back)'가 먼저, '다시(again)'가 다음입니다. 편입에는 '되돌리는' 쪽이 더 자주 나옵니다.",
+   "starts": [
+    "re"
+   ],
+   "words": [
+    "reform",
+    "reinforce",
+    "restrain",
+    "retain",
+    "reside",
+    "recognition",
+    "recount",
+    "remnant"
+   ],
+   "exclude": [
+    "rea"
+   ]
+  },
+  {
+   "id": "pro",
+   "chip": "pro",
+   "form": "pro-",
+   "key": "앞으로 · 미리",
+   "dir": "앞으로 내밀고, 미리 앞서 간다",
+   "sense": "앞으로(forward) / 미리(before) / 찬성·대신(for)",
+   "trap": "pro-는 ① 앞으로(project, propel, proceed) ② 미리(prognosis 예후) ③ 찬성·대신(pro-democracy). prohibit는 '앞을 막다(pro + habere)'라서 '미리'가 아니라 '막음'이에요. '앞으로'와 '미리' 중 어느 쪽이 자연스러운지로 뜻을 잡으세요.",
+   "starts": [
+    "pro"
+   ],
+   "words": [
+    "prohibit",
+    "proportion",
+    "procure",
+    "prognosis",
+    "projection",
+    "projectile",
+    "prominence",
+    "profoundly"
+   ],
+   "exclude": [
+    "prob",
+    "prompt"
+   ]
+  },
+  {
+   "id": "sub",
+   "chip": "sub",
+   "form": "sub- · suc- · suf- · sup- · sus-",
+   "key": "아래 · 대신 · 뒤",
+   "dir": "아래에 놓고, 아래에서 받친다",
+   "sense": "아래(sub) / 아래에서 받침 / 대신 / 뒤·이어짐",
+   "trap": "sub-는 ① 아래(subject, submarine) ② 아래에서 받침(sustain, support) ③ 대신(substitute) ④ 뒤·이어짐(subsequent, succession). 철자 변화: c 앞 suc-(succeed, succumb), f 앞 suf-(suffice), p 앞 sup-(suppose, suppress), t 앞 sus-(sustain, suspect).",
+   "starts": [
+    "sub",
+    "suc",
+    "suf",
+    "sup",
+    "sus"
+   ],
+   "words": [
+    "substitute",
+    "subsequent",
+    "subset",
+    "subsonic",
+    "substance",
+    "succession",
+    "sustain",
+    "submission"
+   ]
+  },
+  {
+   "id": "inter",
+   "chip": "inter",
+   "form": "inter-",
+   "key": "사이",
+   "dir": "둘 사이에 들어가고, 서로 오간다",
+   "sense": "사이(between) / 서로(mutually)",
+   "trap": "inter-는 '사이'예요. '안(in)'과 다릅니다 — internal(내부의)의 intern-은 in-에서 온 '안'이고, inter-는 사이입니다. 반대편 intra-(안, 내부: intramural)와 짝으로 외우면 확실해져요. intervene(사이에 들어옴), interdependent(서로 의존).",
+   "starts": [
+    "inter"
+   ],
+   "words": [
+    "intervention",
+    "interdependent",
+    "interdisciplinary",
+    "intertwine",
+    "interweave",
+    "interrogation",
+    "interpret",
+    "interlocutor"
+   ]
+  },
+  {
+   "id": "under",
+   "chip": "under",
+   "form": "under-",
+   "key": "아래 · 미달",
+   "dir": "아래에 깔리거나, 기준에 못 미친다",
+   "sense": "아래(under) / 아래에서 받침 / 모자람·덜함",
+   "trap": "under-는 ① 아래에 있음(underlying, underground) ② 아래에서 받침(underpin) ③ 모자람·덜함(underestimate, understate)로 갈립니다. over-의 반대. undermine은 'under + mine(갱도)'로 '밑을 파다' → 약화시키다.",
+   "starts": [
+    "under"
+   ],
+   "words": [
+    "undergo",
+    "undermine",
+    "underlying",
+    "underpin",
+    "understated",
+    "understatement",
+    "undercurrent",
+    "underscore"
+   ]
+  }
+ ],
+ "roots": [
+  {
+   "id": "press",
+   "root": "press",
+   "rootKo": "누르다",
+   "origin": "L. premere",
+   "note": "press 하나에 접두사만 갈아 끼우면 6개가 한 번에 잡혀요. oppress는 '권력으로 짓누르는' 압제, suppress는 '소리·감정·정보를 눌러 두는' 억제로 갈라 두면 안 섞입니다.",
+   "words": [
+    {
+     "w": "impress",
+     "pf": "im-",
+     "pd": "안으로",
+     "mean": "깊은 인상을 주다",
+     "nu": "마음 안으로 눌러 새긴다"
+    },
+    {
+     "w": "depress",
+     "pf": "de-",
+     "pd": "아래로",
+     "mean": "우울하게 하다, (수준을) 떨어뜨리다",
+     "nu": "아래로 눌러 가라앉힌다"
+    },
+    {
+     "w": "compress",
+     "pf": "com-",
+     "pd": "한데",
+     "mean": "압축하다",
+     "nu": "여러 겹을 한데 눌러 줄인다"
+    },
+    {
+     "w": "oppress",
+     "pf": "op-",
+     "pd": "맞서·위에서",
+     "mean": "압제하다",
+     "nu": "위에서 권력으로 짓누른다"
+    },
+    {
+     "w": "express",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "표현하다",
+     "nu": "안에 있던 것을 밖으로 짜낸다"
+    },
+    {
+     "w": "suppress",
+     "pf": "sup-",
+     "pd": "아래로",
+     "mean": "억제하다, 진압하다",
+     "nu": "아래로 눌러 꾹 눌러 둔다"
+    }
+   ]
+  },
+  {
+   "id": "tract",
+   "root": "tract",
+   "rootKo": "끌다, 끌어당기다",
+   "origin": "L. trahere",
+   "note": "abstract가 '떼어 내다'라는 그림이라 '추상'(구체에서 떼어 낸 개념)과 '초록'(본문에서 떼어 낸 요약)이 같은 말이에요. 뜻이 갈리니 문맥으로 고릅니다.",
+   "words": [
+    {
+     "w": "attract",
+     "pf": "at-",
+     "pd": "~쪽으로",
+     "mean": "끌어당기다, 매혹하다",
+     "nu": "나 쪽으로 끌어온다"
+    },
+    {
+     "w": "detract",
+     "pf": "de-",
+     "pd": "떨어져",
+     "mean": "(가치를) 깎다, 끌어내리다",
+     "nu": "끌어내려 뺀다 → detract from"
+    },
+    {
+     "w": "contract",
+     "pf": "con-",
+     "pd": "함께",
+     "mean": "계약하다; 수축하다",
+     "nu": "양쪽을 함께 끌어 묶으면 계약, 몸을 함께 끌어당기면 수축"
+    },
+    {
+     "w": "abstract",
+     "pf": "abs-",
+     "pd": "떨어져 나가",
+     "mean": "추상적인; (논문) 초록",
+     "nu": "구체적인 것에서 떼어 낸 것"
+    },
+    {
+     "w": "extract",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "뽑아내다, 추출하다",
+     "nu": "밖으로 끌어낸다"
+    },
+    {
+     "w": "protract",
+     "pf": "pro-",
+     "pd": "앞으로",
+     "mean": "연장하다",
+     "nu": "앞으로 늘여 끈다"
+    },
+    {
+     "w": "distract",
+     "pf": "dis-",
+     "pd": "갈라져",
+     "mean": "산만하게 하다",
+     "nu": "정신을 갈라 다른 데로 끈다"
+    }
+   ]
+  },
+  {
+   "id": "ject",
+   "root": "ject",
+   "rootKo": "던지다",
+   "origin": "L. jacere",
+   "note": "같은 철자에서 품사가 방향을 정해요 — object는 동사면 '반대하다', 명사면 '물체·목적'. subject는 동사 '지배하다', 명사 '주제'.",
+   "words": [
+    {
+     "w": "inject",
+     "pf": "in-",
+     "pd": "안으로",
+     "mean": "주입하다",
+     "nu": "안으로 던져 넣는다"
+    },
+    {
+     "w": "deject",
+     "pf": "de-",
+     "pd": "아래로",
+     "mean": "낙담시키다",
+     "nu": "아래로 떨어뜨려 기를 꺾는다"
+    },
+    {
+     "w": "object",
+     "pf": "ob-",
+     "pd": "맞서",
+     "mean": "반대하다, 이의를 제기하다",
+     "nu": "앞에 던져 맞선다"
+    },
+    {
+     "w": "project",
+     "pf": "pro-",
+     "pd": "앞으로",
+     "mean": "투사하다; 계획, 사업",
+     "nu": "앞으로 던져 내보인다 → 계획을 내놓음, 빛을 비춤"
+    },
+    {
+     "w": "reject",
+     "pf": "re-",
+     "pd": "뒤로",
+     "mean": "거부하다",
+     "nu": "되던져 보낸다"
+    },
+    {
+     "w": "subject",
+     "pf": "sub-",
+     "pd": "아래에",
+     "mean": "지배하다; 주제, 과목",
+     "nu": "아래에 던져 둔다 → 지배 아래, 논의 아래 놓인 주제"
+    },
+    {
+     "w": "eject",
+     "pf": "e-",
+     "pd": "밖으로",
+     "mean": "쫓아내다, 분출하다",
+     "nu": "밖으로 던져 버린다"
+    }
+   ]
+  },
+  {
+   "id": "pose",
+   "root": "pose / pon",
+   "rootKo": "놓다",
+   "origin": "L. ponere · positum",
+   "note": "pose 계열은 '놓는 위치'만 바뀝니다 — 위에 놓으면 부과, 아래로 놓으면 폐위, 앞에 놓으면 제안, 밖에 놓으면 노출.",
+   "words": [
+    {
+     "w": "impose",
+     "pf": "im-",
+     "pd": "위에",
+     "mean": "부과하다",
+     "nu": "위에 얹어 놓는다"
+    },
+    {
+     "w": "depose",
+     "pf": "de-",
+     "pd": "아래로",
+     "mean": "폐위시키다",
+     "nu": "자리에서 아래로 내려놓는다"
+    },
+    {
+     "w": "compose",
+     "pf": "com-",
+     "pd": "함께",
+     "mean": "구성하다, 작곡하다; (마음을) 가라앉히다",
+     "nu": "여럿을 함께 놓아 만든다"
+    },
+    {
+     "w": "oppose",
+     "pf": "op-",
+     "pd": "맞서",
+     "mean": "반대하다",
+     "nu": "맞은편에 놓고 선다"
+    },
+    {
+     "w": "expose",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "드러내다, 노출시키다",
+     "nu": "밖에 내놓는다"
+    },
+    {
+     "w": "propose",
+     "pf": "pro-",
+     "pd": "앞에",
+     "mean": "제안하다",
+     "nu": "앞에 놓고 내민다"
+    },
+    {
+     "w": "dispose",
+     "pf": "dis-",
+     "pd": "따로",
+     "mean": "처리하다, 배열하다",
+     "nu": "따로 놓아 정리한다 → dispose of 처리하다"
+    }
+   ]
+  },
+  {
+   "id": "mit",
+   "root": "mit / miss",
+   "rootKo": "보내다",
+   "origin": "L. mittere",
+   "note": "admit(안으로 들임→인정)과 submit(아래로 보냄→제출·복종)은 방향 하나로 뜻이 갈려요. dismiss는 '따로 보내 버림'이라 해고·일축 둘 다 됩니다.",
+   "words": [
+    {
+     "w": "admit",
+     "pf": "ad-",
+     "pd": "~로(안으로)",
+     "mean": "인정하다; 들여보내다",
+     "nu": "안으로 보내 들인다"
+    },
+    {
+     "w": "commit",
+     "pf": "com-",
+     "pd": "완전히",
+     "mean": "저지르다, 전념하다",
+     "nu": "자기를 완전히 맡겨 보낸다"
+    },
+    {
+     "w": "omit",
+     "pf": "o-",
+     "pd": "빼고",
+     "mean": "빠뜨리다, 생략하다",
+     "nu": "보내 버리고 빼놓는다"
+    },
+    {
+     "w": "submit",
+     "pf": "sub-",
+     "pd": "아래로",
+     "mean": "제출하다, 복종하다",
+     "nu": "아래로 보내 바친다"
+    },
+    {
+     "w": "transmit",
+     "pf": "trans-",
+     "pd": "건너",
+     "mean": "전달하다, 전염시키다",
+     "nu": "건너편으로 보낸다"
+    },
+    {
+     "w": "dismiss",
+     "pf": "dis-",
+     "pd": "따로",
+     "mean": "해고하다, 일축하다",
+     "nu": "따로 보내 버린다"
+    },
+    {
+     "w": "permit",
+     "pf": "per-",
+     "pd": "통과해",
+     "mean": "허락하다",
+     "nu": "통과시켜 보낸다"
+    }
+   ]
+  },
+  {
+   "id": "fer",
+   "root": "fer",
+   "rootKo": "가져오다, 나르다",
+   "origin": "L. ferre",
+   "note": "fer 하나로 confer·defer·infer·offer·prefer·refer·transfer 7개가 한 번에 정리됩니다. defer는 '뒤로 옮김'이라 '미루다'와 '(판단을 남에게) 옮겨 따름' 둘 다 나와요.",
+   "words": [
+    {
+     "w": "confer",
+     "pf": "con-",
+     "pd": "함께",
+     "mean": "협의하다, (상을) 수여하다",
+     "nu": "함께 가져와 마주 앉는다"
+    },
+    {
+     "w": "defer",
+     "pf": "de-",
+     "pd": "뒤로",
+     "mean": "미루다; (~to) 따르다",
+     "nu": "뒤로 옮겨 둔다"
+    },
+    {
+     "w": "infer",
+     "pf": "in-",
+     "pd": "안으로",
+     "mean": "추론하다",
+     "nu": "안으로 끌어들여 결론을 얻는다"
+    },
+    {
+     "w": "offer",
+     "pf": "of-",
+     "pd": "앞으로",
+     "mean": "제공하다, 바치다",
+     "nu": "앞으로 가져다 내민다"
+    },
+    {
+     "w": "prefer",
+     "pf": "pre-",
+     "pd": "앞에",
+     "mean": "더 좋아하다, 선호하다",
+     "nu": "앞에 두고 고른다"
+    },
+    {
+     "w": "refer",
+     "pf": "re-",
+     "pd": "뒤로(되돌려)",
+     "mean": "언급하다, 참조하다",
+     "nu": "되돌려 가리킨다"
+    },
+    {
+     "w": "transfer",
+     "pf": "trans-",
+     "pd": "건너",
+     "mean": "옮기다, 이전하다",
+     "nu": "건너편으로 나른다"
+    }
+   ]
+  },
+  {
+   "id": "vert",
+   "root": "vert / vers",
+   "rootKo": "돌리다",
+   "origin": "L. vertere",
+   "note": "vert는 '돌리다'. avert(떼어 돌림→피함)와 divert(옆으로 돌림)의 차이는 '어디로 돌리느냐' 하나예요.",
+   "words": [
+    {
+     "w": "avert",
+     "pf": "a-",
+     "pd": "떨어져",
+     "mean": "피하다, 막아 내다",
+     "nu": "고개를 돌려 떼어 낸다"
+    },
+    {
+     "w": "convert",
+     "pf": "con-",
+     "pd": "완전히",
+     "mean": "전환하다",
+     "nu": "완전히 돌려 바꾼다"
+    },
+    {
+     "w": "divert",
+     "pf": "di-",
+     "pd": "옆으로",
+     "mean": "방향을 돌리다, (주의를) 딴 데로 돌리다",
+     "nu": "옆으로 돌린다"
+    },
+    {
+     "w": "invert",
+     "pf": "in-",
+     "pd": "안으로(뒤집어)",
+     "mean": "뒤집다, 순서를 바꾸다",
+     "nu": "안쪽으로 돌려 뒤집는다"
+    },
+    {
+     "w": "revert",
+     "pf": "re-",
+     "pd": "되돌려",
+     "mean": "되돌아가다, 원상태로 돌아가다",
+     "nu": "뒤로 돌아간다"
+    },
+    {
+     "w": "subvert",
+     "pf": "sub-",
+     "pd": "아래에서",
+     "mean": "전복시키다",
+     "nu": "밑에서 뒤집어엎는다"
+    },
+    {
+     "w": "pervert",
+     "pf": "per-",
+     "pd": "빗나가게",
+     "mean": "왜곡하다, 타락시키다",
+     "nu": "완전히 돌아 빗나가게 만든다"
+    }
+   ]
+  },
+  {
+   "id": "pel",
+   "root": "pel / puls",
+   "rootKo": "밀다",
+   "origin": "L. pellere",
+   "note": "compel은 '안에서 밀려 어쩔 수 없이'(강요), impel은 '안에서 밀려 마음이 움직임'(재촉). expel은 밖으로, repel은 뒤로, dispel은 흩어 버리기.",
+   "words": [
+    {
+     "w": "compel",
+     "pf": "com-",
+     "pd": "강하게",
+     "mean": "강요하다",
+     "nu": "완전히 밀어 어쩔 수 없게 한다"
+    },
+    {
+     "w": "impel",
+     "pf": "im-",
+     "pd": "안에서",
+     "mean": "재촉하다, 마음이 밀려 움직이다",
+     "nu": "안에서 밀어 움직인다"
+    },
+    {
+     "w": "expel",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "쫓아내다, 퇴학시키다",
+     "nu": "밖으로 밀어낸다"
+    },
+    {
+     "w": "repel",
+     "pf": "re-",
+     "pd": "뒤로",
+     "mean": "격퇴하다, 밀어내다; 혐오감을 주다",
+     "nu": "뒤로 밀어낸다"
+    },
+    {
+     "w": "propel",
+     "pf": "pro-",
+     "pd": "앞으로",
+     "mean": "추진하다",
+     "nu": "앞으로 민다"
+    },
+    {
+     "w": "dispel",
+     "pf": "dis-",
+     "pd": "흩어",
+     "mean": "쫓아 버리다, (의혹을) 없애다",
+     "nu": "사방으로 흩어 밀어낸다"
+    }
+   ]
+  },
+  {
+   "id": "cede",
+   "root": "cede / ceed / cess",
+   "rootKo": "가다",
+   "origin": "L. cedere",
+   "note": "succeed가 '성공'이 된 건 '뒤를 이어 따라가다 → 잘 따라 도달했다'는 그림 때문이에요. recede는 '뒤로 감'이라 물러남·수위 감소 둘 다.",
+   "words": [
+    {
+     "w": "accede",
+     "pf": "ac-",
+     "pd": "~쪽으로",
+     "mean": "동의하다, (직위에) 취임하다",
+     "nu": "상대 쪽으로 가 준다"
+    },
+    {
+     "w": "concede",
+     "pf": "con-",
+     "pd": "완전히",
+     "mean": "인정하다, 양보하다",
+     "nu": "완전히 물러나 준다"
+    },
+    {
+     "w": "exceed",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "초과하다, 넘다",
+     "nu": "밖으로 넘어간다"
+    },
+    {
+     "w": "precede",
+     "pf": "pre-",
+     "pd": "앞서",
+     "mean": "~에 앞서다, 선행하다",
+     "nu": "앞서 간다"
+    },
+    {
+     "w": "recede",
+     "pf": "re-",
+     "pd": "뒤로",
+     "mean": "물러나다, (수위가) 줄다",
+     "nu": "뒤로 간다"
+    },
+    {
+     "w": "succeed",
+     "pf": "suc-",
+     "pd": "뒤를 이어",
+     "mean": "성공하다, 계승하다",
+     "nu": "뒤를 이어 따라간다"
+    },
+    {
+     "w": "proceed",
+     "pf": "pro-",
+     "pd": "앞으로",
+     "mean": "나아가다, 진행하다",
+     "nu": "앞으로 간다"
+    }
+   ]
+  },
+  {
+   "id": "duce",
+   "root": "duce / duct",
+   "rootKo": "이끌다",
+   "origin": "L. ducere",
+   "note": "duce 계열은 '어느 방향으로 끌고 가느냐'만 다릅니다. induce는 '안으로 이끌어 마음이 움직이게', deduce는 '사실에서 아래로 끌어내 결론을 얻음'.",
+   "words": [
+    {
+     "w": "induce",
+     "pf": "in-",
+     "pd": "안으로",
+     "mean": "유도하다, 초래하다",
+     "nu": "안으로 이끌어 들인다"
+    },
+    {
+     "w": "deduce",
+     "pf": "de-",
+     "pd": "끌어내",
+     "mean": "추론하다, 연역하다",
+     "nu": "사실에서 결론을 끌어낸다"
+    },
+    {
+     "w": "conduct",
+     "pf": "con-",
+     "pd": "함께",
+     "mean": "수행하다, 지휘하다; 행동",
+     "nu": "여럿을 함께 이끈다"
+    },
+    {
+     "w": "produce",
+     "pf": "pro-",
+     "pd": "앞으로",
+     "mean": "생산하다, 만들어 내다",
+     "nu": "앞으로 이끌어 내놓는다"
+    },
+    {
+     "w": "reduce",
+     "pf": "re-",
+     "pd": "뒤로",
+     "mean": "줄이다",
+     "nu": "뒤로 끌어내린다"
+    },
+    {
+     "w": "seduce",
+     "pf": "se-",
+     "pd": "옆으로",
+     "mean": "유혹하다",
+     "nu": "옆길로 끌어낸다"
+    },
+    {
+     "w": "abduct",
+     "pf": "ab-",
+     "pd": "떼어서",
+     "mean": "납치하다",
+     "nu": "떼어서 데려간다"
+    }
+   ]
+  },
+  {
+   "id": "flict",
+   "root": "flict",
+   "rootKo": "치다",
+   "origin": "L. fligere",
+   "note": "★ 3개뿐이지만 편입에 계속 나와요. afflict는 '병·고통이 사람을 침', inflict는 '사람이 고통을 입힘' — 주어가 반대입니다.",
+   "words": [
+    {
+     "w": "conflict",
+     "pf": "con-",
+     "pd": "서로",
+     "mean": "갈등, 충돌하다",
+     "nu": "서로 때리고 부딪친다"
+    },
+    {
+     "w": "inflict",
+     "pf": "in-",
+     "pd": "~위에",
+     "mean": "(고통을) 가하다, 입히다",
+     "nu": "위로 쳐서 얹는다"
+    },
+    {
+     "w": "afflict",
+     "pf": "af-",
+     "pd": "~에게",
+     "mean": "괴롭히다, 병고에 시달리게 하다",
+     "nu": "병이 사람을 쳐서 시달리게 한다"
+    }
+   ]
+  },
+  {
+   "id": "overup",
+   "root": "over- / up- / off-",
+   "rootKo": "방향이 섞인 실전 세트",
+   "origin": "",
+   "note": "over-는 '넘어·지나침', up-은 '위로·끝까지', off-는 '떨어져·반대로'. overlook(간과)와 oversee(감독)를 같이 외우면 확실해져요.",
+   "words": [
+    {
+     "w": "overcome",
+     "pf": "over-",
+     "pd": "넘어",
+     "rt": "come(오다)",
+     "mean": "극복하다",
+     "nu": "덮쳐 온 것을 넘어선다"
+    },
+    {
+     "w": "overlook",
+     "pf": "over-",
+     "pd": "위에서 지나쳐",
+     "rt": "look(보다)",
+     "mean": "간과하다",
+     "nu": "위에서 지나쳐 봐 버린다"
+    },
+    {
+     "w": "overwhelm",
+     "pf": "over-",
+     "pd": "위로 덮쳐",
+     "rt": "whelm(뒤집다)",
+     "mean": "압도하다",
+     "nu": "위에서 덮쳐 뒤집는다"
+    },
+    {
+     "w": "overtake",
+     "pf": "over-",
+     "pd": "넘어 앞질러",
+     "rt": "take(잡다)",
+     "mean": "앞지르다, (일이) 덮치다",
+     "nu": "넘어서 잡아 앞선다"
+    },
+    {
+     "w": "uphold",
+     "pf": "up-",
+     "pd": "위로 받쳐",
+     "rt": "hold(들다)",
+     "mean": "지지하다, (법·원칙을) 유지하다",
+     "nu": "위로 들어 받쳐 준다"
+    },
+    {
+     "w": "uproot",
+     "pf": "up-",
+     "pd": "위로 들어",
+     "rt": "root(뿌리)",
+     "mean": "뿌리 뽑다, 삶의 터전에서 쫓아내다",
+     "nu": "뿌리째 들어 올린다"
+    },
+    {
+     "w": "upset",
+     "pf": "up-",
+     "pd": "뒤집어",
+     "rt": "set(놓다)",
+     "mean": "화나게 하다, (계획을) 망치다",
+     "nu": "놓인 것을 위로 뒤집는다"
+    },
+    {
+     "w": "offend",
+     "pf": "of-",
+     "pd": "맞서",
+     "rt": "fend(치다·밀다)",
+     "mean": "기분 상하게 하다, 위반하다",
+     "nu": "맞서 밀어낸다"
+    },
+    {
+     "w": "offset",
+     "pf": "off-",
+     "pd": "반대쪽에",
+     "rt": "set(놓다)",
+     "mean": "상쇄하다",
+     "nu": "반대쪽에 놓아 맞선다"
+    }
+   ],
+   "quiz": false
+  },
+  {
+   "id": "struct",
+   "root": "struct",
+   "rootKo": "쌓다",
+   "origin": "L. struere",
+   "note": "'쌓다' 그림 하나로 construct(함께 쌓기)·instruct(안에 쌓기)·obstruct(앞을 쌓아 막기)가 갈라져요.",
+   "words": [
+    {
+     "w": "construct",
+     "pf": "con-",
+     "pd": "함께",
+     "mean": "짓다, 구성하다",
+     "nu": "함께 쌓아 올린다"
+    },
+    {
+     "w": "instruct",
+     "pf": "in-",
+     "pd": "안에",
+     "mean": "가르치다, 지시하다",
+     "nu": "안에 지식을 쌓아 넣는다"
+    },
+    {
+     "w": "obstruct",
+     "pf": "ob-",
+     "pd": "앞을 막아",
+     "mean": "막다, 방해하다",
+     "nu": "앞에 쌓아 길을 막는다"
+    },
+    {
+     "w": "destruct",
+     "pf": "de-",
+     "pd": "아래로",
+     "mean": "파괴하다",
+     "nu": "쌓은 것을 아래로 무너뜨린다"
+    },
+    {
+     "w": "restructure",
+     "pf": "re-",
+     "pd": "다시",
+     "mean": "재구성하다",
+     "nu": "다시 쌓는다"
+    },
+    {
+     "w": "infrastructure",
+     "pf": "infra-",
+     "pd": "아래에",
+     "mean": "기반 시설",
+     "nu": "아래에 깔린 구조물"
+    }
+   ]
+  },
+  {
+   "id": "spire",
+   "root": "spire",
+   "rootKo": "숨쉬다",
+   "origin": "L. spirare",
+   "note": "spire는 '숨'. inspire(안으로 불어넣기) ↔ expire(밖으로 내보내기·끝)로 잡으면 한 묶음이에요. conspire는 '함께 숨을 맞춘다' → 공모.",
+   "words": [
+    {
+     "w": "inspire",
+     "pf": "in-",
+     "pd": "안으로",
+     "mean": "고무하다, 영감을 주다",
+     "nu": "안으로 숨을 불어넣는다"
+    },
+    {
+     "w": "expire",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "만료되다, 숨을 거두다",
+     "nu": "숨을 다 내보내 끝난다"
+    },
+    {
+     "w": "conspire",
+     "pf": "con-",
+     "pd": "함께",
+     "mean": "공모하다",
+     "nu": "함께 숨을 맞춘다"
+    },
+    {
+     "w": "perspire",
+     "pf": "per-",
+     "pd": "통해서",
+     "mean": "땀을 흘리다",
+     "nu": "숨이 피부를 통해 빠져나온다"
+    },
+    {
+     "w": "transpire",
+     "pf": "trans-",
+     "pd": "사이로",
+     "mean": "일어나다, 드러나다",
+     "nu": "사이로 새어 나와 알려진다"
+    }
+   ]
+  },
+  {
+   "id": "tend",
+   "root": "tend / tens",
+   "rootKo": "뻗다, 팽팽하게",
+   "origin": "L. tendere",
+   "note": "attend(마음을 ~로 뻗어 향함)와 intend(마음을 안으로 겨눔)는 방향만 반대예요. pretend는 '앞에 내걸고 보인다'에서 '가장하다'.",
+   "words": [
+    {
+     "w": "attend",
+     "pf": "at-",
+     "pd": "~로",
+     "mean": "참석하다, 주의를 기울이다",
+     "nu": "마음을 그쪽으로 뻗는다"
+    },
+    {
+     "w": "extend",
+     "pf": "ex-",
+     "pd": "밖으로",
+     "mean": "늘리다, 확장하다",
+     "nu": "밖으로 뻗는다"
+    },
+    {
+     "w": "intend",
+     "pf": "in-",
+     "pd": "안으로",
+     "mean": "의도하다",
+     "nu": "마음을 안으로 겨눈다"
+    },
+    {
+     "w": "contend",
+     "pf": "con-",
+     "pd": "함께 맞서",
+     "mean": "다투다, (주장을) 힘써 내세우다",
+     "nu": "서로 팽팽하게 맞선다"
+    },
+    {
+     "w": "pretend",
+     "pf": "pre-",
+     "pd": "앞에",
+     "mean": "가장하다",
+     "nu": "앞에 내걸고 보인다"
+    }
+   ]
+  }
+ ]
+}
