@@ -187,7 +187,7 @@
       '</div>' +
       '<div class="herobar"><i style="width:' + o.pct + '%"></i></div>' +
       '<div class="hbtns">' +
-      (last ? '<a class="btn primary" href="#/t/' + last.id + '">이어서 · ' + last.id + '번 ' + esc(last.ko) + '</a>' : '') +
+      (last ? '<a class="btn primary resume" href="#/t/' + last.id + '"><span class="rlab">이어서</span><span class="rno">' + last.id + '번</span><span class="rtitle">' + esc(last.ko) + '</span></a>' : '') +
       '<a class="btn ghost" href="#/vocab">어휘 모아보기</a>' +
       (wrongList().length ? '<a class="btn ghost" href="#/wrong">틀린 문제 ' + wrongList().length + '</a>' : '') +
       '</div>' +
