@@ -1612,6 +1612,7 @@ function prefixMapHtml() {
     html += '<button class="pchip" type="button" data-ppfx="' + esc(x.id) + '" aria-pressed="' + (x.id === p.id ? 'true' : 'false') + '">' + esc(x.chip) + '</button>';
   });
   html += '</div>';
+  html += '<p class="note" style="padding:0 2px">칩에 같이 적힌 철자는 같은 접두사가 뒤 철자에 맞춰 바뀐 모양이에요 (in / im, ob / of, con / com …).</p>';
 
   html += '<section class="card">';
   html += '<span class="pf-key">' + esc(p.key) + '</span>';
