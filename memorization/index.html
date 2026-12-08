@@ -109,14 +109,29 @@
   }
   header h1 {
     font-size: 19px; font-weight: 700; letter-spacing: -0.02em;
-    white-space: nowrap;
+    white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis;
   }
+  /* 상단 고정 뒤로가기 (홈이 아닌 모든 화면) */
+  .backbtn {
+    width: 34px; height: 40px; flex: 0 0 34px; margin: 0 0 0 -9px; padding: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: transparent; color: var(--text); border: 0; border-radius: 999px;
+    min-height: 0;
+  }
+  .backbtn svg { width: 23px; height: 23px; display: block; }
+  .backbtn:active { opacity: .5; }
+  .backbtn.hidden { display: none; }
   .dday {
     font-size: 12px; font-weight: 700; letter-spacing: -0.01em;
     color: var(--blue); background: var(--blue-weak);
     border-radius: 999px; padding: 5px 10px;
     white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 3px;
+    border: 0; font-family: var(--sans); cursor: pointer; flex: 0 0 auto;
+    min-height: 0;
   }
+  .dday .cv { font-size: 9px; opacity: .7; line-height: 1; }
+  .dday:active { filter: brightness(.95); }
   [data-theme="dark"] .dday { color: #9CC0FF; background: #1B2B46; }
   .spacer { flex: 1; }
   .icon-btn {
@@ -242,6 +257,12 @@
   }
   .btn-quiet:active:not(:disabled) { background: var(--surface-2); }
   .btn-quiet:disabled { opacity: .45; }
+  .btn-quiz {
+    width: 100%; min-height: 52px; border-radius: var(--r-md);
+    background: var(--blue-weak); color: var(--blue);
+    font-size: 16px; font-weight: 700; letter-spacing: -0.02em;
+  }
+  .btn-quiz:active { background: var(--surface-3); }
 
   /* ---------- 세그먼트 ---------- */
   .seg {
@@ -475,6 +496,12 @@
   }
   .diffbox b { display: block; font-size: 12px; color: var(--text-3); margin-bottom: 4px; letter-spacing: 0; }
   .comp-word { font-family: var(--serif); font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+  /* 퀴즈: 빈칸 문장 */
+  .quiz-sent {
+    font-family: var(--serif); font-size: 19px; font-weight: 600; line-height: 1.55;
+    letter-spacing: -0.005em; color: var(--text);
+  }
+  .quiz-sent b.blank { color: var(--blue); letter-spacing: -.06em; }
 
   kbd {
     font-family: var(--sans); font-size: 11.5px; font-weight: 700;
@@ -498,9 +525,42 @@
   [data-theme="dark"] #toast { background: rgba(48, 48, 58, .96); }
   #toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+  /* ---------- 목표 대학 선택 시트 ---------- */
+  .sheet-wrap { position: fixed; inset: 0; z-index: 120; display: flex; align-items: flex-end; justify-content: center; }
+  .sheet-bd { position: absolute; inset: 0; background: rgba(17, 24, 39, .44); opacity: 0; transition: opacity .18s ease; }
+  .sheet-wrap.open .sheet-bd { opacity: 1; }
+  .sheet {
+    position: relative; width: 100%; max-width: 600px;
+    background: var(--surface); border-radius: 22px 22px 0 0;
+    padding: 8px 20px calc(18px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -10px 30px rgba(17, 24, 39, .18);
+    max-height: 84vh; overflow-y: auto;
+    transform: translateY(20px); opacity: 0; transition: transform .2s ease, opacity .2s ease;
+  }
+  .sheet-wrap.open .sheet { transform: none; opacity: 1; }
+  .sheet-bar { width: 40px; height: 4px; border-radius: 999px; background: var(--surface-3); margin: 6px auto 12px; }
+  .sheet-h { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; }
+  .sheet-list { display: flex; flex-direction: column; margin-top: 10px; }
+  .sheet-row {
+    width: 100%; display: flex; align-items: center; gap: 10px;
+    padding: 13px 4px; min-height: 50px; background: transparent;
+    color: var(--text); font-size: 16px; font-weight: 500; letter-spacing: -0.01em;
+    border-top: 1px solid var(--line); text-align: left; border-radius: 0;
+  }
+  .sheet-list .sheet-row:first-child { border-top: 0; }
+  .sheet-row .sr-d { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--text-3); font-variant-numeric: tabular-nums; }
+  .sheet-row[aria-checked="true"] { font-weight: 700; color: var(--blue); }
+  .sheet-row[aria-checked="true"] .sr-d { color: var(--blue); }
+  .sheet-row:active { background: var(--tap); }
+
   @media (min-width: 700px) {
     .card { padding: 24px; }
     main { padding-top: 14px; gap: 16px; }
+  }
+  @media (max-width: 370px) {
+    header h1 { font-size: 17px; }
+    .dday { font-size: 11px; padding: 4px 8px; }
+    .header-in { gap: 8px; }
   }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }
@@ -510,8 +570,11 @@
 <body>
 <header>
   <div class="header-in">
+    <button class="backbtn hidden" id="back-btn" type="button" aria-label="뒤로가기" title="뒤로가기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+    </button>
     <h1>단어 외우기</h1>
-    <span class="dday" id="dday">D-?</span>
+    <button class="dday" id="dday" type="button" aria-label="목표 대학 바꾸기" aria-haspopup="dialog" title="목표 대학 바꾸기">D-?</button>
     <span class="spacer"></span>
     <button class="icon-btn" id="theme-toggle" type="button" aria-label="다크 모드 전환" aria-pressed="false" title="다크 모드 전환">
       <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
