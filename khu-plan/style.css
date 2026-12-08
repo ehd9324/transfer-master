@@ -125,7 +125,7 @@ header.top {
 }
 [data-theme="dark"] .dday { color: #FFD3DA; }
 .dday b { font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
-.dday span { font-size: 11.5px; font-weight: 600; color: var(--text-2); white-space: nowrap; }
+header .dday span { font-size: 11.5px; font-weight: 600; color: var(--text-2); white-space: nowrap; }
 .dday.over { background: var(--red-weak); color: var(--red); }
 .iconbtn {
   width: 38px; height: 38px; flex: 0 0 38px; border-radius: 50%;
