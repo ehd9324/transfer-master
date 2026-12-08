@@ -297,7 +297,7 @@
       h += '<div class="expl">';
       h += '<div class="eb answer"><h4>정답</h4><p class="en"><b>' + esc(ansTxt) + '</b></p>' + (q.answerNote ? '<p>' + esc(q.answerNote) + '</p>' : '') + '</div>';
       if (q.ko) h += '<div class="eb"><h4>해석</h4><div class="en">' + koReveal(q.ko) + '</div></div>';
-      if (q.logic) h += '<div class="eb"><h4>논리 근거</h4><p>' + koReveal(q.logic) + '</p></div>';
+      if (q.logic) h += '<div class="eb"><h4>논리 근거</h4><div class="en">' + koReveal(q.logic) + '</div></div>';
       if (q.wrong && q.wrong.length) {
         h += '<div class="eb wrongbox"><h4>오답 소거</h4><ul>' + q.wrong.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul></div>';
       }
