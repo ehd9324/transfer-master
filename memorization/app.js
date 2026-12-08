@@ -662,7 +662,8 @@ function showActionBar(label, fn) {
   var bar = document.createElement('div');
   bar.className = 'actionbar';
   bar.id = 'actionbar';
-  bar.innerHTML = '<div class="inner"><button class="cta" type="button" id="action-next">' + label + '</button></div>';
+  bar.innerHTML = '<div class="inner"><button class="cta" type="button" id="action-next">' + label + '</button>'
+    + '<p class="kbd-hint bar-hint"><kbd>Space</kbd> / <kbd>Enter</kbd> 다음</p></div>';
   document.body.appendChild(bar);
   document.body.classList.add('has-bar');
   var btn = el('action-next');
@@ -1345,7 +1346,7 @@ function renderDiagCard() {
   });
   html += '</div>';
   html += '<button class="btn-secondary" type="button" data-skip="1">모르겠어요</button>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요 · <kbd>Space</kbd> 다음</p>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -1590,7 +1591,7 @@ function renderConfDrill() {
     html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o) + '</span></button>';
   });
   html += '</div>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + opts.length + '</kbd> 보기</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + opts.length + '</kbd> 보기 · <kbd>Space</kbd> 다음</p>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -1951,7 +1952,7 @@ function renderPrefixQuiz() {
     html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t"><span class="qen">' + esc(o.w) + '</span></span></button>';
   });
   html += '</div>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>Space</kbd> 다음</p>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -2307,7 +2308,7 @@ function renderQuizCard() {
       html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
         + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
       html += '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button>';
-      html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요</p>';
+      html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요 · <kbd>Space</kbd> 다음</p>';
     } else {
       html += '<p class="prompt">' + (q.kind === 'syn'
         ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
@@ -2323,7 +2324,7 @@ function renderQuizCard() {
     html += '</div>';
     html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button>'
       + '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button></div>';
-    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요</p>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
   html += '</section>';
@@ -2667,14 +2668,14 @@ function renderCard() {
     html += '</div>';
     html += '<div class="row"><button class="btn-quiet" type="button" id="mc-unknown">모르겠어요</button>'
       + '<button class="btn-quiet" type="button" id="known">이미 알아요</button></div>';
-    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요</p>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>Space</kbd> 다음</p>';
   } else {
     html += '<p class="prompt">뜻을 한국말로 써 봐요. <b>핵심 뜻만 적어도 맞아요.</b><br>모르면 <b>몰라요</b>를 눌러요.</p>';
     html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
     html += '<div class="row"><button class="cta" type="button" id="check" style="min-height:52px;font-size:16px">답 확인</button>'
       + '<button class="btn-secondary" type="button" id="dontknow" style="flex:0 0 34%">몰라요</button></div>';
     html += '<button class="btn-quiet" type="button" id="known">이미 알아요</button>';
-    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요</p>';
+    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
   html += '</section>';
@@ -3098,11 +3099,28 @@ function renderKnownList() {
 }
 
 /* ---------- 키보드 단축키 (리스너는 한 번만 붙여요) ---------- */
+/* 스페이스바: 아이패드 Safari + 외장 키보드에서는 key가 ' ', code가 'Space'로 와요. 둘 다 잡아요. */
+function isSpaceKey(e) {
+  return e.code === 'Space' || e.key === ' ' || e.key === 'Spacebar' || e.keyCode === 32;
+}
+/* 피드백(정답·해설)이 뜬 뒤 '다음 →'로 넘어가는 키: Space · Enter · → */
+function isAdvanceKey(e) {
+  return e.key === 'Enter' || e.key === 'ArrowRight' || e.key === 'Right'
+    || e.code === 'Enter' || e.code === 'NumpadEnter' || isSpaceKey(e);
+}
+/* '다음'으로 넘어가요. 키를 누르고 있어 반복 입력(e.repeat)돼도 한 문제만 넘어가요. */
+function advanceAnswered(e) {
+  e.preventDefault();
+  if (e.repeat) return true;
+  if (UI.nextFn) UI.nextFn();
+  return true;
+}
 function onKeyDown(e) {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   var k = e.key;
   var tag = ((e.target && e.target.tagName) || '').toLowerCase();
   var typing = tag === 'input' || tag === 'textarea';
+  var space = isSpaceKey(e);
   if (k === 'Escape' && el('exam-sheet')) { closeExamSheet(); return; }
 
   if (UI.screen === 'card' && session) {
@@ -3110,6 +3128,12 @@ function onKeyDown(e) {
       var c = currentCard();
       if (!c) return;
       var answerInput = el('answer');
+      /* 스페이스바: 뜻을 적는 중(입력창)이면 띄어쓰기 그대로, 그 밖에는 화면이 흔들리지 않게만 */
+      if (space) {
+        if (typing) return;
+        e.preventDefault();
+        return;
+      }
       if (k === 'K' || (k === 'k' && (e.shiftKey || !typing))) {
         /* ⇧K = 이미 알아요 (입력창에 k를 칠 때와 겹치지 않게 Shift를 같이) */
         e.preventDefault();
@@ -3137,39 +3161,36 @@ function onKeyDown(e) {
         e.preventDefault();
         submitTyped(false);
       }
-    } else if (k === 'Enter' || k === 'ArrowRight') {
-      /* 피드백이 뜬 뒤에만 다음으로 — 한 번의 Enter로 확인과 다음이 같이 눌리지 않아요 */
-      e.preventDefault();
-      if (UI.nextFn) UI.nextFn();
+    } else if (isAdvanceKey(e)) {
+      /* 피드백이 뜬 뒤에만 다음으로 — 한 번의 Enter·Space로 확인과 다음이 같이 눌리지 않아요 */
+      advanceAnswered(e);
     }
     return;
   }
 
-  /* 접두사 짝꿍 퀴즈: 1~4 보기 · Enter 다음 */
+  /* 접두사 짝꿍 퀴즈: 1~4 보기 · Space/Enter 다음 */
   if (UI.screen === 'prefixQuiz' && prefixQuiz) {
     var pqq = prefixQuiz.queue[prefixQuiz.idx];
     if (!pqq) return;
     if (!UI.answered) {
+      if (space) { e.preventDefault(); return; }
       if (k.length === 1 && k >= '1' && k <= String(pqq.opts.length)) {
         e.preventDefault();
         answerPrefixQuiz(parseInt(k, 10) - 1);
       }
-    } else if (k === 'Enter' || k === 'ArrowRight') {
-      e.preventDefault();
-      if (UI.nextFn) UI.nextFn();
+    } else if (isAdvanceKey(e)) {
+      advanceAnswered(e);
     }
     return;
   }
 
   if (UI.screen === 'diag' && diag) {
     if (UI.answered) {
-      /* 정답·뜻을 본 뒤에는 Enter/→ 로 다음 문제로 */
-      if (k === 'Enter' || k === 'ArrowRight') {
-        e.preventDefault();
-        if (UI.nextFn) UI.nextFn();
-      }
+      /* 정답·뜻을 본 뒤에는 Space/Enter/→ 로 다음 문제로 */
+      if (isAdvanceKey(e)) advanceAnswered(e);
       return;
     }
+    if (space) { e.preventDefault(); return; }
     if (k === '.') {
       e.preventDefault();
       diagSkip();
@@ -3187,22 +3208,28 @@ function onKeyDown(e) {
 
   if (UI.screen === 'confDrill' && confDrill) {
     if (!UI.answered) {
+      if (space) { e.preventDefault(); return; }
       if (k.length === 1 && k >= '1' && k <= String(confDrill._opts ? confDrill._opts.length : 0)) {
         e.preventDefault();
         answerConfDrill(parseInt(k, 10) - 1);
       }
-    } else if (k === 'Enter' || k === 'ArrowRight') {
-      e.preventDefault();
-      if (UI.nextFn) UI.nextFn();
+    } else if (isAdvanceKey(e)) {
+      advanceAnswered(e);
     }
     return;
   }
 
-  /* 빠른 객관식 퀴즈: 1~4 보기 · . 모르겠어요 · k/⇧K 이미 알아요 · Enter 다음 */
+  /* 빠른 객관식 퀴즈: 1~4 보기 · . 모르겠어요 · k/⇧K 이미 알아요 · Space/Enter 다음 */
   if (UI.screen === 'quiz' && quiz) {
     var qq = quiz.queue[quiz.idx];
     if (!qq) return;
     if (!UI.answered) {
+      /* 스페이스바: 뜻 적기 입력창에서는 띄어쓰기 그대로, 그 밖에는 화면 스크롤만 막아요 */
+      if (space) {
+        if (typing) return;
+        e.preventDefault();
+        return;
+      }
       /* 한글 조합 중(Enter·.)에 건드리지 않아요 — 조합을 끝내는 키를 채점에 쓰지 않음 */
       if (qq.kind === 'write') {
         if (k === 'Process' || e.isComposing || e.keyCode === 229) return;
@@ -3227,9 +3254,8 @@ function onKeyDown(e) {
         e.preventDefault();
         quizAnswer(parseInt(k, 10) - 1);
       }
-    } else if (k === 'Enter' || k === 'ArrowRight') {
-      e.preventDefault();
-      if (UI.nextFn) UI.nextFn();
+    } else if (isAdvanceKey(e)) {
+      advanceAnswered(e);
     }
     return;
   }
