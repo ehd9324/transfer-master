@@ -626,7 +626,6 @@
   function renderConn() {
     if (!CONN) { location.hash = '#/'; return; }
     QMAP = {};
-    S.last = null;
     var h = '<div class="backrow"><a class="back" href="#/">' + BACK + '주제 목록</a></div>' +
       '<header class="dhead"><div class="dnum">SPECIAL · 27 · 28</div><h1>' + esc(CONN.ko) + '</h1>' +
       '<div class="den">' + esc(CONN.en) + '</div>' +
