@@ -374,7 +374,15 @@
     if (el.hasAttribute('data-retry')) {
       var qr = el.getAttribute('data-retry');
       delete S.ans[qr];
-      if (QMAP[qr]) QMAP[qr].q._sel = [];
+      var qm = QMAP[qr];
+      if (qm) {
+        qm.q._sel = [];
+        if (qm.reading) concealPassage(qm.tid);
+        else {
+          var lp = document.querySelector('[data-lpass="' + qr + '"]');
+          if (lp && qm.q.passage) lp.innerHTML = passageHTML(qm.q.passage, false);
+        }
+      }
       save(); repaintQ(qr); paintHead();
       return;
     }
@@ -418,6 +426,18 @@
       note.innerHTML = '반전 지점 — <b>' + esc(t.reading.revWord) + '</b> 뒤에서 통념이 뒤집힙니다. 노란 문장이 반전 문장입니다.';
       note.hidden = false;
     }
+  }
+
+  function concealPassage(tid) {
+    var t = topicById(tid); if (!t || !t.reading) return;
+    var any = (t.reading.questions || []).some(function (q, i) { return !!S.ans['t' + tid + ':R' + (i + 1)]; });
+    if (any) return;
+    var pt = document.querySelector('[data-passage="' + tid + '"]');
+    if (pt) pt.innerHTML = passageHTML(t.reading.text, false);
+    var tr = document.querySelector('[data-trans="' + tid + '"]');
+    if (tr) { tr.innerHTML = ''; tr.hidden = true; }
+    var note = document.querySelector('[data-revnote="' + tid + '"]');
+    if (note) { note.innerHTML = ''; note.hidden = true; }
   }
 
   /* ── TOPIC DETAIL ──────────────────────────────────────── */
@@ -478,7 +498,7 @@
       QMAP[qid] = { q: q, tag: '논리 ' + (i + 1), reading: false, tid: t.id };
       if (!S.ans[qid]) q._sel = [];
       h += '<div class="pass" style="margin-top:' + (i ? '14px' : '0') + '"><div class="qhead2" style="margin:0 0 9px"><span class="lbl">LOGIC PASSAGE</span></div>' +
-        '<div class="ptext">' + passageHTML(q.passage, !!S.ans[qid]) + '</div></div>';
+        '<div class="ptext" data-lpass="' + qid + '">' + passageHTML(q.passage, !!S.ans[qid]) + '</div></div>';
       h += qCardHTML(q, qid);
     });
     h += '</section>';
