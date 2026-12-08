@@ -3,21 +3,25 @@
  * 단어 데이터(words.json, confusables.json)와 아이콘은 cache-first: 오프라인에서도 바로 떠요.
  */
 var CACHE = 'memapp-v2';
-var FILES = [
+/* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
+var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
-  'icon-192.png', 'icon-512.png',
-  'words.json', 'confusables.json'
+  'icon-192.png', 'icon-512.png', 'confusables.json'
 ];
+/* 단어 데이터: 설치를 붙잡지 않고 뒤에서 캐시해요. (앱이 켜질 때 어차피 받아서 캐시되요) */
+var LAZY = ['words.json'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
     caches.open(CACHE).then(function (c) {
-      /* 한 파일이 없어도 나머지는 캐시해요 */
-      return Promise.all(FILES.map(function (f) {
+      var jobs = CORE.map(function (f) {
         return fetch(new Request(f, { cache: 'reload' })).then(function (res) {
           if (res && res.ok) return c.put(f, res.clone());
         }).catch(function () {});
-      }));
+      });
+      return Promise.all(jobs).then(function () {
+        LAZY.forEach(function (f) { c.add(new Request(f, { cache: 'reload' })).catch(function () {}); });
+      });
     }).then(function () { return self.skipWaiting(); })
   );
 });
