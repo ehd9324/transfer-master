@@ -1182,7 +1182,7 @@ function showTypedFeedback(entry, key, ok, dontKnow, kind) {
   var right = kind === 'sense2' ? entry.ms[0] : entry.mean;
   var body = '';
   if (kind === 'sense2' && !ok) {
-    body += '<p class="note">1번 뜻 ‘' + esc(entry.mean) + '’과는 달라요.</p>';
+    body += '<p class="note">이건 두 번째 뜻이에요. 1번 뜻은 ‘' + esc(entry.mean) + '’.</p>';
   }
   body += detailsHtml(entry);
   return feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), esc(right), body);
@@ -1241,8 +1241,8 @@ function answerMc(i, btn) {
   });
   var body = '';
   if (!ok) {
-    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>내가 고른 ‘' + esc(picked.text)
-      + '’은 ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
+    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text)
+      + '’는 ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
   }
   body += detailsHtml(entry);
   var fb = el('fb');
