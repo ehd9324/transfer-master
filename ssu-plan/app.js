@@ -365,15 +365,22 @@
     var t = clamp(todayKey());
     var n = ddayOf(t);
     var b = $('dNum'), sub = $('dSub'), box = $('dday');
+    var ttl = $('appTitle');
     if (d2i(todayKey()) > d2i(EXAM)) {
       b.textContent = '시험 종료'; sub.textContent = '수고했어요';
       box.classList.add('over');
+      if (ttl) ttl.textContent = '숭실대 플랜';
+      document.title = '숭실대 플랜';
     } else if (n === 0) {
       b.textContent = 'D-DAY'; sub.textContent = '숭실 14:00~15:30';
+      if (ttl) ttl.textContent = '숭실대 D-DAY 플랜';
+      document.title = '숭실대 D-DAY 플랜';
     } else {
       b.textContent = 'D-' + n;
       sub.textContent = '1.5(화) 14:00 필답';
       box.classList.remove('over');
+      if (ttl) ttl.textContent = '숭실대 D-' + n + ' 플랜';
+      document.title = '숭실대 D-' + n + ' 플랜';
     }
   }
 
