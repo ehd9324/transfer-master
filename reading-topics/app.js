@@ -456,7 +456,7 @@
       '<div class="den">' + esc(t.en) + '</div>' +
       '<div class="dpills"><span class="pill b">' + esc(catName(t.cat)) + '</span><span class="pill">' + esc(t.field) + '</span>' +
       '<span class="pill ' + (answeredOf(t) === qidsOf(t).length ? 'g' : '') + '">' + correctOf(t) + '/' + qidsOf(t).length + ' 정답</span></div>' +
-      '<div class="dact"><button class="iconbtn" data-bmtopic="' + t.id + '">' + (S.bm[t.id] ? STAR_ON : STAR) + '</button></div>' +
+      '<div class="dact"><button class="iconbtn" data-bmtopic="' + t.id + '" aria-label="주제 북마크">' + (S.bm[t.id] ? STAR_ON : STAR) + '</button></div>' +
       '</header>';
 
     /* ① 배경지식 */
