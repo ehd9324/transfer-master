@@ -150,7 +150,8 @@
 
   /* ---------- 레이아웃 ---------- */
   main {
-    flex: 1; width: 100%; max-width: 600px; margin: 0 auto;
+    /* flex: 1 0 auto — 내용이 화면보다 길면 페이지가 늘어나 스크롤돼요 (해설·피드백이 잘리지 않게) */
+    flex: 1 0 auto; width: 100%; max-width: 600px; margin: 0 auto;
     padding: 8px 20px calc(40px + env(safe-area-inset-bottom, 0px));
     display: flex; flex-direction: column; gap: 14px;
   }
@@ -429,6 +430,7 @@
   .opt.locked { opacity: .45; }
 
   /* 피드백 */
+  #fb { scroll-margin-top: 84px; }  /* 채점 뒤 피드백을 끌어올 때 고정 헤더에 가리지 않게 */
   .feedback {
     border-radius: var(--r-md); padding: 13px;
     background: var(--surface-2);

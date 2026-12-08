@@ -470,7 +470,7 @@ function buildMcOptions(entry, words, byWord, nearOnly) {
 
 /* ---------- 상태 ---------- */
 function blankState() {
-  return { v: 1, diagDone: false, diag: {}, prog: {}, known: {}, newPerDay: 30,
+  return { v: 1, diagDone: false, diag: {}, diagCount: 20, prog: {}, known: {}, newPerDay: 30,
     difficulty: 'all', order: 'random', targetExam: 'auto', quizType: 'mean', quizCount: 10,
     created: dayStr(new Date()) };
 }
@@ -490,6 +490,7 @@ function loadState() {
         if (typeof s.targetExam !== 'string' || !examByName(s.targetExam)) s.targetExam = 'auto';
         if (QUIZ_TYPES.indexOf(s.quizType) === -1) s.quizType = 'mean';
         if (QUIZ_COUNTS.indexOf(s.quizCount) === -1) s.quizCount = 10;
+        if ([10, 20, 40].indexOf(s.diagCount) === -1) s.diagCount = 20;
         return s;
       }
     }
@@ -620,6 +621,14 @@ var UI = { screen: 'boot', answered: false, nextFn: null, hideMean: false, wrong
   backFn: null, navFrom: 'home' };
 
 function el(id) { return document.getElementById(id); }
+/* 받침 유무에 따라 조사를 골라요 (‘여권’은 / ‘뜻’는 → ‘여권’은, ‘뜻’은) */
+function josa(word, withBatchim, withoutBatchim) {
+  var s = String(word || '');
+  if (!s) return withoutBatchim;
+  var c = s.charCodeAt(s.length - 1);
+  if (c < 0xAC00 || c > 0xD7A3) return withoutBatchim; /* 한글 음절이 아니면 기본형 */
+  return ((c - 0xAC00) % 28) ? withBatchim : withoutBatchim;
+}
 function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function todayStr() { return dayStr(new Date()); }
 function fmt(n) { try { return Number(n).toLocaleString('ko-KR'); } catch (e) { return String(n); } }
@@ -659,6 +668,17 @@ function showActionBar(label, fn) {
   var btn = el('action-next');
   if (btn) btn.addEventListener('click', fn);
   UI.nextFn = fn;
+}
+/* 채점 피드백이 화면 아래로 밀려 있을 때 보이게 끌어 와요 (해설이 길어도 바로 보이게) */
+function revealFeedback() {
+  var fb = el('fb');
+  if (!fb || !fb.innerHTML) return;
+  /* 하단 버튼을 붙이면서 화면을 맨 위로 되돌리기 때문에, 그 뒤에 살짝 늦춰 끌어와요 */
+  setTimeout(function () {
+    if (el('fb') !== fb) return;
+    try { fb.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    catch (e) { try { fb.scrollIntoView(); } catch (e2) {} }
+  }, 70);
 }
 function feedbackPanel(ok, statusHtml, answerHtml, bodyHtml) {
   return '<div class="feedback ' + (ok ? 'good' : 'bad') + '">'
@@ -882,9 +902,10 @@ function noteNav(name) {
 function runBackAction() {
   var s = UI.screen;
   if (s === 'confCompare') { renderConfList(); return; }
-  if (s === 'confDrill') { if (confDrill && confDrill.group) renderConfCompare(confDrill.group); else renderConfList(); return; }
+  if (s === 'confDrill') { confDrillQuit(); return; }
   if (s === 'prefixRoot') { renderPrefixHome('roots'); return; }
-  if (s === 'prefixQuiz' || s === 'prefixQuizResult') { renderPrefixHome(prefixUi.tab || 'map'); return; }
+  if (s === 'prefixQuiz') { prefixQuizQuit(); return; }
+  if (s === 'prefixQuizResult') { renderPrefixHome(prefixUi.tab || 'map'); return; }
   if (s === 'card') { finishSession(true); return; }
   if (s === 'diag') { diagQuit(); return; }
   renderHome();
@@ -1087,7 +1108,7 @@ function renderHome() {
   /* 메인 CTA */
   if (!state.diagDone) {
     html += '<div><button class="cta" type="button" data-act="diag">먼저 실력 확인하기</button>'
-      + '<p class="note center" style="margin-top:8px">40문제 · 약 5분 · 아는 단어와 모르는 단어를 가려요</p></div>';
+      + '<p class="note center" style="margin-top:8px">10·20·40문제 중 골라서 · 답하면 바로 정답·뜻 · 틀린 단어는 복습으로</p></div>';
   } else {
     html += '<div><button class="cta" type="button" data-act="start">오늘 공부 시작하기</button>'
       + '<p class="note center" style="margin-top:8px">복습 ' + due.length + '개 · 새 단어 ' + cap + '개</p></div>';
@@ -1145,7 +1166,7 @@ function bindHome() {
   el('app').querySelectorAll('[data-act]').forEach(function (b) {
     b.addEventListener('click', function () {
       var act = b.getAttribute('data-act');
-      if (act === 'diag') startDiag();
+      if (act === 'diag') startDiagIntro();
       else if (act === 'start') startSession(false);
       else if (act === 'review-only') startSession(true);
       else if (act === 'review-list') renderReviewList();
@@ -1251,21 +1272,59 @@ function saveOwnSentence(key) {
   if (t && state.prog[key]) { state.prog[key].own = t.value.trim(); saveState(state); }
 }
 
-/* ---------- 진단 (40문제 MC 인식 테스트) ---------- */
-function startDiag() {
+/* ---------- 진단 (실력 확인: MC 인식 테스트) ----------
+ * 답을 고르면 바로 정답·뜻을 보여 주고, 틀리거나 모르는 단어는 복습 목록에 넣어요.
+ * 중간에 그만해도 그때까지 푼 결과가 저장되고 결과 화면으로 넘어가요.
+ */
+var DIAG_COUNTS = [10, 20, 40];
+function diagCount() {
+  var n = state.diagCount;
+  return DIAG_COUNTS.indexOf(n) === -1 ? 20 : n;
+}
+
+/* 시작 화면: 문제 수를 고르고 시작해요 (한 번에 골라서 바로 시작) */
+function startDiagIntro() {
+  UI.screen = 'diagIntro'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  setBack(renderHome);
+  noteNav('diagIntro');
+  setDday();
+  var html = '<section class="card">';
+  html += '<p class="card-k">실력 확인</p>';
+  html += '<p class="h2">아는 단어와 모르는 단어를 가려요</p>';
+  html += '<p class="muted">답을 고르면 <b>바로 정답과 뜻</b>이 나와요. 중간에 그만해도 <b>그때까지 푼 결과</b>가 저장되고, 틀린 단어는 복습 목록에 들어가요.</p>';
+  html += '<div class="divider"></div>';
+  html += '<p class="card-k">문제 수</p>';
+  DIAG_COUNTS.forEach(function (n) {
+    var hint = n === 10 ? '약 2분' : (n === 20 ? '약 3분' : '약 5분');
+    html += '<button class="btn-secondary" type="button" data-diagstart="' + n + '">'
+      + n + '문제 · ' + hint + (n === diagCount() ? ' · 추천' : '') + '</button>';
+  });
+  html += '<p class="note">아는 단어로 나온 단어는 다시 내지 않아요. 나머지는 복습 목록에 쌓여요.</p>';
+  html += '</section>';
+  el('app').innerHTML = html;
+  el('app').querySelectorAll('[data-diagstart]').forEach(function (b) {
+    b.addEventListener('click', function () { startDiag(parseInt(b.getAttribute('data-diagstart'), 10)); });
+  });
+}
+
+function startDiag(count) {
+  var n = DIAG_COUNTS.indexOf(count) === -1 ? diagCount() : count;
+  state.diagCount = n; saveState(state);
   var pool = shuffle(WORDS.slice());
-  /* 빈도 높은 단어 위주로: 상위 1,000개에서 20개, 나머지에서 20개 */
-  var top = pool.filter(function (w) { return w.rank < 1000; }).slice(0, 20);
-  var rest = pool.filter(function (w) { return w.rank >= 1000; }).slice(0, 20);
+  /* 빈도 높은 단어 절반 + 나머지 절반 */
+  var half = Math.ceil(n / 2);
+  var top = pool.filter(function (w) { return w.rank < 1000; }).slice(0, half);
+  var rest = pool.filter(function (w) { return w.rank >= 1000; }).slice(0, n - half);
   var sample = shuffle(top.concat(rest));
-  diag = { words: sample, idx: 0, results: {} };
+  diag = { words: sample, idx: 0, results: {}, correct: 0, wrongKeys: [], answered: false };
   renderDiagCard();
 }
 
 function renderDiagCard() {
   if (!diag) { renderHome(); return; }
-  if (diag.idx >= diag.words.length) { finishDiag(); return; }
-  UI.screen = 'diag'; UI.answered = false; UI.nextFn = null;
+  if (diag.idx >= diag.words.length) { finishDiag(false); return; }
+  UI.screen = 'diag'; UI.answered = false; UI.nextFn = null; diag.answered = false;
   clearActionBar();
   setBack(diagQuit);
   noteNav('diag');
@@ -1287,6 +1346,7 @@ function renderDiagCard() {
   html += '</div>';
   html += '<button class="btn-secondary" type="button" data-skip="1">모르겠어요</button>';
   html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요</p>';
+  html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
   bindSpeak();
@@ -1297,51 +1357,134 @@ function renderDiagCard() {
   el('app').querySelector('[data-act="diag-quit"]').addEventListener('click', diagQuit);
 }
 
+/* 틀리거나 모르는 단어를 바로 복습 목록에 올려요 (지금 복습에 뜨도록 due = 지금) */
+function addWrongToReview(key, now) {
+  if (!key || !BY_WORD[key]) return;
+  var p = ensureProg(key);
+  p.fails = (p.fails || 0) + 1;
+  p.step = 0;
+  p.due = (now || new Date()).getTime();
+}
+
+/* 답을 고르거나 모르겠어요를 누르면 바로 정답·뜻을 보여 줘요 */
+function diagReveal(w, picked, ok) {
+  var key = String(w.w).toLowerCase();
+  var now = new Date();
+  UI.answered = true; diag.answered = true;
+  diag.results[key] = ok ? 'known' : (picked ? 'partly' : 'unknown');
+  state.diag[key] = diag.results[key];
+  if (ok) {
+    diag.correct++;
+  } else {
+    /* 틀린 단어는 진도에 넣어 홈의 틀린 단어·복습 목록에서 바로 이어서 풀 수 있게 해요 */
+    addWrongToReview(key, now);
+    if (diag.wrongKeys.indexOf(key) === -1) diag.wrongKeys.push(key);
+  }
+  saveState(state);
+  el('app').querySelectorAll('.opt').forEach(function (b, bi) {
+    b.disabled = true;
+    var oo = diag._opts[bi];
+    if (oo && oo.correct) b.classList.add('correct');
+    else if (picked && oo === picked) b.classList.add('wrong');
+    else b.classList.add('dim');
+  });
+  var skipBtn = el('app').querySelector('[data-skip]');
+  if (skipBtn) skipBtn.disabled = true;
+  var body = '';
+  if (!ok && picked) {
+    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
+      + josa(picked.text, '은', '는') + ' ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
+  }
+  body += detailsHtml(w);
+  var fb = el('fb');
+  if (fb) {
+    fb.innerHTML = feedbackPanel(ok,
+      ok ? '맞았어요 — 아는 단어로 표시했어요' : (picked ? '틀렸어요 — 복습 목록에 넣었어요' : '괜찮아요 — 복습 목록에 넣었어요'),
+      esc(w.mean), body);
+    revealFeedback();
+  }
+  showActionBar(diag.idx + 1 >= diag.words.length ? '결과 보기 →' : '다음 →', diagNext);
+}
+
 function diagAnswer(i) {
-  if (!diag || UI.screen !== 'diag') return;
+  if (!diag || UI.screen !== 'diag' || UI.answered) return;
   var w = diag.words[diag.idx];
   var o = diag._opts && diag._opts[i];
   if (!w || !o) return;
-  diag.results[w.w.toLowerCase()] = o.correct ? 'known' : 'partly';
-  diag.idx++;
-  renderDiagCard();
+  diagReveal(w, o, !!o.correct);
 }
 function diagSkip() {
-  if (!diag || UI.screen !== 'diag') return;
+  if (!diag || UI.screen !== 'diag' || UI.answered) return;
   var w = diag.words[diag.idx];
-  if (w) diag.results[w.w.toLowerCase()] = 'unknown';
+  if (!w) return;
+  diagReveal(w, null, false);
+}
+function diagNext() {
+  if (!diag) return;
   diag.idx++;
+  diag.answered = false;
+  UI.answered = false;
+  if (diag.idx >= diag.words.length) { finishDiag(false); return; }
   renderDiagCard();
 }
+/* 그만하기·뒤로가기: 푼 문제가 있으면 결과 화면(그때까지의 요약)으로 */
 function diagQuit() {
-  if (diag && diag.idx > 0 && !confirm('실력 확인을 그만두고 홈으로 갈까요? 여기까지 고른 답은 저장되지 않아요.')) return;
-  diag = null;
-  renderHome();
+  if (!diag) { renderHome(); return; }
+  var done = diag.idx + (diag.answered ? 1 : 0);
+  if (!done) { diag = null; renderHome(); return; }
+  finishDiag(true);
 }
 
-function finishDiag() {
+function finishDiag(quit) {
   clearActionBar();
+  if (!diag) { renderHome(); return; }
+  var done = Math.min(diag.idx + (diag.answered ? 1 : 0), diag.words.length);
+  if (!done) { diag = null; renderHome(); return; }
   var counts = { known: 0, partly: 0, unknown: 0 };
-  Object.keys(diag.results).forEach(function (k) { counts[diag.results[k]]++; });
-  state.diag = diag.results;
+  Object.keys(diag.results).forEach(function (k) { counts[diag.results[k]] = (counts[diag.results[k]] || 0) + 1; });
+  var wrongKeys = (diag.wrongKeys || []).filter(function (k) { return !!BY_WORD[k]; });
+  /* 푼 문제는 그대로 저장해요 (지난 진단 결과는 지우지 않고 답한 단어만 덮어씀) */
+  Object.keys(diag.results).forEach(function (k) { state.diag[k] = diag.results[k]; });
   state.diagDone = true;
   saveState(state);
-  var total = Object.keys(diag.results).length;
-  var html = '<section class="card">';
-  html += '<p class="card-k">실력 확인 결과</p>';
-  html += '<p class="h2">' + total + '문제 중 <b>' + counts.known + '개</b>를 알아요</p>';
-  html += '<div class="result-row"><span>아는 단어</span><b>' + counts.known + '개</b></div>';
-  html += '<div class="result-row"><span>애매한 단어 (뜻이 헷갈려요)</span><b>' + counts.partly + '개</b></div>';
-  html += '<div class="result-row"><span>모르는 단어</span><b>' + counts.unknown + '개</b></div>';
-  html += '<p class="muted">모르는 단어부터, 시험에 자주 나오는 순서대로 외워요. 아는 단어는 나중에 한 번만 다시 확인해요.</p>';
-  html += '<p class="note">40개만 뽑아서 본 거라 전체 실력과는 다를 수 있어요. 공부하면서 계속 가려져요.</p>';
-  html += '<button class="cta" type="button" data-act="start">오늘 공부 시작하기</button>';
-  html += '</section>';
-  el('app').innerHTML = html;
-  UI.screen = 'diagResult';
+  UI.screen = 'diagResult'; UI.answered = false; UI.nextFn = null;
   setBack(renderHome);
   noteNav('diagResult');
-  el('app').querySelector('[data-act="start"]').addEventListener('click', function () { diag = null; startSession(false); });
+  setDday();
+  var html = '<section class="card">';
+  html += '<p class="card-k">실력 확인 결과' + (quit ? ' · 여기까지' : '') + '</p>';
+  html += '<p class="result-num">' + counts.known + '<small>/ ' + done + ' 알았어요</small></p>';
+  html += '<div class="result-row"><span>아는 단어</span><b>' + counts.known + '개</b></div>';
+  html += '<div class="result-row"><span>애매한 단어 (뜻이 헷갈려요)</span><b' + (counts.partly ? ' class="red"' : '') + '>' + counts.partly + '개</b></div>';
+  html += '<div class="result-row"><span>모르는 단어</span><b' + (counts.unknown ? ' class="red"' : '') + '>' + counts.unknown + '개</b></div>';
+  if (quit) html += '<p class="note">' + diag.words.length + '문제 중 ' + done + '문제만 보고 그만뒀어요. 여기까지의 답은 저장됐고, 틀린 단어는 복습 목록에 들어갔어요.</p>';
+  else html += '<p class="muted">모르는 단어는 복습 목록에 넣었어요. 시험에 자주 나오는 순서대로 다시 나와요.</p>';
+  html += '</section>';
+  if (wrongKeys.length) {
+    html += '<section class="card">';
+    html += '<p class="card-k">다시 볼 단어 <span class="cnt">' + wrongKeys.length + '개</span></p>';
+    html += wrongWordsHtml(wrongKeys);
+    html += '<p class="note">지금 바로 한 번 더 풀어 보면 기억이 오래 가요. 한 번 더 맞히면 오늘 안에 또 나와요.</p>';
+    html += '<button class="cta" type="button" data-act="diag-retry">틀린 단어 ' + wrongKeys.length + '개 바로 다시 풀기</button>';
+    html += '</section>';
+  }
+  html += '<section class="card">';
+  html += '<button class="' + (wrongKeys.length ? 'btn-secondary' : 'cta') + '" type="button" data-act="diag-start">오늘 공부 시작하기</button>';
+  html += '<button class="btn-secondary" type="button" data-act="diag-review">복습 목록 보기</button>';
+  html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
+  html += '</section>';
+  el('app').innerHTML = html;
+  bindSpeak();
+  el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
+  el('app').querySelector('[data-act="diag-review"]').addEventListener('click', renderReviewList);
+  el('app').querySelector('[data-act="diag-start"]').addEventListener('click', function () { diag = null; startSession(false); });
+  var retryBtn = el('app').querySelector('[data-act="diag-retry"]');
+  if (retryBtn) retryBtn.addEventListener('click', function () {
+    var keys = wrongKeys.slice();
+    diag = null;
+    startKeySession(keys, { retry: true, label: '다시 풀기' });
+  });
+  diag = null;
 }
 
 /* ---------- 헷갈리는 단어 비교 (confusables.json) ---------- */
@@ -1420,7 +1563,7 @@ function renderConfCompare(g) {
 }
 
 function startConfDrill(g) {
-  confDrill = { group: g, queue: shuffle(g.words.slice()), idx: 0, correct: 0 };
+  confDrill = { group: g, queue: shuffle(g.words.slice()), idx: 0, correct: 0, wrong: [] };
   renderConfDrill();
 }
 
@@ -1428,7 +1571,7 @@ function renderConfDrill() {
   var g = confDrill.group;
   UI.screen = 'confDrill'; UI.answered = false; UI.nextFn = null;
   clearActionBar();
-  setBack(function () { renderConfCompare(g); });
+  setBack(confDrillQuit);
   noteNav('confDrill');
   document.body.classList.add('cardview');
   setDday();
@@ -1454,7 +1597,7 @@ function renderConfDrill() {
   el('app').querySelectorAll('.opt').forEach(function (b) {
     b.addEventListener('click', function () { answerConfDrill(parseInt(b.getAttribute('data-i'), 10)); });
   });
-  el('app').querySelector('[data-act="back"]').addEventListener('click', function () { renderConfCompare(g); });
+  el('app').querySelector('[data-act="back"]').addEventListener('click', confDrillQuit);
 }
 
 function answerConfDrill(i) {
@@ -1465,6 +1608,13 @@ function answerConfDrill(i) {
   var correctEntry = BY_WORD[correctWord.toLowerCase()];
   var ok = picked === correctWord;
   if (ok) confDrill.correct++;
+  else {
+    /* 틀린 단어는 틀린 단어 목록·복습으로 이어지게 진도에 기록해요 */
+    if (!confDrill.wrong) confDrill.wrong = [];
+    if (confDrill.wrong.indexOf(correctWord) === -1) confDrill.wrong.push(correctWord);
+    var wkey = String(correctWord).toLowerCase();
+    if (BY_WORD[wkey]) { recordFail(wkey, new Date()); saveState(state); }
+  }
   UI.answered = true;
   el('app').querySelectorAll('.opt').forEach(function (b, bi) {
     b.disabled = true;
@@ -1485,28 +1635,57 @@ function answerConfDrill(i) {
   var answerText = '‘' + esc(correctWord) + '’ · ' + esc(correctEntry ? correctEntry.mean : '');
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerText, lines);
+  revealFeedback();
   showActionBar('다음 →', function () { confDrill.idx++; renderConfDrill(); });
 }
 
-function renderConfDrillResult() {
+/* 그만하기·뒤로가기: 푼 문제가 있으면 결과 화면으로 (결과가 사라지지 않게) */
+function confDrillQuit() {
+  if (!confDrill) { renderHome(); return; }
+  var done = confDrill.idx + (UI.answered ? 1 : 0);
+  if (!done) { renderConfCompare(confDrill.group); return; }
+  renderConfDrillResult(true);
+}
+
+function renderConfDrillResult(quit) {
+  if (!confDrill) { renderConfList(); return; }
   UI.screen = 'confDrillResult';
   clearActionBar();
   setBack(renderHome);
   noteNav('confDrillResult');
   var g = confDrill.group;
-  var total = confDrill.queue.length;
+  var total = Math.min(confDrill.idx + (UI.answered ? 1 : 0), confDrill.queue.length);
+  if (!total) { confDrill = null; renderConfCompare(g); return; }
   var correct = confDrill.correct;
+  var wrong = (confDrill.wrong || []).filter(function (w) { return !!BY_WORD[String(w).toLowerCase()]; });
   var html = '<section class="card">';
-  html += '<p class="card-k">구별하기 연습</p>';
+  html += '<p class="card-k">구별하기 연습' + (quit ? ' · 여기까지' : '') + '</p>';
   html += '<p class="result-num">' + correct + '<small>/ ' + total + ' 맞았어요</small></p>';
   html += '<p class="muted">' + (correct === total
     ? '전부 맞았어요. 이제 이 단어들은 안 헷갈릴 거예요.'
     : '틀린 건 비교 화면에서 다시 봐요. 헷갈리는 단어는 몇 번 견줘 봐야 자리 잡아요.') + '</p>';
+  if (wrong.length) {
+    html += '<div class="divider"></div>';
+    html += '<p class="card-k">틀린 단어 <span class="cnt">' + wrong.length + '개</span></p>';
+    html += '<div class="wlist">';
+    wrong.forEach(function (w) {
+      var e = BY_WORD[String(w).toLowerCase()];
+      html += '<div class="wrow"><div class="wrow-top"><span class="ww">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>'
+        + '<div class="wm">' + esc(e.mean) + '</div>'
+        + '<p class="we">' + esc(g.diff[w] || '') + '</p></div>';
+    });
+    html += '</div>';
+    html += '<p class="note">틀린 단어는 <b>틀린 단어</b> 목록에 쌓였어요.</p>';
+  }
   html += '<button class="cta" type="button" data-act="compare">비교 다시 보기</button>';
-  html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button>';
+  html += '<button class="btn-secondary" type="button" data-act="review-list">복습 목록 보기</button>';
+  html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
   html += '</section>';
   el('app').innerHTML = html;
+  bindSpeak();
   el('app').querySelector('[data-act="compare"]').addEventListener('click', function () { renderConfCompare(g); });
+  var rv = el('app').querySelector('[data-act="review-list"]');
+  if (rv) rv.addEventListener('click', renderReviewList);
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
 }
 
@@ -1783,10 +1962,12 @@ function renderPrefixQuiz() {
   if (quit) quit.addEventListener('click', prefixQuizQuit);
 }
 
+/* 그만하기: 푼 문제가 있으면 결과 화면으로 (점수가 사라지지 않게) */
 function prefixQuizQuit() {
-  if (prefixQuiz && prefixQuiz.idx > 0 && !confirm('짝꿍 퀴즈를 그만두고 접두사 화면으로 갈까요? 지금까지 푼 점수는 저장되지 않아요.')) return;
-  prefixQuiz = null;
-  renderPrefixHome(prefixUi.tab);
+  if (!prefixQuiz) { renderPrefixHome(prefixUi.tab); return; }
+  var done = prefixQuiz.idx + (UI.answered ? 1 : 0);
+  if (!done) { prefixQuiz = null; renderPrefixHome(prefixUi.tab); return; }
+  renderPrefixQuizResult(true);
 }
 
 function answerPrefixQuiz(i) {
@@ -1797,7 +1978,12 @@ function answerPrefixQuiz(i) {
   var ok = picked.w === q.target.w;
   UI.answered = true;
   if (ok) prefixQuiz.correct++;
-  else { if (prefixQuiz.wrong.indexOf(q.target.w) === -1) prefixQuiz.wrong.push(q.target.w); }
+  else {
+    if (prefixQuiz.wrong.indexOf(q.target.w) === -1) prefixQuiz.wrong.push(q.target.w);
+    /* 짝꿍을 헷갈린 단어도 틀린 단어 목록으로 */
+    var tkey = String(q.target.w).toLowerCase();
+    if (BY_WORD[tkey]) { recordFail(tkey, new Date()); saveState(state); }
+  }
   el('app').querySelectorAll('.opt').forEach(function (b, bi) {
     b.disabled = true;
     var o = q.opts[bi];
@@ -1819,23 +2005,26 @@ function answerPrefixQuiz(i) {
   lines += '</div>';
   var fb = el('fb');
   if (fb) fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', '‘' + esc(q.target.w) + '’ · ' + esc(q.target.mean), lines);
+  revealFeedback();
   showActionBar(prefixQuiz.idx + 1 >= prefixQuiz.queue.length ? '결과 보기 →' : '다음 →', function () {
     prefixQuiz.idx++;
     renderPrefixQuiz();
   });
 }
 
-function renderPrefixQuizResult() {
+function renderPrefixQuizResult(quit) {
+  var wasAnswered = UI.answered;
   UI.screen = 'prefixQuizResult'; UI.answered = false; UI.nextFn = null;
   clearActionBar();
   setBack(function () { renderPrefixHome(prefixUi.tab); });
   noteNav('prefixQuizResult');
   setDday();
-  var total = prefixQuiz ? prefixQuiz.queue.length : 0;
-  var correct = prefixQuiz ? prefixQuiz.correct : 0;
-  var wrong = prefixQuiz ? prefixQuiz.wrong : [];
+  var total = prefixQuiz ? Math.min(prefixQuiz.idx + (wasAnswered ? 1 : 0), prefixQuiz.queue.length) : 0;
+  if (!total) { prefixQuiz = null; renderPrefixHome(prefixUi.tab); return; }
+  var correct = prefixQuiz.correct;
+  var wrong = prefixQuiz.wrong || [];
   var html = '<section class="card">';
-  html += '<p class="card-k">접두사 짝꿍 퀴즈</p>';
+  html += '<p class="card-k">접두사 짝꿍 퀴즈' + (quit ? ' · 여기까지' : '') + '</p>';
   html += '<p class="result-num">' + correct + '<small>/ ' + total + ' 맞았어요</small></p>';
   html += '<p class="muted">' + (correct === total
     ? '전부 맞았어요. 접두사 방향이 잡혔다는 뜻이에요.'
@@ -1858,7 +2047,7 @@ function renderPrefixQuizResult() {
   }
   html += '<button class="cta" type="button" data-act="pagain">한 번 더 풀기</button>';
   html += '<button class="btn-secondary" type="button" data-act="proots">어근 짝꿍 보기</button>';
-  html += '<button class="btn-secondary" type="button" data-act="phome">홈으로</button>';
+  html += '<button class="btn-quiet" type="button" data-act="phome">홈으로</button>';
   html += '</section>';
   el('app').innerHTML = html;
   bindSpeak();
@@ -2172,7 +2361,8 @@ function quizExplain(q, picked) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 ok">✓</span><span>' + esc(q.target) + ' — ' + esc((q.group.diff && q.group.diff[q.target]) || e.mean) + '</span></div></div>';
   }
   if (picked && !picked.correct) {
-    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’는 ' + esc(picked.mean || '다른 단어') + '예요.</span></div></div>';
+    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
+      + josa(picked.text, '은', '는') + ' ' + esc(picked.mean || '다른 단어') + '예요.</span></div></div>';
   }
   body += detailsHtml(e);
   if (q.kind === 'conf' && q.ko) body += '<p class="note">' + esc(q.ko) + '</p>';
@@ -2200,6 +2390,7 @@ function quizAnswer(i) {
   var answerHtml = q.kind === 'mean' ? esc(q.entry.mean) : (esc(q.entry.w) + ' · ' + esc(q.entry.mean));
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerHtml, quizExplain(q, picked));
+  revealFeedback();
   quizDisableControls();
   showActionBar('다음 →', quizNext);
 }
@@ -2220,6 +2411,7 @@ function quizUnknown() {
   var answerHtml = q.kind === 'mean' ? esc(q.entry.mean) : (esc(q.entry.w) + ' · ' + esc(q.entry.mean));
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(false, '괜찮아요', answerHtml, quizExplain(q, null));
+  revealFeedback();
   quizDisableControls();
   showActionBar('다음 →', quizNext);
 }
@@ -2257,6 +2449,7 @@ function quizSubmitTyped(dontKnow) {
   }
   body += quizExplain(q, null);
   el('fb').innerHTML = feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), esc(entry.mean), body);
+  revealFeedback();
   quizDisableControls();
   showActionBar('다음 →', quizNext);
 }
@@ -2281,6 +2474,8 @@ function finishQuiz() {
   if (!quiz) { renderHome(); return; }
   clearActionBar();
   var tried = Math.min(quiz.idx + (UI.answered ? 1 : 0), quiz.queue.length);
+  /* 한 문제도 안 풀었으면 결과 화면 없이 홈으로 */
+  if (!tried) { quiz = null; renderHome(); return; }
   var total = quiz.queue.length;
   var wrong = quiz.wrong.slice();
   UI.screen = 'quizResult'; UI.answered = false; UI.nextFn = null;
@@ -2311,12 +2506,15 @@ function finishQuiz() {
   }
   html += '<section class="card">';
   html += '<button class="' + (wrong.length ? 'btn-secondary' : 'cta') + '" type="button" data-act="quiz-again">새 퀴즈 다시 풀기 (' + QUIZ_TYPE_LABEL[quiz.type] + ' ' + total + '문제)</button>';
-  html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button>';
+  html += '<button class="btn-secondary" type="button" data-act="quiz-review">복습 목록 보기</button>';
+  html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
   html += '</section>';
   el('app').innerHTML = html;
   var retryBtn = el('app').querySelector('[data-act="quiz-retry"]');
   if (retryBtn) retryBtn.addEventListener('click', function () { startQuiz(quiz.type, quiz.count, wrong); });
   el('app').querySelector('[data-act="quiz-again"]').addEventListener('click', function () { startQuiz(quiz.type, quiz.count); });
+  var revBtn = el('app').querySelector('[data-act="quiz-review"]');
+  if (revBtn) revBtn.addEventListener('click', renderReviewList);
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
 }
 
@@ -2561,6 +2759,7 @@ function submitTyped(dontKnow) {
   saveState(state);
   var fb = el('fb');
   fb.innerHTML = showTypedFeedback(entry, key, ok, dontKnow, c.kind) + leechBoxHtml(entry, key);
+  revealFeedback();
   var checkBtn = el('check'); if (checkBtn) checkBtn.disabled = true;
   var dkBtn = el('dontknow'); if (dkBtn) dkBtn.disabled = true;
   var knBtn = el('known'); if (knBtn) knBtn.disabled = true;
@@ -2588,12 +2787,13 @@ function answerMc(i, btn) {
   });
   var body = '';
   if (!ok) {
-    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text)
-      + '’는 ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
+    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
+      + josa(picked.text, '은', '는') + ' ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
   }
   body += detailsHtml(entry);
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', esc(entry.mean), body) + leechBoxHtml(entry, key);
+  revealFeedback();
   if (ok) {
     session.correct++;
     if (session.mode === 'retry') recordRetrySuccess(key, now);
@@ -2624,6 +2824,7 @@ function answerMcUnknown() {
   });
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(false, '괜찮아요', esc(entry.mean), detailsHtml(entry)) + leechBoxHtml(entry, key);
+  revealFeedback();
   recordFail(key, now);
   addWrong(key);
   saveState(state);
@@ -2653,8 +2854,11 @@ function skipAsKnown() {
 
 function finishSession(quit) {
   clearActionBar();
-  var sess = session || { idx: 0, correct: 0, wrongKeys: [] };
-  var done = sess.idx;
+  var sess = session || { idx: 0, correct: 0, wrongKeys: [], cards: [] };
+  var total = (sess.cards || []).length;
+  /* 한 문제도 안 풀었으면 결과 화면 없이 홈으로 (답하고 바로 그만해도 푼 문제는 세요) */
+  var done = Math.min(sess.idx + (UI.answered ? 1 : 0), total);
+  if (!done) { session = null; renderHome(); return; }
   var correct = sess.correct;
   var mastered = masteredCount();
   var now = new Date();
@@ -2672,13 +2876,14 @@ function finishSession(quit) {
   noteNav('result');
   setDday();
   var html = '<section class="card">';
-  html += '<p class="card-k">' + (quit ? '오늘은 여기까지' : '오늘 공부 끝') + '</p>';
+  html += '<p class="card-k">' + (quit ? '오늘은 여기까지' : '오늘 공부 끝') + (total > done ? ' · ' + total + '개 중 ' + done + '개' : '') + '</p>';
   html += '<p class="result-num">' + correct + '<small>/ ' + done + ' 맞았어요</small></p>';
   html += '<div class="result-row"><span>푼 문제</span><b>' + done + '개</b></div>';
   html += '<div class="result-row"><span>외운 단어 (3일 성공)</span><b>' + mastered + '개</b></div>';
   html += '<div class="result-row"><span>내일 복습할 단어</span><b>약 ' + dueTomorrow + '개</b></div>';
   if (wrongKeys.length) html += '<div class="result-row"><span>이번에 틀린 단어</span><b class="red">' + wrongKeys.length + '개</b></div>';
   if (skipped) html += '<div class="result-row"><span>이미 알아요로 넘김</span><b>' + skipped + '개</b></div>';
+  if (quit) html += '<p class="note">여기까지 푼 결과는 그대로 저장됐어요. 틀린 단어는 복습 목록과 틀린 단어에 남아 있어요.</p>';
   html += '<p class="muted">🌙 오늘 저녁에 배운 단어는 내일 아침에 다시 보면 더 잘 외워져요. <b>잠도 공부예요 — 7~8시간 자요.</b></p>';
   html += '</section>';
 
@@ -2688,15 +2893,23 @@ function finishSession(quit) {
     html += wrongWordsHtml(wrongKeys);
     html += '<p class="note">뜻을 다시 보고, 지금 바로 한 번 더 풀어 봐요. 한 번 더 맞히면 오늘 안에 한 번 더 나와요.</p>';
     html += '<button class="cta" type="button" data-act="retry">틀린 단어 ' + wrongKeys.length + '개 바로 다시 풀기</button>';
-    html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button>';
+    html += '<button class="btn-secondary" type="button" data-act="next-set">다음 세트 계속하기</button>';
+    html += '<button class="btn-secondary" type="button" data-act="review-list">복습 목록 보기</button>';
+    html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
     html += '</section>';
   } else {
-    html += '<section class="card"><button class="cta" type="button" data-act="home">홈으로</button></section>';
+    html += '<section class="card">';
+    html += '<button class="cta" type="button" data-act="next-set">다음 세트 계속하기</button>';
+    html += '<button class="btn-secondary" type="button" data-act="review-list">복습 목록 보기</button>';
+    html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
+    html += '</section>';
   }
 
   el('app').innerHTML = html;
   bindSpeak();
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
+  el('app').querySelector('[data-act="review-list"]').addEventListener('click', renderReviewList);
+  el('app').querySelector('[data-act="next-set"]').addEventListener('click', function () { startSession(false); });
   var retryBtn = el('app').querySelector('[data-act="retry"]');
   if (retryBtn) retryBtn.addEventListener('click', function () {
     var keys = wrongKeys.slice();
@@ -2949,6 +3162,14 @@ function onKeyDown(e) {
   }
 
   if (UI.screen === 'diag' && diag) {
+    if (UI.answered) {
+      /* 정답·뜻을 본 뒤에는 Enter/→ 로 다음 문제로 */
+      if (k === 'Enter' || k === 'ArrowRight') {
+        e.preventDefault();
+        if (UI.nextFn) UI.nextFn();
+      }
+      return;
+    }
     if (k === '.') {
       e.preventDefault();
       diagSkip();
