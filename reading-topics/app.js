@@ -321,6 +321,11 @@
       el.innerHTML = S.vbm[k] ? STAR_ON : STAR;
       el.style.color = S.vbm[k] ? 'var(--amber)' : 'var(--text-3)';
       el.style.background = S.vbm[k] ? 'var(--amber-weak)' : 'var(--surface-3)';
+      var vb = document.getElementById('vstar');
+      if (vb) {
+        var cnt = Object.keys(S.vbm).filter(function (x) { return S.vbm[x]; }).length;
+        vb.innerHTML = '북마크한 어휘만 ' + cnt;
+      }
       return;
     }
 
@@ -548,8 +553,8 @@
           lastT = r.t.id;
         }
         h += '<div class="vrow"><div class="vtop"><span class="vw">' + esc(r.v.w) + '</span><span class="vpos">' + esc(r.v.pos) + '</span><span class="vko">' + esc(r.v.ko) + '</span>' +
-          '<button class="spk" data-say="' + esc(r.v.w) + '">' + SPK + '</button>' +
-          '<button class="spk" data-vbm="' + r.vid + '" style="color:' + (S.vbm[r.vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[r.vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[r.vid] ? STAR_ON : STAR) + '</button></div>' +
+          '<button class="spk" data-say="' + esc(r.v.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
+          '<button class="spk" data-vbm="' + r.vid + '" aria-label="어휘 북마크" style="color:' + (S.vbm[r.vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[r.vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[r.vid] ? STAR_ON : STAR) + '</button></div>' +
           (r.v.syn || r.v.ant ? '<div class="vmeta">' + (r.v.syn ? '<span class="syn"><b>SYN</b> ' + esc(r.v.syn) + '</span>' : '') + (r.v.ant ? '<span class="ant"><b>ANT</b> ' + esc(r.v.ant) + '</span>' : '') + '</div>' : '') +
           '<div class="vex">' + exHTML(r.v.ex, r.v.w) + '</div></div>';
       });
@@ -577,7 +582,7 @@
     var w = wrongList();
     var h = '<div class="backrow"><a class="back" href="#/">' + BACK + '주제 목록</a></div>' +
       '<header class="dhead"><div class="dnum">REVIEW</div><h1>틀린 문제 다시 풀기</h1>' +
-      '<div class="den">' + w.length + ' questions</div>' +
+      '<div class="den">' + w.length + '문항</div>' +
       '<div class="dpills"><span class="pill a">채점 후 틀린 문항만 모입니다</span></div></header>';
 
     if (!w.length) {
@@ -586,10 +591,10 @@
       w.forEach(function (row) {
         var m = findQ(row.qid);
         if (!m) return;
-        var a = S.ans[row.qid];
+        var stem = m.q.q || (m.q.passage || '').replace(/<[^>]+>/g, '').replace(/\{\{[A-Za-z0-9]+\}\}/g, '(__)').slice(0, 130);
         h += '<a class="witem" href="#/t/' + row.t.id + '/q/' + row.qid + '">' +
           '<span class="wi">' + (m.meta.reading ? '독해' : '논리') + '</span>' +
-          '<span class="wt"><b>' + row.t.id + '. ' + esc(row.t.ko) + ' · ' + esc(m.q.type || '') + '</b><p>' + esc(m.q.q) + '</p></span>' +
+          '<span class="wt"><b>' + row.t.id + '. ' + esc(row.t.ko) + ' · ' + esc(m.q.type || '') + '</b><p>' + esc(stem) + '</p></span>' +
           '<span class="arw">›</span></a>';
       });
       h += '<div style="margin-top:16px"><button class="btn ghost sm" id="clearWrong">오답 기록 비우기</button></div>';
