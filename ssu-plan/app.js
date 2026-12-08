@@ -1174,7 +1174,8 @@
 
   /* ── 시작 ─────────────────────────────────────── */
   load();
-  state.sel = state.sel ? clamp(state.sel) : clamp(todayKey());
+  /* 저장된 날짜가 지난 날이면 오늘로 열기(매일 아침 오늘 플랜이 뜨도록) */
+  state.sel = (state.sel && d2i(state.sel) >= d2i(todayKey())) ? clamp(state.sel) : clamp(todayKey());
   fillForm(null);
   $('sndBtn').classList.toggle('off', !state.sound);
   $('sndLabel').textContent = state.sound ? '소리 켜짐' : '소리 꺼짐';
