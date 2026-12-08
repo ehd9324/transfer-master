@@ -263,6 +263,7 @@ mark.revword{background:transparent;color:inherit;font-weight:700;text-decoratio
 .qres.ok{color:var(--green)}
 .qres.ng{color:var(--red)}
 .qstem{font-family:var(--serif);font-size:16px;line-height:1.72;color:var(--text);letter-spacing:.002em;overflow-wrap:normal}
+.qstem.kostem{font-family:var(--sans);font-size:15px;font-weight:650;letter-spacing:-.025em;line-height:1.5}
 .qstem .ko{font-family:var(--sans);font-size:13px;color:var(--text-3);display:block;margin-top:6px;letter-spacing:-.01em}
 .grp{margin-top:12px}
 .glabel{font-size:11.5px;font-weight:700;color:var(--text-3);margin-bottom:6px;letter-spacing:.02em}

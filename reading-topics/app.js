@@ -269,7 +269,7 @@
     h += '</div>';
 
     var stem = q.q || (groups.length > 1 ? '두 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?' : '빈칸에 들어갈 말로 가장 적절한 것은?');
-    h += '<div class="qstem">' + esc(stem) + (q.koQ ? '<span class="ko">' + esc(q.koQ) + '</span>' : '') + '</div>';
+    h += '<div class="qstem' + (q.q ? '' : ' kostem') + '">' + esc(stem) + (q.koQ ? '<span class="ko">' + esc(q.koQ) + '</span>' : '') + '</div>';
 
     groups.forEach(function (g, gi) {
       if (groups.length > 1) h += '<div class="glabel">' + esc(g.label || ('빈칸 ' + (gi + 1))) + '</div>';
