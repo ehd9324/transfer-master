@@ -85,33 +85,82 @@ function isLeech(p) { return !!p && (p.fails || 0) >= LEECH_FAILS; }
 function normKo(s) {
   return (s || '').toLowerCase().replace(/[\s·.,!?~()\[\]"'“”…\-:;\/]/g, '');
 }
-function checkAnswer(typed, entry) {
-  var t = normKo(typed);
-  if (!t || t.length < 1) return false;
-  var cands = [entry.mean].concat(entry.ms || []);
-  (entry.syn || []).forEach(function (s) { cands.push(s[1]); });
-  for (var i = 0; i < cands.length; i++) {
-    var c = normKo(cands[i]);
-    if (!c) continue;
-    if (t === c) return true;
-    if (t.length >= 2 && c.length >= 2 && (c.indexOf(t) !== -1 || t.indexOf(c) !== -1)) return true;
+/* 한국어 어미·조사 떼기 (유도리 있는 채점)
+ * '명백한'·'명백하다' → '명백', '보존하다' → '보존', '신중히' → '신중'.
+ * 활용형이 조금 달라도 같은 뜻이면 맞게 채점하려고 써요. 어근이 2글자 이상 남을 때만 뗍니다. */
+var KO_ENDINGS = [
+  '스러운', '스럽게', '스러워', '스럽다', '스러움',
+  '적으로', '적인', '적',
+  '하게', '하기', '하는', '하던', '하다', '한다', '하여', '해서', '하며', '하지', '했던', '했다', '했음',
+  '시키다', '시키는', '시킨', '시켜',
+  '되다', '된다', '되는', '되어',
+  '한', '할', '함', '됨', '된', '될',
+  '히',
+  /* 조사 */
+  '으로서', '으로써', '에서', '에게', '부터', '까지', '보다', '처럼', '마다',
+  '으로', '을', '를', '은', '는', '이', '가', '에', '의', '로', '와', '과', '도', '만'
+];
+function koStem(s) {
+  var t = normKo(s);
+  if (!t) return '';
+  for (var pass = 0; pass < 3; pass++) {
+    var cut = false;
+    for (var i = 0; i < KO_ENDINGS.length; i++) {
+      var suf = KO_ENDINGS[i];
+      if (t.length - suf.length < 2) continue;                 /* 어근 2글자 이상 남을 때만 */
+      if (t.slice(t.length - suf.length) === suf) { t = t.slice(0, t.length - suf.length); cut = true; break; }
+    }
+    if (!cut) break;
   }
-  /* 뜻을 이루는 낱말(2글자 이상) 중 하나라도 맞으면 정답 */
-  var tokens = (entry.mean || '').split(/[,，、/()·\s]+/).filter(function (x) { return x.length >= 2; });
-  for (var j = 0; j < tokens.length; j++) {
-    if (t.indexOf(normKo(tokens[j])) !== -1) return true;
+  return t;
+}
+/* 두 한국어 표현이 같은 뜻인가 — 완전일치 / 포함 / 어근 일치 */
+function koMatch(typed, target) {
+  var ta = normKo(typed), tb = normKo(target);
+  if (!ta || !tb) return false;
+  if (ta === tb) return true;                                   /* 한 글자 뜻도 완전일치는 인정 */
+  if (ta.length < 2 || tb.length < 2) return false;              /* 한 글자 우연 일치는 막아요 */
+  if (ta.indexOf(tb) !== -1 || tb.indexOf(ta) !== -1) return true;
+  var sa = koStem(typed), sb = koStem(target);
+  if (sa === sb) return true;
+  if (sa.length >= 2 && sb.length >= 2 && (sa.indexOf(sb) !== -1 || sb.indexOf(sa) !== -1)) return true;
+  return false;
+}
+function checkAnswer(typed, entry) {
+  if (!entry) return false;
+  var tn = normKo(typed);
+  if (!tn) return false;
+  /* '하다'·'것' 처럼 뜻이 없는 토막만 적은 건 정답으로 치지 않아요 */
+  if (STOP_TOKENS[tn] || STOP_TOKENS[koStem(typed)]) return false;
+  var cands = [entry.mean].concat(entry.ms || []);
+  (entry.syn || []).forEach(function (s) { if (s && s[1]) cands.push(s[1]); });
+  for (var i = 0; i < cands.length; i++) {
+    var c = cands[i];
+    if (!c) continue;
+    if (koMatch(typed, c)) return true;
+    /* 뜻을 이루는 낱말 단위로도 비교 ('보존(하다)' → '보존') */
+    var tokens = String(c).split(/[,，、/()·;:\s]+/);
+    for (var j = 0; j < tokens.length; j++) {
+      var tok = normKo(tokens[j]);
+      if (tok.length < 2 || STOP_TOKENS[tok]) continue;
+      if (koMatch(typed, tokens[j])) return true;
+    }
   }
   return false;
 }
 function checkSense2(typed, entry) {
-  if (!entry.ms || !entry.ms.length) return false;
-  var t = normKo(typed);
-  if (!t) return false;
-  var target = normKo(entry.ms[0].replace(/^\([^)]*\)\s*/, ''));
-  if (t === target) return true;
-  if (t.length >= 2 && target.length >= 2 && (target.indexOf(t) !== -1 || t.indexOf(target) !== -1)) return true;
-  var tokens = entry.ms[0].replace(/^\([^)]*\)\s*/, '').split(/[,，、/()·\s]+/).filter(function (x) { return x.length >= 2; });
-  for (var k = 0; k < tokens.length; k++) { if (t.indexOf(normKo(tokens[k])) !== -1) return true; }
+  if (!entry || !entry.ms || !entry.ms.length) return false;
+  var tn2 = normKo(typed);
+  if (!tn2) return false;
+  if (STOP_TOKENS[tn2] || STOP_TOKENS[koStem(typed)]) return false;
+  var target = String(entry.ms[0]).replace(/^\s*\([^)]*\)\s*/, '');
+  if (koMatch(typed, target)) return true;
+  var tokens = target.split(/[,，、/()·\s]+/);
+  for (var k = 0; k < tokens.length; k++) {
+    var tok = normKo(tokens[k]);
+    if (tok.length < 2 || STOP_TOKENS[tok]) continue;
+    if (koMatch(typed, tokens[k])) return true;
+  }
   return false;
 }
 
@@ -201,14 +250,15 @@ var ORDERS = [
   { id: 'hard-first', label: '고난도부터' },
   { id: 'freq', label: '빈출순' }
 ];
-/* 빠른 객관식 퀴즈 유형·문항 수 */
-var QUIZ_TYPES = ['mean', 'syn', 'conf', 'mix'];
-var QUIZ_TYPE_LABEL = { mean: '뜻 고르기', syn: '동의어', conf: '비슷한 단어', mix: '종합 믹스' };
+/* 빠른 퀴즈 유형·문항 수 */
+var QUIZ_TYPES = ['mean', 'write', 'syn', 'conf', 'mix'];
+var QUIZ_TYPE_LABEL = { mean: '뜻 고르기', write: '뜻 적기', syn: '동의어', conf: '비슷한 단어', mix: '종합 믹스' };
 var QUIZ_TYPE_HINT = {
   mean: '영단어를 보고 한국어 뜻을 골라요',
+  write: '영단어를 보고 한국어 뜻을 직접 적어요. 핵심 뜻만 적어도 맞아요',
   syn: '밑줄 친 단어와 뜻이 가장 가까운 영어 단어를 골라요',
   conf: '문장 빈칸에 알맞은 단어를 골라요',
-  mix: '뜻·동의어·비슷한 단어를 섮어서 나와요'
+  mix: '뜻·동의어·비슷한 단어를 섞어서 나와요'
 };
 var QUIZ_COUNTS = [10, 20, 30];
 function examCount(entry) {
@@ -1033,10 +1083,10 @@ function renderHome() {
       + '<p class="note center" style="margin-top:8px">복습 ' + due.length + '개 · 새 단어 ' + cap + '개</p></div>';
   }
 
-  /* 빠른 객관식 퀴즈 */
+  /* 빠른 퀴즈 */
   html += '<section class="card tight">';
-  html += '<p class="card-k">⚡ 빠른 객관식 퀴즈</p>';
-  html += '<div class="seg dense" role="group" aria-label="퀴즈 유형">';
+  html += '<p class="card-k">⚡ 빠른 퀴즈</p>';
+  html += '<div class="seg dense wrap" role="group" aria-label="퀴즈 유형">';
   QUIZ_TYPES.forEach(function (t) {
     html += '<button type="button" data-quiztype="' + t + '" aria-pressed="' + (quizType() === t ? 'true' : 'false') + '">' + QUIZ_TYPE_LABEL[t] + '</button>';
   });
@@ -1454,7 +1504,12 @@ var quiz = null; /* { type, count, queue:[문제], idx, correct, wrong:[{kind,ke
 
 function quizType() { return QUIZ_TYPES.indexOf(state.quizType) === -1 ? 'mean' : state.quizType; }
 function quizCount() { return QUIZ_COUNTS.indexOf(state.quizCount) === -1 ? 10 : state.quizCount; }
-function quizKindLabel(kind) { return kind === 'syn' ? '동의어' : (kind === 'conf' ? '비슷한 단어' : '뜻 고르기'); }
+function quizKindLabel(kind) {
+  if (kind === 'syn') return '동의어';
+  if (kind === 'conf') return '비슷한 단어';
+  if (kind === 'write') return '뜻 적기';
+  return '뜻 고르기';
+}
 
 /* 퀴즈 풀에서 빼는 것: 고른 난이도 밖 단어, '이미 알아요' 단어 */
 function quizPool() {
@@ -1583,7 +1638,13 @@ function buildConfQuestion(g, target) {
   return { kind: 'conf', key: String(t).toLowerCase(), entry: entry, group: g, target: t, sentence: d.en, ko: d.ko || '', opts: opts };
 }
 
-/* 문제 목록 만들기 (type: mean/syn/conf/mix, count: 문항 수) */
+/* 문제 목록 만들기 (type: mean/write/syn/conf/mix, count: 문항 수) */
+var QUIZ_BUILDERS = {
+  mean: function (w) { return buildMeanQuestion(w); },
+  write: function (w) { return buildWriteQuestion(w); },
+  syn: function (w) { return buildSynQuestion(w); },
+  conf: function (w) { return buildConfQuestion(confGroupFor(w.w), w.w); }
+};
 function buildQuizQueue(type, count) {
   var out = [];
   var want = Math.max(1, count | 0);
@@ -1610,22 +1671,30 @@ function buildQuizQueue(type, count) {
     kinds.forEach(function (k) { perKind[k] = need; });
   }
   var shuffled = shuffle(pool);
-  var made = { mean: [], syn: [] };
+  var made = {};
+  kinds.forEach(function (k) { made[k] = []; });
   for (var i = 0; i < shuffled.length; i++) {
     var w = shuffled[i];
     for (var ki = 0; ki < kinds.length; ki++) {
       var k = kinds[ki];
       if (made[k].length >= perKind[k]) continue;
       if (made[k].length >= need) continue;
-      var q = k === 'syn' ? buildSynQuestion(w) : buildMeanQuestion(w);
+      var build = QUIZ_BUILDERS[k];
+      var q = build ? build(w) : null;
       if (q) made[k].push(q);
     }
     var filled = 0;
     Object.keys(made).forEach(function (k) { filled += made[k].length; });
     if (filled >= need) break;
   }
-  out = out.concat(made.mean, made.syn);
+  kinds.forEach(function (k) { out = out.concat(made[k]); });
   return shuffle(out).slice(0, want);
+}
+
+/* 뜻 적기 문제: 보기 없이 영단어만 주고 한국어 뜻을 입력받아요 */
+function buildWriteQuestion(entry) {
+  if (!entry || !entry.w || !entry.mean) return null;
+  return { kind: 'write', key: String(entry.w).toLowerCase(), entry: entry };
 }
 
 function startQuiz(type, count, retryItems) {
@@ -1635,7 +1704,9 @@ function startQuiz(type, count, retryItems) {
       var entry = BY_WORD[it.key];
       if (!entry) return;
       var q = it.kind === 'syn' ? buildSynQuestion(entry)
-        : (it.kind === 'conf' ? buildConfQuestion(confGroupFor(it.key), entry.w) : buildMeanQuestion(entry));
+        : it.kind === 'conf' ? buildConfQuestion(confGroupFor(it.key), entry.w)
+          : it.kind === 'write' ? buildWriteQuestion(entry)
+            : buildMeanQuestion(entry);
       if (q) queue.push(q);
     });
   } else {
@@ -1660,6 +1731,7 @@ function renderQuizCard() {
   setDday();
   var q = quiz.queue[quiz.idx];
   var e = q.entry;
+  var writing = q.kind === 'write';
   var html = topbarHtml(quiz.idx, quiz.queue.length, 'quiz-quit');
   html += '<section class="card">';
   html += '<div class="study-head"><span class="kind blue">퀴즈 · ' + quizKindLabel(q.kind) + '</span></div>';
@@ -1671,28 +1743,48 @@ function renderQuizCard() {
   } else {
     html += '<div class="word-row"><span class="word">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
     html += '<p class="pos center">' + esc(e.pos) + '</p>';
-    html += '<p class="prompt">' + (q.kind === 'syn'
-      ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
-      : '이 단어의 뜻을 골라요. 모르면 <b>모르겠어요</b>를 눌러요.') + '</p>';
+    if (writing) {
+      html += '<p class="prompt">뜻을 한국말로 적어 봐요. <b>핵심 뜻만 적어도 맞아요.</b><br>모르면 <b>몰라요</b>를 눌러요.</p>';
+      html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
+      html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
+        + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
+      html += '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button>';
+      html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요</p>';
+    } else {
+      html += '<p class="prompt">' + (q.kind === 'syn'
+        ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
+        : '이 단어의 뜻을 골라요. 모르면 <b>모르겠어요</b>를 눌러요.') + '</p>';
+    }
   }
-  html += '<div class="opts">';
-  q.opts.forEach(function (o, i) {
-    html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
-  });
-  html += '</div>';
-  html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button>'
-    + '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button></div>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요</p>';
+  /* 보기가 있는 유형(뜻 고르기·동의어·비슷한 단어) */
+  if (!writing) {
+    html += '<div class="opts">';
+    q.opts.forEach(function (o, i) {
+      html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
+    });
+    html += '</div>';
+    html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button>'
+      + '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button></div>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요</p>';
+  }
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
   bindSpeak();
   el('app').querySelector('[data-act="quiz-quit"]').addEventListener('click', finishQuiz);
-  el('app').querySelectorAll('.opt').forEach(function (b) {
-    b.addEventListener('click', function () { quizAnswer(parseInt(b.getAttribute('data-i'), 10)); });
-  });
-  el('app').querySelector('#quiz-unknown').addEventListener('click', quizUnknown);
-  el('app').querySelector('#quiz-known').addEventListener('click', quizSkipKnown);
+  if (writing) {
+    var wInput = el('answer');
+    if (wInput) wInput.focus();
+    el('quiz-check').addEventListener('click', function () { quizSubmitTyped(false); });
+    el('quiz-dontknow').addEventListener('click', function () { quizSubmitTyped(true); });
+    el('quiz-known').addEventListener('click', quizSkipKnown);
+  } else {
+    el('app').querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () { quizAnswer(parseInt(b.getAttribute('data-i'), 10)); });
+    });
+    el('app').querySelector('#quiz-unknown').addEventListener('click', quizUnknown);
+    el('app').querySelector('#quiz-known').addEventListener('click', quizSkipKnown);
+  }
 }
 
 /* 정답 확인 뒤 해설 */
@@ -1739,7 +1831,7 @@ function quizAnswer(i) {
   var answerHtml = q.kind === 'mean' ? esc(q.entry.mean) : (esc(q.entry.w) + ' · ' + esc(q.entry.mean));
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerHtml, quizExplain(q, picked));
-  ['quiz-unknown', 'quiz-known'].forEach(function (id) { var b = el(id); if (b) b.disabled = true; });
+  quizDisableControls();
   showActionBar('다음 →', quizNext);
 }
 
@@ -1759,7 +1851,44 @@ function quizUnknown() {
   var answerHtml = q.kind === 'mean' ? esc(q.entry.mean) : (esc(q.entry.w) + ' · ' + esc(q.entry.mean));
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(false, '괜찮아요', answerHtml, quizExplain(q, null));
-  ['quiz-unknown', 'quiz-known'].forEach(function (id) { var b = el(id); if (b) b.disabled = true; });
+  quizDisableControls();
+  showActionBar('다음 →', quizNext);
+}
+
+function quizDisableControls() {
+  ['quiz-unknown', 'quiz-known', 'quiz-check', 'quiz-dontknow'].forEach(function (id) {
+    var b = el(id); if (b) b.disabled = true;
+  });
+  var input = el('answer'); if (input) input.disabled = true;
+}
+
+/* 뜻 적기 채점: 기존 관대한 한국어 채점(checkAnswer)을 그대로 써요 */
+function quizSubmitTyped(dontKnow) {
+  if (!quiz || UI.answered) return;
+  var q = quiz.queue[quiz.idx];
+  if (!q || q.kind !== 'write') return;
+  var entry = q.entry;
+  var input = el('answer');
+  var typed = dontKnow ? '' : (input ? input.value.trim() : '');
+  /* 입력창에 '.'만 치고 Enter를 누른 경우도 '몰라요'로 처리 (모바일 키보드) */
+  if (!dontKnow && typed === '.') { dontKnow = true; typed = ''; }
+  if (!dontKnow && !typed) {
+    toast('뜻을 적어 보거나 몰라요를 눌러요');
+    if (input) input.focus();
+    return;
+  }
+  var ok = !dontKnow && checkAnswer(typed, entry);
+  var now = new Date();
+  UI.answered = true;
+  if (ok) quiz.correct++;
+  else { quiz.wrong.push({ kind: 'write', key: q.key }); recordFail(q.key, now); saveState(state); }
+  var body = '';
+  if (!ok && typed) {
+    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>내가 적은 답 · ' + esc(typed) + '</span></div></div>';
+  }
+  body += quizExplain(q, null);
+  el('fb').innerHTML = feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), esc(entry.mean), body);
+  quizDisableControls();
   showActionBar('다음 →', quizNext);
 }
 
@@ -1973,7 +2102,7 @@ function renderCard() {
       + '<button class="btn-quiet" type="button" id="known">이미 알아요</button></div>';
     html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요</p>';
   } else {
-    html += '<p class="prompt">뜻을 한국말로 써 봐요. 모르면 <b>몰라요</b>를 눌러요.</p>';
+    html += '<p class="prompt">뜻을 한국말로 써 봐요. <b>핵심 뜻만 적어도 맞아요.</b><br>모르면 <b>몰라요</b>를 눌러요.</p>';
     html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
     html += '<div class="row"><button class="cta" type="button" id="check" style="min-height:52px;font-size:16px">답 확인</button>'
       + '<button class="btn-secondary" type="button" id="dontknow" style="flex:0 0 34%">몰라요</button></div>';
@@ -2468,6 +2597,24 @@ function onKeyDown(e) {
     var qq = quiz.queue[quiz.idx];
     if (!qq) return;
     if (!UI.answered) {
+      /* 한글 조합 중(Enter·.)에 건드리지 않아요 — 조합을 끝내는 키를 채점에 쓰지 않음 */
+      if (qq.kind === 'write') {
+        if (k === 'Process' || e.isComposing || e.keyCode === 229) return;
+        if (k === 'K' || (k === 'k' && e.shiftKey)) { e.preventDefault(); quizSkipKnown(); return; }
+        if (k === '.') {
+          /* 입력창에 다른 답을 쓰는 중이면 '.'은 그냥 글자로 둬요 */
+          var wIn = el('answer');
+          var wTyped = wIn ? wIn.value.trim() : '';
+          if (!typing || !wTyped || wTyped === '.') {
+            e.preventDefault();
+            if (wIn) wIn.value = '';
+            quizSubmitTyped(true);
+          }
+          return;
+        }
+        if (k === 'Enter') { e.preventDefault(); quizSubmitTyped(false); return; }
+        return;
+      }
       if (k === 'K' || k === 'k') { e.preventDefault(); quizSkipKnown(); return; }
       if (k === '.') { e.preventDefault(); quizUnknown(); return; }
       if (k.length === 1 && k >= '1' && k <= String(qq.opts.length)) {
@@ -2526,6 +2673,7 @@ if (typeof module !== 'undefined' && module.exports) {
     sleepNudgeNeeded: sleepNudgeNeeded, isEvening: isEvening,
     nextDue: nextDue, isMastered: isMastered, isLeech: isLeech,
     normKo: normKo, checkAnswer: checkAnswer, checkSense2: checkSense2,
+    koStem: koStem, koMatch: koMatch, KO_ENDINGS: KO_ENDINGS,
     buildGroups: buildGroups, pickNewWords: pickNewWords,
     forecastReviews: forecastReviews, cappedNewCount: cappedNewCount,
     buildMcOptions: buildMcOptions, shuffle: shuffle, blankState: blankState,
@@ -2541,6 +2689,7 @@ if (typeof module !== 'undefined' && module.exports) {
     timeLabel: timeLabel, DIFFICULTIES: DIFFICULTIES, ORDERS: ORDERS, TIER_LABEL: TIER_LABEL,
     examByName: examByName, targetExamName: targetExamName, examTs: examTs,
     buildSynOptions: buildSynOptions, buildMeanQuestion: buildMeanQuestion,
+    buildWriteQuestion: buildWriteQuestion,
     buildSynQuestion: buildSynQuestion, buildConfQuestion: buildConfQuestion,
     buildQuizQueue: buildQuizQueue, confGroupFor: confGroupFor,
     QUIZ_TYPES: QUIZ_TYPES, QUIZ_COUNTS: QUIZ_COUNTS, QUIZ_TYPE_LABEL: QUIZ_TYPE_LABEL,

@@ -2,7 +2,7 @@
  * 앱 셸(index/app/sw/manifest)은 network-first: 온라인이면 새 코드를 바로 받아요.
  * 단어 데이터(words.json, confusables.json)와 아이콘은 cache-first: 오프라인에서도 바로 떠요.
  */
-var CACHE = 'memapp-v4';
+var CACHE = 'memapp-v5';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',

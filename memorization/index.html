@@ -282,6 +282,9 @@
   }
   [data-theme="dark"] .seg button[aria-pressed="true"] { background: var(--surface-3); box-shadow: none; }
   .seg.dense button { font-size: 13px; padding: 8px 0; min-height: 38px; letter-spacing: -0.02em; }
+  /* 퀴즈 유형처럼 항목이 많은 세그먼트는 두 줄로 접어요 (390px에서도 잘리지 않게) */
+  .seg.wrap { flex-wrap: wrap; }
+  .seg.wrap button { flex: 0 0 calc(33.333% - 3px); }
 
   /* ---------- 버튼 ---------- */
   button {
