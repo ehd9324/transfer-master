@@ -768,6 +768,10 @@
     return a;
   }
   function pad2(n) { return n < 10 ? '0' + n : String(n); }
+  function topPage() {
+    try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+    catch (e) { try { window.scrollTo(0, 0); } catch (e2) {} }
+  }
   function plain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ''); }
 
   function scopeKeys(scope, arg) {
@@ -1083,6 +1087,7 @@
       '<p class="cfhint" id="cfHint"></p>' +
       '<div class="stfoot"><div class="stfoot-in" id="cfFoot"></div></div>';
     $('#app').innerHTML = h;
+    topPage();
     var q = $('#cfQuit');
     if (q) q.addEventListener('click', function () { quitCards(); });
     var cf = $('#cf');
@@ -1195,6 +1200,7 @@
     }
     h += '</div>';
     $('#app').innerHTML = h;
+    topPage();
     var keysCache = CARD.keys.slice();
     var titleCache = CARD.title;
     var a1 = $('#resCardsAgain'); if (a1) a1.addEventListener('click', function () { startCardsKeys(miss.slice(), '모른 단어 다시'); });
@@ -1262,6 +1268,7 @@
     h += '<div class="stfoot"><div class="stfoot-in test"><div class="tf-n"><b id="tfn">0</b> / ' + n + ' 응답</div>' +
       '<button class="btn primary" id="tSubmit">채점하기</button></div></div>';
     $('#app').innerHTML = h;
+    topPage();
     $$('.tch').forEach(function (b) {
       b.addEventListener('click', function () { pickChoice(+b.getAttribute('data-q'), +b.getAttribute('data-c')); });
     });
@@ -1382,6 +1389,7 @@
     }
     h += '</div>';
     $('#app').innerHTML = h;
+    topPage();
 
     var wrongKeys = wrong.map(function (r) { return r.q.key; });
     var a1 = $('#resTestAgain');
@@ -1400,6 +1408,7 @@
       '<div class="res-acts"><a class="btn primary" href="#/' + (mode === 'test' ? 'test' : 'cards') + '/all">전체 259단어로 시작</a>' +
       '<a class="btn ghost" href="#/study/' + (mode === 'test' ? 'cards' : 'test') + '">' + (mode === 'test' ? '암기카드로' : '실전 테스트로') + '</a></div></div></div>';
     $('#app').innerHTML = h;
+    topPage();
     paintHead();
   }
 

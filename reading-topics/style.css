@@ -527,7 +527,7 @@ kbd{font-family:var(--serif);font-size:10.5px;font-weight:700;border:1px solid v
 .wl-h{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;min-width:0}
 .wl-h b{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.005em}
 .wl-h .pos{font-family:var(--serif);font-style:italic;font-size:11px;color:var(--text-3)}
-.wl-h .t{font-size:10.5px;color:var(--text-3);font-weight:650;margin-left:auto;white-space:nowrap}
+.wl-h .t{font-size:10.5px;color:var(--text-3);font-weight:650;margin-left:auto;white-space:nowrap;max-width:52%;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}
 .wl-k{font-size:13px;color:var(--text-2);font-weight:650;margin-top:2px}
 .wl-x{font-size:11.5px;color:var(--text-3);margin-top:4px;font-weight:600;line-height:1.5}
 .wl-x .ans-ok{color:var(--green)}
