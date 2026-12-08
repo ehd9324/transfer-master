@@ -1,0 +1,829 @@
+[
+  {
+    "id": 1,
+    "cat": "behavior",
+    "ko": "확증편향",
+    "en": "Confirmation Bias",
+    "field": "인지심리 · 판단",
+    "hook": "정보가 많아질수록 사람은 진실이 아니라 자기 확신에 가까워진다.",
+    "bg": {
+      "lead": "확증편향은 <b>자기 믿음과 일치하는 정보는 낮은 기준으로 받아들이고, 어긋나는 정보는 높은 기준으로 심사하는</b> 인지 경향이다. 사람은 가설을 검증할 때 반증 사례를 찾기보다 일치 사례를 모으고, 그렇게 모은 사례로 다시 자기 믿음을 강화한다. 진보·보수 패널이 같은 사안을 두고 서로 다른 결론에 도달하는 것도, 정보가 부족해서가 아니라 같은 정보를 서로 다르게 심사하기 때문이다.",
+      "points": [
+        "<span class='t'>선택적 노출</span> — 사람은 자기 견해를 지지하는 매체·게시물을 더 오래 본다. 노출 자체가 편향되어 있으면 이후의 추론도 편향될 수밖에 없다.",
+        "<span class='t'>비대칭 심사 기준</span> — 같은 방법론적 결함도 우리 편 연구에서는 관대하게, 상대 편 연구에서는 치명적으로 평가한다(신념 유지 편향).",
+        "<span class='t'>알고리즘 에코 체임버</span> — 추천 시스템은 체류 시간을 최대화하는 콘텐츠를 보여 주고, 그 콘텐츠는 대개 이미 동의하는 내용이다. 개인의 편향이 구조적으로 증폭된다.",
+        "<span class='t'>정보 결핍 모델의 한계</span> — ‘지식이 부족해서 잘못 믿는다’는 설명은 팩트체크의 효과를 과대평가한다. 많은 경우 문제는 지식의 양이 아니라 정보를 처리하는 방식이다."
+      ],
+      "vs": {
+        "titleA": "확증편향 (개인 인지)",
+        "titleB": "에코 체임버 (구조·환경)",
+        "rows": [
+          {
+            "k": "층위",
+            "a": "개인의 정보 처리 습관",
+            "b": "플랫폼·미디어 환경의 구조"
+          },
+          {
+            "k": "작동",
+            "a": "일치 정보는 수용, 불일치 정보는 폄하",
+            "b": "추천·팔로우 구조가 동질 정보만 공급"
+          },
+          {
+            "k": "결과",
+            "a": "과신과 신념 강화",
+            "b": "집단 단위의 양극화"
+          },
+          {
+            "k": "처방",
+            "a": "반증 사례 찾기, 판단 유보 훈련",
+            "b": "추천 투명성, 정보 다양성 노출"
+          }
+        ]
+      },
+      "news": "2025년 이후 플랫폼 추천 알고리즘의 투명성 의무(EU 디지털서비스법)와 함께, 대화형 AI가 사용자의 견해에 동조하는 경향(sycophancy)이 논쟁이 되었다. AI가 반대 의견을 제시하지 않으면 확증편향은 사람과 사람 사이에서만이 아니라 사람과 기계 사이에서도 강화된다.",
+      "exam": "지문은 대개 <b>‘정보가 많으면 편향이 줄어든다’는 통념 → however, 정보 과잉이 오히려 확신을 강화한다</b>의 구조로 나온다. 빈칸 문제에서는 however 뒤에 오는 ‘역설적 결론’이 정답이 되고, 내용일치 문제에서는 ‘팩트체크가 효과 없다’가 아니라 ‘효과가 기대만큼 크지 않다’는 정도 차이를 구분해야 한다."
+    },
+    "vocab": [
+      {
+        "w": "bias",
+        "pos": "n.",
+        "ko": "편향, 치우침",
+        "syn": "partiality, prejudice",
+        "ant": "impartiality, objectivity",
+        "ex": "Confirmation bias leads readers to treat congenial evidence as conclusive."
+      },
+      {
+        "w": "predispose",
+        "pos": "v.",
+        "ko": "미리 기울게 하다",
+        "syn": "incline, dispose",
+        "ant": "dissuade",
+        "ex": "Familiarity with a claim predisposes us to accept further claims of the same kind."
+      },
+      {
+        "w": "refute",
+        "pos": "v.",
+        "ko": "반박하다, 반증하다",
+        "syn": "disprove, rebut",
+        "ant": "confirm, corroborate",
+        "ex": "A single well-designed experiment can refute a hypothesis that a thousand anecdotes support."
+      },
+      {
+        "w": "corroborate",
+        "pos": "v.",
+        "ko": "뒷받침하다, 입증하다",
+        "syn": "substantiate, verify",
+        "ant": "contradict",
+        "ex": "Participants searched for material that would corroborate their initial judgment."
+      },
+      {
+        "w": "selective",
+        "pos": "adj.",
+        "ko": "선택적인, 가려 받아들이는",
+        "syn": "discriminating, partial",
+        "ant": "indiscriminate",
+        "ex": "Selective exposure to partisan news hardens attitudes over time."
+      },
+      {
+        "w": "chamber",
+        "pos": "n.",
+        "ko": "방, 밀폐된 공간",
+        "syn": "enclosure, compartment",
+        "ant": "open forum",
+        "ex": "An echo chamber returns a person's own opinions in a louder voice."
+      },
+      {
+        "w": "polarization",
+        "pos": "n.",
+        "ko": "양극화",
+        "syn": "division, split",
+        "ant": "convergence",
+        "ex": "Political polarization deepens when each camp reads only its own coverage."
+      },
+      {
+        "w": "dismiss",
+        "pos": "v.",
+        "ko": "일축하다, 묵살하다",
+        "syn": "discount, reject",
+        "ant": "entertain, consider",
+        "ex": "Evidence that threatens a belief is often dismissed as methodologically flawed."
+      },
+      {
+        "w": "congenial",
+        "pos": "adj.",
+        "ko": "마음에 맞는, 듣기 좋은",
+        "syn": "agreeable, sympathetic",
+        "ant": "uncongenial, discordant",
+        "ex": "We audit congenial findings less strictly than uncongenial ones."
+      },
+      {
+        "w": "insulate",
+        "pos": "v.",
+        "ko": "차단하다, 고립시키다",
+        "syn": "isolate, shield",
+        "ant": "expose",
+        "ex": "Personalized feeds insulate users from views they would find uncomfortable."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 문장 삽입",
+        "passage": "Psychologists once assumed that ignorance was the engine of false belief. If people who trusted rumors were simply given more information — more data, more expert testimony — they would, it was thought, correct themselves. <clue>Yet</clue> studies of online news consumption point the other way. Readers who consult many sources do not become more balanced; they become more efficient at selecting the sources that agree with them. {{A}} The problem, in other words, is not a shortage of facts but an appetite that decides in advance which facts to swallow.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "Exposure to a wider range of information can therefore strengthen rather than weaken a settled conviction.",
+              "Education is consequently the only reliable cure for political disagreement.",
+              "Misinformation spreads faster than corrections because it is more entertaining.",
+              "Platforms should therefore be required to label every opinion as fact or fiction.",
+              "Readers who avoid the news altogether are the least biased of all."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "Yet 뒤에서 ‘정보가 많을수록 균형 잡힌다’는 예상이 뒤집히므로, 빈칸은 그 반전을 정리하는 문장이어야 한다.",
+        "ko": "심리학자들은 한때 무지가 그릇된 믿음의 엔진이라고 가정했다. 소문을 믿는 사람들에게 정보를 더 주기만 하면 스스로 교정될 것이라고 생각했다. 그러나 온라인 뉴스 소비 연구는 정반대를 가리킨다. 여러 출처를 찾는 독자들은 더 균형 잡히는 것이 아니라, 자기에게 동의하는 출처를 더 효율적으로 골라내게 된다. 다시 말해, 넓은 범위의 정보에 노출되는 것이 굳어진 확신을 약화시키기보다 오히려 강화할 수 있다. 문제는 사실의 부족이 아니라, 어떤 사실을 삼킬지 미리 결정해 버린 식욕이다.",
+        "logic": "① 통념: 정보 부족 → 오류. ② 반전 신호: ‘Yet studies … point the other way.’ ③ 근거: 많은 출처를 보는 독자가 균형 잡히지 않고 ‘동의하는 출처를 더 잘 고른다’. ④ 결론: ‘넓은 정보 노출이 확신을 강화할 수 있다’가 반전의 정확한 정리다. 빈칸 뒤 ‘not a shortage of facts but an appetite’도 이 방향을 확인해 준다.",
+        "wrong": [
+          "② 교육이 유일한 해법 — 지문은 교육의 효과를 논하지 않았고, ‘유일한’은 지나친 단정이다.",
+          "③ 가짜 정보가 더 빨리 퍼진다 — 매력성 때문이라는 설명은 지문에 없고, 반전의 핵심(정보 과잉의 역설)도 아니다.",
+          "④ 플랫폼 규제 — 지문은 규제를 주장하지 않는다. 정책 제안은 글의 논지와 무관하다.",
+          "⑤ 뉴스를 안 보는 사람이 가장 편향이 적다 — 언급되지 않았고, ‘정보 욕구’라는 핵심과 어긋난다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Confidence Trap",
+      "text": "Conventional wisdom holds that stubborn belief is a problem of ignorance. If people who cling to false views were simply given more information — more data, more studies, more expert testimony — they would, it is assumed, revise their opinions. Psychologists call this the deficit model: error is a shortage of facts, and education is the cure.\n<rev>However, a growing body of research suggests that the model gets the problem backwards: the more information people acquire, the more skillfully they can defend what they already believe.</rev> In a classic experiment, participants read two studies on capital punishment, one supporting deterrence and one undermining it. Both studies contained identical methodological flaws. Supporters of the death penalty found the pro-deterrence study persuasive and the other hopelessly flawed; opponents did exactly the reverse. Nobody moved toward the truth. Everyone moved toward confidence.\nOnline, the same mechanism operates at scale. Recommendation systems learn what holds attention, and what holds attention is rarely what challenges it. The consequence is not a public that knows nothing, but a public that knows a great deal about a narrow slice of reality and mistakes that slice for the whole. This is why fact-checking, though valuable, so often disappoints: a correction arrives as one more item to be sorted by an appetite formed long before the correction was written.",
+      "revWord": "However",
+      "ko": "상식은 고집스러운 신념을 무지의 문제로 본다. 그릇된 견해를 붙드는 사람들에게 정보를 더 주기만 하면 — 더 많은 데이터, 더 많은 연구, 더 많은 전문가 증언을 주면 — 그들은 의견을 수정할 것이라고 가정한다. 심리학자들은 이를 결핍 모델이라 부른다. 오류는 사실의 부족이며, 교육이 치료제라는 것이다.\n그러나 점점 더 많은 연구는 이 모델이 문제를 거꾸로 본다고 시사한다. 사람들이 정보를 더 많이 얻을수록, 이미 믿는 것을 더 능숙하게 변호하게 된다는 것이다. 한 고전적 실험에서 참가자들은 사형제에 관한 두 연구를 읽었다. 하나는 억제 효과를 지지했고, 다른 하나는 이를 약화시켰다. 두 연구에는 동일한 방법론적 결함이 있었다. 사형제 지지자들은 지지 연구를 설득력 있다고 보았고 다른 연구는 희망 없이 결함투성이로 보았다. 반대자들은 정확히 그 반대였다. 아무도 진실 쪽으로 움직이지 않았다. 모두 확신 쪽으로 움직였다.\n온라인에서도 같은 메커니즘이 대규모로 작동한다. 추천 시스템은 주의를 붙드는 것이 무엇인지 학습하고, 주의를 붙드는 것은 좀처럼 자신을 흔드는 것이 아니다. 그 결과는 아무것도 모르는 대중이 아니라, 현실의 좁은 한 조각을 아주 잘 알면서 그 조각을 전체로 착각하는 대중이다. 팩트체크가 가치 있음에도 자주 실망스러운 이유가 여기에 있다. 교정은, 그 교정이 쓰이기 훨씬 전에 형성된 식욕이 분류해야 할 또 하나의 항목으로 도착할 뿐이다.",
+      "questions": [
+        {
+          "q": "Which of the following best summarizes the main point of the passage?",
+          "koQ": "다음 중 이 글의 요지를 가장 잘 요약한 것은?",
+          "type": "주제",
+          "choices": [
+            "More information does not correct biased judgment because people process evidence in ways that protect existing beliefs.",
+            "Capital punishment research is unreliable because both sides design studies to support their conclusions.",
+            "Fact-checking should be abandoned since audiences ignore corrections entirely.",
+            "Recommendation algorithms are the primary cause of political ignorance in modern democracies.",
+            "Education is the most effective remedy for the spread of false beliefs."
+          ],
+          "answer": 0,
+          "ko": "정보가 더 많아져도 판단이 교정되지 않는 까닭은 사람들이 기존 신념을 보호하는 방식으로 증거를 처리하기 때문이다.",
+          "logic": "1문단은 ‘결핍 모델(정보 부족 = 오류)’을 소개하고, however 뒤 2문단에서 ‘정보가 많을수록 자기 믿음을 더 잘 변호한다’로 뒤집는다. 사형제 실험은 이 주장의 근거이고, 마지막 문장의 팩트체크 논평은 결론의 부연이다. 따라서 요지는 ①이다.",
+          "wrong": [
+            "② 사형제 연구가 신뢰할 수 없다 — 연구는 예시일 뿐, 글의 논지는 연구의 신뢰성이 아니다.",
+            "③ 팩트체크를 완전히 포기해야 한다 — 지문은 ‘가치 있음에도 실망스럽다’고 했을 뿐 폐기를 주장하지 않는다(정도 과장).",
+            "④ 알고리즘이 무지의 주원인 — 글은 ‘무지’가 아니라 ‘편향된 처리’를 말하며, 알고리즘은 증폭 요인으로만 등장한다.",
+            "⑤ 교육이 가장 효과적 — 결핍 모델의 주장이며, 글은 이를 반박 대상으로 삼았다."
+          ]
+        },
+        {
+          "q": "According to the passage, why does fact-checking often produce disappointing results?",
+          "koQ": "지문에 따르면 팩트체크가 자주 실망스러운 결과를 낳는 이유는?",
+          "type": "내용 불일치·추론",
+          "choices": [
+            "Fact-checkers focus on trivial claims rather than on important political disputes.",
+            "Corrections reach audiences only after the false belief has become a cultural norm.",
+            "Corrections are usually written by people who share the audience's assumptions.",
+            "Most readers never encounter fact-checks because algorithms hide them.",
+            "A correction is received by a mind whose preferences were already fixed before it arrived."
+          ],
+          "answer": 4,
+          "ko": "교정은 그것이 도착하기 전에 이미 취향이 굳어진 마음에 의해 받아들여진다.",
+          "logic": "마지막 문장 “a correction arrives as one more item to be sorted by an appetite formed long before the correction was written”이 근거다. 즉 교정의 내용 문제가 아니라, 교정을 분류할 ‘식욕(선호)’이 이미 형성되어 있다는 수용 구조의 문제다.",
+          "wrong": [
+            "③ 교정 작성자가 독자와 같은 가정을 공유한다 — 지문에 없는 내용이며, 작성자의 태도가 원인이 아니다.",
+            "① 사소한 주장만 검증한다 — 언급 없음.",
+            "② 문화적 규범이 된 뒤에야 도달한다 — ‘시점’ 문제로 왜곡했다. 지문의 핵심은 시점이 아니라 선호의 선형성이다.",
+            "④ 알고리즘이 팩트체크를 숨긴다 — 알고리즘은 추천 맥락으로만 언급되었고, 숨긴다는 서술은 없다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "cat": "behavior",
+    "ko": "손실회피",
+    "en": "Loss Aversion",
+    "field": "행동경제학 · 전망이론",
+    "hook": "같은 크기의 이득과 손실이라면, 손실의 아픔이 약 두 배 크게 남는다.",
+    "bg": {
+      "lead": "손실회피는 <b>이득에서 얻는 기쁨보다 같은 크기의 손실에서 느끼는 고통을 더 크게 평가하는</b> 경향이다. 카너먼과 트버스키의 전망이론(1979)에 따르면 사람은 최종 자산 상태가 아니라 <b>준거점(reference point)</b> 대비 변화로 만족을 느끼며, 손실 영역의 가치함수 기울기가 이득 영역보다 가파르다. 사업이 흔들릴 때, 주식이 빠질 때 느끼는 압박이 ‘계산상 손해’보다 훨씬 큰 이유다.",
+      "points": [
+        "<span class='t'>준거점 의존</span> — 같은 100만 원도 ‘번 돈’인지 ‘잃은 돈을 만회한 돈’인지에 따라 다르게 느껴진다. 준거점이 바뀌면 합리적 계산도 바뀐다.",
+        "<span class='t'>처분효과</span> — 이익 본 종목은 빨리 팔고 손실 종목은 오래 들고 있는 행태. 손실을 ‘확정’하는 순간의 고통을 피하려는 것이다.",
+        "<span class='t'>위험 추구의 반전</span> — 이득 영역에서는 위험을 회피하지만, 손실 영역에서는 손실을 만회하려 위험을 더 감수한다(주식 물타기, 판돈 키우기).",
+        "<span class='t'>정책 저항</span> — 기존 혜택을 없애고 더 큰 혜택으로 바꾸는 개혁도 ‘빼앗긴다’는 느낌 때문에 격렬한 저항을 부른다. 손실회피는 정치적 현상이기도 하다."
+      ],
+      "vs": {
+        "titleA": "손실회피 (전망이론)",
+        "titleB": "기대효용 (합리적 선택)",
+        "rows": [
+          {
+            "k": "평가 기준",
+            "a": "준거점 대비 이득·손실",
+            "b": "최종 자산의 절대 수준"
+          },
+          {
+            "k": "가중",
+            "a": "손실 ≈ 이득의 2배",
+            "b": "동일한 화폐 가치"
+          },
+          {
+            "k": "위험 태도",
+            "a": "이득엔 회피, 손실엔 추구",
+            "b": "일관된 위험 선호"
+          },
+          {
+            "k": "예측",
+            "a": "손절 지연, 개혁 저항",
+            "b": "기대값이 크면 수용"
+          }
+        ]
+      },
+      "news": "변동성이 큰 장세가 이어질 때마다 개인투자자의 ‘손실 종목 장기 보유’와 ‘물타기’가 반복적으로 관찰된다. 2025~2026년 금리·환율 불확실성 국면에서도 같은 행태가 보고되며, 손실회피는 투자 심리 기사에서 가장 자주 인용되는 개념이 되었다.",
+      "exam": "지문은 <b>‘손실회피는 단순한 비합리’라는 통념 → however, 불확실하고 반복 불가능한 환경에서는 오히려 적응적 규칙</b>으로 뒤집는 구조가 많다. 빈칸은 ‘losses loom larger than gains’류의 결론, 또는 ‘손실 회피가 반드시 오류는 아니다’라는 유보 문장이 정답이 된다."
+    },
+    "vocab": [
+      {
+        "w": "aversion",
+        "pos": "n.",
+        "ko": "혐오, 회피",
+        "syn": "dislike, reluctance",
+        "ant": "attraction, appetite",
+        "ex": "Loss aversion explains why investors hold losing stocks too long."
+      },
+      {
+        "w": "incur",
+        "pos": "v.",
+        "ko": "(손실·비용을) 입다, 초래하다",
+        "syn": "sustain, suffer",
+        "ant": "avoid, escape",
+        "ex": "People will pay a premium to avoid incurring a small certain loss."
+      },
+      {
+        "w": "asymmetry",
+        "pos": "n.",
+        "ko": "비대칭",
+        "syn": "imbalance",
+        "ant": "symmetry, parity",
+        "ex": "The asymmetry between gains and losses is the core of prospect theory."
+      },
+      {
+        "w": "reference point",
+        "pos": "n.",
+        "ko": "준거점, 기준점",
+        "syn": "benchmark, baseline",
+        "ant": "absolute level",
+        "ex": "A raise feels generous or insulting depending on the reference point."
+      },
+      {
+        "w": "reluctant",
+        "pos": "adj.",
+        "ko": "꺼리는, 내키지 않는",
+        "syn": "hesitant, unwilling",
+        "ant": "eager, willing",
+        "ex": "Owners are reluctant to close a business at a loss, even when closure is rational."
+      },
+      {
+        "w": "magnitude",
+        "pos": "n.",
+        "ko": "크기, 규모",
+        "syn": "scale, extent",
+        "ant": "triviality",
+        "ex": "The perceived magnitude of a loss exceeds that of an equal gain."
+      },
+      {
+        "w": "offset",
+        "pos": "v.",
+        "ko": "상쇄하다",
+        "syn": "counterbalance, compensate",
+        "ant": "aggravate",
+        "ex": "Future profits must be large enough to offset the pain of a present loss."
+      },
+      {
+        "w": "volatile",
+        "pos": "adj.",
+        "ko": "변동이 심한",
+        "syn": "unstable, erratic",
+        "ant": "stable, steady",
+        "ex": "In volatile markets, loss aversion tightens its grip on ordinary investors."
+      },
+      {
+        "w": "disposition effect",
+        "pos": "n.",
+        "ko": "처분효과",
+        "syn": "premature selling",
+        "ant": "loss realization",
+        "ex": "The disposition effect leads traders to sell winners and keep losers."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 결론 추론",
+        "passage": "Standard economic models assume that people judge options by their final outcomes: a policy that leaves everyone richer should be popular. Yet a reform that replaces an existing benefit with a larger one routinely provokes resistance out of all proportion to the actual change. {{A}} What matters to the people affected is not the level of welfare they end up with but the direction in which they have moved from where they stand.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "The explanation lies in how heavily a loss is weighed against a gain of equal size.",
+              "The explanation lies in the public's inability to understand complex legislation.",
+              "Reforms therefore fail whenever they are proposed by an unpopular government.",
+              "Voters consistently prefer policies that cost the state nothing at all.",
+              "Economists should abandon the study of welfare altogether."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "빈칸 뒤 문장이 ‘최종 후생 수준’이 아니라 ‘준거점에서 움직인 방향’이 중요하다고 정리하므로, 그 원리인 손실회피를 지목해야 한다.",
+        "ko": "표준 경제학 모형은 사람들이 최종 결과로 선택지를 평가한다고 가정한다. 모두를 더 부유하게 만드는 정책은 인기를 얻어야 한다. 그러나 기존 혜택을 더 큰 혜택으로 대체하는 개혁은 실제 변화에 비해 터무니없이 큰 저항을 일으킨다. 그 설명은 같은 크기의 이득에 비해 손실이 얼마나 무겁게 저울질되는지에 있다. 당사자들에게 중요한 것은 결국 도달한 후생 수준이 아니라, 현재 위치에서 어느 방향으로 움직였는가이다.",
+        "logic": "① 통념: 최종 결과로 평가한다. ② 반전: 더 큰 혜택으로 바꿔도 저항이 크다(Yet). ③ 빈칸 뒤: ‘수준’이 아니라 ‘준거점에서의 이동 방향’이 중요하다 → 이는 손실회피의 준거점 의존 구조다. 따라서 ‘손실이 이득보다 무겁게 평가된다’가 원인 설명으로 정확하다.",
+        "wrong": [
+          "② 국민이 복잡한 법을 이해하지 못한다 — 이해 부족은 지문의 근거가 아니며, ‘방향’이라는 핵심을 설명하지 못한다.",
+          "③ 인기 없는 정부의 개혁은 실패한다 — 정치적 인기 요인은 제시되지 않았다.",
+          "④ 국민은 국가 비용이 없는 정책만 선호한다 — ‘무비용’은 지문에 없는 개념이다.",
+          "⑤ 경제학은 후생 연구를 포기해야 한다 — 지나친 결론이며 글의 논지와 무관하다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Price of a Loss",
+      "text": "Ask people whether they would accept a coin toss that pays $150 for heads and costs them $100 for tails, and most refuse. The expected value of the bet is positive, so a purely rational agent should take it. Economists have long treated this refusal as a textbook error, evidence that ordinary minds cannot compute what is plainly in their interest.\n<rev>However, the refusal may be less foolish than it looks, for the calculation assumes something the real world rarely provides: a large number of identical bets.</rev> If you can play the game a thousand times, the law of averages will indeed deliver a profit. If you can play it once, a single tails leaves you $100 poorer, and if that $100 was the rent, the loss is not a statistic but an event. Loss aversion, on this reading, is not a failure to calculate; it is a rule that evolved for a world of one-shot risks, where ruin is permanent and recovery is slow.\nThe distinction matters for policy. A government that dismisses public resistance to reform as irrational arithmetic is likely to keep losing the argument. People are not weighing final outcomes; they are weighing what they stand to lose from where they now stand. Any serious proposal must therefore address the loss before it advertises the gain.",
+      "revWord": "However",
+      "ko": "앞면이 나오면 150달러를 받고 뒷면이 나오면 100달러를 잃는 동전 던지기를 받아들이겠느냐고 물으면, 대부분 거절한다. 이 내기의 기대값은 양수이므로 순수하게 합리적인 행위자라면 받아들여야 한다. 경제학자들은 오랫동안 이 거절을 교과서적인 오류, 즉 평범한 정신이 명백히 자기 이익인 것을 계산하지 못한다는 증거로 취급했다.\n그러나 그 거절은 보기보다 어리석지 않을 수 있다. 그 계산은 현실이 좀처럼 제공하지 않는 무언가를 전제하기 때문이다. 바로 동일한 내기를 아주 여러 번 할 수 있다는 전제다. 그 게임을 천 번 할 수 있다면 큰 수의 법칙이 실제로 이익을 안겨 줄 것이다. 한 번만 할 수 있다면, 뒷면 한 번에 당신은 100달러 더 가난해지고, 그 100달러가 월세였다면 그 손실은 통계가 아니라 사건이다. 이런 해석에서 손실회피는 계산의 실패가 아니라, 파멸이 영구적이고 회복이 느린 일회성 위험의 세계를 위해 진화한 규칙이다.\n이 구분은 정책에서 중요하다. 개혁에 대한 대중의 저항을 비합리적 셈법이라며 일축하는 정부는 계속해서 논쟁에서 질 가능성이 크다. 사람들은 최종 결과를 저울질하는 것이 아니라, 지금 서 있는 자리에서 잃을 수 있는 것을 저울질한다. 따라서 진지한 제안은 이득을 광고하기 전에 먼저 손실을 다루어야 한다.",
+      "questions": [
+        {
+          "q": "The author's primary purpose is to",
+          "koQ": "글쓴이의 주된 목적은?",
+          "type": "주제·목적",
+          "choices": [
+            "argue that loss aversion can be a sensible rule rather than a mere computational error.",
+            "prove that expected-value calculations are always irrelevant to human decisions.",
+            "explain why governments should never attempt to reform existing benefits.",
+            "compare the accuracy of economic models across different countries.",
+            "show that people who gamble are more rational than those who refuse to."
+          ],
+          "answer": 0,
+          "ko": "손실회피가 단순한 계산 오류가 아니라 합리적 규칙일 수 있음을 논증하는 것.",
+          "logic": "1문단은 손실회피를 ‘교과서적 오류’로 보는 통념을 제시하고, however 뒤에서 ‘일회성 위험의 세계에서는 적응적’이라고 뒤집는다. 3문단은 이를 정책에 적용한다. 따라서 목적은 손실회피의 재평가(①)다.",
+          "wrong": [
+            "② 기대값 계산이 늘 무의미하다 — 글은 ‘반복 가능한 내기에서는 유효하다’고 인정하므로 ‘항상’은 과장이다.",
+            "③ 정부가 개혁을 절대 시도하지 말아야 한다 — ‘손실을 먼저 다루라’는 처방이지 개혁 포기가 아니다.",
+            "④ 국가 간 모형 정확도 비교 — 비교 대상이 아니다.",
+            "⑤ 도박하는 사람이 더 합리적 — 지문은 도박의 합리성을 논하지 않는다."
+          ]
+        },
+        {
+          "q": "It can be inferred from the passage that a reform proposal is most likely to succeed if it",
+          "koQ": "지문으로부터 추론할 수 있는 것으로, 개혁안이 성공할 가능성이 가장 높은 경우는?",
+          "type": "추론",
+          "choices": [
+            "promises the largest possible increase in total national income.",
+            "avoids mentioning any change to the current system.",
+            "is introduced only after a long period of public education.",
+            "acknowledges what people would lose and addresses that loss directly.",
+            "is designed by economists who can demonstrate a positive expected value."
+          ],
+          "answer": 3,
+          "ko": "사람들이 무엇을 잃게 되는지 인정하고 그 손실을 직접 다루는 경우.",
+          "logic": "마지막 문장 “Any serious proposal must therefore address the loss before it advertises the gain.”이 직접 근거다. 손실회피가 작동하는 한, 이득의 크기만 강조하는 제안은 저항을 피하기 어렵다.",
+          "wrong": [
+            "① 총소득 최대화 약속 — 지문은 ‘이득 광고’보다 ‘손실 처리’를 앞세우라고 했다.",
+            "⑤ 기대값이 양수임을 입증 — 2문단에서 그 계산만으로는 설득이 안 된다고 했다.",
+            "② 현행 제도 변경을 언급하지 않음 — ‘개혁’ 자체가 불가능해지므로 지문의 처방과 다르다.",
+            "③ 장기 교육 후 도입 — 교육의 효과는 언급되지 않았고, 손실 처리가 핵심이다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "cat": "behavior",
+    "ko": "매몰비용의 오류",
+    "en": "Sunk Cost Fallacy",
+    "field": "행동경제학 · 의사결정",
+    "hook": "이미 회수할 수 없는 돈 때문에, 앞으로의 손익을 거꾸로 계산한다.",
+    "bg": {
+      "lead": "매몰비용은 <b>이미 지출해서 어떤 선택을 하든 되돌아오지 않는 비용</b>이다. 합리적 결정은 ‘앞으로 더 들 비용’과 ‘앞으로 얻을 이익’만 비교해야 한다. 그러나 사람은 이미 넣은 투자금·시간·노력이 아까워서 앞으로 더 큰 손해가 예상되는데도 사업이나 프로젝트를 접지 못한다. 이른바 콩코드 오류(Concorde fallacy)다.",
+      "points": [
+        "<span class='t'>회수 불가성</span> — 매몰비용의 정의는 ‘되돌릴 수 없음’이다. 되돌릴 수 있는 돈은 매몰비용이 아니므로, 손익 계산에서 제외해서는 안 된다.",
+        "<span class='t'>자기 정당화</span> — 지금까지의 투자를 인정받고 싶은 마음이 중단 결정을 ‘낭비의 인정’으로 느끼게 한다. 손실 회피와 결합해 저항이 커진다.",
+        "<span class='t'>자원 배분의 왜곡</span> — 실패한 사업에 인력·자금을 계속 넣으면, 성공 가능성이 높은 다른 기회에 쓸 자원이 사라진다. 진짜 비용은 기회비용이다.",
+        "<span class='t'>조직·정책의 관성</span> — 정부 사업, 대형 공사, 장기 프로젝트가 ‘이미 너무 많이 투자했다’는 이유로 연장되는 것은 개인 차원의 문제가 아니다."
+      ],
+      "vs": {
+        "titleA": "매몰비용 (sunk cost)",
+        "titleB": "기회비용 (opportunity cost)",
+        "rows": [
+          {
+            "k": "정의",
+            "a": "이미 지출해 회수 불가능",
+            "b": "선택 때문에 포기하는 대안의 가치"
+          },
+          {
+            "k": "시점",
+            "a": "과거",
+            "b": "미래"
+          },
+          {
+            "k": "결정 반영",
+            "a": "반영하면 오류",
+            "b": "반드시 반영해야 함"
+          },
+          {
+            "k": "예",
+            "a": "낸 계약금, 이미 쓴 광고비",
+            "b": "그 자금으로 열 수 있었던 다른 가게"
+          }
+        ]
+      },
+      "news": "폐업을 미루는 자영업자, 적자를 메우는 스타트업의 추가 투자 유치, ‘이미 지은 공사’를 이유로 계속되는 공공사업은 매몰비용 논리의 전형이다. 최근에는 AI 도입 실패 프로젝트에 예산을 계속 투입하는 기업 사례도 같은 틀로 분석된다.",
+      "exam": "지문은 <b>‘끈기는 미덕’이라는 통념 → however, 때로는 중단이 더 합리적</b>이라는 구조로 자주 나온다. 빈칸에는 ‘과거 지출은 미래 결정과 무관하다(sunk costs are irrelevant)’ 또는 ‘중단은 실패가 아니라 자원의 회수’라는 반전 문장이 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "sunk",
+        "pos": "adj.",
+        "ko": "(비용이) 이미 지출되어 회수 불가능한",
+        "syn": "irrecoverable, expended",
+        "ant": "recoverable",
+        "ex": "A sunk cost should not influence a decision about the future."
+      },
+      {
+        "w": "recoup",
+        "pos": "v.",
+        "ko": "(손실을) 만회하다",
+        "syn": "recover, regain",
+        "ant": "forfeit",
+        "ex": "The owner kept investing, hoping to recoup his original outlay."
+      },
+      {
+        "w": "irrecoverable",
+        "pos": "adj.",
+        "ko": "되찾을 수 없는",
+        "syn": "irretrievable, lost",
+        "ant": "recoverable",
+        "ex": "Advertising already paid for is irrecoverable, whatever happens next."
+      },
+      {
+        "w": "escalate",
+        "pos": "v.",
+        "ko": "확대되다, 확대하다",
+        "syn": "intensify, expand",
+        "ant": "de-escalate",
+        "ex": "Small commitments escalate into large ones when quitting feels like waste."
+      },
+      {
+        "w": "commitment",
+        "pos": "n.",
+        "ko": "투입, 약속, 전념",
+        "syn": "dedication, pledge",
+        "ant": "indifference",
+        "ex": "The more time we have invested, the stronger our commitment to finish."
+      },
+      {
+        "w": "abandon",
+        "pos": "v.",
+        "ko": "포기하다, 그만두다",
+        "syn": "give up, forsake",
+        "ant": "persist",
+        "ex": "Abandoning a failing project can be the most profitable decision available."
+      },
+      {
+        "w": "marginal",
+        "pos": "adj.",
+        "ko": "한계의, 추가적인",
+        "syn": "incremental",
+        "ant": "total, overall",
+        "ex": "Rational choice compares marginal cost with marginal benefit."
+      },
+      {
+        "w": "fallacy",
+        "pos": "n.",
+        "ko": "오류, 잘못된 추론",
+        "syn": "error, misconception",
+        "ant": "validity",
+        "ex": "The sunk cost fallacy treats the past as though it could be changed."
+      },
+      {
+        "w": "persevere",
+        "pos": "v.",
+        "ko": "끈기 있게 계속하다",
+        "syn": "persist, endure",
+        "ant": "desist",
+        "ex": "We praise those who persevere, even when persistence only deepens a loss."
+      },
+      {
+        "w": "outlay",
+        "pos": "n.",
+        "ko": "지출, 투자액",
+        "syn": "expenditure, investment",
+        "ant": "income",
+        "ex": "The initial outlay had already been made and could not be undone."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 논리 전개",
+        "passage": "The owner of a failing restaurant often reasons that she cannot close now, since she has already poured her savings into the lease and the equipment. {{A}} From an economic standpoint, the money is gone whichever choice she makes; the only question that matters is whether the next month of operation will bring in more than it costs.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "This reasoning ignores the possibility of selling the equipment at a profit.",
+              "This reasoning treats an unrecoverable expense as a reason for a future decision.",
+              "This reasoning confuses a fixed cost with a variable cost.",
+              "This reasoning correctly protects her from the regret of quitting too soon.",
+              "This reasoning assumes that restaurants rarely succeed in their first year."
+            ],
+            "answer": 1
+          }
+        ],
+        "answerNote": "이미 지출한 돈은 어느 선택에서도 사라진다는 뒤 문장이 근거다. 즉 회수 불가능한 비용을 미래 결정의 이유로 삼는 오류.",
+        "ko": "실패하는 식당의 주인은 종종 이렇게 추론한다. 임대료와 장비에 이미 저축을 쏟아부었으니 지금 문을 닫을 수는 없다고. 이 추론은 회수 불가능한 비용을 미래 결정의 이유로 삼는다. 경제학적 관점에서 그 돈은 어느 선택을 하든 사라진다. 중요한 유일한 질문은 다음 한 달의 영업이 비용보다 더 많은 수입을 가져오느냐이다.",
+        "logic": "빈칸 앞: ‘이미 투자했으니 못 닫는다’ = 매몰비용에 근거한 결정. 빈칸 뒤: ‘그 돈은 어느 선택에서도 사라진다 → 앞으로의 수입과 비용만 비교하라’ = 매몰비용 무관성. 따라서 빈칸은 이 추론이 회수 불가 비용을 미래 결정의 근거로 삼는다는 지적이어야 한다.",
+        "wrong": [
+          "④ 후회를 막아 준다는 옳은 추론 — 지문은 이 추론을 오류로 제시하므로 정반대다.",
+          "⑤ 첫해 성공이 드물다는 가정 — 지문에 없는 가정이며 논지와 무관하다.",
+          "① 장비를 이익을 남겨 팔 수 있다는 가능성 — 매몰비용의 정의(회수 불가)와 충돌하고, 핵심 논점이 아니다.",
+          "③ 고정비와 변동비를 혼동 — 두 개념의 혼동이 아니라 ‘과거/미래’의 혼동이다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "Throwing Good Money",
+      "text": "We are taught from childhood that quitting is a confession of weakness and that perseverance is a virtue. The entrepreneur who refuses to give up, the student who keeps retaking the exam, the team that stays late for a doomed project — all are praised for character. It follows, or so the culture suggests, that the decision to stop is always a moral failure rather than a strategic one.\n<rev>However, the same stubbornness that looks like courage from the outside is often a failure of arithmetic from the inside.</rev> Consider a company that has spent three years and a fortune developing a product nobody wants. The rational question is not how much has been invested, but whether the next dollar will return more than it costs. The three years are gone in every scenario; they cannot be recovered by continuing, and they are not honored by continuing either. What continuing does achieve is the loss of an alternative: the engineers, the capital, and the attention that could have built something else.\nThis is why economists insist that sunk costs are irrelevant. The phrase sounds cold, but its purpose is humane. It releases people from the obligation to be loyal to a decision that has already failed. The past cannot be repaid; it can only be studied. A firm that treats closure as a lesson rather than a defeat is more likely to survive than one that treats every exit as a betrayal.",
+      "revWord": "However",
+      "ko": "우리는 어릴 때부터 포기가 약함의 고백이고 끈기가 미덕이라는 교육을 받는다. 포기하지 않는 기업가, 계속 시험에 도전하는 학생, 실패할 프로젝트에 늦게까지 남는 팀은 모두 인격을 칭찬받는다. 그렇다면 — 문화가 시사하듯 — 중단 결정은 전략적 판단이 아니라 언제나 도덕적 실패다.\n그러나 밖에서 보면 용기처럼 보이는 그 완고함은, 안에서 보면 종종 산수의 실패다. 아무도 원하지 않는 제품을 개발하느라 3년과 거액을 쓴 회사를 생각해 보자. 합리적인 질문은 얼마나 투자했느냐가 아니라, 다음 1달러가 그 비용보다 더 많이 돌려주느냐이다. 3년은 어떤 경우에도 사라졌다. 계속한다고 되찾을 수도 없고, 계속한다고 해서 그 3년이 존중받는 것도 아니다. 계속함으로써 실제로 얻는 것은 대안의 상실이다. 다른 것을 만들 수 있었던 엔지니어, 자본, 주의력 말이다.\n경제학자들이 매몰비용은 무관하다고 강조하는 이유가 여기에 있다. 그 표현은 차갑게 들리지만, 그 목적은 인간적이다. 이미 실패한 결정에 충성해야 한다는 의무에서 사람을 풀어 주기 때문이다. 과거는 갚을 수 없고, 배울 수만 있다. 폐업을 패배가 아니라 교훈으로 다루는 기업이 모든 철수를 배신으로 다루는 기업보다 살아남을 가능성이 높다.",
+      "questions": [
+        {
+          "q": "Which of the following is the main argument of the passage?",
+          "koQ": "다음 중 이 글의 주된 논증은?",
+          "type": "주제",
+          "choices": [
+            "Perseverance is always a virtue, even when a project is clearly failing.",
+            "Stopping a failing project can be rational because past spending cannot be recovered.",
+            "Companies should never invest more than three years in a single product.",
+            "Entrepreneurs who quit are usually less talented than those who continue.",
+            "The moral value of loyalty should take priority over economic calculation."
+          ],
+          "answer": 1,
+          "ko": "실패한 프로젝트를 중단하는 것은 과거 지출을 회수할 수 없기 때문에 합리적일 수 있다.",
+          "logic": "1문단의 통념(끈기=미덕, 중단=도덕적 실패)을 however가 뒤집고, 2~3문단이 ‘매몰비용은 무관하다, 계속하면 대안을 잃는다’로 논증한다. 따라서 ②가 요지다.",
+          "wrong": [
+            "① 끈기는 언제나 미덕 — 글은 이를 반박 대상 통념으로 제시했다.",
+            "③ 3년 이상 투자 금지 — 3년은 예시일 뿐 규범이 아니다(숫자의 일반화 오류).",
+            "④ 그만두는 기업가의 재능 — 재능 비교는 지문에 없다.",
+            "⑤ 충성심이 경제 계산보다 우선 — 글은 반대의 우선순위를 주장한다."
+          ]
+        },
+        {
+          "q": "The phrase “its purpose is humane” in the last paragraph suggests that the sunk cost principle",
+          "koQ": "마지막 문단의 ‘그 목적은 인간적이다’는 매몰비용 원리가 무엇을 시사하는가?",
+          "type": "어휘·함의",
+          "choices": [
+            "applies only to personal decisions, not to corporate ones.",
+            "relieves people of the duty to remain loyal to a decision that has already failed.",
+            "provides an excuse for managers to avoid responsibility for failure.",
+            "shows that economists care more about feelings than about efficiency.",
+            "encourages firms to treat their employees more generously."
+          ],
+          "answer": 1,
+          "ko": "이미 실패한 결정에 충성해야 할 의무에서 사람들을 풀어 준다.",
+          "logic": "바로 다음 문장 “It releases people from the obligation to be loyal to a decision that has already failed.”이 직접 근거다. ‘humane’은 냉정해 보이는 원리가 실제로는 심리적 부담을 덜어 준다는 뜻으로 쓰였다.",
+          "wrong": [
+            "③ 책임 회피의 변명 — 글은 책임 회피가 아니라 ‘의무에서의 해방’을 말한다.",
+            "⑤ 직원에게 관대하라는 것 — 직원 대우와 무관하다.",
+            "④ 경제학자가 감정을 더 중시 — 효율을 경시한다는 서술은 없다.",
+            "① 개인 결정에만 적용 — 기업 사례(3년 투자)로 설명했으므로 반대다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "cat": "behavior",
+    "ko": "넛지 vs 프레이밍 효과",
+    "en": "Nudge vs. Framing Effect",
+    "field": "행동경제학 · 선택 설계",
+    "hook": "강요하지 않아도 선택은 설계되고, 같은 사실도 제시 방식에 따라 다르게 판단된다.",
+    "bg": {
+      "lead": "<b>넛지(nudge)</b>는 선택을 금지하거나 경제적 이익을 크게 바꾸지 않으면서, 기본값·배치·안내 문구 같은 <b>선택 설계</b>로 더 나은 방향을 유도하는 것이다. <b>프레이밍 효과</b>는 같은 정보라도 이득으로 제시하느냐 손실로 제시하느냐에 따라 판단이 달라지는 현상이다. 둘은 함께 작동한다. 넛지는 프레이밍을 도구로 쓰고, 프레이밍은 넛지가 효과를 내는 심리적 통로다.",
+      "points": [
+        "<span class='t'>기본값의 힘</span> — 장기기증 ‘opt-out’ 국가의 동의율이 ‘opt-in’ 국가보다 훨씬 높다. 사람은 기본값을 바꾸지 않으려는 경향이 강하다.",
+        "<span class='t'>프레이밍의 고전</span> — ‘생존율 90%’와 ‘사망률 10%’는 같은 정보지만 의사의 선택을 바꾼다. 이득 프레임은 안전한 선택을, 손실 프레임은 위험한 선택을 부른다.",
+        "<span class='t'>자율성 논쟁</span> — 넛지는 선택을 막지 않으므로 자유를 존중한다는 주장과, 무의식적 편향을 이용하므로 조종에 가깝다는 비판이 맞선다.",
+        "<span class='t'>다크 패턴</span> — 같은 기술이 해지 방해·과도한 결제 유도(sludge)에 쓰이면 소비자에게 해가 된다. 설계의 목적이 윤리를 가른다."
+      ],
+      "vs": {
+        "titleA": "넛지 (선택 설계)",
+        "titleB": "프레이밍 (제시 방식)",
+        "rows": [
+          {
+            "k": "정의",
+            "a": "선택 구조를 바꿔 행동을 유도",
+            "b": "정보의 표현을 바꿔 판단을 변화"
+          },
+          {
+            "k": "수단",
+            "a": "기본값, 순서, 물리적 배치",
+            "b": "이득/손실, 긍정/부정, 비율/빈도"
+          },
+          {
+            "k": "예",
+            "a": "구내식당 채소를 눈높이에 배치",
+            "b": "‘90% 생존’ vs ‘10% 사망’"
+          },
+          {
+            "k": "쟁점",
+            "a": "온정적 간섭인가 조종인가",
+            "b": "같은 사실의 다른 표현이 정당한가"
+          }
+        ]
+      },
+      "news": "2025년 이후 EU와 미국에서 ‘해지 어려움’ 같은 다크 패턴 규제가 본격화되었고, 생성형 AI 서비스의 기본 설정(학습 활용 동의 등)이 넛지 논쟁의 새 장이 되었다. 같은 해 AI 챗봇의 답변 프레이밍이 사용자 판단에 미치는 영향도 연구 주제로 떠올랐다.",
+      "exam": "지문은 <b>‘넛지는 강제가 아니므로 윤리적’이라는 통념 → however, 설계자의 가치가 은밀히 개입된다</b>는 구조가 많다. 빈칸에는 ‘choice architecture is unavoidable’(선택 설계는 피할 수 없다) 또는 ‘the question is whose values are being designed in’이 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "nudge",
+        "pos": "n./v.",
+        "ko": "넛지(부드럽게 유도하기)",
+        "syn": "gentle push, prompt",
+        "ant": "compel, coerce",
+        "ex": "A nudge changes behavior without forbidding any option."
+      },
+      {
+        "w": "default",
+        "pos": "n.",
+        "ko": "기본값, 디폴트",
+        "syn": "preset, standard",
+        "ant": "active choice",
+        "ex": "Most people never change the default, whatever it happens to be."
+      },
+      {
+        "w": "opt out",
+        "pos": "v.",
+        "ko": "스스로 빠지다, 거부 의사를 밝히다",
+        "syn": "withdraw, decline",
+        "ant": "opt in",
+        "ex": "In opt-out systems, organ donation rates exceed ninety percent."
+      },
+      {
+        "w": "framing",
+        "pos": "n.",
+        "ko": "프레이밍, 틀 짓기",
+        "syn": "presentation, spin",
+        "ant": "neutral statement",
+        "ex": "The framing of a medical risk can change which treatment patients choose."
+      },
+      {
+        "w": "salient",
+        "pos": "adj.",
+        "ko": "눈에 띄는, 두드러진",
+        "syn": "prominent, conspicuous",
+        "ant": "obscure, inconspicuous",
+        "ex": "Making the healthy option salient is cheaper than subsidizing it."
+      },
+      {
+        "w": "autonomy",
+        "pos": "n.",
+        "ko": "자율성",
+        "syn": "self-determination, independence",
+        "ant": "dependence, coercion",
+        "ex": "Critics argue that nudges undermine autonomy by bypassing reason."
+      },
+      {
+        "w": "paternalism",
+        "pos": "n.",
+        "ko": "온정주의, 간섭주의",
+        "syn": "guardianship",
+        "ant": "libertarianism",
+        "ex": "Soft paternalism guides choices while leaving the final decision to the person."
+      },
+      {
+        "w": "manipulation",
+        "pos": "n.",
+        "ko": "조종, 교묘한 이용",
+        "syn": "covert influence",
+        "ant": "transparency",
+        "ex": "The line between a nudge and manipulation is drawn by disclosure."
+      },
+      {
+        "w": "compel",
+        "pos": "v.",
+        "ko": "강요하다",
+        "syn": "force, oblige",
+        "ant": "permit, discourage",
+        "ex": "A nudge does not compel anyone; it merely makes one path easier."
+      },
+      {
+        "w": "choice architecture",
+        "pos": "n.",
+        "ko": "선택 설계",
+        "syn": "decision environment",
+        "ant": "unstructured choice",
+        "ex": "Every menu is a piece of choice architecture, whether or not it was designed deliberately."
+      }
+    ],
+    "logic": [
+      {
+        "type": "이중 빈칸 · 대립 구조",
+        "passage": "Defenders of nudging insist that the practice is ethical because it removes no option: anyone who prefers the old path may still take it. {{A}} Critics reply that this defense mistakes the absence of coercion for the absence of influence. When a cafeteria places fruit at eye level and cake on a high shelf, no rule has been broken, yet the choice has been {{B}} before the diner is even aware of choosing.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "The argument proves that regulation is unnecessary in public institutions.",
+              "The argument assumes that all people make identical decisions.",
+              "The argument is nonetheless incomplete, for influence can operate without prohibition.",
+              "The argument is therefore decisive, since freedom of choice is fully preserved.",
+              "The argument fails because diners rarely care about nutrition."
+            ],
+            "answer": 2
+          },
+          {
+            "label": "(B)",
+            "choices": [
+              "prohibited by law",
+              "explained in detail to the customer",
+              "left entirely to chance",
+              "quietly shaped by the environment",
+              "made more expensive than before"
+            ],
+            "answer": 3
+          }
+        ],
+        "answerNote": "(A)는 ‘강제가 없다 ≠ 영향이 없다’는 비판의 도입부, (B)는 규칙 위반 없이도 환경이 선택을 조용히 형성한다는 뜻.",
+        "ko": "넛지를 옹호하는 사람들은 선택지를 없애지 않으므로 윤리적이라고 주장한다. 예전 방식을 선호하는 사람은 여전히 그 길을 갈 수 있다는 것이다. 그럼에도 그 논증은 불완전하다. 영향력은 금지 없이도 작동할 수 있기 때문이다. 비판자들은 이 변호가 ‘강제의 부재’를 ‘영향의 부재’로 착각한다고 답한다. 구내식당이 과일을 눈높이에 두고 케이크를 높은 선반에 올려도 어떤 규칙도 어긴 것은 아니지만, 손님이 선택하고 있다는 사실을 인지하기도 전에 선택은 환경에 의해 조용히 형성되어 있다.",
+        "logic": "1문장: 넛지 옹호론(선택지 제거 없음 → 윤리적). 이어 ‘Critics reply that … mistakes the absence of coercion for the absence of influence.’가 반전이다. 따라서 (A)는 옹호론의 불완전성을 지적하는 문장. (B)는 ‘규칙은 안 어겼지만 환경이 선택을 형성했다’는 대조의 결론이므로 ‘조용히 형성된’이 맞다.",
+        "wrong": [
+          "(A) ④ 결정적이다 — 뒤에 비판이 이어지므로 정반대.",
+          "(A) ⑤ 손님이 영양에 관심 없다 — 예시의 초점(영향)과 무관.",
+          "(A) ② 모든 사람이 같은 결정을 한다는 가정 — 지문에 없다.",
+          "(A) ① 규제가 불필요함을 증명 — 논증 방향이 반대.",
+          "(B) ① 법으로 금지 — 넛지의 정의(금지 없음)와 모순.",
+          "(B) ③ 우연에 맡겨짐 — 환경이 형성한다는 논지와 반대.",
+          "(B) ② 손님에게 설명됨 — 설명이 아니라 은밀한 형성임.",
+          "(B) ⑤ 더 비싸게 됨 — 가격 변화는 언급되지 않았다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Ethics of the Default",
+      "text": "The nudge was introduced as a friendly alternative to the nanny state. Instead of banning sugary drinks or fining those who fail to save, governments could simply rearrange the options: put the salad first, make enrollment automatic, send the reminder before the deadline. Because no choice is forbidden, the reasoning goes, no freedom is lost, and the policy escapes the old charge of paternalism.\n<rev>However, this defense rests on a distinction that does not survive inspection, for there is no such thing as a neutral arrangement of options.</rev> Someone must decide whether the form is filled in or blank, whether the stairs are visible or hidden behind a wall, whether the subscription renews itself. A government that refuses to design a default has not avoided the question; it has merely allowed an existing arrangement, usually one favorable to whoever built it, to continue unexamined.\nThe real issue, then, is not whether choices are shaped but by whom and for what purpose. A default that enrolls people in a pension plan they can leave is different from a default that enrolls them in a subscription they cannot cancel. Both are architecture; only one is a trap. The honest response is not to pretend that influence is absent, but to make the design visible and contestable.",
+      "revWord": "However",
+      "ko": "넛지는 ‘간섭 국가’에 대한 친절한 대안으로 소개되었다. 설탕 음료를 금지하거나 저축하지 않은 사람에게 벌금을 물리는 대신, 정부는 선택지를 재배열하기만 하면 된다. 샐러드를 앞에 두고, 가입을 자동으로 하고, 마감 전에 알림을 보내면 된다. 어떤 선택도 금지되지 않으므로 자유는 상실되지 않으며, 그 정책은 온정주의라는 옛 비판을 피해 간다는 것이 그 논리다.\n그러나 이 변호는 검증을 견디지 못하는 구분에 기대고 있다. 선택지의 중립적인 배열이란 존재하지 않기 때문이다. 서식을 채워 둘지 비워 둘지, 계단을 보이게 할지 벽 뒤에 숨길지, 구독을 자동 갱신으로 할지는 누군가가 결정해야 한다. 기본값을 설계하지 않겠다는 정부는 그 질문을 피한 것이 아니라, 이미 존재하는 배열 — 대개 그것을 만든 쪽에 유리한 배열 — 을 검토 없이 계속 허용한 것뿐이다.\n그렇다면 진짜 문제는 선택이 형성되는지 여부가 아니라, 누구에 의해 어떤 목적으로 형성되는가이다. 떠날 수 있는 연금에 사람들을 가입시키는 기본값은 해지할 수 없는 구독에 가입시키는 기본값과 다르다. 둘 다 설계이지만, 하나만 함정이다. 정직한 대응은 영향이 없다고 가장하는 것이 아니라, 설계를 눈에 보이게 하고 이의를 제기할 수 있게 만드는 것이다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's position on nudges?",
+          "koQ": "넛지에 대한 글쓴이의 입장을 가장 잘 진술한 것은?",
+          "type": "주제·입장",
+          "choices": [
+            "Nudges should be banned because they manipulate people without their knowledge.",
+            "The debate should focus on who shapes choices and to what end, not on whether shaping occurs.",
+            "Nudges are ethically neutral because they never restrict the options available to people.",
+            "Default settings have little effect on behavior compared with financial incentives.",
+            "Nudges are acceptable only when they are approved by a democratically elected government."
+          ],
+          "answer": 1,
+          "ko": "선택이 형성되는지 여부가 아니라 누가 어떤 목적으로 형성하는지를 논의해야 한다.",
+          "logic": "3문단 첫 문장 “The real issue, then, is not whether choices are shaped but by whom and for what purpose.”가 글쓴이의 입장을 그대로 진술한다. 2문단에서 ‘중립적 배열은 없다’며 옹호론을 반박하고, 3문단에서 ‘정직한 대응은 설계를 가시화하는 것’이라고 결론 내린다.",
+          "wrong": [
+            "① 넛지는 금지되어야 한다 — 글은 금지가 아니라 가시화·이의 제기를 주장한다.",
+            "⑤ 민주적 정부의 승인 — 승인 주체에 대한 조건은 제시되지 않았다.",
+            "③ 윤리적으로 중립 — 2문단에서 정면으로 반박한 옹호론이다.",
+            "④ 기본값의 효과가 작다 — 글 전체가 기본값의 힘을 전제한다."
+          ]
+        },
+        {
+          "q": "The example of the pension plan and the subscription is used to show that",
+          "koQ": "연금과 구독의 예시는 무엇을 보여 주기 위해 쓰였는가?",
+          "type": "추론·예시 기능",
+          "choices": [
+            "all defaults are equally harmful to consumers.",
+            "the morality of a default depends on whether people can easily exit it.",
+            "pension plans are generally more useful than subscription services.",
+            "governments should design defaults but companies should not.",
+            "consumers prefer automatic enrollment in every kind of service."
+          ],
+          "answer": 1,
+          "ko": "기본값의 도덕성은 사람들이 그것에서 쉽게 빠져나올 수 있는지에 달려 있다.",
+          "logic": "“A default that enrolls people in a pension plan they can leave is different from a default that enrolls them in a subscription they cannot cancel. Both are architecture; only one is a trap.”에서 차이는 ‘떠날 수 있음/없음’이다. 따라서 ②.",
+          "wrong": [
+            "① 모든 기본값이 똑같이 해롭다 — ‘하나만 함정’이라고 했으므로 반대.",
+            "③ 연금이 구독보다 유용하다 — 제도의 유용성 비교가 아니라 이탈 가능성의 비교다.",
+            "④ 정부만 설계해야 한다 — 설계 주체의 제한은 주장되지 않았다.",
+            "⑤ 소비자는 자동 가입을 선호 — 선호에 대한 서술은 없다."
+          ]
+        }
+      ]
+    }
+  }
+]

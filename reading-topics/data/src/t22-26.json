@@ -1,0 +1,1042 @@
+[
+  {
+    "id": 22,
+    "cat": "philo",
+    "ko": "안락사 찬반 대립",
+    "en": "Euthanasia: The Debate",
+    "field": "생명윤리",
+    "hook": "고통을 끝낼 권리인가, 생명을 끝낼 권력인가.",
+    "bg": {
+      "lead": "<b>안락사</b>는 회복 가능성이 없는 환자의 고통을 끝내기 위해 죽음에 이르게 하는 행위다. <b>자발적 안락사</b>(환자의 요청), <b>비자발적 안락사</b>(대리 결정), <b>적극적</b>(약물 투여)과 <b>소극적</b>(치료 중단)의 구분이 있다. 찬성 측은 <b>자율성·존엄·고통 경감</b>을, 반대 측은 <b>생명의 신성·오진과 압력·완화의료의 대안·미끄러운 비탈</b>을 근거로 든다.",
+      "points": [
+        "<span class='t'>자율성</span> — 자기 삶의 끝을 스스로 결정할 권리. 존 스튜어트 밀의 해악 원칙은 타인을 해치지 않는 자기 결정을 존중하라고 말한다.",
+        "<span class='t'>생명의 신성</span> — 생명은 누구도 임의로 끝낼 수 없는 절대적 가치라는 입장. 종교적 근거와 인권적 근거가 결합한다.",
+        "<span class='t'>압력의 문제</span> — ‘스스로 원했다’는 동의가 가족의 부담, 의료비, 돌봄 부족 때문에 형성될 수 있다. 자율성은 조건 없이 성립하지 않는다.",
+        "<span class='t'>적극/소극의 구분</span> — 치료 중단(소극)은 허용되고 약물 투여(적극)는 금지되는 관행이 일관적인지 논쟁이 있다. 결과는 같을 수 있기 때문이다."
+      ],
+      "vs": {
+        "titleA": "찬성 (선택·존엄)",
+        "titleB": "반대 (생명·보호)",
+        "rows": [
+          {
+            "k": "근거",
+            "a": "자율성, 고통 경감",
+            "b": "생명의 신성, 사회적 보호"
+          },
+          {
+            "k": "핵심 질문",
+            "a": "누가 내 삶의 끝을 정하는가",
+            "b": "동의는 진실로 자유로운가"
+          },
+          {
+            "k": "우려",
+            "a": "완화의료로 해결되지 않는 고통",
+            "b": "오진, 압력, 제도의 확장"
+          },
+          {
+            "k": "대안",
+            "a": "엄격한 절차와 조건",
+            "b": "완화의료·돌봄 확대"
+          }
+        ]
+      },
+      "news": "최근 몇 년간 국회와 의료계에서 조력 존엄사 관련 입법 논의가 이어지고 있다. 한국은 2018년 연명의료결정법 시행으로 말기 환자의 연명의료 중단 절차를 마련했지만, 적극적 안락사는 여전히 금지된다. 해외에서는 네덜란드·캐나다·스위스 등이 조건부로 허용한다.",
+      "exam": "지문은 <b>‘안락사 반대는 곧 생명 존중’이라는 통념 → however, 반대의 핵심 논거는 생명 자체가 아니라 ‘동의의 자유’</b>라는 반전이 많다. 빈칸에는 ‘the question is whether consent can be free under conditions of scarcity’가 들어가기 쉽다."
+    },
+    "vocab": [
+      {
+        "w": "euthanasia",
+        "pos": "n.",
+        "ko": "안락사",
+        "syn": "mercy killing",
+        "ant": "prolongation of life",
+        "ex": "Voluntary euthanasia requires an explicit and repeated request."
+      },
+      {
+        "w": "autonomy",
+        "pos": "n.",
+        "ko": "자율성",
+        "syn": "self-determination",
+        "ant": "coercion",
+        "ex": "Autonomy is the central value in arguments for assisted dying."
+      },
+      {
+        "w": "sanctity",
+        "pos": "n.",
+        "ko": "신성함",
+        "syn": "sacredness",
+        "ant": "profanity",
+        "ex": "The sanctity of life is invoked by opponents of euthanasia."
+      },
+      {
+        "w": "palliative",
+        "pos": "adj.",
+        "ko": "완화의, 고통을 덜어 주는",
+        "syn": "comforting, relieving",
+        "ant": "curative",
+        "ex": "Palliative care can relieve suffering without ending life."
+      },
+      {
+        "w": "slippery slope",
+        "pos": "n.",
+        "ko": "미끄러운 비탈(확대 해석의 위험)",
+        "syn": "creeping expansion",
+        "ant": "strict limits",
+        "ex": "Critics warn of a slippery slope from voluntary to non-voluntary cases."
+      },
+      {
+        "w": "terminal",
+        "pos": "adj.",
+        "ko": "말기의",
+        "syn": "incurable, final",
+        "ant": "recoverable",
+        "ex": "The law applies only to terminal patients with no prospect of recovery."
+      },
+      {
+        "w": "consent",
+        "pos": "n.",
+        "ko": "동의",
+        "syn": "agreement, authorization",
+        "ant": "refusal",
+        "ex": "Valid consent must be informed, voluntary, and stable over time."
+      },
+      {
+        "w": "coercion",
+        "pos": "n.",
+        "ko": "강요, 압력",
+        "syn": "pressure, duress",
+        "ant": "freedom",
+        "ex": "Financial strain can amount to quiet coercion."
+      },
+      {
+        "w": "dignity",
+        "pos": "n.",
+        "ko": "존엄",
+        "syn": "worth, respect",
+        "ant": "degradation",
+        "ex": "Both sides claim to defend human dignity."
+      },
+      {
+        "w": "legislation",
+        "pos": "n.",
+        "ko": "입법",
+        "syn": "lawmaking, statute",
+        "ant": "repeal",
+        "ex": "Legislation must specify who may request the procedure and when."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 양보와 반박",
+        "passage": "Opponents of assisted dying are right that no one should feel obliged to die. A patient who senses that her family is exhausted, or that her care is consuming an inheritance, may request death for reasons that are not entirely her own. {{A}} The conclusion they draw from this — that the practice must therefore remain illegal — does not follow, for the same worry can be answered by conditions rather than by prohibition.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "This is a serious concern, and it deserves more than a slogan.",
+              "This concern is imaginary and can be safely ignored.",
+              "It proves that families should never be involved in medical decisions.",
+              "It shows that all requests for assisted dying are invalid.",
+              "Therefore assisted dying should be available without any regulation."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "앞에서 우려를 인정하고 뒤에서 ‘결론은 따라오지 않는다’고 반박하므로, 빈칸은 우려의 무게를 인정하는 양보 문장이어야 한다.",
+        "ko": "조력 사망 반대자들이 옳은 점이 있다. 누구도 죽어야 한다고 느껴서는 안 된다. 가족이 지쳐 있다고, 또는 자기 돌봄이 유산을 축내고 있다고 느끼는 환자는 온전히 자기 것이 아닌 이유로 죽음을 요청할 수 있다. 이것은 심각한 우려이며, 구호보다 더한 대우를 받을 자격이 있다. 그러나 그들이 여기서 끌어내는 결론 — 그러므로 이 관행은 불법으로 남아야 한다 — 는 따라오지 않는다. 같은 우려는 금지가 아니라 조건으로 답할 수 있기 때문이다.",
+        "logic": "① 우려 제시(가족 부담 → 자발적이지 않은 요청). ② 빈칸: 우려 인정. ③ 뒤: ‘그 결론은 따라오지 않는다’ + 조건으로 해결. 따라서 빈칸은 양보(우려는 진지하다)여야 하며, ②·④처럼 우려를 축소하거나 과장하면 뒤의 반박 구조가 무너진다.",
+        "wrong": [
+          "② 우려는 상상이며 무시해도 된다 — 뒤에서 ‘심각한 우려’로 다루므로 모순.",
+          "③ 가족은 의료 결정에 절대 참여하지 말아야 — 지문에 없는 극단적 처방.",
+          "④ 모든 요청이 무효 — 뒤의 ‘조건으로 답할 수 있다’와 충돌한다.",
+          "⑤ 규제 없이 허용해야 — 글은 조건을 말하지 무규제를 말하지 않는다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Last Choice",
+      "text": "The debate over assisted dying is usually presented as a collision between two absolutes: the sanctity of life and the sovereignty of the self. Framed this way, it invites gestures rather than arguments. One side accuses the other of cruelty; the other accuses the first of superstition.\n<rev>However, the most serious objections to assisted dying are not about sanctity at all; they are about the conditions under which a request is made.</rev> A choice is only as free as the alternatives surrounding it. Where palliative care is underfunded, where families cannot afford home help, where a bed is scarce, the request to die may be a reasonable response to an unreasonable situation. That is not an argument against autonomy; it is an argument for taking autonomy seriously enough to ask what distorts it.\nThe same logic cuts the other way. If the objection is that pressure corrupts consent, then the remedy is to identify and remove the pressure: fund pain relief, provide caregivers, require repeated requests over time, and separate the decision from anyone who stands to inherit. Prohibition simply removes the option for everyone, including the patient whose suffering no policy can reach. The real question is not whether we approve of the choice, but whether we have made the choice free.",
+      "revWord": "However",
+      "ko": "조력 사망 논쟁은 대개 두 개의 절대적 가치, 생명의 신성과 자기의 주권이 충돌하는 것으로 제시된다. 이렇게 틀 지어지면 논증보다 제스처를 부른다. 한쪽은 다른 쪽을 잔인하다고 비난하고, 다른 쪽은 첫째 쪽을 미신이라 비난한다.\n그러나 조력 사망에 대한 가장 진지한 반대 논거는 신성에 관한 것이 아니라, 요청이 이루어지는 조건에 관한 것이다. 선택은 주변의 대안만큼만 자유롭다. 완화의료에 재정이 부족하고, 가정 간병을 감당할 수 없고, 병상이 부족한 곳에서는 죽음의 요청이 불합리한 상황에 대한 합리적 반응일 수 있다. 그것은 자율성에 반대하는 논거가 아니라, 자율성을 충분히 진지하게 다뤄 무엇이 그것을 왜곡하는지 묻자는 논거다.\n같은 논리가 반대 방향으로도 적용된다. 반대의 요지가 압력이 동의를 오염시킨다는 것이라면, 해법은 압력을 확인하고 제거하는 것이다. 통증 완화에 재정을 대고, 돌봄 제공자를 두고, 시간을 두고 반복 요청을 받고, 상속을 받을 사람과 결정을 분리하는 것이다. 금지는 정책이 닿지 않는 고통을 겪는 환자를 포함해 모든 사람에게서 선택지를 없앨 뿐이다. 진짜 질문은 우리가 그 선택을 승인하는가가 아니라, 그 선택을 자유롭게 만들었는가이다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's argument?",
+          "koQ": "글쓴이의 논증을 가장 잘 진술한 것은?",
+          "type": "주제",
+          "choices": [
+            "Assisted dying should be prohibited because life is sacred.",
+            "The serious objections concern the conditions of choice, which can be addressed without prohibition.",
+            "Families should be excluded from all end-of-life decisions.",
+            "Autonomy is irrelevant because no choice is ever free.",
+            "Palliative care has already solved the problem of suffering."
+          ],
+          "answer": 1,
+          "ko": "진지한 반대 논거는 선택의 조건에 관한 것이며, 그것은 금지 없이 해결할 수 있다.",
+          "logic": "2문단에서 반대의 핵심을 ‘요청의 조건’으로 재정의하고, 3문단에서 ‘압력이 문제라면 압력을 제거하라’고 처방한다. 마지막 문장이 결론이다.",
+          "wrong": [
+            "① 생명이 신성하므로 금지해야 — 글은 신성 논변을 ‘제스처’로 축소한다.",
+            "④ 모든 선택은 자유롭지 않으므로 자율성은 무관 — 자율성을 진지하게 다루자고 한다(반대).",
+            "⑤ 완화의료가 문제를 이미 해결 — ‘재정이 부족하다’고 전제한다.",
+            "③ 가족을 모든 결정에서 배제 — 상속인과의 분리라는 조건을 말할 뿐 전면 배제가 아니다."
+          ]
+        },
+        {
+          "q": "The sentence “a choice is only as free as the alternatives surrounding it” implies that",
+          "koQ": "‘선택은 주변의 대안만큼만 자유롭다’는 문장이 시사하는 것은?",
+          "type": "추론",
+          "choices": [
+            "autonomy is a meaningless concept in medicine.",
+            "choices made under financial pressure are always invalid.",
+            "patients should never be influenced by their families.",
+            "freedom depends partly on the material options available to a person.",
+            "legal prohibition increases the freedom of patients."
+          ],
+          "answer": 3,
+          "ko": "자유는 사람에게 주어진 물질적 선택지에 부분적으로 달려 있다.",
+          "logic": "뒤 문장들이 ‘완화의료 재정 부족, 간병 불가, 병상 부족’을 열거하며 그 대안의 결핍을 설명한다. 즉 자유의 조건은 제도적·물질적 대안이다.",
+          "wrong": [
+            "② 재정적 압박 속의 선택은 항상 무효 — ‘항상’은 과장이며, 글은 조건 개선을 말한다.",
+            "③ 환자는 가족의 영향을 절대 받아서는 안 된다 — 가족은 압력의 예로만 등장한다.",
+            "⑤ 법적 금지가 환자의 자유를 높인다 — 금지는 선택지를 없앤다고 했다.",
+            "① 자율성은 의학에서 무의미한 개념 — 글은 자율성을 핵심 가치로 다룬다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "cat": "philo",
+    "ko": "사형제도 찬반 대립",
+    "en": "Capital Punishment: The Debate",
+    "field": "법철학 · 형사정책",
+    "hook": "되돌릴 수 없는 형벌 앞에서, 확실성은 어디까지 보장되는가.",
+    "bg": {
+      "lead": "<b>사형제</b> 논쟁은 응보·억제·격리라는 형벌의 목적과, 생명권·오판의 불가역성이라는 한계가 충돌하는 문제다. 찬성 측은 <b>응보의 정의, 억제 효과, 흉악범의 영구 격리</b>를, 반대 측은 <b>오판 시 회복 불가능, 억제 효과의 증거 부족, 인간 존엄, 국제적 폐지 추세</b>를 근거로 든다. 한국은 1997년 이후 집행을 하지 않아 국제적으로 ‘사실상 폐지국’으로 분류된다.",
+      "points": [
+        "<span class='t'>억제 효과</span> — 사형이 살인을 줄인다는 증거는 국가 간 비교에서 일관되지 않다. 같은 국가 안에서 폐지·부활 전후를 비교해도 결론이 갈린다.",
+        "<span class='t'>오판의 불가역성</span> — 사후 무죄가 확인된 사례가 누적되면서, 다른 형벌과 달리 사형은 잘못을 되돌릴 수 없다는 점이 핵심 쟁점이 되었다.",
+        "<span class='t'>응보와 존엄</span> — ‘마땅히 받아야 할 벌’이라는 응보 논리는 강력하지만, 국가가 생명을 박탈하는 것이 인간 존엄과 양립하는가라는 반론과 맞선다.",
+        "<span class='t'>비례성</span> — 어떤 범죄에 사형이 비례하는가, 판단 기준은 누가 정하는가. 형량의 일관성 문제도 함께 제기된다."
+      ],
+      "vs": {
+        "titleA": "찬성 (응보·격리)",
+        "titleB": "반대 (생명·오판)",
+        "rows": [
+          {
+            "k": "근거",
+            "a": "응보, 억제, 영구 격리",
+            "b": "생명권, 존엄, 불가역성"
+          },
+          {
+            "k": "신뢰하는 증거",
+            "a": "피해자 정의, 사회적 위험",
+            "b": "오판 사례, 억제 연구"
+          },
+          {
+            "k": "우려",
+            "a": "재범 위험, 피해자 유족",
+            "b": "국가의 생명 박탈 정당성"
+          },
+          {
+            "k": "대안",
+            "a": "가석방 없는 종신형",
+            "b": "폐지와 대체 형벌"
+          }
+        ]
+      },
+      "news": "국제적으로 사형 폐지 국가가 늘고 있으며, 한국은 1997년 이후 집행이 없어 사실상 폐지국으로 분류된다. 국내에서는 헌법재판소의 합헌 결정(2010, 재판관 5대 4) 이후에도 위헌 여부 논쟁이 계속되고 있다.",
+      "exam": "지문은 <b>‘사형은 억제력이 있다’는 통념 → however, 억제 효과의 증거는 결정적이지 않다</b>는 반전, 또는 <b>‘폐지는 범죄자를 보호한다’ → however, 폐지론의 핵심은 오판의 불가역성</b>이라는 반전이 나온다. 빈칸에는 ‘the state cannot undo a mistake’가 들어가기 쉽다."
+    },
+    "vocab": [
+      {
+        "w": "capital punishment",
+        "pos": "n.",
+        "ko": "사형",
+        "syn": "death penalty",
+        "ant": "life imprisonment",
+        "ex": "Capital punishment is the most severe sanction a state can impose."
+      },
+      {
+        "w": "deterrence",
+        "pos": "n.",
+        "ko": "억제(효과)",
+        "syn": "prevention, dissuasion",
+        "ant": "encouragement",
+        "ex": "The deterrence argument depends on would-be offenders fearing execution."
+      },
+      {
+        "w": "retribution",
+        "pos": "n.",
+        "ko": "응보",
+        "syn": "punishment, repayment",
+        "ant": "forgiveness",
+        "ex": "Retribution asks what the offender deserves, not what deters others."
+      },
+      {
+        "w": "irreversible",
+        "pos": "adj.",
+        "ko": "되돌릴 수 없는",
+        "syn": "irrevocable, permanent",
+        "ant": "reversible",
+        "ex": "Execution is irreversible in a way that imprisonment is not."
+      },
+      {
+        "w": "erroneous",
+        "pos": "adj.",
+        "ko": "잘못된, 오류의",
+        "syn": "mistaken, wrongful",
+        "ant": "correct",
+        "ex": "Erroneous convictions have been documented in many countries."
+      },
+      {
+        "w": "moratorium",
+        "pos": "n.",
+        "ko": "집행 중단, 유예",
+        "syn": "suspension, halt",
+        "ant": "resumption",
+        "ex": "A moratorium has been in place since the last execution in 1997."
+      },
+      {
+        "w": "proportional",
+        "pos": "adj.",
+        "ko": "비례하는",
+        "syn": "commensurate",
+        "ant": "disproportionate",
+        "ex": "The sentence must be proportional to the crime."
+      },
+      {
+        "w": "execution",
+        "pos": "n.",
+        "ko": "사형 집행",
+        "syn": "putting to death",
+        "ant": "release",
+        "ex": "Each execution raises the question of who authorized it."
+      },
+      {
+        "w": "barbaric",
+        "pos": "adj.",
+        "ko": "야만적인",
+        "syn": "brutal, cruel",
+        "ant": "humane",
+        "ex": "Abolitionists describe the practice as barbaric."
+      },
+      {
+        "w": "restitution",
+        "pos": "n.",
+        "ko": "배상, 회복",
+        "syn": "compensation, reparation",
+        "ant": "deprivation",
+        "ex": "Restitution cannot restore a life taken in error."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 반전",
+        "passage": "Supporters of capital punishment often rest their case on deterrence: if execution saves innocent lives, the arithmetic seems to favor it. {{A}} The evidence, however, has been examined for decades without producing a consensus, and several careful studies find no measurable effect at all. What remains is a punishment whose justification must rest on something other than its power to frighten.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "The argument is powerful in principle, but it depends entirely on an empirical claim.",
+              "The argument is proven, and no further study is necessary.",
+              "Therefore all supporters of the death penalty are insincere.",
+              "This shows that deterrence is irrelevant to criminal law.",
+              "As a result, executions should be carried out more quickly."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "빈칸 뒤 ‘수십 년간 검토했지만 합의가 없고 측정 가능한 효과가 없다’가 이어지므로, 빈칸은 ‘원리는 그럴듯하나 경험적 주장에 달려 있다’는 유보여야 한다.",
+        "ko": "사형 지지자들은 흔히 억제 효과에 근거한다. 사형 집행이 무고한 생명을 구한다면 계산상 유리해 보인다. 그 논증은 원리상 강력하지만, 전적으로 경험적 주장에 달려 있다. 그러나 그 증거는 수십 년간 검토되었으나 합의를 만들어 내지 못했고, 여러 신중한 연구는 측정 가능한 효과를 전혀 찾지 못한다. 남는 것은, 사람을 두렵게 하는 힘 이외의 무언가에 정당화를 의존해야 하는 형벌이다.",
+        "logic": "① 억제 논증(원리상 그럴듯함). ② 빈칸: 경험적 의존성 지적. ③ 뒤: 증거의 불일치. 따라서 ‘원리는 강력하나 경험적 주장에 달려 있다’가 논리적 연결이다.",
+        "wrong": [
+          "② 논증이 증명되었고 추가 연구가 불필요 — 뒤 문장과 정면 모순.",
+          "③ 지지자들은 모두 불성실 — 인신 공격이며 논증 구조와 무관.",
+          "④ 억제는 형법과 무관 — 억제는 형벌의 핵심 목적 중 하나다.",
+          "⑤ 집행을 더 빨리 해야 — 증거 부족과 반대되는 결론이다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Irreversible Error",
+      "text": "Abolitionists often argue that the death penalty is barbaric, and supporters reply that some crimes are barbaric enough to deserve it. The exchange is satisfying to both sides and settles nothing, because each is appealing to an intuition the other does not share. A better argument begins somewhere less dramatic.\n<rev>However, the strongest objection to capital punishment is not its cruelty but its finality: it is the only punishment that cannot be corrected.</rev> Every legal system makes mistakes. Studies of wrongful convictions have documented dozens of cases in which prisoners were released after decades, sometimes after new evidence emerged that had been available all along. In those cases, the state could apologize and pay compensation. It could not give back the years, but it could stop the harm. With execution, the harm is complete before the error is discovered.\nSupporters sometimes answer that the risk is small and that the worst offenders deserve no better. But this answers a different question. The issue is not whether a guilty murderer deserves death; it is whether a system staffed by fallible people, working with fallible evidence, should be trusted with a remedy that admits no appeal. A state that keeps the power to kill must also keep the confidence that it will never be wrong. No honest institution claims that.",
+      "revWord": "However",
+      "ko": "폐지론자들은 흔히 사형이 야만적이라고 주장하고, 지지자들은 어떤 범죄는 그럴 만한 야만성을 지녔다고 답한다. 이 교환은 양쪽 모두에게 만족스럽고 아무것도 해결하지 못한다. 각자가 상대가 공유하지 않는 직관에 호소하기 때문이다. 더 나은 논증은 덜 극적인 곳에서 시작한다.\n그러나 사형에 대한 가장 강력한 반대는 잔인함이 아니라 최종성이다. 사형은 교정될 수 없는 유일한 형벌이다. 모든 법체계는 실수를 한다. 무죄 판결 사례 연구는 수십 년 만에, 때로는 처음부터 있었던 새 증거가 나온 뒤에 석방된 사례들을 기록했다. 그런 경우 국가는 사과하고 보상할 수 있었다. 세월을 돌려줄 수는 없어도 해악을 멈출 수는 있었다. 사형에서는 오류가 발견되기 전에 해악이 완성된다.\n지지자들은 때때로 위험이 작고 최악의 범죄자는 더 나은 대우를 받을 자격이 없다고 답한다. 그러나 그것은 다른 질문에 답하는 것이다. 쟁점은 유죄인 살인자가 죽음을 받을 자격이 있는가가 아니라, 오류 가능한 사람들이 오류 가능한 증거로 일하며, 항소를 허용하지 않는 구제책을 맡아도 되는가이다. 죽일 권력을 유지하는 국가는 결코 틀리지 않으리라는 확신도 유지해야 한다. 정직한 제도는 그런 확신을 주장하지 않는다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's main argument?",
+          "koQ": "글쓴이의 주된 논증을 가장 잘 진술한 것은?",
+          "type": "주제",
+          "choices": [
+            "The death penalty is wrong primarily because it is cruel.",
+            "Most convicted murderers are innocent.",
+            "Supporters of capital punishment do not care about victims.",
+            "The strongest objection is that execution cannot be corrected when the legal system errs.",
+            "Compensation fully repairs wrongful convictions."
+          ],
+          "answer": 3,
+          "ko": "가장 강력한 반대 논거는 법체계가 잘못했을 때 사형을 교정할 수 없다는 점이다.",
+          "logic": "2문단 첫 문장 “the strongest objection … is not its cruelty but its finality: it is the only punishment that cannot be corrected.”가 논지다. 무죄 판결 사례가 근거로 이어진다.",
+          "wrong": [
+            "① 잔인해서 나쁘다 — 글은 이 논거를 ‘만족스럽지만 아무것도 해결하지 못한다’고 평가한다.",
+            "② 대부분의 살인범이 무죄 — 지문은 오판 사례가 존재한다고 했을 뿐 비율을 말하지 않는다.",
+            "⑤ 보상이 오판을 완전히 회복한다 — ‘세월을 돌려줄 수는 없다’고 했다.",
+            "③ 지지자는 피해자에 관심이 없다 — 지문에 없는 인신 공격이다."
+          ]
+        },
+        {
+          "q": "The last sentence, “No honest institution claims that,” implies that",
+          "koQ": "마지막 문장 ‘정직한 제도는 그런 확신을 주장하지 않는다’가 시사하는 것은?",
+          "type": "추론",
+          "choices": [
+            "judges are more fallible than juries.",
+            "the death penalty is justified when the evidence is strong.",
+            "governments should admit that all punishments are unjust.",
+            "no legal system can guarantee that it will never err.",
+            "courts should stop hearing appeals in capital cases."
+          ],
+          "answer": 3,
+          "ko": "어떤 법체계도 결코 틀리지 않으리라고 보장할 수 없다.",
+          "logic": "앞 문장 ‘죽일 권력을 유지하는 국가는 결코 틀리지 않으리라는 확신도 유지해야 한다’와, ‘오류 가능한 사람과 증거’라는 표현이 근거다. 즉 무오류 보장은 불가능하다.",
+          "wrong": [
+            "⑤ 항소 심리를 중단해야 — 반대다(항소 불가가 문제).",
+            "③ 모든 형벌이 부당함을 인정해야 — ‘모든 형벌’로 확대한 오류.",
+            "① 판사가 배심원보다 더 오류가 많다 — 비교가 없다.",
+            "② 증거가 강하면 사형이 정당 — 글은 제도의 오류 가능성을 문제 삼는다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "cat": "philo",
+    "ko": "낙태수술 찬반 대립",
+    "en": "Abortion: The Debate",
+    "field": "생명윤리 · 법",
+    "hook": "쟁점은 ‘생명 대 선택’이라는 구호보다, 태아의 지위와 여성의 조건에 있다.",
+    "bg": {
+      "lead": "<b>낙태</b> 논쟁의 핵심은 두 가지다. <b>태아의 도덕적 지위</b>(언제부터 권리를 갖는가)와 <b>여성의 신체 자기결정권</b>(임신과 출산의 부담을 누가 지는가). 찬성 측은 신체 자율성·건강·사회적 비용을, 반대 측은 태아의 생명권과 생명의 신성함을 근거로 든다. 실제 여론은 대부분 ‘시기와 예외’에 따라 갈리는 중간 지대에 있다.",
+      "points": [
+        "<span class='t'>도덕적 지위</span> — 수정란, 배아, 태아 중 언제부터 권리를 인정할 것인가. 생물학적 기준(생존 가능성)과 철학적 기준(감각, 의식)이 충돌한다.",
+        "<span class='t'>신체 자율성</span> — 임신과 출산은 신체를 사용하고 위험을 감수하는 일이다. 강제 출산은 신체를 타인의 목적에 사용하는 것이라는 논변으로 이어진다.",
+        "<span class='t'>예외 논리</span> — 강간·근친상간·태아 기형·모체 위험 같은 예외를 인정하는 것은 원칙과 현실의 타협이다. 예외를 인정하면 원칙이 무엇인지 다시 물어야 한다.",
+        "<span class='t'>한국의 상황</span> — 헌법재판소는 2019년 낙태죄에 헌법불합치 결정을 내리고 2020년 말까지 개정을 요구했으나, 국회가 개정하지 않아 2021년 이후 해당 조항의 효력이 상실되었다. 입법 공백이 이어지고 있다."
+      ],
+      "vs": {
+        "titleA": "찬성 (선택·자율)",
+        "titleB": "반대 (생명·보호)",
+        "rows": [
+          {
+            "k": "중심 가치",
+            "a": "신체 자기결정권",
+            "b": "태아의 생명권"
+          },
+          {
+            "k": "판단 기준",
+            "a": "여성의 건강과 조건",
+            "b": "태아의 도덕적 지위"
+          },
+          {
+            "k": "법의 역할",
+            "a": "접근 보장, 지원",
+            "b": "원칙적 금지와 예외"
+          },
+          {
+            "k": "우려",
+            "a": "강제 출산, 불평등",
+            "b": "생명 경시, 대체 경로"
+          }
+        ]
+      },
+      "news": "2021년 이후 낙태죄 조항의 효력이 상실되었지만 대체 입법은 마련되지 않아 처벌과 의료 접근 모두 불확실한 상태가 이어지고 있다. 최근에는 임신 중지 이후의 지원 체계와 의료 접근성 문제가 정책 논의의 중심으로 떠올랐다.",
+      "exam": "지문은 <b>‘낙태 논쟁은 생명 대 선택의 양자택일’이라는 통념 → however, 실제 쟁점은 태아의 지위와 여성의 조건을 어떻게 함께 다룰 것인가</b>라는 반전이 많다. 빈칸에는 ‘the law must draw a line, and every line requires a reason’이 들어가기 쉽다."
+    },
+    "vocab": [
+      {
+        "w": "abortion",
+        "pos": "n.",
+        "ko": "낙태, 임신 중지",
+        "syn": "termination of pregnancy",
+        "ant": "childbirth",
+        "ex": "The debate concerns the legal status of abortion, not its existence."
+      },
+      {
+        "w": "autonomy",
+        "pos": "n.",
+        "ko": "자율성, 자기결정",
+        "syn": "self-determination",
+        "ant": "coercion",
+        "ex": "Bodily autonomy is the central claim of the pro-choice position."
+      },
+      {
+        "w": "viability",
+        "pos": "n.",
+        "ko": "생존 가능성",
+        "syn": "capacity to survive",
+        "ant": "non-viability",
+        "ex": "Some laws set the limit at the point of viability."
+      },
+      {
+        "w": "fetus",
+        "pos": "n.",
+        "ko": "태아",
+        "syn": "unborn child",
+        "ant": "infant",
+        "ex": "The moral status of the fetus is the disputed question."
+      },
+      {
+        "w": "bodily integrity",
+        "pos": "n.",
+        "ko": "신체의 완전성",
+        "syn": "physical autonomy",
+        "ant": "violation",
+        "ex": "Bodily integrity protects a person from unwanted physical use."
+      },
+      {
+        "w": "moral status",
+        "pos": "n.",
+        "ko": "도덕적 지위",
+        "syn": "moral standing",
+        "ant": "mere object",
+        "ex": "Arguments differ over when moral status begins."
+      },
+      {
+        "w": "exception",
+        "pos": "n.",
+        "ko": "예외",
+        "syn": "special case",
+        "ant": "rule",
+        "ex": "Laws often allow exceptions for rape or fatal anomaly."
+      },
+      {
+        "w": "criminalization",
+        "pos": "n.",
+        "ko": "범죄화",
+        "syn": "penalization",
+        "ant": "decriminalization",
+        "ex": "Criminalization can push the practice into unsafe conditions."
+      },
+      {
+        "w": "reproductive",
+        "pos": "adj.",
+        "ko": "생식의, 재생산의",
+        "syn": "procreative",
+        "ant": "non-reproductive",
+        "ex": "Reproductive rights include access to contraception and care."
+      },
+      {
+        "w": "conscientious",
+        "pos": "adj.",
+        "ko": "양심적인",
+        "syn": "principled, scrupulous",
+        "ant": "unscrupulous",
+        "ex": "Conscientious objection allows doctors to refuse participation."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 논점 파악",
+        "passage": "Much of the public debate treats abortion as a single question with two answers. In practice, most people hold positions that combine elements of both: they accept early termination, restrict it later, and allow exceptions for rape or danger to the mother. {{A}} The disagreement is therefore less about whether a line should exist than about where it should be drawn, and on what grounds.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "This proves that most people have no moral views at all.",
+              "Therefore all restrictions should be abolished immediately.",
+              "This shows that only philosophers should decide the issue.",
+              "This suggests that the real dispute concerns the location and justification of a boundary.",
+              "In other words, the debate has already been resolved."
+            ],
+            "answer": 3
+          }
+        ],
+        "answerNote": "빈칸 뒤 ‘선이 존재해야 하는가보다 어디에 그어야 하는가, 어떤 근거로’라는 문장과 같은 내용을 앞에서 정리해야 한다.",
+        "ko": "대중 논쟁의 상당 부분은 낙태를 두 개의 답이 있는 단일 질문으로 다룬다. 실제로 대부분의 사람은 양쪽 요소를 결합한 입장을 갖는다. 초기 중지는 허용하고, 후기는 제한하며, 강간이나 모친의 위험에는 예외를 둔다. 따라서 실질적 쟁점은 선이 존재해야 하는가보다 그 선을 어디에, 어떤 근거로 그어야 하는가에 있다. 이는 진짜 분쟁이 경계의 위치와 정당화에 관한 것임을 시사한다.",
+        "logic": "앞: 대부분은 혼합 입장(초기 허용·후기 제한·예외). 빈칸 뒤: ‘선의 존재 여부가 아니라 위치와 근거’. 따라서 빈칸은 ‘쟁점은 경계의 위치와 정당화’라는 정리여야 한다.",
+        "wrong": [
+          "① 대부분이 도덕적 견해가 없다 — 혼합 입장을 갖는다고 했으므로 반대.",
+          "② 모든 제한을 즉시 폐지 — 글은 중간 지대를 설명할 뿐 처방하지 않는다.",
+          "⑤ 논쟁이 이미 해결되었다 — ‘어디에 그을지’가 남아 있다고 했다.",
+          "③ 철학자만 결정해야 — 지문에 없는 주장."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Terms of the Argument",
+      "text": "Public argument about abortion is often staged as a war between two camps: those who value life and those who value choice. The staging is dramatic, and it is misleading. It implies that the participants disagree about everything, when in fact they disagree about one thing — the moral status of the fetus — and even there, the disagreement is more granular than the slogans suggest.\n<rev>However, the practical question facing any legislature is not whether the fetus has value but how that value is to be weighed against the claims of the woman who carries it.</rev> Almost no serious position holds that the fetus has no value at all, and almost none holds that the woman's interests count for nothing. The disagreement concerns the weights, and weights are exactly what a law must specify: at what point, for what reasons, and under whose judgment.\nThis is why debates that stay at the level of slogans never produce legislation. A slogan cannot tell a doctor what to do at 22 weeks, or a court how to treat a case of fatal anomaly. The real work is unglamorous: defining thresholds, specifying exceptions, and providing the support that makes a choice meaningful rather than merely legal. Those who refuse to do that work are not defending a principle. They are avoiding one.",
+      "revWord": "However",
+      "ko": "낙태에 관한 공적 논쟁은 흔히 두 진영의 전쟁으로 연출된다. 생명을 중시하는 쪽과 선택을 중시하는 쪽이다. 그 연출은 극적이며 오해를 부른다. 참가자들이 모든 것에 대해 의견이 다른 것처럼 암시하지만, 실제로는 한 가지 — 태아의 도덕적 지위 — 에 대해 다르고, 그마저도 구호가 시사하는 것보다 훨씬 세분화되어 있다.\n그러나 어떤 입법부든 마주하는 실천적 질문은 태아에게 가치가 있는가가 아니라, 그 가치를 태아를 품은 여성의 요구와 어떻게 저울질할 것인가이다. 태아에게 전혀 가치가 없다는 진지한 입장은 거의 없고, 여성의 이익이 전혀 중요하지 않다는 입장도 거의 없다. 의견 차이는 가중치에 관한 것이며, 가중치는 바로 법이 명시해야 하는 것이다. 어느 시점에, 어떤 이유로, 누구의 판단으로. 구호 수준에 머무는 논쟁이 입법을 낳지 못하는 이유가 여기에 있다. 구호는 의사에게 22주에 무엇을 하라고 말해 주지 못하고, 법원에 치명적 기형 사례를 어떻게 다루라고 말해 주지 못한다.\n진짜 작업은 화려하지 않다. 기준을 정하고, 예외를 명시하고, 선택을 단지 합법적인 것이 아니라 의미 있게 만드는 지원을 마련하는 일이다. 그 작업을 거부하는 사람들은 원칙을 지키는 것이 아니다. 원칙을 피하는 것이다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's argument?",
+          "koQ": "글쓴이의 논증을 가장 잘 진술한 것은?",
+          "type": "주제",
+          "choices": [
+            "Slogans are the most effective way to change abortion law.",
+            "The practical dispute is about how fetal value is weighed against the woman's claims, which law must specify.",
+            "Abortion should be prohibited in all circumstances.",
+            "Legislatures should avoid deciding the issue altogether.",
+            "Most people believe the fetus has no moral value."
+          ],
+          "answer": 1,
+          "ko": "실천적 쟁점은 태아의 가치를 여성의 요구와 어떻게 저울질할 것인가이며, 법이 그것을 명시해야 한다.",
+          "logic": "2문단 첫 문장 “the practical question … is not whether the fetus has value but how that value is to be weighed against the claims of the woman”이 논지다. 3문단은 입법의 구체적 작업을 요구한다.",
+          "wrong": [
+            "③ 모든 상황에서 금지 — 글은 균형과 명시를 말한다.",
+            "⑤ 대부분이 태아의 가치를 부정 — ‘거의 없음’이라고 명시했다.",
+            "① 구호가 법 개정에 가장 효과적 — 글은 구호가 입법을 낳지 못한다고 한다.",
+            "④ 입법부가 결정을 피해야 — 정반대로 기준 명시를 요구한다."
+          ]
+        },
+        {
+          "q": "The author says that those who refuse the “unglamorous” work are “avoiding” a principle rather than defending one because",
+          "koQ": "‘화려하지 않은’ 작업을 거부하는 사람들이 원칙을 지키는 것이 아니라 피한다고 말하는 이유는?",
+          "type": "추론",
+          "choices": [
+            "they want doctors to make all decisions without legal guidance.",
+            "they prefer to leave the issue to international courts.",
+            "they do not believe that any moral principle exists.",
+            "they are unaware that abortion is legal.",
+            "they refuse to state what their principle requires in concrete cases."
+          ],
+          "answer": 4,
+          "ko": "자기 원칙이 구체적 사례에서 무엇을 요구하는지 밝히기를 거부하기 때문이다.",
+          "logic": "앞 문장들에서 ‘구호는 22주에 무엇을 하라고 말해 주지 못한다’, ‘기준·예외·지원을 정하는 일’이 진짜 작업이라고 했다. 즉 원칙을 구체화하지 않는 것은 회피다.",
+          "wrong": [
+            "③ 어떤 도덕 원리도 존재하지 않는다고 믿는다 — 지문에 없다.",
+            "① 의사가 법적 지침 없이 결정하길 원한다 — 반대다(법이 명시해야 한다고 했다).",
+            "④ 낙태가 합법임을 모른다 — 무관한 사실 오해.",
+            "② 국제 법원에 맡기고 싶어 한다 — 언급 없음."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "cat": "society",
+    "ko": "난민 수용 찬반 대립",
+    "en": "Refugees: The Debate",
+    "field": "국제법 · 이민정책",
+    "hook": "난민 보호는 관대함의 문제가 아니라 절차와 부담 분담의 문제다.",
+    "bg": {
+      "lead": "<b>난민</b>은 박해·전쟁·폭력 때문에 자기 나라로 돌아갈 수 없어 국제적 보호가 필요한 사람이다. 1951년 난민협약은 <b>강제 송환 금지(non-refoulement)</b>를 핵심 원칙으로 삼는다. 찬성 측은 인도적 의무·국제법·노동력 필요를, 반대 측은 안전·통합 비용·절차 악용 가능성을 근거로 든다. 쟁점은 ‘받을 것인가’보다 <b>어떻게 심사하고 어떻게 통합하며 비용을 어떻게 나눌 것인가</b>다.",
+      "points": [
+        "<span class='t'>난민과 이민의 구분</span> — 경제적 이유로 이동하는 사람과 박해를 피하는 사람은 법적 지위가 다르다. 이 구분이 무너지면 심사와 보호가 모두 약해진다.",
+        "<span class='t'>비호 신청 절차</span> — 개별 심사, 신속한 결정, 법적 지원이 없으면 보호는 지연되고 밀입국·착취의 통로가 열린다.",
+        "<span class='t'>부담 분담</span> — 지리적으로 가까운 나라가 부담을 떠안는 구조는 불공정하다. 국제사회의 분담과 재정 지원이 필요하다.",
+        "<span class='t'>통합의 비용</span> — 주거·교육·언어 지원은 초기 비용이 크지만, 장기적으로 노동시장 참여와 사회 신뢰를 높인다. 지원 없는 방치는 비용을 미룰 뿐이다."
+      ],
+      "vs": {
+        "titleA": "수용 찬성",
+        "titleB": "수용 반대·신중론",
+        "rows": [
+          {
+            "k": "근거",
+            "a": "인도적 의무, 국제법",
+            "b": "안전, 통합 역량"
+          },
+          {
+            "k": "초점",
+            "a": "보호의 필요",
+            "b": "절차와 비용"
+          },
+          {
+            "k": "우려",
+            "a": "강제 송환, 착취",
+            "b": "악용, 사회 갈등"
+          },
+          {
+            "k": "해법",
+            "a": "분담과 통합 지원",
+            "b": "엄격한 심사와 관리"
+          }
+        ]
+      },
+      "news": "UNHCR는 세계 강제 이주민이 1억 명을 넘는다고 밝히고 있으며, 한국은 난민 인정률이 낮은 편이어서 절차의 공정성과 이의신청 권리 보장이 꾸준히 문제로 제기된다. 2025년 이후 유럽의 난민 정책이 다시 강화되는 흐름도 논쟁에 영향을 주고 있다.",
+      "exam": "지문은 <b>‘난민 협약은 무제한 수용을 요구한다’는 통념 → however, 협약은 개별 심사와 강제 송환 금지를 요구하며 부담 분담을 전제</b>한다는 반전이 많다. 빈칸에는 ‘the obligation is procedural, not unconditional’이 들어가기 쉽다."
+    },
+    "vocab": [
+      {
+        "w": "refugee",
+        "pos": "n.",
+        "ko": "난민",
+        "syn": "displaced person",
+        "ant": "citizen",
+        "ex": "A refugee is someone who cannot return home safely."
+      },
+      {
+        "w": "asylum",
+        "pos": "n.",
+        "ko": "망명, 비호",
+        "syn": "protection, sanctuary",
+        "ant": "deportation",
+        "ex": "Asylum is granted after an individual assessment of risk."
+      },
+      {
+        "w": "persecution",
+        "pos": "n.",
+        "ko": "박해",
+        "syn": "oppression, victimization",
+        "ant": "protection",
+        "ex": "Persecution on political or religious grounds is a ground for refugee status."
+      },
+      {
+        "w": "displacement",
+        "pos": "n.",
+        "ko": "강제 이주, 실향",
+        "syn": "uprooting, exile",
+        "ant": "settlement",
+        "ex": "Conflict is the largest driver of displacement."
+      },
+      {
+        "w": "quota",
+        "pos": "n.",
+        "ko": "할당량, 정원",
+        "syn": "allocation, share",
+        "ant": "open admission",
+        "ex": "Quotas are one way to share responsibility among states."
+      },
+      {
+        "w": "integration",
+        "pos": "n.",
+        "ko": "통합",
+        "syn": "inclusion, incorporation",
+        "ant": "segregation",
+        "ex": "Language classes are the first step of integration."
+      },
+      {
+        "w": "humanitarian",
+        "pos": "adj.",
+        "ko": "인도적인",
+        "syn": "compassionate, charitable",
+        "ant": "inhumane",
+        "ex": "Humanitarian obligations are often contrasted with security concerns."
+      },
+      {
+        "w": "deportation",
+        "pos": "n.",
+        "ko": "추방",
+        "syn": "expulsion, removal",
+        "ant": "admission",
+        "ex": "Deportation to a country where a person faces danger is prohibited."
+      },
+      {
+        "w": "vulnerability",
+        "pos": "n.",
+        "ko": "취약성",
+        "syn": "exposure, fragility",
+        "ant": "security",
+        "ex": "Unaccompanied minors are treated as a vulnerable group."
+      },
+      {
+        "w": "non-refoulement",
+        "pos": "n.",
+        "ko": "강제 송환 금지",
+        "syn": "protection from return",
+        "ant": "expulsion",
+        "ex": "Non-refoulement is the cornerstone of refugee law."
+      }
+    ],
+    "logic": [
+      {
+        "type": "이중 빈칸 · 개념 정정",
+        "passage": "Critics sometimes claim that the refugee convention obliges states to admit anyone who arrives. {{A}} What the convention actually requires is an individual assessment of risk and a prohibition on returning people to danger. {{B}} the obligation is procedural rather than unconditional, which is why an efficient and fair process is not an obstacle to protection but a condition of it.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "The claim shows that borders should be abolished.",
+              "The claim proves that international law is useless.",
+              "The claim overstates the legal obligation.",
+              "The claim is correct in every detail.",
+              "The claim was rejected by all signatory states."
+            ],
+            "answer": 2
+          },
+          {
+            "label": "(B)",
+            "choices": [
+              "In contrast",
+              "In other words",
+              "For instance",
+              "On the contrary",
+              "Nevertheless"
+            ],
+            "answer": 1
+          }
+        ],
+        "answerNote": "(A) ‘무조건 받아들여야 한다’는 주장을 바로잡아야 한다. (B) 앞 문장을 요약해 다시 말하는 연결어 ‘In other words’.",
+        "ko": "비판자들은 때때로 난민협약이 도착하는 모든 사람을 받아들이도록 국가에 의무를 부과한다고 주장한다. 그 주장은 법적 의무를 과장한다. 협약이 실제로 요구하는 것은 위험에 대한 개별 심사와 사람들을 위험으로 되돌려 보내지 않는 금지다. 다시 말해 의무는 무조건적인 것이 아니라 절차적이며, 그래서 효율적이고 공정한 절차가 보호의 장애물이 아니라 보호의 조건인 것이다.",
+        "logic": "(A) 앞: ‘모두 받아들여야 한다’는 주장. 뒤: 실제 요구는 개별 심사 + 송환 금지. 따라서 ‘주장이 의무를 과장한다’가 필요하다. (B)는 앞 문장(절차적 의무)을 요약·환언하는 연결이므로 ‘In other words’.",
+        "wrong": [
+          "(A) ④ 주장이 모든 면에서 옳다 — 뒤 문장과 모순.",
+          "(A) ② 국제법이 무용함을 증명 — 지문에 없는 결론.",
+          "(A) ① 국경을 폐지해야 — 지문의 처방이 아니다.",
+          "(A) ⑤ 모든 서명국이 거부했다 — 사실 여부와 무관하게 지문에 없다.",
+          "(B) ① In contrast — 대조가 아니라 환언이다.",
+          "(B) ⑤ Nevertheless — 양보·역접이 아니다.",
+          "(B) ③ For instance — 예시가 아니다.",
+          "(B) ④ On the contrary — 반대 관계가 아니다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Duty to Admit",
+      "text": "In heated debates, the refugee convention is often described as a blank check. According to this picture, a state that signs it surrenders control of its borders and must admit anyone who reaches them. The picture is useful to politicians on both sides: one can promise generosity without limit, the other can promise to tear up the document.\n<rev>However, the convention is a more modest instrument than either side pretends, and its modesty is precisely what makes it durable.</rev> It does not require states to accept every arrival; it requires them to assess each claim individually and not to return a person to a place where he or she faces persecution. That is a procedural duty, and procedures can be slow, fair, or both.\nThe hard problems begin where the convention is silent. Who pays for housing while a claim is pending? Which state must hear a case when a person has crossed six borders? What happens to those whose claims fail but who cannot be returned? These are questions of distribution, not of principle, and they are the ones that produce political crisis. Treating every administrative difficulty as an attack on the principle guarantees that the principle will be defended in speeches and abandoned in practice.",
+      "revWord": "However",
+      "ko": "격렬한 논쟁에서 난민협약은 흔히 백지수표처럼 묘사된다. 이 그림에 따르면 협약에 서명한 국가는 국경 통제를 포기하고 국경에 도달하는 누구든 받아들여야 한다. 이 그림은 양쪽 정치인에게 유용하다. 한쪽은 무제한의 관대함을 약속할 수 있고, 다른 쪽은 그 문서를 찢겠다고 약속할 수 있다.\n그러나 협약은 어느 쪽이 가장하는 것보다 훨씬 겸손한 도구이며, 그 겸손함이 바로 협약을 지속 가능하게 만든다. 협약은 모든 도착자를 받아들이라고 요구하지 않는다. 각각의 신청을 개별적으로 심사하고, 사람을 박해에 직면하는 곳으로 돌려보내지 말라고 요구한다. 그것은 절차적 의무이며, 절차는 느릴 수도, 공정할 수도, 둘 다일 수도 있다.\n어려운 문제는 협약이 침묵하는 곳에서 시작된다. 신청이 계류된 동안 주거 비용은 누가 대는가. 한 사람이 여섯 개 국경을 넘었을 때 어느 국가가 사건을 심리해야 하는가. 신청이 기각되었지만 송환할 수 없는 사람들은 어떻게 되는가. 이것들은 원칙이 아니라 분배의 문제이며, 정치적 위기를 낳는 문제들이다. 모든 행정적 어려움을 원칙에 대한 공격으로 취급하면, 원칙은 연설에서 변호되고 실천에서는 포기될 것이 보장된다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's argument?",
+          "koQ": "글쓴이의 논증을 가장 잘 진술한 것은?",
+          "type": "주제",
+          "choices": [
+            "The refugee convention requires states to admit everyone who arrives.",
+            "Refugee claims should be decided without individual assessment.",
+            "The convention imposes procedural duties, and the real problems concern distribution.",
+            "Only wealthy states have obligations toward refugees.",
+            "International refugee law should be abolished."
+          ],
+          "answer": 2,
+          "ko": "협약은 절차적 의무를 부과하며, 실제 문제는 분배에 관한 것이다.",
+          "logic": "2문단 “it requires them to assess each claim individually and not to return a person … That is a procedural duty”와 3문단 “These are questions of distribution, not of principle”이 논지다.",
+          "wrong": [
+            "① 모든 도착자를 받아들여야 — 1문단의 백지수표 이미지이며 글은 이를 바로잡는다.",
+            "⑤ 국제 난민법을 폐지해야 — 글은 협약의 겸손함을 옹호한다.",
+            "④ 부유한 국가만 의무가 있다 — 지문에 없는 주장.",
+            "② 개별 심사 없이 결정해야 — 협약의 요구와 반대다."
+          ]
+        },
+        {
+          "q": "The questions in the third paragraph (“Who pays for housing…”) are presented as examples of",
+          "koQ": "셋째 문단의 질문들은 무엇의 예인가?",
+          "type": "예시 기능",
+          "choices": [
+            "reasons why refugee claims should be denied.",
+            "arguments in favor of abolishing national borders.",
+            "legal obligations that apply only to border states.",
+            "distributional problems the convention does not address.",
+            "principles that the convention clearly resolves."
+          ],
+          "answer": 3,
+          "ko": "협약이 침묵하는 영역에서 생기는 분배 문제 — 주거 비용 부담, 사건 심리 국가, 송환 불가자의 처우 같은 것들.",
+          "logic": "질문 직후 “These are questions of distribution, not of principle”이라고 명시했고, 앞에서는 “The hard problems begin where the convention is silent”이라고 했다.",
+          "wrong": [
+            "⑤ 협약이 명확히 해결하는 원칙 — ‘협약이 침묵하는 곳’이라고 했다.",
+            "① 신청을 거부해야 하는 이유 — 거부의 근거가 아니다.",
+            "③ 국경 국가에만 적용되는 법적 의무 — 법적 의무가 아니라 분배 문제다.",
+            "② 국경 폐지에 찬성하는 논거 — 지문에 없는 주장이다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "cat": "conn",
+    "ko": "22~25 통합 논증 전략 — 양보하고 반박하기",
+    "en": "Concede, Then Counter: The Argumentative Move",
+    "field": "논증 전략 · 독해 논조",
+    "hook": "상대의 우려를 먼저 인정하고, 대조 접속사로 뒤집고, 핵심 질문을 던진다.",
+    "bg": {
+      "lead": "안락사·사형제·낙태·난민 지문은 대개 같은 골격을 쓴다. <b>① 상대의 우려나 피해를 인정(양보)</b>하고, <b>② however·yet·still 같은 강한 대조 접속사로 반박</b>하며, <b>③ ‘그렇다면 진짜 질문은 무엇인가’를 던진다</b>. 이 구조를 읽으면 필자의 태도(존중하는 반대)와 주장의 위치가 분명해진다. 양보 문장을 필자의 주장으로 오독하는 것이 가장 흔한 함정이다.",
+      "points": [
+        "<span class='t'>양보의 신호</span> — ‘It is true that’, ‘Critics are right that’, ‘Admittedly’, ‘To be sure’, ‘No one denies that’. 뒤에 반드시 반전이 온다.",
+        "<span class='t'>반박의 신호</span> — ‘However’, ‘Yet’, ‘Still’, ‘But this does not follow’, ‘The conclusion does not follow’. 반박은 양보한 내용을 부정하지 않고, 그로부터의 결론을 부정한다.",
+        "<span class='t'>질문의 기능</span> — ‘The real question is …’는 수사적 질문으로, 필자의 논점을 재정의한다. 질문 자체가 결론 역할을 한다.",
+        "<span class='t'>태도 문제</span> — 필자는 대개 상대를 ‘존중하지만 동의하지 않는’ 태도로 다룬다. 조롱·경멸·전면 부정이 아니다."
+      ],
+      "vs": {
+        "titleA": "양보 문장 (concession)",
+        "titleB": "반박 문장 (rebuttal)",
+        "rows": [
+          {
+            "k": "기능",
+            "a": "상대 우려 인정",
+            "b": "결론의 오류 지적"
+          },
+          {
+            "k": "신호",
+            "a": "Admittedly, It is true that",
+            "b": "However, Yet, That does not follow"
+          },
+          {
+            "k": "오독",
+            "a": "필자의 주장으로 착각",
+            "b": "양보를 부정하는 것으로 착각"
+          },
+          {
+            "k": "이후",
+            "a": "반드시 반전이 온다",
+            "b": "대안·질문이 온다"
+          }
+        ]
+      },
+      "news": "이 구조는 편입 독해뿐 아니라 토론·에세이·사설에서도 반복된다. 특히 22~25번처럼 도덕적 갈등이 큰 주제에서 필자는 상대를 악마화하지 않고, 우려를 인정한 뒤 쟁점을 재정의하는 방식을 택한다.",
+      "exam": "논조·태도 문제는 ‘respectful disagreement’, ‘qualified support’, ‘sympathetic but critical’ 같은 표현으로 정답이 만들어진다. 빈칸 문제는 however 뒤의 ‘결론이 따라오지 않는다’는 문장이 핵심이 된다."
+    },
+    "vocab": [
+      {
+        "w": "concede",
+        "pos": "v.",
+        "ko": "인정하다, 양보하다",
+        "syn": "admit, acknowledge",
+        "ant": "deny",
+        "ex": "The author concedes that the critics' concern is serious."
+      },
+      {
+        "w": "rebuttal",
+        "pos": "n.",
+        "ko": "반박",
+        "syn": "counterargument",
+        "ant": "agreement",
+        "ex": "The rebuttal targets the conclusion, not the concern itself."
+      },
+      {
+        "w": "qualifier",
+        "pos": "n.",
+        "ko": "한정어, 유보 표현",
+        "syn": "modifier, hedge",
+        "ant": "absolute claim",
+        "ex": "Words like 'often' and 'in most cases' act as qualifiers."
+      },
+      {
+        "w": "rhetorical",
+        "pos": "adj.",
+        "ko": "수사적인",
+        "syn": "persuasive, stylistic",
+        "ant": "literal",
+        "ex": "The closing question is rhetorical: it states the author's point."
+      },
+      {
+        "w": "stance",
+        "pos": "n.",
+        "ko": "입장, 태도",
+        "syn": "position, attitude",
+        "ant": "neutrality",
+        "ex": "The author's stance is sympathetic but critical."
+      },
+      {
+        "w": "nuance",
+        "pos": "n.",
+        "ko": "미묘한 차이",
+        "syn": "subtlety, shading",
+        "ant": "oversimplification",
+        "ex": "The nuance is lost when the concession is quoted alone."
+      },
+      {
+        "w": "polemic",
+        "pos": "n.",
+        "ko": "논쟁, 공격적 논박",
+        "syn": "attack, diatribe",
+        "ant": "balanced analysis",
+        "ex": "The passage is an argument, not a polemic."
+      },
+      {
+        "w": "implication",
+        "pos": "n.",
+        "ko": "함의, 귀결",
+        "syn": "consequence, inference",
+        "ant": "statement",
+        "ex": "The implication of the concession is that the remedy must change."
+      },
+      {
+        "w": "undermine",
+        "pos": "v.",
+        "ko": "약화시키다",
+        "syn": "weaken, erode",
+        "ant": "strengthen",
+        "ex": "The counterexample undermines the generalization."
+      },
+      {
+        "w": "concession",
+        "pos": "n.",
+        "ko": "양보",
+        "syn": "acknowledgment",
+        "ant": "defiance",
+        "ex": "A concession makes the following rebuttal more credible."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 논조 파악",
+        "passage": "Critics of assisted dying are right that no one should feel pressure to end their life, and their concern deserves a serious answer rather than a slogan. {{A}} It does not follow, however, that the practice must remain illegal; it follows that the conditions under which requests are made must be examined and repaired.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "The author therefore agrees with the critics' conclusion.",
+              "The author grants the premise while rejecting the conclusion drawn from it.",
+              "The author believes the critics are motivated by bad faith.",
+              "The author thinks the issue has no moral dimension.",
+              "The author denies that pressure is a real problem."
+            ],
+            "answer": 1
+          }
+        ],
+        "ko": "조력 사망 비판자들이 옳은 점이 있다. 누구도 삶을 끝내라는 압력을 느껴서는 안 되며, 그 우려는 구호가 아니라 진지한 답을 받을 자격이 있다. 그러나 그로부터 이 관행이 불법으로 남아야 한다는 결론이 따라오지는 않는다. 따라오는 것은 요청이 이루어지는 조건을 검토하고 고쳐야 한다는 것이다.",
+        "logic": "① 전제 인정(압력은 실제 문제). ② however + ‘결론은 따라오지 않는다’. ③ 대안 제시(조건의 수리). 따라서 필자는 ‘전제는 인정, 결론은 거부’하는 태도다.",
+        "wrong": [
+          "① 비판자의 결론에 동의한다 — ‘불법으로 남아야 한다’를 부정한다.",
+          "③ 비판자가 악의적이라고 본다 — ‘진지한 답을 받을 자격’이라며 존중한다.",
+          "④ 도덕적 차원이 없다고 본다 — 압력을 도덕적 문제로 다룬다.",
+          "⑤ 압력이 실제 문제가 아니라고 부정한다 — ‘옳은 점이 있다’고 인정한다."
+        ],
+        "answerNote": "“It does not follow, however, that the practice must remain illegal” — 전제는 인정하되 결론은 거부한다."
+      }
+    ],
+    "reading": {
+      "title": "The Critics Are Right — and Wrong",
+      "text": "In debates about euthanasia, capital punishment, abortion, and asylum, the most persuasive writers share a habit that is easy to miss. They begin by agreeing with their opponents. The critics are right, they say, that pressure can corrupt consent; that a state which kills may kill the wrong person; that a fetus is not nothing; that borders cannot be simply erased. Only after this concession does the argument turn.\n<rev>However, the turn is not a denial of what was conceded; it is a refusal of the conclusion that was built on top of it.</rev> The critics are right that consent can be coerced — therefore, the writer says, regulate the conditions rather than forbid the act. They are right that courts err — therefore require certainty rather than preserve the penalty. In each case the premise survives and the inference is cut away.\nThis is why the concessive sentence is the most misread sentence in the passage. A careless reader underlines 'the critics are right' and concludes that the author agrees with them, missing the 'however' that arrives two lines later. A careful reader marks both, and notices that the author's real claim lives in the space between them: in the distinction between a concern and the policy that is said to follow from it. Learning to see that space is most of what advanced reading comprehension asks.",
+      "revWord": "However",
+      "ko": "안락사, 사형제, 낙태, 난민에 관한 논쟁에서 가장 설득력 있는 필자들은 놓치기 쉬운 습관을 공유한다. 그들은 상대와 동의하는 것으로 시작한다. 비판자들의 말이 옳다고 그들은 말한다. 압력이 동의를 오염시킬 수 있다는 것, 죽이는 국가는 잘못된 사람을 죽일 수 있다는 것, 태아가 아무것도 아니지는 않다는 것, 국경을 그냥 지울 수는 없다는 것. 이 양보 뒤에야 논증은 방향을 튼다.\n그러나 그 전환은 양보한 내용을 부정하는 것이 아니라, 그 위에 세워진 결론을 거부하는 것이다. 비판자들은 동의가 강요될 수 있다는 점에서 옳다. 그러므로 필자는 말한다. 행위를 금지하지 말고 조건을 규제하라고. 법원이 틀릴 수 있다는 점에서 그들은 옳다. 그러므로 형벌을 유지하지 말고 확실성을 요구하라고. 각 경우에 전제는 살아남고 추론은 잘려 나간다.\n양보 문장이 지문에서 가장 잘못 읽히는 문장인 이유가 여기에 있다. 부주의한 독자는 ‘비판자들이 옳다’에 밑줄을 긋고 필자가 그들과 동의한다고 결론 내리며, 두 줄 뒤에 오는 ‘그러나’를 놓친다. 주의 깊은 독자는 둘 다 표시하고, 필자의 진짜 주장이 그 사이의 공간에 있음을 알아차린다. 우려와 그로부터 따라온다고 주장되는 정책 사이의 구별 말이다. 그 공간을 보는 법을 배우는 것이 고급 독해가 요구하는 것의 대부분이다.",
+      "questions": [
+        {
+          "q": "Which of the following best describes the author's attitude toward the critics mentioned in the passage?",
+          "koQ": "지문에 등장하는 비판자들에 대한 글쓴이의 태도를 가장 잘 설명한 것은?",
+          "type": "논조·태도",
+          "choices": [
+            "Contempt for their motives and intelligence.",
+            "Uncertainty about whether any position is defensible.",
+            "Respectful acknowledgment of their concerns combined with rejection of their conclusions.",
+            "Indifference to the moral questions they raise.",
+            "Complete agreement with their conclusions."
+          ],
+          "answer": 2,
+          "ko": "그들의 우려는 존중하며 인정하되 결론은 거부한다.",
+          "logic": "1문단 ‘They begin by agreeing with their opponents’, 2문단 ‘the turn is not a denial of what was conceded; it is a refusal of the conclusion’이 근거다.",
+          "wrong": [
+            "⑤ 결론에 전적으로 동의 — 결론은 거부된다.",
+            "① 동기와 지능에 대한 경멸 — ‘존중’과 정반대다.",
+            "④ 도덕적 질문에 무관심 — 글 전체가 그 질문을 다룬다.",
+            "② 어떤 입장도 옹호 불가라는 확신 없음 — 글은 명확한 독해법을 제시한다."
+          ]
+        },
+        {
+          "q": "The “space between them” mentioned in the last paragraph refers to the gap between",
+          "koQ": "마지막 문단의 ‘그 사이의 공간’이 가리키는 것은?",
+          "type": "어휘·지시",
+          "choices": [
+            "the writer's opinion and the reader's interpretation.",
+            "two opposing authors writing about the same topic.",
+            "two different legal systems.",
+            "the first and last sentences of a paragraph.",
+            "a concern and the policy claimed to follow from it."
+          ],
+          "answer": 4,
+          "ko": "우려와 그로부터 따라온다고 주장되는 정책 사이.",
+          "logic": "바로 앞 문장 “in the distinction between a concern and the policy that is said to follow from it”이 지시 내용을 명시한다.",
+          "wrong": [
+            "② 같은 주제를 쓰는 두 필자 — 지문에 없다.",
+            "④ 문단의 첫 문장과 마지막 문장 — 위치 설명이 아니다.",
+            "① 필자의 의견과 독자의 해석 — 독해 과정이 아니라 논증 구조의 공간이다.",
+            "③ 두 법체계 — 무관하다."
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,837 @@
+[
+  {
+    "id": 5,
+    "cat": "behavior",
+    "ko": "동조현상 vs 방관자 효과",
+    "en": "Conformity vs. Bystander Effect",
+    "field": "사회심리학",
+    "hook": "남이 버린 쓰레기는 나도 버리게 하고, 쓰러진 사람 앞에서는 모두가 멈춘다.",
+    "bg": {
+      "lead": "<b>동조현상(conformity)</b>은 다수의 행동·판단에 자신을 맞추는 경향이다. 아셰의 선분 실험에서 사람들은 명백히 틀린 다수의 답에 동조했다. <b>방관자 효과(bystander effect)</b>는 긴급 상황에서 주변 사람이 많을수록 개인이 개입할 확률이 낮아지는 현상이다. 둘 다 ‘사회적 상황’이 개인 판단을 바꾼다는 점에서 같지만, 하나는 <b>따라가는</b> 힘이고 다른 하나는 <b>미루는</b> 힘이다.",
+      "points": [
+        "<span class='t'>사회적 증거</span> — 무엇이 옳은지 불확실할 때 우리는 타인의 행동을 정보로 쓴다. 남이 쓰레기를 버리는 것을 보면 ‘여기서는 괜찮다’는 규범 정보가 생긴다.",
+        "<span class='t'>깨진 유리창</span> — 무질서한 환경이 추가 무질서를 부른다는 이론. 다만 최근 재검증 연구들은 효과가 생각보다 작고 지역·맥락에 따라 다르다고 보고한다.",
+        "<span class='t'>책임 분산</span> — 방관자 수가 늘면 ‘내가 하지 않아도 누군가 하겠지’라는 심리가 강해진다. 다중 무지(모두가 서로의 무반응을 보고 상황을 과소평가)도 겹친다.",
+        "<span class='t'>개입을 부르는 조건</span> — ‘누군가 도와주세요’가 아니라 ‘빨간 옷 입은 분, 119 불러 주세요’처럼 책임을 한 사람에게 지목하면 개입률이 올라간다."
+      ],
+      "vs": {
+        "titleA": "동조현상",
+        "titleB": "방관자 효과",
+        "rows": [
+          {
+            "k": "행동",
+            "a": "다수를 따라 행동을 바꿈",
+            "b": "아무 행동도 하지 않음"
+          },
+          {
+            "k": "원인",
+            "a": "사회적 증거, 소속 욕구",
+            "b": "책임 분산, 다중 무지"
+          },
+          {
+            "k": "실험",
+            "a": "아셰의 선분 판단",
+            "b": "다릴리·라타네의 긴급 상황"
+          },
+          {
+            "k": "역설",
+            "a": "틀린 답도 다수가 말하면 옳아 보인다",
+            "b": "사람이 많을수록 도움은 늦어진다"
+          }
+        ]
+      },
+      "news": "온라인에서 혐오 표현이 달린 게시물에 아무도 제지하지 않으면, 그 침묵이 ‘허용된다’는 신호로 읽힌다. 최근 플랫폼 연구들은 댓글의 첫 반응이 이후 분위기를 결정한다는 점을 보고한다. 반대로 지하철·거리에서 촬영만 하고 신고하지 않는 ‘기록하는 방관’도 새로운 형태로 논의된다.",
+      "exam": "지문은 <b>‘사람이 많으면 도울 가능성이 높다’는 통념 → however, 많을수록 책임이 분산되어 개입이 줄어든다</b>는 전형적 반전 구조다. 빈칸에는 ‘the presence of others inhibits intervention’ 또는 ‘diffusion of responsibility’가 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "conformity",
+        "pos": "n.",
+        "ko": "동조, 순응",
+        "syn": "compliance, adherence",
+        "ant": "deviation, dissent",
+        "ex": "Conformity rises sharply when the majority is unanimous."
+      },
+      {
+        "w": "bystander",
+        "pos": "n.",
+        "ko": "방관자, 목격자",
+        "syn": "onlooker, witness",
+        "ant": "participant, intervenor",
+        "ex": "The bystander effect predicts that no one will call for help."
+      },
+      {
+        "w": "diffuse",
+        "pos": "v.",
+        "ko": "분산시키다, 확산시키다",
+        "syn": "spread, scatter",
+        "ant": "concentrate",
+        "ex": "Responsibility is diffused across a crowd until it belongs to no one."
+      },
+      {
+        "w": "intervene",
+        "pos": "v.",
+        "ko": "개입하다",
+        "syn": "step in, interfere",
+        "ant": "abstain, ignore",
+        "ex": "People intervene more often when they are the only witness."
+      },
+      {
+        "w": "pluralistic ignorance",
+        "pos": "n.",
+        "ko": "다중 무지",
+        "syn": "collective misreading",
+        "ant": "shared clarity",
+        "ex": "Pluralistic ignorance makes each person read the others' silence as calm."
+      },
+      {
+        "w": "norm",
+        "pos": "n.",
+        "ko": "규범, 기준",
+        "syn": "standard, convention",
+        "ant": "exception",
+        "ex": "Litter on the ground signals that littering is the local norm."
+      },
+      {
+        "w": "comply",
+        "pos": "v.",
+        "ko": "따르다, 응하다",
+        "syn": "obey, acquiesce",
+        "ant": "resist, defy",
+        "ex": "Participants complied with a judgment they could see was wrong."
+      },
+      {
+        "w": "apathy",
+        "pos": "n.",
+        "ko": "무관심, 냉담",
+        "syn": "indifference, unconcern",
+        "ant": "concern, engagement",
+        "ex": "What looks like apathy is often uncertainty about what to do."
+      },
+      {
+        "w": "unanimous",
+        "pos": "adj.",
+        "ko": "만장일치의",
+        "syn": "undivided, united",
+        "ant": "divided, split",
+        "ex": "A single dissenting voice reduces conformity dramatically."
+      },
+      {
+        "w": "disorder",
+        "pos": "n.",
+        "ko": "무질서",
+        "syn": "chaos, disarray",
+        "ant": "order",
+        "ex": "Visible disorder signals that rule-breaking carries no cost."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 예시 추론",
+        "passage": "Social proof works in both directions. A street that is already littered invites more litter, because the debris itself communicates that tossing a cup costs nothing. A spotless street, by contrast, makes the first toss feel like a violation. {{A}} The lesson for policy is uncomfortable: the same public that condemns littering in surveys will litter in a place that looks abandoned.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "What people do is shaped less by their stated values than by the cues around them.",
+              "People litter because they do not understand the environmental cost.",
+              "Fines are the only reliable way to keep public spaces clean.",
+              "Clean streets are found only in wealthy neighborhoods.",
+              "Individuals who litter are naturally less conscientious than others."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "쓰레기 있는 거리 vs 깨끗한 거리의 대비, 그리고 ‘설문에서는 반대하면서 버려진 곳에서는 버린다’는 뒤 문장이 ‘가치보다 주변 신호’라는 결론을 지지한다.",
+        "ko": "사회적 증거는 양방향으로 작동한다. 이미 쓰레기가 있는 거리는 더 많은 쓰레기를 부른다. 쓰레기 자체가 컵을 버리는 데 비용이 들지 않는다는 것을 알려 주기 때문이다. 반대로 티끌 하나 없는 거리는 첫 투척을 규범 위반처럼 느끼게 한다. 정책에 대한 교훈은 불편하다. 설문에서 쓰레기 투기를 비난하는 같은 대중이, 버려진 것처럼 보이는 장소에서는 쓰레기를 버린다. 사람들의 행동은 그들이 말하는 가치보다 주변의 신호에 더 크게 좌우된다.",
+        "logic": "두 사례의 공통 원리는 ‘환경의 신호가 행동을 규정한다’이다. 빈칸 뒤 ‘설문에서는 비난하지만 버려진 곳에서는 버린다’가 ‘말한 가치 vs 실제 신호’의 대비를 완성하므로 ①이 정확하다.",
+        "wrong": [
+          "② 환경 비용을 이해하지 못해서 — 지문은 이해 부족이 아니라 신호(규범)를 원인으로 든다.",
+          "③ 벌금이 유일한 방법 — ‘유일한’은 지나치며, 지문은 신호와 환경을 말한다.",
+          "④ 깨끗한 거리는 부촌에만 — 계층 요인은 언급되지 않았다.",
+          "⑤ 쓰레기 버리는 사람은 원래 부주의 — 개인 성향 설명은 ‘상황이 행동을 바꾼다’는 논지와 어긋난다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Crowd That Does Nothing",
+      "text": "It seems obvious that a person in trouble is safer in a crowded place. More witnesses should mean more chances that someone calls for help, more hands available to lift a stranger from the pavement. Cities are built on this assumption: we tolerate density because density promises safety.\n<rev>However, the laboratory finding that made the bystander effect famous points in the opposite direction: as the number of witnesses rises, the probability that any one of them intervenes falls.</rev> In the classic experiments, participants who believed others could hear a staged emergency waited far longer than those who believed they were alone. Two mechanisms explain the pattern. The first is diffusion of responsibility: in a group, the duty to act is divided until it belongs to nobody. The second is pluralistic ignorance: because no one looks alarmed, each person concludes that nothing is wrong, and the calm of the crowd becomes evidence that there is nothing to fear.\nModern technology has added a third. A phone turns a witness into a recorder. Filming feels like engagement while conveniently postponing the moment when someone must step forward. The crowd is now larger than the street; it is also further away.",
+      "revWord": "However",
+      "ko": "곤경에 빠진 사람은 사람이 많은 곳에서 더 안전하다는 것은 명백해 보인다. 목격자가 많을수록 누군가 도움을 요청할 가능성이 높아지고, 보도에서 낯선 사람을 들어 올릴 손도 많아져야 한다. 도시는 이 가정 위에 세워진다. 우리가 밀집을 견디는 것은 밀집이 안전을 약속하기 때문이다.\n그러나 방관자 효과를 유명하게 만든 실험실 발견은 정반대를 가리킨다. 목격자 수가 늘어날수록 그중 누구라도 개입할 확률은 떨어진다. 고전적 실험에서 다른 사람이 들을 수 있다고 믿은 참가자들은 혼자라고 믿은 참가자들보다 연출된 긴급 상황에서 훨씬 오래 기다렸다. 두 가지 메커니즘이 이 패턴을 설명한다. 첫째는 책임 분산이다. 집단에서는 행동할 의무가 나뉘어 결국 아무에게도 속하지 않게 된다. 둘째는 다중 무지다. 아무도 놀란 표정을 짓지 않으므로 각자는 아무 문제도 없다고 결론 내리고, 군중의 평온이 두려워할 것이 없다는 증거가 된다.\n현대 기술은 세 번째를 더했다. 휴대폰은 목격자를 기록자로 만든다. 촬영은 참여처럼 느껴지면서, 누군가 나서야 하는 순간을 편리하게 미룬다. 이제 군중은 거리보다 크다. 그리고 더 멀리 있다.",
+      "questions": [
+        {
+          "q": "Which of the following best expresses the main idea of the passage?",
+          "koQ": "이 글의 주된 생각을 가장 잘 표현한 것은?",
+          "type": "주제",
+          "choices": [
+            "People who film emergencies are more helpful than those who simply watch.",
+            "Crowded cities are more dangerous than rural areas in every respect.",
+            "Diffusion of responsibility applies only to large cities.",
+            "Pluralistic ignorance is a problem that education has already solved.",
+            "The presence of others can suppress rather than increase helping behavior."
+          ],
+          "answer": 4,
+          "ko": "타인의 존재는 도움 행동을 늘리기보다 억제할 수 있다.",
+          "logic": "1문단의 통념(사람이 많을수록 안전)을 however가 뒤집고, 2문단에서 책임 분산·다중 무지로 설명한다. 3문단은 촬영이 개입을 미루는 새 기제를 더한다. 전체가 ‘타인의 존재가 도움을 억제한다’는 논지다.",
+          "wrong": [
+            "② 도시가 농촌보다 모든 면에서 위험 — ‘모든 면에서’는 과장이고, 글은 도시/농촌 비교가 아니다.",
+            "① 촬영하는 사람이 더 도움이 된다 — 글은 오히려 촬영이 개입을 미룬다고 본다.",
+            "③ 책임 분산은 대도시에만 적용 — 실험실 연구는 장소를 한정하지 않았다.",
+            "④ 다중 무지는 교육으로 해결됨 — 해결되었다는 서술이 없다."
+          ]
+        },
+        {
+          "q": "The passage suggests that the ‘calm of the crowd’ is dangerous because it",
+          "koQ": "지문은 ‘군중의 평온’이 위험하다고 시사하는 이유는?",
+          "type": "추론",
+          "choices": [
+            "shows that people in groups are naturally less intelligent.",
+            "is interpreted by each person as evidence that no emergency exists.",
+            "proves that the emergency has already been reported.",
+            "encourages witnesses to film the event instead of helping.",
+            "prevents professional rescuers from reaching the scene."
+          ],
+          "answer": 1,
+          "ko": "각 사람이 그것을 긴급 상황이 없다는 증거로 해석하기 때문에.",
+          "logic": "“because no one looks alarmed, each person concludes that nothing is wrong, and the calm of the crowd becomes evidence that there is nothing to fear.”가 직접 근거다(다중 무지).",
+          "wrong": [
+            "③ 이미 신고되었다는 증거 — 반대다. 아무도 신고하지 않았다고 본다.",
+            "④ 촬영을 유도한다 — 촬영은 3문단의 별개 기제이며 ‘평온’의 의미가 아니다.",
+            "① 집단이 덜 지능적 — 지능 문제로 서술하지 않았다.",
+            "⑤ 구조대 접근을 막는다 — 물리적 방해는 언급되지 않았다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "cat": "philo",
+    "ko": "공리주의 vs 의무론",
+    "en": "Utilitarianism vs. Deontology",
+    "field": "윤리학",
+    "hook": "결과의 총합을 보는가, 행위 자체의 옳음을 보는가.",
+    "bg": {
+      "lead": "<b>공리주의</b>는 행위의 옳고 그름을 <b>결과</b>로 판단한다. 벤담과 밀은 ‘최대 다수의 최대 행복’을 기준으로 삼고, 고통과 쾌락을 계산 가능한 것으로 본다. <b>의무론</b>은 결과와 무관하게 지켜야 할 <b>도덕적 의무</b>가 있다고 본다. 칸트는 ‘네 의지의 준칙이 보편적 법칙이 될 수 있도록 행동하라’는 정언명령과, 인간을 결코 수단으로만 대하지 말고 목적으로 대하라는 원칙을 제시했다.",
+      "points": [
+        "<span class='t'>집계 vs 존엄</span> — 공리주의는 이익을 합산해 비교한다. 의무론은 합계를 위해 한 사람을 희생하는 것을 원칙적으로 금지한다.",
+        "<span class='t'>트롤리 문제</span> — 5명을 살리기 위해 1명을 레일에 밀 수 있는가. 공리주의적 직관은 ‘예’, 의무론적 직관은 ‘타인을 도구로 쓰는 행위’라며 ‘아니오’에 가깝다.",
+        "<span class='t'>공리주의 비판</span> — 소수의 권리가 다수의 편의로 계산될 수 있고, 미래 결과를 정확히 예측하기 어렵다.",
+        "<span class='t'>의무론 비판</span> — 의무들이 충돌할 때 우선순위를 정하기 어렵고, 결과를 완전히 무시하면 현실 문제에 답하기 힘들다. 실제 도덕 판단은 대개 두 틀을 섞어 쓴다."
+      ],
+      "vs": {
+        "titleA": "공리주의 (결과주의)",
+        "titleB": "의무론 (칸트)",
+        "rows": [
+          {
+            "k": "판단 기준",
+            "a": "결과의 총효용",
+            "b": "행위의 준칙과 의무"
+          },
+          {
+            "k": "핵심 원리",
+            "a": "최대 다수의 최대 행복",
+            "b": "정언명령, 인간의 존엄"
+          },
+          {
+            "k": "금지",
+            "a": "총효용이 크면 예외 허용",
+            "b": "원칙 위반은 결과로 정당화 불가"
+          },
+          {
+            "k": "약점",
+            "a": "소수 희생 정당화",
+            "b": "경직성, 의무 충돌"
+          }
+        ]
+      },
+      "news": "자율주행차의 사고 회피 알고리즘, 팬데믹 시기 병상·백신 배분, AI 의료 진단의 책임 소재는 모두 ‘총이익 최대화’와 ‘개인의 권리 존중’ 사이의 문제로 정리된다. 2025년 이후 EU AI법의 고위험 시스템 규제도 같은 윤리 구도를 반영한다.",
+      "exam": "지문은 <b>‘공리주의는 차가운 계산, 의무론은 인간 존엄’이라는 이분법 → however, 두 입장 모두 해석과 판단을 요구한다</b>는 구조로 나온다. 빈칸은 ‘neither framework supplies a mechanical answer’가 자주 정답이 된다."
+    },
+    "vocab": [
+      {
+        "w": "utilitarian",
+        "pos": "adj.",
+        "ko": "공리주의적인",
+        "syn": "consequentialist",
+        "ant": "deontological",
+        "ex": "A utilitarian calculation may justify sacrificing one for the many."
+      },
+      {
+        "w": "deontology",
+        "pos": "n.",
+        "ko": "의무론",
+        "syn": "duty ethics",
+        "ant": "consequentialism",
+        "ex": "Deontology holds that some acts are wrong regardless of their results."
+      },
+      {
+        "w": "categorical imperative",
+        "pos": "n.",
+        "ko": "정언명령",
+        "syn": "universal moral law",
+        "ant": "hypothetical command",
+        "ex": "Kant's categorical imperative asks whether a maxim could become a universal law."
+      },
+      {
+        "w": "maxim",
+        "pos": "n.",
+        "ko": "(행위의) 준칙, 원칙",
+        "syn": "principle, rule",
+        "ant": "exception",
+        "ex": "The maxim behind a lie cannot be universalized without contradiction."
+      },
+      {
+        "w": "aggregate",
+        "pos": "v./adj.",
+        "ko": "합산하다, 총계의",
+        "syn": "total, sum",
+        "ant": "distribute",
+        "ex": "Utilitarians aggregate welfare across all affected persons."
+      },
+      {
+        "w": "dignity",
+        "pos": "n.",
+        "ko": "존엄",
+        "syn": "worth, inherent value",
+        "ant": "indignity",
+        "ex": "Treating a person as a mere means violates human dignity."
+      },
+      {
+        "w": "impartial",
+        "pos": "adj.",
+        "ko": "공정한, 편들지 않는",
+        "syn": "neutral, unbiased",
+        "ant": "partial, biased",
+        "ex": "The principle demands an impartial weighing of everyone's interests."
+      },
+      {
+        "w": "sacrifice",
+        "pos": "n./v.",
+        "ko": "희생",
+        "syn": "forfeit, surrender",
+        "ant": "preserve",
+        "ex": "The objection is that utilitarianism permits the sacrifice of the innocent."
+      },
+      {
+        "w": "obligation",
+        "pos": "n.",
+        "ko": "의무",
+        "syn": "duty, commitment",
+        "ant": "option",
+        "ex": "Deontologists ground morality in obligation rather than outcome."
+      },
+      {
+        "w": "consequence",
+        "pos": "n.",
+        "ko": "결과",
+        "syn": "outcome, result",
+        "ant": "intention",
+        "ex": "For the utilitarian, consequences are the only thing that matters morally."
+      }
+    ],
+    "logic": [
+      {
+        "type": "이중 빈칸 · 입장 대비",
+        "passage": "When a runaway trolley threatens five workers, most people say it is permissible to divert it toward one. When the only way to save the five is to push a fat man off a bridge, most people say it is not. The difference cannot be explained by the arithmetic, which is identical in both cases. {{A}} For the deontologist, the second act uses a person as a tool; for the utilitarian, the only relevant question is {{B}}.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "It follows that the five workers are less valuable than the one man.",
+              "It shows that people cannot perform simple arithmetic.",
+              "It means that trolley problems have no philosophical value.",
+              "It must therefore lie in something other than the number of lives saved.",
+              "It therefore proves that moral judgments are entirely arbitrary."
+            ],
+            "answer": 3
+          },
+          {
+            "label": "(B)",
+            "choices": [
+              "whether the workers deserved to be saved",
+              "whether the fat man has consented to the calculation",
+              "whether the total welfare is greater than it would otherwise be",
+              "whether the trolley company is legally liable",
+              "whether the act respects the agent's intention"
+            ],
+            "answer": 2
+          }
+        ],
+        "answerNote": "(A) 두 사례의 산수는 같으므로 차이는 ‘수’가 아닌 다른 데 있다. (B) 공리주의의 유일한 기준은 총효용(전체 후생)이다.",
+        "ko": "폭주하는 트롤리가 작업자 다섯 명을 위협할 때, 대부분은 그것을 한 명 쪽으로 돌리는 것이 허용된다고 말한다. 다섯 명을 구하는 유일한 방법이 뚱뚱한 남자를 다리에서 밀어내는 것일 때, 대부분은 그렇게 해서는 안 된다고 말한다. 그 차이는 산수로 설명되지 않는다. 두 경우의 계산은 동일하기 때문이다. 그러므로 그 차이는 구해지는 생명의 수가 아닌 다른 무엇에 있을 것이다. 의무론자에게 두 번째 행위는 사람을 도구로 쓰는 것이고, 공리주의자에게 유일하게 중요한 질문은 전체 후생이 그렇지 않을 때보다 더 큰가이다.",
+        "logic": "‘산수가 동일하다’ → (A) ‘수’ 이외의 요소. 이어 의무론(도구로 사용)과 공리주의(총후생)의 대비가 제시되므로 (B)는 총후생의 비교다. 두 입장의 정의를 그대로 적용하는 문항.",
+        "wrong": [
+          "(A) ⑤ 도덕 판단은 완전히 임의적 — ‘임의적’은 지나친 결론이며, 글은 원인을 설명하려 한다.",
+          "(A) ① 다섯 명이 한 명보다 덜 가치 있다 — 산수와 모순된다.",
+          "(A) ② 사람들이 산수를 못한다 — 산수는 같으므로 문제가 아니다.",
+          "(A) ③ 트롤리 문제는 철학적 가치가 없다 — 글 전체의 전제를 부정한다.",
+          "(B) ⑤ 행위자의 의도 존중 — 의무론의 기준이다.",
+          "(B) ② 피해자의 동의 — 공리주의의 기준이 아니다.",
+          "(B) ① 자격(desert) — 공리주의는 자격이 아니라 총효용을 본다.",
+          "(B) ④ 법적 책임 — 윤리적 기준과 무관하다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Trolley and the Tourist",
+      "text": "Philosophy textbooks like to present ethics as a choice between two tidy machines. One machine, utilitarianism, adds up happiness and selects the option with the largest total. The other, deontology, consults a list of duties and refuses to trade principles for outcomes. Students are invited to pick a machine and defend it.\n<rev>However, the way ordinary people actually reason suggests that almost nobody operates either machine cleanly.</rev> In experiments, the same respondents who endorse the arithmetic of the trolley case refuse to push the man off the bridge, and they explain the refusal not by consequences but by the feeling that pushing is different in kind from diverting. When asked why, they reach for words like intention, directness, and using someone. This is deontological vocabulary produced by people who, a moment earlier, were happily maximizing outcomes.\nThe finding is not a curiosity. It suggests that moral judgment may be a compromise between two systems: one that tracks aggregate welfare and one that guards the boundaries of the person. Neither is a relic. A surgeon who ignored totals would be negligent; a surgeon who ignored consent would be a criminal. The textbook forces a choice that practical life never does.",
+      "revWord": "However",
+      "ko": "철학 교과서는 윤리를 두 개의 정돈된 기계 중 하나를 고르는 문제로 제시하길 좋아한다. 하나는 공리주의로, 행복을 합산해 총합이 가장 큰 선택지를 고른다. 다른 하나는 의무론으로, 의무 목록을 참조하고 원칙을 결과와 맞바꾸지 않는다. 학생들은 기계를 하나 골라 변호하라는 요청을 받는다.\n그러나 평범한 사람들이 실제로 추론하는 방식을 보면, 어느 기계도 깔끔하게 작동시키는 사람은 거의 없다. 실험에서 트롤리 사례의 산수를 지지했던 같은 응답자들이 다리에서 남자를 밀어내는 것은 거부하고, 그 거부를 결과가 아니라 ‘미는 것’이 ‘돌리는 것’과 종류가 다르다는 느낌으로 설명한다. 이유를 물으면 의도, 직접성, 누군가를 이용함 같은 단어를 꺼낸다. 이는 조금 전까지 결과 최대화를 즐겁게 하고 있던 사람들이 만들어 낸 의무론적 어휘다.\n이 발견은 단순한 흥밋거리가 아니다. 도덕 판단이 두 체계의 타협일 수 있음을 시사한다. 하나는 총후생을 추적하고, 다른 하나는 인격의 경계를 지킨다. 어느 쪽도 유물이 아니다. 총합을 무시하는 외과의는 태만하고, 동의를 무시하는 외과의는 범죄자다. 교과서는 실천 생활이 결코 요구하지 않는 선택을 강요한다.",
+      "questions": [
+        {
+          "q": "What is the author's main point about moral reasoning?",
+          "koQ": "도덕적 추론에 대한 글쓴이의 요지는?",
+          "type": "주제",
+          "choices": [
+            "Utilitarianism is superior because it produces more consistent judgments.",
+            "Most people are unable to understand either ethical theory.",
+            "Deontology is superior because it protects individual rights.",
+            "Moral philosophy should abandon the trolley problem as a teaching tool.",
+            "Ordinary moral judgment draws on both consequentialist and deontological thinking."
+          ],
+          "answer": 4,
+          "ko": "일상의 도덕 판단은 결과주의와 의무론적 사고를 모두 끌어다 쓴다.",
+          "logic": "1문단의 이분법을 however가 뒤집고, 2문단에서 ‘산수는 지지하면서 밀기는 거부’하는 응답 패턴을, 3문단에서 ‘두 체계의 타협’이라는 결론으로 정리한다.",
+          "wrong": [
+            "① 공리주의 우월 — 글은 우열을 가리지 않는다.",
+            "③ 의무론 우월 — 마찬가지로 우열 주장이 없다.",
+            "② 두 이론을 이해하지 못함 — 이해 부족이 아니라 두 체계를 함께 쓴다는 설명이다.",
+            "④ 트롤리 문제를 폐기해야 — 교과서의 이분법을 비판하지만 문제 폐기를 주장하지 않는다."
+          ]
+        },
+        {
+          "q": "The surgeon example in the last paragraph serves to",
+          "koQ": "마지막 문단의 외과의 예시의 기능은?",
+          "type": "예시 기능·추론",
+          "choices": [
+            "argue that medical decisions should be made by philosophers.",
+            "suggest that surgeons face more dilemmas than other professionals.",
+            "prove that deontology fails in emergency situations.",
+            "illustrate that both welfare and consent are indispensable in practice.",
+            "show that doctors are usually utilitarians."
+          ],
+          "answer": 3,
+          "ko": "실제에서는 후생과 동의가 모두 필수적임을 보여 주기 위해.",
+          "logic": "“A surgeon who ignored totals would be negligent; a surgeon who ignored consent would be a criminal.” → 한쪽만 따르면 각각 태만/범죄가 된다는 대구법으로, 두 체계 모두 필요함을 보여 준다.",
+          "wrong": [
+            "⑤ 의사는 대개 공리주의자 — 예시의 목적이 의사의 성향 분류가 아니다.",
+            "① 의료 결정을 철학자가 해야 — 주장하지 않았다.",
+            "③ 의무론이 응급상황에서 실패 — ‘동의를 무시하면 범죄자’라는 문장은 오히려 의무론의 필요를 말한다.",
+            "② 외과의가 딜레마를 더 겪는다 — 직업 간 비교는 없다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "cat": "philo",
+    "ko": "문화상대주의 vs 자문화중심주의",
+    "en": "Cultural Relativism vs. Ethnocentrism",
+    "field": "문화인류학 · 윤리",
+    "hook": "문화는 그 맥락에서 읽어야 하지만, 관용도 하나의 기준이라는 역설.",
+    "bg": {
+      "lead": "<b>자문화중심주의</b>는 자기 문화의 기준으로 다른 문화를 평가하고 우열을 매기는 태도다. <b>문화상대주의</b>는 문화적 관행을 그 사회의 맥락·의미 체계 안에서 이해해야 한다고 본다. 문화상대주의는 제국주의적 시선과 오만을 교정하는 강력한 방법론이지만, ‘모든 관행을 그 문화 안에서 정당하다’고까지 밀면 보편적 인권과 정면으로 충돌한다.",
+      "points": [
+        "<span class='t'>방법론적 상대주의</span> — 타 문화를 이해할 때 자기 잣대를 유보하는 태도. 연구 방법으로서는 거의 필수적이다.",
+        "<span class='t'>윤리적 상대주의</span> — 도덕 기준 자체가 문화에 따라 다르며 보편 기준은 없다는 입장. 여기서 논쟁이 시작된다.",
+        "<span class='t'>관용의 역설</span> — ‘관용하라’는 규칙도 하나의 가치 판단이다. 모든 것을 관용하면 관용을 억압하는 관행까지 관용하게 된다.",
+        "<span class='t'>번역의 문제</span> — 다른 문화의 관행을 이해하려면 그 언어와 의미를 옮겨야 한다. 완전한 중립적 번역은 불가능하지만, 그 불가능이 곧 평가 포기를 뜻하지는 않는다."
+      ],
+      "vs": {
+        "titleA": "문화상대주의",
+        "titleB": "자문화중심주의",
+        "rows": [
+          {
+            "k": "태도",
+            "a": "맥락 안에서 이해",
+            "b": "자기 기준으로 평가"
+          },
+          {
+            "k": "강점",
+            "a": "오만 방지, 정확한 이해",
+            "b": "공동체 결속, 정체성"
+          },
+          {
+            "k": "위험",
+            "a": "인권 침해의 면죄부",
+            "b": "편견, 차별, 식민주의"
+          },
+          {
+            "k": "예",
+            "a": "식문화·장례 관행의 맥락 이해",
+            "b": "‘미개한 풍습’이라는 규정"
+          }
+        ]
+      },
+      "news": "K-컬처의 확산은 문화 번역의 문제를 일상으로 끌어냈다. 동시에 이주 배경 학생 수가 늘면서 학교·직장에서 ‘다름’을 결핍으로 읽는 자문화중심적 시선이 사회 갈등으로 드러나고 있다. 2025년 이후 다문화 정책 논의는 ‘동화’에서 ‘상호 이해’로 옮겨 가는 중이다.",
+      "exam": "지문은 <b>‘문화상대주의는 관용의 정점’이라는 통념 → however, 극단적 상대주의는 비판 자체를 봉쇄한다</b>는 반전 구조가 대표적이다. 빈칸에는 ‘tolerance itself rests on a value judgment’가 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "ethnocentrism",
+        "pos": "n.",
+        "ko": "자문화중심주의",
+        "syn": "cultural chauvinism",
+        "ant": "cultural relativism",
+        "ex": "Ethnocentrism judges other societies by the standards of one's own."
+      },
+      {
+        "w": "relativism",
+        "pos": "n.",
+        "ko": "상대주의",
+        "syn": "contextualism",
+        "ant": "absolutism, universalism",
+        "ex": "Relativism insists that meaning depends on cultural context."
+      },
+      {
+        "w": "context",
+        "pos": "n.",
+        "ko": "맥락",
+        "syn": "setting, background",
+        "ant": "isolation",
+        "ex": "A ritual makes sense only within its ritual context."
+      },
+      {
+        "w": "universal",
+        "pos": "adj.",
+        "ko": "보편적인",
+        "syn": "general, worldwide",
+        "ant": "particular, local",
+        "ex": "Human rights claims are meant to be universal rather than local."
+      },
+      {
+        "w": "exotic",
+        "pos": "adj.",
+        "ko": "이국적인",
+        "syn": "foreign, unfamiliar",
+        "ant": "familiar, ordinary",
+        "ex": "Calling a practice exotic often hides a judgment of inferiority."
+      },
+      {
+        "w": "assimilate",
+        "pos": "v.",
+        "ko": "동화시키다, 흡수하다",
+        "syn": "absorb, integrate",
+        "ant": "segregate, distinguish",
+        "ex": "Policies that force immigrants to assimilate often erase their culture."
+      },
+      {
+        "w": "prejudice",
+        "pos": "n.",
+        "ko": "편견",
+        "syn": "bias, preconception",
+        "ant": "open-mindedness",
+        "ex": "Prejudice hardens when a culture is studied only through caricature."
+      },
+      {
+        "w": "indigenous",
+        "pos": "adj.",
+        "ko": "토착의, 원주민의",
+        "syn": "native, aboriginal",
+        "ant": "foreign, imported",
+        "ex": "Indigenous knowledge systems are increasingly recognized in policy."
+      },
+      {
+        "w": "condescending",
+        "pos": "adj.",
+        "ko": "깔보는, 거들먹거리는",
+        "syn": "patronizing",
+        "ant": "respectful",
+        "ex": "Tolerance can be condescending when it refuses to criticize anything."
+      },
+      {
+        "w": "norm",
+        "pos": "n.",
+        "ko": "규범, 관행",
+        "syn": "convention, standard",
+        "ant": "deviation",
+        "ex": "Every culture enforces norms that outsiders may find strange."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 반론 구성",
+        "passage": "Cultural relativism began as a corrective to colonial arrogance. Anthropologists who studied distant societies found that practices dismissed at home as barbaric made sense within their own systems of meaning. The lesson was that outsiders should describe before they judge. {{A}} If no practice may be criticized from outside, however, the framework ends up protecting the powerful within each culture and silencing the people it claims to respect.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "So far, so reasonable — but the principle becomes dangerous when it is turned into a prohibition on judgment.",
+              "Therefore, anthropologists should never describe foreign practices in detail.",
+              "This proves that all cultural practices are equally valuable.",
+              "As a result, colonial governments were justified in their interventions.",
+              "It follows that insiders can never understand their own culture."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "빈칸 뒤 ‘however’가 반전을 열고, ‘외부에서 비판할 수 없다면 권력자를 보호하게 된다’는 비판이 이어진다. 따라서 빈칸은 ‘원칙 자체는 합리적이나 판단 금지로 확대되면 위험하다’는 유보여야 한다.",
+        "ko": "문화상대주의는 식민주의적 오만에 대한 교정으로 시작되었다. 먼 사회를 연구한 인류학자들은 본국에서 야만적이라고 일축되던 관행이 그 사회의 의미 체계 안에서는 이해된다는 것을 발견했다. 교훈은 외부인이 판단하기 전에 먼저 기술해야 한다는 것이었다. 여기까지는 합리적이다. 그러나 그 원리가 판단 금지로 바뀌면 위험해진다. 어떤 관행도 외부에서 비판할 수 없다면, 그 틀은 결국 각 문화 내부의 권력자를 보호하고, 존중한다고 주장하는 사람들의 입을 막는다.",
+        "logic": "1~3문장: 상대주의의 정당한 출발(판단 전 기술). 빈칸 뒤 however: 판단 금지로 확대될 때의 위험. 따라서 빈칸은 ‘지금까지는 합리적이나 확대되면 위험’이라는 연결 문장이어야 자연스럽다. ①은 이 역할을 정확히 한다.",
+        "wrong": [
+          "② 외부 관행을 기술하지 말아야 — 상대주의의 출발점(기술)과 정반대다.",
+          "③ 모든 관행이 동등하게 가치 있다 — 글은 이 명제를 비판 대상으로 삼는다.",
+          "④ 식민 정부의 개입이 정당했다 — 글의 논지와 무관하고, 오히려 식민주의 비판에서 출발했다.",
+          "⑤ 내부인은 자기 문화를 이해할 수 없다 — 지문에 없는 주장이다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Limits of Tolerance",
+      "text": "Among educated people today, ethnocentrism is the sin that dare not speak its name. To judge another culture by our own standards is to repeat the mistakes of the colonial era, when missionaries measured distant peoples against a European yardstick and found them wanting. The corrective is familiar: understand a practice in its own context, describe before you evaluate, and remember that your disapproval may reveal more about you than about them.\n<rev>However, the corrective has a blind spot that its advocates rarely examine: the instruction to tolerate every practice is itself a value, and a demanding one, which not every culture shares.</rev> A society that permits criticism of its own traditions is exercising a particular commitment to individual conscience. When outsiders refuse to criticize anything, they do not become neutral; they hand the field to whoever holds power inside that culture. Women, minorities, and dissenters are usually the first to notice, because the relativist's silence protects their rulers, not them.\nNone of this restores the old arrogance. The point is not that we should judge freely, but that we cannot avoid judging at all. The honest position is to judge with humility, to state the standard being used, and to remain open to being shown that the standard is wrong. That is different from pretending to have none.",
+      "revWord": "However",
+      "ko": "오늘날 교양 있는 사람들 사이에서 자문화중심주의는 차마 이름을 대지 못하는 죄다. 다른 문화를 우리 기준으로 판단하는 것은 식민 시대의 실수를 반복하는 일이다. 선교사들이 먼 민족을 유럽의 잣대로 재고 부족하다고 결론 내리던 시절의 실수 말이다. 교정책은 익숙하다. 관행을 그 맥락에서 이해하고, 평가하기 전에 기술하며, 당신의 못마땅함이 그들보다 당신에 대해 더 많이 말해 줄 수 있음을 기억하라는 것.\n그러나 그 교정책에는 옹호자들이 좀처럼 살피지 않는 사각지대가 있다. 모든 관행을 관용하라는 지시 자체가 하나의 가치이며, 결코 가벼운 가치가 아니고, 모든 문화가 공유하는 것도 아니다. 자기 전통에 대한 비판을 허용하는 사회는 개인의 양심에 대한 특별한 헌신을 실천하고 있다. 외부인이 아무것도 비판하지 않으면 중립적이 되는 것이 아니라, 그 문화 내부의 권력자에게 경기장을 넘겨 주는 것이다. 여성, 소수자, 반대자들이 보통 가장 먼저 알아차린다. 상대주의자의 침묵이 그들을 보호하는 것이 아니라 그들의 통치자를 보호하기 때문이다.\n이것이 옛 오만을 되살리는 것은 아니다. 요점은 우리가 자유롭게 판단해야 한다는 것이 아니라, 판단을 피할 수 없다는 것이다. 정직한 입장은 겸손하게 판단하고, 사용하는 기준을 밝히며, 그 기준이 틀렸다는 것을 보여 줄 가능성에 열려 있는 것이다. 그것은 기준이 없는 척하는 것과 다르다.",
+      "questions": [
+        {
+          "q": "Which best captures the author's argument?",
+          "koQ": "글쓴이의 논증을 가장 잘 포착한 것은?",
+          "type": "주제",
+          "choices": [
+            "Ethnocentrism is unavoidable and therefore acceptable.",
+            "Cultural relativism is valuable but becomes harmful when it forbids all judgment.",
+            "Outsiders should never comment on the practices of other cultures.",
+            "Traditional societies are less moral than modern ones.",
+            "Anthropology should return to the standards of the colonial era."
+          ],
+          "answer": 1,
+          "ko": "문화상대주의는 가치 있지만 모든 판단을 금지할 때 해로워진다.",
+          "logic": "1문단에서 상대주의의 정당성을 인정하고, however 뒤에서 ‘판단 금지’로 확대될 때의 위험을 지적한다. 3문단은 ‘겸손한 판단’이라는 절충을 제시하므로 ②가 정확하다.",
+          "wrong": [
+            "① 자문화중심주의가 불가피하므로 수용 가능 — 글은 옛 오만을 되살리지 말라고 명시한다.",
+            "③ 외부인은 절대 논평하지 말아야 — 정반대의 결론이다.",
+            "④ 전통 사회가 덜 도덕적 — 우열 비교는 하지 않는다.",
+            "⑤ 인류학이 식민 시대 기준으로 돌아가야 — 글은 그 기준을 비판하며 시작한다."
+          ]
+        },
+        {
+          "q": "The author claims that a relativist's silence ultimately protects",
+          "koQ": "글쓴이에 따르면 상대주의자의 침묵이 결국 보호하는 것은?",
+          "type": "내용 일치",
+          "choices": [
+            "the scholars who study the culture from outside.",
+            "the international organizations that monitor rights.",
+            "the relativist's own reputation for open-mindedness.",
+            "those who hold power within the culture.",
+            "the cultural traditions of ordinary people."
+          ],
+          "answer": 3,
+          "ko": "그 문화 내부에서 권력을 가진 사람들.",
+          "logic": "“they hand the field to whoever holds power inside that culture … the relativist's silence protects their rulers, not them.”가 직접 근거다. ‘their rulers’가 곧 내부 권력자다.",
+          "wrong": [
+            "⑤ 평범한 사람들의 전통 — 오히려 보호받지 못하는 쪽으로 서술된다.",
+            "① 외부 연구자 — 언급되지 않았다.",
+            "② 국제 인권 기구 — 등장하지 않는다.",
+            "③ 상대주의자 자신의 평판 — 명시적 근거가 없다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "cat": "philo",
+    "ko": "합리주의 vs 경험주의",
+    "en": "Rationalism vs. Empiricism",
+    "field": "서양철학 · 인식론",
+    "hook": "지식은 이성에서 출발하는가, 감각 경험에서 쌓이는가.",
+    "bg": {
+      "lead": "<b>합리주의</b>는 진정한 지식의 근원을 <b>이성</b>과 선천적 관념에서 찾는다. 데카르트는 ‘나는 생각한다, 고로 존재한다’로 모든 것을 의심한 끝에 확실한 출발점을 세우고, 수학적 연역을 지식의 모델로 삼았다. <b>경험주의</b>는 모든 지식이 <b>감각 경험</b>에서 나온다고 본다. 로크는 마음을 백지(tabula rasa)에 비유했고, 흄은 인과 개념조차 반복 관찰이 만든 습관적 기대라고 주장했다.",
+      "points": [
+        "<span class='t'>선천 vs 후천</span> — 합리주의는 시간·공간·인과 같은 틀이 경험 이전에 주어졌다고 보고, 경험주의는 그것도 경험에서 추출된다고 본다.",
+        "<span class='t'>연역 vs 귀납</span> — 합리주의는 보편 명제에서 개별 사실을 끌어내고, 경험주의는 개별 관찰에서 일반화한다(귀납의 문제).",
+        "<span class='t'>회의주의의 양면</span> — 데카르트의 방법적 회의는 확실성의 기초를 찾으려 했고, 흄의 회의주의는 그 기초 자체가 습관임을 폭로했다.",
+        "<span class='t'>칸트의 종합</span> — ‘경험 없는 개념은 공허하고, 개념 없는 경험은 맹목적이다’. 경험이 질료를 주고, 선천적 형식이 그것을 조직한다."
+      ],
+      "vs": {
+        "titleA": "합리주의",
+        "titleB": "경험주의",
+        "rows": [
+          {
+            "k": "지식의 근원",
+            "a": "이성, 선천적 관념",
+            "b": "감각 경험, 관찰"
+          },
+          {
+            "k": "대표",
+            "a": "데카르트, 라이프니츠",
+            "b": "로크, 버클리, 흄"
+          },
+          {
+            "k": "방법",
+            "a": "연역, 직관",
+            "b": "귀납, 실험"
+          },
+          {
+            "k": "한계",
+            "a": "경험과의 괴리",
+            "b": "귀납의 정당화 문제"
+          }
+        ]
+      },
+      "news": "현대 AI의 논쟁은 이 구도를 반복한다. 규칙과 논리를 먼저 넣는 기호주의 AI는 합리주의에, 대규모 데이터에서 패턴을 학습하는 신경망은 경험주의에 가깝다. 2025년 이후 생성형 AI의 추론 능력 논쟁도 ‘데이터만으로 충분한가, 구조가 필요한가’라는 오래된 질문으로 되돌아간다.",
+      "exam": "지문은 <b>‘경험만 있으면 지식이 된다’는 통념 → however, 경험을 조직하는 선천적 구조가 필요하다</b>는 칸트적 반전이 자주 나온다. 빈칸에는 ‘concepts without experience are empty, but experience without concepts is blind’류가 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "rationalism",
+        "pos": "n.",
+        "ko": "합리주의",
+        "syn": "reason-based epistemology",
+        "ant": "empiricism",
+        "ex": "Rationalism holds that some knowledge precedes experience."
+      },
+      {
+        "w": "empiricism",
+        "pos": "n.",
+        "ko": "경험주의",
+        "syn": "experientialism",
+        "ant": "rationalism",
+        "ex": "Empiricism traces every idea back to sensory experience."
+      },
+      {
+        "w": "innate",
+        "pos": "adj.",
+        "ko": "선천적인, 타고난",
+        "syn": "inborn, native",
+        "ant": "acquired, learned",
+        "ex": "Descartes argued that certain ideas are innate."
+      },
+      {
+        "w": "tabula rasa",
+        "pos": "n.",
+        "ko": "백지 상태",
+        "syn": "blank slate",
+        "ant": "innate structure",
+        "ex": "Locke described the mind at birth as a tabula rasa."
+      },
+      {
+        "w": "deduction",
+        "pos": "n.",
+        "ko": "연역",
+        "syn": "inference from premises",
+        "ant": "induction",
+        "ex": "Deduction guarantees the conclusion if the premises are true."
+      },
+      {
+        "w": "induction",
+        "pos": "n.",
+        "ko": "귀납",
+        "syn": "generalization from cases",
+        "ant": "deduction",
+        "ex": "Induction generalizes from observed cases to unobserved ones."
+      },
+      {
+        "w": "a priori",
+        "pos": "adj./adv.",
+        "ko": "선험적인",
+        "syn": "independent of experience",
+        "ant": "a posteriori",
+        "ex": "Mathematical truths are often said to be known a priori."
+      },
+      {
+        "w": "sensory",
+        "pos": "adj.",
+        "ko": "감각의",
+        "syn": "perceptual",
+        "ant": "conceptual",
+        "ex": "All sensory data must be organized before it becomes knowledge."
+      },
+      {
+        "w": "skepticism",
+        "pos": "n.",
+        "ko": "회의주의",
+        "syn": "doubt, incredulity",
+        "ant": "dogmatism, certainty",
+        "ex": "Hume's skepticism targeted the principle of cause and effect."
+      },
+      {
+        "w": "synthesis",
+        "pos": "n.",
+        "ko": "종합",
+        "syn": "integration, combination",
+        "ant": "separation",
+        "ex": "Kant's synthesis united rationalist and empiricist insights."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 역접",
+        "passage": "Empiricism offers an appealingly modest picture of the mind: nothing is in the intellect that was not first in the senses. On this view, knowledge accumulates the way a library fills, one observed volume at a time. {{A}} A library needs shelves, and shelves are not themselves books; something must organize the arriving volumes into a collection rather than a heap.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "Yet the metaphor quietly presupposes a structure that experience alone cannot supply.",
+              "Therefore, libraries are the best model of human understanding.",
+              "Consequently, all knowledge is ultimately derived from books.",
+              "In other words, the senses are entirely unreliable.",
+              "As a result, empiricism has been refuted by modern physics."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "빈칸 뒤 ‘서가가 필요하다, 서가는 책이 아니다’가 경험 이외의 구조를 말하므로, 빈칸은 그 전제를 지적하는 반전 문장이어야 한다.",
+        "ko": "경험주의는 매력적으로 겸손한 마음의 그림을 제시한다. 감각에 먼저 있지 않은 것은 지성에도 없다는 것이다. 이 관점에서 지식은 도서관이 채워지는 방식으로, 관찰된 책 한 권씩 축적된다. 그러나 그 은유는 경험만으로는 공급할 수 없는 구조를 조용히 전제한다. 도서관에는 서가가 필요하고, 서가는 책이 아니다. 무언가가 도착한 책들을 더미가 아니라 장서로 조직해야 한다.",
+        "logic": "① 통념: 지식은 감각 경험의 축적(도서관 비유). ② However: 서가(조직 구조)가 필요하다. ③ 서가는 책이 아니다 → 경험 외의 구조가 필요하다. 따라서 빈칸은 ‘은유가 경험 밖의 구조를 전제한다’는 반전이다.",
+        "wrong": [
+          "② 도서관이 최선의 모델 — 빈칸 뒤에서 비유의 한계를 지적하므로 정반대.",
+          "③ 모든 지식은 책에서 나온다 — 비유를 문자 그대로 오독한 선지.",
+          "④ 감각은 전적으로 신뢰할 수 없다 — 글은 신뢰성 문제가 아니라 조직 구조를 말한다.",
+          "⑤ 경험주의가 물리학에 반박되었다 — 언급되지 않았고, 근거가 빈칸 뒤에 없다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Blank Slate and the Filter",
+      "text": "The empiricist picture of learning is easy to teach and hard to dislodge. A newborn mind is a blank slate; experience writes on it; knowledge is the accumulated writing. On this account, differences in understanding simply reflect differences in what a person has been exposed to, and education becomes a matter of supplying better inscriptions.\n<rev>However, a slate is never entirely blank, for the very act of writing requires lines to write on, and those lines are not themselves written by experience.</rev> Consider how a child learns the word 'more.' The child does not first observe a thousand instances and then, by pure induction, infer the abstract relation of quantity. The instances matter, but they matter only because the child already treats the world as containing kinds, objects, and continuities. Experience supplies the content; it does not supply the form that makes content intelligible.\nThis is why the debate has never been settled by experiment alone. Every experiment already assumes categories — cause, number, similarity — that the experiment is supposed to explain. The rationalist is right that something precedes experience; the empiricist is right that nothing is known without it. Kant's achievement was to stop treating these as rival answers and start treating them as two conditions of the same knowledge.",
+      "revWord": "However",
+      "ko": "경험주의적 학습관은 가르치기 쉽고 떼어내기 어렵다. 갓 태어난 마음은 백지이고, 경험이 그 위에 글을 쓰며, 지식은 그렇게 축적된 글이다. 이 설명에 따르면 이해의 차이는 단지 어떤 것에 노출되었는가의 차이를 반영할 뿐이고, 교육은 더 나은 각인을 공급하는 일이 된다.\n그러나 석판은 결코 완전히 비어 있지 않다. 글을 쓰는 행위 자체가 글을 쓸 줄을 필요로 하고, 그 줄은 경험이 쓴 것이 아니기 때문이다. 아이가 ‘더 많다’라는 말을 배우는 방식을 생각해 보자. 아이는 먼저 천 가지 사례를 관찰한 뒤 순수한 귀납으로 수량의 추상적 관계를 추론하지 않는다. 사례들은 중요하지만, 아이가 이미 세계를 종류와 사물과 연속성을 지닌 것으로 다루기 때문에 중요하다. 경험은 내용을 공급하지만, 내용을 이해 가능하게 만드는 형식을 공급하지는 않는다.\n이것이 이 논쟁이 실험만으로 결판나지 않은 이유다. 모든 실험은 이미 원인·수·유사성 같은 범주를 전제하는데, 그 범주가 바로 실험이 설명하려는 대상이다. 합리주의자는 경험에 앞서는 무언가가 있다는 점에서 옳고, 경험주의자는 그것 없이는 아무것도 알 수 없다는 점에서 옳다. 칸트의 업적은 이 둘을 경쟁하는 답으로 다루기를 멈추고, 같은 지식의 두 조건으로 다루기 시작한 것이다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's conclusion?",
+          "koQ": "글쓴이의 결론을 가장 잘 진술한 것은?",
+          "type": "주제·결론",
+          "choices": [
+            "Rationalism is superior because mathematics is a priori.",
+            "Experience and pre-existing structure are both necessary conditions of knowledge.",
+            "Neither rationalism nor empiricism has any value for modern science.",
+            "Empiricism has been proven correct by studies of child language.",
+            "Children learn language without any exposure to other speakers."
+          ],
+          "answer": 1,
+          "ko": "경험과 선재적 구조는 둘 다 지식의 필요 조건이다.",
+          "logic": "마지막 문장 “The rationalist is right … the empiricist is right … Kant's achievement was to stop treating these as rival answers”가 결론이다. 2문단의 ‘경험은 내용을, 형식은 경험이 주지 않는다’가 근거다.",
+          "wrong": [
+            "④ 경험주의가 증명됨 — 글은 어느 쪽도 단독으로 옳지 않다고 한다.",
+            "① 합리주의가 우월 — 우열 판정이 아니다.",
+            "③ 두 입장 모두 무가치 — ‘둘 다 옳은 면이 있다’와 모순.",
+            "⑤ 아이는 다른 화자 없이 언어를 배운다 — 지문에 없는 과장이다."
+          ]
+        },
+        {
+          "q": "The example of the child learning 'more' is intended to show that",
+          "koQ": "‘더 많다’를 배우는 아이의 예시가 보여 주려는 것은?",
+          "type": "예시 기능",
+          "choices": [
+            "children learn abstract words faster than concrete ones.",
+            "language acquisition is unrelated to cognitive development.",
+            "observation alone cannot explain how abstract relations are grasped.",
+            "parents deliberately teach the concept of quantity.",
+            "induction is the only reliable method of learning."
+          ],
+          "answer": 2,
+          "ko": "관찰만으로는 추상적 관계를 어떻게 파악하는지 설명할 수 없다.",
+          "logic": "“The instances matter, but they matter only because the child already treats the world as containing kinds, objects, and continuities.” 즉 사례(관찰)만으로는 부족하고 선재적 범주가 필요하다는 예시다.",
+          "wrong": [
+            "① 추상어를 더 빨리 배운다 — 비교가 아니다.",
+            "② 언어 습득이 인지 발달과 무관 — 오히려 관련을 보여 준다.",
+            "④ 부모가 의도적으로 수 개념을 가르친다 — 지문에 없다.",
+            "⑤ 귀납이 유일한 방법 — 글은 귀납의 한계를 말한다."
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -22,6 +22,8 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  // /reading-topics/ 는 독립 학습 페이지다. 루트 SW가 탐색·캐시를 가로채지 않는다.
+  if (reqPath.startsWith(BASE + 'reading-topics/')) return;
   // /diagnosis/ 는 이 앱과 별도로 배포되는 페이지다. 탐색·캐시를 가로채지 않는다.
   const reqPath = new URL(req.url).pathname;
   if (reqPath.startsWith(BASE + 'diagnosis/')) return;

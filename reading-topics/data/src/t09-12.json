@@ -1,0 +1,837 @@
+[
+  {
+    "id": 9,
+    "cat": "philo",
+    "ko": "개인주의 vs 집단주의",
+    "en": "Individualism vs. Collectivism",
+    "field": "사회철학 · 문화비교",
+    "hook": "개인을 앞세우는 것과 집단을 앞세우는 것은 이기심과 이타심의 차이가 아니다.",
+    "bg": {
+      "lead": "<b>개인주의</b>는 개인의 자율성·권리·책임을 사회 구성의 출발점으로 본다. <b>집단주의</b>는 공동체의 목표·조화·역할 분담을 우선한다. 중요한 것은 이 둘이 ‘이기적 대 이타적’의 대립이 아니라는 점이다. 개인주의는 타인에 대한 의무를 포함할 수 있고(해악 원칙), 집단주의는 전체주의와 다르다. 실제 사회는 대개 두 원리가 영역별로 섞인 혼합형이다.",
+      "points": [
+        "<span class='t'>자기표현 vs 조화</span> — 개인주의 문화는 자기 의견을 말하는 것을 정직으로, 집단주의 문화는 분위기를 읽고 조율하는 것을 성숙으로 본다.",
+        "<span class='t'>관계의 단위</span> — 개인주의는 계약과 절차를, 집단주의는 관계와 신뢰를 중시한다. 어느 쪽이 더 도덕적이라기보다 거래 비용을 줄이는 방식이 다르다.",
+        "<span class='t'>책임의 소재</span> — 개인주의는 개인에게 책임을 묻고, 집단주의는 가족·조직의 연대 책임을 강조한다. 이 차이는 복지·징계·교육 제도에 그대로 반영된다.",
+        "<span class='t'>혼합의 실제</span> — 한국 사회는 가족·조직에서는 집단주의적, 소비·자기계발에서는 개인주의적이다. 한 사람 안에서도 영역에 따라 원리가 바뀐다."
+      ],
+      "vs": {
+        "titleA": "개인주의",
+        "titleB": "집단주의",
+        "rows": [
+          {
+            "k": "출발점",
+            "a": "개인의 권리와 선택",
+            "b": "공동체의 목표와 조화"
+          },
+          {
+            "k": "강조 가치",
+            "a": "자율, 자기실현, 계약",
+            "b": "충성, 상호의존, 역할"
+          },
+          {
+            "k": "갈등 해결",
+            "a": "절차와 협상",
+            "b": "관계 조정과 중재"
+          },
+          {
+            "k": "오해",
+            "a": "이기주의와 동일시",
+            "b": "전체주의와 동일시"
+          }
+        ]
+      },
+      "news": "감염병 시기의 마스크 착용, 백신 접종, 돌봄 노동 논쟁은 개인의 자유와 공동체의 안전이 충돌하는 대표 사례다. 최근에는 1인 가구 증가와 돌봄 공백이 ‘개인화된 사회에서 연대를 어떻게 만들 것인가’라는 질문으로 이어지고 있다.",
+      "exam": "지문은 <b>‘개인주의 사회는 이기적이고 공동체가 약하다’는 통념 → however, 자유로운 개인들이 자발적 결사체와 연대를 만든다</b>는 구조가 자주 나온다. 빈칸에는 ‘individualism does not preclude obligation’ 류가 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "individualism",
+        "pos": "n.",
+        "ko": "개인주의",
+        "syn": "personal autonomy",
+        "ant": "collectivism",
+        "ex": "Individualism values personal choice over group harmony."
+      },
+      {
+        "w": "collectivism",
+        "pos": "n.",
+        "ko": "집단주의",
+        "syn": "communalism",
+        "ant": "individualism",
+        "ex": "Collectivism treats the group as the primary social unit."
+      },
+      {
+        "w": "autonomy",
+        "pos": "n.",
+        "ko": "자율성",
+        "syn": "self-rule, independence",
+        "ant": "dependence, heteronomy",
+        "ex": "Personal autonomy is the core value of liberal societies."
+      },
+      {
+        "w": "communal",
+        "pos": "adj.",
+        "ko": "공동체의, 공동의",
+        "syn": "shared, collective",
+        "ant": "private, individual",
+        "ex": "Communal rituals reinforce a sense of belonging."
+      },
+      {
+        "w": "interdependence",
+        "pos": "n.",
+        "ko": "상호의존",
+        "syn": "mutual reliance",
+        "ant": "independence",
+        "ex": "Interdependence is emphasized more than self-reliance in many Asian societies."
+      },
+      {
+        "w": "solidarity",
+        "pos": "n.",
+        "ko": "연대",
+        "syn": "unity, cohesion",
+        "ant": "division, isolation",
+        "ex": "Solidarity can emerge from voluntary association, not only from tradition."
+      },
+      {
+        "w": "self-reliance",
+        "pos": "n.",
+        "ko": "자립, 자기 의존",
+        "syn": "independence",
+        "ant": "dependency",
+        "ex": "Self-reliance is praised as a virtue in individualist cultures."
+      },
+      {
+        "w": "conformity",
+        "pos": "n.",
+        "ko": "순응, 동조",
+        "syn": "compliance",
+        "ant": "nonconformity",
+        "ex": "Group harmony can slide into conformity that silences dissent."
+      },
+      {
+        "w": "loyalty",
+        "pos": "n.",
+        "ko": "충성, 의리",
+        "syn": "allegiance, faithfulness",
+        "ant": "betrayal",
+        "ex": "Loyalty to the family may outweigh loyalty to an institution."
+      },
+      {
+        "w": "obligation",
+        "pos": "n.",
+        "ko": "의무",
+        "syn": "duty, responsibility",
+        "ant": "freedom",
+        "ex": "Individual rights are usually paired with obligations to others."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 개념 구분",
+        "passage": "Critics often equate individualism with selfishness. The equation is convenient but confused. A society that protects individual choice also protects the choice to volunteer, to donate, to organize a neighborhood group, and to dissent on behalf of strangers. {{A}} What individualism rejects is not obligation but obligation that is imposed without consent.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "Collectivist societies are always more generous to strangers.",
+              "What it rejects, in other words, is not community but compulsory community.",
+              "Individualism therefore generates more altruism than collectivism does.",
+              "Individualism is thus incompatible with any form of social obligation.",
+              "The distinction proves that selfishness is unavoidable."
+            ],
+            "answer": 1
+          }
+        ],
+        "answerNote": "빈칸 뒤 ‘개인주의가 거부하는 것은 의무가 아니라 동의 없이 부과된 의무’라는 문장과 대구를 이루는 선지가 정답이다.",
+        "ko": "비판자들은 흔히 개인주의를 이기주의와 동일시한다. 그 등식은 편리하지만 혼란스럽다. 개인의 선택을 보호하는 사회는 봉사할 선택, 기부할 선택, 이웃 모임을 조직할 선택, 낯선 사람을 위해 반대 의견을 낼 선택도 보호한다. 다시 말해 개인주의가 거부하는 것은 공동체가 아니라 강제된 공동체다. 개인주의가 거부하는 것은 의무가 아니라 동의 없이 부과된 의무다.",
+        "logic": "앞 문장은 ‘자발적 선택(봉사·기부·조직)’을 보호한다는 점을 말하고, 뒤 문장은 ‘거부하는 것은 의무가 아니라 강제된 의무’라고 정리한다. 빈칸은 이 둘을 잇는 대구 문장이어야 하므로 ‘공동체가 아니라 강제된 공동체’가 정확하다.",
+        "wrong": [
+          "③ 개인주의가 더 많은 이타심을 낳는다 — 우열 비교는 지문에 없고, ‘더’라는 단정이 과하다.",
+          "④ 개인주의는 모든 사회적 의무와 양립 불가 — 뒤 문장과 정면으로 모순된다.",
+          "① 집단주의 사회가 낯선 이에게 더 관대하다 — 비교 근거가 없다.",
+          "⑤ 이기심은 불가피하다 — 글의 논지(동일시 비판)와 무관하다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Myth of the Self-Made",
+      "text": "Individualism is usually introduced in the classroom as a warning. It is said to produce lonely consumers, fragmented families, and a politics in which everyone demands rights and no one accepts duties. The collectivist alternative, by contrast, is presented as warm, cohesive, and morally serious.\n<rev>However, the history of individualist societies tells a more complicated story, one in which personal freedom and voluntary association grew together rather than at each other's expense.</rev> Tocqueville, traveling through America in the 1830s, expected to find a nation of isolated money-makers. Instead he found a dense web of churches, clubs, mutual-aid societies, and voluntary committees. Because no inherited hierarchy told people whom to help, they invented associations to do the work themselves. Freedom, he concluded, did not dissolve community; it changed the reason people joined one.\nThe lesson is not that collectivism is worthless. Traditional communities provide care that no contract can specify, and their erosion leaves real gaps. The lesson is that the opposite of community is not individualism but isolation, and that a society of free persons can be either isolated or remarkably organized. Which one it becomes depends on institutions that neither label captures.",
+      "revWord": "However",
+      "ko": "개인주의는 대개 교실에서 경고로 소개된다. 고독한 소비자, 해체된 가족, 모두가 권리를 요구하고 아무도 의무를 지지 않는 정치를 낳는다는 것이다. 반대로 집단주의적 대안은 따뜻하고 결속력 있으며 도덕적으로 진지한 것으로 제시된다.\n그러나 개인주의 사회의 역사는 더 복잡한 이야기를 들려준다. 개인의 자유와 자발적 결사가 서로의 희생 위에서가 아니라 함께 성장한 이야기다. 1830년대 미국을 여행한 토크빌은 고립된 돈벌이꾼의 나라를 기대했다. 대신 그는 교회, 클럽, 상조회, 자원봉사 위원회의 촘촘한 그물을 발견했다. 누구를 도와야 하는지 알려 주는 세습적 위계가 없었기에, 사람들은 그 일을 스스로 하기 위해 결사체를 만들어 냈다. 그는 자유가 공동체를 해체한 것이 아니라, 사람들이 공동체에 참여하는 이유를 바꾸었다고 결론지었다.\n교훈은 집단주의가 무가치하다는 것이 아니다. 전통적 공동체는 어떤 계약으로도 명시할 수 없는 돌봄을 제공하며, 그 붕괴는 실제 공백을 남긴다. 교훈은 공동체의 반대말이 개인주의가 아니라 고립이라는 것, 그리고 자유로운 개인들의 사회가 고립될 수도 있고 놀랍도록 조직될 수도 있다는 것이다. 어느 쪽이 될지는 어느 라벨로도 포착되지 않는 제도에 달려 있다.",
+      "questions": [
+        {
+          "q": "Which of the following best expresses the author's argument?",
+          "koQ": "글쓴이의 논증을 가장 잘 표현한 것은?",
+          "type": "주제",
+          "choices": [
+            "Collectivism is morally superior because it emphasizes duties.",
+            "Tocqueville's observations are no longer relevant to modern societies.",
+            "Individual freedom can coexist with strong voluntary community.",
+            "Rights and duties are always in irreconcilable conflict.",
+            "Individualism inevitably destroys traditional community life."
+          ],
+          "answer": 2,
+          "ko": "개인의 자유는 강한 자발적 공동체와 공존할 수 있다.",
+          "logic": "1문단의 통념(개인주의=고립과 해체)을 however가 뒤집고, 토크빌의 관찰로 ‘자유와 결사가 함께 성장’함을 보여 준다. 결론은 ‘공동체의 반대말은 고립’이라는 정리다.",
+          "wrong": [
+            "⑤ 개인주의는 전통 공동체를 필연적으로 파괴 — 글은 이를 반박한다.",
+            "① 집단주의가 도덕적으로 우월 — 우열 주장이 아니라 상보적 설명이다.",
+            "② 토크빌의 관찰은 더 이상 유효하지 않다 — 글은 그의 관찰을 핵심 근거로 쓴다.",
+            "④ 권리와 의무는 화해 불가 — 글은 자발적 의무의 가능성을 말한다."
+          ]
+        },
+        {
+          "q": "According to the passage, Americans in the 1830s formed associations because",
+          "koQ": "지문에 따르면 1830년대 미국인들이 결사체를 만든 이유는?",
+          "type": "내용 일치",
+          "choices": [
+            "the government required them to organize locally.",
+            "economic growth had eliminated the need for families.",
+            "no inherited hierarchy assigned them whom to help.",
+            "they were imitating European charitable institutions.",
+            "they wanted to resist the influence of religion."
+          ],
+          "answer": 2,
+          "ko": "누구를 도와야 하는지 정해 주는 세습적 위계가 없었기 때문이다.",
+          "logic": "“Because no inherited hierarchy told people whom to help, they invented associations to do the work themselves.”가 직접 근거다.",
+          "wrong": [
+            "① 정부가 조직화를 요구 — 지문에 없다.",
+            "⑤ 종교의 영향에 저항하려 — 교회가 결사체의 예로 등장하므로 반대다.",
+            "② 경제 성장이 가족의 필요를 없앴다 — 언급 없음.",
+            "④ 유럽 자선 기관을 모방 — 모방이라는 서술이 없다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "cat": "society",
+    "ko": "자본주의 vs 사회주의",
+    "en": "Capitalism vs. Socialism",
+    "field": "경제체제 · 정치경제",
+    "hook": "시장의 효율과 분배의 형평, 실제 경제는 늘 두 원리의 혼합이다.",
+    "bg": {
+      "lead": "<b>자본주의</b>는 생산수단의 사적 소유와 시장 가격, 이윤 동기를 기초로 한다. 애덤 스미스는 개인이 자기 이익을 추구할 때 ‘보이지 않는 손’이 사회적 이익으로 이어진다고 보았다. <b>사회주의</b>는 생산수단의 공동 소유·계획·재분배를 강조하며, 마르크스는 자본가가 노동의 잉여가치를 착취한다고 비판했다. 현실의 경제는 대부분 혼합경제다.",
+      "points": [
+        "<span class='t'>효율 vs 형평</span> — 시장은 정보를 가격에 응축해 빠르게 조정하지만, 분배 결과는 능력·상속·운에 크게 좌우된다.",
+        "<span class='t'>유인 문제</span> — 이윤 동기는 혁신의 유인을 제공하지만, 과도한 보상은 불평등과 정치적 불만을 낳는다.",
+        "<span class='t'>정보 문제</span> — 하이에크는 중앙 계획자가 분산된 정보를 모두 알 수 없다고 지적했다. 반면 시장도 외부효과·독점·정보 비대칭에서는 실패한다.",
+        "<span class='t'>혼합경제</span> — 공공의료, 누진세, 규제, 복지국가는 자본주의 내부의 사회주의적 요소다. ‘자본주의 대 사회주의’는 순수형끼리의 대결이 아니라 비율의 문제다."
+      ],
+      "vs": {
+        "titleA": "자본주의",
+        "titleB": "사회주의",
+        "rows": [
+          {
+            "k": "소유",
+            "a": "생산수단 사적 소유",
+            "b": "공동·국가 소유"
+          },
+          {
+            "k": "조정",
+            "a": "시장 가격과 경쟁",
+            "b": "계획과 재분배"
+          },
+          {
+            "k": "동기",
+            "a": "이윤, 개인의 이익",
+            "b": "공동 이익, 형평"
+          },
+          {
+            "k": "약점",
+            "a": "불평등, 시장 실패",
+            "b": "유인 저하, 정보 문제"
+          }
+        ]
+      },
+      "news": "생성형 AI의 확산은 생산성 향상과 노동 대체를 동시에 가져오며 ‘이익은 누구에게 돌아가야 하는가’라는 분배 논쟁을 다시 열었다. 2025년 이후 플랫폼 독점 규제, 기본소득 실험, AI 세금 논의는 모두 자본주의와 재분배의 경계를 묻는다.",
+      "exam": "지문은 <b>‘시장은 스스로 최적을 만든다’는 통념 → however, 외부효과와 정보 비대칭 때문에 제도적 보완이 필요하다</b>는 구조가 많다. 빈칸에는 ‘the market is a tool, not a morality’ 또는 ‘efficiency and equity must be traded off’가 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "capitalism",
+        "pos": "n.",
+        "ko": "자본주의",
+        "syn": "free-market system",
+        "ant": "socialism",
+        "ex": "Capitalism rewards private risk-taking with private profit."
+      },
+      {
+        "w": "socialism",
+        "pos": "n.",
+        "ko": "사회주의",
+        "syn": "collective ownership",
+        "ant": "capitalism",
+        "ex": "Socialism emphasizes redistribution over private accumulation."
+      },
+      {
+        "w": "incentive",
+        "pos": "n.",
+        "ko": "유인, 동기",
+        "syn": "motivation, inducement",
+        "ant": "deterrent",
+        "ex": "Profit is the incentive that drives investment in new technology."
+      },
+      {
+        "w": "redistribute",
+        "pos": "v.",
+        "ko": "재분배하다",
+        "syn": "reallocate, share out",
+        "ant": "concentrate",
+        "ex": "Progressive taxation redistributes income from high to low earners."
+      },
+      {
+        "w": "monopoly",
+        "pos": "n.",
+        "ko": "독점",
+        "syn": "exclusive control",
+        "ant": "competition",
+        "ex": "A monopoly can raise prices without improving its product."
+      },
+      {
+        "w": "regulation",
+        "pos": "n.",
+        "ko": "규제",
+        "syn": "oversight, control",
+        "ant": "deregulation",
+        "ex": "Regulation is justified when markets impose costs on third parties."
+      },
+      {
+        "w": "equity",
+        "pos": "n.",
+        "ko": "형평, 공정",
+        "syn": "fairness, justice",
+        "ant": "inequity",
+        "ex": "Equity concerns how the gains from growth are shared."
+      },
+      {
+        "w": "efficiency",
+        "pos": "n.",
+        "ko": "효율",
+        "syn": "productivity, economy",
+        "ant": "waste",
+        "ex": "Efficiency asks how much output is produced from given inputs."
+      },
+      {
+        "w": "externality",
+        "pos": "n.",
+        "ko": "외부효과",
+        "syn": "spillover cost",
+        "ant": "internalized cost",
+        "ex": "Pollution is a classic negative externality."
+      },
+      {
+        "w": "welfare",
+        "pos": "n.",
+        "ko": "복지, 후생",
+        "syn": "well-being, support",
+        "ant": "hardship",
+        "ex": "Welfare programs cushion the losses created by market shifts."
+      }
+    ],
+    "logic": [
+      {
+        "type": "이중 빈칸 · 대조",
+        "passage": "Defenders of free markets argue that prices carry information no planner could collect. {{A}} Critics respond that prices carry only the information that someone is willing to pay for, and that factories which poison a river register no cost at all. The disagreement is therefore not about whether markets work, but about {{B}}.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "The argument ignores the fact that consumers are irrational.",
+              "The argument is irrelevant, since prices are set arbitrarily.",
+              "The argument proves that governments can never do anything well.",
+              "The argument has been rejected by every modern economist.",
+              "The argument is powerful, and it explains why centrally planned economies struggled."
+            ],
+            "answer": 4
+          },
+          {
+            "label": "(B)",
+            "choices": [
+              "which costs markets reliably count and which they leave out",
+              "whether prices should be fixed by law",
+              "how quickly a central planner can be appointed",
+              "whether profits should be abolished",
+              "whether consumers prefer public ownership"
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "(A) 시장 옹호론의 강점(가격의 정보 기능)을 인정하는 문장이어야 뒤의 ‘Critics respond’와 균형을 이룬다. (B) 오염 같은 비용은 가격에 잡히지 않는다는 논지의 요약.",
+        "ko": "자유시장 옹호자들은 가격이 어떤 계획자도 수집할 수 없는 정보를 담고 있다고 주장한다. 그 논증은 강력하며, 중앙계획 경제가 어려움을 겪은 이유를 설명해 준다. 비판자들은 가격이 누군가 기꺼이 지불하려는 정보만 담고 있으며, 강을 오염시키는 공장은 아무런 비용도 기록하지 않는다고 응수한다. 따라서 논쟁은 시장이 작동하는지 여부가 아니라, 시장이 어떤 비용은 안정적으로 계산하고 어떤 비용은 배제하는지에 관한 것이다.",
+        "logic": "옹호(가격=정보) → ‘Critics respond’(오염 비용은 가격에 없음) → 결론: 쟁점은 시장 작동 여부가 아니라 ‘무엇을 계산하고 무엇을 빠뜨리는가’. (A)는 옹호론을 공정하게 요약하는 문장, (B)는 이 쟁점의 정확한 표현이다.",
+        "wrong": [
+          "(A) ② 가격은 임의로 정해진다 — 옹호론 요약이 아니라 오독이다.",
+          "(A) ③ 정부는 아무것도 잘할 수 없다 — 지나친 단정이며 ‘Critics respond’와 연결되지 않는다.",
+          "(A) ① 소비자가 비합리적 — 이 논쟁의 초점이 아니다.",
+          "(A) ④ 모든 경제학자가 거부했다 — 사실이 아니며, 논증 구조를 무너뜨린다.",
+          "(B) ④ 이윤을 폐지해야 하는가 — 지문의 쟁점과 무관.",
+          "(B) ⑤ 소비자가 공적 소유를 선호하는가 — 선호 조사가 아니다.",
+          "(B) ③ 계획자 임명 속도 — 무관한 행정 문제.",
+          "(B) ② 가격을 법으로 고정해야 하는가 — 가격 통제는 논점이 아니다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Invisible Hand and Its Limits",
+      "text": "Adam Smith's invisible hand is often quoted as if it settled a debate. Self-interested individuals, pursuing their own gain, are led by an unseen mechanism to provide what society needs. On this reading, the market is a self-correcting machine, and the statesman who interferes is a fool.\n<rev>However, Smith himself was far more cautious than his popularizers, and the machine he described has conditions that are rarely met in practice.</rev> He warned against merchants who conspire against the public, attacked monopolies, and supported public works that no private investor would finance. The invisible hand, in his account, worked only where competition was real and information was widely shared.\nModern economics has made the conditions explicit. Markets fail when costs fall on third parties, as with pollution; when one seller controls supply; when buyers cannot judge quality; and when the gains from coordination take decades to arrive. In each case, the price signal that is supposed to guide everyone is either missing or misleading. The sensible conclusion is neither to worship the market nor to abolish it. A market is an instrument for aggregating dispersed knowledge, and like any instrument it works well only within a structure that keeps it honest.",
+      "revWord": "However",
+      "ko": "애덤 스미스의 보이지 않는 손은 마치 논쟁을 끝낸 것처럼 인용된다. 자기 이익을 추구하는 개인들이 보이지 않는 메커니즘에 이끌려 사회가 필요한 것을 공급하게 된다는 것이다. 이 해석에서 시장은 스스로 교정하는 기계이며, 간섭하는 정치가는 어리석은 사람이다.\n그러나 스미스 자신은 그의 대중화자들보다 훨씬 신중했고, 그가 설명한 기계에는 현실에서 좀처럼 충족되지 않는 조건들이 있었다. 그는 대중에 맞서 공모하는 상인들을 경고했고, 독점을 공격했으며, 어떤 민간 투자자도 자금을 대지 않을 공공사업을 지지했다. 그의 설명에서 보이지 않는 손은 경쟁이 실재하고 정보가 널리 공유될 때만 작동했다.\n현대 경제학은 그 조건들을 명시적으로 만들었다. 시장은 비용이 제3자에게 떨어질 때(오염처럼), 한 판매자가 공급을 통제할 때, 구매자가 품질을 판단할 수 없을 때, 조정의 이익이 수십 년 뒤에나 나타날 때 실패한다. 각 경우에 모두를 인도해야 할 가격 신호는 없거나 오해를 부른다. 현명한 결론은 시장을 숭배하지도, 폐지하지도 않는 것이다. 시장은 분산된 지식을 모으는 도구이며, 여느 도구처럼 그것을 정직하게 유지하는 구조 안에서만 제대로 작동한다.",
+      "questions": [
+        {
+          "q": "Which of the following best describes the author's view of the market?",
+          "koQ": "시장에 대한 글쓴이의 관점을 가장 잘 설명한 것은?",
+          "type": "주제·입장",
+          "choices": [
+            "Smith's ideas have been entirely misunderstood and should be discarded.",
+            "Monopolies are the only real cause of market failure.",
+            "Markets should be abolished because they always misprice social costs.",
+            "Markets are useful instruments that require institutional conditions to function well.",
+            "The market is a self-correcting machine that needs no oversight."
+          ],
+          "answer": 3,
+          "ko": "시장은 제도적 조건이 갖춰질 때 제대로 작동하는 유용한 도구다.",
+          "logic": "마지막 두 문장 “A market is an instrument for aggregating dispersed knowledge … works well only within a structure that keeps it honest”이 입장을 요약한다. 2~3문단이 그 조건(경쟁, 정보, 외부효과)을 설명한다.",
+          "wrong": [
+            "⑤ 스스로 교정하는 기계 — 1문단의 통념이며 글은 이를 반박한다.",
+            "① 스미스의 사상은 폐기되어야 — 글은 스미스를 신중한 사상가로 재해석한다.",
+            "③ 시장은 폐지되어야 — ‘폐지하지도 말라’고 명시한다.",
+            "② 독점이 유일한 원인 — ‘유일한’은 과장이며 네 가지 실패 원인이 제시된다."
+          ]
+        },
+        {
+          "q": "The author mentions Smith's opposition to monopolies in order to",
+          "koQ": "글쓴이가 스미스의 독점 반대를 언급한 이유는?",
+          "type": "예시 기능",
+          "choices": [
+            "demonstrate that competition is unnecessary for markets to work.",
+            "argue that public works should always be privately financed.",
+            "show that Smith was a socialist in disguise.",
+            "prove that eighteenth-century markets were more competitive than modern ones.",
+            "suggest that the popular image of Smith is simpler than the historical Smith."
+          ],
+          "answer": 4,
+          "ko": "스미스의 대중적 이미지가 역사적 스미스보다 단순하다는 점을 시사하기 위해.",
+          "logic": "“Smith himself was far more cautious than his popularizers”라는 문장 뒤에 그 근거로 독점 반대·공공사업 지지가 제시된다. 즉 대중적 이미지와 실제 인물의 차이를 보여 주는 예시다.",
+          "wrong": [
+            "③ 스미스가 사실은 사회주의자 — 과장이며, 글은 ‘신중한 자유주의자’로 묘사한다.",
+            "④ 18세기 시장이 더 경쟁적 — 시기 비교는 없다.",
+            "② 공공사업은 항상 민간 자금으로 — 스미스는 민간이 자금 대지 않을 사업을 지지했다고 했다(반대).",
+            "① 경쟁이 불필요하다 — 경쟁이 조건이라고 명시했다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "cat": "philo",
+    "ko": "낙관주의 vs 비관주의",
+    "en": "Optimism vs. Pessimism",
+    "field": "심리학 · 태도",
+    "hook": "낙관은 시작하게 하고, 비관은 끝까지 살아남게 한다.",
+    "bg": {
+      "lead": "<b>낙관주의</b>는 미래에 좋은 일이 일어날 것이라는 기대이고, <b>비관주의</b>는 나쁜 일을 예상하는 태도다. 낙관은 도전을 시작하게 하고 회복탄력성을 높이지만, <b>낙관적 편향</b>은 자신의 위험을 과소평가하게 만든다. 비관은 위험을 미리 줄이지만, 지나치면 시도 자체를 막는다. 최근 연구는 ‘낙관 대 비관’보다 <b>방어적 비관</b>과 <b>전략적 낙관</b>처럼 상황에 맞게 전환하는 능력을 주목한다.",
+      "points": [
+        "<span class='t'>낙관적 편향</span> — 흡연자도, 창업자도 자신의 실패 확률을 평균보다 낮게 본다. 계획 오류(planning fallacy)는 공사 기간·공부 계획이 늘 낙관적으로 잡히는 이유다.",
+        "<span class='t'>방어적 비관</span> — 최악의 시나리오를 미리 상상해 대비하는 전략. 항공·의료·소방처럼 실패 비용이 큰 분야에서 제도화되어 있다(체크리스트).",
+        "<span class='t'>희망의 기능</span> — 낙관은 사실 예측이라기보다 행동의 연료다. ‘될 것 같다’는 믿음이 없으면 사람들은 시작하지 않는다.",
+        "<span class='t'>우울한 현실주의</span> — 우울증 환자가 오히려 자신의 통제력을 더 정확히 평가한다는 연구가 있었지만, 이후 재검증에서 효과는 논쟁적이다. ‘비관이 더 현실적’이라는 단정은 피해야 한다."
+      ],
+      "vs": {
+        "titleA": "낙관주의",
+        "titleB": "비관주의",
+        "rows": [
+          {
+            "k": "초점",
+            "a": "가능성과 기회",
+            "b": "위험과 실패"
+          },
+          {
+            "k": "강점",
+            "a": "시작, 회복탄력성, 동기",
+            "b": "대비, 위험 관리, 신중"
+          },
+          {
+            "k": "위험",
+            "a": "위험 과소평가, 계획 오류",
+            "b": "무기력, 기회 상실"
+          },
+          {
+            "k": "쓰임",
+            "a": "착수 단계",
+            "b": "점검·마무리 단계"
+          }
+        ]
+      },
+      "news": "기후 위기와 AI 전환을 둘러싼 논쟁은 ‘희망을 말할 것인가, 경고할 것인가’의 싸움이다. 2025년 이후 AI 낙관론과 실존적 위험론이 동시에 커지면서, 같은 사실을 두고 낙관과 비관이 어떻게 다른 정책을 낳는지가 주요 쟁점이 되었다.",
+      "exam": "지문은 <b>‘낙관이 성공을 부른다’는 통념 → however, 비관적 점검이 생존을 높인다</b>는 반전, 또는 <b>‘비관이 더 현실적’이라는 통념 → however, 낙관은 예측이 아니라 동기의 문제</b>로 뒤집는 구조가 모두 가능하다. 빈칸은 두 태도의 ‘역할 분담’을 정리하는 문장이 정답이 되기 쉽다."
+    },
+    "vocab": [
+      {
+        "w": "optimism",
+        "pos": "n.",
+        "ko": "낙관주의",
+        "syn": "hopefulness, positive outlook",
+        "ant": "pessimism",
+        "ex": "Optimism helps people begin projects they cannot yet imagine finishing."
+      },
+      {
+        "w": "pessimism",
+        "pos": "n.",
+        "ko": "비관주의",
+        "syn": "negativity, gloom",
+        "ant": "optimism",
+        "ex": "Pessimism can be a disciplined form of risk management."
+      },
+      {
+        "w": "bias",
+        "pos": "n.",
+        "ko": "편향",
+        "syn": "distortion, skew",
+        "ant": "accuracy",
+        "ex": "Optimism bias leads drivers to believe they are safer than average."
+      },
+      {
+        "w": "resilience",
+        "pos": "n.",
+        "ko": "회복탄력성",
+        "syn": "toughness, adaptability",
+        "ant": "fragility",
+        "ex": "Resilience is the capacity to recover after a setback."
+      },
+      {
+        "w": "underestimate",
+        "pos": "v.",
+        "ko": "과소평가하다",
+        "syn": "undervalue, misjudge",
+        "ant": "overestimate",
+        "ex": "Planners routinely underestimate the time a task will take."
+      },
+      {
+        "w": "caution",
+        "pos": "n.",
+        "ko": "신중, 경계",
+        "syn": "prudence, wariness",
+        "ant": "recklessness",
+        "ex": "A degree of caution improves decisions under uncertainty."
+      },
+      {
+        "w": "outlook",
+        "pos": "n.",
+        "ko": "관점, 전망",
+        "syn": "perspective, prospect",
+        "ant": "blindness",
+        "ex": "A pessimistic outlook can reveal risks that enthusiasm hides."
+      },
+      {
+        "w": "expectancy",
+        "pos": "n.",
+        "ko": "기대, 예상",
+        "syn": "anticipation",
+        "ant": "surprise",
+        "ex": "High expectancy improves persistence but can distort judgment."
+      },
+      {
+        "w": "realism",
+        "pos": "n.",
+        "ko": "현실주의",
+        "syn": "pragmatism",
+        "ant": "idealism, denial",
+        "ex": "Realism requires seeing both the opportunity and the obstacle."
+      },
+      {
+        "w": "doom",
+        "pos": "n.",
+        "ko": "파멸, 종말",
+        "syn": "ruin, catastrophe",
+        "ant": "salvation",
+        "ex": "Constant predictions of doom can numb an audience rather than move it."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 역설",
+        "passage": "Optimists are usually praised as the people who get things done. They start companies, run for office, and recover from failure faster than their gloomy peers. {{A}} The same confidence that makes them begin also makes them slow to notice that a project is failing, and slow to abandon it once it has.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "Yet the trait that drives them forward is also the trait that keeps them in the wrong place.",
+              "Therefore pessimists never accomplish anything of value.",
+              "As a result, optimism should be discouraged in all circumstances.",
+              "In other words, optimism and pessimism are exactly the same thing.",
+              "This proves that confidence is unrelated to success."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "앞은 낙관의 장점, 뒤는 같은 자신감이 실패를 알아차리지 못하게 한다는 단점. 빈칸은 이 역설을 잇는 문장이어야 한다.",
+        "ko": "낙관주의자들은 보통 일을 해내는 사람으로 칭송받는다. 그들은 창업하고, 출마하고, 비관적인 동료들보다 빨리 실패에서 회복한다. 그러나 그들을 앞으로 나아가게 하는 특성은 동시에 그들을 잘못된 자리에 붙잡아 두는 특성이기도 하다. 시작하게 만드는 같은 자신감이 프로젝트가 실패하고 있음을 늦게 알아차리게 하고, 실패한 뒤에도 쉽게 포기하지 못하게 만든다.",
+        "logic": "① 낙관의 장점(시작·회복). ② 빈칸 뒤: 같은 자신감이 실패 인지를 늦춘다. 따라서 빈칸은 ‘장점이 곧 단점’이라는 역설적 연결이어야 한다. ①이 정확히 그 역할을 한다.",
+        "wrong": [
+          "② 비관주의자는 아무것도 성취하지 못한다 — 지문에 없는 단정이다.",
+          "③ 낙관은 모든 상황에서 억제되어야 — 균형을 말하는 글에 ‘모든’은 과장.",
+          "④ 낙관과 비관은 같은 것 — 개념을 뭉개는 선지.",
+          "⑤ 자신감은 성공과 무관 — 첫 문장과 모순된다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "The Uses of Gloom",
+      "text": "The self-help shelves agree: optimism is the engine of achievement. Visualize success, silence the inner critic, and the results will follow. Pessimism, in this literature, is a disease of the defeated, something to be cured rather than consulted.\n<rev>However, organizations that cannot afford to fail have learned to institutionalize exactly the habit that the self-help industry warns against.</rev> Aviation relies on checklists that assume the pilot will forget; surgery now uses pre-operative protocols that assume the team will overlook something; fire services rehearse the worst case until it becomes routine. None of these professions treats gloom as a personality flaw. They treat it as a technology.\nWhat emerges is a division of labor rather than a verdict. Optimism is useful at the beginning, when the cost of not trying is high and the cost of failing is low. Pessimism is useful at the end, when a project must be audited before it is trusted. The person who can move between the two — enthusiastic in the design room, suspicious in the review meeting — is not inconsistent. That person is doing what complex work actually requires.",
+      "revWord": "However",
+      "ko": "자기계발 서가는 한목소리로 말한다. 낙관이 성취의 엔진이라고. 성공을 시각화하고 내면의 비판자를 잠재우면 결과가 따라온다는 것이다. 이 문헌에서 비관은 패배자의 병이며, 상담받아야 할 대상이 아니라 치유해야 할 대상이다.\n그러나 실패를 감당할 수 없는 조직들은 자기계발 산업이 경고하는 바로 그 습관을 제도화하는 법을 배웠다. 항공은 조종사가 잊어버릴 것을 전제로 한 체크리스트에 의존하고, 외과 수술은 팀이 무언가를 간과할 것을 전제로 한 수술 전 프로토콜을 쓰며, 소방은 최악의 상황을 일상이 될 때까지 반복 훈련한다. 이 직업들 중 어느 것도 비관을 성격적 결함으로 취급하지 않는다. 기술로 취급한다.\n여기서 나오는 것은 판정이 아니라 역할 분담이다. 낙관은 시작 단계에서 유용하다. 시도하지 않을 때의 비용이 크고 실패의 비용이 작을 때다. 비관은 마지막 단계에서 유용하다. 프로젝트를 신뢰하기 전에 점검해야 할 때다. 두 태도 사이를 오갈 수 있는 사람 — 설계 회의에서는 열정적이고 검토 회의에서는 의심 많은 사람 — 은 일관성이 없는 것이 아니다. 그 사람은 복잡한 일이 실제로 요구하는 것을 하고 있는 것이다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's claim?",
+          "koQ": "글쓴이의 주장을 가장 잘 진술한 것은?",
+          "type": "주제",
+          "choices": [
+            "Checklists are more important than either attitude.",
+            "Optimism should be eliminated from professional life.",
+            "Pessimism is a personality flaw that reduces achievement.",
+            "Optimism and pessimism serve different functions at different stages of work.",
+            "Self-help literature provides the best evidence on success."
+          ],
+          "answer": 3,
+          "ko": "낙관과 비관은 작업의 단계에 따라 서로 다른 기능을 한다.",
+          "logic": "1문단의 통념(낙관=성취의 엔진, 비관=병)을 however가 뒤집고, 2문단의 항공·수술·소방 사례, 3문단의 ‘역할 분담’ 결론으로 이어진다.",
+          "wrong": [
+            "② 낙관을 제거해야 — 글은 시작 단계에서 유용하다고 한다.",
+            "③ 비관은 성격적 결함 — 글은 이를 ‘기술’로 재정의한다.",
+            "① 체크리스트가 태도보다 중요 — 예시일 뿐 주장이 아니다.",
+            "⑤ 자기계발 문헌이 최고의 증거 — 글은 그 문헌을 비판하며 시작한다."
+          ]
+        },
+        {
+          "q": "The phrase “They treat it as a technology” means that these professions",
+          "koQ": "‘그들은 그것을 기술로 취급한다’는 말의 의미는?",
+          "type": "어휘·함의",
+          "choices": [
+            "believe that optimism has no place in their work.",
+            "regard pessimism as an unavoidable mental illness.",
+            "replace human judgment with automated systems.",
+            "use systematic procedures to prepare for worst-case outcomes.",
+            "train workers to hide their fears from the public."
+          ],
+          "answer": 3,
+          "ko": "최악의 결과에 대비하는 체계적 절차를 사용한다.",
+          "logic": "바로 앞의 체크리스트·프로토콜·최악 상황 훈련이 ‘기술’의 내용이다. 즉 비관을 감정이 아니라 대비 절차로 전환한다는 뜻이다.",
+          "wrong": [
+            "② 불가피한 정신 질환 — ‘성격적 결함’이 아니라고 했으므로 반대.",
+            "③ 자동화로 인간 판단을 대체 — 자동화는 언급되지 않았다.",
+            "① 낙관이 설 자리가 없다 — 글은 낙관의 역할도 인정한다.",
+            "⑤ 두려움을 숨기도록 훈련 — 숨김과는 무관하다."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "cat": "society",
+    "ko": "모더니즘 vs 포스트모더니즘",
+    "en": "Modernism vs. Postmodernism",
+    "field": "문화사 · 예술철학",
+    "hook": "거대한 이야기를 믿었던 시대, 그 이야기들을 의심하는 시대로.",
+    "bg": {
+      "lead": "<b>모더니즘</b>은 이성·보편성·진보·원본에 대한 믿음 위에 서 있다. 예술에서는 새로운 형식으로 본질을 드러내려 했고(피카소, 조이스), 철학에서는 인간 이성의 보편적 힘을 신뢰했다. <b>포스트모더니즘</b>은 그 신뢰를 해체한다. 리오타르는 ‘거대서사(grand narrative)’의 종말을 선언했고, 보드리야르는 원본 없는 복제(시뮬라크르)를 말했다. 다원성·파편화·패러디·상대성이 키워드다.",
+      "points": [
+        "<span class='t'>거대서사</span> — 계몽, 진보, 해방 같은 총체적 이야기가 역사를 설명한다는 믿음. 포스트모던은 이 이야기들이 누군가의 권력을 정당화해 왔다고 본다.",
+        "<span class='t'>원본과 복제</span> — 대량 복제와 미디어 시대에는 ‘진품’의 권위가 흔들린다. 워홀의 캠벨 수프 캔, 딥페이크와 AI 이미지는 같은 문제를 다른 기술로 반복한다.",
+        "<span class='t'>예술의 변화</span> — 모더니즘은 형식의 혁신을 통해 진리에 다가가려 했고, 포스트모더니즘은 형식 자체가 권력이라고 본다(패러디, 아이러니, 혼성).",
+        "<span class='t'>오해</span> — 포스트모더니즘은 ‘진리가 없다’가 아니라 ‘단일한 진리 주장을 의심하라’에 가깝다. 허무주의와 동일시하는 것은 대중적 단순화다."
+      ],
+      "vs": {
+        "titleA": "모더니즘",
+        "titleB": "포스트모더니즘",
+        "rows": [
+          {
+            "k": "믿음",
+            "a": "이성, 보편, 진보",
+            "b": "다원성, 상대성, 불확실성"
+          },
+          {
+            "k": "형식",
+            "a": "새로운 형식으로 본질 추구",
+            "b": "형식의 해체·패러디·혼성"
+          },
+          {
+            "k": "역사",
+            "a": "거대서사로 설명",
+            "b": "파편화된 작은 이야기들"
+          },
+          {
+            "k": "대표",
+            "a": "피카소, 조이스, 르코르뷔지에",
+            "b": "워홀, 리오타르, 보드리야르"
+          }
+        ]
+      },
+      "news": "AI 생성 이미지와 딥페이크는 ‘원본성’과 ‘저자성’을 다시 문제로 만들었다. 2025년 이후 예술계는 AI 작품의 저작권과 전시 관행을 두고 갈등했고, 이는 포스트모던 이후의 복제·패러디 논쟁을 기술적으로 재현한 사례다.",
+      "exam": "지문은 <b>‘포스트모더니즘은 허무주의다’라는 통념 → however, 그것은 단일한 진리 주장과 권력의 결합을 의심하는 작업</b>이라는 반전이 대표적이다. 빈칸에는 ‘skepticism toward grand narratives is not the same as the denial of truth’가 들어간다."
+    },
+    "vocab": [
+      {
+        "w": "modernism",
+        "pos": "n.",
+        "ko": "모더니즘",
+        "syn": "modernist movement",
+        "ant": "postmodernism",
+        "ex": "Modernism sought new forms to express universal truths."
+      },
+      {
+        "w": "postmodernism",
+        "pos": "n.",
+        "ko": "포스트모더니즘",
+        "syn": "postmodern thought",
+        "ant": "modernism",
+        "ex": "Postmodernism questions the authority of grand narratives."
+      },
+      {
+        "w": "grand narrative",
+        "pos": "n.",
+        "ko": "거대서사",
+        "syn": "metanarrative",
+        "ant": "local story",
+        "ex": "Lyotard announced the end of grand narratives."
+      },
+      {
+        "w": "fragmentation",
+        "pos": "n.",
+        "ko": "파편화",
+        "syn": "disintegration",
+        "ant": "coherence, unity",
+        "ex": "Fragmentation is both a style and a worldview in postmodern art."
+      },
+      {
+        "w": "plurality",
+        "pos": "n.",
+        "ko": "다원성",
+        "syn": "multiplicity, diversity",
+        "ant": "uniformity",
+        "ex": "Plurality of interpretation replaces a single authorized reading."
+      },
+      {
+        "w": "deconstruction",
+        "pos": "n.",
+        "ko": "해체",
+        "syn": "dismantling, unpacking",
+        "ant": "construction",
+        "ex": "Deconstruction exposes the assumptions that hold a text together."
+      },
+      {
+        "w": "originality",
+        "pos": "n.",
+        "ko": "독창성, 원본성",
+        "syn": "novelty, authenticity",
+        "ant": "imitation",
+        "ex": "Digital reproduction has made originality harder to certify."
+      },
+      {
+        "w": "irony",
+        "pos": "n.",
+        "ko": "아이러니",
+        "syn": "double meaning",
+        "ant": "sincerity",
+        "ex": "Postmodern works often speak in quotation marks, with irony."
+      },
+      {
+        "w": "simulacrum",
+        "pos": "n.",
+        "ko": "시뮬라크르, 원본 없는 복제",
+        "syn": "copy without original",
+        "ant": "authentic original",
+        "ex": "Baudrillard argued that we inhabit a world of simulacra."
+      },
+      {
+        "w": "authority",
+        "pos": "n.",
+        "ko": "권위",
+        "syn": "legitimacy, power",
+        "ant": "subordination",
+        "ex": "Postmodern critique asks who grants a text its authority."
+      }
+    ],
+    "logic": [
+      {
+        "type": "단일 빈칸 · 오해 교정",
+        "passage": "Postmodernism is often dismissed as the doctrine that anything goes. If there is no single truth, the argument runs, then every opinion is equally valid and criticism becomes impossible. {{A}} What the critique actually targets is the habit of presenting one particular perspective as if it were the view from nowhere.",
+        "blanks": [
+          {
+            "label": "(A)",
+            "choices": [
+              "That conclusion confuses suspicion of absolute claims with the abandonment of judgment.",
+              "That conclusion is correct, and it explains why art has declined.",
+              "That conclusion follows only in societies without universities.",
+              "That conclusion proves that science is merely another opinion.",
+              "That conclusion was accepted by all postmodern thinkers."
+            ],
+            "answer": 0
+          }
+        ],
+        "answerNote": "빈칸 뒤 ‘실제로 겨냥하는 것은 특정 관점을 어디에도 속하지 않는 시점인 양 제시하는 습관’이라는 교정이 이어지므로, 앞의 오해를 바로잡는 문장이 필요하다.",
+        "ko": "포스트모더니즘은 흔히 ‘무엇이든 된다’는 학설로 일축된다. 단일한 진리가 없다면 모든 의견이 똑같이 타당하고 비판은 불가능해진다는 것이다. 그 결론은 절대적 주장에 대한 의심을 판단의 포기와 혼동한 것이다. 그 비판이 실제로 겨냥하는 것은 특정한 관점을 마치 어디에도 속하지 않는 시점인 양 제시하는 습관이다.",
+        "logic": "① 통념: 진리가 없으면 모든 의견이 동등하다. ② 빈칸 뒤: 실제 표적은 ‘특정 관점의 보편화’다. 따라서 빈칸은 통념의 오류(의심 ≠ 판단 포기)를 지적해야 한다.",
+        "wrong": [
+          "② 그 결론이 옳고 예술 쇠퇴를 설명한다 — 글은 그 결론을 오해로 규정한다.",
+          "③ 대학이 없는 사회에서만 성립 — 근거 없는 조건이다.",
+          "④ 과학도 하나의 의견일 뿐임을 증명 — 지문의 논지가 아니다.",
+          "⑤ 모든 포스트모던 사상가가 받아들였다 — ‘모든’은 과장이며 반대의 흐름을 무시한다."
+        ]
+      }
+    ],
+    "reading": {
+      "title": "After the Grand Narrative",
+      "text": "To its critics, postmodernism is the intellectual equivalent of a demolition crew. It arrives after the building is finished, declares the blueprints arbitrary, and leaves the inhabitants with rubble and a smirk. On this account, the movement is responsible for a generation that believes nothing and therefore commits to nothing.\n<rev>However, the demolition metaphor misreads the target: what postmodern thinkers attacked was not the possibility of truth but the assumption that any single group had secured a privileged view of it.</rev> The grand narratives of the nineteenth century — progress, reason, national destiny — were not merely stories. They were stories that authorized governments to reorganize other people's lives, and they were told mostly by those who benefited from being their authors.\nThe insight is uncomfortable, but it is not nihilism. A historian who learns to ask who wrote the record is doing better history, not none. A citizen who notices that a news report has a point of view is not abandoning facts; that citizen is reading more carefully. The danger lies elsewhere: in the assumption that because no account is perfectly neutral, all accounts are equally useful. That conclusion would indeed make criticism impossible, which is why most serious postmodern thinkers never drew it.",
+      "revWord": "However",
+      "ko": "비판자들에게 포스트모더니즘은 지적 해체 작업반과 같다. 건물이 완성된 뒤에 도착해 설계도를 임의적이라고 선언하고, 거주자들에게 잔해와 비웃음만 남긴다. 이 설명에서 이 사조는 아무것도 믿지 않으므로 아무것에도 헌신하지 않는 세대의 책임이다.\n그러나 해체라는 은유는 표적을 잘못 읽는다. 포스트모던 사상가들이 공격한 것은 진리의 가능성이 아니라, 어떤 단일 집단이 진리에 대한 특권적 시점을 확보했다는 가정이었다. 19세기의 거대서사 — 진보, 이성, 민족적 사명 — 는 단순한 이야기가 아니었다. 그것들은 정부가 다른 사람들의 삶을 재편하도록 권한을 부여하는 이야기였고, 대개 그 저자가 됨으로써 이익을 얻는 사람들이 말한 이야기였다.\n이 통찰은 불편하지만 허무주의는 아니다. 기록을 누가 썼는지 묻는 법을 배운 역사가는 더 나은 역사를 하는 것이지, 역사를 포기하는 것이 아니다. 뉴스 보도에 관점이 있음을 알아차린 시민은 사실을 버리는 것이 아니라 더 주의 깊게 읽는 것이다. 위험은 다른 곳에 있다. 어떤 설명도 완전히 중립적이지 않다는 이유로 모든 설명이 똑같이 유용하다고 가정하는 것이다. 그 결론은 실제로 비판을 불가능하게 만들며, 그래서 대부분의 진지한 포스트모던 사상가들은 그 결론을 내리지 않았다.",
+      "questions": [
+        {
+          "q": "Which of the following best states the author's view?",
+          "koQ": "글쓴이의 관점을 가장 잘 진술한 것은?",
+          "type": "주제·입장",
+          "choices": [
+            "Historians should ignore the authorship of their sources.",
+            "Grand narratives were harmless stories with no political effects.",
+            "Postmodernism denies that any account can be more accurate than another.",
+            "All news reports are equally reliable because none is neutral.",
+            "Postmodern critique questions privileged viewpoints without abandoning truth altogether."
+          ],
+          "answer": 4,
+          "ko": "포스트모던 비판은 진리를 완전히 버리지 않으면서 특권적 시점을 문제 삼는다.",
+          "logic": "2문단에서 ‘공격 대상은 진리의 가능성이 아니라 단일 집단의 특권적 시점’이라고 명시하고, 3문단에서 ‘중립적이지 않다 ≠ 똑같이 유용하다’고 구분한다.",
+          "wrong": [
+            "③ 어떤 설명도 더 정확할 수 없다고 부정 — 마지막 문장에서 그 결론을 부정한다.",
+            "② 거대서사는 무해한 이야기 — ‘정부를 승인하는 이야기’라고 반박했다.",
+            "① 역사가는 출처의 저자를 무시해야 — 반대다.",
+            "④ 모든 뉴스가 똑같이 신뢰할 만하다 — ‘똑같이 유용하다’는 오류로 규정했다."
+          ]
+        },
+        {
+          "q": "The sentence “they were told mostly by those who benefited from being their authors” implies that grand narratives",
+          "koQ": "‘대개 그 저자가 됨으로써 이익을 얻는 사람들이 말했다’는 문장이 시사하는 것은?",
+          "type": "추론",
+          "choices": [
+            "were usually written by professional historians.",
+            "served the interests of the people who promoted them.",
+            "were never believed by ordinary people.",
+            "had no influence on government policy.",
+            "were deliberately kept secret from the public."
+          ],
+          "answer": 1,
+          "ko": "그것을 주창한 사람들의 이익에 봉사했다.",
+          "logic": "‘저자가 됨으로써 이익을 얻는 사람들’이 말했다는 것은, 그 이야기가 이야기꾼의 이익과 연결되어 있음을 함의한다. 앞 문장의 ‘정부가 삶을 재편하도록 권한을 부여’와 결합해 ②로 추론된다.",
+          "wrong": [
+            "① 전문 역사가가 썼다 — ‘전문성’이 아니라 ‘이해관계’를 말한다.",
+            "③ 일반인이 믿지 않았다 — 지문에 없다.",
+            "④ 정책에 영향이 없었다 — 앞 문장과 모순된다.",
+            "⑤ 의도적으로 비밀로 했다 — ‘비밀’이 아니라 ‘권위 부여’의 문제다."
+          ]
+        }
+      ]
+    }
+  }
+]
