@@ -728,3 +728,12 @@ header.top {
   .tab { padding: 6px 9px; font-size: 12px; }
   .tabs { gap: 4px; }
 }
+
+/* ── 구간 배점 칩 · 구간 막대 최소폭 ─────────────── */
+.segpoints { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 9px; }
+.segpoints span {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 9px;
+  border-radius: 7px; background: var(--surface-2); color: var(--text-2);
+  font-size: 11.5px; font-weight: 750; font-variant-numeric: tabular-nums;
+}
+.seg { min-width: 26px; }
