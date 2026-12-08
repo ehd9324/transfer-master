@@ -721,11 +721,11 @@
       list.push({
         k: ty.k, n: ty.n, s: ty.s, max: ty.max, items: ty.items, target: ty.target,
         earned: c, pct: c / ty.max * 100, targetPts: targetPts, deficit: deficit,
-        need: Math.ceil(deficit / (ty.max / ty.items))
+        need: Math.ceil(deficit / (ty.max / ty.items) - 1e-9)
       });
     });
     list.sort(function (a, b) { return b.deficit - a.deficit; });
-    return { score: sc, needPts: Math.max(0, PASS - sc), items: Math.ceil(Math.max(0, PASS - sc) / AVG_PT), types: list };
+    return { score: sc, needPts: Math.max(0, PASS - sc), items: Math.ceil(Math.max(0, PASS - sc) / AVG_PT - 1e-9), types: list };
   }
   function weakest() {
     var r = latest();
