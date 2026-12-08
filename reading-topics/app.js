@@ -1373,7 +1373,8 @@
       wrong.forEach(function (row) {
         var q = row.q;
         var mine = row.p == null ? '무응답' : (q.choices[row.p] ? q.choices[row.p].tx : '무응답');
-        var extra = '<span class="ans-ok">정답 ' + NUM[q.answer] + ' ' + esc(q.choices[q.answer].tx) + '</span>' +
+        var extra = (q.kind === 'blank' && q.sent ? '<div class="wl-sent">' + q.sent + '</div>' : '') +
+          '<span class="ans-ok">정답 ' + NUM[q.answer] + ' ' + esc(q.choices[q.answer].tx) + '</span>' +
           ' <span class="ans-ng">내 답 ' + (row.p == null ? '무응답' : NUM[row.p] + ' ' + esc(mine)) + '</span>';
         h += wordLineHTML(WM[q.key], extra);
       });

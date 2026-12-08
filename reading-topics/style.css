@@ -429,7 +429,10 @@ a.scope:active{transform:scale(.995)}
 /* ── 학습 세션 공통 ─────────────────────────────────────
    하단 고정 바: 왼쪽 모르겠어요 / 오른쪽 알겠어요 (좌우 반전 금지) */
 body.studying .foot{display:none}
-body.studying .app{padding-bottom:132px}
+body.studying .app{padding-bottom:132px;min-height:calc(100vh - 62px);display:flex;flex-direction:column}
+@supports (height:100dvh){body.studying .app{min-height:calc(100dvh - 62px)}}
+body.studying .cfwrap{margin-top:auto}
+body.studying .cfhint{margin-bottom:auto}
 .sttop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px}
 .stback{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--text-2);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 11px 7px 7px;letter-spacing:-.02em}
 .stback svg{width:15px;height:15px}
@@ -441,10 +444,10 @@ body.studying .app{padding-bottom:132px}
 
 /* ── 암기카드 ──────────────────────────────────────────── */
 .cfwrap{max-width:620px;margin:0 auto;perspective:1600px}
-.cf{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:30px 22px;box-shadow:var(--shadow);min-height:clamp(320px,calc(100vh - 340px),540px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:transform .17s ease,opacity .17s ease;transform-origin:50% 50%;cursor:pointer;overflow:hidden}
+.cf{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:30px 22px;box-shadow:var(--shadow);min-height:clamp(320px,calc(100vh - 380px),490px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:transform .17s ease,opacity .17s ease;transform-origin:50% 50%;cursor:pointer;overflow:hidden}
 .cf.turn{transform:rotateY(88deg);opacity:.35}
 .cf-front,.cf-back{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:min(46vh,420px)}
-.cf-back{justify-content:flex-start;text-align:left;align-items:stretch}
+.cf-back{justify-content:center;text-align:left;align-items:stretch}
 .cf-pos{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--text-3)}
 .cf-word{font-family:var(--serif);font-weight:700;line-height:1.12;letter-spacing:-.01em;margin-top:6px;max-width:100%;overflow-wrap:normal;word-break:normal;hyphens:none}
 .cf-word.sm{font-size:24px;color:var(--text-2);font-weight:700}
@@ -537,7 +540,7 @@ kbd{font-family:var(--serif);font-size:10.5px;font-weight:700;border:1px solid v
   .se-top b{font-size:15px}
   .se-row{gap:6px}
   .se-btn{padding:11px}
-  .cf{padding:24px 16px;min-height:clamp(300px,calc(100vh - 320px),520px)}
+  .cf{padding:24px 16px;min-height:clamp(300px,calc(100vh - 350px),470px)}
   .cf-front,.cf-back{min-height:min(42vh,380px)}
   .cf-ko{font-size:20px}
   .paper-h{padding:16px}
@@ -561,3 +564,5 @@ kbd{font-family:var(--serif);font-size:10.5px;font-weight:700;border:1px solid v
   .vocab-act{display:grid;grid-template-columns:1fr}
   .vocab-act .btn{width:100%}
 }
+.wl-sent{font-family:var(--serif);font-size:13px;color:var(--text-2);line-height:1.62;margin:2px 0 5px}
+.wl-sent .blk{color:var(--brand-2);font-weight:700}
