@@ -224,11 +224,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* vocab */
 .vlist{display:grid;gap:8px}
 .vrow{border:1px solid var(--line);border-radius:var(--r-md);padding:12px 13px;background:var(--surface-2);transition:border-color .15s}
-.vtop{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.vtop{display:flex;align-items:flex-start;gap:8px}
+.vhead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0;flex:1 1 auto}
 .vw{font-family:var(--serif);font-size:16.5px;font-weight:700;letter-spacing:.005em;overflow-wrap:normal}
 .vpos{font-size:11px;font-style:italic;color:var(--text-3);font-family:var(--serif)}
 .vko{font-size:13px;color:var(--text-2);font-weight:600}
-.vact{margin-left:auto;display:flex;gap:6px;flex:0 0 auto;align-items:center}
+.vact{margin-left:0;display:flex;gap:6px;flex:0 0 auto;align-items:center;padding-top:1px}
 .spk{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:var(--brand);background:var(--brand-weak);flex:0 0 30px}
 .spk:active{transform:scale(.94)}
 .spk svg{width:15px;height:15px}
