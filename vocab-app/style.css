@@ -1,4 +1,7 @@
-/* 단어장 · 인서울 편입 영어 — Toss/Apple-style clean UI */
+/* 단어장 · 인서울 편입 영어 — Toss/Apple-style clean UI (rebuild 2026-12-08)
+ * 390px 모바일 · 1024px 아이패드 모두 가로 넘침 없음. 핵심 버튼은 하단 고정.
+ * 영단어·예문은 세리프(Georgia), 한글 UI는 고딕(Pretendard).
+ */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --bg: #f5f6f8; --surface: #ffffff; --surface2: #f2f4f7;
@@ -22,6 +25,7 @@ body {
   min-height: 100vh; min-height: 100dvh;
   -webkit-text-size-adjust: 100%;
   line-height: 1.55;
+  overflow-x: hidden;
 }
 /* English words & example sentences: serif, exam-paper feel.
    Korean UI stays Gothic (body font). */
@@ -48,10 +52,17 @@ header.top h1 small { display: block; font-size: .78rem; font-weight: 600; color
   border-radius: 999px; min-width: 44px; min-height: 44px; padding: 8px 12px;
   font-size: 1rem; font-weight: 700; white-space: nowrap;
 }
-main { max-width: 680px; width: 100%; margin: 0 auto; padding: 16px 16px 140px; }
+/* D3: bottom padding (200px + safe area) is deliberately larger than the fixed
+ * bottom bar (~76–90px) so the last line of a long explanation never hides
+ * behind the '다음' button. */
+main {
+  max-width: 720px; width: 100%; margin: 0 auto;
+  padding: 16px 16px calc(200px + env(safe-area-inset-bottom));
+}
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   box-shadow: var(--shadow); padding: 20px 18px;
+  min-width: 0;
 }
 .muted { color: var(--muted); }
 .small { font-size: .88rem; }
@@ -90,24 +101,42 @@ h3:first-child { margin-top: 0; }
 .sect .progress { margin-top: 8px; height: 7px; }
 .sect .cnt { font-size: .82rem; color: var(--muted); margin-top: 5px; }
 
-/* Study card */
-.stepbar { font-size: .9rem; color: var(--muted); text-align: center; margin-bottom: 10px; }
-.wordcard { text-align: center; padding: 30px 14px 26px; }
+/* Learning screens: back button + progress header (D2) */
+.sessionhead { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.backbtn {
+  flex: 0 0 auto; width: 44px; height: 44px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  font-size: 1.25rem; font-weight: 800; line-height: 1;
+}
+.headpad { flex: 0 0 auto; width: 44px; }
+.stepbar { flex: 1; min-width: 0; font-size: .9rem; color: var(--muted); text-align: center; }
+.stepbar b { color: var(--text); }
+
+/* Study card — D6: tall, vertically centred card so the flashcard fills
+ * the screen instead of occupying only the top third. */
+.wordcard {
+  text-align: center; padding: 28px 16px;
+  min-height: min(54vh, 560px);
+  display: flex; flex-direction: column; justify-content: center;
+}
 .wordcard .word {
   font-size: clamp(1.7rem, 7vw, 2.5rem); font-weight: 700;
   /* keep-all: a long word scales down instead of splitting a letter off */
   word-break: keep-all; overflow-wrap: normal;
 }
-.wordcard .q-label { font-size: 1rem; color: var(--muted); margin-top: 10px; }
+.wordcard .q-label { font-size: 1rem; color: var(--muted); margin-top: 12px; }
 .stars { font-size: 1.25rem; letter-spacing: 4px; color: #f5a623; margin-top: 10px; }
 .stars .off { color: var(--border); }
 
 /* Reveal panel (only after answering/grading) */
 .reveal { text-align: left; margin-top: 6px; border-top: 1px solid var(--border); padding-top: 16px; }
-.meanings { font-size: 1.12rem; line-height: 1.7; }
+.meanings { font-size: 1.12rem; line-height: 1.7; word-break: keep-all; }
 .meanings .n { font-weight: 800; color: var(--accent); }
+.meanings .pos-tag { color: var(--muted); font-size: .92em; }
 .posline { color: var(--muted); font-size: .95rem; margin-bottom: 6px; }
-.kv { font-size: 1rem; line-height: 1.6; margin-top: 10px; }
+/* D4(e): etymology/association/derivative text never breaks a morpheme
+ * like '-ate' across lines (keep-all + no hyphens). */
+.kv { font-size: 1rem; line-height: 1.6; margin-top: 10px; word-break: keep-all; hyphens: none; overflow-wrap: break-word; }
 .kv b { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 2px; }
 .ex-en { font-size: 1.08rem; line-height: 1.6; }
 .ex-ko { font-size: .98rem; color: var(--muted); margin-top: 4px; }
@@ -151,7 +180,7 @@ input[type=text]:focus, input[type=search]:focus { border-color: var(--accent); 
   background: var(--surface); border-top: 1px solid var(--border);
   padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
 }
-.bottombar .inner { max-width: 680px; margin: 0 auto; display: flex; gap: 10px; }
+.bottombar .inner { max-width: 720px; margin: 0 auto; display: flex; gap: 10px; }
 .bottombar .btn { flex: 1; min-width: 0; }
 .btn.dont { background: var(--surface2); color: var(--text); }
 .btn.know { background: var(--accent); color: #fff; }
@@ -169,4 +198,16 @@ footer.appfoot { text-align: center; color: var(--muted); font-size: .82rem; mar
   main { padding-left: 12px; padding-right: 12px; }
   .sections { gap: 8px; }
   .statgrid { gap: 8px; }
+}
+
+/* D8: tablet (768px+) and iPad 1024px — same centred single column,
+ * just roomier; sections go 3-up. Nothing here may overflow 1024px. */
+@media (min-width: 768px) {
+  .sections { grid-template-columns: repeat(3, 1fr); }
+  .wordcard .word { font-size: 2.5rem; }
+}
+@media (min-width: 1024px) {
+  main { max-width: 760px; }
+  .bottombar .inner { max-width: 760px; }
+  .sections { grid-template-columns: repeat(3, 1fr); }
 }
