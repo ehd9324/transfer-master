@@ -482,8 +482,8 @@
     t.vocab.forEach(function (v, i) {
       var vid = 't' + t.id + ':' + (i + 1);
       h += '<div class="vrow"><div class="vtop"><span class="vw">' + esc(v.w) + '</span><span class="vpos">' + esc(v.pos) + '</span><span class="vko">' + esc(v.ko) + '</span>' +
-        '<button class="spk" data-say="' + esc(v.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
-        '<button class="spk" data-vbm="' + vid + '" aria-label="어휘 북마크" style="color:' + (S.vbm[vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[vid] ? STAR_ON : STAR) + '</button></div>';
+        '<span class="vact"><button class="spk" data-say="' + esc(v.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
+        '<button class="spk" data-vbm="' + vid + '" aria-label="어휘 북마크" style="color:' + (S.vbm[vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[vid] ? STAR_ON : STAR) + '</button></span></div>';
       h += '<div class="vmeta">' + (v.syn ? '<span class="syn"><b>SYN</b> ' + esc(v.syn) + '</span>' : '') + (v.ant ? '<span class="ant"><b>ANT</b> ' + esc(v.ant) + '</span>' : '') + '</div>';
       h += '<div class="vex">' + exHTML(v.ex, v.w) + '</div>';
       h += '</div>';
@@ -573,8 +573,8 @@
           lastT = r.t.id;
         }
         h += '<div class="vrow"><div class="vtop"><span class="vw">' + esc(r.v.w) + '</span><span class="vpos">' + esc(r.v.pos) + '</span><span class="vko">' + esc(r.v.ko) + '</span>' +
-          '<button class="spk" data-say="' + esc(r.v.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
-          '<button class="spk" data-vbm="' + r.vid + '" aria-label="어휘 북마크" style="color:' + (S.vbm[r.vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[r.vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[r.vid] ? STAR_ON : STAR) + '</button></div>' +
+          '<span class="vact"><button class="spk" data-say="' + esc(r.v.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
+          '<button class="spk" data-vbm="' + r.vid + '" aria-label="어휘 북마크" style="color:' + (S.vbm[r.vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[r.vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[r.vid] ? STAR_ON : STAR) + '</button></span></div>' +
           (r.v.syn || r.v.ant ? '<div class="vmeta">' + (r.v.syn ? '<span class="syn"><b>SYN</b> ' + esc(r.v.syn) + '</span>' : '') + (r.v.ant ? '<span class="ant"><b>ANT</b> ' + esc(r.v.ant) + '</span>' : '') + '</div>' : '') +
           '<div class="vex">' + exHTML(r.v.ex, r.v.w) + '</div></div>';
       });
