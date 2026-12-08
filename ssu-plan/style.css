@@ -662,3 +662,29 @@ header.top {
   * { animation-duration: .001s !important; transition-duration: .001s !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ── 스텝별 바로가기 링크 ──────────────────────────── */
+.nowlink { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.nowlink .btn { flex: 1 1 auto; height: 44px; font-size: 13.5px; }
+.btn.go {
+  background: var(--brand-weak); color: var(--brand);
+  border: 1px solid var(--brand-tint); font-weight: 750;
+}
+[data-theme="dark"] .btn.go { color: #CFE0FF; }
+.btn.go svg { width: 15px; height: 15px; flex: 0 0 15px; }
+.srow { display: flex; align-items: center; gap: 2px; padding: 0; border-radius: 13px; background: transparent; }
+.srowbtn {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: 11px;
+  padding: 11px 2px 11px 12px; border-radius: 13px; text-align: left; background: transparent;
+}
+.slink {
+  min-width: 44px; height: 34px; flex: 0 0 auto; margin-right: 8px; padding: 0 10px;
+  display: flex; align-items: center; justify-content: center; gap: 2px;
+  border-radius: 10px; background: var(--brand-weak); color: var(--brand);
+  font-size: 11.5px; font-weight: 800; line-height: 1; white-space: nowrap;
+}
+.slink::after { content: "↗"; font-size: 11px; }
+.slink:hover { background: var(--brand); color: #fff; }
+[data-theme="dark"] .slink { color: #CFE0FF; }
+.srow.done .slink { opacity: .45; }
+@media (pointer: coarse) { .slink { height: 38px; padding: 0 12px; } }

@@ -51,7 +51,7 @@
     ] },
     '2026-12-09': { f: '다중동의어 — 한 단어에 뜻 3개 붙이기', s: [
       { k: 'warm', t: '어휘 워밍업 — 어제 틀린 단어 20개 먼저', m: 15 },
-      { k: 'weak', t: '다중동의어 40개 — 영영 정의로 뜻 3개씩 적기', m: 40, n: '한국어 뜻 하나만 외우면 보기에서 함정에 걸려요. 영어 정의로 바꿔 적는 게 핵심입니다.' },
+      { k: 'weak', t: '다중동의어 40개 — 영영 정의로 뜻 3개씩 적기', m: 40, n: '한국어 뜻 하나만 외우면 보기에서 함정에 걸려요. 영어 정의로 바꿔 적는 게 핵심입니다.', u: 'mem' },
       { k: 'mock', t: '숭실대 2024 인문 기출 어휘·문법 20문항 (35분)', m: 35 },
       { k: 'review', t: '동의어 함정 문항 5개 — 왜 틀렸는지 한 줄', m: 20 },
       { k: 'wrap', t: '유형별 점수에 오늘 회차 저장 + 내일 첫 스텝 확인', m: 10 }
@@ -59,7 +59,7 @@
     '2026-12-10': { f: '독해 지시어·빈칸 — 문단 주제 한 줄', s: [
       { k: 'review', t: '1주 차 중간 점검 — 틀린 문항 10개 다시 풀기', m: 15, n: '새 문제보다 같은 유형에서 또 틀리는지 확인하는 게 먼저예요.' },
       { k: 'warm', t: '어휘 워밍업 — 1852 중 40개', m: 20 },
-      { k: 'weak', t: '장문 1지문 정독 — 문단마다 주제 한 줄, 지시어 표시', m: 35, n: 'this·they·such가 무엇을 받는지 동그라미 치고 읽으면 빈칸 문제가 쉬워져요.' },
+      { k: 'weak', t: '장문 1지문 정독 — 문단마다 주제 한 줄, 지시어 표시', m: 35, n: 'this·they·such가 무엇을 받는지 동그라미 치고 읽으면 빈칸 문제가 쉬워져요.', u: 'read' },
       { k: 'mock', t: '숭실대 2025 인문 기출 독해 12문항 (45분)', m: 45 },
       { k: 'review', t: '빈칸 근거와 내가 고른 답 대조', m: 20 }
     ] },
@@ -156,7 +156,7 @@
     '2026-12-26': { f: '숭실 장문 — 구조로 읽기', s: [
       { k: 'warm', t: '어휘 워밍업 20분', m: 20 },
       { k: 'mock', t: '숭실 2026 장문 2지문 집중 (50분)', m: 50 },
-      { k: 'weak', t: '지문 구조 표 만들기 — 문단 기능·연결어', m: 40, n: '문단마다 역할(주장·근거·반론·예시)을 표에 적으면 주제 문제가 정리돼요.' },
+      { k: 'weak', t: '지문 구조 표 만들기 — 문단 기능·연결어', m: 40, n: '문단마다 역할(주장·근거·반론·예시)을 표에 적으면 주제 문제가 정리돼요.', u: 'read' },
       { k: 'review', t: '오답 대조', m: 30 }
     ] },
     '2026-12-27': { f: '숭실 90분 — 배점 큰 문항 확보', s: [
@@ -167,7 +167,7 @@
     ] },
     '2026-12-28': { f: '고난도 어휘 — 다의어 60개', s: [
       { k: 'warm', t: '어휘 40개 빠르게', m: 15 },
-      { k: 'weak', t: '고난도 어휘 60개 — 뜻 3개 + 예문 1줄', m: 45 },
+      { k: 'weak', t: '고난도 어휘 60개 — 뜻 3개 + 예문 1줄', m: 45, u: 'mem' },
       { k: 'mock', t: '모의 60분 (35문항)', m: 60 },
       { k: 'review', t: '어휘 오답만 다시', m: 20 }
     ] },
@@ -238,6 +238,21 @@
   function dur(min) {
     var h = Math.floor(min / 60), m = min % 60;
     return h ? h + '시간 ' + (m ? m + '분' : '') : m + '분';
+  }
+
+  /* ── 학습 앱 바로가기 ────────────────────────── */
+  var BASE = 'https://ehd9324.github.io/transfer-master/';
+  var APPS = {
+    mem:  { url: BASE + 'memorization/',   name: '단어 외우기' },
+    read: { url: BASE + 'reading-topics/', name: '독해 주제' },
+    ssu:  { url: BASE + 'ssu/',            name: '숭실대 기출' }
+  };
+  var SCHOOL = 'ssu';
+  function appOf(st) {
+    if (st.k === 'brk' || st.k === 'wrap' || st.k === 'admin' || st.k === 'exam' || st.k === 'move') return null;
+    var key = st.u;
+    if (!key) key = st.k === 'warm' ? 'mem' : SCHOOL;
+    return APPS[key] ? { key: key, url: APPS[key].url, name: APPS[key].name } : null;
   }
 
   /* ── 저장 ─────────────────────────────────────── */
@@ -322,10 +337,10 @@
     var out = [];
     for (var i = 0; i < p.s.length; i++) {
       var st = p.s[i];
-      out.push({ k: st.k, t: st.t, m: st.m || 0, n: st.n || '' });
+      out.push({ k: st.k, t: st.t, m: st.m || 0, n: st.n || '', u: st.u || '' });
       var nx = p.s[i + 1];
       if ((st.k === 'weak' || st.k === 'mock') && nx && nx.k !== 'wrap' && nx.k !== 'admin' && nx.k !== 'move' && nx.k !== 'exam') {
-        out.push({ k: 'brk', t: '🚬 담배·바람 쐬기 타임', m: st.k === 'mock' ? 10 : 5, n: '' });
+        out.push({ k: 'brk', t: '🚬 담배·바람 쐬기 타임', m: st.k === 'mock' ? 10 : 5, n: '', u: '' });
       }
     }
     return out;
@@ -429,6 +444,15 @@
       }
       $('nowNote').textContent = note;
 
+      var lnkBox = $('nowLink');
+      var ap0 = appOf(s);
+      lnkBox.innerHTML = ap0
+        ? '<a class="btn go" href="' + ap0.url + '" target="_blank" rel="noopener">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14.5V19a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 19V8a1.5 1.5 0 0 1 1.5-1.5H10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+          ap0.name + ' 열고 풀기</a>'
+        : '';
+      lnkBox.hidden = !ap0;
+
       $('nextBtn').textContent = s.k === 'brk' ? '완료하고 다음 공부 →' : '완료하고 다음 스텝 →';
       $('stepTimerBtn').textContent = (s.k === 'brk' ? s.m + '분 카운트다운' : s.m + '분 타이머');
       $('stepTimerBtn').disabled = false;
@@ -443,14 +467,18 @@
       if (d.indexOf(j) >= 0) cls += ' done';
       if (j === cur) cls += ' current';
       if (sj.k === 'brk') cls += ' iskbreak';
-      html += '<li><button class="' + cls + '" data-i="' + j + '">' +
+      var apj = appOf(sj);
+      html += '<li><div class="' + cls + '">' +
+        '<button class="srowbtn" data-i="' + j + '">' +
         '<span class="sidx">' + (sj.k === 'brk' ? '🚬' : (j + 1)) + '</span>' +
         '<span class="sbody"><span class="st">' + esc(sj.t) + '</span>' +
         '<span class="sm">' + esc((KIND[sj.k] || '스텝')) + (sj.m ? ' · ' + sj.m + '분' : '') + '</span></span>' +
-        '<span class="schk"></span></button></li>';
+        '<span class="schk"></span></button>' +
+        (apj ? '<a class="slink" href="' + apj.url + '" target="_blank" rel="noopener" aria-label="' + esc(apj.name) + ' 열기" title="' + esc(apj.name) + ' 열기">풀기</a>' : '') +
+        '</div></li>';
     }
     list.innerHTML = html;
-    Array.prototype.forEach.call(list.querySelectorAll('.srow'), function (b) {
+    Array.prototype.forEach.call(list.querySelectorAll('.srowbtn'), function (b) {
       b.addEventListener('click', function () {
         var i = +b.getAttribute('data-i');
         if (isDone(k, i)) undoStep(k, i); else doStep(k, i);

@@ -1,0 +1,20 @@
+{
+  "name": "경희대 D-day 플랜",
+  "short_name": "경희대 플랜",
+  "description": "경희대 인문계 학사편입 17일 플랜 — 하루 스텝 흐름, 90분 4구간 타이머, 유형별 점수 트래커",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F5F7FA",
+  "theme_color": "#F5F7FA",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

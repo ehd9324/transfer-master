@@ -2,7 +2,7 @@
  * 앱 셸(index/style/app/manifest/아이콘)은 network-first: 새 배포가 바로 반영돼요.
  * 오프라인이면 캐시로 뜨고, 체크·점수 기록은 localStorage에 남아 있어요.
  */
-var CACHE = 'ssuplan-v2';
+var CACHE = 'ssuplan-v3';
 var CORE = [
   'index.html', 'style.css', 'app.js', 'sw.js', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-180.png'

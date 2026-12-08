@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F7FA">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="중앙대 플랜">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>중앙대 60분 플랜</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('cauplan.theme');
+    if (t !== 'dark' && t !== 'light') {
+      t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#101014' : '#F5F7FA');
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="topin">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">중</div>
+      <div class="btext">
+        <div class="eyebrow">중앙대 경영학부 학사편입 · 2027</div>
+        <h1>중앙대 60분 플랜</h1>
+      </div>
+    </div>
+    <div class="hright">
+      <div class="dday" id="dday">
+        <b id="dNum">D-32</b>
+        <span id="dSub">1.10(일) 10:00 필기</span>
+      </div>
+      <button class="iconbtn" id="themeBtn" aria-label="다크 모드 전환" title="다크 모드">
+        <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.4A8.5 8.5 0 0 1 9.6 3.8 8.5 8.5 0 1 0 20.2 14.4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <a href="#today" class="tab on">오늘</a>
+    <a href="#timer" class="tab">60분 타이머</a>
+    <a href="#scores" class="tab">유형별 점수</a>
+    <a href="#roadmap" class="tab">로드맵</a>
+    <a href="#info" class="tab">전형</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="col">
+
+    <!-- ── 오늘의 플랜 ─────────────────────────────── -->
+    <section class="card" id="today">
+      <div class="chead">
+        <div class="ctitle">
+          <div class="crumb"><span class="pill phase" id="dayPhase">1단계</span><span id="dayRel">오늘</span></div>
+          <h2 id="dayTitle">12.9 수</h2>
+        </div>
+        <div class="daynav">
+          <button class="nbtn" id="prevDay" aria-label="이전 날">‹</button>
+          <button class="nbtn today" id="todayBtn" title="오늘로">오늘</button>
+          <button class="nbtn" id="nextDay" aria-label="다음 날">›</button>
+        </div>
+      </div>
+
+      <div class="focusline">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="dayFocus">원서 접수부터 끝내기</span>
+      </div>
+      <div class="metaline">
+        <span id="dayMeta">총 2시간 30분 · 5스텝</span>
+        <span class="sep">·</span>
+        <span id="dayAcademy">17:00~22:00 학원</span>
+      </div>
+
+      <div class="prog">
+        <div class="progbar"><i id="dayProgBar" style="width:0%"></i></div>
+        <div class="progtext"><b id="dayProgText">0 / 5</b><span id="dayProgPct">0%</span></div>
+      </div>
+
+      <!-- 현재 스텝 -->
+      <div class="now" id="nowCard">
+        <div class="nowtop">
+          <span class="kbadge" id="nowKind">약점 집중</span>
+          <span class="nowmin" id="nowMin">35분</span>
+          <span class="nowidx" id="nowIdx">2 / 5</span>
+        </div>
+        <h3 id="nowTitle">논리 이중 빈칸 12문항 — 빈칸마다 근거 문장 밑줄</h3>
+        <p class="nowNote" id="nowNote"></p>
+        <div class="nowlink" id="nowLink" hidden></div>
+        <div class="steptimer" id="stepTimerWrap" hidden>
+          <div class="stbar"><i id="stepBar" style="width:0%"></i></div>
+          <div class="strow"><b id="stepClock">35:00</b><span id="stepTimerLabel">스텝 타이머</span></div>
+        </div>
+        <div class="nowbtns">
+          <button class="btn ghost" id="stepTimerBtn">35분 타이머</button>
+          <div class="brkbtns">
+            <button class="btn ghost" id="brk5">🚬 5분</button>
+            <button class="btn ghost" id="brk10">🚬 10분</button>
+          </div>
+        </div>
+        <button class="btn primary big" id="nextBtn">완료하고 다음 스텝 →</button>
+      </div>
+
+      <!-- 완료 상태 -->
+      <div class="daydone" id="dayDone" hidden>
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12.8l4.3 4.2L19 6.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="ddtext">
+          <b>오늘 하루 완료</b>
+          <span id="ddSub">5스텝 · 2시간 30분</span>
+        </div>
+        <button class="btn ghost" id="undoLast">마지막 스텝 되돌리기</button>
+      </div>
+
+      <!-- 쉬는 텀 -->
+      <div class="breakstrip" id="breakStrip" hidden>
+        <span>다음 스텝 전에 잠깐 바람 쐬고 올까요?</span>
+        <button class="btn tiny" id="brk5b">🚬 5분</button>
+        <button class="btn tiny" id="brk10b">🚬 10분</button>
+      </div>
+
+      <ol class="steplist" id="stepList"></ol>
+
+      <div class="scorepeek" id="scorePeek">
+        <div>
+          <span class="pklbl">최근 기록</span>
+          <b id="pkScore">—</b>
+          <span id="pkGap">통과선까지 —</span>
+        </div>
+        <button class="btn tiny" id="pkAdd">회차 기록하기</button>
+      </div>
+    </section>
+
+    <!-- ── 60분 타이머 ─────────────────────────────── -->
+    <section class="card" id="timer">
+      <div class="chead">
+        <div class="ctitle">
+          <div class="crumb"><span class="pill">실전</span><span>중앙대 형식 · 5지선다</span></div>
+          <h2>60분 40문항 타이머</h2>
+        </div>
+        <button class="sndbtn" id="sndBtn" aria-pressed="true" title="구간 알림 소리">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path class="wave" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.7a7.6 7.6 0 0 1 0 10.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span id="sndLabel">소리 켜짐</span>
+        </button>
+      </div>
+
+      <div class="clockwrap">
+        <div class="clock" id="mainClock">60:00</div>
+        <div class="segnow" id="segNow">① 어휘·생활·문법 · 14분</div>
+      </div>
+
+      <div class="segbar" id="segBar" aria-hidden="true">
+        <div class="seg" data-i="0" style="flex:14"><span>①</span><i></i></div>
+        <div class="seg" data-i="1" style="flex:24"><span>②</span><i></i></div>
+        <div class="seg" data-i="2" style="flex:20"><span>③</span><i></i></div>
+        <div class="seg" data-i="3" style="flex:2"><span>④</span><i></i></div>
+      </div>
+      <div class="segguide">
+        <span><b>①</b> 1~12번 어휘·생활·문법 14분</span>
+        <span><b>②</b> 13~26번 빈칸·논리 24분</span>
+        <span><b>③</b> 27~40번 독해 20분</span>
+        <span><b>④</b> 마킹·검토 2분</span>
+      </div>
+
+      <div class="segpoints">
+        <span>① 24점</span><span>② 34점</span><span>③ 42점</span><span>합계 100점</span>
+      </div>
+
+      <div class="timerbtns">
+        <button class="btn primary" id="mainStart">시작</button>
+        <button class="btn ghost" id="mainPause" disabled>일시정지</button>
+        <button class="btn ghost" id="mainReset">리셋</button>
+      </div>
+      <p class="hint">구간이 바뀌면 화면과 소리로 알려줘요. 13~26번(34점)과 27~40번(42점)이 배점의 76%예요.</p>
+    </section>
+
+    <!-- ── 로드맵 ─────────────────────────────────── -->
+    <section class="card" id="roadmap">
+      <div class="chead">
+        <div class="ctitle">
+          <div class="crumb"><span class="pill">33일</span><span>12.9 ~ 1.10</span></div>
+          <h2>4단계 로드맵</h2>
+        </div>
+        <div class="ddaymini" id="roadProgress">0%</div>
+      </div>
+      <div id="phases"></div>
+      <p class="hint small">날짜를 누르면 그날 플랜이 위 카드에 열립니다. 시험일은 색으로 표시돼요.</p>
+      <div class="afterline">같은 날 · <b>동국 13:30</b> · 오전 중앙 → 오후 동국 이동 확인</div>
+    </section>
+
+  </div>
+
+  <div class="col">
+
+    <!-- ── 유형별 점수 ─────────────────────────────── -->
+    <section class="card" id="scores">
+      <div class="chead">
+        <div class="ctitle">
+          <div class="crumb"><span class="pill">기록</span><span>배점 그대로 입력</span></div>
+          <h2>유형별 점수</h2>
+        </div>
+        <div class="passchip">통과선 <b>70</b>점</div>
+      </div>
+
+      <div class="entry">
+        <div class="erow2">
+          <label class="field"><span>날짜</span><input type="date" id="scDate"></label>
+          <label class="field grow"><span>회차 이름</span><input type="text" id="scLabel" placeholder="예: 중앙 2027 동형 1회" maxlength="40"></label>
+        </div>
+
+        <div class="typedit" id="typeEdit">
+          <div class="trow" data-k="vocab">
+            <span class="tname"><i class="tdot"></i>어휘</span>
+            <span class="tnum"><input type="number" class="tc" inputmode="decimal" step="0.5" min="0" value="0" aria-label="어휘 획득 점수"><em>/</em><span class="tmax">14</span></span>
+            <span class="titems">1~7</span>
+            <span class="tpct">0%</span>
+          </div>
+          <div class="trow" data-k="daily">
+            <span class="tname"><i class="tdot"></i>생활영어</span>
+            <span class="tnum"><input type="number" class="tc" inputmode="decimal" step="0.5" min="0" value="0" aria-label="생활영어 획득 점수"><em>/</em><span class="tmax">4</span></span>
+            <span class="titems">8~9</span>
+            <span class="tpct">0%</span>
+          </div>
+          <div class="trow" data-k="grammar">
+            <span class="tname"><i class="tdot"></i>문법</span>
+            <span class="tnum"><input type="number" class="tc" inputmode="decimal" step="0.5" min="0" value="0" aria-label="문법 획득 점수"><em>/</em><span class="tmax">6</span></span>
+            <span class="titems">10~12</span>
+            <span class="tpct">0%</span>
+          </div>
+          <div class="trow" data-k="blank">
+            <span class="tname"><i class="tdot"></i>빈칸</span>
+            <span class="tnum"><input type="number" class="tc" inputmode="decimal" step="0.5" min="0" value="0" aria-label="빈칸 획득 점수"><em>/</em><span class="tmax">16</span></span>
+            <span class="titems">13~20</span>
+            <span class="tpct">0%</span>
+          </div>
+          <div class="trow" data-k="logic">
+            <span class="tname"><i class="tdot"></i>논리</span>
+            <span class="tnum"><input type="number" class="tc" inputmode="decimal" step="0.5" min="0" value="0" aria-label="논리 획득 점수"><em>/</em><span class="tmax">18</span></span>
+            <span class="titems">21~26</span>
+            <span class="tpct">0%</span>
+          </div>
+          <div class="trow" data-k="reading">
+            <span class="tname"><i class="tdot"></i>독해</span>
+            <span class="tnum"><input type="number" class="tc" inputmode="decimal" step="0.5" min="0" value="0" aria-label="독해 획득 점수"><em>/</em><span class="tmax">42</span></span>
+            <span class="titems">27~40</span>
+            <span class="tpct">0%</span>
+          </div>
+        </div>
+
+        <div class="totalrow">
+          <div class="totsum">
+            <b id="liveScore">0.0</b><span>점</span>
+            <em id="liveItems">0 / 100점</em>
+          </div>
+          <button class="btn primary" id="scSave">저장</button>
+          <button class="btn ghost" id="scCancel" hidden>취소</button>
+        </div>
+        <div class="prefill"><button class="btn tiny" id="scPre">최근 동형 54.5점 불러오기</button><span>불러온 뒤 저장을 눌러야 기록돼요</span></div>
+        <p class="hint small">맞힌 문항의 배점을 그대로 더해 넣으세요 — 1~20번 2점 · 21~28번 3점 · 29~32번 2.5점 · 33~36번 3점 · 37~40번 3.5점. 배점을 모르는 회차는 문항 수 × 2.5점(평균)으로 환산해 넣으면 됩니다.</p>
+      </div>
+
+      <div class="gap" id="gapBox">
+        <div>
+          <div class="gaphead" id="gapHead">아직 기록이 없어요</div>
+          <div class="gaphead2" id="gapHead2"></div>
+        </div>
+        <div class="gapbars" id="gapBars"></div>
+        <div class="gaphint" id="gapHint">첫 회차를 저장하면 유형별 갭과 최우선 공략 유형을 계산해 드려요.</div>
+      </div>
+
+      <div class="chartbox">
+        <div class="charttabs" id="chartTabs">
+          <button class="ctab on" data-k="total">총점</button>
+          <button class="ctab" data-k="vocab">어휘</button>
+          <button class="ctab" data-k="daily">생활</button>
+          <button class="ctab" data-k="grammar">문법</button>
+          <button class="ctab" data-k="blank">빈칸</button>
+          <button class="ctab" data-k="logic">논리</button>
+          <button class="ctab" data-k="reading">독해</button>
+        </div>
+        <div class="chartrow">
+          <div class="yaxis" aria-hidden="true"><span>100</span><span>50</span><span>0</span></div>
+          <div class="plot" id="plot">
+            <div class="plotarea" id="plotArea">
+              <div class="band" id="band"></div>
+              <div class="gridline g25"></div>
+              <div class="gridline g50"></div>
+              <div class="gridline g75"></div>
+              <svg class="line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="gradA" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#2A63E0" stop-opacity=".20"></stop>
+                    <stop offset="1" stop-color="#2A63E0" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <polygon id="areaPoly" points="" fill="url(#gradA)"></polygon>
+                <polyline id="goalLine" points="" fill="none" stroke="var(--amber)" stroke-width="1.6" stroke-dasharray="5 4" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                <polyline id="seriesLine" points="" fill="none" stroke="var(--brand2)" stroke-width="2.4" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+              <div class="targetline" id="targetLine"><span id="targetLabel">70</span></div>
+              <div class="dots" id="dots"></div>
+            </div>
+            <div class="empty" id="chartEmpty">저장한 회차가 없어요<br><span>점수를 기록하면 추이가 그려집니다</span></div>
+          </div>
+        </div>
+        <div class="xaxis" id="xaxis"></div>
+        <div class="legend">
+          <span><i class="lg series"></i>내 점수</span>
+          <span><i class="lg band"></i>합격권 75~80</span>
+          <span id="lgGoal"><i class="lg goal"></i>주간 목표</span>
+          <span id="lgTarget"></span>
+        </div>
+      </div>
+
+      <div class="histwrap">
+        <div class="hhead">회차 기록 <span id="histCount">0</span></div>
+        <ul class="hist" id="hist"></ul>
+      </div>
+    </section>
+
+    <!-- ── 전형 정보 ───────────────────────────────── -->
+    <section class="card" id="info">
+      <div class="chead">
+        <div class="ctitle">
+          <div class="crumb"><span class="pill">중앙대</span><span>2027학년도</span></div>
+          <h2>전형 요약</h2>
+        </div>
+      </div>
+      <div class="kv">
+        <div class="kvrow"><span>시험</span><b>2027. 1. 10.(일) 10:00~11:00 · 09:00까지 입실</b></div>
+        <div class="kvrow"><span>문항·배점</span><b>영어 40문항 · 100점 · 5지선다 · 60분</b></div>
+        <div class="kvrow"><span>배점표</span><b>1~20번 2점(40) · 21~28번 3점(24) · 29~32번 2.5점(10) · 33~36번 3점(12) · 37~40번 3.5점(14)</b></div>
+        <div class="kvrow"><span>출제 구성</span><b>어휘 7(동의어) · 생활영어 2 · 문법 3(밑줄) · 논리 14(단일 빈칸 8 + 장문 다중 6) · 독해 14</b></div>
+        <div class="kvrow"><span>전형 방법</span><b>1단계 필기 100%(모집인원 5배수) → 2단계 1단계 성적 60% + 서류 40%</b></div>
+        <div class="kvrow"><span>과락</span><b>필기 40점 미만은 자동 불합격</b></div>
+        <div class="kvrow"><span>모집</span><b>경영학부(경영) 학사 15명 · 심리학과 학사 2명</b></div>
+        <div class="kvrow"><span>2026 경쟁률</span><b>경영학부 학사 16.73:1(251명) · 심리학과 학사 26.50:1(53명)</b></div>
+        <div class="kvrow"><span>원서 접수</span><b>12. 8 ~ 12. 10.(목) 18:00 · 유웨이어플라이 · 전형료 85,000원</b></div>
+        <div class="kvrow"><span>2단계 서류</span><b>학업계획서 800자 3문항 (1단계 합격자 대상)</b></div>
+        <div class="kvrow"><span>같은 날</span><b>동국대 필답 13:30 — 두 곳 병행하면 이동 동선을 미리 확정</b></div>
+        <div class="kvrow"><span>오답 감점</span><b>없음 — 모르면 소거 후 반드시 하나 마킹</b></div>
+      </div>
+      <div class="calc">
+        <div class="calch">2단계 환산 예시 <span>서류 백분위 87 가정</span></div>
+        <div class="calcrow"><span>필기 60점</span><em>60 × 0.6 = 36.0</em><em>+ 34.8</em><b>= 70.8</b></div>
+        <div class="calcrow"><span>필기 70점</span><em>70 × 0.6 = 42.0</em><em>+ 34.8</em><b>= 76.8</b></div>
+        <div class="calcrow"><span>필기 80점</span><em>80 × 0.6 = 48.0</em><em>+ 34.8</em><b>= 82.8</b></div>
+        <p class="hint small">필기 1점이 최종 0.6점이에요. 1단계 5배수를 넘으려면 70점, 최종 합격을 다투려면 75~80점이 기준선입니다. 서류 40%의 평가 방식은 공개되지 않아 위 계산은 가정입니다.</p>
+      </div>
+      <p class="src">출처: 중앙대 2027학년도 편입학 모집요강(2026. 12. 3. 공지) · 2024~2026 기출 A형 · 2026 확정 경쟁률</p>
+    </section>
+
+    <!-- ── 바로가기 & 백업 ─────────────────────────── -->
+    <section class="card" id="tools">
+      <div class="chead">
+        <div class="ctitle">
+          <div class="crumb"><span class="pill">연결</span><span>학습 앱 · 백업</span></div>
+          <h2>바로가기</h2>
+        </div>
+      </div>
+      <div class="links">
+        <a class="linkbtn" href="../cau/" data-ext>
+          <b>중앙대 기출</b><span>120문항 · 2024~2026</span>
+        </a>
+        <a class="linkbtn" href="../cau-vocab/" data-ext>
+          <b>중앙대 어휘장</b><span>기출 표시 단어</span>
+        </a>
+        <a class="linkbtn" href="../memorization/" data-ext>
+          <b>단어 외우기</b><span>1852 어휘 · 간격 반복</span>
+        </a>
+        <a class="linkbtn" href="../logic-drill/" data-ext>
+          <b>논리 드릴</b><span>빈칸·추론 훈련</span>
+        </a>
+      </div>
+      <label class="switch"><input type="checkbox" id="newtab"><span>새 탭에서 열기</span></label>
+      <div class="backup">
+        <button class="btn ghost" id="exportBtn">내보내기 (JSON)</button>
+        <button class="btn ghost" id="importBtn">가져오기</button>
+        <input type="file" id="importFile" accept="application/json,.json" hidden>
+      </div>
+      <p class="hint small">체크·점수 기록이 JSON으로 오가요. 아이패드에서 내보내고 폰에서 가져오면 이어집니다.</p>
+      <p class="hint small">사파리 공유 → <b>홈 화면에 추가</b>를 누르면 앱처럼 전체 화면으로 열려요.</p>
+    </section>
+
+  </div>
+</main>
+
+<div class="overlay" id="breakOverlay" hidden>
+  <div class="bcard">
+    <div class="bring" id="bring">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="var(--surface-3)" stroke-width="8"></circle>
+        <circle id="bringArc" cx="60" cy="60" r="52" fill="none" stroke="var(--brand2)" stroke-width="8" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="326.7" stroke-dashoffset="0"></circle>
+      </svg>
+      <div class="bringtime" id="breakClock">5:00</div>
+    </div>
+    <h3 id="breakTitle">🚬 담배 타임 — 바람 쐬고 오기</h3>
+    <p id="breakSub">돌아오면 다음 스텝으로 이어가요.</p>
+    <div class="brow" id="browActive">
+      <button class="btn ghost" id="breakStop">그만 쉬기</button>
+      <button class="btn ghost" id="breakMore">5분 더</button>
+    </div>
+    <div class="brow" id="browDone" hidden>
+      <button class="btn primary" id="breakGo">다음 스텝 시작 →</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
