@@ -193,6 +193,8 @@
       '</div>' +
       '</section>';
 
+    html += studyEntryHTML();
+
     if (CONN) {
       html += '<a class="cbanner" href="#/conn">' +
         '<span class="cic">27·28</span>' +
@@ -478,7 +480,10 @@
     h += '</section>';
 
     /* ② 어휘 */
-    h += '<section class="sec" id="s-vocab"><div class="sech"><span class="secn">2</span><span class="sect">핵심 어휘 · 대립어</span><span class="secs">' + t.vocab.length + '개 · 🔊 발음</span></div><div class="vlist">';
+    h += '<section class="sec" id="s-vocab"><div class="sech"><span class="secn">2</span><span class="sect">핵심 어휘 · 대립어</span><span class="secs">' + t.vocab.length + '개 · 🔊 발음</span></div>';
+    h += '<div class="vocab-act"><a class="btn soft sm" href="#/cards/t/' + t.id + '">' + IC_CARDS + '이 주제 암기카드로 외우기</a>' +
+      '<a class="btn ghost sm" href="#/test/t/' + t.id + '">' + IC_TEST + '실전 테스트</a></div>';
+    h += '<div class="vlist">';
     t.vocab.forEach(function (v, i) {
       var vid = 't' + t.id + ':' + (i + 1);
       h += '<div class="vrow"><div class="vtop"><span class="vhead"><span class="vw">' + esc(v.w) + '</span><span class="vpos">' + esc(v.pos) + '</span><span class="vko">' + esc(v.ko) + '</span></span>' +
@@ -559,7 +564,8 @@
       '<div class="dpills"><span class="pill b">🔊 누르면 발음</span><span class="pill">별표로 북마크</span></div></header>';
 
     h += '<div class="searchbar">' + MAG + '<input id="vsearch" type="search" placeholder="단어·뜻·동의어 검색 (예: bias, 확증, overlook)" value="' + esc(UI.vocab) + '" autocomplete="off" spellcheck="false"></div>';
-    h += '<div class="chips"><button class="chip special' + (UI.vocabStar ? ' on' : '') + '" id="vstar">북마크한 어휘만 ' + Object.keys(S.vbm).filter(function (k) { return S.vbm[k]; }).length + '</button>' +
+    h += '<div class="chips"><a class="chip special" href="#/cards/all" style="color:var(--brand-2)">암기카드로 외우기</a>' +
+      '<button class="chip special' + (UI.vocabStar ? ' on' : '') + '" id="vstar">북마크한 어휘만 ' + Object.keys(S.vbm).filter(function (k) { return S.vbm[k]; }).length + '</button>' +
       '<span class="chip" style="pointer-events:none;background:transparent;border-color:transparent;color:var(--text-3)">' + rows.length + '개 표시</span></div>';
 
     if (!rows.length) {
@@ -711,6 +717,751 @@
     paintHead();
   }
 
+  /* ── 단어 암기: 암기카드 · 실전 테스트 ─────────────────── */
+  var IC_CARDS = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="7" width="13" height="13" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.6 4.4h8.9A3.4 3.4 0 0 1 20 7.8v9.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  var IC_TEST = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.2" y="3" width="15.6" height="18" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 8.4h8M8 12.4h8M8 16.4h4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  var IC_BACK2 = BACK;
+
+  var VS_KEY = 'rt.study.v1';
+  var ST = { miss: {}, wrong: {}, seen: {} };
+  try {
+    var vsRaw = localStorage.getItem(VS_KEY);
+    if (vsRaw) {
+      var vsP = JSON.parse(vsRaw);
+      ST.miss = vsP.miss || {}; ST.wrong = vsP.wrong || {}; ST.seen = vsP.seen || {};
+    }
+  } catch (e) {}
+  var vsTimer = null;
+  function vsSave() {
+    clearTimeout(vsTimer);
+    vsTimer = setTimeout(function () { try { localStorage.setItem(VS_KEY, JSON.stringify(ST)); } catch (e) {} }, 90);
+  }
+
+  var WM = {}, WL = [];
+  TOPICS.forEach(function (t) {
+    t.vocab.forEach(function (v, i) {
+      var k = 't' + t.id + ':' + (i + 1);
+      var o = {
+        key: k, tid: t.id, tname: t.ko, tcat: t.cat,
+        w: v.w, pos: v.pos || '', ko: v.ko || '', syn: v.syn || '', ant: v.ant || '', ex: v.ex || ''
+      };
+      WM[k] = o; WL.push(o);
+    });
+  });
+  function liveCount(map) {
+    var n = 0;
+    Object.keys(map).forEach(function (k) { if (map[k] && WM[k]) n++; });
+    return n;
+  }
+  function reviewKeys() {
+    var s = {};
+    Object.keys(ST.miss).forEach(function (k) { if (WM[k]) s[k] = 1; });
+    Object.keys(ST.wrong).forEach(function (k) { if (WM[k]) s[k] = 1; });
+    return Object.keys(s);
+  }
+  function shuf(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function pad2(n) { return n < 10 ? '0' + n : String(n); }
+  function plain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ''); }
+
+  function scopeKeys(scope, arg) {
+    if (scope === 't') {
+      var t = topicById(+arg);
+      if (!t) return [];
+      return t.vocab.map(function (v, i) { return 't' + t.id + ':' + (i + 1); });
+    }
+    if (scope === 'review') return shuf(reviewKeys());
+    var all = WL.map(function (w) { return w.key; });
+    return scope === 'rand' ? shuf(all) : all;
+  }
+  function scopeLabel(scope, arg) {
+    if (scope === 't') { var t = topicById(+arg); return t ? (pad2(t.id) + ' ' + t.ko) : '주제'; }
+    if (scope === 'review') return '모르는·틀린 단어';
+    if (scope === 'rand') return '랜덤 259단어';
+    return '전체 259단어';
+  }
+
+  /* ── 문제 생성 (스포일러 없이 5지선다) ─────────────────── */
+  function hstr(s) {
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function squeeze(s) { return String(s).replace(/\s+/g, ''); }
+  function koClash(a, b) {
+    var x = squeeze(a), y = squeeze(b);
+    if (!x || !y) return false;
+    return x === y || x.indexOf(y) >= 0 || y.indexOf(x) >= 0;
+  }
+  function rxEsc(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function nearSyn(a, b) {
+    var aw = String(a.w).toLowerCase(), bw = String(b.w).toLowerCase();
+    var ra = (a.syn + ' ' + a.ant).toLowerCase(), rb = (b.syn + ' ' + b.ant).toLowerCase();
+    try {
+      if (new RegExp('\\b' + rxEsc(bw) + '\\b', 'i').test(ra)) return true;
+      if (new RegExp('\\b' + rxEsc(aw) + '\\b', 'i').test(rb)) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  function assemble(q) {
+    if (!q || !q.choices || q.choices.length !== 5) return null;
+    var idx = -1, seen = {};
+    for (var i = 0; i < q.choices.length; i++) {
+      var c = q.choices[i];
+      var k = squeeze(c.tx).toLowerCase();
+      if (seen[k]) return null;
+      seen[k] = 1;
+      if (c.ok) { if (idx >= 0) return null; idx = i; }
+    }
+    if (idx < 0) return null;
+    q.answer = idx;
+    q.en = !!q.en;
+    return q;
+  }
+
+  function basePos(p) { return String(p || '').split('/')[0].replace(/\s/g, '').replace(/\.$/, '') + '.'; }
+  function mkMeaning(w) {
+    var opts = [{ tx: w.ko, ok: true }];
+    var seen = {};
+    seen[squeeze(w.ko).toLowerCase()] = 1;
+    var pool = shuf(WL);
+    var bp = basePos(w.pos);
+    for (var i = 0; i < pool.length && opts.length < 5; i++) {
+      var d = pool[i];
+      if (d.key === w.key) continue;
+      if (basePos(d.pos) !== bp) continue;
+      if (String(d.w).toLowerCase() === String(w.w).toLowerCase()) continue;
+      if (koClash(d.ko, w.ko)) continue;
+      if (nearSyn(w, d)) continue;
+      var kk = squeeze(d.ko).toLowerCase();
+      if (seen[kk]) continue;
+      seen[kk] = 1;
+      opts.push({ tx: d.ko, ok: false });
+    }
+    if (opts.length < 5) {
+      pool = shuf(WL);
+      for (var j = 0; j < pool.length && opts.length < 5; j++) {
+        var d2 = pool[j];
+        if (d2.key === w.key) continue;
+        if (String(d2.w).toLowerCase() === String(w.w).toLowerCase()) continue;
+        if (koClash(d2.ko, w.ko)) continue;
+        if (nearSyn(w, d2)) continue;
+        var kk2 = squeeze(d2.ko).toLowerCase();
+        if (seen[kk2]) continue;
+        seen[kk2] = 1;
+        opts.push({ tx: d2.ko, ok: false });
+      }
+    }
+    if (opts.length < 5) return null;
+    return assemble({
+      kind: 'meaning', stem: '다음 단어의 뜻으로 가장 적절한 것은?',
+      word: w.w, pos: w.pos, choices: shuf(opts)
+    });
+  }
+
+  function formRe(word) {
+    var stem = rxEsc(word);
+    var alt = [stem + '(?:s|es|ed|d|ing|ly|ion|ive|al)?'];
+    if (/e$/.test(word)) alt.push(rxEsc(word.slice(0, -1)) + '(?:ing|ed|es|ion|ive|ely|al)');
+    if (/y$/.test(word)) alt.push(rxEsc(word.slice(0, -1)) + '(?:ies|ied|ying|ier|iest)');
+    return new RegExp('\\b(?:' + alt.join('|') + ')\\b', 'i');
+  }
+
+  function mkBlank(w) {
+    if (/\s/.test(w.w)) return null;
+    if (!/^(n\.|v\.|adj\.)$/.test(w.pos)) return null;
+    var m = formRe(w.w).exec(w.ex);
+    if (!m) return null;
+    var hit = m[0];
+    var opts = [{ tx: w.w, ok: true }];
+    var seen = {}; seen[String(w.w).toLowerCase()] = 1;
+    var pool = shuf(WL);
+    for (var i = 0; i < pool.length && opts.length < 5; i++) {
+      var d = pool[i];
+      if (d.key === w.key) continue;
+      if (d.pos !== w.pos) continue;
+      if (/\s/.test(d.w)) continue;
+      if (koClash(d.ko, w.ko)) continue;
+      if (nearSyn(w, d)) continue;
+      if (seen[String(d.w).toLowerCase()]) continue;
+      if (new RegExp('\\b' + rxEsc(d.w) + '\\b', 'i').test(w.ex)) continue;
+      seen[String(d.w).toLowerCase()] = 1;
+      opts.push({ tx: d.w, ok: false });
+    }
+    if (opts.length < 5) return null;
+    var idx = w.ex.indexOf(hit);
+    if (idx < 0) return null;
+    var sent = esc(w.ex.slice(0, idx)) + '<span class="blk">(&nbsp;&nbsp;&nbsp;&nbsp;)</span>' + esc(w.ex.slice(idx + hit.length));
+    return assemble({
+      kind: 'blank', stem: '빈칸 (    )에 들어갈 단어로 가장 적절한 것은?',
+      word: w.w, pos: w.pos, sent: sent, en: true, choices: shuf(opts)
+    });
+  }
+
+  function synTokens(w) {
+    return String(w.syn).split(/[,;/]/).map(function (s) { return s.trim(); })
+      .filter(function (s) { return s && s.length > 1 && !/\s/.test(s); });
+  }
+  function mkSynonym(w) {
+    if (/\s/.test(w.w)) return null;
+    var toks = synTokens(w);
+    if (!toks.length) return null;
+    var correct = toks[0];
+    var bad = (w.syn + ' ' + w.ant + ' ' + w.ko).toLowerCase();
+    var opts = [{ tx: correct, ok: true }];
+    var seen = {}; seen[correct.toLowerCase()] = 1; seen[String(w.w).toLowerCase()] = 1;
+    var pool = shuf(WL);
+    for (var i = 0; i < pool.length && opts.length < 5; i++) {
+      var d = pool[i];
+      if (d.key === w.key) continue;
+      if (/\s/.test(d.w)) continue;
+      var lw = String(d.w).toLowerCase();
+      if (lw === String(w.w).toLowerCase() || lw === correct.toLowerCase()) continue;
+      if (seen[lw]) continue;
+      seen[lw] = 1;
+      if (new RegExp('\\b' + rxEsc(lw) + '\\b', 'i').test(bad)) continue;
+      if (new RegExp('\\b' + rxEsc(String(w.w).toLowerCase()) + '\\b', 'i').test((d.syn + ' ' + d.ant).toLowerCase())) continue;
+      if (koClash(d.ko, w.ko)) continue;
+      opts.push({ tx: d.w, ok: false });
+    }
+    if (opts.length < 5) return null;
+    return assemble({
+      kind: 'syn', stem: '밑줄 친 단어와 의미가 가장 가까운 것은?',
+      word: w.w, pos: w.pos, en: true, choices: shuf(opts)
+    });
+  }
+
+  function makeQ(key) {
+    var w = WM[key];
+    if (!w) return null;
+    var r = hstr(key) % 100, q = null;
+    if (r < 50) q = mkMeaning(w);
+    else if (r < 80) q = mkBlank(w) || mkMeaning(w);
+    else q = mkSynonym(w) || mkMeaning(w);
+    if (!q) return null;
+    q.key = key;
+    return q;
+  }
+  function buildQs(keys) {
+    var out = [];
+    keys.forEach(function (k) { var q = makeQ(k); if (q) out.push(q); });
+    return out;
+  }
+
+  /* ── 진입 카드 (홈) ────────────────────────────────────── */
+  function studyEntryHTML() {
+    var rk = liveCount(ST.miss), wk = liveCount(ST.wrong);
+    var rv = reviewKeys().length;
+    var h = '<section class="studyentry">';
+    h += '<div class="se-top"><span class="se-k">VOCAB DRILL</span><b>259개 핵심 어휘 외우기</b></div>';
+    h += '<div class="se-row">';
+    h += '<a class="se-btn" href="#/study/cards"><span class="ic">' + IC_CARDS + '</span><b>암기카드</b><span>모르겠어요 · 알겠어요</span></a>';
+    h += '<a class="se-btn alt" href="#/study/test"><span class="ic">' + IC_TEST + '</span><b>실전 테스트</b><span>5지선다 · 스포일러 없이</span></a>';
+    h += '</div>';
+    h += '<div class="se-meta"><span>모르는 단어 <b>' + rk + '</b></span><span class="dot">·</span><span>틀린 단어 <b>' + wk + '</b></span>' +
+      (rv ? '<a href="#/review">복습 ' + rv + '개 ›</a>' : '') + '</div>';
+    h += '</section>';
+    return h;
+  }
+
+  /* ── 암기·시험 범위 선택 화면 ───────────────────────────── */
+  var UMODE = 'cards';
+  function renderStudy(mode) {
+    if (mode === 'cards' || mode === 'test') UMODE = mode;
+    var m = UMODE;
+    var rv = reviewKeys().length;
+    var h = '<div class="backrow"><a class="back" href="#/">' + BACK + '주제 목록</a></div>';
+    h += '<header class="dhead"><div class="dnum">VOCAB DRILL</div><h1>단어 암기</h1>' +
+      '<div class="den">26 topics · ' + WL.length + ' words</div>' +
+      '<div class="dpills"><span class="pill b">암기카드</span><span class="pill">실전 5지선다</span>' +
+      '<span class="pill ' + (rv ? 'a' : '') + '">복습 대기 ' + rv + '</span></div></header>';
+
+    h += '<div class="seg">' +
+      '<button class="seg-b' + (m === 'cards' ? ' on' : '') + '" data-st-mode="cards">암기카드</button>' +
+      '<button class="seg-b' + (m === 'test' ? ' on' : '') + '" data-st-mode="test">실전 테스트</button></div>';
+    h += '<p class="seghint">' + (m === 'cards'
+      ? '앞면 단어를 보고 뜻을 떠올린 뒤 <b>뜻 보기</b> → <b>모르겠어요 / 알겠어요</b>. 모른 단어는 복습 목록에 자동으로 쌓입니다.'
+      : '실제 시험처럼 5지선다로 풀고 <b>제출할 때 한 번에 채점</b>합니다. 풀이 중에는 정답이 보이지 않습니다.') + '</p>';
+
+    var base = m === 'cards' ? '#/cards/' : '#/test/';
+
+    h += '<section class="sec"><div class="sech"><span class="secn">1</span><span class="sect">범위</span><span class="secs">' + (m === 'cards' ? '카드로 외우기' : '시험처럼 풀기') + '</span></div><div class="scopes">';
+
+    if (m === 'cards') {
+      h += '<a class="scope" href="' + base + 'all"><span class="sc-ic b">' + IC_CARDS + '</span><span class="sc-t"><b>전체 259단어</b><span>26개 주제 순서대로</span></span><span class="arw">›</span></a>';
+    } else {
+      h += '<div class="scope"><span class="sc-ic v">' + IC_TEST + '</span><span class="sc-t"><b>전체 259단어</b><span>무작위로 뽑아 실전처럼</span></span>' +
+        '<span class="sc-btns"><a href="' + base + 'all/20">20문항</a><a href="' + base + 'all/40">40문항</a></span></div>';
+    }
+
+    h += '<a class="scope" href="' + base + 'rand"><span class="sc-ic">⇄</span><span class="sc-t"><b>랜덤 섞기</b><span>259단어를 무작위 순서로</span></span><span class="arw">›</span></a>';
+
+    if (rv) {
+      h += '<a class="scope" href="' + base + 'review"><span class="sc-ic a">↺</span><span class="sc-t"><b>모르는·틀린 단어만 복습</b><span>저장된 ' + rv + '개</span></span><span class="arw">›</span></a>';
+    } else {
+      h += '<div class="scope off"><span class="sc-ic">↺</span><span class="sc-t"><b>모르는·틀린 단어만 복습</b><span>아직 없습니다</span></span></div>';
+    }
+    h += '</div></section>';
+
+    h += '<section class="sec"><div class="sech"><span class="secn">2</span><span class="sect">주제별</span><span class="secs">1~26 · 각 10단어</span></div><div class="tgrid">';
+    TOPICS.forEach(function (t) {
+      h += '<a class="trow-l" href="' + base + 't/' + t.id + '"><span class="n">' + pad2(t.id) + '</span><span class="nm">' + esc(t.ko) + '</span><span class="c">' + t.vocab.length + '</span></a>';
+    });
+    h += '</div></section>';
+
+    h += '<div class="study-links"><a href="#/review">모르는·틀린 단어 보기 ›</a><a href="#/vocab">어휘 모아보기 ›</a></div>';
+
+    $('#app').innerHTML = h;
+    paintHead();
+  }
+
+  /* ── 암기카드 세션 ─────────────────────────────────────── */
+  var CARD = null;
+  var cardBusy = false;
+
+  function startCardsKeys(keys, title) {
+    if (!keys || !keys.length) return;
+    document.body.classList.add('studying');
+    CARD = { keys: keys, i: 0, rev: false, know: 0, miss: [], title: title || '암기카드' };
+    cardBusy = false;
+    renderCardsScreen();
+  }
+
+  function renderCards(scope, arg) {
+    var keys = scopeKeys(scope, arg);
+    if (!keys.length) { renderStudyEmpty('cards'); return; }
+    startCardsKeys(keys, scopeLabel(scope, arg));
+  }
+
+  function wordFontSize(word) {
+    var L = 0;
+    String(word).split(/\s+/).forEach(function (p) { if (p.length > L) L = p.length; });
+    if (L <= 6) return 46;
+    if (L <= 9) return 40;
+    if (L <= 12) return 33;
+    if (L <= 16) return 27;
+    return 22;
+  }
+
+  function cardFaceHTML() {
+    var w = WM[CARD.keys[CARD.i]];
+    if (!w) return '';
+    if (!CARD.rev) {
+      return '<div class="cf-front">' +
+        '<div class="cf-pos">' + esc(w.pos) + '</div>' +
+        '<div class="cf-word" style="font-size:' + wordFontSize(w.w) + 'px">' + esc(w.w) + '</div>' +
+        '<button class="cf-spk" data-say="' + esc(w.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
+        '<div class="cf-tap">카드를 눌러 뜻 보기</div>' +
+        '</div>';
+    }
+    var ex = exHTML(w.ex, w.w);
+    return '<div class="cf-back">' +
+      '<div class="cf-word sm" style="font-size:' + (wordFontSize(w.w) > 30 ? 26 : 22) + 'px">' + esc(w.w) + '</div>' +
+      '<div class="cf-ko">' + esc(w.ko) + '</div>' +
+      '<div class="cf-topic">' + pad2(w.tid) + ' ' + esc(w.tname) + '</div>' +
+      (ex ? '<div class="cf-ex">' + ex + '</div>' : '') +
+      '<div class="cf-meta">' +
+      (w.syn ? '<span class="syn"><b>SYN</b> ' + esc(w.syn) + '</span>' : '') +
+      (w.ant ? '<span class="ant"><b>ANT</b> ' + esc(w.ant) + '</span>' : '') +
+      '</div></div>';
+  }
+
+  function renderCardsScreen() {
+    var n = CARD.keys.length;
+    var h = '<div class="sttop">' +
+      '<button class="stback" id="cfQuit">' + IC_BACK2 + '그만하기</button>' +
+      '<div class="stcount"><span id="cfCount"><b>1</b> / ' + n + '</span></div></div>' +
+      '<div class="stbar"><i id="cfBar" style="width:0%"></i></div>' +
+      '<div class="cfwrap"><div class="cf" id="cf"></div></div>' +
+      '<p class="cfhint" id="cfHint"></p>' +
+      '<div class="stfoot"><div class="stfoot-in" id="cfFoot"></div></div>';
+    $('#app').innerHTML = h;
+    var q = $('#cfQuit');
+    if (q) q.addEventListener('click', function () { quitCards(); });
+    var cf = $('#cf');
+    if (cf) cf.addEventListener('click', function (ev) {
+      if (ev.target.closest('[data-say]')) return;
+      if (!CARD.rev) cardReveal();
+    });
+    paintCardBody();
+  }
+
+  function paintCardBody() {
+    if (!CARD) return;
+    var n = CARD.keys.length, i = CARD.i;
+    var cf = $('#cf');
+    if (!cf) return;
+    cf.innerHTML = cardFaceHTML();
+    cf.classList.toggle('rev', !!CARD.rev);
+    var cnt = $('#cfCount');
+    if (cnt) cnt.innerHTML = '<b>' + Math.min(i + 1, n) + '</b> / ' + n;
+    var bar = $('#cfBar');
+    if (bar) bar.style.width = Math.round(i / n * 100) + '%';
+    var hint = $('#cfHint');
+    if (hint) hint.innerHTML = CARD.rev
+      ? '<kbd>.</kbd> 모르겠어요 · <kbd>→</kbd> 알겠어요'
+      : '<kbd>Space</kbd> 뜻 보기';
+    var foot = $('#cfFoot');
+    if (!foot) return;
+    if (!CARD.rev) {
+      foot.innerHTML = '<button class="btn primary wide" id="cfShow">뜻 보기</button>';
+      var b = $('#cfShow');
+      if (b) b.addEventListener('click', function () { cardReveal(); });
+    } else {
+      foot.innerHTML = '<button class="cfb miss" id="cfMiss"><span>모르겠어요</span><kbd>.</kbd></button>' +
+        '<button class="cfb know" id="cfKnow"><span>알겠어요</span><kbd>→</kbd></button>';
+      var bm = $('#cfMiss'), bk = $('#cfKnow');
+      if (bm) bm.addEventListener('click', function () { rateCard(false); });
+      if (bk) bk.addEventListener('click', function () { rateCard(true); });
+    }
+  }
+
+  function withTurn(fn) {
+    if (cardBusy) return;
+    cardBusy = true;
+    var cf = $('#cf');
+    if (!cf) { fn(); cardBusy = false; return; }
+    cf.classList.add('turn');
+    setTimeout(function () {
+      fn();
+      if (cf) cf.classList.remove('turn');
+      cardBusy = false;
+    }, 135);
+  }
+
+  function cardReveal() {
+    if (!CARD || CARD.rev || cardBusy) return;
+    CARD.rev = true;
+    withTurn(paintCardBody);
+  }
+
+  function rateCard(ok) {
+    if (!CARD || !CARD.rev || cardBusy) return;
+    var k = CARD.keys[CARD.i];
+    var now = Date.now();
+    if (ok) {
+      CARD.know++;
+      delete ST.miss[k];
+      ST.seen[k] = now;
+    } else {
+      CARD.miss.push(k);
+      ST.miss[k] = now;
+    }
+    vsSave();
+    CARD.i++;
+    CARD.rev = false;
+    if (CARD.i >= CARD.keys.length) { finishCards(false); return; }
+    withTurn(paintCardBody);
+  }
+
+  function quitCards() {
+    if (!CARD) return;
+    if (CARD.i <= 0) { location.hash = '#/study/cards'; return; }
+    finishCards(true);
+  }
+
+  function finishCards(quit) {
+    var n = CARD.keys.length, done = CARD.i, know = CARD.know, miss = CARD.miss.slice();
+    document.body.classList.remove('studying');
+    var pct = done ? Math.round(know / done * 100) : 0;
+    var h = '<div class="res">';
+    h += '<div class="backrow"><a class="back" href="#/study/cards">' + BACK + '단어 암기</a></div>';
+    h += '<div class="rescard">';
+    h += '<div class="res-k">' + (quit ? '중간에 그만뒀어요' : '암기카드 완료') + '</div>';
+    h += '<div class="res-score">' + know + '<em>/' + done + '</em></div>';
+    h += '<div class="res-sub">' + esc(CARD.title) + ' · 알겠어요 ' + know + ' · 모르겠어요 ' + miss.length + '</div>';
+    h += '<div class="resbar"><i class="s" style="width:' + pct + '%"></i><i class="n" style="width:' + (100 - pct) + '%"></i></div>';
+
+    h += '<div class="res-acts">';
+    if (miss.length) h += '<button class="btn primary" id="resCardsAgain">모른 단어 ' + miss.length + '개 다시 외우기</button>';
+    if (miss.length) h += '<a class="btn soft" href="#/test/review">실전 테스트로 확인</a>';
+    h += '<button class="btn ghost" id="resCardsRestart">같은 범위 처음부터</button>';
+    h += '<a class="btn ghost" href="#/study/cards">범위 다시 고르기</a>';
+    h += '</div></div>';
+
+    if (miss.length) {
+      h += '<section class="sec"><div class="sech"><span class="secn">!</span><span class="sect">모른 단어</span><span class="secs">' + miss.length + '개 · 복습 목록에 저장됨</span></div><div class="wlist">';
+      miss.forEach(function (k) { h += wordLineHTML(WM[k]); });
+      h += '</div></section>';
+    } else if (done) {
+      h += '<section class="sec"><div class="empty"><b>모르는 단어가 없습니다</b>실전 테스트로 확인해 보세요.</div></section>';
+    }
+    h += '</div>';
+    $('#app').innerHTML = h;
+    var keysCache = CARD.keys.slice();
+    var titleCache = CARD.title;
+    var a1 = $('#resCardsAgain'); if (a1) a1.addEventListener('click', function () { startCardsKeys(miss.slice(), '모른 단어 다시'); });
+    var a2 = $('#resCardsRestart'); if (a2) a2.addEventListener('click', function () { startCardsKeys(keysCache, titleCache); });
+    CARD = null;
+    paintHead();
+  }
+
+  function wordLineHTML(w, extra) {
+    if (!w) return '';
+    return '<div class="wli">' +
+      '<div class="wl-h"><b>' + esc(w.w) + '</b><span class="pos">' + esc(w.pos) + '</span>' +
+      '<span class="t">' + pad2(w.tid) + ' ' + esc(w.tname) + '</span></div>' +
+      '<div class="wl-k">' + esc(w.ko) + '</div>' +
+      (extra ? '<div class="wl-x">' + extra + '</div>' : '') +
+      '<button class="spk mini" data-say="' + esc(w.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
+      '</div>';
+  }
+
+  /* ── 실전 테스트 세션 ───────────────────────────────────── */
+  var TEST = null, clockInt = null;
+  function stopClock() { if (clockInt) { clearInterval(clockInt); clockInt = null; } }
+  function startClock() {
+    stopClock();
+    if (!TEST) return;
+    var t0 = TEST.t0;
+    clockInt = setInterval(function () {
+      var el = document.getElementById('tclock');
+      if (!el || !TEST) return;
+      var s = Math.floor((Date.now() - t0) / 1000);
+      el.textContent = pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
+    }, 1000);
+  }
+
+  function renderTest(scope, arg, cnt) {
+    var keys = scopeKeys(scope, arg);
+    var n = cnt ? parseInt(cnt, 10) : 0;
+    if (scope === 'all' || scope === 'rand') {
+      keys = shuf(keys).slice(0, n > 0 ? n : 20);
+    } else if (keys.length > 40) {
+      keys = shuf(keys).slice(0, 40);
+    }
+    var qs = buildQs(keys);
+    if (!qs.length) { renderStudyEmpty('test'); return; }
+    startTestQs(shuf(qs), scopeLabel(scope, arg));
+  }
+
+  function startTestQs(qs, title) {
+    document.body.classList.add('studying');
+    TEST = { qs: qs, picks: {}, confirm: false, t0: Date.now(), title: title || '실전 테스트' };
+    renderTestScreen();
+  }
+
+  function renderTestScreen() {
+    var qs = TEST.qs, n = qs.length;
+    var h = '<div class="sttop">' +
+      '<button class="stback" id="tQuit">' + IC_BACK2 + '그만두기</button>' +
+      '<div class="stcount"><span id="tclock">00:00</span><span class="stdot">·</span><b id="tans">0</b>/' + n + ' 응답</div></div>' +
+      '<div class="stbar"><i id="tbar" style="width:0%"></i></div>';
+    h += '<div class="paper"><header class="paper-h"><div class="paper-k">VOCABULARY TEST</div>' +
+      '<h1>' + esc(TEST.title) + '</h1>' +
+      '<div class="paper-meta">' + n + '문항 · 5지선다 · 제출할 때 한 번에 채점</div></header>';
+    qs.forEach(function (q, i) { h += testQHTML(q, i); });
+    h += '</div>';
+    h += '<div class="stfoot"><div class="stfoot-in test"><div class="tf-n"><b id="tfn">0</b> / ' + n + ' 응답</div>' +
+      '<button class="btn primary" id="tSubmit">채점하기</button></div></div>';
+    $('#app').innerHTML = h;
+    $$('.tch').forEach(function (b) {
+      b.addEventListener('click', function () { pickChoice(+b.getAttribute('data-q'), +b.getAttribute('data-c')); });
+    });
+    var sb = $('#tSubmit');
+    if (sb) sb.addEventListener('click', function () { trySubmit(); });
+    var qb = $('#tQuit');
+    if (qb) qb.addEventListener('click', function () { quitTest(); });
+    startClock();
+  }
+
+  function testQHTML(q, i) {
+    var kind = q.kind === 'blank' ? '문맥 빈칸' : (q.kind === 'syn' ? '동의어' : '뜻 고르기');
+    var h = '<section class="tq" id="tq' + i + '">';
+    h += '<div class="tq-h"><span class="tq-n">' + pad2(i + 1) + '</span><span class="tq-type">' + kind + '</span>' +
+      '<span class="tq-ok" id="tqok' + i + '" hidden>응답</span></div>';
+    h += '<div class="tq-stem">' + esc(q.stem) + '</div>';
+    if (q.kind === 'blank') h += '<div class="tq-sent">' + q.sent + '</div>';
+    else h += '<div class="tq-word">' + (q.kind === 'syn' ? '<em>' + esc(q.word) + '</em>' : esc(q.word)) + '</div>';
+    h += '<div class="tq-chs">';
+    q.choices.forEach(function (c, ci) {
+      h += '<button class="tch ' + (q.en ? 'en' : 'ko') + '" data-q="' + i + '" data-c="' + ci + '">' +
+        '<span class="n2">' + NUM[ci] + '</span><span class="tx">' + esc(c.tx) + '</span></button>';
+    });
+    h += '</div></section>';
+    return h;
+  }
+
+  function pickChoice(qi, ci) {
+    if (!TEST) return;
+    TEST.picks[qi] = ci;
+    var sec = document.getElementById('tq' + qi);
+    if (sec) {
+      $$('.tch', sec).forEach(function (b, bi) { b.classList.toggle('sel', bi === ci); });
+    }
+    var ok = document.getElementById('tqok' + qi);
+    if (ok) ok.hidden = false;
+    var answered = Object.keys(TEST.picks).length, total = TEST.qs.length;
+    var e1 = document.getElementById('tans'); if (e1) e1.textContent = answered;
+    var e2 = document.getElementById('tfn'); if (e2) e2.textContent = answered;
+    var bar = document.getElementById('tbar'); if (bar) bar.style.width = Math.round(answered / total * 100) + '%';
+    if (TEST.confirm) {
+      TEST.confirm = false;
+      var sb = document.getElementById('tSubmit'); if (sb) sb.textContent = '채점하기';
+      var tf = document.querySelector('.tf-n');
+      if (tf) tf.innerHTML = '<b id="tfn">' + answered + '</b> / ' + total + ' 응답';
+    }
+  }
+
+  function trySubmit() {
+    if (!TEST) return;
+    var answered = Object.keys(TEST.picks).length, total = TEST.qs.length;
+    if (answered < total && !TEST.confirm) {
+      TEST.confirm = true;
+      var left = total - answered;
+      var sb = document.getElementById('tSubmit');
+      if (sb) sb.textContent = '그래도 채점';
+      var tf = document.querySelector('.tf-n');
+      if (tf) tf.innerHTML = '<span class="tf-warn">' + left + '문항 비어 있음</span>';
+      toast(left + '문항이 비어 있습니다. 한 번 더 누르면 채점합니다');
+      return;
+    }
+    gradeTest();
+  }
+
+  function quitTest() {
+    if (!TEST) return;
+    var answered = Object.keys(TEST.picks).length;
+    if (answered && !TEST.confirm) {
+      TEST.confirm = true;
+      var qb = document.getElementById('tQuit');
+      if (qb) qb.innerHTML = '한 번 더 누르면 나갑니다';
+      toast('답한 내용은 저장되지 않습니다. 한 번 더 누르면 나갑니다');
+      return;
+    }
+    TEST = null; stopClock();
+    document.body.classList.remove('studying');
+    location.hash = '#/study/test';
+  }
+
+  function gradeTest() {
+    var qs = TEST.qs, ok = 0, wrong = [], now = Date.now();
+    qs.forEach(function (q, i) {
+      var p = TEST.picks[i];
+      if (p === q.answer) { ok++; delete ST.wrong[q.key]; }
+      else { wrong.push({ q: q, p: (p == null ? null : p) }); ST.wrong[q.key] = now; }
+    });
+    vsSave();
+    stopClock();
+    var title = TEST.title, scopeArg = TEST.scopeArg;
+    document.body.classList.remove('studying');
+    var n = qs.length, pct = Math.round(ok / n * 100);
+
+    var h = '<div class="res">';
+    h += '<div class="backrow"><a class="back" href="#/study/test">' + BACK + '단어 암기</a></div>';
+    h += '<div class="rescard">';
+    h += '<div class="res-k">실전 테스트 결과</div>';
+    h += '<div class="res-score">' + ok + '<em>/' + n + '</em></div>';
+    h += '<div class="res-sub">' + pct + '% · ' + (wrong.length ? ('틀린 단어 ' + wrong.length + '개') : '전부 맞았습니다') + '</div>';
+    h += '<div class="resbar"><i class="s" style="width:' + pct + '%"></i><i class="n" style="width:' + (100 - pct) + '%"></i></div>';
+    h += '<div class="res-acts">';
+    if (wrong.length) h += '<button class="btn primary" id="resTestAgain">틀린 단어 ' + wrong.length + '개 바로 다시 풀기</button>';
+    h += '<button class="btn ghost" id="resTestNew">새 세트 풀기</button>';
+    if (wrong.length) h += '<a class="btn soft" href="#/cards/review">틀린 단어 암기카드로</a>';
+    h += '<a class="btn ghost" href="#/study/test">범위 다시 고르기</a>';
+    h += '</div></div>';
+
+    if (wrong.length) {
+      h += '<section class="sec"><div class="sech"><span class="secn">!</span><span class="sect">틀린 단어</span><span class="secs">' + wrong.length + '개 · 복습 목록에 저장됨</span></div><div class="wlist">';
+      wrong.forEach(function (row) {
+        var q = row.q;
+        var mine = row.p == null ? '무응답' : (q.choices[row.p] ? q.choices[row.p].tx : '무응답');
+        var extra = '<span class="ans-ok">정답 ' + NUM[q.answer] + ' ' + esc(q.choices[q.answer].tx) + '</span>' +
+          ' <span class="ans-ng">내 답 ' + (row.p == null ? '무응답' : NUM[row.p] + ' ' + esc(mine)) + '</span>';
+        h += wordLineHTML(WM[q.key], extra);
+      });
+      h += '</div></section>';
+    }
+    h += '</div>';
+    $('#app').innerHTML = h;
+
+    var wrongKeys = wrong.map(function (r) { return r.q.key; });
+    var a1 = $('#resTestAgain');
+    if (a1) a1.addEventListener('click', function () { var ks = wrongKeys.slice(); var qq = buildQs(ks); if (qq.length) startTestQs(qq, '틀린 단어 다시'); });
+    var a2 = $('#resTestNew');
+    if (a2) a2.addEventListener('click', function () { location.hash = '#/study/test'; });
+    TEST = null;
+    paintHead();
+  }
+
+  function renderStudyEmpty(mode) {
+    document.body.classList.remove('studying');
+    var h = '<div class="res">';
+    h += '<div class="backrow"><a class="back" href="#/study/' + (mode === 'test' ? 'test' : 'cards') + '">' + BACK + '단어 암기</a></div>';
+    h += '<div class="rescard"><div class="empty"><b>복습할 단어가 없습니다</b>암기카드에서 <b>모르겠어요</b>를 누르거나 실전 테스트에서 틀리면 여기에 쌓입니다.</div>' +
+      '<div class="res-acts"><a class="btn primary" href="#/' + (mode === 'test' ? 'test' : 'cards') + '/all">전체 259단어로 시작</a>' +
+      '<a class="btn ghost" href="#/study/' + (mode === 'test' ? 'cards' : 'test') + '">' + (mode === 'test' ? '암기카드로' : '실전 테스트로') + '</a></div></div></div>';
+    $('#app').innerHTML = h;
+    paintHead();
+  }
+
+  /* ── 복습 목록 ─────────────────────────────────────────── */
+  function renderReview() {
+    var mk = Object.keys(ST.miss).filter(function (k) { return WM[k]; }).sort(function (a, b) { return ST.miss[b] - ST.miss[a]; });
+    var wk = Object.keys(ST.wrong).filter(function (k) { return WM[k]; }).sort(function (a, b) { return ST.wrong[b] - ST.wrong[a]; });
+    var all = reviewKeys();
+
+    var h = '<div class="backrow"><a class="back" href="#/">' + BACK + '주제 목록</a></div>';
+    h += '<header class="dhead"><div class="dnum">REVIEW</div><h1>모르는·틀린 단어</h1>' +
+      '<div class="den">' + all.length + ' words saved on this device</div>' +
+      '<div class="dpills"><span class="pill a">암기카드 모름 ' + mk.length + '</span><span class="pill">테스트 오답 ' + wk.length + '</span></div></header>';
+
+    h += '<div class="res-acts rev-acts">' +
+      (all.length ? '<a class="btn primary" href="#/cards/review">이 단어들 암기카드로</a>' : '') +
+      (all.length ? '<a class="btn ghost" href="#/test/review">실전 테스트로</a>' : '') +
+      '</div>';
+
+    if (!all.length) {
+      h += '<div class="empty"><b>저장된 단어가 없습니다</b>암기카드에서 모르겠어요를 누르거나 실전 테스트에서 틀리면 여기에 쌓입니다.</div>';
+    } else {
+      if (mk.length) {
+        h += '<section class="sec"><div class="sech"><span class="secn">1</span><span class="sect">암기카드 · 모르겠어요</span><span class="secs">' + mk.length + '개</span></div><div class="wlist">';
+        mk.forEach(function (k) { h += wordLineHTML(WM[k]); });
+        h += '</div><div class="rev-clear"><button class="btn ghost sm" data-clearmiss="1">이 목록 비우기</button></div></section>';
+      }
+      if (wk.length) {
+        h += '<section class="sec"><div class="sech"><span class="secn">2</span><span class="sect">실전 테스트 · 틀린 단어</span><span class="secs">' + wk.length + '개</span></div><div class="wlist">';
+        wk.forEach(function (k) { h += wordLineHTML(WM[k]); });
+        h += '</div><div class="rev-clear"><button class="btn ghost sm" data-clearwrong="1">이 목록 비우기</button></div></section>';
+      }
+    }
+    $('#app').innerHTML = h;
+    var cm = document.querySelector('[data-clearmiss]');
+    if (cm) cm.addEventListener('click', function () { ST.miss = {}; vsSave(); renderReview(); toast('모르는 단어 목록을 비웠습니다'); });
+    var cw = document.querySelector('[data-clearwrong]');
+    if (cw) cw.addEventListener('click', function () { ST.wrong = {}; vsSave(); renderReview(); toast('틀린 단어 목록을 비웠습니다'); });
+    paintHead();
+  }
+
+  /* ── 키보드 ────────────────────────────────────────────── */
+  document.addEventListener('keydown', function (e) {
+    if (!CARD || cardBusy) return;
+    var tag = (e.target && e.target.tagName) || '';
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+    var k = e.key;
+    if (k === '.' || k === 'Period' || e.code === 'Period') {
+      e.preventDefault();
+      if (!CARD.rev) cardReveal(); else rateCard(false);
+      return;
+    }
+    if (k === 'ArrowRight') {
+      if (CARD.rev) { e.preventDefault(); rateCard(true); }
+      return;
+    }
+    if (k === ' ' || k === 'Enter' || k === 'Spacebar') {
+      if (tag === 'BUTTON') return;
+      e.preventDefault();
+      if (!CARD.rev) cardReveal(); else rateCard(true);
+    }
+  });
+
   /* ── theme ─────────────────────────────────────────────── */
   function toggleTheme() {
     var cur = document.documentElement.getAttribute('data-theme');
@@ -725,11 +1476,22 @@
   function route() {
     var h = (location.hash || '').replace(/^#\/?/, '');
     var p = h.split('/').filter(Boolean);
+    stopClock();
+    document.body.classList.remove('studying');
     window.scrollTo(0, 0);
+    if (p[0] !== 'cards') CARD = null;
+    if (p[0] !== 'test') TEST = null;
     if (p[0] === 't' && p[1]) renderTopic(+p[1], p[3]);
     else if (p[0] === 'vocab') renderVocabAll();
     else if (p[0] === 'wrong') renderWrong();
     else if (p[0] === 'conn') renderConn();
+    else if (p[0] === 'study') renderStudy(p[1]);
+    else if (p[0] === 'cards') renderCards(p[1] || 'all', p[2]);
+    else if (p[0] === 'test') {
+      var cnt = (p[1] === 'all' || p[1] === 'rand') ? (p[2] || null) : null;
+      renderTest(p[1] || 'all', p[1] === 't' ? p[2] : null, cnt);
+    }
+    else if (p[0] === 'review') renderReview();
     else renderList();
   }
 
