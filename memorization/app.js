@@ -245,6 +245,27 @@ var DIFFICULTIES = [
   { id: 'mid', label: '중급·실전' },
   { id: 'hard', label: '고난도' }
 ];
+/* 독해 배경지식 1~26 주제(학원에서 정리한 259단어) — 단어마다 bg:[주제 번호]가 붙어 있어요.
+ * 난이도(z·기출)와 별개로 '배경지식 28'만 모아서 볼 수 있게 하는 묶음이에요. */
+var BG_TOPICS = {
+  1: '확증편향', 2: '손실회피', 3: '매몰비용의 오류', 4: '넛지 vs 프레이밍 효과',
+  5: '동조현상 vs 방관자 효과', 6: '공리주의 vs 의무론', 7: '문화상대주의 vs 자문화중심주의',
+  8: '합리주의 vs 경험주의', 9: '개인주의 vs 집단주의', 10: '자본주의 vs 사회주의',
+  11: '낙관주의 vs 비관주의', 12: '모더니즘 vs 포스트모더니즘', 13: '보편주의 vs 상대주의',
+  14: '이민·배제·다양성', 15: '홀로코스트·전체주의·아이히만 재판', 16: '대중문화·사생활·팬덤',
+  17: '세계화·정체성·국수주의', 18: '패러다임 쉬프트', 19: '고정관념·편견·차별',
+  20: '근대·현대 사상과 AI 비판', 21: 'AI 불안과 인간 개입', 22: '안락사 찬반',
+  23: '사형제도 찬반', 24: '낙태 찬반', 25: '난민 수용 찬반', 26: '양보하고 반박하기'
+};
+function isBgWord(entry) { return !!(entry && entry.bg && entry.bg.length); }
+function bgTopicTitle(ids) {
+  return (ids || []).map(function (id) { return BG_TOPICS[id] || ('주제 ' + id); }).join(' · ');
+}
+function bgCount() {
+  var n = 0;
+  for (var i = 0; i < WORDS.length; i++) { if (isBgWord(WORDS[i])) n++; }
+  return n;
+}
 var ORDERS = [
   { id: 'random', label: '랜덤' },
   { id: 'hard-first', label: '고난도부터' },
@@ -283,9 +304,11 @@ function tierOf(entry) {
 }
 function tierMatch(entry, diff) {
   if (!diff || diff === 'all') return true;
+  if (diff === 'bg28') return isBgWord(entry);   /* 배경지식 28: 주제 태그가 붙은 단어만 */
   return tierOf(entry) === diff;
 }
 function diffLabel(id) {
+  if (id === 'bg28') return '배경지식 28';
   for (var i = 0; i < DIFFICULTIES.length; i++) { if (DIFFICULTIES[i].id === id) return DIFFICULTIES[i].label; }
   return '전체';
 }
@@ -293,6 +316,7 @@ function diffHint(id) {
   if (id === 'basic') return '일상에서 자주 보는 쉬운 단어';
   if (id === 'mid') return '시험에 자주 나오는 단어';
   if (id === 'hard') return '빈도가 낮거나 여러 학교 기출에 겹친 어려운 단어';
+  if (id === 'bg28') return '주제 1~26의 259개 중 중복 22개를 합친 237단어';
   return '모든 단어';
 }
 /* 고른 난이도의 전체/남은(아직 안 본) 단어 수 */
@@ -485,7 +509,7 @@ function loadState() {
         if (!s.prog || typeof s.prog !== 'object') s.prog = {};
         if (!s.known || typeof s.known !== 'object') s.known = {};
         if (!s.newPerDay) s.newPerDay = 30;
-        if (s.difficulty !== 'basic' && s.difficulty !== 'mid' && s.difficulty !== 'hard') s.difficulty = 'all';
+        if (s.difficulty !== 'basic' && s.difficulty !== 'mid' && s.difficulty !== 'hard' && s.difficulty !== 'bg28') s.difficulty = 'all';
         if (s.order !== 'hard-first' && s.order !== 'freq') s.order = 'random';
         if (typeof s.targetExam !== 'string' || !examByName(s.targetExam)) s.targetExam = 'auto';
         if (QUIZ_TYPES.indexOf(s.quizType) === -1) s.quizType = 'mean';
@@ -499,7 +523,7 @@ function loadState() {
 }
 function saveState(s) { try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch (e) {} }
 
-/* ---------- '이미 알아요' (다시 내지 않을 단어) ---------- */
+/* ---------- '완전 외움 · 제외' (다시 내지 않을 단어) ---------- */
 function isKnown(key) { return !!(state.known && state.known[key]); }
 function markKnown(key, now) {
   if (!state.known) state.known = {};
@@ -1093,6 +1117,9 @@ function renderHome() {
     html += '<button type="button" data-diff="' + d.id + '" aria-pressed="' + (state.difficulty === d.id ? 'true' : 'false') + '">' + d.label + '</button>';
   });
   html += '</div>';
+  /* 배경지식 28 전용 칩: 난이도와 별개로 259단어만 모아서 오늘 공부·빠른 퀴즈 */
+  html += '<button class="seg-bg" type="button" data-diff="bg28" aria-pressed="' + (state.difficulty === 'bg28' ? 'true' : 'false') + '">'
+    + '📖 배경지식 28 <span class="cnt">' + fmt(bgCount()) + '단어</span></button>';
   html += '<p class="note">' + (state.difficulty === 'all' ? '<b>전체</b> 단어' : '<b>' + diffLabel(state.difficulty) + '</b>')
     + ' · 남은 <b>' + fmt(pool.left) + '개</b> / 전체 ' + fmt(pool.total) + '개'
     + (state.difficulty === 'all' ? '' : ' · ' + diffHint(state.difficulty)) + '</p>';
@@ -1129,9 +1156,10 @@ function renderHome() {
     html += '<button type="button" data-quizcount="' + n + '" aria-pressed="' + (quizCount() === n ? 'true' : 'false') + '">' + n + '문제</button>';
   });
   html += '</div>';
-  html += '<button class="btn-quiz" type="button" data-act="quiz-start">'
-    + '⚡ ' + QUIZ_TYPE_LABEL[quizType()] + ' ' + quizCount() + '문제 풀기</button>';
-  html += '<p class="note center">' + diffLabel(state.difficulty) + ' 단어 · 이미 아는 단어는 빼고 나와요</p>';
+  html += '<button class="btn-quiz" type="button" data-act="quiz-start"' + (quizNowCount() ? '' : ' disabled') + '>'
+    + '⚡ ' + QUIZ_TYPE_LABEL[quizType()] + ' ' + quizNowCount() + '문제 풀기</button>';
+  if (!quizNowCount()) html += '<p class="note warn">이 범위에는 ‘비슷한 단어’ 문제가 없어요. 다른 유형을 골라요.</p>';
+  html += '<p class="note center">' + diffLabel(state.difficulty) + ' 단어 · 완전 외움으로 뺀 단어는 빼고 나와요</p>';
   html += '</section>';
 
   /* 보조 메뉴 */
@@ -1141,7 +1169,7 @@ function renderHome() {
     html += menuRow('review-list', ICON.list, '복습 목록 보기', due.length ? '지금 ' + due.length + '개' : '');
     html += menuRow('review-only', ICON.review, '복습만 하기', due.length ? due.length + '개' : '');
     html += menuRow('wrong-list', ICON.alert, '틀린 단어 모아보기', wrongs.length ? wrongs.length + '개' : '');
-    if (knownN) html += menuRow('known-list', ICON.eye, '이미 아는 단어', knownN + '개');
+    if (knownN) html += menuRow('known-list', ICON.eye, '완전 외움(제외) 단어', knownN + '개');
     if (CONFUSABLES.length) html += menuRow('confusables', ICON.swap, '헷갈리는 단어 비교', '');
     if (PREFIXES.length) html += menuRow('prefixes', ICON.puzzle, '접두사·어근 정복', '방향 지도 · 짝꿍 비교');
     html += menuRow('diag', ICON.check, '실력 확인 다시 하기', '');
@@ -1176,7 +1204,7 @@ function bindHome() {
       else if (act === 'leeches') renderWrongList('focus');
       else if (act === 'confusables') renderConfList();
       else if (act === 'prefixes') renderPrefixHome(prefixUi.tab || 'map');
-      else if (act === 'quiz-start') startQuiz(quizType(), quizCount());
+      else if (act === 'quiz-start') startQuiz(quizType(), quizNowCount());
       else if (act === 'export') exportProgress();
       else if (act === 'import') { var f = el('import-file'); if (f) f.click(); }
       else if (act === 'reset') {
@@ -1225,7 +1253,7 @@ function bindHome() {
       importProgressFile(f, function (res) {
         fileInput.value = '';
         if (res.ok) {
-          toast('가져왔어요 · 새로 ' + res.added + '개, 바꾼 진도 ' + res.updated + '개' + (res.knownAdded ? ', 이미 아는 단어 ' + res.knownAdded + '개' : ''));
+          toast('가져왔어요 · 새로 ' + res.added + '개, 바꾼 진도 ' + res.updated + '개' + (res.knownAdded ? ', 완전 외움 단어 ' + res.knownAdded + '개' : ''));
           renderHome();
         } else {
           toast(res.error);
@@ -1250,6 +1278,7 @@ function infoRow(k, vHtml, vClass) {
 /* 어원·파생어·연상·예문 — 정답 확인할 때 함께 보여 줘요 */
 function detailsHtml(entry) {
   var rows = '';
+  if (isBgWord(entry)) rows += infoRow('배경지식 주제', esc(bgTopicTitle(entry.bg)));
   if (entry.tip) rows += infoRow('어원', esc(entry.tip));
   if (entry.der) rows += infoRow('파생어', esc(entry.der));
   if (entry.assoc) rows += infoRow('연상', esc(entry.assoc));
@@ -1345,8 +1374,9 @@ function renderDiagCard() {
     html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
   });
   html += '</div>';
-  html += '<button class="btn-secondary" type="button" data-skip="1">모르겠어요</button>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요 · <kbd>Space</kbd> 다음</p>';
+  html += '<div class="row"><button class="btn-secondary" type="button" data-skip="1">모르겠어요</button></div>';
+  html += '<button class="btn-exclude" type="button" id="diag-exclude">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>Space</kbd> 다음</p>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -1355,6 +1385,8 @@ function renderDiagCard() {
     b.addEventListener('click', function () { diagAnswer(parseInt(b.getAttribute('data-i'), 10)); });
   });
   el('app').querySelector('[data-skip]').addEventListener('click', diagSkip);
+  var dEx = el('diag-exclude');
+  if (dEx) dEx.addEventListener('click', diagExclude);
   el('app').querySelector('[data-act="diag-quit"]').addEventListener('click', diagQuit);
 }
 
@@ -1420,6 +1452,19 @@ function diagSkip() {
   if (!w) return;
   diagReveal(w, null, false);
 }
+/* 실력 확인에서도 '완전 외움 · 제외' — 바로 다음 단어로 */
+function diagExclude() {
+  if (!diag || UI.screen !== 'diag') return;
+  var w = diag.words[diag.idx];
+  if (!w) return;
+  var key = String(w.w).toLowerCase();
+  markKnown(key);
+  diag.excluded = (diag.excluded || 0) + 1;
+  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
+  UI.answered = true;
+  diag.answered = true;
+  diagNext();
+}
 function diagNext() {
   if (!diag) return;
   diag.idx++;
@@ -1458,6 +1503,7 @@ function finishDiag(quit) {
   html += '<div class="result-row"><span>아는 단어</span><b>' + counts.known + '개</b></div>';
   html += '<div class="result-row"><span>애매한 단어 (뜻이 헷갈려요)</span><b' + (counts.partly ? ' class="red"' : '') + '>' + counts.partly + '개</b></div>';
   html += '<div class="result-row"><span>모르는 단어</span><b' + (counts.unknown ? ' class="red"' : '') + '>' + counts.unknown + '개</b></div>';
+  if (diag.excluded) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + diag.excluded + '개</b></div>';
   if (quit) html += '<p class="note">' + diag.words.length + '문제 중 ' + done + '문제만 보고 그만뒀어요. 여기까지의 답은 저장됐고, 틀린 단어는 복습 목록에 들어갔어요.</p>';
   else html += '<p class="muted">모르는 단어는 복습 목록에 넣었어요. 시험에 자주 나오는 순서대로 다시 나와요.</p>';
   html += '</section>';
@@ -1567,6 +1613,16 @@ function startConfDrill(g) {
   confDrill = { group: g, queue: shuffle(g.words.slice()), idx: 0, correct: 0, wrong: [] };
   renderConfDrill();
 }
+/* 구별 연습에서도 '완전 외움 · 제외' */
+function confDrillExclude() {
+  if (!confDrill || UI.screen !== 'confDrill') return;
+  var w = confDrill.queue[confDrill.idx];
+  if (!w) return;
+  markKnown(String(w).toLowerCase());
+  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
+  confDrill.idx++;
+  renderConfDrill();
+}
 
 function renderConfDrill() {
   var g = confDrill.group;
@@ -1591,7 +1647,8 @@ function renderConfDrill() {
     html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o) + '</span></button>';
   });
   html += '</div>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + opts.length + '</kbd> 보기 · <kbd>Space</kbd> 다음</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + opts.length + '</kbd> 보기 · <kbd>9</kbd> 완전 외움 · <kbd>Space</kbd> 다음</p>';
+  html += '<button class="btn-exclude" type="button" id="cd-exclude">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -1599,11 +1656,12 @@ function renderConfDrill() {
     b.addEventListener('click', function () { answerConfDrill(parseInt(b.getAttribute('data-i'), 10)); });
   });
   el('app').querySelector('[data-act="back"]').addEventListener('click', confDrillQuit);
+  var cdEx = el('cd-exclude');
+  if (cdEx) cdEx.addEventListener('click', confDrillExclude);
 }
 
 function answerConfDrill(i) {
-  if (UI.answered) return;
-  var g = confDrill.group;
+  if (UI.answered) return;  var g = confDrill.group;
   var picked = confDrill._opts[i];
   var correctWord = confDrill.queue[confDrill.idx];
   var correctEntry = BY_WORD[correctWord.toLowerCase()];
@@ -2063,6 +2121,28 @@ var quiz = null; /* { type, count, queue:[문제], idx, correct, wrong:[{kind,ke
 
 function quizType() { return QUIZ_TYPES.indexOf(state.quizType) === -1 ? 'mean' : state.quizType; }
 function quizCount() { return QUIZ_COUNTS.indexOf(state.quizCount) === -1 ? 10 : state.quizCount; }
+/* 지금 범위(난이도·배경지식 28)에서 실제로 낼 수 있는 '비슷한 단어' 문제 수.
+ * 범위를 좁히면 그 범위 단어가 들어 있는 묶음만 쓰니까, 10문제보다 적을 수 있어요. */
+function confQuizAvailable() {
+  var pool = quizPool();
+  var poolSet = {};
+  for (var i = 0; i < pool.length; i++) poolSet[String(pool[i].w).toLowerCase()] = 1;
+  var n = 0;
+  for (var g = 0; g < CONFUSABLES.length; g++) {
+    var grp = CONFUSABLES[g];
+    var words = grp.words || [];
+    for (var j = 0; j < words.length; j++) {
+      if (poolSet[String(words[j]).toLowerCase()]) { n++; break; }
+    }
+  }
+  return n;
+}
+/* 버튼에 쓰는 실제 문제 수: 비슷한 단어만 범위에 따라 줄어들 수 있어요 */
+function quizNowCount() {
+  var n = quizCount();
+  if (quizType() === 'conf') n = Math.min(n, confQuizAvailable());
+  return n;
+}
 function quizKindLabel(kind) {
   if (kind === 'syn') return '동의어';
   if (kind === 'conf') return '비슷한 단어';
@@ -2070,7 +2150,7 @@ function quizKindLabel(kind) {
   return '뜻 고르기';
 }
 
-/* 퀴즈 풀에서 빼는 것: 고른 난이도 밖 단어, '이미 알아요' 단어 */
+/* 퀴즈 풀에서 빼는 것: 고른 난이도 밖 단어, '완전 외움'으로 뺀 단어 */
 function quizPool() {
   var pool = [];
   for (var i = 0; i < WORDS.length; i++) {
@@ -2213,7 +2293,23 @@ function buildQuizQueue(type, count) {
   if (type === 'conf' || type === 'mix') {
     var groups = shuffle(CONFUSABLES.slice());
     var confQueue = [];
-    groups.forEach(function (g) { var q = buildConfQuestion(g); if (q) confQueue.push(q); });
+    /* 난이도나 배경지식 28을 골랐으면 그 범위 안의 단어만 문제로 내요 (보기는 원래 묶음 그대로) */
+    var poolSet = null;
+    if (state.difficulty && state.difficulty !== 'all') {
+      poolSet = {};
+      for (var pi = 0; pi < pool.length; pi++) poolSet[String(pool[pi].w).toLowerCase()] = 1;
+    }
+    groups.forEach(function (g) {
+      var q;
+      if (poolSet) {
+        var targets = (g.words || []).filter(function (w) { return poolSet[String(w).toLowerCase()]; });
+        if (!targets.length) return;
+        q = buildConfQuestion(g, targets[Math.floor(Math.random() * targets.length)]);
+      } else {
+        q = buildConfQuestion(g);
+      }
+      if (q) confQueue.push(q);
+    });
     if (type === 'conf') return confQueue.slice(0, want);
     /* 믹스: 3개 중 1개꼴로 비슷한 단어 */
     var confShare = Math.ceil(want / 3);
@@ -2307,8 +2403,8 @@ function renderQuizCard() {
       html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
       html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
         + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
-      html += '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button>';
-      html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요 · <kbd>Space</kbd> 다음</p>';
+      html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+      html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>Space</kbd> 다음</p>';
     } else {
       html += '<p class="prompt">' + (q.kind === 'syn'
         ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
@@ -2322,9 +2418,9 @@ function renderQuizCard() {
       html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
     });
     html += '</div>';
-    html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button>'
-      + '<button class="btn-quiet" type="button" id="quiz-known">이미 알아요</button></div>';
-    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>Space</kbd> 다음</p>';
+    html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button></div>';
+    html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
   html += '</section>';
@@ -2456,12 +2552,13 @@ function quizSubmitTyped(dontKnow) {
 }
 
 function quizSkipKnown() {
-  if (!quiz || UI.answered) return;
+  if (!quiz) return;
   var q = quiz.queue[quiz.idx];
   if (!q) return;
   markKnown(q.key);
+  quiz.knownCount = (quiz.knownCount || 0) + 1;
   UI.answered = true;
-  toast('이미 아는 단어로 표시했어요 · 다시 나오지 않아요');
+  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
   quizNext();
 }
 
@@ -2540,6 +2637,10 @@ function buildSessionCards(opts) {
   var cards = [];
   var keys = opts.keys ? opts.keys.slice()
     : (opts.leechesOnly ? wrongList(LEECH_FAILS) : dueReviews(nowMs));
+  /* 배경지식 28로 볼 때는 그 주제 단어의 복습만 먼저 내요 */
+  if (state.difficulty === 'bg28' && !opts.keys) {
+    keys = keys.filter(function (k) { return isBgWord(BY_WORD[k]); });
+  }
   keys.forEach(function (k) {
     var entry = BY_WORD[k];
     if (!entry || isKnown(k)) return;
@@ -2666,16 +2767,16 @@ function renderCard() {
       html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
     });
     html += '</div>';
-    html += '<div class="row"><button class="btn-quiet" type="button" id="mc-unknown">모르겠어요</button>'
-      + '<button class="btn-quiet" type="button" id="known">이미 알아요</button></div>';
-    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>Space</kbd> 다음</p>';
+    html += '<div class="row"><button class="btn-quiet" type="button" id="mc-unknown">모르겠어요</button></div>';
+    html += '<button class="btn-exclude" type="button" id="known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>Space</kbd> 다음</p>';
   } else {
     html += '<p class="prompt">뜻을 한국말로 써 봐요. <b>핵심 뜻만 적어도 맞아요.</b><br>모르면 <b>몰라요</b>를 눌러요.</p>';
     html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
     html += '<div class="row"><button class="cta" type="button" id="check" style="min-height:52px;font-size:16px">답 확인</button>'
       + '<button class="btn-secondary" type="button" id="dontknow" style="flex:0 0 34%">몰라요</button></div>';
-    html += '<button class="btn-quiet" type="button" id="known">이미 알아요</button>';
-    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>⇧K</kbd> 이미 알아요 · <kbd>Space</kbd> 다음</p>';
+    html += '<button class="btn-exclude" type="button" id="known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
   html += '</section>';
@@ -2840,16 +2941,17 @@ function disableCardButtons() {
   var input = el('answer'); if (input) input.disabled = true;
 }
 
-/* '이미 알아요': 이 단어는 다시 내지 않아요 (진도에는 그대로 남고, 출제에서만 빠져요) */
+/* '완전 외움 · 제외': 이미 아는 단어로 표시해서 실력 확인·오늘 공부·빠른 퀴즈 어디에도 안 나오게 해요.
+ * 채점 전에든 정답을 본 뒤든 누를 수 있고, 누르면 바로 다음 단어로 넘어가요. */
 function skipAsKnown() {
-  if (UI.answered || !session) return;
+  if (!session) return;
   var c = currentCard();
   if (!c) return;
   var key = c.word.w.toLowerCase();
   markKnown(key);
   session.knownCount = (session.knownCount || 0) + 1;
   UI.answered = true;
-  toast('이미 아는 단어로 표시했어요 · 다시 나오지 않아요');
+  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
   advanceCard();
 }
 
@@ -2883,7 +2985,7 @@ function finishSession(quit) {
   html += '<div class="result-row"><span>외운 단어 (3일 성공)</span><b>' + mastered + '개</b></div>';
   html += '<div class="result-row"><span>내일 복습할 단어</span><b>약 ' + dueTomorrow + '개</b></div>';
   if (wrongKeys.length) html += '<div class="result-row"><span>이번에 틀린 단어</span><b class="red">' + wrongKeys.length + '개</b></div>';
-  if (skipped) html += '<div class="result-row"><span>이미 알아요로 넘김</span><b>' + skipped + '개</b></div>';
+  if (skipped) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + skipped + '개</b></div>';
   if (quit) html += '<p class="note">여기까지 푼 결과는 그대로 저장됐어요. 틀린 단어는 복습 목록과 틀린 단어에 남아 있어요.</p>';
   html += '<p class="muted">🌙 오늘 저녁에 배운 단어는 내일 아침에 다시 보면 더 잘 외워져요. <b>잠도 공부예요 — 7~8시간 자요.</b></p>';
   html += '</section>';
@@ -2997,6 +3099,8 @@ function renderReviewList() {
     html += '<button class="btn-secondary" type="button" data-act="start-today">오늘 대기까지 미리 풀기 (' + (b.now.length + b.today.length) + '개)</button>';
   }
   html += '<button class="btn-quiet" type="button" data-act="toggle-mean">' + (hide ? '뜻 보기' : '뜻 가리기') + '</button>';
+  var exN = knownList().length;
+  if (exN) html += '<button class="btn-quiet" type="button" data-act="known-list">완전 외움(제외) 단어 ' + exN + '개 보기</button>';
   html += '</section>';
   html += listSectionHtml('지금 복습', b.now, hide, nowMs, '지금 복습할 단어가 없어요.');
   html += listSectionHtml('오늘 중 다시 볼 단어', b.today, hide, nowMs, '오늘 더 볼 단어가 없어요.', true);
@@ -3008,6 +3112,8 @@ function renderReviewList() {
     UI.hideMean = !UI.hideMean;
     renderReviewList();
   });
+  var exBtn = el('app').querySelector('[data-act="known-list"]');
+  if (exBtn) exBtn.addEventListener('click', renderKnownList);
   var startNow = el('app').querySelector('[data-act="start-now"]');
   if (startNow) startNow.addEventListener('click', function () {
     startKeySession(b.now, { fullKinds: true, label: '복습' });
@@ -3064,7 +3170,7 @@ function renderWrongList(filter) {
   if (drill10) drill10.addEventListener('click', function () { startKeySession(keys.slice(0, 10), { label: '틀린 단어 연습' }); });
 }
 
-/* ---------- 이미 아는 단어 (되돌리기) ---------- */
+/* ---------- 완전 외움(제외) 단어 목록 · 되돌리기 ---------- */
 function renderKnownList() {
   UI.screen = 'knownList';
   clearActionBar();
@@ -3073,9 +3179,9 @@ function renderKnownList() {
   setDday();
   var keys = knownList();
   var html = '<section class="card">';
-  html += '<p class="card-k">이미 아는 단어</p>';
+  html += '<p class="card-k">완전 외움(제외) 단어 <span class="cnt">' + keys.length + '개</span></p>';
   html += '<p class="h2">' + keys.length + '개는 다시 내지 않아요</p>';
-  html += '<p class="muted">학습 중에 <b>이미 알아요</b>를 누른 단어예요. 잘못 눌렀다면 <b>되돌리기</b>로 다시 출제에 넣어요.</p>';
+  html += '<p class="muted">학습 중에 <b>완전 외움 · 제외</b>(또는 <kbd>9</kbd> 키)를 누른 단어예요. 실력 확인·오늘 공부·빠른 퀴즈 어디에도 나오지 않아요. 실수로 뺐다면 <b>되돌리기</b>로 다시 출제에 넣어요.</p>';
   html += '</section>';
   if (keys.length) {
     html += '<section class="card tight"><div class="wlist">';
@@ -3108,6 +3214,15 @@ function isAdvanceKey(e) {
   return e.key === 'Enter' || e.key === 'ArrowRight' || e.key === 'Right'
     || e.code === 'Enter' || e.code === 'NumpadEnter' || isSpaceKey(e);
 }
+/* '9' = 완전 외움 · 제외 (상단 숫자 9와 넘패드 9 둘 다) */
+function isExcludeKey(e) {
+  return e.key === '9' || e.code === 'Digit9' || e.code === 'Numpad9';
+}
+/* 답을 적는 중이어도 입력창이 비어 있으면 9는 단축키로 봐요 (쓰던 답을 방해하지 않게) */
+function answerBoxEmpty() {
+  var inp = el('answer');
+  return !inp || !String(inp.value || '').trim();
+}
 /* '다음'으로 넘어가요. 키를 누르고 있어 반복 입력(e.repeat)돼도 한 문제만 넘어가요. */
 function advanceAnswered(e) {
   e.preventDefault();
@@ -3124,6 +3239,8 @@ function onKeyDown(e) {
   if (k === 'Escape' && el('exam-sheet')) { closeExamSheet(); return; }
 
   if (UI.screen === 'card' && session) {
+    /* 9 = 완전 외움 · 제외 (답을 적는 중이면 그대로 입력, 비어 있으면 단축키) */
+    if (isExcludeKey(e) && (!typing || answerBoxEmpty())) { e.preventDefault(); skipAsKnown(); return; }
     if (!UI.answered) {
       var c = currentCard();
       if (!c) return;
@@ -3135,7 +3252,7 @@ function onKeyDown(e) {
         return;
       }
       if (k === 'K' || (k === 'k' && (e.shiftKey || !typing))) {
-        /* ⇧K = 이미 알아요 (입력창에 k를 칠 때와 겹치지 않게 Shift를 같이) */
+        /* ⇧K = 완전 외움 · 제외 (입력창에 k를 칠 때와 겹치지 않게 Shift를 같이) */
         e.preventDefault();
         skipAsKnown();
         return;
@@ -3185,6 +3302,7 @@ function onKeyDown(e) {
   }
 
   if (UI.screen === 'diag' && diag) {
+    if (isExcludeKey(e)) { e.preventDefault(); diagExclude(); return; }
     if (UI.answered) {
       /* 정답·뜻을 본 뒤에는 Space/Enter/→ 로 다음 문제로 */
       if (isAdvanceKey(e)) advanceAnswered(e);
@@ -3207,6 +3325,7 @@ function onKeyDown(e) {
   }
 
   if (UI.screen === 'confDrill' && confDrill) {
+    if (isExcludeKey(e)) { e.preventDefault(); confDrillExclude(); return; }
     if (!UI.answered) {
       if (space) { e.preventDefault(); return; }
       if (k.length === 1 && k >= '1' && k <= String(confDrill._opts ? confDrill._opts.length : 0)) {
@@ -3219,10 +3338,12 @@ function onKeyDown(e) {
     return;
   }
 
-  /* 빠른 객관식 퀴즈: 1~4 보기 · . 모르겠어요 · k/⇧K 이미 알아요 · Space/Enter 다음 */
+  /* 빠른 객관식 퀴즈: 1~4 보기 · . 모르겠어요 · 9/k/⇧K 완전 외움 · Space/Enter 다음 */
   if (UI.screen === 'quiz' && quiz) {
     var qq = quiz.queue[quiz.idx];
     if (!qq) return;
+    /* 9 = 완전 외움 · 제외 (답을 적는 중이면 그대로 입력, 비어 있으면 단축키) */
+    if (isExcludeKey(e) && (!typing || answerBoxEmpty())) { e.preventDefault(); quizSkipKnown(); return; }
     if (!UI.answered) {
       /* 스페이스바: 뜻 적기 입력창에서는 띄어쓰기 그대로, 그 밖에는 화면 스크롤만 막아요 */
       if (space) {

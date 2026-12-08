@@ -264,6 +264,27 @@
     font-size: 16px; font-weight: 700; letter-spacing: -0.02em;
   }
   .btn-quiz:active { background: var(--surface-3); }
+  /* 완전 외움 · 제외 — 실력 확인·오늘 공부·빠른 퀴즈 어디서나 같은 모양 */
+  .btn-exclude {
+    width: 100%; margin-top: 8px; min-height: 46px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    border: 1px solid rgba(224, 140, 0, .42); background: var(--amber-weak); color: var(--amber);
+    font-family: var(--sans); font-size: 14px; font-weight: 700; letter-spacing: -0.02em;
+  }
+  .btn-exclude:active { background: rgba(224, 140, 0, .18); }
+  .btn-exclude kbd { background: rgba(224, 140, 0, .16); color: var(--amber); }
+  [data-theme="dark"] .btn-exclude { border-color: rgba(245, 185, 66, .38); }
+  /* 배경지식 28 칩 (난이도 세그 아래) */
+  .seg-bg {
+    width: 100%; margin-top: 6px; min-height: 42px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    border: 1px solid var(--line-2); background: transparent;
+    font-family: var(--sans); font-size: 13.5px; font-weight: 700; color: var(--text-2);
+    letter-spacing: -0.02em;
+  }
+  .seg-bg .cnt { font-size: 11.5px; font-weight: 600; color: var(--text-3); }
+  .seg-bg[aria-pressed="true"] { background: var(--blue-weak); border-color: transparent; color: var(--blue); }
+  .seg-bg[aria-pressed="true"] .cnt { color: var(--blue); opacity: .8; }
 
   /* ---------- 세그먼트 ---------- */
   .seg {
