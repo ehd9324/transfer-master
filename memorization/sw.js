@@ -1,4 +1,4 @@
-/* 단어 외우기 — 오프라인용 서비스 워커 (v14)
+/* 단어 외우기 — 오프라인용 서비스 워커 (v15)
  * 앱 셸과 단어 데이터(words.json, confusables.json, prefixes.json)는 모두 network-first:
  * 온라인이면 언제나 서버의 최신 파일을 받아요. (HTTP 캐시도 건너뛰어요)
  * 오프라인일 때만 캐시를 써요. 아이콘 png만 cache-first예요.
@@ -7,8 +7,9 @@
  * 새 code가 떠도 옛 words.json(4,912단어)이 계속 내려왔어요.
  * v14는 업데이트로 새 워커가 켜질 때 이미 열려 있던 화면을 한 번 새로고침해서
  * 옛 캐시로 그려진 화면(4,912단어·배경지식 0단어)이 바로 최신 데이터로 바뀌게 해요.
+ * v15는 단어장에서 너무 쉬운 단어 142개를 덜어 내 6,525단어로 맞췄어요.
  */
-var CACHE = 'memapp-v14';
+var CACHE = 'memapp-v15';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
