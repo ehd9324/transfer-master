@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ko" class="fs-1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>국민대 동형 제1회 — 편입영어 40문항·60분</title>
+<meta name="description" content="국민대 편입영어 동형 모의고사 제1회 — 40문항 60분 4지선다 100점 만점, 채점·해설·전체 해석">
+<meta name="theme-color" content="#1d4e89">
+<script>/* 테마 선적용 — 새로고침 때 흰 화면이 번쩍이지 않게 */try{var _t=localStorage.getItem("theme.kookmin1");if(_t==="sepia"||_t==="dark")document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{--a:#1d4e89;--a2:#2f6da3;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  font-size:var(--f-body); line-height:1.65; -webkit-font-smoothing:antialiased;
+  overflow-wrap:anywhere;
+}
+:root{
+  --ink:#0f1a24; --ink2:#33445a; --muted:#69798a; --faint:#94a1af;
+  --bg:#f4f6f9; --card:#ffffff; --line:#e0e7ee; --line2:#eef2f6;
+  --accent:var(--a,#14486e); --accent-ink:#ffffff;
+  --gold:#a97a24; --ok:#167a56; --okbg:#e8f5ee; --bad:#b83a27; --badbg:#fdece8;
+  --flag:#c68a12; --radius:18px;
+  --sans:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;
+  --shadow:0 1px 2px rgba(16,26,36,.05),0 10px 28px -20px rgba(16,26,36,.35);
+  --f-body:16.5px; --f-passage:17.5px; --f-qtext:18px; --f-opt:16.5px; --f-stem:15px;
+  --f-small:13.5px; --f-tiny:12.5px;
+  --lh-passage:1.85;
+  --tint:#fbfcfe; --tint3:#f7f9fc; --chip-bg:#f1f4f8; --seg-bg:#eef2f7; --seg-on:#ffffff; --bar-bg:#e9eef4;
+  --bar:rgba(255,255,255,.95);
+  --note-bg:#f2f6fb; --note-line:#e3ecf6; --noteok-bg:#f0f8f4;
+  --warm-bg:#fdf6e7; --warm-line:#efdbae; --warm-ink:#9a6a12;
+  --ok-line:#c6e6d7; --ok-line2:#bfe3d2; --ok-line3:#d8ebe1; --ok-bg2:#f1f7f3;
+  --bad-line:#f3cdc5; --bad-line2:#f0c8bf; --bad-line3:#eeb3a6;
+  --trans-bg:#f6f8ff; --trans-line:#dfe6f7; --trans-ink:#4a5a8a;
+  --toast-bg:#16212e;
+  --accent-text:var(--a,#14486e);
+}
+html.fs-2{
+  --f-body:17.5px; --f-passage:19px; --f-qtext:19.5px; --f-opt:17.5px; --f-stem:16px;
+  --f-small:14.5px; --f-tiny:13px; --lh-passage:1.9;
+}
+html.fs-3{
+  --f-body:19px; --f-passage:21px; --f-qtext:21.5px; --f-opt:19px; --f-stem:17.5px;
+  --f-small:15.5px; --f-tiny:13.5px; --lh-passage:1.95;
+}
+html[data-theme="sepia"]{
+  --bg:#f6f1e7; --card:#fbf8f1; --ink:#1f242c; --ink2:#3b4654; --muted:#6d6a5e; --faint:#948d7c;
+  --line:#e2d9c8; --line2:#ece3d2;
+  --tint:#f7f2e7; --tint3:#f2ecdd; --chip-bg:#efe7d6; --seg-bg:#f0e9da; --seg-on:#fffdf6; --bar-bg:#e7ddc9;
+  --bar:rgba(246,241,231,.92);
+  --note-bg:#f3ecdd; --note-line:#e4d8c0; --noteok-bg:#edf2e5;
+  --warm-bg:#f8eed6; --warm-line:#e2cea4; --warm-ink:#7d5810;
+  --ok:#146049; --okbg:#e6efe1; --ok-line:#c2d6bc; --ok-line2:#bcd1b6; --ok-line3:#cfe0c8; --ok-bg2:#e9f0e3;
+  --bad:#a93423; --badbg:#f8e7e1; --bad-line:#e7c3b8; --bad-line2:#e3bdb2; --bad-line3:#dfb0a4;
+  --gold:#8f6218; --flag:#ab7616;
+  --trans-bg:#eef0f4; --trans-line:#dbe1ea; --trans-ink:#42547e;
+  --toast-bg:#2b2620;
+  --accent-text:color-mix(in srgb,var(--a) 86%, #101820);
+  --shadow:0 1px 2px rgba(60,48,24,.06),0 10px 28px -20px rgba(60,48,24,.32);
+  color-scheme:light;
+}
+html[data-theme="dark"]{
+  --a:#3c6c9c; --a2:#6aa3d6;
+  --bg:#131720; --card:#1c222e; --ink:#e6ebf2; --ink2:#c2ccdb; --muted:#93a0b6; --faint:#6f7d92;
+  --line:#2c3646; --line2:#242e3c;
+  --tint:#202836; --tint3:#1e2532; --chip-bg:#232c3a; --seg-bg:#232c3a; --seg-on:#354254; --bar-bg:#28323f;
+  --bar:rgba(19,23,32,.92);
+  --note-bg:#1e2836; --note-line:#2b3a4d; --noteok-bg:#1b2f28;
+  --warm-bg:#2b2517; --warm-line:#4a3f23; --warm-ink:#e3ba6a;
+  --ok:#54cba0; --okbg:#173328; --ok-line:#2b5341; --ok-line2:#2f5a47; --ok-line3:#274a3a; --ok-bg2:#1a3027;
+  --bad:#ff8f7e; --badbg:#331f1e; --bad-line:#553230; --bad-line2:#5a3431; --bad-line3:#5a3431;
+  --gold:#dcb45e; --flag:#e2b352;
+  --trans-bg:#1e2738; --trans-line:#2f3e56; --trans-ink:#a9bce8;
+  --toast-bg:#2b3444;
+  --accent-text:color-mix(in srgb,var(--a2) 58%, #e8eef7);
+  --shadow:0 1px 2px rgba(0,0,0,.45),0 10px 28px -20px rgba(0,0,0,.75);
+  color-scheme:dark;
+}
+h1,h2,h3,h4{margin:0; font-weight:800; letter-spacing:-.02em; line-height:1.35}
+p{margin:0 0 .6em}
+a{color:var(--accent-text)}
+button{font-family:inherit; font-size:inherit; color:inherit; cursor:pointer}
+.serif{font-family:var(--serif)}
+.u{text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:3px; text-decoration-skip-ink:none}
+.mk{font-style:normal; font-weight:800; color:var(--accent-text); letter-spacing:0}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px; margin:0 auto; padding:0 16px}
+.topbar{
+  position:sticky; top:0; z-index:40;
+  background:var(--bar); backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .in{max-width:1180px; margin:0 auto; padding:9px 16px; display:flex; align-items:center; gap:10px}
+.logo{display:flex; align-items:center; gap:9px; min-width:0}
+.logo .badge{
+  width:36px; height:36px; border-radius:11px; display:grid; place-items:center;
+  background:linear-gradient(150deg,var(--a) 0%,var(--a2,var(--a)) 100%); color:#fff; font-size:15px; font-weight:800;
+  box-shadow:0 2px 8px -2px color-mix(in srgb, var(--a) 60%, transparent);
+}
+.logo .t1{font-size:14px; font-weight:800; letter-spacing:-.01em; white-space:nowrap}
+.logo .t2{font-size:11.5px; color:var(--muted); letter-spacing:.02em; white-space:nowrap}
+.spacer{flex:1}
+.themebtn,.fsbtn{
+  display:flex; align-items:center; gap:6px; border:1px solid var(--line); background:var(--card);
+  border-radius:999px; padding:6px 11px; font-size:12px; font-weight:800; color:var(--ink2); white-space:nowrap;
+}
+.fsbtn b{font-family:var(--serif); font-size:15px; line-height:1}
+.fsbtn .lvl{font-size:10.5px; color:var(--muted); font-weight:700}
+html[data-theme="dark"] .themebtn{border-color:#3a4658; background:#232c3a; color:var(--ink)}
+main{padding:16px 0 90px}
+section[data-view]{display:none; animation:fade .22s ease}
+section[data-view].on{display:block}
+@keyframes fade{from{opacity:0; transform:translateY(4px)}to{opacity:1; transform:none}}
+
+/* ---------- generic ---------- */
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+.card.pad{padding:18px}
+.row{display:flex; align-items:center; gap:10px}
+.wrapf{flex-wrap:wrap}
+.muted{color:var(--muted)}
+.small{font-size:var(--f-small)}
+.tiny{font-size:var(--f-tiny)}
+.btn{
+  border:1px solid var(--line); background:var(--card); border-radius:12px; padding:10px 15px;
+  font-weight:700; font-size:14.5px; display:inline-flex; align-items:center; gap:7px; justify-content:center;
+  transition:transform .1s ease, box-shadow .15s ease, background .15s;
+}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:#fff; box-shadow:0 6px 18px -10px color-mix(in srgb,var(--a) 85%,transparent)}
+.btn.ghost{background:transparent}
+.btn.big{padding:15px 20px; font-size:16px; border-radius:14px; width:100%}
+.btn.sm{padding:7px 11px; font-size:13px; border-radius:9px}
+.btn[disabled]{opacity:.45; cursor:not-allowed}
+.chip{
+  display:inline-flex; align-items:center; gap:5px; border:1px solid var(--line); background:var(--card);
+  border-radius:999px; padding:4px 11px; font-size:12px; font-weight:700; color:var(--ink2); white-space:nowrap;
+}
+.chip.gold{background:var(--warm-bg); border-color:var(--warm-line); color:var(--gold)}
+.divider{height:1px; background:var(--line2); margin:16px 0}
+.note{border-radius:14px; padding:13px 15px; font-size:13.5px; line-height:1.7; background:var(--note-bg); border:1px solid var(--note-line)}
+.note.warn{background:var(--warm-bg); border-color:var(--warm-line)}
+.note .t{font-weight:800; display:block; margin-bottom:3px; font-size:13.5px}
+.stat3{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px}
+.stat3 div{background:var(--tint3); border:1px solid var(--line2); border-radius:12px; padding:9px 10px}
+.stat3 b{display:block; font-size:18px; letter-spacing:-.02em}
+.stat3 span{font-size:11.5px; color:var(--muted)}
+.tbl-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch}
+table.tbl{width:100%; border-collapse:collapse; font-size:13.5px}
+table.tbl th,table.tbl td{border-bottom:1px solid var(--line2); padding:8px 9px; text-align:left; vertical-align:top}
+table.tbl th{color:var(--muted); font-size:12px; white-space:nowrap}
+table.tbl td.num,table.tbl th.num{text-align:right; font-variant-numeric:tabular-nums}
+table.tbl tr.sum td{font-weight:800; background:var(--tint3)}
+#toast{
+  position:fixed; left:50%; bottom:26px; transform:translate(-50%,16px); z-index:90;
+  background:var(--toast-bg); color:#fff; font-size:13.5px; font-weight:700;
+  padding:10px 16px; border-radius:999px; opacity:0; pointer-events:none; transition:opacity .18s, transform .18s;
+  max-width:92vw; text-align:center;
+}
+#toast.on{opacity:1; transform:translate(-50%,0)}
+
+/* ---------- exam ---------- */
+.examhead{
+  position:sticky; top:57px; z-index:30; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  background:var(--bar); backdrop-filter:blur(10px); border:1px solid var(--line); border-radius:14px;
+  padding:9px 13px; margin-bottom:12px;
+}
+.clock{display:flex; align-items:baseline; gap:7px; font-variant-numeric:tabular-nums}
+.clock b{font-family:var(--serif); font-size:26px; letter-spacing:.01em}
+.clock .meta{font-size:11.5px; color:var(--muted)}
+.clock.low b{color:var(--bad)}
+.clock.crit b{color:var(--bad); animation:pulse 1.1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.unitnav{display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin:0 0 12px}
+.unitnav .uname{font-size:13px; font-weight:800; color:var(--ink2); margin-right:2px}
+.chips{display:flex; flex-direction:column; gap:5px; margin:0 0 14px}
+.chips .row{gap:4px; flex-wrap:wrap}
+.qb{
+  position:relative; min-width:30px; height:30px; padding:0 6px; border-radius:8px; border:1px solid var(--line);
+  background:var(--card); font-size:12.5px; font-weight:800; font-variant-numeric:tabular-nums; color:var(--ink2);
+}
+.qb.ans{background:color-mix(in srgb,var(--a) 88%, var(--card)); border-color:var(--a); color:#fff}
+.qb.cur{outline:2px solid var(--gold); outline-offset:1px}
+.qb.flg::after{content:''; position:absolute; top:3px; right:3px; width:5px; height:5px; border-radius:50%; background:var(--flag)}
+.qb.right{background:var(--okbg); border-color:var(--ok-line2); color:var(--ok)}
+.qb.wrong{background:var(--badbg); border-color:var(--bad-line2); color:var(--bad)}
+.qb.blank{background:var(--chip-bg); color:var(--faint); border-style:dashed}
+.pp{background:var(--card); border:1px solid var(--line); border-radius:16px; margin-bottom:12px; overflow:hidden}
+.pp .ph{
+  display:flex; align-items:center; gap:8px; padding:10px 14px; border-bottom:1px solid var(--line2);
+  background:var(--tint); font-size:13px; font-weight:700;
+}
+.pp .ph .tag{background:color-mix(in srgb,var(--a) 10%, var(--card)); color:var(--accent); border-radius:6px; padding:2px 6px; font-size:11.5px}
+.pp .pb{padding:15px 16px; font-size:var(--f-passage); line-height:var(--lh-passage); max-height:38vh; overflow:auto; -webkit-overflow-scrolling:touch}
+.pp .pb p{margin:0 0 .8em}
+.pp .pb p:last-child{margin-bottom:0}
+.qcard{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:15px 16px; scroll-margin-top:120px; margin-bottom:12px}
+.qhead{display:flex; align-items:center; gap:8px; margin-bottom:8px}
+.qno{
+  min-width:28px; height:28px; padding:0 7px; border-radius:9px; display:grid; place-items:center;
+  background:color-mix(in srgb,var(--a) 10%, var(--card)); color:var(--accent); font-weight:800; font-size:13.5px;
+}
+.pts{font-size:11.5px; font-weight:800; color:var(--gold); background:var(--warm-bg); border:1px solid var(--warm-line); border-radius:6px; padding:1px 7px}
+.stem{font-size:var(--f-stem); font-weight:700; color:var(--ink2); margin-bottom:8px; line-height:1.6}
+.qtext{font-size:var(--f-qtext); line-height:1.75; margin-bottom:12px}
+.qtext p{margin:0 0 .7em}
+.qtext p:last-child{margin-bottom:0}
+.opts{display:flex; flex-direction:column; gap:8px}
+.opt{
+  display:flex; align-items:flex-start; gap:10px; width:100%; text-align:left;
+  background:var(--tint); border:1.5px solid var(--line); border-radius:12px; padding:11px 12px;
+  font-size:var(--f-opt); line-height:1.6; transition:background .13s, border-color .13s;
+}
+.opt:active{background:var(--note-bg)}
+.opt .k{
+  flex:0 0 auto; min-width:24px; height:24px; padding:0 5px; border-radius:7px; background:var(--seg-bg); color:var(--ink2);
+  display:grid; place-items:center; font-size:12.5px; font-weight:800; margin-top:2px; font-variant-numeric:tabular-nums;
+}
+.opt .v{flex:1; min-width:0}
+.opt.sel{background:color-mix(in srgb,var(--a) 8%, var(--card)); border-color:var(--accent)}
+.opt.sel .k{background:var(--accent); color:#fff}
+.opt.right{background:var(--okbg); border-color:var(--ok-line2)}
+.opt.right .k{background:var(--ok); color:#fff}
+.opt.wrong{background:var(--badbg); border-color:var(--bad-line3)}
+.opt.wrong .k{background:var(--bad); color:#fff}
+.opt.dim{opacity:.66}
+.exambar{
+  position:sticky; bottom:0; z-index:25; margin:14px -16px -16px; padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:var(--bar); backdrop-filter:blur(10px); border-top:1px solid var(--line);
+  display:flex; align-items:center; gap:8px;
+}
+.exambar .mid{flex:1; text-align:center; font-size:11.5px; color:var(--muted); line-height:1.3}
+.exambar .btn{padding:9px 12px}
+.pauseveil{
+  position:fixed; inset:0; z-index:70; background:rgba(15,25,35,.62); backdrop-filter:blur(6px);
+  display:grid; place-items:center; padding:20px;
+}
+.pauseveil .box{background:var(--card); border-radius:22px; padding:26px 22px; text-align:center; max-width:340px; width:100%}
+.pauseveil .box .big{font-size:40px; margin-bottom:6px}
+
+/* ---------- result ---------- */
+.scorehero{
+  border-radius:22px; padding:22px; color:#fff; position:relative; overflow:hidden;
+  background:linear-gradient(145deg,var(--a) 0%, color-mix(in srgb,var(--a) 70%, #000) 100%);
+  box-shadow:0 24px 44px -32px color-mix(in srgb,var(--a) 90%,transparent);
+}
+.scorehero .lbl{font-size:11.5px; letter-spacing:.14em; opacity:.82; font-weight:700}
+.scorehero .big{display:flex; align-items:baseline; gap:6px; margin:4px 0 2px}
+.scorehero .big b{font-family:var(--serif); font-size:56px; line-height:1; letter-spacing:-.02em}
+.scorehero .big span{font-size:17px; opacity:.82}
+.scorehero .rowstat{display:flex; gap:14px; flex-wrap:wrap; font-size:13px; opacity:.96; margin-top:8px}
+.scorehero .rowstat b{font-size:15px}
+.progrow{display:grid; grid-template-columns:118px 1fr 62px; gap:9px; align-items:center; font-size:13px; padding:5px 0}
+.progrow .l{font-weight:700; color:var(--ink2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.progrow .r{text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); font-size:12px}
+.progrow .bar{height:8px; border-radius:99px; background:var(--bar-bg); overflow:hidden}
+.progrow .bar i{display:block; height:100%; background:var(--accent); border-radius:99px}
+.gridmap{display:grid; grid-template-columns:repeat(auto-fill,minmax(46px,1fr)); gap:6px; margin-top:8px}
+.gridmap .g{border-radius:9px; border:1px solid var(--line); padding:6px 0; text-align:center; font-size:12.5px; font-weight:800; font-variant-numeric:tabular-nums; background:var(--card)}
+.gridmap .g small{display:block; font-size:9.5px; font-weight:700}
+.gridmap .g.right{background:var(--okbg); border-color:var(--ok-line2); color:var(--ok)}
+.gridmap .g.wrong{background:var(--badbg); border-color:var(--bad-line2); color:var(--bad)}
+.gridmap .g.blank{background:var(--chip-bg); border-style:dashed; color:var(--faint)}
+.revcard{border:1px solid var(--line); border-radius:16px; background:var(--card); margin-bottom:10px; overflow:hidden}
+.revcard > summary{cursor:pointer; list-style:none; padding:12px 14px; display:flex; align-items:center; gap:9px; font-size:14px}
+.revcard > summary::-webkit-details-marker{display:none}
+.revcard[open] > summary{border-bottom:1px solid var(--line2); background:var(--tint)}
+.revbody{padding:14px}
+.badge{font-size:11.5px; font-weight:800; border-radius:7px; padding:2px 8px; border:1px solid; white-space:nowrap}
+.badge.ok{background:var(--okbg); border-color:var(--ok-line); color:var(--ok)}
+.badge.bad{background:var(--badbg); border-color:var(--bad-line); color:var(--bad)}
+.badge.grey{background:var(--chip-bg); border-color:var(--line); color:var(--muted)}
+.exbox{border:1px solid var(--line2); border-radius:14px; padding:13px 14px; margin-top:12px; background:var(--tint); font-size:14px; line-height:1.72}
+.exbox .lab{font-size:11.5px; font-weight:800; letter-spacing:.05em; color:var(--muted); margin-bottom:5px}
+.exbox.key{background:var(--ok-bg2); border-color:var(--ok-line3)}
+.exbox.trap{background:var(--warm-bg); border-color:var(--warm-line)}
+.exbox.trans{background:var(--trans-bg); border-color:var(--trans-line)}
+.ansline{display:flex; gap:14px; flex-wrap:wrap; font-size:13px; margin-top:6px}
+.ansline b{font-variant-numeric:tabular-nums}
+.myans{font-size:13px; color:var(--muted)}
+.unith{font-size:15px; font-weight:800; margin:20px 0 10px; display:flex; align-items:center; gap:8px}
+.unith .tag{background:color-mix(in srgb,var(--a) 10%, var(--card)); color:var(--accent); border-radius:6px; padding:2px 8px; font-size:11.5px}
+html[data-theme="dark"] .opt{background:var(--tint)}
+html[data-theme="dark"] .opt:active{background:var(--chip-bg)}
+html[data-theme="dark"] .opt .k{background:var(--chip-bg); color:var(--ink2)}
+html[data-theme="dark"] .opt.sel{background:color-mix(in srgb,var(--a2) 20%,var(--card)); border-color:var(--a2)}
+html[data-theme="dark"] .opt.sel .k{background:var(--a); color:#fff}
+html[data-theme="dark"] .qb.ans{background:color-mix(in srgb,var(--a) 82%,#cdd9e6); color:#0d1420; border-color:var(--a2)}
+html[data-theme="dark"] .pauseveil{background:rgba(5,8,13,.66)}
+html[data-theme="dark"] .badge.grey{background:var(--chip-bg); color:var(--faint)}
+@media(min-width:900px){
+  .rungrid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px; align-items:start}
+  .rungrid .pp{position:sticky; top:120px}
+  .rungrid .pp .pb{max-height:calc(100vh - 220px)}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="in">
+    <div class="logo">
+      <span class="badge">국민</span>
+      <div>
+        <div class="t1">국민대 동형 제1회</div>
+        <div class="t2">편입영어 · 40문항 · 60분 · 4지선다</div>
+      </div>
+    </div>
+    <span class="spacer"></span>
+    <button class="themebtn" type="button" data-act="theme" title="화면 테마 — 기본 · 미색 · 다크" aria-label="화면 테마 바꾸기">
+      <span class="ti" id="themeIco">☀️</span><span class="tl" id="themeLbl">기본</span>
+    </button>
+    <button class="fsbtn" data-act="fs-cycle" title="글자 크기 바꾸기" aria-label="글자 크기 바꾸기">
+      <b>가</b><span class="lvl" id="fsLbl">보통</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section data-view="home" class="on"><div id="homeRoot"></div></section>
+    <section data-view="exam"><div id="examRoot"></div></section>
+    <section data-view="result"><div id="resultRoot"></div></section>
+  </div>
+</main>
+<div id="toast" role="status"></div>
+<div id="veilRoot"></div>
+
+<script>
+var QUESTIONS = [{"answer":1,"choices":["was","which","in advance","yet"],"explanation":"(1) 핵심 단서: 'Neither A nor B' 구문에서 동사는 B, 즉 nor 뒤에 오는 주어에 수일치한다. 여기서 nor 뒤의 주어는 복수명사 the employees이므로 동사는 복수형 were가 되어야 한다. (2) 선지 소거: ① was는 단수 동사로 복수 주어 the employees와 맞지 않으므로 정답이다. ② which는 앞의 절 전체(변경이 사전에 공지되었다는 사실)를 받는 관계대명사로 올바르다. ③ in advance는 '미리, 사전에'라는 뜻의 올바른 부사구이다. ④ yet은 '그런데도'라는 뜻으로 앞 내용과 대비되는 접속사로 올바르게 쓰였다. (3) 출제 함정: Neither가 문장 맨 앞에 있어 단수처럼 느껴지지만, neither...nor 구문에서는 nor 뒤의 주어가 동사를 결정한다는 점을 묻는 함정이다. 주어가 manager 단수라고 착각하면 틀린다. (4) 한국어 전체 해석: 관리자도 직원들도 그 변경 사실을 몰랐는데, 그 변경은 사전에 공지된 것이었다. 그런데도 그들 중 불평하는 사람은 거의 없었다.","passage":null,"points":2,"q":1,"stem":"다음 문장에서 어법상 틀린 부분을 고르시오. Neither the manager nor the employees [1][u]was[/u] aware of the change, [2][u]which[/u] had been announced [3][u]in advance[/u], [4][u]yet[/u] few of them complained.","translation":"관리자도 직원들도 그 변경 사실을 몰랐는데, 그 변경은 사전에 공지된 것이었다. 그런데도 그들 중 불평하는 사람은 거의 없었다.","type":"grammar"},{"answer":1,"choices":["submits","their","before","even if"],"explanation":"(1) 핵심 단서: 'It is essential that + 주어 + 동사원형'은 당위성을 나타내는 표현으로, that절 안의 동사는 가정법 현재, 즉 동사원형을 써야 한다. 주어가 3인칭 단수(every applicant)라도 -s를 붙이지 않는다. (2) 선지 소거: ① submits는 3인칭 단수 현재형으로, 가정법 현재 자리에는 원형 submit이 와야 하므로 정답이다. ② their는 every applicant를 받는 소유격으로, 성별 중립적인 단수 대명사 용법으로 올바르다. ③ before the deadline은 '마감 전에'라는 올바른 전치사구이다. ④ even if는 '설령 ~일지라도'라는 올바른 양보 접속사이다. (3) 출제 함정: 주어가 every applicant 단수라서 동사에 -s를 붙이는 것이 자연스러워 보이지만, essential that 뒤에서는 원형을 써야 한다는 점을 묻는 함정이다. (4) 한국어 전체 해석: 원본이 이미 발송되었더라도, 모든 지원자는 마감 전에 졸업장 사본을 제출하는 것이 필수적이다.","passage":null,"points":2,"q":2,"stem":"다음 문장에서 어법상 틀린 부분을 고르시오. It is essential that every applicant [1][u]submits[/u] a copy of [2][u]their[/u] diploma [3][u]before[/u] the deadline, [4][u]even if[/u] the original has already been sent.","translation":"원본이 이미 발송되었더라도, 모든 지원자는 마감 전에 졸업장 사본을 제출하는 것이 필수적이다.","type":"grammar"},{"answer":1,"choices":["more superior","to","in terms of","although"],"explanation":"(1) 핵심 단서: superior는 그 자체로 이미 비교의 의미를 지닌 형용사라서 more를 붙여 이중 비교를 만들 수 없다. superior는 'superior to ~' 형태로 쓴다. (2) 선지 소거: ① more superior는 이중 비교 오류이므로 정답이다. superior만 쓰면 올바르다. ② to는 superior와 짝을 이루는 올바른 전치사이다. superior than이 아니라 superior to가 맞다. ③ in terms of는 '~의 면에서'라는 올바른 표현이다. ④ although는 '비록 ~이지만'이라는 양보 접속사로, 뒤 절의 내용과 올바르게 연결된다. (3) 출제 함정: more + 형용사라는 일반적인 비교급 패턴에 익숙해져 superior에도 more를 붙이기 쉽지만, superior, inferior, senior, junior 같은 라틴어 계열 비교 형용사는 자체가 비교급이어서 more를 붙이지 않는다는 점을 묻는 함정이다. (4) 한국어 전체 해석: 이 방법은 완성하는 데 더 오래 걸리기는 하지만, 정확도 면에서는 이전 방법보다 우수하다.","passage":null,"points":2,"q":3,"stem":"다음 문장에서 어법상 틀린 부분을 고르시오. This method is [1][u]more superior[/u] [2][u]to[/u] the previous one [3][u]in terms of[/u] accuracy, [4][u]although[/u] it takes longer to complete.","translation":"이 방법은 완성하는 데 더 오래 걸리기는 하지만, 정확도 면에서는 이전 방법보다 우수하다.","type":"grammar"},{"answer":1,"choices":["less","than","partly because","which"],"explanation":"(1) 핵심 단서: 셀 수 있는 복수명사 people 앞에서는 less가 아니라 fewer를 써야 한다. less는 셀 수 없는 명사(less time, less money) 앞에 쓴다. (2) 선지 소거: ① less는 셀 수 있는 명사 people과 함께 쓸 수 없으므로 정답이다. fewer people이 맞다. ② than은 비교급 fewer와 짝을 이루는 올바른 접속사이다. ③ partly because of는 '~ 때문에 부분적으로'라는 올바른 표현이다. ④ which는 앞의 명사 the heavy rain을 받는 관계대명사로 올바르다. (3) 출제 함정: 일상 회화에서는 less people처럼 쓰는 경우도 있어 익숙하게 느껴지지만, 시험 문법에서는 셀 수 있는 명사와 셀 수 없는 명사를 엄격히 구분한다는 점을 묻는 함정이다. (4) 한국어 전체 해석: 아침부터 계속된 폭우가 부분적인 원인이 되어, 회의에 참석한 사람은 예상보다 적었다.","passage":null,"points":2,"q":4,"stem":"다음 문장에서 어법상 틀린 부분을 고르시오. There were [1][u]less[/u] people at the meeting [2][u]than[/u] expected, [3][u]partly because[/u] of the heavy rain, [4][u]which[/u] had continued since morning.","translation":"아침부터 계속된 폭우가 부분적인 원인이 되어, 회의에 참석한 사람은 예상보다 적었다.","type":"grammar"},{"answer":2,"choices":["is used to","work","even on","when"],"explanation":"(1) 핵심 단서: 'be used to + 동명사'는 '~하는 것에 익숙하다'는 뜻으로, to 뒤에는 동사원형이 아니라 동명사(-ing)가 와야 한다. 'used to + 동사원형'(~하곤 했다)과 구별해야 한다. (2) 선지 소거: ① is used to는 '익숙하다'는 올바른 표현이다. ② work는 동사원형으로, used to 뒤에는 working이 와야 하므로 정답이다. ③ even on weekends는 '주말에도'라는 올바른 부사구이다. ④ when은 '마감이 다가올 때'라는 시간 접속사로 올바르게 쓰였다. (3) 출제 함정: used to 뒤에 동사원형이 오는 'used to + 동사원형'(과거 습관)과 'be used to + 동명사'(익숙함)를 혼동하게 만드는 함정이다. be동사가 앞에 있으면 to 뒤는 동명사라는 점이 핵심이다. (4) 한국어 전체 해석: 해외에서 수년을 보낸 뒤, 그녀는 마감이 다가올 때면 주말에도 밤늦게까지 일하는 것에 익숙해졌다.","passage":null,"points":2,"q":5,"stem":"다음 문장에서 어법상 틀린 부분을 고르시오. After years abroad, she [1][u]is used to[/u] [2][u]work[/u] late at night, [3][u]even on[/u] weekends, [4][u]when[/u] deadlines approach.","translation":"해외에서 수년을 보낸 뒤, 그녀는 마감이 다가올 때면 주말에도 밤늦게까지 일하는 것에 익숙해졌다.","type":"grammar"},{"answer":1,"choices":["outdated","modern","useful","durable"],"explanation":"(1) 핵심 단서: obsolete은 '낡아서 더 이상 쓰이지 않는, 구식의'라는 뜻이다. 문장에서 그 기계들이 자주 고장 난다는 점이 구식이라는 뜻을 뒷받침한다. (2) 선지 소거: ① outdated는 '구식의, 시대에 뒤떨어진'이라는 뜻으로 obsolete과 가장 가깝다. ② modern은 '현대의'라는 뜻으로 obsolete의 반대말이다. ③ useful는 '유용한'이라는 뜻으로, 기계가 자주 고장 난다는 문맥과 맞지 않는다. ④ durable은 '튼튼한, 오래가는'이라는 뜻으로, 자주 고장 나는 기계와 반대되는 의미이다. (3) 출제 함정: obsolete을 단순히 '오래된' 정도로만 이해하면 durable(오래가는)과 헷갈릴 수 있지만, obsolete의 핵심은 '낡아서 쓸모가 없어진'이라는 부정적 의미라는 점을 묻는 함정이다. (4) 한국어 전체 해석: 그 공장은 여전히 자주 고장 나는 구식 기계들을 사용하고 있다.","passage":null,"points":2,"q":6,"stem":"다음 문장에서 밑줄 친 단어와 가장 뜻이 가까운 단어를 고르시오. The factory still uses some [u]obsolete[/u] machines that break down frequently.","translation":"그 공장은 여전히 자주 고장 나는 구식 기계들을 사용하고 있다.","type":"synonym"},{"answer":2,"choices":["eager","unwilling","confident","hasty"],"explanation":"(1) 핵심 단서: reluctant는 '마지못해 하는, 꺼리는'이라는 뜻이다. 새로운 근무 시간을 받아들이기를 꺼렸다는 문맥이 이를 보여준다. (2) 선지 소거: ① eager는 '열망하는'이라는 뜻으로 reluctant의 반대말이다. ② unwilling은 '꺼리는, 내키지 않는'이라는 뜻으로 reluctant과 가장 가깝다. ③ confident는 '자신감 있는'이라는 뜻으로, 꺼림과 무관하다. ④ hasty는 '성급한'이라는 뜻으로, 태도의 속도를 나타낼 뿐 꺼림과는 다르다. (3) 출제 함정: reluctant을 '신중한' 정도로만 어렴풋이 알면 confident(자신감 있는)나 hasty(성급한) 같은 태도 관련 단어와 헷갈릴 수 있지만, reluctant의 핵심은 '하기 싫어 꺼린다'는 부정적 의지라는 점을 묻는 함정이다. (4) 한국어 전체 해석: 많은 직원들이 새로운 근무 시간을 받아들이기를 꺼렸다.","passage":null,"points":2,"q":7,"stem":"다음 문장에서 밑줄 친 단어와 가장 뜻이 가까운 단어를 고르시오. Many employees were [u]reluctant[/u] to accept the new working hours.","translation":"많은 직원들이 새로운 근무 시간을 받아들이기를 꺼렸다.","type":"synonym"},{"answer":3,"choices":["careless","hasty","thorough","vague"],"explanation":"(1) 핵심 단서: meticulous는 '매우 꼼꼼한, 세심한'이라는 뜻이다. 출판 전 원고를 검토한다는 문맥에서 꼼꼼함이 강조된다. (2) 선지 소거: ① careless는 '부주의한'이라는 뜻으로 meticulous의 반대말이다. ② hasty는 '성급한'이라는 뜻으로, 꼼꼼함과 반대되는 태도이다. ③ thorough는 '철저한, 꼼꼼한'이라는 뜻으로 meticulous와 가장 가깝다. ④ vague는 '모호한'이라는 뜻으로, 검토의 꼼꼼함과는 무관하다. (3) 출제 함정: meticulous을 '까다로운' 정도로만 이해하면 부정적 뉘앙스로 오해할 수 있지만, meticulous의 핵심은 '작은 부분까지 놓치지 않고 꼼꼼히 살피는' 긍정적 의미라는 점을 묻는 함정이다. (4) 한국어 전체 해석: 편집자는 출판 전에 그 원고를 꼼꼼히 검토했다.","passage":null,"points":2,"q":8,"stem":"다음 문장에서 밑줄 친 단어와 가장 뜻이 가까운 단어를 고르시오. The editor gave the manuscript a [u]meticulous[/u] review before publication.","translation":"편집자는 출판 전에 그 원고를 꼼꼼히 검토했다.","type":"synonym"},{"answer":3,"choices":["unexpected","preventable","unavoidable","unlikely"],"explanation":"(1) 핵심 단서: inevitable은 '피할 수 없는, 불가피한'이라는 뜻이다. 인구가 늘면 물 부족이 닥칠 수밖에 없다는 문맥이 이를 보여준다. (2) 선지 소거: ① unexpected는 '예상치 못한'이라는 뜻으로, 피할 수 없음과는 다르다. ② preventable은 '예방 가능한'이라는 뜻으로 inevitable의 반대말이다. ③ unavoidable은 '피할 수 없는'이라는 뜻으로 inevitable과 가장 가깝다. ④ unlikely는 '있을 것 같지 않은'이라는 뜻으로, 불가피함과 반대되는 의미이다. (3) 출제 함정: inevitable을 '확실한' 정도로만 알면 unlikely의 반대로만 판단하기 쉽지만, inevitable의 핵심은 '아무리 해도 피할 수 없다'는 의미라는 점을 묻는 함정이다. (4) 한국어 전체 해석: 인구가 증가함에 따라, 일부 전문가들은 물 부족이 불가피해질 것이라고 말한다.","passage":null,"points":2,"q":9,"stem":"다음 문장에서 밑줄 친 단어와 가장 뜻이 가까운 단어를 고르시오. As the population grows, some experts say that water shortages will become [u]inevitable[/u].","translation":"인구가 증가함에 따라, 일부 전문가들은 물 부족이 불가피해질 것이라고 말한다.","type":"synonym"},{"answer":3,"choices":["obvious","precise","unclear","brief"],"explanation":"(1) 핵심 단서: ambiguous는 '모호한, 여러 가지로 해석될 수 있는'이라는 뜻이다. 대부분의 학생이 과제를 오해했다는 결과가 이를 뒷받침한다. (2) 선지 소거: ① obvious는 '분명한'이라는 뜻으로 ambiguous의 반대말이다. ② precise는 '정확한'이라는 뜻으로, 모호함과 반대되는 의미이다. ③ unclear는 '불분명한'이라는 뜻으로 ambiguous와 가장 가깝다. ④ brief는 '짧은'이라는 뜻으로, 지시문의 길이이지 모호함과는 다르다. (3) 출제 함정: ambiguous을 단순히 '어려운' 정도로 이해하면 brief(짧아서 이해하기 어렵다)나 precise와 헷갈릴 수 있지만, ambiguous의 핵심은 '뜻이 두 가지 이상으로 해석되어 분명하지 않다'는 점이라는 함정이다. (4) 한국어 전체 해석: 지시문이 너무 모호해서 대부분의 학생이 과제를 잘못 이해했다.","passage":null,"points":2,"q":10,"stem":"다음 문장에서 밑줄 친 단어와 가장 뜻이 가까운 단어를 고르시오. The instructions were so [u]ambiguous[/u] that most students misunderstood the assignment.","translation":"지시문이 너무 모호해서 대부분의 학생이 과제를 잘못 이해했다.","type":"synonym"},{"answer":2,"choices":["lasting","temporary","instant","steady"],"explanation":"(1) 핵심 단서: 'symptoms returned within a few hours'(몇 시간 안에 증상이 돌아왔다)가 결정적 단서이다. 효과가 몇 시간밖에 가지 않았다는 뜻이므로 '일시적인'이 들어가야 한다. (2) 선지 소거: ① lasting은 '오래 지속되는'이라는 뜻으로, 증상이 몇 시간 만에 돌아왔다는 내용과 정반대이다. ② temporary는 '일시적인'이라는 뜻으로, 효과가 잠깐만 지속되었다는 문맥과 정확히 맞는다. ③ instant는 '즉각적인'이라는 뜻으로 효과의 빠름을 나타낼 뿐, 지속 시간이 짧다는 뜻이 아니며 'only instant'라는 표현도 어색하다. ④ steady는 '꾸준한, 안정적인'이라는 뜻으로, 증상이 돌아왔다는 내용과 맞지 않는다. (3) 출제 함정: 앞 절의 'quickly'(빨리)에 끌려 instant를 고르기 쉽지만, 빈칸 뒤의 '증상이 돌아왔다'는 효과의 지속 시간을 묻고 있다는 점을 놓치게 만드는 함정이다. (4) 한국어 전체 해석: 그 약은 통증을 빠르게 완화했지만, 그 효과는 일시적일 뿐이었고, 증상은 몇 시간 안에 돌아왔다.","passage":"Although the medicine relieved the pain quickly, its effects were only ____, and the symptoms returned within a few hours.","points":2,"q":11,"stem":"빈칸에 가장 알맞은 것은?","translation":"그 약은 통증을 빠르게 완화했지만, 그 효과는 일시적일 뿐이었고, 증상은 몇 시간 안에 돌아왔다.","type":"logic"},{"answer":1,"choices":["crucial","trivial","visible","familiar"],"explanation":"(1) 핵심 단서: 'The experiment failed because'(실험이 실패한 이유는)라는 인과 관계가 핵심이다. 모든 결과에 영향을 준 변수를 간과했기 때문에 실험이 실패했다는 것이므로, 그 변수는 '결정적인' 것이어야 한다. (2) 선지 소거: ① crucial은 '결정적인, 매우 중요한'이라는 뜻으로, 간과했을 때 실험 전체가 실패할 만한 변수라는 문맥과 맞는다. ② trivial은 '사소한'이라는 뜻으로, 사소한 변수를 놓쳤다고 실험이 실패하지는 않는다. ③ visible은 '눈에 보이는'이라는 뜻으로, 보이는 변수라면 간과하기 어렵고 중요도와도 무관하다. ④ familiar는 '익숙한'이라는 뜻으로, 익숙함이 실험 실패의 원인이 되지 않는다. (3) 출제 함정: 'overlooked'(간과했다)라는 단어만 보고 눈에 띄지 않는 변수라는 뜻으로 visible의 반대 개념을 떠올리기 쉽지만, 이 문항이 묻는 것은 변수의 중요도이지 가시성이 아니라는 함정이다. (4) 한국어 전체 해석: 그 실험은 연구자들이 모든 결과에 영향을 미치는 결정적인 변수를 간과했기 때문에 실패했다.","passage":"The experiment failed because the researchers had overlooked a ____ variable that affected all the results.","points":2,"q":12,"stem":"빈칸에 가장 알맞은 것은?","translation":"그 실험은 연구자들이 모든 결과에 영향을 미치는 결정적인 변수를 간과했기 때문에 실패했다.","type":"logic"},{"answer":2,"choices":["effective","counterproductive","popular","unnecessary"],"explanation":"(1) 핵심 단서: 'intended to protect small shops, but in practice it helped large chains'(작은 가게를 보호하려 했지만 실제로는 대형 체인에 도움이 되었다)라는 의도와 결과의 정반대 관계가 핵심이다. 의도와 반대되는 결과를 낳는 것을 뜻하는 단어가 들어가야 한다. (2) 선지 소거: ① effective는 '효과적인'이라는 뜻으로, 의도한 목적을 달성하지 못했으므로 맞지 않는다. ② counterproductive는 '역효과를 내는'이라는 뜻으로, 의도와 정반대의 결과를 낳았다는 문맥과 정확히 맞는다. ③ popular는 '인기 있는'이라는 뜻으로, 글에서 인기에 대한 언급이 전혀 없다. ④ unnecessary는 '불필요한'이라는 뜻으로, 법이 단순히 필요 없었다는 뜻이지 의도와 반대되는 결과를 낳았다는 뜻이 아니므로 맞지 않는다. (3) 출제 함정: 법이 목적을 달성하지 못했다는 점만 보고 effective의 반대말인 unnecessary를 고르기 쉽지만, 이 문항은 '효과가 없었다'가 아니라 '의도한 것과 정반대의 효과를 냈다'는 더 강한 의미를 묻는 함정이다. (4) 한국어 전체 해석: 그 새 법은 작은 가게들을 보호하려는 의도였지만, 실제로는 새로운 서류 작업을 감당할 수 있는 대형 체인에 도움이 되었다. 그래서 비평가들은 그 법을 역효과를 내는 법이라고 불렀다.","passage":"The new law was intended to protect small shops, but in practice it helped large chains, which could afford the new paperwork. Critics therefore called the law ____.","points":2,"q":13,"stem":"빈칸에 가장 알맞은 것은?","translation":"그 새 법은 작은 가게들을 보호하려는 의도였지만, 실제로는 새로운 서류 작업을 감당할 수 있는 대형 체인에 도움이 되었다. 그래서 비평가들은 그 법을 역효과를 내는 법이라고 불렀다.","type":"logic"},{"answer":2,"choices":["Capital punishment has been proven to reduce crime.","People tend to seek evidence that supports what they already believe.","Students at Stanford are more biased than other people.","Mixed evidence usually makes people abandon their beliefs."],"explanation":"[핵심 단서] 첫 문단에서 'the mind often works the other way around: it decides first and then looks for evidence to support the decision'이라고 하며, 이를 confirmation bias라 정의한다. 둘째 문단의 스탠퍼드 실험도 양쪽 집단이 자신의 견해와 일치하는 연구를 더 설득력 있게 평가했다고 서술한다. [선지 소거] 정답 ②은 첫 문단의 정의와 실험 결과를 정확히 요약한다. 오답 ①은 실험이 사형의 억제 효과를 증명한 것이 아니라, 양쪽이 같은 연구를 다르게 평가했다는 내용이라 글과 무관하다. 오답 ③은 스탠퍼드 학생이 특별히 편향적이라는 내용이 글에 없으며, 실험은 일반적 경향을 보여주는 사례일 뿐이다. 오답 ④은 글의 결론과 정반대이다. 혼합된 증거를 읽은 뒤 두 집단은 더 멀어졌다고 했다. [출제 함정] 실험의 구체적 소재인 사형(①)이나 스탠퍼드(③)에 끌려 지엽적인 내용을 주제로 착각하게 만드는 함정이다. 주제는 실험 소재가 아니라 실험이 보여주는 일반적 경향이다. [한국어 전체 해석] 대부분의 사람들은 증거가 바뀌면 자신의 생각이 바뀐다고 믿는다. 실제로 마음은 종종 반대로 작동한다. 먼저 결정을 내린 뒤 그 결정을 뒷받침할 증거를 찾는다. 심리학자들은 이러한 경향을 확증편향이라 부른다. 일단 어떤 믿음을 가지면, 우리는 그 믿음과 일치하는 정보에는 주의를 기울이고, 일치하지 않는 정보는 조용히 무시하거나 일축한다. 우리는 자신을 옳다고 증명해 주는 사례는 기억하고, 틀렸다고 증명해 주는 사례는 잊어버린다. 고전적인 한 실험에서 스탠퍼드 연구자들은 사형을 지지하는 학생들과 반대하는 학생들에게 같은 두 편의 연구를 읽게 했다. 한 편은 사형이 범죄를 억제한다고 주장했고, 다른 한 편은 그렇지 않다고 주장했다. 두 집단 모두 자신의 견해와 일치하는 연구를 더 설득력 있고 더 잘 수행된 것으로 평가했고, 자신의 견해와 맞지 않는 연구에서는 결함을 찾아냈다. 같은 혼합된 증거를 읽은 뒤 두 집단은 가까워지지 않았다. 오히려 더 멀어졌다. 이 결과는 불안감을 준다. 정보가 많아진다고 해서 판단이 항상 더 나아지는 것은 아니라는 뜻이기 때문이다. 증거가 엇갈릴 때 각 진영은 이미 믿고 있는 것을 뒷받침할 근거를 찾을 수 있으므로, 논쟁은 해결되기보다 굳어진다. 해결책은 단순히 더 많은 사실이 아니라, 어떤 증거가 있다면 자신의 생각을 바꿀 것인지 묻고 그 질문을 진지하게 받아들이는 습관이다.","passage":"Most people believe that they change their minds when the evidence changes. In practice, the mind often works the other way around: it decides first and then looks for evidence to support the decision. Psychologists call this tendency confirmation bias. Once we hold a belief, we pay attention to [u]congenial[/u] information and quietly ignore or dismiss information that does not agree with it. We remember the examples that prove us right and forget the ones that prove us wrong.\n\nIn a classic experiment, researchers at Stanford asked students who supported and opposed capital punishment to read the same two studies — one suggesting that the death penalty deters crime, the other suggesting that it does not. Both groups rated the study that agreed with their own view as more convincing and better conducted, and both groups found flaws in the study that disagreed with them. After reading the same mixed evidence, the two groups did not move closer together; they moved further apart.\n\nThe result is unsettling because it suggests that more information does not always produce better judgment. When evidence is mixed, each side can find support for what it already believes, so debate hardens rather than resolves. The cure is not simply more facts but a habit of asking what evidence would change one's mind — and taking that question seriously.","points":3,"q":14,"stem":"글의 주제로 가장 적절한 것은?","translation":"대부분의 사람들은 증거가 바뀌면 자신의 생각이 바뀐다고 믿는다. 실제로 마음은 종종 반대로 작동한다. 먼저 결정을 내린 뒤 그 결정을 뒷받침할 증거를 찾는다. 심리학자들은 이러한 경향을 확증편향이라 부른다. 일단 어떤 믿음을 가지면, 우리는 그 믿음과 일치하는 정보에는 주의를 기울이고, 일치하지 않는 정보는 조용히 무시하거나 일축한다. 우리는 자신을 옳다고 증명해 주는 사례는 기억하고, 틀렸다고 증명해 주는 사례는 잊어버린다. 고전적인 한 실험에서 스탠퍼드 연구자들은 사형을 지지하는 학생들과 반대하는 학생들에게 같은 두 편의 연구를 읽게 했다. 한 편은 사형이 범죄를 억제한다고 주장했고, 다른 한 편은 그렇지 않다고 주장했다. 두 집단 모두 자신의 견해와 일치하는 연구를 더 설득력 있고 더 잘 수행된 것으로 평가했고, 자신의 견해와 맞지 않는 연구에서는 결함을 찾아냈다. 같은 혼합된 증거를 읽은 뒤 두 집단은 가까워지지 않았다. 오히려 더 멀어졌다. 이 결과는 불안감을 준다. 정보가 많아진다고 해서 판단이 항상 더 나아지는 것은 아니라는 뜻이기 때문이다. 증거가 엇갈릴 때 각 진영은 이미 믿고 있는 것을 뒷받침할 근거를 찾을 수 있으므로, 논쟁은 해결되기보다 굳어진다. 해결책은 단순히 더 많은 사실이 아니라, 어떤 증거가 있다면 자신의 생각을 바꿀 것인지 묻고 그 질문을 진지하게 받아들이는 습관이다.","type":"reading"},{"answer":3,"choices":["Supporters and opponents both changed their minds after reading the studies.","The researchers gave each group a different set of studies.","Both groups found the study supporting their view more convincing.","The experiment proved that capital punishment deters crime."],"explanation":"[핵심 단서] 둘째 문단: 'Both groups rated the study that agreed with their own view as more convincing and better conducted'라는 문장이 직접적 근거이다. 또한 두 집단은 같은 두 편의 연구를 읽었다고 명시되어 있다. [선지 소거] 정답 ③은 위 문장을 그대로 옮긴 것이다. 오답 ①은 'the two groups did not move closer together; they moved further apart'와 정반대이다. 생각을 바꾼 것이 아니라 오히려 기존 입장이 강화되었다. 오답 ②은 'to read the same two studies'와 모순된다. 두 집단이 읽은 연구는 동일했다. 오답 ④은 실험의 목적 자체를 오해한 것이다. 실험은 사형의 효과를 검증한 것이 아니라, 사람들이 증거를 어떻게 평가하는지를 본 것이다. [출제 함정] 실험 소재(사형)와 실험 목적(편향 확인)을 혼동하게 만드는 함정이다. '무엇을 증명했는가'가 아니라 '참가자들이 어떻게 반응했는가'가 물음의 초점이다. [한국어 전체 해석] 대부분의 사람들은 증거가 바뀌면 자신의 생각이 바뀐다고 믿는다. 실제로 마음은 종종 반대로 작동한다. 먼저 결정을 내린 뒤 그 결정을 뒷받침할 증거를 찾는다. 심리학자들은 이러한 경향을 확증편향이라 부른다. 일단 어떤 믿음을 가지면, 우리는 그 믿음과 일치하는 정보에는 주의를 기울이고, 일치하지 않는 정보는 조용히 무시하거나 일축한다. 우리는 자신을 옳다고 증명해 주는 사례는 기억하고, 틀렸다고 증명해 주는 사례는 잊어버린다. 고전적인 한 실험에서 스탠퍼드 연구자들은 사형을 지지하는 학생들과 반대하는 학생들에게 같은 두 편의 연구를 읽게 했다. 한 편은 사형이 범죄를 억제한다고 주장했고, 다른 한 편은 그렇지 않다고 주장했다. 두 집단 모두 자신의 견해와 일치하는 연구를 더 설득력 있고 더 잘 수행된 것으로 평가했고, 자신의 견해와 맞지 않는 연구에서는 결함을 찾아냈다. 같은 혼합된 증거를 읽은 뒤 두 집단은 가까워지지 않았다. 오히려 더 멀어졌다. 이 결과는 불안감을 준다. 정보가 많아진다고 해서 판단이 항상 더 나아지는 것은 아니라는 뜻이기 때문이다. 증거가 엇갈릴 때 각 진영은 이미 믿고 있는 것을 뒷받침할 근거를 찾을 수 있으므로, 논쟁은 해결되기보다 굳어진다. 해결책은 단순히 더 많은 사실이 아니라, 어떤 증거가 있다면 자신의 생각을 바꿀 것인지 묻고 그 질문을 진지하게 받아들이는 습관이다.","passage":"Most people believe that they change their minds when the evidence changes. In practice, the mind often works the other way around: it decides first and then looks for evidence to support the decision. Psychologists call this tendency confirmation bias. Once we hold a belief, we pay attention to [u]congenial[/u] information and quietly ignore or dismiss information that does not agree with it. We remember the examples that prove us right and forget the ones that prove us wrong.\n\nIn a classic experiment, researchers at Stanford asked students who supported and opposed capital punishment to read the same two studies — one suggesting that the death penalty deters crime, the other suggesting that it does not. Both groups rated the study that agreed with their own view as more convincing and better conducted, and both groups found flaws in the study that disagreed with them. After reading the same mixed evidence, the two groups did not move closer together; they moved further apart.\n\nThe result is unsettling because it suggests that more information does not always produce better judgment. When evidence is mixed, each side can find support for what it already believes, so debate hardens rather than resolves. The cure is not simply more facts but a habit of asking what evidence would change one's mind — and taking that question seriously.","points":2.5,"q":15,"stem":"실험 결과에 대한 설명으로 맞는 것은?","translation":"대부분의 사람들은 증거가 바뀌면 자신의 생각이 바뀐다고 믿는다. 실제로 마음은 종종 반대로 작동한다. 먼저 결정을 내린 뒤 그 결정을 뒷받침할 증거를 찾는다. 심리학자들은 이러한 경향을 확증편향이라 부른다. 일단 어떤 믿음을 가지면, 우리는 그 믿음과 일치하는 정보에는 주의를 기울이고, 일치하지 않는 정보는 조용히 무시하거나 일축한다. 우리는 자신을 옳다고 증명해 주는 사례는 기억하고, 틀렸다고 증명해 주는 사례는 잊어버린다. 고전적인 한 실험에서 스탠퍼드 연구자들은 사형을 지지하는 학생들과 반대하는 학생들에게 같은 두 편의 연구를 읽게 했다. 한 편은 사형이 범죄를 억제한다고 주장했고, 다른 한 편은 그렇지 않다고 주장했다. 두 집단 모두 자신의 견해와 일치하는 연구를 더 설득력 있고 더 잘 수행된 것으로 평가했고, 자신의 견해와 맞지 않는 연구에서는 결함을 찾아냈다. 같은 혼합된 증거를 읽은 뒤 두 집단은 가까워지지 않았다. 오히려 더 멀어졌다. 이 결과는 불안감을 준다. 정보가 많아진다고 해서 판단이 항상 더 나아지는 것은 아니라는 뜻이기 때문이다. 증거가 엇갈릴 때 각 진영은 이미 믿고 있는 것을 뒷받침할 근거를 찾을 수 있으므로, 논쟁은 해결되기보다 굳어진다. 해결책은 단순히 더 많은 사실이 아니라, 어떤 증거가 있다면 자신의 생각을 바꿀 것인지 묻고 그 질문을 진지하게 받아들이는 습관이다.","type":"reading"},{"answer":4,"choices":["hostile","confusing","irrelevant","agreeable"],"explanation":"[핵심 단서] 'we pay attention to [u]congenial[/u] information and quietly ignore or dismiss information that does not agree with it'에서 congenial한 정보는 '자신의 믿음과 일치하는 정보'이며, 뒤의 'does not agree with it'과 대조를 이룬다. [선지 소거] 정답 ④ agreeable(마음에 드는, 일치하는)이 문맥상 가장 가깝다. congenial은 '성향·견해에 맞는, 거슬리지 않는'이라는 뜻이다. 오답 ① hostile(적대적인)은 정반대 의미이다. 오답 ② confusing(혼란스러운)은 정보의 난해함을 뜻할 뿐, 믿음과의 일치 여부와 무관하다. 오답 ③ irrelevant(무관한)는 믿음과 관계없다는 뜻으로, 오히려 무시되는 정보 쪽에 가깝다. [출제 함정] congenial이 생소한 단어라서 소리나 철자가 비슷한 단어에 끌리기 쉽고, '무시되는 정보'와 '주목받는 정보'의 방향을 뒤집어 읽으면 hostile을 고르게 되는 함정이다. [한국어 전체 해석] 대부분의 사람들은 증거가 바뀌면 자신의 생각이 바뀐다고 믿는다. 실제로 마음은 종종 반대로 작동한다. 먼저 결정을 내린 뒤 그 결정을 뒷받침할 증거를 찾는다. 심리학자들은 이러한 경향을 확증편향이라 부른다. 일단 어떤 믿음을 가지면, 우리는 그 믿음과 일치하는 정보에는 주의를 기울이고, 일치하지 않는 정보는 조용히 무시하거나 일축한다. 우리는 자신을 옳다고 증명해 주는 사례는 기억하고, 틀렸다고 증명해 주는 사례는 잊어버린다. 고전적인 한 실험에서 스탠퍼드 연구자들은 사형을 지지하는 학생들과 반대하는 학생들에게 같은 두 편의 연구를 읽게 했다. 한 편은 사형이 범죄를 억제한다고 주장했고, 다른 한 편은 그렇지 않다고 주장했다. 두 집단 모두 자신의 견해와 일치하는 연구를 더 설득력 있고 더 잘 수행된 것으로 평가했고, 자신의 견해와 맞지 않는 연구에서는 결함을 찾아냈다. 같은 혼합된 증거를 읽은 뒤 두 집단은 가까워지지 않았다. 오히려 더 멀어졌다. 이 결과는 불안감을 준다. 정보가 많아진다고 해서 판단이 항상 더 나아지는 것은 아니라는 뜻이기 때문이다. 증거가 엇갈릴 때 각 진영은 이미 믿고 있는 것을 뒷받침할 근거를 찾을 수 있으므로, 논쟁은 해결되기보다 굳어진다. 해결책은 단순히 더 많은 사실이 아니라, 어떤 증거가 있다면 자신의 생각을 바꿀 것인지 묻고 그 질문을 진지하게 받아들이는 습관이다.","passage":"Most people believe that they change their minds when the evidence changes. In practice, the mind often works the other way around: it decides first and then looks for evidence to support the decision. Psychologists call this tendency confirmation bias. Once we hold a belief, we pay attention to [u]congenial[/u] information and quietly ignore or dismiss information that does not agree with it. We remember the examples that prove us right and forget the ones that prove us wrong.\n\nIn a classic experiment, researchers at Stanford asked students who supported and opposed capital punishment to read the same two studies — one suggesting that the death penalty deters crime, the other suggesting that it does not. Both groups rated the study that agreed with their own view as more convincing and better conducted, and both groups found flaws in the study that disagreed with them. After reading the same mixed evidence, the two groups did not move closer together; they moved further apart.\n\nThe result is unsettling because it suggests that more information does not always produce better judgment. When evidence is mixed, each side can find support for what it already believes, so debate hardens rather than resolves. The cure is not simply more facts but a habit of asking what evidence would change one's mind — and taking that question seriously.","points":3,"q":16,"stem":"밑줄 친 단어 congenial과 가장 가까운 뜻은?","translation":"대부분의 사람들은 증거가 바뀌면 자신의 생각이 바뀐다고 믿는다. 실제로 마음은 종종 반대로 작동한다. 먼저 결정을 내린 뒤 그 결정을 뒷받침할 증거를 찾는다. 심리학자들은 이러한 경향을 확증편향이라 부른다. 일단 어떤 믿음을 가지면, 우리는 그 믿음과 일치하는 정보에는 주의를 기울이고, 일치하지 않는 정보는 조용히 무시하거나 일축한다. 우리는 자신을 옳다고 증명해 주는 사례는 기억하고, 틀렸다고 증명해 주는 사례는 잊어버린다. 고전적인 한 실험에서 스탠퍼드 연구자들은 사형을 지지하는 학생들과 반대하는 학생들에게 같은 두 편의 연구를 읽게 했다. 한 편은 사형이 범죄를 억제한다고 주장했고, 다른 한 편은 그렇지 않다고 주장했다. 두 집단 모두 자신의 견해와 일치하는 연구를 더 설득력 있고 더 잘 수행된 것으로 평가했고, 자신의 견해와 맞지 않는 연구에서는 결함을 찾아냈다. 같은 혼합된 증거를 읽은 뒤 두 집단은 가까워지지 않았다. 오히려 더 멀어졌다. 이 결과는 불안감을 준다. 정보가 많아진다고 해서 판단이 항상 더 나아지는 것은 아니라는 뜻이기 때문이다. 증거가 엇갈릴 때 각 진영은 이미 믿고 있는 것을 뒷받침할 근거를 찾을 수 있으므로, 논쟁은 해결되기보다 굳어진다. 해결책은 단순히 더 많은 사실이 아니라, 어떤 증거가 있다면 자신의 생각을 바꿀 것인지 묻고 그 질문을 진지하게 받아들이는 습관이다.","type":"reading"},{"answer":1,"choices":["Losses affect people more strongly than equal-sized gains.","People always refuse to take risks with money.","Coffee mugs are worth more than people think.","Investors should never sell stocks at a loss."],"explanation":"[핵심 단서] 첫 문단 마지막 문장 'losses weigh more heavily on the mind than gains of the same size'가 글의 중심 정의이며, 머그잔 실험과 처분효과 사례가 모두 이를 뒷받침한다. [선지 소거] 정답 ①은 중심 정의를 그대로 요약한다. 오답 ②은 'always'라는 절대 표현이 틀렸다. 글에서는 150달러를 얻을 수 있는 내기는 많은 사람이 받아들인다고 했다. 오답 ③은 머그잔 실험의 소재를 주제로 착각하게 하는 것으로, 머그잔의 가치가 아니라 손실과 이익의 비대칭이 주제이다. 오답 ④은 글의 주장이 아니다. 글은 투자자들이 손실 주식을 파는 것을 꺼린다고 '설명'할 뿐, 팔지 말라고 '권고'하지 않는다. [출제 함정] 사례(머그잔, 내기, 주식)를 주제로 오인하게 하고, 설명(describe)과 권고(prescribe)를 뒤섞는 함정이다. [한국어 전체 해석] 동전을 던져 앞면이 나오면 100달러를 얻고 뒷면이 나오면 100달러를 잃는 내기를 제안받는다고 상상해 보자. 대부분의 사람들은 확률이 동등하고 기대 이익이 0임에도 불구하고 이 내기를 거절한다. 그 이유는 도박 일반에 대한 조심성 때문이 아니다. 같은 사람들에게 150달러를 얻을 수도 있고 100달러를 잃을 수도 있는 내기를 제안하면, 그들 중 많은 사람이 받아들인다. 심리학자들은 이러한 패턴을 손실회피라 부른다. 같은 크기의 손실이 이익보다 마음에 더 무겁게 작용한다는 것이다. 잘 알려진 한 실험에서 연구자들은 참가자의 절반에게 커피 머그잔을 주고 얼마에 팔겠는지 물었다. 머그잔 소유자들은 평균 약 7달러를 요구했다. 머그잔이 없는 나머지 절반에게는 같은 머그잔을 얼마에 사겠는지 물었더니 약 3달러를 제시했다. 머그잔 자체는 아무것도 달라지지 않았다. 유일한 차이는 그것을 내주는 것이 손실처럼 느껴지는지, 얻는 것이 이익처럼 느껴지는지였다. 손실회피는 금융 결정에도 영향을 미친다. 투자자들은 가치가 떨어진 주식을 파는 것을 꺼리는 경우가 많은데, 팔면 장부상 손실이 실제 손실이 되기 때문이다. 대신 가격이 회복되기를 바라며 계속 보유한다. 설령 그 돈을 다른 곳에 쓰는 것이 더 나을 때에도 말이다. 경제학자들은 이를 처분효과라 부르며, 이는 손실을 보는 고통이 손실 자체보다 더 큰 비용을 치르게 할 수 있는 이유 중 하나이다.","passage":"Imagine that you are offered a coin toss: heads, you win $100; tails, you lose $100. Most people refuse the bet, even though the odds are even and the expected gain is zero. The reason is not caution about gambling in general. Offer the same people a toss in which they can win $150 and lose $100, and many of them accept. Psychologists call this pattern loss aversion: losses weigh more heavily on the mind than gains of the same size.\n\nIn one well-known experiment, researchers gave coffee mugs to half of the participants and asked them how much they would sell the mug for. The owners demanded about $7 on average. The other half, who had no mug, were asked how much they would pay for the same mug; they offered about $3. Nothing about the mug had changed. The only difference was whether giving it up felt like a loss or acquiring it felt like a gain.\n\nLoss aversion also shapes financial decisions. Investors are often [u]reluctant[/u] to sell stocks that have fallen in value, because selling would turn a paper loss into a real one. Instead they hold on, hoping the price will recover — even when the money could be put to better use elsewhere. Economists call this the disposition effect, and it is one reason why the pain of losing can cost people more than the loss itself.","points":3,"q":17,"stem":"글의 주제로 가장 적절한 것은?","translation":"동전을 던져 앞면이 나오면 100달러를 얻고 뒷면이 나오면 100달러를 잃는 내기를 제안받는다고 상상해 보자. 대부분의 사람들은 확률이 동등하고 기대 이익이 0임에도 불구하고 이 내기를 거절한다. 그 이유는 도박 일반에 대한 조심성 때문이 아니다. 같은 사람들에게 150달러를 얻을 수도 있고 100달러를 잃을 수도 있는 내기를 제안하면, 그들 중 많은 사람이 받아들인다. 심리학자들은 이러한 패턴을 손실회피라 부른다. 같은 크기의 손실이 이익보다 마음에 더 무겁게 작용한다는 것이다. 잘 알려진 한 실험에서 연구자들은 참가자의 절반에게 커피 머그잔을 주고 얼마에 팔겠는지 물었다. 머그잔 소유자들은 평균 약 7달러를 요구했다. 머그잔이 없는 나머지 절반에게는 같은 머그잔을 얼마에 사겠는지 물었더니 약 3달러를 제시했다. 머그잔 자체는 아무것도 달라지지 않았다. 유일한 차이는 그것을 내주는 것이 손실처럼 느껴지는지, 얻는 것이 이익처럼 느껴지는지였다. 손실회피는 금융 결정에도 영향을 미친다. 투자자들은 가치가 떨어진 주식을 파는 것을 꺼리는 경우가 많은데, 팔면 장부상 손실이 실제 손실이 되기 때문이다. 대신 가격이 회복되기를 바라며 계속 보유한다. 설령 그 돈을 다른 곳에 쓰는 것이 더 나을 때에도 말이다. 경제학자들은 이를 처분효과라 부르며, 이는 손실을 보는 고통이 손실 자체보다 더 큰 비용을 치르게 할 수 있는 이유 중 하나이다.","type":"reading"},{"answer":4,"choices":["People refused a fair bet of winning or losing $100.","Mug owners demanded a higher price than buyers offered.","Investors tend to hold losing stocks rather than sell them.","People feel a $100 gain more strongly than a $100 loss."],"explanation":"[핵심 단서] 글의 중심 명제는 'losses weigh more heavily on the mind than gains of the same size'이며, 세 가지 사례가 모두 이를 확인한다. [선지 소거] 정답 ④은 중심 명제와 정반대이므로 '맞지 않는 것'이다. 손실이 이익보다 더 강하게 느껴진다고 했다. 오답 ①은 첫 문단의 내기 사례와 일치한다. 동등한 확률의 100달러 내기를 대부분 거절했다. 오답 ②은 머그잔 실험과 일치한다. 소유자는 약 7달러, 구매자는 약 3달러를 제시했다. 오답 ③은 마지막 문단과 일치한다. 투자자들은 떨어진 주식을 팔기보다 보유하려는 경향이 있다. [출제 함정] '맞지 않는 것'을 묻는 부정형 문항이라, 글에 있는 내용을 정답으로 착각하기 쉽다. 지문의 방향(손실 > 이익)을 뒤집은 선지를 끝까지 읽어야 한다. [한국어 전체 해석] 동전을 던져 앞면이 나오면 100달러를 얻고 뒷면이 나오면 100달러를 잃는 내기를 제안받는다고 상상해 보자. 대부분의 사람들은 확률이 동등하고 기대 이익이 0임에도 불구하고 이 내기를 거절한다. 그 이유는 도박 일반에 대한 조심성 때문이 아니다. 같은 사람들에게 150달러를 얻을 수도 있고 100달러를 잃을 수도 있는 내기를 제안하면, 그들 중 많은 사람이 받아들인다. 심리학자들은 이러한 패턴을 손실회피라 부른다. 같은 크기의 손실이 이익보다 마음에 더 무겁게 작용한다는 것이다. 잘 알려진 한 실험에서 연구자들은 참가자의 절반에게 커피 머그잔을 주고 얼마에 팔겠는지 물었다. 머그잔 소유자들은 평균 약 7달러를 요구했다. 머그잔이 없는 나머지 절반에게는 같은 머그잔을 얼마에 사겠는지 물었더니 약 3달러를 제시했다. 머그잔 자체는 아무것도 달라지지 않았다. 유일한 차이는 그것을 내주는 것이 손실처럼 느껴지는지, 얻는 것이 이익처럼 느껴지는지였다. 손실회피는 금융 결정에도 영향을 미친다. 투자자들은 가치가 떨어진 주식을 파는 것을 꺼리는 경우가 많은데, 팔면 장부상 손실이 실제 손실이 되기 때문이다. 대신 가격이 회복되기를 바라며 계속 보유한다. 설령 그 돈을 다른 곳에 쓰는 것이 더 나을 때에도 말이다. 경제학자들은 이를 처분효과라 부르며, 이는 손실을 보는 고통이 손실 자체보다 더 큰 비용을 치르게 할 수 있는 이유 중 하나이다.","passage":"Imagine that you are offered a coin toss: heads, you win $100; tails, you lose $100. Most people refuse the bet, even though the odds are even and the expected gain is zero. The reason is not caution about gambling in general. Offer the same people a toss in which they can win $150 and lose $100, and many of them accept. Psychologists call this pattern loss aversion: losses weigh more heavily on the mind than gains of the same size.\n\nIn one well-known experiment, researchers gave coffee mugs to half of the participants and asked them how much they would sell the mug for. The owners demanded about $7 on average. The other half, who had no mug, were asked how much they would pay for the same mug; they offered about $3. Nothing about the mug had changed. The only difference was whether giving it up felt like a loss or acquiring it felt like a gain.\n\nLoss aversion also shapes financial decisions. Investors are often [u]reluctant[/u] to sell stocks that have fallen in value, because selling would turn a paper loss into a real one. Instead they hold on, hoping the price will recover — even when the money could be put to better use elsewhere. Economists call this the disposition effect, and it is one reason why the pain of losing can cost people more than the loss itself.","points":2.5,"q":18,"stem":"글에 따르면, 손실회피에 대한 설명으로 맞지 않는 것은?","translation":"동전을 던져 앞면이 나오면 100달러를 얻고 뒷면이 나오면 100달러를 잃는 내기를 제안받는다고 상상해 보자. 대부분의 사람들은 확률이 동등하고 기대 이익이 0임에도 불구하고 이 내기를 거절한다. 그 이유는 도박 일반에 대한 조심성 때문이 아니다. 같은 사람들에게 150달러를 얻을 수도 있고 100달러를 잃을 수도 있는 내기를 제안하면, 그들 중 많은 사람이 받아들인다. 심리학자들은 이러한 패턴을 손실회피라 부른다. 같은 크기의 손실이 이익보다 마음에 더 무겁게 작용한다는 것이다. 잘 알려진 한 실험에서 연구자들은 참가자의 절반에게 커피 머그잔을 주고 얼마에 팔겠는지 물었다. 머그잔 소유자들은 평균 약 7달러를 요구했다. 머그잔이 없는 나머지 절반에게는 같은 머그잔을 얼마에 사겠는지 물었더니 약 3달러를 제시했다. 머그잔 자체는 아무것도 달라지지 않았다. 유일한 차이는 그것을 내주는 것이 손실처럼 느껴지는지, 얻는 것이 이익처럼 느껴지는지였다. 손실회피는 금융 결정에도 영향을 미친다. 투자자들은 가치가 떨어진 주식을 파는 것을 꺼리는 경우가 많은데, 팔면 장부상 손실이 실제 손실이 되기 때문이다. 대신 가격이 회복되기를 바라며 계속 보유한다. 설령 그 돈을 다른 곳에 쓰는 것이 더 나을 때에도 말이다. 경제학자들은 이를 처분효과라 부르며, 이는 손실을 보는 고통이 손실 자체보다 더 큰 비용을 치르게 할 수 있는 이유 중 하나이다.","type":"reading"},{"answer":3,"choices":["eager","afraid","unwilling","able"],"explanation":"[핵심 단서] 'Investors are often [u]reluctant[/u] to sell stocks that have fallen in value, because selling would turn a paper loss into a real one. Instead they hold on'에서 reluctant한 투자자들은 팔지 않고 보유한다. 즉 '하기를 꺼리는, 내키지 않는' 상태이다. [선지 소거] 정답 ③ unwilling(내키지 않는)이 reluctant의 가장 가까운 동의어이다. 오답 ① eager(열망하는)는 정반대 의미이다. 오답 ② afraid(두려워하는)는 꺼림의 감정적 원인일 수는 있으나, reluctant 자체의 뜻은 '마지못해 하는, 꺼리는'이지 '무서워하는'이 아니다. 오답 ④ able(할 수 있는)은 능력의 문제로, 의지·태도의 문제인 reluctant와 무관하다. [출제 함정] '두려워서'라는 심리적 배경과 단어 자체의 뜻을 혼동하게 하는 함정이다. reluctant는 감정이 아니라 태도(꺼림)를 나타낸다. [한국어 전체 해석] 동전을 던져 앞면이 나오면 100달러를 얻고 뒷면이 나오면 100달러를 잃는 내기를 제안받는다고 상상해 보자. 대부분의 사람들은 확률이 동등하고 기대 이익이 0임에도 불구하고 이 내기를 거절한다. 그 이유는 도박 일반에 대한 조심성 때문이 아니다. 같은 사람들에게 150달러를 얻을 수도 있고 100달러를 잃을 수도 있는 내기를 제안하면, 그들 중 많은 사람이 받아들인다. 심리학자들은 이러한 패턴을 손실회피라 부른다. 같은 크기의 손실이 이익보다 마음에 더 무겁게 작용한다는 것이다. 잘 알려진 한 실험에서 연구자들은 참가자의 절반에게 커피 머그잔을 주고 얼마에 팔겠는지 물었다. 머그잔 소유자들은 평균 약 7달러를 요구했다. 머그잔이 없는 나머지 절반에게는 같은 머그잔을 얼마에 사겠는지 물었더니 약 3달러를 제시했다. 머그잔 자체는 아무것도 달라지지 않았다. 유일한 차이는 그것을 내주는 것이 손실처럼 느껴지는지, 얻는 것이 이익처럼 느껴지는지였다. 손실회피는 금융 결정에도 영향을 미친다. 투자자들은 가치가 떨어진 주식을 파는 것을 꺼리는 경우가 많은데, 팔면 장부상 손실이 실제 손실이 되기 때문이다. 대신 가격이 회복되기를 바라며 계속 보유한다. 설령 그 돈을 다른 곳에 쓰는 것이 더 나을 때에도 말이다. 경제학자들은 이를 처분효과라 부르며, 이는 손실을 보는 고통이 손실 자체보다 더 큰 비용을 치르게 할 수 있는 이유 중 하나이다.","passage":"Imagine that you are offered a coin toss: heads, you win $100; tails, you lose $100. Most people refuse the bet, even though the odds are even and the expected gain is zero. The reason is not caution about gambling in general. Offer the same people a toss in which they can win $150 and lose $100, and many of them accept. Psychologists call this pattern loss aversion: losses weigh more heavily on the mind than gains of the same size.\n\nIn one well-known experiment, researchers gave coffee mugs to half of the participants and asked them how much they would sell the mug for. The owners demanded about $7 on average. The other half, who had no mug, were asked how much they would pay for the same mug; they offered about $3. Nothing about the mug had changed. The only difference was whether giving it up felt like a loss or acquiring it felt like a gain.\n\nLoss aversion also shapes financial decisions. Investors are often [u]reluctant[/u] to sell stocks that have fallen in value, because selling would turn a paper loss into a real one. Instead they hold on, hoping the price will recover — even when the money could be put to better use elsewhere. Economists call this the disposition effect, and it is one reason why the pain of losing can cost people more than the loss itself.","points":3,"q":19,"stem":"밑줄 친 단어 reluctant와 가장 가까운 뜻은?","translation":"동전을 던져 앞면이 나오면 100달러를 얻고 뒷면이 나오면 100달러를 잃는 내기를 제안받는다고 상상해 보자. 대부분의 사람들은 확률이 동등하고 기대 이익이 0임에도 불구하고 이 내기를 거절한다. 그 이유는 도박 일반에 대한 조심성 때문이 아니다. 같은 사람들에게 150달러를 얻을 수도 있고 100달러를 잃을 수도 있는 내기를 제안하면, 그들 중 많은 사람이 받아들인다. 심리학자들은 이러한 패턴을 손실회피라 부른다. 같은 크기의 손실이 이익보다 마음에 더 무겁게 작용한다는 것이다. 잘 알려진 한 실험에서 연구자들은 참가자의 절반에게 커피 머그잔을 주고 얼마에 팔겠는지 물었다. 머그잔 소유자들은 평균 약 7달러를 요구했다. 머그잔이 없는 나머지 절반에게는 같은 머그잔을 얼마에 사겠는지 물었더니 약 3달러를 제시했다. 머그잔 자체는 아무것도 달라지지 않았다. 유일한 차이는 그것을 내주는 것이 손실처럼 느껴지는지, 얻는 것이 이익처럼 느껴지는지였다. 손실회피는 금융 결정에도 영향을 미친다. 투자자들은 가치가 떨어진 주식을 파는 것을 꺼리는 경우가 많은데, 팔면 장부상 손실이 실제 손실이 되기 때문이다. 대신 가격이 회복되기를 바라며 계속 보유한다. 설령 그 돈을 다른 곳에 쓰는 것이 더 나을 때에도 말이다. 경제학자들은 이를 처분효과라 부르며, 이는 손실을 보는 고통이 손실 자체보다 더 큰 비용을 치르게 할 수 있는 이유 중 하나이다.","type":"reading"},{"answer":2,"choices":["People should always attend concerts they have paid for.","Money already spent cannot be recovered, so it should not affect future decisions.","Governments should never fund large projects.","Concert tickets are usually a waste of money."],"explanation":"[핵심 단서] 둘째 문단의 정의가 글의 중심이다. 'A sunk cost is a cost that has already been incurred and cannot be undone, and because it cannot be changed, it should play no part in what lies ahead.' 콘서트와 정부 사업은 이 원칙의 사례일 뿐이다. [선지 소거] 정답 ②은 중심 정의를 정확히 요약한다. 오답 ①은 글의 주장과 정반대이다. 글은 이미 낸 돈 때문에 억지로 가는 것이 오류라고 말한다. 오답 ③은 'never'라는 절대 표현이 틀렸다. 글은 정부가 실패한 사업에 자금을 계속 댄 사례를 오류의 예로 들었을 뿐, 모든 대형 사업을 반대하지 않는다. 오답 ④은 콘서트 티켓 자체를 평가한 내용이 글에 없으며, 문제는 티켓이 아니라 이미 쓴 돈을 대하는 태도이다. [출제 함정] 사례(콘서트, 정부 사업)를 주제로 착각하게 하고, '오류의 설명'을 '행동 지침'으로 뒤집어 읽게 하는 함정이다. [한국어 전체 해석] 콘서트 티켓에 100달러를 썼는데, 공연 당일 저녁에 비가 억수같이 내리고 심한 감기에 걸렸다고 가정해 보자. 합리적인 계산은 간단하다. 가든 안 가든 100달러는 이미 나간 돈이므로, 유일한 문제는 빗속에서의 저녁이 그럴 만한 가치가 있는가이다. 그런데도 많은 사람이 '집에 있으면 돈이 아깝다'고 스스로에게 말하며 콘서트에 억지로 간다. 경제학자들은 이러한 오류를 매몰비용 오류라 부른다. 이 실수는 회수할 수 없는 돈을 마치 아직 걸려 있는 돈인 것처럼 취급하는 것이다. 매몰비용이란 이미 지출되어 되돌릴 수 없는 비용이며, 바꿀 수 없기 때문에 미래에 대한 결정에서 아무런 역할을 해서는 안 된다. 중요한 것은 앞으로 각 선택이 어떤 비용을 가져오고 어떤 것을 가져다줄 것인가뿐이다. 이러한 오류는 콘서트 티켓에만 국한되지 않는다. 정부들은 이미 너무 많은 돈을 썼다는 이유로 실패한 사업에 수년간 자금을 계속 지원해 왔고, 사업주들도 같은 이유로 실패한 가게에 새 돈을 쏟아부었다. 이미 쓴 돈은 반드시 지켜야 할 투자처럼 느껴지지만, 사실 그 돈은 이미 사라진 것이다. 이 함정에서 벗어나는 가장 어려운 부분은 과거의 지출이 손실이었음을 인정하는 것이다. 그리고 밑 빠진 독에 물 붓기는 손실을 더 키울 뿐이다.","passage":"Suppose you have spent $100 on a ticket to a concert, but on the evening of the performance it begins to rain heavily and you develop a bad cold. A rational calculation would be simple: the $100 is gone whether you go or not, so the only question is whether an evening in the rain is worth it. Yet many people drag themselves to the concert anyway, telling themselves that staying home would 'waste' the money. Economists call this error the sunk cost fallacy.\n\nThe mistake is treating money that cannot be recovered as if it were still at stake. A sunk cost is a cost that has already been incurred and cannot be undone, and because it cannot be changed, ____. What matters is only what each option will cost — and bring — from now on.\n\nThe fallacy is not confined to concert tickets. Governments have continued to fund failing projects for years because so much had already been spent; business owners have poured fresh money into failing shops for the same reason. The sums already spent feel like an investment that must be protected, when in fact they are gone. The hardest part of escaping the trap is admitting that the past expense was a loss — and that throwing good money after bad only makes the loss larger.","points":2.5,"q":20,"stem":"글의 주제로 가장 적절한 것은?","translation":"콘서트 티켓에 100달러를 썼는데, 공연 당일 저녁에 비가 억수같이 내리고 심한 감기에 걸렸다고 가정해 보자. 합리적인 계산은 간단하다. 가든 안 가든 100달러는 이미 나간 돈이므로, 유일한 문제는 빗속에서의 저녁이 그럴 만한 가치가 있는가이다. 그런데도 많은 사람이 '집에 있으면 돈이 아깝다'고 스스로에게 말하며 콘서트에 억지로 간다. 경제학자들은 이러한 오류를 매몰비용 오류라 부른다. 이 실수는 회수할 수 없는 돈을 마치 아직 걸려 있는 돈인 것처럼 취급하는 것이다. 매몰비용이란 이미 지출되어 되돌릴 수 없는 비용이며, 바꿀 수 없기 때문에 미래에 대한 결정에서 아무런 역할을 해서는 안 된다. 중요한 것은 앞으로 각 선택이 어떤 비용을 가져오고 어떤 것을 가져다줄 것인가뿐이다. 이러한 오류는 콘서트 티켓에만 국한되지 않는다. 정부들은 이미 너무 많은 돈을 썼다는 이유로 실패한 사업에 수년간 자금을 계속 지원해 왔고, 사업주들도 같은 이유로 실패한 가게에 새 돈을 쏟아부었다. 이미 쓴 돈은 반드시 지켜야 할 투자처럼 느껴지지만, 사실 그 돈은 이미 사라진 것이다. 이 함정에서 벗어나는 가장 어려운 부분은 과거의 지출이 손실이었음을 인정하는 것이다. 그리고 밑 빠진 독에 물 붓기는 손실을 더 키울 뿐이다.","type":"reading"},{"answer":1,"choices":["it should play no part in what lies ahead","it should be counted twice when the next budget is set","it proves that the original decision was correct","it can always be recovered by spending more"],"explanation":"[핵심 단서] 빈칸 앞 문장이 결정적이다. 'because it cannot be changed'라는 이유가 이어지므로, 바꿀 수 없는 비용은 결정에서 제외해야 한다는 결론이 와야 한다. 또한 첫 문단에서 'the $100 is gone whether you go or not'이라고 이미 밝혔다. [선지 소거] 정답 ①은 '바꿀 수 없으므로 미래 결정에 반영하지 않는다'는 글의 핵심 원칙과 일치한다. 오답 ②은 글에 없는 내용이며, 매몰비용을 두 번 계산하라는 것은 오류를 더 키우는 것이다. 오답 ③은 과거 지출이 원래 결정의 정당성을 증명한다는 뜻으로, 글의 주장과 정반대이다. 오답 ④은 매몰비용의 정의('cannot be undone', 'cannot be recovered')와 직접 모순된다. [출제 함정] 빈칸 앞의 because절을 놓치고, '이미 쓴 돈은 아까우니 지켜야 한다'는 일상적 직관대로 답하게 만드는 함정이다. 지문은 바로 그 직관이 오류라고 말한다. [한국어 전체 해석] 콘서트 티켓에 100달러를 썼는데, 공연 당일 저녁에 비가 억수같이 내리고 심한 감기에 걸렸다고 가정해 보자. 합리적인 계산은 간단하다. 가든 안 가든 100달러는 이미 나간 돈이므로, 유일한 문제는 빗속에서의 저녁이 그럴 만한 가치가 있는가이다. 그런데도 많은 사람이 '집에 있으면 돈이 아깝다'고 스스로에게 말하며 콘서트에 억지로 간다. 경제학자들은 이러한 오류를 매몰비용 오류라 부른다. 이 실수는 회수할 수 없는 돈을 마치 아직 걸려 있는 돈인 것처럼 취급하는 것이다. 매몰비용이란 이미 지출되어 되돌릴 수 없는 비용이며, 바꿀 수 없기 때문에 미래에 대한 결정에서 아무런 역할을 해서는 안 된다. 중요한 것은 앞으로 각 선택이 어떤 비용을 가져오고 어떤 것을 가져다줄 것인가뿐이다. 이러한 오류는 콘서트 티켓에만 국한되지 않는다. 정부들은 이미 너무 많은 돈을 썼다는 이유로 실패한 사업에 수년간 자금을 계속 지원해 왔고, 사업주들도 같은 이유로 실패한 가게에 새 돈을 쏟아부었다. 이미 쓴 돈은 반드시 지켜야 할 투자처럼 느껴지지만, 사실 그 돈은 이미 사라진 것이다. 이 함정에서 벗어나는 가장 어려운 부분은 과거의 지출이 손실이었음을 인정하는 것이다. 그리고 밑 빠진 독에 물 붓기는 손실을 더 키울 뿐이다.","passage":"Suppose you have spent $100 on a ticket to a concert, but on the evening of the performance it begins to rain heavily and you develop a bad cold. A rational calculation would be simple: the $100 is gone whether you go or not, so the only question is whether an evening in the rain is worth it. Yet many people drag themselves to the concert anyway, telling themselves that staying home would 'waste' the money. Economists call this error the sunk cost fallacy.\n\nThe mistake is treating money that cannot be recovered as if it were still at stake. A sunk cost is a cost that has already been incurred and cannot be undone, and because it cannot be changed, ____. What matters is only what each option will cost — and bring — from now on.\n\nThe fallacy is not confined to concert tickets. Governments have continued to fund failing projects for years because so much had already been spent; business owners have poured fresh money into failing shops for the same reason. The sums already spent feel like an investment that must be protected, when in fact they are gone. The hardest part of escaping the trap is admitting that the past expense was a loss — and that throwing good money after bad only makes the loss larger.","points":3,"q":21,"stem":"빈칸에 가장 알맞은 것은?","translation":"콘서트 티켓에 100달러를 썼는데, 공연 당일 저녁에 비가 억수같이 내리고 심한 감기에 걸렸다고 가정해 보자. 합리적인 계산은 간단하다. 가든 안 가든 100달러는 이미 나간 돈이므로, 유일한 문제는 빗속에서의 저녁이 그럴 만한 가치가 있는가이다. 그런데도 많은 사람이 '집에 있으면 돈이 아깝다'고 스스로에게 말하며 콘서트에 억지로 간다. 경제학자들은 이러한 오류를 매몰비용 오류라 부른다. 이 실수는 회수할 수 없는 돈을 마치 아직 걸려 있는 돈인 것처럼 취급하는 것이다. 매몰비용이란 이미 지출되어 되돌릴 수 없는 비용이며, 바꿀 수 없기 때문에 미래에 대한 결정에서 아무런 역할을 해서는 안 된다. 중요한 것은 앞으로 각 선택이 어떤 비용을 가져오고 어떤 것을 가져다줄 것인가뿐이다. 이러한 오류는 콘서트 티켓에만 국한되지 않는다. 정부들은 이미 너무 많은 돈을 썼다는 이유로 실패한 사업에 수년간 자금을 계속 지원해 왔고, 사업주들도 같은 이유로 실패한 가게에 새 돈을 쏟아부었다. 이미 쓴 돈은 반드시 지켜야 할 투자처럼 느껴지지만, 사실 그 돈은 이미 사라진 것이다. 이 함정에서 벗어나는 가장 어려운 부분은 과거의 지출이 손실이었음을 인정하는 것이다. 그리고 밑 빠진 독에 물 붓기는 손실을 더 키울 뿐이다.","type":"reading"},{"answer":2,"choices":["The $100 ticket can still be recovered by going to the concert.","People continue failing projects partly because of money already spent.","Staying home always wastes the money spent on the ticket.","A rational decision should count past expenses twice."],"explanation":"[핵심 단서] 셋째 문단: 'Governments have continued to fund failing projects for years because so much had already been spent'가 직접적 근거이다. [선지 소거] 정답 ②은 위 문장을 요약한 것이다. 오답 ①은 첫 문단과 모순된다. 'the $100 is gone whether you go or not'이라고 했으므로, 간다고 해서 돈이 회수되지 않는다. 오답 ③은 글의 핵심 오류와 같다. 집에 있는 것이 돈을 낭비하는 것이 아니라, 이미 쓴 돈은 가든 안 가든 사라진 돈이다. 오답 ④은 둘째 문단과 정반대이다. 매몰비용은 미래 결정에서 아무런 역할을 해서는 안 된다고 했다. [출제 함정] 오답들이 모두 글에서 비판하는 '매몰비용 오류' 자체의 논리를 그대로 옮긴 것이다. 지문의 주장을 따르는지, 지문이 비판하는 오류를 따르는지 구분해야 한다. [한국어 전체 해석] 콘서트 티켓에 100달러를 썼는데, 공연 당일 저녁에 비가 억수같이 내리고 심한 감기에 걸렸다고 가정해 보자. 합리적인 계산은 간단하다. 가든 안 가든 100달러는 이미 나간 돈이므로, 유일한 문제는 빗속에서의 저녁이 그럴 만한 가치가 있는가이다. 그런데도 많은 사람이 '집에 있으면 돈이 아깝다'고 스스로에게 말하며 콘서트에 억지로 간다. 경제학자들은 이러한 오류를 매몰비용 오류라 부른다. 이 실수는 회수할 수 없는 돈을 마치 아직 걸려 있는 돈인 것처럼 취급하는 것이다. 매몰비용이란 이미 지출되어 되돌릴 수 없는 비용이며, 바꿀 수 없기 때문에 미래에 대한 결정에서 아무런 역할을 해서는 안 된다. 중요한 것은 앞으로 각 선택이 어떤 비용을 가져오고 어떤 것을 가져다줄 것인가뿐이다. 이러한 오류는 콘서트 티켓에만 국한되지 않는다. 정부들은 이미 너무 많은 돈을 썼다는 이유로 실패한 사업에 수년간 자금을 계속 지원해 왔고, 사업주들도 같은 이유로 실패한 가게에 새 돈을 쏟아부었다. 이미 쓴 돈은 반드시 지켜야 할 투자처럼 느껴지지만, 사실 그 돈은 이미 사라진 것이다. 이 함정에서 벗어나는 가장 어려운 부분은 과거의 지출이 손실이었음을 인정하는 것이다. 그리고 밑 빠진 독에 물 붓기는 손실을 더 키울 뿐이다.","passage":"Suppose you have spent $100 on a ticket to a concert, but on the evening of the performance it begins to rain heavily and you develop a bad cold. A rational calculation would be simple: the $100 is gone whether you go or not, so the only question is whether an evening in the rain is worth it. Yet many people drag themselves to the concert anyway, telling themselves that staying home would 'waste' the money. Economists call this error the sunk cost fallacy.\n\nThe mistake is treating money that cannot be recovered as if it were still at stake. A sunk cost is a cost that has already been incurred and cannot be undone, and because it cannot be changed, ____. What matters is only what each option will cost — and bring — from now on.\n\nThe fallacy is not confined to concert tickets. Governments have continued to fund failing projects for years because so much had already been spent; business owners have poured fresh money into failing shops for the same reason. The sums already spent feel like an investment that must be protected, when in fact they are gone. The hardest part of escaping the trap is admitting that the past expense was a loss — and that throwing good money after bad only makes the loss larger.","points":2.5,"q":22,"stem":"글에 따르면, 매몰비용 오류에 대한 설명으로 맞는 것은?","translation":"콘서트 티켓에 100달러를 썼는데, 공연 당일 저녁에 비가 억수같이 내리고 심한 감기에 걸렸다고 가정해 보자. 합리적인 계산은 간단하다. 가든 안 가든 100달러는 이미 나간 돈이므로, 유일한 문제는 빗속에서의 저녁이 그럴 만한 가치가 있는가이다. 그런데도 많은 사람이 '집에 있으면 돈이 아깝다'고 스스로에게 말하며 콘서트에 억지로 간다. 경제학자들은 이러한 오류를 매몰비용 오류라 부른다. 이 실수는 회수할 수 없는 돈을 마치 아직 걸려 있는 돈인 것처럼 취급하는 것이다. 매몰비용이란 이미 지출되어 되돌릴 수 없는 비용이며, 바꿀 수 없기 때문에 미래에 대한 결정에서 아무런 역할을 해서는 안 된다. 중요한 것은 앞으로 각 선택이 어떤 비용을 가져오고 어떤 것을 가져다줄 것인가뿐이다. 이러한 오류는 콘서트 티켓에만 국한되지 않는다. 정부들은 이미 너무 많은 돈을 썼다는 이유로 실패한 사업에 수년간 자금을 계속 지원해 왔고, 사업주들도 같은 이유로 실패한 가게에 새 돈을 쏟아부었다. 이미 쓴 돈은 반드시 지켜야 할 투자처럼 느껴지지만, 사실 그 돈은 이미 사라진 것이다. 이 함정에서 벗어나는 가장 어려운 부분은 과거의 지출이 손실이었음을 인정하는 것이다. 그리고 밑 빠진 독에 물 붓기는 손실을 더 키울 뿐이다.","type":"reading"},{"answer":3,"choices":["Vision tests are unreliable for measuring eyesight.","Most students cannot judge the length of lines correctly.","People often agree with a group even when the group is clearly wrong.","Conformity is always harmful to society."],"explanation":"[핵심 단서] 둘째 문단의 실험 결과가 글의 중심이다. 'About three-quarters of the participants conformed to the majority at least once, even though the correct answer was plain to see.' 마지막 문단도 동조의 양면성을 다루며, 전체 글은 집단 압력의 힘을 설명한다. [선지 소거] 정답 ③은 실험 결과를 정확히 요약한다. 오답 ①은 글의 주제가 아니다. 시력 검사는 실험의 겉모습일 뿐, 정작 다루는 것은 집단 압력이다. 오답 ②은 글과 정반대이다. 참가자들은 선의 길이를 볼 수 있었음에도 불구하고 다수를 따라 틀린 답을 했다. 오답 ④은 'always'가 틀렸다. 마지막 문단에서 동조가 항상 해로운 것은 아니며 공유된 규범이 사회 기능에 필요하다고 했다. [출제 함정] 실험의 겉모습(시력 검사, 선 길이 판단)을 주제로 착각하게 하고, 마지막 문단의 '동조가 항상 해로운 것은 아니다'라는 단서를 놓치면 ④를 고르게 되는 함정이다. [한국어 전체 해석] 1950년대에 심리학자 솔로몬 애시는 학생들을 시력 검사라고 믿는 간단한 검사에 참여하도록 초대했다. 각 학생은 집단에 앉아 세 개의 선 중 어느 것이 네 번째 선과 길이가 같은지 답해야 했다. 답은 명백했다. 그러나 일부 시행에서는 실험자를 위해 일하는 다른 모든 집단원이 실제 참가자의 차례가 오기 전에 같은 틀린 답을 했다. 자신의 눈과 모순되는 만장일치 다수에 직면한 참가자는 종종 같은 틀린 답을 했다. 참가자의 약 4분의 3은 정답이 명백히 보였음에도 불구하고 적어도 한 번은 다수에 동조했다. 그러나 집단에서 단 한 사람만 정답을 말하면 동조는 급격히 떨어졌다. 단 한 명의 동지만으로도 다수의 압력을 깰 수 있었다. 이 실험은 집단에 동의하려는 욕구가 자신의 감각이 주는 증거보다 강할 수 있음을 보여주었다. 동조가 항상 해로운 것은 아니다. 공유된 규범 덕분에 사회가 기능하고, 정보가 부족할 때 집단을 따르는 것은 합리적인 지름길이 될 수 있다. 위험은 동의가 정확성보다 중요해질 때 생긴다. 말했더라면 집단의 결정을 바꿨을지도 모를 의심을 사람들이 침묵 속에 묻어둘 때 말이다.","passage":"In the 1950s, psychologist Solomon Asch invited students to take part in what they believed was a simple test of vision. Each student sat in a group and was asked which of three lines matched a fourth line in length. The answer was obvious — but on some trials, every other member of the group, all of whom were working for the experimenter, gave the same wrong answer before the real participant's turn came. Faced with a [u]unanimous[/u] majority that contradicted his own eyes, the participant often gave the same wrong answer.\n\nAbout three-quarters of the participants conformed to the majority at least once, even though the correct answer was plain to see. When just one other person in the group gave the correct answer, however, conformity fell sharply: a single ally was enough to break the pressure of the majority. The experiment showed that the urge to agree with the group can be stronger than the evidence of one's own senses.\n\nConformity is not always harmful. Shared norms allow societies to function, and following the group can be a reasonable shortcut when we lack information. The danger arises when agreement becomes more important than accuracy — when people remain silent about doubts that, if spoken, might have changed the group's decision.","points":3,"q":23,"stem":"글의 주제로 가장 적절한 것은?","translation":"1950년대에 심리학자 솔로몬 애시는 학생들을 시력 검사라고 믿는 간단한 검사에 참여하도록 초대했다. 각 학생은 집단에 앉아 세 개의 선 중 어느 것이 네 번째 선과 길이가 같은지 답해야 했다. 답은 명백했다. 그러나 일부 시행에서는 실험자를 위해 일하는 다른 모든 집단원이 실제 참가자의 차례가 오기 전에 같은 틀린 답을 했다. 자신의 눈과 모순되는 만장일치 다수에 직면한 참가자는 종종 같은 틀린 답을 했다. 참가자의 약 4분의 3은 정답이 명백히 보였음에도 불구하고 적어도 한 번은 다수에 동조했다. 그러나 집단에서 단 한 사람만 정답을 말하면 동조는 급격히 떨어졌다. 단 한 명의 동지만으로도 다수의 압력을 깰 수 있었다. 이 실험은 집단에 동의하려는 욕구가 자신의 감각이 주는 증거보다 강할 수 있음을 보여주었다. 동조가 항상 해로운 것은 아니다. 공유된 규범 덕분에 사회가 기능하고, 정보가 부족할 때 집단을 따르는 것은 합리적인 지름길이 될 수 있다. 위험은 동의가 정확성보다 중요해질 때 생긴다. 말했더라면 집단의 결정을 바꿨을지도 모를 의심을 사람들이 침묵 속에 묻어둘 때 말이다.","type":"reading"},{"answer":4,"choices":["Participants conformed because they could not see the lines clearly.","Groups always make better decisions than individuals.","Conformity disappears completely when people are tested alone.","A single dissenter can greatly reduce the pressure to conform."],"explanation":"[핵심 단서] 둘째 문단: 'When just one other person in the group gave the correct answer, however, conformity fell sharply: a single ally was enough to break the pressure of the majority.' [선지 소거] 정답 ④은 위 문장을 그대로 요약한다. 오답 ①은 글과 정반대이다. 정답은 명백히 보였음에도('even though the correct answer was plain to see') 참가자들이 동조했다고 했다. 오답 ②은 글에 없는 일반화이다. 글은 집단 결정이 개인보다 낫다고 주장하지 않는다. 오답 ③은 글에서 다루지 않은 내용이다. 혼자 검사할 때의 결과는 언급되지 않았으며, 'completely'라는 절대 표현도 글의 근거가 없다. [출제 함정] '단 한 명의 동지가 동조를 급격히 떨어뜨렸다'는 사실에서 '혼자면 동조가 완전히 사라진다'고 과도하게 확대 추론하게 만드는 함정이다. 지문에 없는 내용을 상식으로 채우면 안 된다. [한국어 전체 해석] 1950년대에 심리학자 솔로몬 애시는 학생들을 시력 검사라고 믿는 간단한 검사에 참여하도록 초대했다. 각 학생은 집단에 앉아 세 개의 선 중 어느 것이 네 번째 선과 길이가 같은지 답해야 했다. 답은 명백했다. 그러나 일부 시행에서는 실험자를 위해 일하는 다른 모든 집단원이 실제 참가자의 차례가 오기 전에 같은 틀린 답을 했다. 자신의 눈과 모순되는 만장일치 다수에 직면한 참가자는 종종 같은 틀린 답을 했다. 참가자의 약 4분의 3은 정답이 명백히 보였음에도 불구하고 적어도 한 번은 다수에 동조했다. 그러나 집단에서 단 한 사람만 정답을 말하면 동조는 급격히 떨어졌다. 단 한 명의 동지만으로도 다수의 압력을 깰 수 있었다. 이 실험은 집단에 동의하려는 욕구가 자신의 감각이 주는 증거보다 강할 수 있음을 보여주었다. 동조가 항상 해로운 것은 아니다. 공유된 규범 덕분에 사회가 기능하고, 정보가 부족할 때 집단을 따르는 것은 합리적인 지름길이 될 수 있다. 위험은 동의가 정확성보다 중요해질 때 생긴다. 말했더라면 집단의 결정을 바꿨을지도 모를 의심을 사람들이 침묵 속에 묻어둘 때 말이다.","passage":"In the 1950s, psychologist Solomon Asch invited students to take part in what they believed was a simple test of vision. Each student sat in a group and was asked which of three lines matched a fourth line in length. The answer was obvious — but on some trials, every other member of the group, all of whom were working for the experimenter, gave the same wrong answer before the real participant's turn came. Faced with a [u]unanimous[/u] majority that contradicted his own eyes, the participant often gave the same wrong answer.\n\nAbout three-quarters of the participants conformed to the majority at least once, even though the correct answer was plain to see. When just one other person in the group gave the correct answer, however, conformity fell sharply: a single ally was enough to break the pressure of the majority. The experiment showed that the urge to agree with the group can be stronger than the evidence of one's own senses.\n\nConformity is not always harmful. Shared norms allow societies to function, and following the group can be a reasonable shortcut when we lack information. The danger arises when agreement becomes more important than accuracy — when people remain silent about doubts that, if spoken, might have changed the group's decision.","points":2.5,"q":24,"stem":"실험 결과로 미루어 알 수 있는 것은?","translation":"1950년대에 심리학자 솔로몬 애시는 학생들을 시력 검사라고 믿는 간단한 검사에 참여하도록 초대했다. 각 학생은 집단에 앉아 세 개의 선 중 어느 것이 네 번째 선과 길이가 같은지 답해야 했다. 답은 명백했다. 그러나 일부 시행에서는 실험자를 위해 일하는 다른 모든 집단원이 실제 참가자의 차례가 오기 전에 같은 틀린 답을 했다. 자신의 눈과 모순되는 만장일치 다수에 직면한 참가자는 종종 같은 틀린 답을 했다. 참가자의 약 4분의 3은 정답이 명백히 보였음에도 불구하고 적어도 한 번은 다수에 동조했다. 그러나 집단에서 단 한 사람만 정답을 말하면 동조는 급격히 떨어졌다. 단 한 명의 동지만으로도 다수의 압력을 깰 수 있었다. 이 실험은 집단에 동의하려는 욕구가 자신의 감각이 주는 증거보다 강할 수 있음을 보여주었다. 동조가 항상 해로운 것은 아니다. 공유된 규범 덕분에 사회가 기능하고, 정보가 부족할 때 집단을 따르는 것은 합리적인 지름길이 될 수 있다. 위험은 동의가 정확성보다 중요해질 때 생긴다. 말했더라면 집단의 결정을 바꿨을지도 모를 의심을 사람들이 침묵 속에 묻어둘 때 말이다.","type":"reading"},{"answer":1,"choices":["in complete agreement","deeply divided","unsure","silent"],"explanation":"[핵심 단서] 'every other member of the group... gave the same wrong answer before the real participant's turn came'라는 앞 문장이 unanimous의 의미를 보여준다. 집단원 전원이 같은 답을 했다는 것이다. [선지 소거] 정답 ① 'in complete agreement'(완전히 일치하여)가 unanimous(만장일치의)의 뜻이다. 오답 ② deeply divided(깊이 분열된)는 정반대 의미이다. 오답 ③ unsure(확신하지 못하는)는 집단원들의 태도를 나타내는 것이 아니며, 글에서는 집단원들이 일부러 같은 틀린 답을 했다고 했다. 오답 ④ silent(침묵하는)는 다수가 말하지 않았다는 뜻으로, 글에서는 다수가 먼저 답했다고 했다. [출제 함정] unanimous가 생소한 단어라서 문맥을 무시하고 어감만으로 고르기 쉬운 함정이다. 앞 문장의 'gave the same wrong answer'가 결정적 단서이다. [한국어 전체 해석] 1950년대에 심리학자 솔로몬 애시는 학생들을 시력 검사라고 믿는 간단한 검사에 참여하도록 초대했다. 각 학생은 집단에 앉아 세 개의 선 중 어느 것이 네 번째 선과 길이가 같은지 답해야 했다. 답은 명백했다. 그러나 일부 시행에서는 실험자를 위해 일하는 다른 모든 집단원이 실제 참가자의 차례가 오기 전에 같은 틀린 답을 했다. 자신의 눈과 모순되는 만장일치 다수에 직면한 참가자는 종종 같은 틀린 답을 했다. 참가자의 약 4분의 3은 정답이 명백히 보였음에도 불구하고 적어도 한 번은 다수에 동조했다. 그러나 집단에서 단 한 사람만 정답을 말하면 동조는 급격히 떨어졌다. 단 한 명의 동지만으로도 다수의 압력을 깰 수 있었다. 이 실험은 집단에 동의하려는 욕구가 자신의 감각이 주는 증거보다 강할 수 있음을 보여주었다. 동조가 항상 해로운 것은 아니다. 공유된 규범 덕분에 사회가 기능하고, 정보가 부족할 때 집단을 따르는 것은 합리적인 지름길이 될 수 있다. 위험은 동의가 정확성보다 중요해질 때 생긴다. 말했더라면 집단의 결정을 바꿨을지도 모를 의심을 사람들이 침묵 속에 묻어둘 때 말이다.","passage":"In the 1950s, psychologist Solomon Asch invited students to take part in what they believed was a simple test of vision. Each student sat in a group and was asked which of three lines matched a fourth line in length. The answer was obvious — but on some trials, every other member of the group, all of whom were working for the experimenter, gave the same wrong answer before the real participant's turn came. Faced with a [u]unanimous[/u] majority that contradicted his own eyes, the participant often gave the same wrong answer.\n\nAbout three-quarters of the participants conformed to the majority at least once, even though the correct answer was plain to see. When just one other person in the group gave the correct answer, however, conformity fell sharply: a single ally was enough to break the pressure of the majority. The experiment showed that the urge to agree with the group can be stronger than the evidence of one's own senses.\n\nConformity is not always harmful. Shared norms allow societies to function, and following the group can be a reasonable shortcut when we lack information. The danger arises when agreement becomes more important than accuracy — when people remain silent about doubts that, if spoken, might have changed the group's decision.","points":3,"q":25,"stem":"밑줄 친 단어 unanimous와 가장 가까운 뜻은?","translation":"1950년대에 심리학자 솔로몬 애시는 학생들을 시력 검사라고 믿는 간단한 검사에 참여하도록 초대했다. 각 학생은 집단에 앉아 세 개의 선 중 어느 것이 네 번째 선과 길이가 같은지 답해야 했다. 답은 명백했다. 그러나 일부 시행에서는 실험자를 위해 일하는 다른 모든 집단원이 실제 참가자의 차례가 오기 전에 같은 틀린 답을 했다. 자신의 눈과 모순되는 만장일치 다수에 직면한 참가자는 종종 같은 틀린 답을 했다. 참가자의 약 4분의 3은 정답이 명백히 보였음에도 불구하고 적어도 한 번은 다수에 동조했다. 그러나 집단에서 단 한 사람만 정답을 말하면 동조는 급격히 떨어졌다. 단 한 명의 동지만으로도 다수의 압력을 깰 수 있었다. 이 실험은 집단에 동의하려는 욕구가 자신의 감각이 주는 증거보다 강할 수 있음을 보여주었다. 동조가 항상 해로운 것은 아니다. 공유된 규범 덕분에 사회가 기능하고, 정보가 부족할 때 집단을 따르는 것은 합리적인 지름길이 될 수 있다. 위험은 동의가 정확성보다 중요해질 때 생긴다. 말했더라면 집단의 결정을 바꿨을지도 모를 의심을 사람들이 침묵 속에 묻어둘 때 말이다.","type":"reading"},{"answer":2,"choices":["Most people refuse to pull the lever in the trolley problem.","Utilitarianism judges actions by their consequences, but this raises questions about individual rights.","Punishing innocent people is always the right thing to do.","Moral rules should never consider consequences."],"explanation":"[핵심 단서] 둘째 문단에서 공리주의를 'judges actions by their consequences rather than by rules or intentions'라고 정의하고, 셋째 문단에서 그 논리의 골치 아픈 함의(무고한 사람을 해치는 것이 허용되는 것처럼 보인다)를 제기한 뒤 공리주의자들의 답변과 함께 'the tension remains'로 글을 맺는다. [선지 소거] 정답 ②은 정의와 비판·긴장을 모두 담은 요약이다. 오답 ①은 첫 문단과 정반대이다. 대부분의 사람들은 레버를 당긴다고 했다. 오답 ③은 셋째 문단에서 비판자들이 제기하는 '우려되는 함의'를 공리주의의 주장으로 뒤바꾼 것이다. 글은 'few people would accept that such actions are right'라고 했다. 오답 ④은 공리주의의 정의와 정반대이다. 공리주의는 결과를 중시하는 이론이다. [출제 함정] 비판자의 반론을 글쓴이의 주장으로, 또는 공리주의의 함의를 공리주의의 주장으로 착각하게 만드는 함정이다. 누가 말했는지(비판자 vs 옹호자)를 구분해야 한다. [한국어 전체 해석] 폭주하는 트롤리가 선로 위의 다섯 명의 작업자를 향해 달리고 있다. 당신은 트롤리를 옆 선로로 바꿀 수 있는 레버 옆에 서 있다. 옆 선로에는 한 명의 작업자만 서 있다. 레버를 당기면 한 사람이 죽고, 아무것도 하지 않으면 다섯 사람이 죽는다. 대부분의 사람들은 레버를 당기겠다고 말한다. 그 답 뒤에 있는 추론은 공리주의이다. 행동은 가장 많은 사람에게 가장 큰 행복을 가져올 때 옳으며, 한 명의 죽음이 다섯 명의 죽음보다 낫다는 것이다. 이러한 추론 뒤에 있는 도덕 이론인 공리주의는 규칙이나 의도가 아니라 결과로 행동을 판단한다. 중요한 것은 전체 결과이다. 얼마나 많은 고통이 예방되고, 얼마나 많은 행복이 만들어지는가. 이러한 관점에서 관련된 사람들의 정체성은 중요하지 않다. 각 사람의 행복은 동등하게 계산되며, 숫자가 결정한다. 비판자들은 이러한 논리에 골치 아픈 함의가 있다고 주장한다. 결과만이 중요하다면, 더 큰 집단에 이익이 될 때마다 무고한 사람을 해치는 것이 허용되는 것처럼 보인다. 한 사람의 저축을 빼앗아 많은 사람을 먹이거나, 군중을 진정시키기 위해 무죄인 줄 아는 사람을 처벌하는 식이다. 그러나 그러한 행동이 옳다고 받아들이는 사람은 거의 없다. 대부분의 공리주의자는 그러한 경우는 드물며, 개인을 보호하는 규칙이 장기적으로 실제로 최상의 결과를 가져온다고 답한다. 그러나 긴장은 남는다. 결과만을 세는 도덕에는 거래할 수 없는 권리가 들어갈 자리가 없을지도 모른다.","passage":"A runaway trolley is speeding toward five workers on the track. You are standing beside a lever that can switch the trolley to a side track, where only one worker is standing. If you pull the lever, one person dies; if you do nothing, five die. Most people say they would pull the lever. The reasoning behind that answer is utilitarian: an action is right when it produces the greatest happiness for the greatest number, and one death is better than five.\n\nUtilitarianism, the moral theory behind this reasoning, judges actions by their consequences rather than by rules or intentions. What matters is the total outcome — how much suffering is prevented, how much well-being is created. From this point of view, the identity of the people involved does not matter; each person's happiness counts equally, and numbers decide.\n\nCritics argue that this logic has a troubling implication. If consequences are all that matter, then it seems permissible to harm an innocent person whenever doing so would benefit a larger group — to take one person's savings to feed many, or to punish someone known to be innocent in order to calm a crowd. ____ Most utilitarians reply that such cases are rare and that rules protecting individuals actually produce the best consequences in the long run. But the tension remains: a morality that counts only outcomes may have no room for rights that cannot be traded away.","points":2.5,"q":26,"stem":"글의 주제로 가장 적절한 것은?","translation":"폭주하는 트롤리가 선로 위의 다섯 명의 작업자를 향해 달리고 있다. 당신은 트롤리를 옆 선로로 바꿀 수 있는 레버 옆에 서 있다. 옆 선로에는 한 명의 작업자만 서 있다. 레버를 당기면 한 사람이 죽고, 아무것도 하지 않으면 다섯 사람이 죽는다. 대부분의 사람들은 레버를 당기겠다고 말한다. 그 답 뒤에 있는 추론은 공리주의이다. 행동은 가장 많은 사람에게 가장 큰 행복을 가져올 때 옳으며, 한 명의 죽음이 다섯 명의 죽음보다 낫다는 것이다. 이러한 추론 뒤에 있는 도덕 이론인 공리주의는 규칙이나 의도가 아니라 결과로 행동을 판단한다. 중요한 것은 전체 결과이다. 얼마나 많은 고통이 예방되고, 얼마나 많은 행복이 만들어지는가. 이러한 관점에서 관련된 사람들의 정체성은 중요하지 않다. 각 사람의 행복은 동등하게 계산되며, 숫자가 결정한다. 비판자들은 이러한 논리에 골치 아픈 함의가 있다고 주장한다. 결과만이 중요하다면, 더 큰 집단에 이익이 될 때마다 무고한 사람을 해치는 것이 허용되는 것처럼 보인다. 한 사람의 저축을 빼앗아 많은 사람을 먹이거나, 군중을 진정시키기 위해 무죄인 줄 아는 사람을 처벌하는 식이다. 그러나 그러한 행동이 옳다고 받아들이는 사람은 거의 없다. 대부분의 공리주의자는 그러한 경우는 드물며, 개인을 보호하는 규칙이 장기적으로 실제로 최상의 결과를 가져온다고 답한다. 그러나 긴장은 남는다. 결과만을 세는 도덕에는 거래할 수 없는 권리가 들어갈 자리가 없을지도 모른다.","type":"reading"},{"answer":3,"choices":["Therefore, everyone agrees that utilitarianism is the only correct theory.","In other words, consequences are completely irrelevant to morality.","Yet few people would accept that such actions are right.","So utilitarians believe that intentions matter more than results."],"explanation":"[핵심 단서] 빈칸 앞 문장은 비판자의 논리를 전개한다. 'it seems permissible to harm an innocent person...'이라는 충격적인 결론까지 도달했으므로, 뒤에는 그 결론에 대한 사람들의 실제 반응(거부감)이 와야 한다. 빈칸 뒤의 'Most utilitarians reply that...'도 비판에 대한 답변 구조이므로, 빈칸은 비판의 무게를 인정하는 전환 문장이어야 한다. [선지 소거] 정답 ③은 비판의 함의가 받아들이기 어렵다는 점을 인정하며 뒤의 공리주의자 답변으로 자연스럽게 이어진다. 오답 ①은 'everyone agrees'라는 절대 표현이 글과 맞지 않으며, 글 전체가 공리주의에 대한 논쟁을 다루고 있다. 오답 ②은 공리주의의 정의와 정반대이다. 공리주의는 결과를 중시하는 이론이다. 오답 ④도 정의와 정반대이다. 공리주의는 의도가 아니라 결과를 본다고 했다. [출제 함정] 빈칸 앞의 'it seems permissible'에서 'seems'(~처럼 보인다)라는 완곡 표현을 놓치고, 비판자가 그 결론을 그대로 주장하는 것으로 읽으면 ①나 ④를 고르게 되는 함정이다. [한국어 전체 해석] 폭주하는 트롤리가 선로 위의 다섯 명의 작업자를 향해 달리고 있다. 당신은 트롤리를 옆 선로로 바꿀 수 있는 레버 옆에 서 있다. 옆 선로에는 한 명의 작업자만 서 있다. 레버를 당기면 한 사람이 죽고, 아무것도 하지 않으면 다섯 사람이 죽는다. 대부분의 사람들은 레버를 당기겠다고 말한다. 그 답 뒤에 있는 추론은 공리주의이다. 행동은 가장 많은 사람에게 가장 큰 행복을 가져올 때 옳으며, 한 명의 죽음이 다섯 명의 죽음보다 낫다는 것이다. 이러한 추론 뒤에 있는 도덕 이론인 공리주의는 규칙이나 의도가 아니라 결과로 행동을 판단한다. 중요한 것은 전체 결과이다. 얼마나 많은 고통이 예방되고, 얼마나 많은 행복이 만들어지는가. 이러한 관점에서 관련된 사람들의 정체성은 중요하지 않다. 각 사람의 행복은 동등하게 계산되며, 숫자가 결정한다. 비판자들은 이러한 논리에 골치 아픈 함의가 있다고 주장한다. 결과만이 중요하다면, 더 큰 집단에 이익이 될 때마다 무고한 사람을 해치는 것이 허용되는 것처럼 보인다. 한 사람의 저축을 빼앗아 많은 사람을 먹이거나, 군중을 진정시키기 위해 무죄인 줄 아는 사람을 처벌하는 식이다. 그러나 그러한 행동이 옳다고 받아들이는 사람은 거의 없다. 대부분의 공리주의자는 그러한 경우는 드물며, 개인을 보호하는 규칙이 장기적으로 실제로 최상의 결과를 가져온다고 답한다. 그러나 긴장은 남는다. 결과만을 세는 도덕에는 거래할 수 없는 권리가 들어갈 자리가 없을지도 모른다.","passage":"A runaway trolley is speeding toward five workers on the track. You are standing beside a lever that can switch the trolley to a side track, where only one worker is standing. If you pull the lever, one person dies; if you do nothing, five die. Most people say they would pull the lever. The reasoning behind that answer is utilitarian: an action is right when it produces the greatest happiness for the greatest number, and one death is better than five.\n\nUtilitarianism, the moral theory behind this reasoning, judges actions by their consequences rather than by rules or intentions. What matters is the total outcome — how much suffering is prevented, how much well-being is created. From this point of view, the identity of the people involved does not matter; each person's happiness counts equally, and numbers decide.\n\nCritics argue that this logic has a troubling implication. If consequences are all that matter, then it seems permissible to harm an innocent person whenever doing so would benefit a larger group — to take one person's savings to feed many, or to punish someone known to be innocent in order to calm a crowd. ____ Most utilitarians reply that such cases are rare and that rules protecting individuals actually produce the best consequences in the long run. But the tension remains: a morality that counts only outcomes may have no room for rights that cannot be traded away.","points":3,"q":27,"stem":"빈칸에 가장 알맞은 것은?","translation":"폭주하는 트롤리가 선로 위의 다섯 명의 작업자를 향해 달리고 있다. 당신은 트롤리를 옆 선로로 바꿀 수 있는 레버 옆에 서 있다. 옆 선로에는 한 명의 작업자만 서 있다. 레버를 당기면 한 사람이 죽고, 아무것도 하지 않으면 다섯 사람이 죽는다. 대부분의 사람들은 레버를 당기겠다고 말한다. 그 답 뒤에 있는 추론은 공리주의이다. 행동은 가장 많은 사람에게 가장 큰 행복을 가져올 때 옳으며, 한 명의 죽음이 다섯 명의 죽음보다 낫다는 것이다. 이러한 추론 뒤에 있는 도덕 이론인 공리주의는 규칙이나 의도가 아니라 결과로 행동을 판단한다. 중요한 것은 전체 결과이다. 얼마나 많은 고통이 예방되고, 얼마나 많은 행복이 만들어지는가. 이러한 관점에서 관련된 사람들의 정체성은 중요하지 않다. 각 사람의 행복은 동등하게 계산되며, 숫자가 결정한다. 비판자들은 이러한 논리에 골치 아픈 함의가 있다고 주장한다. 결과만이 중요하다면, 더 큰 집단에 이익이 될 때마다 무고한 사람을 해치는 것이 허용되는 것처럼 보인다. 한 사람의 저축을 빼앗아 많은 사람을 먹이거나, 군중을 진정시키기 위해 무죄인 줄 아는 사람을 처벌하는 식이다. 그러나 그러한 행동이 옳다고 받아들이는 사람은 거의 없다. 대부분의 공리주의자는 그러한 경우는 드물며, 개인을 보호하는 규칙이 장기적으로 실제로 최상의 결과를 가져온다고 답한다. 그러나 긴장은 남는다. 결과만을 세는 도덕에는 거래할 수 없는 권리가 들어갈 자리가 없을지도 모른다.","type":"reading"},{"answer":1,"choices":["Utilitarianism judges actions by their consequences, not by rules or intentions.","Utilitarians believe each person's happiness counts differently.","Utilitarians insist that harming the innocent is always wrong.","The trolley problem proves that utilitarianism is false."],"explanation":"[핵심 단서] 둘째 문단 첫 문장: 'Utilitarianism, the moral theory behind this reasoning, judges actions by their consequences rather than by rules or intentions.' [선지 소거] 정답 ①은 위 문장을 그대로 옮긴 것이다. 오답 ②은 'each person's happiness counts equally'와 정반대이다. 오답 ③은 공리주의자들의 실제 입장이 아니다. 글에서는 공리주의자들이 그런 사례가 드물다고 답한다고 했지, 무고한 사람을 해치는 것이 '항상 틀렸다'고 주장한다고 하지 않았다. 오답 ④은 글의 결론과 맞지 않는다. 글은 트롤리 문제로 공리주의가 틀렸다고 증명했다고 하지 않으며, 'the tension remains'로 논쟁이 계속됨을 말한다. [출제 함정] 'counts equally'를 'counts differently'로 뒤집은 선지(②)와, 글의 마지막 문장 'the tension remains'를 '증명되었다'로 과장한 선지(④)가 함정이다. [한국어 전체 해석] 폭주하는 트롤리가 선로 위의 다섯 명의 작업자를 향해 달리고 있다. 당신은 트롤리를 옆 선로로 바꿀 수 있는 레버 옆에 서 있다. 옆 선로에는 한 명의 작업자만 서 있다. 레버를 당기면 한 사람이 죽고, 아무것도 하지 않으면 다섯 사람이 죽는다. 대부분의 사람들은 레버를 당기겠다고 말한다. 그 답 뒤에 있는 추론은 공리주의이다. 행동은 가장 많은 사람에게 가장 큰 행복을 가져올 때 옳으며, 한 명의 죽음이 다섯 명의 죽음보다 낫다는 것이다. 이러한 추론 뒤에 있는 도덕 이론인 공리주의는 규칙이나 의도가 아니라 결과로 행동을 판단한다. 중요한 것은 전체 결과이다. 얼마나 많은 고통이 예방되고, 얼마나 많은 행복이 만들어지는가. 이러한 관점에서 관련된 사람들의 정체성은 중요하지 않다. 각 사람의 행복은 동등하게 계산되며, 숫자가 결정한다. 비판자들은 이러한 논리에 골치 아픈 함의가 있다고 주장한다. 결과만이 중요하다면, 더 큰 집단에 이익이 될 때마다 무고한 사람을 해치는 것이 허용되는 것처럼 보인다. 한 사람의 저축을 빼앗아 많은 사람을 먹이거나, 군중을 진정시키기 위해 무죄인 줄 아는 사람을 처벌하는 식이다. 그러나 그러한 행동이 옳다고 받아들이는 사람은 거의 없다. 대부분의 공리주의자는 그러한 경우는 드물며, 개인을 보호하는 규칙이 장기적으로 실제로 최상의 결과를 가져온다고 답한다. 그러나 긴장은 남는다. 결과만을 세는 도덕에는 거래할 수 없는 권리가 들어갈 자리가 없을지도 모른다.","passage":"A runaway trolley is speeding toward five workers on the track. You are standing beside a lever that can switch the trolley to a side track, where only one worker is standing. If you pull the lever, one person dies; if you do nothing, five die. Most people say they would pull the lever. The reasoning behind that answer is utilitarian: an action is right when it produces the greatest happiness for the greatest number, and one death is better than five.\n\nUtilitarianism, the moral theory behind this reasoning, judges actions by their consequences rather than by rules or intentions. What matters is the total outcome — how much suffering is prevented, how much well-being is created. From this point of view, the identity of the people involved does not matter; each person's happiness counts equally, and numbers decide.\n\nCritics argue that this logic has a troubling implication. If consequences are all that matter, then it seems permissible to harm an innocent person whenever doing so would benefit a larger group — to take one person's savings to feed many, or to punish someone known to be innocent in order to calm a crowd. ____ Most utilitarians reply that such cases are rare and that rules protecting individuals actually produce the best consequences in the long run. But the tension remains: a morality that counts only outcomes may have no room for rights that cannot be traded away.","points":2.5,"q":28,"stem":"글에 따르면, 공리주의에 대한 설명으로 맞는 것은?","translation":"폭주하는 트롤리가 선로 위의 다섯 명의 작업자를 향해 달리고 있다. 당신은 트롤리를 옆 선로로 바꿀 수 있는 레버 옆에 서 있다. 옆 선로에는 한 명의 작업자만 서 있다. 레버를 당기면 한 사람이 죽고, 아무것도 하지 않으면 다섯 사람이 죽는다. 대부분의 사람들은 레버를 당기겠다고 말한다. 그 답 뒤에 있는 추론은 공리주의이다. 행동은 가장 많은 사람에게 가장 큰 행복을 가져올 때 옳으며, 한 명의 죽음이 다섯 명의 죽음보다 낫다는 것이다. 이러한 추론 뒤에 있는 도덕 이론인 공리주의는 규칙이나 의도가 아니라 결과로 행동을 판단한다. 중요한 것은 전체 결과이다. 얼마나 많은 고통이 예방되고, 얼마나 많은 행복이 만들어지는가. 이러한 관점에서 관련된 사람들의 정체성은 중요하지 않다. 각 사람의 행복은 동등하게 계산되며, 숫자가 결정한다. 비판자들은 이러한 논리에 골치 아픈 함의가 있다고 주장한다. 결과만이 중요하다면, 더 큰 집단에 이익이 될 때마다 무고한 사람을 해치는 것이 허용되는 것처럼 보인다. 한 사람의 저축을 빼앗아 많은 사람을 먹이거나, 군중을 진정시키기 위해 무죄인 줄 아는 사람을 처벌하는 식이다. 그러나 그러한 행동이 옳다고 받아들이는 사람은 거의 없다. 대부분의 공리주의자는 그러한 경우는 드물며, 개인을 보호하는 규칙이 장기적으로 실제로 최상의 결과를 가져온다고 답한다. 그러나 긴장은 남는다. 결과만을 세는 도덕에는 거래할 수 없는 권리가 들어갈 자리가 없을지도 모른다.","type":"reading"},{"answer":4,"choices":["All cultural practices should be accepted without criticism.","Anthropologists should judge other cultures by their own standards.","Slavery can be justified in some cultural contexts.","Cultural relativism urges understanding cultures on their own terms, but it raises questions about universal judgment."],"explanation":"[핵심 단서] 첫 문단에서 상대주의를 'a society's beliefs and practices can only be understood within that society's own context'라고 정의하고, 셋째 문단에서 'how can anyone condemn practices such as slavery?'라는 어려운 질문을 제기한 뒤 옹호자들의 답변으로 글을 맺는다. 글 전체가 정의와 문제 제기의 균형이다. [선지 소거] 정답 ④은 정의(자기 기준으로 이해)와 문제 제기(보편적 판단의 어려움)를 모두 담은 요약이다. 오답 ①은 'without criticism'이라는 절대 표현이 틀렸다. 옹호자들은 상대주의가 판단을 거부하는 것이 아니라 이해의 방법이라고 답한다. 오답 ②은 상대주의가 반대하는 자문화중심주의의 입장이다. 오답 ③은 글에 없는 내용이다. 노예제도는 비판의 예시로 등장할 뿐, 정당화할 수 있다고 한 적이 없다. [출제 함정] 상대주의를 '무조건 수용'으로 오해하게 하고, 비판자가 제기한 예시(노예제도)를 글쓴이의 주장으로 착각하게 만드는 함정이다. [한국어 전체 해석] 인류학자들이 자신들과 매우 다른 사회를 처음 연구했을 때, 그들은 문제에 직면했다. 낯설거나 심지어 충격적으로 보이는 관습을 어떻게 판단해야 하는가? 영향력 있는 한 가지 답은 문화상대주의였다. 한 사회의 믿음과 관행은 그 사회 자체의 맥락 안에서만 이해할 수 있으며, 외부의 어떤 기준도 그것이 옳은지 그른지를 선언할 수 없다는 생각이다. 한 관점에서 잔인해 보이는 관행이 다른 관점에서는 중요한 목적을 가질 수 있다. 상대주의는 부분적으로 자문화중심주의에 대한 반응이었다. 자문화중심주의란 다른 문화를 자신의 기준으로 판단하는 습관이다. 초기의 인류학자들은 그 습관이 얼마나 쉽게 거만한 태도를 낳는지 보았다. 외국인들은 다르게 산다는 이유만으로 '원시적'이거나 '후진적'이라고 묘사되었다. 모든 문화는 각자의 기준으로 판단해야 한다고 주장함으로써 상대주의자들은 경멸을 이해로 대체하고자 했다. 그러나 이 교리는 어려운 질문을 제기한다. 어떤 문화도 외부에서 판단할 수 없다면, 노예제도나 소수자에 대한 박해와 같은 관행을 어떻게 비난할 수 있는가? 비판자들은 상대주의를 극단까지 밀어붙이면 보편적 인권을 옹호할 근거가 남지 않는다고 주장한다. 옹호자들은 상대주의는 판단을 거부하는 것이 아니라 이해하기 위한 방법이라고 답한다. 먼저 맥락 안에서 관행을 이해하려고 노력한 뒤에야 그것이 옹호될 수 있는지 결정할 수 있다는 것이다.","passage":"When anthropologists first studied societies very different from their own, they faced a problem: how should they judge customs they found strange or even shocking? One influential answer was cultural relativism — the idea that a society's beliefs and practices can only be understood within that society's own context, and that no outside standard can declare them right or wrong. A practice that looks cruel from one point of view may serve an important purpose in another.\n\nRelativism was in part a reaction against ethnocentrism, the habit of judging other cultures by one's own norms. Early anthropologists saw how easily that habit produced a [u]condescending[/u] attitude: foreign peoples were described as 'primitive' or 'backward' simply because they lived differently. By insisting that every culture must be judged on its own terms, relativists hoped to replace contempt with understanding.\n\nYet the doctrine raises a difficult question. If no culture can be judged from outside, then how can anyone condemn practices such as slavery or the persecution of minorities? Critics argue that relativism, taken to its extreme, leaves no ground for defending universal human rights. Defenders reply that relativism is a method for understanding, not a refusal to judge: we can first try to understand a practice on its own terms, and only then decide whether it can be defended.","points":3,"q":29,"stem":"글의 주제로 가장 적절한 것은?","translation":"인류학자들이 자신들과 매우 다른 사회를 처음 연구했을 때, 그들은 문제에 직면했다. 낯설거나 심지어 충격적으로 보이는 관습을 어떻게 판단해야 하는가? 영향력 있는 한 가지 답은 문화상대주의였다. 한 사회의 믿음과 관행은 그 사회 자체의 맥락 안에서만 이해할 수 있으며, 외부의 어떤 기준도 그것이 옳은지 그른지를 선언할 수 없다는 생각이다. 한 관점에서 잔인해 보이는 관행이 다른 관점에서는 중요한 목적을 가질 수 있다. 상대주의는 부분적으로 자문화중심주의에 대한 반응이었다. 자문화중심주의란 다른 문화를 자신의 기준으로 판단하는 습관이다. 초기의 인류학자들은 그 습관이 얼마나 쉽게 거만한 태도를 낳는지 보았다. 외국인들은 다르게 산다는 이유만으로 '원시적'이거나 '후진적'이라고 묘사되었다. 모든 문화는 각자의 기준으로 판단해야 한다고 주장함으로써 상대주의자들은 경멸을 이해로 대체하고자 했다. 그러나 이 교리는 어려운 질문을 제기한다. 어떤 문화도 외부에서 판단할 수 없다면, 노예제도나 소수자에 대한 박해와 같은 관행을 어떻게 비난할 수 있는가? 비판자들은 상대주의를 극단까지 밀어붙이면 보편적 인권을 옹호할 근거가 남지 않는다고 주장한다. 옹호자들은 상대주의는 판단을 거부하는 것이 아니라 이해하기 위한 방법이라고 답한다. 먼저 맥락 안에서 관행을 이해하려고 노력한 뒤에야 그것이 옹호될 수 있는지 결정할 수 있다는 것이다.","type":"reading"},{"answer":2,"choices":["No cultural practice can ever be criticized by outsiders.","Relativism is a way of understanding first, not a refusal to make judgments.","Universal human rights do not exist.","Ethnocentrism is the best way to study other cultures."],"explanation":"[핵심 단서] 마지막 문장: 'Defenders reply that relativism is a method for understanding, not a refusal to judge: we can first try to understand a practice on its own terms, and only then decide whether it can be defended.' [선지 소거] 정답 ②은 위 문장을 그대로 요약한다. 오답 ①은 비판자들이 제기하는 우려(극단적 상대주의라면 판단 근거가 없다)를 옹호자의 주장으로 뒤바꾼 것이다. 오답 ③은 글에 없는 내용이다. 비판자들은 상대주의가 인권 옹호의 근거를 없앤다고 '우려'할 뿐, 인권이 존재하지 않는다고 주장하지 않는다. 오답 ④은 글과 정반대이다. 상대주의는 자문화중심주의에 대한 '반응'으로 등장했다. [출제 함정] 비판자의 우려와 옹호자의 답변을 뒤섞는 함정이다. '누가, 무엇을 주장했는가'를 문단 끝까지 확인해야 한다. [한국어 전체 해석] 인류학자들이 자신들과 매우 다른 사회를 처음 연구했을 때, 그들은 문제에 직면했다. 낯설거나 심지어 충격적으로 보이는 관습을 어떻게 판단해야 하는가? 영향력 있는 한 가지 답은 문화상대주의였다. 한 사회의 믿음과 관행은 그 사회 자체의 맥락 안에서만 이해할 수 있으며, 외부의 어떤 기준도 그것이 옳은지 그른지를 선언할 수 없다는 생각이다. 한 관점에서 잔인해 보이는 관행이 다른 관점에서는 중요한 목적을 가질 수 있다. 상대주의는 부분적으로 자문화중심주의에 대한 반응이었다. 자문화중심주의란 다른 문화를 자신의 기준으로 판단하는 습관이다. 초기의 인류학자들은 그 습관이 얼마나 쉽게 거만한 태도를 낳는지 보았다. 외국인들은 다르게 산다는 이유만으로 '원시적'이거나 '후진적'이라고 묘사되었다. 모든 문화는 각자의 기준으로 판단해야 한다고 주장함으로써 상대주의자들은 경멸을 이해로 대체하고자 했다. 그러나 이 교리는 어려운 질문을 제기한다. 어떤 문화도 외부에서 판단할 수 없다면, 노예제도나 소수자에 대한 박해와 같은 관행을 어떻게 비난할 수 있는가? 비판자들은 상대주의를 극단까지 밀어붙이면 보편적 인권을 옹호할 근거가 남지 않는다고 주장한다. 옹호자들은 상대주의는 판단을 거부하는 것이 아니라 이해하기 위한 방법이라고 답한다. 먼저 맥락 안에서 관행을 이해하려고 노력한 뒤에야 그것이 옹호될 수 있는지 결정할 수 있다는 것이다.","passage":"When anthropologists first studied societies very different from their own, they faced a problem: how should they judge customs they found strange or even shocking? One influential answer was cultural relativism — the idea that a society's beliefs and practices can only be understood within that society's own context, and that no outside standard can declare them right or wrong. A practice that looks cruel from one point of view may serve an important purpose in another.\n\nRelativism was in part a reaction against ethnocentrism, the habit of judging other cultures by one's own norms. Early anthropologists saw how easily that habit produced a [u]condescending[/u] attitude: foreign peoples were described as 'primitive' or 'backward' simply because they lived differently. By insisting that every culture must be judged on its own terms, relativists hoped to replace contempt with understanding.\n\nYet the doctrine raises a difficult question. If no culture can be judged from outside, then how can anyone condemn practices such as slavery or the persecution of minorities? Critics argue that relativism, taken to its extreme, leaves no ground for defending universal human rights. Defenders reply that relativism is a method for understanding, not a refusal to judge: we can first try to understand a practice on its own terms, and only then decide whether it can be defended.","points":2.5,"q":30,"stem":"글에 따르면, 문화상대주의 옹호자들이 주장하는 바로 가장 적절한 것은?","translation":"인류학자들이 자신들과 매우 다른 사회를 처음 연구했을 때, 그들은 문제에 직면했다. 낯설거나 심지어 충격적으로 보이는 관습을 어떻게 판단해야 하는가? 영향력 있는 한 가지 답은 문화상대주의였다. 한 사회의 믿음과 관행은 그 사회 자체의 맥락 안에서만 이해할 수 있으며, 외부의 어떤 기준도 그것이 옳은지 그른지를 선언할 수 없다는 생각이다. 한 관점에서 잔인해 보이는 관행이 다른 관점에서는 중요한 목적을 가질 수 있다. 상대주의는 부분적으로 자문화중심주의에 대한 반응이었다. 자문화중심주의란 다른 문화를 자신의 기준으로 판단하는 습관이다. 초기의 인류학자들은 그 습관이 얼마나 쉽게 거만한 태도를 낳는지 보았다. 외국인들은 다르게 산다는 이유만으로 '원시적'이거나 '후진적'이라고 묘사되었다. 모든 문화는 각자의 기준으로 판단해야 한다고 주장함으로써 상대주의자들은 경멸을 이해로 대체하고자 했다. 그러나 이 교리는 어려운 질문을 제기한다. 어떤 문화도 외부에서 판단할 수 없다면, 노예제도나 소수자에 대한 박해와 같은 관행을 어떻게 비난할 수 있는가? 비판자들은 상대주의를 극단까지 밀어붙이면 보편적 인권을 옹호할 근거가 남지 않는다고 주장한다. 옹호자들은 상대주의는 판단을 거부하는 것이 아니라 이해하기 위한 방법이라고 답한다. 먼저 맥락 안에서 관행을 이해하려고 노력한 뒤에야 그것이 옹호될 수 있는지 결정할 수 있다는 것이다.","type":"reading"},{"answer":3,"choices":["showing deep respect","showing complete indifference","showing a superior attitude","showing open hostility"],"explanation":"[핵심 단서] 'foreign peoples were described as 'primitive' or 'backward' simply because they lived differently'라는 뒤 문장이 condescending한 태도의 내용이다. 다른 민족을 '원시적','후진적'이라 부르는 것은 우월한 위치에서 내려다보는 태도이다. [선지 소거] 정답 ③ 'showing a superior attitude'(우월한 태도를 보이는 것)가 condescending(거만한, 우월감을 드러내는)의 뜻이다. 오답 ① showing deep respect(깊은 존중을 보이는 것)는 정반대 의미이다. 오답 ② showing complete indifference(완전한 무관심을 보이는 것)는 태도의 무관심을 뜻할 뿐, 우월감과는 다르다. 오답 ④ showing open hostility(노골적인 적대감을 보이는 것)는 적대감을 뜻하는데, condescending은 적대가 아니라 위에서 내려다보는 우월감이다. [출제 함정] 'primitive','backward'라는 부정적 단어에 끌려 hostility를 고르기 쉬운 함정이다. condescending의 핵심은 적의가 아니라 우월감이다. [한국어 전체 해석] 인류학자들이 자신들과 매우 다른 사회를 처음 연구했을 때, 그들은 문제에 직면했다. 낯설거나 심지어 충격적으로 보이는 관습을 어떻게 판단해야 하는가? 영향력 있는 한 가지 답은 문화상대주의였다. 한 사회의 믿음과 관행은 그 사회 자체의 맥락 안에서만 이해할 수 있으며, 외부의 어떤 기준도 그것이 옳은지 그른지를 선언할 수 없다는 생각이다. 한 관점에서 잔인해 보이는 관행이 다른 관점에서는 중요한 목적을 가질 수 있다. 상대주의는 부분적으로 자문화중심주의에 대한 반응이었다. 자문화중심주의란 다른 문화를 자신의 기준으로 판단하는 습관이다. 초기의 인류학자들은 그 습관이 얼마나 쉽게 거만한 태도를 낳는지 보았다. 외국인들은 다르게 산다는 이유만으로 '원시적'이거나 '후진적'이라고 묘사되었다. 모든 문화는 각자의 기준으로 판단해야 한다고 주장함으로써 상대주의자들은 경멸을 이해로 대체하고자 했다. 그러나 이 교리는 어려운 질문을 제기한다. 어떤 문화도 외부에서 판단할 수 없다면, 노예제도나 소수자에 대한 박해와 같은 관행을 어떻게 비난할 수 있는가? 비판자들은 상대주의를 극단까지 밀어붙이면 보편적 인권을 옹호할 근거가 남지 않는다고 주장한다. 옹호자들은 상대주의는 판단을 거부하는 것이 아니라 이해하기 위한 방법이라고 답한다. 먼저 맥락 안에서 관행을 이해하려고 노력한 뒤에야 그것이 옹호될 수 있는지 결정할 수 있다는 것이다.","passage":"When anthropologists first studied societies very different from their own, they faced a problem: how should they judge customs they found strange or even shocking? One influential answer was cultural relativism — the idea that a society's beliefs and practices can only be understood within that society's own context, and that no outside standard can declare them right or wrong. A practice that looks cruel from one point of view may serve an important purpose in another.\n\nRelativism was in part a reaction against ethnocentrism, the habit of judging other cultures by one's own norms. Early anthropologists saw how easily that habit produced a [u]condescending[/u] attitude: foreign peoples were described as 'primitive' or 'backward' simply because they lived differently. By insisting that every culture must be judged on its own terms, relativists hoped to replace contempt with understanding.\n\nYet the doctrine raises a difficult question. If no culture can be judged from outside, then how can anyone condemn practices such as slavery or the persecution of minorities? Critics argue that relativism, taken to its extreme, leaves no ground for defending universal human rights. Defenders reply that relativism is a method for understanding, not a refusal to judge: we can first try to understand a practice on its own terms, and only then decide whether it can be defended.","points":3,"q":31,"stem":"밑줄 친 단어 condescending과 가장 가까운 뜻은?","translation":"인류학자들이 자신들과 매우 다른 사회를 처음 연구했을 때, 그들은 문제에 직면했다. 낯설거나 심지어 충격적으로 보이는 관습을 어떻게 판단해야 하는가? 영향력 있는 한 가지 답은 문화상대주의였다. 한 사회의 믿음과 관행은 그 사회 자체의 맥락 안에서만 이해할 수 있으며, 외부의 어떤 기준도 그것이 옳은지 그른지를 선언할 수 없다는 생각이다. 한 관점에서 잔인해 보이는 관행이 다른 관점에서는 중요한 목적을 가질 수 있다. 상대주의는 부분적으로 자문화중심주의에 대한 반응이었다. 자문화중심주의란 다른 문화를 자신의 기준으로 판단하는 습관이다. 초기의 인류학자들은 그 습관이 얼마나 쉽게 거만한 태도를 낳는지 보았다. 외국인들은 다르게 산다는 이유만으로 '원시적'이거나 '후진적'이라고 묘사되었다. 모든 문화는 각자의 기준으로 판단해야 한다고 주장함으로써 상대주의자들은 경멸을 이해로 대체하고자 했다. 그러나 이 교리는 어려운 질문을 제기한다. 어떤 문화도 외부에서 판단할 수 없다면, 노예제도나 소수자에 대한 박해와 같은 관행을 어떻게 비난할 수 있는가? 비판자들은 상대주의를 극단까지 밀어붙이면 보편적 인권을 옹호할 근거가 남지 않는다고 주장한다. 옹호자들은 상대주의는 판단을 거부하는 것이 아니라 이해하기 위한 방법이라고 답한다. 먼저 맥락 안에서 관행을 이해하려고 노력한 뒤에야 그것이 옹호될 수 있는지 결정할 수 있다는 것이다.","type":"reading"},{"answer":1,"choices":["Rationalists and empiricists disagreed about whether knowledge comes from reason or experience.","Descartes proved that our senses never deceive us.","Locke believed that all ideas are innate.","Modern philosophers have solved the debate completely."],"explanation":"[핵심 단서] 첫 문단에서 합리주의자는 'reason alone can discover truths'라고 했고, 둘째 문단에서 경험주의자는 'every idea comes from sensory experience'라고 했다. 셋째 문단은 현대 철학이 논쟁을 넘어섰다고 하면서도 질문이 남았다고 말한다. 글 전체가 이 대조를 중심으로 전개된다. [선지 소거] 정답 ①은 두 진영의 대립을 정확히 요약한다. 오답 ②은 첫 문단과 정반대이다. 데카르트는 'even if all our senses deceived us'라는 가정에서 출발했다. 오답 ③은 로크의 주장과 정반대이다. 로크는 선천적 관념이 없다고 했다. 오답 ④은 셋째 문단과 맞지 않는다. 현대 철학이 논쟁을 넘어섰다고 했지, 완전히 해결했다고 하지 않았으며, 'a lasting question'이 남았다고 했다. [출제 함정] 두 진영의 주장을 서로 뒤바꾼 선지(②, ③)와, 'moved beyond the dispute'를 'solved completely'로 과장한 선지(④)가 함정이다. [한국어 전체 해석] 경험 없이도 무엇인가를 알 수 있을까? 17세기의 합리주의자들은 그렇다고 답했다. 르네 데카르트는 어떤 관념들은 선천적이라고 주장했다. 태어날 때부터 마음속에 내장되어 있으며, 이성만으로 세상에 대한 진리를 발견할 수 있다는 것이다. 그의 유명한 주장 '나는 생각한다, 고로 존재한다'는 모든 감각이 우리를 속인다 해도 적어도 한 가지는 확실하게 알 수 있음을 보여주기 위한 것이었다. 그러한 확실한 출발점들로부터 지식을 연역을 통해 한 걸음씩 조심스럽게 쌓을 수 있다고 그는 믿었다. 경험주의자들은 동의하지 않았다. 존 로크는 태어날 때의 마음은 타불라 라사, 즉 백지 상태이며, 모든 관념은 감각적 경험에서 온다고 주장했다. 이러한 관점에서 선천적인 관념은 없다. 가장 추상적인 개념조차 우리가 보고, 듣고, 만진 것들로부터 쌓아 올린 것이다. 합리주의가 이성을 신뢰했다면, 경험주의는 관찰을 신뢰했다. 현대 철학은 대체로 이 논쟁을 넘어섰다. 오늘날 대부분의 사상가는 마음이 패턴을 인식하는 능력 같은 어떤 구조를 경험에 가져온다는 점을 인정하면서도, 지식의 내용은 경험에 달려 있다고 주장한다. 그러나 이 논쟁은 오래 남는 질문을 남겼다. 우리가 무엇을 안다고 주장할 때, 그 지식 중 얼마나 많은 것이 세상에서 오고, 얼마나 많은 것이 마음 자체에서 오는가?","passage":"Can we know anything without experience? The rationalists of the seventeenth century said yes. René Descartes argued that some ideas are [u]innate[/u] — built into the mind from birth — and that reason alone can discover truths about the world. His famous claim, 'I think, therefore I am,' was meant to show that at least one thing could be known with certainty, even if all our senses deceived us. From such secure starting points, he believed, knowledge could be built by deduction, step by careful step.\n\nThe empiricists disagreed. John Locke argued that the mind at birth is a tabula rasa, a blank slate, and that every idea comes from sensory experience. On this view, there are no innate ideas: even our most abstract concepts are built up from what we have seen, heard, and touched. If rationalism trusted reason, empiricism trusted observation.\n\nModern philosophy has largely moved beyond the dispute. Most thinkers today accept that the mind brings some structure to experience — the ability to recognize patterns, for example — while insisting that the content of knowledge depends on experience. The debate, however, left a lasting question: when we claim to know something, how much of that knowledge comes from the world, and how much from the mind itself?","points":2.5,"q":32,"stem":"글의 주제로 가장 적절한 것은?","translation":"경험 없이도 무엇인가를 알 수 있을까? 17세기의 합리주의자들은 그렇다고 답했다. 르네 데카르트는 어떤 관념들은 선천적이라고 주장했다. 태어날 때부터 마음속에 내장되어 있으며, 이성만으로 세상에 대한 진리를 발견할 수 있다는 것이다. 그의 유명한 주장 '나는 생각한다, 고로 존재한다'는 모든 감각이 우리를 속인다 해도 적어도 한 가지는 확실하게 알 수 있음을 보여주기 위한 것이었다. 그러한 확실한 출발점들로부터 지식을 연역을 통해 한 걸음씩 조심스럽게 쌓을 수 있다고 그는 믿었다. 경험주의자들은 동의하지 않았다. 존 로크는 태어날 때의 마음은 타불라 라사, 즉 백지 상태이며, 모든 관념은 감각적 경험에서 온다고 주장했다. 이러한 관점에서 선천적인 관념은 없다. 가장 추상적인 개념조차 우리가 보고, 듣고, 만진 것들로부터 쌓아 올린 것이다. 합리주의가 이성을 신뢰했다면, 경험주의는 관찰을 신뢰했다. 현대 철학은 대체로 이 논쟁을 넘어섰다. 오늘날 대부분의 사상가는 마음이 패턴을 인식하는 능력 같은 어떤 구조를 경험에 가져온다는 점을 인정하면서도, 지식의 내용은 경험에 달려 있다고 주장한다. 그러나 이 논쟁은 오래 남는 질문을 남겼다. 우리가 무엇을 안다고 주장할 때, 그 지식 중 얼마나 많은 것이 세상에서 오고, 얼마나 많은 것이 마음 자체에서 오는가?","type":"reading"},{"answer":4,"choices":["Empiricists trusted reason more than observation.","Empiricists argued that the mind is born with innate ideas.","Empiricists denied that people can recognize patterns.","Empiricists believed that all ideas come from sensory experience."],"explanation":"[핵심 단서] 둘째 문단: 'John Locke argued that the mind at birth is a tabula rasa, a blank slate, and that every idea comes from sensory experience.' [선지 소거] 정답 ④은 위 문장을 그대로 요약한다. 오답 ①은 'If rationalism trusted reason, empiricism trusted observation'과 정반대이다. 오답 ②은 로크의 주장과 정반대이다. 경험주의자는 선천적 관념이 없다고 했다. 오답 ③은 셋째 문단의 내용과 무관하다. 패턴 인식 능력은 현대 사상가들이 마음의 구조로 인정하는 것이지, 경험주의자들이 부정한 것이 아니다. [출제 함정] 두 진영의 주장을 뒤바꾼 선지(①, ②)와, 다른 문단의 내용을 끌어온 선지(③)가 함정이다. [한국어 전체 해석] 경험 없이도 무엇인가를 알 수 있을까? 17세기의 합리주의자들은 그렇다고 답했다. 르네 데카르트는 어떤 관념들은 선천적이라고 주장했다. 태어날 때부터 마음속에 내장되어 있으며, 이성만으로 세상에 대한 진리를 발견할 수 있다는 것이다. 그의 유명한 주장 '나는 생각한다, 고로 존재한다'는 모든 감각이 우리를 속인다 해도 적어도 한 가지는 확실하게 알 수 있음을 보여주기 위한 것이었다. 그러한 확실한 출발점들로부터 지식을 연역을 통해 한 걸음씩 조심스럽게 쌓을 수 있다고 그는 믿었다. 경험주의자들은 동의하지 않았다. 존 로크는 태어날 때의 마음은 타불라 라사, 즉 백지 상태이며, 모든 관념은 감각적 경험에서 온다고 주장했다. 이러한 관점에서 선천적인 관념은 없다. 가장 추상적인 개념조차 우리가 보고, 듣고, 만진 것들로부터 쌓아 올린 것이다. 합리주의가 이성을 신뢰했다면, 경험주의는 관찰을 신뢰했다. 현대 철학은 대체로 이 논쟁을 넘어섰다. 오늘날 대부분의 사상가는 마음이 패턴을 인식하는 능력 같은 어떤 구조를 경험에 가져온다는 점을 인정하면서도, 지식의 내용은 경험에 달려 있다고 주장한다. 그러나 이 논쟁은 오래 남는 질문을 남겼다. 우리가 무엇을 안다고 주장할 때, 그 지식 중 얼마나 많은 것이 세상에서 오고, 얼마나 많은 것이 마음 자체에서 오는가?","passage":"Can we know anything without experience? The rationalists of the seventeenth century said yes. René Descartes argued that some ideas are [u]innate[/u] — built into the mind from birth — and that reason alone can discover truths about the world. His famous claim, 'I think, therefore I am,' was meant to show that at least one thing could be known with certainty, even if all our senses deceived us. From such secure starting points, he believed, knowledge could be built by deduction, step by careful step.\n\nThe empiricists disagreed. John Locke argued that the mind at birth is a tabula rasa, a blank slate, and that every idea comes from sensory experience. On this view, there are no innate ideas: even our most abstract concepts are built up from what we have seen, heard, and touched. If rationalism trusted reason, empiricism trusted observation.\n\nModern philosophy has largely moved beyond the dispute. Most thinkers today accept that the mind brings some structure to experience — the ability to recognize patterns, for example — while insisting that the content of knowledge depends on experience. The debate, however, left a lasting question: when we claim to know something, how much of that knowledge comes from the world, and how much from the mind itself?","points":3,"q":33,"stem":"글에 따르면, 경험주의에 대한 설명으로 맞는 것은?","translation":"경험 없이도 무엇인가를 알 수 있을까? 17세기의 합리주의자들은 그렇다고 답했다. 르네 데카르트는 어떤 관념들은 선천적이라고 주장했다. 태어날 때부터 마음속에 내장되어 있으며, 이성만으로 세상에 대한 진리를 발견할 수 있다는 것이다. 그의 유명한 주장 '나는 생각한다, 고로 존재한다'는 모든 감각이 우리를 속인다 해도 적어도 한 가지는 확실하게 알 수 있음을 보여주기 위한 것이었다. 그러한 확실한 출발점들로부터 지식을 연역을 통해 한 걸음씩 조심스럽게 쌓을 수 있다고 그는 믿었다. 경험주의자들은 동의하지 않았다. 존 로크는 태어날 때의 마음은 타불라 라사, 즉 백지 상태이며, 모든 관념은 감각적 경험에서 온다고 주장했다. 이러한 관점에서 선천적인 관념은 없다. 가장 추상적인 개념조차 우리가 보고, 듣고, 만진 것들로부터 쌓아 올린 것이다. 합리주의가 이성을 신뢰했다면, 경험주의는 관찰을 신뢰했다. 현대 철학은 대체로 이 논쟁을 넘어섰다. 오늘날 대부분의 사상가는 마음이 패턴을 인식하는 능력 같은 어떤 구조를 경험에 가져온다는 점을 인정하면서도, 지식의 내용은 경험에 달려 있다고 주장한다. 그러나 이 논쟁은 오래 남는 질문을 남겼다. 우리가 무엇을 안다고 주장할 때, 그 지식 중 얼마나 많은 것이 세상에서 오고, 얼마나 많은 것이 마음 자체에서 오는가?","type":"reading"},{"answer":2,"choices":["learned","inborn","observed","doubtful"],"explanation":"[핵심 단서] 'some ideas are [u]innate[/u] — built into the mind from birth'라는 대시 뒤의 설명이 뜻을 직접 알려준다. 태어날 때부터 마음에 내장된 것이라는 뜻이다. 또한 둘째 문단의 'there are no innate ideas'와 로크의 백지 상태가 대조를 이룬다. [선지 소거] 정답 ② inborn(타고난)이 innate의 가장 가까운 동의어이다. 오답 ① learned(배운)는 정반대이다. 로크의 주장에 따르면 모든 관념은 배운 것이지만, 데카르트의 innate은 배운 것이 아니다. 오답 ③ observed(관찰된)는 경험에서 온 것을 뜻하므로 경험주의 쪽에 가깝다. 오답 ④ doubtful(의심스러운)은 확실성과 관련된 말로, innate의 뜻과 무관하다. [출제 함정] 대시 뒤의 설명('built into the mind from birth')을 읽지 않고 어감만으로 고르게 만드는 함정이다. [한국어 전체 해석] 경험 없이도 무엇인가를 알 수 있을까? 17세기의 합리주의자들은 그렇다고 답했다. 르네 데카르트는 어떤 관념들은 선천적이라고 주장했다. 태어날 때부터 마음속에 내장되어 있으며, 이성만으로 세상에 대한 진리를 발견할 수 있다는 것이다. 그의 유명한 주장 '나는 생각한다, 고로 존재한다'는 모든 감각이 우리를 속인다 해도 적어도 한 가지는 확실하게 알 수 있음을 보여주기 위한 것이었다. 그러한 확실한 출발점들로부터 지식을 연역을 통해 한 걸음씩 조심스럽게 쌓을 수 있다고 그는 믿었다. 경험주의자들은 동의하지 않았다. 존 로크는 태어날 때의 마음은 타불라 라사, 즉 백지 상태이며, 모든 관념은 감각적 경험에서 온다고 주장했다. 이러한 관점에서 선천적인 관념은 없다. 가장 추상적인 개념조차 우리가 보고, 듣고, 만진 것들로부터 쌓아 올린 것이다. 합리주의가 이성을 신뢰했다면, 경험주의는 관찰을 신뢰했다. 현대 철학은 대체로 이 논쟁을 넘어섰다. 오늘날 대부분의 사상가는 마음이 패턴을 인식하는 능력 같은 어떤 구조를 경험에 가져온다는 점을 인정하면서도, 지식의 내용은 경험에 달려 있다고 주장한다. 그러나 이 논쟁은 오래 남는 질문을 남겼다. 우리가 무엇을 안다고 주장할 때, 그 지식 중 얼마나 많은 것이 세상에서 오고, 얼마나 많은 것이 마음 자체에서 오는가?","passage":"Can we know anything without experience? The rationalists of the seventeenth century said yes. René Descartes argued that some ideas are [u]innate[/u] — built into the mind from birth — and that reason alone can discover truths about the world. His famous claim, 'I think, therefore I am,' was meant to show that at least one thing could be known with certainty, even if all our senses deceived us. From such secure starting points, he believed, knowledge could be built by deduction, step by careful step.\n\nThe empiricists disagreed. John Locke argued that the mind at birth is a tabula rasa, a blank slate, and that every idea comes from sensory experience. On this view, there are no innate ideas: even our most abstract concepts are built up from what we have seen, heard, and touched. If rationalism trusted reason, empiricism trusted observation.\n\nModern philosophy has largely moved beyond the dispute. Most thinkers today accept that the mind brings some structure to experience — the ability to recognize patterns, for example — while insisting that the content of knowledge depends on experience. The debate, however, left a lasting question: when we claim to know something, how much of that knowledge comes from the world, and how much from the mind itself?","points":2.5,"q":34,"stem":"밑줄 친 단어 innate와 가장 가까운 뜻은?","translation":"경험 없이도 무엇인가를 알 수 있을까? 17세기의 합리주의자들은 그렇다고 답했다. 르네 데카르트는 어떤 관념들은 선천적이라고 주장했다. 태어날 때부터 마음속에 내장되어 있으며, 이성만으로 세상에 대한 진리를 발견할 수 있다는 것이다. 그의 유명한 주장 '나는 생각한다, 고로 존재한다'는 모든 감각이 우리를 속인다 해도 적어도 한 가지는 확실하게 알 수 있음을 보여주기 위한 것이었다. 그러한 확실한 출발점들로부터 지식을 연역을 통해 한 걸음씩 조심스럽게 쌓을 수 있다고 그는 믿었다. 경험주의자들은 동의하지 않았다. 존 로크는 태어날 때의 마음은 타불라 라사, 즉 백지 상태이며, 모든 관념은 감각적 경험에서 온다고 주장했다. 이러한 관점에서 선천적인 관념은 없다. 가장 추상적인 개념조차 우리가 보고, 듣고, 만진 것들로부터 쌓아 올린 것이다. 합리주의가 이성을 신뢰했다면, 경험주의는 관찰을 신뢰했다. 현대 철학은 대체로 이 논쟁을 넘어섰다. 오늘날 대부분의 사상가는 마음이 패턴을 인식하는 능력 같은 어떤 구조를 경험에 가져온다는 점을 인정하면서도, 지식의 내용은 경험에 달려 있다고 주장한다. 그러나 이 논쟁은 오래 남는 질문을 남겼다. 우리가 무엇을 안다고 주장할 때, 그 지식 중 얼마나 많은 것이 세상에서 오고, 얼마나 많은 것이 마음 자체에서 오는가?","type":"reading"},{"answer":3,"choices":["Individualism is superior to collectivism in every respect.","East Asian societies never value personal achievement.","Individualism and collectivism each have strengths and limits, and people use both depending on the situation.","Americans succeed only through individual effort."],"explanation":"[핵심 단서] 둘째 문단에서 'Neither outlook is simply better'라고 하며 양쪽의 장단점을 서술하고, 셋째 문단에서 'people move between individualist and collectivist attitudes depending on the situation'이라고 결론짓는다. [선지 소거] 정답 ③은 양쪽의 장단점과 상황에 따른 사용을 모두 담은 요약이다. 오답 ①은 'Neither outlook is simply better'와 정반대이다. 오답 ②은 'never'라는 절대 표현이 틀렸다. 글은 동아시아 사회의 답이 가족·스승·동료를 '더 언급할 가능성이 크다'고 했을 뿐, 개인 성취를 전혀 중시하지 않는다고 하지 않았다. 오답 ④은 'only'라는 절대 표현이 틀렸다. 글은 미국인의 답이 개인 노력을 '종종' 언급한다고 했을 뿐, 그것만이 성공의 원인이라고 하지 않았다. [출제 함정] 'more likely'(더 가능성이 크다) 같은 완곡 표현을 'never','only' 같은 절대 표현으로 뒤바꾼 선지가 함정이다. [한국어 전체 해석] 미국인에게 어떤 사람이 성공하게 만드는 것이 무엇인지 물으면, 그 답은 흔히 노력, 재능, 결단력을 언급한다. 이야기의 주인공은 개인이다. 개인의 노력으로 일어서는 자수성가한 사람이다. 같은 질문을 많은 동아시아 사회에서 하면, 답은 가족의 지원, 좋은 스승, 동료들의 도움을 언급할 가능성이 더 크다. 이러한 차이는 개인주의와 집단주의 사이의 더 깊은 대조를 반영한다. 개인주의는 개인의 자율성을 중시한다. 자신의 길을 선택하고, 자신의 생각을 말하고, 자신의 성취로 평가받을 권리이다. 집단주의는 상호의존을 중시한다. 가족과 집단에 대한 충성, 타인과의 조화, 공동체에 대한 의무감이다. 어느 관점도 단순히 더 나은 것은 아니다. 개인주의 사회는 창의성과 자기표현을 장려하는 경향이 있지만, 사람들을 고립시킬 수도 있다. 집단주의 사회는 강한 사회적 지지를 제공하지만, 개인이 집단을 위해 개인적인 목표를 희생하도록 압박할 수 있다. 심리학자들은 이제 이러한 대조를 동양과 서양 사이의 단순한 구분으로 취급하는 것에 대해 경고한다. 모든 사회 안에서 사람들은 상황에 따라 개인주의적 태도와 집단주의적 태도 사이를 오간다. 직장에서 단호하게, 집에서는 충성스럽게. 문제는 어떤 문화가 어느 쪽에 속하는가가 아니라, 각 사고방식이 언제 사람들에게 가장 도움이 되는가이다.","passage":"Ask an American what makes a person successful, and the answer will often mention hard work, talent, and determination. The hero of the story is the individual: a self-made person who rises by personal effort. Ask the same question in many East Asian societies, and the answer is more likely to mention family support, good teachers, and the help of colleagues. The difference reflects a deeper contrast between individualism and collectivism.\n\nIndividualism values personal autonomy: the right to choose one's own path, to speak one's mind, and to be judged by one's own achievements. Collectivism values interdependence: loyalty to family and group, harmony with others, and a sense of duty to the community. Neither outlook is simply better. Individualist societies tend to encourage creativity and self-expression, but they can also leave people isolated. Collectivist societies offer strong social support, but they can press individuals to sacrifice personal goals for the group.\n\nPsychologists now caution against treating the contrast as a simple divide between East and West. Within every society, people move between individualist and collectivist attitudes depending on the situation — assertive at work, loyal at home. The question is not which side a culture belongs to, but when each way of thinking serves people best.","points":3,"q":35,"stem":"글의 주제로 가장 적절한 것은?","translation":"미국인에게 어떤 사람이 성공하게 만드는 것이 무엇인지 물으면, 그 답은 흔히 노력, 재능, 결단력을 언급한다. 이야기의 주인공은 개인이다. 개인의 노력으로 일어서는 자수성가한 사람이다. 같은 질문을 많은 동아시아 사회에서 하면, 답은 가족의 지원, 좋은 스승, 동료들의 도움을 언급할 가능성이 더 크다. 이러한 차이는 개인주의와 집단주의 사이의 더 깊은 대조를 반영한다. 개인주의는 개인의 자율성을 중시한다. 자신의 길을 선택하고, 자신의 생각을 말하고, 자신의 성취로 평가받을 권리이다. 집단주의는 상호의존을 중시한다. 가족과 집단에 대한 충성, 타인과의 조화, 공동체에 대한 의무감이다. 어느 관점도 단순히 더 나은 것은 아니다. 개인주의 사회는 창의성과 자기표현을 장려하는 경향이 있지만, 사람들을 고립시킬 수도 있다. 집단주의 사회는 강한 사회적 지지를 제공하지만, 개인이 집단을 위해 개인적인 목표를 희생하도록 압박할 수 있다. 심리학자들은 이제 이러한 대조를 동양과 서양 사이의 단순한 구분으로 취급하는 것에 대해 경고한다. 모든 사회 안에서 사람들은 상황에 따라 개인주의적 태도와 집단주의적 태도 사이를 오간다. 직장에서 단호하게, 집에서는 충성스럽게. 문제는 어떤 문화가 어느 쪽에 속하는가가 아니라, 각 사고방식이 언제 사람들에게 가장 도움이 되는가이다.","type":"reading"},{"answer":1,"choices":["Individualist societies encourage creativity but can leave people isolated.","Collectivist societies have no sense of duty to the community.","Psychologists believe the East-West divide explains everything.","People in collectivist societies never act assertively."],"explanation":"[핵심 단서] 둘째 문단: 'Individualist societies tend to encourage creativity and self-expression, but they can also leave people isolated.' [선지 소거] 정답 ①은 위 문장을 그대로 요약한다. 오답 ②은 둘째 문단과 정반대이다. 집단주의는 공동체에 대한 의무감을 중시한다고 했다. 오답 ③은 셋째 문단과 정반대이다. 심리학자들은 동서 구분으로 단순하게 취급하는 것에 대해 '경고'한다고 했다. 오답 ④은 'never'라는 절대 표현이 틀렸다. 글은 사람들이 상황에 따라 단호하게 행동하기도 한다고 했으며, 집단주의 사회의 사람이 단호하지 않다고 한 적이 없다. [출제 함정] 'tend to'(~하는 경향이 있다) 같은 완곡 표현과 절대 표현의 차이를 묻는 함정이다. [한국어 전체 해석] 미국인에게 어떤 사람이 성공하게 만드는 것이 무엇인지 물으면, 그 답은 흔히 노력, 재능, 결단력을 언급한다. 이야기의 주인공은 개인이다. 개인의 노력으로 일어서는 자수성가한 사람이다. 같은 질문을 많은 동아시아 사회에서 하면, 답은 가족의 지원, 좋은 스승, 동료들의 도움을 언급할 가능성이 더 크다. 이러한 차이는 개인주의와 집단주의 사이의 더 깊은 대조를 반영한다. 개인주의는 개인의 자율성을 중시한다. 자신의 길을 선택하고, 자신의 생각을 말하고, 자신의 성취로 평가받을 권리이다. 집단주의는 상호의존을 중시한다. 가족과 집단에 대한 충성, 타인과의 조화, 공동체에 대한 의무감이다. 어느 관점도 단순히 더 나은 것은 아니다. 개인주의 사회는 창의성과 자기표현을 장려하는 경향이 있지만, 사람들을 고립시킬 수도 있다. 집단주의 사회는 강한 사회적 지지를 제공하지만, 개인이 집단을 위해 개인적인 목표를 희생하도록 압박할 수 있다. 심리학자들은 이제 이러한 대조를 동양과 서양 사이의 단순한 구분으로 취급하는 것에 대해 경고한다. 모든 사회 안에서 사람들은 상황에 따라 개인주의적 태도와 집단주의적 태도 사이를 오간다. 직장에서 단호하게, 집에서는 충성스럽게. 문제는 어떤 문화가 어느 쪽에 속하는가가 아니라, 각 사고방식이 언제 사람들에게 가장 도움이 되는가이다.","passage":"Ask an American what makes a person successful, and the answer will often mention hard work, talent, and determination. The hero of the story is the individual: a self-made person who rises by personal effort. Ask the same question in many East Asian societies, and the answer is more likely to mention family support, good teachers, and the help of colleagues. The difference reflects a deeper contrast between individualism and collectivism.\n\nIndividualism values personal autonomy: the right to choose one's own path, to speak one's mind, and to be judged by one's own achievements. Collectivism values interdependence: loyalty to family and group, harmony with others, and a sense of duty to the community. Neither outlook is simply better. Individualist societies tend to encourage creativity and self-expression, but they can also leave people isolated. Collectivist societies offer strong social support, but they can press individuals to sacrifice personal goals for the group.\n\nPsychologists now caution against treating the contrast as a simple divide between East and West. Within every society, people move between individualist and collectivist attitudes depending on the situation — assertive at work, loyal at home. The question is not which side a culture belongs to, but when each way of thinking serves people best.","points":2.5,"q":36,"stem":"글에 따르면, 개인주의와 집단주의에 대한 설명으로 맞는 것은?","translation":"미국인에게 어떤 사람이 성공하게 만드는 것이 무엇인지 물으면, 그 답은 흔히 노력, 재능, 결단력을 언급한다. 이야기의 주인공은 개인이다. 개인의 노력으로 일어서는 자수성가한 사람이다. 같은 질문을 많은 동아시아 사회에서 하면, 답은 가족의 지원, 좋은 스승, 동료들의 도움을 언급할 가능성이 더 크다. 이러한 차이는 개인주의와 집단주의 사이의 더 깊은 대조를 반영한다. 개인주의는 개인의 자율성을 중시한다. 자신의 길을 선택하고, 자신의 생각을 말하고, 자신의 성취로 평가받을 권리이다. 집단주의는 상호의존을 중시한다. 가족과 집단에 대한 충성, 타인과의 조화, 공동체에 대한 의무감이다. 어느 관점도 단순히 더 나은 것은 아니다. 개인주의 사회는 창의성과 자기표현을 장려하는 경향이 있지만, 사람들을 고립시킬 수도 있다. 집단주의 사회는 강한 사회적 지지를 제공하지만, 개인이 집단을 위해 개인적인 목표를 희생하도록 압박할 수 있다. 심리학자들은 이제 이러한 대조를 동양과 서양 사이의 단순한 구분으로 취급하는 것에 대해 경고한다. 모든 사회 안에서 사람들은 상황에 따라 개인주의적 태도와 집단주의적 태도 사이를 오간다. 직장에서 단호하게, 집에서는 충성스럽게. 문제는 어떤 문화가 어느 쪽에 속하는가가 아니라, 각 사고방식이 언제 사람들에게 가장 도움이 되는가이다.","type":"reading"},{"answer":2,"choices":["Adam Smith believed bakers work only out of kindness.","Capitalism uses incentives and competition, but markets have limits that call for regulation.","Markets always produce fair outcomes for everyone.","Regulation should be abolished to let markets work freely."],"explanation":"[핵심 단서] 첫 문단에서 자본주의의 중심 사상을 'when people are free to compete, incentives guide resources to their most valued uses'라고 하고, 둘째 문단에서 외부효과·독점·불평등이라는 시장의 한계를 열거한 뒤, 셋째 문단에서 'even defenders of capitalism usually accept some regulation'으로 맺는다. [선지 소거] 정답 ②은 강점(유인·경쟁)과 한계(규제의 필요)를 모두 담은 요약이다. 오답 ①은 첫 문장과 정반대이다. 빵집 주인은 친절이 아니라 자기 이익 때문에 빵을 제공한다고 했다. 오답 ③은 'always'라는 절대 표현이 틀렸다. 둘째 문단은 시장이 불평등을 만들어낼 수 있다고 했다. 오답 ④은 셋째 문단과 정반대이다. 자본주의 옹호자들조차 어느 정도의 규제를 받아들인다고 했다. [출제 함정] 첫 문단의 '보이지 않는 손'만 읽고 시장 만능으로 결론짓게 하거나, 'only','always' 같은 절대 표현 선지에 끌리게 만드는 함정이다. [한국어 전체 해석] 1776년, 애덤 스미스는 빵집 주인이 친절해서 빵을 제공하는 것이 아니라 자기 이익 때문에 제공한다고 주장했다. 생계를 벌고 싶어 빵을 굽는 것이다. 그런데도 어떻게든 사적 이익의 추구가 공공의 이익에 이바지한다고 스미스는 관찰했다. 마치 보이지 않는 손에 이끌리듯, 자신의 이익을 추구하는 개인들은 결국 사회가 필요로 하는 것을 공급하게 된다. 이러한 통찰은 자본주의의 중심 사상이 되었다. 사람들이 자유롭게 경쟁할 때 유인책이 자원을 가장 가치 있게 쓰이는 곳으로 이끈다는 것이다. 이 체제는 실질적인 강점을 가지고 있다. 경쟁은 효율성과 혁신을 장려하고, 가격은 사람들이 원하는 것과 무엇이 부족한지를 알려준다. 그러나 시장에도 한계가 있다. 강을 오염시키는 공장은 그 제품의 가격에 결코 나타나지 않는 비용을 타인에게 부과한다. 경제학자들이 외부효과라 부르는 것이다. 경쟁이 사라지면 독점은 품질을 개선하지 않고도 높은 가격을 매길 수 있다. 그리고 시장만으로는 큰 부와 함께 큰 불평등을 만들어낼 수 있으며, 출발부터 유리한 사람에게 보상한다. 이러한 이유로 자본주의의 옹호자들조차도 대개 어느 정도의 규제를 받아들인다. 오염을 막는 법, 독점을 막는 규칙, 시장이 뒤처지게 하는 사람들을 돕는 복지 프로그램이다. 논쟁은 시장이 작동하는지가 아니라, 시장이 어디에서 작동하고 어디에서 도움이 필요한가이다.","passage":"In 1776, Adam Smith argued that a baker does not provide bread out of kindness, but out of self-interest: he bakes because he wants to earn a living. Yet somehow, Smith observed, this pursuit of private profit serves the public good. As if guided by an invisible hand, individuals seeking their own advantage end up supplying what society needs. This insight became the central idea of capitalism: when people are free to compete, incentives guide resources to their most valued uses.\n\nThe system has real strengths. Competition encourages efficiency and innovation; prices signal what people want and what is scarce. But markets also have limits. A factory that pollutes a river imposes a cost on others that never appears in the price of its products — what economists call an externality. Monopolies, when competition disappears, can charge high prices without improving quality. And a market on its own may produce great wealth alongside great inequality, rewarding those who start with advantages.\n\nFor these reasons, even defenders of capitalism usually accept some regulation: laws against pollution, rules that prevent monopolies, and welfare programs that support those the market leaves behind. The debate is not whether markets work, but where they work — and where they need help.","points":2.5,"q":37,"stem":"글의 주제로 가장 적절한 것은?","translation":"1776년, 애덤 스미스는 빵집 주인이 친절해서 빵을 제공하는 것이 아니라 자기 이익 때문에 제공한다고 주장했다. 생계를 벌고 싶어 빵을 굽는 것이다. 그런데도 어떻게든 사적 이익의 추구가 공공의 이익에 이바지한다고 스미스는 관찰했다. 마치 보이지 않는 손에 이끌리듯, 자신의 이익을 추구하는 개인들은 결국 사회가 필요로 하는 것을 공급하게 된다. 이러한 통찰은 자본주의의 중심 사상이 되었다. 사람들이 자유롭게 경쟁할 때 유인책이 자원을 가장 가치 있게 쓰이는 곳으로 이끈다는 것이다. 이 체제는 실질적인 강점을 가지고 있다. 경쟁은 효율성과 혁신을 장려하고, 가격은 사람들이 원하는 것과 무엇이 부족한지를 알려준다. 그러나 시장에도 한계가 있다. 강을 오염시키는 공장은 그 제품의 가격에 결코 나타나지 않는 비용을 타인에게 부과한다. 경제학자들이 외부효과라 부르는 것이다. 경쟁이 사라지면 독점은 품질을 개선하지 않고도 높은 가격을 매길 수 있다. 그리고 시장만으로는 큰 부와 함께 큰 불평등을 만들어낼 수 있으며, 출발부터 유리한 사람에게 보상한다. 이러한 이유로 자본주의의 옹호자들조차도 대개 어느 정도의 규제를 받아들인다. 오염을 막는 법, 독점을 막는 규칙, 시장이 뒤처지게 하는 사람들을 돕는 복지 프로그램이다. 논쟁은 시장이 작동하는지가 아니라, 시장이 어디에서 작동하고 어디에서 도움이 필요한가이다.","type":"reading"},{"answer":4,"choices":["Pollution costs may not appear in the price of products.","Monopolies can charge high prices without improving quality.","Markets may create wealth alongside inequality.","Competition always eliminates inequality in a market."],"explanation":"[핵심 단서] 둘째 문단에서 시장의 한계로 외부효과('never appears in the price'), 독점('can charge high prices without improving quality'), 불평등('may produce great wealth alongside great inequality')을 차례로 든다. [선지 소거] 정답 ④은 '맞지 않는 것'이다. 글은 경쟁이 불평등을 없앤다고 한 적이 없으며, 오히려 시장이 부와 함께 불평등을 만들어낼 수 있다고 했다. 오답 ①은 외부효과 설명과 일치한다. 오답 ②은 독점 설명과 일치한다. 오답 ③은 불평등 설명과 일치한다. [출제 함정] '맞지 않는 것'을 묻는 부정형 문항이라, 글에 있는 한계 설명을 정답으로 착각하기 쉽다. 'always'라는 절대 표현이 들어간 선지를 끝까지 읽어야 한다. [한국어 전체 해석] 1776년, 애덤 스미스는 빵집 주인이 친절해서 빵을 제공하는 것이 아니라 자기 이익 때문에 제공한다고 주장했다. 생계를 벌고 싶어 빵을 굽는 것이다. 그런데도 어떻게든 사적 이익의 추구가 공공의 이익에 이바지한다고 스미스는 관찰했다. 마치 보이지 않는 손에 이끌리듯, 자신의 이익을 추구하는 개인들은 결국 사회가 필요로 하는 것을 공급하게 된다. 이러한 통찰은 자본주의의 중심 사상이 되었다. 사람들이 자유롭게 경쟁할 때 유인책이 자원을 가장 가치 있게 쓰이는 곳으로 이끈다는 것이다. 이 체제는 실질적인 강점을 가지고 있다. 경쟁은 효율성과 혁신을 장려하고, 가격은 사람들이 원하는 것과 무엇이 부족한지를 알려준다. 그러나 시장에도 한계가 있다. 강을 오염시키는 공장은 그 제품의 가격에 결코 나타나지 않는 비용을 타인에게 부과한다. 경제학자들이 외부효과라 부르는 것이다. 경쟁이 사라지면 독점은 품질을 개선하지 않고도 높은 가격을 매길 수 있다. 그리고 시장만으로는 큰 부와 함께 큰 불평등을 만들어낼 수 있으며, 출발부터 유리한 사람에게 보상한다. 이러한 이유로 자본주의의 옹호자들조차도 대개 어느 정도의 규제를 받아들인다. 오염을 막는 법, 독점을 막는 규칙, 시장이 뒤처지게 하는 사람들을 돕는 복지 프로그램이다. 논쟁은 시장이 작동하는지가 아니라, 시장이 어디에서 작동하고 어디에서 도움이 필요한가이다.","passage":"In 1776, Adam Smith argued that a baker does not provide bread out of kindness, but out of self-interest: he bakes because he wants to earn a living. Yet somehow, Smith observed, this pursuit of private profit serves the public good. As if guided by an invisible hand, individuals seeking their own advantage end up supplying what society needs. This insight became the central idea of capitalism: when people are free to compete, incentives guide resources to their most valued uses.\n\nThe system has real strengths. Competition encourages efficiency and innovation; prices signal what people want and what is scarce. But markets also have limits. A factory that pollutes a river imposes a cost on others that never appears in the price of its products — what economists call an externality. Monopolies, when competition disappears, can charge high prices without improving quality. And a market on its own may produce great wealth alongside great inequality, rewarding those who start with advantages.\n\nFor these reasons, even defenders of capitalism usually accept some regulation: laws against pollution, rules that prevent monopolies, and welfare programs that support those the market leaves behind. The debate is not whether markets work, but where they work — and where they need help.","points":2.5,"q":38,"stem":"글에 따르면, 자본주의의 한계에 대한 설명으로 맞지 않는 것은?","translation":"1776년, 애덤 스미스는 빵집 주인이 친절해서 빵을 제공하는 것이 아니라 자기 이익 때문에 제공한다고 주장했다. 생계를 벌고 싶어 빵을 굽는 것이다. 그런데도 어떻게든 사적 이익의 추구가 공공의 이익에 이바지한다고 스미스는 관찰했다. 마치 보이지 않는 손에 이끌리듯, 자신의 이익을 추구하는 개인들은 결국 사회가 필요로 하는 것을 공급하게 된다. 이러한 통찰은 자본주의의 중심 사상이 되었다. 사람들이 자유롭게 경쟁할 때 유인책이 자원을 가장 가치 있게 쓰이는 곳으로 이끈다는 것이다. 이 체제는 실질적인 강점을 가지고 있다. 경쟁은 효율성과 혁신을 장려하고, 가격은 사람들이 원하는 것과 무엇이 부족한지를 알려준다. 그러나 시장에도 한계가 있다. 강을 오염시키는 공장은 그 제품의 가격에 결코 나타나지 않는 비용을 타인에게 부과한다. 경제학자들이 외부효과라 부르는 것이다. 경쟁이 사라지면 독점은 품질을 개선하지 않고도 높은 가격을 매길 수 있다. 그리고 시장만으로는 큰 부와 함께 큰 불평등을 만들어낼 수 있으며, 출발부터 유리한 사람에게 보상한다. 이러한 이유로 자본주의의 옹호자들조차도 대개 어느 정도의 규제를 받아들인다. 오염을 막는 법, 독점을 막는 규칙, 시장이 뒤처지게 하는 사람들을 돕는 복지 프로그램이다. 논쟁은 시장이 작동하는지가 아니라, 시장이 어디에서 작동하고 어디에서 도움이 필요한가이다.","type":"reading"},{"answer":3,"choices":["Stereotypes are always negative and completely false.","Walter Lippmann invented the idea that all groups are identical.","Stereotypes are mental shortcuts that simplify groups but resist change and can be reduced through contact.","Contact between groups always increases prejudice."],"explanation":"[핵심 단서] 첫 문단에서 고정관념을 'mental shortcuts'라고 정의하고, 둘째 문단에서 변화에 저항하고 자기실현적이 된다고 하며, 셋째 문단에서 접촉 가설로 줄일 수 있다고 맺는다. 글 전체가 정의-문제-해결의 구조이다. [선지 소거] 정답 ③은 세 문단의 내용을 모두 담은 요약이다. 오답 ①은 'always'와 'completely false'가 틀렸다. 글은 고정관념이 긍정적일 수도 있다고 했으며, 완전히 거짓이라고 하지 않았다. 오답 ②은 첫 문단과 맞지 않는다. 리프먼은 'stereotype'이라는 단어를 도입했을 뿐, 모든 집단이 동일하다는 생각을 만든 것이 아니다. 오답 ④은 셋째 문단과 정반대이다. 접촉은 편견을 줄인다고 했다. [출제 함정] '단어를 도입했다'를 '생각을 발명했다'로 뒤바꾼 선지(②)와, 접촉의 효과를 정반대로 뒤집은 선지(④)가 함정이다. [한국어 전체 해석] 1922년, 저널리스트 월터 리프먼은 '고정관념'이라는 단어를 도입했다. 우리가 한 번도 만난 적 없는 집단의 사람들에 대해 머릿속에 가지고 있는 단순화된 이미지를 설명하기 위해서였다. 고정관념은 정신적 지름길이다. 각 사람을 개별적으로 판단하는 대신 집단으로 범주화하고 그 집단의 특성을 공유한다고 가정하는 것이다. 이 지름길은 시간과 노력을 아껴 주기 때문에 마음은 그토록 쉽게 그것에 의존한다. 문제는 이 지름길이 종종 틀린다는 것이다. 고정관념은 긍정적일 수도 부정적일 수도 있지만, 어느 쪽이든 개인을 집단의 서로 바꿔 쓸 수 있는 복사본처럼 취급한다. 일단 형성되면 변화에 저항한다. 고정관념을 확인해 주는 사례는 주목하고 그렇지 않은 사례는 간과하므로, 고정관념은 스스로를 지속시킨다. 더 나쁜 것은 고정관념이 자기실현적이 될 수 있다는 점이다. 사람들이 능력이 떨어지는 것처럼 취급받으면 실제로 더 나쁘게 수행할 수 있다. 심리학자들이 고정관념 위협이라 부르는 패턴이다. 고정관념을 줄일 수 있을까? 가장 잘 뒷받침되는 답 중 하나는 접촉 가설이다. 서로 다른 집단의 구성원이 동등한 입장에서 만나 공통의 목표를 향해 함께 일하고 서로를 개인으로 알아가면 편견이 줄어든다는 것이다. 접촉이 고정관념을 하룻밤 사이에 지우지는 않지만, 머릿속의 그림을 실제 경험으로 대체한다. 그리고 실제 경험은 무시하기가 더 어렵다.","passage":"In 1922, the journalist Walter Lippmann introduced the word 'stereotype' to describe the pictures in our heads — the simplified images we carry of groups of people we have never met. Stereotypes are mental shortcuts: instead of judging each person individually, we categorize them by group and assume they share the group's traits. The shortcut saves time and effort, which is why the mind relies on it so readily.\n\nThe problem is that the shortcut is often wrong. A stereotype can be positive or negative, but either way it treats individuals as interchangeable copies of a group. Once formed, it resists change: we notice examples that confirm it and overlook examples that do not, so the stereotype perpetuates itself. Worse, stereotypes can become self-fulfilling. When people are treated as if they were less capable, they may come to perform worse — a pattern psychologists call stereotype threat.\n\nCan stereotypes be reduced? One of the best-supported answers is the contact hypothesis: prejudice declines when members of different groups meet as equals, work toward shared goals, and get to know one another as individuals. Contact does not erase stereotypes overnight, but it replaces the picture in the head with real experience — and real experience is harder to ignore.","points":3,"q":39,"stem":"글의 주제로 가장 적절한 것은?","translation":"1922년, 저널리스트 월터 리프먼은 '고정관념'이라는 단어를 도입했다. 우리가 한 번도 만난 적 없는 집단의 사람들에 대해 머릿속에 가지고 있는 단순화된 이미지를 설명하기 위해서였다. 고정관념은 정신적 지름길이다. 각 사람을 개별적으로 판단하는 대신 집단으로 범주화하고 그 집단의 특성을 공유한다고 가정하는 것이다. 이 지름길은 시간과 노력을 아껴 주기 때문에 마음은 그토록 쉽게 그것에 의존한다. 문제는 이 지름길이 종종 틀린다는 것이다. 고정관념은 긍정적일 수도 부정적일 수도 있지만, 어느 쪽이든 개인을 집단의 서로 바꿔 쓸 수 있는 복사본처럼 취급한다. 일단 형성되면 변화에 저항한다. 고정관념을 확인해 주는 사례는 주목하고 그렇지 않은 사례는 간과하므로, 고정관념은 스스로를 지속시킨다. 더 나쁜 것은 고정관념이 자기실현적이 될 수 있다는 점이다. 사람들이 능력이 떨어지는 것처럼 취급받으면 실제로 더 나쁘게 수행할 수 있다. 심리학자들이 고정관념 위협이라 부르는 패턴이다. 고정관념을 줄일 수 있을까? 가장 잘 뒷받침되는 답 중 하나는 접촉 가설이다. 서로 다른 집단의 구성원이 동등한 입장에서 만나 공통의 목표를 향해 함께 일하고 서로를 개인으로 알아가면 편견이 줄어든다는 것이다. 접촉이 고정관념을 하룻밤 사이에 지우지는 않지만, 머릿속의 그림을 실제 경험으로 대체한다. 그리고 실제 경험은 무시하기가 더 어렵다.","type":"reading"},{"answer":1,"choices":["Members of different groups meeting as equals and working toward shared goals.","Avoiding all contact with people from other groups.","Judging people only by their group membership.","Ignoring all examples that contradict the stereotype."],"explanation":"[핵심 단서] 셋째 문단: 'prejudice declines when members of different groups meet as equals, work toward shared goals, and get to know one another as individuals.' [선지 소거] 정답 ①은 위 문장을 그대로 요약한다. 오답 ②은 접촉 가설과 정반대이다. 접촉이 편견을 줄인다고 했다. 오답 ③은 고정관념 자체의 정의(집단으로 범주화해 판단하는 것)이며, 이를 줄이는 방법이 아니라 고정관념을 만드는 방식이다. 오답 ④은 둘째 문단에서 고정관념이 지속되는 원인(반대 사례를 간과한다)으로 지적한 행동이므로, 해결책이 아니라 문제이다. [출제 함정] 문제의 원인(③, ④)을 해결책으로 착각하게 만드는 함정이다. 지문에서 '지속되는 이유'로 나온 행동과 '줄이는 방법'으로 나온 행동을 구분해야 한다. [한국어 전체 해석] 1922년, 저널리스트 월터 리프먼은 '고정관념'이라는 단어를 도입했다. 우리가 한 번도 만난 적 없는 집단의 사람들에 대해 머릿속에 가지고 있는 단순화된 이미지를 설명하기 위해서였다. 고정관념은 정신적 지름길이다. 각 사람을 개별적으로 판단하는 대신 집단으로 범주화하고 그 집단의 특성을 공유한다고 가정하는 것이다. 이 지름길은 시간과 노력을 아껴 주기 때문에 마음은 그토록 쉽게 그것에 의존한다. 문제는 이 지름길이 종종 틀린다는 것이다. 고정관념은 긍정적일 수도 부정적일 수도 있지만, 어느 쪽이든 개인을 집단의 서로 바꿔 쓸 수 있는 복사본처럼 취급한다. 일단 형성되면 변화에 저항한다. 고정관념을 확인해 주는 사례는 주목하고 그렇지 않은 사례는 간과하므로, 고정관념은 스스로를 지속시킨다. 더 나쁜 것은 고정관념이 자기실현적이 될 수 있다는 점이다. 사람들이 능력이 떨어지는 것처럼 취급받으면 실제로 더 나쁘게 수행할 수 있다. 심리학자들이 고정관념 위협이라 부르는 패턴이다. 고정관념을 줄일 수 있을까? 가장 잘 뒷받침되는 답 중 하나는 접촉 가설이다. 서로 다른 집단의 구성원이 동등한 입장에서 만나 공통의 목표를 향해 함께 일하고 서로를 개인으로 알아가면 편견이 줄어든다는 것이다. 접촉이 고정관념을 하룻밤 사이에 지우지는 않지만, 머릿속의 그림을 실제 경험으로 대체한다. 그리고 실제 경험은 무시하기가 더 어렵다.","passage":"In 1922, the journalist Walter Lippmann introduced the word 'stereotype' to describe the pictures in our heads — the simplified images we carry of groups of people we have never met. Stereotypes are mental shortcuts: instead of judging each person individually, we categorize them by group and assume they share the group's traits. The shortcut saves time and effort, which is why the mind relies on it so readily.\n\nThe problem is that the shortcut is often wrong. A stereotype can be positive or negative, but either way it treats individuals as interchangeable copies of a group. Once formed, it resists change: we notice examples that confirm it and overlook examples that do not, so the stereotype perpetuates itself. Worse, stereotypes can become self-fulfilling. When people are treated as if they were less capable, they may come to perform worse — a pattern psychologists call stereotype threat.\n\nCan stereotypes be reduced? One of the best-supported answers is the contact hypothesis: prejudice declines when members of different groups meet as equals, work toward shared goals, and get to know one another as individuals. Contact does not erase stereotypes overnight, but it replaces the picture in the head with real experience — and real experience is harder to ignore.","points":2.5,"q":40,"stem":"글에 따르면, 고정관념을 줄이는 방법으로 가장 적절한 것은?","translation":"1922년, 저널리스트 월터 리프먼은 '고정관념'이라는 단어를 도입했다. 우리가 한 번도 만난 적 없는 집단의 사람들에 대해 머릿속에 가지고 있는 단순화된 이미지를 설명하기 위해서였다. 고정관념은 정신적 지름길이다. 각 사람을 개별적으로 판단하는 대신 집단으로 범주화하고 그 집단의 특성을 공유한다고 가정하는 것이다. 이 지름길은 시간과 노력을 아껴 주기 때문에 마음은 그토록 쉽게 그것에 의존한다. 문제는 이 지름길이 종종 틀린다는 것이다. 고정관념은 긍정적일 수도 부정적일 수도 있지만, 어느 쪽이든 개인을 집단의 서로 바꿔 쓸 수 있는 복사본처럼 취급한다. 일단 형성되면 변화에 저항한다. 고정관념을 확인해 주는 사례는 주목하고 그렇지 않은 사례는 간과하므로, 고정관념은 스스로를 지속시킨다. 더 나쁜 것은 고정관념이 자기실현적이 될 수 있다는 점이다. 사람들이 능력이 떨어지는 것처럼 취급받으면 실제로 더 나쁘게 수행할 수 있다. 심리학자들이 고정관념 위협이라 부르는 패턴이다. 고정관념을 줄일 수 있을까? 가장 잘 뒷받침되는 답 중 하나는 접촉 가설이다. 서로 다른 집단의 구성원이 동등한 입장에서 만나 공통의 목표를 향해 함께 일하고 서로를 개인으로 알아가면 편견이 줄어든다는 것이다. 접촉이 고정관념을 하룻밤 사이에 지우지는 않지만, 머릿속의 그림을 실제 경험으로 대체한다. 그리고 실제 경험은 무시하기가 더 어렵다.","type":"reading"}];
+</script>
+<script>
+/* ============================================================
+   국민대 동형 제1회 — 40문항 · 60분 · 4지선다 · 100점 만점
+   ============================================================ */
+var KEY = 'kookmin.mock1.v1';
+var THEME_KEY = 'theme.kookmin1';
+var MINUTES = 60, TOTAL = 40, TOTAL_PTS = 100;
+var CIRC = ['①', '②', '③', '④'];
+var SECTIONS = [
+  { name: '문법', from: 1, to: 5 },
+  { name: '어휘', from: 6, to: 10 },
+  { name: '논리', from: 11, to: 13 },
+  { name: '독해', from: 14, to: 40 }
+];
+
+/* ---------------- units ---------------- */
+var UNITS = [];
+(function () {
+  var defs = [
+    { label: '1–5', kind: '문법 · 어법', from: 1, to: 5 },
+    { label: '6–10', kind: '어휘 · 동의어', from: 6, to: 10 },
+    { label: '11–13', kind: '논리 · 빈칸', from: 11, to: 13 }
+  ];
+  defs.forEach(function (d) {
+    UNITS.push({
+      label: d.label, kind: d.kind, passage: null,
+      items: QUESTIONS.filter(function (q) { return q.q >= d.from && q.q <= d.to; })
+    });
+  });
+  var cur = null;
+  QUESTIONS.forEach(function (q) {
+    if (q.q < 14) return;
+    if (cur && cur.passage === q.passage) { cur.items.push(q); }
+    else { cur = { label: '' + q.q, kind: '독해', passage: q.passage, items: [q] }; UNITS.push(cur); }
+  });
+  UNITS.forEach(function (u) {
+    if (u.items.length > 1) u.label = u.items[0].q + '–' + u.items[u.items.length - 1].q;
+  });
+})();
+var QMAP = {};
+QUESTIONS.forEach(function (q) { QMAP[q.q] = q; });
+
+/* ---------------- utils ---------------- */
+function $(s, r) { return (r || document).querySelector(s); }
+function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+function fmt(s) {
+  if (s == null) return '';
+  var t = esc(s);
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  t = t.replace(/([①②③④])/g, '<i class="mk">$1</i>');
+  t = t.replace(/\[u\]([\s\S]*?)\[\/u\]/g, '<u class="u">$1</u>');
+  t = t.replace(/\[([1-4])\]/g, function (m, n) { return '<i class="mk">' + CIRC[+n - 1] + '</i>'; });
+  return t;
+}
+function paras(s) {
+  if (!s) return '';
+  return String(s).split(/\n+/).filter(function (p) { return p.trim(); })
+    .map(function (p) { return '<p>' + fmt(p) + '</p>'; }).join('');
+}
+function pad2(n) { return (n < 10 ? '0' : '') + n; }
+function mmss(ms) {
+  ms = Math.max(0, ms);
+  var s = Math.round(ms / 1000);
+  return pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
+}
+function pts(n) { return (Math.round(n * 10) / 10) + '점'; }
+function toast(msg, ms) {
+  var t = $('#toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('on'); }, ms || 1900);
+}
+function store(v) { try { localStorage.setItem(KEY, v); return true; } catch (e) { return false; } }
+function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+
+/* 해설 문자열을 4블록으로 나눈다.
+   Q1–13: "(1) 핵심 단서: … (2) 선지 소거: … (3) 출제 함정: … (4) 한국어 전체 해석: …"
+   Q14–40: "[핵심 단서] … [선지 소거] … [출제 함정] … [한국어 전체 해석] …" */
+function splitExpl(ex) {
+  var labels = ['핵심 단서', '선지 소거', '출제 함정', '한국어 전체 해석'];
+  var out = {}, i, j;
+  if (ex.indexOf('[핵심 단서]') >= 0) {
+    var parts = ex.split(/\[(핵심 단서|선지 소거|출제 함정|한국어 전체 해석)\]/);
+    for (i = 1; i < parts.length; i += 2) {
+      out[parts[i]] = (parts[i + 1] || '').replace(/^\s+|\s+$/g, '');
+    }
+  } else {
+    var p2 = ex.split(/\(\d\)\s*/);
+    for (j = 1; j < p2.length && j <= 4; j++) {
+      var b = (p2[j] || '').replace(/^\s+|\s+$/g, '');
+      b = b.replace(/^(핵심 단서|선지 소거|출제 함정|한국어 전체 해석)\s*:\s*/, '');
+      out[labels[j - 1]] = b;
+    }
+  }
+  return labels.map(function (l) { return { t: l, x: out[l] || '' }; });
+}
+
+/* ---------------- state ---------------- */
+function defaultState() {
+  return {
+    status: 'idle', answers: {}, flags: {}, remaining: MINUTES * 60000, endAt: null,
+    unit: 0, startedAt: null, submittedAt: null, result: null
+  };
+}
+var S = defaultState();
+(function load() {
+  try {
+    var raw = read();
+    if (!raw) return;
+    var o = JSON.parse(raw);
+    if (o && typeof o === 'object') {
+      var d = defaultState();
+      for (var k in d) S[k] = (o[k] === undefined ? d[k] : o[k]);
+    }
+  } catch (e) { S = defaultState(); }
+  if (S.status === 'running') { S.status = 'paused'; S.endAt = null; }
+})();
+function save() { store(JSON.stringify(S)); }
+function answeredN() {
+  var n = 0;
+  for (var k in S.answers) if (S.answers[k] != null) n++;
+  return n;
+}
+function examElapsed() {
+  if (!S.startedAt) return 0;
+  if (S.status === 'done' && S.submittedAt) return S.submittedAt - S.startedAt;
+  return (MINUTES * 60000 - S.remaining);
+}
+function grade() {
+  var score = 0, correct = 0, per = {};
+  SECTIONS.forEach(function (s) { per[s.name] = { ok: 0, n: 0, pts: 0, tot: 0 }; });
+  QUESTIONS.forEach(function (q) {
+    var sec = SECTIONS.filter(function (s) { return q.q >= s.from && q.q <= s.to; })[0];
+    var p = per[sec.name];
+    p.n++; p.tot += q.points;
+    if (S.answers[q.q] === q.answer) { correct++; score += q.points; p.ok++; p.pts += q.points; }
+  });
+  score = Math.round(score * 10) / 10;
+  return { score: score, correct: correct, per: per };
+}
+
+/* ---------------- theme / font size ---------------- */
+var THEMES = [['', '기본', '☀️'], ['sepia', '미색', '📄'], ['dark', '다크', '🌙']];
+function themeIdx() {
+  var t = document.documentElement.getAttribute('data-theme') || '';
+  for (var i = 0; i < THEMES.length; i++) if (THEMES[i][0] === t) return i;
+  return 0;
+}
+function applyTheme(i) {
+  var t = THEMES[i];
+  if (t[0]) document.documentElement.setAttribute('data-theme', t[0]);
+  else document.documentElement.removeAttribute('data-theme');
+  $('#themeIco').textContent = t[2];
+  $('#themeLbl').textContent = t[1];
+  try { localStorage.setItem(THEME_KEY, t[0]); } catch (e) {}
+}
+var FS = [['fs-1', '보통'], ['fs-2', '크게'], ['fs-3', '더 크게']];
+function fsIdx() {
+  var c = document.documentElement.className;
+  for (var i = 0; i < FS.length; i++) if (c.indexOf(FS[i][0]) >= 0) return i;
+  return 0;
+}
+function applyFs(i) {
+  var h = document.documentElement;
+  FS.forEach(function (f) { h.classList.remove(f[0]); });
+  h.classList.add(FS[i][0]);
+  $('#fsLbl').textContent = FS[i][1];
+}
+
+/* ---------------- views ---------------- */
+var host;
+function showView(v) {
+  $$('section[data-view]').forEach(function (s) { s.classList.toggle('on', s.getAttribute('data-view') === v); });
+  window.scrollTo(0, 0);
+}
+function compRows() {
+  return '<tr><td class="num">1–5</td><td>문법 · 어법</td><td class="num">5</td><td class="num">2점 × 5 = 10점</td></tr>' +
+    '<tr><td class="num">6–10</td><td>어휘 · 동의어</td><td class="num">5</td><td class="num">2점 × 5 = 10점</td></tr>' +
+    '<tr><td class="num">11–13</td><td>논리 · 빈칸</td><td class="num">3</td><td class="num">2점 × 3 = 6점</td></tr>' +
+    '<tr><td class="num">14–40</td><td>독해</td><td class="num">27</td><td class="num">2.5점 × 14 + 3점 × 13 = 74점</td></tr>' +
+    '<tr class="sum"><td class="num">합계</td><td>40문항 · 60분 · 4지선다</td><td class="num">40</td><td class="num">100점</td></tr>';
+}
+function renderHome() {
+  host = $('#homeRoot');
+  var last = S.result;
+  host.innerHTML =
+    '<div class="card pad">' +
+    '<div class="row"><span class="chip gold">동형 모의고사</span><span class="chip">국민대 · 4지선다</span><span class="chip">제1회</span></div>' +
+    '<h2 style="font-size:22px;margin:11px 0 5px">국민대 동형 제1회 — 편입영어 실전 모의고사</h2>' +
+    '<p class="muted" style="font-size:13.5px">국민대 인문계 편입영어 형식(40문항 · 60분 · 4지선다)에 맞춘 동형 모의고사입니다. 실제 기출이 아닌 모의고사이며, 전 문항에 핵심 단서 · 선지 소거 · 출제 함정 · 한국어 전체 해석 해설이 있습니다.</p>' +
+    '<div class="stat3">' +
+    '<div><b>40</b><span>문항</span></div>' +
+    '<div><b>60분</b><span>시험 시간</span></div>' +
+    '<div><b>100점</b><span>차등 배점</span></div>' +
+    '</div>' +
+    '<div class="note" style="margin-top:12px"><span class="t">시작 전에</span>' +
+    '시작하면 타이머가 흐릅니다(일시정지 가능). 답을 고를 때마다 자동 저장되므로 앱을 닫아도 이어서 풀 수 있습니다. 제출하면 배점대로 즉시 채점되고, 전 문항 해설이 열립니다.</div>' +
+    '<div style="margin-top:12px">' +
+    (S.status === 'paused' || (S.status !== 'done' && answeredN() > 0)
+      ? '<button class="btn primary big" data-act="resume">이어서 풀기 · ' + answeredN() + '문항 응답됨</button>' +
+        '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh">처음부터 다시 시작</button>'
+      : '<button class="btn primary big" data-act="start">시험 시작</button>') +
+    '</div></div>' +
+    '<div class="card pad" style="margin-top:12px">' +
+    '<h3 style="font-size:15px;margin-bottom:6px">문항 구성</h3>' +
+    '<div class="tbl-wrap"><table class="tbl"><thead><tr><th>번호</th><th>유형</th><th class="num">문항</th><th class="num">배점</th></tr></thead><tbody>' +
+    compRows() + '</tbody></table></div>' +
+    '<div class="tiny muted" style="margin-top:8px">합계 40문항 · 100점 만점 · 독해 2.5점 14문항(Q15 · 18 · 20 · 22 · 24 · 26 · 28 · 30 · 32 · 34 · 36 · 37 · 38 · 40) / 3점 13문항</div>' +
+    (last ? '<div class="divider"></div><div class="row" style="justify-content:space-between"><span class="small"><b>최근 결과</b> ' + last.score + '점 · ' + last.correct + '/40문항 정답</span><span style="display:flex;gap:6px"><button class="btn sm" data-act="to-result">리포트 보기</button><button class="btn sm" data-act="start-fresh">다시 풀기</button></span></div>' : '') +
+    '</div>';
+  showView('home');
+}
+
+/* ---------------- timer ---------------- */
+var tickId = null, warn5 = false, warn1 = false, unitEnter = 0;
+function startTick() { stopTick(); tickId = setInterval(tick, 250); tick(); }
+function stopTick() { if (tickId) { clearInterval(tickId); tickId = null; } }
+function tick() {
+  if (S.status !== 'running') return;
+  var left = S.endAt - Date.now();
+  S.remaining = Math.max(0, left);
+  paintTimer();
+  if (left <= 0) { stopTick(); submitExam(true); return; }
+  if (left <= 60000 && !warn1) { warn1 = true; toast('1분 남았습니다', 2600); }
+  else if (left <= 300000 && !warn5) { warn5 = true; toast('5분 남았습니다', 2400); }
+}
+function paintTimer() {
+  var t = $('#clockT'); if (!t) return;
+  t.textContent = mmss(S.remaining);
+  var c = t.parentNode;
+  c.classList.toggle('low', S.remaining <= 300000 && S.remaining > 60000);
+  c.classList.toggle('crit', S.remaining <= 60000);
+  var m = $('#clockM');
+  if (m) m.textContent = '남음 · 경과 ' + mmss(examElapsed());
+}
+function startExam(fresh) {
+  if (fresh) {
+    S = defaultState();
+    warn5 = false; warn1 = false;
+  }
+  S.status = 'running';
+  if (!S.startedAt) S.startedAt = Date.now();
+  S.endAt = Date.now() + S.remaining;
+  unitEnter = Date.now();
+  save();
+  renderExam();
+}
+function pauseExam() {
+  S.remaining = Math.max(0, (S.endAt || Date.now()) - Date.now());
+  S.status = 'paused'; S.endAt = null;
+  stopTick(); save(); renderExam();
+}
+function submitExam(auto) {
+  var un = TOTAL - answeredN();
+  if (!auto && un > 0) {
+    if (!confirm('아직 ' + un + '문항이 비어 있습니다. 그래도 제출할까요?')) return;
+  }
+  stopTick();
+  S.status = 'done';
+  S.submittedAt = Date.now();
+  S.remaining = Math.max(0, (S.endAt || Date.now()) - Date.now());
+  S.endAt = null;
+  S.result = grade();
+  save();
+  if (auto) toast('시간이 종료되어 자동 제출되었습니다', 2600);
+  renderResult();
+}
+
+/* ---------------- exam run ---------------- */
+function firstOpenNo(u) {
+  for (var i = 0; i < u.items.length; i++) { if (S.answers[u.items[i].q] == null) return u.items[i].q; }
+  return -1;
+}
+function chipsHTML(after) {
+  var out = '';
+  UNITS.forEach(function (u, ui) {
+    out += '<div class="row"><span class="tiny muted" style="min-width:34px">' + esc(u.label) + '</span>';
+    u.items.forEach(function (q) {
+      var cls = 'qb', mine = S.answers[q.q];
+      if (after) {
+        if (mine == null) cls += ' blank';
+        else if (mine === q.answer) cls += ' right';
+        else cls += ' wrong';
+      } else if (mine != null) cls += ' ans';
+      if (S.flags[q.q]) cls += ' flg';
+      if (!after && ui === S.unit && q.q === firstOpenNo(u)) cls += ' cur';
+      out += '<button class="' + cls + '" data-jump="' + q.q + '">' + q.q + '</button>';
+    });
+    out += '</div>';
+  });
+  return out;
+}
+function qcardHTML(u, q, mode) {
+  var mine = S.answers[q.q];
+  var show = (mode === 'review');
+  var flag = S.flags[q.q];
+  var opts = '';
+  for (var i = 1; i <= 4; i++) {
+    var cls = 'opt';
+    if (show) {
+      if (i === q.answer) cls += ' right';
+      else if (mine === i) cls += ' wrong';
+      else cls += ' dim';
+    } else if (mine === i) cls += ' sel';
+    opts += '<button class="' + cls + '" data-q="' + q.q + '" data-o="' + i + '"' + (show ? ' disabled' : '') + '>' +
+      '<span class="k">' + CIRC[i - 1] + '</span>' +
+      '<span class="v">' + fmt(q.choices[i - 1]) + '</span></button>';
+  }
+  var body = '<article class="qcard" data-card="' + q.q + '" id="q' + q.q + '">' +
+    '<div class="qhead"><span class="qno">' + q.q + '</span>' +
+    '<span class="pts">' + pts(q.points) + '</span>' +
+    '<span class="spacer"></span>' +
+    (show ? '' : '<button class="btn sm ghost" data-act="flag" data-q="' + q.q + '" aria-pressed="' + (flag ? 'true' : 'false') + '">' + (flag ? '★ 찜' : '☆ 찜') + '</button>') +
+    '</div>' +
+    '<div class="stem">' + fmt(q.stem) + '</div>' +
+    ((q.passage && !u.passage) ? '<div class="qtext serif">' + paras(q.passage) + '</div>' : '') +
+    '<div class="opts">' + opts + '</div>';
+  if (show) body += reviewBody(q, mine);
+  body += '</article>';
+  return body;
+}
+function reviewBody(q, mine) {
+  var blocks = splitExpl(q.explanation);
+  var cls = ['key', '', 'trap', 'trans'];
+  var html = '<div class="ansline"><span>내 답 <b>' + (mine == null ? '미응답' : CIRC[mine - 1]) + '</b></span>' +
+    '<span>정답 <b>' + CIRC[q.answer - 1] + '</b></span>' +
+    '<span>획득 <b>' + (mine === q.answer ? pts(q.points) : '0점') + '</b> / ' + pts(q.points) + '</span></div>';
+  blocks.forEach(function (b, i) {
+    html += '<div class="exbox ' + cls[i] + '"><div class="lab">' + b.t + '</div>' + paras(b.x) + '</div>';
+  });
+  return html;
+}
+function renderExam() {
+  host = $('#examRoot');
+  if (S.status === 'done') { renderResult(); return; }
+  if (S.status === 'paused') {
+    host.innerHTML =
+      '<div class="card pad" style="max-width:540px;margin:24px auto;text-align:center">' +
+      '<div style="font-size:40px">⏸</div>' +
+      '<h2 style="font-size:20px;margin:6px 0">일시정지</h2>' +
+      '<p class="muted" style="font-size:13.5px">남은 시간 <b style="color:var(--ink)">' + mmss(S.remaining) + '</b> · 응답 ' + answeredN() + '/' + TOTAL + '문항<br>재개하면 남은 시간부터 다시 흐릅니다.</p>' +
+      '<button class="btn primary big" data-act="resume">계속 풀기</button>' +
+      '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="go-home">홈으로 (답안 유지)</button>' +
+      '</div>';
+    showView('exam');
+    return;
+  }
+  if (S.status === 'idle') { renderHome(); return; }
+  renderRun();
+  startTick();
+}
+function renderRun() {
+  var u = UNITS[S.unit];
+  var cards = '';
+  u.items.forEach(function (q) { cards += qcardHTML(u, q, 'run'); });
+  var passage = '';
+  if (u.passage) {
+    passage = '<aside class="pp"><div class="ph"><span class="tag">지문</span><span>' + esc(u.label) + '번 지문</span><span class="spacer"></span><span class="tiny muted">' + u.items.length + '문항</span></div>' +
+      '<div class="pb serif">' + paras(u.passage) + '</div></aside>';
+  }
+  host.innerHTML =
+    '<div class="examhead">' +
+    '<div class="clock" id="clock"><b id="clockT">' + mmss(S.remaining) + '</b><span class="meta" id="clockM">남음</span></div>' +
+    '<span class="chip"><span>응답 </span><b id="ansN" style="font-variant-numeric:tabular-nums">' + answeredN() + '</b>/' + TOTAL + '</span>' +
+    '<span class="spacer"></span>' +
+    '<button class="btn sm ghost" data-act="pause" title="일시정지">⏸</button>' +
+    '</div>' +
+    '<div class="chips">' + chipsHTML(false) + '</div>' +
+    '<div class="unitnav"><span class="uname">' + esc(u.label) + '번 · ' + esc(u.kind) + '</span><span class="spacer"></span>' +
+    '<button class="btn sm" data-act="prev-unit"' + (S.unit === 0 ? ' disabled' : '') + '>← 이전</button>' +
+    '<button class="btn sm" data-act="next-unit"' + (S.unit === UNITS.length - 1 ? ' disabled' : '') + '>다음 →</button>' +
+    '</div>' +
+    '<div class="rungrid">' +
+    (passage ? '<div>' + passage + '</div><div>' + cards + '</div>' : '<div></div><div>' + cards + '</div>') +
+    '</div>' +
+    '<div class="exambar">' +
+    '<button class="btn" data-act="prev-unit"' + (S.unit === 0 ? ' disabled' : '') + '>← 이전 구간</button>' +
+    '<span class="mid">' + esc(u.label) + '번 · ' + esc(u.kind) + '<br>' + answeredN() + '/' + TOTAL + '문항 응답됨</span>' +
+    (S.unit === UNITS.length - 1
+      ? '<button class="btn primary" data-act="submit">채점하기</button>'
+      : '<button class="btn" data-act="next-unit">다음 구간 →</button>') +
+    '</div>';
+  showView('exam');
+  paintTimer();
+}
+
+/* ---------------- result ---------------- */
+function renderResult() {
+  host = $('#resultRoot');
+  var r = S.result || grade();
+  var mins = Math.round(examElapsed() / 60000);
+  var rows = '';
+  SECTIONS.forEach(function (s) {
+    var p = r.per[s.name];
+    var pct = p.tot ? Math.round(p.pts / p.tot * 100) : 0;
+    rows += '<div class="progrow"><span class="l">' + s.name + ' ' + s.from + '–' + s.to + '</span>' +
+      '<span class="bar"><i style="width:' + pct + '%"></i></span>' +
+      '<span class="r">' + p.ok + '/' + p.n + ' · ' + p.pts + '/' + p.tot + '점</span></div>';
+  });
+  var grid = '';
+  QUESTIONS.forEach(function (q) {
+    var mine = S.answers[q.q];
+    var cls = 'g';
+    if (mine == null) cls += ' blank';
+    else if (mine === q.answer) cls += ' right';
+    else cls += ' wrong';
+    grid += '<div class="' + cls + '">' + q.q + '<small>' + (mine == null ? '–' : (mine === q.answer ? 'O' : 'X')) + '</small></div>';
+  });
+  var review = '';
+  UNITS.forEach(function (u) {
+    review += '<h3 class="unith"><span class="tag">' + esc(u.label) + '번</span> ' + esc(u.kind) + '</h3>';
+    if (u.passage) {
+      review += '<details class="revcard"><summary><span>📄 지문 다시 보기</span><span class="spacer"></span><span class="tiny muted">' + u.items.length + '문항</span></summary>' +
+        '<div class="revbody"><div class="qtext serif">' + paras(u.passage) + '</div></div></details>';
+    }
+    u.items.forEach(function (q) {
+      var mine = S.answers[q.q];
+      var ok = mine === q.answer;
+      review += '<details class="revcard"><summary><span class="qno">' + q.q + '</span>' +
+        '<span style="flex:1;min-width:0">' + esc(q.stem.length > 60 ? q.stem.slice(0, 60) + '…' : q.stem) + '</span>' +
+        '<span class="badge ' + (mine == null ? 'grey' : (ok ? 'ok' : 'bad')) + '">' + (mine == null ? '미응답' : (ok ? '정답' : '오답')) + '</span>' +
+        '<span class="tiny muted">' + (ok ? pts(q.points) : '0점') + '</span></summary>' +
+        '<div class="revbody">' + qcardHTML(u, q, 'review') + '</div></details>';
+    });
+  });
+  host.innerHTML =
+    '<div class="scorehero">' +
+    '<div class="lbl">국민대 동형 제1회 · 결과</div>' +
+    '<div class="big"><b>' + r.score + '</b><span>/ 100점</span></div>' +
+    '<div class="rowstat"><span>정답 <b>' + r.correct + '</b>/40문항</span><span>소요 <b>' + mins + '분</b></span><span>미응답 <b>' + (TOTAL - answeredN()) + '</b>문항</span></div>' +
+    '</div>' +
+    '<div class="card pad" style="margin-top:12px"><h3 style="font-size:15px;margin-bottom:8px">영역별 결과</h3>' + rows +
+    '<div class="divider"></div><div class="gridmap">' + grid + '</div></div>' +
+    '<div style="display:flex;gap:8px;margin-top:12px"><button class="btn primary" style="flex:1" data-act="start-fresh">다시 풀기</button>' +
+    '<button class="btn" style="flex:1" data-act="go-home">홈으로</button></div>' +
+    '<h2 style="font-size:18px;margin:22px 0 10px">전 문항 해설</h2>' +
+    review;
+  showView('result');
+}
+
+/* ---------------- actions ---------------- */
+document.addEventListener('click', function (e) {
+  var t = e.target;
+  while (t && t !== document) {
+    if (t.dataset && t.dataset.act) { handleAct(t.dataset.act, t, e); return; }
+    if (t.dataset && t.dataset.o) {
+      var q = +t.dataset.q, o = +t.dataset.o;
+      if (S.status === 'running') {
+        S.answers[q] = o;
+        save();
+        var card = t.closest('.qcard');
+        $$('.opt', card).forEach(function (b) { b.classList.toggle('sel', +b.dataset.o === o); });
+        var n = $('#ansN'); if (n) n.textContent = answeredN();
+        $$('.qb[data-jump="' + q + '"]').forEach(function (b) { b.classList.add('ans'); });
+      }
+      return;
+    }
+    if (t.dataset && t.dataset.jump) {
+      var qn = +t.dataset.jump;
+      for (var i = 0; i < UNITS.length; i++) {
+        if (UNITS[i].items.some(function (it) { return it.q === qn; })) {
+          S.unit = i; save(); renderRun();
+          setTimeout(function () { var el = document.getElementById('q' + qn); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+          break;
+        }
+      }
+      return;
+    }
+    t = t.parentNode;
+  }
+});
+function handleAct(act, el) {
+  if (act === 'theme') { applyTheme((themeIdx() + 1) % THEMES.length); return; }
+  if (act === 'fs-cycle') { applyFs((fsIdx() + 1) % FS.length); return; }
+  if (act === 'start') { startExam(false); return; }
+  if (act === 'start-fresh') { if (S.status === 'running' || S.status === 'paused') { if (!confirm('지금까지의 답안이 지워집니다. 처음부터 다시 시작할까요?')) return; } startExam(true); return; }
+  if (act === 'resume') { startExam(false); return; }
+  if (act === 'pause') { pauseExam(); return; }
+  if (act === 'go-home') { stopTick(); renderHome(); return; }
+  if (act === 'to-result') { renderResult(); return; }
+  if (act === 'submit') { submitExam(false); return; }
+  if (act === 'prev-unit') { if (S.unit > 0) { S.unit--; save(); renderRun(); } return; }
+  if (act === 'next-unit') { if (S.unit < UNITS.length - 1) { S.unit++; save(); renderRun(); } return; }
+  if (act === 'flag') {
+    var q = +el.dataset.q;
+    S.flags[q] = !S.flags[q];
+    save();
+    el.textContent = S.flags[q] ? '★ 찜' : '☆ 찜';
+    el.setAttribute('aria-pressed', S.flags[q] ? 'true' : 'false');
+    $$('.qb[data-jump="' + q + '"]').forEach(function (b) { b.classList.toggle('flg', !!S.flags[q]); });
+    return;
+  }
+}
+
+/* ---------------- init ---------------- */
+applyTheme(themeIdx());
+applyFs(fsIdx());
+if (S.status === 'done') renderResult();
+else if (S.status === 'paused' || answeredN() > 0) renderHome();
+else renderHome();
+</script>
+</body>
+</html>
