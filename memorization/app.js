@@ -21,7 +21,8 @@ var EXAMS = [
 var INTERVALS_MIN = [10, 1440, 4320, 10080];
 var MASTER_SUCCESSES = 3;   /* 외웠다고 인정하려면 서로 다른 날 3번 성공 */
 var LEECH_FAILS = 3;        /* 3번 틀리면 어려운 단어(leeches) */
-var MAX_FORECAST = 200;     /* 복습 예상이 이 수를 넘으면 새 단어 중단 */
+/* 복습이 아무리 많이 쌓여도 새 단어는 고른 하루 목표(newPerDay) 그대로 냅니다.
+ * (예전에는 복습 예상 200개를 넘으면 새 단어를 0개로 줄였는데, 그 상한을 없앴습니다.) */
 var LS_KEY = 'memapp.v1';
 var THEME_KEY = 'memapp.theme';
 
@@ -353,6 +354,12 @@ function orderWords(list, order) {
 }
 
 /* ---------- 새 단어 고르기: 고른 난이도·순서 + 오늘 이미 낸 헷갈림 묶음은 미룸 ---------- */
+/* 고른 범위(난이도·배경지식 28) 안의 단어인가 — 복습·새 단어·퀴즈·진단 모두 이 기준을 씁니다 */
+function inRangeKey(k) {
+  var e = BY_WORD[String(k || '').toLowerCase()];
+  if (!e) return state.difficulty === 'all';
+  return tierMatch(e, state.difficulty);
+}
 function pickNewWords(words, state, today, count, groups, diff, order) {
   var todayIntroduced = {};
   Object.keys(state.prog || {}).forEach(function (w) {
@@ -386,10 +393,12 @@ function forecastReviews(state, newCount, nowMs) {
   var total = due7 + newCount * 3;
   return { due7: due7, total: total };
 }
-function cappedNewCount(state, want, nowMs) {
-  var f = forecastReviews(state, 0, nowMs);
-  if (f.due7 >= MAX_FORECAST) return 0;
-  return Math.max(0, Math.min(want, Math.floor((MAX_FORECAST - f.due7) / 3)));
+/* 오늘 낼 새 단어 수 = 고른 하루 목표 그대로. 복습이 쌓여도 줄이지 않아요.
+ * (이름은 예전 코드·테스트와 맞추려고 그대로 두었습니다. 상한 없음) */
+function cappedNewCount(state, want) {
+  var n = parseInt(want, 10);
+  if (!(n > 0)) n = 0;
+  return n;
 }
 
 /* ---------- 객관식 보기 만들기 ---------- */
@@ -987,6 +996,7 @@ function dueReviews(nowMs) {
   Object.keys(state.prog).forEach(function (k) {
     var p = state.prog[k];
     if (isKnown(k)) return;
+    if (!inRangeKey(k)) return;                 /* 고른 난이도·배경지식 28 밖 단어는 오늘 복습에서 빼요 */
     if (p.due && p.due <= nowMs && !isMastered(p)) list.push(k);
   });
   list.sort(function (a, b) {
@@ -1007,6 +1017,7 @@ function reviewBuckets(nowMs) {
   Object.keys(state.prog).forEach(function (k) {
     var p = state.prog[k];
     if (!p || !p.due || isMastered(p) || isKnown(k)) return;
+    if (!inRangeKey(k)) return;                 /* 목록도 지금 고른 범위만 보여요 */
     if (p.due <= nowMs) nowList.push(k);
     else if (p.due <= end) todayList.push(k);
     else laterList.push(k);
@@ -1223,7 +1234,8 @@ function renderHome() {
   var wrongs = wrongList(1);
   var pool = poolStats(state.difficulty);
   var want = state.newPerDay;
-  var cap = Math.min(cappedNewCount(state, want, nowMs), pool.left);
+  /* 고른 하루 목표 그대로. 그 범위에 남은 단어가 모자랄 때만 줄어요. */
+  var cap = Math.min(cappedNewCount(state, want), pool.left);
   var f = forecastReviews(state, cap, nowMs);
   var total = WORDS.length || 1;
   var pct = Math.round(mastered / total * 1000) / 10;
@@ -1251,9 +1263,9 @@ function renderHome() {
   html += '<div class="prog-row"><span>3일 성공 기준</span><span>' + (Math.round(pct * 10) / 10) + '%</span></div>';
   html += '<div class="prog"><i style="width:' + pct + '%"></i></div>';
   html += '<p class="note">오늘 ' + cap + '개를 새로 배우면 7일 뒤까지 복습이 약 <b>' + f.total + '개</b>예요.'
-    + (f.total > MAX_FORECAST ? ' 하루 ' + MAX_FORECAST + '개를 넘지 않게 새 단어를 줄였어요.' : '') + '</p>';
+    + ' 새 단어는 고른 목표 개수대로 나와요.</p>';
   if (cap < want) {
-    html += '<p class="note warn">' + (pool.left < want ? '고른 난이도의 새 단어가 ' + pool.left + '개 남아서 오늘은 ' + cap + '개만 나와요.' : '복습이 많아서 오늘 새 단어를 ' + cap + '개로 줄였어요.') + '</p>';
+    html += '<p class="note warn">고른 범위의 새 단어가 ' + pool.left + '개 남아서 오늘은 ' + cap + '개만 나와요.</p>';
   }
   html += '<div class="divider"></div>';
   html += '<p class="card-k">새 단어 하루 목표</p>';
@@ -1356,6 +1368,19 @@ function renderHome() {
   bindHome();
 }
 
+/* 설정(난이도·목표·순서·퀴즈)을 바꿔 다시 그릴 때는 보던 자리를 그대로 두어요.
+ * 렌더할 때마다 맨 위로 튀면 '눌러도 안 바뀐 것처럼' 보이기 때문이에요. */
+function renderHomeKeepScroll() {
+  var y = 0;
+  try { y = window.scrollY || window.pageYOffset || 0; } catch (e) {}
+  renderHome();
+  try {
+    if (window.requestAnimationFrame) {
+      window.requestAnimationFrame(function () { window.scrollTo(0, y); });
+    } else { window.scrollTo(0, y); }
+  } catch (e) {}
+}
+
 function bindHome() {
   el('app').querySelectorAll('[data-act]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -1383,32 +1408,35 @@ function bindHome() {
   el('app').querySelectorAll('[data-quiztype]').forEach(function (b) {
     b.addEventListener('click', function () {
       state.quizType = b.getAttribute('data-quiztype');
-      saveState(state); renderHome();
+      saveState(state); renderHomeKeepScroll();
     });
   });
   el('app').querySelectorAll('[data-quizcount]').forEach(function (b) {
     b.addEventListener('click', function () {
       state.quizCount = parseInt(b.getAttribute('data-quizcount'), 10);
-      saveState(state); renderHome();
+      saveState(state); renderHomeKeepScroll();
     });
   });
   el('app').querySelectorAll('[data-newperday]').forEach(function (b) {
     b.addEventListener('click', function () {
       state.newPerDay = parseInt(b.getAttribute('data-newperday'), 10);
-      saveState(state); renderHome();
+      saveState(state); renderHomeKeepScroll();
     });
   });
   el('app').querySelectorAll('[data-diff]').forEach(function (b) {
     b.addEventListener('click', function () {
-      state.difficulty = b.getAttribute('data-diff');
-      saveState(state); renderHome();
-      toast(diffLabel(state.difficulty) + ' 단어만 나와요');
+      var pick = b.getAttribute('data-diff');
+      /* 배경지식 28 칩을 한 번 더 누르면 꺼져요 (전체로 돌아감) */
+      if (pick === 'bg28' && state.difficulty === 'bg28') pick = 'all';
+      state.difficulty = pick;
+      saveState(state); renderHomeKeepScroll();
+      toast(pick === 'all' ? '전체 단어로 바뀌었어요' : diffLabel(pick) + ' 단어만 나와요');
     });
   });
   el('app').querySelectorAll('[data-order]').forEach(function (b) {
     b.addEventListener('click', function () {
       state.order = b.getAttribute('data-order');
-      saveState(state); renderHome();
+      saveState(state); renderHomeKeepScroll();
     });
   });
   var fileInput = el('import-file');
@@ -1514,6 +1542,9 @@ function startDiagIntro() {
       + n + '문제 · ' + hint + (n === diagCount() ? ' · 추천' : '') + '</button>';
   });
   html += '<p class="note">아는 단어로 나온 단어는 다시 내지 않아요. 나머지는 복습 목록에 쌓여요.</p>';
+  if (state.difficulty && state.difficulty !== 'all') {
+    html += '<p class="note">지금 고른 범위(<b>' + diffLabel(state.difficulty) + '</b>)의 단어로 나와요.</p>';
+  }
   html += '</section>';
   el('app').innerHTML = html;
   el('app').querySelectorAll('[data-diagstart]').forEach(function (b) {
@@ -1524,7 +1555,12 @@ function startDiagIntro() {
 function startDiag(count) {
   var n = DIAG_COUNTS.indexOf(count) === -1 ? diagCount() : count;
   state.diagCount = n; saveState(state);
-  var pool = shuffle(WORDS.slice());
+  /* 실력 확인도 지금 고른 범위(난이도·배경지식 28) 안에서 나와요. 너무 좁으면 전체로 돌아가요. */
+  var source = (state.difficulty && state.difficulty !== 'all')
+    ? WORDS.filter(function (w) { return tierMatch(w, state.difficulty); })
+    : WORDS;
+  if (source.length < n) source = WORDS;
+  var pool = shuffle(source.slice());
   /* 빈도 높은 단어 절반 + 나머지 절반 */
   var half = Math.ceil(n / 2);
   var top = pool.filter(function (w) { return w.rank < 1000; }).slice(0, half);
@@ -2837,9 +2873,10 @@ function buildSessionCards(opts) {
   var cards = [];
   var keys = opts.keys ? opts.keys.slice()
     : (opts.leechesOnly ? wrongList(LEECH_FAILS) : dueReviews(nowMs));
-  /* 배경지식 28로 볼 때는 그 주제 단어의 복습만 먼저 내요 */
-  if (state.difficulty === 'bg28' && !opts.keys) {
-    keys = keys.filter(function (k) { return isBgWord(BY_WORD[k]); });
+  /* 복습도 고른 범위(난이도·배경지식 28) 안의 단어만 냅니다.
+   * (예전에는 배경지식 28일 때만 걸러서, 난이도를 바꿔도 복습은 그대로 나왔어요.) */
+  if (!opts.keys && !opts.fullKinds) {
+    keys = keys.filter(inRangeKey);
   }
   keys.forEach(function (k) {
     var entry = BY_WORD[k];
@@ -2860,7 +2897,7 @@ function buildSessionCards(opts) {
      * (상한에 걸리면 세트가 1~2문제로 끝나 버려서요. 그 난이도에 남은 새 단어가 적으면 그만큼만) */
     var cap = opts.nextSet
       ? Math.min(state.newPerDay, pool.left)
-      : Math.min(cappedNewCount(state, state.newPerDay, nowMs), pool.left);
+      : Math.min(cappedNewCount(state, state.newPerDay), pool.left);
     var fresh = pickNewWords(WORDS, state, todayStr(), cap, GROUPS, state.difficulty, state.order);
     fresh.forEach(function (entry) {
       cards.push({ word: entry, kind: 'recall', isNew: true });
@@ -2883,11 +2920,25 @@ function renderEmptySession() {
   clearActionBar();
   setBack(renderHome);
   noteNav('empty');
-  el('app').innerHTML = '<section class="card center">'
-    + '<p class="h2">오늘 할 공부가 없어요 🎉</p>'
-    + '<p class="muted">복습할 시간이 되면 다시 알려드릴게요.<br>내일 아침에 다시 와요.</p>'
-    + '<button class="btn-secondary" type="button" data-act="home">홈으로</button></section>';
-  el('app').querySelector('[data-act]').addEventListener('click', renderHome);
+  var narrowed = state.difficulty && state.difficulty !== 'all';
+  var html = '<section class="card center">';
+  html += '<p class="h2">' + (narrowed ? '이 범위에는 지금 낼 단어가 없어요' : '오늘 할 공부가 없어요 🎉') + '</p>';
+  html += '<p class="muted">' + (narrowed
+    ? '<b>' + diffLabel(state.difficulty) + '</b> 범위에 지금 복습할 단어도, 새 단어도 없어요.<br>전체 범위로 바꾸면 바로 시작할 수 있어요.'
+    : '복습할 시간이 되면 다시 알려드릴게요.<br>내일 아침에 다시 와요.') + '</p>';
+  if (narrowed) {
+    html += '<button class="cta" type="button" data-act="all-start">전체 범위로 바꾸고 시작하기</button>';
+  }
+  html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button></section>';
+  el('app').innerHTML = html;
+  el('app').querySelectorAll('[data-act]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('data-act') === 'all-start') {
+        state.difficulty = 'all'; saveState(state);
+        startSession(false);
+      } else renderHome();
+    });
+  });
 }
 
 function renderNightGate(cards, opts) {
@@ -3794,7 +3845,7 @@ if (typeof document !== 'undefined') {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
     EXAMS: EXAMS, INTERVALS_MIN: INTERVALS_MIN, MASTER_SUCCESSES: MASTER_SUCCESSES,
-    LEECH_FAILS: LEECH_FAILS, MAX_FORECAST: MAX_FORECAST,
+    LEECH_FAILS: LEECH_FAILS,
     dayStr: dayStr, parseDay: parseDay, nearestExam: nearestExam,
     daysUntilExam: daysUntilExam, isCramMode: isCramMode,
     sleepNudgeNeeded: sleepNudgeNeeded, isEvening: isEvening,
