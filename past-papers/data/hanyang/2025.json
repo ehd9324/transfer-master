@@ -1,0 +1,1110 @@
+{
+ "school": "hanyang",
+ "schoolKo": "한양대",
+ "year": 2025,
+ "kind": "real",
+ "total": 35,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문항별 [n점] 표기 전수 합산 = 100점 (문제지 2~10번 2점, 11~18번 3점, 19번 4점, 20~22번 3점, 23번 3점, 24번 4점, 25번 3점, 26번 4점, 27번 3점, 28번 4점, 29~36번 3점; 앱 번호 = 문제지 번호 − 1). 표지에 오답 감점 없음이 명시되어 있다.",
+ "source": "공식 기출",
+ "sourceDetail": "한양대 입학처 기출문제 게시판 공식 문제지 PDF (2025학년도, 인문계열 A형). 정답은 별편입멘토 블로그 학원 정답지 PDF를 대조해 독립적으로 다시 풀어 확인했다.",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 블로그 학원 정답지 PDF (2025학년도) + 독립 풀이 대조. 전 문항 학원 답과 독립 풀이 일치.",
+ "variant": "A형(인문)",
+ "blocks": [
+  {
+   "label": "[2-7] 동의어 (1~6번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 12,
+   "instr": "밑줄 친 단어의 뜻과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Democracy, that delicate and ever-evolving tapestry of collective will, is both the guardian of individual freedoms and the [u]crucible[/u] in which the aspirations of humanity are unceasingly tested and refined.",
+     "passage": null,
+     "options": [
+      "trial",
+      "catalyst",
+      "portal",
+      "foundation",
+      "experiment"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**trial** — crucible은 ‘시련, 시험’이라는 뜻이다. 열망이 시험받고 다듬어진다는 말과 이어진다.",
+     "why": [
+      "① trial — ‘시험, 시련’이라는 뜻이다. crucible과 뜻이 같다.",
+      "② catalyst — ‘촉매, 계기’라는 뜻이다. 시험이라는 뜻이 아니다.",
+      "③ portal — ‘문, 입구’라는 뜻이다.",
+      "④ foundation — ‘기초, 토대’라는 뜻이다.",
+      "⑤ experiment — ‘실험’이라는 뜻이다. 시험과 비슷해 보이지만, crucible은 ‘시련’이라는 뜻에 가깝다."
+     ],
+     "trap": "‘tested and refined(시험받고 다듬어진다)’가 단서이다. 시험이라는 뜻이어야 한다.",
+     "trans": "민주주의는 섬세하고 계속 변하는 집단 의지의 직물로서, 개인의 자유를 지키는 수호자이면서, 인류의 열망이 끊임없이 시험받고 다듬어지는 시련이기도 하다."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Videogames certainly have a reputation for encouraging and exemplifying the predatory, neoliberal, regressive tendencies we recognise around us. Still, to billions, gaming is a space for [u]respite[/u], for building lives not yet lived, structures not yet imagined. And, as such, it has to be fought for.",
+     "passage": null,
+     "options": [
+      "rest",
+      "penance",
+      "aggression",
+      "consensus",
+      "authenticity"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**rest** — respite는 ‘휴식, 한숨 돌릴 틈’이라는 뜻이다. 아직 살지 못한 삶을 짓는 공간이라는 말과 이어진다.",
+     "why": [
+      "① rest — ‘휴식’이라는 뜻이다. respite와 뜻이 같다.",
+      "② penance — ‘속죄, 벌’이라는 뜻이다.",
+      "③ aggression — ‘공격성’이라는 뜻이다.",
+      "④ consensus — ‘합의, 의견 일치’라는 뜻이다.",
+      "⑤ authenticity — ‘진정성’이라는 뜻이다."
+     ],
+     "trap": "‘a space for respite, for building lives not yet lived(휴식의 공간, 아직 살지 못한 삶을 짓는 공간)’가 단서이다. 쉬는 곳이라는 뜻이어야 한다.",
+     "trans": "비디오 게임은 우리 주변에서 보는 약탈적이고 신자유주의적이며 퇴행적인 경향을 부추기고 보여 준다는 평판이 확실히 있다. 그렇지만 수십억 명에게 게임은 휴식의 공간, 아직 살지 못한 삶과 아직 상상하지 못한 구조물을 짓는 공간이다. 그래서 게임을 위해 싸워야 한다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "In the late-nineteenth- and early-twentieth-century period, when Irish revivalism and modernism were both still in their fledgling and most [u]protean[/u] phases, they did not seem as antithetical to each other as they would later appear to many after each had assumed more programmatic definition from the 1920s or 1930s onwards.",
+     "passage": null,
+     "options": [
+      "morbid",
+      "prolific",
+      "mutable",
+      "trivial",
+      "timorous"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**mutable** — protean은 ‘변화무쌍한, 여러 모양으로 바뀌는’이라는 뜻이다. 아직 초기 단계라 모양이 정해지지 않았다는 말과 이어진다.",
+     "why": [
+      "① morbid — ‘병적인, 음산한’이라는 뜻이다.",
+      "② prolific — ‘다작하는, 풍성한’이라는 뜻이다.",
+      "③ mutable — ‘변하기 쉬운, 변화무쌍한’이라는 뜻이다. protean과 뜻이 같다.",
+      "④ trivial — ‘사소한’이라는 뜻이다.",
+      "⑤ timorous — ‘겁 많은’이라는 뜻이다."
+     ],
+     "trap": "‘fledgling(초기 단계의)’과 ‘assumed more programmatic definition(더 체계적인 정의를 갖게 되었다)’이 단서이다. 아직 모양이 정해지지 않고 바뀌는 상태라는 뜻이다.",
+     "trans": "19세기 말과 20세기 초, 아일랜드 부흥운동과 모더니즘이 둘 다 아직 초기 단계이고 가장 변화무쌍한 단계에 있을 때, 둘은 나중에 각자가 1920년대나 1930년대부터 더 체계적인 정의를 갖게 된 뒤 많은 사람에게 보이는 것만큼 서로 반대되는 것으로 보이지 않았다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The less the worker identifies his own freedom and pleasure with the purpose of the work, Marx writes, “the closer his attention is forced to be.” As work becomes more alienating and exploitative, the “exertion of the working organs” must be forcibly [u]cajoled[/u]. It is as if an outside, hostile will, at odds with the worker’s own, takes hold of him, using his attention to manipulate his body so that he can execute its plans.",
+     "passage": null,
+     "options": [
+      "reenacted",
+      "expelled",
+      "mitigated",
+      "coaxed",
+      "dissociated"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**coaxed** — cajoled는 ‘달래서 하게 하다, 어르고 달래다’라는 뜻이다. 억지로 주의를 끌어낸다는 말과 이어진다.",
+     "why": [
+      "① reenacted — ‘다시 연기한, 재현한’이라는 뜻이다.",
+      "② expelled — ‘쫓아낸’이라는 뜻이다.",
+      "③ mitigated — ‘완화한, 덜하게 한’이라는 뜻이다.",
+      "④ coaxed — ‘달래서 하게 한’이라는 뜻이다. cajoled와 뜻이 같다.",
+      "⑤ dissociated — ‘분리한, 떼어 놓은’이라는 뜻이다."
+     ],
+     "trap": "‘forcibly(억지로)’와 ‘takes hold of him(그를 붙잡는다)’이 단서이다. 억지로 달래서 하게 한다는 뜻이다.",
+     "trans": "일꾼이 자신의 자유와 즐거움을 일의 목적과 동일시할수록, 마르크스는 “그의 주의는 더 바짝 붙들리게 된다”라고 쓴다. 일이 더 소외되고 착취적이 될수록, “일하는 기관의 애씀”은 억지로 달래서 끌어내야 한다. 마치 바깥의 적대적인 의지가 일꾼 자신의 의지와 어긋나면서 그를 붙잡고, 그의 주의를 이용해 그의 몸을 조종해서 그 의지의 계획을 실행하게 하는 것 같다."
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Americans love the ideal of equal opportunity for all. As a vehicle for that idea, admission to highly selective colleges and universities is unworkable almost by definition, because people with advantages don’t want their own children to [u]forgo[/u] those advantages, but if we want to come closer to the ideal, we should recognize that operating a series of highly consequential education selections works against it.",
+     "passage": null,
+     "options": [
+      "belittle",
+      "reserve",
+      "procure",
+      "disclose",
+      "relinquish"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**relinquish** — forgo는 ‘포기하다, 단념하다’라는 뜻이다. 가진 이점을 내려놓지 않으려 한다는 말과 이어진다.",
+     "why": [
+      "① belittle — ‘깎아내리다, 하찮게 보다’라는 뜻이다.",
+      "② reserve — ‘남겨 두다, 예약하다’라는 뜻이다.",
+      "③ procure — ‘구하다, 얻다’라는 뜻이다. 포기하는 것과 반대이다.",
+      "④ disclose — ‘공개하다, 드러내다’라는 뜻이다.",
+      "⑤ relinquish — ‘포기하다, 내려놓다’라는 뜻이다. forgo와 뜻이 같다."
+     ],
+     "trap": "‘don’t want their own children to forgo those advantages(자기 자식들이 그 이점을 포기하기를 바라지 않는다)’가 단서이다. 포기한다는 뜻이어야 한다.",
+     "trans": "미국인들은 모두에게 평등한 기회라는 이상을 사랑한다. 그 이상을 실현하는 수단으로, 매우 선별적인 대학 입학은 정의상 거의 불가능하다. 이점을 가진 사람들은 자기 자식들이 그 이점을 포기하기를 바라지 않기 때문이다. 하지만 우리가 그 이상에 더 가까이 가고 싶다면, 중대한 교육 선발을 잇달아 운영하는 것이 그 이상에 어긋난다는 것을 알아야 한다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Honor, that ineffable [u]beacon[/u] of human virtue, stands as the unyielding compass guiding the soul through the labyrinth of moral ambiguity, demanding an unwavering allegiance to truth, dignity, and the quiet courage of integrity.",
+     "passage": null,
+     "options": [
+      "signal",
+      "agency",
+      "obstacle",
+      "retainer",
+      "medium"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**signal** — beacon은 ‘신호, 등대’라는 뜻이다. 영혼을 이끄는 나침반이라는 말과 이어진다.",
+     "why": [
+      "① signal — ‘신호, 등대’라는 뜻이다. beacon과 뜻이 같다.",
+      "② agency — ‘기관, 대리, 작용’이라는 뜻이다.",
+      "③ obstacle — ‘장애물’이라는 뜻이다. 이끄는 것과 반대이다.",
+      "④ retainer — ‘가신, 하인’이라는 뜻이다.",
+      "⑤ medium — ‘매체, 수단’이라는 뜻이다."
+     ],
+     "trap": "‘guiding the soul through the labyrinth(영혼을 미로를 헤쳐 이끈다)’가 단서이다. 길을 알려 주는 신호라는 뜻이다.",
+     "trans": "명예, 인간 미덕의 말로 표현할 수 없는 등대는 도덕적 모호함의 미로를 헤쳐 영혼을 이끄는 흔들리지 않는 나침반으로 서서, 진실과 존엄, 성실함의 조용한 용기에 대한 흔들리지 않는 충성을 요구한다."
+    }
+   ]
+  },
+  {
+   "label": "[8-19] 빈칸 (7~18번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "어휘",
+   "points": 34,
+   "instr": "빈칸에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 7,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "The new intern’s ____ behavior, marked by constant flattery and excessive eagerness to please, quickly became tiresome to her colleagues.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "assertive",
+      "apathetic",
+      "sedulous",
+      "scrupulous",
+      "obsequious"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**obsequious** — obsequious는 ‘아첨하는, 비굴하게 잘 보이려는’이라는 뜻이다. 끊임없는 아첨과 지나친 열심이라는 말과 이어진다.",
+     "why": [
+      "① assertive — ‘단호한, 자기주장을 하는’이라는 뜻이다. 아첨하는 것과 다르다.",
+      "② apathetic — ‘무관심한’이라는 뜻이다. 열심히 잘 보이려는 것과 반대이다.",
+      "③ sedulous — ‘부지런한, 성실한’이라는 뜻이다. 아첨한다는 뜻이 아니다.",
+      "④ scrupulous — ‘꼼꼼한, 양심적인’이라는 뜻이다.",
+      "⑤ obsequious — ‘아첨하는, 비굴하게 잘 보이려는’이라는 뜻이다. ‘constant flattery(끊임없는 아첨)’와 같은 말이다."
+     ],
+     "trap": "‘constant flattery(끊임없는 아첨)’가 단서이다. 아첨하는 사람이라는 뜻이어야 한다.",
+     "trans": "새 인턴의 아첨하는 행동은 끊임없는 아첨과 지나치게 잘 보이려는 열심으로 가득해서, 동료들에게 금방 지겹게 되었다."
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Discrimination based on race or gender is often recognized in blatant forms, but it can also manifest in more ____ behaviors, such as subtle biases in hiring practices or microaggressions in daily interactions.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "overt",
+      "casual",
+      "explicit",
+      "insidious",
+      "redundant"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**insidious** — insidious는 ‘은밀하게 스며드는, 교묘한’이라는 뜻이다. 미묘한 편견과 일상 속 작은 공격이라는 말과 이어진다.",
+     "why": [
+      "① overt — ‘노골적인, 드러난’이라는 뜻이다. ‘blatant(노골적인)’와 같은 말이라서 ‘more ____’ 뒤에 올 수 없다. 빈칸은 노골적인 것과 반대되는 말이어야 한다.",
+      "② casual — ‘가벼운, 아무렇지 않은’이라는 뜻이다. 은밀하다는 뜻이 아니다.",
+      "③ explicit — ‘분명한, 노골적인’이라는 뜻이다. 노골적인 것과 반대되는 말이어야 한다.",
+      "④ insidious — ‘은밀하게 스며드는’이라는 뜻이다. ‘subtle biases(미묘한 편견)’와 같은 말이다.",
+      "⑤ redundant — ‘불필요한, 중복되는’이라는 뜻이다."
+     ],
+     "trap": "‘blatant forms(노골적인 형태)’와 대비되는 말이어야 한다. ‘subtle biases(미묘한 편견)’가 단서이다.",
+     "trans": "인종이나 성별에 따른 차별은 종종 노골적인 형태로 알려지지만, 채용 관행 속 미묘한 편견이나 일상 속 작은 공격 같은 더 은밀한 행동으로도 나타날 수 있다."
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "The scientist’s theory, once dismissed as ____, has now gained widespread acceptance due to recent discoveries that support its validity.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "implausible",
+      "empirical",
+      "ingenuous",
+      "terse",
+      "transparent"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**implausible** — implausible은 ‘있을 법하지 않은, 믿기 어려운’이라는 뜻이다. 한때 무시당했지만 이제는 받아들여진다는 말과 이어진다.",
+     "why": [
+      "① implausible — ‘있을 법하지 않은’이라는 뜻이다. 한때 무시당했다는 말과 이어진다.",
+      "② empirical — ‘경험에 바탕을 둔’이라는 뜻이다. 무시당했다는 말과 어울리지 않는다.",
+      "③ ingenuous — ‘순진한, 솔직한’이라는 뜻이다.",
+      "④ terse — ‘간결한’이라는 뜻이다.",
+      "⑤ transparent — ‘투명한’이라는 뜻이다."
+     ],
+     "trap": "‘once dismissed as ____, has now gained widespread acceptance(한때 ____라고 무시당했지만, 이제 널리 받아들여졌다)’가 단서이다. 반대되는 뜻이 와야 한다.",
+     "trans": "그 과학자의 이론은 한때 있을 법하지 않다고 무시당했지만, 그 타당성을 뒷받침하는 최근 발견들 덕분에 이제 널리 받아들여지게 되었다."
+    },
+    {
+     "no": 10,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Aristocrats have never taken kindly to ____. They have seen themselves as born to command others rather than accept the dictates of superiors. The duty of higher authority in their eyes has been to confirm and uphold their pretensions.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "acclaim",
+      "intrigue",
+      "vulgarity",
+      "compulsion",
+      "conservatism"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**compulsion** — compulsion은 ‘강요, 강제’라는 뜻이다. 윗사람의 명령을 받아들이기 싫어한다는 말과 이어진다.",
+     "why": [
+      "① acclaim — ‘칭찬, 갈채’라는 뜻이다.",
+      "② intrigue — ‘음모, 책략’이라는 뜻이다.",
+      "③ vulgarity — ‘저속함, 천박함’이라는 뜻이다.",
+      "④ compulsion — ‘강요, 강제’라는 뜻이다. ‘accept the dictates of superiors(윗사람의 지시를 받아들이다)’와 이어진다. 귀족은 남에게 명령받기를 싫어한다.",
+      "⑤ conservatism — ‘보수주의’라는 뜻이다."
+     ],
+     "trap": "‘rather than accept the dictates of superiors(윗사람의 지시를 받아들이기보다)’가 단서이다. 강요당하는 것을 싫어한다는 뜻이다.",
+     "trans": "귀족들은 강요를 결코 달가워하지 않았다. 귀족들은 윗사람의 지시를 받아들이기보다 남을 지휘하도록 태어났다고 여겼다. 귀족들의 눈에, 더 높은 권위의 의무는 그들의 허세를 확인하고 지켜 주는 것이었다."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "No composer could afford to act like a prima donna. Nobody was about to treat a mere hired hand with that sort of ____. His was essentially a service role. Like the librettist’s, his primary aim was to please the impresario, the singers, and (finally and most importantly) the paying public.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "obstinacy",
+      "deference",
+      "informality",
+      "consistency",
+      "rapport"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**deference** — deference는 ‘공손함, 존중’이라는 뜻이다. 프리마돈나처럼 떠받들어 주는 대우라는 말과 이어진다.",
+     "why": [
+      "① obstinacy — ‘고집’이라는 뜻이다.",
+      "② deference — ‘공손함, 존중’이라는 뜻이다. 프리마돈나를 떠받드는 대우와 같은 말이다.",
+      "③ informality — ‘격식 없음’이라는 뜻이다.",
+      "④ consistency — ‘일관성’이라는 뜻이다.",
+      "⑤ rapport — ‘친밀한 관계’라는 뜻이다."
+     ],
+     "trap": "‘act like a prima donna(프리마돈나처럼 행동하다)’가 단서이다. 프리마돈나는 떠받들어 주는 대우를 받는다.",
+     "trans": "어떤 작곡가도 프리마돈나처럼 행동할 여유가 없었다. 아무도 그저 고용된 일꾼을 그런 공손함으로 대할 생각이 없었다. 작곡가의 역할은 본질적으로 봉사하는 일이었다. 대본 작가처럼, 작곡가의 주된 목표는 흥행주와 가수들, 그리고 (마지막으로 가장 중요하게) 돈을 내는 관객을 기쁘게 하는 것이었다."
+    },
+    {
+     "no": 12,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Epicurus observed that some people wanted to become famous and conspicuous, thinking they would thus win safety from others. Instead, people were trapped by their own celebrity and power; they lost their freedom. Epicurus saw greater rewards in ____, extolling the “immunity which results from a quiet life and the retirement from the world.”",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "salvation",
+      "solidarity",
+      "sympathy",
+      "seclusion",
+      "subtlety"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**seclusion** — seclusion은 ‘은둔, 세상과 떨어져 지냄’이라는 뜻이다. 조용한 삶과 세상에서 물러남이라는 말과 이어진다.",
+     "why": [
+      "① salvation — ‘구원’이라는 뜻이다.",
+      "② solidarity — ‘연대, 단결’이라는 뜻이다. 세상에서 물러남과 반대이다.",
+      "③ sympathy — ‘동정, 공감’이라는 뜻이다.",
+      "④ seclusion — ‘은둔’이라는 뜻이다. ‘a quiet life and the retirement from the world(조용한 삶과 세상에서 물러남)’와 같은 말이다.",
+      "⑤ subtlety — ‘미묘함, 섬세함’이라는 뜻이다."
+     ],
+     "trap": "‘a quiet life and the retirement from the world(조용한 삶과 세상에서 물러남)’가 단서이다. 은둔이라는 뜻이어야 한다.",
+     "trans": "에피쿠로스는 어떤 사람들이 유명하고 눈에 띄는 사람이 되기를 원했고, 그러면 남들로부터 안전을 얻을 것이라고 생각했다고 보았다. 하지만 사람들은 자신의 명성과 권력에 갇혔고, 자유를 잃었다. 에피쿠로스는 조용한 삶과 세상에서 물러남에서 오는 ‘면역’을 칭찬하면서, 은둔에서 더 큰 보상을 보았다."
+    },
+    {
+     "no": 13,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Identity has been aptly called the “primary commodity of the social media culture industry,” which means that, like reality TV studios, this industry must design to produce that commodity, also through genuine self-disclosure. This further ____ what’s considered public and what should be kept private. One study of the most popular YouTube channels, for example, finds that when vloggers reveal their personal lives, they’re rated as more authentic.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "curbs",
+      "promotes",
+      "elucidates",
+      "erodes",
+      "regulates"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**erodes** — erodes는 ‘깎아내다, 흐릿하게 만들다’라는 뜻이다. 무엇이 공적인지, 무엇이 사적인지를 흐릿하게 만든다는 말이다.",
+     "why": [
+      "① curbs — ‘억제하다, 막다’라는 뜻이다. 경계를 흐릿하게 만든다는 말이 아니다.",
+      "② promotes — ‘촉진하다, 장려하다’라는 뜻이다.",
+      "③ elucidates — ‘밝혀 주다, 설명하다’라는 뜻이다. 경계를 분명하게 만든다는 뜻이라서 반대이다.",
+      "④ erodes — ‘깎아내다, 흐릿하게 만들다’라는 뜻이다. 공적인 것과 사적인 것의 경계가 흐릿해진다는 말과 이어진다.",
+      "⑤ regulates — ‘규제하다, 조절하다’라는 뜻이다."
+     ],
+     "trap": "‘genuine self-disclosure(진솔한 자기 공개)’가 단서이다. 자기 삶을 공개하면 공적인 것과 사적인 것의 경계가 흐릿해진다.",
+     "trans": "정체성은 ‘소셜 미디어 문화 산업의 주요 상품’이라고 적절히 불려 왔다. 이는 리얼리티 TV 스튜디오처럼, 이 산업도 그 상품을 만들어 내도록 설계해야 하며, 진솔한 자기 공개를 통해서도 그렇게 해야 한다는 뜻이다. 이는 무엇이 공적인 것으로 여겨지고 무엇이 사적인 것으로 남아야 하는지를 더욱 흐릿하게 만든다. 예를 들어 가장 인기 있는 유튜브 채널들에 대한 한 연구는, 브이로거들이 개인적인 삶을 드러낼 때 더 진정성 있게 평가된다는 것을 보여 준다."
+    },
+    {
+     "no": 14,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "When we read, we often ask ourselves why are we reading: for entertainment, for instruction, to participate in a long conversation with the past or to escape our present in a world of the imagination? We understand that literature has value, but our acts of reading constantly query that sense of value. These meditations and reflections do not ____ the value of literature. They texture it. They make each reading something new and strange. And in our current age of irony and parody, tweets and texts, these meditations are all the more important. They help us find a place for literary experience in a world increasingly suspicious of sincerity.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "underscore",
+      "circumvent",
+      "fortify",
+      "disseminate",
+      "undermine"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**undermine** — undermine은 ‘흔들다, 무너뜨리다’라는 뜻이다. ‘do not undermine(흔들지 않는다)’ 뒤에 ‘그것을 풍성하게 만든다’는 말이 이어진다.",
+     "why": [
+      "① underscore — ‘강조하다’라는 뜻이다. ‘do not underscore’라고 하면 뒤의 ‘They texture it(그것을 풍성하게 만든다)’과 어울리지 않는다.",
+      "② circumvent — ‘우회하다, 피하다’라는 뜻이다.",
+      "③ fortify — ‘강화하다’라는 뜻이다. ‘do not fortify’라고 하면 뒤의 말과 어울리지 않는다.",
+      "④ disseminate — ‘퍼뜨리다’라는 뜻이다.",
+      "⑤ undermine — ‘흔들다, 무너뜨리다’라는 뜻이다. ‘문학의 가치를 흔들지 않는다. 그것을 풍성하게 만든다’는 말이 이어진다."
+     ],
+     "trap": "뒤에 ‘They texture it(그것을 풍성하게 만든다)’이 나온다. 가치를 흔드는 것이 아니라 풍성하게 만든다는 뜻이다.",
+     "trans": "우리가 읽을 때, 우리는 왜 읽는지 스스로에게 자주 묻는다. 즐거움을 위해서, 배우기 위해서, 과거와의 오랜 대화에 참여하기 위해서, 아니면 상상의 세계에서 현재를 벗어나기 위해서인가? 우리는 문학에 가치가 있다는 것을 알지만, 우리의 읽기 행위는 그 가치 감각에 끊임없이 질문을 던진다. 이런 묵상과 성찰은 문학의 가치를 흔들지 않는다. 그것들은 문학을 풍성하게 만든다. 각각의 읽기를 새롭고 낯선 것으로 만든다. 그리고 아이러니와 패러디, 트윗과 문자의 시대인 지금, 이런 묵상은 더욱 중요하다. 이런 묵상은 진심을 점점 의심하는 세상에서 문학 경험을 둘 자리를 찾는 데 도움을 준다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "A feature of ballet’s tony profile is its association with the qualities of smoothness and effortless grace. So strong is this association that the word ‘‘ballet’’ is often used to describe any ____. The docking of two space vehicles is called ‘‘a space ballet’’; the changing of the guards looks like ‘‘a military ballet.’’ Sports commentators are constantly comparing the smooth power moves of athletes to dance, as if conferring upon jocks the ultimate compliment—that they are strong and efficient in getting the basketball into the hoop or the puck into the net, but they do it with such grace that it’s an aesthetic delight.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "technically intricate maneuver associated with high social class",
+      "complex physical activity done without a hint of awkwardness",
+      "large-scale venture requiring long-term financial investment",
+      "cultural performance that appeals to a diverse demographic",
+      "professional practice subject to close public scrutiny"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**complex physical activity done without a hint of awkwardness** — ‘어색함이라고는 없이 하는 복잡한 신체 활동’이라는 뜻이다. 부드러움과 힘들이지 않는 우아함이라는 말과 이어진다.",
+     "why": [
+      "① technically intricate maneuver associated with high social class — ‘높은 사회 계층과 관련된 기술적으로 복잡한 움직임’이라는 뜻이다. 지문은 사회 계층을 말하지 않는다.",
+      "② complex physical activity done without a hint of awkwardness — ‘어색함이라고는 없이 하는 복잡한 신체 활동’이라는 뜻이다. ‘smoothness and effortless grace(부드러움과 힘들이지 않는 우아함)’와 같은 말이다.",
+      "③ large-scale venture requiring long-term financial investment — ‘장기적인 돈 투자가 필요한 대규모 사업’이라는 뜻이다. 지문은 돈 투자를 말하지 않는다.",
+      "④ cultural performance that appeals to a diverse demographic — ‘다양한 사람들에게 호소하는 문화 공연’이라는 뜻이다. 지문은 관객을 말하지 않는다.",
+      "⑤ professional practice subject to close public scrutiny — ‘대중의 면밀한 감시를 받는 전문적인 일’이라는 뜻이다. 지문은 감시를 말하지 않는다."
+     ],
+     "trap": "‘smoothness and effortless grace(부드러움과 힘들이지 않는 우아함)’가 단서이다. 우주선 도킹과 근위병 교대식, 운동선수의 움직임이 모두 ‘발레’라고 불리는 이유이다.",
+     "trans": "발레의 고급스러운 이미지를 만드는 특징 중 하나는 부드러움과 힘들이지 않는 우아함이라는 특성과 연결되어 있다는 점이다. 이 연결이 너무 강해서 ‘발레’라는 말은 어색함이라고는 없이 하는 복잡한 신체 활동을 가리키는 말로 자주 쓰인다. 두 우주선의 도킹은 ‘우주 발레’라고 불리고, 근위병 교대식은 ‘군사 발레’처럼 보인다. 스포츠 해설자들은 운동선수의 부드러운 힘찬 움직임을 춤에 끊임없이 비유하는데, 마치 운동선수에게 최고의 칭찬을 주는 것처럼 말한다. 운동선수들은 농구공을 골대에 넣거나 퍽을 그물에 넣는 데 강하고 효율적이지만, 그토록 우아하게 해내서 보는 즐거움이 된다는 것이다."
+    },
+    {
+     "no": 16,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Tragic heroes inspire us, but they can also frighten us. They are defined by conflict and often they are simply not likable. Antigone’s stubbornness is terrifying when she resolutely rejects the support of those who love her. While we are led to believe that Hamlet might once have been the most “sweet prince,” he spends most of his time abusing his companions and relatives, and he is responsible for at least five deaths (not counting Ophelia’s). Romantic heroes like Karl von Moor in Schiller’s The Robbers or more modern figures like Ibsen’s Hedda Gabler may inspire devotion, but they are people with whom it would be impossible to live. Tragic heroes embody ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "our lust for revenge and power",
+      "both human constancy and divine caprice",
+      "our communal beliefs and standards of behavior",
+      "our need to escape from the everyday boredom of life",
+      "both all that we hope for ourselves and all that we fear or hate"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**both all that we hope for ourselves and all that we fear or hate** — ‘우리가 우리 자신을 위해 바라는 모든 것과, 우리가 두려워하거나 미워하는 모든 것’이라는 뜻이다. 비극적 영웅은 영감을 주기도 하고 두렵게도 한다는 말과 이어진다.",
+     "why": [
+      "① our lust for revenge and power — ‘복수와 권력에 대한 우리의 욕망’이라는 뜻이다. 지문은 복수를 말하지 않는다.",
+      "② both human constancy and divine caprice — ‘인간의 한결같음과 신의 변덕’이라는 뜻이다. 지문은 신의 변덕을 말하지 않는다.",
+      "③ our communal beliefs and standards of behavior — ‘우리의 공동체 믿음과 행동 기준’이라는 뜻이다. 지문은 공동체 믿음을 말하지 않는다.",
+      "④ our need to escape from the everyday boredom of life — ‘일상의 지루함에서 벗어나고 싶은 우리의 욕구’라는 뜻이다. 지문은 지루함을 말하지 않는다.",
+      "⑤ both all that we hope for ourselves and all that we fear or hate — ‘우리가 우리 자신을 위해 바라는 모든 것과, 우리가 두려워하거나 미워하는 모든 것’이라는 뜻이다. ‘inspire us(우리에게 영감을 준다)’와 ‘frighten us(우리를 두렵게 한다)’를 둘 다 담은 말이다."
+     ],
+     "trap": "‘inspire us, but they can also frighten us(우리에게 영감을 주지만, 우리를 두렵게도 한다)’가 단서이다. 바라는 것과 두려워하는 것을 둘 다 담은 보기여야 한다.",
+     "trans": "비극적 영웅은 우리에게 영감을 주지만, 우리를 두렵게도 한다. 비극적 영웅은 갈등으로 정의되고, 종종 그저 좋아할 수 없는 사람이다. 안티고네의 고집은 그녀가 자신을 사랑하는 사람들의 지지를 단호히 거부할 때 무섭다. 햄릿이 한때 가장 ‘다정한 왕자’였을지도 모른다고 믿게 되지만, 그는 대부분의 시간을 동료와 친척을 학대하면서 보내고, 최소 다섯 명의 죽음에 책임이 있다(오필리아의 죽음은 빼고). 실러의 『도적들』에 나오는 카를 폰 모어 같은 낭만적 영웅이나 입센의 헤다 가블러 같은 더 현대적인 인물은 헌신을 불러일으킬 수 있지만, 함께 살 수 없는 사람들이다. 비극적 영웅은 우리가 우리 자신을 위해 바라는 모든 것과, 우리가 두려워하거나 미워하는 모든 것을 담고 있다."
+    },
+    {
+     "no": 17,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "On an individual level, how much we care what society thinks of us might be influenced by our biology. In a 2014 study, the psychologist Shinobu Kitayama found the degree to which we uphold cultural norms is related to the type of variation we have on one gene, the dopamine D4 receptor gene. The gene doesn’t change how we behave; instead, it influences how much we endorse the prevailing norms of our environments. Asians who carried certain variations of this gene became more interdependent. They were more likely to endorse values related to social harmony, collectivism, and modesty. Meanwhile, European Americans who carried the same gene variants became more individualistic—a traditionally white American norm. The gene makes you ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "more open to enduring personal losses for collective gain",
+      "more of a rule follower, whatever the rules happen to be",
+      "less of a conformist, regardless of the cultural context",
+      "less likely to sacrifice immediate pleasure for future payoffs",
+      "less of a first mover, even when the advantages are evident"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**more of a rule follower, whatever the rules happen to be** — ‘규칙이 무엇이든 더 규칙을 잘 따르는 사람’이라는 뜻이다. 유전자가 그 환경의 규범을 얼마나 따르는지에 영향을 준다는 말과 이어진다.",
+     "why": [
+      "① more open to enduring personal losses for collective gain — ‘집단의 이익을 위해 개인적인 손실을 견디는 데 더 열려 있다’는 뜻이다. 지문은 손실을 말하지 않는다.",
+      "② more of a rule follower, whatever the rules happen to be — ‘규칙이 무엇이든 더 규칙을 잘 따르는 사람’이라는 뜻이다. 유전자는 그 환경의 규범을 얼마나 따르는지에 영향을 준다고 했다. 아시아인은 상호의존적이 되고, 유럽계 미국인은 개인주의적이 되었다. 규칙이 무엇이든 따르는 정도가 달라진다는 말이다.",
+      "③ less of a conformist, regardless of the cultural context — ‘문화적 맥락과 상관없이 덜 순응하는 사람’이라는 뜻이다. 지문과 반대이다. 유전자는 순응하는 정도를 바꾸지, 순응 자체를 없애지 않는다.",
+      "④ less likely to sacrifice immediate pleasure for future payoffs — ‘당장의 즐거움을 미래의 보상을 위해 희생할 가능성이 더 적다’는 뜻이다. 지문은 즐거움을 말하지 않는다.",
+      "⑤ less of a first mover, even when the advantages are evident — ‘이점이 분명해도 먼저 움직이는 사람이 덜 된다’는 뜻이다. 지문은 먼저 움직이는 것을 말하지 않는다."
+     ],
+     "trap": "‘it influences how much we endorse the prevailing norms of our environments(유전자는 우리 환경의 규범을 얼마나 따르는지에 영향을 준다)’가 단서이다. 규범이 무엇이든 따르는 정도가 달라진다는 뜻이다.",
+     "trans": "개인의 수준에서, 사회가 우리를 어떻게 생각하는지를 얼마나 신경 쓰는지는 우리의 생물학에 영향을 받을 수 있다. 2014년 한 연구에서 심리학자 시노부 기타야마는 문화적 규범을 얼마나 지키는지가 한 유전자, 도파민 D4 수용체 유전자의 변이 종류와 관련이 있다는 것을 발견했다. 그 유전자는 우리가 어떻게 행동하는지를 바꾸지 않는다. 대신, 우리 환경의 규범을 얼마나 따르는지에 영향을 준다. 그 유전자의 특정 변이를 가진 아시아인은 더 상호의존적이 되었다. 사회 조화, 집단주의, 겸손과 관련된 가치를 따를 가능성이 더 커졌다. 한편, 같은 유전자 변이를 가진 유럽계 미국인은 더 개인주의적이 되었다. 이는 전통적으로 백인 미국인의 규범이다. 그 유전자는 당신을 규칙이 무엇이든 더 규칙을 잘 따르는 사람으로 만든다."
+    },
+    {
+     "no": 18,
+     "points": 4,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Throughout history, many great civilizations have risen and fallen, often as a result of internal strife, economic instability, or external invasion. Yet, there are those that have endured, their legacies imprinted in the very fabric of human culture. These resilient societies were not immune to failure or adversity, but they demonstrated a remarkable capacity for adaptation, adapting to challenges in ways that allowed them to not only survive but also flourish. Some scholars argue that this ability is linked to a deep understanding of the underlying forces that shape the human experience—forces of power, culture, and knowledge—that allow a civilization to transcend its own limitations and embrace new possibilities. The key, however, lies not in merely surviving difficult times, but in ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "developing resilience through the preservation of core values and traditions",
+      "strategically navigating uncertainty by maintaining long-established practices",
+      "cultivating an ability to mitigate the unexpected, embracing change as an opportunity rather than a threat",
+      "fostering stability by minimizing external influences and focusing on internal strengths",
+      "establishing a framework where gradual, incremental changes are prioritized over rapid, disruptive shifts"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**cultivating an ability to mitigate the unexpected, embracing change as an opportunity rather than a threat** — ‘예상치 못한 일을 줄이는 능력을 기르고, 변화를 위협이 아니라 기회로 받아들인다’는 뜻이다. 적응 능력이라는 말과 이어진다.",
+     "why": [
+      "① developing resilience through the preservation of core values and traditions — ‘핵심 가치와 전통을 지켜서 회복력을 기른다’는 뜻이다. 지문은 전통을 지키는 것을 말하지 않는다.",
+      "② strategically navigating uncertainty by maintaining long-established practices — ‘오래된 관행을 유지하면서 불확실성을 헤쳐 나간다’는 뜻이다. 지문은 오래된 관행을 유지하는 것을 말하지 않는다.",
+      "③ fostering stability by minimizing external influences and focusing on internal strengths — ‘바깥 영향을 줄이고 안의 힘에 집중해서 안정을 기른다’는 뜻이다. 지문은 바깥 영향을 줄이는 것을 말하지 않는다.",
+      "④ cultivating an ability to mitigate the unexpected, embracing change as an opportunity rather than a threat — ‘예상치 못한 일을 줄이는 능력을 기르고, 변화를 위협이 아니라 기회로 받아들인다’는 뜻이다. ‘a remarkable capacity for adaptation(놀라운 적응 능력)’과 같은 말이다.",
+      "⑤ establishing a framework where gradual, incremental changes are prioritized over rapid, disruptive shifts — ‘점진적인 변화를 빠른 변화보다 우선하는 틀을 만든다’는 뜻이다. 지문은 점진적인 변화를 말하지 않는다."
+     ],
+     "trap": "‘a remarkable capacity for adaptation(놀라운 적응 능력)’과 ‘embrace new possibilities(새로운 가능성을 받아들이다)’가 단서이다. 변화를 기회로 받아들인다는 뜻이어야 한다.",
+     "trans": "역사를 통틀어, 많은 위대한 문명이 일어났다가 무너졌는데, 종종 내부 갈등, 경제적 불안정, 외부 침략 때문이었다. 그런데도 살아남은 문명이 있다. 그 유산은 인간 문화의 짜임새에 깊이 새겨져 있다. 이런 회복력 있는 사회는 실패나 역경에 면역이 있었던 것이 아니라, 살아남을 뿐 아니라 번영할 수 있게 도전에 적응하는 놀라운 능력을 보여 주었다. 어떤 학자들은 이런 능력이 인간 경험을 만드는 바탕의 힘, 즉 권력, 문화, 지식의 힘을 깊이 이해하는 것과 관련이 있다고 주장한다. 이런 힘은 문명이 자신의 한계를 넘어 새로운 가능성을 받아들이게 한다. 하지만 핵심은 어려운 시기를 그저 살아남는 데 있는 것이 아니라, 예상치 못한 일을 줄이는 능력을 기르고 변화를 위협이 아니라 기회로 받아들이는 데 있다."
+    }
+   ]
+  },
+  {
+   "label": "20번 (A), (B) 빈칸 (19번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "어휘",
+   "points": 3,
+   "instr": "빈칸 (A), (B)에 들어갈 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 19,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "빈칸 (A), (B)에 들어갈 가장 적절한 것은?",
+     "passage": "In the field of quantum mechanics, there are debates that often verge on the abstruse, as physicists attempt to explain phenomena that challenge the boundaries of current scientific understanding. These discussions, though intensely intellectual, can sometimes become (A)__________, as scholars employ highly abstract concepts and complex mathematical models that are difficult for the general public to comprehend. However, despite the often obscure nature of the subject, the academic community remains energized by the promise of new discoveries. The debates are driven by a deep sense of (B)__________, with researchers pushing the limits of what is known, even when confronted with seemingly insurmountable paradoxes and questions that defy conventional logic. Though some critics argue that these ideas are little more than speculative, the continued drive for knowledge remains a core tenet of the discipline.",
+     "options": [
+      "collegial — fulfillment",
+      "esoteric — optimism",
+      "speculative — despondency",
+      "contentious — skepticism",
+      "impenetrable — disillusionment"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**(A) esoteric, (B) optimism** — (A)는 ‘난해한’이라는 뜻이다. 토론이 난해한 경계에 이른다는 말과 이어진다. (B)는 ‘낙관’이라는 뜻이다. 새로운 발견의 약속에 힘을 얻는다는 말과 이어진다.",
+     "why": [
+      "① collegial — fulfillment — (A) ‘동료적인’이라는 뜻이다. 난해한 토론과 어울리지 않는다. (B) ‘성취’라는 뜻이다.",
+      "② esoteric — optimism — (A) ‘난해한, 소수만 아는’이라는 뜻이다. ‘verge on the abstruse(난해한 경계에 이른다)’와 같은 말이다. (B) ‘낙관’이라는 뜻이다. ‘energized by the promise of new discoveries(새로운 발견의 약속에 힘을 얻는다)’와 같은 말이다.",
+      "③ speculative — despondency — (A) ‘추측적인’이라는 뜻이다. 토론이 난해하다는 말과는 다르다. (B) ‘낙담’이라는 뜻이다. 힘을 얻는다는 말과 반대이다.",
+      "④ contentious — skepticism — (A) ‘논쟁적인’이라는 뜻이다. 난해하다는 말이 아니다. (B) ‘회의’라는 뜻이다. 힘을 얻는다는 말과 반대이다.",
+      "⑤ impenetrable — disillusionment — (A) ‘뚫을 수 없는, 이해할 수 없는’이라는 뜻이다. 난해하다는 말과 비슷해 보이지만, ‘verge on the abstruse’와 더 가까운 말은 esoteric이다. (B) ‘환멸’이라는 뜻이다. 힘을 얻는다는 말과 반대이다."
+     ],
+     "trap": "(A)는 ‘verge on the abstruse(난해한 경계에 이른다)’와 같은 말이어야 하고, (B)는 ‘energized by the promise of new discoveries(새로운 발견의 약속에 힘을 얻는다)’와 같은 말이어야 한다. 두 빈칸을 함께 봐야 한다.",
+     "trans": "양자역학 분야에서는 물리학자들이 지금의 과학적 이해의 경계에 도전하는 현상을 설명하려고 하면서, 토론이 난해한 경계에 이르는 경우가 많다. 이런 논의는 매우 지적인 것이지만, 일반 대중이 이해하기 어려운 매우 추상적인 개념과 복잡한 수학 모델을 학자들이 쓰면서 때로는 난해해지기도 한다. 하지만 주제가 종종 난해하다는 점에도 불구하고, 학계는 새로운 발견의 약속에 힘을 얻고 있다. 토론은 알려진 것의 한계를 밀어붙이려는 깊은 낙관에 의해 이끌리는데, 이는 겉보기에는 넘을 수 없어 보이는 역설과 기존 논리에 어긋나는 질문에 맞닥뜨릴 때에도 그렇다. 일부 비평가들은 이런 생각이 추측에 지나지 않는다고 주장하지만, 지식을 향한 계속되는 추구는 학문의 핵심 원칙으로 남아 있다.\n\n[문제] 빈칸 (A), (B)에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[21-22] 독해 · 피부 (20~21번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[21-22] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 20,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "Our skin is curiously soft compared to that of other more hirsute vertebrates. Hairy skin is surely advantageous in terms of insulation from the cold, protection from abrasions, and the burning sun, which is why most hairless creatures live either underground or in water. A big advantage of being hairless, though, is in keeping cool. Humans have glands that can produce up to 12 litres of watery sweat every day, which evaporates easily to cool us down. When our distant relatives moved out of forests into savanna grasslands, we did a lot of trekking in the hot sun to search for water, edible plants and meat required for our energy-sapping large brains. Thanks to our ability to sweat profusely on a hot day we, or at least some of us, could outcompete a horse in a marathon. But, we solved the problem of overheating at the risk of making our sensitive skin more vulnerable to infection. Each sweat gland is an oasis colonised by 100,000 bacteria, quietly tolerated, except during adolescence, when a flood of hormones stimulates oil production, food for Propionibacterium acnes, causing unsightly blackheads; our castle [u]sanctions[/u] some itinerant campers outside its walls, feeding on scraps. The advantages of keeping us cool by being relatively hairless must be weighed against our susceptibility to injury and infection as our skin is easily removed by burns or wounding.",
+     "options": [
+      "Most hairless animals inhabit environments with reduced exposure to heat and cold.",
+      "Hairless skin is more effective than hairy skin in reducing high temperatures.",
+      "The ability to sweat in heat was especially important for survival activities in savanna grasslands.",
+      "During puberty, hormones suppress oil secretion, creating skin problems.",
+      "Our skin’s ability to manage heat comes at the cost of greater vulnerability."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**During puberty, hormones suppress oil secretion, creating skin problems.** — 사춘기에는 호르몬이 피지 분비를 억제하는 것이 아니라 자극한다고 했다.",
+     "why": [
+      "① Most hairless animals inhabit environments with reduced exposure to heat and cold. — ‘대부분의 털 없는 동물은 열과 추위에 덜 노출되는 환경에 산다’는 뜻이다. 지문과 같다. 털 없는 생물은 땅속이나 물속에 산다고 했다.",
+      "② Hairless skin is more effective than hairy skin in reducing high temperatures. — ‘털 없는 피부는 털 있는 피부보다 높은 온도를 낮추는 데 더 효과적이다’는 뜻이다. 지문과 같다. 털이 없는 큰 이점은 시원하게 지내는 것이라고 했다.",
+      "③ The ability to sweat in heat was especially important for survival activities in savanna grasslands. — ‘더위에서 땀을 흘리는 능력은 사바나 초원에서 살아남는 활동에 특히 중요했다’는 뜻이다. 지문과 같다. 뜨거운 태양 아래서 물과 먹을 것을 찾아 걸었다고 했다.",
+      "④ During puberty, hormones suppress oil secretion, creating skin problems. — ‘사춘기에는 호르몬이 피지 분비를 억제해서 피부 문제를 만든다’는 뜻이다. 지문과 반대이다. 호르몬이 피지 분비를 자극한다고 했다. ‘suppress(억제하다)’가 함정이다.",
+      "⑤ Our skin’s ability to manage heat comes at the cost of greater vulnerability. — ‘피부가 열을 다루는 능력은 더 큰 취약성이라는 대가를 치른다’는 뜻이다. 지문과 같다. 시원하게 지내는 문제를 해결하면서 피부가 감염에 더 취약해졌다고 했다."
+     ],
+     "trap": "‘a flood of hormones stimulates oil production(호르몬이 쏟아져 피지 분비를 자극한다)’이 단서이다. ‘suppress(억제하다)’는 정반대 말이다.",
+     "trans": "우리 피부는 다른 털 많은 척추동물에 비해 이상하게 부드럽다. 털 있는 피부는 추위로부터 단열하고, 마찰과 타는 태양으로부터 보호하는 면에서 분명 유리하다. 그래서 대부분의 털 없는 생물은 땅속이나 물속에 산다. 하지만 털이 없는 큰 이점은 시원하게 지내는 것이다. 인간은 하루에 최대 12리터의 묽은 땀을 만들 수 있는 땀이 있는데, 땀이 쉽게 증발하면서 우리를 식혀 준다. 먼 친척들이 숲에서 사바나 초원으로 나왔을 때, 우리는 에너지를 많이 쓰는 큰 뇌에 필요한 물과 먹을 식물, 고기를 찾으려고 뜨거운 태양 아래서 많이 걸었다. 더운 날에 땀을 많이 흘리는 능력 덕분에 우리, 적어도 우리 중 일부는 마라톤에서 말을 이길 수 있었다. 하지만 우리는 과열 문제를 해결하면서 민감한 피부가 감염에 더 취약해지는 위험을 감수했다. 각각의 땀샘은 10만 개의 세균이 사는 오아시스인데, 조용히 받아들여진다. 다만 사춘기에는 호르몬이 쏟아져 피지 분비를 자극하는데, 이는 여드름균의 먹이가 되어 보기 흉한 블랙헤드를 만든다. 우리의 성은 성벽 바깥에 떠돌며 찌꺼기를 먹고 사는 캠핑객 일부를 허락한다. 털이 별로 없어서 시원하게 지내는 이점은 화상이나 상처로 피부가 쉽게 벗겨지므로 다치거나 감염되기 쉽다는 점과 저울질해야 한다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 21,
+     "points": 3,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]sanctions[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "Our skin is curiously soft compared to that of other more hirsute vertebrates. Hairy skin is surely advantageous in terms of insulation from the cold, protection from abrasions, and the burning sun, which is why most hairless creatures live either underground or in water. A big advantage of being hairless, though, is in keeping cool. Humans have glands that can produce up to 12 litres of watery sweat every day, which evaporates easily to cool us down. When our distant relatives moved out of forests into savanna grasslands, we did a lot of trekking in the hot sun to search for water, edible plants and meat required for our energy-sapping large brains. Thanks to our ability to sweat profusely on a hot day we, or at least some of us, could outcompete a horse in a marathon. But, we solved the problem of overheating at the risk of making our sensitive skin more vulnerable to infection. Each sweat gland is an oasis colonised by 100,000 bacteria, quietly tolerated, except during adolescence, when a flood of hormones stimulates oil production, food for Propionibacterium acnes, causing unsightly blackheads; our castle [u]sanctions[/u] some itinerant campers outside its walls, feeding on scraps. The advantages of keeping us cool by being relatively hairless must be weighed against our susceptibility to injury and infection as our skin is easily removed by burns or wounding.",
+     "options": [
+      "releases",
+      "permits",
+      "stimulates",
+      "abandons",
+      "supervises"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**permits** — sanctions는 ‘허락하다, 허용하다’라는 뜻이다. 성이 성벽 바깥 캠핑객을 허락한다는 말과 이어진다.",
+     "why": [
+      "① releases — ‘풀어 주다, 내놓다’라는 뜻이다. 허락한다는 뜻과는 다르다.",
+      "② permits — ‘허락하다, 허용하다’라는 뜻이다. sanctions와 뜻이 같다.",
+      "③ stimulates — ‘자극하다’라는 뜻이다. 바로 앞 문장의 ‘stimulates oil production(피지 분비를 자극한다)’과 헷갈리기 쉽지만, sanctions의 뜻은 아니다.",
+      "④ abandons — ‘버리다, 포기하다’라는 뜻이다.",
+      "⑤ supervises — ‘감독하다’라는 뜻이다."
+     ],
+     "trap": "바로 앞 문장에 ‘stimulates(자극한다)’가 나와서 ③번이 끌리지만, sanctions는 ‘허락하다’라는 뜻이다.",
+     "trans": "우리 피부는 다른 털 많은 척추동물에 비해 이상하게 부드럽다. 털 있는 피부는 추위로부터 단열하고, 마찰과 타는 태양으로부터 보호하는 면에서 분명 유리하다. 그래서 대부분의 털 없는 생물은 땅속이나 물속에 산다. 하지만 털이 없는 큰 이점은 시원하게 지내는 것이다. 인간은 하루에 최대 12리터의 묽은 땀을 만들 수 있는 땀이 있는데, 땀이 쉽게 증발하면서 우리를 식혀 준다. 먼 친척들이 숲에서 사바나 초원으로 나왔을 때, 우리는 에너지를 많이 쓰는 큰 뇌에 필요한 물과 먹을 식물, 고기를 찾으려고 뜨거운 태양 아래서 많이 걸었다. 더운 날에 땀을 많이 흘리는 능력 덕분에 우리, 적어도 우리 중 일부는 마라톤에서 말을 이길 수 있었다. 하지만 우리는 과열 문제를 해결하면서 민감한 피부가 감염에 더 취약해지는 위험을 감수했다. 각각의 땀샘은 10만 개의 세균이 사는 오아시스인데, 조용히 받아들여진다. 다만 사춘기에는 호르몬이 쏟아져 피지 분비를 자극하는데, 이는 여드름균의 먹이가 되어 보기 흉한 블랙헤드를 만든다. 우리의 성은 성벽 바깥에 떠돌며 찌꺼기를 먹고 사는 캠핑객 일부를 허락한다. 털이 별로 없어서 시원하게 지내는 이점은 화상이나 상처로 피부가 쉽게 벗겨지므로 다치거나 감염되기 쉽다는 점과 저울질해야 한다.\n\n[문제] 밑줄 친 sanctions의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[23-24] 주제 (22~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 7,
+   "instr": "[23-24] 다음 글의 주제로 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 22,
+     "points": 3,
+     "type": "주제",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 주제로 가장 적절한 것을 고르시오.",
+     "passage": "There is no ecological scenario in which there are no more extinctions at all, yet no extinction today should be deemed permissible in advance, and every impending extinction implores prevention. Ecology is both a descriptive science and an ethical project inclusive of creative efforts that imagine a better world for all life. Engaging with extinction as ecological practice, however, does not mean trying to redeem or save animals from the difficulties of life or death as such. Caring for endangered animals entails working to preserve them from perishing due to anthropogenic causes without insisting on salvational outcomes and without idealizing ecosystems as danger-free utopian spaces. Studying the history of extinction and vigilance toward preventing extinctions in the present does not commit one to the restoration of an ideal garden of protected and enduring life, nor does it necessitate a dystopian vision in which nothing matters because extinction renders everything meaningless in advance.",
+     "options": [
+      "practical challenges in preserving planetary biodiversity",
+      "need for balanced expectations in caring for endangered life",
+      "impossibility of maintaining optimism in facing global warming",
+      "demand for more rigorous documentations of devastated animal life",
+      "ethical dilemmas in reconstructing genes of species facing extinction"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**need for balanced expectations in caring for endangered life** — ‘멸종 위기에 처한 생명을 돌볼 때 균형 잡힌 기대가 필요하다’는 뜻이다. 구원도, 이상적인 낙원도, 절망도 아니라는 말이다.",
+     "why": [
+      "① practical challenges in preserving planetary biodiversity — ‘지구 생물 다양성을 지키는 실제 어려움’이라는 뜻이다. 지문은 실제 어려움이 아니라 기대의 균형을 말한다.",
+      "② need for balanced expectations in caring for endangered life — ‘멸종 위기에 처한 생명을 돌볼 때 균형 잡힌 기대가 필요하다’는 뜻이다. ‘without insisting on salvational outcomes and without idealizing ecosystems(구원 같은 결과를 고집하지 않고, 생태계를 이상화하지 않으면서)’와 ‘nor does it necessitate a dystopian vision(절망적인 시각을 요구하지도 않는다)’이라는 글의 핵심과 같다.",
+      "③ impossibility of maintaining optimism in facing global warming — ‘지구 온난화에 맞서 낙관을 유지하는 것이 불가능하다’는 뜻이다. 지문은 지구 온난화를 말하지 않는다.",
+      "④ demand for more rigorous documentations of devastated animal life — ‘황폐해진 동물 삶을 더 엄격하게 기록해야 한다’는 뜻이다. 지문은 기록을 말하지 않는다.",
+      "⑤ ethical dilemmas in reconstructing genes of species facing extinction — ‘멸종 위기에 처한 종의 유전자를 재구성할 때의 윤리적 딜레마’라는 뜻이다. 지문은 유전자 재구성을 말하지 않는다."
+     ],
+     "trap": "‘without insisting on salvational outcomes(구원 같은 결과를 고집하지 않으면서)’, ‘without idealizing ecosystems as danger-free utopian spaces(생태계를 위험 없는 낙원으로 이상화하지 않으면서)’, ‘nor does it necessitate a dystopian vision(절망적인 시각을 요구하지도 않는다)’가 단서이다. 양쪽 극단을 피하라는 말이다.",
+     "trans": "더 이상 멸종이 전혀 없는 생태 시나리오는 없지만, 오늘날 어떤 멸종도 미리 허용된다고 여겨서는 안 되고, 닥쳐오는 모든 멸종은 예방을 간청한다. 생태학은 서술 과학이면서, 모든 생명을 위한 더 나은 세상을 상상하는 창의적인 노력을 담은 윤리적 기획이기도 하다. 하지만 멸종에 생태적 실천으로 다가가겠다는 것은 동물을 삶이나 죽음 그 자체의 어려움에서 구하거나 구제하려는 것이 아니다. 멸종 위기에 처한 동물을 돌본다는 것은 구원 같은 결과를 고집하지 않고, 생태계를 위험 없는 낙원 같은 공간으로 이상화하지 않으면서, 인간이 만든 원인으로 동물이 사라지지 않게 지키려고 일하는 것이다. 멸종의 역사를 공부하고 현재의 멸종을 막는 데 주의를 기울인다고 해서 보호받고 오래가는 삶의 이상적인 정원을 복원해야 하는 것도 아니고, 멸종 때문에 모든 것이 미리 무의미해진다는 절망적인 시각을 가져야 하는 것도 아니다.\n\n[문제] 글의 주제로 가장 적절한 것을 고르시오."
+    },
+    {
+     "no": 23,
+     "points": 4,
+     "type": "주제",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 주제로 가장 적절한 것을 고르시오.",
+     "passage": "The macroeconomic principles on which central banks and the welfare state were conceived were the same: countercyclical policies intended to protect individuals from economic risk (including price and financial instability) and reduce overall uncertainty. But these historical and conceptual links between central banks and the welfare state are rarely made explicit. Drawing attention to them does not mean to suggest that we should ask the central bank to pay for welfare benefits. The point is to recognize that, like other pillars of the welfare state in capitalist societies, the central bank performs a function of managing risks and reducing uncertainty. Just as the risks evolve, so too must the institutions. As the twentieth-century economic anthropologist Karl Polanyi said, the central bank’s policy is always a form of interventionism that evolves over time in accord with the nature of the state. It reflects the choices made regarding distribution and power in society.",
+     "options": [
+      "lost confidence in central banks’ independence from the state",
+      "challenges for central banks in responding to financial instability",
+      "need to exercise discretion when formulating monetary policy",
+      "transferal of responsibilities from welfare states to central banks",
+      "functional correspondence between central banks and welfare states"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**functional correspondence between central banks and welfare states** — ‘중앙은행과 복지국가 사이의 기능적 대응’이라는 뜻이다. 둘 다 위험을 관리하고 불확실성을 줄인다는 말이다.",
+     "why": [
+      "① lost confidence in central banks’ independence from the state — ‘중앙은행이 국가로부터 독립적이라는 믿음을 잃었다’는 뜻이다. 지문은 믿음을 잃었다는 말이 아니다. 중앙은행 정책은 국가의 성격에 따라 변한다고 했다.",
+      "② challenges for central banks in responding to financial instability — ‘중앙은행이 금융 불안정에 대응할 때의 어려움’이라는 뜻이다. 지문은 어려움을 말하지 않는다.",
+      "③ need to exercise discretion when formulating monetary policy — ‘통화 정책을 만들 때 재량을 써야 한다’는 뜻이다. 지문은 재량을 말하지 않는다.",
+      "④ transferal of responsibilities from welfare states to central banks — ‘복지국가에서 중앙은행으로 책임이 옮겨간다’는 뜻이다. 지문과 반대이다. 중앙은행에 복지 혜택을 내라고 하자는 것이 아니라고 했다.",
+      "⑤ functional correspondence between central banks and welfare states — ‘중앙은행과 복지국가 사이의 기능적 대응’이라는 뜻이다. ‘the central bank performs a function of managing risks and reducing uncertainty(중앙은행은 위험을 관리하고 불확실성을 줄이는 기능을 한다)’라는 글의 핵심과 같다."
+     ],
+     "trap": "‘The point is to recognize that, like other pillars of the welfare state in capitalist societies, the central bank performs a function of managing risks and reducing uncertainty(핵심은, 자본주의 사회에서 복지국가의 다른 기둥처럼, 중앙은행도 위험을 관리하고 불확실성을 줄이는 기능을 한다는 것을 알아보는 것이다)’가 단서이다.",
+     "trans": "중앙은행과 복지국가가 구상된 거시경제 원칙은 같았다. 개인을 경제적 위험(가격과 금융 불안정 포함)으로부터 보호하고 전체 불확실성을 줄이려는 경기 대응 정책이다. 하지만 중앙은행과 복지국가 사이의 이런 역사적, 개념적 연결은 거의 분명히 드러나지 않는다. 이를 주목하자는 것은 중앙은행에 복지 혜택을 내라고 하자는 뜻이 아니다. 핵심은, 자본주의 사회에서 복지국가의 다른 기둥처럼, 중앙은행도 위험을 관리하고 불확실성을 줄이는 기능을 한다는 것을 알아보는 것이다. 위험이 변하는 것처럼 제도도 변해야 한다. 20세기 경제인류학자 칼 폴라니가 말했듯이, 중앙은행의 정책은 늘 국가의 성격에 따라 시간이 지나며 변하는 개입주의의 한 형태이다. 이는 사회에서 분배와 권력에 대해 내린 선택을 보여 준다.\n\n[문제] 글의 주제로 가장 적절한 것을 고르시오."
+    }
+   ]
+  },
+  {
+   "label": "[25-26] 요지 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 7,
+   "instr": "[25-26] 다음 글의 요지로 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 24,
+     "points": 3,
+     "type": "요지",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 요지로 가장 적절한 것을 고르시오.",
+     "passage": "At the very beginning Thomas More designated utopia as a place, an island in the distant South Seas. This designation underwent changes later so that it left space and entered time. Indeed, the Utopians, especially those of the eighteenth and nineteenth centuries, transposed the wishland more into the future. In other words, there is a transformation of the topos from space into time. With Thomas More the wishland was still ready, on a distant island, but I am not there. On the other hand, when it is transposed into the future, not only am I not there, but utopia itself is also not with itself. This island does not even exist. But it is not something like nonsense or absolute fancy; rather it is not yet in the sense of a possibility; that it could be there if we could only do something for it. Not only if we travel there, but in that we travel there the island utopia arises out of the sea of the possible—utopia, but with new contents.",
+     "options": [
+      "Utopia is increasingly seen as an unattainable fantasy, if not a merely theoretical construct.",
+      "Utopia offers an immutable model that can withstand historical and political turbulence.",
+      "Utopia has evolved from a physical location to a future possibility, or a sense of potentiality.",
+      "Utopia tries to restore a concrete reality from the past instead of projecting a fanciful ideal.",
+      "Utopia in its earliest forms referred to a place that can be located and accessed with ease."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Utopia has evolved from a physical location to a future possibility, or a sense of potentiality.** — ‘유토피아는 물리적인 장소에서 미래의 가능성, 즉 잠재성으로 바뀌어 왔다’는 뜻이다.",
+     "why": [
+      "① Utopia is increasingly seen as an unattainable fantasy, if not a merely theoretical construct. — ‘유토피아는 점점 닿을 수 없는 환상, 아니 그저 이론적인 것으로 여겨진다’는 뜻이다. 지문은 유토피아가 헛된 환상이 아니라고 했다. ‘it is not something like nonsense or absolute fancy(그것은 헛소리나 순전한 공상 같은 것이 아니다)’라고 했다.",
+      "② Utopia offers an immutable model that can withstand historical and political turbulence. — ‘유토피아는 역사와 정치의 격변을 견딜 수 있는 변하지 않는 모형을 준다’는 뜻이다. 지문은 변하지 않는 모형을 말하지 않는다.",
+      "③ Utopia has evolved from a physical location to a future possibility, or a sense of potentiality. — ‘유토피아는 물리적인 장소에서 미래의 가능성, 즉 잠재성으로 바뀌어 왔다’는 뜻이다. ‘there is a transformation of the topos from space into time(토포스가 공간에서 시간으로 바뀐다)’라는 글의 핵심과 같다.",
+      "④ Utopia tries to restore a concrete reality from the past instead of projecting a fanciful ideal. — ‘유토피아는 공상적인 이상을 내세우기보다 과거의 구체적인 현실을 복원하려 한다’는 뜻이다. 지문과 반대이다. 유토피아는 미래로 옮겨갔다고 했다.",
+      "⑤ Utopia in its earliest forms referred to a place that can be located and accessed with ease. — ‘유토피아는 가장 이른 형태에서는 쉽게 찾아서 갈 수 있는 장소를 가리켰다’는 뜻이다. 지문과 다르다. 먼 남쪽 바다의 섬이었지만, ‘I am not there(나는 거기 없다)’고 했다."
+     ],
+     "trap": "‘there is a transformation of the topos from space into time(토포스가 공간에서 시간으로 바뀐다)’가 단서이다.",
+     "trans": "처음에 토머스 모어는 유토피아를 장소, 먼 남쪽 바다의 섬으로 정했다. 이 지정은 나중에 바뀌어서 공간을 떠나 시간으로 들어갔다. 실제로 유토피아인들, 특히 18세기와 19세기의 유토피아인들은 소망의 땅을 더 미래로 옮겼다. 다시 말해, 토포스가 공간에서 시간으로 바뀌는 것이다. 토머스 모어에게 소망의 땅은 아직 준비되어 있었고, 먼 섬에 있었지만, 나는 거기 없었다. 반면, 미래로 옮겨가면, 나만 거기 없는 것이 아니라 유토피아 자체도 자기 자신과 함께 있지 않다. 이 섬은 존재하지도 않는다. 하지만 그것은 헛소리나 순전한 공상 같은 것이 아니다. 오히려 그것은 가능성의 의미에서 아직 오지 않은 것이다. 우리가 그것을 위해 무언가를 할 수만 있다면 그곳에 있을 수 있다는 것이다. 우리가 그곳으로 여행한다는 것만이 아니라, 우리가 그곳으로 여행한다는 점에서 섬 유토피아는 가능성의 바다에서 떠오른다. 유토피아이지만, 새로운 내용과 함께 말이다.\n\n[문제] 글의 요지로 가장 적절한 것을 고르시오."
+    },
+    {
+     "no": 25,
+     "points": 4,
+     "type": "요지",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 요지로 가장 적절한 것을 고르시오.",
+     "passage": "People often call the earth the “lonely” planet because we have found no other humans or evidence of life outside earth. Even if it were true that there is no life outside earth, which is highly unlikely, this is a profoundly anthropocentric and biocentric way of thinking about the earth. It allows us to ignore and devalue our relationship of dependency on non-living processes here and in the cosmos at large. When we do this, we use a particular form of life to judge the world as a failed attempt to become that form. By contrast, our whole solar system most likely emerged from the same nebular cloud of molecular gas and dust. We are, therefore, not externally related to the other planetary circulations in our solar system but internally entangled and intra-related with them. The earth is not simply among the stars, it is of the stars.",
+     "options": [
+      "The earth’s processes are more unpredictable than we once believed.",
+      "Life on earth resulted from miraculously improbable coincidences.",
+      "Human life has never been separable from the cosmos that produced it.",
+      "Enlightenment thinking intensified anthropocentric understandings of nature.",
+      "We know far too little about the prehuman history of the earth."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Human life has never been separable from the cosmos that produced it.** — ‘인간의 삶은 그것을 낳은 우주와 한 번도 분리된 적이 없다’는 뜻이다.",
+     "why": [
+      "① The earth’s processes are more unpredictable than we once believed. — ‘지구의 과정은 우리가 한때 믿었던 것보다 더 예측할 수 없다’는 뜻이다. 지문은 예측할 수 없다는 말이 아니다.",
+      "② Life on earth resulted from miraculously improbable coincidences. — ‘지구의 생명은 기적적으로 일어날 법하지 않은 우연에서 나왔다’는 뜻이다. 지문과 다르다. 태양계 전체가 같은 성운에서 나왔다고 했다.",
+      "③ Human life has never been separable from the cosmos that produced it. — ‘인간의 삶은 그것을 낳은 우주와 한 번도 분리된 적이 없다’는 뜻이다. ‘We are, therefore, not externally related to the other planetary circulations in our solar system but internally entangled and intra-related with them(그러므로 우리는 태양계의 다른 행성 순환과 바깥에서 연결된 것이 아니라, 안에서 얽히고 서로 관련되어 있다)’라는 글의 핵심과 같다.",
+      "④ Enlightenment thinking intensified anthropocentric understandings of nature. — ‘계몽주의 사고가 자연에 대한 인간 중심적 이해를 심화시켰다’는 뜻이다. 지문은 계몽주의를 말하지 않는다.",
+      "⑤ We know far too little about the prehuman history of the earth. — ‘우리는 인간 이전의 지구 역사에 대해 아는 것이 너무 적다’는 뜻이다. 지문은 아는 것이 적다는 말이 아니다."
+     ],
+     "trap": "‘The earth is not simply among the stars, it is of the stars(지구는 별들 사이에 있기만 한 것이 아니라, 별들로 이루어져 있다)’가 단서이다.",
+     "trans": "사람들은 종종 지구를 ‘외로운’ 행성이라고 부른다. 지구 밖에서 다른 인간이나 생명의 증거를 찾지 못했기 때문이다. 지구 밖에 생명이 없다는 것이 사실이라고 해도, 그럴 가능성은 매우 낮지만, 이는 지구를 생각하는 매우 인간 중심적이고 생명 중심적인 방식이다. 이렇게 생각하면 우리는 여기와 우주 전체에서 생명 없는 과정에 의존하고 있다는 관계를 무시하고 가볍게 여기게 된다. 이렇게 하면, 우리는 특정한 생명 형태를 가지고 세상을 그 형태가 되려는 데 실패한 시도로 판단한다. 반면, 우리 태양계 전체는 아마 같은 분자 가스와 먼지의 성운에서 나왔다. 그러므로 우리는 태양계의 다른 행성 순환과 바깥에서 연결된 것이 아니라, 안에서 얽히고 서로 관련되어 있다. 지구는 별들 사이에 있기만 한 것이 아니라, 별들로 이루어져 있다.\n\n[문제] 글의 요지로 가장 적절한 것을 고르시오."
+    }
+   ]
+  },
+  {
+   "label": "[27-28] 제목 (26~27번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 7,
+   "instr": "[27-28] 다음 글의 제목으로 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 26,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 제목으로 가장 적절한 것을 고르시오.",
+     "passage": "In 2018, Derek Hodgson and Paul Pettitt published a paper in the Cambridge Archaeological Journal pointing to studies in neuroscience showing that people who are conditioned to recognize a specific object, such as a face or animal, will then see it in ambiguous patterns. We are attuned, for example, to see faces in the clouds. Hodgson and Pettitt hypothesized that Neanderthal hunters who had conditioned themselves to find camouflaged animals lurking everywhere perhaps saw outlines of those same animals in the flickering light of their torches in the dark chambers they inhabited. Studying 64,000-year-old images and sculptures at El Castillo Cave in Spain, the archaeologists came to believe that Neanderthals saw the crags and varicolored walls come “alive” with the images that filled their world. For example, a stalagmite with a rounded top and dark mottled patterns maybe wasn’t merely a rock rising from the cave’s floor to these Ice Age people but was interpreted as a bear rising to its feet.",
+     "options": [
+      "The Evolutionary Benefits of Spiritual Expression",
+      "A New Theory of the Origins of Neanderthal Cave Art",
+      "Speaking with Clouds: Language and Neanderthal Art",
+      "Scientific Perspectives on the Earliest Human Religions",
+      "Dancing Shadows: How Caves Shine a Light on Neanderthal Superstition"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**A New Theory of the Origins of Neanderthal Cave Art** — ‘네안데르탈인 동굴 미술의 기원에 대한 새로운 이론’이라는 뜻이다. 네안데르탈인이 동굴 벽에서 동물 형상을 보았다는 가설이 글의 중심이다.",
+     "why": [
+      "① The Evolutionary Benefits of Spiritual Expression — ‘영적 표현의 진화적 이점’이라는 뜻이다. 지문은 영적 표현의 이점을 말하지 않는다.",
+      "② A New Theory of the Origins of Neanderthal Cave Art — ‘네안데르탈인 동굴 미술의 기원에 대한 새로운 이론’이라는 뜻이다. 네안데르탈인이 동굴 벽에서 동물 형상을 보았다는 가설이 글의 중심이다.",
+      "③ Speaking with Clouds: Language and Neanderthal Art — ‘구름과 말하기: 언어와 네안데르탈 미술’이라는 뜻이다. 지문은 언어를 말하지 않는다. 구름에서 얼굴을 보는 것은 비유일 뿐이다.",
+      "④ Scientific Perspectives on the Earliest Human Religions — ‘가장 이른 인간 종교에 대한 과학적 관점’이라는 뜻이다. 지문은 종교를 말하지 않는다.",
+      "⑤ Dancing Shadows: How Caves Shine a Light on Neanderthal Superstition — ‘춤추는 그림자: 동굴이 네안데르탈 미신에 빛을 비추는 법’이라는 뜻이다. 지문은 미신을 말하지 않는다."
+     ],
+     "trap": "‘Hodgson and Pettitt hypothesized that Neanderthal hunters... perhaps saw outlines of those same animals(호지슨과 페팃은 네안데르탈 사냥꾼들이... 같은 동물들의 윤곽을 보았을지 모른다고 가설을 세웠다)’가 단서이다.",
+     "trans": "2018년, 데릭 호지슨과 폴 페팃은 케임브리지 고고학 저널에 논문을 냈다. 신경과학 연구를 가리키면서, 특정 물체, 예를 들어 얼굴이나 동물을 알아보도록 조건화된 사람들은 모호한 무늬에서도 그것을 보게 된다는 것을 보여 주었다. 예를 들어 우리는 구름에서 얼굴을 보는 데 익숙하다. 호지슨과 페팃은 숨어 있는 위장한 동물을 찾도록 스스로 조건화한 네안데르탈 사냥꾼들이 어두운 방에서 횃불이 깜빡이는 빛 속에서 같은 동물들의 윤곽을 보았을지 모른다고 가설을 세웠다. 스페인 엘 카스티요 동굴에서 64,000년 된 그림과 조각을 연구하면서, 고고학자들은 네안데르탈인이 울퉁불퉁한 바위와 여러 색의 벽이 그들의 세상을 채운 이미지로 “살아” 움직이는 것을 보았다고 믿게 되었다. 예를 들어, 둥근 꼭대기와 어두운 얼룩무늬가 있는 종유석은 이 빙하기 사람들에게 동굴 바닥에서 솟아오른 바위에 그치지 않고, 두 발로 일어서는 곰으로 해석되었을지 모른다.\n\n[문제] 글의 제목으로 가장 적절한 것을 고르시오."
+    },
+    {
+     "no": 27,
+     "points": 4,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 제목으로 가장 적절한 것을 고르시오.",
+     "passage": "Until a few years ago it was thought that only certain species of plants—those defined precisely as carnivores—had the capacity to digest small animals, thus obtaining from them the nutrients they need. But recent studies have shown that the plant world’s use of animal nourishment is quite widespread. If you’ve ever looked at the leaves of a potato plant, or a tobacco plant, or even more exotic plants such as Paulonia tomentosa (a tree that originated in China and is becoming very common in Europe and the United States), you may have noticed that they often have little insect corpses on them. Why do the leaves of these plants secrete sticky or poisonous substances that kill the insects, if they can’t digest them? The reason is simple and, if you think about it, makes perfect sense: even if the bodies of these insects are not digested right away, they fall to the ground and decompose, releasing nitrogen that the plant needs in its diet; those remaining on the leaf provide nutriment to the bacteria on the plant, which easily absorb their nitrogen-rich waste products.",
+     "options": [
+      "Beyond the Flytrap: Extended Forms of Plant Carnivory",
+      "Effects of Nitrogen Deficiency on Carnivorous Plants",
+      "The Secret Signals at the Heart of Root Intelligence",
+      "Leaf to Leaf: The Science of Plant Communication",
+      "Why Carnivorous Plants Face Conservation Threats"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Beyond the Flytrap: Extended Forms of Plant Carnivory** — ‘파리지옥을 넘어서: 확장된 형태의 식물 육식’이라는 뜻이다. 식충식물로 여겨지지 않던 식물들도 동물의 영양분을 쓴다는 것이 글의 중심이다.",
+     "why": [
+      "① Beyond the Flytrap: Extended Forms of Plant Carnivory — ‘파리지옥을 넘어서: 확장된 형태의 식물 육식’이라는 뜻이다. ‘the plant world’s use of animal nourishment is quite widespread(식물 세계가 동물의 영양분을 쓰는 일은 꽤 널리 퍼져 있다)’라는 글의 핵심과 같다.",
+      "② Effects of Nitrogen Deficiency on Carnivorous Plants — ‘식충식물에 대한 질소 부족의 영향’이라는 뜻이다. 지문은 질소 부족의 영향을 말하지 않는다. 질소는 식물이 얻는 것이다.",
+      "③ The Secret Signals at the Heart of Root Intelligence — ‘뿌리 지능의 중심에 있는 비밀 신호’이라는 뜻이다. 지문은 뿌리 지능이나 신호를 말하지 않는다.",
+      "④ Leaf to Leaf: The Science of Plant Communication — ‘잎에서 잎으로: 식물 소통의 과학’이라는 뜻이다. 지문은 식물끼리 소통하는 것을 말하지 않는다.",
+      "⑤ Why Carnivorous Plants Face Conservation Threats — ‘식충식물이 왜 보전 위협에 직면하는가’라는 뜻이다. 지문은 보전 위협을 말하지 않는다."
+     ],
+     "trap": "‘the plant world’s use of animal nourishment is quite widespread(식물 세계가 동물의 영양분을 쓰는 일은 꽤 널리 퍼져 있다)’가 단서이다.",
+     "trans": "몇 년 전까지만 해도, 정확히 식충식물로 정의된 특정 종의 식물만이 작은 동물을 소화해서 그로부터 필요한 영양분을 얻을 수 있다고 여겨졌다. 하지만 최근 연구는 식물 세계가 동물의 영양분을 쓰는 일이 꽤 널리 퍼져 있다는 것을 보여 주었다. 감자 식물의 잎이나 담배 식물의 잎, 혹은 Paulonia tomentosa(중국에서 시작되어 유럽과 미국에서 매우 흔해지고 있는 나무) 같은 더 이국적인 식물의 잎을 본 적이 있다면, 그 잎에 작은 곤충 사체가 종종 붙어 있는 것을 알아챘을지 모른다. 이 식물들의 잎은 왜 곤충을 죽이는 끈끈하거나 독이 있는 물질을 분비할까, 곤충을 소화할 수 없다면? 이유는 간단하고, 생각해 보면 말이 된다. 곤충의 몸이 바로 소화되지 않더라도, 땅에 떨어져 분해되면서 식물이 식단에서 필요로 하는 질소를 내놓는다. 잎에 남은 것들은 식물의 세균에게 영양분을 주는데, 세균은 질소가 풍부한 노폐물을 쉽게 흡수한다.\n\n[문제] 글의 제목으로 가장 적절한 것을 고르시오."
+    }
+   ]
+  },
+  {
+   "label": "[29-30] NOT true (28~29번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[29-30] 다음 글의 내용과 가장 거리가 먼 것을 고르시오.",
+   "items": [
+    {
+     "no": 28,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "In 2024, the term brat emerged as a cultural and linguistic emblem, encapsulating a rebellious and unapologetically hedonistic attitude popularized by younger generations, particularly Gen Z. Far from its conventional derogatory connotations, brat has been reclaimed to signify an ethos of self-expression, confidence, and playful defiance. This reclamation reflects a broader societal shift toward celebrating individuality and rejecting traditional norms of decorum and conformity. Artists like Charli XCX and others have championed the brat aesthetic, which fuses a carefree attitude with bold, experimental styles, resonating deeply with contemporary notions of empowerment and self-determination. Its rise to prominence, including recognition as Collins Dictionary’s Word of the Year, underscores its cultural resonance as more than a fashion or linguistic trend—it is a statement of identity and autonomy in a rapidly evolving social landscape.",
+     "options": [
+      "Brat has become a cultural term that signals the defiant pursuit of pleasure, especially among members of Gen Z.",
+      "The term brat has transcended its original negative connotations to signify positive self-expression.",
+      "The reclamation of brat signals a general movement to repudiate social standards that impose sameness.",
+      "Artists such as Charli XCX have promoted the brat attitude and style, which affirm current notions of autonomy.",
+      "The brat aesthetic was highlighted by Collins Dictionary for epitomizing refined and classic cultural values."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**The brat aesthetic was highlighted by Collins Dictionary for epitomizing refined and classic cultural values.** — 콜린스 사전이 brat을 ‘올해의 단어’로 뽑은 것이지, ‘세련되고 고전적인 문화적 가치’의 본보기로 꼽은 것이 아니다.",
+     "why": [
+      "① Brat has become a cultural term that signals the defiant pursuit of pleasure, especially among members of Gen Z. — ‘brat은 특히 Z세대 사이에서 즐거움을 당당히 좇는 것을 알리는 문화적 말이 되었다’는 뜻이다. 지문과 같다.",
+      "② The term brat has transcended its original negative connotations to signify positive self-expression. — ‘brat이라는 말은 원래의 부정적인 뜻을 넘어 긍정적인 자기 표현을 뜻하게 되었다’는 뜻이다. 지문과 같다.",
+      "③ The reclamation of brat signals a general movement to repudiate social standards that impose sameness. — ‘brat을 되찾은 것은 똑같음을 강요하는 사회적 기준을 거부하는 일반적인 움직임을 알린다’는 뜻이다. 지문과 같다. ‘rejecting traditional norms of decorum and conformity(품위와 순응이라는 전통적 규범을 거부한다)’라고 했다.",
+      "④ Artists such as Charli XCX have promoted the brat attitude and style, which affirm current notions of autonomy. — ‘찰리 XCX 같은 예술가들은 자율성이라는 지금의 생각을 확인하는 brat 태도와 스타일을 알렸다’는 뜻이다. 지문과 같다.",
+      "⑤ The brat aesthetic was highlighted by Collins Dictionary for epitomizing refined and classic cultural values. — ‘brat 미학은 세련되고 고전적인 문화적 가치를 보여 주는 본보기로 콜린스 사전이 꼽았다’는 뜻이다. 지문과 다르다. 콜린스 사전은 brat을 ‘올해의 단어’로 뽑았다고 했다. ‘refined and classic(세련되고 고전적인)’은 brat의 반항적이고 쾌락적인 모습과 정반대이다."
+     ],
+     "trap": "‘recognition as Collins Dictionary’s Word of the Year(콜린스 사전의 올해의 단어로 뽑힌 것)’가 단서이다. ‘refined and classic’은 brat과 정반대되는 말이다.",
+     "trans": "2024년, brat이라는 말은 문화적, 언어적 상징으로 떠올랐다. 젊은 세대, 특히 Z세대가 널리 알린 반항적이고 거리낌 없이 쾌락을 좇는 태도를 담고 있다. 원래의 비하적인 뜻과는 거리가 멀게, brat은 자기 표현, 자신감, 장난스러운 반항의 정신을 뜻하게 되찾아졌다. 이런 되찾기는 개성을 축하하고 품위와 순응이라는 전통적 규범을 거부하는 쪽으로 나아가는 더 넓은 사회적 변화를 보여 준다. 찰리 XCX 같은 예술가들은 brat 미학을 알렸는데, 이는 자유로운 태도와 대담하고 실험적인 스타일을 합쳐서 힘과 자기 결정이라는 지금의 생각을 깊이 울린다. 콜린스 사전의 올해의 단어로 뽑힌 것을 포함해 유명해진 것은, brat이 유행이나 언어적 흐름을 넘어서는 문화적 울림을 가진다는 것을 보여 준다. 빠르게 변하는 사회적 모습 속에서 정체성과 자율성에 대한 진술이다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 29,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "Parents will typically observe the sleep of newborns as having no rhythm or significant day-night difference. By around two months, the first elements of a rhythmic pattern emerge, but are not closely related to the environment. By four or five months, sleep becomes more influenced by light and darkness, and most sleep will occur at night. In newborns and during the first few months, parents may sometimes observe the behavioral manifestations of active sleep: periods in which there are occasional grimaces and quick twitching of the limbs, sometimes with respiration that is slightly more irregular than in quiet sleep. The total amount of sleep will be seen to be declining from up to 16 hours per day in newborns to 10-12 hours at age two, continuing to drop until adolescence. The tendency to fall asleep will occur during the mid-evening in children, in contrast to the tendency to stay up later which will appear in adolescence.",
+     "options": [
+      "A two-month-old’s sleep is not heavily affected by environmental factors.",
+      "Illumination has an impact on the sleep of five-month-old infants.",
+      "As they grow older, children gradually decrease their total amount of sleep.",
+      "In active sleep, respiration occurs more regularly than in quiet sleep.",
+      "Adolescents are more inclined than children to go to bed later."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**In active sleep, respiration occurs more regularly than in quiet sleep.** — 활동 수면에서는 호흡이 조용한 수면보다 약간 더 불규칙하다고 했다. ‘더 규칙적’이라는 말은 정반대이다.",
+     "why": [
+      "① A two-month-old’s sleep is not heavily affected by environmental factors. — ‘두 달 된 아기의 수면은 환경 요인에 크게 영향을 받지 않는다’는 뜻이다. 지문과 같다. 리듬의 첫 요소가 나타나지만 환경과 밀접한 관련은 없다고 했다.",
+      "② Illumination has an impact on the sleep of five-month-old infants. — ‘빛은 다섯 달 된 아기의 수면에 영향을 준다’는 뜻이다. 지문과 같다. 네다섯 달이 되면 수면이 빛과 어둠에 더 영향을 받는다고 했다.",
+      "③ In active sleep, respiration occurs more regularly than in quiet sleep. — ‘활동 수면에서는 호흡이 조용한 수면보다 더 규칙적으로 일어난다’는 뜻이다. 지문과 반대이다. 활동 수면에서는 호흡이 조용한 수면보다 약간 더 불규칙하다고 했다.",
+      "④ As they grow older, children gradually decrease their total amount of sleep. — ‘나이가 들수록 아이들은 전체 수면량이 차츰 줄어든다’는 뜻이다. 지문과 같다. 신생아 때 하루 최대 16시간에서 두 살 때 10~12시간으로 줄어든다고 했다.",
+      "⑤ Adolescents are more inclined than children to go to bed later. — ‘청소년은 아이들보다 늦게 자는 경향이 더 크다’는 뜻이다. 지문과 같다. 아이들은 저녁 중반에 잠들지만, 청소년은 더 늦게까지 깨어 있는 경향이 나타난다고 했다."
+     ],
+     "trap": "‘respiration that is slightly more irregular than in quiet sleep(조용한 수면보다 약간 더 불규칙한 호흡)’이 단서이다. ‘more regularly(더 규칙적으로)’는 정반대이다.",
+     "trans": "부모들은 보통 신생아의 수면이 리듬도 없고 낮과 밤의 큰 차이도 없다고 본다. 두 달쯤 되면 리듬 패턴의 첫 요소가 나타나지만, 환경과 밀접한 관련은 없다. 네다섯 달이 되면 수면이 빛과 어둠에 더 영향을 받게 되고, 대부분의 수면은 밤에 일어난다. 신생아 때와 처음 몇 달 동안, 부모들은 때로 활동 수면의 행동 모습을 볼 수 있다. 가끔 얼굴을 찡그리고 팔다리를 빠르게 움찔거리는 시기인데, 때로는 호흡이 조용한 수면보다 약간 더 불규칙하다. 전체 수면량은 신생아 때 하루 최대 16시간에서 두 살 때 10~12시간으로 줄어드는 것으로 보이며, 청소년기까지 계속 줄어든다. 아이들은 저녁 중반에 잠드는 경향이 있는데, 청소년기에는 더 늦게까지 깨어 있는 경향이 나타난다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[31-32] 독해 · 도시 (30~31번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[31-32] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 30,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 제목으로 가장 적절한 것은?",
+     "passage": "Anglo-American culture—the dominant seedbed of science fiction—assumes the negative about urban life more often and more easily than does continental culture. It is easy to trace American (A)[u]antiurban[/u] thinking through intellectual traditions and popular culture. When Thomas Jefferson compared cities to cancers and sores on the body politic, he set a tone that has resonated in American politics for two centuries. Nineteenth-century fears of cities as cauldrons of social disorder and political chaos fueled the urban (B)[u]dystopias[/u] that appeared again and again in imagined futures of the late nineteenth and early twentieth centuries. Even in the twenty-first century, a (C)[u]minority[/u] of Americans hold to the ideal of small-town living over big-city life that is supposedly less satisfying, less authentic, less healthy, more dangerous, and more alienating.\n\nThe comprehensive findings of social science, however, are not so clear. City people in the United States have roughly the same density of social networks as small-town folks, just skewed away from kin and toward groups of common interest. Even the slums and shantytowns of Latin America and South Asia are places of opportunity for the (D)[u]rural[/u] poor, with better health care, education, and job opportunities. In developing countries, city dwellers generally are more likely than their rural counterparts to say they are happy. Cities are cultural incubators, technological innovators, and the places where reformers introduce and test (E)[u]progressive[/u] institutions. The city as creative milieu is a network of industries and universities, artists and entrepreneurs.",
+     "options": [
+      "Effects of Urban Living on Mental Health",
+      "The Country and the City: A Dystopian Story",
+      "How Do City Environments Enable Innovation?",
+      "Life in the City: Disparities in Perception and Reality",
+      "A Few Guidelines for Sustainable Urban Planning"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Life in the City: Disparities in Perception and Reality** — ‘도시에서의 삶: 인식과 현실의 차이’라는 뜻이다. 도시에 대한 부정적인 인식과 실제 연구 결과가 다르다는 것이 글의 중심이다.",
+     "why": [
+      "① Effects of Urban Living on Mental Health — ‘도시 생활이 정신 건강에 미치는 영향’이라는 뜻이다. 지문은 정신 건강을 말하지 않는다.",
+      "② The Country and the City: A Dystopian Story — ‘시골과 도시: 디스토피아 이야기’라는 뜻이다. 지문은 디스토피아 이야기가 아니라 도시에 대한 인식을 말한다.",
+      "③ How Do City Environments Enable Innovation? — ‘도시 환경은 어떻게 혁신을 가능하게 하는가?’라는 뜻이다. 혁신은 글의 일부일 뿐 중심이 아니다. 글의 중심은 도시에 대한 인식과 현실의 차이이다.",
+      "④ A Few Guidelines for Sustainable Urban Planning — ‘지속 가능한 도시 계획을 위한 몇 가지 지침’이라는 뜻이다. 지문은 도시 계획 지침을 말하지 않는다.",
+      "⑤ Life in the City: Disparities in Perception and Reality — ‘도시에서의 삶: 인식과 현실의 차이’라는 뜻이다. ‘assumes the negative about urban life(도시 생활에 대해 부정적으로 여긴다)’라는 인식과 ‘The comprehensive findings of social science, however, are not so clear(하지만 사회과학의 종합적인 연구 결과는 그리 분명하지 않다)’라는 현실이 글의 중심이다."
+     ],
+     "trap": "‘assumes the negative about urban life(도시 생활에 대해 부정적으로 여긴다)’와 ‘The comprehensive findings of social science, however, are not so clear(하지만 사회과학의 종합적인 연구 결과는 그리 분명하지 않다)’가 단서이다. 인식과 현실이 다르다는 말이다.",
+     "trans": "영미 문화는 과학 소설의 가장 큰 토양으로서, 대륙 문화보다 도시 생활에 대해 더 자주, 더 쉽게 부정적으로 여긴다. 미국의 반도시적 생각을 지식 전통과 대중문화를 통해 따라가기는 쉽다. 토머스 제퍼슨이 도시를 정치체의 암과 종기로 비교했을 때, 그는 2세기 동안 미국 정치에 울려 퍼진 어조를 정했다. 19세기에는 도시를 사회 무질서와 정치 혼란의 가마솥으로 두려워하면서, 19세기 말과 20세기 초에 상상된 미래에 되풀이해서 나타난 도시 디스토피아를 부추겼다. 21세기에도, 소수의 미국인은 더 만족스럽지 못하고, 덜 진정성 있고, 덜 건강하고, 더 위험하고, 더 소외된다고 여겨지는 대도시 생활보다 작은 마을 생활을 더 좋다고 여긴다.\n\n하지만 사회과학의 종합적인 연구 결과는 그리 분명하지 않다. 미국의 도시 사람들은 작은 마을 사람들과 사회적 관계망의 밀도가 대략 비슷하다. 다만 친척보다 공통 관심사를 가진 집단 쪽으로 기울어 있을 뿐이다. 라틴아메리카와 남아시아의 빈민가와 판자촌조차도 더 나은 의료, 교육, 일자리 기회가 있는 시골 가난한 사람들에게 기회의 장소이다. 개발도상국에서는 도시 거주자가 시골 거주자보다 행복하다고 말할 가능성이 대체로 더 크다. 도시는 문화의 온상, 기술 혁신자, 개혁가들이 진보적인 제도를 도입하고 시험하는 장소이다. 창의적인 환경으로서 도시는 산업과 대학, 예술가와 기업가의 네트워크이다.\n\n[문제] 윗글의 제목으로 가장 적절한 것은?"
+    },
+    {
+     "no": 31,
+     "points": 3,
+     "type": "어휘 쓰임",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 (A) ~ (E) 중에서 문맥상 낱말의 쓰임이 적절하지 [u]않은[/u] 것은?",
+     "passage": "Anglo-American culture—the dominant seedbed of science fiction—assumes the negative about urban life more often and more easily than does continental culture. It is easy to trace American (A)[u]antiurban[/u] thinking through intellectual traditions and popular culture. When Thomas Jefferson compared cities to cancers and sores on the body politic, he set a tone that has resonated in American politics for two centuries. Nineteenth-century fears of cities as cauldrons of social disorder and political chaos fueled the urban (B)[u]dystopias[/u] that appeared again and again in imagined futures of the late nineteenth and early twentieth centuries. Even in the twenty-first century, a (C)[u]minority[/u] of Americans hold to the ideal of small-town living over big-city life that is supposedly less satisfying, less authentic, less healthy, more dangerous, and more alienating.\n\nThe comprehensive findings of social science, however, are not so clear. City people in the United States have roughly the same density of social networks as small-town folks, just skewed away from kin and toward groups of common interest. Even the slums and shantytowns of Latin America and South Asia are places of opportunity for the (D)[u]rural[/u] poor, with better health care, education, and job opportunities. In developing countries, city dwellers generally are more likely than their rural counterparts to say they are happy. Cities are cultural incubators, technological innovators, and the places where reformers introduce and test (E)[u]progressive[/u] institutions. The city as creative milieu is a network of industries and universities, artists and entrepreneurs.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E)"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**(C)** — (C) minority는 ‘소수’라는 뜻이다. 글 앞부분은 반도시적 생각이 영미 문화에 널리 퍼져 있다고 했는데, 소수만이 작은 마을 생활을 좋다고 여긴다고 하면 앞부분과 어울리지 않는다.",
+     "why": [
+      "① (A) — antiurban은 ‘반도시적인’이라는 뜻이다. 미국에서 도시를 부정적으로 보는 생각이 널리 퍼져 있다는 말과 어울린다.",
+      "② (B) — dystopias는 ‘디스토피아, 암울한 미래 사회’라는 뜻이다. 도시를 두려워하는 마음이 디스토피아를 부추겼다는 말과 어울린다.",
+      "③ (C) — minority는 ‘소수’라는 뜻이다. 글 앞부분은 반도시적 생각이 영미 문화에 널리 퍼져 있다고 했다. 그런데 소수만이 작은 마을 생활을 좋다고 여긴다고 하면 앞부분과 어울리지 않는다. 반도시적 생각은 소수의 것이 아니라 널리 퍼진 것으로 그려졌다.",
+      "④ (D) — rural은 ‘시골의’라는 뜻이다. 빈민가가 시골 가난한 사람들에게 기회의 장소라는 말과 어울린다.",
+      "⑤ (E) — progressive는 ‘진보적인’이라는 뜻이다. 개혁가들이 진보적인 제도를 도입하고 시험한다는 말과 어울린다."
+     ],
+     "trap": "글 앞부분은 반도시적 생각이 영미 문화에 ‘널리’ 퍼져 있다고 했다. 소수만이 그렇다고 하면 앞부분과 어울리지 않는다. 소거법으로 고르는 문제이다.",
+     "trans": "영미 문화는 과학 소설의 가장 큰 토양으로서, 대륙 문화보다 도시 생활에 대해 더 자주, 더 쉽게 부정적으로 여긴다. 미국의 반도시적 생각을 지식 전통과 대중문화를 통해 따라가기는 쉽다. 토머스 제퍼슨이 도시를 도시를 정치체의 암과 종기로 비교했을 때, 그는 2세기 동안 미국 정치에 울려 퍼진 어조를 정했다. 19세기에는 도시를 사회 무질서와 정치 혼란의 가마솥으로 두려워하면서, 19세기 말과 20세기 초에 상상된 미래에 되풀이해서 나타난 도시 디스토피아를 부추겼다. 21세기에도, 소수의 미국인은 더 만족스럽지 못하고, 덜 진정성 있고, 덜 건강하고, 더 위험하고, 더 소외된다고 여겨지는 대도시 생활보다 작은 마을 생활을 더 좋다고 여긴다.\n\n하지만 사회과학의 종합적인 연구 결과는 그리 분명하지 않다. 미국의 도시 사람들은 작은 마을 사람들과 사회적 관계망의 밀도가 대략 비슷하다. 다만 친척보다 공통 관심사를 가진 집단 쪽으로 기울어 있을 뿐이다. 라틴아메리카와 남아시아의 빈민가와 판자촌조차도 더 나은 의료, 교육, 일자리 기회가 있는 시골 가난한 사람들에게 기회의 장소이다. 개발도상국에서는 도시 거주자가 시골 거주자보다 행복하다고 말할 가능성이 대체로 더 크다. 도시는 문화의 온상, 기술 혁신자, 개혁가들이 진보적인 제도를 도입하고 시험하는 장소이다. 창의적인 환경으로서 도시는 산업과 대학, 예술가와 기업가의 네트워크이다.\n\n[문제] 밑줄 친 (A) ~ (E) 중에서 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "[33-34] 독해 · 웃음 (32~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[33-34] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 32,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "According to Henri Bergson, laughter emanates from the recognition of mechanical rigidity imposed upon the organic dynamism of human life. For Bergson, laughter functions as a profound social corrective, addressing behaviors or situations where individuals succumb to automatism or inflexible patterns, thereby disrupting the fluidity and spontaneity requisite for harmonious social interaction. He famously contends that laughter bears a “social signification,” designed to “humiliate” and rectify the incongruous, restoring equilibrium within the collective. In contrast, Oscar Wilde conceptualizes laughter through a lens of irony and subversion, wielding wit as an incisive tool to expose the hypocrisies and absurdities underpinning societal conventions. Wilde orchestrates humor through deftly constructed paradoxes and the playful inversion of expectations, eliciting laughter not as a moral imperative but as a jubilant affirmation of the ridiculous and the deliberate artifice of social mores. Together, Bergson and Wilde illuminate distinct yet complementary dimensions of laughter: the former as an instrument of social regulation and cohesion, the latter as a medium for critical interrogation and aesthetic pleasure. Their perspectives collectively underscore laughter’s profound cultural and intellectual ____, revealing its intricate entanglement with human behavior and the structures of society.",
+     "options": [
+      "isolation",
+      "dismissal",
+      "resonance",
+      "divergence",
+      "abstraction"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**resonance** — resonance는 ‘울림, 공명’이라는 뜻이다. 웃음의 문화적, 지적 울림이라는 말과 이어진다.",
+     "why": [
+      "① isolation — ‘고립, 분리’라는 뜻이다. 웃음의 문화적, 지적 울림과 어울리지 않는다.",
+      "② dismissal — ‘무시, 해고’라는 뜻이다.",
+      "③ resonance — ‘울림, 공명’이라는 뜻이다. ‘laughter’s profound cultural and intellectual resonance(웃음의 깊은 문화적, 지적 울림)’라는 말과 이어진다.",
+      "④ divergence — ‘갈라짐, 차이’라는 뜻이다.",
+      "⑤ abstraction — ‘추상, 추상화’라는 뜻이다."
+     ],
+     "trap": "‘Their perspectives collectively underscore(두 사람의 관점은 함께 강조한다)’가 단서이다. 웃음의 깊은 문화적, 지적 울림을 강조한다는 뜻이다.",
+     "trans": "앙리 베르그손에 따르면, 웃음은 인간 삶의 유기적인 역동성에 기계적인 경직이 얹히면서 생긴다는 것을 알아보는 데서 나온다. 베르그손에게 웃음은 깊은 사회적 교정 수단으로, 사람들이 자동주의나 융통성 없는 패턴에 굴복해서 조화로운 사회적 상호작용에 필요한 유동성과 자발성을 깨뜨리는 행동이나 상황을 바로잡는다. 그는 웃음이 ‘사회적 의미’를 지니고, 어울리지 않는 것을 ‘굴욕스럽게’ 만들고 바로잡아서 집단 안의 균형을 되찾도록 만들어졌다고 유명하게 주장한다. 반면, 오스카 와일드는 아이러니와 전복이라는 렌즈로 웃음을 개념화하면서, 재치를 사회 관습을 떠받치는 위선과 부조리를 드러내는 날카로운 도구로 쓴다. 와일드는 정교하게 만든 역설과 기대를 장난스럽게 뒤집는 것으로 유머를 만들면서, 웃음을 도덕적 명령이 아니라 우스꽝스러움과 사회 관습의 의도적인 꾸밈에 대한 기쁜 확인으로 이끌어 낸다. 베르그손과 와일드는 함께 웃음의 서로 다르면서도 서로 보완하는 면을 보여 준다. 전자는 사회 규제와 결속의 도구로, 후자는 비판적 질문과 미적 즐거움의 매체로 말이다. 두 사람의 관점은 함께 웃음의 깊은 문화적, 지적 울림을 강조하는데, 이는 인간 행동과 사회 구조와 웃음이 복잡하게 얽혀 있음을 보여 준다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    },
+    {
+     "no": 33,
+     "points": 3,
+     "type": "요지",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 요지로 가장 적절한 것은?",
+     "passage": "According to Henri Bergson, laughter emanates from the recognition of mechanical rigidity imposed upon the organic dynamism of human life. For Bergson, laughter functions as a profound social corrective, addressing behaviors or situations where individuals succumb to automatism or inflexible patterns, thereby disrupting the fluidity and spontaneity requisite for harmonious social interaction. He famously contends that laughter bears a “social signification,” designed to “humiliate” and rectify the incongruous, restoring equilibrium within the collective. In contrast, Oscar Wilde conceptualizes laughter through a lens of irony and subversion, wielding wit as an incisive tool to expose the hypocrisies and absurdities underpinning societal conventions. Wilde orchestrates humor through deftly constructed paradoxes and the playful inversion of expectations, eliciting laughter not as a moral imperative but as a jubilant affirmation of the ridiculous and the deliberate artifice of social mores. Together, Bergson and Wilde illuminate distinct yet complementary dimensions of laughter: the former as an instrument of social regulation and cohesion, the latter as a medium for critical interrogation and aesthetic pleasure. Their perspectives collectively underscore laughter’s profound cultural and intellectual ____, revealing its intricate entanglement with human behavior and the structures of society.",
+     "options": [
+      "Bergson sees laughter as a means of social critique, while Wilde views it as a tool for moral education.",
+      "Bergson considers laughter an artistic expression, whereas Wilde sees it as a manifestation of rigid social norms.",
+      "Bergson regards laughter as a mechanism for social cohesion, whereas Wilde treats it as a celebration of individual freedom.",
+      "Bergson emphasizes laughter’s corrective role in society, while Wilde highlights its role in exposing and enjoying absurdities.",
+      "Bergson and Wilde both see laughter as subversive, though Wilde applies it to linguistic constructs and Bergson to societal behavior."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Bergson emphasizes laughter’s corrective role in society, while Wilde highlights its role in exposing and enjoying absurdities.** — ‘베르그손은 사회에서 웃음의 교정 역할을 강조하고, 와일드는 부조리를 드러내고 즐기는 웃음의 역할을 강조한다’는 뜻이다.",
+     "why": [
+      "① Bergson sees laughter as a means of social critique, while Wilde views it as a tool for moral education. — ‘베르그손은 웃음을 사회 비판 수단으로 보고, 와일드는 웃음을 도덕 교육 도구로 본다’는 뜻이다. 지문과 다르다. 와일드는 웃음을 도덕적 명령이 아니라 기쁜 확인으로 본다고 했다.",
+      "② Bergson considers laughter an artistic expression, whereas Wilde sees it as a manifestation of rigid social norms. — ‘베르그손은 웃음을 예술적 표현으로 보고, 와일드는 웃음을 경직된 사회 규범의 모습으로 본다’는 뜻이다. 지문과 다르다. 예술적 표현은 와일드의 쪽이다.",
+      "③ Bergson regards laughter as a mechanism for social cohesion, whereas Wilde treats it as a celebration of individual freedom. — ‘베르그손은 웃음을 사회 결속의 장치로 보고, 와일드는 웃음을 개인 자유의 축하로 본다’는 뜻이다. 지문과 다르다. 와일드는 부조리를 드러내고 즐기는 쪽이다. ‘개인 자유의 축하’라는 말은 지문에 없다.",
+      "④ Bergson emphasizes laughter’s corrective role in society, while Wilde highlights its role in exposing and enjoying absurdities. — ‘베르그손은 사회에서 웃음의 교정 역할을 강조하고, 와일드는 부조리를 드러내고 즐기는 웃음의 역할을 강조한다’는 뜻이다. ‘laughter functions as a profound social corrective(웃음은 깊은 사회적 교정 수단으로 작용한다)’와 ‘expose the hypocrisies and absurdities(위선과 부조리를 드러낸다)’, ‘a jubilant affirmation of the ridiculous(우스꽝스러움에 대한 기쁜 확인)’라는 글과 같다.",
+      "⑤ Bergson and Wilde both see laughter as subversive, though Wilde applies it to linguistic constructs and Bergson to societal behavior. — ‘베르그손과 와일드 둘 다 웃음을 전복적인 것으로 보지만, 와일드는 언어 구조에, 베르그손은 사회적 행동에 적용한다’는 뜻이다. 지문과 다르다. 베르그손은 웃음을 전복이 아니라 교정과 결속으로 본다고 했다."
+     ],
+     "trap": "‘laughter functions as a profound social corrective(웃음은 깊은 사회적 교정 수단으로 작용한다)’와 ‘a jubilant affirmation of the ridiculous(우스꽝스러움에 대한 기쁜 확인)’가 단서이다.",
+     "trans": "앙리 베르그손에 따르면, 웃음은 인간 삶의 유기적인 역동성에 기계적인 경직이 얹히면서 생긴다는 것을 알아보는 데서 나온다. 베르그손에게 웃음은 깊은 사회적 교정 수단으로, 사람들이 자동주의나 융통성 없는 패턴에 굴복해서 조화로운 사회적 상호작용에 필요한 유동성과 자발성을 깨뜨리는 행동이나 상황을 바로잡는다. 그는 웃음이 ‘사회적 의미’를 지니고, 어울리지 않는 것을 ‘굴욕스럽게’ 만들고 바로잡아서 집단 안의 균형을 되찾도록 만들어졌다고 유명하게 주장한다. 반면, 오스카 와일드는 아이러니와 전복이라는 렌즈로 웃음을 개념화하면서, 재치를 사회 관습을 떠받치는 위선과 부조리를 드러내는 날카로운 도구로 쓴다. 와일드는 정교하게 만든 역설과 기대를 장난스럽게 뒤집는 것으로 유머를 만들면서, 웃음을 도덕적 명령이 아니라 우스꽝스러움과 사회 관습의 의도적인 꾸밈에 대한 기쁜 확인으로 이끌어 낸다. 베르그손과 와일드는 함께 웃음의 서로 다르면서도 서로 보완하는 면을 보여 준다. 전자는 사회 규제와 결속의 도구로, 후자는 비판적 질문과 미적 즐거움의 매체로 말이다. 두 사람의 관점은 함께 웃음의 깊은 문화적, 지적 울림을 강조하는데, 이는 인간 행동과 사회 구조와 웃음이 복잡하게 얽혀 있음을 보여 준다.\n\n[문제] 윗글의 요지로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[35-36] 독해 · 지루함 (34~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[35-36] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 34,
+     "points": 3,
+     "type": "주제",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 주제로 가장 적절한 것은?",
+     "passage": "Our conceptualization of boredom offers a differentiated view on the oft-found link between boredom and attention. A very consistent body of research has linked boredom to attentional failures. That is, when bored, we fail to keep our attention engaged with the task at hand. In turn, failures to keep attention engaged have been incorporated into the conceptualization of boredom as a defining feature. While we in no way negate the close link between boredom and attention, we argue that in the context of boredom, attentional disengagement does not represent a failure. We suggest that disengaging attention from a situation that yields only uninformative reward prediction errors (i.e., minimized near zero) is the very function of boredom. By triggering exploration via increased mental or motor motion, boredom is intrinsically designed to engage attention elsewhere. Thus, attentional disengagement is not the bug of boredom, but one of its core features. [u]Clearly, people frequently find themselves in situations whereby attentional disengagement is problematic and whereby boredom-induced attentional failures can produce catastrophic consequences.[/u] However, we argue that in navigating the plethora of choices people make in life (simply put: Where do I devote my time and attention?), boredom serves as an adaptive function in helping people disengage from a course of action that is too low in subjective utility. Consistent with this, people who are frequently bored (i.e., score high in boredom proneness) scored lower on a measure of trait disengagement, thus supporting the notion that rather than being a pure measure of trait boredom, boredom proneness might reflect the dispositional self-regulatory failure to adaptively respond to boredom.",
+     "options": [
+      "neurological explanations for attentional failure",
+      "negative effects of boredom on attention",
+      "adaptive function of boredom and attention",
+      "instances of boredom motivating change",
+      "correlations between boredom and productivity"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**adaptive function of boredom and attention** — ‘지루함과 주의력의 적응 기능’이라는 뜻이다. 지루함은 주의를 다른 데로 돌리는 적응 기능이라는 것이 글의 중심이다.",
+     "why": [
+      "① neurological explanations for attentional failure — ‘주의력 실패에 대한 신경학적 설명’이라는 뜻이다. 지문은 신경학적 설명을 말하지 않는다.",
+      "② negative effects of boredom on attention — ‘지루함이 주의력에 미치는 부정적인 영향’이라는 뜻이다. 지문은 부정적인 영향이 아니라 적응 기능을 말한다. 주의력 이탈은 실패가 아니라고 했다.",
+      "③ adaptive function of boredom and attention — ‘지루함과 주의력의 적응 기능’이라는 뜻이다. ‘boredom serves as an adaptive function in helping people disengage(지루함은 사람들이 떨어져 나오는 것을 돕는 적응 기능으로 작용한다)’라는 글의 핵심과 같다.",
+      "④ instances of boredom motivating change — ‘지루함이 변화를 이끄는 사례’이라는 뜻이다. 사례가 아니라 기능이 글의 중심이다.",
+      "⑤ correlations between boredom and productivity — ‘지루함과 생산성 사이의 상관관계’라는 뜻이다. 지문은 생산성을 말하지 않는다."
+     ],
+     "trap": "‘attentional disengagement does not represent a failure(주의력 이탈은 실패가 아니다)’, ‘boredom serves as an adaptive function(지루함은 적응 기능으로 작용한다)’이 단서이다.",
+     "trans": "지루함에 대한 우리의 개념은 지루함과 주의력 사이의 자주 발견되는 연결에 대해 차별화된 관점을 제시한다. 매우 일관된 연구는 지루함을 주의력 실패와 연결해 왔다. 즉, 지루할 때 우리는 당면한 일에 주의를 계속 붙잡아 두지 못한다. 그러다 보니 주의를 계속 붙잡아 두지 못하는 것은 지루함의 개념에 정의적인 특징으로 들어갔다. 우리는 지루함과 주의력 사이의 가까운 연결을 부정하지 않지만, 지루함의 맥락에서 주의력 이탈은 실패가 아니라고 주장한다. 우리는 정보가 없는 보상 예측 오차(즉, 0에 가깝게 줄어든 것)만을 주는 상황에서 주의를 떼어 내는 것이 지루함의 바로 그 기능이라고 말한다. 정신적, 신체적 움직임을 늘려서 탐색을 일으킴으로써, 지루함은 본질적으로 주의를 다른 데로 붙잡도록 만들어졌다. 따라서 주의력 이탈은 지루함의 결함이 아니라 핵심 특징 중 하나이다. 분명히 사람들은 주의력 이탈이 문제가 되고, 지루함으로 인한 주의력 실패가 재앙적인 결과를 낳을 수 있는 상황에 자주 놓인다. 하지만 우리는 인생에서 사람들이 하는 수많은 선택(간단히 말해: 나는 시간과 주의를 어디에 쏟는가?)을 헤쳐 나가는 데, 지루함은 주관적 효용이 너무 낮은 행동 과정에서 떨어져 나오는 것을 돕는 적응 기능으로 작용한다고 주장한다. 이와 일치하게, 자주 지루해하는 사람들(즉, 지루함 성향 점수가 높은 사람들)은 특질 이탈 측정에서 더 낮은 점수를 받았는데, 이는 지루함 성향이 순수한 특질 지루함의 측정이 아니라 지루함에 적응적으로 반응하지 못하는 기질적인 자기조절 실패를 보여 줄 수 있다는 생각을 뒷받침한다.\n\n[문제] 윗글의 주제로 가장 적절한 것은?"
+    },
+    {
+     "no": 35,
+     "points": 3,
+     "type": "밑줄 부분",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 문장의 예시로 가장 적절한 것은?",
+     "passage": "Our conceptualization of boredom offers a differentiated view on the oft-found link between boredom and attention. A very consistent body of research has linked boredom to attentional failures. That is, when bored, we fail to keep our attention engaged with the task at hand. In turn, failures to keep attention engaged have been incorporated into the conceptualization of boredom as a defining feature. While we in no way negate the close link between boredom and attention, we argue that in the context of boredom, attentional disengagement does not represent a failure. We suggest that disengaging attention from a situation that yields only uninformative reward prediction errors (i.e., minimized near zero) is the very function of boredom. By triggering exploration via increased mental or motor motion, boredom is intrinsically designed to engage attention elsewhere. Thus, attentional disengagement is not the bug of boredom, but one of its core features. [u]Clearly, people frequently find themselves in situations whereby attentional disengagement is problematic and whereby boredom-induced attentional failures can produce catastrophic consequences.[/u] However, we argue that in navigating the plethora of choices people make in life (simply put: Where do I devote my time and attention?), boredom serves as an adaptive function in helping people disengage from a course of action that is too low in subjective utility. Consistent with this, people who are frequently bored (i.e., score high in boredom proneness) scored lower on a measure of trait disengagement, thus supporting the notion that rather than being a pure measure of trait boredom, boredom proneness might reflect the dispositional self-regulatory failure to adaptively respond to boredom.",
+     "options": [
+      "Boredom while driving on a highway",
+      "Boredom while attending a public lecture",
+      "Boredom while watching a documentary on television",
+      "Boredom during a casual conversation at a coffee shop",
+      "Boredom while waiting in a long line at the grocery store"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Boredom while driving on a highway** — ‘고속도로에서 운전하면서 지루해하는 것’이라는 뜻이다. 밑줄 문장은 주의력 이탈이 문제가 되고 재앙적인 결과를 낳을 수 있는 상황을 말한다. 고속도로 운전이 그 예시이다.",
+     "why": [
+      "① Boredom while driving on a highway — ‘고속도로에서 운전하면서 지루해하는 것’이라는 뜻이다. 밑줄 문장은 ‘attentional disengagement is problematic and whereby boredom-induced attentional failures can produce catastrophic consequences(주의력 이탈이 문제가 되고, 지루함으로 인한 주의력 실패가 재앙적인 결과를 낳을 수 있다)’라고 했다. 고속도로 운전 중에 주의력이 떨어지면 재앙적인 결과가 생긴다.",
+      "② Boredom while attending a public lecture — ‘공개 강연에 참석하면서 지루해하는 것’이라는 뜻이다. 강연에서 주의력이 떨어져도 재앙적인 결과가 생기지 않는다.",
+      "③ Boredom while watching a documentary on television — ‘텔레비전에서 다큐멘터리를 보면서 지루해하는 것’이라는 뜻이다. 주의력이 떨어져도 재앙적인 결과가 생기지 않는다.",
+      "④ Boredom during a casual conversation at a coffee shop — ‘커피숍에서 가벼운 대화를 나누면서 지루해하는 것’이라는 뜻이다. 주의력이 떨어져도 재앙적인 결과가 생기지 않는다.",
+      "⑤ Boredom while waiting in a long line at the grocery store — ‘식료품점에서 긴 줄에 서서 기다리면서 지루해하는 것’이라는 뜻이다. 주의력이 떨어져도 재앙적인 결과가 생기지 않는다."
+     ],
+     "trap": "밑줄 문장의 ‘catastrophic consequences(재앙적인 결과)’가 단서이다. 다섯 보기 중 주의력 실패가 재앙적인 결과를 낳을 수 있는 것은 고속도로 운전뿐이다.",
+     "trans": "지루함에 대한 우리의 개념은 지루함과 주의력 사이의 자주 발견되는 연결에 대해 차별화된 관점을 제시한다. 매우 일관된 연구는 지루함을 주의력 실패와 연결해 왔다. 즉, 지루할 때 우리는 당면한 일에 주의를 계속 붙잡아 두지 못한다. 그러다 보니 주의를 계속 붙잡아 두지 못하는 것은 지루함의 개념에 정의적인 특징으로 들어갔다. 우리는 지루함과 주의력 사이의 가까운 연결을 부정하지 않지만, 지루함의 맥락에서 주의력 이탈은 실패가 아니라고 주장한다. 우리는 정보가 없는 보상 예측 오차(즉, 0에 가깝게 줄어든 것)만을 주는 상황에서 주의를 떼어 내는 것이 지루함의 바로 그 기능이라고 말한다. 정신적, 신체적 움직임을 늘려서 탐색을 일으킴으로써, 지루함은 본질적으로 주의를 다른 데로 붙잡도록 만들어졌다. 따라서 주의력 이탈은 지루함의 결함이 아니라 핵심 특징 중 하나이다. 분명히 사람들은 주의력 이탈이 문제가 되고, 지루함으로 인한 주의력 실패가 재앙적인 결과를 낳을 수 있는 상황에 자주 놓인다. 하지만 우리는 인생에서 사람들이 하는 수많은 선택(간단히 말해: 나는 시간과 주의를 어디에 쏟는가?)을 헤쳐 나가는 데, 지루함은 주관적 효용이 너무 낮은 행동 과정에서 떨어져 나오는 것을 돕는 적응 기능으로 작용한다고 주장한다. 이와 일치하게, 자주 지루해하는 사람들(즉, 지루함 성향 점수가 높은 사람들)은 특질 이탈 측정에서 더 낮은 점수를 받았는데, 이는 지루함 성향이 순수한 특질 지루함의 측정이 아니라 지루함에 적응적으로 반응하지 못하는 기질적인 자기조절 실패를 보여 줄 수 있다는 생각을 뒷받침한다.\n\n[문제] 밑줄 친 문장의 예시로 가장 적절한 것은?"
+    }
+   ]
+  }
+ ]
+}

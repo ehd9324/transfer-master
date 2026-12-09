@@ -1,0 +1,1341 @@
+{
+ "school": "hanyang",
+ "schoolKo": "한양대",
+ "year": 2026,
+ "kind": "real",
+ "total": 40,
+ "minutes": 70,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문항별 [n점] 표기 전수 합산 = 100점 (문제지 2~10번 2점, 11~15번 3점, 16번 2점, 17번 2점, 18번 3점, 19~21번 3점, 22번 3점, 23번 3점, 24번 3점, 25번 2점, 26번 3점, 27번 2점, 28번 2점, 29번 3점, 30번 3점, 31번 2점, 32번 3점, 33번 2점, 34번 3점, 35번 2점, 36번 3점, 37번 2점, 38번 3점, 39번 2점, 40번 3점, 41번 2점; 앱 번호 = 문제지 번호 − 1). 표지에 오답 감점 없음이 명시되어 있다.",
+ "source": "공식 기출",
+ "sourceDetail": "한양대 입학처 기출문제 게시판 공식 문제지 PDF (2026학년도, 인문계열 A형). 공식 정답·학원 정답지 없음; 정답은 독립 풀이로 정했고, 튜나편입 분석글(2026-10-22, 2026-11-07 수정)의 12문항과 교차 확인했다.",
+ "answerGrade": "독립 풀이",
+ "answerSource": "독립 풀이. 튜나편입 분석글과 교차 확인한 12문항: 앱 1번(④ astonished), 2번(① unruly), 4번(① shun), 5번(② propounded), 6번(④ inconsiderate), 7번(③ medical confidentiality), 8번(④ is appreciate), 9번(③ accommodate—unattainable), 28번(② revised dates), 32번(① elusive), 34번(② catalyst), 40번(② symbolic). 나머지 28문항은 독립 풀이만으로 정했다.",
+ "variant": "A형(인문)",
+ "blocks": [
+  {
+   "label": "[2-5] 동의어 (1~4번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 8,
+   "instr": "밑줄 친 단어의 뜻과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Seasoned critics were [u]flabbergasted[/u] by the playwright’s abrupt subversion of narrative logic, which upended even the most settled interpretive expectations.",
+     "passage": null,
+     "options": [
+      "soothed",
+      "affronted",
+      "unfettered",
+      "astonished",
+      "transfigured"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**astonished** — flabbergasted는 ‘깜짝 놀란, 어안이 벙벙한’이라는 뜻이다. 예상을 뒤엎었다는 말과 이어진다.",
+     "why": [
+      "① soothed — ‘달래진, 진정된’이라는 뜻이다. 놀랐다는 뜻과 반대이다.",
+      "② affronted — ‘모욕당한, 기분 상한’이라는 뜻이다. 놀랐다는 뜻이 아니다.",
+      "③ unfettered — ‘얽매이지 않은, 자유로운’이라는 뜻이다.",
+      "④ astonished — ‘깜짝 놀란’이라는 뜻이다. flabbergasted와 뜻이 같다.",
+      "⑤ transfigured — ‘변형된, 달라진’이라는 뜻이다."
+     ],
+     "trap": "‘upended even the most settled interpretive expectations(가장 굳어진 해석의 기대마저 뒤엎었다)’가 단서이다. 놀랐다는 뜻이어야 한다.",
+     "trans": "노련한 비평가들은 극작가가 서사 논리를 갑자기 뒤엎어서, 가장 굳어진 해석의 기대마저 뒤집자 깜짝 놀랐다."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The senator’s [u]obstreperous[/u] refusal to yield the floor—marked by raised voice and calculated belligerence—disrupted the proceedings and exposed a preference for confrontation over deliberation.",
+     "passage": null,
+     "options": [
+      "unruly",
+      "defiant",
+      "reticent",
+      "vociferous",
+      "conciliatory"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**unruly** — obstreperous는 ‘떠들썩하게 제멋대로인, 다루기 힘든’이라는 뜻이다. 소리를 높이고 싸움을 택했다는 말과 이어진다.",
+     "why": [
+      "① unruly — ‘제멋대로인, 다루기 힘든’이라는 뜻이다. obstreperous와 뜻이 같다.",
+      "② defiant — ‘반항적인, 도전적인’이라는 뜻이다. 제멋대로 떠든다는 뜻과는 다르다. 비슷한 말이지만 obstreperous의 뜻은 unruly에 더 가깝다.",
+      "③ reticent — ‘말이 적은, 과묵한’이라는 뜻이다. 떠들썩함과 반대이다.",
+      "④ vociferous — ‘목소리가 큰, 떠들썩한’이라는 뜻이다. ‘raised voice(높인 목소리)’와 겹쳐서 끌리지만, obstreperous는 목소리가 크다는 뜻이 아니라 제멋대로 떠들썩하다는 뜻이다. 함정 보기이다.",
+      "⑤ conciliatory — ‘화해하려는, 달래는’이라는 뜻이다. 대결을 택했다는 말과 반대이다."
+     ],
+     "trap": "‘preference for confrontation over deliberation(숙의보다 대결을 택함)’이 단서이다. 제멋대로라는 뜻이어야 한다. ‘raised voice’ 때문에 vociferous가 끌리지만 함정이다.",
+     "trans": "상원의원이 목소리를 높이고 계산된 호전성으로 발언권을 양보하지 않으려는 떠들썩한 거부는 회의를 방해했고, 숙의보다 대결을 택한다는 것을 드러냈다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "He remained [u]circumspect[/u] when addressing the sensitive topic.",
+     "passage": null,
+     "options": [
+      "evasive",
+      "cautious",
+      "resigned",
+      "dogmatic",
+      "indifferent"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**cautious** — circumspect는 ‘신중한, 조심스러운’이라는 뜻이다. 민감한 주제를 다룰 때 신중했다는 말이다.",
+     "why": [
+      "① evasive — ‘회피하는, 얼버무리는’이라는 뜻이다. 신중하다는 뜻과는 다르다.",
+      "② cautious — ‘신중한, 조심스러운’이라는 뜻이다. circumspect와 뜻이 같다.",
+      "③ resigned — ‘체념한, 포기한’이라는 뜻이다.",
+      "④ dogmatic — ‘독단적인’이라는 뜻이다. 신중함과 반대이다.",
+      "⑤ indifferent — ‘무관심한’이라는 뜻이다."
+     ],
+     "trap": "‘sensitive topic(민감한 주제)’가 단서이다. 민감한 주제를 다룰 때는 신중해야 한다.",
+     "trans": "그는 민감한 주제를 다룰 때 신중했다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The Board of Governors and president of the university considered that the university, as a publicly supported organization, had an obligation to ensure that the public’s interest was protected in the development and dissemination of discoveries made at the university. However, despite the perceived risks of engaging in pharmaceutical production or of harboring a high-profile faculty member known for his commercial leanings, the university did not [u]eschew[/u] such opportunities altogether.",
+     "passage": null,
+     "options": [
+      "shun",
+      "relish",
+      "embrace",
+      "belie",
+      "assuage"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**shun** — eschew는 ‘피하다, 멀리하다’라는 뜻이다. 위험에도 불구하고 기회를 완전히 피하지 않았다는 말이다.",
+     "why": [
+      "① shun — ‘피하다, 멀리하다’라는 뜻이다. eschew와 뜻이 같다.",
+      "② relish — ‘즐기다’라는 뜻이다. 피한다는 뜻과 반대이다.",
+      "③ embrace — ‘받아들이다, 껴안다’라는 뜻이다. 피한다는 뜻과 반대이다.",
+      "④ belie — ‘거짓으로 보이다, 배반하다’라는 뜻이다.",
+      "⑤ assuage — ‘달래다, 완화하다’라는 뜻이다."
+     ],
+     "trap": "‘did not eschew such opportunities altogether(그런 기회를 완전히 피하지는 않았다)’가 단서이다. 피한다는 뜻이어야 한다.",
+     "trans": "대학 이사회와 총장은 대학이 공공의 지원을 받는 기관으로서, 대학에서 이루어진 발견을 개발하고 알리는 과정에서 공익이 보호되도록 할 의무가 있다고 여겼다. 하지만 제약 생산에 뛰어들거나 상업적 성향으로 잘 알려진 유명 교수를 두는 데 따른 위험에도 불구하고, 대학은 그런 기회를 완전히 피하지는 않았다."
+    }
+   ]
+  },
+  {
+   "label": "[6-8] 빈칸 (5~7번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "어휘",
+   "points": 6,
+   "instr": "빈칸에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 5,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "X-bar theory, which was once ____ by most prominent scholars, has lost much of its luster and been jettisoned by most scholars.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "confuted",
+      "propounded",
+      "falsified",
+      "refuted",
+      "encapsulated"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**propounded** — propounded는 ‘제창한, 내놓은’이라는 뜻이다. 한때 내세워졌던 이론이 이제는 버려졌다는 말이다.",
+     "why": [
+      "① confuted — ‘반박한’이라는 뜻이다. 한때 반박당했다는 말은 뒤의 ‘버려졌다’와 어울리지 않는다. 반박당했으면 처음부터 받아들여지지 않았을 것이다.",
+      "② propounded — ‘제창한, 내놓은’이라는 뜻이다. 한때 내세워졌던 이론이 빛을 잃고 버려졌다는 말과 이어진다.",
+      "③ falsified — ‘거짓으로 만든, 반증한’이라는 뜻이다. 반박했다는 뜻이라서 ①번과 같은 문제가 있다.",
+      "④ refuted — ‘반박한’이라는 뜻이다. ①번과 같은 문제가 있다.",
+      "⑤ encapsulated — ‘요약한, 담은’이라는 뜻이다."
+     ],
+     "trap": "‘has lost much of its luster and been jettisoned(빛을 많이 잃고 버려졌다)’가 단서이다. 한때 내세워졌다가 이제 버려졌다는 흐름이어야 한다. 반박했다는 말은 흐름에 맞지 않는다.",
+     "trans": "X-bar 이론은 한때 대부분의 저명한 학자들이 내세웠지만, 빛을 많이 잃고 대부분의 학자들에게 버려졌다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "In most cases, the President’s responses are impertinent, if not downright ____, but this morning his responses to the reporters’ questions were remarkably courteous, almost reverential.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "effusive",
+      "spurious",
+      "enigmatic",
+      "inconsiderate",
+      "ignominious"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**inconsiderate** — inconsiderate는 ‘무례한, 배려 없는’이라는 뜻이다. ‘impertinent(무례한)’와 같은 말이고, 오늘 아침의 공손한 태도와 대비된다.",
+     "why": [
+      "① effusive — ‘감정이 넘치는, 과장된’이라는 뜻이다. 무례하다는 뜻이 아니다.",
+      "② spurious — ‘가짜의, 허위인’이라는 뜻이다.",
+      "③ enigmatic — ‘수수께끼 같은, 알기 어려운’이라는 뜻이다.",
+      "④ inconsiderate — ‘무례한, 배려 없는’이라는 뜻이다. ‘impertinent(무례한)’와 같은 말이고, ‘remarkably courteous(놀라울 만큼 공손한)’와 대비된다.",
+      "⑤ ignominious — ‘치욕적인, 불명예스러운’이라는 뜻이다. 무례하다는 뜻보다 훨씬 세다."
+     ],
+     "trap": "‘but this morning his responses were remarkably courteous(하지만 오늘 아침 그의 대답은 놀라울 만큼 공손했다)’가 단서이다. 평소에는 무례하다는 뜻이어야 한다.",
+     "trans": "대부분의 경우 대통령의 대답은 무례하고, 심하면 노골적으로 무례하지만, 오늘 아침 기자들의 질문에 대한 그의 대답은 놀라울 만큼 공손했고, 거의 경건할 정도였다."
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Modern genetics, increasingly, is able both to reveal the past and to foretell the future. And it goes further. A genetic test from one person can provide information about a relative. This was possible to a limited extent before modern genetics. What is new is the extent to which these possibilities can be realized; and this extent is forcing us to rethink ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "informed consent",
+      "patient autonomy",
+      "medical confidentiality",
+      "scientific experimentation",
+      "hereditary determinism"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**medical confidentiality** — ‘의료 비밀 유지’라는 뜻이다. 한 사람의 유전자 검사가 친척에 대한 정보를 알려 준다는 말이 단서이다. 남의 정보를 알게 되니 비밀 유지가 문제된다.",
+     "why": [
+      "① informed consent — ‘충분한 설명을 듣고 하는 동의’라는 뜻이다. 유전자 검사가 친척 정보를 알려 준다는 말과는 거리가 있다.",
+      "② patient autonomy — ‘환자의 자율성’이라는 뜻이다. 지문은 환자의 자율성을 말하지 않는다.",
+      "③ medical confidentiality — ‘의료 비밀 유지’라는 뜻이다. 한 사람의 유전자 검사가 친척에 대한 정보를 알려 준다는 말과 이어진다. 내 유전자 정보가 친척의 정보를 드러내니, 비밀 유지가 문제된다.",
+      "④ scientific experimentation — ‘과학 실험’이라는 뜻이다.",
+      "⑤ hereditary determinism — ‘유전 결정론’이라는 뜻이다. 지문은 유전이 운명을 정한다는 말이 아니다."
+     ],
+     "trap": "‘A genetic test from one person can provide information about a relative(한 사람의 유전자 검사가 친척에 대한 정보를 알려 줄 수 있다)’가 단서이다. 내 검사 결과가 남의 정보를 드러낸다는 것이 문제이다.",
+     "trans": "현대 유전학은 점점 더 과거를 드러내고 미래를 예견할 수 있게 되었다. 그리고 더 나아간다. 한 사람의 유전자 검사는 친척에 대한 정보를 알려 줄 수 있다. 이는 현대 유전학 이전에도 제한적으로 가능했다. 새로운 것은 이런 가능성이 실현되는 정도이다. 그리고 이런 정도가 우리로 하여금 의료 비밀 유지를 다시 생각하게 만든다."
+    }
+   ]
+  },
+  {
+   "label": "9번 밑줄 어법 (8번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 2,
+   "instr": "밑줄 친 부분 중 어법상 [u]틀린[/u] 것은?",
+   "items": [
+    {
+     "no": 8,
+     "points": 2,
+     "type": "밑줄 어법",
+     "part": "문법",
+     "text": "Sympathy [1][u]is characterized[/u] as an act of the imagination because we do not have access to another person’s mind. [2][u]What we have access to is[/u] the other person’s observable circumstances, including his or her behavior. The act of sympathetic understanding is a creation of order in the observer’s perceptions [3][u]by means of an imagined rationale for the observed behavior[/u]. When we observe others, we notice that they observe us, and one of the most urgently felt needs for sympathetic understanding [4][u]is appreciate how they see us[/u]. Through sympathy, we try to anticipate the assessment by others of ourselves, [5][u]thus enabling us to adjust our behavior[/u] before conflict arises.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④** — ④번은 ‘is appreciate’라는 틀린 말이다. ‘is’ 뒤에는 동사의 -ing형이나 형용사가 와야 한다. ‘is to appreciate’나 ‘is appreciating’이 되어야 한다.",
+     "why": [
+      "① is characterized — ‘is characterized as(…로 특징지어진다)’는 맞는 말이다. 수동태가 맞다.",
+      "② What we have access to is — ‘What we have access to is the other person’s observable circumstances(우리가 접할 수 있는 것은 상대방의 관찰할 수 있는 상황이다)’는 맞는 말이다. what절이 주어이다.",
+      "③ by means of an imagined rationale for the observed behavior — ‘by means of(…의 수단으로)’는 맞는 말이다. 전치사구로 쓰였다.",
+      "④ is appreciate how they see us — ‘is appreciate’는 틀린 말이다. be동사 뒤에 동사 원형이 올 수 없다. ‘is to appreciate’나 ‘is appreciating’이 되어야 한다.",
+      "⑤ thus enabling us to adjust our behavior — ‘thus enabling us to adjust our behavior(그렇게 해서 우리가 행동을 바꾸게 한다)’는 맞는 말이다. 분사구문이다."
+     ],
+     "trap": "be동사 뒤에 동사 원형이 오는 보기는 답일 가능성이 크다. ‘is appreciate’는 ‘is to appreciate’나 ‘is appreciating’이 되어야 한다.",
+     "trans": "공감은 상상력의 행동으로 특징지어진다. 우리는 다른 사람의 마음을 접할 수 없기 때문이다. 우리가 접할 수 있는 것은 상대방의 관찰할 수 있는 상황, 즉 그의 행동이다. 공감적 이해의 행동은 관찰자의 지각에 질서를 만드는 것으로, 관찰된 행동에 대한 상상된 근거를 통해서 이루어진다. 우리가 남을 관찰할 때, 남이 우리를 관찰한다는 것을 알게 되고, 공감적 이해에서 가장 절실히 느껴지는 필요 중 하나는 남이 우리를 어떻게 보는지를 아는 것이다. 공감을 통해, 우리는 남들이 우리를 어떻게 평가하는지를 미리 짐작하려 하고, 그렇게 해서 갈등이 생기기 전에 행동을 바꾸게 된다.\n\n[문제] 밑줄 친 부분 중 어법상 틀린 것은?",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "10번 (A), (B) 빈칸 (9번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "어휘",
+   "points": 2,
+   "instr": "빈칸 (A), (B)에 들어갈 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 9,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "빈칸 (A), (B)에 들어갈 가장 적절한 것은?",
+     "passage": "While you may not realize it, your mind already uses multiple codes: math, music, spoken languages, and sign languages. The human brain is built to (A) multiple codes of communication, and as we learn them, doors open to new experiences and knowledge. We come to see the world differently, and our brains are transformed as a result. Many people continue to miss out on the benefits of learning other languages, say Spanish, Mandarin, or Hindi, simply because the consequences of multilingualism are either misunderstood, minimized, or even politicized. But knowing multiple languages can lead to new ways of thinking that are otherwise (B).",
+     "options": [
+      "decode — impractical",
+      "translate — irrelevant",
+      "accommodate — unattainable",
+      "store — unnecessary",
+      "memorize — invisible"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**(A) accommodate, (B) unattainable** — (A)는 ‘받아들이다, 수용하다’라는 뜻이다. 뇌가 여러 의사소통 방식을 받아들인다는 말이다. (B)는 ‘얻을 수 없는’이라는 뜻이다. 여러 언어를 알면 다른 방법으로는 얻을 수 없는 새로운 사고방식을 얻는다는 말이다.",
+     "why": [
+      "① decode — impractical — (A) ‘해독하다’라는 뜻이다. 뇌가 코드를 받아들인다는 말이 아니라 해독하는 것이 아니다. (B) ‘실용적이지 않은’이라는 뜻이다.",
+      "② translate — irrelevant — (A) ‘번역하다’라는 뜻이다. 뇌가 코드를 번역한다는 말이 아니다. (B) ‘관련 없는’이라는 뜻이다.",
+      "③ accommodate — unattainable — (A) ‘받아들이다, 수용하다’라는 뜻이다. ‘The human brain is built to accommodate multiple codes of communication(인간의 뇌는 여러 의사소통 방식을 받아들이도록 만들어졌다)’라는 말과 이어진다. (B) ‘얻을 수 없는’이라는 뜻이다. ‘new ways of thinking that are otherwise unattainable(다른 방법으로는 얻을 수 없는 새로운 사고방식)’이라는 말과 이어진다.",
+      "④ store — unnecessary — (A) ‘저장하다’라는 뜻이다. 뇌가 코드를 저장한다는 말이 아니다. (B) ‘불필요한’이라는 뜻이다.",
+      "⑤ memorize — invisible — (A) ‘외우다’라는 뜻이다. (B) ‘보이지 않는’이라는 뜻이다."
+     ],
+     "trap": "(A)는 ‘built to ____ multiple codes(여러 방식을 ____하도록 만들어졌다)’에 들어갈 말이다. 받아들인다는 뜻이어야 한다. (B)는 ‘otherwise ____(다른 방법으로는 ____)’에 들어갈 말이다. 다른 방법으로는 얻을 수 없다는 뜻이어야 한다.",
+     "trans": "모르고 있을지 몰라도, 당신의 마음은 이미 여러 코드를 쓴다. 수학, 음악, 말하는 언어, 수화이다. 인간의 뇌는 여러 의사소통 방식을 받아들이도록 만들어졌고, 우리가 그것들을 배우면 새로운 경험과 지식으로 가는 문이 열린다. 우리는 세상을 다르게 보게 되고, 그 결과 우리의 뇌는 바뀐다. 많은 사람은 스페인어, 중국어, 힌디어 같은 다른 언어를 배우는 이점을 계속 놓친다. 다언어 사용의 결과가 오해되거나, 작게 여겨지거나, 심지어 정치화되기 때문이다. 하지만 여러 언어를 알면 다른 방법으로는 얻을 수 없는 새로운 사고방식으로 이어질 수 있다.\n\n[문제] 빈칸 (A), (B)에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[11-12] 내용 가장 가까운 것 (10~11번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[11-12] 다음 중 글의 내용과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 10,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 중 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "In our society, statistics are a sort of fetish. We tend to regard statistics as though they are magical, as though they are more than mere numbers. We treat them as powerful representations of the truth; we act as though they distill the complexity and confusion of reality into simple facts. We use statistics to convert complicated social problems into more easily understood estimates, percentages, and rates. Statistics direct our concern; they show us what we ought to worry about and how much we ought to worry.",
+     "options": [
+      "The author points out that statistics reveal meaningful patterns that help us make informed decisions, to the extent of being magical.",
+      "The author claims that by quantifying an issue, we imbue statistics with meaning.",
+      "The author is supportive of the idea that statistics are helpful in policy and interventions, and monitoring public welfare.",
+      "The author views the use of statistics as a way to untangle the causes of social problems.",
+      "The author holds the view that statistics are most insightful in distilling the difficulty and puzzlement of complex problems."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**The author claims that by quantifying an issue, we imbue statistics with meaning.** — ‘저자는 문제를 수치로 바꾸면 통계에 의미를 부여한다고 주장한다’는 뜻이다. 통계를 마법처럼 여기고 진실의 표상으로 대한다는 말과 이어진다.",
+     "why": [
+      "① The author points out that statistics reveal meaningful patterns that help us make informed decisions, to the extent of being magical. — ‘저자는 통계가 의미 있는 패턴을 드러내서 정보에 바탕을 둔 결정을 돕고, 마법 같다고 지적한다’는 뜻이다. 지문은 통계가 마법 같다고 ‘여긴다’는 말이지, 통계가 실제로 의미 있는 패턴을 드러낸다는 말이 아니다.",
+      "② The author claims that by quantifying an issue, we imbue statistics with meaning. — ‘저자는 문제를 수치로 바꾸면 통계에 의미를 부여한다고 주장한다’는 뜻이다. ‘We treat them as powerful representations of the truth(우리는 통계를 진실의 강력한 표상으로 대한다)’라는 글과 같다.",
+      "③ The author is supportive of the idea that statistics are helpful in policy and interventions, and monitoring public welfare. — ‘저자는 통계가 정책과 개입, 공공 복지 감시에 도움이 된다는 생각을 지지한다’는 뜻이다. 지문은 정책이나 복지를 말하지 않는다.",
+      "④ The author views the use of statistics as a way to untangle the causes of social problems. — ‘저자는 통계 사용을 사회 문제의 원인을 푸는 방법으로 본다’는 뜻이다. 지문은 원인을 푼다는 말이 아니다. 복잡한 문제를 이해하기 쉬운 수치로 바꾼다고 했다.",
+      "⑤ The author holds the view that statistics are most insightful in distilling the difficulty and puzzlement of complex problems. — ‘저자는 통계가 복잡한 문제의 어려움과 당혹감을 뽑아내는 데 가장 통찰력이 있다고 본다’는 뜻이다. 지문은 통계가 그렇게 한다고 ‘여긴다’는 말이지, 저자가 그렇게 본다는 말이 아니다."
+     ],
+     "trap": "‘We tend to regard statistics as though they are magical(우리는 통계를 마법 같은 것으로 여기는 경향이 있다)’이 단서이다. ‘여긴다’는 말은 저자의 주장이 아니라 사람들의 태도를 말하는 것이다.",
+     "trans": "우리 사회에서 통계는 일종의 우상이다. 우리는 통계를 마법 같은 것으로 여기는 경향이 있다. 통계를 그저 숫자에 지나지 않는 것보다 더 큰 것으로 여긴다. 우리는 통계를 진실의 강력한 표상으로 대한다. 마치 통계를 복잡하고 혼란스러운 현실을 간단한 사실로 뽑아내는 것처럼 행동한다. 우리는 통계를 복잡한 사회 문제를 더 쉽게 이해할 수 있는 추정치, 백분율, 비율로 바꾸는 데 쓴다. 통계는 우리의 관심을 이끈다. 무엇에 대해 걱정해야 하는지, 얼마나 걱정해야 하는지를 보여 준다.\n\n[문제] 다음 중 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 중 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "Intermittent fasting refers to eating patterns that cycle between periods of eating and fasting, rather than focusing on specific foods or calorie counting. A growing body of research suggests that intermittent fasting may provide several health benefits, including improved insulin sensitivity, better regulation of blood glucose levels, and modest weight loss. These effects are thought to arise in part because fasting periods allow the body to shift from using glucose as its primary fuel source to burning stored fat. In addition, intermittent fasting may support cardiovascular health by reducing blood pressure and improving cholesterol profiles. Some studies also suggest potential benefits for brain health, as fasting can activate cellular repair processes and reduce inflammation. However, researchers caution that the benefits of intermittent fasting are not universal and may depend on individual factors such as age, lifestyle, and underlying health conditions.",
+     "options": [
+      "Intermittent fasting should be universally recommended as a standard diet.",
+      "The health benefits of intermittent fasting are guaranteed regardless of lifestyle.",
+      "Individual differences can play an important role in determining fasting outcomes.",
+      "Longer fasting periods necessarily produce greater health benefits.",
+      "Intermittent fasting works only by reducing overall calorie intake."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**Individual differences can play an important role in determining fasting outcomes.** — ‘개인차는 단식 결과를 정하는 데 중요한 역할을 할 수 있다’는 뜻이다. 이점이 보편적이지 않고 개인 요인에 달렸다고 했다.",
+     "why": [
+      "① Intermittent fasting should be universally recommended as a standard diet. — ‘간헐적 단식은 표준 식단으로 모두에게 권해야 한다’는 뜻이다. 지문과 반대이다. 이점이 보편적이지 않다고 했다.",
+      "② The health benefits of intermittent fasting are guaranteed regardless of lifestyle. — ‘간헐적 단식의 건강상 이점은 생활 방식과 상관없이 보장된다’는 뜻이다. 지문과 반대이다. 생활 방식 같은 개인 요인에 달렸다고 했다.",
+      "③ Individual differences can play an important role in determining fasting outcomes. — ‘개인차는 단식 결과를 정하는 데 중요한 역할을 할 수 있다’는 뜻이다. ‘may depend on individual factors such as age, lifestyle, and underlying health conditions(나이, 생활 방식, 기저 건강 상태 같은 개인 요인에 달렸을 수 있다)’라는 글과 같다.",
+      "④ Longer fasting periods necessarily produce greater health benefits. — ‘단식 기간이 길수록 건강상 이점이 반드시 더 커진다’는 뜻이다. 지문에 없는 말이다.",
+      "⑤ Intermittent fasting works only by reducing overall calorie intake. — ‘간헐적 단식은 전체 칼로리 섭취를 줄여서만 효과가 있다’는 뜻이다. 지문은 칼로리 섭취를 말하지 않는다. 연료를 포도당에서 저장된 지방으로 바꾸는 것을 말한다고 했다."
+     ],
+     "trap": "‘the benefits of intermittent fasting are not universal and may depend on individual factors(간헐적 단식의 이점은 보편적이지 않고 개인 요인에 달렸을 수 있다)’가 단서이다.",
+     "trans": "간헐적 단식은 특정 음식이나 칼로리 세기에 초점을 맞추기보다, 먹고 단식하는 기간을 번갈아 하는 식사 패턴을 말한다. 늘어나고 있는 연구는 간헐적 단식이 인슐린 민감성 향상, 혈당 조절 개선, 적당한 체중 감소를 포함해 여러 건강상 이점을 줄 수 있다고 말한다. 이런 효과는 부분적으로 단식 기간에 몸이 주 연료를 포도당에서 저장된 지방을 태우는 것으로 바꾸기 때문에 생긴다고 여겨진다. 게다가 간헐적 단식은 혈압을 낮추고 콜레스테롤 수치를 개선해서 심혈관 건강을 도울 수 있다. 일부 연구는 단식이 세포 복구 과정을 활성화하고 염증을 줄일 수 있어 뇌 건강에도 이점이 있을 수 있다고 말한다. 하지만 연구자들은 간헐적 단식의 이점이 보편적이지 않고, 나이, 생활 방식, 기저 건강 상태 같은 개인 요인에 달렸을 수 있다고 조심스럽게 말한다.\n\n[문제] 다음 중 글의 내용과 가장 가까운 것을 고르시오."
+    }
+   ]
+  },
+  {
+   "label": "[13-14] 내용 가장 가까운 것 (12~13번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[13-14] 다음 중 글의 내용과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 12,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 중 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "Previous research has suggested that domestic cats originated in the Levant and may have arrived in Europe as early as 9600 BC. Claudio Ottoni at the University of Rome Tor Vergata in Italy and his colleagues studied 225 ancient cat specimens from nearly 100 archaeological sites in Europe and what is now Turkey. From these, they obtained 70 ancient genomes, spanning a period of more than 10 millennia from the ninth millennium BC to the 19th century AD. They also obtained 17 genomes of museum specimens and present-day wildcats from Italy, Bulgaria, Morocco and Tunisia. The earliest cat the team genetically identified as an African wildcat or a domestic cat was a specimen from Sardinia, Italy, radiocarbon-dated to the second century AD. All earlier cats in Europe were genetically European wildcats (Felis silvestris). This shows that the dispersal of domestic cats occurred much later than previously thought. Ottoni says Mediterranean civilisations during the first millennium BC were primarily responsible for the spread of African wildcats, which involved at least two genetically distinct populations. One population probably comprised wildcats from north-west Africa that were introduced to Sardinia and founded the present-day wildcat populations on the island. The second went on to become the genetic forerunners of modern domestic cats.",
+     "options": [
+      "Domestic cats rapidly spread throughout Europe soon after their origin in the Levant.",
+      "Genetic evidence suggests that the dispersal and domestication of cats occurred later and more gradually than previously believed.",
+      "European wildcats were genetically identical to African wildcats until the Roman period.",
+      "Cat domestication was primarily driven by human breeding practices.",
+      "Sardinia played no significant role in the evolutionary history of domestic cats."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**Genetic evidence suggests that the dispersal and domestication of cats occurred later and more gradually than previously believed.** — ‘유전적 증거는 고양이의 확산과 가축화가 이전에 믿었던 것보다 더 늦게, 더 점진적으로 일어났다는 것을 보여 준다’는 뜻이다.",
+     "why": [
+      "① Domestic cats rapidly spread throughout Europe soon after their origin in the Levant. — ‘집고양이는 레반트에서 시작된 뒤 곧 유럽 전역에 빠르게 퍼졌다’는 뜻이다. 지문과 반대이다. 확산이 이전에 생각했던 것보다 훨씬 늦게 일어났다고 했다.",
+      "② Genetic evidence suggests that the dispersal and domestication of cats occurred later and more gradually than previously believed. — ‘유전적 증거는 고양이의 확산과 가축화가 이전에 믿었던 것보다 더 늦게, 더 점진적으로 일어났다는 것을 보여 준다’는 뜻이다. ‘This shows that the dispersal of domestic cats occurred much later than previously thought(이는 집고양이의 확산이 이전에 생각했던 것보다 훨씬 늦게 일어났다는 것을 보여 준다)’라는 글과 같다.",
+      "③ European wildcats were genetically identical to African wildcats until the Roman period. — ‘유럽 들고양이는 로마 시대까지 아프리카 들고양이와 유전적으로 똑같았다’는 뜻이다. 지문과 다르다. 유럽의 더 이른 고양이는 유전적으로 유럽 들고양이였다고 했다.",
+      "④ Cat domestication was primarily driven by human breeding practices. — ‘고양이 가축화는 주로 사람의 번식 관행이 이끌었다’는 뜻이다. 지문은 번식 관행을 말하지 않는다. 지중해 문명이 아프리카 들고양이를 퍼뜨렸다고 했다.",
+      "⑤ Sardinia played no significant role in the evolutionary history of domestic cats. — ‘사르데냐는 집고양이의 진화 역사에서 큰 역할을 하지 않았다’는 뜻이다. 지문과 반대이다. 사르데냐에서 가장 이른 고양이가 발견되었고, 사르데냐에 들여온 들고양이가 현재 사르데냐 들고양이 개체군의 토대가 되었다고 했다."
+     ],
+     "trap": "‘This shows that the dispersal of domestic cats occurred much later than previously thought(이는 집고양이의 확산이 이전에 생각했던 것보다 훨씬 늦게 일어났다는 것을 보여 준다)’가 단서이다.",
+     "trans": "이전 연구는 집고양이가 레반트에서 시작되어 기원전 9600년쯤 유럽에 도착했을 수 있다고 말했다. 이탈리아 로마 토르 베르가타 대학의 클라우디오 오토니와 동료들은 유럽과 지금의 터키에 있는 거의 100개 고고학 유적에서 나온 225개의 고대 고양이 표본을 연구했다. 이들은 기원전 9천 년기부터 서기 19세기까지 1만 년이 넘는 기간에 걸친 70개의 고대 게놈을 얻었다. 이들은 또 이탈리아, 불가리아, 모로코, 튀니지에서 온 박물관 표본과 현재 들고양이의 17개 게놈도 얻었다. 연구팀이 유전적으로 아프리카 들고양이나 집고양이로 확인한 가장 이른 고양이는 이탈리아 사르데냐에서 나온 표본으로, 방사성 탄소 연대 측정을 하니 서기 2세기였다. 유럽의 그보다 이른 고양이는 모두 유전적으로 유럽 들고양이였다. 이는 집고양이의 확산이 이전에 생각했던 것보다 훨씬 늦게 일어났다는 것을 보여 준다. 오토니는 기원전 1천 년기의 지중해 문명이 아프리카 들고양이를 퍼뜨리는 데 주로 책임이 있었고, 여기에는 유전적으로 다른 두 개체군이 관련되었다고 말한다. 한 개체군은 아마 북서 아프리카의 들고양이로, 사르데냐에 들여와 현재 사르데냐의 들고양이 개체군을 세웠다. 다른 한 개체군은 현대 집고양이의 유전적 선조가 되었다.\n\n[문제] 다음 중 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 13,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 중 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "The seed of the current information revolution is the computer. Everything else—from the internet to AI—is a by-product. The computer was born in the 1940s as a bulky electronic machine that could make mathematical calculations, but it has evolved at breakneck speed, taking on novel forms and developing awesome new capabilities. The rapid evolution of computers has made it difficult to define what they are and what they do. Humans have repeatedly claimed that certain things would forever remain out of reach for computers—be it playing chess, driving a car, or composing poetry—but “forever” turned out to be a handful of years.",
+     "options": [
+      "Computers reached their functional limits earlier than expected.",
+      "Artificial intelligence marked a complete break from earlier computing.",
+      "Computers developed rapidly but only in narrowly defined functions.",
+      "The information revolution originated independently of computing technology.",
+      "Human predictions about computer limitations have repeatedly proven unreliable."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**Human predictions about computer limitations have repeatedly proven unreliable.** — ‘컴퓨터의 한계에 대한 인간의 예측은 되풀이해서 믿을 수 없는 것으로 드러났다’는 뜻이다.",
+     "why": [
+      "① Computers reached their functional limits earlier than expected. — ‘컴퓨터는 예상보다 일찍 기능적 한계에 닿았다’는 뜻이다. 지문과 반대이다. 컴퓨터는 계속 발전했다고 했다.",
+      "② Artificial intelligence marked a complete break from earlier computing. — ‘인공지능은 이전 컴퓨팅과 완전히 단절되었다’는 뜻이다. 지문은 인공지능이 정보 혁명의 부산물이라고 했다. 단절이 아니다.",
+      "③ Computers developed rapidly but only in narrowly defined functions. — ‘컴퓨터는 빠르게 발전했지만 좁게 정해진 기능에서만 발전했다’는 뜻이다. 지문과 다르다. 컴퓨터는 새로운 형태와 놀라운 새 능력을 얻었다고 했다.",
+      "④ The information revolution originated independently of computing technology. — ‘정보 혁명은 컴퓨팅 기술과 따로 시작되었다’는 뜻이다. 지문과 반대이다. 정보 혁명의 씨앗이 컴퓨터라고 했다.",
+      "⑤ Human predictions about computer limitations have repeatedly proven unreliable. — ‘컴퓨터의 한계에 대한 인간의 예측은 되풀이해서 믿을 수 없는 것으로 드러났다’는 뜻이다. ‘Humans have repeatedly claimed that certain things would forever remain out of reach for computers—but “forever” turned out to be a handful of years(인간은 어떤 것들은 영원히 컴퓨터가 닿을 수 없을 것이라고 되풀이해서 주장했지만, “영원히”는 몇 년에 지나지 않았다)’라는 글과 같다."
+     ],
+     "trap": "‘“forever” turned out to be a handful of years(“영원히”는 몇 년에 지나지 않았다)’가 단서이다.",
+     "trans": "지금 정보 혁명의 씨앗은 컴퓨터이다. 인터넷에서 인공지능까지, 나머지는 모두 부산물이다. 컴퓨터는 1940년대에 수학 계산을 할 수 있는 부피 큰 전자 기계로 태어났지만, 엄청난 속도로 발전하면서 새로운 형태를 띠고 놀라운 새 능력을 개발했다. 컴퓨터의 빠른 발전 때문에 컴퓨터가 무엇이고 무엇을 하는지 정의하기 어려워졌다. 인간은 체스 두기, 자동차 운전, 시 쓰기 같은 어떤 것들은 영원히 컴퓨터가 닿을 수 없을 것이라고 되풀이해서 주장했지만, “영원히”는 몇 년에 지나지 않았다.\n\n[문제] 다음 중 글의 내용과 가장 가까운 것을 고르시오."
+    }
+   ]
+  },
+  {
+   "label": "[15-16] NOT true (14~15번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[15-16] 다음 중 글의 내용과 가장 먼 것을 고르시오.",
+   "items": [
+    {
+     "no": 14,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 중 글의 내용과 가장 [u]먼[/u] 것을 고르시오.",
+     "passage": "Bright and Geyer challenged two fundamental assumptions about globalization: that it led to homogenization, and that it generated a universal global consciousness. They rejected the idea prevalent in modernization theory that globalization of American culture involved a struggle between the forces of modernity and traditionalism. Instead, the process of interaction created new segmentation and diversity along new social and cultural fault lines. Hence, they argued, “difference is reproduced locally, not as an assertion of traditional meanings or practices, but as a product of engagement with the global processes of change that are played out in everyday life.” A universal global consciousness has yet to emerge. To the contrary, as they insisted, “The world is much better known, yet people have trouble finding themselves in it. Subjectivities become less fixed and more fluid as people assemble meanings and identities from everywhere (and nowhere).” Bright and Geyer call into question the general assumption of America’s cultural hegemony in the world: American culture’s meanings are fluid, its boundaries are continually redrawn and resegmented, and its message to the world is unclear and often contradictory.",
+     "options": [
+      "Bright and Geyer disputed the notion that globalization necessarily produced cultural homogenization.",
+      "Rather than merely preserving inherited traditions, Bright and Geyer argued that interaction with global change generated new local differences.",
+      "According to Bright and Geyer, globalization did not yield a shared global consciousness.",
+      "According to Bright and Geyer, the spread of American culture is best understood in terms of a direct contrast between modernity and traditionalism, as modernization theory proposes.",
+      "Bright and Geyer challenged the assumption of America’s stable cultural dominance by claiming that American cultural meanings are contested and its message inconsistent."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**According to Bright and Geyer, the spread of American culture is best understood in terms of a direct contrast between modernity and traditionalism, as modernization theory proposes.** — 브라이트와 가이어는 근대화 이론의 이런 생각을 거부했다. 미국 문화의 확산을 근대성과 전통의 직접 대립으로 이해한다는 말은 두 사람이 반박한 생각이다.",
+     "why": [
+      "① Bright and Geyer disputed the notion that globalization necessarily produced cultural homogenization. — ‘브라이트와 가이어는 세계화가 반드시 문화적 동질화를 낳는다는 생각에 이의를 제기했다’는 뜻이다. 지문과 같다. 두 가지 기본 가정에 이의를 제기했다고 했다.",
+      "② Rather than merely preserving inherited traditions, Bright and Geyer argued that interaction with global change generated new local differences. — ‘물려받은 전통을 그저 지키는 것이 아니라, 브라이트와 가이어는 세계적 변화와의 상호작용이 새로운 지역 차이를 낳았다고 주장했다’는 뜻이다. 지문과 같다.",
+      "③ According to Bright and Geyer, globalization did not yield a shared global consciousness. — ‘브라이트와 가이어에 따르면, 세계화는 공유된 세계 의식을 낳지 않았다’는 뜻이다. 지문과 같다. ‘A universal global consciousness has yet to emerge(보편적인 세계 의식은 아직 나타나지 않았다)’라고 했다.",
+      "④ According to Bright and Geyer, the spread of American culture is best understood in terms of a direct contrast between modernity and traditionalism, as modernization theory proposes. — ‘브라이트와 가이어에 따르면, 미국 문화의 확산은 근대화 이론이 말하는 대로 근대성과 전통 사이의 직접 대립으로 이해하는 것이 가장 좋다’는 뜻이다. 지문과 반대이다. 두 사람은 근대화 이론의 이런 생각을 거부했다고 했다.",
+      "⑤ Bright and Geyer challenged the assumption of America’s stable cultural dominance by claiming that American cultural meanings are contested and its message inconsistent. — ‘브라이트와 가이어는 미국 문화의 의미가 다투어지고 메시지가 일관되지 않다고 주장하면서, 미국의 안정된 문화 지배라는 가정에 이의를 제기했다’는 뜻이다. 지문과 같다."
+     ],
+     "trap": "‘They rejected the idea prevalent in modernization theory that globalization of American culture involved a struggle between the forces of modernity and traditionalism(두 사람은 미국 문화의 세계화가 근대성의 힘과 전통주의의 힘 사이의 투쟁을 수반한다는 근대화 이론의 생각을 거부했다)’이 단서이다.",
+     "trans": "브라이트와 가이어는 세계화에 대한 두 가지 기본 가정에 이의를 제기했다. 세계화가 동질화를 낳는다는 것, 그리고 보편적인 세계 의식을 만들어 낸다는 것이다. 두 사람은 미국 문화의 세계화가 근대성의 힘과 전통주의의 힘 사이의 투쟁을 수반한다는 근대화 이론의 생각을 거부했다. 대신, 상호작용 과정은 새로운 사회·문화 단층선을 따라 새로운 분절과 다양성을 만들었다. 그래서 두 사람은 “차이는 전통적 의미나 관행의 주장이 아니라, 일상생활에서 펼쳐지는 세계적 변화 과정과의 만남의 산물로 지역에서 재생산된다”라고 주장했다. 보편적인 세계 의식은 아직 나타나지 않았다. 오히려 두 사람이 강조했듯이, “세상은 훨씬 더 잘 알려졌지만, 사람들은 그 안에서 자기 자신을 찾기 어려워한다. 사람들은 어디에서나(그리고 어디에도 없는 곳에서) 의미와 정체성을 모으면서, 주관성이 덜 고정되고 더 유동적이 된다.” 브라이트와 가이어는 세계에서 미국의 문화 패권이라는 일반적인 가정에 의문을 제기한다. 미국 문화의 의미는 유동적이고, 그 경계는 계속 다시 그어지고 다시 나뉘며, 세상에 보내는 메시지는 분명하지 않고 종종 모순된다.\n\n[문제] 다음 중 글의 내용과 가장 먼 것은?"
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 중 글의 내용과 가장 [u]먼[/u] 것을 고르시오.",
+     "passage": "Native-speakerism is a pervasive ideology in society, characterized by the belief that “native speakers” are the ideal owners and teachers of a particular language. It commonly assumes that everyone fits snugly into either the native or non-native speaker slot, usually through birthright. The impact that this categorization of people has is colossal. These individuals come to be seen as worthy of more respect, as those who speak “authentic” language and possess an intuitive understanding of the language. Apart from the linguistic aspects, they are professionally granted higher payment. In positioning “native speakers” as such, we inevitably create a “non-native” opposite. The label marginalizes these “others,” who are consequently led to believe that they are inferior, deficient, non-authentic users of language. Perhaps the most pernicious effect is on the learner who demands native speakers in the belief that they speak “properly” and are “better” teachers, when language teaching is about a teacher’s skills, knowledge, and the ability to understand and adapt to learners.",
+     "options": [
+      "The dichotomy between native and non-native speakers is artificial.",
+      "That some groups face professional discrimination is due to their being perceived as non-natives.",
+      "Whether one is a native speaker or not does not reflect the ability to use, teach, or understand language.",
+      "It is not clear as to who should be counted as native or non-native speakers of a language.",
+      "Birthright constitutes the most critical factor in assigning nativeness."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**It is not clear as to who should be counted as native or non-native speakers of a language.** — ‘누구를 원어민이나 비원어민으로 셀지 분명하지 않다’는 말은 지문에 없다. 지문은 원어민과 비원어민의 구분이 인위적이라는 말은 하지만, 누가 원어민인지 분명하지 않다는 말은 하지 않는다.",
+     "why": [
+      "① The dichotomy between native and non-native speakers is artificial. — ‘원어민과 비원어민의 이분법은 인위적이다’는 뜻이다. 지문과 같다. ‘everyone fits snugly into either the native or non-native speaker slot(모두가 원어민이나 비원어민 중 한 칸에 딱 들어맞는다)’이라는 믿음이 이데올로기라고 했다.",
+      "② That some groups face professional discrimination is due to their being perceived as non-natives. — ‘일부 집단이 직업적 차별을 받는 것은 비원어민으로 여겨지기 때문이다’는 뜻이다. 지문과 같다. 비원어민이라는 꼬리표가 사람들을 소외시키고, 원어민은 더 높은 임금을 받는다고 했다.",
+      "③ Whether one is a native speaker or not does not reflect the ability to use, teach, or understand language. — ‘원어민인지 아닌지는 언어를 쓰고, 가르치고, 이해하는 능력과 관련이 없다’는 뜻이다. 지문과 같다. 언어 교육은 교사의 기술과 지식에 달렸다고 했다.",
+      "④ It is not clear as to who should be counted as native or non-native speakers of a language. — ‘누구를 원어민이나 비원어민으로 셀지 분명하지 않다’는 뜻이다. 지문에는 없는 말이다. 지문은 구분 자체가 인위적이라고 했지, 누가 원어민인지 분명하지 않다고 말하지 않았다.",
+      "⑤ Birthright constitutes the most critical factor in assigning nativeness. — ‘출생권은 원어민을 정하는 데 가장 중요한 요인이다’는 뜻이다. 지문과 같다. ‘usually through birthright(보통 출생권을 통해서)’ 원어민이나 비원어민 칸에 들어맞는다고 했다."
+     ],
+     "trap": "④번은 지문에 없는 말이다. ①번과 ⑤번은 지문에 그대로 있는 말이다.",
+     "trans": "원어민주의는 사회에 널리 퍼진 이데올로기로, “원어민”이 특정 언어의 이상적인 소유자이자 교사라는 믿음이 특징이다. 이는 보통 출생권을 통해 모두가 원어민이나 비원어민 중 한 칸에 딱 들어맞는다고 흔히 여긴다. 사람들을 이렇게 나누는 것의 영향은 엄청나다. 이런 사람들은 더 존중받을 만한 사람으로 여겨지는데, “진짜” 언어를 말하고 언어에 대한 직관적인 이해를 가진 사람으로 여겨진다. 언어적인 면 말고도, 직업적으로 더 높은 임금을 받는다. “원어민”을 그렇게 자리매김하면서 우리는 불가피하게 “비원어민”이라는 반대쪽을 만든다. 이 꼬리표는 “다른 사람들”을 소외시켜서, 그들이 열등하고, 부족하고, 진짜가 아닌 언어 사용자라고 믿게 만든다. 아마 가장 해로운 영향은 원어민이 “제대로” 말하고 “더 나은” 교사라고 믿으면서 원어민을 요구하는 학습자에게 미친다. 언어 교육은 교사의 기술과 지식, 그리고 학습자를 이해하고 적응하는 능력에 달려 있는데도 말이다.\n\n[문제] 다음 중 글의 내용과 가장 먼 것은?"
+    }
+   ]
+  },
+  {
+   "label": "17번 밑줄 어휘 (16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "다음 글의 밑줄 친 부분의 의미와 가장 가까운 것은?",
+   "items": [
+    {
+     "no": 16,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 밑줄 친 부분의 의미와 가장 가까운 것은?",
+     "passage": "Chomsky maintains that one of the characteristics that all languages have in common is their creative aspect. Thus, this constitutes an essential property of language: it provides definite means for expressing indefinitely many thoughts and for reacting appropriately in an indefinite range of new situations. However, in Sampson’s view, this merely constitutes part of human creativity, which he terms “fixed creativity.” Sampson contends that languages also exhibit another kind of creativity called the “enlarging creativity.” This has to do with the ways in which humans [u]depart from the fixed rules in place[/u] to create new rules, and in doing so, produce innovative expressions.",
+     "options": [
+      "violate the rules",
+      "comprehend the rules",
+      "complicate the rules",
+      "design the rules",
+      "cognitively absorb the rules"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**violate the rules** — depart from the fixed rules는 ‘정해진 규칙에서 벗어나다’라는 뜻이다. 규칙을 어기고 새로운 규칙을 만든다는 말이다.",
+     "why": [
+      "① violate the rules — ‘규칙을 어기다’라는 뜻이다. ‘depart from the fixed rules(정해진 규칙에서 벗어나다)’와 뜻이 같다.",
+      "② comprehend the rules — ‘규칙을 이해하다’라는 뜻이다. 벗어난다는 뜻이 아니다.",
+      "③ complicate the rules — ‘규칙을 복잡하게 만들다’라는 뜻이다.",
+      "④ design the rules — ‘규칙을 설계하다’라는 뜻이다. 벗어난다는 뜻이 아니다.",
+      "⑤ cognitively absorb the rules — ‘규칙을 인지적으로 흡수하다’라는 뜻이다."
+     ],
+     "trap": "‘to create new rules, and in doing so, produce innovative expressions(새로운 규칙을 만들고, 그렇게 해서 혁신적인 표현을 만들어 낸다)’가 단서이다. 정해진 규칙에서 벗어나야 새로운 규칙을 만들 수 있다.",
+     "trans": "촘스키는 모든 언어가 공통으로 가진 특징 중 하나가 창의적인 면이라고 말한다. 그래서 이는 언어의 본질적인 속성이다. 언어는 셀 수 없이 많은 생각을 표현하고, 셀 수 없이 많은 새로운 상황에서 적절히 반응할 수 있는 분명한 수단을 준다. 하지만 샘프슨의 생각에 따르면, 이는 인간 창의성의 일부에 지나지 않는데, 그는 이를 “고정된 창의성”이라고 부른다. 샘프슨은 언어가 “확장하는 창의성”이라는 또 다른 종류의 창의성도 보인다고 주장한다. 이는 인간이 정해진 규칙에서 벗어나 새로운 규칙을 만들고, 그렇게 해서 혁신적인 표현을 만들어 내는 방식과 관련이 있다.\n\n[문제] 다음 글의 밑줄 친 부분의 의미와 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[18-19] 독해 · 감옥 (17~18번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[18-19] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 17,
+     "points": 2,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 제목으로 가장 적절한 것은?",
+     "passage": "A new relationship between crime and governance has emerged since the 1960s. Namely, crime has become a model problem for government rather than a derivative topic to be solved with the solutions of more fundamental social and economic problems, crowding out other priorities. This is most evident in the carceral system. Previously, prisons operated in accordance with a number of competing and effective principles. Among them were essentially coercive monasteries where penitence was produced through solitary confinement, where criminals were subjected to the discipline of silence and group labor under the ever-present threat of the whim; and correctional institutions, where prisoners were forced into group therapy and received college educations. However, the distinctive new form of the prison today is a space of pure custody, a human warehouse or even a kind of social waste management facility which promises no transformation of the prisoner through penitence, discipline, or therapy.",
+     "options": [
+      "Rise of the Prison System",
+      "How to Discipline and Punish Criminals",
+      "Causes of Crime and Its Treatment",
+      "Economic Costs of Crime Management",
+      "How the Modern State Manages Crime"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**How the Modern State Manages Crime** — ‘현대 국가가 범죄를 어떻게 다루는가’라는 뜻이다. 1960년대 이후 범죄가 정부의 모범 문제가 되고 감옥이 순수한 구금 공간이 되었다는 것이 글의 중심이다.",
+     "why": [
+      "① Rise of the Prison System — ‘감옥 제도의 부상’이라는 뜻이다. 감옥 제도의 역사만이 아니라 범죄와 통치의 새로운 관계가 글의 중심이다.",
+      "② How to Discipline and Punish Criminals — ‘범죄자를 어떻게 훈육하고 처벌하는가’라는 뜻이다. 지문은 훈육 방법이 아니라 통치의 변화를 말한다.",
+      "③ Causes of Crime and Its Treatment — ‘범죄의 원인과 그 치료’라는 뜻이다. 지문은 범죄의 원인을 말하지 않는다.",
+      "④ Economic Costs of Crime Management — ‘범죄 관리의 경제적 비용’이라는 뜻이다. 지문은 비용을 말하지 않는다.",
+      "⑤ How the Modern State Manages Crime — ‘현대 국가가 범죄를 어떻게 다루는가’라는 뜻이다. ‘A new relationship between crime and governance has emerged since the 1960s(1960년대 이후 범죄와 통치 사이에 새로운 관계가 생겼다)’라는 글의 핵심과 같다."
+     ],
+     "trap": "‘A new relationship between crime and governance has emerged since the 1960s(1960년대 이후 범죄와 통치 사이에 새로운 관계가 생겼다)’가 단서이다.",
+     "trans": "1960년대 이후 범죄와 통치 사이에 새로운 관계가 생겼다. 즉, 범죄는 더 근본적인 사회·경제 문제의 해법으로 해결해야 할 파생적인 주제가 아니라 정부의 모범 문제가 되었고, 다른 우선순위를 밀어냈다. 이는 감금 제도에서 가장 분명하다. 이전에는 감옥이 여러 경쟁적이고 효과적인 원칙에 따라 운영되었다. 그중에는 사실상 강압적인 수도원이 있었는데, 거기서는 고독한 감금으로 참회가 만들어졌고, 범죄자들은 침묵과 집단 노동의 규율을 받았으며, 변덕이라는 늘 있는 위협 아래 있었다. 또 교정 기관이 있었는데, 거기서는 죄수들이 집단 치료를 받고 대학 교육을 받았다. 하지만 오늘날 감옥의 독특한 새로운 형태는 순수한 구금 공간, 인간 창고, 심지어 일종의 사회적 쓰레기 관리 시설로, 참회나 훈육, 치료를 통해 죄수를 변화시키겠다는 약속이 없다.\n\n[문제] 윗글의 제목으로 가장 적절한 것은?"
+    },
+    {
+     "no": 18,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "A new relationship between crime and governance has emerged since the 1960s. Namely, crime has become a model problem for government rather than a derivative topic to be solved with the solutions of more fundamental social and economic problems, crowding out other priorities. This is most evident in the carceral system. Previously, prisons operated in accordance with a number of competing and effective principles. Among them were essentially coercive monasteries where penitence was produced through solitary confinement, where criminals were subjected to the discipline of silence and group labor under the ever-present threat of the whim; and correctional institutions, where prisoners were forced into group therapy and received college educations. However, the distinctive new form of the prison today is a space of pure custody, a human warehouse or even a kind of social waste management facility which promises no transformation of the prisoner through penitence, discipline, or therapy.",
+     "options": [
+      "The new practice can be identified as the politics and administration of the penal state.",
+      "The shift is a clear indication that crime becomes the government’s first response to problems, rather than the last resort.",
+      "The new civil and political order provides the guarantee of security to our society.",
+      "Prior to the shift, social problems, like welfare, immigration, or student behavior were conceptualized as criminal threats requiring punitive solutions.",
+      "The government’s power has significantly been legitimized through false promises of safety to the citizens."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**Prior to the shift, social problems, like welfare, immigration, or student behavior were conceptualized as criminal threats requiring punitive solutions.** — 변화 전에는 사회 문제가 범죄 위협으로 여겨진 것이 아니라, 범죄가 더 근본적인 사회·경제 문제의 해법으로 해결해야 할 파생 주제였다고 했다.",
+     "why": [
+      "① The new practice can be identified as the politics and administration of the penal state. — ‘새로운 관행은 형벌 국가의 정치와 행정으로 볼 수 있다’는 뜻이다. 범죄가 정부의 모범 문제가 되었다는 글과 어울린다.",
+      "② The shift is a clear indication that crime becomes the government’s first response to problems, rather than the last resort. — ‘이 변화는 범죄가 최후의 수단이 아니라 정부의 첫 대응이 되었다는 분명한 표시이다’라는 뜻이다. ‘crime has become a model problem for government(범죄가 정부의 모범 문제가 되었다)’라는 글과 어울린다.",
+      "③ The new civil and political order provides the guarantee of security to our society. — ‘새로운 시민·정치 질서는 우리 사회에 안전을 보장한다’는 뜻이다. 글의 흐름과 어울린다. 감옥이 순수한 구금 공간이 된 것은 안전을 앞세운 통치와 관련이 있다.",
+      "④ Prior to the shift, social problems, like welfare, immigration, or student behavior were conceptualized as criminal threats requiring punitive solutions. — ‘변화 전에는 복지, 이민, 학생 행동 같은 사회 문제가 처벌적 해결을 요구하는 범죄 위협으로 여겨졌다’는 뜻이다. 지문과 반대이다. 변화 전에는 범죄가 더 근본적인 사회·경제 문제의 해법으로 해결해야 할 파생 주제였다고 했다. 사회 문제가 범죄로 여겨진 것이 아니라, 범죄가 사회 문제의 하나로 여겨졌다는 말이다.",
+      "⑤ The government’s power has significantly been legitimized through false promises of safety to the citizens. — ‘정부의 권력은 시민에게 안전을 거짓으로 약속하면서 크게 정당화되었다’는 뜻이다. 글의 흐름과 어울린다."
+     ],
+     "trap": "‘crime has become a model problem for government rather than a derivative topic to be solved with the solutions of more fundamental social and economic problems(범죄는 더 근본적인 사회·경제 문제의 해법으로 해결해야 할 파생 주제가 아니라 정부의 모범 문제가 되었다)’가 단서이다. 변화 전후의 방향이 뒤집힌 보기이다.",
+     "trans": "1960년대 이후 범죄와 통치 사이에 새로운 관계가 생겼다. 즉, 범죄는 더 근본적인 사회·경제 문제의 해법으로 해결해야 할 파생적인 주제가 아니라 정부의 모범 문제가 되었고, 다른 우선순위를 밀어냈다. 이는 감금 제도에서 가장 분명하다. 이전에는 감옥이 여러 경쟁적이고 효과적인 원칙에 따라 운영되었다. 그중에는 사실상 강압적인 수도원이 있었는데, 거기서는 고독한 감금으로 참회가 만들어졌고, 범죄자들은 침묵과 집단 노동의 규율을 받았으며, 변덕이라는 늘 있는 위협 아래 있었다. 또 교정 기관이 있었는데, 거기서는 죄수들이 집단 치료를 받고 대학 교육을 받았다. 하지만 오늘날 감옥의 독특한 새로운 형태는 순수한 구금 공간, 인간 창고, 심지어 일종의 사회적 쓰레기 관리 시설로, 참회나 훈육, 치료를 통해 죄수를 변화시키겠다는 약속이 없다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[20-21] 독해 · 게바라 (19~20번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[20-21] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 19,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "In 1965, Che Guevara arrived in Ireland not as a visitor but as a passenger in transit. Fresh from addressing the United Nations in New York, he was traveling onward on a commercial Aer Lingus flight that made a routine refuelling stop at Shannon Airport, then a key node in Cold War transatlantic aviation. The stop was brief, administratively unremarkable, and devoid of political theater. Yet almost immediately, the mundane pause began to attract embroidery. A story took hold—often retold with knowing warmth—that Guevara slipped out of the airport, wandered into an Irish pub, and mingled anonymously with locals. No contemporary evidence supports this scene; records and credible accounts place him firmly within the airport perimeter. Still, the pub story endures because it satisfies a narrative desire: it humanizes the revolutionary icon and folds Ireland into a global imaginary of resistance. What began as a banal interruption dictated by fuel and flight paths thus accrued a symbolic afterlife, demonstrating how chance encounters, even when unsubstantiated, can be converted into cultural myth when ____.",
+     "options": [
+      "The transit through Shannon produced tangible political effects.",
+      "The stopover occurred as a matter of logistical necessity and was limited in duration.",
+      "Guevara’s presence in Ireland entailed formal political activity and diplomatic engagement.",
+      "Ireland occupied a strategic position within Guevara’s revolutionary agenda.",
+      "The account of Guevara’s visit to a local pub is supported by contemporaneous historical evidence."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**The stopover occurred as a matter of logistical necessity and was limited in duration.** — ‘경유는 물류상의 필요로 일어났고 짧았다’는 뜻이다. 연료 보충을 위한 일상적인 경유였다고 했다.",
+     "why": [
+      "① The transit through Shannon produced tangible political effects. — ‘섀넌 경유는 눈에 보이는 정치적 효과를 냈다’는 뜻이다. 지문과 반대이다. 경유는 짧고, 행정적으로 눈에 띄지 않았고, 정치적 연극이 없었다고 했다.",
+      "② The stopover occurred as a matter of logistical necessity and was limited in duration. — ‘경유는 물류상의 필요로 일어났고 짧았다’는 뜻이다. ‘a routine refuelling stop(일상적인 연료 보충 경유)’, ‘The stop was brief, administratively unremarkable(경유는 짧았고, 행정적으로 눈에 띄지 않았다)’라는 글과 같다.",
+      "③ Guevara’s presence in Ireland entailed formal political activity and diplomatic engagement. — ‘게바라가 아일랜드에 있었던 것은 공식적인 정치 활동과 외교적 만남을 수반했다’는 뜻이다. 지문과 반대이다. 그는 환승 승객이었다고 했다.",
+      "④ Ireland occupied a strategic position within Guevara’s revolutionary agenda. — ‘아일랜드는 게바라의 혁명 계획에서 전략적 위치를 차지했다’는 뜻이다. 지문에 없는 말이다.",
+      "⑤ The account of Guevara’s visit to a local pub is supported by contemporaneous historical evidence. — ‘게바라가 동네 술집에 갔다는 이야기는 당시의 역사적 증거가 뒷받침한다’는 뜻이다. 지문과 반대이다. ‘No contemporary evidence supports this scene(이 장면을 뒷받침하는 당시 증거는 없다)’라고 했다."
+     ],
+     "trap": "‘a routine refuelling stop at Shannon Airport(섀넌 공항에서의 일상적인 연료 보충 경유)’, ‘The stop was brief(경유는 짧았다)’가 단서이다.",
+     "trans": "1965년, 체 게바라는 방문객이 아니라 환승 승객으로 아일랜드에 도착했다. 뉴욕 유엔에서 연설한 지 얼마 되지 않아, 그는 냉전 시대 대서양 횡단 항공의 핵심 거점이었던 섀넌 공항에서 일상적인 연료 보충을 위해 멈추는 상용 아일랜드 항공편으로 계속 이동하고 있었다. 경유는 짧았고, 행정적으로 눈에 띄지 않았고, 정치적 연극이 없었다. 그런데도 거의 곧바로, 평범한 멈춤은 꾸밈을 끌기 시작했다. 게바라가 공항을 빠져나와 아일랜드 술집에 들어가서 현지 사람들과 익명으로 어울렸다는 이야기가 자리 잡았다. 종종 아는 듯한 따뜻함으로 되풀이되는 이야기이다. 이 장면을 뒷받침하는 당시 증거는 없다. 기록과 믿을 만한 설명은 그를 공항 경계 안에 굳게 둔다. 그래도 술집 이야기는 남아 있다. 서사적 욕망을 채우기 때문이다. 혁명적 상징을 인간적으로 만들고 아일랜드를 저항이라는 세계적 상상 속에 넣는다. 연료와 비행 경로가 정한 평범한 중단은 이렇게 상징적인 사후 생명을 얻었고, 우연한 만남이, 뒷받침되지 않더라도, ____할 때 문화적 신화로 바뀔 수 있음을 보여 준다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 20,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "In 1965, Che Guevara arrived in Ireland not as a visitor but as a passenger in transit. Fresh from addressing the United Nations in New York, he was traveling onward on a commercial Aer Lingus flight that made a routine refuelling stop at Shannon Airport, then a key node in Cold War transatlantic aviation. The stop was brief, administratively unremarkable, and devoid of political theater. Yet almost immediately, the mundane pause began to attract embroidery. A story took hold—often retold with knowing warmth—that Guevara slipped out of the airport, wandered into an Irish pub, and mingled anonymously with locals. No contemporary evidence supports this scene; records and credible accounts place him firmly within the airport perimeter. Still, the pub story endures because it satisfies a narrative desire: it humanizes the revolutionary icon and folds Ireland into a global imaginary of resistance. What began as a banal interruption dictated by fuel and flight paths thus accrued a symbolic afterlife, demonstrating how chance encounters, even when unsubstantiated, can be converted into cultural myth when ____.",
+     "options": [
+      "material causality negates symbolic investment",
+      "empirical evidence yields to archival verification",
+      "historical contingency meets emancipatory longing",
+      "accidental proximity dissolves into narrative closure",
+      "logistical necessity supplants ideological construction"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**historical contingency meets emancipatory longing** — ‘역사적 우연이 해방의 갈망과 만난다’는 뜻이다. 우연한 만남이 저항의 상징이 된다는 말과 이어진다.",
+     "why": [
+      "① material causality negates symbolic investment — ‘물질적 인과성이 상징적 투자를 부정한다’는 뜻이다. 지문은 물질적 인과성을 말하지 않는다.",
+      "② empirical evidence yields to archival verification — ‘경험적 증거가 기록 검증에 자리를 내준다’는 뜻이다. 지문은 기록 검증을 말하지 않는다. 오히려 당시 증거가 없다는 것이 핵심이다.",
+      "③ historical contingency meets emancipatory longing — ‘역사적 우연이 해방의 갈망과 만난다’는 뜻이다. ‘demonstrating how chance encounters, even when unsubstantiated, can be converted into cultural myth(우연한 만남이, 뒷받침되지 않더라도, 문화적 신화로 바뀔 수 있음을 보여 준다)’라는 글과 이어진다. 우연한 경유가 저항의 상상이 되었다는 말이다.",
+      "④ accidental proximity dissolves into narrative closure — ‘우연한 가까움이 서사적 마무리에 녹아든다’는 뜻이다. 지문과 다르다. 이야기는 마무리되는 것이 아니라 상징적인 사후 생명을 얻었다고 했다. ‘endures(남아 있다)’, ‘accrued a symbolic afterlife(상징적인 사후 생명을 얻었다)’라고 했다.",
+      "⑤ logistical necessity supplants ideological construction — ‘물류상의 필요가 이데올로기적 구성을 대신한다’는 뜻이다. 지문과 반대이다. 물류상의 필요였던 경유가 이데올로기적 이야기가 되었다고 했다."
+     ],
+     "trap": "‘it satisfies a narrative desire(서사적 욕망을 채운다)’, ‘folds Ireland into a global imaginary of resistance(아일랜드를 저항이라는 세계적 상상 속에 넣는다)’가 단서이다. 우연과 해방의 갈망이 만난다는 뜻이어야 한다.",
+     "trans": "1965년, 체 게바라는 방문객이 아니라 환승 승객으로 아일랜드에 도착했다. 뉴욕 유엔에서 연설한 지 얼마 되지 않아, 그는 냉전 시대 대서양 횡단 항공의 핵심 거점이었던 섀넌 공항에서 일상적인 연료 보충을 위해 멈추는 상용 아일랜드 항공편으로 계속 이동하고 있었다. 경유는 짧았고, 행정적으로 눈에 띄지 않았고, 정치적 연극이 없었다. 그런데도 거의 곧바로, 평범한 멈춤은 꾸밈을 끌기 시작했다. 게바라가 공항을 빠져나와 아일랜드 술집에 들어가서 현지 사람들과 익명으로 어울렸다는 이야기가 자리 잡았다. 종종 아는 듯한 따뜻함으로 되풀이되는 이야기이다. 이 장면을 뒷받침하는 당시 증거는 없다. 기록과 믿을 만한 설명은 그를 공항 경계 안에 굳게 둔다. 그래도 술집 이야기는 남아 있다. 서사적 욕망을 채우기 때문이다. 혁명적 상징을 인간적으로 만들고 아일랜드를 저항이라는 세계적 상상 속에 넣는다. 연료와 비행 경로가 정한 평범한 중단은 이렇게 상징적인 사후 생명을 얻었고, 우연한 만남이, 뒷받침되지 않더라도, ____할 때 문화적 신화로 바뀔 수 있음을 보여 준다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[22-23] 독해 · 쿤 (21~22번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[22-23] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "Scientists are trained and work within what Thomas Kuhn called a paradigm, a universally accepted mode of scientific practice that provides theory for a scientific community, defining what to study, how to study it, and how to interpret results. Its success—whether Copernicus’s heliocentric model, Newton’s Universal Gratification or Einstein’s Relativity—is at the start largely a promise of success discoverable in selected and still incomplete examples. Normal science consists in the actualization of that promise, an actualization achieved by extending the knowledge of those facts that the paradigm displays as particularly revealing, by increasing the extent of the match between those facts and the paradigm’s predictions, and by further articulation of the paradigm itself. Thus, most day-to-day work in any science consists of [u]mopping-up operations[/u], which engage most scientists throughout their careers, until anomalies, unexplained phenomena for which the paradigm can provide no solution, accumulate such that they cause the paradigm to shift to a new one.",
+     "options": [
+      "Science is about discovering new theories by cumulative validation of previous theories.",
+      "A scientific revolution occurs whenever the existing paradigm fails to account for an anomalous phenomenon.",
+      "Normal science is not influenced by shared beliefs or values.",
+      "A scientific revolution is simply a change from a dominant paradigm to a new, promising one.",
+      "Science progresses through normal science and paradigm shifts."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**Science progresses through normal science and paradigm shifts.** — ‘과학은 정상 과학과 패러다임 전환을 통해 발전한다’는 뜻이다. 일상적인 정리 작업과 패러다임 전환이 글의 중심이다.",
+     "why": [
+      "① Science is about discovering new theories by cumulative validation of previous theories. — ‘과학은 이전 이론을 누적해서 검증함으로써 새로운 이론을 발견하는 것이다’는 뜻이다. 지문은 누적 검증이 아니라 패러다임과 정상 과학을 말한다.",
+      "② A scientific revolution occurs whenever the existing paradigm fails to account for an anomalous phenomenon. — ‘과학 혁명은 기존 패러다임이 변칙 현상을 설명하지 못할 때마다 일어난다’는 뜻이다. 지문과 다르다. 변칙이 쌓여서 패러다임이 바뀌게 된다고 했다. 하나의 변칙이 아니라 쌓인 변칙이 문제이다.",
+      "③ Normal science is not influenced by shared beliefs or values. — ‘정상 과학은 공유된 믿음이나 가치에 영향을 받지 않는다’는 뜻이다. 지문과 반대이다. 패러다임은 보편적으로 받아들여진 과학 실천 방식이라고 했다.",
+      "④ A scientific revolution is simply a change from a dominant paradigm to a new, promising one. — ‘과학 혁명은 지배적인 패러다임에서 새롭고 유망한 패러다임으로 바뀌는 것에 지나지 않는다’는 뜻이다. 지문과 다르다. 패러다임 전환은 변칙이 쌓여서 일어나는 것이지, 그저 유망한 것으로 바꾸는 것이 아니다.",
+      "⑤ Science progresses through normal science and paradigm shifts. — ‘과학은 정상 과학과 패러다임 전환을 통해 발전한다’는 뜻이다. ‘Normal science consists in the actualization of that promise(정상 과학은 그 약속을 실현하는 것이다)’와 ‘they cause the paradigm to shift to a new one(변칙이 쌓이면 패러다임이 새로운 것으로 바뀐다)’라는 글과 같다."
+     ],
+     "trap": "‘Normal science consists in the actualization of that promise(정상 과학은 그 약속을 실현하는 것이다)’와 ‘until anomalies... accumulate such that they cause the paradigm to shift to a new one(변칙이 쌓여서 패러다임이 새로운 것으로 바뀌게 될 때까지)’가 단서이다.",
+     "trans": "과학자들은 토머스 쿤이 패러다임이라고 부른 것 안에서 훈련받고 일한다. 패러다임은 과학 공동체에 이론을 주는, 보편적으로 받아들여진 과학 실천 방식으로, 무엇을 연구할지, 어떻게 연구할지, 결과를 어떻게 해석할지를 정한다. 패러다임의 성공은, 코페르니쿠스의 지동설 모형이든, 뉴턴의 만유인력이든, 아인슈타인의 상대성이든, 처음에는 선택되고 아직 불완전한 사례에서 발견할 수 있는 성공의 약속에 지나지 않는다. 정상 과학은 그 약속을 실현하는 것이다. 패러다임이 특히 의미 있다고 보여 주는 사실들에 대한 지식을 넓히고, 그 사실들과 패러다임의 예측 사이의 일치를 넓히고, 패러다임 자체를 더 정교하게 만드는 것으로 실현된다. 그래서 어떤 과학에서든 대부분의 일상적인 일은 정리 작업으로 이루어지는데, 이는 패러다임이 해법을 줄 수 없는 설명되지 않은 현상인 변칙이 쌓여서 패러다임이 새로운 것으로 바뀌게 될 때까지 대부분의 과학자를 평생 붙잡는다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 22,
+     "points": 3,
+     "type": "밑줄 부분",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 부분이 의미하는 것으로 가장 적절한 것은?",
+     "passage": "Scientists are trained and work within what Thomas Kuhn called a paradigm, a universally accepted mode of scientific practice that provides theory for a scientific community, defining what to study, how to study it, and how to interpret results. Its success—whether Copernicus’s heliocentric model, Newton’s Universal Gratification or Einstein’s Relativity—is at the start largely a promise of success discoverable in selected and still incomplete examples. Normal science consists in the actualization of that promise, an actualization achieved by extending the knowledge of those facts that the paradigm displays as particularly revealing, by increasing the extent of the match between those facts and the paradigm’s predictions, and by further articulation of the paradigm itself. Thus, most day-to-day work in any science consists of [u]mopping-up operations[/u], which engage most scientists throughout their careers, until anomalies, unexplained phenomena for which the paradigm can provide no solution, accumulate such that they cause the paradigm to shift to a new one.",
+     "options": [
+      "the attempts to make sense of phenomena and resolve anomalies",
+      "the activities that challenge previously held assumptions",
+      "the fundamental questioning of natural phenomena",
+      "the incremental accumulation of knowledge",
+      "the discovery of facts in the daily routines of scientists that refute wrong claims previously held"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**the incremental accumulation of knowledge** — '지식의 점진적인 축적'이라는 뜻이다. 정리 작업은 패러다임이 보여 주는 사실에 대한 지식을 넓히고, 사실과 예측의 일치를 넓히고, 패러다임을 정교하게 만드는 일이다.",
+     "why": [
+      "① the attempts to make sense of phenomena and resolve anomalies — '현상을 이해하고 변칙을 해결하려는 시도'라는 뜻이다. 지문은 변칙을 '패러다임이 해법을 줄 수 없는 설명되지 않은 현상'이라고 했다. 패러다임이 해결할 수 없는 것이 변칙이므로, 변칙을 해결하는 것이 정리 작업일 수 없다.",
+      "② the activities that challenge previously held assumptions — ‘이전에 가진 가정에 도전하는 활동’이라는 뜻이다. 정리 작업은 가정에 도전하는 것이 아니라 패러다임을 실현하는 것이다.",
+      "③ the fundamental questioning of natural phenomena — ‘자연 현상에 대한 근본적인 질문’이라는 뜻이다. 정리 작업은 근본적인 질문이 아니라 일상의 실현 작업이다.",
+      "④ the incremental accumulation of knowledge — '지식의 점진적인 축적'이라는 뜻이다. 'extending the knowledge of those facts that the paradigm displays as particularly revealing, by increasing the extent of the match between those facts and the paradigm's predictions, and by further articulation of the paradigm itself(패러다임이 특히 의미 있다고 보여 주는 사실들에 대한 지식을 넓히고, 그 사실들과 패러다임의 예측 사이의 일치를 넓히고, 패러다임 자체를 더 정교하게 만든다)'라는 글과 같다.",
+      "⑤ the discovery of facts in the daily routines of scientists that refute wrong claims previously held — ‘과학자들의 일상에서 이전에 가진 틀린 주장을 반박하는 사실을 발견하는 것’이라는 뜻이다. 정리 작업은 틀린 주장을 반박하는 것이 아니다."
+     ],
+     "trap": "변칙(anomalies)은 지문에서 '패러다임이 해법을 줄 수 없는 현상'이라고 했다. 'resolve anomalies'라는 말이 들어가면 지문과 정면으로 부딪힌다. 정리 작업은 지식을 넓히고 일치를 넓히고 패러다임을 정교하게 만드는 일이다.",
+     "trans": "과학자들은 토머스 쿤이 패러다임이라고 부른 것 안에서 훈련받고 일한다. 패러다임은 과학 공동체에 이론을 주는, 보편적으로 받아들여진 과학 실천 방식으로, 무엇을 연구할지, 어떻게 연구할지, 결과를 어떻게 해석할지를 정한다. 패러다임의 성공은, 코페르니쿠스의 지동설 모형이든, 뉴턴의 만유인력이든, 아인슈타인의 상대성이든, 처음에는 선택되고 아직 불완전한 사례에서 발견할 수 있는 성공의 약속에 지나지 않는다. 정상 과학은 그 약속을 실현하는 것이다. 패러다임이 특히 의미 있다고 보여 주는 사실들에 대한 지식을 넓히고, 그 사실들과 패러다임의 예측 사이의 일치를 넓히고, 패러다임 자체를 더 정교하게 만드는 것으로 실현된다. 그래서 어떤 과학에서든 대부분의 일상적인 일은 정리 작업으로 이루어지는데, 이는 패러다임이 해법을 줄 수 없는 설명되지 않은 현상인 변칙이 쌓여서 패러다임이 새로운 것으로 바뀌게 될 때까지 대부분의 과학자를 평생 붙잡는다.\n\n[문제] 밑줄 친 부분이 의미하는 것으로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[24-25] 독해 · 콜럼버스 (23~24번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[24-25] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "Today, Washington Irving’s A History of the Life and Voyages of Christopher Columbus is regarded as historical fiction based loosely on the life of Columbus. But when it was released, it popularized the now-debunked story that Columbus’ voyage faced opposition from Catholic scholars who believed the Earth was flat. (In reality, the debate centered on the Earth’s size, not its shape.) The myth was further [u]entrenched[/u] in the public consciousness by inaccurate histories such as John William Draper’s History of the Conflict Between Religion and Science (1874) and Andrew Dickson White’s History of the Warfare of Science with Theology in Christendom (1896). These works incorrectly (and self-servingly) promoted the myth as part of their broader argument about an alleged historical conflict between science and religion. These narratives, though historically inaccurate, proved compelling and highly persistent—so much so that their incorrect portrayals of medieval scientific beliefs endure to the present day. But while it is true to say that medieval Europeans held many beliefs that modern people would consider unscientific, their understanding of the Earth’s shape was not one of them.",
+     "options": [
+      "Due to Church doctrine, medieval Europeans widely believed that the Earth was flat.",
+      "Washington Irving’s biography was intended as a strictly factual historical account.",
+      "The controversy surrounding Columbus’ voyage focused on the Earth’s shape rather than its size.",
+      "Nineteenth-century historians helped spread a false narrative about medieval scientific beliefs.",
+      "Scholars in the medieval era agreed that conflicts between science and religion defined their times."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**Nineteenth-century historians helped spread a false narrative about medieval scientific beliefs.** — ‘19세기 역사가들은 중세 과학적 믿음에 대한 거짓 서사를 퍼뜨리는 데 도움을 주었다’는 뜻이다. 드레이퍼와 화이트가 신화를 퍼뜨렸다고 했다.",
+     "why": [
+      "① Due to Church doctrine, medieval Europeans widely believed that the Earth was flat. — ‘교회 교리 때문에 중세 유럽인들은 지구가 평평하다고 널리 믿었다’는 뜻이다. 지문과 반대이다. 중세 유럽인이 지구 모양에 대해 그렇게 믿지 않았다고 했다.",
+      "② Washington Irving’s biography was intended as a strictly factual historical account. — ‘워싱턴 어빙의 전기는 엄격히 사실적인 역사 기록으로 쓰였다’는 뜻이다. 지문과 반대이다. 지금은 역사 소설로 여겨진다고 했다.",
+      "③ The controversy surrounding Columbus’ voyage focused on the Earth’s shape rather than its size. — ‘콜럼버스 항해를 둘러싼 논쟁은 지구의 크기가 아니라 모양에 초점을 맞췄다’는 뜻이다. 지문과 반대이다. 논쟁은 지구의 모양이 아니라 크기에 관한 것이었다고 했다.",
+      "④ Nineteenth-century historians helped spread a false narrative about medieval scientific beliefs. — ‘19세기 역사가들은 중세 과학적 믿음에 대한 거짓 서사를 퍼뜨리는 데 도움을 주었다’는 뜻이다. ‘The myth was further entrenched in the public consciousness by inaccurate histories such as John William Draper’s History of the Conflict Between Religion and Science (1874) and Andrew Dickson White’s History of the Warfare of Science with Theology in Christendom (1896)(신화는 드레이퍼의 책과 화이트의 책 같은 부정확한 역사서로 대중의 의식에 더 깊이 뿌리박혔다)’라는 글과 같다.",
+      "⑤ Scholars in the medieval era agreed that conflicts between science and religion defined their times. — ‘중세 시대 학자들은 과학과 종교 사이의 갈등이 자기 시대를 규정한다고 동의했다’는 뜻이다. 지문과 다르다. 과학과 종교 사이의 갈등은 19세기 역사가들이 퍼뜨린 주장이라고 했다."
+     ],
+     "trap": "‘The myth was further entrenched in the public consciousness by inaccurate histories(신화는 부정확한 역사서로 대중의 의식에 더 깊이 뿌리박혔다)’가 단서이다.",
+     "trans": "오늘날 워싱턴 어빙의 『크리스토퍼 콜럼버스의 생애와 항해의 역사』는 콜럼버스의 삶을 느슨하게 바탕으로 한 역사 소설로 여겨진다. 하지만 나왔을 때는, 콜럼버스의 항해가 지구가 평평하다고 믿는 가톨릭 학자들의 반대에 부딪혔다는, 이제는 틀렸다고 밝혀진 이야기를 널리 알렸다. (실제로 논쟁은 지구의 모양이 아니라 크기에 관한 것이었다.) 신화는 존 윌리엄 드레이퍼의 『종교와 과학 사이의 갈등의 역사』(1874)와 앤드루 딕슨 화이트의 『기독교 세계에서 과학과 신학의 전쟁의 역사』(1896) 같은 부정확한 역사서로 대중의 의식에 더 깊이 뿌리박혔다. 이 책들은 과학과 종교 사이의 역사적 갈등이라는 주장의 일환으로 신화를 잘못되게 (그리고 자기에게 유리하게) 알렸다. 이런 서사는 역사적으로 틀렸지만 설득력이 있고 매우 오래 남아서, 중세 과학적 믿음에 대한 잘못된 묘사가 오늘날까지 이어진다. 하지만 중세 유럽인이 현대인이 비과학적이라고 여길 많은 믿음을 가진 것은 사실이지만, 지구 모양에 대한 이해는 그중 하나가 아니었다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 24,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]entrenched[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "Today, Washington Irving’s A History of the Life and Voyages of Christopher Columbus is regarded as historical fiction based loosely on the life of Columbus. But when it was released, it popularized the now-debunked story that Columbus’ voyage faced opposition from Catholic scholars who believed the Earth was flat. (In reality, the debate centered on the Earth’s size, not its shape.) The myth was further [u]entrenched[/u] in the public consciousness by inaccurate histories such as John William Draper’s History of the Conflict Between Religion and Science (1874) and Andrew Dickson White’s History of the Warfare of Science with Theology in Christendom (1896). These works incorrectly (and self-servingly) promoted the myth as part of their broader argument about an alleged historical conflict between science and religion. These narratives, though historically inaccurate, proved compelling and highly persistent—so much so that their incorrect portrayals of medieval scientific beliefs endure to the present day. But while it is true to say that medieval Europeans held many beliefs that modern people would consider unscientific, their understanding of the Earth’s shape was not one of them.",
+     "options": [
+      "questioned",
+      "eliminated",
+      "reinforced",
+      "clarified",
+      "challenged"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**reinforced** — entrenched는 ‘굳어진, 깊이 뿌리박힌’이라는 뜻이다. 신화가 대중의 의식에 더 깊이 뿌리박혔다는 말과 이어진다.",
+     "why": [
+      "① questioned — ‘의문을 제기한’이라는 뜻이다. 깊이 뿌리박혔다는 뜻과 반대이다.",
+      "② eliminated — ‘없앤’이라는 뜻이다. 깊이 뿌리박혔다는 뜻과 반대이다.",
+      "③ reinforced — ‘강화한, 굳힌’이라는 뜻이다. entrenched와 뜻이 같다.",
+      "④ clarified — ‘분명하게 한’이라는 뜻이다.",
+      "⑤ challenged — ‘도전한’이라는 뜻이다. 깊이 뿌리박혔다는 뜻과 반대이다."
+     ],
+     "trap": "‘further entrenched in the public consciousness(대중의 의식에 더 깊이 뿌리박혔다)’가 단서이다. 강화되었다는 뜻이어야 한다.",
+     "trans": "오늘날 워싱턴 어빙의 『크리스토퍼 콜럼버스의 생애와 항해의 역사』는 콜럼버스의 삶을 느슨하게 바탕으로 한 역사 소설로 여겨진다. 하지만 나왔을 때는, 콜럼버스의 항해가 지구가 평평하다고 믿는 가톨릭 학자들의 반대에 부딪혔다는, 이제는 틀렸다고 밝혀진 이야기를 널리 알렸다. (실제로 논쟁은 지구의 모양이 아니라 크기에 관한 것이었다.) 신화는 존 윌리엄 드레이퍼의 『종교와 과학 사이의 갈등의 역사』(1874)와 앤드루 딕슨 화이트의 『기독교 세계에서 과학과 신학의 전쟁의 역사』(1896) 같은 부정확한 역사서로 대중의 의식에 더 깊이 뿌리박혔다. 이 책들은 과학과 종교 사이의 역사적 갈등이라는 주장의 일환으로 신화를 잘못되게 (그리고 자기에게 유리하게) 알렸다. 이런 서사는 역사적으로 틀렸지만 설득력이 있고 매우 오래 남아서, 중세 과학적 믿음에 대한 잘못된 묘사가 오늘날까지 이어진다. 하지만 중세 유럽인이 현대인이 비과학적이라고 여길 많은 믿음을 가진 것은 사실이지만, 지구 모양에 대한 이해는 그중 하나가 아니었다.\n\n[문제] 밑줄 친 entrenched의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[26-27] 독해 · 샤흐터 (25~26번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[26-27] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 25,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "Schachter’s theory predicted that manipulations of external and internal cues should have very different effects on people who were of normal weight or overweight. For example, in one study, both normal-weight and overweight subjects were recruited for an experiment involving “taste tests” of a purportedly new kind of cracker. In fact, the taste test was a [u]subterfuge[/u] to make available an unlimited supply of food—the crackers—and the amount eaten was the dependent variable. The independent variable was the time that appeared on a clock on the wall of the room in which the subjects were doing their tasting. In fact, the clock was rigged so that it would run faster or slower than normal. The subjects were given a series of other tasks to fill up enough time so that the clock could plausibly be manipulated so it could be half an hour fast or slow relative to the real time. And the real time was arranged to be either before or after the subjects’ normal meal time. Thus, there were two independent variables—the apparent time on the clock and the real time perceived by the subjects’ stomachs. As was expected, the normal-weight subjects ate primarily in response to stomach time. After their usual eating time, they ate more than the group whose members were eating before their usual time, regardless of the time on the clock. For the overweight subjects, the result was the reverse: They ate in response to the clock. If the clock said it was dinnertime, they ate more, whatever their real state of deprivation, but if the clock said the time was before dinner, they ate less, even if they were in fact late for dinner. In other words, their eating was under the control of their beliefs about whether or not it was dinnertime.",
+     "options": [
+      "Normal-weight participants ate more when the real time was after their usual mealtime, regardless of what the clock displayed.",
+      "Overweight participants tended to eat more when the clock indicated it was dinnertime, even if their actual deprivation was low.",
+      "Overweight participants ate less when the clock suggested it was before dinner, even when the real time was actually late relative to their normal meal schedule.",
+      "For normal-weight participants, stomach time exerted stronger control over eating than the manipulated clock time.",
+      "Overweight participants ate in response to stomach time, increasing intake when the real time was late, even if the clock showed it was before dinner."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**Overweight participants ate in response to stomach time, increasing intake when the real time was late, even if the clock showed it was before dinner.** — 과체중 참가자는 배고픔이 아니라 시계에 반응해서 먹었다고 했다. 시계가 저녁 전이라고 하면, 실제로 늦었더라도 적게 먹었다고 했다.",
+     "why": [
+      "① Normal-weight participants ate more when the real time was after their usual mealtime, regardless of what the clock displayed. — ‘정상 체중 참가자는 시계가 무엇을 보여주든, 실제 시간이 평소 식사 시간 뒤일 때 더 많이 먹었다’는 뜻이다. 지문과 같다.",
+      "② Overweight participants tended to eat more when the clock indicated it was dinnertime, even if their actual deprivation was low. — ‘과체중 참가자는 실제 배고픔이 크지 않더라도, 시계가 저녁 시간이라고 하면 더 많이 먹는 경향이 있었다’는 뜻이다. 지문과 같다.",
+      "③ Overweight participants ate less when the clock suggested it was before dinner, even when the real time was actually late relative to their normal meal schedule. — ‘과체중 참가자는 시계가 저녁 전이라고 하면, 실제 시간이 평소 식사 시간보다 늦었더라도 적게 먹었다’는 뜻이다. 지문과 같다.",
+      "④ For normal-weight participants, stomach time exerted stronger control over eating than the manipulated clock time. — ‘정상 체중 참가자에게는 배고픔 시간이 조작된 시계 시간보다 먹는 것을 더 강하게 좌우했다’는 뜻이다. 지문과 같다. 정상 체중 참가자는 주로 배고픔 시간에 반응해서 먹었다고 했다.",
+      "⑤ Overweight participants ate in response to stomach time, increasing intake when the real time was late, even if the clock showed it was before dinner. — ‘과체중 참가자는 배고픔 시간에 반응해서 먹었고, 실제 시간이 늦으면 시계가 저녁 전이라고 해도 더 많이 먹었다’는 뜻이다. 지문과 반대이다. 과체중 참가자는 시계에 반응해서 먹었다고 했다. 시계가 저녁 전이라고 하면, 실제로 늦었더라도 적게 먹었다고 했다."
+     ],
+     "trap": "‘For the overweight subjects, the result was the reverse: They ate in response to the clock(과체중 피험자에게는 결과가 반대였다. 시계에 반응해서 먹었다)’가 단서이다. ⑤번은 정상 체중 참가자의 모습을 과체중 참가자에게 붙인 것이다.",
+     "trans": "샤흐터의 이론은 바깥 단서와 안쪽 단서를 조작하면 정상 체중인 사람과 과체중인 사람에게 매우 다른 효과가 있을 것이라고 예측했다. 예를 들어, 한 연구에서는 정상 체중과 과체중 피험자를 모집해서 새로 나왔다는 크래커의 “맛보기 검사”를 하는 실험을 했다. 사실 맛보기 검사는 무제한으로 음식, 즉 크래커를 먹을 수 있게 하는 속임수였고, 먹은 양이 종속 변수였다. 독립 변수는 피험자들이 맛보기를 하는 방 벽에 있는 시계에 나타난 시간이었다. 사실 시계는 정상보다 빠르거나 느리게 가도록 조작되었다. 피험자들은 시계를 그럴듯하게 조작해서 실제 시간보다 30분 빠르거나 느리게 할 수 있을 만큼 시간을 채우는 다른 일을 여러 가지 받았다. 그리고 실제 시간은 피험자들의 평소 식사 시간 전이나 뒤가 되도록 정해졌다. 그래서 독립 변수는 두 가지였다. 시계에 나타난 겉보기 시간과 피험자들의 배가 느끼는 실제 시간이다. 예상대로, 정상 체중 피험자는 주로 배고픔 시간에 반응해서 먹었다. 평소 식사 시간이 지난 뒤에는 평소 식사 시간 전에 먹는 집단보다 더 많이 먹었는데, 시계가 무엇을 보여주든 상관없었다. 과체중 피험자에게는 결과가 반대였다. 시계에 반응해서 먹었다. 시계가 저녁 시간이라고 하면, 실제 배고픔이 어떻든 더 많이 먹었지만, 시계가 저녁 전 시간이라고 하면, 실제로 저녁에 늦었더라도 적게 먹었다. 다시 말해, 그들의 식사는 저녁 시간인지 아닌지에 대한 믿음에 좌우되었다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]subterfuge[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "Schachter’s theory predicted that manipulations of external and internal cues should have very different effects on people who were of normal weight or overweight. For example, in one study, both normal-weight and overweight subjects were recruited for an experiment involving “taste tests” of a purportedly new kind of cracker. In fact, the taste test was a [u]subterfuge[/u] to make available an unlimited supply of food—the crackers—and the amount eaten was the dependent variable. The independent variable was the time that appeared on a clock on the wall of the room in which the subjects were doing their tasting. In fact, the clock was rigged so that it would run faster or slower than normal. The subjects were given a series of other tasks to fill up enough time so that the clock could plausibly be manipulated so it could be half an hour fast or slow relative to the real time. And the real time was arranged to be either before or after the subjects’ normal meal time. Thus, there were two independent variables—the apparent time on the clock and the real time perceived by the subjects’ stomachs. As was expected, the normal-weight subjects ate primarily in response to stomach time. After their usual eating time, they ate more than the group whose members were eating before their usual time, regardless of the time on the clock. For the overweight subjects, the result was the reverse: They ate in response to the clock. If the clock said it was dinnertime, they ate more, whatever their real state of deprivation, but if the clock said the time was before dinner, they ate less, even if they were in fact late for dinner. In other words, their eating was under the control of their beliefs about whether or not it was dinnertime.",
+     "options": [
+      "rectitude",
+      "candor",
+      "trick",
+      "compliance",
+      "coincidence"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**trick** — subterfuge는 ‘속임수, 술책’이라는 뜻이다. 맛보기 검사가 사실은 무제한으로 음식을 먹게 하는 속임수였다는 말과 이어진다.",
+     "why": [
+      "① rectitude — ‘정직, 올바름’이라는 뜻이다. 속임수와 반대이다.",
+      "② candor — ‘솔직함’이라는 뜻이다. 속임수와 반대이다.",
+      "③ trick — ‘속임수, 술책’이라는 뜻이다. subterfuge와 뜻이 같다.",
+      "④ compliance — ‘순응, 따름’이라는 뜻이다.",
+      "⑤ coincidence — ‘우연의 일치’라는 뜻이다."
+     ],
+     "trap": "‘In fact, the taste test was a subterfuge to make available an unlimited supply of food(사실 맛보기 검사는 무제한으로 음식을 먹을 수 있게 하는 속임수였다)’가 단서이다.",
+     "trans": "샤흐터의 이론은 바깥 단서와 안쪽 단서를 조작하면 정상 체중인 사람과 과체중인 사람에게 매우 다른 효과가 있을 것이라고 예측했다. 예를 들어, 한 연구에서는 정상 체중과 과체중 피험자를 모집해서 새로 나왔다는 크래커의 “맛보기 검사”를 하는 실험을 했다. 사실 맛보기 검사는 무제한으로 음식, 즉 크래커를 먹을 수 있게 하는 속임수였고, 먹은 양이 종속 변수였다. 독립 변수는 피험자들이 맛보기를 하는 방 벽에 있는 시계에 나타난 시간이었다. 사실 시계는 정상보다 빠르거나 느리게 가도록 조작되었다. 피험자들은 시계를 그럴듯하게 조작해서 실제 시간보다 30분 빠르거나 느리게 할 수 있을 만큼 시간을 채우는 다른 일을 여러 가지 받았다. 그리고 실제 시간은 피험자들의 평소 식사 시간 전이나 뒤가 되도록 정해졌다. 그래서 독립 변수는 두 가지였다. 시계에 나타난 겉보기 시간과 피험자들의 배가 느끼는 실제 시간이다. 예상대로, 정상 체중 피험자는 주로 배고픔 시간에 반응해서 먹었다. 평소 식사 시간이 지난 뒤에는 평소 식사 시간 전에 먹는 집단보다 더 많이 먹었는데, 시계가 무엇을 보여주든 상관없었다. 과체중 피험자에게는 결과가 반대였다. 시계에 반응해서 먹었다. 시계가 저녁 시간이라고 하면, 실제 배고픔이 어떻든 더 많이 먹었지만, 시계가 저녁 전 시간이라고 하면, 실제로 저녁에 늦었더라도 적게 먹었다. 다시 말해, 그들의 식사는 저녁 시간인지 아닌지에 대한 믿음에 좌우되었다.\n\n[문제] 밑줄 친 subterfuge의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[28-29] 독해 · 플루트 (27~28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[28-29] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 27,
+     "points": 2,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 제목으로 가장 적절한 것은?",
+     "passage": "If the Divje Babe bone is no more than a hyena chew toy, then other Paleolithic flutes present sturdier evidence of being the oldest surviving musical instruments. During the first decade of the 2000s, a series of excavations in caves in southwestern Germany uncovered a variety of flutes made from bird bones and mammoth ivory by some of the earliest humans in the area. Although the artifacts were originally believed to be in the neighborhood of 35,000 years old, improved radiocarbon dating technology has pushed the ages of the flutes from one site to between 42,000 and 43,000 years old.\n\n____\n\nOverall, this discovery is more consistent with the long-held view that Homo sapiens were able to eclipse the Neanderthals through their capacity for innovation. Additionally, researchers cited the radiocarbon dating results as evidence that our prehistoric ancestors appeared in the Upper Danube region earlier than originally thought, before a cold climactic phase settled in the area approximately 40,000 years ago. Perhaps this ability to make music is something to be celebrated as distinctly human. And as modern musicians keep pushing the envelope with their original compositions and means for conveying them, we may be fortunate enough to learn more about humanity’s musical origins as even older instruments are discovered.",
+     "options": [
+      "Ancient Flutes and the Musical Roots of Humankind",
+      "The Decline of Neanderthals Caused by Climate Change",
+      "Hyenas and Their Role in Paleolithic Artifacts",
+      "Cultural Development in the Upper Danube During the Paleolithic Age",
+      "Technological Advances in Radiocarbon Dating Methods"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**Ancient Flutes and the Musical Roots of Humankind** — ‘고대 플루트와 인류의 음악적 뿌리’라는 뜻이다. 가장 오래된 악기인 플루트와 인류의 음악 기원이 글의 중심이다.",
+     "why": [
+      "① Ancient Flutes and the Musical Roots of Humankind — ‘고대 플루트와 인류의 음악적 뿌리’라는 뜻이다. ‘other Paleolithic flutes present sturdier evidence of being the oldest surviving musical instruments(다른 구석기 플루트는 가장 오래 살아남은 악기라는 더 튼튼한 증거를 보여 준다)’와 ‘learn more about humanity’s musical origins(인류의 음악 기원에 대해 더 많이 알게 된다)’라는 글과 같다.",
+      "② The Decline of Neanderthals Caused by Climate Change — ‘기후 변화가 일으킨 네안데르탈인의 쇠퇴’라는 뜻이다. 지문은 네안데르탈인의 쇠퇴를 말하지 않는다. 춥고 추운 시기는 배경일 뿐이다.",
+      "③ Hyenas and Their Role in Paleolithic Artifacts — ‘하이에나와 구석기 유물에서의 역할’이라는 뜻이다. 하이에나는 첫 문장에만 나온다. 글의 중심이 아니다.",
+      "④ Cultural Development in the Upper Danube During the Paleolithic Age — ‘구석기 시대 상부 다뉴브 지역의 문화 발전’이라는 뜻이다. 상부 다뉴브 지역은 글의 일부일 뿐 중심이 아니다.",
+      "⑤ Technological Advances in Radiocarbon Dating Methods — ‘방사성 탄소 연대 측정 방법의 기술 발전’이라는 뜻이다. 연대 측정 기술은 수단일 뿐 중심이 아니다."
+     ],
+     "trap": "‘the oldest surviving musical instruments(가장 오래 살아남은 악기)’와 ‘humanity’s musical origins(인류의 음악 기원)’이 단서이다.",
+     "trans": "디브예 바베 뼈가 하이에나가 씹던 장난감에 지나지 않는다면, 다른 구석기 플루트는 가장 오래 살아남은 악기라는 더 튼튼한 증거를 보여 준다. 2000년대 첫 10년 동안, 독일 남서부 동굴에서 발굴된 것들은 이 지역 가장 이른 인간들이 새 뼈와 매머드 상아로 만든 여러 플루트를 보여 주었다. 유물은 원래 35,000년쯤 되었다고 여겨졌지만, 개선된 방사성 탄소 연대 측정 기술로 한 유적에서 나온 플루트의 나이가 42,000년에서 43,000년 사이로 올라갔다.\n\n____\n\n전체적으로, 이 발견은 호모 사피엔스가 혁신 능력으로 네안데르탈인을 앞지를 수 있었다는 오래된 생각과 더 잘 맞는다. 게다가 연구자들은 방사성 탄소 연대 측정 결과를 우리 선사 시대 조상들이 원래 생각했던 것보다 일찍 상부 다뉴브 지역에 나타났다는 증거로 들었는데, 이는 약 40,000년 전에 춥고 추운 시기가 그 지역에 자리 잡기 전이었다. 아마 음악을 만드는 능력은 인간만의 것으로 축하할 일이다. 그리고 현대 음악가들이 독창적인 작곡과 전달 방법으로 계속 경계를 넓히면서, 더 오래된 악기가 발견되면 인류의 음악 기원에 대해 더 많이 알게 될 행운을 누릴 수 있다.\n\n[문제] 윗글의 제목으로 가장 적절한 것은?"
+    },
+    {
+     "no": 28,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "If the Divje Babe bone is no more than a hyena chew toy, then other Paleolithic flutes present sturdier evidence of being the oldest surviving musical instruments. During the first decade of the 2000s, a series of excavations in caves in southwestern Germany uncovered a variety of flutes made from bird bones and mammoth ivory by some of the earliest humans in the area. Although the artifacts were originally believed to be in the neighborhood of 35,000 years old, improved radiocarbon dating technology has pushed the ages of the flutes from one site to between 42,000 and 43,000 years old.\n\n____\n\nOverall, this discovery is more consistent with the long-held view that Homo sapiens were able to eclipse the Neanderthals through their capacity for innovation. Additionally, researchers cited the radiocarbon dating results as evidence that our prehistoric ancestors appeared in the Upper Danube region earlier than originally thought, before a cold climactic phase settled in the area approximately 40,000 years ago. Perhaps this ability to make music is something to be celebrated as distinctly human. And as modern musicians keep pushing the envelope with their original compositions and means for conveying them, we may be fortunate enough to learn more about humanity’s musical origins as even older instruments are discovered.",
+     "options": [
+      "This revision has also intensified debates about whether Neanderthals were capable of symbolic behavior.",
+      "These revised dates suggest that the makers of the flute were present in the region earlier than previously assumed.",
+      "As a result, archaeologists abandoned the use of radiocarbon dating in Paleolithic research.",
+      "The flute was primarily used in ritual contexts rather than for musical performance.",
+      "This technological shift explains why musical instruments disappeared during colder climatic phases."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**These revised dates suggest that the makers of the flute were present in the region earlier than previously assumed.** — ‘이렇게 바뀐 연대는 플루트를 만든 사람들이 이전에 생각했던 것보다 일찍 그 지역에 있었다는 것을 보여 준다’는 뜻이다.",
+     "why": [
+      "① This revision has also intensified debates about whether Neanderthals were capable of symbolic behavior. — ‘이런 수정은 네안데르탈인이 상징적 행동을 할 수 있었는지에 대한 논쟁도 격화시켰다’는 뜻이다. 지문은 네안데르탈인의 상징적 행동을 말하지 않는다.",
+      "② These revised dates suggest that the makers of the flute were present in the region earlier than previously assumed. — ‘이렇게 바뀐 연대는 플루트를 만든 사람들이 이전에 생각했던 것보다 일찍 그 지역에 있었다는 것을 보여 준다’는 뜻이다. 바로 뒤에 ‘researchers cited the radiocarbon dating results as evidence that our prehistoric ancestors appeared in the Upper Danube region earlier than originally thought(연구자들은 방사성 탄소 연대 측정 결과를 우리 선사 시대 조상들이 원래 생각했던 것보다 일찍 상부 다뉴브 지역에 나타났다는 증거로 들었다)’라는 말이 이어진다.",
+      "③ As a result, archaeologists abandoned the use of radiocarbon dating in Paleolithic research. — ‘그 결과 고고학자들은 구석기 연구에서 방사성 탄소 연대 측정을 쓰지 않게 되었다’는 뜻이다. 지문과 반대이다. 연대 측정 기술이 나이를 밝혀냈다고 했다.",
+      "④ The flute was primarily used in ritual contexts rather than for musical performance. — ‘플루트는 주로 음악 공연이 아니라 의식 맥락에서 쓰였다’는 뜻이다. 지문은 의식을 말하지 않는다.",
+      "⑤ This technological shift explains why musical instruments disappeared during colder climatic phases. — ‘이런 기술 변화는 왜 악기가 더 추운 기후 시기에 사라졌는지 설명한다’는 뜻이다. 지문은 악기가 사라졌다고 말하지 않는다."
+     ],
+     "trap": "바로 뒤에 ‘researchers cited the radiocarbon dating results as evidence that our prehistoric ancestors appeared in the Upper Danube region earlier than originally thought(연구자들은 방사성 탄소 연대 측정 결과를 우리 선사 시대 조상들이 원래 생각했던 것보다 일찍 상부 다뉴브 지역에 나타났다는 증거로 들었다)’라는 말이 이어진다. 빈칸은 그 말과 같은 내용이어야 한다.",
+     "trans": "디브예 바베 뼈가 하이에나가 씹던 장난감에 지나지 않는다면, 다른 구석기 플루트는 가장 오래 살아남은 악기라는 더 튼튼한 증거를 보여 준다. 2000년대 첫 10년 동안, 독일 남서부 동굴에서 발굴된 것들은 이 지역 가장 이른 인간들이 새 뼈와 매머드 상아로 만든 여러 플루트를 보여 주었다. 유물은 원래 35,000년쯤 되었다고 여겨졌지만, 개선된 방사성 탄소 연대 측정 기술로 한 유적에서 나온 플루트의 나이가 42,000년에서 43,000년 사이로 올라갔다.\n\n____\n\n전체적으로, 이 발견은 호모 사피엔스가 혁신 능력으로 네안데르탈인을 앞지를 수 있었다는 오래된 생각과 더 잘 맞는다. 게다가 연구자들은 방사성 탄소 연대 측정 결과를 우리 선사 시대 조상들이 원래 생각했던 것보다 일찍 상부 다뉴브 지역에 나타났다는 증거로 들었는데, 이는 약 40,000년 전에 춥고 추운 시기가 그 지역에 자리 잡기 전이었다. 아마 음악을 만드는 능력은 인간만의 것으로 축하할 일이다. 그리고 현대 음악가들이 독창적인 작곡과 전달 방법으로 계속 경계를 넓히면서, 더 오래된 악기가 발견되면 인류의 음악 기원에 대해 더 많이 알게 될 행운을 누릴 수 있다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[30-31] 독해 · 사진 (29~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[30-31] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 29,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "Much of our familiarity with our world comes through photographic visualization as a surrogate for first-hand experience of places, objects, creatures, and events. Photographs have made many things seem ordinary, bringing distant places or unusual things closer to us, but, at the same time, our reliance on them has been at the cost of making much of our experience seem secondhand. It is startling to think how much of our knowledge comes through the medium of photography: how many of us have actually seen a polar ice flow or a refugee camp? Yet we are able to describe the appearance of both. In this sense, we relate to our world through the “second nature” of technology. Photography occupies a central role in that process. An [u]iconophobic[/u] future might make some important gains by dispensing with the mediation of cameras, but the costs would be immense. Images associated with the optical unconscious have played a fundamental role in demystifying our world; without them enchantment would have a greater grip on our understanding.",
+     "options": [
+      "Photography fully replaces lived reality with images and representations.",
+      "Photography consistently distorts reality, undermining reliable knowledge of the world.",
+      "Photography renders direct experience even more necessary for understanding the world.",
+      "Photography reduces the role of technology in shaping human perception and experience.",
+      "Photography mediates experience, expanding access while also creating distance from reality."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**Photography mediates experience, expanding access while also creating distance from reality.** — ‘사진은 경험을 매개하면서, 접근을 넓히는 동시에 현실과 거리를 만든다’는 뜻이다.",
+     "why": [
+      "① Photography fully replaces lived reality with images and representations. — ‘사진은 살아 있는 현실을 이미지와 표상으로 완전히 대신한다’는 뜻이다. 지문과 다르다. 사진은 경험을 매개한다고 했다. 완전히 대신한다는 말이 아니다.",
+      "② Photography consistently distorts reality, undermining reliable knowledge of the world. — ‘사진은 늘 현실을 왜곡해서 세상에 대한 믿을 만한 지식을 무너뜨린다’는 뜻이다. 지문과 다르다. 사진은 세상을 신비에서 벗어나게 했다고 했다.",
+      "③ Photography renders direct experience even more necessary for understanding the world. — ‘사진은 세상을 이해하는 데 직접 경험을 더욱 필요하게 만든다’는 뜻이다. 지문과 다르다. 사진이 직접 경험을 대신하는 매개라고 했다.",
+      "④ Photography reduces the role of technology in shaping human perception and experience. — ‘사진은 인간의 지각과 경험을 만드는 데 기술의 역할을 줄인다’는 뜻이다. 지문과 반대이다. 사진이 기술의 ‘두 번째 본성’을 통해 세상을 이해하게 한다고 했다.",
+      "⑤ Photography mediates experience, expanding access while also creating distance from reality. — ‘사진은 경험을 매개하면서, 접근을 넓히는 동시에 현실과 거리를 만든다’는 뜻이다. ‘Photographs have made many things seem ordinary, bringing distant places or unusual things closer to us(사진은 많은 것을 평범해 보이게 했고, 먼 곳이나 특이한 것을 우리에게 더 가깝게 했다)’와 ‘making much of our experience seem secondhand(우리 경험의 많은 부분을 간접적인 것처럼 만들었다)’라는 글과 같다."
+     ],
+     "trap": "‘bringing distant places or unusual things closer to us(먼 곳이나 특이한 것을 우리에게 더 가깝게 했다)’와 ‘making much of our experience seem secondhand(우리 경험의 많은 부분을 간접적인 것처럼 만들었다)’가 단서이다. 가까워지면서도 간접적이 된다는 뜻이다.",
+     "trans": "세상에 대한 우리의 친숙함은 대부분 사진으로 보는 것을 통해 오는데, 이는 장소, 사물, 생물, 사건을 직접 경험하는 대신이다. 사진은 많은 것을 평범해 보이게 했고, 먼 곳이나 특이한 것을 우리에게 더 가깝게 했지만, 동시에 사진에 의존하면서 우리 경험의 많은 부분이 간접적인 것처럼 느껴지게 되었다. 사진이라는 매체를 통해 우리의 지식이 얼마나 많이 오는지 생각하면 놀랍다. 우리 중 몇 명이 실제로 극지의 얼음 흐름이나 난민 캠프를 본 적이 있는가? 그런데도 우리는 둘 다의 모습을 설명할 수 있다. 이런 의미에서 우리는 기술의 “두 번째 본성”을 통해 세상과 관계를 맺는다. 사진은 그 과정에서 중심 역할을 한다. 이미지를 싫어하는 미래는 카메라의 매개를 없애서 중요한 것을 얻을 수 있겠지만, 대가는 엄청날 것이다. 광학적 무의식과 관련된 이미지는 우리 세상을 신비에서 벗어나게 하는 데 근본적인 역할을 했다. 이미지가 없으면 매혹이 우리의 이해를 더 강하게 붙잡을 것이다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]iconophobic[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "Much of our familiarity with our world comes through photographic visualization as a surrogate for first-hand experience of places, objects, creatures, and events. Photographs have made many things seem ordinary, bringing distant places or unusual things closer to us, but, at the same time, our reliance on them has been at the cost of making much of our experience seem secondhand. It is startling to think how much of our knowledge comes through the medium of photography: how many of us have actually seen a polar ice flow or a refugee camp? Yet we are able to describe the appearance of both. In this sense, we relate to our world through the “second nature” of technology. Photography occupies a central role in that process. An [u]iconophobic[/u] future might make some important gains by dispensing with the mediation of cameras, but the costs would be immense. Images associated with the optical unconscious have played a fundamental role in demystifying our world; without them enchantment would have a greater grip on our understanding.",
+     "options": [
+      "indifferent to technological mediation",
+      "devoted to preserving aesthetic enchantment",
+      "excessively fascinated by visual representation",
+      "distrustful of visual images and their cultural authority",
+      "over-reliant on photography as an authentic mode of knowledge"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**distrustful of visual images and their cultural authority** — ‘시각 이미지와 그 문화적 권위를 믿지 않는’이라는 뜻이다. iconophobic은 이미지를 싫어하고 믿지 않는다는 말이다.",
+     "why": [
+      "① indifferent to technological mediation — ‘기술적 매개에 무관심한’이라는 뜻이다. 이미지를 싫어한다는 뜻이 아니다.",
+      "② devoted to preserving aesthetic enchantment — ‘미적 매혹을 지키는 데 헌신하는’이라는 뜻이다. 지문과 반대이다. 이미지 없이는 매혹이 더 강해진다고 했다.",
+      "③ excessively fascinated by visual representation — ‘시각적 표상에 지나치게 매혹된’이라는 뜻이다. 이미지를 싫어한다는 뜻과 반대이다.",
+      "④ distrustful of visual images and their cultural authority — ‘시각 이미지와 그 문화적 권위를 믿지 않는’이라는 뜻이다. ‘An iconophobic future might make some important gains by dispensing with the mediation of cameras(이미지를 싫어하는 미래는 카메라의 매개를 없애서 중요한 것을 얻을 수 있다)’라는 글과 같다.",
+      "⑤ over-reliant on photography as an authentic mode of knowledge — ‘사진을 진짜 지식의 방식으로 지나치게 믿는’이라는 뜻이다. 이미지를 싫어한다는 뜻과 반대이다."
+     ],
+     "trap": "‘dispensing with the mediation of cameras(카메라의 매개를 없앤다)’가 단서이다. 이미지를 싫어해서 없앤다는 뜻이다.",
+     "trans": "세상에 대한 우리의 친숙함은 대부분 사진으로 보는 것을 통해 오는데, 이는 장소, 사물, 생물, 사건을 직접 경험하는 대신이다. 사진은 많은 것을 평범해 보이게 했고, 먼 곳이나 특이한 것을 우리에게 더 가깝게 했지만, 동시에 사진에 의존하면서 우리 경험의 많은 부분이 간접적인 것처럼 느껴지게 되었다. 사진이라는 매체를 통해 우리의 지식이 얼마나 많이 오는지 생각하면 놀랍다. 우리 중 몇 명이 실제로 극지의 얼음 흐름이나 난민 캠프를 본 적이 있는가? 그런데도 우리는 둘 다의 모습을 설명할 수 있다. 이런 의미에서 우리는 기술의 “두 번째 본성”을 통해 세상과 관계를 맺는다. 사진은 그 과정에서 중심 역할을 한다. 이미지를 싫어하는 미래는 카메라의 매개를 없애서 중요한 것을 얻을 수 있겠지만, 대가는 엄청날 것이다. 광학적 무의식과 관련된 이미지는 우리 세상을 신비에서 벗어나게 하는 데 근본적인 역할을 했다. 이미지가 없으면 매혹이 우리의 이해를 더 강하게 붙잡을 것이다.\n\n[문제] 밑줄 친 iconophobic의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[32-33] 독해 · 아렌트 (31~32번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[32-33] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "Widely recognized as one of the most original and influential political thinkers of the twentieth century, Hannah Arendt remains a(n) ____ figure. She never wrote a systematic political philosophy in the mode of Thomas Hobbes or John Rawls, and the books she did write are extremely diverse in topic, covering totalitarianism, the place of political action in human life, the trial of Adolf Eichmann, the meaning of the modern revolutionary tradition, the nature of political freedom and authority, and the faculties which makeup “the life of the mind.” These works are not constructed upon a single argument, diligently unfolded, or upon a linear narrative. Rather, they are grounded upon a series of striking conceptual distinctions—between tyranny and totalitarianism; action, labor, and work; political revolution and struggles for liberation; thinking, willing, and judging—which Arendt elaborates and weaves into complex thematic strands. The interconnections between the strands are sometimes left to the reader. Thus, it is no surprise that newcomers to her work are often baffled by how the pieces fit together. They cannot help wondering whether there is, in fact, a consistent perspective behind her varied reflections on the nature of political evil, the glories of political action, and the fragility of civilized society (the “human artifice”) in the face of mounting natural, technological, and political pressure. The situation is not helped by the fact that many commentators on Arendt have tended to seize upon one strand of her oeuvre, elevating her reflections on political action, or her theory of totalitarianism, to a position of unquestioned preeminence.",
+     "options": [
+      "Arendt’s writings span a wide range of political topics rather than adhering to a single, systematic treatise.",
+      "Arendt’s books rely heavily on conceptual distinctions that the reader must often connect without explicit guidance.",
+      "New readers may struggle to discern a unified viewpoint across Arendt’s diverse reflections on political evil.",
+      "Arendt insisted that political philosophy should be presented through a linear narrative to ensure coherence.",
+      "Some interpreters have overemphasized one aspect of Arendt’s work, treating it as central above all others."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**Arendt insisted that political philosophy should be presented through a linear narrative to ensure coherence.** — 아렌트는 정치 철학을 일관성을 위해 선형 서사로 보여야 한다고 주장한 적이 없다. 오히려 아렌트의 책은 선형 서사로 이루어지지 않았다고 했다.",
+     "why": [
+      "① Arendt’s writings span a wide range of political topics rather than adhering to a single, systematic treatise. — ‘아렌트의 글은 하나의 체계적인 논문이 아니라 넓은 범위의 정치 주제를 다룬다’는 뜻이다. 지문과 같다. ‘the books she did write are extremely diverse in topic(그녀가 쓴 책들은 주제가 매우 다양하다)’이라고 했다.",
+      "② Arendt’s books rely heavily on conceptual distinctions that the reader must often connect without explicit guidance. — ‘아렌트의 책은 독자가 종종 분명한 안내 없이 연결해야 하는 개념적 구분에 크게 의존한다’는 뜻이다. 지문과 같다. ‘The interconnections between the strands are sometimes left to the reader(가닥 사이의 연결은 때로 독자에게 맡겨진다)’라고 했다.",
+      "③ New readers may struggle to discern a unified viewpoint across Arendt’s diverse reflections on political evil. — ‘새로운 독자는 정치적 악에 대한 아렌트의 다양한 성찰에서 통일된 관점을 찾기 어려울 수 있다’는 뜻이다. 지문과 같다. ‘newcomers to her work are often baffled by how the pieces fit together(그녀의 작업을 처음 접하는 사람들은 조각들이 어떻게 맞는지를 보고 종종 당황한다)’라고 했다.",
+      "④ Arendt insisted that political philosophy should be presented through a linear narrative to ensure coherence. — ‘아렌트는 일관성을 위해 정치 철학을 선형 서사로 보여야 한다고 주장했다’는 뜻이다. 지문과 반대이다. ‘These works are not constructed upon a single argument, diligently unfolded, or upon a linear narrative(이 책들은 하나의 주장을 부지런히 펼쳐서 만든 것도, 선형 서사로 만든 것도 아니다)’라고 했다.",
+      "⑤ Some interpreters have overemphasized one aspect of Arendt’s work, treating it as central above all others. — ‘일부 해석자는 아렌트 작업의 한 면을 지나치게 강조해서 다른 모든 면보다 중심에 두었다’는 뜻이다. 지문과 같다. ‘many commentators on Arendt have tended to seize upon one strand of her oeuvre, elevating her reflections on political action, or her theory of totalitarianism, to a position of unquestioned preeminence(아렌트에 대한 많은 논평자는 그녀 작업의 한 가닥을 붙잡고, 정치적 행동에 대한 성찰이나 전체주의 이론을 의심할 여지 없는 으뜸 자리로 끌어올리는 경향이 있었다)’라고 했다."
+     ],
+     "trap": "‘These works are not constructed upon a single argument, diligently unfolded, or upon a linear narrative(이 책들은 하나의 주장을 부지런히 펼쳐서 만든 것도, 선형 서사로 만든 것도 아니다)’가 단서이다. ④번은 정반대 말이다.",
+     "trans": "20세기 가장 독창적이고 영향력 있는 정치 사상가 중 한 사람으로 널리 알려진 한나 아렌트는 여전히 파악하기 어려운 인물로 남아 있다. 그녀는 토머스 홉스나 존 롤스의 방식대로 체계적인 정치 철학을 쓴 적이 없고, 그녀가 쓴 책들은 전체주의, 인간 삶에서 정치적 행동의 자리, 아돌프 아이히만 재판, 현대 혁명 전통의 의미, 정치적 자유와 권위의 본성, “마음의 삶”을 이루는 능력 같은 매우 다양한 주제를 다룬다. 이 책들은 하나의 주장을 부지런히 펼쳐서 만든 것도, 선형 서사로 만든 것도 아니다. 오히려 폭정과 전체주의, 행동·노동·일, 정치 혁명과 해방 투쟁, 생각·의지·판단 사이의 눈에 띄는 개념적 구분에 바탕을 두고 있는데, 아렌트는 이를 정교하게 만들고 복잡한 주제 가닥으로 엮는다. 가닥 사이의 연결은 때로 독자에게 맡겨진다. 그래서 그녀의 작업을 처음 접하는 사람들이 조각들이 어떻게 맞는지를 보고 종종 당황하는 것은 놀랍지 않다. 정치적 악의 본성, 정치적 행동의 영광, 자연적·기술적·정치적 압박이 커지는 앞에서 문명화된 사회(“인간의 인공물”)의 취약성에 대한 다양한 성찰 뒤에 사실 일관된 관점이 있는지 궁금해하지 않을 수 없다. 아렌트에 대한 많은 논평자가 그녀 작업의 한 가닥을 붙잡고, 정치적 행동에 대한 성찰이나 전체주의 이론을 의심할 여지 없는 으뜸 자리로 끌어올리는 경향이 있었다는 점도 상황을 돕지 않는다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "Widely recognized as one of the most original and influential political thinkers of the twentieth century, Hannah Arendt remains a(n) ____ figure. She never wrote a systematic political philosophy in the mode of Thomas Hobbes or John Rawls, and the books she did write are extremely diverse in topic, covering totalitarianism, the place of political action in human life, the trial of Adolf Eichmann, the meaning of the modern revolutionary tradition, the nature of political freedom and authority, and the faculties which makeup “the life of the mind.” These works are not constructed upon a single argument, diligently unfolded, or upon a linear narrative. Rather, they are grounded upon a series of striking conceptual distinctions—between tyranny and totalitarianism; action, labor, and work; political revolution and struggles for liberation; thinking, willing, and judging—which Arendt elaborates and weaves into complex thematic strands. The interconnections between the strands are sometimes left to the reader. Thus, it is no surprise that newcomers to her work are often baffled by how the pieces fit together. They cannot help wondering whether there is, in fact, a consistent perspective behind her varied reflections on the nature of political evil, the glories of political action, and the fragility of civilized society (the “human artifice”) in the face of mounting natural, technological, and political pressure. The situation is not helped by the fact that many commentators on Arendt have tended to seize upon one strand of her oeuvre, elevating her reflections on political action, or her theory of totalitarianism, to a position of unquestioned preeminence.",
+     "options": [
+      "elusive",
+      "solipsistic",
+      "sympathetic",
+      "authoritarian",
+      "single-minded"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**elusive** — elusive는 ‘파악하기 어려운, 잡히지 않는’이라는 뜻이다. 아렌트의 책이 다양하고 선형 서사가 아니라서 파악하기 어렵다는 말과 이어진다.",
+     "why": [
+      "① elusive — ‘파악하기 어려운’이라는 뜻이다. ‘Hannah Arendt remains a(n) elusive figure(한나 아렌트는 여전히 파악하기 어려운 인물로 남아 있다)’라는 말과 이어진다. 책이 다양하고, 한 가지 주장으로 엮이지 않았다고 했다.",
+      "② solipsistic — ‘유아론적인, 자기만 아는’이라는 뜻이다.",
+      "③ sympathetic — ‘공감하는, 동정적인’이라는 뜻이다.",
+      "④ authoritarian — ‘권위주의적인’이라는 뜻이다.",
+      "⑤ single-minded — ‘한 가지에만 집중하는’이라는 뜻이다. 아렌트의 책은 다양한 주제를 다룬다고 했다. 반대이다."
+     ],
+     "trap": "‘the books she did write are extremely diverse in topic(그녀가 쓴 책들은 주제가 매우 다양하다)’와 ‘These works are not constructed upon a single argument(이 책들은 하나의 주장으로 만들어지지 않았다)’가 단서이다. 파악하기 어려운 인물이라는 뜻이어야 한다.",
+     "trans": "20세기 가장 독창적이고 영향력 있는 정치 사상가 중 한 사람으로 널리 알려진 한나 아렌트는 여전히 파악하기 어려운 인물로 남아 있다. 그녀는 토머스 홉스나 존 롤스의 방식대로 체계적인 정치 철학을 쓴 적이 없고, 그녀가 쓴 책들은 전체주의, 인간 삶에서 정치적 행동의 자리, 아돌프 아이히만 재판, 현대 혁명 전통의 의미, 정치적 자유와 권위의 본성, “마음의 삶”을 이루는 능력 같은 매우 다양한 주제를 다룬다. 이 책들은 하나의 주장을 부지런히 펼쳐서 만든 것도, 선형 서사로 만든 것도 아니다. 오히려 폭정과 전체주의, 행동·노동·일, 정치 혁명과 해방 투쟁, 생각·의지·판단 사이의 눈에 띄는 개념적 구분에 바탕을 두고 있는데, 아렌트는 이를 정교하게 만들고 복잡한 주제 가닥으로 엮는다. 가닥 사이의 연결은 때로 독자에게 맡겨진다. 그래서 그녀의 작업을 처음 접하는 사람들이 조각들이 어떻게 맞는지를 보고 종종 당황하는 것은 놀랍지 않다. 정치적 악의 본성, 정치적 행동의 영광, 자연적·기술적·정치적 압박이 커지는 앞에서 문명화된 사회(“인간의 인공물”)의 취약성에 대한 다양한 성찰 뒤에 사실 일관된 관점이 있는지 궁금해하지 않을 수 없다. 아렌트에 대한 많은 논평자가 그녀 작업의 한 가닥을 붙잡고, 정치적 행동에 대한 성찰이나 전체주의 이론을 의심할 여지 없는 으뜸 자리로 끌어올리는 경향이 있었다는 점도 상황을 돕지 않는다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[34-35] 독해 · 알마 말러 (33~34번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[34-35] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 33,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "Alma Mahler moves through early twentieth-century European culture like a charged current, leaving brilliance and controversy in her wake. Born Alma Schindler in fin-de-siècle Vienna, she was formed in salon culture where music, painting, and emerging psychoanalysis converged, composing songs of her own even as she learned how irresistibly genius accumulated around her. Her marriage to Gustav Mahler—one of the era’s towering composers—demanded a notorious renunciation of her own creative ambitions in favor of wifely devotion, a sacrifice that later returned as both quiet reproach and evidence of artistic survival. Widowed, she did not withdraw but intensified her role as ____: Oskar Kokoschka’s obsession burned itself into paint, Walter Gropius embodied the promise of architectural modernism, and Franz Werfel offered literary partnership and eventual exile. Celebrated as muse and condemned as manipulator, Alma has often been misread through the men around her; yet she did not merely mirror genius so much as concentrate and choreograph it, shaping the spaces, conversations, and emotional climates in which art was produced under pressure. To follow Alma Mahler is thus to trace a life lived along the fault line between creation and consumption, where a woman denied full authorship nonetheless inscribed herself, indelibly, into the formation of European modernism.",
+     "options": [
+      "Alma Mahler rejected modernist art entirely.",
+      "Alma Mahler exercised institutional power over artists.",
+      "Alma Mahler’s influence derived mainly from canonical authorship.",
+      "Alma Mahler’s role has been fully acknowledged without controversy.",
+      "Alma Mahler shaped modernism through relational and affective mediation."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**Alma Mahler shaped modernism through relational and affective mediation.** — ‘알마 말러는 관계와 감정을 매개하면서 모더니즘을 만들었다’는 뜻이다. 천재를 비추는 것이 아니라 모으고 안무했다는 말과 이어진다.",
+     "why": [
+      "① Alma Mahler rejected modernist art entirely. — ‘알마 말러는 모더니스트 예술을 완전히 거부했다’는 뜻이다. 지문과 반대이다. 그녀는 모더니즘의 형성에 깊이 새겨졌다고 했다.",
+      "② Alma Mahler exercised institutional power over artists. — ‘알마 말러는 예술가들에게 제도적 권력을 행사했다’는 뜻이다. 지문에 없는 말이다. 그녀의 영향은 관계와 감정을 통한 것이었다.",
+      "③ Alma Mahler’s influence derived mainly from canonical authorship. — ‘알마 말러의 영향은 주로 정전으로 인정받는 저자 지위에서 나왔다’는 뜻이다. 지문과 반대이다. 그녀는 온전한 저자 지위를 거부당했다고 했다.",
+      "④ Alma Mahler’s role has been fully acknowledged without controversy. — ‘알마 말러의 역할은 논쟁 없이 완전히 인정받았다’는 뜻이다. 지문과 반대이다. ‘Celebrated as muse and condemned as manipulator(뮤즈로 축하받고 조종자로 비난받았다)’라고 했다.",
+      "⑤ Alma Mahler shaped modernism through relational and affective mediation. — ‘알마 말러는 관계와 감정을 매개하면서 모더니즘을 만들었다’는 뜻이다. ‘she did not merely mirror genius so much as concentrate and choreograph it, shaping the spaces, conversations, and emotional climates in which art was produced under pressure(그녀는 천재를 그저 비추는 것이 아니라 모으고 안무하면서, 압박 속에서 예술이 만들어지는 공간, 대화, 감정의 분위기를 만들었다)’라는 글과 같다."
+     ],
+     "trap": "‘she did not merely mirror genius so much as concentrate and choreograph it(그녀는 천재를 그저 비추는 것이 아니라 모으고 안무했다)’이 단서이다.",
+     "trans": "알마 말러는 20세기 초 유럽 문화를 전류처럼 지나가며, 빛과 논란을 남겼다. 세기말 빈에서 알마 쉰들러로 태어난 그녀는 음악, 그림, 새로 떠오르는 정신분석이 모이는 살롱 문화에서 자랐고, 천재가 자기 주변에 거부할 수 없이 모이는 것을 배우면서 자신의 노래도 작곡했다. 그 시대 우뚝한 작곡가 중 한 사람인 구스타프 말러와의 결혼은 아내로서의 헌신을 위해 자신의 창작 야망을 버리는 악명 높은 포기를 요구했는데, 이는 나중에 조용한 질책이자 예술적 생존의 증거로 돌아왔다. 과부가 된 뒤에도 물러서지 않고 그녀의 역할을 ____로 강화했다. 오스카 코코슈카의 집착은 그림에 새겨졌고, 발터 그로피우스는 건축 모더니즘의 약속을 담았으며, 프란츠 베르펠은 문학적 동반과 결국 망명을 주었다. 뮤즈로 축하받고 조종자로 비난받으면서, 알마는 종종 주변 남자들을 통해 잘못 읽혔다. 하지만 그녀는 천재를 그저 비추는 것이 아니라 모으고 안무하면서, 압박 속에서 예술이 만들어지는 공간, 대화, 감정의 분위기를 만들었다. 알마 말러를 따라간다는 것은 창작과 소비 사이의 단층선 위에서 산 삶을 따라가는 것으로, 온전한 저자 지위를 거부당한 여성이 그럼에도 유럽 모더니즘의 형성에 지울 수 없이 자신을 새겼다는 것이다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "Alma Mahler moves through early twentieth-century European culture like a charged current, leaving brilliance and controversy in her wake. Born Alma Schindler in fin-de-siècle Vienna, she was formed in salon culture where music, painting, and emerging psychoanalysis converged, composing songs of her own even as she learned how irresistibly genius accumulated around her. Her marriage to Gustav Mahler—one of the era’s towering composers—demanded a notorious renunciation of her own creative ambitions in favor of wifely devotion, a sacrifice that later returned as both quiet reproach and evidence of artistic survival. Widowed, she did not withdraw but intensified her role as ____: Oskar Kokoschka’s obsession burned itself into paint, Walter Gropius embodied the promise of architectural modernism, and Franz Werfel offered literary partnership and eventual exile. Celebrated as muse and condemned as manipulator, Alma has often been misread through the men around her; yet she did not merely mirror genius so much as concentrate and choreograph it, shaping the spaces, conversations, and emotional climates in which art was produced under pressure. To follow Alma Mahler is thus to trace a life lived along the fault line between creation and consumption, where a woman denied full authorship nonetheless inscribed herself, indelibly, into the formation of European modernism.",
+     "options": [
+      "accomplice",
+      "catalyst",
+      "charlatan",
+      "amanuensis",
+      "accessory"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**catalyst** — catalyst는 ‘촉매, 촉매자’라는 뜻이다. 코코슈카의 집착, 그로피우스의 모더니즘, 베르펠의 문학적 동반을 불러일으킨 사람이라는 말과 이어진다.",
+     "why": [
+      "① accomplice — ‘공범’이라는 뜻이다. 예술가를 움직이게 했다는 뜻이 아니다.",
+      "② catalyst — ‘촉매, 촉매자’라는 뜻이다. ‘she did not merely mirror genius so much as concentrate and choreograph it(그녀는 천재를 그저 비추는 것이 아니라 모으고 안무했다)’라는 글과 이어진다. 천재가 모이게 하고 예술이 만들어지게 했다는 말이다.",
+      "③ charlatan — ‘사기꾼, 허풍쟁이’라는 뜻이다.",
+      "④ amanuensis — ‘필경사, 대필자’라는 뜻이다.",
+      "⑤ accessory — ‘부속품, 장신구’라는 뜻이다."
+     ],
+     "trap": "‘she did not merely mirror genius so much as concentrate and choreograph it(그녀는 천재를 그저 비추는 것이 아니라 모으고 안무했다)’가 단서이다. 천재가 모이게 하는 촉매라는 뜻이다.",
+     "trans": "알마 말러는 20세기 초 유럽 문화를 전류처럼 지나가며, 빛과 논란을 남겼다. 세기말 빈에서 알마 쉰들러로 태어난 그녀는 음악, 그림, 새로 떠오르는 정신분석이 모이는 살롱 문화에서 자랐고, 천재가 자기 주변에 거부할 수 없이 모이는 것을 배우면서 자신의 노래도 작곡했다. 그 시대 우뚝한 작곡가 중 한 사람인 구스타프 말러와의 결혼은 아내로서의 헌신을 위해 자신의 창작 야망을 버리는 악명 높은 포기를 요구했는데, 이는 나중에 조용한 질책이자 예술적 생존의 증거로 돌아왔다. 과부가 된 뒤에도 물러서지 않고 그녀의 역할을 ____로 강화했다. 오스카 코코슈카의 집착은 그림에 새겨졌고, 발터 그로피우스는 건축 모더니즘의 약속을 담았으며, 프란츠 베르펠은 문학적 동반과 결국 망명을 주었다. 뮤즈로 축하받고 조종자로 비난받으면서, 알마는 종종 주변 남자들을 통해 잘못 읽혔다. 하지만 그녀는 천재를 그저 비추는 것이 아니라 모으고 안무하면서, 압박 속에서 예술이 만들어지는 공간, 대화, 감정의 분위기를 만들었다. 알마 말러를 따라간다는 것은 창작과 소비 사이의 단층선 위에서 산 삶을 따라가는 것으로, 온전한 저자 지위를 거부당한 여성이 그럼에도 유럽 모더니즘의 형성에 지울 수 없이 자신을 새겼다는 것이다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[36-37] 독해 · 흑인 휴머니즘 (35~36번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[36-37] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 35,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "The humanist self-image of Afro-Americans is one neither of heroic superhumans untouched by the experience of oppression nor of pathetic subhumans devoid of a supportive culture. Rather Afro-Americans are viewed as both [u]meek[/u] and belligerent, kind and cruel, creative and dull—in short, as human beings. This tradition does not romanticize or reject Afro-American culture; instead, it accepts this culture for what it is, the expression of an oppressed human community imposing its distinctive form of order on an existential chaos, explaining its political predicament, preserving its self-respect, and projecting its own special hopes for the future. The best example of the Afro-American humanist tradition is its music. The rich pathos of sorrow and joy simultaneously present in spirituals, the exuberant and lyrical tragicomedy of the blues, and the improvisational character of jazz, affirm Afro-American humanity. These distinct art forms, which stem from the deeply entrenched oral and musical tradition of African culture and evolve out of Afro-American experience, express what it is like to be human under black skin in America. Afro-American musicians are Afro-American humanists par excellence. They relish their musical heritage and search for ways to develop it. This search proceeds without their having to prove to others that this heritage is worth considering, or that it is superior to any other. Rather the Afro-American musical heritage develops and flourishes by using both its fertile roots and elements from other musical traditions. The heritage remains vibrant, with innovation and originality ensuring continual growth. Indeed, it has become one of the definitive elements in American culture.",
+     "options": [
+      "Afro-Americans are neither transcendent heroes nor helpless victims.",
+      "Afro-American culture is viewed as an authentic response to oppression that helps interpret suffering and sustain dignity and hope.",
+      "Spirituals, blues, and jazz are presented as central artistic forms that affirm Afro-American humanity through sorrow, joy, and improvisation.",
+      "Afro-American musicians have developed their heritage chiefly by proving to outsiders that it surpasses other musical traditions.",
+      "Afro-American music is depicted as flourishing by drawing on deep African oral and musical roots while also incorporating elements from other traditions."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**Afro-American musicians have developed their heritage chiefly by proving to outsiders that it surpasses other musical traditions.** — 흑인 음악가들은 다른 전통보다 낫다는 것을 바깥 사람들에게 증명하면서 유산을 발전시킨 것이 아니다. 증명하지 않아도 된다고 했다.",
+     "why": [
+      "① Afro-Americans are neither transcendent heroes nor helpless victims. — ‘흑인은 초월적인 영웅도, 무력한 피해자도 아니다’는 뜻이다. 지문과 같다. ‘neither of heroic superhumans untouched by the experience of oppression nor of pathetic subhumans devoid of a supportive culture(압박의 경험에 닿지 않은 영웅적인 초인간도 아니고, 지지하는 문화가 없는 불쌍한 아인간도 아니다)’라고 했다.",
+      "② Afro-American culture is viewed as an authentic response to oppression that helps interpret suffering and sustain dignity and hope. — ‘흑인 문화는 고통을 해석하고 존엄과 희망을 지키는 데 도움을 주는, 압박에 대한 진짜 대응으로 여겨진다’는 뜻이다. 지문과 같다. ‘explaining its political predicament, preserving its self-respect, and projecting its own special hopes for the future(정치적 곤경을 설명하고, 자존심을 지키고, 미래에 대한 특별한 희망을 내세운다)’라고 했다.",
+      "③ Spirituals, blues, and jazz are presented as central artistic forms that affirm Afro-American humanity through sorrow, joy, and improvisation. — ‘영가, 블루스, 재즈는 슬픔과 기쁨, 즉흥 연주를 통해 흑인의 인간성을 확인하는 중심 예술 형태로 제시된다’는 뜻이다. 지문과 같다.",
+      "④ Afro-American musicians have developed their heritage chiefly by proving to outsiders that it surpasses other musical traditions. — ‘흑인 음악가들은 다른 음악 전통보다 낫다는 것을 바깥 사람들에게 증명하면서 주로 유산을 발전시켰다’는 뜻이다. 지문과 반대이다. ‘without their having to prove to others that this heritage is worth considering, or that it is superior to any other(유산이 고려할 만하다는 것, 또는 다른 어떤 것보다 낫다는 것을 남들에게 증명하지 않아도 된다)’라고 했다.",
+      "⑤ Afro-American music is depicted as flourishing by drawing on deep African oral and musical roots while also incorporating elements from other traditions. — ‘흑인 음악은 깊은 아프리카 구전·음악 뿌리에서 끌어오면서 다른 전통의 요소도 받아들여 번성하는 것으로 그려진다’는 뜻이다. 지문과 같다."
+     ],
+     "trap": "‘without their having to prove to others that this heritage is worth considering, or that it is superior to any other(유산이 고려할 만하다는 것, 또는 다른 어떤 것보다 낫다는 것을 남들에게 증명하지 않아도 된다)’가 단서이다. 증명하지 않는다는 말이 핵심이다.",
+     "trans": "흑인의 휴머니스트적 자아상은 압박의 경험에 닿지 않은 영웅적인 초인간도 아니고, 지지하는 문화가 없는 불쌍한 아인간도 아니다. 오히려 흑인은 온순하기도 하고 호전적이기도 하며, 친절하기도 하고 잔인하기도 하며, 창의적이기도 하고 둔하기도 한, 한마디로 인간으로 여겨진다. 이 전통은 흑인 문화를 낭만화하거나 거부하지 않는다. 대신, 이 문화를 있는 그대로 받아들인다. 실존적 혼돈에 독특한 질서 형태를 부여하고, 정치적 곤경을 설명하고, 자존심을 지키고, 미래에 대한 특별한 희망을 내세우는, 억압받는 인간 공동체의 표현으로 말이다. 흑인 휴머니스트 전통의 가장 좋은 예는 음악이다. 영가에 동시에 있는 슬픔과 기쁨의 풍부한 정서, 블루스의 넘치고 서정적인 비극희극, 재즈의 즉흥적 성격이 흑인의 인간성을 확인한다. 아프리카 문화의 깊이 뿌리박힌 구전·음악 전통에서 나오고 흑인의 경험에서 발전하는 이 독특한 예술 형태는 미국에서 검은 피부로 인간이 된다는 것이 어떤 것인지 표현한다. 흑인 음악가는 최고의 흑인 휴머니스트이다. 음악 유산을 소중히 여기고 발전시킬 방법을 찾는다. 이 탐색은 유산이 고려할 만하다는 것, 또는 다른 어떤 것보다 낫다는 것을 남들에게 증명하지 않아도 된다. 오히려 흑인 음악 유산은 비옥한 뿌리와 다른 음악 전통의 요소를 함께 쓰면서 발전하고 번성한다. 유산은 혁신과 독창성이 계속 성장을 보장하면서 활기차게 남아 있다. 실제로 유산은 미국 문화의 결정적인 요소 중 하나가 되었다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 36,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]meek[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "The humanist self-image of Afro-Americans is one neither of heroic superhumans untouched by the experience of oppression nor of pathetic subhumans devoid of a supportive culture. Rather Afro-Americans are viewed as both [u]meek[/u] and belligerent, kind and cruel, creative and dull—in short, as human beings. This tradition does not romanticize or reject Afro-American culture; instead, it accepts this culture for what it is, the expression of an oppressed human community imposing its distinctive form of order on an existential chaos, explaining its political predicament, preserving its self-respect, and projecting its own special hopes for the future. The best example of the Afro-American humanist tradition is its music. The rich pathos of sorrow and joy simultaneously present in spirituals, the exuberant and lyrical tragicomedy of the blues, and the improvisational character of jazz, affirm Afro-American humanity. These distinct art forms, which stem from the deeply entrenched oral and musical tradition of African culture and evolve out of Afro-American experience, express what it is like to be human under black skin in America. Afro-American musicians are Afro-American humanists par excellence. They relish their musical heritage and search for ways to develop it. This search proceeds without their having to prove to others that this heritage is worth considering, or that it is superior to any other. Rather the Afro-American musical heritage develops and flourishes by using both its fertile roots and elements from other musical traditions. The heritage remains vibrant, with innovation and originality ensuring continual growth. Indeed, it has become one of the definitive elements in American culture.",
+     "options": [
+      "compliant",
+      "pugnacious",
+      "haughty",
+      "callous",
+      "volatile"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**compliant** — meek는 ‘온순한, 순한’이라는 뜻이다. ‘belligerent(호전적인)’와 대비되는 말이다.",
+     "why": [
+      "① compliant — ‘순종적인, 온순한’이라는 뜻이다. meek와 뜻이 같다.",
+      "② pugnacious — ‘호전적인, 싸우기를 좋아하는’이라는 뜻이다. meek와 반대이다. ‘belligerent’와 같은 말이다.",
+      "③ haughty — ‘거만한, 오만한’이라는 뜻이다.",
+      "④ callous — ‘무감각한, 냉정한’이라는 뜻이다.",
+      "⑤ volatile — ‘변덕스러운, 불안정한’이라는 뜻이다."
+     ],
+     "trap": "‘both meek and belligerent(온순하기도 하고 호전적이기도 하다)’가 단서이다. meek는 belligerent와 반대되는 말이어야 한다.",
+     "trans": "흑인의 휴머니스트적 자아상은 압박의 경험에 닿지 않은 영웅적인 초인간도 아니고, 지지하는 문화가 없는 불쌍한 아인간도 아니다. 오히려 흑인은 온순하기도 하고 호전적이기도 하며, 친절하기도 하고 잔인하기도 하며, 창의적이기도 하고 둔하기도 한, 한마디로 인간으로 여겨진다. 이 전통은 흑인 문화를 낭만화하거나 거부하지 않는다. 대신, 이 문화를 있는 그대로 받아들인다. 실존적 혼돈에 독특한 질서 형태를 부여하고, 정치적 곤경을 설명하고, 자존심을 지키고, 미래에 대한 특별한 희망을 내세우는, 억압받는 인간 공동체의 표현으로 말이다. 흑인 휴머니스트 전통의 가장 좋은 예는 음악이다. 영가에 동시에 있는 슬픔과 기쁨의 풍부한 정서, 블루스의 넘치고 서정적인 비극희극, 재즈의 즉흥적 성격이 흑인의 인간성을 확인한다. 아프리카 문화의 깊이 뿌리박힌 구전·음악 전통에서 나오고 흑인의 경험에서 발전하는 이 독특한 예술 형태는 미국에서 검은 피부로 인간이 된다는 것이 어떤 것인지 표현한다. 흑인 음악가는 최고의 흑인 휴머니스트이다. 음악 유산을 소중히 여기고 발전시킬 방법을 찾는다. 이 탐색은 유산이 고려할 만하다는 것, 또는 다른 어떤 것보다 낫다는 것을 남들에게 증명하지 않아도 된다. 오히려 흑인 음악 유산은 비옥한 뿌리와 다른 음악 전통의 요소를 함께 쓰면서 발전하고 번성한다. 유산은 혁신과 독창성이 계속 성장을 보장하면서 활기차게 남아 있다. 실제로 유산은 미국 문화의 결정적인 요소 중 하나가 되었다.\n\n[문제] 밑줄 친 meek의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[38-39] 독해 · 니체 (37~38번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[38-39] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 37,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "In January 1889, while walking through the Piazza Carlo Alberto in Turin, Friedrich Nietzsche is said to have witnessed a cabman viciously flogging a horse; overcome, he rushed forward, threw his arms around the animal’s neck, and collapsed in tears before sinking into silence. Whether [u]apocryphal[/u] in detail or not, the episode has assumed emblematic force because it condenses, in a single gesture, the violent convergence of compassion and breakdown that marked the end of Nietzsche’s productive life. Shortly afterward he was taken into care, and the torrent of philosophical writing that had culminated in Ecce Homo and The Antichrist abruptly ceased. The image of the philosopher embracing the beaten horse has thus been read less as biographical anecdote than as symbolic reversal: the thinker who had relentlessly anatomized pity, suffering, and the moralization of weakness appears, at the moment of collapse, seized by an unmediated, bodily compassion. Critics have variously interpreted the scene as the tragic implosion of Nietzsche’s critique of morality, as the return of repressed affect, or as a final, mute enactment of his insistence that philosophy is inseparable from the body. In this sense, the Turin horse functions as a limit-image, where thought gives way to gesture, and where the rigor of critique encounters the irreducible vulnerability of life itself.",
+     "options": [
+      "The scene signifies a late-life religious awakening that undermines Nietzsche’s critique of Christianity.",
+      "The incident inaugurates a turn toward political consciousness grounded in ethical solidarity with the suffering of others.",
+      "Nietzsche’s collapse serves as empirical validation of the coherence and ultimate triumph of his moral philosophy.",
+      "The account functions primarily as a factual biographical detail, devoid of sustained symbolic or interpretive weight.",
+      "The episode crystallizes the moment at which philosophical critique yields to embodied affect, exposing the limits of abstract reason."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**The episode crystallizes the moment at which philosophical critique yields to embodied affect, exposing the limits of abstract reason.** — ‘이 사건은 철학적 비판이 몸으로 느낀 감정에 자리를 내주는 순간을 보여 주면서, 추상적 이성의 한계를 드러낸다’는 뜻이다.",
+     "why": [
+      "① The scene signifies a late-life religious awakening that undermines Nietzsche’s critique of Christianity. — ‘이 장면은 니체의 기독교 비판을 무너뜨리는 말년의 종교적 각성을 뜻한다’는 뜻이다. 지문은 종교적 각성을 말하지 않는다.",
+      "② The incident inaugurates a turn toward political consciousness grounded in ethical solidarity with the suffering of others. — ‘이 사건은 남의 고통과 윤리적으로 연대하는 정치적 의식으로의 전환을 연다’는 뜻이다. 지문은 정치적 의식을 말하지 않는다.",
+      "③ Nietzsche’s collapse serves as empirical validation of the coherence and ultimate triumph of his moral philosophy. — ‘니체의 붕괴는 그의 도덕 철학이 일관되고 결국 승리했다는 경험적 증거이다’라는 뜻이다. 지문과 반대이다. 붕괴는 비판의 한계를 드러낸다고 했다.",
+      "④ The account functions primarily as a factual biographical detail, devoid of sustained symbolic or interpretive weight. — ‘이 이야기는 주로 사실적인 전기적 세부 사항으로, 지속적인 상징적, 해석적 무게가 없다’는 뜻이다. 지문과 반대이다. ‘has assumed emblematic force(상징적인 힘을 얻었다)’라고 했다.",
+      "⑤ The episode crystallizes the moment at which philosophical critique yields to embodied affect, exposing the limits of abstract reason. — ‘이 사건은 철학적 비판이 몸으로 느낀 감정에 자리를 내주는 순간을 보여 주면서, 추상적 이성의 한계를 드러낸다’는 뜻이다. ‘the Turin horse functions as a limit-image, where thought gives way to gesture, and where the rigor of critique encounters the irreducible vulnerability of life itself(토리노 말은 생각의 한계 이미지로 작용하는데, 생각이 몸짓에 자리를 내주고, 비판의 엄격함이 삶 자체의 줄일 수 없는 취약성과 만난다)’라는 글과 같다."
+     ],
+     "trap": "‘the Turin horse functions as a limit-image, where thought gives way to gesture(토리노 말은 생각의 한계 이미지로 작용하는데, 생각이 몸짓에 자리를 내준다)’가 단서이다.",
+     "trans": "1889년 1월, 토리노 카를로 알베르토 광장을 걷다가 프리드리히 니체는 마부가 말을 심하게 채찍질하는 것을 목격했다고 한다. 감정이 북받친 그는 앞으로 달려가 동물의 목을 끌어안고 눈물을 흘리며 쓰러져 침묵 속으로 가라앉았다. 세부 사항이 사실이든 아니든, 이 사건은 상징적인 힘을 얻었다. 연민과 붕괴가 격렬하게 만나는 것을 한 몸짓에 담고 있기 때문인데, 이는 니체의 생산적인 삶의 끝을 보여 준다. 얼마 뒤 그는 보살핌을 받게 되었고, 『이 사람을 보라』와 『안티크리스트』에서 정점에 이른 철학적 글의 홍수는 갑자기 멈췄다. 철학자가 맞은 말을 끌어안은 모습은 전기적 일화라기보다 상징적 반전으로 읽혀 왔다. 연민과 고통, 약함의 도덕화를 끊임없이 해부했던 사상가가 붕괴의 순간에 매개되지 않은 몸의 연민에 사로잡힌 것으로 보인다. 비평가들은 이 장면을 니체의 도덕 비판이 비극적으로 무너진 것, 억압된 감정이 돌아온 것, 철학은 몸과 분리할 수 없다는 그의 주장을 마지막으로 말없이 보여 준 것으로 다양하게 해석했다. 이런 의미에서 토리노 말은 생각의 한계 이미지로 작용하는데, 생각이 몸짓에 자리를 내주고, 비판의 엄격함이 삶 자체의 줄일 수 없는 취약성과 만난다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 38,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]apocryphal[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "In January 1889, while walking through the Piazza Carlo Alberto in Turin, Friedrich Nietzsche is said to have witnessed a cabman viciously flogging a horse; overcome, he rushed forward, threw his arms around the animal’s neck, and collapsed in tears before sinking into silence. Whether [u]apocryphal[/u] in detail or not, the episode has assumed emblematic force because it condenses, in a single gesture, the violent convergence of compassion and breakdown that marked the end of Nietzsche’s productive life. Shortly afterward he was taken into care, and the torrent of philosophical writing that had culminated in Ecce Homo and The Antichrist abruptly ceased. The image of the philosopher embracing the beaten horse has thus been read less as biographical anecdote than as symbolic reversal: the thinker who had relentlessly anatomized pity, suffering, and the moralization of weakness appears, at the moment of collapse, seized by an unmediated, bodily compassion. Critics have variously interpreted the scene as the tragic implosion of Nietzsche’s critique of morality, as the return of repressed affect, or as a final, mute enactment of his insistence that philosophy is inseparable from the body. In this sense, the Turin horse functions as a limit-image, where thought gives way to gesture, and where the rigor of critique encounters the irreducible vulnerability of life itself.",
+     "options": [
+      "minute",
+      "pristine",
+      "plenteous",
+      "unfounded",
+      "ambivalent"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**unfounded** — apocryphal은 ‘근거 없는, 진위 불명의’이라는 뜻이다. 세부 사항이 사실이든 아니든이라는 말과 이어진다.",
+     "why": [
+      "① minute — ‘아주 작은, 세밀한’이라는 뜻이다.",
+      "② pristine — ‘원래 그대로의, 깨끗한’이라는 뜻이다.",
+      "③ plenteous — ‘풍부한’이라는 뜻이다.",
+      "④ unfounded — ‘근거 없는’이라는 뜻이다. apocryphal과 뜻이 같다.",
+      "⑤ ambivalent — ‘양면 감정을 가진, 모순된’이라는 뜻이다."
+     ],
+     "trap": "‘Whether apocryphal in detail or not(세부 사항이 사실이든 아니든)’가 단서이다. 사실인지 아닌지 모른다는 뜻이다.",
+     "trans": "1889년 1월, 토리노 카를로 알베르토 광장을 걷다가 프리드리히 니체는 마부가 말을 심하게 채찍질하는 것을 목격했다고 한다. 감정이 북받친 그는 앞으로 달려가 동물의 목을 끌어안고 눈물을 흘리며 쓰러져 침묵 속으로 가라앉았다. 세부 사항이 사실이든 아니든, 이 사건은 상징적인 힘을 얻었다. 연민과 붕괴가 격렬하게 만나는 것을 한 몸짓에 담고 있기 때문인데, 이는 니체의 생산적인 삶의 끝을 보여 준다. 얼마 뒤 그는 보살핌을 받게 되었고, 『이 사람을 보라』와 『안티크리스트』에서 정점에 이른 철학적 글의 홍수는 갑자기 멈췄다. 철학자가 맞은 말을 끌어안은 모습은 전기적 일화라기보다 상징적 반전으로 읽혀 왔다. 연민과 고통, 약함의 도덕화를 끊임없이 해부했던 사상가가 붕괴의 순간에 매개되지 않은 몸의 연민에 사로잡힌 것으로 보인다. 비평가들은 이 장면을 니체의 도덕 비판이 비극적으로 무너진 것, 억압된 감정이 돌아온 것, 철학은 몸과 분리할 수 없다는 그의 주장을 마지막으로 말없이 보여 준 것으로 다양하게 해석했다. 이런 의미에서 토리노 말은 생각의 한계 이미지로 작용하는데, 생각이 몸짓에 자리를 내주고, 비판의 엄격함이 삶 자체의 줄일 수 없는 취약성과 만난다.\n\n[문제] 밑줄 친 apocryphal의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[40-41] 독해 · 존재의 의미 (39~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[40-41] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 39,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "One reason why the twentieth century brooded on the meaning of existence more agonizedly than most epochs may be because it held human life so appallingly cheap. It was by far the bloodiest epoch on historical record, with millions of unnecessary deaths. If life is so drastically devalued in practice, one might well expect its meaning to be questioned in theory. But there is a more general issue here as well. It is typical of the modern era that what one might call the ____ dimension of human life is pushed steadily to the margins. Within this dimension, three areas have traditionally been vital: religion, culture, and sexuality. All three of these areas became less central to public life as the modern age unfolded. In pre-modern societies, they belonged for the most part to the public sphere as well as to the private one. Religion was not just a question of personal conscience and individual salvation; it was also a matter of state power, public rituals, and national ideologies. As a key component of international politics, it shaped the destiny of nations all the way from civil wars to dynastic marriages.",
+     "options": [
+      "Modern society resiliently upheld the humane values of peace and freedom.",
+      "Religion, culture, and sexuality became increasingly prominent in modern public life.",
+      "The twentieth century devalued human life in practice and questioned its meaning in theory.",
+      "Modernity eliminated sustained reflection on existence as a serious intellectual concern.",
+      "Pre-modern societies restricted religion to the private sphere, excluding it from public power and politics."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**The twentieth century devalued human life in practice and questioned its meaning in theory.** — ‘20세기는 실제로 인간 생명을 싸게 여겼고, 이론으로는 그 의미를 물었다’는 뜻이다.",
+     "why": [
+      "① Modern society resiliently upheld the humane values of peace and freedom. — ‘현대 사회는 평화와 자유라는 인간적 가치를 꿋꿋이 지켰다’는 뜻이다. 지문과 반대이다. 20세기는 역사상 가장 피비린내 나는 시대였다고 했다.",
+      "② Religion, culture, and sexuality became increasingly prominent in modern public life. — ‘종교, 문화, 성은 현대 공적 삶에서 점점 더 두드러졌다’는 뜻이다. 지문과 반대이다. 세 영역은 현대에 들어 공적 삶에서 덜 중심적이 되었다고 했다.",
+      "③ The twentieth century devalued human life in practice and questioned its meaning in theory. — ‘20세기는 실제로 인간 생명을 싸게 여겼고, 이론으로는 그 의미를 물었다’는 뜻이다. ‘it held human life so appallingly cheap(인간 생명을 끔찍할 만큼 싸게 여겼다)’와 ‘one might well expect its meaning to be questioned in theory(이론으로는 그 의미를 묻게 될 것이라고 예상할 수 있다)’라는 글과 같다.",
+      "④ Modernity eliminated sustained reflection on existence as a serious intellectual concern. — ‘근대는 존재에 대한 지속적인 성찰을 진지한 지적 관심에서 없앴다’는 뜻이다. 지문과 반대이다. 20세기는 존재의 의미를 그 어느 시대보다 괴롭게 곱씹었다고 했다.",
+      "⑤ Pre-modern societies restricted religion to the private sphere, excluding it from public power and politics. — ‘전근대 사회는 종교를 사적 영역으로만 가두고 공적 권력과 정치에서 빼냈다’는 뜻이다. 지문과 반대이다. 전근대 사회에서는 종교가 공적 영역에도 속했다고 했다."
+     ],
+     "trap": "‘it held human life so appallingly cheap(인간 생명을 끔찍할 만큼 싸게 여겼다)’와 ‘one might well expect its meaning to be questioned in theory(이론으로는 그 의미를 묻게 될 것이라고 예상할 수 있다)’가 단서이다.",
+     "trans": "20세기가 다른 시대보다 더 괴롭게 존재의 의미를 곱씹은 이유 중 하나는 인간 생명을 끔찍할 만큼 싸게 여겼기 때문일지 모른다. 20세기는 역사 기록상 단연 가장 피비린내 나는 시대로, 불필요한 죽음이 수백만 명에 달했다. 삶이 실제로 그렇게까지 싸게 여겨진다면, 이론으로는 그 의미를 묻게 될 것이라고 예상할 수 있다. 하지만 더 일반적인 문제도 있다. 현대 시대의 특징은 인간 삶의 ____ 차원이 꾸준히 주변으로 밀려난다는 점이다. 이 차원 안에서 세 영역이 전통적으로 중요했다. 종교, 문화, 성이다. 세 영역은 모두 현대가 전개되면서 공적 삶에서 덜 중심적이 되었다. 전근대 사회에서는 세 영역이 대부분 사적 영역뿐 아니라 공적 영역에도 속했다. 종교는 개인의 양심과 구원의 문제만은 아니었다. 국가 권력, 공적 의식, 국가 이데올로기의 문제이기도 했다. 국제 정치의 핵심 요소로서, 종교는 내전에서 왕조 결혼에 이르기까지 국가의 운명을 만들었다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 40,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "One reason why the twentieth century brooded on the meaning of existence more agonizedly than most epochs may be because it held human life so appallingly cheap. It was by far the bloodiest epoch on historical record, with millions of unnecessary deaths. If life is so drastically devalued in practice, one might well expect its meaning to be questioned in theory. But there is a more general issue here as well. It is typical of the modern era that what one might call the ____ dimension of human life is pushed steadily to the margins. Within this dimension, three areas have traditionally been vital: religion, culture, and sexuality. All three of these areas became less central to public life as the modern age unfolded. In pre-modern societies, they belonged for the most part to the public sphere as well as to the private one. Religion was not just a question of personal conscience and individual salvation; it was also a matter of state power, public rituals, and national ideologies. As a key component of international politics, it shaped the destiny of nations all the way from civil wars to dynastic marriages.",
+     "options": [
+      "heuristic",
+      "symbolic",
+      "temporal",
+      "historical",
+      "epistemological"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**symbolic** — symbolic은 ‘상징적인’이라는 뜻이다. 종교, 문화, 성은 인간 삶의 상징적 차원이라는 말과 이어진다.",
+     "why": [
+      "① heuristic — ‘발견을 돕는, 경험적인’이라는 뜻이다.",
+      "② symbolic — ‘상징적인’이라는 뜻이다. ‘what one might call the symbolic dimension of human life(인간 삶의 상징적 차원이라고 부를 수 있는 것)’라는 말과 이어진다. 종교, 문화, 성은 상징의 영역이다.",
+      "③ temporal — ‘시간의, 세속적인’이라는 뜻이다.",
+      "④ historical — ‘역사적인’이라는 뜻이다.",
+      "⑤ epistemological — ‘인식론적인’이라는 뜻이다."
+     ],
+     "trap": "‘Within this dimension, three areas have traditionally been vital: religion, culture, and sexuality(이 차원 안에서 세 영역이 전통적으로 중요했다. 종교, 문화, 성이다)’가 단서이다. 종교, 문화, 성은 인간 삶의 상징적 차원이다.",
+     "trans": "20세기가 다른 시대보다 더 괴롭게 존재의 의미를 곱씹은 이유 중 하나는 인간 생명을 끔찍할 만큼 싸게 여겼기 때문일지 모른다. 20세기는 역사 기록상 단연 가장 피비린내 나는 시대로, 불필요한 죽음이 수백만 명에 달했다. 삶이 실제로 그렇게까지 싸게 여겨진다면, 이론으로는 그 의미를 묻게 될 것이라고 예상할 수 있다. 하지만 더 일반적인 문제도 있다. 현대 시대의 특징은 인간 삶의 ____ 차원이 꾸준히 주변으로 밀려난다는 점이다. 이 차원 안에서 세 영역이 전통적으로 중요했다. 종교, 문화, 성이다. 세 영역은 모두 현대가 전개되면서 공적 삶에서 덜 중심적이 되었다. 전근대 사회에서는 세 영역이 대부분 사적 영역뿐 아니라 공적 영역에도 속했다. 종교는 개인의 양심과 구원의 문제만은 아니었다. 국가 권력, 공적 의식, 국가 이데올로기의 문제이기도 했다. 국제 정치의 핵심 요소로서, 종교는 내전에서 왕조 결혼에 이르기까지 국가의 운명을 만들었다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  }
+ ]
+}
