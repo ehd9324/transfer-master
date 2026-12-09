@@ -221,6 +221,48 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .exam>b:first-child{color:var(--amber)}
 .news .nt,.exam .nt{color:var(--text-2)}
 
+/* ── 배경지식: 한국어 개념 설명 ─────────────────────────── */
+.kq{margin-top:2px;border:1px solid var(--line-2);border-radius:var(--r-lg);padding:15px 16px;background:linear-gradient(160deg,var(--brand-weak),var(--surface) 64%)}
+.kq-k{font-family:var(--serif);font-size:10.5px;font-weight:700;letter-spacing:.11em;color:var(--brand-2)}
+.kq-line{font-size:17.5px;font-weight:800;letter-spacing:-.04em;line-height:1.44;margin-top:7px;color:var(--text);word-break:keep-all}
+.kq-body{margin-top:9px}
+.kq-body p{font-size:14px;line-height:1.74;color:var(--text-2);word-break:keep-all}
+.kq-body p+p{margin-top:7px}
+
+.kex{display:flex;gap:10px;margin-top:10px;border-radius:var(--r-md);padding:11px 13px;background:var(--amber-weak);border:1px solid color-mix(in srgb,var(--amber) 18%,transparent)}
+.kex>b{flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.02em;color:var(--amber);padding-top:2px;white-space:nowrap}
+.kex>span{font-size:13.2px;line-height:1.68;color:var(--text-2);word-break:keep-all}
+
+.klab{margin:17px 0 8px;font-size:10.5px;font-weight:750;letter-spacing:.03em;color:var(--text-3);display:flex;align-items:center;gap:9px}
+.klab::after{content:"";flex:1;height:1px;background:var(--line);min-width:12px}
+
+.terms{display:grid;gap:7px}
+.term{border:1px solid var(--line);border-radius:var(--r-md);padding:10px 12px;background:var(--surface-2)}
+.term>b{display:block;font-size:13.2px;font-weight:750;letter-spacing:-.02em;color:var(--text)}
+.term>b em{font-style:normal;font-family:var(--serif);font-size:11.5px;font-weight:600;color:var(--text-3);margin-left:6px;letter-spacing:0}
+.term>span{display:block;margin-top:3px;font-size:12.8px;line-height:1.64;color:var(--text-2);word-break:keep-all}
+
+.flow{margin-top:2px;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--surface-2)}
+.flow-row{display:flex;gap:10px;padding:11px 13px;align-items:flex-start}
+.flow-i{flex:0 0 auto;font-size:10px;font-weight:800;letter-spacing:.02em;color:#fff;border-radius:5px;padding:2px 6px;margin-top:1px}
+.flow-a .flow-i{background:var(--brand)}
+.flow-b .flow-i{background:var(--violet)}
+.flow-tx{font-size:13.2px;line-height:1.66;color:var(--text-2);word-break:keep-all}
+.flow-turn{display:flex;align-items:center;gap:8px;padding:8px 13px;background:var(--surface-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ftw{font-family:var(--serif);font-size:13px;font-weight:700;color:var(--amber);background:var(--surface);border:1px solid color-mix(in srgb,var(--amber) 32%,transparent);border-radius:6px;padding:2px 8px}
+.ftl{font-size:11.5px;font-weight:650;color:var(--text-3)}
+
+/* 연결어 페이지: 한국어 예문 카드 · 한 문단 예시 */
+.kconn{display:grid;gap:6px;margin-top:2px}
+.kco{border:1px solid var(--line);border-radius:var(--r-md);padding:10px 12px;background:var(--surface-2)}
+.kco>b{font-family:var(--serif);font-size:13px;font-weight:700;color:var(--brand-2)}
+.kco>p{margin-top:4px;font-size:12.8px;line-height:1.68;color:var(--text-2);word-break:keep-all}
+.kdemo{margin-top:12px;border:1px solid var(--line-2);border-radius:var(--r-md);overflow:hidden;background:var(--surface-2)}
+.kdemo-h{padding:9px 13px;background:var(--surface-3);font-size:10.5px;font-weight:750;letter-spacing:.03em;color:var(--text-3)}
+.kdemo-en{font-family:var(--serif);font-size:14px;line-height:1.78;color:var(--text);padding:12px 13px 0}
+.kdemo-ko{margin:10px 13px 0;padding:10px 12px;border-radius:10px;background:var(--brand-weak);font-size:12.8px;line-height:1.72;color:var(--text-2);word-break:keep-all}
+.kdemo-note{padding:10px 13px 12px;font-size:12px;line-height:1.62;color:var(--text-3);word-break:keep-all}
+
 /* vocab */
 .vlist{display:grid;gap:8px}
 .vrow{border:1px solid var(--line);border-radius:var(--r-md);padding:12px 13px;background:var(--surface-2);transition:border-color .15s}
@@ -340,6 +382,25 @@ mark.revword{background:transparent;color:inherit;font-weight:700;text-decoratio
 .rtbl td.en{font-family:var(--serif);font-size:13px;line-height:1.6}
 .rtblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--r-md)}
 
+/* 좁은 화면에서는 4열 표를 카드 목록으로 바꿔 한 글자씩 꺾이지 않게 */
+@media (max-width:620px){
+  .rtblwrap.wide{border:0;border-radius:0;overflow:visible}
+  .rtbl.wide{display:block;width:100%;margin-top:10px}
+  .rtbl.wide thead{display:none}
+  .rtbl.wide tbody{display:block}
+  .rtbl.wide tr{display:block;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-md);padding:10px 12px}
+  .rtbl.wide tr+tr{margin-top:7px}
+  .rtbl.wide td{display:block;padding:0;border:0;font-size:12.8px;line-height:1.62}
+  .rtbl.wide tr:last-child td{border-bottom:0}
+  .rtbl.wide td.w{font-size:14.5px;white-space:normal;margin-bottom:5px;letter-spacing:0}
+  .rtbl.wide td.use,.rtbl.wide td.pos,.rtbl.wide td.en{margin-top:7px}
+  .rtbl.wide td.use::before,.rtbl.wide td.pos::before,.rtbl.wide td.en::before{display:block;font-size:9.5px;font-weight:750;letter-spacing:.06em;color:var(--text-3);margin-bottom:1px}
+  .rtbl.wide td.use::before{content:"기능"}
+  .rtbl.wide td.pos::before{content:"쓰임"}
+  .rtbl.wide td.en::before{content:"예문"}
+  .rtbl.wide td.en{font-size:13px}
+}
+
 .trap{margin-top:12px;display:grid;gap:7px}
 .trap .ti{display:flex;gap:9px;font-size:13px;line-height:1.62;color:var(--text-2);background:var(--surface-2);border-radius:10px;padding:10px 12px}
 .trap .ti b{flex:0 0 auto;color:var(--amber);font-size:11px;font-weight:750;letter-spacing:.02em;padding-top:2px}
@@ -355,6 +416,10 @@ mark.revword{background:transparent;color:inherit;font-weight:700;text-decoratio
   .hero{padding:26px 28px}
   .hero h1{font-size:29px}
   .sec{padding:24px 26px}
+  .terms{grid-template-columns:1fr 1fr}
+  .kq{padding:18px 20px}
+  .kq-line{font-size:19px}
+  .kq-body p{font-size:14.5px}
   .ptext{font-size:17.5px;line-height:1.95}
   .ch{font-size:15.5px}
   .q{padding:20px}
@@ -370,6 +435,13 @@ mark.revword{background:transparent;color:inherit;font-weight:700;text-decoratio
   .btext small{display:none}
   .vshead>div,.vsrow>div{padding:8px 9px}
   .vsrow>div{font-size:12.2px}
+  .kq{padding:13px 14px}
+  .kq-line{font-size:16.5px}
+  .kq-body p{font-size:13.6px}
+  .kex{padding:10px 11px;gap:8px}
+  .kex>span{font-size:12.8px}
+  .term{padding:9px 11px}
+  .kdemo-en{font-size:13.5px}
   .ptext{font-size:15.8px;line-height:1.88}
   .ch{font-size:14.5px;padding:9px 10px}
   .qstem{font-size:15px}

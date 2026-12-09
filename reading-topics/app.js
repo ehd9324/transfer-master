@@ -464,8 +464,29 @@
     /* ① 배경지식 */
     var bg = t.bg || {};
     h += '<section class="sec" id="s-bg"><div class="sech"><span class="secn">1</span><span class="sect">배경지식 & 대립 구도</span><span class="secs">한국어 정리</span></div>';
+
+    /* 개념을 쉬운 한국어로 먼저 */
+    if (bg.quick) {
+      h += '<div class="kq"><div class="kq-k">개념 한눈에</div>' +
+        '<p class="kq-line">' + bg.quick.line + '</p>' +
+        '<div class="kq-body">' + String(bg.quick.body || '').split(/\n{2,}/).map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div></div>';
+    }
+    if (bg.daily) h += '<div class="kex"><b>일상 예시</b><span>' + bg.daily + '</span></div>';
+
+    h += '<div class="klab">정확한 정의</div>';
     h += '<p class="lead">' + bg.lead + '</p>';
+
+    /* 하위 개념 용어 사전 */
+    if (bg.terms && bg.terms.length) {
+      h += '<div class="klab">용어 사전 · 나오는 말이 무슨 뜻인지</div><div class="terms">';
+      bg.terms.forEach(function (x) {
+        h += '<div class="term"><b>' + x.t + (x.en ? '<em>' + x.en + '</em>' : '') + '</b><span>' + x.d + '</span></div>';
+      });
+      h += '</div>';
+    }
+
     if (bg.points && bg.points.length) {
+      h += '<div class="klab">작동 방식 · 조금 더 깊이</div>';
       h += '<ul class="pts">' + bg.points.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>';
     }
     if (bg.vs) {
@@ -474,6 +495,16 @@
         h += '<div class="vsrow"><div class="vsa"><b>' + r.k + '</b>' + r.a + '</div><div class="vsb"><b>' + r.k + '</b>' + r.b + '</div></div>';
       });
       h += '</div>';
+    }
+
+    /* 지문 전개 공식 */
+    if (bg.flow) {
+      h += '<div class="klab">지문에서는 이렇게 나옵니다 · 통념 → 연결어 → 반전</div>';
+      h += '<div class="flow">' +
+        '<div class="flow-row flow-a"><span class="flow-i">통념</span><div class="flow-tx">' + bg.flow.a + '</div></div>' +
+        '<div class="flow-turn"><span class="ftw">' + bg.flow.turn + '</span><span class="ftl">' + (bg.flow.label || '그러나') + '</span></div>' +
+        '<div class="flow-row flow-b"><span class="flow-i">반전</span><div class="flow-tx">' + bg.flow.b + '</div></div>' +
+        '</div>';
     }
     if (bg.news) h += '<div class="news"><b>최신 맥락</b><span class="nt">' + bg.news + '</span></div>';
     if (bg.exam) h += '<div class="exam"><b>출제 포인트</b><span class="nt">' + bg.exam + '</span></div>';
@@ -649,6 +680,23 @@
   }
 
   /* ── CONNECTOR 27·28 ───────────────────────────────────── */
+  function connKoHTML(rows) {
+    var out = '<div class="klab">한국어 예문으로 보는 반전</div><div class="kconn">';
+    rows.forEach(function (r) {
+      if (!r.kex) return;
+      out += '<div class="kco"><b>' + r.w + '</b><p>' + r.kex + '</p></div>';
+    });
+    return out + '</div>';
+  }
+
+  function connSampleHTML(d) {
+    if (!d) return '';
+    return '<div class="kdemo"><div class="kdemo-h">' + esc(d.title || '한 문단으로 보기') + '</div>' +
+      '<div class="kdemo-en">' + d.en + '</div>' +
+      '<div class="kdemo-ko">' + d.ko + '</div>' +
+      (d.note ? '<div class="kdemo-note">' + d.note + '</div>' : '') + '</div>';
+  }
+
   function renderConn() {
     if (!CONN) { location.hash = '#/'; return; }
     QMAP = {};
@@ -666,18 +714,20 @@
     h += '</div></section>';
 
     h += '<section class="sec"><div class="sech"><span class="secn">2</span><span class="sect">27번 · 통념을 깔고 뒤집는 역접</span><span class="secs">however / yet / nevertheless</span></div>' +
-      '<div class="rtblwrap"><table class="rtbl"><thead><tr><th>연결어</th><th>기능</th><th>쓰임</th><th>예문</th></tr></thead><tbody>';
+      '<div class="rtblwrap wide"><table class="rtbl wide"><thead><tr><th>연결어</th><th>기능</th><th>쓰임</th><th>예문</th></tr></thead><tbody>';
     CONN.t27.forEach(function (r) {
-      h += '<tr><td class="w">' + r.w + '</td><td>' + r.use + '</td><td>' + r.pos + '</td><td class="en">' + r.ex + '</td></tr>';
+      h += '<tr><td class="w">' + r.w + '</td><td class="use">' + r.use + '</td><td class="pos">' + r.pos + '</td><td class="en">' + r.ex + '</td></tr>';
     });
-    h += '</tbody></table></div>' + (CONN.note27 ? '<div class="news"><b>포인트</b><span class="nt">' + CONN.note27 + '</span></div>' : '') + '</section>';
+    h += '</tbody></table></div>' + (CONN.note27 ? '<div class="news"><b>포인트</b><span class="nt">' + CONN.note27 + '</span></div>' : '') +
+      connSampleHTML(CONN.sample27) + connKoHTML(CONN.t27) + '</section>';
 
     h += '<section class="sec"><div class="sech"><span class="secn">3</span><span class="sect">28번 · 새 문장에서 대립을 여는 연결어</span><span class="secs">on the other hand / conversely</span></div>' +
-      '<div class="rtblwrap"><table class="rtbl"><thead><tr><th>연결어</th><th>기능</th><th>쓰임</th><th>예문</th></tr></thead><tbody>';
+      '<div class="rtblwrap wide"><table class="rtbl wide"><thead><tr><th>연결어</th><th>기능</th><th>쓰임</th><th>예문</th></tr></thead><tbody>';
     CONN.t28.forEach(function (r) {
-      h += '<tr><td class="w v">' + r.w + '</td><td>' + r.use + '</td><td>' + r.pos + '</td><td class="en">' + r.ex + '</td></tr>';
+      h += '<tr><td class="w v">' + r.w + '</td><td class="use">' + r.use + '</td><td class="pos">' + r.pos + '</td><td class="en">' + r.ex + '</td></tr>';
     });
-    h += '</tbody></table></div>' + (CONN.note28 ? '<div class="news"><b>포인트</b><span class="nt">' + CONN.note28 + '</span></div>' : '') + '</section>';
+    h += '</tbody></table></div>' + (CONN.note28 ? '<div class="news"><b>포인트</b><span class="nt">' + CONN.note28 + '</span></div>' : '') +
+      connSampleHTML(CONN.sample28) + connKoHTML(CONN.t28) + '</section>';
 
     if (CONN.signals) {
       h += '<section class="sec"><div class="sech"><span class="secn">4</span><span class="sect">통념 신호어 → 반전 신호어</span><span class="secs">지문에서 표시하기</span></div>' +
