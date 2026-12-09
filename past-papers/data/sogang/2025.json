@@ -1,0 +1,959 @@
+{
+ "school": "sogang",
+ "schoolKo": "서강대",
+ "year": 2025,
+ "kind": "real",
+ "total": 30,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "1번 3점, 2번 3점, 3번 2점, 4번 2점, 5번 4점, 6번 4점, 7번 3점, 8번 4점, 9번 4점, 10번 3점, 11번 3점, 12번 3점, 13번 4점, 14번 3점, 15번 4점, 16번 4점, 17번 4점, 18번 4점, 19번 2점, 20번 3점, 21번 3점, 22번 3점, 23번 4점, 24번 2점, 25번 4점, 26번 4점, 27번 3점, 28번 3점, 29번 4점, 30번 4점 = 100점 (각 문항 뒤 (n점) 표기 기준)",
+ "source": "커뮤니티 자료(비공식)",
+ "sourceDetail": "별편입멘토 블로그(utws.tistory.com/328) 첨부 2025 서강대학교 2차 문제지(6쪽, 30문항, 60분, 만점 100점). 서강대 입학처는 편입 기출문제를 제공하지 않음(공식 FAQ 명시).",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 블로그(utws.tistory.com/328) 첨부 '2025학년도 2차 시험 정답' — 커뮤니티 정답표(정답 번호만, 해설 없음), 비공식.",
+ "variant": "2차(학사편입 차시)",
+ "blocks": [
+  {
+   "label": "[1-2] 문장 완성 (1~2번)",
+   "kind": "grammar_blank",
+   "kind_label": "문장 완성",
+   "part": "문법",
+   "points": 3,
+   "instr": "Choose the answer that best completes the sentence.",
+   "items": [
+    {
+     "no": 1,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The labor union says workers are walking off the job at some 300 out of over 10,000 stores across the U.S. as contract negotiations __________.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "dispel",
+      "falter",
+      "bask",
+      "gall",
+      "lull"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**falter** — ‘흔들리다, 주춤하다’라는 뜻이다. 계약 협상이 흔들리고 있다는 말이다.",
+     "why": [
+      "① dispel — '없애다, 쫓아내다'라는 뜻이다.",
+      "③ bask — '햇볕을 쬐다, 즐기다'라는 뜻이다. '협상이 햇볕을 쬐다'는 말이 안 된다.",
+      "④ gall — '짜증 나게 하다, 성가시게 하다'라는 뜻이다.",
+      "⑤ lull — '달래서 잠들게 하다, 진정시키다'라는 뜻이다."
+     ],
+     "trap": "‘노동자들이 직장을 떠난다’는 말이 단서이다. 협상이 잘 안 되고 있다는 뜻이 되어야 한다.",
+     "trans": "노동조합은 계약 협상이 흔들리고 있어서, 미국 전역의 1만 개가 넘는 매장 중 약 300곳에서 노동자들이 일을 그만두고 나가고 있다고 말한다."
+    },
+    {
+     "no": 2,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The Duke fell in love with Elizabeth, but his early attempts to woo her were unsuccessful. Part of the problem was that he could not propose to a commoner, since, as the King’s son, he could not place himself in a position in which he might be refused. For that reason, he sent a(n) __________ to her to ask on his behalf for her hand in marriage.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "interloper",
+      "peddler",
+      "outrider",
+      "emissary",
+      "despot"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**outrider** — 블로그 정답표의 답은 ③번이다. 다만 독립 풀이에서는 ④번 emissary가 더 맞는다고 본다. 김 판단이 필요하다.",
+     "why": [
+      "① interloper — ‘끼어드는 사람, 참견꾼’이라는 뜻이다.",
+      "② peddler — ‘행상인, 약장수’라는 뜻이다.",
+      "④ emissary — ‘특명을 받고 보낸 사자, 대사’라는 뜻이다. 사실 이 말이 빈칸에 가장 잘 맞는다. ‘대신 청혼하러 보낸 사람’이므로 emissary가 자연스럽다. 블로그 정답표는 ③번을 답으로 보았으나, 독립 풀이에서는 ④번이 더 맞다고 본다. 김 판단이 필요하다.",
+      "⑤ despot — ‘폭군, 독재자’라는 뜻이다."
+     ],
+     "trap": "블로그 정답표는 ③번을 답으로 보았다. 하지만 ‘대신 청혼하러 보낸 사람’이라는 뜻으로는 ④번 emissary가 훨씬 자연스럽다. 정답표가 틀렸을 가능성이 있어 김 판단이 필요하다.",
+     "trans": "공작은 엘리자베스와 사랑에 빠졌지만, 그녀에게 구애하려는 초기의 시도는 성공하지 못했다. 문제 중 하나는 그가 평민에게 청혼할 수 없다는 것이었다. 왕의 아들로서, 거절당할 수 있는 처지에 자신을 둘 수 없었기 때문이다. 그래서 그는 그녀에게 대신 청혼을 하라고 __________을 보냈다.",
+     "needsKimDecision": true,
+     "kimNote": "블로그 정답표(2025-2-answer-community.pdf)는 ③ outrider를 답으로 보았다. 그러나 독립 풀이에서는 ④ emissary('대신 청혼하러 보낸 사자')가 문맥에 훨씬 잘 맞고, outrider('선행 기수, 호위 기병')는 '대신 청혼하러 보낸 사람'이라는 뜻이 되지 않는다. 정답표 오류 가능성이 높다. 앱에는 정답표 값(③)을 그대로 유지했다. 김 결정 필요: ③ 유지 vs ④로 변경."
+    }
+   ]
+  },
+  {
+   "label": "[3-5] 밑줄 문법 오류 (3~5번)",
+   "kind": "grammar_err",
+   "kind_label": "밑줄 문법",
+   "part": "밑줄문법",
+   "points": 2,
+   "instr": "Identify the grammatical error.",
+   "items": [
+    {
+     "no": 3,
+     "points": 2,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "GPT-3 was a watershed moment in AI due to [1][u]its[/u] unprecedented size, featuring 175 billion parameters, which enabled [2][u]it[/u] to execute a wide range of natural language tasks without extensive fine-tuning. This model was trained [3][u]using[/u] big data, allowing it to generate human-like text and [4][u]engage[/u] in conversation. It also had the ability [5][u]of performing[/u] few-shot learning, which demonstrated its usefulness in commercial AI applications such as chatbots and virtual assistants.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**⑤ of performing → to perform** — ‘~할 수 있는 능력’은 ability to + 동사원형으로 쓴다. ability of + -ing는 틀렸다.",
+     "why": [
+      "① its — ‘그것의 전례 없는 크기’라는 뜻으로 맞다.",
+      "② it — ‘그것이 ~하게 했다’는 뜻으로 맞다.",
+      "③ using — ‘빅데이터를 써서 훈련되었다’는 뜻으로 맞다.",
+      "④ engage — ‘사람 같은 글을 만들고 대화에 참여하게 했다’는 뜻으로, generate와 나란히 오는 동사원형이라 맞다."
+     ],
+     "trap": "‘ability’라는 말이 나오면 뒤에 to + 동사원형이 온다. ‘ability of performing’이라고 쓰면 틀린다.",
+     "trans": "GPT-3는 전례 없는 크기 덕분에 인공지능 분야의 분수령이 되었다. 1,750억 개의 매개변수를 갖추고 있어서, 많은 미세 조정 없이도 다양한 자연어 작업을 수행할 수 있었다. 이 모델은 빅데이터로 훈련되었고, 사람 같은 글을 만들고 대화에 참여할 수 있었다. 또 퓨샷 학습을 할 수 있는 능력도 있어서, 챗봇이나 가상 비서 같은 상업용 인공지능에 유용하다는 것을 보여 주었다.",
+     "marker_mode": true,
+     "letter_only": false
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "The airplane was [1][u]scheduled to depart[/u] on time, but an unexpected issue caused a delay. Neither the pilots nor the mechanics [2][u]was able to[/u] figure out what made the airplane display a warning message. Passengers waiting in the terminal [3][u]grew increasingly frustrated[/u] as the hours passed without updates. Finally, a senior engineer was [4][u]called in to assess[/u] the situation and discovered that a sensor had malfunctioned. After the repairs were completed, the airplane [5][u]was cleared for[/u] takeoff, and the passengers boarded with a mix of relief and lingering irritation.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② was able to → were able to** — ‘Neither A nor B’라는 말에서는 B에 가까운 주어에 동사를 맞춘다. mechanics가 복수이므로 were가 와야 한다.",
+     "why": [
+      "① scheduled to depart — ‘제시간에 출발할 예정이었다’는 뜻으로 맞다.",
+      "③ grew increasingly frustrated — ‘점점 더 짜증이 났다’는 뜻으로 맞다.",
+      "④ called in to assess — ‘상황을 살피려고 불려 들어갔다’는 뜻으로 맞다.",
+      "⑤ was cleared for takeoff — ‘이륙이 허가되었다’는 뜻으로 맞다."
+     ],
+     "trap": "‘Neither ~ nor ~’에서는 뒤에 오는 주어에 동사를 맞춘다. ‘the mechanics’라는 복수 주어에 was가 붙어 있다.",
+     "trans": "그 비행기는 제시간에 출발할 예정이었지만, 예상치 못한 문제 때문에 지연되었다. 조종사도 정비사도 비행기가 왜 경고 메시지를 띄우는지 알아내지 못했다. 터미널에서 기다리던 승객들은 소식이 없이 시간이 지나면서 점점 더 짜증이 났다. 마침내 고참 기술자가 상황을 살피려고 불려 들어갔고, 센서가 고장 났다는 것을 알아냈다. 수리가 끝난 뒤 비행기는 이륙 허가를 받았고, 승객들은 안도와 남아 있는 짜증이 뒤섞인 채로 탑승했다.",
+     "marker_mode": true,
+     "letter_only": false
+    },
+    {
+     "no": 5,
+     "points": 4,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "During World War One, artwork was employed by the US government for propaganda purposes, to encourage the American people [1][u]to get behind[/u] the war effort. For example, impressionistic paintings by Childe Hassam, [2][u]who featured city streets[/u] overflowing with American flags, were popularized to evoke patriotism in a nation teetering [3][u]on the edge of war[/u]. Later, to bolster a war-weary populace exhausted by combat, works by George Bellows depicting powerful scenes of the enemy’s barbarity were [4][u]used to justify[/u] the sacrifices of war [5][u]as noble and necessary[/u].",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② who featured → which featured** — ‘who’는 사람을 받는 말이다. 그림을 받는 말은 which나 that이 와야 한다.",
+     "why": [
+      "① to get behind — ‘전쟁 노력을 지지하게 하다’는 뜻으로 맞다.",
+      "③ on the edge of war — ‘전쟁 직전의’이라는 뜻으로 맞다.",
+      "④ used to justify — ‘전쟁의 희생을 정당화하는 데 쓰였다’는 뜻으로 맞다.",
+      "⑤ as noble and necessary — ‘고귀하고 필요한 것으로’라는 뜻으로 맞다."
+     ],
+     "trap": "관계대명사 who는 사람을 받을 때만 쓴다. 그림을 받는 말은 which이다.",
+     "trans": "제1차 세계대전 중에 미국 정부는 선전 목적으로 미술 작품을 써서 미국 사람들이 전쟁 노력을 지지하게 했다. 예를 들어, 차일드 하삼의 인상주의 그림들은 미국 국기가 넘치는 도시 거리를 담고 있었는데, 전쟁 직전의 나라에서 애국심을 불러일으키려고 널리 알려지게 되었다. 나중에는 전투에 지친 국민들을 북돋우기 위해, 조지 벨로우스의 작품들이 적의 야만적인 모습을 강렬하게 그려서 전쟁의 희생을 고귀하고 필요한 것으로 정당화하는 데 쓰였다.",
+     "marker_mode": true,
+     "letter_only": false
+    }
+   ]
+  },
+  {
+   "label": "6번 순서 배열",
+   "kind": "reorder",
+   "kind_label": "순서 배열",
+   "part": "논리",
+   "points": 4,
+   "instr": "Reorder the following sentences to form a coherent passage.",
+   "items": [
+    {
+     "no": 6,
+     "points": 4,
+     "type": "reorder",
+     "part": "논리",
+     "text": null,
+     "stem": "Reorder the following sentences to form a coherent passage.",
+     "passage": "Ⓐ Likewise, ocean currents redistribute heat between land and water, but on a more regional scale.\nⒷ However, such variables alter, with changes attributable to the gradual shifting of tectonic plates.\nⒸ Over extended time spans, a number of nearly constant variablesdetermine climate, including latitude, altitude, proportion of land to water, and proximity to oceans and mountains.\nⒹ Other climate determinants are more dynamic: the thermohaline circulation of the ocean, for example, leads to a 5°C (9°F) warming of the northern Atlantic Ocean compared to other ocean basins.\nⒺ Ultimately, the state of the climate is the result both of global long-term and regional dynamic factors.",
+     "options": [
+      "Ⓒ—Ⓐ—Ⓑ—Ⓓ—Ⓔ",
+      "Ⓐ—Ⓑ—Ⓓ—Ⓒ—Ⓔ",
+      "Ⓒ—Ⓓ—Ⓐ—Ⓑ—Ⓔ",
+      "Ⓒ—Ⓑ—Ⓐ—Ⓓ—Ⓔ",
+      "Ⓒ—Ⓑ—Ⓓ—Ⓐ—Ⓔ"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Ⓒ—Ⓑ—Ⓓ—Ⓐ—Ⓔ** — Ⓒ가 거의 일정한 변수들을 먼저 말하고, Ⓑ가 ‘하지만 그런 변수들도 변한다’는 말로 잇고, Ⓓ가 ‘다른 결정 요인들은 더 역동적이다’는 말로 잇고, Ⓐ가 ‘마찬가지로’라는 말로 해류를 잇고, Ⓔ가 ‘결국’이라는 말로 끝맺는다.",
+     "why": [
+      "① Ⓒ—Ⓐ—Ⓑ—Ⓓ—Ⓔ — Ⓐ의 ‘Likewise(마찬가지로)’는 앞에 비슷한 말이 있어야 하는데, Ⓒ 바로 뒤에 왔다.",
+      "② Ⓐ—Ⓑ—Ⓓ—Ⓒ—Ⓔ — Ⓐ가 맨 앞에 올 수 없다. ‘마찬가지로’라는 말은 앞에 말이 있어야 한다.",
+      "③ Ⓒ—Ⓓ—Ⓐ—Ⓑ—Ⓔ — Ⓑ의 ‘However(하지만)’는 Ⓒ의 ‘거의 일정한 변수들’에 바로 이어져야 하는데, Ⓓ 뒤에 왔다.",
+      "④ Ⓒ—Ⓑ—Ⓐ—Ⓓ—Ⓔ — Ⓐ의 ‘마찬가지로’는 Ⓓ의 ‘다른 결정 요인들’ 뒤에 와야 하는데, Ⓑ 바로 뒤에 왔다."
+     ],
+     "trap": "‘However(하지만)’, ‘Other(다른)’, ‘Likewise(마찬가지로)’, ‘Ultimately(결국)’ 같은 연결 말이 순서를 알려 준다. Ⓑ는 Ⓒ 바로 뒤에 와야 하고, Ⓐ는 Ⓓ 뒤에 와야 한다.",
+     "trans": "Ⓒ 오랜 시간에 걸쳐, 위도, 고도, 육지와 물의 비율, 바다와 산과의 거리 등 거의 일정한 변수들이 기후를 결정한다. Ⓑ 하지만 그런 변수들도 변하는데, 그 변화는 지각판이 서서히 움직이는 데 따른 것이다. Ⓓ 다른 기후 결정 요인들은 더 역동적이다. 예를 들어, 바다의 열염 순환은 다른 바다에 비해 북대서양을 5도(화씨 9도) 따뜻하게 만든다. Ⓐ 마찬가지로, 해류는 육지와 물 사이의 열을 다시 나누지만, 더 지역적인 규모로 나눈다. Ⓔ 결국 기후의 상태는 지구 전체의 장기적인 요인과 지역적인 역동적 요인 모두의 결과이다."
+    }
+   ]
+  },
+  {
+   "label": "[7-9] 독해 · 메소포타미아 (7~9번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 7,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the passage?",
+     "passage": "Ancient Mesopotamian cultures, often overlooked in [u]the broader narrative of medical history[/u], demonstrated a surprisingly advanced understanding of psychological trauma, including symptoms that closely resemble modern post-traumatic stress disorder (PTSD). Recent research has uncovered evidence suggesting that Mesopotamians were aware of and addressed this condition long before the ancient Greeks, who are traditionally credited with the earliest descriptions of PTSD. This discovery challenges the conventional view of the Greeks as the pioneers in the field of mental health and highlights the complexity of early medical knowledge. In Mesopotamia, trauma was viewed through a holistic lens, blending spiritual beliefs with treatments for both the mind and body. The Assyrians, one of the prominent civilizations of the region, documented symptoms in their medical texts that mirror those seen in PTSD today, such as recurring visions, nightmares, emotional distress, and agitation. These afflictions were often attributed to the restless spirits of slain enemies, a belief deeply rooted in the Mesopotamian understanding of the afterlife and spiritual forces.\n\nTo address these symptoms, Mesopotamian priests and healers employed a range of therapeutic practices. These included rituals and incantations aimed at appeasing the angry spirits, as well as medicinal remedies intended to calm the mind and restore balance to the body. The healing process was not limited to physical treatments; it also encompassed spiritual and emotional healing, underscoring the Mesopotamians’ recognition of the interconnectedness of mind, body, and spirit.\n\nWhile the methods used by the Mesopotamians are markedly different from modern approaches to mental healthcare, their efforts to alleviate trauma reflect an enduring human concern for the well-being of individuals affected by psychological distress. The ancient texts reveal a thoughtful and empathetic approach to healing, one that resonates with contemporary efforts to address mental health. These early contributions to the understanding and treatment of psychological trauma offer valuable insights into the history of mental healthcare, illustrating the long-standing human desire to understand and mitigate the impact of trauma on the mind.",
+     "options": [
+      "Ancient Mesopotamian Medicine: Treatments for Physical and Spiritual Ailments",
+      "Spirits in Mesopotamia: Beliefs about the Afterlife and Their Influence",
+      "Before the Greeks: Mesopotamian Insights into PTSD-like Symptoms",
+      "Early Civilizations and Mental Health: A Comparative Study of Ancient Cultures",
+      "Mesopotamian Beliefs about the Mind and Body: A Holistic Approach"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Before the Greeks: Mesopotamian Insights into PTSD-like Symptoms** — 글은 그리스보다 먼저 메소포타미아 사람들이 외상후 스트레스와 비슷한 증상을 알고 있었다는 이야기이다.",
+     "why": [
+      "① Ancient Mesopotamian Medicine: Treatments for Physical and Spiritual Ailments — 몸과 영혼의 치료가 나오긴 하지만, 글의 중심은 ‘그리스보다 먼저’라는 점이다.",
+      "② Spirits in Mesopotamia: Beliefs about the Afterlife and Their Influence — 사후세계에 대한 믿음은 일부 내용일 뿐이다.",
+      "④ Early Civilizations and Mental Health: A Comparative Study of Ancient Cultures — 여러 문명을 비교하는 글이 아니다.",
+      "⑤ Mesopotamian Beliefs about the Mind and Body: A Holistic Approach — 온전한 접근법은 나오지만, ‘그리스보다 먼저’라는 핵심이 빠졌다."
+     ],
+     "trap": "‘그리스보다 훨씬 전에’라는 말과 ‘그리스가 개척자라는 통념에 도전한다’는 말이 제목의 핵심이다.",
+     "trans": "고대 메소포타미아 문화는 의학사의 더 넓은 이야기에서 흔히 간과되지만, 현대의 외상후 스트레스 장애(PTSD)와 아주 비슷한 증상을 포함해서 심리적 외상에 대해 놀랍도록 앞선 이해를 보여 주었다. 최근 연구는 메소포타미아 사람들이 PTSD에 대한 가장 이른 기록을 남긴 것으로 전통적으로 여겨지는 고대 그리스보다 훨씬 전에 이미 이런 상태를 알고 있었고 다뤘다는 증거를 밝혀냈다. 이 발견은 그리스를 정신 건강 분야의 개척자로 보는 통념에 도전하고, 초기 의학 지식의 복잡함을 보여 준다. 메소포타미아에서는 외상을 온전한 시각으로 보았다. 영적인 믿음과 마음과 몸 모두를 위한 치료를 섞어서 말이다. 이 지역의 대표적인 문명 중 하나인 아시리아인들은 오늘날 PTSD에서 보이는 것과 같은 증상들을 의학서에 기록했다. 되풀이되는 환영, 악몽, 감정적 고통, 초조함 같은 증상들이다. 이런 고통은 흔히 죽은 적들의 안절부절못하는 영령 탓으로 여겨졌는데, 이는 메소포타미아 사람들이 사후세계와 영적인 힘을 이해하는 방식에 깊이 뿌리내린 믿음이었다. 이런 증상을 다루기 위해 메소포타미아의 사제와 치료자들은 다양한 치료법을 썼다. 화난 영령을 달래려는 의식과 주문, 그리고 마음을 진정시키고 몸의 균형을 되찾으려는 약도 있었다. 치유 과정은 몸의 치료에만 머무르지 않았다. 영적이고 감정적인 치유도 포함했고, 이는 메소포타미아 사람들이 마음, 몸, 영혼이 서로 이어져 있다는 것을 알고 있었다는 것을 보여 준다. 메소포타미아 사람들이 쓴 방법이 현대의 정신 건강 접근법과 확연히 다르긴 하지만, 외상을 덜어 주려는 그들의 노력은 심리적 고통을 겪는 사람들의 안녕을 걱정하는 오래된 인간의 관심을 보여 준다. 고대 문헌은 치유에 대한 사려 깊고 공감하는 접근법을 보여 주는데, 이는 정신 건강을 다루려는 요즘의 노력과 이어진다. 심리적 외상을 이해하고 치료하는 데 대한 이런 초기 기여는 정신 건강 관리의 역사에 귀중한 통찰을 주며, 외상이 마음에 미치는 영향을 이해하고 줄이려는 오래된 인간의 바람을 보여 준다."
+    },
+    {
+     "no": 8,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Based on the passage, it can be inferred that the Mesopotamian understanding of trauma differed from later, more traditionally recognized historical understandings (like the Greek perspective) primarily in its __________.",
+     "passage": "Ancient Mesopotamian cultures, often overlooked in [u]the broader narrative of medical history[/u], demonstrated a surprisingly advanced understanding of psychological trauma, including symptoms that closely resemble modern post-traumatic stress disorder (PTSD). Recent research has uncovered evidence suggesting that Mesopotamians were aware of and addressed this condition long before the ancient Greeks, who are traditionally credited with the earliest descriptions of PTSD. This discovery challenges the conventional view of the Greeks as the pioneers in the field of mental health and highlights the complexity of early medical knowledge. In Mesopotamia, trauma was viewed through a holistic lens, blending spiritual beliefs with treatments for both the mind and body. The Assyrians, one of the prominent civilizations of the region, documented symptoms in their medical texts that mirror those seen in PTSD today, such as recurring visions, nightmares, emotional distress, and agitation. These afflictions were often attributed to the restless spirits of slain enemies, a belief deeply rooted in the Mesopotamian understanding of the afterlife and spiritual forces.\n\nTo address these symptoms, Mesopotamian priests and healers employed a range of therapeutic practices. These included rituals and incantations aimed at appeasing the angry spirits, as well as medicinal remedies intended to calm the mind and restore balance to the body. The healing process was not limited to physical treatments; it also encompassed spiritual and emotional healing, underscoring the Mesopotamians’ recognition of the interconnectedness of mind, body, and spirit.\n\nWhile the methods used by the Mesopotamians are markedly different from modern approaches to mental healthcare, their efforts to alleviate trauma reflect an enduring human concern for the well-being of individuals affected by psychological distress. The ancient texts reveal a thoughtful and empathetic approach to healing, one that resonates with contemporary efforts to address mental health. These early contributions to the understanding and treatment of psychological trauma offer valuable insights into the history of mental healthcare, illustrating the long-standing human desire to understand and mitigate the impact of trauma on the mind.",
+     "options": [
+      "emphasis on the interconnectedness of spiritual and physical health",
+      "reliance on purely spiritual explanations for psychological distress",
+      "focus on the social and cultural context of traumatic experiences",
+      "development of complex diagnostic categories for forms of trauma",
+      "belief that trauma was temporary and treatable with simple remedies"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**emphasis on the interconnectedness of spiritual and physical health** — 메소포타미아 사람들은 마음, 몸, 영혼이 서로 이어져 있다는 것을 강조했다. 영적인 믿음과 몸의 치료를 섞었다고 했다.",
+     "why": [
+      "② reliance on purely spiritual explanations for psychological distress — 영적인 설명에만 기댔다는 말은 아니다. 약과 같은 몸의 치료도 썼다고 했다.",
+      "③ focus on the social and cultural context of traumatic experiences — 사회적·문화적 맥락에 집중했다는 말은 지문에 없다.",
+      "④ development of complex diagnostic categories for forms of trauma — 복잡한 진단 분류를 만들었다는 말은 지문에 없다.",
+      "⑤ belief that trauma was temporary and treatable with simple remedies — 외상이 일시적이고 간단한 약으로 치료할 수 있다고 믿었다는 말은 지문에 없다."
+     ],
+     "trap": "‘온전한 시각으로 보았다’, ‘마음, 몸, 영혼이 서로 이어져 있다’는 말이 단서이다.",
+     "trans": "고대 메소포타미아 문화는 의학사의 더 넓은 이야기에서 흔히 간과되지만, 현대의 외상후 스트레스 장애(PTSD)와 아주 비슷한 증상을 포함해서 심리적 외상에 대해 놀랍도록 앞선 이해를 보여 주었다. 최근 연구는 메소포타미아 사람들이 PTSD에 대한 가장 이른 기록을 남긴 것으로 전통적으로 여겨지는 고대 그리스보다 훨씬 전에 이미 이런 상태를 알고 있었고 다뤘다는 증거를 밝혀냈다. 이 발견은 그리스를 정신 건강 분야의 개척자로 보는 통념에 도전하고, 초기 의학 지식의 복잡함을 보여 준다. 메소포타미아에서는 외상을 온전한 시각으로 보았다. 영적인 믿음과 마음과 몸 모두를 위한 치료를 섞어서 말이다. 이 지역의 대표적인 문명 중 하나인 아시리아인들은 오늘날 PTSD에서 보이는 것과 같은 증상들을 의학서에 기록했다. 되풀이되는 환영, 악몽, 감정적 고통, 초조함 같은 증상들이다. 이런 고통은 흔히 죽은 적들의 안절부절못하는 영령 탓으로 여겨졌는데, 이는 메소포타미아 사람들이 사후세계와 영적인 힘을 이해하는 방식에 깊이 뿌리내린 믿음이었다. 이런 증상을 다루기 위해 메소포타미아의 사제와 치료자들은 다양한 치료법을 썼다. 화난 영령을 달래려는 의식과 주문, 그리고 마음을 진정시키고 몸의 균형을 되찾으려는 약도 있었다. 치유 과정은 몸의 치료에만 머무르지 않았다. 영적이고 감정적인 치유도 포함했고, 이는 메소포타미아 사람들이 마음, 몸, 영혼이 서로 이어져 있다는 것을 알고 있었다는 것을 보여 준다. 메소포타미아 사람들이 쓴 방법이 현대의 정신 건강 접근법과 확연히 다르긴 하지만, 외상을 덜어 주려는 그들의 노력은 심리적 고통을 겪는 사람들의 안녕을 걱정하는 오래된 인간의 관심을 보여 준다. 고대 문헌은 치유에 대한 사려 깊고 공감하는 접근법을 보여 주는데, 이는 정신 건강을 다루려는 요즘의 노력과 이어진다. 심리적 외상을 이해하고 치료하는 데 대한 이런 초기 기여는 정신 건강 관리의 역사에 귀중한 통찰을 주며, 외상이 마음에 미치는 영향을 이해하고 줄이려는 오래된 인간의 바람을 보여 준다."
+    },
+    {
+     "no": 9,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is meant by the phrase [u]“the broader narrative of medical history”[/u] in paragraph one?",
+     "passage": "Ancient Mesopotamian cultures, often overlooked in [u]the broader narrative of medical history[/u], demonstrated a surprisingly advanced understanding of psychological trauma, including symptoms that closely resemble modern post-traumatic stress disorder (PTSD). Recent research has uncovered evidence suggesting that Mesopotamians were aware of and addressed this condition long before the ancient Greeks, who are traditionally credited with the earliest descriptions of PTSD. This discovery challenges the conventional view of the Greeks as the pioneers in the field of mental health and highlights the complexity of early medical knowledge. In Mesopotamia, trauma was viewed through a holistic lens, blending spiritual beliefs with treatments for both the mind and body. The Assyrians, one of the prominent civilizations of the region, documented symptoms in their medical texts that mirror those seen in PTSD today, such as recurring visions, nightmares, emotional distress, and agitation. These afflictions were often attributed to the restless spirits of slain enemies, a belief deeply rooted in the Mesopotamian understanding of the afterlife and spiritual forces.\n\nTo address these symptoms, Mesopotamian priests and healers employed a range of therapeutic practices. These included rituals and incantations aimed at appeasing the angry spirits, as well as medicinal remedies intended to calm the mind and restore balance to the body. The healing process was not limited to physical treatments; it also encompassed spiritual and emotional healing, underscoring the Mesopotamians’ recognition of the interconnectedness of mind, body, and spirit.\n\nWhile the methods used by the Mesopotamians are markedly different from modern approaches to mental healthcare, their efforts to alleviate trauma reflect an enduring human concern for the well-being of individuals affected by psychological distress. The ancient texts reveal a thoughtful and empathetic approach to healing, one that resonates with contemporary efforts to address mental health. These early contributions to the understanding and treatment of psychological trauma offer valuable insights into the history of mental healthcare, illustrating the long-standing human desire to understand and mitigate the impact of trauma on the mind.",
+     "options": [
+      "the persistent belief that ancient medicine is inferior to modern medicine",
+      "the stories and tales that give us insight into prehistoric medical techniques",
+      "the contradictions that riddle our understanding of ancient healthcare",
+      "the widely accepted body of facts that form the history of healthcare",
+      "the understanding that medical knowledge is being made into a story"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**the widely accepted body of facts that form the history of healthcare** — ‘의학사의 더 넓은 이야기’란, 사람들이 널리 받아들이는 의학의 역사라는 뜻이다. 메소포타미아는 그 역사에서 간과되었다고 했다.",
+     "why": [
+      "① the persistent belief that ancient medicine is inferior to modern medicine — 고대 의학이 현대 의학보다 못하다는 믿음이라는 말은 지문에 없다.",
+      "② the stories and tales that give us insight into prehistoric medical techniques — 선사 시대 의학 기술을 알려 주는 이야기라는 말은 아니다.",
+      "③ the contradictions that riddle our understanding of ancient healthcare — 고대 의료에 대한 이해를 뒤덮은 모순이라는 말은 지문에 없다.",
+      "⑤ the understanding that medical knowledge is being made into a story — 의학 지식이 이야기로 만들어진다는 말은 지문에 없다."
+     ],
+     "trap": "‘often overlooked in the broader narrative(더 넓은 이야기에서 흔히 간과된다)’는 말은, 널리 알려진 의학의 역사에서 메소포타미아가 빠져 있다는 뜻이다.",
+     "trans": "고대 메소포타미아 문화는 의학사의 더 넓은 이야기에서 흔히 간과되지만, 현대의 외상후 스트레스 장애(PTSD)와 아주 비슷한 증상을 포함해서 심리적 외상에 대해 놀랍도록 앞선 이해를 보여 주었다. 최근 연구는 메소포타미아 사람들이 PTSD에 대한 가장 이른 기록을 남긴 것으로 전통적으로 여겨지는 고대 그리스보다 훨씬 전에 이미 이런 상태를 알고 있었고 다뤘다는 증거를 밝혀냈다. 이 발견은 그리스를 정신 건강 분야의 개척자로 보는 통념에 도전하고, 초기 의학 지식의 복잡함을 보여 준다. 메소포타미아에서는 외상을 온전한 시각으로 보았다. 영적인 믿음과 마음과 몸 모두를 위한 치료를 섞어서 말이다. 이 지역의 대표적인 문명 중 하나인 아시리아인들은 오늘날 PTSD에서 보이는 것과 같은 증상들을 의학서에 기록했다. 되풀이되는 환영, 악몽, 감정적 고통, 초조함 같은 증상들이다. 이런 고통은 흔히 죽은 적들의 안절부절못하는 영령 탓으로 여겨졌는데, 이는 메소포타미아 사람들이 사후세계와 영적인 힘을 이해하는 방식에 깊이 뿌리내린 믿음이었다. 이런 증상을 다루기 위해 메소포타미아의 사제와 치료자들은 다양한 치료법을 썼다. 화난 영령을 달래려는 의식과 주문, 그리고 마음을 진정시키고 몸의 균형을 되찾으려는 약도 있었다. 치유 과정은 몸의 치료에만 머무르지 않았다. 영적이고 감정적인 치유도 포함했고, 이는 메소포타미아 사람들이 마음, 몸, 영혼이 서로 이어져 있다는 것을 알고 있었다는 것을 보여 준다. 메소포타미아 사람들이 쓴 방법이 현대의 정신 건강 접근법과 확연히 다르긴 하지만, 외상을 덜어 주려는 그들의 노력은 심리적 고통을 겪는 사람들의 안녕을 걱정하는 오래된 인간의 관심을 보여 준다. 고대 문헌은 치유에 대한 사려 깊고 공감하는 접근법을 보여 주는데, 이는 정신 건강을 다루려는 요즘의 노력과 이어진다. 심리적 외상을 이해하고 치료하는 데 대한 이런 초기 기여는 정신 건강 관리의 역사에 귀중한 통찰을 주며, 외상이 마음에 미치는 영향을 이해하고 줄이려는 오래된 인간의 바람을 보여 준다."
+    }
+   ]
+  },
+  {
+   "label": "[10-12] 독해 · 우유 (10~12번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 10,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the passage?",
+     "passage": "In the mid-nineteenth century, milk producers marketed their product to Americans by linking it to the idyllic purity of the countryside. The rural image of cows grazing on lush, green pastures and fresh milk flowing straight from the farm was carefully cultivated to appeal to urban consumers who associated the countryside with wholesomeness and health. However, the milk being sold at the time was often far from pure. Rapid urbanization and industrialization brought about a host of problems, including unsanitary milking practices, improper storage, spoilage, and widespread adulteration, such as watering down milk or adding substances like chalk to mask its poor quality.\n\nFaced with growing public concerns over safety and quality, milk producers sought solutions in emerging scientific advancements. Scientists introduced methods such as pasteurization, which reduced bacteria and extended milk’s shelf life, and improved techniques for storing and transporting milk under more sanitary conditions. These innovations not only made milk safer to drink but also allowed producers to rebrand their product. To distinguish it from unregulated competitors and justify a higher price, “improved” milk was “officially certified” as scientifically pure.\n\nOver time, this shift had a significant impact on milk’s image. While it had once been associated with the natural purity of the countryside, milk now became increasingly tied to the sterility and precision of the laboratory. The scientific processes that guaranteed milk’s safety also reshaped its symbolism, turning it from a rustic staple into a product of modern industry and scientific progress.",
+     "options": [
+      "Milk’s Rural Roots: A Look at 19th-Century Dairy Science",
+      "Marketing Purity: How Science Transformed the Milk Industry",
+      "From Pasture to Product: The Journey of Milk to Consumers",
+      "The Power of Pasteurization: Ensuring Milk Safety and Longevity",
+      "Marketing the Modern Meal: How Advertising Shaped Food Choices"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**Marketing Purity: How Science Transformed the Milk Industry** — 우유를 ‘순수하다’고 팔던 일이 과학으로 바뀌었다는 이야기이다.",
+     "why": [
+      "① Milk’s Rural Roots: A Look at 19th-Century Dairy Science — 시골의 뿌리가 주제가 아니라, 이미지가 바뀐 것이 주제이다.",
+      "③ From Pasture to Product: The Journey of Milk to Consumers — 목장에서 소비자에게 가는 여정이 주제가 아니다.",
+      "④ The Power of Pasteurization: Ensuring Milk Safety and Longevity — 저온 살균은 일부 내용일 뿐, 글 전체의 주제가 아니다.",
+      "⑤ Marketing the Modern Meal: How Advertising Shaped Food Choices — 현대 식사를 파는 이야기가 아니다."
+     ],
+     "trap": "‘시골의 순수함에서 실험실의 정밀함으로’ 이미지가 바뀌었다는 것이 글의 중심이다.",
+     "trans": "19세기 중반, 우유 생산업자들은 시골의 목가적인 순수함과 연결 지어 미국 사람들에게 제품을 팔았다. 무성하고 푸른 목초지에서 풀을 뜯는 소와 농장에서 바로 흘러나오는 신선한 우유의 시골 이미지는 시골을 건강하고 좋은 것과 연결 짓는 도시 소비자들에게 어필하도록 조심스럽게 다듬어졌다. 하지만 당시 팔리던 우유는 순수함과는 거리가 멀었다. 빠른 도시화와 산업화는 비위생적인 착유, 잘못된 보관, 부패, 물을 타거나 분필 같은 물질을 넣어 질이 나쁜 것을 감추는 등 널리 퍼진 변조를 포함해 많은 문제를 가져왔다. 안전과 품질에 대한 대중의 걱정이 커지자, 우유 생산업자들은 새로 나오는 과학의 발전에서 답을 찾았다. 과학자들은 저온 살균 같은 방법을 들였는데, 이는 세균을 줄이고 우유의 유통 기한을 늘렸고, 더 위생적인 조건에서 우유를 보관하고 운반하는 더 나은 기술도 들였다. 이런 혁신은 우유를 마시기에 더 안전하게 만들었을 뿐 아니라, 생산업자들이 제품을 다시 알릴 수 있게 해 주었다. 규제를 받지 않는 경쟁자들과 구별하고 더 높은 가격을 정당화하기 위해, “개선된” 우유는 과학적으로 순수하다고 “공식 인증”되었다. 시간이 지나면서 이런 변화는 우유의 이미지에 큰 영향을 미쳤다. 우유는 한때 시골의 자연스러운 순수함과 연결되었지만, 이제는 점점 실험실의 무균 상태와 정밀함과 연결되었다. 우유의 안전을 보장한 과학적 과정은 우유의 상징도 바꾸어서, 소박한 주식이던 우유를 현대 산업과 과학 발전의 산물로 바꾸었다."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT a consequence of scientific methods being applied to milk?",
+     "passage": "In the mid-nineteenth century, milk producers marketed their product to Americans by linking it to the idyllic purity of the countryside. The rural image of cows grazing on lush, green pastures and fresh milk flowing straight from the farm was carefully cultivated to appeal to urban consumers who associated the countryside with wholesomeness and health. However, the milk being sold at the time was often far from pure. Rapid urbanization and industrialization brought about a host of problems, including unsanitary milking practices, improper storage, spoilage, and widespread adulteration, such as watering down milk or adding substances like chalk to mask its poor quality.\n\nFaced with growing public concerns over safety and quality, milk producers sought solutions in emerging scientific advancements. Scientists introduced methods such as pasteurization, which reduced bacteria and extended milk’s shelf life, and improved techniques for storing and transporting milk under more sanitary conditions. These innovations not only made milk safer to drink but also allowed producers to rebrand their product. To distinguish it from unregulated competitors and justify a higher price, “improved” milk was “officially certified” as scientifically pure.\n\nOver time, this shift had a significant impact on milk’s image. While it had once been associated with the natural purity of the countryside, milk now became increasingly tied to the sterility and precision of the laboratory. The scientific processes that guaranteed milk’s safety also reshaped its symbolism, turning it from a rustic staple into a product of modern industry and scientific progress.",
+     "options": [
+      "Milk was made safer to drink.",
+      "Milk was able to be rebranded.",
+      "Milk was made more affordable.",
+      "Milk was associated with sterility.",
+      "Milk was linked with advancement."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Milk was made more affordable.** — 과학이 우유를 더 싸게 만들었다는 말은 지문에 없다. 오히려 더 높은 가격을 정당화했다고 했다.",
+     "why": [
+      "① Milk was made safer to drink. — 우유를 마시기에 더 안전하게 만들었다고 했다.",
+      "② Milk was able to be rebranded. — 제품을 다시 알릴 수 있게 되었다고 했다.",
+      "④ Milk was associated with sterility. — 실험실의 무균 상태와 연결되었다고 했다.",
+      "⑤ Milk was linked with advancement. — 과학 발전의 산물로 바뀌었다고 했다."
+     ],
+     "trap": "‘더 높은 가격을 정당화하기 위해’라는 말이 단서이다. 싸게 만들었다는 말과 반대이다.",
+     "trans": "19세기 중반, 우유 생산업자들은 시골의 목가적인 순수함과 연결 지어 미국 사람들에게 제품을 팔았다. 무성하고 푸른 목초지에서 풀을 뜯는 소와 농장에서 바로 흘러나오는 신선한 우유의 시골 이미지는 시골을 건강하고 좋은 것과 연결 짓는 도시 소비자들에게 어필하도록 조심스럽게 다듬어졌다. 하지만 당시 팔리던 우유는 순수함과는 거리가 멀었다. 빠른 도시화와 산업화는 비위생적인 착유, 잘못된 보관, 부패, 물을 타거나 분필 같은 물질을 넣어 질이 나쁜 것을 감추는 등 널리 퍼진 변조를 포함해 많은 문제를 가져왔다. 안전과 품질에 대한 대중의 걱정이 커지자, 우유 생산업자들은 새로 나오는 과학의 발전에서 답을 찾았다. 과학자들은 저온 살균 같은 방법을 들였는데, 이는 세균을 줄이고 우유의 유통 기한을 늘렸고, 더 위생적인 조건에서 우유를 보관하고 운반하는 더 나은 기술도 들였다. 이런 혁신은 우유를 마시기에 더 안전하게 만들었을 뿐 아니라, 생산업자들이 제품을 다시 알릴 수 있게 해 주었다. 규제를 받지 않는 경쟁자들과 구별하고 더 높은 가격을 정당화하기 위해, “개선된” 우유는 과학적으로 순수하다고 “공식 인증”되었다. 시간이 지나면서 이런 변화는 우유의 이미지에 큰 영향을 미쳤다. 우유는 한때 시골의 자연스러운 순수함과 연결되었지만, 이제는 점점 실험실의 무균 상태와 정밀함과 연결되었다. 우유의 안전을 보장한 과학적 과정은 우유의 상징도 바꾸어서, 소박한 주식이던 우유를 현대 산업과 과학 발전의 산물로 바꾸었다."
+    },
+    {
+     "no": 12,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What does the shift in milk’s image from “natural purity” to “scientific progress” suggest?",
+     "passage": "In the mid-nineteenth century, milk producers marketed their product to Americans by linking it to the idyllic purity of the countryside. The rural image of cows grazing on lush, green pastures and fresh milk flowing straight from the farm was carefully cultivated to appeal to urban consumers who associated the countryside with wholesomeness and health. However, the milk being sold at the time was often far from pure. Rapid urbanization and industrialization brought about a host of problems, including unsanitary milking practices, improper storage, spoilage, and widespread adulteration, such as watering down milk or adding substances like chalk to mask its poor quality.\n\nFaced with growing public concerns over safety and quality, milk producers sought solutions in emerging scientific advancements. Scientists introduced methods such as pasteurization, which reduced bacteria and extended milk’s shelf life, and improved techniques for storing and transporting milk under more sanitary conditions. These innovations not only made milk safer to drink but also allowed producers to rebrand their product. To distinguish it from unregulated competitors and justify a higher price, “improved” milk was “officially certified” as scientifically pure.\n\nOver time, this shift had a significant impact on milk’s image. While it had once been associated with the natural purity of the countryside, milk now became increasingly tied to the sterility and precision of the laboratory. The scientific processes that guaranteed milk’s safety also reshaped its symbolism, turning it from a rustic staple into a product of modern industry and scientific progress.",
+     "options": [
+      "That milk was no longer associated with health.",
+      "That scientific advancements made milk less nutritious.",
+      "That consumers preferred milk processed in labs.",
+      "That milk producers had improved traditional methods.",
+      "That pasteurization had no effect on food safety."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**That consumers preferred milk processed in labs.** — ‘과학적으로 순수하다’고 인증받은 우유가 더 비싼 값에도 팔렸다는 것은, 소비자들이 실험실에서 다룬 우유를 더 좋아했다는 뜻이다.",
+     "why": [
+      "① That milk was no longer associated with health. — 우유는 여전히 건강과 연결되었다. 안전하다는 말이 바뀌었을 뿐이다.",
+      "② That scientific advancements made milk less nutritious. — 과학이 우유의 영양을 떨어뜨렸다는 말은 지문에 없다.",
+      "④ That milk producers had improved traditional methods. — 전통적인 방법을 개선했다는 말이 아니다. 과학이라는 새로운 방법을 들였다고 했다.",
+      "⑤ That pasteurization had no effect on food safety. — 저온 살균이 식품 안전에 효과가 없었다는 말과 반대이다."
+     ],
+     "trap": "‘더 높은 가격을 정당화하기 위해 공식 인증을 받았다’는 말이 단서이다. 소비자들이 과학적으로 만든 우유를 더 믿었다는 뜻이다.",
+     "trans": "19세기 중반, 우유 생산업자들은 시골의 목가적인 순수함과 연결 지어 미국 사람들에게 제품을 팔았다. 무성하고 푸른 목초지에서 풀을 뜯는 소와 농장에서 바로 흘러나오는 신선한 우유의 시골 이미지는 시골을 건강하고 좋은 것과 연결 짓는 도시 소비자들에게 어필하도록 조심스럽게 다듬어졌다. 하지만 당시 팔리던 우유는 순수함과는 거리가 멀었다. 빠른 도시화와 산업화는 비위생적인 착유, 잘못된 보관, 부패, 물을 타거나 분필 같은 물질을 넣어 질이 나쁜 것을 감추는 등 널리 퍼진 변조를 포함해 많은 문제를 가져왔다. 안전과 품질에 대한 대중의 걱정이 커지자, 우유 생산업자들은 새로 나오는 과학의 발전에서 답을 찾았다. 과학자들은 저온 살균 같은 방법을 들였는데, 이는 세균을 줄이고 우유의 유통 기한을 늘렸고, 더 위생적인 조건에서 우유를 보관하고 운반하는 더 나은 기술도 들였다. 이런 혁신은 우유를 마시기에 더 안전하게 만들었을 뿐 아니라, 생산업자들이 제품을 다시 알릴 수 있게 해 주었다. 규제를 받지 않는 경쟁자들과 구별하고 더 높은 가격을 정당화하기 위해, “개선된” 우유는 과학적으로 순수하다고 “공식 인증”되었다. 시간이 지나면서 이런 변화는 우유의 이미지에 큰 영향을 미쳤다. 우유는 한때 시골의 자연스러운 순수함과 연결되었지만, 이제는 점점 실험실의 무균 상태와 정밀함과 연결되었다. 우유의 안전을 보장한 과학적 과정은 우유의 상징도 바꾸어서, 소박한 주식이던 우유를 현대 산업과 과학 발전의 산물로 바꾸었다."
+    }
+   ]
+  },
+  {
+   "label": "[13-15] 독해 · 텍사스 (13~15번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 13,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is correct according to the passage?",
+     "passage": "In rural Texas in the years leading up to the Civil War, settlers faced harsh living conditions where survival was a daily struggle. Life expectancy was short, typically ranging between thirty-five and fifty years, due to a variety of factors. Contaminated water, infectious disease, and the constant dangers of childbirth or even simple injuries made life __________. With professional medical help scarce and often unreliable, families were forced to adopt a do-it-yourself approach to healthcare, relying on their own resourcefulness and what little knowledge they could cobble together.\n\nEven when settlers sought professional help, the outcomes were often grim. Physicians, many of whom were minimally trained and sometimes battled personal demons like alcoholism, were ill-equipped to handle the realities of frontier medicine. Their medical arsenal was limited, ranging from rudimentary surgical knowledge to questionable treatments like “mercury purges.” More often than not, these methods proved ineffective or, in some cases, harmful, leaving patients with little hope for recovery.\n\nCompelled by necessity, settlers turned to home remedies and folk practices, though these too carried significant risks. Among the most unusual was the use of “mad stones” — peculiar objects believed to have curative powers, particularly for treating rabies and other similar ailments. Despite their popularity, these folk remedies often walked a fine line between traditional wisdom and dangerous quackery. They reflected the settlers’ desperate search for health in a world where medical resources were scarce, and their hope for healing often led them down a path fraught with uncertainty.",
+     "options": [
+      "Life expectancy in post-Civil War Texas was from thirty-five to fifty years.",
+      "Physicians in rural Texas were well trained but sometimes troubled.",
+      "Treatments such as mercury purges often left patients in perilous condition.",
+      "The use of “mad stones” sometimes caused patients to develop rabies.",
+      "Patients’ best hope for healing from illness was usually to do nothing at all."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Treatments such as mercury purges often left patients in perilous condition.** — 수은 하제 같은 치료는 효과가 없거나, 어떤 경우에는 해로워서 환자들에게 회복의 희망을 거의 남기지 않았다고 했다.",
+     "why": [
+      "① Life expectancy in post-Civil War Texas was from thirty-five to fifty years. — 지문은 ‘남북 전쟁이 일어나기 전’의 텍사스라고 했다. 전쟁 뒤가 아니다.",
+      "② Physicians in rural Texas were well trained but sometimes troubled. — 의사들은 훈련을 거의 받지 못했다고 했다. 잘 훈련받았다는 말과 반대이다.",
+      "④ The use of “mad stones” sometimes caused patients to develop rabies. — ‘광석’이 광견병을 일으켰다는 말은 지문에 없다. 광견병을 치료한다고 믿었다고 했다.",
+      "⑤ Patients’ best hope for healing from illness was usually to do nothing at all. — 아무것도 안 하는 것이 가장 좋은 희망이었다는 말은 지문에 없다."
+     ],
+     "trap": "①번이 함정이다. ‘in the years leading up to the Civil War(남북 전쟁이 일어나기 전)’라는 말과 ‘post-Civil War(전쟁 뒤)’는 정반대이다.",
+     "trans": "남북 전쟁이 일어나기 전, 시골 텍사스의 정착민들은 생존이 매일의 싸움인 가혹한 생활 조건에 맞서야 했다. 기대 수명은 짧았고, 보통 35세에서 50세 사이였다. 여러 가지 이유 때문이었다. 오염된 물, 전염병, 출산이나 심지어 사소한 부상의 끊임없는 위험이 삶을 __________ 만들었다. 전문적인 의료 도움을 받기 어렵고 믿을 수 없는 경우가 많아서, 가족들은 스스로 해결하는 방식으로 의료를 해결해야 했다. 자기 꾀와 아는 지식을 조금 모아 쓰는 식이었다. 정착민들이 전문적인 도움을 구했을 때에도 결과는 흔히 암울했다. 의사들은 대개 훈련을 거의 받지 못했고, 때로 알코올 중독 같은 개인적인 악마와 싸우기도 해서, 개척지 의학의 현실을 감당할 준비가 되어 있지 않았다. 그들의 의료 도구는 제한적이었다. 초보적인 외과 지식에서부터 “수은 하제” 같은 의심스러운 치료까지 다양했다. 이런 방법들은 흔히 효과가 없었고, 어떤 경우에는 해로워서 환자들에게 회복의 희망을 거의 남기지 않았다. 어쩔 수 없이 정착민들은 가정 요법과 민간요법에 의지했지만, 이것들 역시 큰 위험을 안고 있었다. 가장 특이한 것 중 하나는 “광석”의 사용이었다. 광견병이나 다른 비슷한 병을 치료하는 치유력이 있다고 믿어지는 기이한 물건들이었다. 인기가 많았는데도 이런 민간요법은 전통적인 지혜와 위험한 사이비 의학 사이의 아슬아슬한 경계를 걷는 경우가 많았다. 이런 요법들은 의료 자원이 부족한 세상에서 건강을 간절히 찾던 정착민들의 모습을 보여 주었고, 치유에 대한 그들의 희망은 흔히 불확실함으로 가득한 길로 이어졌다."
+    },
+    {
+     "no": 14,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What does the use of “mad stones” suggest about settlers’ approach to healthcare?",
+     "passage": "In rural Texas in the years leading up to the Civil War, settlers faced harsh living conditions where survival was a daily struggle. Life expectancy was short, typically ranging between thirty-five and fifty years, due to a variety of factors. Contaminated water, infectious disease, and the constant dangers of childbirth or even simple injuries made life __________. With professional medical help scarce and often unreliable, families were forced to adopt a do-it-yourself approach to healthcare, relying on their own resourcefulness and what little knowledge they could cobble together.\n\nEven when settlers sought professional help, the outcomes were often grim. Physicians, many of whom were minimally trained and sometimes battled personal demons like alcoholism, were ill-equipped to handle the realities of frontier medicine. Their medical arsenal was limited, ranging from rudimentary surgical knowledge to questionable treatments like “mercury purges.” More often than not, these methods proved ineffective or, in some cases, harmful, leaving patients with little hope for recovery.\n\nCompelled by necessity, settlers turned to home remedies and folk practices, though these too carried significant risks. Among the most unusual was the use of “mad stones” — peculiar objects believed to have curative powers, particularly for treating rabies and other similar ailments. Despite their popularity, these folk remedies often walked a fine line between traditional wisdom and dangerous quackery. They reflected the settlers’ desperate search for health in a world where medical resources were scarce, and their hope for healing often led them down a path fraught with uncertainty.",
+     "options": [
+      "They had easy access to reliable medical treatments.",
+      "They were skeptical of traditional medicine.",
+      "They were desperate for effective health solutions.",
+      "They preferred to seek professional medical help.",
+      "They had advanced medical knowledge and practices."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**They were desperate for effective health solutions.** — 정착민들은 건강을 간절히 찾았고, 치유에 대한 희망이 불확실함으로 가득한 길로 이어졌다고 했다.",
+     "why": [
+      "① They had easy access to reliable medical treatments. — 믿을 만한 치료를 쉽게 받을 수 있었다는 말과 반대이다. 의료 도움을 받기 어려웠다고 했다.",
+      "② They were skeptical of traditional medicine. — 전통 의학을 의심했다는 말이 아니다. 오히려 민간요법에 의지했다고 했다.",
+      "④ They preferred to seek professional medical help. — 전문적인 도움을 더 좋아했다는 말이 아니다. 전문적인 도움을 구해도 결과가 암울했다고 했다.",
+      "⑤ They had advanced medical knowledge and practices. — 앞선 의학 지식과 방법이 있었다는 말과 반대이다."
+     ],
+     "trap": "‘desperate search for health(건강을 간절히 찾는 일)’라는 말이 단서이다.",
+     "trans": "남북 전쟁이 일어나기 전, 시골 텍사스의 정착민들은 생존이 매일의 싸움인 가혹한 생활 조건에 맞서야 했다. 기대 수명은 짧았고, 보통 35세에서 50세 사이였다. 여러 가지 이유 때문이었다. 오염된 물, 전염병, 출산이나 심지어 사소한 부상의 끊임없는 위험이 삶을 __________ 만들었다. 전문적인 의료 도움을 받기 어렵고 믿을 수 없는 경우가 많아서, 가족들은 스스로 해결하는 방식으로 의료를 해결해야 했다. 자기 꾀와 아는 지식을 조금 모아 쓰는 식이었다. 정착민들이 전문적인 도움을 구했을 때에도 결과는 흔히 암울했다. 의사들은 대개 훈련을 거의 받지 못했고, 때로 알코올 중독 같은 개인적인 악마와 싸우기도 해서, 개척지 의학의 현실을 감당할 준비가 되어 있지 않았다. 그들의 의료 도구는 제한적이었다. 초보적인 외과 지식에서부터 “수은 하제” 같은 의심스러운 치료까지 다양했다. 이런 방법들은 흔히 효과가 없었고, 어떤 경우에는 해로워서 환자들에게 회복의 희망을 거의 남기지 않았다. 어쩔 수 없이 정착민들은 가정 요법과 민간요법에 의지했지만, 이것들 역시 큰 위험을 안고 있었다. 가장 특이한 것 중 하나는 “광석”의 사용이었다. 광견병이나 다른 비슷한 병을 치료하는 치유력이 있다고 믿어지는 기이한 물건들이었다. 인기가 많았는데도 이런 민간요법은 전통적인 지혜와 위험한 사이비 의학 사이의 아슬아슬한 경계를 걷는 경우가 많았다. 이런 요법들은 의료 자원이 부족한 세상에서 건강을 간절히 찾던 정착민들의 모습을 보여 주었고, 치유에 대한 그들의 희망은 흔히 불확실함으로 가득한 길로 이어졌다."
+    },
+    {
+     "no": 15,
+     "points": 4,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word best fills the blank?",
+     "passage": "In rural Texas in the years leading up to the Civil War, settlers faced harsh living conditions where survival was a daily struggle. Life expectancy was short, typically ranging between thirty-five and fifty years, due to a variety of factors. Contaminated water, infectious disease, and the constant dangers of childbirth or even simple injuries made life __________. With professional medical help scarce and often unreliable, families were forced to adopt a do-it-yourself approach to healthcare, relying on their own resourcefulness and what little knowledge they could cobble together.\n\nEven when settlers sought professional help, the outcomes were often grim. Physicians, many of whom were minimally trained and sometimes battled personal demons like alcoholism, were ill-equipped to handle the realities of frontier medicine. Their medical arsenal was limited, ranging from rudimentary surgical knowledge to questionable treatments like “mercury purges.” More often than not, these methods proved ineffective or, in some cases, harmful, leaving patients with little hope for recovery.\n\nCompelled by necessity, settlers turned to home remedies and folk practices, though these too carried significant risks. Among the most unusual was the use of “mad stones” — peculiar objects believed to have curative powers, particularly for treating rabies and other similar ailments. Despite their popularity, these folk remedies often walked a fine line between traditional wisdom and dangerous quackery. They reflected the settlers’ desperate search for health in a world where medical resources were scarce, and their hope for healing often led them down a path fraught with uncertainty.",
+     "options": [
+      "contagious",
+      "uproarious",
+      "pernicious",
+      "lugubrious",
+      "precarious"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**precarious** — ‘위태로운, 불안정한’이라는 뜻이다. 오염된 물과 전염병, 출산의 위험이 삶을 위태롭게 만들었다는 말이다.",
+     "why": [
+      "① contagious — ‘전염되는’이라는 뜻이다. 삶이 전염된다는 말은 안 된다.",
+      "② uproarious — ‘시끄러운, 떠들썩한’이라는 뜻이다.",
+      "③ pernicious — ‘해로운, 치명적인’이라는 뜻이다. 삶이 해롭다는 말보다 삶이 위태롭다는 말이 더 맞는다.",
+      "④ lugubrious — ‘슬픈, 침울한’이라는 뜻이다."
+     ],
+     "trap": "‘오염된 물, 전염병, 출산이나 부상의 끊임없는 위험’이라는 말이 단서이다. 삶이 ‘위태로웠다’는 말이 되어야 한다.",
+     "trans": "남북 전쟁이 일어나기 전, 시골 텍사스의 정착민들은 생존이 매일의 싸움인 가혹한 생활 조건에 맞서야 했다. 기대 수명은 짧았고, 보통 35세에서 50세 사이였다. 여러 가지 이유 때문이었다. 오염된 물, 전염병, 출산이나 심지어 사소한 부상의 끊임없는 위험이 삶을 위태롭게 만들었다. 전문적인 의료 도움을 받기 어렵고 믿을 수 없는 경우가 많아서, 가족들은 스스로 해결하는 방식으로 의료를 해결해야 했다. 자기 꾀와 아는 지식을 조금 모아 쓰는 식이었다. 정착민들이 전문적인 도움을 구했을 때에도 결과는 흔히 암울했다. 의사들은 대개 훈련을 거의 받지 못했고, 때로 알코올 중독 같은 개인적인 악마와 싸우기도 해서, 개척지 의학의 현실을 감당할 준비가 되어 있지 않았다. 그들의 의료 도구는 제한적이었다. 초보적인 외과 지식에서부터 “수은 하제” 같은 의심스러운 치료까지 다양했다. 이런 방법들은 흔히 효과가 없었고, 어떤 경우에는 해로워서 환자들에게 회복의 희망을 거의 남기지 않았다. 어쩔 수 없이 정착민들은 가정 요법과 민간요법에 의지했지만, 이것들 역시 큰 위험을 안고 있었다. 가장 특이한 것 중 하나는 “광석”의 사용이었다. 광견병이나 다른 비슷한 병을 치료하는 치유력이 있다고 믿어지는 기이한 물건들이었다. 인기가 많았는데도 이런 민간요법은 전통적인 지혜와 위험한 사이비 의학 사이의 아슬아슬한 경계를 걷는 경우가 많았다. 이런 요법들은 의료 자원이 부족한 세상에서 건강을 간절히 찾던 정착민들의 모습을 보여 주었고, 치유에 대한 그들의 희망은 흔히 불확실함으로 가득한 길로 이어졌다."
+    }
+   ]
+  },
+  {
+   "label": "[16-18] 독해 · 새의 노래 (16~18번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 16,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the passage?",
+     "passage": "Urbanization has significantly influenced bird behavior, particularly altering birdsong as birds adapt to increasing noise levels. Over the past thirty years, researchers have documented changes in the songs of white-crowned sparrows in urban San Francisco. These changes reflect adaptations to persistent ambient noise from traffic, construction, and other human activities, highlighting broader implications for wildlife in human-altered landscapes.\n\nIn urban environments, birds that shift their vocalizations to higher frequencies can communicate more effectively amidst noise pollution, thereby improving their chances of survival and reproductive success. For white-crowned sparrows, the minimum frequency of their songs has risen over time, suggesting an evolutionary adjustment that allows their calls to stand out against the urban din. By contrast, in quieter rural areas, such adaptations are unnecessary, as evidenced by the stable song frequencies observed there. This phenomenon underscores the pressure for wildlife to adapt rapidly to human-driven environmental changes.\n\nThe study of the white-crowned sparrow exemplifies how even subtle shifts in human environments can profoundly influence animal behavior. This adaptation extends beyond individual survival; it also involves cultural transmission, as modified songs are passed down through generations, potentially giving rise to new dialects better suited to noisy urban life. The ongoing impact of urbanization on natural behaviors reveals the dynamic interplay between human activity and wildlife, emphasizing both the resilience of species and the challenges they face in an increasingly urbanized world.",
+     "options": [
+      "Singing in the City: How Urban Noise Affects Birdsong",
+      "Bird Behavior: A Study of Adaptation and Survival in the City",
+      "The Effects of Pollution on Wildlife: The Impact of Human Activity on Nature",
+      "Evolutionary Adaptations in Birds: How Species Change Over Time",
+      "The White-crowned Sparrow: A Common Urban Species"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Singing in the City: How Urban Noise Affects Birdsong** — 도시의 소음이 새의 노래에 어떤 영향을 주는지가 글의 중심이다.",
+     "why": [
+      "② Bird Behavior: A Study of Adaptation and Survival in the City — 새의 행동 일반이 아니라, 노래가 어떻게 바뀌는지가 주제이다.",
+      "③ The Effects of Pollution on Wildlife: The Impact of Human Activity on Nature — 오염 일반이 아니라, 소음이 노래에 미치는 영향이 주제이다.",
+      "④ Evolutionary Adaptations in Birds: How Species Change Over Time — 새가 시간이 지나며 어떻게 바뀌는지가 주제가 아니다. 도시 소음에 대한 노래의 변화가 주제이다.",
+      "⑤ The White-crowned Sparrow: A Common Urban Species — 흰관머리 참새 자체가 주제가 아니라, 그 참새의 노래 변화가 예시이다."
+     ],
+     "trap": "글은 도시 소음 때문에 새의 노래가 어떻게 바뀌었는지에 대한 이야기이다.",
+     "trans": "도시화는 새의 행동에 큰 영향을 미쳤는데, 특히 새들이 늘어나는 소음에 적응하면서 새의 노래가 바뀌었다. 지난 30년 동안 연구자들은 도시 샌프란시스코에 사는 흰관머리 참새들의 노래가 바뀐 것을 기록했다. 이런 변화는 교통, 건설, 다른 인간 활동에서 오는 지속적인 주변 소음에 적응한 것으로, 인간이 바꾼 환경에서 야생동물에게 미치는 더 넓은 의미를 보여 준다. 도시 환경에서는 소리를 더 높은 주파수로 바꾸는 새들이 소음 속에서도 더 잘 소통할 수 있어서, 생존하고 번식할 가능성이 커진다. 흰관머리 참새의 경우, 노래의 가장 낮은 주파수가 시간이 지나면서 올라갔는데, 이는 새들의 울음소리가 도시의 소음 속에서 두드러지게 하는 진화적 조정이라는 뜻이다. 반대로 조용한 시골에서는 이런 적응이 필요 없는데, 그곳에서는 안정된 노래 주파수가 관찰되기 때문이다. 이런 현상은 야생동물이 인간이 만든 환경 변화에 빠르게 적응해야 한다는 압박을 보여 준다. 흰관머리 참새 연구는 인간 환경의 작은 변화도 동물 행동에 깊은 영향을 줄 수 있다는 것을 보여 준다. 이런 적응은 개인의 생존을 넘어서, 바뀐 노래가 세대를 거쳐 전해지면서 시끄러운 도시 생활에 더 잘 맞는 새로운 방언이 생길 수도 있다는 문화적 전달까지 포함한다. 도시화가 자연스러운 행동에 미치는 지속적인 영향은 인간 활동과 야생동물 사이의 역동적인 상호작용을 보여 주며, 종의 회복력과 점점 더 도시화되는 세상에서 그들이 마주하는 어려움을 함께 강조한다."
+    },
+    {
+     "no": 17,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, what change has been observed in the songs of white-crowned sparrows in urban San Francisco?",
+     "passage": "Urbanization has significantly influenced bird behavior, particularly altering birdsong as birds adapt to increasing noise levels. Over the past thirty years, researchers have documented changes in the songs of white-crowned sparrows in urban San Francisco. These changes reflect adaptations to persistent ambient noise from traffic, construction, and other human activities, highlighting broader implications for wildlife in human-altered landscapes.\n\nIn urban environments, birds that shift their vocalizations to higher frequencies can communicate more effectively amidst noise pollution, thereby improving their chances of survival and reproductive success. For white-crowned sparrows, the minimum frequency of their songs has risen over time, suggesting an evolutionary adjustment that allows their calls to stand out against the urban din. By contrast, in quieter rural areas, such adaptations are unnecessary, as evidenced by the stable song frequencies observed there. This phenomenon underscores the pressure for wildlife to adapt rapidly to human-driven environmental changes.\n\nThe study of the white-crowned sparrow exemplifies how even subtle shifts in human environments can profoundly influence animal behavior. This adaptation extends beyond individual survival; it also involves cultural transmission, as modified songs are passed down through generations, potentially giving rise to new dialects better suited to noisy urban life. The ongoing impact of urbanization on natural behaviors reveals the dynamic interplay between human activity and wildlife, emphasizing both the resilience of species and the challenges they face in an increasingly urbanized world.",
+     "options": [
+      "The complexity of their songs has decreased.",
+      "The length of their songs has markedly shortened.",
+      "They have stopped using vocalizations altogether.",
+      "The minimum frequency of their songs has risen.",
+      "They have started mimicking traffic sounds."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**The minimum frequency of their songs has risen.** — 흰관머리 참새의 노래에서 가장 낮은 주파수가 시간이 지나면서 올라갔다고 했다.",
+     "why": [
+      "① The complexity of their songs has decreased. — 노래가 덜 복잡해졌다는 말은 지문에 없다.",
+      "② The length of their songs has markedly shortened. — 노래 길이가 눈에 띄게 짧아졌다는 말은 지문에 없다.",
+      "③ They have stopped using vocalizations altogether. — 소리를 내는 일을 아예 그만두었다는 말은 지문에 없다.",
+      "⑤ They have started mimicking traffic sounds. — 교통 소리를 흉내 내기 시작했다는 말은 지문에 없다."
+     ],
+     "trap": "‘the minimum frequency of their songs has risen’이라는 말이 그대로 나온다.",
+     "trans": "도시화는 새의 행동에 큰 영향을 미쳤는데, 특히 새들이 늘어나는 소음에 적응하면서 새의 노래가 바뀌었다. 지난 30년 동안 연구자들은 도시 샌프란시스코에 사는 흰관머리 참새들의 노래가 바뀐 것을 기록했다. 이런 변화는 교통, 건설, 다른 인간 활동에서 오는 지속적인 주변 소음에 적응한 것으로, 인간이 바꾼 환경에서 야생동물에게 미치는 더 넓은 의미를 보여 준다. 도시 환경에서는 소리를 더 높은 주파수로 바꾸는 새들이 소음 속에서도 더 잘 소통할 수 있어서, 생존하고 번식할 가능성이 커진다. 흰관머리 참새의 경우, 노래의 가장 낮은 주파수가 시간이 지나면서 올라갔는데, 이는 새들의 울음소리가 도시의 소음 속에서 두드러지게 하는 진화적 조정이라는 뜻이다. 반대로 조용한 시골에서는 이런 적응이 필요 없는데, 그곳에서는 안정된 노래 주파수가 관찰되기 때문이다. 이런 현상은 야생동물이 인간이 만든 환경 변화에 빠르게 적응해야 한다는 압박을 보여 준다. 흰관머리 참새 연구는 인간 환경의 작은 변화도 동물 행동에 깊은 영향을 줄 수 있다는 것을 보여 준다. 이런 적응은 개인의 생존을 넘어서, 바뀐 노래가 세대를 거쳐 전해지면서 시끄러운 도시 생활에 더 잘 맞는 새로운 방언이 생길 수도 있다는 문화적 전달까지 포함한다. 도시화가 자연스러운 행동에 미치는 지속적인 영향은 인간 활동과 야생동물 사이의 역동적인 상호작용을 보여 주며, 종의 회복력과 점점 더 도시화되는 세상에서 그들이 마주하는 어려움을 함께 강조한다."
+    },
+    {
+     "no": 18,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Based on the information in the passage, it can be inferred that if urban noise levels were significantly reduced, the songs of white-crowned sparrows in San Francisco would likely __________.",
+     "passage": "Urbanization has significantly influenced bird behavior, particularly altering birdsong as birds adapt to increasing noise levels. Over the past thirty years, researchers have documented changes in the songs of white-crowned sparrows in urban San Francisco. These changes reflect adaptations to persistent ambient noise from traffic, construction, and other human activities, highlighting broader implications for wildlife in human-altered landscapes.\n\nIn urban environments, birds that shift their vocalizations to higher frequencies can communicate more effectively amidst noise pollution, thereby improving their chances of survival and reproductive success. For white-crowned sparrows, the minimum frequency of their songs has risen over time, suggesting an evolutionary adjustment that allows their calls to stand out against the urban din. By contrast, in quieter rural areas, such adaptations are unnecessary, as evidenced by the stable song frequencies observed there. This phenomenon underscores the pressure for wildlife to adapt rapidly to human-driven environmental changes.\n\nThe study of the white-crowned sparrow exemplifies how even subtle shifts in human environments can profoundly influence animal behavior. This adaptation extends beyond individual survival; it also involves cultural transmission, as modified songs are passed down through generations, potentially giving rise to new dialects better suited to noisy urban life. The ongoing impact of urbanization on natural behaviors reveals the dynamic interplay between human activity and wildlife, emphasizing both the resilience of species and the challenges they face in an increasingly urbanized world.",
+     "options": [
+      "become much more complicated and various",
+      "gradually shift back towards lower frequencies",
+      "become measurably higher in frequency over time",
+      "remain unchanged due to the nature of evolution",
+      "disappear entirely as they would serve no purpose"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**gradually shift back towards lower frequencies** — 소음이 커지자 노래 주파수가 올라갔다고 했다. 소음이 줄면 다시 낮은 주파수 쪽으로 돌아갈 것이라고 추론할 수 있다.",
+     "why": [
+      "① become much more complicated and various — 노래가 훨씬 더 복잡하고 다양해진다는 말은 지문에 근거가 없다.",
+      "③ become measurably higher in frequency over time — 소음이 줄었는데 주파수가 더 올라간다는 말은 반대이다.",
+      "④ remain unchanged due to the nature of evolution — 진화의 본성 때문에 그대로 남는다는 말은 지문에 없다. 노래는 소음에 따라 바뀌었다고 했다.",
+      "⑤ disappear entirely as they would serve no purpose — 노래가 아예 사라진다는 말은 지문에 없다."
+     ],
+     "trap": "‘소음이 커지자 주파수가 올라갔다’는 말이 단서이다. 소음이 줄면 반대로 내려갈 것이다.",
+     "trans": "도시화는 새의 행동에 큰 영향을 미쳤는데, 특히 새들이 늘어나는 소음에 적응하면서 새의 노래가 바뀌었다. 지난 30년 동안 연구자들은 도시 샌프란시스코에 사는 흰관머리 참새들의 노래가 바뀐 것을 기록했다. 이런 변화는 교통, 건설, 다른 인간 활동에서 오는 지속적인 주변 소음에 적응한 것으로, 인간이 바꾼 환경에서 야생동물에게 미치는 더 넓은 의미를 보여 준다. 도시 환경에서는 소리를 더 높은 주파수로 바꾸는 새들이 소음 속에서도 더 잘 소통할 수 있어서, 생존하고 번식할 가능성이 커진다. 흰관머리 참새의 경우, 노래의 가장 낮은 주파수가 시간이 지나면서 올라갔는데, 이는 새들의 울음소리가 도시의 소음 속에서 두드러지게 하는 진화적 조정이라는 뜻이다. 반대로 조용한 시골에서는 이런 적응이 필요 없는데, 그곳에서는 안정된 노래 주파수가 관찰되기 때문이다. 이런 현상은 야생동물이 인간이 만든 환경 변화에 빠르게 적응해야 한다는 압박을 보여 준다. 흰관머리 참새 연구는 인간 환경의 작은 변화도 동물 행동에 깊은 영향을 줄 수 있다는 것을 보여 준다. 이런 적응은 개인의 생존을 넘어서, 바뀐 노래가 세대를 거쳐 전해지면서 시끄러운 도시 생활에 더 잘 맞는 새로운 방언이 생길 수도 있다는 문화적 전달까지 포함한다. 도시화가 자연스러운 행동에 미치는 지속적인 영향은 인간 활동과 야생동물 사이의 역동적인 상호작용을 보여 주며, 종의 회복력과 점점 더 도시화되는 세상에서 그들이 마주하는 어려움을 함께 강조한다."
+    }
+   ]
+  },
+  {
+   "label": "[19-21] 독해 · 먼지 (19~21번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 19,
+     "points": 2,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "What is the right word for the blank?",
+     "passage": "Dirt is something in the wrong place at the wrong time. Dirt disgusts us because it appears where it shouldn’t be — on the kitchen floor or under the bed. The very same objects (dust and grime) do not constitute dirt if they are in a different place. The meaning of dirt is dependent on its __________.\n\nMary Douglas, in her book Purity and Danger, examines the concept of dirt and pollution. She connects the dread of dirt to a fear of disorder. Removing dirt, on the other hand, is part of the establishment of an ordered environment. We make the environment conform to an idea, a sense of order. Dirt, she says, is “matter out of place,” a definition that suggests simultaneously some form of order and a contravention of that order. Dirt, by its very definition, depends on the preexistence of a system, a mode of classification. Douglas makes this point well: Shoes are not dirty in themselves, but it is dirty to place them on the dining table; food is not dirty in itself, but it is dirty to leave cooking utensils in the bedroom, or food bespattered on clothing; similarly, bathroom equipment in the drawing room; clothing lying on chairs; out-door things in-doors; upstairs things downstairs; underclothing appearing where over-clothing should be, and so on.\n\nDirt, then, is a mismatch of meanings — meanings that are erroneously positioned in relation to other things. Things that transgress become dirt — they are in the wrong place. Douglas’s discussion of “matter out of place” provides a useful analytical tool for decoding the reactions to transgressions. Beliefs about dirt and pollution relate to power relations in society as they delineate, in an ideological fashion, what is out of place. Those who can define what is out of place are those with the most power in society.",
+     "options": [
+      "location",
+      "territory",
+      "landscape",
+      "status",
+      "none of these"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**location** — ‘먼지의 뜻은 그 먼지의 위치에 달려 있다’는 말이다. 먼지는 ‘제자리에 있지 않은 물질’이라고 했다.",
+     "why": [
+      "② territory — ‘영토, 지역’이라는 뜻으로, ‘제자리에 있지 않다’는 말과 맞지 않는다.",
+      "③ landscape — ‘풍경, 경치’라는 뜻이다.",
+      "④ status — ‘지위, 상태’라는 뜻이다.",
+      "⑤ none of these — ①번이 맞으므로 답이 아니다."
+     ],
+     "trap": "‘Dirt is something in the wrong place(먼지는 잘못된 장소에 있는 것)’라는 첫 문장이 단서이다.",
+     "trans": "먼지는 잘못된 시간에 잘못된 장소에 있는 것이다. 먼지는 있어서는 안 될 곳에 나타나기 때문에 우리를 역겹게 한다. 부엌 바닥이나 침대 아래에 있을 때 말이다. 똑같은 물건들(먼지와 때)도 다른 장소에 있으면 먼지가 되지 않는다. 먼지의 뜻은 그 먼지의 __________에 달려 있다. 메리 더글러스는 『순수와 위험』이라는 책에서 먼지와 오염의 개념을 살펴본다. 그녀는 먼지에 대한 두려움을 무질서에 대한 두려움과 연결한다. 반대로 먼지를 치우는 것은 질서 있는 환경을 만드는 일의 일부이다. 우리는 환경을 생각과 질서의 느낌에 맞게 만든다. 먼지는, 그녀의 말에 따르면, “제자리에 있지 않은 물질”이다. 이 정의는 질서라는 어떤 형태와 그 질서에 대한 위반을 동시에 보여 준다. 먼지는 정의상 체계, 즉 분류 방식이 먼저 있어야 한다. 더글러스는 이 점을 잘 보여 준다. 신발 자체는 더럽지 않지만, 식탁 위에 신발을 두는 것은 더럽다. 음식 자체는 더럽지 않지만, 침실에서 요리 도구를 두거나 옷에 음식이 묻는 것은 더럽다. 마찬가지로 응접실에 있는 욕실 용품, 의자에 놓인 옷, 밖에 있어야 할 물건이 안에 있는 것, 위에 있어야 할 물건이 아래에 있는 것, 겉옷이 있어야 할 곳에 속옷이 나타나는 것 등등이 그렇다. 그러니 먼지는 뜻이 서로 맞지 않게 놓인 것이다. 경계를 넘는 것들은 먼지가 된다. 경계 안에 있지 않기 때문이다. 더글러스의 “제자리에 있지 않은 물질”에 대한 논의는 위반에 대한 반응을 해독하는 데 유용한 분석 도구를 제공한다. 먼지와 오염에 대한 믿음은 사회의 권력 관계와 관련이 있다. 무엇이 제자리에 있지 않은지를 이념적인 방식으로 그어 주기 때문이다. 무엇이 제자리에 있지 않은지를 정할 수 있는 사람들이 사회에서 가장 큰 권력을 가진 사람들이다."
+    },
+    {
+     "no": 20,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which statement is incorrect about dirt?",
+     "passage": "Dirt is something in the wrong place at the wrong time. Dirt disgusts us because it appears where it shouldn’t be — on the kitchen floor or under the bed. The very same objects (dust and grime) do not constitute dirt if they are in a different place. The meaning of dirt is dependent on its __________.\n\nMary Douglas, in her book Purity and Danger, examines the concept of dirt and pollution. She connects the dread of dirt to a fear of disorder. Removing dirt, on the other hand, is part of the establishment of an ordered environment. We make the environment conform to an idea, a sense of order. Dirt, she says, is “matter out of place,” a definition that suggests simultaneously some form of order and a contravention of that order. Dirt, by its very definition, depends on the preexistence of a system, a mode of classification. Douglas makes this point well: Shoes are not dirty in themselves, but it is dirty to place them on the dining table; food is not dirty in itself, but it is dirty to leave cooking utensils in the bedroom, or food bespattered on clothing; similarly, bathroom equipment in the drawing room; clothing lying on chairs; out-door things in-doors; upstairs things downstairs; underclothing appearing where over-clothing should be, and so on.\n\nDirt, then, is a mismatch of meanings — meanings that are erroneously positioned in relation to other things. Things that transgress become dirt — they are in the wrong place. Douglas’s discussion of “matter out of place” provides a useful analytical tool for decoding the reactions to transgressions. Beliefs about dirt and pollution relate to power relations in society as they delineate, in an ideological fashion, what is out of place. Those who can define what is out of place are those with the most power in society.",
+     "options": [
+      "Dirt reveals the underlying disorder in preexisting systems.",
+      "Dirt is a substance that is in the wrong place.",
+      "Dirt disgusts us because it is connected to a fear of disorder.",
+      "Things that violate boundaries become dirt.",
+      "Ideas about dirt are closely tied to societal power dynamics."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Dirt reveals the underlying disorder in preexisting systems.** — 지문은 먼지가 체계에 달려 있다고 했지, 먼지가 체계 속의 무질서를 드러낸다고 하지 않았다.",
+     "why": [
+      "② Dirt is a substance that is in the wrong place. — 먼지는 ‘제자리에 있지 않은 물질’이라고 했다.",
+      "③ Dirt disgusts us because it is connected to a fear of disorder. — 먼지에 대한 두려움을 무질서에 대한 두려움과 연결한다고 했다.",
+      "④ Things that violate boundaries become dirt. — 경계를 넘는 것들은 먼지가 된다고 했다.",
+      "⑤ Ideas about dirt are closely tied to societal power dynamics. — 먼지에 대한 믿음은 사회의 권력 관계와 관련이 있다고 했다."
+     ],
+     "trap": "‘체계가 먼저 있어야 한다’는 말과 ‘체계 속의 무질서를 드러낸다’는 말은 다르다. 먼지는 체계를 드러내는 것이 아니라, 체계 안에서 자리를 벗어난 것이다.",
+     "trans": "먼지는 잘못된 시간에 잘못된 장소에 있는 것이다. 먼지는 있어서는 안 될 곳에 나타나기 때문에 우리를 역겹게 한다. 부엌 바닥이나 침대 아래에 있을 때 말이다. 똑같은 물건들(먼지와 때)도 다른 장소에 있으면 먼지가 되지 않는다. 먼지의 뜻은 그 먼지의 위치에 달려 있다. 메리 더글러스는 『순수와 위험』이라는 책에서 먼지와 오염의 개념을 살펴본다. 그녀는 먼지에 대한 두려움을 무질서에 대한 두려움과 연결한다. 반대로 먼지를 치우는 것은 질서 있는 환경을 만드는 일의 일부이다. 우리는 환경을 생각과 질서의 느낌에 맞게 만든다. 먼지는, 그녀의 말에 따르면, “제자리에 있지 않은 물질”이다. 이 정의는 질서라는 어떤 형태와 그 질서에 대한 위반을 동시에 보여 준다. 먼지는 정의상 체계, 즉 분류 방식이 먼저 있어야 한다. 더글러스는 이 점을 잘 보여 준다. 신발 자체는 더럽지 않지만, 식탁 위에 신발을 두는 것은 더럽다. 음식 자체는 더럽지 않지만, 침실에서 요리 도구를 두거나 옷에 음식이 묻는 것은 더럽다. 마찬가지로 응접실에 있는 욕실 용품, 의자에 놓인 옷, 밖에 있어야 할 물건이 안에 있는 것, 위에 있어야 할 물건이 아래에 있는 것, 겉옷이 있어야 할 곳에 속옷이 나타나는 것 등등이 그렇다. 그러니 먼지는 뜻이 서로 맞지 않게 놓인 것이다. 경계를 넘는 것들은 먼지가 된다. 경계 안에 있지 않기 때문이다. 더글러스의 “제자리에 있지 않은 물질”에 대한 논의는 위반에 대한 반응을 해독하는 데 유용한 분석 도구를 제공한다. 먼지와 오염에 대한 믿음은 사회의 권력 관계와 관련이 있다. 무엇이 제자리에 있지 않은지를 이념적인 방식으로 그어 주기 때문이다. 무엇이 제자리에 있지 않은지를 정할 수 있는 사람들이 사회에서 가장 큰 권력을 가진 사람들이다."
+    },
+    {
+     "no": 21,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which statement is the author least likely to agree with?",
+     "passage": "Dirt is something in the wrong place at the wrong time. Dirt disgusts us because it appears where it shouldn’t be — on the kitchen floor or under the bed. The very same objects (dust and grime) do not constitute dirt if they are in a different place. The meaning of dirt is dependent on its __________.\n\nMary Douglas, in her book Purity and Danger, examines the concept of dirt and pollution. She connects the dread of dirt to a fear of disorder. Removing dirt, on the other hand, is part of the establishment of an ordered environment. We make the environment conform to an idea, a sense of order. Dirt, she says, is “matter out of place,” a definition that suggests simultaneously some form of order and a contravention of that order. Dirt, by its very definition, depends on the preexistence of a system, a mode of classification. Douglas makes this point well: Shoes are not dirty in themselves, but it is dirty to place them on the dining table; food is not dirty in itself, but it is dirty to leave cooking utensils in the bedroom, or food bespattered on clothing; similarly, bathroom equipment in the drawing room; clothing lying on chairs; out-door things in-doors; upstairs things downstairs; underclothing appearing where over-clothing should be, and so on.\n\nDirt, then, is a mismatch of meanings — meanings that are erroneously positioned in relation to other things. Things that transgress become dirt — they are in the wrong place. Douglas’s discussion of “matter out of place” provides a useful analytical tool for decoding the reactions to transgressions. Beliefs about dirt and pollution relate to power relations in society as they delineate, in an ideological fashion, what is out of place. Those who can define what is out of place are those with the most power in society.",
+     "options": [
+      "Gypsies are labeled deviant because their living spaces are identified as “disorderly.”",
+      "Graffiti is considered deviant because it is art placed where it should not be.",
+      "Place plays a significant role in the creation of norms of behavior.",
+      "The homeless are seen as abnormal because they lack conventional accommodations.",
+      "Hippies are disorderly and need help finding their place in society."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Hippies are disorderly and need help finding their place in society.** — 글쓴이는 ‘일탈’이라는 낙인이 장소에서 온다고 말하지, 히피들이 실제로 무질서하다고 말하지 않는다.",
+     "why": [
+      "① Gypsies are labeled deviant because their living spaces are identified as “disorderly.” — 집시들이 사는 곳이 ‘무질서하다’고 여겨져서 일탈자로 낙인찍힌다는 말은 글의 내용과 맞는다.",
+      "② Graffiti is considered deviant because it is art placed where it should not be. — 낙서는 있어서는 안 될 곳에 있는 예술이라 일탈로 여겨진다는 말은 글의 내용과 맞는다.",
+      "③ Place plays a significant role in the creation of norms of behavior. — 장소가 행동의 기준을 만드는 데 큰 역할을 한다는 말은 글의 중심 내용이다.",
+      "④ The homeless are seen as abnormal because they lack conventional accommodations. — 노숙자들이 일반적인 주거가 없어서 비정상적으로 보인다는 말은 글의 내용과 맞는다."
+     ],
+     "trap": "글쓴이는 ‘무질서하다’는 낙인이 사회에서 만들어진다고 말한다. 히피들이 실제로 무질서하다는 말은 글쓴이가 할 말이 아니다.",
+     "trans": "먼지는 잘못된 시간에 잘못된 장소에 있는 것이다. 먼지는 있어서는 안 될 곳에 나타나기 때문에 우리를 역겹게 한다. 부엌 바닥이나 침대 아래에 있을 때 말이다. 똑같은 물건들(먼지와 때)도 다른 장소에 있으면 먼지가 되지 않는다. 먼지의 뜻은 그 먼지의 위치에 달려 있다. 메리 더글러스는 『순수와 위험』이라는 책에서 먼지와 오염의 개념을 살펴본다. 그녀는 먼지에 대한 두려움을 무질서에 대한 두려움과 연결한다. 반대로 먼지를 치우는 것은 질서 있는 환경을 만드는 일의 일부이다. 우리는 환경을 생각과 질서의 느낌에 맞게 만든다. 먼지는, 그녀의 말에 따르면, “제자리에 있지 않은 물질”이다. 이 정의는 질서라는 어떤 형태와 그 질서에 대한 위반을 동시에 보여 준다. 먼지는 정의상 체계, 즉 분류 방식이 먼저 있어야 한다. 더글러스는 이 점을 잘 보여 준다. 신발 자체는 더럽지 않지만, 식탁 위에 신발을 두는 것은 더럽다. 음식 자체는 더럽지 않지만, 침실에서 요리 도구를 두거나 옷에 음식이 묻는 것은 더럽다. 마찬가지로 응접실에 있는 욕실 용품, 의자에 놓인 옷, 밖에 있어야 할 물건이 안에 있는 것, 위에 있어야 할 물건이 아래에 있는 것, 겉옷이 있어야 할 곳에 속옷이 나타나는 것 등등이 그렇다. 그러니 먼지는 뜻이 서로 맞지 않게 놓인 것이다. 경계를 넘는 것들은 먼지가 된다. 경계 안에 있지 않기 때문이다. 더글러스의 “제자리에 있지 않은 물질”에 대한 논의는 위반에 대한 반응을 해독하는 데 유용한 분석 도구를 제공한다. 먼지와 오염에 대한 믿음은 사회의 권력 관계와 관련이 있다. 무엇이 제자리에 있지 않은지를 이념적인 방식으로 그어 주기 때문이다. 무엇이 제자리에 있지 않은지를 정할 수 있는 사람들이 사회에서 가장 큰 권력을 가진 사람들이다."
+    }
+   ]
+  },
+  {
+   "label": "[22-23] 독해 · 기후 정의 (22~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 22,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the correct pair of words for the blanks in order.",
+     "passage": "I always think about climate justice as multitasking. We live in a time of multiple overlapping crises: we have a health emergency; we have a housing emergency; we have an inequality emergency; we have a racial injustice emergency; and we have a climate emergency, so we’re not going to get anywhere if we try to address them one at a time. We need responses that are truly __________. So how about, as we decarbonize and create a less polluted world, we also build a much fairer society on multiple fronts?\n\nMany environmentalists hear this and think: “Well, that sounds a lot harder than just implementing a carbon tax or switching to green energy.” And the argument we make in the climate justice movement is that what we’re trying to do is to build a power base that is invested in climate action. Because if you’re only talking about carbon, then anybody who has a more immediate emergency — whether it’s police violence, gender violence or housing precariousness - is going to think: “That’s a rich person problem. I’m focused on the daily emergency of staying alive.” But if you can connect the issues and show how climate action can create better jobs and redress gaping inequalities, and lower stress levels, then you start getting people’s attention and you build a broader __________ that is invested in getting climate policies passed.",
+     "options": [
+      "convivial — conclave",
+      "intersectional — constituency",
+      "refractory — constitution.",
+      "influential — convention",
+      "indispensable — confluence"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**intersectional — constituency** — 첫 번째 빈칸은 ‘교차하는’이라는 뜻의 intersectional, 두 번째 빈칸은 ‘지지 기반’이라는 뜻의 constituency가 와야 한다.",
+     "why": [
+      "① convivial — conclave — ‘즐거운’과 ‘비밀 회의’라는 뜻으로, 말이 맞지 않는다.",
+      "③ refractory — constitution. — ‘말을 안 듣는’과 ‘헌법’이라는 뜻으로, 말이 맞지 않는다.",
+      "④ influential — convention — ‘영향력 있는’과 ‘관습’이라는 뜻으로, 두 번째 빈칸에 ‘지지 기반’이라는 말이 와야 한다.",
+      "⑤ indispensable — confluence — ‘꼭 필요한’과 ‘합류’라는 뜻으로, 말이 맞지 않는다."
+     ],
+     "trap": "‘여러 위기가 겹친다’는 말이 첫 번째 빈칸의 단서이다. ‘교차하는’이라는 말이 와야 하고, 두 번째 빈칸에는 ‘기후 행동에 투자하는 지지 기반’이라는 말이 와야 한다.",
+     "trans": "나는 기후 정의를 늘 멀티태스킹으로 생각한다. 우리는 여러 위기가 겹치는 시대에 살고 있다. 건강 비상사태가 있고, 주거 비상사태가 있고, 불평등 비상사태가 있고, 인종 불의 비상사태가 있고, 기후 비상사태가 있다. 그러니 하나씩 해결하려고 하면 아무데도 가지 못할 것이다. 우리는 진짜로 __________인 대응이 필요하다. 탈탄소를 하고 오염이 덜한 세상을 만들면서, 여러 방면에서 훨씬 더 공정한 사회도 만들면 어떨까? 많은 환경운동가들은 이 말을 듣고 이렇게 생각한다. “글쎄, 그건 탄소세를 도입하거나 녹색 에너지로 바꾸는 것보다 훨씬 더 어려워 보이는데.” 그리고 기후 정의 운동에서 우리가 하는 주장은, 우리가 하려는 일이 기후 행동에 투자하는 권력 기반을 만드는 것이라는 점이다. 탄소에 대해서만 말하면, 더 급한 비상사태가 있는 사람은 누구나, 그것이 경찰 폭력이든, 성폭력, 주거 불안정이든, 이렇게 생각할 것이다. “그건 부자들의 문제야. 나는 살아남는다는 매일의 비상사태에 집중하고 있어.” 하지만 여러 문제를 연결하고 기후 행동이 더 좋은 일자리를 만들고, 커다란 불평등을 바로잡고, 스트레스 수준을 낮출 수 있다는 것을 보여 주면, 사람들의 관심을 끌기 시작하고 기후 정책을 통과시키는 데 투자하는 더 넓은 __________을 만들 수 있다."
+    },
+    {
+     "no": 23,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the passage?",
+     "passage": "I always think about climate justice as multitasking. We live in a time of multiple overlapping crises: we have a health emergency; we have a housing emergency; we have an inequality emergency; we have a racial injustice emergency; and we have a climate emergency, so we’re not going to get anywhere if we try to address them one at a time. We need responses that are truly __________. So how about, as we decarbonize and create a less polluted world, we also build a much fairer society on multiple fronts?\n\nMany environmentalists hear this and think: “Well, that sounds a lot harder than just implementing a carbon tax or switching to green energy.” And the argument we make in the climate justice movement is that what we’re trying to do is to build a power base that is invested in climate action. Because if you’re only talking about carbon, then anybody who has a more immediate emergency — whether it’s police violence, gender violence or housing precariousness - is going to think: “That’s a rich person problem. I’m focused on the daily emergency of staying alive.” But if you can connect the issues and show how climate action can create better jobs and redress gaping inequalities, and lower stress levels, then you start getting people’s attention and you build a broader __________ that is invested in getting climate policies passed.",
+     "options": [
+      "Combating Climate Change: Together with Social Justice",
+      "Multiple Crises in Our Time: Climate Change Comes First",
+      "Achieving Climate Justice: It is More than Just a Carbon Tax",
+      "Emergencies in Our Time: More Pressing than Ever",
+      "Climate Policies: Sustainable Jobs, Sustainable Future"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Combating Climate Change: Together with Social Justice** — 기후 변화와 사회 정의를 함께 해결하자는 이야기이다.",
+     "why": [
+      "② Multiple Crises in Our Time: Climate Change Comes First — 기후 변화가 먼저라는 말이 아니다. 여러 위기를 함께 해결하자는 말이다.",
+      "③ Achieving Climate Justice: It is More than Just a Carbon Tax — 탄소세만으로는 안 된다는 말이 나오긴 하지만, 글의 중심은 ‘사회 정의와 함께’라는 점이다.",
+      "④ Emergencies in Our Time: More Pressing than Ever — 비상사태가 그 어느 때보다 급하다는 것이 주제가 아니다.",
+      "⑤ Climate Policies: Sustainable Jobs, Sustainable Future — 지속 가능한 일자리와 미래가 주제가 아니라, 기후와 사회 정의를 함께 해결하자는 것이 주제이다."
+     ],
+     "trap": "‘탈탄소를 하면서 더 공정한 사회도 만들자’는 말이 글의 중심이다.",
+     "trans": "나는 기후 정의를 늘 멀티태스킹으로 생각한다. 우리는 여러 위기가 겹치는 시대에 살고 있다. 건강 비상사태가 있고, 주거 비상사태가 있고, 불평등 비상사태가 있고, 인종 불의 비상사태가 있고, 기후 비상사태가 있다. 그러니 하나씩 해결하려고 하면 아무데도 가지 못할 것이다. 우리는 진짜로 교차하는 대응이 필요하다. 탈탄소를 하고 오염이 덜한 세상을 만들면서, 여러 방면에서 훨씬 더 공정한 사회도 만들면 어떨까? 많은 환경운동가들은 이 말을 듣고 이렇게 생각한다. “글쎄, 그건 탄소세를 도입하거나 녹색 에너지로 바꾸는 것보다 훨씬 더 어려워 보이는데.” 그리고 기후 정의 운동에서 우리가 하는 주장은, 우리가 하려는 일이 기후 행동에 투자하는 권력 기반을 만드는 것이라는 점이다. 탄소에 대해서만 말하면, 더 급한 비상사태가 있는 사람은 누구나, 그것이 경찰 폭력이든, 성폭력, 주거 불안정이든, 이렇게 생각할 것이다. “그건 부자들의 문제야. 나는 살아남는다는 매일의 비상사태에 집중하고 있어.” 하지만 여러 문제를 연결하고 기후 행동이 더 좋은 일자리를 만들고, 커다란 불평등을 바로잡고, 스트레스 수준을 낮출 수 있다는 것을 보여 주면, 사람들의 관심을 끌기 시작하고 기후 정책을 통과시키는 데 투자하는 더 넓은 지지 기반을 만들 수 있다."
+    }
+   ]
+  },
+  {
+   "label": "[24-25] 독해 · 난징 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": null,
+     "stem": "Which underlined word is incorrect?",
+     "passage": "Several years before the Holocaust, which eventually [u]branded[/u] Western modernity as the distinctive bearer of collective trauma in the twentieth century, the most developed society outside the West had itself already [u]engaged[/u] in systematic atrocities. In early December 1937, invading Japanese soldiers slaughtered as many as 300,000 Chinese residents of Nanking, China. Under orders from the highest levels of the imperial government, they [u]turned[/u] out this massacre in six of the bloodiest weeks of modern history, without the technological aids later developed by the Nazis in their mass extermination of the Jews.\n\nIn contrast to the Nazi massacre, this Japanese atrocity was not hidden from the rest of the world. Indeed, it was carried out under the eyes of critical and highly articulate Western observers and reported upon massively by respected members of the world’s press. Yet, in the sixty years that have [u]elapsed[/u] since that time, the memorialization of the “Rape of Nanking” has never extended beyond the regional confines itself. The trauma contributed scarcely at all to the collective identity of the People’s Republic of China, let alone to the self-conception of the postwar democratic government of Japan.\n\nAs the most recent narrator of the massacre puts it, “Even by the standards of history’s most destructive war, the Rape of Nanking represents one of the worst instances of mass extermination.” Yet, though it became “the forgotten Holocaust of World War II,” and it remains an “obscure incident” today, the very existence of which is routinely and successfully [u]denied[/u] by some of Japan’s most powerful and esteemed public officials.",
+     "options": [
+      "branded",
+      "engaged",
+      "turned",
+      "elapsed",
+      "denied"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**turned** — ‘they turned out this massacre(그들은 이 대학살을 일으켰다)’는 말이 안 된다. ‘carried out(저질렀다)’이 와야 한다.",
+     "why": [
+      "① branded — ‘서양 근대를 ~라고 낙인찍었다’는 뜻으로 맞다.",
+      "② engaged — ‘조직적인 잔학 행위에 가담했다’는 뜻으로 맞다.",
+      "④ elapsed — ‘60년이 지났다’는 뜻으로 맞다.",
+      "⑤ denied — ‘그 존재를 부인한다’는 뜻으로 맞다."
+     ],
+     "trap": "‘turn out’은 ‘~이 되다, 나타나다’라는 뜻이다. 대학살을 ‘저질렀다’는 말은 ‘carried out’이다.",
+     "trans": "홀로코스트가 일어나기 몇 년 전, 홀로코스트는 결국 20세기에 집단적 외상의 독특한 짐을 지닌 존재로서 서양 근대를 낙인찍었지만, 서양 밖에서 가장 발달한 사회는 이미 조직적인 잔학 행위에 가담하고 있었다. 1937년 12월 초, 침략한 일본군 병사들은 중국 난징 주민 최대 30만 명을 학살했다. 제국 정부의 최고위층의 명령에 따라, 그들은 근대 역사상 가장 피비린내 나는 6주 동안 이 대학살을 저질렀는데, 나치가 유대인을 대량 학살할 때 나중에 개발한 기술적 도움을 받지 않고서였다. 나치의 대학살과 달리, 이 일본의 잔학 행위는 전 세계에 숨겨지지 않았다. 실제로 비판적이고 말을 잘하는 서양 관찰자들의 눈앞에서 자행되었고, 세계 언론의 존경받는 구성원들이 대대적으로 보도했다. 하지만 그때부터 60년이 지났는데도 “난징 대학살”에 대한 기억은 지역적인 경계 너머로 넓어진 적이 없다. 그 외상은 중화인민공화국의 집단 정체성에 거의 기여하지 않았고, 전후 일본 민주 정부의 자기 인식에는 더더욱 기여하지 않았다. 대학살에 대한 가장 최근의 서술자는 이렇게 말한다. “역사상 가장 파괴적인 전쟁의 기준에 비추어 보더라도, 난징 대학살은 대량 학살의 최악의 사례 중 하나이다.” 하지만 그것은 “제2차 세계대전의 잊힌 홀로코스트”가 되었고, 오늘날에도 “모호한 사건”으로 남아 있으며, 그 존재 자체가 일본의 가장 강력하고 존경받는 공직자들에 의해 일상적으로, 성공적으로 부인되고 있다.",
+     "marker_mode": true,
+     "letter_only": false
+    },
+    {
+     "no": 25,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the passage mainly about?",
+     "passage": "Several years before the Holocaust, which eventually [u]branded[/u] Western modernity as the distinctive bearer of collective trauma in the twentieth century, the most developed society outside the West had itself already [u]engaged[/u] in systematic atrocities. In early December 1937, invading Japanese soldiers slaughtered as many as 300,000 Chinese residents of Nanking, China. Under orders from the highest levels of the imperial government, they [u]turned[/u] out this massacre in six of the bloodiest weeks of modern history, without the technological aids later developed by the Nazis in their mass extermination of the Jews.\n\nIn contrast to the Nazi massacre, this Japanese atrocity was not hidden from the rest of the world. Indeed, it was carried out under the eyes of critical and highly articulate Western observers and reported upon massively by respected members of the world’s press. Yet, in the sixty years that have [u]elapsed[/u] since that time, the memorialization of the “Rape of Nanking” has never extended beyond the regional confines itself. The trauma contributed scarcely at all to the collective identity of the People’s Republic of China, let alone to the self-conception of the postwar democratic government of Japan.\n\nAs the most recent narrator of the massacre puts it, “Even by the standards of history’s most destructive war, the Rape of Nanking represents one of the worst instances of mass extermination.” Yet, though it became “the forgotten Holocaust of World War II,” and it remains an “obscure incident” today, the very existence of which is routinely and successfully [u]denied[/u] by some of Japan’s most powerful and esteemed public officials.",
+     "options": [
+      "the Rape of Nanking as an instance of genocide",
+      "Japanese atrocities in Nanking during World War II",
+      "the forgotten cause of history’s most destructive war",
+      "contrasting responses to World War II collective traumas",
+      "the banality of evil found both in Nazi and Japanese atrocities"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**contrasting responses to World War II collective traumas** — 홀로코스트와 난징 대학살에 대한 세상의 반응이 어떻게 달랐는지가 글의 중심이다.",
+     "why": [
+      "① the Rape of Nanking as an instance of genocide — 난징 대학살이 집단 학살의 한 예라는 말이 글 전체의 주제가 아니다.",
+      "② Japanese atrocities in Nanking during World War II — 일본의 잔학 행위 자체가 주제가 아니라, 그에 대한 반응이 주제이다.",
+      "③ the forgotten cause of history’s most destructive war — 잊힌 원인이 주제가 아니다.",
+      "⑤ the banality of evil found both in Nazi and Japanese atrocities — 나치와 일본의 잔학 행위 모두에서 보이는 악의 평범함이 주제가 아니다."
+     ],
+     "trap": "‘홀로코스트는 서양 근대를 낙인찍었지만, 난징 대학살은 기억되지 않았다’는 대조가 글의 중심이다.",
+     "trans": "홀로코스트가 일어나기 몇 년 전, 홀로코스트는 결국 20세기에 집단적 외상의 독특한 짐을 지닌 존재로서 서양 근대를 낙인찍었지만, 서양 밖에서 가장 발달한 사회는 이미 조직적인 잔학 행위에 가담하고 있었다. 1937년 12월 초, 침략한 일본군 병사들은 중국 난징 주민 최대 30만 명을 학살했다. 제국 정부의 최고위층의 명령에 따라, 그들은 근대 역사상 가장 피비린내 나는 6주 동안 이 대학살을 저질렀는데, 나치가 유대인을 대량 학살할 때 나중에 개발한 기술적 도움을 받지 않고서였다. 나치의 대학살과 달리, 이 일본의 잔학 행위는 전 세계에 숨겨지지 않았다. 실제로 비판적이고 말을 잘하는 서양 관찰자들의 눈앞에서 자행되었고, 세계 언론의 존경받는 구성원들이 대대적으로 보도했다. 하지만 그때부터 60년이 지났는데도 “난징 대학살”에 대한 기억은 지역적인 경계 너머로 넓어진 적이 없다. 그 외상은 중화인민공화국의 집단 정체성에 거의 기여하지 않았고, 전후 일본 민주 정부의 자기 인식에는 더더욱 기여하지 않았다. 대학살에 대한 가장 최근의 서술자는 이렇게 말한다. “역사상 가장 파괴적인 전쟁의 기준에 비추어 보더라도, 난징 대학살은 대량 학살의 최악의 사례 중 하나이다.” 하지만 그것은 “제2차 세계대전의 잊힌 홀로코스트”가 되었고, 오늘날에도 “모호한 사건”으로 남아 있으며, 그 존재 자체가 일본의 가장 강력하고 존경받는 공직자들에 의해 일상적으로, 성공적으로 부인되고 있다."
+    }
+   ]
+  },
+  {
+   "label": "[26-27] 독해 · 무척추동물 (26~27번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 26,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which statement is incorrect?",
+     "passage": "Invertebrates are animals that do not have a backbone. Although many of them are small and therefore easily overlooked, they are immensely varied and wide-spread, accounting for about 97 percent of all known animal species. While vertebrates form a single phylum, invertebrates are an informal collection of more than 30, and the members of just one phylum — the arthropods — probably outnumber all other animals on earth. Invertebrates are found in every conceivable type of habitat, but they are most plentiful in the oceans, which is where animal life first arose. Invertebrates were the first animals to evolve, although exactly how this happened is not yet known. There is little doubt that their ancestors were single-celled, food-eating microorganisms, similar to extant protozoans, and many biologists think that at some point, groups of these began to form permanent symbiotic partnerships. When this occurred, animal life began.",
+     "options": [
+      "The arthropods are possibly the most numerous creature on Earth.",
+      "The number of invertebrates greatly exceeds that of vertebrates.",
+      "The progenitors of invertebrates were likely single-celled.",
+      "The invertebrates can be found all over the planet.",
+      "The protozoans were the first living creatures."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**The protozoans were the first living creatures.** — 원생동물은 무척추동물의 조상과 비슷한 단세포 미생물이라고 했지, 최초의 생명체라고 하지 않았다.",
+     "why": [
+      "① The arthropods are possibly the most numerous creature on Earth. — 절지동물이 지구상의 다른 모든 동물보다 많을 수 있다고 했다.",
+      "② The number of invertebrates greatly exceeds that of vertebrates. — 무척추동물이 알려진 동물 종의 약 97퍼센트를 차지한다고 했다.",
+      "③ The progenitors of invertebrates were likely single-celled. — 무척추동물의 조상은 단세포였다고 했다.",
+      "④ The invertebrates can be found all over the planet. — 무척추동물은 상상할 수 있는 모든 종류의 서식지에서 발견된다고 했다."
+     ],
+     "trap": "‘무척추동물이 가장 먼저 진화한 동물이다’는 말과 ‘원생동물이 최초의 생명체이다’는 말은 다르다. 원생동물은 조상과 ‘비슷한’ 존재일 뿐이다.",
+     "trans": "무척추동물은 등뼈가 없는 동물이다. 그들 중 많은 수가 작아서 쉽게 간과되지만, 엄청나게 다양하고 널리 퍼져 있으며, 알려진 모든 동물 종의 약 97퍼센트를 차지한다. 척추동물이 하나의 문을 이루는 반면, 무척추동물은 30개가 넘는 문의 비공식적인 모음이고, 그중 단 하나의 문, 즉 절지동물의 구성원만으로도 지구상의 다른 모든 동물을 합친 것보다 많을 수 있다. 무척추동물은 상상할 수 있는 모든 종류의 서식지에서 발견되지만, 바다에서 가장 풍부한데, 그곳이 동물 생명이 처음 생겨난 곳이다. 무척추동물은 가장 먼저 진화한 동물이었다. 정확히 어떻게 일어났는지는 아직 알려지지 않았다. 그들의 조상이 단세포의, 음식을 먹는 미생물이었고, 현존하는 원생동물과 비슷했다는 점에는 의심의 여지가 거의 없으며, 많은 생물학자들은 어느 시점에 이들의 집단이 영구적인 공생 관계를 맺기 시작했다고 생각한다. 그런 일이 일어나자 동물 생명이 시작되었다."
+    },
+    {
+     "no": 27,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which can be inferred from the passage?",
+     "passage": "Invertebrates are animals that do not have a backbone. Although many of them are small and therefore easily overlooked, they are immensely varied and wide-spread, accounting for about 97 percent of all known animal species. While vertebrates form a single phylum, invertebrates are an informal collection of more than 30, and the members of just one phylum — the arthropods — probably outnumber all other animals on earth. Invertebrates are found in every conceivable type of habitat, but they are most plentiful in the oceans, which is where animal life first arose. Invertebrates were the first animals to evolve, although exactly how this happened is not yet known. There is little doubt that their ancestors were single-celled, food-eating microorganisms, similar to extant protozoans, and many biologists think that at some point, groups of these began to form permanent symbiotic partnerships. When this occurred, animal life began.",
+     "options": [
+      "Vertebrates once greatly outnumbered invertebrates.",
+      "Symbiosis among microorganisms produced invertebrates.",
+      "Invertebrates only survive in specialized habitats.",
+      "Many invertebrates are on the road to becoming extinct.",
+      "The vertebrates gave rise to the first invertebrates."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**Symbiosis among microorganisms produced invertebrates.** — 미생물 집단이 영구적인 공생 관계를 맺기 시작하자 동물 생명이 시작되었다고 했다.",
+     "why": [
+      "① Vertebrates once greatly outnumbered invertebrates. — 척추동물이 한때 무척추동물보다 훨씬 많았다는 말은 지문에 없다.",
+      "③ Invertebrates only survive in specialized habitats. — 무척추동물은 특별한 서식지에서만 산다는 말과 반대이다. 모든 종류의 서식지에서 발견된다고 했다.",
+      "④ Many invertebrates are on the road to becoming extinct. — 많은 무척추동물이 멸종 위기에 있다는 말은 지문에 없다.",
+      "⑤ The vertebrates gave rise to the first invertebrates. — 척추동물이 최초의 무척추동물을 낳았다는 말과 반대이다. 무척추동물이 먼저 진화했다고 했다."
+     ],
+     "trap": "‘공생 관계를 맺기 시작하자 동물 생명이 시작되었다’는 말이 단서이다.",
+     "trans": "무척추동물은 등뼈가 없는 동물이다. 그들 중 많은 수가 작아서 쉽게 간과되지만, 엄청나게 다양하고 널리 퍼져 있으며, 알려진 모든 동물 종의 약 97퍼센트를 차지한다. 척추동물이 하나의 문을 이루는 반면, 무척추동물은 30개가 넘는 문의 비공식적인 모음이고, 그중 단 하나의 문, 즉 절지동물의 구성원만으로도 지구상의 다른 모든 동물을 합친 것보다 많을 수 있다. 무척추동물은 상상할 수 있는 모든 종류의 서식지에서 발견되지만, 바다에서 가장 풍부한데, 그곳이 동물 생명이 처음 생겨난 곳이다. 무척추동물은 가장 먼저 진화한 동물이었다. 정확히 어떻게 일어났는지는 아직 알려지지 않았다. 그들의 조상이 단세포의, 음식을 먹는 미생물이었고, 현존하는 원생동물과 비슷했다는 점에는 의심의 여지가 거의 없으며, 많은 생물학자들은 어느 시점에 이들의 집단이 영구적인 공생 관계를 맺기 시작했다고 생각한다. 그런 일이 일어나자 동물 생명이 시작되었다."
+    }
+   ]
+  },
+  {
+   "label": "[28-30] 독해 · 허니웰 (28~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 28,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the passage?",
+     "passage": "In the late 1960s, when computers were used almost exclusively in scientific or industrial applications, Honeywell offered an audacious new vision to the world. The Honeywell Kitchen Computer, priced at a staggering $10,600, was advertised as a “recipe selector” and held up as being every futuristic homemaker’s dream.\n\nThe reality, however, was less “space age” and more “marketing stunt.” This computer was never meant for mass production, but rather to gauge consumer interest in something entirely new: home computing. Despite minimal sales and it being very impractical, the Kitchen Computer sparked something bigger.\n\nTech visionaries like Gordon Bell saw it as a beacon, their imaginations ignited by the potential of computers in everyday life. They envisioned homes transformed by learning, organization, entertainment, and even automation. Though Honeywell’s Kitchen Computer flopped commercially, it represented a crucial turning point.",
+     "options": [
+      "The Honeywell Kitchen Computer: A Marketing Stunt That Inspired a Revolution",
+      "The Kitchen Computer: A Pioneer of Culinary Automation",
+      "A Technological Breakthrough: The Kitchen Computer’s Impact on Food Preparation",
+      "The Kitchen Computer: A Potent Symbol of 1960s Optimism",
+      "Honeywell’s Bold Gamble: Bringing Mainframe Power to the Home at a Fair Price"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**The Honeywell Kitchen Computer: A Marketing Stunt That Inspired a Revolution** — 키친 컴퓨터는 ‘마케팅 쇼’였지만, 더 큰 변화를 촉발했다는 이야기이다.",
+     "why": [
+      "② The Kitchen Computer: A Pioneer of Culinary Automation — 요리 자동화의 선구자가 주제가 아니다.",
+      "③ A Technological Breakthrough: The Kitchen Computer’s Impact on Food Preparation — 음식 준비에 미친 영향이 주제가 아니다.",
+      "④ The Kitchen Computer: A Potent Symbol of 1960s Optimism — 1960년대 낙관주의의 상징이 주제가 아니다.",
+      "⑤ Honeywell’s Bold Gamble: Bringing Mainframe Power to the Home at a Fair Price — 메인프레임의 힘을 집으로 가져왔다는 말이 아니다. 가격이 10,600달러로 비쌌다고 했다."
+     ],
+     "trap": "‘마케팅 쇼’라는 말과 ‘더 큰 것을 촉발했다’는 말이 제목의 핵심이다.",
+     "trans": "1960년대 후반, 컴퓨터가 거의 과학이나 산업에만 쓰이던 시절, 허니웰은 세상에 대담한 새로운 비전을 내놓았다. 10,600달러라는 엄청난 가격의 허니웰 키친 컴퓨터는 “레시피 선택기”로 광고되었고, 모든 미래적인 주부의 꿈인 것처럼 내세워졌다. 하지만 현실은 “우주 시대”라기보다 “마케팅 쇼”에 가까웠다. 이 컴퓨터는 대량 생산을 위한 것이 아니었다. 완전히 새로운 것, 즉 가정용 컴퓨터에 대한 소비자의 관심을 가늠하기 위한 것이었다. 판매량이 적었고 무척 비실용적이었는데도, 키친 컴퓨터는 더 큰 것을 촉발했다. 고든 벨 같은 기술 선구자들은 이를 등대로 보았고, 일상생활에서 컴퓨터가 가진 가능성에 상상력이 불붙었다. 그들은 학습, 정리, 오락, 심지어 자동화로 바뀐 집을 상상했다. 허니웰의 키친 컴퓨터는 상업적으로 실패했지만, 중요한 전환점을 보여 주었다."
+    },
+    {
+     "no": 29,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What can be inferred from the passage?",
+     "passage": "In the late 1960s, when computers were used almost exclusively in scientific or industrial applications, Honeywell offered an audacious new vision to the world. The Honeywell Kitchen Computer, priced at a staggering $10,600, was advertised as a “recipe selector” and held up as being every futuristic homemaker’s dream.\n\nThe reality, however, was less “space age” and more “marketing stunt.” This computer was never meant for mass production, but rather to gauge consumer interest in something entirely new: home computing. Despite minimal sales and it being very impractical, the Kitchen Computer sparked something bigger.\n\nTech visionaries like Gordon Bell saw it as a beacon, their imaginations ignited by the potential of computers in everyday life. They envisioned homes transformed by learning, organization, entertainment, and even automation. Though Honeywell’s Kitchen Computer flopped commercially, it represented a crucial turning point.",
+     "options": [
+      "The Kitchen Computer inspired Gordon Bell to invent the first true home computer.",
+      "The Kitchen Computer “marketing stunt” severely damaged Honeywell’s reputation.",
+      "Honeywell lost a lot of money manufacturing and promoting the Kitchen Computer.",
+      "Honeywell never expected that the “space aged” Kitchen Computer would sell well.",
+      "Gordon Bell believed that Honeywell compromised his vision of home computing."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Honeywell never expected that the “space aged” Kitchen Computer would sell well.** — 이 컴퓨터는 대량 생산을 위한 것이 아니라, 소비자의 관심을 가늠하기 위한 것이었다고 했다.",
+     "why": [
+      "① The Kitchen Computer inspired Gordon Bell to invent the first true home computer. — 고든 벨이 첫 번째 진짜 가정용 컴퓨터를 만들었다는 말은 지문에 없다.",
+      "② The Kitchen Computer “marketing stunt” severely damaged Honeywell’s reputation. — 마케팅 쇼가 허니웰의 평판을 크게 해쳤다는 말은 지문에 없다.",
+      "③ Honeywell lost a lot of money manufacturing and promoting the Kitchen Computer. — 허니웰이 돈을 많이 잃었다는 말은 지문에 없다.",
+      "⑤ Gordon Bell believed that Honeywell compromised his vision of home computing. — 고든 벨이 허니웰이 자신의 비전을 훼손했다고 믿었다는 말은 지문에 없다."
+     ],
+     "trap": "‘대량 생산을 위한 것이 아니라, 관심을 가늠하기 위한 것이었다’는 말이 단서이다. 잘 팔릴 거라고 기대하지 않았다는 뜻이다.",
+     "trans": "1960년대 후반, 컴퓨터가 거의 과학이나 산업에만 쓰이던 시절, 허니웰은 세상에 대담한 새로운 비전을 내놓았다. 10,600달러라는 엄청난 가격의 허니웰 키친 컴퓨터는 “레시피 선택기”로 광고되었고, 모든 미래적인 주부의 꿈인 것처럼 내세워졌다. 하지만 현실은 “우주 시대”라기보다 “마케팅 쇼”에 가까웠다. 이 컴퓨터는 대량 생산을 위한 것이 아니었다. 완전히 새로운 것, 즉 가정용 컴퓨터에 대한 소비자의 관심을 가늠하기 위한 것이었다. 판매량이 적었고 무척 비실용적이었는데도, 키친 컴퓨터는 더 큰 것을 촉발했다. 고든 벨 같은 기술 선구자들은 이를 등대로 보았고, 일상생활에서 컴퓨터가 가진 가능성에 상상력이 불붙었다. 그들은 학습, 정리, 오락, 심지어 자동화로 바뀐 집을 상상했다. 허니웰의 키친 컴퓨터는 상업적으로 실패했지만, 중요한 전환점을 보여 주었다."
+    },
+    {
+     "no": 30,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "From the direction of the last paragraph, what is likely to follow?",
+     "passage": "In the late 1960s, when computers were used almost exclusively in scientific or industrial applications, Honeywell offered an audacious new vision to the world. The Honeywell Kitchen Computer, priced at a staggering $10,600, was advertised as a “recipe selector” and held up as being every futuristic homemaker’s dream.\n\nThe reality, however, was less “space age” and more “marketing stunt.” This computer was never meant for mass production, but rather to gauge consumer interest in something entirely new: home computing. Despite minimal sales and it being very impractical, the Kitchen Computer sparked something bigger.\n\nTech visionaries like Gordon Bell saw it as a beacon, their imaginations ignited by the potential of computers in everyday life. They envisioned homes transformed by learning, organization, entertainment, and even automation. Though Honeywell’s Kitchen Computer flopped commercially, it represented a crucial turning point.",
+     "options": [
+      "An example of the Kitchen Computer sparking innovation",
+      "A description of how Honeywell recovered its reputation",
+      "An argument in support of the importance of Gordon Bell",
+      "A comparison of the Kitchen Computers to similar devices",
+      "An opinion against “marketing stunts” and sales gimmicks."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**An example of the Kitchen Computer sparking innovation** — 마지막 단락은 키친 컴퓨터가 ‘더 큰 것을 촉발했다’고 했다. 뒤에는 혁신을 촉발한 예가 나올 것이다.",
+     "why": [
+      "② A description of how Honeywell recovered its reputation — 허니웰이 평판을 회복했다는 말이 뒤에 나올 근거가 없다.",
+      "③ An argument in support of the importance of Gordon Bell — 고든 벨의 중요성을 옹호하는 말이 뒤에 나올 근거가 없다.",
+      "④ A comparison of the Kitchen Computers to similar devices — 비슷한 기기와의 비교가 뒤에 나올 근거가 없다.",
+      "⑤ An opinion against “marketing stunts” and sales gimmicks. — 마케팅 쇼에 반대하는 의견이 뒤에 나올 근거가 없다. 오히려 마케팅 쇼가 혁신을 촉발했다고 했다."
+     ],
+     "trap": "‘더 큰 것을 촉발했다’는 말과 ‘상상력이 불붙었다’는 말이 단서이다. 뒤에는 촉발된 혁신의 예가 나올 것이다.",
+     "trans": "1960년대 후반, 컴퓨터가 거의 과학이나 산업에만 쓰이던 시절, 허니웰은 세상에 대담한 새로운 비전을 내놓았다. 10,600달러라는 엄청난 가격의 허니웰 키친 컴퓨터는 “레시피 선택기”로 광고되었고, 모든 미래적인 주부의 꿈인 것처럼 내세워졌다. 하지만 현실은 “우주 시대”라기보다 “마케팅 쇼”에 가까웠다. 이 컴퓨터는 대량 생산을 위한 것이 아니었다. 완전히 새로운 것, 즉 가정용 컴퓨터에 대한 소비자의 관심을 가늠하기 위한 것이었다. 판매량이 적었고 무척 비실용적이었는데도, 키친 컴퓨터는 더 큰 것을 촉발했다. 고든 벨 같은 기술 선구자들은 이를 등대로 보았고, 일상생활에서 컴퓨터가 가진 가능성에 상상력이 불붙었다. 그들은 학습, 정리, 오락, 심지어 자동화로 바뀐 집을 상상했다. 허니웰의 키친 컴퓨터는 상업적으로 실패했지만, 중요한 전환점을 보여 주었다."
+    }
+   ]
+  }
+ ]
+}

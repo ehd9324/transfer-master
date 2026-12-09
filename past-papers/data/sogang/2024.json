@@ -1,0 +1,949 @@
+{
+ "school": "sogang",
+ "schoolKo": "서강대",
+ "year": 2024,
+ "kind": "real",
+ "total": 30,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "1~4번 2점, 5~10번 3점, 11~13번 4점, 14번 3점, 15번 3점, 16번 4점, 17번 3점, 18번 4점, 19번 3점, 20~24번 4점, 25번 3점, 26번 3점, 27~30번 4점 = 100점 (각 문항 뒤 [n점] 표기 기준)",
+ "source": "커뮤니티 자료(비공식)",
+ "sourceDetail": "별편입멘토 블로그(utws.tistory.com/313) 첨부 2024학년도 서강대학교 2차 문제지(5쪽, 30문항/60분). 서강대 입학처는 편입 기출문제를 제공하지 않음(공식 FAQ 명시).",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 블로그(utws.tistory.com/313) 첨부 '2024학년도 서강대 편입영어-2차 정답' — 커뮤니티 정답표(정답 번호만, 해설 없음), 비공식.",
+ "variant": "2차(학사편입 차시)",
+ "blocks": [
+  {
+   "label": "[01-04] 문법 빈칸 (1~4번)",
+   "kind": "grammar_blank",
+   "kind_label": "문법 빈칸",
+   "part": "문법",
+   "points": 2,
+   "instr": "Choose the answer that makes the best sense grammatically.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "grammar_blank",
+     "part": "문법",
+     "text": "A: What did the teacher discuss at the beginning of today’s class?\nB: She explained __________, so we’d understand exactly what’s required.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "us the presentation project",
+      "presentation the project to us",
+      "the presentation project to us",
+      "us the presentation to project",
+      "the project to presentation to us"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**the presentation project to us** — ‘우리에게 발표 프로젝트를 설명했다’는 뜻으로, explain + 목적어 + to + 상대가 와야 한다.",
+     "why": [
+      "① us the presentation project — explain 뒤에 사람 목적어와 사물 목적어를 바로 붙이는 이중 목적어 구문이 되지 않는다.",
+      "② presentation the project to us — ‘presentation the project’라는 말이 말이 안 된다.",
+      "④ us the presentation to project — ‘to project’는 말이 안 되고, 어순도 맞지 않는다.",
+      "⑤ the project to presentation to us — ‘to presentation’은 말이 안 된다."
+     ],
+     "trap": "explain은 ‘~에게 ~을 설명하다’일 때 explain + 사물 + to + 사람 순서이다. tell과 다르다.",
+     "trans": "A: 오늘 수업 시작할 때 선생님이 뭐에 대해 말씀하셨어? B: 선생님이 우리에게 발표 프로젝트를 설명해 주셨어. 그래서 우리가 정확히 뭘 해야 하는지 알 수 있었어."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "grammar_blank",
+     "part": "문법",
+     "text": "Historian Caroline Ware argued in her book Greenwich Village that American culture __________ a major transformation by 1915.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "is undergone",
+      "undergo",
+      "is undergoing",
+      "had undergone",
+      "be undergoing"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**had undergone** — ‘1915년까지 이미 큰 변화를 겪었다’는 뜻으로, 과거의 한 시점보다 먼저 일어난 일이므로 과거완료가 와야 한다.",
+     "why": [
+      "① is undergone — undergo는 ‘겪다’라는 뜻의 능동 동사라 수동태가 될 수 없다.",
+      "② undergo — 과거의 일을 말하는데 현재형이라 시제가 맞지 않는다.",
+      "③ is undergoing — ‘지금 겪고 있다’는 현재 진행형이라 1915년이라는 과거와 맞지 않는다.",
+      "⑤ be undergoing — be동사가 없어 문장이 되지 않는다."
+     ],
+     "trap": "‘by 1915(1915년까지)’라는 말이 단서이다. 그 시점보다 먼저 끝난 일이므로 과거완료이다.",
+     "trans": "역사학자 캐럴라인 웨어는 자신의 책 『그리니치 빌리지』에서 미국 문화가 1915년까지 큰 변화를 겪었다고 주장했다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "grammar_blank",
+     "part": "문법",
+     "text": "While it was clear that an explosion had taken place in the library’s basement, no one was sure __________ it happened, there being no clues anywhere to be found.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "that",
+      "which",
+      "how",
+      "whenever",
+      "what"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**how** — ‘어떻게 일어났는지 아무도 몰랐다’는 뜻이다. 방법이 궁금한 것이다.",
+     "why": [
+      "① that — ‘그것이 일어났다는 것을 몰랐다’는 말이 되어 문장이 어색하다.",
+      "② which — ‘어느 것’이라는 뜻이라 ‘어떻게’와 맞지 않는다.",
+      "④ whenever — ‘언제든지’라는 뜻이라 ‘어떻게’와 맞지 않는다.",
+      "⑤ what — ‘무엇이 일어났는지’가 아니라 ‘어떻게 일어났는지’가 궁금한 것이다. 폭발이 일어난 것은 이미 알았다."
+     ],
+     "trap": "폭발이 일어났다는 것은 이미 분명하다. 모르는 것은 ‘어떻게’ 일어났는지이다.",
+     "trans": "도서관 지하실에서 폭발이 일어났다는 것은 분명했지만, 어디에도 단서가 없어서 어떻게 일어났는지 아무도 몰랐다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "grammar_blank",
+     "part": "문법",
+     "text": "It is required that all employees __________ in their uniforms by 6:30 a.m., prepared to begin work.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "are dressing",
+      "will be dressed",
+      "be dressed",
+      "dressing",
+      "having dressed"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**be dressed** — ‘It is required that ~’ 뒤에는 (should) + 동사원형이 온다. ‘제복을 입고 있어야 한다’는 뜻으로 수동태 be dressed가 와야 한다.",
+     "why": [
+      "① are dressing — ‘입고 있다’는 진행형이라 요구를 나타내는 that절에 맞지 않는다.",
+      "② will be dressed — will이 들어가면 요구의 말이 되지 않는다.",
+      "④ dressing — 동사원형이 아니라 현재분사라 that절의 동사가 될 수 없다.",
+      "⑤ having dressed — ‘입은 뒤에’라는 분사라 that절의 동사가 될 수 없다."
+     ],
+     "trap": "‘It is required that ~’는 요구를 나타내는 말이므로 동사원형이 온다. ‘입다’는 수동태가 되어야 한다.",
+     "trans": "모든 직원은 오전 6시 30분까지 제복을 입고 일할 준비를 마쳐야 한다."
+    }
+   ]
+  },
+  {
+   "label": "[05-10] 문장 완성 어휘 (5~10번)",
+   "kind": "vocab",
+   "kind_label": "빈칸 어휘",
+   "part": "어휘",
+   "points": 3,
+   "instr": "Choose the answer that best completes the sentence.",
+   "items": [
+    {
+     "no": 5,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "If the Earth were to suddenly spin much faster than at its current rate, there would be some __________ changes in store. For starters, speeding up the planet’s rotation by even one mile per hour would cause water to migrate from the poles, raising sea levels around the equator by a few inches.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "replicable",
+      "adhesive",
+      "squelchy",
+      "drastic",
+      "exonerating"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**drastic** — ‘급격한, 대대적인’이라는 뜻이다. 지구가 갑자기 빨리 돌면 급격한 변화가 생긴다는 말이다.",
+     "why": [
+      "① replicable — ‘복제할 수 있는, 재현할 수 있는’이라는 뜻이다.",
+      "② adhesive — ‘끈끈한, 달라붙는’이라는 뜻이다.",
+      "③ squelchy — ‘질척질척한’이라는 뜻이다.",
+      "⑤ exonerating — ‘무죄로 만드는, 면죄하는’이라는 뜻이다."
+     ],
+     "trap": "‘시속 1마일만 빨라져도 바닷물이 이동한다’는 말이 뒤에 나온다. 변화가 ‘급격하다’는 말이 되어야 한다.",
+     "trans": "지구가 갑자기 지금보다 훨씬 빨리 돌게 된다면, 급격한 변화가 기다리고 있을 것이다. 우선, 지구의 자전 속도를 시속 1마일만 높여도 바닷물이 극지방에서 이동해서 적도 주변의 해수면이 몇 인치 올라갈 것이다."
+    },
+    {
+     "no": 6,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Popular culture depicts medieval warhorses as __________ creatures — tall, muscular, and powerful, with shining knights atop. But new research shows that the steeds of the Middle Ages were likely much smaller than we might expect.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "minuscule",
+      "majestic",
+      "infinitesimal",
+      "imbalanced",
+      "slight"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**majestic** — ‘위엄 있는, 웅장한’이라는 뜻이다. 크고 근육질이고 힘센 말이라는 말과 맞는다.",
+     "why": [
+      "① minuscule — ‘아주 작은’이라는 뜻으로, ‘크고 힘센’이라는 말과 반대된다.",
+      "③ infinitesimal — ‘아주 작은, 극히 작은’이라는 뜻으로, 뒤의 ‘작았다’는 말과 반대되는 흐름이다.",
+      "④ imbalanced — ‘균형이 안 맞는’이라는 뜻이다.",
+      "⑤ slight — ‘작은, 가벼운’이라는 뜻으로, ‘크고 힘센’이라는 말과 반대된다."
+     ],
+     "trap": "‘But(하지만)’ 뒤에 ‘사실은 작았다’는 말이 나오므로, 앞에는 ‘크고 웅장했다’는 말이 와야 한다.",
+     "trans": "대중문화는 중세 군마를 위엄 있는 동물로 그린다. 키 크고 근육질이고 힘센, 그 위에 빛나는 기사들이 탄 모습으로 말이다. 하지만 새로운 연구에 따르면 중세의 말들은 우리가 생각하는 것보다 훨씬 작았을 가능성이 크다."
+    },
+    {
+     "no": 7,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "While the police were initially certain that the suspect was guilty, __________ information, which came in the form of an eyewitness, caused them to lose confidence and look further.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "recumbent",
+      "subordinate",
+      "inordinate",
+      "consequent",
+      "subsequent"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**subsequent** — ‘나중의, 그 뒤의’라는 뜻이다. 나중에 들어온 정보 때문에 확신을 잃었다는 말이다.",
+     "why": [
+      "① recumbent — ‘누워 있는’이라는 뜻이다.",
+      "② subordinate — ‘아래에 있는, 부하인’이라는 뜻이다.",
+      "③ inordinate — ‘지나친, 과도한’이라는 뜻이다.",
+      "④ consequent — ‘그 결과 생긴’이라는 뜻이다."
+     ],
+     "trap": "‘처음에는 확신했지만, ~ 정보가 들어오자 확신을 잃었다’는 흐름이다. ‘나중에 들어온’ 정보라는 말이 와야 한다.",
+     "trans": "경찰은 처음에는 용의자가 유죄라고 확신했지만, 목격자 형태로 들어온 나중의 정보 때문에 확신을 잃고 더 살펴보게 되었다."
+    },
+    {
+     "no": 8,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The research team __________ the existence of a new particle based solely on observed anomalies, still lacking tangie evidence of the particle itself.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "presumes",
+      "resumes",
+      "subsume",
+      "plumes",
+      "consumes"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**presumes** — ‘추정하다, 가정하다’라는 뜻이다. 직접 본 증거 없이 새 입자가 있다고 추정한 것이다.",
+     "why": [
+      "② resumes — ‘다시 시작하다’라는 뜻이다.",
+      "③ subsume — ‘포함시키다, 아우르다’라는 뜻이다.",
+      "④ plumes — ‘깃털’이라는 뜻의 명사, 또는 ‘연기를 내뿜다’라는 뜻이다.",
+      "⑤ consumes — ‘써 버리다, 먹어 치우다’라는 뜻이다."
+     ],
+     "trap": "‘직접 본 증거가 아직 없는데도’라는 말이 단서이다. 증거 없이 ‘추정’했다는 말이 되어야 한다.",
+     "trans": "그 연구팀은 그 입자 자체에 대한 직접적인 증거가 아직 없는데도, 관측된 이상한 점들만으로 새로운 입자가 있다고 추정했다."
+    },
+    {
+     "no": 9,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Among experts in conservation, the consensus opinion concerning wildlife-friendly grape farming is that __________. This flies in the face of the conventional wisdom of farmers which teaches that any over-growth of weds and brambles on the borders of fields encourages pests and thereby poses a threat to vulnerable grapes and, ultimately, to yields. The practice of certain grape-growers in New Zealand, however, reveals that untended rows in vineyards are beneficial, encouraging the activity of a helpful butterfly that thrives in disorderly spaces. A similar type of “untidiness,” employed by a growing number of Swiss grape growers, supports birds that provide natural pest control to otherwise vulnerable grapes.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "sacrificing yields for the environment is now a necessity",
+      "controlled untidiness in vineyards can prove beneficial",
+      "organic pest control is a distressing issue for farmers",
+      "sustainability is only practical in particular regions",
+      "many grape varieties will soon be going extinct"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**controlled untidiness in vineyards can prove beneficial** — 뉴질랜드 포도 재배자들의 사례에서, 손대지 않은 포도밭 줄이 이롭다는 것이 드러났다고 했다.",
+     "why": [
+      "① sacrificing yields for the environment is now a necessity — 수확량을 희생해야 한다는 말은 지문에 없다.",
+      "③ organic pest control is a distressing issue for farmers — 유기농 해충 방제가 골칫거리라는 말은 지문에 없다.",
+      "④ sustainability is only practical in particular regions — 지속 가능성이 특정 지역에서만 가능하다는 말은 지문에 없다.",
+      "⑤ many grape varieties will soon be going extinct — 많은 포도 품종이 곧 멸종한다는 말은 지문에 없다."
+     ],
+     "trap": "‘그러나’라는 말 뒤에 나오는 뉴질랜드 사례가 단서이다. ‘손대지 않은 줄이 이롭다’는 것이 전문가들의 의견이다.",
+     "trans": "보전 전문가들 사이에서 야생동물 친화적인 포도 재배에 대한 공통된 의견은 __________라는 것이다. 이는 농부들의 통념과 정면으로 맞선다. 농부들의 통념은 밭 가장자리에 잡초와 가시덤불이 무성하면 해충이 늘어나서 약한 포도와 결국 수확량에 위협이 된다고 가르친다. 하지만 뉴질랜드의 일부 포도 재배자들의 사례는 포도밭에서 손대지 않은 줄이 이롭다는 것을 보여 준다. 지저분한 곳에서 잘 자라는 도움이 되는 나비의 활동을 북돋기 때문이다. 점점 늘어나는 스위스 포도 재배자들이 쓰는 비슷한 종류의 “지저분함”은, 그렇지 않으면 약했을 포도에 자연적인 해충 방제를 해 주는 새들을 돕는다."
+    },
+    {
+     "no": 10,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The mountaineers reached a point where the path became increasingly dangerous, with loose rocks and narrow ledges becoming more and more frequent. Despite their experience, they felt uneasy as they navigated the treacherous terrain, knowing that one wrong step could result in a fatal fall. Assessing the situation, they decided to proceed cautiouly, taking every possible safety measure in the face of the difficult conditions. Eventually, they successfully navigated the __________ route, and they were relieved to have reached safer ground.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "presumptuous",
+      "precocious",
+      "pretentious",
+      "propitious",
+      "precipitous"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**precipitous** — ‘가파른, 아찔한’이라는 뜻이다. 좁은 길과 떨어지는 바위, 한 걸음만 잘못 디뎌도 떨어진다는 말과 맞는다.",
+     "why": [
+      "① presumptuous — ‘건방진, 주제넘은’이라는 뜻이다.",
+      "② precocious — ‘조숙한, 일찍 발달한’이라는 뜻이다.",
+      "③ pretentious — ‘겉만 번지르르한, 허세 부리는’이라는 뜻이다.",
+      "④ propitious — ‘유리한, 좋은’이라는 뜻으로, 위험한 길과 맞지 않는다."
+     ],
+     "trap": "‘떨어지는 바위와 좁은 길’, ‘한 걸음만 잘못 디뎌도 치명적인 추락’이라는 말이 단서이다. ‘가파른’ 길이라는 말이 와야 한다.",
+     "trans": "등산가들은 길이 점점 더 위험해지는 지점에 이르렀다. 떨어지는 바위와 좁은 길이 점점 더 자주 나타났다. 경험이 많았는데도 그들은 위험한 땅을 헤쳐 나가면서 불안했다. 한 걸음만 잘못 디뎌도 치명적인 추락으로 이어질 수 있다는 것을 알았기 때문이다. 상황을 살핀 뒤, 그들은 어려운 상황 속에서도 가능한 모든 안전 조치를 취하며 조심스럽게 나아가기로 했다. 결국 그들은 가파른 길을 무사히 헤쳐 나갔고, 더 안전한 땅에 닿아서 안도했다."
+    }
+   ]
+  },
+  {
+   "label": "11번 순서 배열",
+   "kind": "reorder",
+   "kind_label": "순서 배열",
+   "part": "논리",
+   "points": 4,
+   "instr": "Reorder the following sentences in the best way to form a coherent passage.",
+   "items": [
+    {
+     "no": 11,
+     "points": 4,
+     "type": "reorder",
+     "part": "논리",
+     "text": null,
+     "stem": "Reorder the following sentences in the best way to form a coherent passage.",
+     "passage": "Ⓐ This innovation of creating such multidimensional stages allowed audiences to vicariously inhabit these theatrical spaces.\nⒷ Once he learned about light and color, the dramatization of spaces and objects, and the forging of atmospheres, he then brought these to the interior decor of other consumer institutions.\nⒸ Along with other prominent American stage designers, Joseph Urban reconceived the stage as an integrated three-dimensional space.\nⒹ To achieve these modern effects, he dispensed with painted scenery and instead emphasized colored light, spot-lighting, and indirect lighting.\nⒺ Rejecting the crowded stage “realism” of the late nineteenth century, he introduced a streamlined “modernity” which had theatrical depth, dramatic sweep, and more expressive stage atmospheres.",
+     "options": [
+      "Ⓐ, Ⓑ, Ⓓ, Ⓒ, Ⓔ",
+      "Ⓒ, Ⓑ, Ⓐ, Ⓓ, Ⓔ",
+      "Ⓔ, Ⓐ, Ⓓ, Ⓑ, Ⓒ",
+      "Ⓒ, Ⓔ, Ⓑ, Ⓓ, Ⓐ",
+      "Ⓒ, Ⓐ, Ⓔ, Ⓓ, Ⓑ"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Ⓒ, Ⓐ, Ⓔ, Ⓓ, Ⓑ** — Ⓒ가 어번을 먼저 소개하고, Ⓐ가 그의 혁신을 말하고, Ⓔ가 낡은 사실주의를 버리고 새로움을 들인 일을 말하고, Ⓓ가 ‘이런 현대적인 효과를 내기 위해’라는 말로 잇고, Ⓑ가 나중에 다른 데로 이어진 일로 끝맺는다.",
+     "why": [
+      "① Ⓐ, Ⓑ, Ⓓ, Ⓒ, Ⓔ — Ⓐ의 ‘This innovation(이 혁신)’은 앞에 소개가 있어야 하는데 맨 앞에 왔다.",
+      "② Ⓒ, Ⓑ, Ⓐ, Ⓓ, Ⓔ — Ⓑ의 ‘그런 뒤에 다른 기관으로 가져갔다’는 말은 마지막에 와야 하는데 두 번째에 왔다.",
+      "③ Ⓔ, Ⓐ, Ⓓ, Ⓑ, Ⓒ — Ⓔ가 맨 앞에 올 수 없다. Ⓔ의 ‘그는 ~을 들였다’는 말은 ‘어번’이 먼저 나와야 한다.",
+      "④ Ⓒ, Ⓔ, Ⓑ, Ⓓ, Ⓐ — Ⓑ가 중간에 왔다. ‘다른 소비자 기관으로 가져갔다’는 말은 무대 일을 다 마친 뒤에 와야 한다."
+     ],
+     "trap": "‘This innovation(이 혁신)’은 Ⓒ의 ‘입체적인 공간’을 받은 말이고, ‘To achieve these modern effects(이런 현대적인 효과를 내기 위해)’는 Ⓔ의 ‘modernity’를 받은 말이다. Ⓑ의 ‘then brought these to(그런 뒤에 ~로 가져갔다)’는 맨 뒤에 와야 한다.",
+     "trans": "Ⓒ 다른 유명한 미국의 무대 디자이너들과 함께 조지프 어번은 무대를 통합된 3차원 공간으로 다시 생각했다. Ⓐ 다차원 무대를 만드는 이런 혁신 덕분에 관객들은 그 극장 공간에 간접적으로 들어가 살 수 있었다. Ⓔ 19세기 후반의 붐비는 무대 “사실주의”를 버리고, 그는 연극적 깊이와 극적인 스윕, 더 표현력 있는 무대 분위기를 가진 간결한 “현대성”을 들였다. Ⓓ 이런 현대적인 효과를 내기 위해 그는 그려진 풍경을 버리고, 대신 색깔 있는 조명과 스포트라이트, 간접 조명을 강조했다. Ⓑ 빛과 색, 공간과 사물의 연극화, 분위기 만들기에 대해 배우고 나서, 그는 이것들을 다른 소비자 기관들의 실내 장식에 가져갔다."
+    }
+   ]
+  },
+  {
+   "label": "[12-13] 독해 · 마거릿 휴스 (12~13번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the question",
+   "items": [
+    {
+     "no": 12,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which best describes the author’s overall tone in the text?",
+     "passage": "1660 marks a pivotal year in English theater. Not for a groundbreaking play or a renowned playwright, but for a woman named Margaret Hughes. Her revolutionary act? Stepping onto the professional stage as Desdemona in Shakespeare’s Othello. This wasn’t simply casting against type; it was a tectonic shift in a world where for ages, female roles had been the domain of men and boys.\n\nThis, however, wasn’t entirely uncharted territory. Women had long graced stages, captivating crowds in private household productions and intimate gatherings. They embodied queens, whispered sonnets, and breathed life into characters forbidden to them in the public sphere. These “amateur” performances, far from frivolous, were the fertile ground where female artistry grew, waiting to bloom on the grander stage.\n\nHughes’s bold move wasn’t just a performance; it was a challenge. It defied the rigid conventions that confined women to the sidelines of artistic expression. Her Desdemona wasn’t just a character; she was a symbol of progress, pushing open the doors of professionalism and paving the way for generations of women to follow. The echo of her footsteps would resound across English theater, shattering barriers and claiming a rightful place in the spotlight.",
+     "options": [
+      "indifferent and disinterested",
+      "exuberant and enthusiastic",
+      "accusatory yet forgiving",
+      "critical yet charmed",
+      "cynical and satirical"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**exuberant and enthusiastic** — 글쓴이는 휴스의 일을 ‘혁명적인 행동’, ‘지각 변동’, ‘진보의 상징’이라고 하며 열정적으로 칭찬한다.",
+     "why": [
+      "① indifferent and disinterested — ‘무관심하고 관심 없는’이라는 말은 글의 열정적인 말투와 맞지 않는다.",
+      "③ accusatory yet forgiving — ‘비난하면서도 용서하는’이라는 말은 글에 없다.",
+      "④ critical yet charmed — ‘비판하면서도 매료된’이라는 말은 글에 없다. 글쓴이는 비판하지 않는다.",
+      "⑤ cynical and satirical — ‘냉소적이고 풍자적인’이라는 말은 글의 칭찬하는 말투와 맞지 않는다."
+     ],
+     "trap": "‘revolutionary act(혁명적인 행동)’, ‘tectonic shift(지각 변동)’, ‘symbol of progress(진보의 상징)’ 같은 말이 글쓴이의 열정을 보여 준다.",
+     "trans": "1660년은 영국 연극에서 중요한 해이다. 획기적인 연극이나 유명한 극작가 때문이 아니라, 마거릿 휴스라는 여성 때문이다. 그녀의 혁명적인 행동이란? 셰익스피어의 『오셀로』에서 데스데모나 역으로 전문 무대에 오르는 일이었다. 이것은 단순히 배역의 틀을 깨는 일이 아니었다. 수 세기 동안 여성 역할이 남성과 소년들의 영역이었던 세상에서 일어난 지각 변동이었다. 하지만 이것이 완전히 가보지 않은 땅은 아니었다. 여성들은 오랫동안 무대를 빛내며, 가정에서의 사적인 공연과 친밀한 모임에서 관객을 사로잡아 왔다. 그들은 여왕을 연기하고, 소네트를 속삭이고, 공적인 무대에서는 금지되었던 인물들에게 생명을 불어넣었다. 이런 “아마추어” 공연들은 하찮은 것과는 거리가 멀었고, 여성 예술이 자라서 더 큰 무대에서 꽃을 피우기를 기다리는 비옥한 땅이었다. 휴스의 대담한 움직임은 단순한 공연이 아니었다. 그것은 도전이었다. 여성들을 예술 표현의 곁가지에 가두었던 엄격한 관습에 맞서는 일이었다. 그녀의 데스데모나는 단순한 인물이 아니었다. 그녀는 진보의 상징이었고, 전문성의 문을 열어젖히고 뒤를 따를 여러 세대의 여성들을 위해 길을 닦았다. 그녀의 발소리는 영국 연극 전체에 울려 퍼져 장벽을 깨뜨리고 정당한 자리를 차지할 것이었다."
+    },
+    {
+     "no": 13,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the passage?",
+     "passage": "1660 marks a pivotal year in English theater. Not for a groundbreaking play or a renowned playwright, but for a woman named Margaret Hughes. Her revolutionary act? Stepping onto the professional stage as Desdemona in Shakespeare’s Othello. This wasn’t simply casting against type; it was a tectonic shift in a world where for ages, female roles had been the domain of men and boys.\n\nThis, however, wasn’t entirely uncharted territory. Women had long graced stages, captivating crowds in private household productions and intimate gatherings. They embodied queens, whispered sonnets, and breathed life into characters forbidden to them in the public sphere. These “amateur” performances, far from frivolous, were the fertile ground where female artistry grew, waiting to bloom on the grander stage.\n\nHughes’s bold move wasn’t just a performance; it was a challenge. It defied the rigid conventions that confined women to the sidelines of artistic expression. Her Desdemona wasn’t just a character; she was a symbol of progress, pushing open the doors of professionalism and paving the way for generations of women to follow. The echo of her footsteps would resound across English theater, shattering barriers and claiming a rightful place in the spotlight.",
+     "options": [
+      "From Drawing Rooms to Footlights: Women Claim the English Stage",
+      "The Case for Cross-Dressing: Why Men Sometimes Make Better Women",
+      "Shakespeare for All: Democratizing the Bard for the Masses to Enjoy",
+      "All the Stage is a World: Shakespeare’s Inclusive Vision for the Theater",
+      "The Rise and Fall of Margaret Hughes: A Cautionary Tale"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**From Drawing Rooms to Footlights: Women Claim the English Stage** — 가정에서의 공연에서 무대 앞 조명까지, 여성들이 영국 무대를 차지했다는 이야기이다.",
+     "why": [
+      "② The Case for Cross-Dressing: Why Men Sometimes Make Better Women — 남장을 옹호하는 글이 아니다.",
+      "③ Shakespeare for All: Democratizing the Bard for the Masses to Enjoy — 셰익스피어를 대중에게 넓힌다는 글이 아니다.",
+      "④ All the Stage is a World: Shakespeare’s Inclusive Vision for the Theater — 셰익스피어의 포용적 비전이 주제가 아니다.",
+      "⑤ The Rise and Fall of Margaret Hughes: A Cautionary Tale — 휴스의 몰락을 다룬 경고 이야기가 아니다."
+     ],
+     "trap": "‘가정에서의 공연에서 전문 무대까지’라는 글이므로, ①번 제목이 글의 흐름과 가장 잘 맞는다.",
+     "trans": "1660년은 영국 연극에서 중요한 해이다. 획기적인 연극이나 유명한 극작가 때문이 아니라, 마거릿 휴스라는 여성 때문이다. 그녀의 혁명적인 행동이란? 셰익스피어의 『오셀로』에서 데스데모나 역으로 전문 무대에 오르는 일이었다. 이것은 단순히 배역의 틀을 깨는 일이 아니었다. 수 세기 동안 여성 역할이 남성과 소년들의 영역이었던 세상에서 일어난 지각 변동이었다. 하지만 이것이 완전히 가보지 않은 땅은 아니었다. 여성들은 오랫동안 무대를 빛내며, 가정에서의 사적인 공연과 친밀한 모임에서 관객을 사로잡아 왔다. 그들은 여왕을 연기하고, 소네트를 속삭이고, 공적인 무대에서는 금지되었던 인물들에게 생명을 불어넣었다. 이런 “아마추어” 공연들은 하찮은 것과는 거리가 멀었고, 여성 예술이 자라서 더 큰 무대에서 꽃을 피우기를 기다리는 비옥한 땅이었다. 휴스의 대담한 움직임은 단순한 공연이 아니었다. 그것은 도전이었다. 여성들을 예술 표현의 곁가지에 가두었던 엄격한 관습에 맞서는 일이었다. 그녀의 데스데모나는 단순한 인물이 아니었다. 그녀는 진보의 상징이었고, 전문성의 문을 열어젖히고 뒤를 따를 여러 세대의 여성들을 위해 길을 닦았다. 그녀의 발소리는 영국 연극 전체에 울려 퍼져 장벽을 깨뜨리고 정당한 자리를 차지할 것이었다."
+    }
+   ]
+  },
+  {
+   "label": "[14-16] 독해 · 심리학 (14~16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 14,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, how has the media influenced the public’s understanding of psychology?",
+     "passage": "The frequency and skill with which modern Americans dissect their own and others’ psychologies is a fascinating historical development. They draw on a relatively young science of the mind — psychology — which offers novel ways of imagining the self. For example, at the turn of the twentieth century, Sigmund Freud defined the psychological concept of “sublimation” as “the diverting of a sordid impulse into an acceptable channel.” It is a concept that educated Americans still apply to each other’s behavior and that historians apply to people who lived long before Freud. One might wonder, however, whether sublimation existed before 1900; in other words, was it discovered or invented?\n\nSome psychological conditions, or at least discussion of them, have come and gone over time. In the nineteenth century, doctors commonly diagnosed troubled middle-class womenwith “neurasthenia”; in the twentieth century, women in a similar state were said to have suffered a “nervous breakdown.” Both syndromes, at least in the United States, had periods of being in vogue and then, seemingly just as suddenly as they arrived, disappearing. The same is true with the “melancholic” personality diagnosis, which appeared in antebellum America, swept the nation, and then, just as quickly, vanished.\n\nAmericans have learned psychology in school — millions took college psychology courses in the 1990s alone — and from the mass media, on such programs as Dr. Joyce Brothers and Dr. Phil. It should come as no surprise, then, that Americans are alert to clinical pathologies in themselves and others. Regardless of the accuracy or inaccuracy of such “diagnoses,” the profusion of psychological ideas and discussions taking place among both professionals and lay people means that there exists a history of talk about mentality.",
+     "options": [
+      "By creating a platform for professional debate",
+      "By popularizing psychological ideas and discussions",
+      "By tracing the history of psychological concepts",
+      "By providing accurate scientific information",
+      "By focusing only on severe mental illnesses"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**By popularizing psychological ideas and discussions** — 사람들은 학교와 대중 매체를 통해 심리학을 배웠고, 심리학 이야기들이 전문가와 일반 사람들 사이에 퍼졌다고 했다.",
+     "why": [
+      "① By creating a platform for professional debate — 전문가 토론의 장을 만들었다는 말은 지문에 없다.",
+      "③ By tracing the history of psychological concepts — 심리학 개념의 역사를 추적했다는 말은 지문에 없다.",
+      "④ By providing accurate scientific information — 정확한 과학 정보를 제공했다는 말이 아니다. 오히려 진단이 맞든 틀리든 상관없다고 했다.",
+      "⑤ By focusing only on severe mental illnesses — 심한 정신 질환에만 집중했다는 말은 지문에 없다."
+     ],
+     "trap": "‘대중 매체를 통해 심리학을 배웠다’는 말과 ‘심리학 이야기들이 퍼졌다’는 말이 단서이다.",
+     "trans": "현대 미국인들이 자기와 남의 심리를 해부하는 일이 얼마나 자주, 얼마나 능숙하게 이루어지는지는 흥미로운 역사적 발전이다. 그들은 마음에 대한 비교적 젊은 과학, 즉 심리학에서 새로운 방식으로 자아를 상상하는 법을 가져온다. 예를 들어, 20세기 초에 지그문트 프로이트는 “승화”라는 심리학 개념을 “지저분한 충동을 받아들일 만한 길로 돌리는 것”이라고 정의했다. 이 개념은 교양 있는 미국인들이 지금도 서로의 행동에 적용하고, 역사학자들이 프로이트보다 훨씬 전에 살았던 사람들에게 적용하는 개념이다. 그런데 승화가 1900년 이전에 존재했는지 궁금해진다. 다시 말해, 그것은 발견된 것일까, 만들어진 것일까? 어떤 심리적 상태들, 또는 적어도 그에 대한 논의는 시간이 지나면서 생겼다가 사라졌다. 19세기에는 의사들이 흔히 골치 아픈 중산층 여성들에게 “신경쇠약증”이라고 진단했다. 20세기에는 비슷한 상태의 여성들이 “신경쇠약”을 겪었다고 했다. 두 증후군 모두, 적어도 미국에서는 유행하던 시기가 있다가, 나타났을 때만큼이나 갑자기 사라졌다. “우울한” 성격 진단도 마찬가지이다. 이 진단은 남북 전쟁 전 미국에서 나타나 전국을 휩쓸고, 그 뒤 금세 사라졌다. 미국인들은 학교에서 심리학을 배웠다. 1990년대에만 수백만 명이 대학 심리학 강의를 들었다. 그리고 조이스 브라더스 박사나 필 박사 같은 프로그램이 있는 대중 매체를 통해서도 배웠다. 그렇다면 미국인들이 자기와 남의 임상적 병리를 잘 알아차리는 것이 놀랄 일이 아니다. 그런 “진단”이 맞든 틀리든 상관없이, 전문가와 일반 사람들 사이에서 심리학 생각과 논의가 넘쳐난다는 것은 마음에 대한 이야기의 역사가 있다는 뜻이다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What does the shift from “neurasthenia” to “nervous breakdowns” imply?",
+     "passage": "The frequency and skill with which modern Americans dissect their own and others’ psychologies is a fascinating historical development. They draw on a relatively young science of the mind — psychology — which offers novel ways of imagining the self. For example, at the turn of the twentieth century, Sigmund Freud defined the psychological concept of “sublimation” as “the diverting of a sordid impulse into an acceptable channel.” It is a concept that educated Americans still apply to each other’s behavior and that historians apply to people who lived long before Freud. One might wonder, however, whether sublimation existed before 1900; in other words, was it discovered or invented?\n\nSome psychological conditions, or at least discussion of them, have come and gone over time. In the nineteenth century, doctors commonly diagnosed troubled middle-class womenwith “neurasthenia”; in the twentieth century, women in a similar state were said to have suffered a “nervous breakdown.” Both syndromes, at least in the United States, had periods of being in vogue and then, seemingly just as suddenly as they arrived, disappearing. The same is true with the “melancholic” personality diagnosis, which appeared in antebellum America, swept the nation, and then, just as quickly, vanished.\n\nAmericans have learned psychology in school — millions took college psychology courses in the 1990s alone — and from the mass media, on such programs as Dr. Joyce Brothers and Dr. Phil. It should come as no surprise, then, that Americans are alert to clinical pathologies in themselves and others. Regardless of the accuracy or inaccuracy of such “diagnoses,” the profusion of psychological ideas and discussions taking place among both professionals and lay people means that there exists a history of talk about mentality.",
+     "options": [
+      "A decline in mental health awareness",
+      "A societal shift in understanding mental health issues",
+      "A growing antipathy towards methods of medical diagnosis",
+      "A lack of interest in psychological conditions",
+      "A mistrust of psychological practices"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**A societal shift in understanding mental health issues** — 진단 이름이 시대마다 바뀌며 유행했다가 사라진 것은, 정신 건강을 바라보는 사회의 이해가 바뀌었다는 뜻이다.",
+     "why": [
+      "① A decline in mental health awareness — 정신 건강에 대한 인식이 줄었다는 말은 아니다. 오히려 심리학 이야기가 넘쳐난다고 했다.",
+      "③ A growing antipathy towards methods of medical diagnosis — 진단 방법에 대한 반감이 커졌다는 말은 지문에 없다.",
+      "④ A lack of interest in psychological conditions — 심리적 상태에 대한 관심이 없다는 말은 아니다.",
+      "⑤ A mistrust of psychological practices — 심리학을 불신한다는 말은 지문에 없다."
+     ],
+     "trap": "‘진단 이름이 시대마다 바뀌고, 유행했다가 사라진다’는 말이 단서이다. 사회가 정신 건강을 이해하는 방식이 바뀐 것이다.",
+     "trans": "현대 미국인들이 자기와 남의 심리를 해부하는 일이 얼마나 자주, 얼마나 능숙하게 이루어지는지는 흥미로운 역사적 발전이다. 그들은 마음에 대한 비교적 젊은 과학, 즉 심리학에서 새로운 방식으로 자아를 상상하는 법을 가져온다. 예를 들어, 20세기 초에 지그문트 프로이트는 “승화”라는 심리학 개념을 “지저분한 충동을 받아들일 만한 길로 돌리는 것”이라고 정의했다. 이 개념은 교양 있는 미국인들이 지금도 서로의 행동에 적용하고, 역사학자들이 프로이트보다 훨씬 전에 살았던 사람들에게 적용하는 개념이다. 그런데 승화가 1900년 이전에 존재했는지 궁금해진다. 다시 말해, 그것은 발견된 것일까, 만들어진 것일까? 어떤 심리적 상태들, 또는 적어도 그에 대한 논의는 시간이 지나면서 생겼다가 사라졌다. 19세기에는 의사들이 흔히 골치 아픈 중산층 여성들에게 “신경쇠약증”이라고 진단했다. 20세기에는 비슷한 상태의 여성들이 “신경쇠약”을 겪었다고 했다. 두 증후군 모두, 적어도 미국에서는 유행하던 시기가 있다가, 나타났을 때만큼이나 갑자기 사라졌다. “우울한” 성격 진단도 마찬가지이다. 이 진단은 남북 전쟁 전 미국에서 나타나 전국을 휩쓸고, 그 뒤 금세 사라졌다. 미국인들은 학교에서 심리학을 배웠다. 1990년대에만 수백만 명이 대학 심리학 강의를 들었다. 그리고 조이스 브라더스 박사나 필 박사 같은 프로그램이 있는 대중 매체를 통해서도 배웠다. 그렇다면 미국인들이 자기와 남의 임상적 병리를 잘 알아차리는 것이 놀랄 일이 아니다. 그런 “진단”이 맞든 틀리든 상관없이, 전문가와 일반 사람들 사이에서 심리학 생각과 논의가 넘쳐난다는 것은 마음에 대한 이야기의 역사가 있다는 뜻이다."
+    },
+    {
+     "no": 16,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What can be inferred about “sublimation” from the passage?",
+     "passage": "The frequency and skill with which modern Americans dissect their own and others’ psychologies is a fascinating historical development. They draw on a relatively young science of the mind — psychology — which offers novel ways of imagining the self. For example, at the turn of the twentieth century, Sigmund Freud defined the psychological concept of “sublimation” as “the diverting of a sordid impulse into an acceptable channel.” It is a concept that educated Americans still apply to each other’s behavior and that historians apply to people who lived long before Freud. One might wonder, however, whether sublimation existed before 1900; in other words, was it discovered or invented?\n\nSome psychological conditions, or at least discussion of them, have come and gone over time. In the nineteenth century, doctors commonly diagnosed troubled middle-class womenwith “neurasthenia”; in the twentieth century, women in a similar state were said to have suffered a “nervous breakdown.” Both syndromes, at least in the United States, had periods of being in vogue and then, seemingly just as suddenly as they arrived, disappearing. The same is true with the “melancholic” personality diagnosis, which appeared in antebellum America, swept the nation, and then, just as quickly, vanished.\n\nAmericans have learned psychology in school — millions took college psychology courses in the 1990s alone — and from the mass media, on such programs as Dr. Joyce Brothers and Dr. Phil. It should come as no surprise, then, that Americans are alert to clinical pathologies in themselves and others. Regardless of the accuracy or inaccuracy of such “diagnoses,” the profusion of psychological ideas and discussions taking place among both professionals and lay people means that there exists a history of talk about mentality.",
+     "options": [
+      "It has misled people into undervaluing self-diagnosis.",
+      "It has always existed as a concept yet remained unnamed until Freud.",
+      "Its role in the future of psychology remains unknown.",
+      "It was discovered accidentally by Freud in his study of Americans.",
+      "Its existence still has implications in mental health discourse."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Its existence still has implications in mental health discourse.** — 승화는 지금도 미국인들이 서로의 행동에 적용하는 개념이고, 심리학 이야기가 넘쳐나는 지금의 논의 속에 살아 있다고 했다.",
+     "why": [
+      "① It has misled people into undervaluing self-diagnosis. — 승화가 사람들을 속여 자기 진단을 가볍게 보게 했다는 말은 지문에 없다.",
+      "② It has always existed as a concept yet remained unnamed until Freud. — 지문은 ‘1900년 이전에 존재했는지, 발견된 것인지 만들어진 것인지’ 모른다고만 했다. 있었다고 단정하지 않았다.",
+      "③ Its role in the future of psychology remains unknown. — 앞으로의 역할이 어떤지 말한 대목이 없다.",
+      "④ It was discovered accidentally by Freud in his study of Americans. — 프로이트가 미국인을 연구하다 우연히 발견했다는 말은 지문에 없다."
+     ],
+     "trap": "②번이 함정이다. 지문은 ‘발견된 것인지, 만들어진 것인지’ 물었을 뿐 답을 주지 않았다. 답이 없는 물음을 단정해서 말하면 안 된다.",
+     "trans": "현대 미국인들이 자기와 남의 심리를 해부하는 일이 얼마나 자주, 얼마나 능숙하게 이루어지는지는 흥미로운 역사적 발전이다. 그들은 마음에 대한 비교적 젊은 과학, 즉 심리학에서 새로운 방식으로 자아를 상상하는 법을 가져온다. 예를 들어, 20세기 초에 지그문트 프로이트는 “승화”라는 심리학 개념을 “지저분한 충동을 받아들일 만한 길로 돌리는 것”이라고 정의했다. 이 개념은 교양 있는 미국인들이 지금도 서로의 행동에 적용하고, 역사학자들이 프로이트보다 훨씬 전에 살았던 사람들에게 적용하는 개념이다. 그런데 승화가 1900년 이전에 존재했는지 궁금해진다. 다시 말해, 그것은 발견된 것일까, 만들어진 것일까? 어떤 심리적 상태들, 또는 적어도 그에 대한 논의는 시간이 지나면서 생겼다가 사라졌다. 19세기에는 의사들이 흔히 골치 아픈 중산층 여성들에게 “신경쇠약증”이라고 진단했다. 20세기에는 비슷한 상태의 여성들이 “신경쇠약”을 겪었다고 했다. 두 증후군 모두, 적어도 미국에서는 유행하던 시기가 있다가, 나타났을 때만큼이나 갑자기 사라졌다. “우울한” 성격 진단도 마찬가지이다. 이 진단은 남북 전쟁 전 미국에서 나타나 전국을 휩쓸고, 그 뒤 금세 사라졌다. 미국인들은 학교에서 심리학을 배웠다. 1990년대에만 수백만 명이 대학 심리학 강의를 들었다. 그리고 조이스 브라더스 박사나 필 박사 같은 프로그램이 있는 대중 매체를 통해서도 배웠다. 그렇다면 미국인들이 자기와 남의 임상적 병리를 잘 알아차리는 것이 놀랄 일이 아니다. 그런 “진단”이 맞든 틀리든 상관없이, 전문가와 일반 사람들 사이에서 심리학 생각과 논의가 넘쳐난다는 것은 마음에 대한 이야기의 역사가 있다는 뜻이다."
+    }
+   ]
+  },
+  {
+   "label": "[17-18] 독해 · 심장병 (17~18번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 17,
+     "points": 3,
+     "type": "synonym",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word is the best synonym for the underlined [u]triggered[/u]?",
+     "passage": "Heart disease is a leading killer around the world and the top cause of death in the United States. It killed an estimated 17.9 million people in 2019, representing 32% of all deaths gobally, according to the World Health Organization. But not all heart disease is the same. It can affect the blood vessels to the heart or brain, heart muscles and valves, and other areas of the body. Cardiovascular diseases can require long-term reatment, or they can come on suddenly and seriously. For example, Lisa Marie Presley, daughter of Elvis Presley, died at the age of 54 after going into cardiac arrest and being rushed to a hospital. Likewise, Buffalo Bills safety Damar Hamlin, 24, went into cardiac arrest and collapsed on the field during a game between the Bills and the Cincinnati Bengals. It is not clear what [u]triggered[/u] either Presley’s or Hamlin’s cardiac arrest. However, there is a way to know if you are at risk of heart problems — by contacting your doctor and scheduling a complete physical examination.",
+     "options": [
+      "precipitated",
+      "transpired",
+      "recuperated",
+      "invigorated",
+      "summoned"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**precipitated** — trigger는 ‘일으키다, 촉발하다’는 뜻이다. precipitate도 ‘일으키다, 촉발하다’는 뜻이다.",
+     "why": [
+      "② transpired — ‘일어났다, 밝혀졌다’라는 뜻이다.",
+      "③ recuperated — ‘회복했다’라는 뜻이다.",
+      "④ invigorated — ‘활기를 불어넣었다’라는 뜻이다.",
+      "⑤ summoned — ‘불렀다, 소환했다’라는 뜻이다."
+     ],
+     "trap": "‘무엇이 심장마비를 일으켰는지 모른다’는 말이 되어야 한다. ‘일으키다’는 뜻의 단어를 골라야 한다.",
+     "trans": "심장병은 전 세계에서 주요한 사망 원인이고, 미국에서 가장 큰 사망 원인이다. 세계보건기구에 따르면 2019년에 약 1,790만 명이 죽었는데, 이는 전 세계 사망자의 32퍼센트에 해당한다. 하지만 모든 심장병이 같은 것은 아니다. 심장이나 뇌로 가는 혈관, 심장 근육과 판막, 몸의 다른 부분에 영향을 줄 수 있다. 심혈관 질환은 장기간 치료가 필요할 수도 있고, 갑자기 심각하게 찾아올 수도 있다. 예를 들어, 엘비스 프레슬리의 딸 리사 마리 프레슬리는 54세에 심장마비로 쓰러져 병원으로 실려 간 뒤 사망했다. 마찬가지로 버펄로 빌스의 세이프티 다마르 햄린(24세)도 빌스와 신시내티 벵골스의 경기 중에 심장마비가 와서 경기장에서 쓰러졌다. 프레슬리와 햄린의 심장마비를 무엇이 일으켰는지는 분명하지 않다. 하지만 심장 문제의 위험이 있는지 아는 방법은 있다. 의사에게 연락해서 완전한 신체검사를 예약하는 것이다."
+    },
+    {
+     "no": 18,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT correct according to the passage?",
+     "passage": "Heart disease is a leading killer around the world and the top cause of death in the United States. It killed an estimated 17.9 million people in 2019, representing 32% of all deaths gobally, according to the World Health Organization. But not all heart disease is the same. It can affect the blood vessels to the heart or brain, heart muscles and valves, and other areas of the body. Cardiovascular diseases can require long-term reatment, or they can come on suddenly and seriously. For example, Lisa Marie Presley, daughter of Elvis Presley, died at the age of 54 after going into cardiac arrest and being rushed to a hospital. Likewise, Buffalo Bills safety Damar Hamlin, 24, went into cardiac arrest and collapsed on the field during a game between the Bills and the Cincinnati Bengals. It is not clear what [u]triggered[/u] either Presley’s or Hamlin’s cardiac arrest. However, there is a way to know if you are at risk of heart problems — by contacting your doctor and scheduling a complete physical examination.",
+     "options": [
+      "Heart disease was the top cause of death in the US in 2019.",
+      "Lisa Marie Presley died at the age of 54 due to a heart attack.",
+      "Damar Hamlin experienced cardiac arrest during a football game.",
+      "Cardiovascular diseases always come on suddenly and seriouly.",
+      "It is unknown what caused Presley’s and Hamlin’s heart attacks."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Cardiovascular diseases always come on suddenly and seriouly.** — 지문은 ‘장기간 치료가 필요할 수도 있고, 갑자기 찾아올 수도 있다’고 했다. ‘언제나’라는 말이 틀렸다.",
+     "why": [
+      "① Heart disease was the top cause of death in the US in 2019. — 미국에서 가장 큰 사망 원인이라고 했다.",
+      "② Lisa Marie Presley died at the age of 54 due to a heart attack. — 54세에 심장마비로 죽었다고 했다.",
+      "③ Damar Hamlin experienced cardiac arrest during a football game. — 경기 중에 심장마비가 왔다고 했다.",
+      "⑤ It is unknown what caused Presley’s and Hamlin’s heart attacks. — 무엇이 일으켰는지 분명하지 않다고 했다."
+     ],
+     "trap": "‘always(언제나)’라는 말이 함정이다. 지문은 ‘~할 수도 있고, ~할 수도 있다’고 했다.",
+     "trans": "심장병은 전 세계에서 주요한 사망 원인이고, 미국에서 가장 큰 사망 원인이다. 세계보건기구에 따르면 2019년에 약 1,790만 명이 죽었는데, 이는 전 세계 사망자의 32퍼센트에 해당한다. 하지만 모든 심장병이 같은 것은 아니다. 심장이나 뇌로 가는 혈관, 심장 근육과 판막, 몸의 다른 부분에 영향을 줄 수 있다. 심혈관 질환은 장기간 치료가 필요할 수도 있고, 갑자기 심각하게 찾아올 수도 있다. 예를 들어, 엘비스 프레슬리의 딸 리사 마리 프레슬리는 54세에 심장마비로 쓰러져 병원으로 실려 간 뒤 사망했다. 마찬가지로 버펄로 빌스의 세이프티 다마르 햄린(24세)도 빌스와 신시내티 벵골스의 경기 중에 심장마비가 와서 경기장에서 쓰러졌다. 프레슬리와 햄린의 심장마비를 무엇이 일으켰는지는 분명하지 않다. 하지만 심장 문제의 위험이 있는지 아는 방법은 있다. 의사에게 연락해서 완전한 신체검사를 예약하는 것이다."
+    }
+   ]
+  },
+  {
+   "label": "[19] 독해 · 기호 (19번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the question.",
+   "items": [
+    {
+     "no": 19,
+     "points": 3,
+     "type": "synonym",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word is the best synonym for the underlined [u]arbitrary[/u]?",
+     "passage": "In any language, a “sign” — meaning the group of sounds used by speakers of that language to refer to objects or concepts in the world — is, by necessity, [u]arbitrary[/u]. In other words, there is no natural connection between a word and what it is used to refer to. For example, the large plant growing on your lawn, which English speakers refer to by using the word “tree,” could just as easily be “arbol” which, in Spanish, it is.",
+     "options": [
+      "methodical",
+      "immutable",
+      "conciliatory",
+      "sagacious",
+      "accidental"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**accidental** — arbitrary는 ‘자 arbitrary, 우연적인’이라는 뜻이다. 단어와 뜻 사이에 자연스러운 연결이 없다는 말이므로, 우연적이라는 말이 맞는다.",
+     "why": [
+      "① methodical — ‘체계적인, 질서 정연한’이라는 뜻이다.",
+      "② immutable — ‘변하지 않는’이라는 뜻이다.",
+      "③ conciliatory — ‘화해시키는, 달래는’이라는 뜻이다.",
+      "④ sagacious — ‘현명한’이라는 뜻이다."
+     ],
+     "trap": "‘단어와 뜻 사이에 자연스러운 연결이 없다’는 말이 단서이다. ‘우연히 정해진’이라는 뜻이 되어야 한다.",
+     "trans": "어떤 언어에서든 “기호”, 즉 그 언어의 화자들이 세상의 사물이나 개념을 가리키는 데 쓰는 소리의 묶음은, 어쩔 수 없이 자의적이다. 다시 말해, 단어와 그 단어가 가리키는 것 사이에는 자연스러운 연결이 없다. 예를 들어, 여러분의 잔디밭에 자라는 큰 식물을 영어 화자들은 “tree”라는 단어로 부르는데, 스페인어로 “arbol”인 것처럼 그 식물은 “arbol”로 불릴 수도 있었다."
+    }
+   ]
+  },
+  {
+   "label": "[20-21] 독해 · 테네시 윌리엄스 (20~21번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 20,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What does the passage mainly say about Tennessee Williams?",
+     "passage": "Within the context of postwar America’s pervasive optimism and celebratory atmosphere, the plays of Tennessee Williams stand out as a distinct counterpoint. While the nation reveled in its hard-won victory in World War 2, entertaining visions of endless prosperity, Williams’s dramatic works turned their focus to the often-overlooked experiences of the marginalized, ostracized, and emotionally adrift.\n\nThe distance between the prevailing social exuberance and Williams’s chosen thematic terrain raises questions about the relationship between art and its historical context. Despite the apparent distance between the era’s dominant optimism and the pessimism of Williams’s plays, the dramas clearly resonated with audiences, who turned the shows into smash Broadway hits. Figures like Blanche DuBois in A Streetcar Named Desire and Laura Wingfield in The Glass Menagerie, wrestling with being outsiders on the verge of being utterly displaced, connected with audiences because their experiences resonated with universal human concerns, even amidst the outward hopefulness of the postwar boom.\n\nThis seemingly unexpected identification speaks to the enduring power of art to transcend the narratives of a specific historical moment to connect with the fundamental human desire for empathy, understanding, and a sense of shared humanity. Williams’s characters, grappling with internal demons and navigating a hostile-to-indifferent world, offered a mirror to audiences who, beneath the surface of their being “winners,” recognized their own insecurities and yearnings for belonging, acceptance, and wholeness.",
+     "options": [
+      "His plays helped to give rise to the optimism of postwar America.",
+      "His characters appeal mainly to ostracized defeatists and outcasts.",
+      "His plays resonate with audiences due to their universal themes.",
+      "His theories on art and its historical context were groundbreaking.",
+      "His exuberance helped theatergoers find solace in hard times."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**His plays resonate with audiences due to their universal themes.** — 윌리엄스의 연극은 보편적인 인간의 관심사와 이어져 관객과 울림을 이뤘다고 했다.",
+     "why": [
+      "① His plays helped to give rise to the optimism of postwar America. — 윌리엄스의 연극은 전후 낙관주의와 반대되는 것이지, 낙관주의를 일으킨 것이 아니다.",
+      "② His characters appeal mainly to ostracized defeatists and outcasts. — 그의 인물들이 주로 소외된 패배자들에게만 호소한다는 말은 아니다. 보편적인 주제 때문에 울림이 있었다고 했다.",
+      "④ His theories on art and its historical context were groundbreaking. — 예술 이론이 획기적이었다는 말은 지문에 없다.",
+      "⑤ His exuberance helped theatergoers find solace in hard times. — 윌리엄스가 넘치는 기쁨으로 관객을 위로했다는 말은 지문에 없다."
+     ],
+     "trap": "‘보편적인 인간의 관심사와 이어져 관객과 울림을 이뤘다’는 말이 단서이다.",
+     "trans": "전후 미국의 만연한 낙관주의와 축하 분위기 속에서 테네시 윌리엄스의 연극은 뚜렷한 대조를 이룬다. 미국이 제2차 세계대전에서 어렵게 얻은 승리를 만끽하며 끝없는 번영의 환상을 품고 있는 동안, 윌리엄스의 극작품은 소외되고, 배척당하고, 감정적으로 떠도는 사람들의 흔히 간과되는 경험에 초점을 맞췄다. 만연한 사회적 활기와 윌리엄스가 선택한 주제 사이의 거리는 예술과 그 역사적 맥락 사이의 관계에 대한 물음을 던진다. 시대의 지배적인 낙관주의와 윌리엄스 연극의 비관주의 사이에 뚜렷한 거리가 있는데도, 그 연극들은 분명히 관객과 울림을 이뤄서 대히트 브로드웨이 공연이 되었다. 『욕망이라는 이름의 전차』의 블랑시 뒤부아나 『유리 동물원』의 로라 윙필드 같은 인물들은, 완전히 밀려날 위기에 처한 외부인으로서 씨름하면서, 전후 호황의 겉으로 드러난 희망 속에서도 보편적인 인간의 관심사와 이어졌기 때문에 관객과 연결되었다. 이런 뜻밖의 동일시는 특정한 역사적 순간의 이야기를 넘어서 공감과 이해, 공유된 인간성에 대한 근본적인 욕구와 연결되는 예술의 오래가는 힘을 보여 준다. 내면의 악마와 씨름하고 적대적이거나 무관심한 세상을 헤쳐 나가는 윌리엄스의 인물들은, “승자”라는 겉모습 아래에서 자신의 불안과 소속감, 인정, 온전함에 대한 갈망을 알아본 관객들에게 거울을 보여 주었다."
+    },
+    {
+     "no": 21,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What can be inferred from the passage?",
+     "passage": "Within the context of postwar America’s pervasive optimism and celebratory atmosphere, the plays of Tennessee Williams stand out as a distinct counterpoint. While the nation reveled in its hard-won victory in World War 2, entertaining visions of endless prosperity, Williams’s dramatic works turned their focus to the often-overlooked experiences of the marginalized, ostracized, and emotionally adrift.\n\nThe distance between the prevailing social exuberance and Williams’s chosen thematic terrain raises questions about the relationship between art and its historical context. Despite the apparent distance between the era’s dominant optimism and the pessimism of Williams’s plays, the dramas clearly resonated with audiences, who turned the shows into smash Broadway hits. Figures like Blanche DuBois in A Streetcar Named Desire and Laura Wingfield in The Glass Menagerie, wrestling with being outsiders on the verge of being utterly displaced, connected with audiences because their experiences resonated with universal human concerns, even amidst the outward hopefulness of the postwar boom.\n\nThis seemingly unexpected identification speaks to the enduring power of art to transcend the narratives of a specific historical moment to connect with the fundamental human desire for empathy, understanding, and a sense of shared humanity. Williams’s characters, grappling with internal demons and navigating a hostile-to-indifferent world, offered a mirror to audiences who, beneath the surface of their being “winners,” recognized their own insecurities and yearnings for belonging, acceptance, and wholeness.",
+     "options": [
+      "Underlying America’s 1940s exuberance was a current of worry and despair.",
+      "Tennessee Williams was critical of the way the Allies won World War 2.",
+      "A play needed to be downbeat and depressing to succeed in the 1940s.",
+      "Tennessee Williams’s plays became much less influential in the 1950s.",
+      "American postwar playwrights avoided war themes unless optimistic."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Underlying America’s 1940s exuberance was a current of worry and despair.** — 겉으로는 희망이 넘쳤지만, 관객들은 윌리엄스의 어두운 연극 속에서 자신의 불안과 갈망을 알아봤다고 했다.",
+     "why": [
+      "② Tennessee Williams was critical of the way the Allies won World War 2. — 윌리엄스가 연합군의 승리 방식을 비판했다는 말은 지문에 없다.",
+      "③ A play needed to be downbeat and depressing to succeed in the 1940s. — 어둡고 우울해야 성공했다는 말은 아니다. 보편적인 주제 때문에 울림이 있었다고 했다.",
+      "④ Tennessee Williams’s plays became much less influential in the 1950s. — 1950년대에 영향력이 줄었다는 말은 지문에 없다.",
+      "⑤ American postwar playwrights avoided war themes unless optimistic. — 전후 극작가들이 낙관적이지 않으면 전쟁 주제를 피했다는 말은 지문에 없다."
+     ],
+     "trap": "‘겉으로 드러난 희망 속에서도’ 관객들이 ‘자신의 불안’을 알아봤다는 말이 단서이다. 활기 아래에 걱정과 절망이 흘렀다는 뜻이다.",
+     "trans": "전후 미국의 만연한 낙관주의와 축하 분위기 속에서 테네시 윌리엄스의 연극은 뚜렷한 대조를 이룬다. 미국이 제2차 세계대전에서 어렵게 얻은 승리를 만끽하며 끝없는 번영의 환상을 품고 있는 동안, 윌리엄스의 극작품은 소외되고, 배척당하고, 감정적으로 떠도는 사람들의 흔히 간과되는 경험에 초점을 맞췄다. 만연한 사회적 활기와 윌리엄스가 선택한 주제 사이의 거리는 예술과 그 역사적 맥락 사이의 관계에 대한 물음을 던진다. 시대의 지배적인 낙관주의와 윌리엄스 연극의 비관주의 사이에 뚜렷한 거리가 있는데도, 그 연극들은 분명히 관객과 울림을 이뤄서 대히트 브로드웨이 공연이 되었다. 『욕망이라는 이름의 전차』의 블랑시 뒤부아나 『유리 동물원』의 로라 윙필드 같은 인물들은, 완전히 밀려날 위기에 처한 외부인으로서 씨름하면서, 전후 호황의 겉으로 드러난 희망 속에서도 보편적인 인간의 관심사와 이어졌기 때문에 관객과 연결되었다. 이런 뜻밖의 동일시는 특정한 역사적 순간의 이야기를 넘어서 공감과 이해, 공유된 인간성에 대한 근본적인 욕구와 연결되는 예술의 오래가는 힘을 보여 준다. 내면의 악마와 씨름하고 적대적이거나 무관심한 세상을 헤쳐 나가는 윌리엄스의 인물들은, “승자”라는 겉모습 아래에서 자신의 불안과 소속감, 인정, 온전함에 대한 갈망을 알아본 관객들에게 거울을 보여 주었다."
+    }
+   ]
+  },
+  {
+   "label": "[22-23] 독해 · 원폭 보도 (22~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 22,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the passage mainly about?",
+     "passage": "Following the atomic bombings of Hiroshima and Nagasaki that brought World War 2 to a close, a chilling silence descended over the media, muffling public awareness of the full scope of atomic weaponry’s power to devastate. Initially, details of the aftereffects of the bombings were scarce, choked by deliberate obfuscation ginned up by various actors, not least of which being the American media. Even the esteemed New York Times, always prolific and hard-hitting in its war coverage, remained silent on the unfolding horror of radiation sickness among civilians. Emerging information, though irrefutable, was carefully filtered or suppressed, and this with the aim of crafting a narrative intended to shield the public from the gruesome reality of the bomb’s aftermath.\n\nNews coverage of Nagasaki saw a grudging shift in this policy, however. The New York Times, for example, finally acknowledged the fact that radiation was an issue, but obliquely and while downplaying its significance. Yet, the truth, undeniable and irrefutable, began to seep through the cracks. The haunting reality of survivors’ suffering, the specter of radiation sickness, and the grim fate of the radiation-exposed pierced through the censorship, forcing public awareness to confront the catastrophic consequences of atomic warfare.",
+     "options": [
+      "The abrupt end of World War 2 following the atomic bombing of Japan",
+      "The grim discovery of the devastating power of radioactive fallout",
+      "The cover-up of the aftereffects of radiation exposure by the US media",
+      "The New York 77mes’ hard-hitting coverage of the atomic bomb detonations",
+      "The role of the media in exposing high-level government corruption"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**The cover-up of the aftereffects of radiation exposure by the US media** — 글은 미국 언론이 방사능 피해의 실상을 숨기고 침묵했다는 이야기이다.",
+     "why": [
+      "① The abrupt end of World War 2 following the atomic bombing of Japan — 전쟁이 갑자기 끝났다는 것이 주제가 아니다.",
+      "② The grim discovery of the devastating power of radioactive fallout — 방사성 낙진의 힘을 발견했다는 것이 주제가 아니다.",
+      "④ The New York 77mes’ hard-hitting coverage of the atomic bomb detonations — 뉴욕 타임스는 오히려 침묵했다고 했다. 강하게 보도했다는 말과 반대이다.",
+      "⑤ The role of the media in exposing high-level government corruption — 언론이 정부 부패를 폭로했다는 말이 아니다. 오히려 언론이 사실을 숨겼다고 했다."
+     ],
+     "trap": "‘침묵이 내렸다’, ‘의도적으로 흐렸다’, ‘걸러지거나 억눌렸다’는 말이 글의 중심이다. 언론이 감췄다는 이야기이다.",
+     "trans": "히로시마와 나가사키에 대한 원자폭탄 투하로 제2차 세계대전이 끝나자, 언론에 오싹한 침묵이 내려앉아 원자 무기의 파괴력에 대한 대중의 인식을 흐리게 했다. 처음에는 폭격의 여파에 대한 자세한 내용이 드물었고, 여러 행위자들, 그중에서도 미국 언론이 의도적으로 흐려서 막혔다. 존경받는 뉴욕 타임스조차도, 전쟁 보도에서는 늘 다작하고 강하게 보도했는데, 민간인들 사이에서 번지는 방사선 질환의 공포에 대해서는 침묵을 지켰다. 새로 나오는 정보는 반박할 수 없는 것이었지만, 조심스럽게 걸러지거나 억눌렸는데, 이는 대중을 폭탄의 여파에 대한 끔찍한 현실로부터 가려 주려는 이야기를 만들려는 목적에서였다. 하지만 나가사키에 대한 뉴스 보도는 이런 정책에 마지못한 변화를 보였다. 예를 들어 뉴욕 타임스는 마침내 방사선이 문제라는 사실을 인정했지만, 에둘러 말하고 그 중요성을 축소하면서였다. 그런데도 부인할 수 없고 반박할 수 없는 진실이 틈새로 스며들기 시작했다. 생존자들의 고통이라는 잊히지 않는 현실, 방사선 질환의 그림자, 방사선에 노출된 사람들의 암울한 운명은 검열을 뚫고 나와서, 대중이 원자 전쟁의 참혹한 결과를 마주하도록 했다."
+    },
+    {
+     "no": 23,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What can be inferred from the text?",
+     "passage": "Following the atomic bombings of Hiroshima and Nagasaki that brought World War 2 to a close, a chilling silence descended over the media, muffling public awareness of the full scope of atomic weaponry’s power to devastate. Initially, details of the aftereffects of the bombings were scarce, choked by deliberate obfuscation ginned up by various actors, not least of which being the American media. Even the esteemed New York Times, always prolific and hard-hitting in its war coverage, remained silent on the unfolding horror of radiation sickness among civilians. Emerging information, though irrefutable, was carefully filtered or suppressed, and this with the aim of crafting a narrative intended to shield the public from the gruesome reality of the bomb’s aftermath.\n\nNews coverage of Nagasaki saw a grudging shift in this policy, however. The New York Times, for example, finally acknowledged the fact that radiation was an issue, but obliquely and while downplaying its significance. Yet, the truth, undeniable and irrefutable, began to seep through the cracks. The haunting reality of survivors’ suffering, the specter of radiation sickness, and the grim fate of the radiation-exposed pierced through the censorship, forcing public awareness to confront the catastrophic consequences of atomic warfare.",
+     "options": [
+      "The New York Times embraced bias and narrative-crafting as part of their ethos.",
+      "The mainstream media is generally unbiased and objective during times of war.",
+      "The New York Times was shamed for its suppression of facts about the bombings.",
+      "The relativity of “truth” means that all depictions of an event are equally valid.",
+      "The New York Times attempted to portray the U.S. in a negative light with its coverage."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**The New York Times embraced bias and narrative-crafting as part of their ethos.** — 정보가 ‘대중을 가려 주려는 이야기를 만들려는 목적’으로 걸러지고 억눌렸다고 했다. 언론이 의도적으로 이야기를 만들었다는 말이다.",
+     "why": [
+      "② The mainstream media is generally unbiased and objective during times of war. — 주류 언론이 공정하고 객관적이라는 말과 글은 반대이다.",
+      "③ The New York Times was shamed for its suppression of facts about the bombings. — 뉴욕 타임스가 부끄러워했다는 말은 지문에 없다. 사실을 숨겼다는 말만 있다.",
+      "④ The relativity of “truth” means that all depictions of an event are equally valid. — 진실이 상대적이라 모든 묘사가 똑같이 옳다는 말은 지문에 없다.",
+      "⑤ The New York Times attempted to portray the U.S. in a negative light with its coverage. — 미국을 나쁜 쪽으로 그리려 했다는 말과 반대이다. 오히려 미국을 가려 주려 했다."
+     ],
+     "trap": "③번이 함정이다. ‘숨겼다’는 말은 있지만 ‘부끄러워했다’는 말은 없다. 지문에 없는 말을 넣은 선지는 답이 아니다.",
+     "trans": "히로시마와 나가사키에 대한 원자폭탄 투하로 제2차 세계대전이 끝나자, 언론에 오싹한 침묵이 내려앉아 원자 무기의 파괴력에 대한 대중의 인식을 흐리게 했다. 처음에는 폭격의 여파에 대한 자세한 내용이 드물었고, 여러 행위자들, 그중에서도 미국 언론이 의도적으로 흐려서 막혔다. 존경받는 뉴욕 타임스조차도, 전쟁 보도에서는 늘 다작하고 강하게 보도했는데, 민간인들 사이에서 번지는 방사선 질환의 공포에 대해서는 침묵을 지켰다. 새로 나오는 정보는 반박할 수 없는 것이었지만, 조심스럽게 걸러지거나 억눌렸는데, 이는 대중을 폭탄의 여파에 대한 끔찍한 현실로부터 가려 주려는 이야기를 만들려는 목적에서였다. 하지만 나가사키에 대한 뉴스 보도는 이런 정책에 마지못한 변화를 보였다. 예를 들어 뉴욕 타임스는 마침내 방사선이 문제라는 사실을 인정했지만, 에둘러 말하고 그 중요성을 축소하면서였다. 그런데도 부인할 수 없고 반박할 수 없는 진실이 틈새로 스며들기 시작했다. 생존자들의 고통이라는 잊히지 않는 현실, 방사선 질환의 그림자, 방사선에 노출된 사람들의 암울한 운명은 검열을 뚫고 나와서, 대중이 원자 전쟁의 참혹한 결과를 마주하도록 했다."
+    }
+   ]
+  },
+  {
+   "label": "[24-25] 독해 · 대학 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 4,
+     "type": "synonym",
+     "part": "어휘",
+     "text": null,
+     "stem": "What is the best synonym for the underlined [u]remit[/u]?",
+     "passage": "Universities should tolerate no disruption or intimidation; but as far as speech alone goes, they must cease to see its supervision as within their [u]remit[/u]. They should protect the rights of students to have nonpolitical spaces on campus (like libraries and dorms) and should remember that the opportunity to study and work in the absence of political intrusions is a great part of what the university exists to provide. They should promote faculty and evaluate students without respect to demography or ideology, seeking to abide not just by the letter, but the spirit of our nondiscrimination laws, including the recent Supreme Court ruling on affirmative action; and if the fact that in a liberal-democratic society it is deeply corrosive for powerful institutions to find ways around aspects of the law they happen to disagree with is not compelling enough reason to do so, then they should remember that these discriminatory p○licies are deeply unpopular across all racial groups.",
+     "options": [
+      "purview",
+      "expanse",
+      "surfeit",
+      "apogee",
+      "nadir"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**purview** — remit은 ‘권한 범위, 관할’이라는 뜻이다. purview도 ‘권한 범위, 관할’이라는 뜻이다.",
+     "why": [
+      "② expanse — ‘넓은 범위, 광활함’이라는 뜻이다.",
+      "③ surfeit — ‘과잉, 지나침’이라는 뜻이다.",
+      "④ apogee — ‘정점, 최고점’이라는 뜻이다.",
+      "⑤ nadir — ‘최저점, 바닥’이라는 뜻이다."
+     ],
+     "trap": "‘말에 대한 감독이 대학의 권한 범위 안에 들어간다’는 말이 되어야 한다.",
+     "trans": "대학은 혼란이나 협박을 조금도 참아서는 안 된다. 하지만 말만으로 따지면, 대학은 말에 대한 감독을 자기 권한 범위 안에 있는 것으로 보기를 그만두어야 한다. 대학은 학생들이 캠퍼스에서 정치와 무관한 공간(도서관이나 기숙사 같은 곳)을 가질 권리를 지켜 주어야 하고, 정치적 간섭 없이 공부하고 일할 기회가 대학이 존재하는 큰 이유 중 하나라는 것을 기억해야 한다. 대학은 인구 구성이나 이념과 상관없이 교수를 승진시키고 학생을 평가해야 하며, 차별금지법의 글자뿐 아니라 정신에도 따르려고 해야 한다. 여기에는 최근의 적극적 우대 조치에 대한 대법원 판결도 포함된다. 그리고 자유민주주의 사회에서 강력한 기관이 자기들이 동의하지 않는 법의 일부를 피해 가는 것이 깊이 부식적이라는 사실이 그렇게 하기에 충분한 이유가 되지 못한다면, 대학은 이런 차별적인 정책들이 모든 인종 집단에 걸쳐 깊이 인기가 없다는 것을 기억해야 한다."
+    },
+    {
+     "no": 25,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the main purpose of the article?",
+     "passage": "Universities should tolerate no disruption or intimidation; but as far as speech alone goes, they must cease to see its supervision as within their [u]remit[/u]. They should protect the rights of students to have nonpolitical spaces on campus (like libraries and dorms) and should remember that the opportunity to study and work in the absence of political intrusions is a great part of what the university exists to provide. They should promote faculty and evaluate students without respect to demography or ideology, seeking to abide not just by the letter, but the spirit of our nondiscrimination laws, including the recent Supreme Court ruling on affirmative action; and if the fact that in a liberal-democratic society it is deeply corrosive for powerful institutions to find ways around aspects of the law they happen to disagree with is not compelling enough reason to do so, then they should remember that these discriminatory p○licies are deeply unpopular across all racial groups.",
+     "options": [
+      "To promote increased supervision of on-campus activities",
+      "To suggest the enforcement of on-campus disciplinary regulations",
+      "To emphasize the importance of social pressure on university p○licies",
+      "To advocate for the idea that university campuses are political spaces",
+      "To affirm the university’s stance on free speech and diversity on campus"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**To affirm the university’s stance on free speech and diversity on campus** — 글은 대학이 표현의 자유와 다양성을 지켜야 한다는 입장을 말하고 있다.",
+     "why": [
+      "① To promote increased supervision of on-campus activities — 캠퍼스 활동에 대한 감독을 늘리자는 말이 아니다. 오히려 감독을 그만두어야 한다고 했다.",
+      "② To suggest the enforcement of on-campus disciplinary regulations — 캠퍼스 규율을 강화하자는 말이 아니다.",
+      "③ To emphasize the importance of social pressure on university p○licies — 대학 정책에 대한 사회적 압력의 중요성을 강조하는 글이 아니다.",
+      "④ To advocate for the idea that university campuses are political spaces — 대학 캠퍼스가 정치적인 공간이라는 말이 아니다. 오히려 정치와 무관한 공간을 지켜야 한다고 했다."
+     ],
+     "trap": "‘말에 대한 감독을 그만두어야 한다’, ‘정치와 무관한 공간을 지켜야 한다’는 말이 글의 목적을 보여 준다.",
+     "trans": "대학은 혼란이나 협박을 조금도 참아서는 안 된다. 하지만 말만으로 따지면, 대학은 말에 대한 감독을 자기 권한 범위 안에 있는 것으로 보기를 그만두어야 한다. 대학은 학생들이 캠퍼스에서 정치와 무관한 공간(도서관이나 기숙사 같은 곳)을 가질 권리를 지켜 주어야 하고, 정치적 간섭 없이 공부하고 일할 기회가 대학이 존재하는 큰 이유 중 하나라는 것을 기억해야 한다. 대학은 인구 구성이나 이념과 상관없이 교수를 승진시키고 학생을 평가해야 하며, 차별금지법의 글자뿐 아니라 정신에도 따르려고 해야 한다. 여기에는 최근의 적극적 우대 조치에 대한 대법원 판결도 포함된다. 그리고 자유민주주의 사회에서 강력한 기관이 자기들이 동의하지 않는 법의 일부를 피해 가는 것이 깊이 부식적이라는 사실이 그렇게 하기에 충분한 이유가 되지 못한다면, 대학은 이런 차별적인 정책들이 모든 인종 집단에 걸쳐 깊이 인기가 없다는 것을 기억해야 한다."
+    }
+   ]
+  },
+  {
+   "label": "[26-28] 독해 · 그린워싱 (26~28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 26,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word best completes the sentence?",
+     "passage": "Greenwashing, a concerning practice in the corporate world, involves companies misleadingly showcasing commitments to issues like decarbonization and biodiversity loss. It’s a facade that conceals unethical practices while claiming sustainability efforts, undermining trust, and stalling real progress toward environmental goals. Companies often resort to greenwashing when facing pressure to display ethical responsibility without compromising profits. This practice allows them to __________ genuine sustainability efforts by presenting misleading claims about their environmental impact.\n\nExamples of greenwashing abound, with some companies opting for superficial changes, like replacing plastic straws with seemingly eco-friendly alternatives that actually generate more waste. Others create their own watered-down standards or seek out weak certifications to appear compliant while neglecting true sustainability practices. Even within the investment sector, accusations of greenwashing arise, casting doubt on the authenticity of sustainable investment initiatives.\n\nHowever, it’s crucial to distinguish cases accurately. Sometimes, accusations of greenwashing might not align with the reality of a company’s efforts. In one instance Baillie Gifford, an investment company, faced criticism for its ties to the fossil fuel industry, yet its actual investment in such sectors was notably lower than the industry average. This highlights the need for balanced judgment when labeling actions as greenwashing.\n\nTackling greenwashing requires vigilant scrutiny and exposing clear instances of misleading claims. Consumers play a pivotal role by questioning and supporting genuinely committed companies that prioritize environmental responsibility over meremarketing strategies. A collective effort to unveil greenwashing practices is essential in fostering trust and propelling genuine strides toward a sustainable future.",
+     "options": [
+      "lockstep",
+      "backtrack",
+      "sidetrack",
+      "sidestep",
+      "claptrap"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**sidestep** — ‘피하다, 비켜 가다’라는 뜻이다. 진짜 지속 가능성 노력을 피하면서 그럴듯한 말을 내세운다는 뜻이다.",
+     "why": [
+      "① lockstep — ‘보조를 맞추다, 똑같이 따라가다’라는 뜻이다.",
+      "② backtrack — ‘뒤로 물러서다, 말을 번복하다’라는 뜻이다.",
+      "③ sidetrack — ‘딴 데로 돌리다, 본론에서 벗어나게 하다’라는 뜻이다. ‘노력을 딴 데로 돌린다’는 말보다 ‘노력을 피한다’는 말이 더 맞는다.",
+      "⑤ claptrap — ‘속임수, 허튼소리’라는 뜻의 명사라 빈칸의 동사가 될 수 없다."
+     ],
+     "trap": "‘misleading claims(오해하게 하는 주장)’을 내세워서 진짜 노력을 ‘피한다’는 말이 되어야 한다. sidetrack은 ‘주의를 딴 데로 돌린다’는 뜻이라 어색하다.",
+     "trans": "그린워싱은 기업 세계에서 걱정되는 일로, 기업들이 탈탄소화나 생물 다양성 손실 같은 문제에 대한 약속을 오해하게 내세우는 일이다. 이는 비윤리적인 일을 감추는 겉치레이며, 지속 가능성을 내세우면서 신뢰를 무너뜨리고 환경 목표를 향한 진짜 진전을 늦춘다. 기업들은 이익을 해치지 않으면서 윤리적 책임을 보여 주라는 압박을 받을 때 흔히 그린워싱에 의지한다. 이런 일은 기업들이 환경에 미치는 영향에 대해 오해하게 하는 주장을 내세워 진짜 지속 가능성 노력을 피하게 해 준다. 그린워싱의 예는 많다. 어떤 기업들은 플라스틱 빨대를 겉보기에 친환경적인 대안으로 바꾸는 것처럼 겉만 바꾸는데, 이는 실제로 더 많은 쓰레기를 만든다. 다른 기업들은 스스로 기준을 낮추거나 약한 인증을 찾아서, 진짜 지속 가능성을 소홀히 하면서 기준을 지키는 것처럼 보인다. 투자 분야에서도 그린워싱 비난이 나와서 지속 가능한 투자 사업의 진짜 모습에 의심을 던진다. 하지만 사례를 정확히 가리는 것이 중요하다. 때로 그린워싱 비난이 기업의 실제 노력과 맞지 않을 수도 있다. 한 예로 투자 회사인 베일리 기포드는 화석연료 산업과의 연관성 때문에 비판을 받았지만, 그런 분야에 대한 실제 투자는 업계 평균보다 눈에 띄게 낮았다. 이는 그린워싱이라고 부를 때 균형 잡힌 판단이 필요하다는 것을 보여 준다. 그린워싱에 맞서려면 오해하게 하는 주장이 분명한 사례를 주의 깊게 살피고 드러내야 한다. 소비자는 진짜로 헌신하는 기업들을 묻고 지지하면서 중요한 역할을 한다. 그런 기업들은 그저 마케팅을 앞세우는 것보다 환경 책임을 먼저 생각한다. 그린워싱을 드러내려는 공동의 노력은 신뢰를 키우고 진짜 지속 가능한 미래를 향해 나아가는 데 꼭 필요하다."
+    },
+    {
+     "no": 27,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What does the passage mainly say about “greenwashing”?",
+     "passage": "Greenwashing, a concerning practice in the corporate world, involves companies misleadingly showcasing commitments to issues like decarbonization and biodiversity loss. It’s a facade that conceals unethical practices while claiming sustainability efforts, undermining trust, and stalling real progress toward environmental goals. Companies often resort to greenwashing when facing pressure to display ethical responsibility without compromising profits. This practice allows them to __________ genuine sustainability efforts by presenting misleading claims about their environmental impact.\n\nExamples of greenwashing abound, with some companies opting for superficial changes, like replacing plastic straws with seemingly eco-friendly alternatives that actually generate more waste. Others create their own watered-down standards or seek out weak certifications to appear compliant while neglecting true sustainability practices. Even within the investment sector, accusations of greenwashing arise, casting doubt on the authenticity of sustainable investment initiatives.\n\nHowever, it’s crucial to distinguish cases accurately. Sometimes, accusations of greenwashing might not align with the reality of a company’s efforts. In one instance Baillie Gifford, an investment company, faced criticism for its ties to the fossil fuel industry, yet its actual investment in such sectors was notably lower than the industry average. This highlights the need for balanced judgment when labeling actions as greenwashing.\n\nTackling greenwashing requires vigilant scrutiny and exposing clear instances of misleading claims. Consumers play a pivotal role by questioning and supporting genuinely committed companies that prioritize environmental responsibility over meremarketing strategies. A collective effort to unveil greenwashing practices is essential in fostering trust and propelling genuine strides toward a sustainable future.",
+     "options": [
+      "It is a serious issue that must be discerned carefully.",
+      "It is a pervasive issue tainting nearly every industry.",
+      "It is working to protect the earth from further damage.",
+      "It is dependent upon the government for funding.",
+      "It is an unavoidable reality in our modern economy."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**It is a serious issue that must be discerned carefully.** — 그린워싱은 심각한 문제이고, 사례를 정확히 가려야 한다고 했다.",
+     "why": [
+      "② It is a pervasive issue tainting nearly every industry. — 거의 모든 업계를 물들였다는 말은 지문에 없다.",
+      "③ It is working to protect the earth from further damage. — 지구를 지키는 일이라는 말과 반대이다. 그린워싱은 진짜 진전을 늦춘다고 했다.",
+      "④ It is dependent upon the government for funding. — 정부 돈에 의지한다는 말은 지문에 없다.",
+      "⑤ It is an unavoidable reality in our modern economy. — 피할 수 없는 현실이라는 말은 지문에 없다."
+     ],
+     "trap": "‘사례를 정확히 가리는 것이 중요하다’는 말과 ‘균형 잡힌 판단이 필요하다’는 말이 단서이다.",
+     "trans": "그린워싱은 기업 세계에서 걱정되는 일로, 기업들이 탈탄소화나 생물 다양성 손실 같은 문제에 대한 약속을 오해하게 내세우는 일이다. 이는 비윤리적인 일을 감추는 겉치레이며, 지속 가능성을 내세우면서 신뢰를 무너뜨리고 환경 목표를 향한 진짜 진전을 늦춘다. 기업들은 이익을 해치지 않으면서 윤리적 책임을 보여 주라는 압박을 받을 때 흔히 그린워싱에 의지한다. 이런 일은 기업들이 환경에 미치는 영향에 대해 오해하게 하는 주장을 내세워 진짜 지속 가능성 노력을 피하게 해 준다. 그린워싱의 예는 많다. 어떤 기업들은 플라스틱 빨대를 겉보기에 친환경적인 대안으로 바꾸는 것처럼 겉만 바꾸는데, 이는 실제로 더 많은 쓰레기를 만든다. 다른 기업들은 스스로 기준을 낮추거나 약한 인증을 찾아서, 진짜 지속 가능성을 소홀히 하면서 기준을 지키는 것처럼 보인다. 투자 분야에서도 그린워싱 비난이 나와서 지속 가능한 투자 사업의 진짜 모습에 의심을 던진다. 하지만 사례를 정확히 가리는 것이 중요하다. 때로 그린워싱 비난이 기업의 실제 노력과 맞지 않을 수도 있다. 한 예로 투자 회사인 베일리 기포드는 화석연료 산업과의 연관성 때문에 비판을 받았지만, 그런 분야에 대한 실제 투자는 업계 평균보다 눈에 띄게 낮았다. 이는 그린워싱이라고 부를 때 균형 잡힌 판단이 필요하다는 것을 보여 준다. 그린워싱에 맞서려면 오해하게 하는 주장이 분명한 사례를 주의 깊게 살피고 드러내야 한다. 소비자는 진짜로 헌신하는 기업들을 묻고 지지하면서 중요한 역할을 한다. 그런 기업들은 그저 마케팅을 앞세우는 것보다 환경 책임을 먼저 생각한다. 그린워싱을 드러내려는 공동의 노력은 신뢰를 키우고 진짜 지속 가능한 미래를 향해 나아가는 데 꼭 필요하다."
+    },
+    {
+     "no": 28,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What can be inferred from the passage?",
+     "passage": "Greenwashing, a concerning practice in the corporate world, involves companies misleadingly showcasing commitments to issues like decarbonization and biodiversity loss. It’s a facade that conceals unethical practices while claiming sustainability efforts, undermining trust, and stalling real progress toward environmental goals. Companies often resort to greenwashing when facing pressure to display ethical responsibility without compromising profits. This practice allows them to __________ genuine sustainability efforts by presenting misleading claims about their environmental impact.\n\nExamples of greenwashing abound, with some companies opting for superficial changes, like replacing plastic straws with seemingly eco-friendly alternatives that actually generate more waste. Others create their own watered-down standards or seek out weak certifications to appear compliant while neglecting true sustainability practices. Even within the investment sector, accusations of greenwashing arise, casting doubt on the authenticity of sustainable investment initiatives.\n\nHowever, it’s crucial to distinguish cases accurately. Sometimes, accusations of greenwashing might not align with the reality of a company’s efforts. In one instance Baillie Gifford, an investment company, faced criticism for its ties to the fossil fuel industry, yet its actual investment in such sectors was notably lower than the industry average. This highlights the need for balanced judgment when labeling actions as greenwashing.\n\nTackling greenwashing requires vigilant scrutiny and exposing clear instances of misleading claims. Consumers play a pivotal role by questioning and supporting genuinely committed companies that prioritize environmental responsibility over meremarketing strategies. A collective effort to unveil greenwashing practices is essential in fostering trust and propelling genuine strides toward a sustainable future.",
+     "options": [
+      "The media fail to promote good corporate behavior.",
+      "Companies hire public relations experts to stop greenwashing.",
+      "The corrupt media attack compliant companies.",
+      "Companies use environmental commitment as advertising.",
+      "The public prefers greenwashing to paying higher prices."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Companies use environmental commitment as advertising.** — 기업들이 환경에 대한 약속을 내세워 겉치레를 하고, 마케팅을 앞세운다고 했다.",
+     "why": [
+      "① The media fail to promote good corporate behavior. — 언론이 좋은 기업 행동을 알리지 못한다는 말은 지문에 없다.",
+      "② Companies hire public relations experts to stop greenwashing. — 기업이 홍보 전문가를 고용해 그린워싱을 막는다는 말은 지문에 없다.",
+      "③ The corrupt media attack compliant companies. — 부패한 언론이 기준을 지키는 기업을 공격한다는 말은 지문에 없다.",
+      "⑤ The public prefers greenwashing to paying higher prices. — 대중이 비싼 값을 내는 것보다 그린워싱을 더 좋아한다는 말은 지문에 없다."
+     ],
+     "trap": "‘환경에 대한 약속을 오해하게 내세운다’, ‘그저 마케팅을 앞세운다’는 말이 단서이다.",
+     "trans": "그린워싱은 기업 세계에서 걱정되는 일로, 기업들이 탈탄소화나 생물 다양성 손실 같은 문제에 대한 약속을 오해하게 내세우는 일이다. 이는 비윤리적인 일을 감추는 겉치레이며, 지속 가능성을 내세우면서 신뢰를 무너뜨리고 환경 목표를 향한 진짜 진전을 늦춘다. 기업들은 이익을 해치지 않으면서 윤리적 책임을 보여 주라는 압박을 받을 때 흔히 그린워싱에 의지한다. 이런 일은 기업들이 환경에 미치는 영향에 대해 오해하게 하는 주장을 내세워 진짜 지속 가능성 노력을 피하게 해 준다. 그린워싱의 예는 많다. 어떤 기업들은 플라스틱 빨대를 겉보기에 친환경적인 대안으로 바꾸는 것처럼 겉만 바꾸는데, 이는 실제로 더 많은 쓰레기를 만든다. 다른 기업들은 스스로 기준을 낮추거나 약한 인증을 찾아서, 진짜 지속 가능성을 소홀히 하면서 기준을 지키는 것처럼 보인다. 투자 분야에서도 그린워싱 비난이 나와서 지속 가능한 투자 사업의 진짜 모습에 의심을 던진다. 하지만 사례를 정확히 가리는 것이 중요하다. 때로 그린워싱 비난이 기업의 실제 노력과 맞지 않을 수도 있다. 한 예로 투자 회사인 베일리 기포드는 화석연료 산업과의 연관성 때문에 비판을 받았지만, 그런 분야에 대한 실제 투자는 업계 평균보다 눈에 띄게 낮았다. 이는 그린워싱이라고 부를 때 균형 잡힌 판단이 필요하다는 것을 보여 준다. 그린워싱에 맞서려면 오해하게 하는 주장이 분명한 사례를 주의 깊게 살피고 드러내야 한다. 소비자는 진짜로 헌신하는 기업들을 묻고 지지하면서 중요한 역할을 한다. 그런 기업들은 그저 마케팅을 앞세우는 것보다 환경 책임을 먼저 생각한다. 그린워싱을 드러내려는 공동의 노력은 신뢰를 키우고 진짜 지속 가능한 미래를 향해 나아가는 데 꼭 필요하다."
+    }
+   ]
+  },
+  {
+   "label": "[29-30] 독해 · 정신병과 사이키델릭 (29~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 29,
+     "points": 4,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which expression best completes the sentence?",
+     "passage": "There was widespread scientific belief during the mid-twentieth century that the subjective experience of psychosis and the state of mind induced by psychedelic drugs were similar enough to warrant further study. However, in the 1960s a moral panic elated to psychedelic drugs took hold. Simultaneously, requirements for evidence in medicine were becoming more rigorous, further erecting barriers against psychedelic research. Funding, access, and permissions for research related to psychedelic drugs slowly __________, and research into these substances was largely forgotten by psychiatry. In the proceeding decades, however, research related to psychosis and psychedelics has returned and proceeds unfettered, albeit having somewhat changed direction. Gone is much of the mainstream interest in detailed descriptions of the experience of psychosis that psychoanalytically trained psychiatrists sought through the application of psychedelic drugs. Instead, research on psychosis and psychedelics shares with the rest of psychiatry an often singular focus on neurobiological and genetic research.",
+     "options": [
+      "surged up",
+      "dug up",
+      "dried up",
+      "plunged into",
+      "buzzed up"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**dried up** — ‘자금, 접근, 허가가 서서히 말라 버렸다’는 뜻이다. 연구가 잊혔다는 말과 맞는다.",
+     "why": [
+      "① surged up — ‘갑자기 치솟았다’는 뜻으로, 연구가 잊혔다는 말과 반대이다.",
+      "② dug up — ‘파냈다, 찾아냈다’라는 뜻이다.",
+      "④ plunged into — ‘푹 빠졌다, 뛰어들었다’라는 뜻이다.",
+      "⑤ buzzed up — ‘윙윙거리며 올라갔다’는 뜻으로, 말이 안 된다."
+     ],
+     "trap": "‘연구가 잊혔다’는 말이 뒤에 나온다. 자금과 접근이 ‘말라 버렸다’는 말이 되어야 한다.",
+     "trans": "20세기 중반에는 정신병의 주관적 경험과 사이키델릭 약물이 일으키는 마음 상태가 비슷해서 더 연구할 만하다는 과학적 믿음이 널리 퍼져 있었다. 하지만 1960년대에는 사이키델릭 약물과 관련된 도덕적 공황이 일어났다. 동시에 의학에서 증거에 대한 요구가 더 엄격해지면서 사이키델릭 연구에 더 큰 장벽이 생겼다. 사이키델릭 약물과 관련된 연구에 대한 자금, 접근, 허가가 서서히 말라 버렸고, 이런 물질에 대한 연구는 정신의학에서 대체로 잊혔다. 하지만 그 뒤 수십 년 동안 정신병과 사이키델릭에 대한 연구가 돌아왔고, 방향이 다소 바뀌기는 했지만 자유롭게 이어지고 있다. 정신분석학을 배운 정신과 의사들이 사이키델릭 약물을 통해 찾았던, 정신병 경험에 대한 자세한 묘사에 대한 주류의 관심은 많이 사라졌다. 대신 정신병과 사이키델릭에 대한 연구는 나머지 정신의학과 마찬가지로 신경생물학과 유전 연구에 흔히 단 하나의 초점을 맞추고 있다."
+    },
+    {
+     "no": 30,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the passage mainly about?",
+     "passage": "There was widespread scientific belief during the mid-twentieth century that the subjective experience of psychosis and the state of mind induced by psychedelic drugs were similar enough to warrant further study. However, in the 1960s a moral panic elated to psychedelic drugs took hold. Simultaneously, requirements for evidence in medicine were becoming more rigorous, further erecting barriers against psychedelic research. Funding, access, and permissions for research related to psychedelic drugs slowly __________, and research into these substances was largely forgotten by psychiatry. In the proceeding decades, however, research related to psychosis and psychedelics has returned and proceeds unfettered, albeit having somewhat changed direction. Gone is much of the mainstream interest in detailed descriptions of the experience of psychosis that psychoanalytically trained psychiatrists sought through the application of psychedelic drugs. Instead, research on psychosis and psychedelics shares with the rest of psychiatry an often singular focus on neurobiological and genetic research.",
+     "options": [
+      "The similarities between psychosis and the psychedelic experience",
+      "The results of research on psychosis and psychedelic drugs",
+      "The increased demands for evidence and its impact on research",
+      "The changed role of psychedelic drugs in psychiatric research",
+      "The moral dilemma still plaguing research into psychedelics"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**The changed role of psychedelic drugs in psychiatric research** — 사이키델릭 약물이 정신의학 연구에서 어떤 역할을 했고, 어떻게 바뀌었는지에 대한 이야기이다.",
+     "why": [
+      "① The similarities between psychosis and the psychedelic experience — 둘의 비슷함은 첫 문장의 배경일 뿐, 글 전체의 주제가 아니다.",
+      "② The results of research on psychosis and psychedelic drugs — 연구 결과가 무엇인지가 주제가 아니다.",
+      "③ The increased demands for evidence and its impact on research — 증거 요구가 강해진 것은 한 부분일 뿐이다.",
+      "⑤ The moral dilemma still plaguing research into psychedelics — 도덕적 딜레마가 지금도 연구를 괴롭힌다는 말이 아니다. 연구는 돌아와서 자유롭게 이어지고 있다고 했다."
+     ],
+     "trap": "글의 흐름이 ‘연구할 만하다는 믿음 → 공황과 장벽으로 연구가 사라짐 → 연구가 돌아왔지만 방향이 바뀜’이다. 역할의 변화가 주제이다.",
+     "trans": "20세기 중반에는 정신병의 주관적 경험과 사이키델릭 약물이 일으키는 마음 상태가 비슷해서 더 연구할 만하다는 과학적 믿음이 널리 퍼져 있었다. 하지만 1960년대에는 사이키델릭 약물과 관련된 도덕적 공황이 일어났다. 동시에 의학에서 증거에 대한 요구가 더 엄격해지면서 사이키델릭 연구에 더 큰 장벽이 생겼다. 사이키델릭 약물과 관련된 연구에 대한 자금, 접근, 허가가 서서히 말라 버렸고, 이런 물질에 대한 연구는 정신의학에서 대체로 잊혔다. 하지만 그 뒤 수십 년 동안 정신병과 사이키델릭에 대한 연구가 돌아왔고, 방향이 다소 바뀌기는 했지만 자유롭게 이어지고 있다. 정신분석학을 배운 정신과 의사들이 사이키델릭 약물을 통해 찾았던, 정신병 경험에 대한 자세한 묘사에 대한 주류의 관심은 많이 사라졌다. 대신 정신병과 사이키델릭에 대한 연구는 나머지 정신의학과 마찬가지로 신경생물학과 유전 연구에 흔히 단 하나의 초점을 맞추고 있다."
+    }
+   ]
+  }
+ ]
+}

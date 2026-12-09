@@ -1,0 +1,985 @@
+{
+ "school": "sookmyung",
+ "schoolKo": "숙명여대",
+ "year": 2023,
+ "kind": "real",
+ "total": 33,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문제지 섹션 표기에서 직접 확인: I·II·III 각 3점, IV 25~32번 각 3점·33번 4점. 합계 3×32+4=100점. 오답 감점 문구 없음. 문제지에 시험 시간 표기가 없어 60분은 입학처 게시판의 시험 형식 안내(60분·33문항)에 따라 기록했다.",
+ "source": "공식 기출 (숙명여대 입학처 편입학 기출문제 게시판)",
+ "sourceDetail": "공식 문제지 원본 내용. 표제 '2023학년도 편입생모집 영어 필답시험 문제지 (1회차)', 2022년 12월 17일 시행, 3쪽. 게시글 idx 50989, 작성일 2023.03.27. https://admission.sookmyung.ac.kr/admission/html/transfer/previous.asp",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식 정답 없음(4개 연도 게시글 모두 첨부는 영어 2종 + 수학 1종뿐). 전 문항 독립 풀이로 정답을 정했다. 무료 공개 학원 해설 PDF도 찾지 못했다.",
+ "variant": "1회차",
+ "blocks": [
+  {
+   "label": "1-8번 동의어 (1~8번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 24,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The director, Ravi Vaidyanaat, complained that no couple had booked a wedding in May, even on days considered [u]auspicious[/u] in the Hindu calendar.",
+     "options": [
+      "burdensome",
+      "propitious",
+      "apprehensive",
+      "captious",
+      "hilarious"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② propitious** — auspicious는 '길한, 좋은 징조의'라는 뜻이다. propitious도 '길한, 좋은'이라는 뜻이다.",
+     "why": [
+      "① burdensome — '짐이 되는, 부담스러운'이라는 뜻이다.",
+      "② propitious — '길한, 좋은'이라는 뜻이다. auspicious와 뜻이 같다.",
+      "③ apprehensive — '걱정하는'이라는 뜻이다.",
+      "④ captious — '트집 잡는'이라는 뜻이다.",
+      "⑤ hilarious — '아주 웃긴'이라는 뜻이다."
+     ],
+     "trap": "auspicious는 '길한'이라는 뜻이다. 힌두교 달력에서 길하다고 여기는 날이라는 말이 와야 한다.",
+     "trans": "감독 라비 바이디아나트는 힌두교 달력에서 길하다고 여기는 날에도 5월에 결혼식을 예약한 커플이 한 쌍도 없었다고 불평했다."
+    },
+    {
+     "no": 2,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "According to the research done by University of Illinois at Urbana-Champaign, which assessed the personality traits of 1,795 people in the U.S. in adolescence, personalities are more [u]malleable[/u] than we may think.",
+     "options": [
+      "flexible",
+      "adhesive",
+      "durable",
+      "regretful",
+      "pertinacious"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① flexible** — malleable은 '잘 변하는, 유연한'이라는 뜻이다. flexible도 '유연한, 잘 변하는'이라는 뜻이다.",
+     "why": [
+      "① flexible — '유연한, 잘 변하는'이라는 뜻이다. malleable과 뜻이 같다.",
+      "② adhesive — '끈끈한, 달라붙는'이라는 뜻이다.",
+      "③ durable — '오래가는, 튼튼한'이라는 뜻이다.",
+      "④ regretful — '후회하는'이라는 뜻이다.",
+      "⑤ pertinacious — '고집 센'이라는 뜻이다."
+     ],
+     "trap": "malleable은 '잘 변하는'이라는 뜻이다. 성격이 우리가 생각하는 것보다 더 잘 변한다는 말이 와야 한다.",
+     "trans": "일리노이대학교 어배너-섐페인 캠퍼스에서 한 연구에 따르면, 미국 청소년 1,795명의 성격 특성을 살펴본 결과 성격은 우리가 생각하는 것보다 더 잘 변한다."
+    },
+    {
+     "no": 3,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Seeing these large paintings grouped together and displayed as they might have looked in the royal apartment provides another insight into the [u]eclectic[/u] royal taste.",
+     "options": [
+      "cramped",
+      "ravenous",
+      "wide-ranging",
+      "engrossing",
+      "durable"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ wide-ranging** — eclectic은 '여러 가지를 두루 받아들인, 다양한'이라는 뜻이다. wide-ranging도 '범위가 넓은, 다양한'이라는 뜻이다.",
+     "why": [
+      "① cramped — '비좁은'이라는 뜻이다.",
+      "② ravenous — '몹시 배고픈'이라는 뜻이다.",
+      "③ wide-ranging — '범위가 넓은, 다양한'이라는 뜻이다. eclectic과 뜻이 같다.",
+      "④ engrossing — '빠져들게 하는'이라는 뜻이다.",
+      "⑤ durable — '오래가는'이라는 뜻이다."
+     ],
+     "trap": "eclectic은 '여러 가지가 섞인, 다양한'이라는 뜻이다. 왕실의 취향이 다양하다는 말이 와야 한다.",
+     "trans": "이 큰 그림들을 한데 모아 왕실 아파트에 걸렸을 모습대로 전시한 것을 보면 왕실의 다양한 취향을 또 하나 알 수 있다."
+    },
+    {
+     "no": 4,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The disease then becomes [u]endemic[/u] and one is committed to a continuing policy of annual vaccination.",
+     "options": [
+      "orderly",
+      "diffusive",
+      "precarious",
+      "murky",
+      "domestic"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ domestic** — endemic은 '한 지역에 늘 있는, 토착적인'이라는 뜻이다. domestic은 '국내의, 그 땅의'라는 뜻으로, 다섯 가지 중 '그 지역에 늘 있다'는 뜻에 가장 가깝다.",
+     "why": [
+      "① orderly — '질서 정연한'이라는 뜻이다.",
+      "② diffusive — '퍼지는'이라는 뜻이다.",
+      "③ precarious — '위태로운'이라는 뜻이다.",
+      "④ murky — '흐릿한, 어두운'이라는 뜻이다.",
+      "⑤ domestic — '국내의, 그 땅의'라는 뜻이다. endemic의 '한 지역에 늘 있는'이라는 뜻에 가장 가깝다."
+     ],
+     "trap": "endemic은 '한 지역에 늘 있는 병'이라는 뜻이다. 매년 예방 접종을 계속해야 한다는 말이 뒤에 나온다.",
+     "trans": "그러면 그 병은 그 지역에 늘 있는 병이 되고, 매년 예방 접종을 계속하는 정책을 쓰게 된다."
+    },
+    {
+     "no": 5,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Before the winter was far advanced, it is actually on record that Emmy took a night and received company with great [u]propriety[/u] and modesty.",
+     "options": [
+      "advancement",
+      "audacity",
+      "inspiration",
+      "decorum",
+      "solemnity"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ decorum** — propriety는 '예의 바름, 단정함'이라는 뜻이다. decorum도 '예의 바름, 단정함'이라는 뜻이다.",
+     "why": [
+      "① advancement — '나아감, 승진'이라는 뜻이다.",
+      "② audacity — '대담함'이라는 뜻이다.",
+      "③ inspiration — '영감'이라는 뜻이다.",
+      "④ decorum — '예의 바름, 단정함'이라는 뜻이다. propriety와 뜻이 같다.",
+      "⑤ solemnity — '엄숙함'이라는 뜻이다."
+     ],
+     "trap": "propriety는 '예의 바름'이라는 뜻이다. 겸손함과 함께 손님을 맞았다는 말이 와야 한다.",
+     "trans": "겨울이 깊어지기 전에 에미가 어느 날 밤 손님을 맞아 예의 바르고 겸손하게 대접했다는 것은 실제로 기록에 남아 있다."
+    },
+    {
+     "no": 6,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The tax law for financial investments is also set to be [u]imposed[/u] next year and has been the main focus of the lawmakers’ debate.",
+     "options": [
+      "obligatory",
+      "waived",
+      "disturbed",
+      "exempted",
+      "free"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① obligatory** — imposed는 '부과된, 강요된'이라는 뜻이다. 다섯 가지 중 '해야만 하는, 의무적인'이라는 뜻의 obligatory가 가장 가깝다. waived·exempted·free는 반대 뜻이고 disturbed는 맞지 않는다.",
+     "why": [
+      "① obligatory — '의무적인, 해야만 하는'이라는 뜻이다. imposed의 '부과된'이라는 뜻에 가장 가깝다.",
+      "② waived — '면제된'이라는 뜻이다. imposed와 반대 뜻이다.",
+      "③ disturbed — '방해받은'이라는 뜻이다.",
+      "④ exempted — '면제된'이라는 뜻이다. imposed와 반대 뜻이다.",
+      "⑤ free — '무료의, 자유로운'이라는 뜻이다. imposed와 반대 뜻이다."
+     ],
+     "trap": "imposed는 '부과된'이라는 뜻이다. 다섯 가지 중 '해야만 하는' 쪽은 obligatory 하나뿐이다.",
+     "trans": "금융 투자에 대한 세법도 내년에 부과될 예정이며, 의원들의 논쟁에서 가장 큰 관심사가 되어 왔다."
+    },
+    {
+     "no": 7,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Let there be no purpose in friendship [u]save[/u] the deepening of the spirit.",
+     "options": [
+      "without",
+      "claimed for",
+      "except",
+      "through",
+      "including"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ except** — save는 '…을 제외하고'라는 뜻이다. except도 '…을 제외하고'라는 뜻이다.",
+     "why": [
+      "① without — '…없이'라는 뜻이다.",
+      "② claimed for — '~라고 주장된'이라는 뜻이다.",
+      "③ except — '…을 제외하고'라는 뜻이다. save와 뜻이 같다.",
+      "④ through — '…을 통해'라는 뜻이다.",
+      "⑤ including — '…을 포함하여'라는 뜻이다. save와 반대 뜻이다."
+     ],
+     "trap": "save는 '…을 제외하고'라는 뜻이다. 우정에는 마음이 깊어지는 것 외에 다른 목적이 없어야 한다는 말이다.",
+     "trans": "우정에는 마음이 깊어지는 것 외에 다른 목적이 없어야 한다."
+    },
+    {
+     "no": 8,
+     "points": 3,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Generation Z is shaping up to be a practical [u]swing[/u] generation that engages politically. This tendency may help diminish our polarization and extremism as the parties respond to this growing political power.",
+     "options": [
+      "stable",
+      "spearheading",
+      "supporting",
+      "fluid",
+      "alternating"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ fluid** — swing은 '왔다 갔다 하는, 유동적인'이라는 뜻이다. fluid도 '유동적인, 잘 변하는'이라는 뜻이다.",
+     "why": [
+      "① stable — '안정된'이라는 뜻이다. swing과 반대 뜻이다.",
+      "② spearheading — '앞장서는'이라는 뜻이다.",
+      "③ supporting — '지지하는'이라는 뜻이다.",
+      "④ fluid — '유동적인, 잘 변하는'이라는 뜻이다. swing과 뜻이 같다.",
+      "⑤ alternating — '번갈아 하는'이라는 뜻이다. swing과 비슷해 보이지만, '어느 한쪽에 붙지 않고 유동적이다'라는 뜻은 fluid가 더 가깝다."
+     ],
+     "trap": "swing은 '왔다 갔다 하는'이라는 뜻이다. 어느 정당에도 붙지 않고 상황에 따라 움직이는 세대라는 말이다.",
+     "trans": "Z세대는 정치에 참여하는 실용적이고 유동적인 세대가 되어 가고 있다. 이런 경향은 정당들이 이 커지는 정치적 힘을 보고 움직이면서 우리의 양극화와 극단주의를 줄이는 데 도움이 될 수 있다."
+    }
+   ]
+  },
+  {
+   "label": "9-16번 빈칸 (9~16번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 24,
+   "instr": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "My method is to focus ( ) on individual works, to read them first as great products of the creative or interpretative imagination.",
+     "options": [
+      "so indifferent in them as often",
+      "as much as possible",
+      "as much of a contempt as",
+      "as long as",
+      "not so much as"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② as much as possible** — '가능한 한 많이'라는 뜻이다. '개별 작품에 가능한 한 많이 집중하는 것이 내 방법이다'라는 말이 된다.",
+     "why": [
+      "① so indifferent in them as often — '그렇게 자주 그들에 무관심하게'라는 뜻으로 말이 안 된다.",
+      "② as much as possible — '가능한 한 많이'라는 뜻이다. '개별 작품에 가능한 한 많이 집중한다'는 말이 된다.",
+      "③ as much of a contempt as — '그만큼의 경멸'이라는 뜻으로 말이 안 된다.",
+      "④ as long as — '~하는 한'이라는 뜻으로 말이 안 된다.",
+      "⑤ not so much as — '…조차 ~하지 않다'라는 뜻으로, 뒤에 오는 말이 없어 말이 안 된다."
+     ],
+     "trap": "focus 뒤에 오는 말은 '얼마나 집중하는지'를 말해야 한다. '가능한 한 많이'가 맞는다.",
+     "trans": "내 방법은 개별 작품에 가능한 한 많이 집중해서, 먼저 창의적이거나 해석하는 상상력의 위대한 결과물로 읽는 것이다."
+    },
+    {
+     "no": 10,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "When today fails to offer the justification for hope, tomorrow becomes the only ( ) worth pursuing for.",
+     "options": [
+      "disquiet",
+      "cloak",
+      "disqualification",
+      "territory",
+      "hilarity"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ territory** — territory는 '영역, 땅'이라는 뜻이다. '내일은 추구할 만한 유일한 영역이 된다'는 말이 된다.",
+     "why": [
+      "① disquiet — '불안'이라는 뜻이다. '추구할 만한 유일한 불안'이라는 말은 말이 안 된다.",
+      "② cloak — '망토, 덮개'라는 뜻이다. '추구할 만한 유일한 망토'라는 말은 말이 안 된다.",
+      "③ disqualification — '자격 박탈'이라는 뜻이다. '추구할 만한 유일한 자격 박탈'이라는 말은 말이 안 된다.",
+      "④ territory — '영역, 땅'이라는 뜻이다. '내일은 추구할 만한 유일한 영역이 된다'는 말이 된다.",
+      "⑤ hilarity — '크게 웃음'이라는 뜻이다. '추구할 만한 유일한 크게 웃음'이라는 말은 말이 안 된다."
+     ],
+     "trap": "오늘에 희망의 까닭이 없을 때, 내일은 추구할 만한 무언가가 된다. 그 무언가는 '영역'처럼 넓은 말이어야 한다.",
+     "trans": "오늘이 희망을 품을 까닭을 주지 못할 때, 내일은 추구할 만한 유일한 영역이 된다."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Cinema is a two-dimentional art that creates ( ) of a third dimension through its “walk-around” capability. Indeed, both montage and composition-in-depth are techniques that reach for that third dimension.",
+     "options": [
+      "the rebuff",
+      "the decency",
+      "the chasm",
+      "the trite",
+      "the illusion"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ the illusion** — illusion은 '환상, 착각'이라는 뜻이다. '영화는 2차원 예술이지만 세 번째 차원의 환상을 만든다'는 말이 된다.",
+     "why": [
+      "① the rebuff — '거절'이라는 뜻이다. 세 번째 차원과 맞지 않는다.",
+      "② the decency — '예의 바름'이라는 뜻이다. 세 번째 차원과 맞지 않는다.",
+      "③ the chasm — '깊은 갈라짐'이라는 뜻이다. 세 번째 차원과 맞지 않는다.",
+      "④ the trite — '진부한 것'이라는 뜻이다. 세 번째 차원과 맞지 않는다.",
+      "⑤ the illusion — '환상'이라는 뜻이다. 2차원 예술이 세 번째 차원의 환상을 만든다는 말이 된다."
+     ],
+     "trap": "영화는 2차원 예술이다. 세 번째 차원을 '만든다'는 말은 실제로 있는 것이 아니라 '환상'을 만든다는 뜻이다.",
+     "trans": "영화는 2차원 예술이지만 '돌아다니며 보는' 능력으로 세 번째 차원의 환상을 만든다. 실제로 몽타주와 심도 있는 구도라는 기법은 둘 다 그 세 번째 차원을 향해 나아간다."
+    },
+    {
+     "no": 12,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Despite ( ), women were making impressive gains. They entered professional schools in record numbers: from 1967 to 1973, the number of women law students almost quadrupled.",
+     "options": [
+      "blessing",
+      "setbacks",
+      "measurement",
+      "leverage",
+      "breakthrough"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② setbacks** — setbacks는 '좌절, 실패'라는 뜻이다. '좌절에도 불구하고 여성들은 놀라운 발전을 이루었다'는 말이 된다.",
+     "why": [
+      "① blessing — '축복'이라는 뜻이다. '축복에도 불구하고'라는 말은 어색하다.",
+      "② setbacks — '좌절, 실패'라는 뜻이다. '좌절에도 불구하고 발전했다'는 말이 된다.",
+      "③ measurement — '측정'이라는 뜻이다. Despite와 맞지 않는다.",
+      "④ leverage — '영향력'이라는 뜻이다. Despite와 맞지 않는다.",
+      "⑤ breakthrough — '돌파'라는 뜻이다. '돌파에도 불구하고'라는 말은 어색하다."
+     ],
+     "trap": "Despite 뒤에는 나쁜 일이 와야 '그럼에도 불구하고 발전했다'는 말이 된다.",
+     "trans": "좌절에도 불구하고 여성들은 놀라운 발전을 이루고 있었다. 여성들은 기록적인 수로 전문 학교에 들어갔다. 1967년부터 1973년까지 여성 법대생 수는 거의 네 배가 되었다."
+    },
+    {
+     "no": 13,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The century’s worst-case climate scenario isn’t global warming of 4 or 5 degrees Celsius. It’s a nuclear winter that would trigger global ( ) up to 12 or 13 degrees Celsius.",
+     "options": [
+      "cooling",
+      "increasing",
+      "washing",
+      "heating",
+      "starving"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① cooling** — cooling은 '식음, 기온이 내려감'이라는 뜻이다. 핵겨울은 지구 기온을 12~13도까지 떨어뜨린다는 말이 된다.",
+     "why": [
+      "① cooling — '식음'이라는 뜻이다. 핵겨울이 지구 기온을 떨어뜨린다는 말과 맞는다.",
+      "② increasing — '늘어남'이라는 뜻이다. 기온이 내려간다는 말과 맞지 않는다.",
+      "③ washing — '씻음'이라는 뜻이다. 기온과 맞지 않는다.",
+      "④ heating — '데워짐'이라는 뜻이다. 핵겨울과 반대 뜻이다.",
+      "⑤ starving — '굶주림'이라는 뜻이다. 기온과 맞지 않는다."
+     ],
+     "trap": "핵겨울은 기온이 떨어지는 일이다. '지구 기온이 12~13도까지 떨어진다'는 말이 와야 한다.",
+     "trans": "이 세기의 최악의 기후 상황은 섭씨 4~5도의 지구 온난화가 아니다. 그것은 지구 기온을 12~13도까지 떨어뜨릴 핵겨울이다."
+    },
+    {
+     "no": 14,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Earth defense command meetings to protect human life and happiness against the invasion of ( ) species are popular themes in movies.",
+     "options": [
+      "avid",
+      "ancient",
+      "special",
+      "alien",
+      "strong"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ alien** — alien은 '외계의, 낯선'이라는 뜻이다. '외계 종족의 침입'이라는 말이 된다.",
+     "why": [
+      "① avid — '열렬한'이라는 뜻이다. 침입하는 종족과 맞지 않는다.",
+      "② ancient — '오래된'이라는 뜻이다. 침입하는 종족과 맞지 않는다.",
+      "③ special — '특별한'이라는 뜻이다. 침입하는 종족과 맞지 않는다.",
+      "④ alien — '외계의'라는 뜻이다. '외계 종족의 침입'이라는 말이 된다.",
+      "⑤ strong — '강한'이라는 뜻이다. '침입'과 바로 이어지지 않는다."
+     ],
+     "trap": "지구 방어 회의는 외계인의 침입에서 사람을 지킨다는 영화 주제이다. '외계'라는 말이 와야 한다.",
+     "trans": "인간의 생명과 행복을 외계 종족의 침입으로부터 지키기 위한 지구 방어 회의는 영화에서 인기 있는 주제이다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "It’s not machines replacing people. It’s actually machines and people ( ) for a task.",
+     "options": [
+      "challenging",
+      "extinguishing",
+      "collaborating",
+      "disturbing",
+      "reducing"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ collaborating** — collaborating은 '함께 일하는'이라는 뜻이다. '기계가 사람을 대신하는 것이 아니라 기계와 사람이 함께 일한다'는 말이 된다.",
+     "why": [
+      "① challenging — '도전하는'이라는 뜻이다. '함께 일한다'는 말과 맞지 않는다.",
+      "② extinguishing — '끄는, 없애는'이라는 뜻이다. 맞지 않는다.",
+      "③ collaborating — '함께 일하는'이라는 뜻이다. 기계와 사람이 함께 일한다는 말이 된다.",
+      "④ disturbing — '방해하는'이라는 뜻이다. 맞지 않는다.",
+      "⑤ reducing — '줄이는'이라는 뜻이다. 맞지 않는다."
+     ],
+     "trap": "'기계가 사람을 대신하는 것이 아니다'라는 말 뒤에는 '기계와 사람이 함께 일한다'는 말이 와야 한다.",
+     "trans": "기계가 사람을 대신하는 것이 아니다. 사실은 기계와 사람이 일을 위해 함께 일하는 것이다."
+    },
+    {
+     "no": 16,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "밑줄 친 부분에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Gaslighting is a ____ tool frequently used by abusers in relationships – and by politicians and other newsmakers. It can happen between romantic partners, within a broader family unit and among friends.",
+     "options": [
+      "uproarious",
+      "hilarious",
+      "heinous",
+      "hysterical",
+      "raucous"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ heinous** — heinous는 '몹시 나쁜, 흉악한'이라는 뜻이다. '가스라이팅은 학대자들이 자주 쓰는 몹시 나쁜 도구이다'라는 말이 된다.",
+     "why": [
+      "① uproarious — '시끄럽게 웃긴'이라는 뜻이다. 가스라이팅과 맞지 않는다.",
+      "② hilarious — '아주 웃긴'이라는 뜻이다. 가스라이팅과 맞지 않는다.",
+      "③ heinous — '몹시 나쁜'이라는 뜻이다. 학대자가 쓰는 도구라는 말과 맞는다.",
+      "④ hysterical — '히스테리적인'이라는 뜻이다. 가스라이팅과 맞지 않는다.",
+      "⑤ raucous — '시끄러운'이라는 뜻이다. 가스라이팅과 맞지 않는다."
+     ],
+     "trap": "가스라이팅은 학대자가 쓰는 도구이다. '몹시 나쁜'이라는 말이 와야 한다.",
+     "trans": "가스라이팅은 연인 관계에서 학대자들이 자주 쓰는 몹시 나쁜 도구이며, 정치인과 다른 뉴스메이커들도 쓴다. 연인 사이에서도, 더 넓은 가족 안에서도, 친구 사이에서도 일어날 수 있다."
+    }
+   ]
+  },
+  {
+   "label": "17-24번 빈칸 (17~24번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 24,
+   "instr": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 17,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "____, Carl Sandburg is also well-known for his multivolume biography of Lincoln. As a careful researcher and writer, Sandburg revived the life of Lincoln to his contemporary readers.",
+     "options": [
+      "An eminent American poet",
+      "He is an eminent American poet",
+      "An eminent American poet who is",
+      "Despite an eminent American poet",
+      "Due to an eminent American poet"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① An eminent American poet** — '유명한 미국의 시인'이라는 뜻이다. '유명한 미국의 시인인 칼 샌드버그는 링컨의 여러 권짜리 전기로도 잘 알려져 있다'는 말이 된다. 뒤에 오는 Carl Sandburg와 같은 사람을 가리키는 말이다.",
+     "why": [
+      "① An eminent American poet — '유명한 미국의 시인'이라는 뜻이다. 칼 샌드버그와 같은 사람을 가리키는 말이 와야 한다.",
+      "② He is an eminent American poet — '그는 유명한 미국의 시인이다'라는 뜻이다. 뒤에 Carl Sandburg가 오면 주어가 두 번 나와 말이 안 된다.",
+      "③ An eminent American poet who is — '유명한 미국의 시인인'이라는 뜻이다. who 뒤에 동사가 없어 말이 안 된다.",
+      "④ Despite an eminent American poet — '유명한 미국의 시인임에도 불구하고'라는 뜻으로 말이 안 된다.",
+      "⑤ Due to an eminent American poet — '유명한 미국의 시인 때문에'라는 뜻으로 말이 안 된다."
+     ],
+     "trap": "빈칸 뒤에 오는 'Carl Sandburg'와 같은 사람을 가리키는 말이 와야 한다. 문장 앞부분은 동격으로 쓰는 말이 맞다.",
+     "trans": "유명한 미국의 시인인 칼 샌드버그는 링컨의 여러 권짜리 전기로도 잘 알려져 있다. 꼼꼼한 연구자이자 작가로서 샌드버그는 링컨의 삶을 그 시대 독자들에게 다시 살려 냈다."
+    },
+    {
+     "no": 18,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "Although the weather in Martha’s Vineyard isn’t ( ) to have a year-round tourist season, it has become a favorite summer resort.",
+     "options": [
+      "better enough",
+      "good enough",
+      "as good enough",
+      "enough good",
+      "good as enough"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② good enough** — '충분히 좋은'이라는 뜻이다. enough는 형용사 뒤에 온다. '날씨가 일 년 내내 관광객이 오는 계절을 만들 만큼 충분히 좋지는 않다'는 말이 된다.",
+     "why": [
+      "① better enough — '더 충분히 좋은'이라는 뜻으로 말이 안 된다.",
+      "② good enough — '충분히 좋은'이라는 뜻이다. enough는 형용사 뒤에 온다.",
+      "③ as good enough — '충분히 좋은 만큼'이라는 뜻으로 말이 안 된다.",
+      "④ enough good — enough가 형용사 앞에 올 수 없다.",
+      "⑤ good as enough — 말이 안 되는 말이다."
+     ],
+     "trap": "enough는 형용사 뒤에 온다. '충분히 좋은'은 good enough이다.",
+     "trans": "마서스 비니어드의 날씨가 일 년 내내 관광객이 오는 계절을 만들 만큼 충분히 좋지는 않지만, 여름 휴양지로 사랑받는 곳이 되었다."
+    },
+    {
+     "no": 19,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "The North’s abundance of industry and commercial wealth proved to be a greater advantage ( ) in determining the outcome of the Civil War.",
+     "options": [
+      "that originally thought",
+      "originally thought",
+      "as originally thought",
+      "than originally thought",
+      "much as originally thought"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ than originally thought** — '원래 생각했던 것보다'라는 뜻이다. greater advantage 뒤에는 비교의 than이 와야 한다.",
+     "why": [
+      "① that originally thought — that 뒤에 주어가 없어 말이 안 된다.",
+      "② originally thought — '원래 생각했던'이라는 뜻이지만 greater 뒤에 than이 없어 말이 안 된다.",
+      "③ as originally thought — '원래 생각했던 대로'라는 뜻으로 비교가 안 된다.",
+      "④ than originally thought — '원래 생각했던 것보다'라는 뜻이다. greater와 짝을 이룬다.",
+      "⑤ much as originally thought — '원래 생각했던 만큼'이라는 뜻으로 비교가 안 된다."
+     ],
+     "trap": "greater 뒤에는 than이 와야 한다. '원래 생각했던 것보다 더 큰 이점'이라는 말이 된다.",
+     "trans": "북부의 풍부한 산업과 상업적 부는 남북 전쟁의 결과를 정하는 데 원래 생각했던 것보다 더 큰 이점이 되었다."
+    },
+    {
+     "no": 20,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "( ) at an elevation of 1,350m, the city of Kathmandu, which looks out on the sparkling Himalayas, enjoys a warm climate year-round that makes living there pleasant.",
+     "options": [
+      "Having situated",
+      "To situate",
+      "Situating",
+      "With situating",
+      "Situated"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ Situated** — '자리 잡은'이라는 뜻이다. '해발 1,350m에 자리 잡은 카트만두'라는 말이 된다. 분사 구문으로 수동 뜻의 과거분사가 와야 한다.",
+     "why": [
+      "① Having situated — '자리 잡게 한 뒤'라는 뜻으로, 도시가 스스로 자리 잡게 했다는 말이 되어 맞지 않는다.",
+      "② To situate — '~하기 위해 자리 잡다'라는 뜻으로 맞지 않는다.",
+      "③ Situating — '자리 잡는'이라는 뜻으로, 도시가 스스로 자리 잡는다는 말이 되어 맞지 않는다.",
+      "④ With situating — 말이 안 되는 말이다.",
+      "⑤ Situated — '자리 잡은'이라는 뜻이다. '해발 1,350m에 자리 잡은 도시'라는 말이 된다."
+     ],
+     "trap": "도시는 '자리 잡힌' 쪽이다. 수동 뜻의 과거분사 Situated가 와야 한다.",
+     "trans": "해발 1,350m에 자리 잡은 카트만두는 반짝이는 히말라야를 바라보며 일 년 내내 따뜻한 기후를 누려서 살기 좋다."
+    },
+    {
+     "no": 21,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "Ukrainian grains will be in short supply for 2023 as well, ( ) the price for animal feed and other basic products.",
+     "options": [
+      "pushed up",
+      "having been pushed up",
+      "pushing up",
+      "shall be pushed up",
+      "pushes up"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ pushing up** — '올리면서'라는 뜻이다. '우크라이나 곡물이 부족해져서 사료와 다른 기본 제품의 가격을 올리면서'라는 말이 된다. 분사 구문으로 결과를 말한다.",
+     "why": [
+      "① pushed up — '올렸다'라는 뜻으로, 주어가 없어 말이 안 된다.",
+      "② having been pushed up — '올려진 뒤'라는 뜻으로, 곡물 부족이 가격을 올린다는 말과 맞지 않는다.",
+      "③ pushing up — '올리면서'라는 뜻이다. 곡물 부족이 가격을 올린다는 말이 된다.",
+      "④ shall be pushed up — '올려질 것이다'라는 뜻으로, 주어가 없어 말이 안 된다.",
+      "⑤ pushes up — '올린다'라는 뜻으로, 주어가 없어 말이 안 된다."
+     ],
+     "trap": "빈칸 뒤에 오는 'the price'가 목적어이다. '가격을 올리면서'라는 분사가 와야 한다.",
+     "trans": "우크라이나 곡물은 2023년에도 부족할 것이며, 사료와 다른 기본 제품의 가격을 올릴 것이다."
+    },
+    {
+     "no": 22,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "The funeral committee has announced the death of Jiang. In accordance with China’s practice, foreign governments, political parties and friendly personages ( ) invited to send delegations or representatives to China to attend the mourning activities.",
+     "options": [
+      "will have",
+      "shall have",
+      "may have",
+      "must have",
+      "will not be"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ will not be** — '초청받지 않을 것이다'라는 뜻이다. '외국 정부와 정당, 우호 인사들은 대표단을 보내도록 초청받지 않을 것이다'라는 말이 된다. 중국의 관례에 따라 외국 대표단을 초청하지 않는다는 실제 발표 내용이다.",
+     "why": [
+      "① will have — 'will have invited'는 '초청했을 것이다'라는 뜻으로, 주어가 초청하는 쪽이 되어 맞지 않는다.",
+      "② shall have — 'shall have invited'는 '초청했을 것이다'라는 뜻으로 맞지 않는다.",
+      "③ may have — 'may have invited'는 '초청했을지도 모른다'라는 뜻으로 맞지 않는다.",
+      "④ must have — 'must have invited'는 '초청했을 것이 틀림없다'라는 뜻으로 맞지 않는다.",
+      "⑤ will not be — 'will not be invited'는 '초청받지 않을 것이다'라는 뜻이다. 중국의 관례에 따라 외국 대표단을 초청하지 않는다는 말이 된다."
+     ],
+     "trap": "빈칸 뒤의 invited는 수동 뜻이다. be동사가 와야 수동태가 된다. '초청받지 않을 것이다'가 맞다.",
+     "trans": "장례 위원회는 장쩌민의 사망을 발표했다. 중국의 관례에 따라 외국 정부와 정당, 우호 인사들은 조문 활동을 위해 대표단이나 대표를 중국에 보내도록 초청받지 않을 것이다."
+    },
+    {
+     "no": 23,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "It is an unprecedented situation. We ( ) a situation where existing states have completely lost territory due to a physical event like sea-level rise, or severe weather events.",
+     "options": [
+      "shall not have",
+      "had had",
+      "have had",
+      "haven’t had",
+      "will haven’t had"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ haven't had** — '지금까지 겪은 적이 없다'라는 뜻이다. '전례 없는 상황이다. 우리는 그런 상황을 겪은 적이 없다'는 말이 된다.",
+     "why": [
+      "① shall not have — '앞으로 겪지 않을 것이다'라는 뜻으로, '전례 없는 상황'이라는 말과 맞지 않는다.",
+      "② had had — '그전에 겪었었다'라는 뜻으로, '전례 없는 상황'과 맞지 않는다.",
+      "③ have had — '겪은 적이 있다'라는 뜻으로, '전례 없는 상황'과 맞지 않는다.",
+      "④ haven't had — '겪은 적이 없다'라는 뜻이다. '전례 없는 상황'이라는 말과 맞는다.",
+      "⑤ will haven't had — 말이 안 되는 말이다."
+     ],
+     "trap": "'전례 없는 상황이다'라는 말 뒤에는 '그런 상황을 겪은 적이 없다'는 말이 와야 한다.",
+     "trans": "전례 없는 상황이다. 우리는 해수면 상승이나 심한 날씨 같은 물리적인 일로 기존 국가가 영토를 완전히 잃은 상황을 겪은 적이 없다."
+    },
+    {
+     "no": 24,
+     "points": 3,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 넣을 수 있는 가장 적절한 표현을 고르시오.",
+     "passage": "India, which has not cut ties with Russia, recently offered to help in ‘peace efforts’ to end the war. That path might involve coming up with a political fig leaf, ( ) for Ukraine and the West to accept, but sufficient for Putin to use to deflect internal political challenges.",
+     "options": [
+      "small enough",
+      "not easy",
+      "too demanding",
+      "too harsh",
+      "less than reasonable"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① small enough** — '받아들일 만큼 작은'이라는 뜻이다. '우크라이나와 서방이 받아들일 만큼 작은 정치적 가림막'이라는 말이 된다.",
+     "why": [
+      "① small enough — '받아들일 만큼 작은'이라는 뜻이다. 가림막이 작아서 우크라이나와 서방이 받아들일 수 있다는 말이 된다.",
+      "② not easy — '쉽지 않은'이라는 뜻이다. '받아들이기 쉽지 않은 가림막'이라는 말도 말이 되지만, '하지만 푸틴에게는 충분하다'는 말과 이어지는 것은 ①번이 더 자연스럽다.",
+      "③ too demanding — '너무 요구가 많은'이라는 뜻으로, 가림막이 요구를 한다는 말이 되어 맞지 않는다.",
+      "④ too harsh — '너무 가혹한'이라는 뜻으로, 가림막이 가혹하다는 말이 되어 맞지 않는다.",
+      "⑤ less than reasonable — '합리적이지 못한'이라는 뜻으로, 가림막을 꾸미는 말로 맞지 않는다."
+     ],
+     "trap": "fig leaf는 '작은 가림막'이다. 우크라이나와 서방이 받아들일 만큼 작아야 한다는 말이 와야 한다.",
+     "trans": "러시아와 관계를 끊지 않은 인도는 최근 전쟁을 끝내기 위한 '평화 노력'을 돕겠다고 했다. 그 길은 우크라이나와 서방이 받아들일 만큼 작은 정치적 가림막을 내놓는 일을 포함할 수 있지만, 푸틴이 국내 정치적 어려움을 피하는 데 쓰기에는 충분하다.",
+     "needsKimDecision": true,
+     "kimNote": "① small enough(현재 답)와 ② not easy가 둘 다 말이 된다. ①번 근거: 'fig leaf(가림막)'는 작은 것이어서 우크라이나와 서방이 받아들일 수 있고, 그래도 푸틴에게는 충분하다는 대조가 된다. ②번 근거: '받아들이기 쉽지 않지만 푸틴에게는 충분하다'는 말도 자연스럽다. 'but sufficient for Putin' 앞의 말이 '받아들이기 어렵다'는 뜻이면 대조가 더 강해진다."
+    }
+   ]
+  },
+  {
+   "label": "25-33번 독해 (25~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 28,
+   "instr": "다음 글을 읽고 질문에 답하시오.",
+   "items": [
+    {
+     "no": 25,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "The official’s conclusion logically depends on which of the following assumptions?",
+     "passage": "To prevent some conflicts of interest, Congress could prohibit high-level government officials from accepting positions as lobbyists for three years after such officials leave government service. One such official concluded, however, that such a prohibition would be unfortunate because it would prevent high-level government officials from earning a livelihood for three years.",
+     "options": [
+      "Laws should not restrict the behavior of former government officials.",
+      "High-level government officials who leave government service can earn a livelihood only as lobbyists.",
+      "Lobbyists are typically people who have previously been high-level government officials.",
+      "High-level government officials who leave government service are currently permitted to act as lobbyists for only three years.",
+      "Low-level government officials do not often become lobbyists when they leave government service."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② High-level government officials who leave government service can earn a livelihood only as lobbyists.** — '정부를 떠난 고위 공무원은 로비스트로만 생계를 유지할 수 있다'는 가정이 있어야 '3년 동안 로비스트 일을 못 하게 하면 생계를 유지할 수 없다'는 결론이 나온다.",
+     "why": [
+      "① Laws should not restrict the behavior of former government officials. — '법이 전직 공무원의 행동을 제한해서는 안 된다'는 말은 결론과 직접 이어지지 않는다.",
+      "② High-level government officials who leave government service can earn a livelihood only as lobbyists. — 로비스트로만 생계를 유지할 수 있어야 '로비스트 일을 3년 못 하게 하면 생계를 유지할 수 없다'는 말이 된다.",
+      "③ Lobbyists are typically people who have previously been high-level government officials. — 로비스트가 대개 전직 고위 공무원이라는 말은 결론과 이어지지 않는다.",
+      "④ High-level government officials who leave government service are currently permitted to act as lobbyists for only three years. — 지금 3년만 로비스트 일을 할 수 있다는 말은 결론과 이어지지 않는다.",
+      "⑤ Low-level government officials do not often become lobbyists when they leave government service. — 하위 공무원에 대한 말은 고위 공무원의 결론과 이어지지 않는다."
+     ],
+     "trap": "공무원의 결론은 '로비스트 일을 못 하게 하면 생계를 유지할 수 없다'는 말이다. 이 말이 되려면 로비스트 일이 생계를 유지할 유일한 길이어야 한다.",
+     "trans": "이해관계 충돌을 막기 위해 의회는 고위 공무원이 정부를 떠난 뒤 3년 동안 로비스트 자리를 맡지 못하게 할 수 있다. 하지만 한 고위 공무원은 그런 금지는 안타까운 일이라고 결론지었다. 고위 공무원이 3년 동안 생계를 유지하지 못하게 되기 때문이다."
+    },
+    {
+     "no": 26,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following conclusions can most properly be drawn, if the statements above are true, about a highly automated nuclear-missile defense system controlled by a complex computer program?",
+     "passage": "Meteorite explosions in the Earth’s atmosphere as large as the one that destroyed forests in Siberia, with approximately the force of a twelve-megaton nuclear blast, occur about once a century. The response of highly automated systems controlled by complex computer programs to unexpected circumstances is unpredictable.",
+     "options": [
+      "Whether the system would respond inappropriately to the explosion of a large meteorite would depend on the location of the blast.",
+      "It would be impossible for the system to distinguish the explosion of a large meteorite from the explosion of a nuclear weapon.",
+      "Within a century after its construction, the system would react inappropriately and might accidently start a nuclear war.",
+      "It is not certain what the system’s response to the explosion of a large meteorite would be, if its designers did not plan for such a contingency.",
+      "The system would be destroyed if an explosion of a large meteorite occurred in the Earth’s atmosphere."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ It is not certain what the system’s response to the explosion of a large meteorite would be, if its designers did not plan for such a contingency.** — '복잡한 컴퓨터 프로그램으로 움직이는 자동화 시스템이 예상하지 못한 상황에 어떻게 반응할지는 알 수 없다'는 말이 지문에 있다. 운석 폭발은 예상하지 못한 상황일 수 있다.",
+     "why": [
+      "① Whether the system would respond inappropriately to the explosion of a large meteorite would depend on the location of the blast. — 폭발 장소에 따라 달라진다는 말은 지문에 없다.",
+      "② It would be impossible for the system to distinguish the explosion of a large meteorite from the explosion of a nuclear weapon. — 구별할 수 없다는 말은 지문에 없다.",
+      "③ Within a century after its construction, the system would react inappropriately and might accidently start a nuclear war. — 100년 안에 잘못 반응해 핵전쟁을 일으킨다는 말은 지문에 없다.",
+      "④ It is not certain what the system’s response to the explosion of a large meteorite would be, if its designers did not plan for such a contingency. — '예상하지 못한 상황에 대한 반응은 알 수 없다'는 말이 지문에 있다. 운석 폭발이 그런 상황일 수 있다.",
+      "⑤ The system would be destroyed if an explosion of a large meteorite occurred in the Earth’s atmosphere. — 시스템이 파괴된다는 말은 지문에 없다."
+     ],
+     "trap": "지문은 '예상하지 못한 상황에 대한 반응은 알 수 없다'고만 말한다. 알 수 없다는 말만 골라야 한다.",
+     "trans": "시베리아의 숲을 파괴한 것과 같은 큰 운석 폭발은 12메가톤 핵폭발과 비슷한 힘으로 지구 대기에서 약 100년에 한 번 일어난다. 복잡한 컴퓨터 프로그램으로 움직이는 고도로 자동화된 시스템이 예상하지 못한 상황에 어떻게 반응할지는 알 수 없다."
+    },
+    {
+     "no": 27,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be correctly inferred from the statement above?",
+     "passage": "Increases in the level of high-density lipoprotein (HDL) in the human bloodstream lower bloodstream-cholesterol levels by increasing the body’s capacity to rid itself of excess cholesterol. Levels of HDL in the bloodstream of some individuals are significantly increased by a program of regular exercise and weight reduction.",
+     "options": [
+      "Only regular exercise is necessary to decrease cholesterol levels in the bloodstream of individuals of average weight.",
+      "Exercise and weight reduction are the most effective methods of lowering bloodstream cholesterol levels in humans.",
+      "A program of regular exercise and weight reduction lowers cholesterol levels in the bloodstream of some individuals.",
+      "Individuals who do not exercise regularly have a high risk of developing high levels of cholesterol in the bloodstream late in life.",
+      "Individuals who are underweight do not run any risk of developing high levels of cholesterol in the bloodstream."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ A program of regular exercise and weight reduction lowers cholesterol levels in the bloodstream of some individuals.** — 지문에 '어떤 사람들의 HDL 수치는 규칙적인 운동과 체중 감량 프로그램으로 크게 높아진다'고 쓰여 있다. HDL이 높아지면 콜레스테롤이 낮아진다.",
+     "why": [
+      "① Only regular exercise is necessary to decrease cholesterol levels in the bloodstream of individuals of average weight. — '규칙적인 운동만으로 충분하다'는 말은 지문에 없다. 체중 감량도 함께 나온다.",
+      "② Exercise and weight reduction are the most effective methods of lowering bloodstream cholesterol levels in humans. — '가장 효과적인 방법'이라는 말은 지문에 없다.",
+      "③ A program of regular exercise and weight reduction lowers cholesterol levels in the bloodstream of some individuals. — '어떤 사람들의 HDL 수치가 프로그램으로 크게 높아진다'는 말이 지문에 있다. HDL이 높아지면 콜레스테롤이 낮아진다.",
+      "④ Individuals who do not exercise regularly have a high risk of developing high levels of cholesterol in the bloodstream late in life. — '운동을 안 하면 나중에 콜레스테롤이 높아질 위험이 크다'는 말은 지문에 없다.",
+      "⑤ Individuals who are underweight do not run any risk of developing high levels of cholesterol in the bloodstream. — '저체중인 사람은 위험이 없다'는 말은 지문에 없다."
+     ],
+     "trap": "지문은 '어떤 사람들'에게만 프로그램이 HDL을 높인다고 말한다. '어떤 사람들'이라는 말을 살려야 한다.",
+     "trans": "사람의 피 속에서 고밀도 지단백(HDL) 수치가 올라가면 몸이 여분의 콜레스테롤을 없애는 능력이 커져서 피 속 콜레스테롤 수치가 낮아진다. 어떤 사람들의 피 속 HDL 수치는 규칙적인 운동과 체중 감량 프로그램으로 크게 높아진다."
+    },
+    {
+     "no": 28,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "The conclusion above is based on which of the following assumptions?",
+     "passage": "A famous singer recently won a lawsuit against an advertising firm for using another singer in a commercial to evoke the famous singer’s well-known rendition of a certain song. As a result of the lawsuit, advertising firms will stop using imitators in commercials. Therefore, advertising costs will rise, since famous singers’ services cost more than those of their imitators.",
+     "options": [
+      "The advertising industry will use well-known renditions of songs in commercials.",
+      "The original versions of some well-known songs are unavailable for use in commercials.",
+      "Commercials using famous singers are usually more effective than commercials using imitators of famous singers.",
+      "Advertising firms will continue to use imitators to mimic the physical mannerisms of famous singers.",
+      "Most people are unable to distinguish a famous singer’s rendition of a song from a good imitator’s rendition of the same song."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① The advertising industry will use well-known renditions of songs in commercials.** — '광고 비용이 오를 것이다'는 결론이 되려면 광고 회사가 앞으로도 유명한 노래를 광고에 써야 한다. 유명한 가수를 쓰지 않으면 비용이 오를 까닭이 없다.",
+     "why": [
+      "① The advertising industry will use well-known renditions of songs in commercials. — 앞으로도 유명한 노래를 광고에 써야 유명한 가수를 쓰고 비용이 오른다는 말이 된다.",
+      "② The original versions of some well-known songs are unavailable for use in commercials. — 원본을 쓸 수 없다는 말은 비용이 오른다는 말과 이어지지 않는다.",
+      "③ Commercials using famous singers are usually more effective than commercials using imitators of famous singers. — 유명 가수 광고가 더 효과적이라는 말은 비용이 오른다는 말과 이어지지 않는다.",
+      "④ Advertising firms will continue to use imitators to mimic the physical mannerisms of famous singers. — 흉내내는 사람을 계속 쓴다는 말은 결론과 반대이다.",
+      "⑤ Most people are unable to distinguish a famous singer’s rendition of a song from a good imitator’s rendition of the same song. — 사람들이 구별을 못 한다는 말은 비용이 오른다는 말과 이어지지 않는다."
+     ],
+     "trap": "결론은 '유명 가수를 쓰게 되어 비용이 오른다'는 말이다. 유명 가수를 계속 쓴다는 가정이 있어야 한다.",
+     "trans": "한 유명 가수가 최근 광고 회사가 다른 가수를 써서 그 유명 가수의 잘 알려진 노래를 떠올리게 한 일로 소송에서 이겼다. 이 소송 때문에 광고 회사들은 광고에서 흉내내는 사람을 쓰지 않게 될 것이다. 그래서 광고 비용이 오를 것이다. 유명 가수를 쓰는 비용이 흉내내는 사람을 쓰는 비용보다 더 들기 때문이다."
+    },
+    {
+     "no": 29,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which are the most suitable expressions for A and B?",
+     "passage": "Music is a tool for singers to spread social messages, with Western singers often using their platforms to speak up on social issues. But K-pop singers often ( A ) from subjects that might be controversial, choosing to stay silent on social problems rather than touching on matters that might spark media conversation. But throughout the years, BTS, as one of the world’s most influential groups, has a long history of ( B ) for social change.",
+     "options": [
+      "prevent – promoting",
+      "avoid - blaming",
+      "escape - touting",
+      "miss – favoring",
+      "shy away - advocating"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ shy away - advocating** — A는 '피하다'라는 뜻이다. 'K-pop 가수들은 논란이 될 수 있는 주제를 피한다'는 말이 된다. B는 '옹호하다'라는 뜻이다. 'BTS는 사회 변화를 옹호해 온 오랜 역사가 있다'는 말이 된다.",
+     "why": [
+      "① prevent – promoting — prevent는 '막다'라는 뜻으로, '주제를 막는다'는 말이 안 된다.",
+      "② avoid - blaming — avoid는 '피하다'라는 뜻으로 A는 말이 되지만, blaming은 '비난하다'라는 뜻으로 B와 맞지 않는다.",
+      "③ escape - touting — escape는 '달아나다'라는 뜻으로 A와 맞지 않고, touting은 '선전하다'라는 뜻으로 B와 맞지 않는다.",
+      "④ miss – favoring — miss는 '놓치다'라는 뜻으로 A와 맞지 않는다.",
+      "⑤ shy away - advocating — '피하다'와 '옹호하다'라는 뜻이다. '논란이 될 주제를 피한다'와 '사회 변화를 옹호해 왔다'는 말이 둘 다 맞는다."
+     ],
+     "trap": "A 뒤에는 '논란이 될 수 있는 주제'가 온다. '피하다'는 말이 와야 한다. B 뒤에는 '사회 변화'가 온다. '옹호하다'는 말이 와야 한다.",
+     "trans": "음악은 가수가 사회에 말을 전하는 도구이며, 서양 가수들은 자기 무대를 이용해 사회 문제에 목소리를 내는 일이 많다. 하지만 K-pop 가수들은 논란이 될 수 있는 주제를 피하고, 언론의 관심을 끌 수 있는 일에 손대기보다 사회 문제에 침묵하는 쪽을 택하는 일이 많다. 하지만 여러 해 동안 세계에서 가장 큰 영향력을 가진 그룹 중 하나인 BTS는 사회 변화를 옹호해 온 오랜 역사가 있다."
+    },
+    {
+     "no": 30,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which title can best describe the passage?",
+     "passage": "Music is a tool for singers to spread social messages, with Western singers often using their platforms to speak up on social issues. But K-pop singers often ( A ) from subjects that might be controversial, choosing to stay silent on social problems rather than touching on matters that might spark media conversation. But throughout the years, BTS, as one of the world’s most influential groups, has a long history of ( B ) for social change.",
+     "options": [
+      "BTS Strengths for K-culture",
+      "BTS Breaking K-pop Taboo",
+      "BTS Promotion of K-pop",
+      "BTS History in K-culture",
+      "BTS Influence in K-pop"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ BTS Influence in K-pop** — 지문은 BTS가 사회 변화에 끼친 영향에 대해 말한다. 'BTS가 K-pop에 끼친 영향'이라는 제목이 가장 맞다.",
+     "why": [
+      "① BTS Strengths for K-culture — 'K-문화를 위한 BTS의 강점'이라는 뜻으로, 지문의 내용과 맞지 않는다.",
+      "② BTS Breaking K-pop Taboo — 'K-pop의 금기를 깨는 BTS'라는 뜻으로, 지문은 금기를 깨는 이야기가 아니다.",
+      "③ BTS Promotion of K-pop — 'K-pop을 알리는 BTS'라는 뜻으로, 지문은 K-pop을 알리는 이야기가 아니다.",
+      "④ BTS History in K-culture — 'K-문화 속 BTS의 역사'라는 뜻으로, 지문은 BTS의 역사가 아니라 사회 변화에 대한 영향 이야기이다.",
+      "⑤ BTS Influence in K-pop — 'K-pop에서 BTS의 영향'이라는 뜻이다. BTS가 사회 변화를 옹호해 온 영향에 대한 지문과 맞는다."
+     ],
+     "trap": "지문은 BTS가 사회 문제에 목소리를 내며 끼친 영향에 대해 말한다. '영향'이라는 말이 들어간 제목을 골라야 한다.",
+     "trans": "음악은 가수가 사회에 말을 전하는 도구이며, 서양 가수들은 자기 무대를 이용해 사회 문제에 목소리를 내는 일이 많다. 하지만 K-pop 가수들은 논란이 될 수 있는 주제를 피하고, 언론의 관심을 끌 수 있는 일에 손대기보다 사회 문제에 침묵하는 쪽을 택하는 일이 많다. 하지만 여러 해 동안 세계에서 가장 큰 영향력을 가진 그룹 중 하나인 BTS는 사회 변화를 옹호해 온 오랜 역사가 있다."
+    },
+    {
+     "no": 31,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Judging from the context, find out the best word that is suitable for ⓐ and ⓑ.",
+     "passage": "J.K. Rowling told her readers a few months later, when she sat down to talk about the characters she had created. “Bravery is a very glamorous virtue, but I’m talking bravery in all sorts of places.” It is, as Rowling attests from the first chapter of the first book, the virtue that cannot be faked: you either walk into the woods full of giant spiders, or you don’t. Stand up to bullies, or hide from them. Hang on to ⓐ( ), or surrender to ⓑ( ). She addresses children as though they know ⓒ( ) or more than she does about the things that matter.",
+     "options": [
+      "hope, fear",
+      "pride, sense",
+      "hope, pride",
+      "sense, fear",
+      "love, pride"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① hope, fear** — '희망에 매달리거나, 두려움에 굴복한다'는 말이 된다. 용기에 대한 이야기이므로 희망과 두려움이 짝을 이룬다.",
+     "why": [
+      "① hope, fear — '희망에 매달리거나 두려움에 굴복한다'는 뜻이다. 용기에 대한 이야기와 맞는다.",
+      "② pride, sense — '자부심에 매달리거나 감각에 굴복한다'는 뜻으로 말이 안 된다.",
+      "③ hope, pride — '희망에 매달리거나 자부심에 굴복한다'는 뜻으로 말이 안 된다.",
+      "④ sense, fear — '감각에 매달리거나 두려움에 굴복한다'는 뜻으로 말이 안 된다.",
+      "⑤ love, pride — '사랑에 매달리거나 자부심에 굴복한다'는 뜻으로 말이 안 된다."
+     ],
+     "trap": "용기에 대한 이야기이다. '매달리다'와 '굴복하다'는 반대말이다. 희망과 두려움이 짝을 이룬다.",
+     "trans": "J.K. 롤링은 몇 달 뒤 자신이 만든 등장인물들에 대해 이야기하려고 앉았을 때 독자들에게 말했다. '용기는 아주 매력적인 덕목이지만, 나는 온갖 곳에 있는 용기를 말하는 거예요.' 롤링이 첫 책의 첫 장에서 말하듯이 용기는 속일 수 없는 덕목이다. 거대한 거미가 가득한 숲으로 들어가든가, 들어가지 않든가. 괴롭히는 아이들에게 맞서든가, 숨든가. 희망에 매달리든가, 두려움에 굴복하든가. 롤링은 아이들에게 마치 아이들이 자기보다 중요한 것을 더 잘 아는 것처럼 말을 건넨다."
+    },
+    {
+     "no": 32,
+     "points": 3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Judging from the context, find out the best word that is most suitable for ⓒ.",
+     "passage": "J.K. Rowling told her readers a few months later, when she sat down to talk about the characters she had created. “Bravery is a very glamorous virtue, but I’m talking bravery in all sorts of places.” It is, as Rowling attests from the first chapter of the first book, the virtue that cannot be faked: you either walk into the woods full of giant spiders, or you don’t. Stand up to bullies, or hide from them. Hang on to ⓐ( ), or surrender to ⓑ( ). She addresses children as though they know ⓒ( ) or more than she does about the things that matter.",
+     "options": [
+      "as murky as",
+      "as greedy as",
+      "as much as",
+      "as shallow as",
+      "as long as"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ as much as** — '그만큼'이라는 뜻이다. '아이들이 자기만큼 혹은 자기보다 더 잘 안다'는 말이 된다.",
+     "why": [
+      "① as murky as — '그만큼 흐릿한'이라는 뜻으로 말이 안 된다.",
+      "② as greedy as — '그만큼 욕심 많은'이라는 뜻으로 말이 안 된다.",
+      "③ as much as — '그만큼'이라는 뜻이다. '자기만큼 혹은 자기보다 더 잘 안다'는 말이 된다.",
+      "④ as shallow as — '그만큼 얕은'이라는 뜻으로 말이 안 된다.",
+      "⑤ as long as — '그만큼 긴'이라는 뜻으로 말이 안 된다."
+     ],
+     "trap": "'알다'와 함께 오는 말은 '그만큼'이다. as much as가 맞다.",
+     "trans": "J.K. 롤링은 몇 달 뒤 자신이 만든 등장인물들에 대해 이야기하려고 앉았을 때 독자들에게 말했다. '용기는 아주 매력적인 덕목이지만, 나는 온갖 곳에 있는 용기를 말하는 거예요.' 롤링이 첫 책의 첫 장에서 말하듯이 용기는 속일 수 없는 덕목이다. 거대한 거미가 가득한 숲으로 들어가든가, 들어가지 않든가. 괴롭히는 아이들에게 맞서든가, 숨든가. 희망에 매달리든가, 두려움에 굴복하든가. 롤링은 아이들에게 마치 아이들이 자기만큼 혹은 자기보다 더 잘 아는 것처럼 말을 건넨다."
+    },
+    {
+     "no": 33,
+     "points": 4,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Based on the paragraph above, select the title that best summarizes the main point.",
+     "passage": "J.K. Rowling told her readers a few months later, when she sat down to talk about the characters she had created. “Bravery is a very glamorous virtue, but I’m talking bravery in all sorts of places.” It is, as Rowling attests from the first chapter of the first book, the virtue that cannot be faked: you either walk into the woods full of giant spiders, or you don’t. Stand up to bullies, or hide from them. Hang on to ⓐ( ), or surrender to ⓑ( ). She addresses children as though they know ⓒ( ) or more than she does about the things that matter.",
+     "options": [
+      "An Interview on Rowling’s Upcoming Novel",
+      "Children Affected by Popular Culture and Rowling’s Novel",
+      "The Role of Children’s Literature and Its Effect",
+      "Rowling Talking the Virtue of Bravery Found both in Novels and Society",
+      "The Intimate Talk between Rowling and Her Young Readers at a Book Speech"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Rowling Talking the Virtue of Bravery Found both in Novels and Society** — 지문은 롤링이 소설 속과 사회 속 모두에서 찾을 수 있는 용기라는 덕목에 대해 이야기한다는 내용이다.",
+     "why": [
+      "① An Interview on Rowling’s Upcoming Novel — '롤링의 다음 소설에 대한 인터뷰'라는 뜻으로, 지문은 다음 소설 이야기가 아니다.",
+      "② Children Affected by Popular Culture and Rowling’s Novel — '대중문화와 롤링의 소설에 영향을 받은 아이들'이라는 뜻으로, 지문과 맞지 않는다.",
+      "③ The Role of Children’s Literature and Its Effect — '아동 문학의 역할과 그 효과'라는 뜻으로, 지문은 용기라는 덕목에 대한 이야기이다.",
+      "④ Rowling Talking the Virtue of Bravery Found both in Novels and Society — '소설과 사회 모두에서 찾을 수 있는 용기라는 덕목에 대해 말하는 롤링'이라는 뜻이다. 지문의 내용과 맞는다.",
+      "⑤ The Intimate Talk between Rowling and Her Young Readers at a Book Speech — '책 강연에서 롤링과 어린 독자들의 친밀한 대화'라는 뜻으로, 지문은 대화 자체가 아니라 용기에 대한 이야기이다."
+     ],
+     "trap": "지문은 용기라는 덕목에 대한 이야기이다. '용기'라는 말이 들어간 제목을 골라야 한다.",
+     "trans": "J.K. 롤링은 몇 달 뒤 자신이 만든 등장인물들에 대해 이야기하려고 앉았을 때 독자들에게 말했다. '용기는 아주 매력적인 덕목이지만, 나는 온갖 곳에 있는 용기를 말하는 거예요.' 롤링이 첫 책의 첫 장에서 말하듯이 용기는 속일 수 없는 덕목이다. 거대한 거미가 가득한 숲으로 들어가든가, 들어가지 않든가. 괴롭히는 아이들에게 맞서든가, 숨든가. 희망에 매달리든가, 두려움에 굴복하든가. 롤링은 아이들에게 마치 아이들이 자기만큼 혹은 자기보다 더 잘 아는 것처럼 말을 건넨다."
+    }
+   ]
+  }
+ ]
+}
