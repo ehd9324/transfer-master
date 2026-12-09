@@ -136,6 +136,13 @@ section[data-view].on{display:block}
 .btn.ghost{background:transparent}
 .btn.big{padding:15px 20px; font-size:16px; border-radius:14px; width:100%}
 .btn.sm{padding:7px 11px; font-size:13px; border-radius:9px}
+.btn.pausebtn{
+  min-height:44px; min-width:44px; padding:10px 14px; font-size:14px; font-weight:800;
+  border-radius:12px; white-space:nowrap;
+  background:color-mix(in srgb, var(--a) 12%, var(--card));
+  border:1.5px solid var(--a); color:var(--accent-text);
+}
+.btn.pausebtn:active{transform:translateY(1px)}
 .btn[disabled]{opacity:.45; cursor:not-allowed}
 .chip{
   display:inline-flex; align-items:center; gap:5px; border:1px solid var(--line); background:var(--card);
@@ -180,6 +187,13 @@ table.tbl tr.sum td{font-weight:800; background:var(--tint3)}
 .unitnav .uname{font-size:13px; font-weight:800; color:var(--ink2); margin-right:2px}
 .chips{display:flex; flex-direction:column; gap:5px; margin:0 0 14px}
 .chips .row{gap:4px; flex-wrap:wrap}
+.navbox{border:1px solid var(--line); border-radius:14px; background:var(--card); padding:9px 12px; margin:0 0 14px}
+.navbox>summary{cursor:pointer; list-style:none; display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700}
+.navbox>summary::-webkit-details-marker{display:none}
+.navbox .chips{margin:10px 0 2px}
+@media(min-width:900px){
+  .chips{display:grid; grid-template-columns:repeat(3,max-content); gap:5px 22px; justify-content:start}
+}
 .qb{
   position:relative; min-width:30px; height:30px; padding:0 6px; border-radius:8px; border:1px solid var(--line);
   background:var(--card); font-size:12.5px; font-weight:800; font-variant-numeric:tabular-nums; color:var(--ink2);
@@ -293,11 +307,24 @@ html[data-theme="dark"] .opt.sel .k{background:var(--a); color:#fff}
 html[data-theme="dark"] .qb.ans{background:color-mix(in srgb,var(--a) 82%,#cdd9e6); color:#0d1420; border-color:var(--a2)}
 html[data-theme="dark"] .pauseveil{background:rgba(5,8,13,.66)}
 html[data-theme="dark"] .badge.grey{background:var(--chip-bg); color:var(--faint)}
-@media(min-width:900px){
-  .rungrid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px; align-items:start}
-  .rungrid .pp{position:sticky; top:120px}
+@media(min-width:1200px){
+  .rungrid{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:16px; align-items:start}
+  .rungrid .pp{position:sticky; top:120px; align-self:start}
   .rungrid .pp .pb{max-height:calc(100vh - 220px)}
 }
+
+/* ---------- 필기 (Apple Pencil) ---------- */
+.inkbtn.on{background:color-mix(in srgb,var(--a) 14%, var(--card)); border-color:var(--a); color:var(--accent-text)}
+#inkBtn[hidden]{display:none}
+.inktools{display:flex; gap:6px; flex-wrap:wrap; align-items:center; background:var(--bar); border:1px solid var(--line); border-radius:14px; padding:9px 12px; margin:0 0 12px}
+.inktools[hidden]{display:none}
+.ptool{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:10px; min-height:36px; min-width:36px; padding:4px 10px; font-size:12.5px; font-weight:700; cursor:pointer}
+.ptool.on{background:color-mix(in srgb,var(--a) 12%, var(--card)); border-color:var(--a); color:var(--accent-text)}
+.ptool.sw{padding:0; width:30px; height:30px; min-width:30px; border-radius:50%; border:2px solid var(--card); box-shadow:0 0 0 1px var(--line)}
+.ptool.sw.on{box-shadow:0 0 0 2px var(--a)}
+.ink-surface{position:relative}
+.ink-cv{position:absolute; top:0; left:0; background:transparent; touch-action:pan-x pan-y; -webkit-user-select:none; user-select:none; pointer-events:none; z-index:5}
+#examRoot.ink-on .ink-cv{pointer-events:auto}
 </style>
 </head>
 <body>
@@ -318,6 +345,7 @@ html[data-theme="dark"] .badge.grey{background:var(--chip-bg); color:var(--faint
     <button class="fsbtn" data-act="fs-cycle" title="글자 크기 바꾸기" aria-label="글자 크기 바꾸기">
       <b>가</b><span class="lvl" id="fsLbl">보통</span>
     </button>
+    <button class="themebtn inkbtn" id="inkBtn" type="button" aria-label="필기 켜기/끄기" aria-pressed="false" hidden>✏️ 필기</button>
   </div>
 </header>
 
@@ -546,6 +574,7 @@ function applyTheme(i) {
   $('#themeIco').textContent = t[2];
   $('#themeLbl').textContent = t[1];
   try { localStorage.setItem(THEME_KEY, t[0]); } catch (e) {}
+  inkRedrawAll();
 }
 var FS = [['fs-1', '보통'], ['fs-2', '크게'], ['fs-3', '더 크게']];
 function fsIdx() {
@@ -578,6 +607,8 @@ function mockCard(n) {
   var ans = 0;
   for (var k in st.answers) if (st.answers[k] != null) ans++;
   var last = st.result;
+  var pausedNote = (st.status === 'paused')
+    ? '<div class="note warn" style="margin-bottom:10px">⏸ 일시정지 중 · 남은 시간 <b>' + mmss(st.remaining) + '</b></div>' : '';
   var btns = (st.status === 'paused' || (st.status !== 'done' && ans > 0))
     ? '<button class="btn primary big" data-act="resume" data-mock="' + n + '">이어서 풀기 · ' + ans + '문항 응답됨</button>' +
       '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh" data-mock="' + n + '">처음부터 다시 시작</button>'
@@ -592,14 +623,15 @@ function mockCard(n) {
     '<div><b>100점</b><span>차등 배점</span></div>' +
     '</div>' +
     '<div class="note" style="margin-top:12px"><span class="t">시작 전에</span>' +
-    '시작하면 타이머가 흐릅니다(일시정지 가능). 답을 고를 때마다 자동 저장되므로 앱을 닫아도 이어서 풀 수 있습니다. 제출하면 배점대로 즉시 채점되고, 전 문항 해설이 열립니다.</div>' +
-    '<div style="margin-top:12px">' + btns + '</div>' +
+    '시작하면 타이머가 흐릅니다. 오른쪽 위의 ⏸ 일시정지 버튼을 누르면 타이머가 멈추고, 계속 풀기로 남은 시간부터 이어서 풀 수 있습니다. 답을 고를 때마다 자동 저장되므로 앱을 닫아도 이어서 풀 수 있습니다. 제출하면 배점대로 즉시 채점되고, 전 문항 해설이 열립니다.</div>' +
+    '<div style="margin-top:12px">' + pausedNote + btns + '</div>' +
     '<div class="tiny muted" style="margin-top:10px">' + ptsNote(n === 2 ? QUESTIONS2 : QUESTIONS) + '</div>' +
     (last ? '<div class="divider"></div><div class="row" style="justify-content:space-between"><span class="small"><b>최근 결과</b> ' + last.score + '점 · ' + last.correct + '/40문항 정답</span><span style="display:flex;gap:6px"><button class="btn sm" data-act="to-result" data-mock="' + n + '">리포트 보기</button><button class="btn sm" data-act="start-fresh" data-mock="' + n + '">다시 풀기</button></span></div>' : '') +
     '</div>';
 }
 function renderHome() {
   host = $('#homeRoot');
+  inkShowUI(false);
   host.innerHTML =
     '<div class="card pad">' +
     '<div class="row"><span class="chip gold">동형 모의고사</span><span class="chip">국민대 · 4지선다</span><span class="chip">제1회 · 제2회</span></div>' +
@@ -650,6 +682,7 @@ function startExam(fresh) {
   renderExam();
 }
 function pauseExam() {
+  if (S.status !== 'running') return;
   S.remaining = Math.max(0, (S.endAt || Date.now()) - Date.now());
   S.status = 'paused'; S.endAt = null;
   stopTick(); save(); renderExam();
@@ -722,8 +755,10 @@ function qcardHTML(u, q, mode) {
     '<span class="spacer"></span>' +
     (show ? '' : '<button class="btn sm ghost" data-act="flag" data-q="' + q.q + '" aria-pressed="' + (flag ? 'true' : 'false') + '">' + (flag ? '★ 찜' : '☆ 찜') + '</button>') +
     '</div>' +
+    '<div class="ink-surface" data-ink-q="' + q.q + '">' +
     '<div class="stem">' + fmt(q.stem) + '</div>' +
     ((q.passage && !u.passage) ? '<div class="qtext serif">' + paras(q.passage) + '</div>' : '') +
+    '</div>' +
     '<div class="opts">' + opts + '</div>';
   if (show) body += reviewBody(q, mine);
   body += '</article>';
@@ -752,6 +787,7 @@ function renderExam() {
       '<button class="btn primary big" data-act="resume">계속 풀기</button>' +
       '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="go-home">홈으로 (답안 유지)</button>' +
       '</div>';
+    inkShowUI(false);
     showView('exam');
     return;
   }
@@ -774,16 +810,32 @@ function renderRun() {
     '<span class="chip">' + mockLabel(MOCK_NO) + '</span>' +
     '<span class="chip"><span>응답 </span><b id="ansN" style="font-variant-numeric:tabular-nums">' + answeredN() + '</b>/' + TOTAL + '</span>' +
     '<span class="spacer"></span>' +
-    '<button class="btn sm ghost" data-act="pause" title="일시정지">⏸</button>' +
+    '<button class="btn pausebtn" type="button" data-act="pause" aria-label="일시정지">⏸ 일시정지</button>' +
     '</div>' +
+    '<div class="inktools" id="inkTools" hidden>' +
+    '<button type="button" class="ptool sw on" id="inkColBlack" data-ink="color" data-c="black" style="background:#1d2433" aria-label="검정펜"></button>' +
+    '<button type="button" class="ptool sw" id="inkColBlue" data-ink="color" data-c="blue" style="background:#2563eb" aria-label="파랑펜"></button>' +
+    '<button type="button" class="ptool sw" id="inkColRed" data-ink="color" data-c="red" style="background:#dc2626" aria-label="빨강펜"></button>' +
+    '<button type="button" class="ptool" id="inkHl" data-ink="hl">형광펜</button>' +
+    '<button type="button" class="ptool" id="inkErase" data-ink="erase">지우개</button>' +
+    '<button type="button" class="ptool on" id="inkWThin" data-ink="width" data-w="2">얇게</button>' +
+    '<button type="button" class="ptool" id="inkWThick" data-ink="width" data-w="5">굵게</button>' +
+    '<button type="button" class="ptool" data-ink="undo">↩ 되돌리기</button>' +
+    '<button type="button" class="ptool" data-ink="clear">이 문항 지우기</button>' +
+    '<span class="tiny muted">펜으로만 그려져요 · 손가락은 스크롤</span>' +
+    '</div>' +
+    '<details class="navbox" open>' +
+    '<summary><span>문항 이동 · 1–40번</span><span class="spacer"></span>' +
+    '<span class="tiny muted">응답 <b id="ansN3">' + answeredN() + '</b>/' + TOTAL + ' · 탭해서 접기</span></summary>' +
     '<div class="chips">' + chipsHTML(false) + '</div>' +
+    '</details>' +
     '<div class="unitnav"><span class="uname">' + esc(u.label) + '번 · ' + esc(u.kind) + '</span><span class="spacer"></span>' +
     '<button class="btn sm" data-act="prev-unit"' + (S.unit === 0 ? ' disabled' : '') + '>← 이전</button>' +
     '<button class="btn sm" data-act="next-unit"' + (S.unit === UNITS.length - 1 ? ' disabled' : '') + '>다음 →</button>' +
     '</div>' +
-    '<div class="rungrid">' +
-    (passage ? '<div>' + passage + '</div><div>' + cards + '</div>' : '<div></div><div>' + cards + '</div>') +
-    '</div>' +
+    (passage
+      ? '<div class="rungrid">' + passage + '<div>' + cards + '</div></div>'
+      : '<div>' + cards + '</div>') +
     '<div class="exambar">' +
     '<button class="btn" data-act="prev-unit"' + (S.unit === 0 ? ' disabled' : '') + '>← 이전 구간</button>' +
     '<span class="mid">' + esc(u.label) + '번 · ' + esc(u.kind) + '<br><span id="ansN2">' + answeredN() + '</span>/' + TOTAL + '문항 응답됨</span>' +
@@ -793,11 +845,14 @@ function renderRun() {
     '</div>';
   showView('exam');
   paintTimer();
+  inkMountAll();
+  inkShowUI(true);
 }
 
 /* ---------------- result ---------------- */
 function renderResult() {
   host = $('#resultRoot');
+  inkShowUI(false);
   var r = S.result || grade();
   var mins = Math.round(examElapsed() / 60000);
   var rows = '';
@@ -864,6 +919,7 @@ document.addEventListener('click', function (e) {
         $$('.opt', card).forEach(function (b) { b.classList.toggle('sel', +b.dataset.o === o); });
         var n = $('#ansN'); if (n) n.textContent = answeredN();
         var n2 = $('#ansN2'); if (n2) n2.textContent = answeredN();
+        var n3 = $('#ansN3'); if (n3) n3.textContent = answeredN();
         $$('.qb[data-jump="' + q + '"]').forEach(function (b) { b.classList.add('ans'); });
       }
       return;
@@ -906,6 +962,263 @@ function handleAct(act, el) {
     return;
   }
 }
+
+
+/* ---------------- 필기 (Apple Pencil) ----------------
+   vocab-new 연습장의 드로잉 엔진(Pointer Events + DPR 보정 + 스트로크 배열 +
+   전체 다시 그리기 + destination-out 지우개)을 가져오고, 국민대용으로 새로 설계:
+   - 문항별 오버레이 캔버스 (지문 .pb 안 + 각 .qcard의 .stem/.qtext 래퍼 안)
+   - 문항별 localStorage 저장 (키 kookmin.ink.mock{mock}.q{q})
+   - 펜 전용 고정 (pointerType!=='pen'이면 return, 손가락은 스크롤)
+   - 형광펜(노랑, multiply / 다크에서는 source-over) 신규
+   - 선택지(.opts) 위 필기는 v1에서 제외 (답안 탭과 충돌)
+   - 저장 키 kookmin.mock1.v1 / kookmin.mock2.v1 / kookmin.mock.sel.v1, 답안 상태 S는 건드리지 않음 */
+var INK = {on:false, color:'black', width:2, hl:false, erase:false,
+  strokesByKey:{}, drawing:false, cur:null, curKey:null, curSurface:null, curCv:null,
+  lastKey:null, lastSurface:null, observers:[]};
+var INK_MAX_STROKES = 300;
+function inkTheme(){ return document.documentElement.getAttribute('data-theme') || ''; }
+function inkColor(name){
+  if (name === 'blue') return '#2563eb';
+  if (name === 'red') return '#dc2626';
+  if (name === 'hl') return inkTheme() === 'dark' ? 'rgba(255,235,59,0.28)' : 'rgba(255,235,59,0.45)';
+  return inkTheme() === 'dark' ? '#e8ecf3' : '#1d2433'; /* 검정펜: 다크에서는 밝은 색으로 */
+}
+function inkKey(q){ return 'kookmin.ink.mock' + MOCK_NO + '.q' + q; }
+function inkLoad(key){
+  try {
+    var raw = localStorage.getItem(key);
+    if (!raw) return {passage:[], card:[]};
+    var o = JSON.parse(raw);
+    if (!o || typeof o !== 'object') return {passage:[], card:[]};
+    return {passage: Array.isArray(o.passage) ? o.passage : [], card: Array.isArray(o.card) ? o.card : []};
+  } catch (e) { return {passage:[], card:[]}; }
+}
+function inkStrokes(key, surf){
+  var rec = INK.strokesByKey[key];
+  if (!rec) { rec = inkLoad(key); INK.strokesByKey[key] = rec; }
+  if (!rec[surf]) rec[surf] = [];
+  return rec[surf];
+}
+function inkSave(key){
+  var rec = INK.strokesByKey[key];
+  if (!rec) return;
+  if (!rec.passage.length && !rec.card.length) { try { localStorage.removeItem(key); } catch (e) {} return; }
+  try {
+    localStorage.setItem(key, JSON.stringify({v:1, passage:rec.passage, card:rec.card, savedAt:Date.now()}));
+  } catch (e) { toast('필기 저장에 실패했어요 — 저장 공간을 확인해주세요', 2600); }
+}
+function inkDefaultKey(){
+  var u = UNITS[S.unit];
+  if (!u || !u.items.length) return null;
+  return inkKey(u.items[0].q);
+}
+function inkPos(e, cv){
+  /* 캔버스는 표면의 전체 콘텐츠 크기(scrollWidth/scrollHeight)로 잡고
+     표면 안에서 스크롤과 함께 움직이므로, offsetX/Y가 이미 콘텐츠 기준 좌표이다.
+     scrollLeft/Top을 더하면 이중 계산이 되므로 더하지 않는다. */
+  var r = cv.getBoundingClientRect();
+  if (typeof e.offsetX === 'number' && e.target === cv) return [e.offsetX, e.offsetY];
+  return [e.clientX - r.left, e.clientY - r.top];
+}
+function inkStrokeStyle(ctx, s){
+  if (s.erase) ctx.globalCompositeOperation = 'destination-out';
+  else if (s.hl) ctx.globalCompositeOperation = (inkTheme() === 'dark') ? 'source-over' : 'multiply';
+  else ctx.globalCompositeOperation = 'source-over';
+  var col = s.erase ? '#000000' : inkColor(s.color);
+  ctx.strokeStyle = col; ctx.fillStyle = col;
+  ctx.lineWidth = s.erase ? Math.max(14, s.width * 4) : s.width;
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+}
+function inkDrawStroke(ctx, s){
+  if (!s.pts || !s.pts.length) return;
+  ctx.save();
+  inkStrokeStyle(ctx, s);
+  ctx.beginPath();
+  if (s.pts.length === 1) { ctx.arc(s.pts[0][0], s.pts[0][1], Math.max(1.5, s.width / 2), 0, Math.PI * 2); ctx.fill(); }
+  else { ctx.moveTo(s.pts[0][0], s.pts[0][1]); for (var i = 1; i < s.pts.length; i++) ctx.lineTo(s.pts[i][0], s.pts[i][1]); ctx.stroke(); }
+  ctx.restore();
+}
+function inkDrawSegment(ctx, s, i){
+  ctx.save();
+  inkStrokeStyle(ctx, s);
+  ctx.beginPath();
+  ctx.moveTo(s.pts[i - 1][0], s.pts[i - 1][1]);
+  ctx.lineTo(s.pts[i][0], s.pts[i][1]);
+  ctx.stroke();
+  ctx.restore();
+}
+function inkRedraw(cv, strokes){
+  if (!cv) return;
+  var ctx = cv.getContext('2d');
+  if (!ctx) return;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  var i;
+  for (i = 0; i < strokes.length; i++) { if (strokes[i].hl && !strokes[i].erase) inkDrawStroke(ctx, strokes[i]); } /* 형광펜 먼저 (아래에 깔림) */
+  for (i = 0; i < strokes.length; i++) { if (!(strokes[i].hl && !strokes[i].erase)) inkDrawStroke(ctx, strokes[i]); }
+}
+function inkRedrawAll(){
+  if (typeof INK === 'undefined' || !INK) return;
+  $$('.ink-cv').forEach(function (cv){
+    var key = cv.getAttribute('data-ink-key');
+    var surf = cv.getAttribute('data-ink-surface');
+    inkRedraw(cv, inkStrokes(key, surf));
+  });
+}
+function inkRedrawSurface(key, surf){
+  $$('.ink-cv[data-ink-surface="' + surf + '"]').forEach(function (cv){
+    if (cv.getAttribute('data-ink-key') === key) inkRedraw(cv, inkStrokes(key, surf));
+  });
+}
+function inkSizeCanvas(cv, surfaceEl){
+  if (!cv || !surfaceEl) return;
+  var dpr = window.devicePixelRatio || 1;
+  var w = surfaceEl.scrollWidth, h = surfaceEl.scrollHeight;
+  if (!w || !h) return;
+  cv.style.width = w + 'px'; cv.style.height = h + 'px';
+  cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  var ctx = cv.getContext('2d');
+  if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+function inkDown(e){
+  if (!INK.on) return;
+  if (e.pointerType !== 'pen') return; /* 펜 전용 — 손바닥·손가락 무시, 손가락은 스크롤로 */
+  e.preventDefault();
+  var cv = e.currentTarget;
+  try { if (e.pointerId !== undefined) cv.setPointerCapture(e.pointerId); } catch (err) {}
+  var key = cv.getAttribute('data-ink-key');
+  var surf = cv.getAttribute('data-ink-surface');
+  INK.drawing = true; INK.curKey = key; INK.curSurface = surf; INK.curCv = cv;
+  INK.lastKey = key; INK.lastSurface = surf;
+  var arr = inkStrokes(key, surf);
+  if (arr.length >= INK_MAX_STROKES) { arr.shift(); toast('이 문항 필기가 너무 많아 오래된 것부터 지웠어요', 2400); }
+  INK.cur = {color: INK.hl ? 'hl' : INK.color, width: INK.hl ? 16 : INK.width, erase: INK.erase, hl: INK.hl, pts:[inkPos(e, cv)]};
+  arr.push(INK.cur);
+  var ctx = cv.getContext('2d');
+  if (ctx) inkDrawStroke(ctx, INK.cur); /* 점 찍기 즉시 표시 */
+}
+function inkMove(e){
+  if (!INK.drawing || !INK.cur) return;
+  if (e.pointerType !== 'pen') return; /* 펜 전용 — 손가락은 스크롤 */
+  e.preventDefault();
+  var cv = INK.curCv; if (!cv) return;
+  INK.cur.pts.push(inkPos(e, cv));
+  var ctx = cv.getContext('2d');
+  if (ctx) { var n = INK.cur.pts.length; if (n >= 2) inkDrawSegment(ctx, INK.cur, n - 1); } /* 증분 그리기 */
+}
+function inkUp(){
+  if (!INK.drawing) return;
+  INK.drawing = false;
+  var key = INK.curKey;
+  INK.cur = null; INK.curCv = null;
+  if (key) inkSave(key); /* 스트로크 종료 시 저장 */
+}
+function inkBindSurface(surfaceEl, key, surfName){
+  if (!surfaceEl) return;
+  surfaceEl.classList.add('ink-surface');
+  var cv = document.createElement('canvas');
+  cv.className = 'ink-cv';
+  cv.setAttribute('data-ink-key', key);
+  cv.setAttribute('data-ink-surface', surfName);
+  surfaceEl.appendChild(cv);
+  cv.addEventListener('pointerdown', inkDown);
+  cv.addEventListener('pointermove', inkMove);
+  cv.addEventListener('pointerup', inkUp);
+  cv.addEventListener('pointercancel', inkUp);
+  inkSizeCanvas(cv, surfaceEl);
+  inkRedraw(cv, inkStrokes(key, surfName));
+  if (typeof ResizeObserver !== 'undefined') {
+    var ro = new ResizeObserver(function (){ inkSizeCanvas(cv, surfaceEl); inkRedraw(cv, inkStrokes(key, surfName)); });
+    ro.observe(surfaceEl);
+    INK.observers.push(ro);
+  }
+}
+function inkMountAll(){
+  if (INK.drawing && INK.curKey) inkSave(INK.curKey); /* 진행 중 스트로크 먼저 저장 */
+  INK.drawing = false; INK.cur = null; INK.curKey = null; INK.curCv = null;
+  INK.observers.forEach(function (o){ try { o.disconnect(); } catch (e) {} });
+  INK.observers = [];
+  if (!host || host.id !== 'examRoot') return;
+  var er = $('#examRoot');
+  if (er) er.classList.toggle('ink-on', INK.on);
+  var u = UNITS[S.unit]; if (!u) return;
+  var pb = $('.pp .pb', host);
+  if (pb && u.passage) inkBindSurface(pb, inkKey(u.items[0].q), 'passage');
+  $$('article.qcard', host).forEach(function (card){
+    var qn = +card.getAttribute('data-card');
+    var surf = $('.ink-surface', card);
+    if (surf) inkBindSurface(surf, inkKey(qn), 'card');
+  });
+  inkToolUI();
+  var tools = $('#inkTools'); if (tools) tools.hidden = !INK.on;
+}
+function inkToolUI(){
+  var set = function (id, on){ var el = document.getElementById(id); if (!el) return; el.classList.toggle('on', !!on); };
+  set('inkColBlack', !INK.erase && !INK.hl && INK.color === 'black');
+  set('inkColBlue', !INK.erase && !INK.hl && INK.color === 'blue');
+  set('inkColRed', !INK.erase && !INK.hl && INK.color === 'red');
+  set('inkHl', INK.hl);
+  set('inkErase', INK.erase);
+  set('inkWThin', INK.width === 2);
+  set('inkWThick', INK.width === 5);
+}
+function inkUndo(){
+  var key = INK.lastKey || inkDefaultKey();
+  var surf = INK.lastSurface || 'card';
+  if (!key) return;
+  var arr = inkStrokes(key, surf);
+  if (!arr.length) { toast('되돌릴 필기가 없어요', 1600); return; }
+  arr.pop();
+  inkSave(key);
+  inkRedrawSurface(key, surf);
+}
+function inkClearCurrent(){
+  var key = INK.lastKey || inkDefaultKey();
+  if (!key) return;
+  var p = inkStrokes(key, 'passage'), c = inkStrokes(key, 'card');
+  if (!p.length && !c.length) { toast('지울 필기가 없어요', 1600); return; }
+  p.length = 0; c.length = 0;
+  try { localStorage.removeItem(key); } catch (e) {}
+  inkRedrawSurface(key, 'passage');
+  inkRedrawSurface(key, 'card');
+  toast('Q' + key.split('.q')[1] + ' 필기를 지웠어요', 1800);
+}
+function inkShowUI(inExam){
+  var b = document.getElementById('inkBtn');
+  if (!b) return;
+  b.hidden = !inExam;
+  b.classList.toggle('on', !!INK.on);
+  b.setAttribute('aria-pressed', INK.on ? 'true' : 'false');
+  b.textContent = INK.on ? '✏️ 필기 끄기' : '✏️ 필기';
+  var tools = document.getElementById('inkTools');
+  if (tools) tools.hidden = !(inExam && INK.on);
+}
+function toggleInk(){
+  INK.on = !INK.on;
+  var er = document.getElementById('examRoot');
+  if (er) er.classList.toggle('ink-on', INK.on);
+  inkShowUI(true);
+  inkToolUI();
+  if (INK.on) toast('필기 켜짐 — Apple Pencil로 지문·문제에 밑줄을 그어보세요', 2400);
+}
+document.addEventListener('click', function (e){
+  var t = (e.target && e.target.closest) ? e.target.closest('[data-ink]') : null;
+  if (!t) return;
+  e.stopPropagation();
+  e.preventDefault();
+  var kind = t.getAttribute('data-ink');
+  if (kind === 'color') { INK.color = t.getAttribute('data-c'); INK.erase = false; INK.hl = false; }
+  else if (kind === 'hl') { INK.hl = !INK.hl; if (INK.hl) INK.erase = false; }
+  else if (kind === 'erase') { INK.erase = !INK.erase; if (INK.erase) INK.hl = false; }
+  else if (kind === 'width') { INK.width = +t.getAttribute('data-w') || 2; }
+  else if (kind === 'undo') { inkUndo(); }
+  else if (kind === 'clear') { inkClearCurrent(); }
+  inkToolUI();
+}, true); /* capture 단계에서 잡아 앱의 data-act 위임으로 안 넘어가게 */
+(function (){
+  var b = document.getElementById('inkBtn');
+  if (b) b.addEventListener('click', function (e){ e.stopPropagation(); toggleInk(); });
+})();
 
 /* ---------------- init ---------------- */
 applyTheme(themeIdx());
