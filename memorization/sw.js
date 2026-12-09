@@ -18,7 +18,7 @@
  * 4지선다는 채점 뒤에만 오답 보기의 원래 단어를 보여 주고(정답 티 없음),
  * 맞혔어도 '조금 애매했어요 · 다시 복습'을 누르면 10분 뒤·이번 세션에 다시 나와요.
  */
-var CACHE = 'memapp-v19';
+var CACHE = 'memapp-v20';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
