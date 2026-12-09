@@ -1317,6 +1317,7 @@ function renderHome() {
       + '<p class="note center" style="margin-top:8px">10·20·40문제 중 골라서 · 답하면 바로 정답·뜻 · 틀린 단어는 복습으로</p></div>';
   } else {
     html += '<div><button class="cta" type="button" data-act="start">오늘 공부 시작하기</button>'
+      + '<button class="btn-secondary" type="button" data-act="start-new-first" style="margin-top:8px">새 단어부터 보기</button>'
       + '<p class="note center" style="margin-top:8px">복습 ' + due.length + '개 · 새 단어 ' + cap + '개</p></div>';
   }
 
@@ -1388,6 +1389,7 @@ function bindHome() {
       var act = b.getAttribute('data-act');
       if (act === 'diag') startDiagIntro();
       else if (act === 'start') startSession(false);
+      else if (act === 'start-new-first') startNewFirstSession();
       else if (act === 'review-only') startSession(true);
       else if (act === 'review-list') renderReviewList();
       else if (act === 'wrong-list') renderWrongList();
@@ -1569,11 +1571,11 @@ function startDiagIntro() {
 function startDiag(count) {
   var n = DIAG_COUNTS.indexOf(count) === -1 ? diagCount() : count;
   state.diagCount = n; saveState(state);
-  /* 실력 확인도 지금 고른 범위(난이도·배경지식 28) 안에서 나와요. 너무 좁으면 전체로 돌아가요. */
+  /* 실력 확인도 지금 고른 범위(난이도·배경지식 28) 안에서 나와요.
+   * 범위가 좁아 n문제보다 적으면 그만큼만 내요 — 전체 단어로 되돌리지 않아요. */
   var source = (state.difficulty && state.difficulty !== 'all')
     ? WORDS.filter(function (w) { return tierMatch(w, state.difficulty); })
     : WORDS;
-  if (source.length < n) source = WORDS;
   var pool = shuffle(source.slice());
   /* 빈도 높은 단어 절반 + 나머지 절반 */
   var half = Math.ceil(n / 2);
@@ -1834,16 +1836,26 @@ function renderConfCompare(g) {
     html += detailsHtml(e);
     html += '</section>';
   });
-  html += '<button class="cta" type="button" data-act="drill">구별하기 연습 시작</button>';
+  /* 비교 화면은 목록이라 묶음 단어를 다 보여도 되지만, 구별 연습은 범위 안의 단어만 나와요 */
+  var drillWords = g.words.filter(function (w) { return inRangeKey(w); });
+  if (drillWords.length) {
+    html += '<button class="cta" type="button" data-act="drill">구별하기 연습 시작</button>';
+  } else if (state.difficulty && state.difficulty !== 'all') {
+    html += '<p class="note">지금 고른 범위(<b>' + diffLabel(state.difficulty) + '</b>)에는 이 묶음의 단어가 없어서 구별 연습을 못 해요.</p>';
+  }
   html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button>';
   el('app').innerHTML = html;
   bindSpeak();
-  el('app').querySelector('[data-act="drill"]').addEventListener('click', function () { startConfDrill(g); });
+  var drBtn = el('app').querySelector('[data-act="drill"]');
+  if (drBtn) drBtn.addEventListener('click', function () { startConfDrill(g); });
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
 }
 
 function startConfDrill(g) {
-  confDrill = { group: g, queue: shuffle(g.words.slice()), idx: 0, correct: 0, wrong: [] };
+  /* 구별 연습 문제도 고른 범위 안의 단어만 — 보기(묶음 전체)는 그대로예요 */
+  var queue = shuffle(g.words.filter(function (w) { return inRangeKey(w); }));
+  if (!queue.length) { toast('지금 고른 범위에는 이 묶음의 단어가 없어요'); return; }
+  confDrill = { group: g, queue: queue, idx: 0, correct: 0, wrong: [] };
   renderConfDrill();
 }
 /* 구별 연습에서도 '완전 외움 · 제외' */
@@ -2196,6 +2208,8 @@ function buildPrefixQuestions(count, onlyId) {
   while (qs.length < count && sets.length && guard++ < 800) {
     var s = sets[Math.floor(Math.random() * sets.length)];
     var t = s.words[Math.floor(Math.random() * s.words.length)];
+    /* 문제 단어(정답)는 고른 범위 안의 단어만 — 보기는 같은 어근 짝꿍 그대로예요 */
+    if (!inRangeKey(t.w)) continue;
     var key = s.id + ':' + t.w;
     if (used[key]) continue;
     var others = shuffle(s.words.filter(function (x) { return x.w !== t.w; }));
@@ -2597,6 +2611,8 @@ function startQuiz(type, count, retryItems) {
   var queue = [];
   if (retryItems && retryItems.length) {
     retryItems.forEach(function (it) {
+      /* 다시 풀기도 고른 범위 안의 단어만 (퀴즈 친 뒤 난이도를 바꿨을 수 있어요) */
+      if (!inRangeKey(it.key)) return;
       var entry = BY_WORD[it.key];
       if (!entry) return;
       var q = it.kind === 'syn' ? buildSynQuestion(entry)
@@ -2889,11 +2905,12 @@ function buildSessionCards(opts) {
   var cards = [];
   var keys = opts.keys ? opts.keys.slice()
     : (opts.leechesOnly ? wrongList(LEECH_FAILS) : dueReviews(nowMs));
-  /* 복습도 고른 범위(난이도·배경지식 28) 안의 단어만 냅니다.
-   * (예전에는 배경지식 28일 때만 걸러서, 난이도를 바꿔도 복습은 그대로 나왔어요.) */
-  if (!opts.keys && !opts.fullKinds) {
-    keys = keys.filter(inRangeKey);
-  }
+  /* 고른 범위(난이도·배경지식 28) 안의 단어만 냅니다.
+   * 목록(복습·틀린 단어·★보관함·진단 다시 풀기)에서 받아온 키도 여기서 걸러요.
+   * (예전에는 목록으로 받은 키는 안 걸러서, 난이도를 바꿔도 범위 밖 단어가 나왔어요.) */
+  keys = keys.filter(inRangeKey);
+  /* 복습 카드와 새 단어 카드를 따로 모아 두었다가, '새 단어부터'일 때만 순서를 바꿔요 */
+  var reviewCards = [];
   keys.forEach(function (k) {
     var entry = BY_WORD[k];
     if (!entry || isKnown(k)) return;
@@ -2905,8 +2922,9 @@ function buildSessionCards(opts) {
     } else {
       kind = (opts.keys && !opts.fullKinds) ? cardKindShort(entry, p) : cardKindFor(entry, p, dleft);
     }
-    cards.push({ word: entry, kind: kind, isRetry: !!opts.retry });
+    reviewCards.push({ word: entry, kind: kind, isRetry: !!opts.retry });
   });
+  var freshCards = [];
   if (!opts.reviewOnly && !opts.keys) {
     var pool = poolStats(state.difficulty);
     /* '다음 세트 계속하기'는 하루 목표·복습 예상 상한과 상관없이 새 단어를 한 세트만큼 더 뽑아요.
@@ -2916,18 +2934,21 @@ function buildSessionCards(opts) {
       : Math.min(cappedNewCount(state, state.newPerDay), pool.left);
     var fresh = pickNewWords(WORDS, state, todayStr(), cap, GROUPS, state.difficulty, state.order);
     fresh.forEach(function (entry) {
-      cards.push({ word: entry, kind: 'recall', isNew: true });
+      freshCards.push({ word: entry, kind: 'recall', isNew: true });
     });
-    /* 진단에서 '아는 단어' 중 아직 확인 안 한 단어: 고른 난이도 안에서 확인 카드 */
+    /* 진단에서 '아는 단어' 중 아직 확인 안 한 단어: 고른 난이도 안에서 확인 카드.
+     * '새 단어부터'에서도 새 단어 바로 뒤(복습 앞)에 넣어요. */
     var confirm = [];
     Object.keys(state.diag).forEach(function (k) {
       if (state.diag[k] === 'known' && !state.prog[k] && !isKnown(k) && BY_WORD[k]
         && tierMatch(BY_WORD[k], state.difficulty)) confirm.push(BY_WORD[k]);
     });
     shuffle(confirm).slice(0, 5).forEach(function (entry) {
-      cards.push({ word: entry, kind: 'recall', isNew: true });
+      freshCards.push({ word: entry, kind: 'recall', isNew: true });
     });
   }
+  /* 기본은 복습 먼저, '새 단어부터'는 새 단어(확인 카드 포함) 먼저 */
+  cards = opts.newFirst ? freshCards.concat(reviewCards) : reviewCards.concat(freshCards);
   return cards;
 }
 
@@ -2992,6 +3013,11 @@ function launchSession(cards, opts) {
 function startSession(reviewOnly, leechesOnly) {
   launchSession(buildSessionCards({ reviewOnly: !!reviewOnly, leechesOnly: !!leechesOnly }),
     { label: leechesOnly ? '집중 관리' : (reviewOnly ? '복습' : '') });
+}
+/* '새 단어부터 보기' — 새 단어(하루 목표 개수) 먼저, 그 다음 복습.
+ * 새 단어도 복습도 없으면 빈 세션 화면(renderEmptySession)이 나와요. */
+function startNewFirstSession() {
+  launchSession(buildSessionCards({ newFirst: true }), { label: '새 단어부터' });
 }
 /* 결과 화면의 '다음 세트 계속하기' — 하루 목표를 채웠어도 새 세트(새 단어 newPerDay개 + 복습)를 새로 시작해요. */
 function startNextSet() {
@@ -3267,7 +3293,7 @@ function finishSession(quit) {
   noteNav('result');
   setDday();
   var html = '<section class="card">';
-  html += '<p class="card-k">' + (quit ? '오늘은 여기까지' : '오늘 공부 끝') + (total > done ? ' · ' + total + '개 중 ' + done + '개' : '') + '</p>';
+  html += '<p class="card-k">' + (sess.label === '새 단어부터' ? '새 단어부터 · ' : '') + (quit ? '오늘은 여기까지' : '오늘 공부 끝') + (total > done ? ' · ' + total + '개 중 ' + done + '개' : '') + '</p>';
   html += '<p class="result-num">' + correct + '<small>/ ' + done + ' 맞았어요</small></p>';
   html += '<div class="result-row"><span>푼 문제</span><b>' + done + '개</b></div>';
   html += '<div class="result-row"><span>외운 단어 (3일 성공)</span><b>' + mastered + '개</b></div>';
@@ -3400,7 +3426,8 @@ function starStudyKeys() {
   return starKeys().filter(function (k) { return !isKnown(k); });
 }
 function startStarQuiz(type) {
-  var keys = starStudyKeys();
+  /* 보관함 퀴즈 문제도 고른 범위 안의 단어만 */
+  var keys = starStudyKeys().filter(inRangeKey);
   if (!keys.length) {
     toast(starKeys().length ? '담아둔 단어가 모두 완전 외움(제외) 상태예요' : '담아둔 단어가 없어요. 문제 풀다 0을 누르면 담겨요.');
     return;
@@ -3428,8 +3455,10 @@ function renderStarList() {
   setDday();
   var keys = starKeys();
   var studyKeys = keys.filter(function (k) { return !isKnown(k); });
+  /* 버튼에 적히는 개수는 실제로 나오는(고른 범위 안) 단어 수예요 */
+  var inRangeStudyKeys = studyKeys.filter(inRangeKey);
   var t = starQuizType();
-  var avail = starQuizAvail(studyKeys, t);
+  var avail = starQuizAvail(inRangeStudyKeys, t);
   var qn = Math.min(avail, 10);
   var html = '';
   html += '<section class="card">';
@@ -3437,7 +3466,7 @@ function renderStarList() {
   html += '<p class="h2">' + (keys.length ? keys.length + '개를 따로 모았어요' : '아직 담아둔 단어가 없어요') + '</p>';
   html += '<p class="muted">문제 풀다 <kbd>0</kbd>을 누르면 그 단어가 여기 담겨요. <b>완전 외움(제외)</b>과는 따로 모여요.</p>';
   if (keys.length) {
-    html += '<button class="cta" type="button" data-act="star-study"' + (studyKeys.length ? '' : ' disabled') + '>★ 이 단어들만 집중 공부 (' + studyKeys.length + '개)</button>';
+    html += '<button class="cta" type="button" data-act="star-study"' + (inRangeStudyKeys.length ? '' : ' disabled') + '>★ 이 단어들만 집중 공부 (' + inRangeStudyKeys.length + '개)</button>';
     html += '<div class="seg dense" role="group" aria-label="보관함 퀴즈 유형">';
     STAR_QUIZ_TYPES.forEach(function (x) {
       html += '<button type="button" data-starquiz="' + x + '" aria-pressed="' + (t === x ? 'true' : 'false') + '">' + QUIZ_TYPE_LABEL[x] + '</button>';
@@ -3446,8 +3475,10 @@ function renderStarList() {
     html += '<button class="btn-quiz" type="button" data-act="star-quiz"' + (avail ? '' : ' disabled') + '>'
       + '★ 이 단어들만 빠른 퀴즈 · ' + QUIZ_TYPE_LABEL[t] + ' ' + qn + '문제</button>';
     if (!studyKeys.length) html += '<p class="note warn">담아둔 단어가 모두 완전 외움(제외) 상태예요. 되돌리면 다시 공부할 수 있어요.</p>';
+    else if (!inRangeStudyKeys.length) html += '<p class="note warn">담아둔 단어가 지금 고른 범위(<b>' + diffLabel(state.difficulty) + '</b>)에는 없어요. 범위를 바꾸면 공부할 수 있어요.</p>';
     else if (!avail) html += '<p class="note warn">이 유형으로 낼 수 있는 단어가 없어요. 다른 유형을 골라요.</p>';
     else html += '<p class="star-note">담아둔 단어에서만 나와요. 다른 단어는 섞이지 않아요.</p>';
+    if (studyKeys.length > inRangeStudyKeys.length) html += '<p class="note">지금 고른 범위 밖 담아둔 단어 ' + (studyKeys.length - inRangeStudyKeys.length) + '개는 빼고 나와요.</p>';
   }
   html += '</section>';
   if (keys.length) {
