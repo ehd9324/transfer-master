@@ -97,7 +97,7 @@ button{font-family:inherit; font-size:inherit; color:inherit; cursor:pointer}
   border-bottom:1px solid var(--line);
 }
 .topbar .in{max-width:1180px; margin:0 auto; padding:9px 16px; display:flex; align-items:center; gap:10px}
-.logo{display:flex; align-items:center; gap:9px; min-width:0}
+.logo{display:flex; align-items:center; gap:9px; min-width:0; cursor:pointer}
 .logo .badge{
   width:36px; height:36px; border-radius:11px; display:grid; place-items:center;
   background:linear-gradient(150deg,var(--a) 0%,var(--a2,var(--a)) 100%); color:#fff; font-size:15px; font-weight:800;
@@ -304,7 +304,7 @@ html[data-theme="dark"] .badge.grey{background:var(--chip-bg); color:var(--faint
 
 <header class="topbar">
   <div class="in">
-    <div class="logo">
+    <div class="logo" data-act="go-home" title="홈으로">
       <span class="badge">국민</span>
       <div>
         <div class="t1">국민대 동형 모의고사</div>
@@ -786,7 +786,7 @@ function renderRun() {
     '</div>' +
     '<div class="exambar">' +
     '<button class="btn" data-act="prev-unit"' + (S.unit === 0 ? ' disabled' : '') + '>← 이전 구간</button>' +
-    '<span class="mid">' + esc(u.label) + '번 · ' + esc(u.kind) + '<br>' + answeredN() + '/' + TOTAL + '문항 응답됨</span>' +
+    '<span class="mid">' + esc(u.label) + '번 · ' + esc(u.kind) + '<br><span id="ansN2">' + answeredN() + '</span>/' + TOTAL + '문항 응답됨</span>' +
     (S.unit === UNITS.length - 1
       ? '<button class="btn primary" data-act="submit">채점하기</button>'
       : '<button class="btn" data-act="next-unit">다음 구간 →</button>') +
@@ -863,6 +863,7 @@ document.addEventListener('click', function (e) {
         var card = t.closest('.qcard');
         $$('.opt', card).forEach(function (b) { b.classList.toggle('sel', +b.dataset.o === o); });
         var n = $('#ansN'); if (n) n.textContent = answeredN();
+        var n2 = $('#ansN2'); if (n2) n2.textContent = answeredN();
         $$('.qb[data-jump="' + q + '"]').forEach(function (b) { b.classList.add('ans'); });
       }
       return;
