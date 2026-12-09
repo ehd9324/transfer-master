@@ -1,0 +1,1048 @@
+{
+ "school": "dankook",
+ "schoolKo": "단국대",
+ "year": 2024,
+ "kind": "real",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "1~30번 각 2점(60점) + 31~40번 각 4점(40점) = 100점 · 오답 감점 없음(문제지·정답표에 감점 규정 없음)",
+ "source": "공식 기출",
+ "sourceDetail": "단국대학교 입학처(죽전캠퍼스 기출문제 게시판) 공개 공식 기출문제지. 대표본: 인문계열 오후 시험 문제지(2026년은 A형).",
+ "answerGrade": "공식",
+ "answerSource": "공식 정답표 2024-answer.pdf (영어 정답표 [인문계열] <오후>, 2쪽) — 좌표 기준 전수 대조 완료.",
+ "blocks": [
+  {
+   "label": "동의어 (1~10번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 20,
+   "instr": "밑줄 친 부분과 뜻이 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "동의어",
+     "stem": "According to a study, roughly a third of the world’s population is at risk from water scarcity, and population growth is only [u]exacerbating[/u] the issue.",
+     "passage": null,
+     "options": [
+      "mitigating",
+      "edifying",
+      "oscillating",
+      "aggravating"
+     ],
+     "answer": 4,
+     "key": "exacerbate는 '악화시키다'라는 뜻이다. 인구 증가가 물 부족 문제를 더 나쁘게 만든다는 흐름이다.",
+     "why": [
+      "① mitigating '완화하는' — 반대 뜻이다.",
+      "② edifying '교훈적인' — 뜻이 다르다.",
+      "③ oscillating '오르내리는' — 흔들린다는 뜻이지 악화와는 다르다.",
+      "④ aggravating '악화시키는' — exacerbating과 뜻이 같다."
+     ],
+     "trap": "exacerbate는 '악화시키다'이다. mitigate(완화하다)와 반대말이라는 것을 기억할 것.",
+     "trans": "한 연구에 따르면, 세계 인구의 약 3분의 1이 물 부족의 위험에 처해 있으며, 인구 증가는 그 문제를 더욱 악화시키고 있을 뿐이다."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Aphids, grasshoppers, and gall wasps appeared in the Cretaceous, and another important insect to evolve was the eusocial bee, which was [u]integral[/u] to the ecology and evolution of flowering plants.",
+     "passage": null,
+     "options": [
+      "additional",
+      "prosperous",
+      "essential",
+      "counterproductive"
+     ],
+     "answer": 3,
+     "key": "integral은 '필수적인, 없어서는 안 될'이라는 뜻이다. 사회성 꿀벌이 꽃식물의 생태와 진화에 필수적이었다는 말이다.",
+     "why": [
+      "① additional '추가의' — 더 있다는 뜻이지 필수적이라는 뜻이 아니다.",
+      "② prosperous '번영하는' — 뜻이 다르다.",
+      "③ essential '필수적인' — integral과 뜻이 같다.",
+      "④ counterproductive '역효과를 내는' — 반대 뜻이다."
+     ],
+     "trap": "integral을 '전체의'라는 뜻으로만 알면 틀린다. 여기서는 '없어서는 안 될'이라는 뜻이다.",
+     "trans": "진딧물, 메뚜기, 혹파리가 백악기에 나타났고, 진화한 또 다른 중요한 곤충은 사회성 꿀벌이었는데, 이는 꽃식물의 생태와 진화에 필수적이었다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Her pluck was rewarded with thanks from the new president in probably his only [u]magnanimous[/u] gesture of the day.",
+     "passage": null,
+     "options": [
+      "indulgent",
+      "spectacular",
+      "magnificent",
+      "conformed"
+     ],
+     "answer": 1,
+     "key": "magnanimous는 '관대하고 아량이 넓은'이라는 뜻이다. 대통령의 유일한 관대한 몸짓이라는 말과 맞는다.",
+     "why": [
+      "① indulgent '관대한' — magnanimous와 뜻이 가장 가깝다.",
+      "② spectacular '장관인' — 볼 만하다는 뜻이지 관대하다는 뜻이 아니다.",
+      "③ magnificent '웅장한' — 규모가 크다는 뜻이지 마음이 넓다는 뜻이 아니다.",
+      "④ conformed '따른' — 뜻이 다르다."
+     ],
+     "trap": "magnificent(웅장한)와 magnanimous(관대한)는 철자가 비슷하지만 뜻이 다르다. 구분해야 한다.",
+     "trans": "그녀의 용기는 새 대통령으로부터 감사를 받았는데, 그것은 아마도 그날 대통령의 유일한 관대한 몸짓이었을 것이다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "stem": "At such times the talk might be rambling but it was always [u]erudite[/u] and sparkling with ideas.",
+     "passage": null,
+     "options": [
+      "teeming",
+      "strait",
+      "scholarly",
+      "loquacious"
+     ],
+     "answer": 3,
+     "key": "erudite는 '박식한, 학식이 깊은'이라는 뜻이다. 이야기가 두서없어도 늘 학식이 깊었다는 말이다.",
+     "why": [
+      "① teeming '가득한' — 뜻이 다르다.",
+      "② strait '해협' — 명사라 뜻이 맞지 않는다.",
+      "③ scholarly '학식이 깊은' — erudite와 뜻이 같다.",
+      "④ loquacious '수다스러운' — 말이 많다는 뜻이지 박식하다는 뜻이 아니다."
+     ],
+     "trap": "rambling(두서없는)과 erudite(박식한)는 반대가 아니라 함께 쓰일 수 있다. 이야기가 두서없어도 내용은 박식했다는 말이다.",
+     "trans": "그런 때에 이야기는 두서없을 수 있었지만, 늘 박식했고 아이디어가 반짝였다."
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "동의어",
+     "stem": "The chess player looked [u]pensive[/u] as he was trying to decide which piece to move.",
+     "passage": null,
+     "options": [
+      "panic",
+      "redolent",
+      "inflated",
+      "musing"
+     ],
+     "answer": 4,
+     "key": "pensive는 '생각에 잠긴'이라는 뜻이다. 어떤 말을 움직일지 고민하는 모습과 맞는다.",
+     "why": [
+      "① panic '공황' — 명사이고 뜻도 다르다.",
+      "② redolent '향기가 나는' — 뜻이 다르다.",
+      "③ inflated '부풀려진' — 뜻이 다르다.",
+      "④ musing '생각에 잠긴' — pensive와 뜻이 같다."
+     ],
+     "trap": "pensive는 '슬퍼 보이는'이 아니라 '깊이 생각하는'이다. 체스 선수가 다음 수를 고민하는 장면이다.",
+     "trans": "체스 선수는 어떤 말을 움직일지 정하려고 애쓰면서 생각에 잠긴 표정을 지었다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "동의어",
+     "stem": "It’s unlikely that the vehicle could avoid the kind of collisions with micrometeoroids that leave space junk [u]riddled[/u] with craters over time.",
+     "passage": null,
+     "options": [
+      "consorted",
+      "filled",
+      "depurated",
+      "proliferated"
+     ],
+     "answer": 2,
+     "key": "riddled with은 '～투성이인, 구멍이 숭숭 뚫린'이라는 뜻이다. 우주 쓰레기가 분화구로 가득하다는 말이다.",
+     "why": [
+      "① consorted '어울린' — 뜻이 다르다.",
+      "② filled '가득한' — riddled with와 뜻이 가장 가깝다.",
+      "③ depurated '정화된' — 뜻이 다르다.",
+      "④ proliferated '급증한' — 늘어난다는 뜻이지 가득하다는 뜻이 아니다."
+     ],
+     "trap": "riddle은 '수수께끼'라는 뜻도 있지만, riddled with은 '～으로 가득한, 구멍투성이인'이라는 뜻이다.",
+     "trans": "그 우주선이 시간이 지나면서 우주 쓰레기를 분화구 투성이로 만드는 미세 유성체와의 충돌을 피할 수 있을 것 같지는 않다."
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "동의어",
+     "stem": "From its origin, through the height of the Tang Dynasty, and to the slow [u]demise[/u], the Silk Road played a unique role in foreign relations.",
+     "passage": null,
+     "options": [
+      "manifestation",
+      "niche",
+      "shroud",
+      "quietus"
+     ],
+     "answer": 4,
+     "key": "demise는 '죽음, 종말'이라는 뜻이다. 실크로드가 천천히 사라져갔다는 흐름이다.",
+     "why": [
+      "① manifestation '나타남' — 뜻이 다르다.",
+      "② niche '틈새, 적소' — 뜻이 다르다.",
+      "③ shroud '수의' — 죽음과 관련은 있지만 '종말'이라는 뜻은 아니다.",
+      "④ quietus '죽음, 종말' — demise와 뜻이 같다."
+     ],
+     "trap": "demise는 '죽음, 소멸'이다. '쇠퇴' 정도로만 외우면 quietus와 연결이 안 된다.",
+     "trans": "실크로드는 시작부터 당나라의 전성기를 거쳐 천천히 종말에 이르기까지, 외교 관계에서 독특한 역할을 했다."
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Most nineteenth-century signatures were written with [u]indelible[/u] ink, while in the twentieth century they were often embroidered.",
+     "passage": null,
+     "options": [
+      "impermeable",
+      "erasable",
+      "inexpungible",
+      "murky"
+     ],
+     "answer": 3,
+     "key": "indelible은 '지울 수 없는'이라는 뜻이다. 19세기 서명은 지워지지 않는 잉크로 썼다는 말이다.",
+     "why": [
+      "① impermeable '스며들지 않는' — 물이 스미지 않는다는 뜻이지 지울 수 없다는 뜻이 아니다.",
+      "② erasable '지울 수 있는' — 반대 뜻이다.",
+      "③ inexpungible '지울 수 없는' — indelible과 뜻이 같다.",
+      "④ murky '흐릿한' — 뜻이 다르다."
+     ],
+     "trap": "in-은 부정 접두사이고 delete(지우다)와 같은 어근이다. indelible은 '지울 수 없는'이다.",
+     "trans": "19세기의 서명은 대부분 지워지지 않는 잉크로 쓰였고, 20세기에는 자주 수놓아졌다."
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Too much mercury that becomes concentrated in fish can make adult eagles [u]sterile[/u] when they eat fish.",
+     "passage": null,
+     "options": [
+      "intoxicated",
+      "unprolific",
+      "amorphous",
+      "dislocated"
+     ],
+     "answer": 2,
+     "key": "sterile은 '번식할 수 없는, 불임의'라는 뜻이다. 수은 때문에 독수리가 새끼를 낳지 못하게 된다는 말이다.",
+     "why": [
+      "① intoxicated '중독된' — 중독과는 다른 말이다.",
+      "② unprolific '번식하지 못하는' — sterile과 뜻이 같다.",
+      "③ amorphous '형태가 없는' — 뜻이 다르다.",
+      "④ dislocated '탈구된' — 뜻이 다르다."
+     ],
+     "trap": "sterile은 '살균된'이라는 뜻도 있지만, 동물에게는 '불임의'라는 뜻이다. 문맥은 번식이다.",
+     "trans": "물고기에 농축된 수은이 너무 많으면, 독수리가 그 물고기를 먹을 때 번식을 못 하게 될 수 있다."
+    },
+    {
+     "no": 10,
+     "points": 2,
+     "type": "동의어",
+     "stem": "He sees the main problem as being the lack of [u]empirical[/u] data and argues that more thorough surveys are very important.",
+     "passage": null,
+     "options": [
+      "reliable",
+      "theoretical",
+      "observed",
+      "qualitative"
+     ],
+     "answer": 3,
+     "key": "empirical은 '경험·관찰에 바탕을 둔'이라는 뜻이다. 관찰해서 얻은 자료가 부족하다는 말이다.",
+     "why": [
+      "① reliable '믿을 만한' — 자료의 믿음직함이 아니라 관찰 여부가 핵심이다.",
+      "② theoretical '이론적인' — empirical과 반대 방향이다.",
+      "③ observed '관찰된' — empirical과 뜻이 가장 가깝다.",
+      "④ qualitative '질적인' — 양이 아니라 질을 따진다는 뜻으로, 관찰과는 다르다."
+     ],
+     "trap": "empirical은 theory(이론)의 반대말로, '실제로 관찰한'이라는 뜻이다.",
+     "trans": "그는 가장 큰 문제가 경험적 자료가 부족한 것이라고 보고, 더 철저한 조사가 매우 중요하다고 주장한다."
+    }
+   ]
+  },
+  {
+   "label": "빈칸 어법 (11~15번)",
+   "kind": "grammar",
+   "kind_label": "어법",
+   "part": "어법",
+   "points": 10,
+   "instr": "어법상 빈칸에 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 11,
+     "points": 2,
+     "type": "빈칸 어법",
+     "stem": "With the advent of photography in the nineteenth century came the prospect that the subjectivity inherent in using words or drawings to capture ____ observed might be overcome.",
+     "passage": null,
+     "options": [
+      "what is",
+      "which was",
+      "are being",
+      "that was being"
+     ],
+     "answer": 1,
+     "key": "capture의 목적어가 되는 명사절이 필요하다. '관찰되는 것'이라는 뜻의 what is가 맞다.",
+     "why": [
+      "① what is — '관찰되는 것'이라는 뜻의 명사절로, capture의 목적어가 된다.",
+      "② which was — which 뒤에 선행사가 없어서 쓸 수 없다.",
+      "③ are being — 주어가 없어서 문장이 안 된다.",
+      "④ that was being — that 뒤에 선행사가 없어서 쓸 수 없다."
+     ],
+     "trap": "capture 뒤에 오는 것은 명사절이다. 관계대명사 which/that는 선행사가 있어야 한다. what은 선행사를 포함한 말이다.",
+     "trans": "19세기에 사진이 등장하면서, 말이나 그림을 이용해 관찰되는 것을 포착하는 데 들어 있는 주관성을 극복할 수 있으리라는 전망이 생겼다."
+    },
+    {
+     "no": 12,
+     "points": 2,
+     "type": "빈칸 어법",
+     "stem": "It’s getting dark, and by the time he arrives in LA, she ____ tidying up their newly moved house there.",
+     "passage": null,
+     "options": [
+      "has finished",
+      "will finish",
+      "will have finished",
+      "would have finished"
+     ],
+     "answer": 3,
+     "key": "by the time ~ (～할 때쯤에는) 뒤에는 미래완료가 온다. 그가 도착할 때쯤이면 그녀는 정리를 '마쳐 있을' 것이다.",
+     "why": [
+      "① has finished — 현재완료는 by the time he arrives(미래)와 어울리지 않는다.",
+      "② will finish — 단순 미래는 '그때쯤 마쳐 있을 것'이라는 완료의 뜻을 나타내지 못한다.",
+      "③ will have finished — by the time + 미래완료가 정석이다.",
+      "④ would have finished — 과거의 일을 가정하는 말이라 문맥에 맞지 않는다."
+     ],
+     "trap": "by the time이 보이면 미래완료를 먼저 떠올릴 것. will finish와 will have finished를 구분해야 한다.",
+     "trans": "날이 어두워지고 있다. 그가 LA에 도착할 때쯤이면, 그녀는 그곳에 새로 이사한 집을 정리하는 일을 마쳐 있을 것이다."
+    },
+    {
+     "no": 13,
+     "points": 2,
+     "type": "빈칸 어법",
+     "stem": "John was eight years older than she and for many years he paid her scanty attention though he took it for granted that eventually they would marry; the betrothal papers had been signed while he was yet a child and Judith ____ a baby.",
+     "passage": null,
+     "options": [
+      "not more than",
+      "no more than",
+      "not less than",
+      "no less than"
+     ],
+     "answer": 2,
+     "key": "no more than은 '고작, 겨우'라는 뜻이다. Judith는 고작 아기였다는 말이다.",
+     "why": [
+      "① not more than — '～보다 많지 않다'는 뜻으로, '고작 아기였다'는 뜻이 안 된다.",
+      "② no more than — '고작, 겨우'라는 뜻으로, 아기였다는 말과 맞는다.",
+      "③ not less than — '～보다 적지 않다'는 뜻으로 맞지 않는다.",
+      "④ no less than — '～만큼이나'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "no more than은 '고작'이라는 뜻의 관용 표현이다. not more than과 뜻이 다르다.",
+     "trans": "존은 그녀보다 여덟 살이 많았고, 여러 해 동안 그녀에게 별 관심을 주지 않았지만, 결국에는 결혼하게 될 것이라고 당연하게 여겼다. 약혼 서류는 그가 아직 어린아이이고 주디스는 고작 아기일 때 서명되었다."
+    },
+    {
+     "no": 14,
+     "points": 2,
+     "type": "빈칸 어법",
+     "stem": "Even ____ the poetic faculty, of which, as far as we can judge, he was utterly destitute, the want of a language would have prevented him from being a great poet.",
+     "passage": null,
+     "options": [
+      "had he possessed",
+      "if he possessed",
+      "were he possessed",
+      "did he possess"
+     ],
+     "answer": 1,
+     "key": "가정법 과거완료의 도치이다. Even had he possessed(설령 그가 가졌더라도)가 맞다. 시제는 과거완료이다.",
+     "why": [
+      "① had he possessed — if를 생략하고 도치한 가정법 과거완료로 맞다.",
+      "② if he possessed — 가정법 과거라 시제가 맞지 않는다. (언어가 없었다는 것은 과거의 사실과 반대이다.)",
+      "③ were he possessed — '그가 소유되었다'는 수동태라 뜻이 안 된다.",
+      "④ did he possess — 도치 형태가 맞지 않는다."
+     ],
+     "trap": "Even 뒤에 오는 가정법은 과거완료(had + 과거분사)이다. 현재 시점의 가정법 과거와 구분해야 한다.",
+     "trans": "설령 그가 시적 재능을 가졌더라도, 우리가 판단할 수 있는 한 그는 그것을 전혀 가지고 있지 않았는데, 언어의 부족이 그를 위대한 시인이 되는 것을 막았을 것이다."
+    },
+    {
+     "no": 15,
+     "points": 2,
+     "type": "빈칸 어법",
+     "stem": "____ that she had no consciousness of being observed, and one emotion after another crept into her face.",
+     "passage": null,
+     "options": [
+      "So engrossing Jenny was",
+      "So engrossing was Jenny",
+      "So engrossed Jenny was",
+      "So engrossed was Jenny"
+     ],
+     "answer": 4,
+     "key": "So + 형용사 + be동사 + 주어의 도치이다. Jenny가 '몰두한' 상태이므로 engrossed(과거분사)가 맞다. So engrossed was Jenny가 정답이다.",
+     "why": [
+      "① So engrossing Jenny was — 도치가 안 되었고, engrossing도 틀렸다.",
+      "② So engrossing was Jenny — 도치는 맞지만 engrossing은 '몰두하게 하는'이라는 뜻이라 맞지 않는다.",
+      "③ So engrossed Jenny was — engrossed는 맞지만 도치가 안 되었다.",
+      "④ So engrossed was Jenny — 도치도 맞고, '몰두한'이라는 뜻의 engrossed도 맞다."
+     ],
+     "trap": "So로 시작하는 문장은 도치가 된다. engrossing(～하게 하는)과 engrossed(～한)의 차이도 봐야 한다.",
+     "trans": "제니는 관찰당하고 있다는 것을 전혀 의식하지 못할 정도로 몰두해 있었고, 하나의 감정이 지나가면 또 다른 감정이 그녀의 얼굴에 스며들었다."
+    }
+   ]
+  },
+  {
+   "label": "밑줄 어법 (16~20번)",
+   "kind": "grammar",
+   "kind_label": "어법",
+   "part": "어법",
+   "points": 10,
+   "instr": "밑줄 친 부분 중 어법에 맞지 않은 것을 고르시오.",
+   "items": [
+    {
+     "no": 16,
+     "points": 2,
+     "type": "밑줄 어법",
+     "stem": "Mark Twain [1][u]invested in[/u] ventures that lost [2][u]a number of[/u] money, and [3][u]in the wake of[/u] this financial setback he [4][u]filed for[/u] protection from his creditors via bankruptcy.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "key": "money는 셀 수 없는 명사이다. a number of는 셀 수 있는 복수 명사와 쓴다. a large amount of money가 맞다.",
+     "why": [
+      "① invested in — invest in은 '～에 투자하다'라는 정석 표현이다.",
+      "② a number of — money는 셀 수 없으므로 a number of를 쓸 수 없다. 틀렸다.",
+      "③ in the wake of — '～의 여파로'라는 뜻의 관용 표현으로 맞다.",
+      "④ filed for — file for는 '～을 신청하다'라는 뜻으로 맞다."
+     ],
+     "trap": "a number of 뒤에는 셀 수 있는 명사(복수)가 온다. money처럼 셀 수 없는 명사 앞에는 amount를 쓴다.",
+     "trans": "마크 트웨인은 돈을 잃은 사업에 투자했고, 이 재정적 타격의 여파로 파산으로 채권자들로부터 보호를 신청했다."
+    },
+    {
+     "no": 17,
+     "points": 2,
+     "type": "밑줄 어법",
+     "stem": "It [1][u]leaves[/u] traces only in very peculiar cases, like the skin of a thirty-thousand-year-old mammoth [2][u]stalls[/u] in Siberian permafrost or the famous prehistoric iceman, a five-thousand-year-old mummy naturally [3][u]preserved[/u] in an alpine glacier [4][u]on[/u] the Italian-Austrian border.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "key": "stalls는 '멈춰 있다'는 뜻의 동사 현재형이다. 여기서는 '얼어붙어 보존된'이라는 뜻의 과거분사 stalled가 되어야 한다.",
+     "why": [
+      "① leaves — 주어 It이 단수라 leaves가 맞다.",
+      "② stalls — mammoth를 꾸미는 말이므로 과거분사 stalled가 되어야 한다. stalls는 틀렸다.",
+      "③ preserved — '보존된'이라는 뜻의 과거분사로 맞다.",
+      "④ on — on the border는 '국경에'라는 뜻으로 맞다."
+     ],
+     "trap": "명사를 꾸미는 분사는 과거분사(ed) 형태가 되어야 하는지 현재분사(ing)인지 봐야 한다. 매머드는 '얼어붙은' 쪽이다.",
+     "trans": "그것은 아주 특이한 경우에만 흔적을 남긴다. 시베리아 영구동토층에 얼어붙은 3만 년 된 매머드의 피부나, 이탈리아-오스트리아 국경의 알프스 빙하에 자연적으로 보존된 5천 년 된 유명한 선사시대 얼음 미라 같은 경우이다."
+    },
+    {
+     "no": 18,
+     "points": 2,
+     "type": "밑줄 어법",
+     "stem": "Fifteen people with brain damage [1][u]took part in[/u] the study, [2][u]which[/u] was performed by some university researchers, and the fifteen people with brain damage were more willing than other people [3][u]taking risks[/u], that is, the brain-damaged people did not [4][u]feel frightened[/u] when their attempt failed.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "key": "more willing than other people 뒤에는 to take risks가 와야 한다. 분사 taking risks는 병렬이 안 되어 틀렸다.",
+     "why": [
+      "① took part in — '～에 참여하다'라는 정석 표현이다.",
+      "② which — the study를 받는 관계대명사로 맞다.",
+      "③ taking risks — '위험을 감수하려 하다'는 뜻이 되려면 to take risks가 되어야 한다. 분사는 틀렸다.",
+      "④ feel frightened — feel + 형용사로 맞다."
+     ],
+     "trap": "willing 뒤에는 to부정사가 온다. 분사가 오면 '위험을 감수하는 다른 사람들'이라는 전혀 다른 뜻이 된다.",
+     "trans": "뇌 손상이 있는 열다섯 명이 연구에 참여했는데, 이 연구는 몇몇 대학 연구자들이 수행했다. 뇌 손상이 있는 열다섯 명은 다른 사람들보다 위험을 감수하려는 마음이 더 컸다. 즉, 뇌 손상이 있는 사람들은 시도가 실패했을 때 두려움을 느끼지 않았다."
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "밑줄 어법",
+     "stem": "During the American Civil War [1][u]horse-drawing[/u] wagons served as ambulances to carry wounded soldiers from the battlefield to what we [2][u]would call[/u] a hospital, and even [3][u]by the standards[/u] of the time some military doctors and “hospitals” were [4][u]much worse[/u] than others.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "key": "말이 '끄는' 마차이므로 horse-drawn(말이 끄는)이 되어야 한다. horse-drawing은 '말을 그리는'이라는 뜻이 되어 틀렸다.",
+     "why": [
+      "① horse-drawing — 마차가 말을 끄는 것이 아니라 말이 마차를 끈다. horse-drawn이 맞다.",
+      "② would call — '우리가 병원이라고 부를 것'이라는 뜻으로 맞다.",
+      "③ by the standards — '당시의 기준으로도'라는 뜻으로 맞다.",
+      "④ much worse — 비교급을 꾸미는 much로 맞다."
+     ],
+     "trap": "복합 형용사에서 ing와 ed를 구분해야 한다. 끄는 쪽(말)이 아니라 끌리는 쪽(마차)이 기준이다.",
+     "trans": "미국 남북전쟁 당시 말이 끄는 마차는 부상병을 전장에서 우리가 병원이라고 부를 만한 곳까지 실어 나르는 구급차 역할을 했고, 당시 기준으로도 일부 군의관과 ‘병원’은 다른 곳보다 훨씬 더 형편없었다."
+    },
+    {
+     "no": 20,
+     "points": 2,
+     "type": "밑줄 어법",
+     "stem": "Hundreds of years [1][u]passed[/u] since [2][u]the Black Death[/u] but the special genre of art that [3][u]rose[/u] form that era is still famous today, and works of art, including oil paintings, musical pieces, and others, [4][u]remind us that[/u] artists can create beauty out of anything, even death.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "key": "since + 과거 시점 뒤에는 현재완료가 와야 한다. Hundreds of years have passed가 맞다. 공식 정답은 ①이다.",
+     "why": [
+      "① passed — since the Black Death 뒤에는 현재완료 have passed가 와야 한다. 단순 과거는 틀렸다.",
+      "② the Black Death — 흑사병을 가리키는 말이 맞다.",
+      "③ rose — 밑줄은 rose만 있고, rose 자체는 맞다. 다만 원문의 rose form은 from의 오타로 보인다. (오타 목록 참고)",
+      "④ remind us that — remind + 목적어 + that절이 맞는 형태이다."
+     ],
+     "trap": "since가 보이면 현재완료를 먼저 떠올릴 것. 원문의 'rose form'은 from의 오타로 보이지만 밑줄 범위 밖이라 정답 판단과 무관하다.",
+     "trans": "흑사병 이후 수백 년이 지났지만, 그 시대에서 생겨난 특별한 예술 장르는 오늘날에도 여전히 유명하고, 유화, 음악 작품 등을 비롯한 예술 작품들은 예술가가 죽음에서조차 아름다움을 만들어낼 수 있음을 우리에게 상기시킨다."
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Which is the most appropriate for the blank?",
+     "passage": "The ____ of microcosm and macrocosm−that is the most ancient principle of universal harmony, and it was for a long time the most commanding. The human world reflects the physical world, proclaims this principle; further, the same patterns marshal the connections between things at every level of being: physical, chemical, biological, psychological, and theological; on earth as it is in heaven, among angels as it is among men.\n\nA taste of this view’s strange charm−a single pattern imposing itself at every level −still lingers today in the fascination with fractals. Many examples of these geometrical figures contain smaller embedded images of themselves, which then contain smaller embedded images still, and so on ad infinitum. Look into a well-known fractal, the triangle described by the Polish mathematician Waclaw Sierpinski in 1915. You will see that within the outer triangular boundary, each of the three next largest triangles is an exact copy of the whole. Thus, the same triangular structure repeats itself at every scale, high and low, macro and micro. There is no smallest triangle: an infinity of ever more diminutive shapes is generated by simple three-sided iteration and miniaturization. It is a most elegant way to make a universe. Once upon a time, this was considered not merely a mathematical curiosity but the secret to all creation.",
+     "options": [
+      "conspectus",
+      "inheritance",
+      "consonance",
+      "initialside"
+     ],
+     "answer": 3,
+     "key": "미시우주와 거시우주의 '조화'가 우주의 가장 오래된 원리라는 말이다. consonance(조화, 일치)가 맞다.",
+     "why": [
+      "① conspectus '개요, 요약' — 조화라는 뜻이 아니다.",
+      "② inheritance '상속' — 뜻이 다르다.",
+      "③ consonance '조화, 일치' — 미시우주와 거시우주의 조화라는 글의 내용과 맞는다.",
+      "④ initialside — 사전에 없는 말이다. (원문 그대로)"
+     ],
+     "trap": "뒤에 나오는 'universal harmony(우주의 조화)'가 빈칸의 답을 알려준다.",
+     "trans": "미시우주와 거시우주의 조화, 그것이 우주의 조화라는 가장 오래된 원리이며, 오랫동안 가장 강력한 원리였다. 인간 세상은 물리 세상을 비춘다고 이 원리는 말한다. 더 나아가, 같은 양상이 모든 존재의 단계, 즉 물리적, 화학적, 생물학적, 심리적, 신학적 단계에서 사물 사이의 연결을 지배한다. 하늘에서처럼 땅에서도, 사람들 사이에서처럼 천사들 사이에서도 그렇다.\n\n이런 관점의 기묘한 매력, 즉 하나의 양상이 모든 단계에 자신을 강요한다는 생각은 오늘날에도 프랙털에 대한 매혹 속에 여전히 남아 있다. 이런 기하학적 도형의 많은 예는 자기 자신의 작은 이미지를 안에 품고 있고, 그 이미지는 다시 더 작은 이미지를 품고 있으며, 끝없이 이어진다. 폴란드 수학자 바츠와프 시에르핀스키가 1915년에 설명한 유명한 프랙털인 삼각형을 들여다보라. 바깥 삼각형 경계 안에서, 다음으로 큰 세 개의 삼각형은 각각 전체와 정확히 똑같다는 것을 알 수 있다. 따라서 같은 삼각형 구조가 모든 규모에서, 크든 작든, 거시든 미시든 반복된다. 가장 작은 삼각형은 없다. 점점 더 작아지는 무한한 도형들이 단순한 세 변의 반복과 축소로 만들어진다. 우주를 만드는 가장 우아한 방법이다. 옛날에는 이것이 단순한 수학적 호기심이 아니라 모든 창조의 비밀이라고 여겨졌다.\n\n[문제] 빈칸에 가장 알맞은 것은?"
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "Which is the closest meaning to the underlined word “ad infinitum”?",
+     "passage": "The ____ of microcosm and macrocosm−that is the most ancient principle of universal harmony, and it was for a long time the most commanding. The human world reflects the physical world, proclaims this principle; further, the same patterns marshal the connections between things at every level of being: physical, chemical, biological, psychological, and theological; on earth as it is in heaven, among angels as it is among men.\n\nA taste of this view’s strange charm−a single pattern imposing itself at every level −still lingers today in the fascination with fractals. Many examples of these geometrical figures contain smaller embedded images of themselves, which then contain smaller embedded images still, and so on [u]ad infinitum[/u]. Look into a well-known fractal, the triangle described by the Polish mathematician Waclaw Sierpinski in 1915. You will see that within the outer triangular boundary, each of the three next largest triangles is an exact copy of the whole. Thus, the same triangular structure repeats itself at every scale, high and low, macro and micro. There is no smallest triangle: an infinity of ever more diminutive shapes is generated by simple three-sided iteration and miniaturization. It is a most elegant way to make a universe. Once upon a time, this was considered not merely a mathematical curiosity but the secret to all creation.",
+     "options": [
+      "incessantly",
+      "intermittently",
+      "transcendentally",
+      "transitorily"
+     ],
+     "answer": 1,
+     "key": "ad infinitum은 라틴어로 '끝없이, 무한히'라는 뜻이다. incessantly(끊임없이)와 가장 가깝다.",
+     "why": [
+      "① incessantly '끊임없이' — ad infinitum과 뜻이 가장 가깝다.",
+      "② intermittently '간헐적으로' — 끊겼다가 이어진다는 뜻으로 반대이다.",
+      "③ transcendentally '초월적으로' — 뜻이 다르다.",
+      "④ transitorily '일시적으로' — 잠깐이라는 뜻으로 반대이다."
+     ],
+     "trap": "ad infinitum은 '무한히'라는 뜻의 라틴어 표현이다. '간헐적'이나 '일시적'과 헷갈리지 말 것.",
+     "trans": "미시우주와 거시우주의 조화, 그것이 우주의 조화라는 가장 오래된 원리이며, 오랫동안 가장 강력한 원리였다. 인간 세상은 물리 세상을 비춘다고 이 원리는 말한다. 더 나아가, 같은 양상이 모든 존재의 단계, 즉 물리적, 화학적, 생물학적, 심리적, 신학적 단계에서 사물 사이의 연결을 지배한다. 하늘에서처럼 땅에서도, 사람들 사이에서처럼 천사들 사이에서도 그렇다.\n\n이런 관점의 기묘한 매력, 즉 하나의 양상이 모든 단계에 자신을 강요한다는 생각은 오늘날에도 프랙털에 대한 매혹 속에 여전히 남아 있다. 이런 기하학적 도형의 많은 예는 자기 자신의 작은 이미지를 안에 품고 있고, 그 이미지는 다시 더 작은 이미지를 품고 있으며, 끝없이 이어진다. 폴란드 수학자 바츠와프 시에르핀스키가 1915년에 설명한 유명한 프랙털인 삼각형을 들여다보라. 바깥 삼각형 경계 안에서, 다음으로 큰 세 개의 삼각형은 각각 전체와 정확히 똑같다는 것을 알 수 있다. 따라서 같은 삼각형 구조가 모든 규모에서, 크든 작든, 거시든 미시든 반복된다. 가장 작은 삼각형은 없다. 점점 더 작아지는 무한한 도형들이 단순한 세 변의 반복과 축소로 만들어진다. 우주를 만드는 가장 우아한 방법이다. 옛날에는 이것이 단순한 수학적 호기심이 아니라 모든 창조의 비밀이라고 여겨졌다.\n\n[문제] 밑줄 친 말 “ad infinitum”과 뜻이 가장 가까운 것은?"
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "NOT true",
+     "stem": "According to the passage, which is NOT true?",
+     "passage": "The ____ of microcosm and macrocosm−that is the most ancient principle of universal harmony, and it was for a long time the most commanding. The human world reflects the physical world, proclaims this principle; further, the same patterns marshal the connections between things at every level of being: physical, chemical, biological, psychological, and theological; on earth as it is in heaven, among angels as it is among men.\n\nA taste of this view’s strange charm−a single pattern imposing itself at every level −still lingers today in the fascination with fractals. Many examples of these geometrical figures contain smaller embedded images of themselves, which then contain smaller embedded images still, and so on ad infinitum. Look into a well-known fractal, the triangle described by the Polish mathematician Waclaw Sierpinski in 1915. You will see that within the outer triangular boundary, each of the three next largest triangles is an exact copy of the whole. Thus, the same triangular structure repeats itself at every scale, high and low, macro and micro. There is no smallest triangle: an infinity of ever more diminutive shapes is generated by simple three-sided iteration and miniaturization. It is a most elegant way to make a universe. Once upon a time, this was considered not merely a mathematical curiosity but the secret to all creation.",
+     "options": [
+      "The most ancient principle of universal harmony can be seen in fractals.",
+      "The harmonious relation between microcosm and macrocosm was considered the secret to all creation.",
+      "The principle of universal harmony has fascinated people since the ancient time.",
+      "Waclaw Sierpinski justified the principle of universal harmony by presenting one circular figure."
+     ],
+     "answer": 4,
+     "key": "시에르핀스키가 제시한 것은 삼각형이지 원이 아니고, 그가 원리를 '정당화했다'는 말도 글에 없다.",
+     "why": [
+      "① The most ancient principle of universal harmony can be seen in fractals. — 프랙털에 대한 매혹 속에 그 원리의 매력이 남아 있다고 나온다.",
+      "② The harmonious relation between microcosm and macrocosm was considered the secret to all creation. — 'the secret to all creation'이라고 글에 나온다.",
+      "③ The principle of universal harmony has fascinated people since the ancient time. — 가장 오래된 원리이고 지금도 매혹이 남아 있다고 나온다.",
+      "④ Waclaw Sierpinski justified the principle of universal harmony by presenting one circular figure. — 제시한 도형은 삼각형이고, 원리를 정당화했다는 말도 없다."
+     ],
+     "trap": "triangle과 circular를 구분하는 문제이다. 글에 나오는 도형은 삼각형이다.",
+     "trans": "미시우주와 거시우주의 조화, 그것이 우주의 조화라는 가장 오래된 원리이며, 오랫동안 가장 강력한 원리였다. 인간 세상은 물리 세상을 비춘다고 이 원리는 말한다. 더 나아가, 같은 양상이 모든 존재의 단계, 즉 물리적, 화학적, 생물학적, 심리적, 신학적 단계에서 사물 사이의 연결을 지배한다. 하늘에서처럼 땅에서도, 사람들 사이에서처럼 천사들 사이에서도 그렇다.\n\n이런 관점의 기묘한 매력, 즉 하나의 양상이 모든 단계에 자신을 강요한다는 생각은 오늘날에도 프랙털에 대한 매혹 속에 여전히 남아 있다. 이런 기하학적 도형의 많은 예는 자기 자신의 작은 이미지를 안에 품고 있고, 그 이미지는 다시 더 작은 이미지를 품고 있으며, 끝없이 이어진다. 폴란드 수학자 바츠와프 시에르핀스키가 1915년에 설명한 유명한 프랙털인 삼각형을 들여다보라. 바깥 삼각형 경계 안에서, 다음으로 큰 세 개의 삼각형은 각각 전체와 정확히 똑같다는 것을 알 수 있다. 따라서 같은 삼각형 구조가 모든 규모에서, 크든 작든, 거시든 미시든 반복된다. 가장 작은 삼각형은 없다. 점점 더 작아지는 무한한 도형들이 단순한 세 변의 반복과 축소로 만들어진다. 우주를 만드는 가장 우아한 방법이다. 옛날에는 이것이 단순한 수학적 호기심이 아니라 모든 창조의 비밀이라고 여겨졌다.\n\n[문제] 글에 따르면, 옳지 않은 것은?"
+    }
+   ]
+  },
+  {
+   "label": "독해 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "According to the passage, which is the most appropriate for the blank?",
+     "passage": "The University of Michigan law school, like many other US educational institutions, uses a policy of affirmative action when it comes to applicants from disadvantaged backgrounds. Around 10 percent of the students Michigan enrolls each fall are members of racial minorities, and if the law school did not significantly relax its entry requirements for those students−admitting them with lower than everyone else−it estimates that percentage would be less than 3 percent. Furthermore, if we compare the grades that the minority and non-minority students get in law school, we see that the white students do better. That’s not surprising: if one group has higher undergraduate grades and test scores than the other, it’s almost certainly going to have higher grades in law school as well. This is one reason that affirmative action program recently went all the way to the US Supreme Court. For many people it is troubling that an elite educational institution lets in students who are less qualified than their peers.\n\nA few years ago, however, the University of Michigan decided to look closely at how the law school’s minority students had fared after they graduated. They looked at everything that could conceivably be an indication of real-world success. And what they found surprised them.\n\n“We knew that our minority students, a lot of them, were doing well,” says Richard Lempert, one of the authors of the Michigan study. “I think our expectation was that we would find a half- or two-thirds of them had not done as well as the white students but nonetheless a lot were quite successful. But we were completely surprised. We found that they were doing every bit as well. There was no place where we saw any serious ____.” What Lempert is saying is that by the measure that a law school really ought to care about−how well its graduates do in the real world−minority students aren’t less qualified. They are just as successful as white students.",
+     "options": [
+      "abuse",
+      "discrepancy",
+      "improvement",
+      "extortion"
+     ],
+     "answer": 2,
+     "key": "소수계 학생과 백인 학생 사이에 '심각한 차이'가 보이지 않았다는 말이다. discrepancy(차이, 불일치)가 맞다.",
+     "why": [
+      "① abuse '남용' — 차이와는 관련이 없다.",
+      "② discrepancy '차이, 불일치' — 두 집단 사이에 심각한 차이가 없었다는 뜻과 맞는다.",
+      "③ improvement '향상' — 뜻이 맞지 않는다.",
+      "④ extortion '갈취' — 뜻이 전혀 다르다."
+     ],
+     "trap": "'no place where we saw any serious ____'라는 문장은 두 집단의 성취 사이에 차이가 없었다는 말이다.",
+     "trans": "미시간 대학교 로스쿨은 다른 많은 미국 교육 기관처럼, 불리한 배경을 가진 지원자들에게 적극적 우대 정책을 쓴다. 미시간이 매년 가을에 입학시키는 학생의 약 10%는 소수 인종이며, 로스쿨이 그 학생들에 대해 입학 요건을 크게 완화하지 않았다면, 즉 다른 학생들보다 낮은 점수로 입학시키지 않았다면, 그 비율은 3% 미만이 될 것으로 본다. 게다가 로스쿨에서 소수계 학생과 비소수계 학생이 받는 성적을 비교하면, 백인 학생이 더 잘한다는 것을 알 수 있다. 이는 놀라운 일이 아니다. 한 집단이 다른 집단보다 학부 성적과 시험 점수가 높다면, 로스쿨에서도 성적이 높을 것이 거의 확실하기 때문이다. 이것이 적극적 우대 프로그램이 최근 미국 연방대법원까지 간 이유 중 하나이다. 많은 사람에게 명문 교육 기관이 또래보다 자격이 낮은 학생을 들이는 것은 걱정스러운 일이다.\n\n그러나 몇 년 전, 미시간 대학교는 로스쿨 소수계 학생들이 졸업 후 어떻게 지냈는지 자세히 살펴보기로 했다. 현실 세계의 성공을 보여줄 수 있는 모든 것을 살펴보았다. 그리고 그 결과는 그들을 놀라게 했다.\n\n“소수계 학생들 중 많은 학생이 잘하고 있다는 것은 알고 있었습니다”라고 미시간 연구의 저자 중 한 명인 리처드 렘퍼트는 말한다. “제 생각에 우리의 예상은, 그들 중 절반이나 3분의 2가 백인 학생만큼 잘하지는 못했지만 그럼에도 많은 학생이 꽤 성공적이었다는 것을 알게 될 거라는 것이었습니다. 그런데 우리는 완전히 놀랐습니다. 그들은 모든 면에서 똑같이 잘하고 있었습니다. 심각한 차이가 보이는 곳은 어디에도 없었습니다.” 렘퍼트가 말하는 것은, 로스쿨이 정말 신경 써야 할 기준, 즉 졸업생이 현실 세계에서 얼마나 잘 지내는가로 보면, 소수계 학생이 자격이 낮은 것이 아니라는 것이다. 그들은 백인 학생만큼 성공적이다.\n\n[문제] 글에 따르면, 빈칸에 가장 알맞은 것은?"
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "내용 일치",
+     "stem": "According to the passage, which is true?",
+     "passage": "The University of Michigan law school, like many other US educational institutions, uses a policy of affirmative action when it comes to applicants from disadvantaged backgrounds. Around 10 percent of the students Michigan enrolls each fall are members of racial minorities, and if the law school did not significantly relax its entry requirements for those students−admitting them with lower than everyone else−it estimates that percentage would be less than 3 percent. Furthermore, if we compare the grades that the minority and non-minority students get in law school, we see that the white students do better. That’s not surprising: if one group has higher undergraduate grades and test scores than the other, it’s almost certainly going to have higher grades in law school as well. This is one reason that affirmative action program recently went all the way to the US Supreme Court. For many people it is troubling that an elite educational institution lets in students who are less qualified than their peers.\n\nA few years ago, however, the University of Michigan decided to look closely at how the law school’s minority students had fared after they graduated. They looked at everything that could conceivably be an indication of real-world success. And what they found surprised them.\n\n“We knew that our minority students, a lot of them, were doing well,” says Richard Lempert, one of the authors of the Michigan study. “I think our expectation was that we would find a half- or two-thirds of them had not done as well as the white students but nonetheless a lot were quite successful. But we were completely surprised. We found that they were doing every bit as well. There was no place where we saw any serious ____.” What Lempert is saying is that by the measure that a law school really ought to care about−how well its graduates do in the real world−minority students aren’t less qualified. They are just as successful as white students.",
+     "options": [
+      "A half- or two-thirds of minority students of Michigan law school had not done as well as the white students.",
+      "Due to a policy of affirmative action, 10 percent of the students Michigan enrolls each fall are racial minorities.",
+      "Those who engage in college education agree on the idea of a policy of affirmative action.",
+      "Michigan law school did not significantly relax its entry requirements for racial minorities."
+     ],
+     "answer": 2,
+     "key": "글에 적극적 우대 정책 때문에 매년 입학하는 학생의 약 10%가 소수 인종이라고 나온다.",
+     "why": [
+      "① A half- or two-thirds of minority students of Michigan law school had not done as well as the white students. — 이것은 연구자들의 '예상'이었을 뿐, 실제 결과는 정반대였다.",
+      "② Due to a policy of affirmative action, 10 percent of the students Michigan enrolls each fall are racial minorities. — 글의 첫 문단 내용과 맞는다.",
+      "③ Those who engage in college education agree on the idea of a policy of affirmative action. — 대학 교육에 종사하는 사람들이 모두 동의한다는 말은 없다. 오히려 대법원까지 간 논란이다.",
+      "④ Michigan law school did not significantly relax its entry requirements for racial minorities. — 글은 입학 요건을 '크게 완화했다'고 말한다. 반대이다."
+     ],
+     "trap": "①은 연구자들의 예상이었지 결과가 아니다. 예상과 결과를 구분해야 한다.",
+     "trans": "미시간 대학교 로스쿨은 다른 많은 미국 교육 기관처럼, 불리한 배경을 가진 지원자들에게 적극적 우대 정책을 쓴다. 미시간이 매년 가을에 입학시키는 학생의 약 10%는 소수 인종이며, 로스쿨이 그 학생들에 대해 입학 요건을 크게 완화하지 않았다면, 즉 다른 학생들보다 낮은 점수로 입학시키지 않았다면, 그 비율은 3% 미만이 될 것으로 본다. 게다가 로스쿨에서 소수계 학생과 비소수계 학생이 받는 성적을 비교하면, 백인 학생이 더 잘한다는 것을 알 수 있다. 이는 놀라운 일이 아니다. 한 집단이 다른 집단보다 학부 성적과 시험 점수가 높다면, 로스쿨에서도 성적이 높을 것이 거의 확실하기 때문이다. 이것이 적극적 우대 프로그램이 최근 미국 연방대법원까지 간 이유 중 하나이다. 많은 사람에게 명문 교육 기관이 또래보다 자격이 낮은 학생을 들이는 것은 걱정스러운 일이다.\n\n그러나 몇 년 전, 미시간 대학교는 로스쿨 소수계 학생들이 졸업 후 어떻게 지냈는지 자세히 살펴보기로 했다. 현실 세계의 성공을 보여줄 수 있는 모든 것을 살펴보았다. 그리고 그 결과는 그들을 놀라게 했다.\n\n“소수계 학생들 중 많은 학생이 잘하고 있다는 것은 알고 있었습니다”라고 미시간 연구의 저자 중 한 명인 리처드 렘퍼트는 말한다. “제 생각에 우리의 예상은, 그들 중 절반이나 3분의 2가 백인 학생만큼 잘하지는 못했지만 그럼에도 많은 학생이 꽤 성공적이었다는 것을 알게 될 거라는 것이었습니다. 그런데 우리는 완전히 놀랐습니다. 그들은 모든 면에서 똑같이 잘하고 있었습니다. 심각한 차이가 보이는 곳은 어디에도 없었습니다.” 렘퍼트가 말하는 것은, 로스쿨이 정말 신경 써야 할 기준, 즉 졸업생이 현실 세계에서 얼마나 잘 지내는가로 보면, 소수계 학생이 자격이 낮은 것이 아니라는 것이다. 그들은 백인 학생만큼 성공적이다.\n\n[문제] 글에 따르면, 옳은 것은?"
+    }
+   ]
+  },
+  {
+   "label": "독해 (26~28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2,
+     "type": "주제",
+     "stem": "Which is the topic of the passage?",
+     "passage": "On the subject of physical health and medical research, there are thousands of amazing websites where people can get information. However, when does the amount of available information affect its validity and health benefit? The Internet is greatly influencing people’s attitudes about their own healthcare: probably, this worldwide cultural trend improves global health. Because computer users can look up almost any topic of interest to them, they become their own researchers. In the busy modern world, doctors don’t always take the time to explain illnesses and possible remedies to their patients; they may not give scientific details in words that are easy to understand, either. ____, many hopeful people take advantages of Internet resources to find the facts they need for good medical decisions. But are the beliefs of “experts” always completely accurate or real? Are they helpful to everyone that needs advice on a specific medical condition? The health products or books that seem the most wonderful are often the most fraudulent―that is dishonest or false. Do sick or worried people expect too much when they look for clear, easy answers to difficult health questions or problems on the computer?",
+     "options": [
+      "Advantages of the Internet for health problems",
+      "Effects of research on global health",
+      "Validity of medical decisions by experts",
+      "Benefits and costs of the Internet for people’s health"
+     ],
+     "answer": 4,
+     "key": "글은 인터넷이 건강에 도움이 되는 면(정보를 쉽게 찾는다)과 해가 되는 면(잘못된 정보, 사기)을 둘 다 다룬다.",
+     "why": [
+      "① Advantages of the Internet for health problems — 장점만 다루는 글이 아니다. 단점도 나온다.",
+      "② Effects of research on global health — 연구의 효과가 주제가 아니다.",
+      "③ Validity of medical decisions by experts — 전문가의 판단이 주제가 아니다.",
+      "④ Benefits and costs of the Internet for people’s health — 인터넷의 이득과 비용을 둘 다 다루는 글과 맞는다."
+     ],
+     "trap": "글은 인터넷의 좋은 면과 나쁜 면을 둘 다 말한다. 한쪽만 고르면 안 된다.",
+     "trans": "신체 건강과 의학 연구에 관해, 사람들이 정보를 얻을 수 있는 놀라운 웹사이트가 수천 개 있다. 그런데 얻을 수 있는 정보의 양이 그 정보의 타당성과 건강상의 이로움에 언제 영향을 미치는가? 인터넷은 사람들의 자기 건강 관리에 대한 태도에 큰 영향을 미치고 있다. 아마도 이 세계적인 문화적 추세는 전 세계의 건강을 좋게 만들 것이다. 컴퓨터 사용자들은 관심 있는 거의 모든 주제를 찾아볼 수 있기 때문에, 스스로 연구자가 된다. 바쁜 현대 사회에서 의사들은 환자들에게 병과 가능한 치료법을 설명하는 데 시간을 들이지 않을 때가 많다. 쉽게 이해할 수 있는 말로 과학적 세부 사항을 알려주지 않을 수도 있다. 그래서 많은 희망을 가진 사람들이 좋은 의료 결정을 내리는 데 필요한 사실을 찾기 위해 인터넷 자료를 활용한다. 그러나 ‘전문가’들의 믿음이 늘 완전히 정확하거나 진짜일까? 특정한 건강 상태에 대해 조언이 필요한 모든 사람에게 도움이 될까? 가장 훌륭해 보이는 건강 제품이나 책이 가장 사기성인 경우가 많다. 즉, 부정직하거나 거짓이라는 뜻이다. 아프거나 걱정하는 사람들은 컴퓨터에서 어려운 건강 문제에 대한 분명하고 쉬운 답을 찾을 때 너무 많은 것을 기대하는 것일까?\n\n[문제] 이 글의 주제는?"
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Which is the most appropriate for the blank?",
+     "passage": "On the subject of physical health and medical research, there are thousands of amazing websites where people can get information. However, when does the amount of available information affect its validity and health benefit? The Internet is greatly influencing people’s attitudes about their own healthcare: probably, this worldwide cultural trend improves global health. Because computer users can look up almost any topic of interest to them, they become their own researchers. In the busy modern world, doctors don’t always take the time to explain illnesses and possible remedies to their patients; they may not give scientific details in words that are easy to understand, either. ____, many hopeful people take advantages of Internet resources to find the facts they need for good medical decisions. But are the beliefs of “experts” always completely accurate or real? Are they helpful to everyone that needs advice on a specific medical condition? The health products or books that seem the most wonderful are often the most fraudulent―that is dishonest or false. Do sick or worried people expect too much when they look for clear, easy answers to difficult health questions or problems on the computer?",
+     "options": [
+      "However",
+      "For example",
+      "For this reason",
+      "In other words"
+     ],
+     "answer": 3,
+     "key": "앞 문장에서 의사가 설명할 시간을 내지 않는다고 했고, 그래서 사람들이 인터넷을 찾는다는 흐름이다. For this reason(이런 이유로)이 맞다.",
+     "why": [
+      "① However — 앞과 반대되는 내용이 아니다.",
+      "② For example — 앞 내용의 예시가 아니다.",
+      "③ For this reason — 의사가 자세히 설명해 주지 않기 때문에 사람들이 인터넷을 찾는다는 인과 관계와 맞는다.",
+      "④ In other words — 앞 문장을 다른 말로 바꾸는 것이 아니다."
+     ],
+     "trap": "빈칸 앞의 이유(의사가 설명할 시간이 없다)와 뒤의 결과(사람들이 인터넷을 찾는다)를 연결하는 말을 고르면 된다.",
+     "trans": "신체 건강과 의학 연구에 관해, 사람들이 정보를 얻을 수 있는 놀라운 웹사이트가 수천 개 있다. 그런데 얻을 수 있는 정보의 양이 그 정보의 타당성과 건강상의 이로움에 언제 영향을 미치는가? 인터넷은 사람들의 자기 건강 관리에 대한 태도에 큰 영향을 미치고 있다. 아마도 이 세계적인 문화적 추세는 전 세계의 건강을 좋게 만들 것이다. 컴퓨터 사용자들은 관심 있는 거의 모든 주제를 찾아볼 수 있기 때문에, 스스로 연구자가 된다. 바쁜 현대 사회에서 의사들은 환자들에게 병과 가능한 치료법을 설명하는 데 시간을 들이지 않을 때가 많다. 쉽게 이해할 수 있는 말로 과학적 세부 사항을 알려주지 않을 수도 있다. 그래서 많은 희망을 가진 사람들이 좋은 의료 결정을 내리는 데 필요한 사실을 찾기 위해 인터넷 자료를 활용한다. 그러나 ‘전문가’들의 믿음이 늘 완전히 정확하거나 진짜일까? 특정한 건강 상태에 대해 조언이 필요한 모든 사람에게 도움이 될까? 가장 훌륭해 보이는 건강 제품이나 책이 가장 사기성인 경우가 많다. 즉, 부정직하거나 거짓이라는 뜻이다. 아프거나 걱정하는 사람들은 컴퓨터에서 어려운 건강 문제에 대한 분명하고 쉬운 답을 찾을 때 너무 많은 것을 기대하는 것일까?\n\n[문제] 빈칸에 가장 알맞은 것은?"
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "NOT true",
+     "stem": "According to the passage, which is NOT true?",
+     "passage": "On the subject of physical health and medical research, there are thousands of amazing websites where people can get information. However, when does the amount of available information affect its validity and health benefit? The Internet is greatly influencing people’s attitudes about their own healthcare: probably, this worldwide cultural trend improves global health. Because computer users can look up almost any topic of interest to them, they become their own researchers. In the busy modern world, doctors don’t always take the time to explain illnesses and possible remedies to their patients; they may not give scientific details in words that are easy to understand, either. ____, many hopeful people take advantages of Internet resources to find the facts they need for good medical decisions. But are the beliefs of “experts” always completely accurate or real? Are they helpful to everyone that needs advice on a specific medical condition? The health products or books that seem the most wonderful are often the most fraudulent―that is dishonest or false. Do sick or worried people expect too much when they look for clear, easy answers to difficult health questions or problems on the computer?",
+     "options": [
+      "The Internet is a significant factor that affects people’s attitudes toward their healthcare.",
+      "Some medical information available on the Internet might be inaccurate or dishonest and could be dangerous.",
+      "People can look up any topics of interest to them on the Internet and try to find easy answers to difficult health questions.",
+      "Doctors are too busy to help their patients and recommend them to use the Internet resources for medical decisions."
+     ],
+     "answer": 4,
+     "key": "의사가 바쁘다는 말은 나오지만, 의사가 인터넷을 쓰라고 '권한다'는 말은 글에 없다.",
+     "why": [
+      "① The Internet is a significant factor that affects people’s attitudes toward their healthcare. — 'greatly influencing people’s attitudes'라고 나온다.",
+      "② Some medical information available on the Internet might be inaccurate or dishonest and could be dangerous. — '가장 훌륭해 보이는 제품이 가장 사기성인 경우가 많다'고 나온다.",
+      "③ People can look up any topics of interest to them on the Internet and try to find easy answers to difficult health questions. — 글의 내용과 맞는다.",
+      "④ Doctors are too busy to help their patients and recommend them to use the Internet resources for medical decisions. — 의사가 인터넷을 쓰라고 권한다는 말은 글에 없다."
+     ],
+     "trap": "글에 있는 말과 글에 없는 말을 구분해야 한다. '의사가 바쁘다'는 있지만 '인터넷을 권한다'는 없다.",
+     "trans": "신체 건강과 의학 연구에 관해, 사람들이 정보를 얻을 수 있는 놀라운 웹사이트가 수천 개 있다. 그런데 얻을 수 있는 정보의 양이 그 정보의 타당성과 건강상의 이로움에 언제 영향을 미치는가? 인터넷은 사람들의 자기 건강 관리에 대한 태도에 큰 영향을 미치고 있다. 아마도 이 세계적인 문화적 추세는 전 세계의 건강을 좋게 만들 것이다. 컴퓨터 사용자들은 관심 있는 거의 모든 주제를 찾아볼 수 있기 때문에, 스스로 연구자가 된다. 바쁜 현대 사회에서 의사들은 환자들에게 병과 가능한 치료법을 설명하는 데 시간을 들이지 않을 때가 많다. 쉽게 이해할 수 있는 말로 과학적 세부 사항을 알려주지 않을 수도 있다. 그래서 많은 희망을 가진 사람들이 좋은 의료 결정을 내리는 데 필요한 사실을 찾기 위해 인터넷 자료를 활용한다. 그러나 ‘전문가’들의 믿음이 늘 완전히 정확하거나 진짜일까? 특정한 건강 상태에 대해 조언이 필요한 모든 사람에게 도움이 될까? 가장 훌륭해 보이는 건강 제품이나 책이 가장 사기성인 경우가 많다. 즉, 부정직하거나 거짓이라는 뜻이다. 아프거나 걱정하는 사람들은 컴퓨터에서 어려운 건강 문제에 대한 분명하고 쉬운 답을 찾을 때 너무 많은 것을 기대하는 것일까?\n\n[문제] 글에 따르면, 옳지 않은 것은?"
+    }
+   ]
+  },
+  {
+   "label": "독해 (29~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 29,
+     "points": 2,
+     "type": "내용 일치",
+     "stem": "According to the passage, which is true?",
+     "passage": "Why have we been unable to bridge the gap and prepare workers for the jobs of the future, or even the jobs of today? The answer lies in both the job market and our educational system. The job market is changing more quickly than ever before. Many of the jobs that companies need to fill today did not exist when current job applicants were in school, making it difficult for educational programs to keep up with the demands of the market. Nevertheless, many business leaders argue that schools are not doing enough to provide the technical training that many jobs demand. For example, only a quarter of all schools in the United States teach computer science. Most schools and universities continue to offer the same type of education that they have provided in the past. As a result, many students graduate with degrees that do not prepare them for the jobs that are available. Given this mismatch between the education system and the job market, many labor experts say we cannot and perhaps should not depend on traditional schooling to close the skills gap and should instead find alternative solutions.",
+     "options": [
+      "There is no gap between the education system and the job market in the US.",
+      "The IT training is demanded to follow numerous education programs.",
+      "The education system of schools has not changed a lot.",
+      "Companies provided job applicants with technical training."
+     ],
+     "answer": 3,
+     "key": "글에 학교들이 과거와 같은 교육을 계속 제공하고 있다고 나온다. 교육 제도가 크게 바뀌지 않았다는 말이다.",
+     "why": [
+      "① There is no gap between the education system and the job market in the US. — 글은 교육과 일자리 사이의 '격차'가 문제라고 말한다. 반대이다.",
+      "② The IT training is demanded to follow numerous education programs. — IT 훈련이 많은 교육 과정을 따라가야 한다는 말은 없다.",
+      "③ The education system of schools has not changed a lot. — 'continue to offer the same type of education'과 맞는다.",
+      "④ Companies provided job applicants with technical training. — 기업이 지원자에게 기술 훈련을 제공했다는 말은 없다."
+     ],
+     "trap": "글의 핵심은 '교육은 그대로인데 일자리는 빠르게 바뀐다'는 것이다. 격차가 없다는 ①은 정반대이다.",
+     "trans": "왜 우리는 미래의 일자리, 심지어 오늘의 일자리에 대비해 근로자를 준비시키는 격차를 메우지 못했을까? 답은 일자리 시장과 교육 제도 양쪽에 있다. 일자리 시장은 그 어느 때보다 빠르게 바뀌고 있다. 오늘날 기업이 채워야 하는 일자리 중 많은 것은 지금의 구직자들이 학교에 다닐 때 존재하지도 않았다. 그래서 교육 프로그램이 시장의 요구를 따라가기 어렵다. 그럼에도 많은 기업 지도자는 학교가 많은 일자리에 필요한 기술 훈련을 충분히 제공하지 못한다고 주장한다. 예를 들어, 미국의 모든 학교 중 4분의 1만이 컴퓨터 과학을 가르친다. 대부분의 학교와 대학은 과거에 제공해 온 것과 같은 교육을 계속 제공하고 있다. 그 결과, 많은 학생이 구할 수 있는 일자리에 대비하지 못하는 학위를 받고 졸업한다. 교육 제도와 일자리 시장 사이의 이런 불일치를 생각하면, 많은 노동 전문가들은 전통적인 학교 교육에만 의존해 기술 격차를 메울 수는 없으며, 대신 다른 해결책을 찾아야 한다고 말한다.\n\n[문제] 글에 따르면, 옳은 것은?"
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "주제",
+     "stem": "Which is the topic of the passage?",
+     "passage": "Why have we been unable to bridge the gap and prepare workers for the jobs of the future, or even the jobs of today? The answer lies in both the job market and our educational system. The job market is changing more quickly than ever before. Many of the jobs that companies need to fill today did not exist when current job applicants were in school, making it difficult for educational programs to keep up with the demands of the market. Nevertheless, many business leaders argue that schools are not doing enough to provide the technical training that many jobs demand. For example, only a quarter of all schools in the United States teach computer science. Most schools and universities continue to offer the same type of education that they have provided in the past. As a result, many students graduate with degrees that do not prepare them for the jobs that are available. Given this mismatch between the education system and the job market, many labor experts say we cannot and perhaps should not depend on traditional schooling to close the skills gap and should instead find alternative solutions.",
+     "options": [
+      "Cause of the skills gap",
+      "Choosing the skill-training program",
+      "Job market bright for IT",
+      "Careers in the future"
+     ],
+     "answer": 1,
+     "key": "글은 기술 격차가 왜 생겼는지(일자리 시장이 빠르게 바뀌는데 교육은 그대로이다)를 설명한다.",
+     "why": [
+      "① Cause of the skills gap — 글 전체가 기술 격차의 원인을 설명한다.",
+      "② Choosing the skill-training program — 훈련 프로그램을 고르는 것이 주제가 아니다.",
+      "③ Job market bright for IT — IT 일자리 시장이 밝다는 말이 주제가 아니다.",
+      "④ Careers in the future — 미래 직업 자체가 주제가 아니다."
+     ],
+     "trap": "글의 첫 문장(왜 격차를 메우지 못했는가)이 주제를 알려준다.",
+     "trans": "왜 우리는 미래의 일자리, 심지어 오늘의 일자리에 대비해 근로자를 준비시키는 격차를 메우지 못했을까? 답은 일자리 시장과 교육 제도 양쪽에 있다. 일자리 시장은 그 어느 때보다 빠르게 바뀌고 있다. 오늘날 기업이 채워야 하는 일자리 중 많은 것은 지금의 구직자들이 학교에 다닐 때 존재하지도 않았다. 그래서 교육 프로그램이 시장의 요구를 따라가기 어렵다. 그럼에도 많은 기업 지도자는 학교가 많은 일자리에 필요한 기술 훈련을 충분히 제공하지 못한다고 주장한다. 예를 들어, 미국의 모든 학교 중 4분의 1만이 컴퓨터 과학을 가르친다. 대부분의 학교와 대학은 과거에 제공해 온 것과 같은 교육을 계속 제공하고 있다. 그 결과, 많은 학생이 구할 수 있는 일자리에 대비하지 못하는 학위를 받고 졸업한다. 교육 제도와 일자리 시장 사이의 이런 불일치를 생각하면, 많은 노동 전문가들은 전통적인 학교 교육에만 의존해 기술 격차를 메울 수는 없으며, 대신 다른 해결책을 찾아야 한다고 말한다.\n\n[문제] 이 글의 주제는?"
+    }
+   ]
+  },
+  {
+   "label": "독해 (31~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 4,
+     "type": "주제",
+     "stem": "Which is the topic of the passage?",
+     "passage": "Europeans first settled in what is now South Africa in the 1600s. These colonists set up a government and lived apart from native African. Even after South Africa became a self-ruling country in 1910, white people remained firmly in control. From 1948 to 1994, the nation was ruled under a system known as apartheid. Apartheid kept blacks and whites apart: separate schools, separate neighborhoods, separate rights. No black person had right to vote or take part in the government. In a nation of 32 million black people and 6 million whites, no black person had (A) ____. Black South African and others who tried to fight this system were silenced quickly and sometimes violently. Thousands were thrown in prison. Hundreds were tortured and murdered by the police. White South African leaders looked away, even though these acts were against the law. They wanted white people to stay in power.\n\nApartheid could not last forever. After a long struggle, South Africa held its first open election in 1994. Once black citizens had (B) ____, they used it. They elected Nelson Mandela the country’s first black president. He had spent 27 years in prison for fighting for black equality. As white rule came to an end, many whites feared that blacks would seek revenge for the cruelties of apartheid. So the white government and Mandela’s new government made a deal. Mandela and others felt that for South Africa’s newborn democracy to grow strong, its people needed to face their ugly past.",
+     "options": [
+      "Segregation rule toward the blacks in South Africa",
+      "Background and birth of democracy in South Africa",
+      "History of white European settlement in South Africa",
+      "Acute racial conflicts in modern South Africa"
+     ],
+     "answer": 2,
+     "key": "글은 아파르트헤이트라는 배경에서 시작해 1994년 첫 공개 선거와 만델라 대통령 선출로 민주주의가 태어난 과정을 다룬다.",
+     "why": [
+      "① Segregation rule toward the blacks in South Africa — 분리 정책은 배경일 뿐, 글의 전체 주제는 아니다.",
+      "② Background and birth of democracy in South Africa — 아파르트헤이트의 배경과 민주주의의 탄생을 다루는 글과 맞는다.",
+      "③ History of white European settlement in South Africa — 유럽인 정착의 역사가 주제가 아니다.",
+      "④ Acute racial conflicts in modern South Africa — 현대의 격렬한 인종 갈등이 주제가 아니다."
+     ],
+     "trap": "글은 아파르트헤이트로 시작하지만, 끝은 민주주의의 탄생이다. 전체 흐름을 봐야 한다.",
+     "trans": "유럽 사람들은 1600년대에 지금의 남아프리카에 처음 정착했다. 이 식민지 주민들은 정부를 세우고 토착 아프리카인과 따로 살았다. 1910년 남아프리카가 자치를 하는 나라가 된 뒤에도 백인이 굳게 권력을 쥐고 있었다. 1948년부터 1994년까지, 이 나라는 아파르트헤이트로 알려진 제도 아래에서 통치되었다. 아파르트헤이트는 흑인과 백인을 분리했다. 따로 학교, 따로 동네, 따로 권리였다. 어떤 흑인도 투표하거나 정부에 참여할 권리가 없었다. 흑인 3,200만 명과 백인 600만 명의 나라에서, 어떤 흑인도 목소리를 낼 수 없었다. 흑인 남아프리카인과 이 제도에 맞서 싸우려 한 다른 사람들은 빠르게, 때로는 폭력적으로 침묵당했다. 수천 명이 감옥에 갇혔다. 수백 명이 경찰에 의해 고문당하고 살해되었다. 백인 남아프리카 지도자들은 이런 행위가 법에 어긋남에도 외면했다. 그들은 백인이 권력을 유지하기를 원했다.\n\n아파르트헤이트는 영원히 갈 수 없었다. 오랜 투쟁 끝에 남아프리카는 1994년에 첫 공개 선거를 치렀다. 흑인 시민들이 목소리를 갖게 되자, 그들은 그것을 사용했다. 그들은 넬슨 만델라를 나라의 첫 흑인 대통령으로 선출했다. 그는 흑인의 평등을 위해 싸우다 감옥에서 27년을 보냈다. 백인의 통치가 끝나면서, 많은 백인은 흑인들이 아파르트헤이트의 잔혹함에 복수할까 봐 두려워했다. 그래서 백인 정부와 만델라의 새 정부는 합의를 했다. 만델라와 다른 사람들은 남아프리카의 갓 태어난 민주주의가 강하게 자라려면, 국민이 자기들의 추한 과거와 마주해야 한다고 느꼈다.\n\n[문제] 이 글의 주제는?"
+    },
+    {
+     "no": 32,
+     "points": 4,
+     "type": "빈칸",
+     "stem": "Which is the most commonly appropriate for the blanks (A) and (B)?",
+     "passage": "Europeans first settled in what is now South Africa in the 1600s. These colonists set up a government and lived apart from native African. Even after South Africa became a self-ruling country in 1910, white people remained firmly in control. From 1948 to 1994, the nation was ruled under a system known as apartheid. Apartheid kept blacks and whites apart: separate schools, separate neighborhoods, separate rights. No black person had right to vote or take part in the government. In a nation of 32 million black people and 6 million whites, no black person had (A) ____. Black South African and others who tried to fight this system were silenced quickly and sometimes violently. Thousands were thrown in prison. Hundreds were tortured and murdered by the police. White South African leaders looked away, even though these acts were against the law. They wanted white people to stay in power.\n\nApartheid could not last forever. After a long struggle, South Africa held its first open election in 1994. Once black citizens had (B) ____, they used it. They elected Nelson Mandela the country’s first black president. He had spent 27 years in prison for fighting for black equality. As white rule came to an end, many whites feared that blacks would seek revenge for the cruelties of apartheid. So the white government and Mandela’s new government made a deal. Mandela and others felt that for South Africa’s newborn democracy to grow strong, its people needed to face their ugly past.",
+     "options": [
+      "a voice",
+      "a law",
+      "a nation",
+      "a dream"
+     ],
+     "answer": 1,
+     "key": "(A)와 (B) 모두 '목소리'가 들어간다. 흑인은 목소리가 없었고, 목소리를 갖게 되자 그것을 사용해 만델라를 뽑았다.",
+     "why": [
+      "① a voice — (A) 'no black person had a voice', (B) 'Once black citizens had a voice' 둘 다 맞는다.",
+      "② a law — 흑인이 법이 없었다는 말은 문맥에 맞지 않는다.",
+      "③ a nation — 나라가 없었다는 말은 맞지 않는다.",
+      "④ a dream — 꿈이 없었다는 말은 문맥에 맞지 않는다."
+     ],
+     "trap": "두 빈칸에 같은 말이 들어간다. 앞 문맥(투표권 없음)과 뒤 문맥(선거에서 사용)을 같이 봐야 한다.",
+     "trans": "유럽 사람들은 1600년대에 지금의 남아프리카에 처음 정착했다. 이 식민지 주민들은 정부를 세우고 토착 아프리카인과 따로 살았다. 1910년 남아프리카가 자치를 하는 나라가 된 뒤에도 백인이 굳게 권력을 쥐고 있었다. 1948년부터 1994년까지, 이 나라는 아파르트헤이트로 알려진 제도 아래에서 통치되었다. 아파르트헤이트는 흑인과 백인을 분리했다. 따로 학교, 따로 동네, 따로 권리였다. 어떤 흑인도 투표하거나 정부에 참여할 권리가 없었다. 흑인 3,200만 명과 백인 600만 명의 나라에서, 어떤 흑인도 목소리를 낼 수 없었다. 흑인 남아프리카인과 이 제도에 맞서 싸우려 한 다른 사람들은 빠르게, 때로는 폭력적으로 침묵당했다. 수천 명이 감옥에 갇혔다. 수백 명이 경찰에 의해 고문당하고 살해되었다. 백인 남아프리카 지도자들은 이런 행위가 법에 어긋남에도 외면했다. 그들은 백인이 권력을 유지하기를 원했다.\n\n아파르트헤이트는 영원히 갈 수 없었다. 오랜 투쟁 끝에 남아프리카는 1994년에 첫 공개 선거를 치렀다. 흑인 시민들이 목소리를 갖게 되자, 그들은 그것을 사용했다. 그들은 넬슨 만델라를 나라의 첫 흑인 대통령으로 선출했다. 그는 흑인의 평등을 위해 싸우다 감옥에서 27년을 보냈다. 백인의 통치가 끝나면서, 많은 백인은 흑인들이 아파르트헤이트의 잔혹함에 복수할까 봐 두려워했다. 그래서 백인 정부와 만델라의 새 정부는 합의를 했다. 만델라와 다른 사람들은 남아프리카의 갓 태어난 민주주의가 강하게 자라려면, 국민이 자기들의 추한 과거와 마주해야 한다고 느꼈다.\n\n[문제] 빈칸 (A)와 (B)에 공통으로 가장 알맞은 것은?"
+    },
+    {
+     "no": 33,
+     "points": 4,
+     "type": "내용 일치",
+     "stem": "According to the passage, which is true?",
+     "passage": "Europeans first settled in what is now South Africa in the 1600s. These colonists set up a government and lived apart from native African. Even after South Africa became a self-ruling country in 1910, white people remained firmly in control. From 1948 to 1994, the nation was ruled under a system known as apartheid. Apartheid kept blacks and whites apart: separate schools, separate neighborhoods, separate rights. No black person had right to vote or take part in the government. In a nation of 32 million black people and 6 million whites, no black person had (A) ____. Black South African and others who tried to fight this system were silenced quickly and sometimes violently. Thousands were thrown in prison. Hundreds were tortured and murdered by the police. White South African leaders looked away, even though these acts were against the law. They wanted white people to stay in power.\n\nApartheid could not last forever. After a long struggle, South Africa held its first open election in 1994. Once black citizens had (B) ____, they used it. They elected Nelson Mandela the country’s first black president. He had spent 27 years in prison for fighting for black equality. As white rule came to an end, many whites feared that blacks would seek revenge for the cruelties of apartheid. So the white government and Mandela’s new government made a deal. Mandela and others felt that for South Africa’s newborn democracy to grow strong, its people needed to face their ugly past.",
+     "options": [
+      "When South Africa became a self-ruling country, black people took over the power.",
+      "After the election, many whites subjected to the black power represented by Nelson Mandela.",
+      "Nelson Mandela was the first black president elected through the policy called apartheid.",
+      "People who fought against apartheid were brutally treated and killed, which was against the law."
+     ],
+     "answer": 4,
+     "key": "글에 아파르트헤이트에 맞서 싸운 사람들은 감옥에 갇히고 고문당하고 살해되었으며, 이는 법에 어긋나는 일이었다고 나온다.",
+     "why": [
+      "① When South Africa became a self-ruling country, black people took over the power. — 1910년 자치 이후에도 백인이 권력을 쥐고 있었다. 반대이다.",
+      "② After the election, many whites subjected to the black power represented by Nelson Mandela. — 백인들이 '복수당할까 봐 두려워했다'는 것이지, 실제로 복수당했다는 말이 아니다.",
+      "③ Nelson Mandela was the first black president elected through the policy called apartheid. — 만델라는 아파르트헤이트가 끝난 뒤 선출되었다. 반대이다.",
+      "④ People who fought against apartheid were brutally treated and killed, which was against the law. — 'silenced quickly and sometimes violently', 'tortured and murdered', 'against the law'와 맞는다."
+     ],
+     "trap": "②는 '두려워했다'와 '실제로 당했다'를 구분해야 한다. 글은 두려움만 말한다.",
+     "trans": "유럽 사람들은 1600년대에 지금의 남아프리카에 처음 정착했다. 이 식민지 주민들은 정부를 세우고 토착 아프리카인과 따로 살았다. 1910년 남아프리카가 자치를 하는 나라가 된 뒤에도 백인이 굳게 권력을 쥐고 있었다. 1948년부터 1994년까지, 이 나라는 아파르트헤이트로 알려진 제도 아래에서 통치되었다. 아파르트헤이트는 흑인과 백인을 분리했다. 따로 학교, 따로 동네, 따로 권리였다. 어떤 흑인도 투표하거나 정부에 참여할 권리가 없었다. 흑인 3,200만 명과 백인 600만 명의 나라에서, 어떤 흑인도 목소리를 낼 수 없었다. 흑인 남아프리카인과 이 제도에 맞서 싸우려 한 다른 사람들은 빠르게, 때로는 폭력적으로 침묵당했다. 수천 명이 감옥에 갇혔다. 수백 명이 경찰에 의해 고문당하고 살해되었다. 백인 남아프리카 지도자들은 이런 행위가 법에 어긋남에도 외면했다. 그들은 백인이 권력을 유지하기를 원했다.\n\n아파르트헤이트는 영원히 갈 수 없었다. 오랜 투쟁 끝에 남아프리카는 1994년에 첫 공개 선거를 치렀다. 흑인 시민들이 목소리를 갖게 되자, 그들은 그것을 사용했다. 그들은 넬슨 만델라를 나라의 첫 흑인 대통령으로 선출했다. 그는 흑인의 평등을 위해 싸우다 감옥에서 27년을 보냈다. 백인의 통치가 끝나면서, 많은 백인은 흑인들이 아파르트헤이트의 잔혹함에 복수할까 봐 두려워했다. 그래서 백인 정부와 만델라의 새 정부는 합의를 했다. 만델라와 다른 사람들은 남아프리카의 갓 태어난 민주주의가 강하게 자라려면, 국민이 자기들의 추한 과거와 마주해야 한다고 느꼈다.\n\n[문제] 글에 따르면, 옳은 것은?"
+    }
+   ]
+  },
+  {
+   "label": "독해 (34~36번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 34,
+     "points": 4,
+     "type": "주제",
+     "stem": "Which is the topic of the passage?",
+     "passage": "The acceptance of sex-role stereotypes not only limits the individual, but also has bad effects on society generally. Sex-role stereotypes have been costly to society. They have prevented a number of people from assuming more productive roles and have resulted in the expenditure of substantial resources on emotional and physical problems generated by these stereotypes. (A) In the past two decades, millions of Americans have begun to change their ideas about the “naturalness” of sex roles. Traditional discriminations are coming to be perceived as an irrational system that threatens women with lifelong inferiority and wasted potential and restricts men to the role of always being competitive, aggressive, and emotionally insensitive.\n\nIf men and women achieve sexual equality in our society, what will be the effects? One obvious answer is that society’s supply of talent in every segment of the work force would ____. (B) Breaking down the occupational barriers that separate women and men would also help them relate to each other as equals. Some feminists and social scientists have urged that men and women be socialized to be flexible in their role playing and to express themselves as human beings rather than in traditional feminine or masculine ways. (C) This idea is called “androgyny,” from andro (male) and gyne (female). The notion is to have people explore a broad range of role-playing possibilities and to choose to express emotions and behaviors without regard to sex-role stereotypes. (D) If a male wants to be a nurse or a kindergarten teacher and a female wants to be a soldier or a firefighter−and they’re good at it−then it is functional for society if both develop their talents and are allowed to achieve everything they’re capable of.",
+     "options": [
+      "Benefits of having a job with sex-role stereotypes",
+      "Controversial issues between feminists and socialists",
+      "Reasons to preserve the traditional concept of sex-role",
+      "Changes in the traditional sex-role stereotypes"
+     ],
+     "answer": 4,
+     "key": "글은 성 역할 고정관념이 바뀌고 있다는 것(지난 20년간 수백만 미국인이 생각을 바꾸기 시작했다)을 다룬다.",
+     "why": [
+      "① Benefits of having a job with sex-role stereotypes — 고정관념이 있는 직업의 이득이 주제가 아니다.",
+      "② Controversial issues between feminists and socialists — 페미니스트와 사회주의자 사이의 논란이 주제가 아니다. (사회주의자가 아니라 사회과학자이다.)",
+      "③ Reasons to preserve the traditional concept of sex-role — 전통 개념을 지키자는 글이 아니라 바꾸자는 글이다.",
+      "④ Changes in the traditional sex-role stereotypes — 전통적 성 역할 고정관념의 변화가 글의 주제이다."
+     ],
+     "trap": "글의 첫 문장은 고정관념의 해악이지만, 전체 흐름은 고정관념이 '바뀌고 있다'는 것이다.",
+     "trans": "성 역할 고정관념을 받아들이는 것은 개인을 제한할 뿐 아니라 사회 전체에도 나쁜 영향을 미친다. 성 역할 고정관념은 사회에 큰 비용을 치르게 했다. 많은 사람이 더 생산적인 역할을 맡지 못하게 막았고, 이런 고정관념 때문에 생긴 정서적·신체적 문제에 상당한 자원이 쓰이게 했다. 지난 20년 동안, 수백만 미국인이 성 역할의 ‘자연스러움’에 대한 생각을 바꾸기 시작했다. 전통적인 차별은 여성을 평생 열등하고 잠재력을 낭비하게 위협하고, 남성을 늘 경쟁적이고 공격적이며 감정적으로 둔감한 역할에 가두는 비합리적인 제도로 여겨지게 되었다.\n\n남성과 여성이 우리 사회에서 성적 평등을 이룬다면 어떤 효과가 있을까? 한 가지 분명한 답은 노동력의 모든 분야에서 사회가 가진 인재의 공급이 늘어날 것이라는 점이다. 여성과 남성을 나누는 직업상의 장벽을 허무는 것은 또한 그들이 동등한 존재로 서로 관계를 맺는 데 도움이 될 것이다. 일부 페미니스트와 사회과학자들은 남성과 여성이 역할 수행에 유연해지고, 전통적인 여성적·남성적 방식이 아니라 인간으로서 자신을 표현하도록 사회화되어야 한다고 촉구했다. 이 생각은 ‘양성성’이라고 불리며, andro(남성)와 gyne(여성)에서 왔다. 그 개념은 사람들이 폭넓은 역할 수행의 가능성을 탐색하고, 성 역할 고정관념과 상관없이 감정과 행동을 표현하도록 선택하게 하는 것이다. 남성이 간호사나 유치원 교사가 되고 싶어 하고, 여성이 군인이나 소방관이 되고 싶어 하며, 그 일에 능숙하다면, 둘 다 자기 재능을 키우고 자기 능력껏 모든 것을 이룰 수 있게 하는 것이 사회에 도움이 된다.\n\n[문제] 이 글의 주제는?"
+    },
+    {
+     "no": 35,
+     "points": 4,
+     "type": "빈칸",
+     "stem": "Which is the most appropriate for the blank?",
+     "passage": "The acceptance of sex-role stereotypes not only limits the individual, but also has bad effects on society generally. Sex-role stereotypes have been costly to society. They have prevented a number of people from assuming more productive roles and have resulted in the expenditure of substantial resources on emotional and physical problems generated by these stereotypes. (A) In the past two decades, millions of Americans have begun to change their ideas about the “naturalness” of sex roles. Traditional discriminations are coming to be perceived as an irrational system that threatens women with lifelong inferiority and wasted potential and restricts men to the role of always being competitive, aggressive, and emotionally insensitive.\n\nIf men and women achieve sexual equality in our society, what will be the effects? One obvious answer is that society’s supply of talent in every segment of the work force would ____. (B) Breaking down the occupational barriers that separate women and men would also help them relate to each other as equals. Some feminists and social scientists have urged that men and women be socialized to be flexible in their role playing and to express themselves as human beings rather than in traditional feminine or masculine ways. (C) This idea is called “androgyny,” from andro (male) and gyne (female). The notion is to have people explore a broad range of role-playing possibilities and to choose to express emotions and behaviors without regard to sex-role stereotypes. (D) If a male wants to be a nurse or a kindergarten teacher and a female wants to be a soldier or a firefighter−and they’re good at it−then it is functional for society if both develop their talents and are allowed to achieve everything they’re capable of.",
+     "options": [
+      "harmonize",
+      "deteriorate",
+      "increase",
+      "combine"
+     ],
+     "answer": 3,
+     "key": "성 평등을 이루면 인재의 공급이 '늘어날' 것이다. increase가 맞다.",
+     "why": [
+      "① harmonize '조화를 이루다' — 공급이 조화를 이룬다는 말은 어색하다.",
+      "② deteriorate '악화되다' — 성 평등의 좋은 효과와 반대이다.",
+      "③ increase '늘어나다' — 장벽이 없어지면 더 많은 사람이 재능을 발휘하니 공급이 늘어난다는 뜻과 맞는다.",
+      "④ combine '결합하다' — 뜻이 맞지 않는다."
+     ],
+     "trap": "앞 문장(성 평등의 효과)과 뒤 문장(장벽을 허물면 동등해진다)이 모두 긍정적인 방향이다.",
+     "trans": "성 역할 고정관념을 받아들이는 것은 개인을 제한할 뿐 아니라 사회 전체에도 나쁜 영향을 미친다. 성 역할 고정관념은 사회에 큰 비용을 치르게 했다. 많은 사람이 더 생산적인 역할을 맡지 못하게 막았고, 이런 고정관념 때문에 생긴 정서적·신체적 문제에 상당한 자원이 쓰이게 했다. 지난 20년 동안, 수백만 미국인이 성 역할의 ‘자연스러움’에 대한 생각을 바꾸기 시작했다. 전통적인 차별은 여성을 평생 열등하고 잠재력을 낭비하게 위협하고, 남성을 늘 경쟁적이고 공격적이며 감정적으로 둔감한 역할에 가두는 비합리적인 제도로 여겨지게 되었다.\n\n남성과 여성이 우리 사회에서 성적 평등을 이룬다면 어떤 효과가 있을까? 한 가지 분명한 답은 노동력의 모든 분야에서 사회가 가진 인재의 공급이 늘어날 것이라는 점이다. 여성과 남성을 나누는 직업상의 장벽을 허무는 것은 또한 그들이 동등한 존재로 서로 관계를 맺는 데 도움이 될 것이다. 일부 페미니스트와 사회과학자들은 남성과 여성이 역할 수행에 유연해지고, 전통적인 여성적·남성적 방식이 아니라 인간으로서 자신을 표현하도록 사회화되어야 한다고 촉구했다. 이 생각은 ‘양성성’이라고 불리며, andro(남성)와 gyne(여성)에서 왔다. 그 개념은 사람들이 폭넓은 역할 수행의 가능성을 탐색하고, 성 역할 고정관념과 상관없이 감정과 행동을 표현하도록 선택하게 하는 것이다. 남성이 간호사나 유치원 교사가 되고 싶어 하고, 여성이 군인이나 소방관이 되고 싶어 하며, 그 일에 능숙하다면, 둘 다 자기 재능을 키우고 자기 능력껏 모든 것을 이룰 수 있게 하는 것이 사회에 도움이 된다.\n\n[문제] 빈칸에 가장 알맞은 것은?"
+    },
+    {
+     "no": 36,
+     "points": 4,
+     "type": "문장 삽입",
+     "stem": "Which is the best place for the sentence below?\nPeople thus are encouraged to pursue tasks and careers at which they are most competent and with which they are most comfortable and to express the attitudes and emotions they really feel.",
+     "passage": "The acceptance of sex-role stereotypes not only limits the individual, but also has bad effects on society generally. Sex-role stereotypes have been costly to society. They have prevented a number of people from assuming more productive roles and have resulted in the expenditure of substantial resources on emotional and physical problems generated by these stereotypes. (A) In the past two decades, millions of Americans have begun to change their ideas about the “naturalness” of sex roles. Traditional discriminations are coming to be perceived as an irrational system that threatens women with lifelong inferiority and wasted potential and restricts men to the role of always being competitive, aggressive, and emotionally insensitive.\n\nIf men and women achieve sexual equality in our society, what will be the effects? One obvious answer is that society’s supply of talent in every segment of the work force would ____. (B) Breaking down the occupational barriers that separate women and men would also help them relate to each other as equals. Some feminists and social scientists have urged that men and women be socialized to be flexible in their role playing and to express themselves as human beings rather than in traditional feminine or masculine ways. (C) This idea is called “androgyny,” from andro (male) and gyne (female). The notion is to have people explore a broad range of role-playing possibilities and to choose to express emotions and behaviors without regard to sex-role stereotypes. (D) If a male wants to be a nurse or a kindergarten teacher and a female wants to be a soldier or a firefighter−and they’re good at it−then it is functional for society if both develop their talents and are allowed to achieve everything they’re capable of.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 4,
+     "key": "삽입 문장의 thus는 앞의 양성성(androgyny) 설명에서 이어진다. 사람들이 고정관념과 상관없이 감정과 행동을 표현하도록 선택한다는 말 뒤에, '그래서 사람들은 가장 능숙하고 편한 일과 직업을 추구하도록 격려받는다'는 말이 온다. (D) 자리가 맞다.",
+     "why": [
+      "① (A) — (A) 앞에는 고정관념의 해악만 나오고, thus의 근거가 없다.",
+      "② (B) — (B) 앞은 인재 공급이 늘어난다는 말이다. '격려받는다'는 말은 그 결과가 아니라 원인 쪽에 가깝다.",
+      "③ (C) — (C) 앞은 장벽을 허무는 내용이라 thus와 이어지지 않는다.",
+      "④ (D) — (C)의 양성성 설명(고정관념과 상관없이 감정·행동을 표현하도록 선택한다) 뒤에 thus로 이어지는 문장이 오고, (D)의 간호사·군인 예시가 뒤따른다."
+     ],
+     "trap": "thus는 앞 문장의 결과를 나타낸다. 앞 문장이 '고정관념과 상관없이 표현하도록 선택한다'는 (C) 문장인 곳을 찾아야 한다.",
+     "trans": "성 역할 고정관념을 받아들이는 것은 개인을 제한할 뿐 아니라 사회 전체에도 나쁜 영향을 미친다. 성 역할 고정관념은 사회에 큰 비용을 치르게 했다. 많은 사람이 더 생산적인 역할을 맡지 못하게 막았고, 이런 고정관념 때문에 생긴 정서적·신체적 문제에 상당한 자원이 쓰이게 했다. 지난 20년 동안, 수백만 미국인이 성 역할의 ‘자연스러움’에 대한 생각을 바꾸기 시작했다. 전통적인 차별은 여성을 평생 열등하고 잠재력을 낭비하게 위협하고, 남성을 늘 경쟁적이고 공격적이며 감정적으로 둔감한 역할에 가두는 비합리적인 제도로 여겨지게 되었다.\n\n남성과 여성이 우리 사회에서 성적 평등을 이룬다면 어떤 효과가 있을까? 한 가지 분명한 답은 노동력의 모든 분야에서 사회가 가진 인재의 공급이 늘어날 것이라는 점이다. 여성과 남성을 나누는 직업상의 장벽을 허무는 것은 또한 그들이 동등한 존재로 서로 관계를 맺는 데 도움이 될 것이다. 일부 페미니스트와 사회과학자들은 남성과 여성이 역할 수행에 유연해지고, 전통적인 여성적·남성적 방식이 아니라 인간으로서 자신을 표현하도록 사회화되어야 한다고 촉구했다. 이 생각은 ‘양성성’이라고 불리며, andro(남성)와 gyne(여성)에서 왔다. 그 개념은 사람들이 폭넓은 역할 수행의 가능성을 탐색하고, 성 역할 고정관념과 상관없이 감정과 행동을 표현하도록 선택하게 하는 것이다. 남성이 간호사나 유치원 교사가 되고 싶어 하고, 여성이 군인이나 소방관이 되고 싶어 하며, 그 일에 능숙하다면, 둘 다 자기 재능을 키우고 자기 능력껏 모든 것을 이룰 수 있게 하는 것이 사회에 도움이 된다.\n\n[문제] 아래 문장이 들어가기에 가장 좋은 곳은?\n사람들은 이렇게 해서 자신이 가장 능숙하고 가장 편하게 느끼는 일과 직업을 추구하고, 진짜 느끼는 태도와 감정을 표현하도록 격려받는다."
+    }
+   ]
+  },
+  {
+   "label": "독해 (37~38번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 37,
+     "points": 4,
+     "type": "내용 일치",
+     "stem": "Which is true about the view of Raj Krishna?",
+     "passage": "For the Earth to be overpopulated, there needs to be insufficient food, water, and space for humans to live. Indian economist Raj Krishna estimates that India alone is capable of increasing crop yields to the point of providing the entire world’s food supply. The World Food Programme confirms that there is sufficient food grown to feed the world and there is the same amount of fresh water on the planet now as there was 10,000 years ago; it has simply been redistributed. So how is it possible that the number of people in the world is impacting on our planet?\n\nIt is not an increase in population that is a dire threat. It is an increase in consumption. Materialism and overconsumption are facts of life for everybody in the western world, as possessions reflect a person’s status in society and people strive to obtain happiness through owning the latest fashionable goods. Not only that, but waste is a widespread occurrence which has a huge impact on our resources. In addition, our current consumption is imbalanced, unsustainable, and estimated to be 30% higher than the Earth can regenerate. It is a sad truth that 80% of the world’s resources are currently used by just 20% of the world’s population, which means that a fifth of us use four-fifths of the world’s food and energy.",
+     "options": [
+      "India alone is not able to supply sufficient food for the world.",
+      "The crop yields can increase to the point of providing the world’s food supply.",
+      "In the future, the food will be less sufficient than water and space for humans.",
+      "The lack of water supply will be no more a problem in India than in the world."
+     ],
+     "answer": 2,
+     "key": "글에 라지 크리슈나는 인도만으로 작물 수확량을 늘려 전 세계의 식량을 공급할 수 있다고 추정한다고 나온다.",
+     "why": [
+      "① India alone is not able to supply sufficient food for the world. — 글은 인도가 '할 수 있다'고 말한다. 반대이다.",
+      "② The crop yields can increase to the point of providing the world’s food supply. — 글의 내용과 맞는다.",
+      "③ In the future, the food will be less sufficient than water and space for humans. — 식량이 물이나 공간보다 부족할 것이라는 말은 없다.",
+      "④ The lack of water supply will be no more a problem in India than in the world. — 물 부족에 대한 말은 이 문항과 관련이 없다."
+     ],
+     "trap": "Raj Krishna의 견해는 글의 첫 문단에 있다. 'India alone is capable of'라는 말을 그대로 찾으면 된다.",
+     "trans": "지구가 인구 과잉이 되려면 인간이 살기에 음식, 물, 공간이 부족해야 한다. 인도 경제학자 라지 크리슈나는 인도만으로 작물 수확량을 늘려 전 세계의 식량 공급을 감당할 수 있게 할 수 있다고 추정한다. 세계식량계획은 세계를 먹일 만큼 충분한 식량이 재배되고 있으며, 지구의 담수량도 1만 년 전과 지금이 같다고 확인한다. 다만 물이 다시 분배되었을 뿐이다. 그렇다면 어떻게 세계 인구 수가 우리 지구에 영향을 미칠 수 있을까?\n\n위협이 되는 것은 인구 증가가 아니다. 소비 증가이다. 물질주의와 과소비는 서양 세계의 모든 사람에게 삶의 현실이며, 소유물은 사회에서 한 사람의 지위를 보여주고, 사람들은 최신 유행 상품을 소유함으로써 행복을 얻으려고 애쓴다. 그뿐 아니라 낭비도 널리 퍼져 있어 우리 자원에 큰 영향을 미친다. 게다가 현재 우리의 소비는 불균형하고 지속 가능하지 않으며, 지구가 재생할 수 있는 양보다 30% 많을 것으로 추정된다. 슬픈 진실은 세계 자원의 80%가 현재 세계 인구의 20%만이 쓰고 있다는 것인데, 이는 우리 중 5분의 1이 세계 식량과 에너지의 5분의 4를 쓴다는 뜻이다.\n\n[문제] 라지 크리슈나의 견해에 대해 옳은 것은?"
+    },
+    {
+     "no": 38,
+     "points": 4,
+     "type": "내용 일치",
+     "stem": "According to the passage, which is true?",
+     "passage": "For the Earth to be overpopulated, there needs to be insufficient food, water, and space for humans to live. Indian economist Raj Krishna estimates that India alone is capable of increasing crop yields to the point of providing the entire world’s food supply. The World Food Programme confirms that there is sufficient food grown to feed the world and there is the same amount of fresh water on the planet now as there was 10,000 years ago; it has simply been redistributed. So how is it possible that the number of people in the world is impacting on our planet?\n\nIt is not an increase in population that is a dire threat. It is an increase in consumption. Materialism and overconsumption are facts of life for everybody in the western world, as possessions reflect a person’s status in society and people strive to obtain happiness through owning the latest fashionable goods. Not only that, but waste is a widespread occurrence which has a huge impact on our resources. In addition, our current consumption is imbalanced, unsustainable, and estimated to be 30% higher than the Earth can regenerate. It is a sad truth that 80% of the world’s resources are currently used by just 20% of the world’s population, which means that a fifth of us use four-fifths of the world’s food and energy.",
+     "options": [
+      "An increase in population is the most serious problem the world has in common.",
+      "Materialism is not a critical fact of life for everyone in the western world.",
+      "A fifth of the world’s population uses 80% of the world’s food and energy.",
+      "A desire to follow trends cannot be the measure of a person’s status and happiness."
+     ],
+     "answer": 3,
+     "key": "글 마지막에 세계 인구의 5분의 1이 세계 식량과 에너지의 5분의 4(80%)를 쓴다고 나온다.",
+     "why": [
+      "① An increase in population is the most serious problem the world has in common. — 글은 인구 증가가 아니라 소비 증가가 위협이라고 말한다. 반대이다.",
+      "② Materialism is not a critical fact of life for everyone in the western world. — 글은 물질주의가 서양 세계 모든 사람의 삶의 현실이라고 말한다. 반대이다.",
+      "③ A fifth of the world’s population uses 80% of the world’s food and energy. — 글의 마지막 문장과 맞는다.",
+      "④ A desire to follow trends cannot be the measure of a person’s status and happiness. — 글은 유행을 따르는 것이 지위와 행복의 척도가 된다고 말한다. 반대이다."
+     ],
+     "trap": "글의 핵심 문장(It is not an increase in population that is a dire threat. It is an increase in consumption.)을 확인하면 ①을 바로 거를 수 있다.",
+     "trans": "지구가 인구 과잉이 되려면 인간이 살기에 음식, 물, 공간이 부족해야 한다. 인도 경제학자 라지 크리슈나는 인도만으로 작물 수확량을 늘려 전 세계의 식량 공급을 감당할 수 있게 할 수 있다고 추정한다. 세계식량계획은 세계를 먹일 만큼 충분한 식량이 재배되고 있으며, 지구의 담수량도 1만 년 전과 지금이 같다고 확인한다. 다만 물이 다시 분배되었을 뿐이다. 그렇다면 어떻게 세계 인구 수가 우리 지구에 영향을 미칠 수 있을까?\n\n위협이 되는 것은 인구 증가가 아니다. 소비 증가이다. 물질주의와 과소비는 서양 세계의 모든 사람에게 삶의 현실이며, 소유물은 사회에서 한 사람의 지위를 보여주고, 사람들은 최신 유행 상품을 소유함으로써 행복을 얻으려고 애쓴다. 그뿐 아니라 낭비도 널리 퍼져 있어 우리 자원에 큰 영향을 미친다. 게다가 현재 우리의 소비는 불균형하고 지속 가능하지 않으며, 지구가 재생할 수 있는 양보다 30% 많을 것으로 추정된다. 슬픈 진실은 세계 자원의 80%가 현재 세계 인구의 20%만이 쓰고 있다는 것인데, 이는 우리 중 5분의 1이 세계 식량과 에너지의 5분의 4를 쓴다는 뜻이다.\n\n[문제] 글에 따르면, 옳은 것은?"
+    }
+   ]
+  },
+  {
+   "label": "독해 (39~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 39,
+     "points": 4,
+     "type": "순서 배열",
+     "stem": "Which is the most appropriate order for the sentence (A), (B), and (C)?",
+     "passage": "There are many factors to consider when exploring career options. Job setting, working with a specific group of people, geographic location, and earnings are just a few occupational characteristics that you may consider. Be open-minded. Consider occupations related to your initial interests. For example, you may be interested in health care, and certain qualities of nursing may appeal to you, such as patient care and frequent public contact. Exploring other health occupations that share these characteristics −including doctors, respiratory therapists, and emergency medical technicians−may stimulate your interest in a health field other than nursing.\n\nDon’t eliminate any occupation or industry before you learn more about it. Some occupations and industries invoke certain positive or negative images.\n\n(A) For some people, fashion designers produce a glamorous image, while production occupations in manufacturing industries bring to mind a less attractive image.\n\n(B) For example, the opportunity to travel makes a flight attendant’s job seem exciting, but the work is strenuous and tiring; flight attendants stand for long periods and must remain friendly when they are tired and passengers are unpleasant.\n\n(C) However, jobs often are not what they first appear to be, and misconceptions are common. Exciting jobs may have dull aspects, while less glamorous occupations may interest you once you learn about them.\n\nOn the other hand, many people consider automotive assembly work dirty and dull; however, production worker in the motor vehicle manufacturing industry are among the highest paid in the nation.",
+     "options": [
+      "(A) -- (C) -- (B)",
+      "(B) -- (C) -- (A)",
+      "(C) -- (A) -- (B)",
+      "(A) -- (B) -- (C)"
+     ],
+     "answer": 1,
+     "key": "(A)는 직업의 이미지(긍정적·부정적)를 소개하고, (C)는 '그러나 직업은 보이는 것과 다르다'고 전환하며, (B)는 그 예시(승무원)로 이어진다. (A)-(C)-(B)가 맞다.",
+     "why": [
+      "① (A) -- (C) -- (B) — (A) 이미지 소개 → (C) 그러나 다를 수 있다 → (B) 승무원 예시가 자연스럽다.",
+      "② (B) -- (C) -- (A) — 예시(B)가 먼저 오면 (C)의 However가 이어지지 않는다.",
+      "③ (C) -- (A) -- (B) — (C)의 However는 앞의 이미지 이야기가 있어야 한다. (C)가 먼저 올 수 없다.",
+      "④ (A) -- (B) -- (C) — (B)의 For example은 (C)의 '다를 수 있다'는 말의 예시이다. (B)가 (C)보다 먼저 올 수 없다."
+     ],
+     "trap": "(C)의 However와 (B)의 For example이 연결 고리이다. (C)가 (B)보다 앞에 와야 한다.",
+     "trans": "직업 선택을 탐색할 때 고려할 요소는 많다. 직장 환경, 함께 일할 특정 사람들, 지리적 위치, 수입은 고려할 수 있는 직업적 특성 중 몇 가지에 불과하다. 열린 마음을 가져라. 처음 관심 있는 일과 관련된 직업을 생각해 보라. 예를 들어, 건강 관리에 관심이 있고, 환자 돌봄이나 잦은 대중 접촉 같은 간호의 특정한 면이 끌릴 수 있다. 이런 특성을 공유하는 다른 보건 직업, 즉 의사, 호흡기 치료사, 응급 의료 기술자를 탐색하면 간호 외의 보건 분야에 관심이 생길 수 있다.\n\n어떤 직업이나 산업도 더 알아보기 전에는 배제하지 마라. 어떤 직업과 산업은 특정한 긍정적·부정적 이미지를 불러일으킨다.\n\n(A) 어떤 사람들에게 패션 디자이너는 화려한 이미지를 만들어내는 반면, 제조업의 생산직은 덜 매력적인 이미지를 떠올리게 한다.\n\n(B) 예를 들어, 여행 기회는 승무원의 일을 흥미로워 보이게 하지만, 그 일은 힘들고 피곤하다. 승무원은 오래 서 있고, 피곤할 때나 승객이 불쾌할 때도 친절해야 한다.\n\n(C) 그러나 직업은 흔히 처음 보이는 것과 다르며, 오해가 흔하다. 흥미로운 직업은 지루한 면이 있을 수 있고, 덜 화려한 직업은 일단 알게 되면 흥미로울 수 있다.\n\n반면, 많은 사람은 자동차 조립 일을 더럽고 지루하다고 생각한다. 그러나 자동차 제조업의 생산직 근로자는 국내에서 가장 높은 임금을 받는 편에 속한다.\n\n[문제] 문장 (A), (B), (C)의 가장 알맞은 순서는?"
+    },
+    {
+     "no": 40,
+     "points": 4,
+     "type": "주제",
+     "stem": "Which is the main idea of the passage?",
+     "passage": "There are many factors to consider when exploring career options. Job setting, working with a specific group of people, geographic location, and earnings are just a few occupational characteristics that you may consider. Be open-minded. Consider occupations related to your initial interests. For example, you may be interested in health care, and certain qualities of nursing may appeal to you, such as patient care and frequent public contact. Exploring other health occupations that share these characteristics −including doctors, respiratory therapists, and emergency medical technicians−may stimulate your interest in a health field other than nursing.\n\nDon’t eliminate any occupation or industry before you learn more about it. Some occupations and industries invoke certain positive or negative images.\n\n(A) For some people, fashion designers produce a glamorous image, while production occupations in manufacturing industries bring to mind a less attractive image.\n\n(B) For example, the opportunity to travel makes a flight attendant’s job seem exciting, but the work is strenuous and tiring; flight attendants stand for long periods and must remain friendly when they are tired and passengers are unpleasant.\n\n(C) However, jobs often are not what they first appear to be, and misconceptions are common. Exciting jobs may have dull aspects, while less glamorous occupations may interest you once you learn about them.\n\nOn the other hand, many people consider automotive assembly work dirty and dull; however, production worker in the motor vehicle manufacturing industry are among the highest paid in the nation.",
+     "options": [
+      "When hunting jobs, earnings should be considered earlier than interests.",
+      "Understanding working conditions in detail is the essential part of job-searching.",
+      "When exploring career options, consider payment and people who work together.",
+      "When choosing an occupation, you should take into account its various aspects."
+     ],
+     "answer": 4,
+     "key": "글은 직업 선택 때 환경, 사람, 위치, 수입 등 여러 측면을 고려하고, 겉모습만 보고 판단하지 말라고 말한다.",
+     "why": [
+      "① When hunting jobs, earnings should be considered earlier than interests. — 수입을 관심보다 먼저 고려하라는 말은 없다.",
+      "② Understanding working conditions in detail is the essential part of job-searching. — 근무 조건을 자세히 아는 것이 전부는 아니다. 여러 측면을 보라는 것이 글의 내용이다.",
+      "③ When exploring career options, consider payment and people who work together. — 수입과 동료만 고려하라는 말이 아니다. 여러 측면 중 일부일 뿐이다.",
+      "④ When choosing an occupation, you should take into account its various aspects. — 여러 요소를 고려하라는 글의 전체 내용과 맞는다."
+     ],
+     "trap": "글은 여러 측면을 두루 보라는 것이 주제이다. 한 가지 요소만 강조하는 선지는 틀렸다.",
+     "trans": "직업 선택을 탐색할 때 고려할 요소는 많다. 직장 환경, 함께 일할 특정 사람들, 지리적 위치, 수입은 고려할 수 있는 직업적 특성 중 몇 가지에 불과하다. 열린 마음을 가져라. 처음 관심 있는 일과 관련된 직업을 생각해 보라. 예를 들어, 건강 관리에 관심이 있고, 환자 돌봄이나 잦은 대중 접촉 같은 간호의 특정한 면이 끌릴 수 있다. 이런 특성을 공유하는 다른 보건 직업, 즉 의사, 호흡기 치료사, 응급 의료 기술자를 탐색하면 간호 외의 보건 분야에 관심이 생길 수 있다.\n\n어떤 직업이나 산업도 더 알아보기 전에는 배제하지 마라. 어떤 직업과 산업은 특정한 긍정적·부정적 이미지를 불러일으킨다.\n\n(A) 어떤 사람들에게 패션 디자이너는 화려한 이미지를 만들어내는 반면, 제조업의 생산직은 덜 매력적인 이미지를 떠올리게 한다.\n\n(B) 예를 들어, 여행 기회는 승무원의 일을 흥미로워 보이게 하지만, 그 일은 힘들고 피곤하다. 승무원은 오래 서 있고, 피곤할 때나 승객이 불쾌할 때도 친절해야 한다.\n\n(C) 그러나 직업은 흔히 처음 보이는 것과 다르며, 오해가 흔하다. 흥미로운 직업은 지루한 면이 있을 수 있고, 덜 화려한 직업은 일단 알게 되면 흥미로울 수 있다.\n\n반면, 많은 사람은 자동차 조립 일을 더럽고 지루하다고 생각한다. 그러나 자동차 제조업의 생산직 근로자는 국내에서 가장 높은 임금을 받는 편에 속한다.\n\n[문제] 이 글의 중심 생각은?"
+    }
+   ]
+  }
+ ]
+}
