@@ -1484,13 +1484,24 @@ function otherMeansHtml(entry, skip) {
   var ms = (entry && entry.ms) || [];
   return meanRowsHtml(ms.filter(function (m, i) { return m && !(skip != null && i === skip); }));
 }
+/* 배경지식 28 단어의 '설명' — 뜻을 되풀이하지 않고, 그 개념이 실제로 무엇인지 풀어 주는 칸이에요.
+ * bgDesc가 있는 단어에서만 나오고, 일반 단어에는 이 칸이 생기지 않아요. */
+function bgDescHtml(entry) {
+  if (!entry || !entry.bgDesc || !isBgWord(entry)) return '';
+  return '<div class="bgdesc">'
+    + '<div class="bgdesc-head"><span class="bgdesc-badge">설명</span>'
+    + '<span class="bgdesc-topic">' + esc(bgTopicTitle(entry.bg)) + '</span></div>'
+    + '<p class="bgdesc-body">' + esc(entry.bgDesc) + '</p>'
+    + '</div>';
+}
 /* 어원·파생어·연상·예문 — 정답 확인할 때 함께 보여 줘요 */
 function detailsHtml(entry, opts) {
   opts = opts || {};
   /* 대표 뜻 바로 아래에 다른 뜻을 먼저 (숨은 뜻을 놓치지 않게) */
   var otherRows = opts.otherRows != null ? opts.otherRows : otherMeansHtml(entry, opts.skipMean);
   var rows = otherRows;
-  if (isBgWord(entry)) rows += infoRow('배경지식 주제', esc(bgTopicTitle(entry.bg)));
+  /* 배경지식 주제는 아래 '설명' 칸 머리에 이미 나오므로, 그 칸이 있으면 줄을 따로 두지 않아요 */
+  if (isBgWord(entry) && !entry.bgDesc) rows += infoRow('배경지식 주제', esc(bgTopicTitle(entry.bg)));
   if (entry.tip) rows += infoRow('어원', esc(entry.tip));
   if (entry.der) rows += infoRow('파생어', esc(entry.der));
   if (entry.assoc) rows += infoRow('연상', esc(entry.assoc));
@@ -1498,8 +1509,10 @@ function detailsHtml(entry, opts) {
     rows += infoRow('예문', '<span class="en">' + esc(entry.ex) + '</span>'
       + (entry.ko ? '<span class="sub">' + esc(entry.ko) + '</span>' : ''));
   }
-  if (!rows) return '';
-  return '<div class="info' + (otherRows ? ' othermean-box' : '') + '">' + rows + '</div>';
+  var descBox = bgDescHtml(entry);
+  var infoBox = rows ? '<div class="info' + (otherRows ? ' othermean-box' : '') + '">' + rows + '</div>' : '';
+  if (!descBox && !infoBox) return '';
+  return descBox + infoBox;
 }
 function leechBoxHtml(entry, key) {
   var p = state.prog[key];
@@ -1913,6 +1926,7 @@ function answerConfDrill(i) {
   lines += '</div>';
   var om = otherMeansHtml(correctEntry);
   if (om) lines += '<div class="info othermean-box">' + om + '</div>';
+  lines += bgDescHtml(correctEntry);
   var answerText = '‘' + esc(correctWord) + '’ · ' + esc(correctEntry ? correctEntry.mean : '');
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerText, lines);
@@ -2288,6 +2302,7 @@ function answerPrefixQuiz(i) {
   var pEntry = BY_WORD[String(q.target.w).toLowerCase()];
   var om = otherMeansHtml(pEntry);
   if (om) lines += '<div class="info othermean-box">' + om + '</div>';
+  lines += bgDescHtml(pEntry);
   var fb = el('fb');
   if (fb) fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', '‘' + esc(q.target.w) + '’ · ' + esc(q.target.mean), lines);
   revealFeedback();
