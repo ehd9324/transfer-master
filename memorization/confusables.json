@@ -964,5 +964,545 @@
         "ko": "그녀는 편지를 들고 있는 동안 손이 떨렸다."
       }
     }
+  },
+  {
+    "id": "conf-045",
+    "words": [
+      "literally",
+      "literary",
+      "literal",
+      "literate"
+    ],
+    "diff": {
+      "literally": "문자 그대로 — 비유가 아니라 실제로 그렇게",
+      "literary": "문학의 — 소설·시 같은 문학 작품에 관한",
+      "literal": "문자 그대로의 — 비유를 벗어난 글자 뜻",
+      "literate": "읽고 쓸 줄 아는 — 글을 해독할 수 있는"
+    },
+    "drill": {
+      "literally": {
+        "en": "I was ___ shaking with fear.",
+        "ko": "나는 무서워서 정말로 몸이 떨리고 있었다."
+      },
+      "literary": {
+        "en": "She won a major ___ award for her novel.",
+        "ko": "그녀는 소설로 큰 문학상을 받았다."
+      },
+      "literal": {
+        "en": "The ___ meaning of the phrase differs from its idiom.",
+        "ko": "그 표현의 문자 그대로의 뜻은 관용구와 다르다."
+      },
+      "literate": {
+        "en": "About 98 percent of adults are ___ in this country.",
+        "ko": "이 나라 성인의 약 98퍼센트가 읽고 쓸 줄 안다."
+      }
+    }
+  },
+  {
+    "id": "conf-046",
+    "words": [
+      "respectable",
+      "respectful",
+      "respective"
+    ],
+    "diff": {
+      "respectable": "존경할 만한 — 사회적으로 괜찮은, 훌륭한",
+      "respectful": "공손한 — 남을 존중하는 태도",
+      "respective": "각각의 — 저마다 해당하는"
+    },
+    "drill": {
+      "respectable": {
+        "en": "He comes from a ___ family.",
+        "ko": "그는 존경할 만한 가정 출신이다."
+      },
+      "respectful": {
+        "en": "Students should be ___ toward their teachers.",
+        "ko": "학생들은 선생님께 공손해야 한다."
+      },
+      "respective": {
+        "en": "After the meeting, they returned to their ___ offices.",
+        "ko": "회의가 끝난 뒤 그들은 각자의 사무실로 돌아갔다."
+      }
+    }
+  },
+  {
+    "id": "conf-047",
+    "words": [
+      "economic",
+      "economical"
+    ],
+    "diff": {
+      "economic": "경제의 — 경제 체제·국가 살림에 관한",
+      "economical": "절약하는 — 돈과 자원을 아끼는"
+    },
+    "drill": {
+      "economic": {
+        "en": "The country is facing a serious ___ crisis.",
+        "ko": "그 나라는 심각한 경제 위기에 직면해 있다."
+      },
+      "economical": {
+        "en": "This car is very ___ on fuel.",
+        "ko": "이 차는 연료를 아주 적게 쓴다."
+      }
+    }
+  },
+  {
+    "id": "conf-048",
+    "words": [
+      "historic",
+      "historical"
+    ],
+    "diff": {
+      "historic": "역사적인 — 역사에 남을 만큼 중요한",
+      "historical": "역사의 — 과거 기록·연구에 관한"
+    },
+    "drill": {
+      "historic": {
+        "en": "The treaty was a ___ moment for both nations.",
+        "ko": "그 조약은 양국에 역사적인 순간이었다."
+      },
+      "historical": {
+        "en": "She is writing a ___ novel set in the 18th century.",
+        "ko": "그녀는 18세기를 배경으로 한 역사 소설을 쓰고 있다."
+      }
+    }
+  },
+  {
+    "id": "conf-049",
+    "words": [
+      "industrial",
+      "industrious"
+    ],
+    "diff": {
+      "industrial": "산업의 — 공장·제조업에 관한",
+      "industrious": "근면한 — 부지런히 일하는"
+    },
+    "drill": {
+      "industrial": {
+        "en": "The city grew around its ___ zone.",
+        "ko": "그 도시는 산업 지대를 중심으로 성장했다."
+      },
+      "industrious": {
+        "en": "She is an ___ student who never wastes time.",
+        "ko": "그녀는 시간을 낭비하지 않는 근면한 학생이다."
+      }
+    }
+  },
+  {
+    "id": "conf-050",
+    "words": [
+      "beneficial",
+      "beneficent"
+    ],
+    "diff": {
+      "beneficial": "유익한 — 이로움을 주는",
+      "beneficent": "자선적인 — 선행을 베푸는"
+    },
+    "drill": {
+      "beneficial": {
+        "en": "Regular exercise is ___ to your health.",
+        "ko": "규칙적인 운동은 건강에 유익하다."
+      },
+      "beneficent": {
+        "en": "A ___ donor paid for the new library.",
+        "ko": "자선심 많은 기부자가 새 도서관 비용을 댔다."
+      }
+    }
+  },
+  {
+    "id": "conf-051",
+    "words": [
+      "credible",
+      "credulous"
+    ],
+    "diff": {
+      "credible": "믿을 만한 — 근거가 있어 믿어지는",
+      "credulous": "잘 속는 — 무엇이든 쉽게 믿는"
+    },
+    "drill": {
+      "credible": {
+        "en": "The witness gave a ___ account of the accident.",
+        "ko": "그 목격자는 사고에 대해 믿을 만한 진술을 했다."
+      },
+      "credulous": {
+        "en": "___ shoppers believe every advertisement they see.",
+        "ko": "잘 속는 소비자들은 보는 광고를 다 믿는다."
+      }
+    }
+  },
+  {
+    "id": "conf-052",
+    "words": [
+      "eligible",
+      "illegible"
+    ],
+    "diff": {
+      "eligible": "자격이 있는 — 조건을 갖춘",
+      "illegible": "읽기 어려운 — 글씨가 알아볼 수 없는"
+    },
+    "drill": {
+      "eligible": {
+        "en": "Only students with a GPA above 3.5 are ___ for the scholarship.",
+        "ko": "평점 3.5 이상인 학생만 장학금을 받을 자격이 있다."
+      },
+      "illegible": {
+        "en": "His handwriting is almost ___.",
+        "ko": "그의 글씨는 거의 알아볼 수 없다."
+      }
+    }
+  },
+  {
+    "id": "conf-053",
+    "words": [
+      "statue",
+      "statute",
+      "stature"
+    ],
+    "diff": {
+      "statue": "조각상 — 사람·동물을 새겨 세운 것",
+      "statute": "법령 — 법으로 정한 규칙",
+      "stature": "키·명성 — 서 있는 몸의 높이, 사회적 높이"
+    },
+    "drill": {
+      "statue": {
+        "en": "A bronze ___ of the king stands in the square.",
+        "ko": "광장에 왕의 청동 조각상이 서 있다."
+      },
+      "statute": {
+        "en": "The new ___ limits the use of fireworks.",
+        "ko": "새 법령은 불꽃놀이 사용을 제한한다."
+      },
+      "stature": {
+        "en": "She is small in ___ but a giant in her field.",
+        "ko": "그녀는 키는 작지만 그 분야에서는 거인이다."
+      }
+    }
+  },
+  {
+    "id": "conf-054",
+    "words": [
+      "altitude",
+      "attitude",
+      "aptitude"
+    ],
+    "diff": {
+      "altitude": "고도 — 땅에서부터의 높이",
+      "attitude": "태도 — 마음가짐",
+      "aptitude": "적성 — 어떤 일에 맞는 재능"
+    },
+    "drill": {
+      "altitude": {
+        "en": "The plane climbed to an ___ of 10,000 meters.",
+        "ko": "비행기는 고도 1만 미터까지 올라갔다."
+      },
+      "attitude": {
+        "en": "His ___ toward criticism is surprisingly open.",
+        "ko": "비판에 대한 그의 태도는 놀랍게도 열려 있다."
+      },
+      "aptitude": {
+        "en": "She showed an early ___ for mathematics.",
+        "ko": "그녀는 어릴 때부터 수학에 적성을 보였다."
+      }
+    }
+  },
+  {
+    "id": "conf-055",
+    "words": [
+      "complement",
+      "supplement"
+    ],
+    "diff": {
+      "complement": "보완하다 — 서로 채워 완전하게 하는",
+      "supplement": "보충하다 — 모자란 것을 더하는"
+    },
+    "drill": {
+      "complement": {
+        "en": "The wine ___ the meal perfectly.",
+        "ko": "그 포도주는 음식과 완벽하게 어울렸다."
+      },
+      "supplement": {
+        "en": "She takes vitamins to ___ her diet.",
+        "ko": "그녀는 식사에 모자란 영양을 보충하려고 비타민을 먹는다."
+      }
+    }
+  },
+  {
+    "id": "conf-056",
+    "words": [
+      "conscience",
+      "conscious"
+    ],
+    "diff": {
+      "conscience": "양심 — 옳고 그름을 아는 마음",
+      "conscious": "의식하는 — 깨어 있거나 알고 있는"
+    },
+    "drill": {
+      "conscience": {
+        "en": "His ___ would not let him lie.",
+        "ko": "그의 양심이 거짓말을 허락하지 않았다."
+      },
+      "conscious": {
+        "en": "She was ___ of the risks but went ahead.",
+        "ko": "그녀는 위험을 의식하고 있었지만 밀고 나갔다."
+      }
+    }
+  },
+  {
+    "id": "conf-057",
+    "words": [
+      "comprehensive",
+      "comprehensible"
+    ],
+    "diff": {
+      "comprehensive": "포괄적인 — 넓게 다 담은",
+      "comprehensible": "이해할 수 있는 — 뜻이 잡히는"
+    },
+    "drill": {
+      "comprehensive": {
+        "en": "The report gives a ___ review of the industry.",
+        "ko": "그 보고서는 산업 전반을 포괄적으로 검토한다."
+      },
+      "comprehensible": {
+        "en": "Please explain it in ___ terms.",
+        "ko": "이해할 수 있는 말로 설명해 주세요."
+      }
+    }
+  },
+  {
+    "id": "conf-058",
+    "words": [
+      "imaginary",
+      "imaginative",
+      "imaginable"
+    ],
+    "diff": {
+      "imaginary": "상상의 — 실제로 없는",
+      "imaginative": "상상력이 풍부한 — 기발한 생각을 하는",
+      "imaginable": "상상할 수 있는 — 생각해 낼 수 있는"
+    },
+    "drill": {
+      "imaginary": {
+        "en": "The child has an ___ friend.",
+        "ko": "그 아이에게는 상상 속 친구가 있다."
+      },
+      "imaginative": {
+        "en": "She wrote an ___ story about a talking moon.",
+        "ko": "그녀는 말하는 달에 관한 상상력 넘치는 이야기를 썼다."
+      },
+      "imaginable": {
+        "en": "They tried every ___ way to fix it.",
+        "ko": "그들은 고칠 수 있는 온갖 방법을 다 시도했다."
+      }
+    }
+  },
+  {
+    "id": "conf-059",
+    "words": [
+      "negligent",
+      "negligible"
+    ],
+    "diff": {
+      "negligent": "태만한 — 주의를 게을리한",
+      "negligible": "무시할 만한 — 거의 없는"
+    },
+    "drill": {
+      "negligent": {
+        "en": "The driver was found ___ in the accident.",
+        "ko": "그 운전자는 사고에서 과실이 있는 것으로 밝혀졌다."
+      },
+      "negligible": {
+        "en": "The difference in price is ___.",
+        "ko": "가격 차이는 무시할 만하다."
+      }
+    }
+  },
+  {
+    "id": "conf-060",
+    "words": [
+      "considerable",
+      "considerate"
+    ],
+    "diff": {
+      "considerable": "상당한 — 꽤 많은",
+      "considerate": "사려 깊은 — 남을 배려하는"
+    },
+    "drill": {
+      "considerable": {
+        "en": "They spent a ___ amount of money on the trip.",
+        "ko": "그들은 여행에 상당한 금액을 썼다."
+      },
+      "considerate": {
+        "en": "It was ___ of him to save us seats.",
+        "ko": "우리 자리를 맡아 두다니 그는 배려심이 깊었다."
+      }
+    }
+  },
+  {
+    "id": "conf-061",
+    "words": [
+      "appreciable",
+      "appreciative"
+    ],
+    "diff": {
+      "appreciable": "상당한 — 알아볼 만큼 뚜렷한",
+      "appreciative": "고마워하는 — 마음을 알아주는"
+    },
+    "drill": {
+      "appreciable": {
+        "en": "There was an ___ improvement in her grades.",
+        "ko": "그녀의 성적에 상당한 향상이 있었다."
+      },
+      "appreciative": {
+        "en": "The teacher was ___ of our efforts.",
+        "ko": "선생님은 우리의 노력을 고마워하셨다."
+      }
+    }
+  },
+  {
+    "id": "conf-062",
+    "words": [
+      "exhaustive",
+      "exhausted"
+    ],
+    "diff": {
+      "exhaustive": "철저한 — 하나도 빠짐없이 다룬",
+      "exhausted": "기진맥진한 — 기운이 다 빠진"
+    },
+    "drill": {
+      "exhaustive": {
+        "en": "They made an ___ list of all the problems.",
+        "ko": "그들은 모든 문제를 빠짐없이 적은 목록을 만들었다."
+      },
+      "exhausted": {
+        "en": "After the marathon, she was completely ___.",
+        "ko": "마라톤이 끝난 뒤 그녀는 완전히 지쳐 있었다."
+      }
+    }
+  },
+  {
+    "id": "conf-063",
+    "words": [
+      "successive",
+      "successful"
+    ],
+    "diff": {
+      "successive": "연속적인 — 잇따라 이어지는",
+      "successful": "성공한 — 원하는 결과를 낸"
+    },
+    "drill": {
+      "successive": {
+        "en": "The team won three ___ games.",
+        "ko": "그 팀은 세 경기를 연속으로 이겼다."
+      },
+      "successful": {
+        "en": "Her first business was very ___.",
+        "ko": "그녀의 첫 사업은 아주 성공적이었다."
+      }
+    }
+  },
+  {
+    "id": "conf-064",
+    "words": [
+      "momentous",
+      "momentary"
+    ],
+    "diff": {
+      "momentous": "중대한 — 역사에 남을 만큼 중요한",
+      "momentary": "순간적인 — 한순간만 이어지는"
+    },
+    "drill": {
+      "momentous": {
+        "en": "The decision was ___ for the whole company.",
+        "ko": "그 결정은 회사 전체에 중대했다."
+      },
+      "momentary": {
+        "en": "There was a ___ silence before she answered.",
+        "ko": "그녀가 대답하기 전 잠깐의 침묵이 있었다."
+      }
+    }
+  },
+  {
+    "id": "conf-065",
+    "words": [
+      "comparable",
+      "comparative"
+    ],
+    "diff": {
+      "comparable": "비슷한 — 견줄 만한",
+      "comparative": "비교의·상대적인 — 견주어 따지는"
+    },
+    "drill": {
+      "comparable": {
+        "en": "Their salaries are ___ to ours.",
+        "ko": "그들의 급여는 우리와 비슷하다."
+      },
+      "comparative": {
+        "en": "The study offers a ___ analysis of both systems.",
+        "ko": "그 연구는 두 체계를 비교 분석한다."
+      }
+    }
+  },
+  {
+    "id": "conf-066",
+    "words": [
+      "favorite",
+      "favorable"
+    ],
+    "diff": {
+      "favorite": "가장 좋아하는 — 마음이 가는",
+      "favorable": "호의적인·유리한 — 내 편으로 기우는"
+    },
+    "drill": {
+      "favorite": {
+        "en": "This is my ___ song of all time.",
+        "ko": "이것은 내가 가장 좋아하는 노래다."
+      },
+      "favorable": {
+        "en": "The conditions were ___ for a picnic.",
+        "ko": "소풍 가기에 조건이 좋았다."
+      }
+    }
+  },
+  {
+    "id": "conf-067",
+    "words": [
+      "memorable",
+      "memorial"
+    ],
+    "diff": {
+      "memorable": "기억할 만한 — 오래 남는",
+      "memorial": "추모의·기념물 — 죽은 이를 기리는"
+    },
+    "drill": {
+      "memorable": {
+        "en": "It was a ___ trip for the whole family.",
+        "ko": "온 가족에게 기억에 남는 여행이었다."
+      },
+      "memorial": {
+        "en": "A ___ was built for the soldiers.",
+        "ko": "군인들을 기리는 기념비가 세워졌다."
+      }
+    }
+  },
+  {
+    "id": "conf-068",
+    "words": [
+      "regrettable",
+      "regretful"
+    ],
+    "diff": {
+      "regrettable": "유감스러운 — 안타까운 일",
+      "regretful": "후회하는 — 뉘우치는 마음"
+    },
+    "drill": {
+      "regrettable": {
+        "en": "It is ___ that so few people attended.",
+        "ko": "참석자가 너무 적은 것은 유감스러운 일이다."
+      },
+      "regretful": {
+        "en": "He sent a ___ letter apologizing for the delay.",
+        "ko": "그는 지연을 사과하는 후회의 편지를 보냈다."
+      }
+    }
   }
 ]
