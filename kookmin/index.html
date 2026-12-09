@@ -393,6 +393,16 @@ function fmt(s) {
   t = t.replace(/\[([1-4])\]/g, function (m, n) { return '<i class="mk">' + CIRC[+n - 1] + '</i>'; });
   return t;
 }
+function plainText(s) {
+  if (s == null) return '';
+  return String(s).replace(/\[u\]|\[\/u\]/g, '')
+    .replace(/\[([1-4])\]/g, function (m, n) { return CIRC[+n - 1]; })
+    .replace(/\*\*([^*]+)\*\*/g, '$1');
+}
+function shortStem(q) {
+  var t = plainText(q.stem);
+  return esc(t.length > 60 ? t.slice(0, 60) + '…' : t);
+}
 function paras(s) {
   if (!s) return '';
   return String(s).split(/\n+/).filter(function (p) { return p.trim(); })
@@ -589,10 +599,16 @@ function pauseExam() {
   S.status = 'paused'; S.endAt = null;
   stopTick(); save(); renderExam();
 }
+var submitArmed = false, submitArmAt = 0;
 function submitExam(auto) {
   var un = TOTAL - answeredN();
   if (!auto && un > 0) {
-    if (!confirm('아직 ' + un + '문항이 비어 있습니다. 그래도 제출할까요?')) return;
+    if (!submitArmed || Date.now() - submitArmAt > 8000) {
+      submitArmed = true; submitArmAt = Date.now();
+      toast('아직 ' + un + '문항이 비어 있어요. 제출하려면 채점하기를 한 번 더 눌러주세요', 3600);
+      return;
+    }
+    submitArmed = false;
   }
   stopTick();
   S.status = 'done';
@@ -756,7 +772,7 @@ function renderResult() {
       var mine = S.answers[q.q];
       var ok = mine === q.answer;
       review += '<details class="revcard"><summary><span class="qno">' + q.q + '</span>' +
-        '<span style="flex:1;min-width:0">' + esc(q.stem.length > 60 ? q.stem.slice(0, 60) + '…' : q.stem) + '</span>' +
+        '<span style="flex:1;min-width:0">' + shortStem(q) + '</span>' +
         '<span class="badge ' + (mine == null ? 'grey' : (ok ? 'ok' : 'bad')) + '">' + (mine == null ? '미응답' : (ok ? '정답' : '오답')) + '</span>' +
         '<span class="tiny muted">' + (ok ? pts(q.points) : '0점') + '</span></summary>' +
         '<div class="revbody">' + qcardHTML(u, q, 'review') + '</div></details>';
@@ -786,6 +802,7 @@ document.addEventListener('click', function (e) {
       var q = +t.dataset.q, o = +t.dataset.o;
       if (S.status === 'running') {
         S.answers[q] = o;
+        submitArmed = false;
         save();
         var card = t.closest('.qcard');
         $$('.opt', card).forEach(function (b) { b.classList.toggle('sel', +b.dataset.o === o); });
