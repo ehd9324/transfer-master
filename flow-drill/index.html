@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>문장 삽입 · 문맥 부적절 집중 드릴</title>
+<meta name="description" content="편입 영어 독해의 두 유형 — 문장 삽입과 문맥 부적절만 45문항으로 반복하는 꼬리물기 드릴.">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#fbfbfd; --card:#ffffff; --card-2:#f5f6f8;
+  --text:#16181b; --text-2:#3d434b; --muted:#737b86;
+  --line:#e6e8ec; --line-2:#eef0f3;
+  --accent:#3182f6; --accent-soft:#eaf1fe;
+  --ok:#0f9f6e; --ok-soft:#e8f7f1;
+  --bad:#e5484d; --bad-soft:#fdecec;
+  --chip:#f2f4f7;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.04);
+  --serif:Georgia,'Times New Roman',Times,serif;
+  --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+  --r:16px;
+}
+[data-theme="dark"]{
+  --bg:#0d0f12; --card:#15181c; --card-2:#1b1f24;
+  --text:#e8eaed; --text-2:#c3c8cf; --muted:#8f979f;
+  --line:#24282d; --line-2:#1e2227;
+  --accent:#6ea3ff; --accent-soft:#182335;
+  --ok:#4ed3a4; --ok-soft:#12251f;
+  --bad:#ff7b7f; --bad-soft:#2a1618;
+  --chip:#1d2126;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 30px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--text); font-family:var(--sans);
+  font-size:16px; line-height:1.6; letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+button{font-family:inherit; color:inherit}
+.wrap{max-width:720px; margin:0 auto; padding:0 18px}
+
+/* ---------- header ---------- */
+.top{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; padding:26px 0 14px}
+.brand{display:flex; align-items:center; gap:12px; min-width:0}
+.mark{
+  font-size:11px; font-weight:700; letter-spacing:.16em; color:var(--accent);
+  border:1px solid var(--accent); border-radius:8px; padding:5px 7px 4px; line-height:1;
+  flex:none;
+}
+.titles{min-width:0}
+h1{margin:0; font-size:19px; font-weight:700; letter-spacing:-.02em; line-height:1.35; white-space:nowrap}
+.sub{margin:3px 0 0; font-size:12.5px; color:var(--muted); letter-spacing:0; white-space:nowrap}
+.tools{display:flex; align-items:center; gap:10px; flex:none}
+.stat{text-align:right; font-size:12px; color:var(--muted); line-height:1.35}
+.stat b{display:block; color:var(--text); font-size:13.5px; font-weight:600; font-variant-numeric:tabular-nums}
+.iconbtn{
+  width:38px; height:38px; border-radius:11px; border:1px solid var(--line);
+  background:var(--card); display:grid; place-items:center; cursor:pointer;
+  transition:background .15s, border-color .15s;
+}
+.iconbtn:hover{background:var(--card-2)}
+.iconbtn svg{width:18px; height:18px; stroke:var(--text-2); fill:none; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+
+/* ---------- tabs ---------- */
+.tabs{
+  position:sticky; top:0; z-index:5;
+  display:flex; flex-wrap:wrap; gap:6px; scrollbar-width:none;
+  padding:10px 0; margin:0; background:color-mix(in srgb, var(--bg) 96%, transparent);
+  backdrop-filter:saturate(180%) blur(12px);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line-2);
+}
+.tab{
+  flex:none; border:1px solid transparent; background:transparent; color:var(--muted);
+  font-size:13.5px; font-weight:600; padding:8px 13px; border-radius:10px; cursor:pointer;
+  white-space:nowrap; display:inline-flex; align-items:center; gap:6px;
+  transition:background .15s, color .15s, border-color .15s;
+}
+.tab .n{font-size:11.5px; font-weight:600; color:var(--muted); font-variant-numeric:tabular-nums}
+.tab:hover{background:var(--chip); color:var(--text-2)}
+.tab[aria-selected="true"]{background:var(--text); color:var(--bg); border-color:var(--text)}
+.tab[aria-selected="true"] .n{color:color-mix(in srgb, var(--bg) 70%, var(--text))}
+.tab .dot{width:5px; height:5px; border-radius:50%; background:var(--bad); display:none}
+.tab.haswrong .dot{display:block}
+
+/* ---------- progress ---------- */
+.pbar{height:2px; background:var(--line-2); border-radius:2px; margin:14px 0 0; overflow:hidden}
+.pbar i{display:block; height:100%; width:0; background:var(--accent); border-radius:2px; transition:width .25s ease}
+
+/* ---------- card ---------- */
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  box-shadow:var(--shadow); padding:20px 20px 22px; margin:16px 0 0;
+}
+.qmeta{display:flex; align-items:center; gap:7px; flex-wrap:wrap; margin-bottom:14px}
+.tag{
+  font-size:11.5px; font-weight:600; color:var(--text-2); background:var(--chip);
+  border-radius:7px; padding:4px 8px; letter-spacing:0; white-space:nowrap;
+}
+.tag.type{color:var(--accent); background:var(--accent-soft)}
+.qidx{margin-left:auto; font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap}
+.instr{margin:0 0 14px; font-size:13.5px; color:var(--muted); line-height:1.5}
+.instr .en{display:block; font-family:var(--serif); font-size:12.5px; color:var(--muted); opacity:.85; margin-top:2px; letter-spacing:0}
+
+/* sentence box (삽입) */
+.sbox{
+  border:1px solid var(--line); background:var(--card-2); border-radius:12px;
+  padding:14px 16px; margin:0 0 18px;
+}
+.sbox .lbl{font-size:11px; font-weight:700; letter-spacing:.1em; color:var(--muted); text-transform:uppercase}
+.sbox p{
+  margin:7px 0 0; font-family:var(--serif); color:var(--text);
+  font-size:17px; line-height:1.62; letter-spacing:0;
+  word-break:normal; overflow-wrap:normal; hyphens:none;
+}
+
+/* passage */
+.passage{font-family:var(--serif); color:var(--text); letter-spacing:0}
+.passage p{
+  margin:0 0 14px; font-size:17.5px; line-height:1.78;
+  word-break:normal; overflow-wrap:normal; hyphens:none;
+}
+.passage p:last-child{margin-bottom:0}
+.passage .fn{
+  font-family:var(--sans); font-size:12.5px; line-height:1.5; color:var(--muted);
+  margin:-6px 0 10px;
+}
+.passage em{font-style:italic}
+
+.mk{
+  display:inline-block; font-family:var(--sans); font-size:11.5px; font-weight:700;
+  letter-spacing:.02em; color:var(--text-2); background:var(--chip);
+  border-radius:6px; padding:1px 5px; margin:0 2px; vertical-align:1px;
+  white-space:nowrap; transition:background .2s, color .2s;
+}
+.mk.hit{background:var(--accent); color:#fff}
+[data-theme="dark"] .mk.hit{color:#0d0f12}
+.seg{transition:background .2s}
+.seg.hit{background:var(--accent-soft); box-shadow:0 0 0 3px var(--accent-soft); border-radius:3px}
+.insline{
+  display:block; margin:10px 0 10px; padding:10px 12px; border-left:3px solid var(--accent);
+  background:var(--accent-soft); border-radius:0 8px 8px 0;
+  font-size:16.5px; line-height:1.6; color:var(--text);
+}
+.insline b{font-family:var(--sans); font-size:10.5px; font-weight:700; letter-spacing:.1em; color:var(--accent); display:block; margin-bottom:3px}
+
+/* options */
+.opts{display:grid; gap:8px; grid-auto-flow:column; grid-auto-columns:1fr; margin:20px 0 0}
+.opt{
+  position:relative; border:1px solid var(--line); background:var(--card); border-radius:12px;
+  min-height:58px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+  cursor:pointer; padding:8px 4px;
+  transition:border-color .14s, background .14s, transform .1s;
+}
+.opt .k{font-family:var(--sans); font-size:15px; font-weight:700; letter-spacing:.02em}
+.opt .i{font-size:10.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.opt:hover:not(:disabled){border-color:var(--text-2); background:var(--card-2)}
+.opt:active:not(:disabled){transform:scale(.985)}
+.opt:disabled{cursor:default}
+.opt.pick{border-color:var(--bad); background:var(--bad-soft)}
+.opt.pick .k{color:var(--bad)}
+.opt.correct{border-color:var(--ok); background:var(--ok-soft)}
+.opt.correct .k{color:var(--ok)}
+.opt.pick.correct{border-color:var(--ok); background:var(--ok-soft)}
+.opt .tick{
+  position:absolute; top:6px; right:6px; font-size:9.5px; font-weight:700; color:var(--ok);
+  background:var(--ok-soft); border-radius:5px; padding:1px 4px; display:none; letter-spacing:0;
+}
+.opt.correct .tick{display:block}
+.opt .cross{
+  position:absolute; top:6px; right:6px; font-size:9.5px; font-weight:700; color:var(--bad);
+  background:var(--bad-soft); border-radius:5px; padding:1px 4px; display:none; letter-spacing:0;
+}
+.opt.pick:not(.correct) .cross{display:block}
+.hint{margin:12px 0 0; font-size:12px; color:var(--muted); text-align:center}
+.hint kbd{
+  font-family:var(--sans); font-size:11px; border:1px solid var(--line); background:var(--card-2);
+  border-radius:5px; padding:0 4px; color:var(--text-2)
+}
+
+/* feedback */
+.fb{margin:22px 0 0; border-top:1px solid var(--line-2); padding-top:18px; animation:fade .22s ease both}
+@keyframes fade{from{opacity:0; transform:translateY(4px)} to{opacity:1; transform:none}}
+.res{display:flex; align-items:center; gap:9px; font-size:14px; font-weight:700; margin:0 0 14px}
+.res .pill{font-size:11.5px; font-weight:700; border-radius:7px; padding:3px 8px; letter-spacing:.02em}
+.res.ok .pill{background:var(--ok-soft); color:var(--ok)}
+.res.no .pill{background:var(--bad-soft); color:var(--bad)}
+.res .ans{font-weight:600; color:var(--text-2); font-size:13px}
+
+.cue{
+  border:1px solid var(--line); border-left:3px solid var(--accent);
+  border-radius:4px 12px 12px 4px; background:var(--card-2); padding:13px 15px; margin:0 0 16px;
+}
+.cue .h{display:flex; align-items:center; gap:6px; font-size:11px; font-weight:700; letter-spacing:.1em; color:var(--accent); margin:0 0 6px}
+.cue p{margin:0; font-size:14px; line-height:1.65; color:var(--text)}
+.cue p b{font-weight:700}
+
+.sec{margin:0 0 16px}
+.sec h3{font-size:12px; font-weight:700; color:var(--muted); letter-spacing:.04em; margin:0 0 8px}
+.sec p{margin:0; font-size:14.2px; line-height:1.72; color:var(--text-2)}
+.why{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.why li{display:flex; gap:9px; font-size:13.6px; line-height:1.62; color:var(--text-2)}
+.why li .k{
+  flex:none; font-size:11px; font-weight:700; color:var(--muted); background:var(--chip);
+  border-radius:6px; padding:2px 6px; height:20px; line-height:16px; margin-top:1px; white-space:nowrap;
+}
+.why li.key{color:var(--text)}
+.why li.key .k{background:var(--ok-soft); color:var(--ok)}
+
+details.ko{border:1px solid var(--line); border-radius:12px; background:var(--card); overflow:hidden}
+details.ko summary{
+  cursor:pointer; list-style:none; padding:12px 14px; font-size:13px; font-weight:600; color:var(--text-2);
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+}
+details.ko summary::-webkit-details-marker{display:none}
+details.ko summary::after{content:""; width:7px; height:7px; border-right:1.5px solid var(--muted); border-bottom:1.5px solid var(--muted); transform:rotate(45deg); margin-right:3px; transition:transform .18s}
+details.ko[open] summary::after{transform:rotate(-135deg)}
+details.ko .body{padding:0 14px 14px; font-size:13.8px; line-height:1.8; color:var(--text-2); font-family:var(--sans)}
+details.ko .body p{margin:0 0 10px}
+details.ko .body p:last-child{margin:0}
+details.ko .body .mk{font-size:10.5px; padding:0 4px; margin:0 1px}
+
+/* nav */
+.navrow{display:flex; gap:10px; align-items:center; margin:16px 0 0}
+.btn{
+  border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:12px;
+  height:48px; padding:0 18px; font-size:14.5px; font-weight:600; cursor:pointer;
+  transition:background .15s, border-color .15s, opacity .15s;
+}
+.btn:hover:not(:disabled){background:var(--card-2)}
+.btn:disabled{opacity:.4; cursor:default}
+.btn.primary{background:var(--text); border-color:var(--text); color:var(--bg); flex:1}
+.btn.primary:hover:not(:disabled){opacity:.9; background:var(--text)}
+.btn.ghost{color:var(--muted)}
+.spacer{flex:1}
+
+/* empty */
+.empty{text-align:center; padding:56px 20px}
+.empty .big{font-size:16px; font-weight:700; margin:0 0 8px}
+.empty p{margin:0 0 18px; font-size:13.5px; color:var(--muted); line-height:1.7}
+
+/* footer */
+footer{margin:34px 0 40px; padding:18px 0 0; border-top:1px solid var(--line-2)}
+footer p{margin:0 0 6px; font-size:11.5px; line-height:1.7; color:var(--muted)}
+footer .kbdnote{font-size:11.5px; color:var(--muted)}
+
+/* responsive */
+@media (max-width:520px){
+  .wrap{padding:0 14px}
+  .top{padding:20px 0 10px; align-items:center}
+  h1{font-size:17px}
+  .sub{font-size:11.5px}
+  .mark{font-size:10px; padding:4px 6px 3px}
+  .stat{display:none}
+  .card{padding:16px 15px 18px; border-radius:14px; margin-top:12px}
+  .passage p{font-size:16.5px; line-height:1.76}
+  .sbox p{font-size:16px}
+  .opts{gap:6px}
+  .opt{min-height:52px; border-radius:10px}
+  .opt .k{font-size:14px}
+  .opt .i{display:none}
+  .tabs{display:grid; grid-template-columns:1fr 1fr; gap:6px}
+  .tab{font-size:13px; padding:8px 10px; justify-content:center}
+  .btn{height:46px; padding:0 14px; font-size:14px}
+  .cue{padding:12px 13px}
+  .cue p{font-size:13.5px}
+  .why li{font-size:13.2px}
+  .res{font-size:13.5px}
+}
+@media (min-width:900px){
+  .passage p{font-size:18.5px; line-height:1.8}
+  .sbox p{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important; transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <span class="mark">FLOW</span>
+      <div class="titles">
+        <h1>문장 삽입 · 문맥 부적절</h1>
+        <p class="sub">꼬리물기 드릴 45문항</p>
+      </div>
+    </div>
+    <div class="tools">
+      <div class="stat" id="stat"><b id="statMain">0 / 0</b>정답 / 푼 문항</div>
+      <button class="iconbtn" id="themeBtn" aria-label="라이트·다크 모드 전환" title="라이트·다크 모드">
+        <svg id="themeIcon" viewBox="0 0 24 24"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="문제 유형">
+    <button class="tab" role="tab" data-tab="all" aria-selected="true">전체 <span class="n" id="nAll">0</span></button>
+    <button class="tab" role="tab" data-tab="ins" aria-selected="false">문장 삽입 <span class="n" id="nIns">0</span></button>
+    <button class="tab" role="tab" data-tab="bad" aria-selected="false">문맥 부적절 <span class="n" id="nBad">0</span></button>
+    <button class="tab haswrong" role="tab" data-tab="wrong" aria-selected="false" id="tabWrong"><span class="dot"></span>오답 다시 풀기 <span class="n" id="nWrong">0</span></button>
+  </nav>
+  <div class="pbar"><i id="pbarFill"></i></div>
+
+  <main id="main"></main>
+
+  <footer>
+    <p>문항과 해설은 transfer-master의 학교별 앱(inha · cau · khu · kau)에 실린 기출·동형 데이터에서 문장 삽입과 문맥 부적절 문항만 뽑아 옮겼습니다. 인하대는 입학처가 정답표를 공개하지 않아 자체 풀이한 정답이며, 동형 문항은 각 학교 앱의 자체 제작 지문입니다.</p>
+    <p class="kbdnote">키보드 · 1–5 선택, Space 또는 Enter 다음 문항, ← 이전 문항. 오답 기록은 이 기기에만 저장됩니다.</p>
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  'use strict';
+  var DATA = (window.FLOW_DATA && window.FLOW_DATA.items) || [];
+  var LS = 'flow-drill.v1';
+  var TYPE_LABEL = {ins:'문장 삽입', bad:'문맥 부적절'};
+  var INSTR = {
+    ins:{ko:'주어진 문장이 들어갈 가장 알맞은 곳을 고르세요.', en:'Choose the best place for the sentence in the box.'},
+    bad:{ko:'글의 흐름상 적절하지 않은 문장을 고르세요.', en:'Choose the one that does NOT fit in the flow of the passage.'}
+  };
+  var LETTER = {1:'A',2:'B',3:'C',4:'D',5:'E'};
+
+  var byId = {};
+  DATA.forEach(function(q){ byId[q.id] = q; });
+
+  var state = { answers:{}, wrong:[], theme:null };
+  try{
+    var raw = localStorage.getItem(LS);
+    if(raw){
+      var s = JSON.parse(raw);
+      if(s && typeof s === 'object'){
+        state.answers = s.answers || {};
+        state.wrong = Array.isArray(s.wrong) ? s.wrong : [];
+        state.theme = s.theme || null;
+      }
+    }
+  }catch(e){}
+
+  function save(){
+    try{
+      localStorage.setItem(LS, JSON.stringify({answers:state.answers, wrong:state.wrong, theme:state.theme}));
+    }catch(e){}
+  }
+  function addWrong(id){ if(state.wrong.indexOf(id) < 0){ state.wrong.push(id); } }
+  function dropWrong(id){ var i = state.wrong.indexOf(id); if(i >= 0){ state.wrong.splice(i,1); } }
+
+  /* ---------- theme ---------- */
+  var root = document.documentElement;
+  function applyTheme(t){
+    root.setAttribute('data-theme', t);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content', t === 'dark' ? '#0d0f12' : '#fbfbfd');
+    var icon = document.getElementById('themeIcon');
+    if(icon){
+      icon.innerHTML = t === 'dark'
+        ? '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.1 6.1 4.5 4.5M19.5 19.5l-1.6-1.6M17.9 6.1l1.6-1.6M4.5 19.5l1.6-1.6"/>'
+        : '<path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+    }
+  }
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(state.theme || (prefersDark ? 'dark' : 'light'));
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    state.theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(state.theme); save();
+  });
+
+  /* ---------- helpers ---------- */
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;');
+  }
+  function inlineEm(txt){
+    // *italic* → <em>
+    return txt.replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+  }
+  function chip(letter){
+    return '<span class="mk" data-mk="' + letter + '">[' + esc(letter) + ']</span>';
+  }
+  function splitByMarkers(line){
+    // returns array of {t:'text'|'mk', v, mk}
+    var out = [], re = /\[([A-E1-4])\]/g, last = 0, m;
+    while((m = re.exec(line)) !== null){
+      if(m.index > last) out.push({t:'text', v:line.slice(last, m.index), mk:out.mk});
+      out.push({t:'mk', v:m[1]});
+      last = m.index + m[0].length;
+      out.mk = m[1]; // text after this marker belongs to this slot
+    }
+    if(last < line.length) out.push({t:'text', v:line.slice(last), mk:out.mk});
+    return out;
+  }
+  function passageHTML(q){
+    var lines = String(q.passage || '').split('\n');
+    var html = '';
+    lines.forEach(function(line){
+      var t = line.trim();
+      if(!t) return;
+      if(t.charAt(0) === '*'){
+        html += '<p class="fn">' + esc(t.replace(/^\*+\s*/, '')) + '</p>';
+        return;
+      }
+      var parts = splitByMarkers(t);
+      var buf = '';
+      parts.forEach(function(p){
+        if(p.t === 'mk'){ buf += chip(p.v); }
+        else { buf += '<span class="seg" data-seg="' + (p.mk || '') + '">' + inlineEm(esc(p.v)) + '</span>'; }
+      });
+      html += '<p>' + buf + '</p>';
+    });
+    return html;
+  }
+  function koHTML(ko){
+    if(!ko) return '<p class="muted">해석이 준비되지 않았습니다.</p>';
+    return String(ko).split('\n').filter(function(x){return x.trim();}).map(function(line){
+      var parts = splitByMarkers(line.trim());
+      var buf = '';
+      parts.forEach(function(p){
+        if(p.t === 'mk') buf += chip(p.v);
+        else buf += inlineEm(esc(p.v));
+      });
+      return '<p>' + buf + '</p>';
+    }).join('');
+  }
+
+  /* ---------- queue ---------- */
+  var tab = 'all';
+  var queue = [], qi = 0;
+  var retry = {};   // 오답 탭에서 이번 세션에 다시 푼 문항
+
+  function shownAnswer(q){
+    if(tab === 'wrong' && !retry[q.id]) return null;   // 오답 탭은 항상 처음부터 다시
+    return state.answers[q.id] || null;
+  }
+
+  function baseQueue(t){
+    if(t === 'ins') return DATA.filter(function(q){ return q.type === 'ins'; });
+    if(t === 'bad') return DATA.filter(function(q){ return q.type === 'bad'; });
+    if(t === 'wrong') return state.wrong.map(function(id){ return byId[id]; }).filter(Boolean);
+    return DATA.slice();
+  }
+  function firstUnanswered(q){
+    for(var i=0;i<q.length;i++){ if(!state.answers[q[i].id]) return i; }
+    return 0;
+  }
+  function setTab(t){
+    tab = t;
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(el){
+      el.setAttribute('aria-selected', el.getAttribute('data-tab') === t ? 'true' : 'false');
+    });
+    retry = {};
+    queue = baseQueue(t);
+    qi = firstUnanswered(queue);
+    render();
+  }
+
+  /* ---------- render ---------- */
+  var main = document.getElementById('main');
+
+  function counts(){
+    var a = 0, ins = 0, bad = 0, ans = 0;
+    DATA.forEach(function(q){
+      if(q.type === 'ins') ins++; else bad++;
+      if(state.answers[q.id]){ ans++; if(state.answers[q.id].ok) a++; }
+    });
+    document.getElementById('nAll').textContent = DATA.length;
+    document.getElementById('nIns').textContent = ins;
+    document.getElementById('nBad').textContent = bad;
+    document.getElementById('nWrong').textContent = state.wrong.length;
+    document.getElementById('tabWrong').classList.toggle('haswrong', state.wrong.length > 0);
+    document.getElementById('statMain').textContent = a + ' / ' + ans;
+  }
+
+  function progress(){
+    var done = queue.filter(function(q){ return !!state.answers[q.id]; }).length;
+    var pct = queue.length ? Math.round(done / queue.length * 100) : 0;
+    document.getElementById('pbarFill').style.width = pct + '%';
+  }
+
+  function render(){
+    counts();
+    progress();
+    if(!queue.length){
+      main.innerHTML = '<section class="card empty">' +
+        '<p class="big">' + (tab === 'wrong' ? '오답이 없습니다.' : '문항이 없습니다.') + '</p>' +
+        '<p>' + (tab === 'wrong'
+          ? '틀린 문항이 생기면 이 탭에 모입니다. 지금은 전체 탭에서 이어서 푸세요.'
+          : '다른 탭을 선택해 주세요.') + '</p>' +
+        '<button class="btn" id="goAll">전체 문항으로</button>' +
+        '</section>';
+      var g = document.getElementById('goAll');
+      if(g) g.addEventListener('click', function(){ setTab('all'); });
+      return;
+    }
+    if(qi < 0) qi = 0;
+    if(qi >= queue.length) qi = queue.length - 1;
+    var q = queue[qi];
+    var a = shownAnswer(q);
+    var nopt = q.options.length;
+    var isIns = q.type === 'ins';
+
+    var opts = q.options.map(function(letter, i){
+      return '<button class="opt" data-k="' + (i+1) + '" data-letter="' + esc(letter) + '">' +
+        '<span class="tick">정답</span><span class="cross">선택</span>' +
+        '<span class="k">[' + esc(letter) + ']</span><span class="i">' + (i+1) + '</span>' +
+      '</button>';
+    }).join('');
+
+    main.innerHTML =
+      '<section class="card" id="card">' +
+        '<div class="qmeta">' +
+          '<span class="tag">' + esc(q.tag) + '</span>' +
+          '<span class="tag type">' + TYPE_LABEL[q.type] + '</span>' +
+          '<span class="qidx">' + (qi+1) + ' / ' + queue.length + '</span>' +
+        '</div>' +
+        '<p class="instr">' + INSTR[q.type].ko + '<span class="en">' + esc(INSTR[q.type].en) + '</span></p>' +
+        (isIns ? '<div class="sbox"><span class="lbl">Sentence</span><p>' + esc(q.sentence) + '</p></div>' : '') +
+        '<div class="passage" id="passage">' + passageHTML(q) + '</div>' +
+        '<div class="opts" id="opts" role="group" aria-label="보기">' + opts + '</div>' +
+        '<p class="hint" id="hint"><kbd>1</kbd>–<kbd>' + nopt + '</kbd> 선택 · <kbd>Space</kbd> 다음 문항</p>' +
+        '<div id="fbWrap"></div>' +
+      '</section>' +
+      '<div class="navrow">' +
+        '<button class="btn ghost" id="prevBtn"' + (qi === 0 ? ' disabled' : '') + '>이전</button>' +
+        '<span class="spacer"></span>' +
+        '<button class="btn primary" id="nextBtn">' + ((a || qi < queue.length-1) ? '다음 문항' : '처음부터') + '</button>' +
+      '</div>';
+
+    var optEls = Array.prototype.slice.call(document.querySelectorAll('.opt'));
+    optEls.forEach(function(el){
+      el.addEventListener('click', function(){ pick(parseInt(el.getAttribute('data-k'), 10)); });
+    });
+    document.getElementById('prevBtn').addEventListener('click', prev);
+    document.getElementById('nextBtn').addEventListener('click', next);
+
+    if(a){ paint(q, a); }
+  }
+
+  function paint(q, a){
+    var isIns = q.type === 'ins';
+    var ansLetter = q.options[q.answer - 1];
+    var pickedLetter = q.options[a.pick - 1];
+    // options
+    Array.prototype.forEach.call(document.querySelectorAll('.opt'), function(el){
+      el.disabled = true;
+      var L = el.getAttribute('data-letter');
+      if(L === ansLetter) el.classList.add('correct');
+      if(L === pickedLetter && !a.ok) el.classList.add('pick');
+      if(L === pickedLetter && a.ok) el.classList.add('correct');
+    });
+    // markers
+    Array.prototype.forEach.call(document.querySelectorAll('.mk'), function(el){
+      if(el.getAttribute('data-mk') === ansLetter) el.classList.add('hit');
+    });
+    // sentence highlight (bad) / insert preview (ins)
+    if(isIns){
+      Array.prototype.forEach.call(document.querySelectorAll('.mk'), function(el){
+        if(el.getAttribute('data-mk') === ansLetter){
+          var span = document.createElement('span');
+          span.className = 'insline';
+          span.innerHTML = '<b>이 자리에 들어갑니다</b>' + esc(q.sentence);
+          el.insertAdjacentElement('afterend', span);
+        }
+      });
+    } else {
+      Array.prototype.forEach.call(document.querySelectorAll('.seg'), function(el){
+        if(el.getAttribute('data-seg') === ansLetter && el.textContent.trim()) el.classList.add('hit');
+      });
+    }
+    // feedback
+    var why = (q.why || []).map(function(w){
+      var m = w.match(/^\s*(?:\[([A-E1-4])\]|\(([A-E1-4])\)|([A-E1-4]))\s*[—–:-]?\s*/);
+      var label = m ? (m[1] || m[2] || m[3]) : '';
+      var body = m ? w.slice(m[0].length) : w;
+      return '<li' + (label && label === ansLetter ? ' class="key"' : '') + '>' +
+        (label ? '<span class="k">[' + esc(label) + ']</span>' : '') +
+        '<span>' + esc(body) + '</span></li>';
+    }).join('');
+
+    document.getElementById('fbWrap').innerHTML =
+      '<div class="fb">' +
+        '<div class="res ' + (a.ok ? 'ok' : 'no') + '">' +
+          '<span class="pill">' + (a.ok ? '정답' : '오답') + '</span>' +
+          '<span class="ans">정답 [' + esc(ansLetter) + ']' + (a.ok ? '' : ' · 내 선택 [' + esc(pickedLetter) + ']') + '</span>' +
+        '</div>' +
+        '<div class="cue"><div class="h">핵심 단서 · 꼬리물기</div><p>' + esc(q.cue) + '</p></div>' +
+        '<div class="sec"><h3>정답 근거</h3><p>' + esc(q.key) + '</p></div>' +
+        (why ? '<div class="sec"><h3>선지 소거</h3><ul class="why">' + why + '</ul></div>' : '') +
+        '<details class="ko"><summary>전체 한국어 해석</summary><div class="body">' + koHTML(q.ko) + '</div></details>' +
+      '</div>';
+    var hint = document.getElementById('hint');
+    if(hint) hint.remove();
+  }
+
+  function pick(k){
+    var q = queue[qi];
+    if(!q) return;
+    if(shownAnswer(q)) return;
+    if(!(k >= 1 && k <= q.options.length)) return;
+    var ok = (k === q.answer);
+    state.answers[q.id] = {pick:k, ok:ok, at:Date.now()};
+    if(tab === 'wrong') retry[q.id] = true;
+    if(ok){ dropWrong(q.id); } else { addWrong(q.id); }
+    save();
+    // repaint without full re-render to keep scroll
+    var card = document.getElementById('card');
+    paint(q, state.answers[q.id]);
+    counts(); progress();
+    // if this was the wrong-tab, keep the item visible until next
+    var fb = document.querySelector('.fb');
+    if(fb && fb.scrollIntoView){ fb.scrollIntoView({block:'nearest', behavior:'smooth'}); }
+  }
+
+  function next(){
+    var q = queue[qi];
+    if(q && !shownAnswer(q)){
+      // nudge: nothing selected yet
+      var opts = document.getElementById('opts');
+      if(opts){ opts.animate ? opts.animate([{transform:'translateX(-3px)'},{transform:'translateX(3px)'},{transform:'none'}],{duration:180}) : null; }
+      return;
+    }
+    if(tab === 'wrong'){
+      // drop solved items from the wrong queue as we advance
+      queue = baseQueue('wrong');
+      if(!queue.length){ qi = 0; render(); return; }
+    }
+    if(qi < queue.length - 1){ qi++; render(); scrollTop(); }
+    else { qi = 0; render(); scrollTop(); }
+  }
+  function prev(){
+    if(qi > 0){ qi--; render(); scrollTop(); }
+  }
+  function scrollTop(){
+    var tabs = document.getElementById('tabs');
+    var y = tabs ? (tabs.getBoundingClientRect().top + window.pageYOffset - 8) : 0;
+    window.scrollTo({top: Math.max(0, y), behavior:'smooth'});
+  }
+
+  /* keyboard */
+  document.addEventListener('keydown', function(e){
+    if(e.metaKey || e.ctrlKey || e.altKey) return;
+    var tag = (e.target && e.target.tagName) || '';
+    if(tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if(/^[1-5]$/.test(e.key)){ e.preventDefault(); pick(parseInt(e.key,10)); return; }
+    if(e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); next(); return; }
+    if(e.key === 'ArrowLeft'){ e.preventDefault(); prev(); return; }
+    if(e.key === 'ArrowRight'){ e.preventDefault(); next(); }
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(el){
+    el.addEventListener('click', function(){ setTab(el.getAttribute('data-tab')); });
+  });
+
+  setTab('all');
+})();
+</script>
+</body>
+</html>
