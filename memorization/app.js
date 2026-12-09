@@ -1243,6 +1243,7 @@ function menuRow(act, icon, label, hint, cls) {
 function modeNoteHtml(m, dueN, cap) {
   if (!cap && m === 'newOnly') return '이 범위에는 아직 안 본 새 단어가 없어요.';
   if (m === 'newOnly') return '복습 <b>' + dueN + '개</b>는 빼고, 새 단어 <b>' + cap + '개</b>만 봐요.';
+  if (!cap) return dueN ? '새 단어는 이 범위에 더 없어요. 복습 <b>' + dueN + '개</b>를 봐요.' : '지금은 새로 볼 단어도, 복습할 단어도 없어요.';
   if (!dueN) return '오늘 복습할 단어는 없어요. 새 단어 <b>' + cap + '개</b>를 봐요.';
   if (m === 'newFirst') return '새 단어 <b>' + cap + '개</b>를 먼저 보고, 복습 <b>' + dueN + '개</b>를 봐요.';
   return '복습 <b>' + dueN + '개</b>를 먼저 하고, 새 단어 <b>' + cap + '개</b>를 봐요.';
