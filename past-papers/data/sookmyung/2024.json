@@ -1,0 +1,973 @@
+{
+ "school": "sookmyung",
+ "schoolKo": "숙명여대",
+ "year": 2024,
+ "kind": "real",
+ "total": 33,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문제지 섹션 표기에서 직접 확인: I·II 각 2.5점, III 17~32번 각 3.5점·33번 4점. 합계 2.5×16+3.5×16+4=100점. 오답 감점 문구 없음. 문제지에 시험 시간 표기가 없어 60분은 입학처 게시판의 시험 형식 안내(60분·33문항)에 따라 기록했다.",
+ "source": "공식 기출 (숙명여대 입학처 편입학 기출문제 게시판)",
+ "sourceDetail": "공식 문제지 원본 내용. 표제 '2024학년도 편입생모집 영어 필답시험 문제지 (A)', 2023년 12월 16일 시행, 3쪽. 게시글 idx 51928, 작성일 2024.03.19. https://admission.sookmyung.ac.kr/admission/html/transfer/previous.asp",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식 정답 없음(4개 연도 게시글 모두 첨부는 영어 2종 + 수학 1종뿐). 전 문항 독립 풀이로 정답을 정했다. 무료 공개 학원 해설 PDF도 찾지 못했다.",
+ "variant": "A형",
+ "blocks": [
+  {
+   "label": "1-3번 동의어 (1~3번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 7.5,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The Industrial Revolution marked a significant shift in human history, transforming [u]agrarian[/u] societies into industrial ones. Factories emerged, powered by steam engines, leading to increased production and urbanization.",
+     "options": [
+      "urban",
+      "remote",
+      "underdeveloped",
+      "intuitive",
+      "agricultural"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ agricultural** — agrarian은 '농업의, 농경의'라는 뜻이다. agricultural도 '농업의'라는 뜻이다.",
+     "why": [
+      "① urban — '도시의'라는 뜻이다. agrarian과 반대 뜻이다.",
+      "② remote — '먼, 외딴'이라는 뜻이다.",
+      "③ underdeveloped — '덜 발달한'이라는 뜻이다.",
+      "④ intuitive — '직관적인'이라는 뜻이다.",
+      "⑤ agricultural — '농업의'라는 뜻이다. agrarian과 뜻이 같다."
+     ],
+     "trap": "agrarian은 '농업의'라는 뜻이다. 농업 사회가 산업 사회로 바뀌었다는 말이 와야 한다.",
+     "trans": "산업 혁명은 인류 역사에서 큰 변화를 가져왔고, 농업 사회를 산업 사회로 바꾸었다. 증기 기관으로 움직이는 공장들이 생겨나 생산이 늘고 도시화가 진행되었다."
+    },
+    {
+     "no": 2,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The two sides completed the release of Israeli hostages and detained Palestinians and looked [u]poised[/u] to free more as the pause in fighting was extended by two days.",
+     "options": [
+      "composed",
+      "interested",
+      "concerned",
+      "excited",
+      "flustered"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① composed** — poised는 '차분히 준비된, 태세를 갖춘'이라는 뜻이다. 다섯 가지 중 '차분한'이라는 뜻의 composed가 가장 가깝다.",
+     "why": [
+      "① composed — '차분한, 침착한'이라는 뜻이다. poised의 '태세를 갖춘'이라는 뜻에 가장 가깝다.",
+      "② interested — '관심 있는'이라는 뜻이다.",
+      "③ concerned — '걱정하는'이라는 뜻이다.",
+      "④ excited — '흥분한'이라는 뜻이다.",
+      "⑤ flustered — '당황한'이라는 뜻이다. poised와 반대 뜻이다."
+     ],
+     "trap": "poised는 '준비된, 태세를 갖춘'이라는 뜻이다. 다섯 가지 중 차분하고 준비된 쪽은 composed이다.",
+     "trans": "양측은 이스라엘 인질과 구금된 팔레스타인 사람들의 석방을 마쳤고, 교전 중단이 이틀 연장되자 더 많은 사람을 풀어줄 태세를 갖춘 것처럼 보였다."
+    },
+    {
+     "no": 3,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Love for outdoors should correspond with more [u]considerate[/u] behavior, safety awareness, critics say.",
+     "options": [
+      "joyful",
+      "independent",
+      "brave",
+      "adventurous",
+      "mindful"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ mindful** — considerate는 '배려하는, 조심스러운'이라는 뜻이다. mindful도 '주의 깊은, 배려하는'이라는 뜻이다.",
+     "why": [
+      "① joyful — '기쁜'이라는 뜻이다.",
+      "② independent — '독립적인'이라는 뜻이다.",
+      "③ brave — '용감한'이라는 뜻이다.",
+      "④ adventurous — '모험적인'이라는 뜻이다.",
+      "⑤ mindful — '주의 깊은'이라는 뜻이다. considerate와 뜻이 같다."
+     ],
+     "trap": "considerate는 '배려하는'이라는 뜻이다. 야외를 사랑하면 행동도 배려 깊어야 한다는 말이다.",
+     "trans": "비평가들은 야외를 사랑하는 마음은 더 배려하는 행동, 안전에 대한 의식과 맞아야 한다고 말한다."
+    }
+   ]
+  },
+  {
+   "label": "4-16번 빈칸 (4~16번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 32.5,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 4,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The English tutoring robots will aid students ( ) brushing up their English language knowledge, conversation skills and pronunciation.",
+     "options": [
+      "from",
+      "to",
+      "away",
+      "in",
+      "instead"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ in** — aid A in -ing는 '~하는 데 A를 돕다'라는 뜻이다. '영어 지식과 회화 실력, 발음을 다듬는 데 학생들을 돕는다'는 말이 된다.",
+     "why": [
+      "① from — aid A from -ing라는 말은 없다.",
+      "② to — aid A to -ing라는 말은 없다.",
+      "③ away — aid A away라는 말은 없다.",
+      "④ in — aid A in -ing는 '~하는 데 A를 돕다'라는 뜻이다.",
+      "⑤ instead — '대신에'라는 뜻으로 말이 안 된다."
+     ],
+     "trap": "aid 뒤에는 in이 와서 '~하는 데 돕다'는 말이 된다.",
+     "trans": "영어 개인지도 로봇은 학생들이 영어 지식과 회화 실력, 발음을 다듬는 데 도움을 줄 것이다."
+    },
+    {
+     "no": 5,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The audience, eager for the concert to begin, ( ) quietly in their seats.",
+     "options": [
+      "are waiting",
+      "waiting",
+      "waits",
+      "has waited",
+      "are waited"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ waits** — 주어는 단수인 The audience이다. '관객은 자리에 조용히 앉아 기다린다'는 말이 된다.",
+     "why": [
+      "① are waiting — 주어 The audience가 단수이므로 are는 맞지 않는다.",
+      "② waiting — 동사가 없어 문장이 안 된다.",
+      "③ waits — 주어가 단수이므로 3인칭 단수 waits가 맞다.",
+      "④ has waited — '이미 기다렸다'는 뜻으로, '기다리고 있다'는 말과 맞지 않는다.",
+      "⑤ are waited — '기다려진다'는 뜻으로 말이 안 된다."
+     ],
+     "trap": "주어는 단수인 The audience이다. 동사는 3인칭 단수 waits가 와야 한다.",
+     "trans": "공연이 시작되기를 간절히 바라는 관객은 자리에 조용히 앉아 기다린다."
+    },
+    {
+     "no": 6,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The committee, composed of experts in their respective fields, ( ) a series of recommendations that ( ) carefully examined by policymakers before any implementation.",
+     "options": [
+      "have drafted; should be",
+      "will draft; are",
+      "drafts; will be",
+      "drafting; would be",
+      "would have drafted; must be"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ drafts; will be** — 주어 The committee는 단수이다. '위원회는 일련의 권고안을 만들고, 그 권고안은 정책 결정자들이 시행 전에 꼼꼼히 검토할 것이다'라는 말이 된다.",
+     "why": [
+      "① have drafted; should be — 주어가 단수이므로 have는 맞지 않는다.",
+      "② will draft; are — 두 번째 빈칸 뒤에 carefully examined가 오므로 수동태가 와야 한다. are는 맞지 않는다.",
+      "③ drafts; will be — 주어가 단수이므로 drafts가 맞고, 두 번째는 수동태 will be examined가 맞다.",
+      "④ drafting; would be — 첫 번째 빈칸에 동사가 없어 문장이 안 된다.",
+      "⑤ would have drafted; must be — '이미 만들었을 것이다'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "주어는 단수인 The committee이다. 첫 번째는 3인칭 단수, 두 번째는 수동태가 와야 한다.",
+     "trans": "각 분야 전문가들로 이루어진 위원회는 일련의 권고안을 만들고, 그 권고안은 시행 전에 정책 결정자들이 꼼꼼히 검토할 것이다."
+    },
+    {
+     "no": 7,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Sanchez compared his promises to expand on women’s and workers’ rights, health and housing services, as well as adapting to climate change, ( ) he called the reactionary and negationist agenda of the Popular Party and Vox.",
+     "options": [
+      "for which",
+      "with what",
+      "in which",
+      "when",
+      "for whom"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② with what** — '그가 국민당과 복스의 반동적이고 부정주의적인 의제라고 부른 것과 비교했다'는 말이 된다. compare A with B의 with가 와야 한다.",
+     "why": [
+      "① for which — '그것을 위한'이라는 뜻으로, compared와 맞지 않는다.",
+      "② with what — compare A with what(~라고 부른 것)이라는 말이 된다.",
+      "③ in which — '그 안에서'라는 뜻으로 맞지 않는다.",
+      "④ when — '언제'라는 뜻으로 맞지 않는다.",
+      "⑤ for whom — '누구를 위해'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "compare는 with와 함께 쓴다. '그가 ~라고 부른 것'은 with what이다.",
+     "trans": "산체스는 여성과 노동자의 권리, 보건과 주거 서비스 확대와 기후 변화 적응에 대한 자신의 약속을 국민당과 복스의 반동적이고 부정주의적인 의제라고 그가 부른 것과 비교했다."
+    },
+    {
+     "no": 8,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "A task of religion is to help us live peacefully and even joyously with the realities ( ) there are no easy explanations.",
+     "options": [
+      "that",
+      "from which",
+      "for what",
+      "how",
+      "for which"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ for which** — '쉬운 설명이 없는 현실'이라는 뜻이다. realities for which there are no easy explanations(쉬운 설명이 없는 현실)이라는 말이 된다.",
+     "why": [
+      "① that — '쉬운 설명이 없는'이라는 말이 되려면 that 뒤에 주어가 있어야 하는데 없다.",
+      "② from which — '그것으로부터'라는 뜻으로 맞지 않는다.",
+      "③ for what — '무엇을 위해'라는 뜻으로 맞지 않는다.",
+      "④ how — '어떻게'라는 뜻으로 맞지 않는다.",
+      "⑤ for which — '쉬운 설명이 없는'이라는 뜻이다. realities for which there are no easy explanations라는 말이 된다."
+     ],
+     "trap": "'쉬운 설명이 없는 현실'이라는 말은 for which로 이어야 한다.",
+     "trans": "종교의 일 중 하나는 쉬운 설명이 없는 현실과 함께 평화롭게, 심지어 기쁘게 살도록 돕는 것이다."
+    },
+    {
+     "no": 9,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Ukraine is building a formidable military. But it will face huge difficulties sustaining it, given that the war has wrecked the country’s economy. So, Ukraine ( ) an economic ward of the West, with Washington and its allies funding the country’s defense for the foreseeable future.",
+     "options": [
+      "was there as",
+      "had been as",
+      "kept remaining",
+      "will likely remain",
+      "will haven’t remained"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ will likely remain** — '앞으로도 서방의 경제적 보호 대상국으로 남을 가능성이 크다'는 말이 된다.",
+     "why": [
+      "① was there as — '그곳에 있었다'는 뜻으로 말이 안 된다.",
+      "② had been as — '그전에는 ~이었다'는 뜻으로, 앞으로의 이야기와 맞지 않는다.",
+      "③ kept remaining — '계속 남아 있었다'는 뜻으로, 문법도 어색하고 앞으로의 이야기와 맞지 않는다.",
+      "④ will likely remain — '앞으로도 남을 가능성이 크다'는 뜻이다. 앞으로 서방이 방위비를 댄다는 말과 맞는다.",
+      "⑤ will haven’t remained — 말이 안 되는 말이다."
+     ],
+     "trap": "전쟁으로 경제가 망가져 앞으로 서방이 방위비를 댄다는 말이다. '앞으로도 남을 것이다'라는 말이 와야 한다.",
+     "trans": "우크라이나는 강력한 군대를 만들고 있다. 하지만 전쟁이 나라 경제를 망가뜨렸기 때문에 군대를 유지하는 데 큰 어려움을 겪을 것이다. 그래서 우크라이나는 앞으로도 서방의 경제적 보호 대상국으로 남을 가능성이 크며, 워싱턴과 동맹국들이 앞으로 우크라이나의 방위비를 댈 것이다."
+    },
+    {
+     "no": 10,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Kennedy emphasized the importance of ( ) between the two adversaries. One step in this direction is the proposed arrangement for a direct line between Moscow and Washington, to avoid on each side the dangerous delays, misunderstandings, and misreadings of other’s actions which might occur at a time of crisis.",
+     "options": [
+      "indirect negotiations",
+      "careful considerations",
+      "tentative cease-fire",
+      "economic relationship",
+      "direct communications"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ direct communications** — '직접 소통'이라는 뜻이다. 모스크바와 워싱턴 사이의 직통 전화는 직접 소통의 한 걸음이라는 말이 된다.",
+     "why": [
+      "① indirect negotiations — '간접 협상'이라는 뜻이다. 직통 전화와 맞지 않는다.",
+      "② careful considerations — '신중한 생각'이라는 뜻이다. 직통 전화와 맞지 않는다.",
+      "③ tentative cease-fire — '임시 휴전'이라는 뜻이다. 직통 전화와 맞지 않는다.",
+      "④ economic relationship — '경제 관계'라는 뜻이다. 직통 전화와 맞지 않는다.",
+      "⑤ direct communications — '직접 소통'이라는 뜻이다. 직통 전화가 직접 소통의 한 걸음이라는 말과 맞는다."
+     ],
+     "trap": "모스크바와 워싱턴 사이의 직통 전화는 '직접 소통'의 한 걸음이다.",
+     "trans": "케네디는 두 적대국 사이의 직접 소통이 중요하다고 강조했다. 그 방향으로 나아가는 한 걸음이 모스크바와 워싱턴 사이의 직통 전화를 만드는 제안이다. 위기 때 일어날 수 있는 위험한 지연과 오해, 상대방 행동에 대한 오독을 양쪽 모두 피하기 위해서이다."
+    },
+    {
+     "no": 11,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The World Resources Institute called efforts to fight climate change “( ),” failing on 41 of its 42 performance metrics.",
+     "options": [
+      "woefully inadequate",
+      "very impressive",
+      "narrowly miss",
+      "slightly dangerous",
+      "still optimistic"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① woefully inadequate** — '한심할 정도로 부족한'이라는 뜻이다. 42개 중 41개에서 실패했다는 말과 맞는다.",
+     "why": [
+      "① woefully inadequate — '한심할 정도로 부족한'이라는 뜻이다. 42개 중 41개에서 실패했다는 말과 맞는다.",
+      "② very impressive — '아주 인상적인'이라는 뜻이다. 41개에서 실패했다는 말과 반대이다.",
+      "③ narrowly miss — '아슬아슬하게 놓치다'라는 뜻으로, 명사 자리에 동사가 와서 말이 안 된다.",
+      "④ slightly dangerous — '약간 위험한'이라는 뜻으로, 기후 변화 대응 노력과 맞지 않는다.",
+      "⑤ still optimistic — '여전히 낙관적인'이라는 뜻으로, 41개에서 실패했다는 말과 맞지 않는다."
+     ],
+     "trap": "42개 중 41개에서 실패했다는 말은 '한심할 정도로 부족하다'는 뜻이다.",
+     "trans": "세계자원연구소는 기후 변화에 맞서는 노력을 '한심할 정도로 부족하다'고 불렀다. 42개 성과 지표 중 41개에서 실패했기 때문이다."
+    },
+    {
+     "no": 12,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "China, in my view, is not the grave threat that is portrayed everyday by the US. China is an ancient civilization of 1.4 billion people that aims for high living standards and technological excellence like other successful countries. We will best solve our global problems not by vainly ( ) China, but by cooperating, negotiating, trading, and also competing economically, with China.",
+     "options": [
+      "attempt to eliminate",
+      "providing various options to",
+      "promoting the past",
+      "organizing effective",
+      "trying to contain"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ trying to contain** — '중국을 억제하려 애쓰는'이라는 뜻이다. '헛되이 중국을 억제하려 하기보다 협력하고 협상하고 교역하며 경제적으로 경쟁해야 한다'는 말이 된다.",
+     "why": [
+      "① attempt to eliminate — '없애려고 시도하는'이라는 뜻으로, '협력하고 경쟁한다'는 말과 맞지 않는다.",
+      "② providing various options to — '여러 선택지를 주는'이라는 뜻으로 말이 안 된다.",
+      "③ promoting the past — '과거를 알리는'이라는 뜻으로 맞지 않는다.",
+      "④ organizing effective — '효과적으로 조직하는'이라는 뜻으로 말이 안 된다.",
+      "⑤ trying to contain — '억제하려 애쓰는'이라는 뜻이다. '헛되이 억제하려 하기보다 협력해야 한다'는 말이 된다."
+     ],
+     "trap": "'협력하고 협상하고 교역하며 경쟁해야 한다'는 말과 반대되는 말은 '억제하려 애쓰는'이다.",
+     "trans": "내 생각에 중국은 미국이 매일 말하는 것처럼 심각한 위협이 아니다. 중국은 14억 인구의 오래된 문명으로, 다른 성공한 나라들처럼 높은 생활 수준과 뛰어난 기술을 목표로 한다. 우리는 중국을 헛되이 억제하려 애쓰는 것이 아니라 중국과 협력하고 협상하고 교역하며 경제적으로 경쟁함으로써 세계 문제를 가장 잘 풀 수 있다."
+    },
+    {
+     "no": 13,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Despite facing numerous setbacks, the group members exhibited remarkable resilience and perseverance, proving their ( ) in the face of adversity.",
+     "options": [
+      "aptitude",
+      "tenacity",
+      "proclivity",
+      "complacency",
+      "equivocation"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② tenacity** — tenacity는 '끈기, 집념'이라는 뜻이다. '역경 앞에서 끈기를 보여 주었다'는 말이 된다.",
+     "why": [
+      "① aptitude — '재능'이라는 뜻이다. 역경 앞에서 보여 주는 것과 맞지 않는다.",
+      "② tenacity — '끈기'라는 뜻이다. 어려움에도 버티는 모습과 맞는다.",
+      "③ proclivity — '성향'이라는 뜻이다. 맞지 않는다.",
+      "④ complacency — '자기만족'이라는 뜻이다. 역경 앞에서 보여 주는 것과 맞지 않는다.",
+      "⑤ equivocation — '모호한 말'이라는 뜻이다. 맞지 않는다."
+     ],
+     "trap": "어려움에도 버티는 모습은 '끈기'이다.",
+     "trans": "많은 실패에도 불구하고 그 그룹의 구성원들은 놀라운 회복력과 인내를 보여 주며 역경 앞에서 끈기를 증명했다."
+    },
+    {
+     "no": 14,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The diplomat's nuanced negotiation skills were not only instrumental in resolving the protracted international conflict but also showcased his ( ) understanding of diplomatic intricacies.",
+     "options": [
+      "ersatz and superficial",
+      "perspicacious and discerning",
+      "obtuse and perfunctory",
+      "ostentatious and grandiloquent",
+      "fortuitous and serendipitous"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② perspicacious and discerning** — '통찰력 있고 분별력 있는'이라는 뜻이다. '미묘한 협상 기술'과 '외교의 복잡함을 잘 아는 이해'가 이어진다.",
+     "why": [
+      "① ersatz and superficial — '가짜이고 피상적인'이라는 뜻이다. 뛰어난 협상 기술과 맞지 않는다.",
+      "② perspicacious and discerning — '통찰력 있고 분별력 있는'이라는 뜻이다. 뛰어난 협상 기술과 맞는다.",
+      "③ obtuse and perfunctory — '둔하고 형식적인'이라는 뜻이다. 뛰어난 협상 기술과 맞지 않는다.",
+      "④ ostentatious and grandiloquent — '과시적이고 거창한'이라는 뜻이다. 맞지 않는다.",
+      "⑤ fortuitous and serendipitous — '우연한'이라는 뜻이다. 협상 기술과 맞지 않는다."
+     ],
+     "trap": "미묘한 협상 기술은 통찰력 있는 이해에서 나온다.",
+     "trans": "그 외교관의 미묘한 협상 기술은 오래 이어진 국제 분쟁을 푸는 데 도움이 되었을 뿐 아니라 외교의 복잡한 면에 대한 통찰력 있고 분별력 있는 이해를 보여 주었다."
+    },
+    {
+     "no": 15,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The historian's research unveiled a hitherto ( ) perspective on ancient civilizations, challenging prevailing notions about their societal structures and historical development.",
+     "options": [
+      "arcane and cryptic",
+      "ubiquitous and pervasive",
+      "didactic and pedantic",
+      "cacophonous and dissonant",
+      "banal and trite"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① arcane and cryptic** — '알려지지 않은, 비밀스러운'이라는 뜻이다. '지금까지 알려지지 않았던 관점을 드러냈다'는 말이 된다.",
+     "why": [
+      "① arcane and cryptic — '알려지지 않은, 비밀스러운'이라는 뜻이다. '지금까지 알려지지 않았던 관점을 드러냈다'는 말이 된다.",
+      "② ubiquitous and pervasive — '어디에나 있는'이라는 뜻이다. '지금까지 어디에나 있던 관점'이라는 말은 어색하다.",
+      "③ didactic and pedantic — '교훈적이고 잘난 체하는'이라는 뜻이다. 맞지 않는다.",
+      "④ cacophonous and dissonant — '귀에 거슬리는'이라는 뜻이다. 관점과 맞지 않는다.",
+      "⑤ banal and trite — '진부한'이라는 뜻이다. '지금까지 진부했던 관점을 드러냈다'는 말은 어색하다."
+     ],
+     "trap": "'지금까지'라는 말과 이어지는 것은 '알려지지 않았던'이다.",
+     "trans": "그 역사가의 연구는 고대 문명에 대한 지금까지 알려지지 않았던 관점을 드러내며, 고대 문명의 사회 구조와 역사적 발전에 대한 기존 생각을 흔들었다."
+    },
+    {
+     "no": 16,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The playwright's dialogue was replete with ( ) expressions, capturing the zeitgeist of the era in which the play was set and evoking a sense of nostalgia among the audience.",
+     "options": [
+      "anachronistic and outdated",
+      "mellifluous and sonorous",
+      "ubiquitous and omnipresent",
+      "poignant and evocative",
+      "prosaic and commonplace"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② mellifluous and sonorous** — '달콤하고 울림이 좋은'이라는 뜻이다. '대사가 달콤하고 울림이 좋은 말로 가득했다'는 말이 된다. 시대의 정신을 담고 향수를 불러일으킨다는 말과 맞는다.",
+     "why": [
+      "① anachronistic and outdated — '시대에 맞지 않고 낡은'이라는 뜻이다. 시대의 정신을 담았다는 말과 맞지 않는다.",
+      "② mellifluous and sonorous — '달콤하고 울림이 좋은'이라는 뜻이다. 극작가의 대사와 맞는다.",
+      "③ ubiquitous and omnipresent — '어디에나 있는'이라는 뜻이다. 대사와 맞지 않는다.",
+      "④ poignant and evocative — '가슴 아프고 떠올리게 하는'이라는 뜻이다. 대사가 시대의 정신을 담았다는 말과 바로 이어지지 않는다.",
+      "⑤ prosaic and commonplace — '평범한'이라는 뜻이다. 향수를 불러일으킨다는 말과 맞지 않는다."
+     ],
+     "trap": "극작가의 대사는 '달콤하고 울림이 좋은' 말로 가득했다는 말이 가장 자연스럽다.",
+     "trans": "그 극작가의 대사는 달콤하고 울림이 좋은 말로 가득해서, 연극이 배경으로 삼은 시대의 정신을 담아내고 관객에게 향수를 불러일으켰다."
+    }
+   ]
+  },
+  {
+   "label": "17-33번 독해 (17~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 60,
+   "instr": "다음 글을 읽고 질문에 답하시오.",
+   "items": [
+    {
+     "no": 17,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which are the most suitable expressions for A and B?",
+     "passage": "We want to develop a system that can signal to people who are nearing their personal thermal thresholds for safety, so we need to collect all these (A) inputs to see how they correlate. Developed by French medical company BodyCap, the pill houses a small battery, a temperature sensor and a transmitter to (B) the data.",
+     "options": [
+      "physiological- communicate",
+      "safe – deliver",
+      "stable – interpret",
+      "negative – collect",
+      "medical – earn"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① physiological- communicate** — A는 '생리적인'이라는 뜻이다. '생리적인 입력'이라는 말이 된다. B는 '전달하다'라는 뜻이다. '데이터를 전달하는 송신기'라는 말이 된다.",
+     "why": [
+      "① physiological- communicate — '생리적인 입력'과 '데이터를 전달하다'라는 말이 둘 다 맞는다.",
+      "② safe – deliver — '안전한 입력'이라는 말은 어색하다.",
+      "③ stable – interpret — '안정적인 입력'이라는 말은 어색하다.",
+      "④ negative – collect — '부정적인 입력'이라는 말은 어색하다.",
+      "⑤ medical – earn — '의료 입력'이라는 말은 어색하고, earn은 '데이터를 벌다'라는 말이 안 된다."
+     ],
+     "trap": "몸의 열 한계에 가까워지는 사람을 알려 주는 시스템은 몸의 신호를 모은다. '생리적인 입력'과 '데이터를 전달하다'가 맞는다.",
+     "trans": "우리는 안전을 위해 자신의 체온 한계에 가까워지는 사람들에게 신호를 보낼 수 있는 시스템을 만들고 싶다. 그래서 그 신호들이 어떻게 이어지는지 보려고 이런 생리적인 입력을 모두 모아야 한다. 프랑스 의료 회사 BodyCap이 만든 이 알약에는 작은 배터리와 온도 센서, 데이터를 전달하는 송신기가 들어 있다."
+    },
+    {
+     "no": 18,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which title can best describe the passage?",
+     "passage": "We want to develop a system that can signal to people who are nearing their personal thermal thresholds for safety, so we need to collect all these (A) inputs to see how they correlate. Developed by French medical company BodyCap, the pill houses a small battery, a temperature sensor and a transmitter to (B) the data.",
+     "options": [
+      "The Importance of Electronic Safety",
+      "French Medical Company’s Status in the Personal Safety",
+      "The Importance of Data in Personal Safety",
+      "The Relationship between Safety and Thermal Thresholds",
+      "Electronic Pills for Next-Generation Tech"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ Electronic Pills for Next-Generation Tech** — 지문은 데이터를 보내는 전자 알약에 대한 이야기이다. '차세대 기술을 위한 전자 알약'이라는 제목이 가장 맞다.",
+     "why": [
+      "① The Importance of Electronic Safety — '전자 안전의 중요성'이라는 뜻으로, 지문은 알약 자체에 대한 이야기이다.",
+      "② French Medical Company’s Status in the Personal Safety — '개인 안전 분야 프랑스 의료 회사의 위상'이라는 뜻으로, 지문은 회사 이야기가 아니다.",
+      "③ The Importance of Data in Personal Safety — '개인 안전에서 데이터의 중요성'이라는 뜻으로, 지문은 데이터보다 알약에 대한 이야기이다.",
+      "④ The Relationship between Safety and Thermal Thresholds — '안전과 체온 한계의 관계'라는 뜻으로, 지문은 알약에 대한 이야기이다.",
+      "⑤ Electronic Pills for Next-Generation Tech — '차세대 기술을 위한 전자 알약'이라는 뜻이다. 데이터를 보내는 전자 알약에 대한 지문과 맞는다."
+     ],
+     "trap": "지문은 데이터를 보내는 전자 알약에 대한 이야기이다. '전자 알약'이라는 말이 들어간 제목을 골라야 한다.",
+     "trans": "우리는 안전을 위해 자신의 체온 한계에 가까워지는 사람들에게 신호를 보낼 수 있는 시스템을 만들고 싶다. 그래서 그 신호들이 어떻게 이어지는지 보려고 이런 생리적인 입력을 모두 모아야 한다. 프랑스 의료 회사 BodyCap이 만든 이 알약에는 작은 배터리와 온도 센서, 데이터를 전달하는 송신기가 들어 있다."
+    },
+    {
+     "no": 19,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which are the most suitable expressions for A and B?",
+     "passage": "Generations of Black people have suffered discrimination in every imaginable sphere of life – housing, education, politics, employment, education, healthcare, in the criminal justice system and more. Reparations of some kind are in order for Black Californians today, and most Californians seem to agree and support cash reparations as well as other types of reparations. The state’s lawmakers (A) the difficult process of grappling with these recommendations. What they should not do is put this report on a shelf and forget about it. It is past time to address the systemic (B) of racism for centuries. California is an excellent place to start.",
+     "options": [
+      "must start - atrocities",
+      "put aside – weakness",
+      "will avoid – violence",
+      "worry about – sacrifice",
+      "can deliver - structure"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① must start - atrocities** — A는 '시작해야 한다'라는 뜻이다. '의원들은 어려운 과정을 시작해야 한다'는 말이 된다. B는 '만행'이라는 뜻이다. '수백 년 동안 이어진 인종차별의 구조적인 만행'이라는 말이 된다.",
+     "why": [
+      "① must start - atrocities — '어려운 과정을 시작해야 한다'와 '인종차별의 구조적인 만행'이라는 말이 둘 다 맞는다.",
+      "② put aside – weakness — '제쳐 두다'라는 뜻으로, 권고안을 다루라는 말과 맞지 않는다.",
+      "③ will avoid – violence — '피할 것이다'라는 뜻으로, 권고안을 다루라는 말과 맞지 않는다.",
+      "④ worry about – sacrifice — '걱정하다'라는 뜻으로, 권고안을 다루라는 말과 맞지 않는다.",
+      "⑤ can deliver - structure — '전달할 수 있다'라는 뜻으로, 어려운 과정을 시작하라는 말과 맞지 않는다."
+     ],
+     "trap": "의원들은 권고안을 다루는 어려운 과정을 '시작해야' 한다. 인종차별의 구조적인 '만행'을 바로잡아야 한다는 말이 와야 한다.",
+     "trans": "수많은 세대의 흑인들이 주택과 교육, 정치와 고용, 교육과 의료, 형사 사법 제도 등 삶의 모든 영역에서 차별을 겪어 왔다. 오늘날 캘리포니아 흑인들에게는 어떤 식으로든 배상이 필요하며, 대부분의 캘리포니아 주민들도 현금 배상과 다른 종류의 배상을 지지하는 것으로 보인다. 주 의원들은 이런 권고안을 두고 씨름하는 어려운 과정을 시작해야 한다. 의원들이 해서는 안 되는 일은 이 보고서를 선반에 올려두고 잊는 것이다. 수백 년 동안 이어진 인종차별의 구조적인 만행을 바로잡을 때가 지났다. 캘리포니아는 시작하기에 아주 좋은 곳이다."
+    },
+    {
+     "no": 20,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can best describe the passage?",
+     "passage": "Generations of Black people have suffered discrimination in every imaginable sphere of life – housing, education, politics, employment, education, healthcare, in the criminal justice system and more. Reparations of some kind are in order for Black Californians today, and most Californians seem to agree and support cash reparations as well as other types of reparations. The state’s lawmakers (A) the difficult process of grappling with these recommendations. What they should not do is put this report on a shelf and forget about it. It is past time to address the systemic (B) of racism for centuries. California is an excellent place to start.",
+     "options": [
+      "Black people’s reparations will be forgotten by the lawmakers.",
+      "A promise to free Black slaves was finally fulfilled.",
+      "Financial compensation for victims of injustices is common.",
+      "Reparations for the descendants of slaves are overdue.",
+      "Black slavery was one of the worst crimes against humanity in history."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Reparations for the descendants of slaves are overdue.** — '노예의 후손들에 대한 배상은 이미 때가 지났다'는 뜻이다. '바로잡을 때가 지났다'는 말과 맞는다.",
+     "why": [
+      "① Black people’s reparations will be forgotten by the lawmakers. — '배상이 의원들에게 잊힐 것이다'라는 뜻으로, 지문은 잊지 말라고 말한다.",
+      "② A promise to free Black slaves was finally fulfilled. — '노예를 풀어 주겠다는 약속이 마침내 지켜졌다'는 뜻으로, 지문과 맞지 않는다.",
+      "③ Financial compensation for victims of injustices is common. — '부당한 일을 당한 사람에게 돈을 주는 일은 흔하다'는 뜻으로, 지문과 맞지 않는다.",
+      "④ Reparations for the descendants of slaves are overdue. — '노예의 후손들에 대한 배상은 이미 때가 지났다'는 뜻이다. '바로잡을 때가 지났다'는 말과 맞는다.",
+      "⑤ Black slavery was one of the worst crimes against humanity in history. — '흑인 노예 제도는 역사상 인류에 대한 가장 나쁜 범죄 중 하나였다'는 뜻으로, 지문은 배상에 대한 이야기이다."
+     ],
+     "trap": "지문은 '배상을 바로잡을 때가 지났다'고 말한다. '배상은 때가 지났다'는 말이 와야 한다.",
+     "trans": "수많은 세대의 흑인들이 주택과 교육, 정치와 고용, 교육과 의료, 형사 사법 제도 등 삶의 모든 영역에서 차별을 겪어 왔다. 오늘날 캘리포니아 흑인들에게는 어떤 식으로든 배상이 필요하며, 대부분의 캘리포니아 주민들도 현금 배상과 다른 종류의 배상을 지지하는 것으로 보인다. 주 의원들은 이런 권고안을 두고 씨름하는 어려운 과정을 시작해야 한다. 의원들이 해서는 안 되는 일은 이 보고서를 선반에 올려두고 잊는 것이다. 수백 년 동안 이어진 인종차별의 구조적인 만행을 바로잡을 때가 지났다. 캘리포니아는 시작하기에 아주 좋은 곳이다."
+    },
+    {
+     "no": 21,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which are the most suitable expressions for A and B?",
+     "passage": "The leaders at the Paris summit recognized the urgent need for a massive expansion of official development financing from the multilateral development bank (MDBs), meaning the World Bank, the African Development Bank, the Asian Development Bank and others. Yet to expand their lending by the amounts needed, the MDBs will require more paid-in capital from the US, Europe and other major economies. Yet the US Congress (A) investing more capital in the MDBs and the US (B) in so far blocks global action for climate change.",
+     "options": [
+      "makes – agreement",
+      "opposes – opposition",
+      "costs – financing",
+      "accelerates – disagreement",
+      "delays– earning"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② opposes – opposition** — A는 '반대한다'라는 뜻이다. '미국 의회는 개발 은행에 자본을 더 넣는 일에 반대한다'는 말이 된다. B는 '반대'라는 뜻이다. '미국의 반대가 기후 변화 대응을 막는다'는 말이 된다.",
+     "why": [
+      "① makes – agreement — '만든다'와 '합의'라는 뜻으로, 기후 변화 대응을 막는다는 말과 맞지 않는다.",
+      "② opposes – opposition — '반대한다'와 '반대'라는 뜻이다. '자본을 더 넣는 일에 반대한다'와 '미국의 반대가 기후 변화 대응을 막는다'는 말이 둘 다 맞는다.",
+      "③ costs – financing — '비용이 든다'와 '자금 조달'이라는 뜻으로 맞지 않는다.",
+      "④ accelerates – disagreement — '재촉한다'라는 뜻으로, 기후 변화 대응을 막는다는 말과 맞지 않는다.",
+      "⑤ delays– earning — '늦춘다'와 '벌기'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "미국 의회가 자본을 더 넣는 일을 막고, 미국의 반대가 기후 변화 대응을 막는다는 말이 와야 한다.",
+     "trans": "파리 정상회의 지도자들은 세계은행과 아프리카개발은행, 아시아개발은행 등 다자 개발 은행들의 공적 개발 자금 대출을 크게 늘려야 한다는 절박한 필요를 인정했다. 하지만 필요한 만큼 대출을 늘리려면 개발 은행들은 미국과 유럽, 다른 주요 경제국으로부터 더 많은 납입 자본이 필요하다. 그런데 미국 의회는 개발 은행에 자본을 더 넣는 일에 반대하고, 미국의 반대는 지금까지 기후 변화 대응을 위한 세계적인 행동을 막고 있다."
+    },
+    {
+     "no": 22,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which title can best describe the passage?",
+     "passage": "The leaders at the Paris summit recognized the urgent need for a massive expansion of official development financing from the multilateral development bank (MDBs), meaning the World Bank, the African Development Bank, the Asian Development Bank and others. Yet to expand their lending by the amounts needed, the MDBs will require more paid-in capital from the US, Europe and other major economies. Yet the US Congress (A) investing more capital in the MDBs and the US (B) in so far blocks global action for climate change.",
+     "options": [
+      "The Relationship between France and the US",
+      "The Landscape of World Banks",
+      "Major Economies and World Banks",
+      "US Foot-dragging in Fighting Climate Change",
+      "Massive Expansion of World Banks and Lack of the US Capital"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ Massive Expansion of World Banks and Lack of the US Capital** — '세계 은행들의 대대적인 확장과 미국 자본의 부족'이라는 뜻이다. 개발 은행 대출을 크게 늘려야 하는데 미국이 자본을 안 낸다는 지문과 맞는다.",
+     "why": [
+      "① The Relationship between France and the US — '프랑스와 미국의 관계'라는 뜻으로, 지문과 맞지 않는다.",
+      "② The Landscape of World Banks — '세계 은행들의 모습'이라는 뜻으로, 지문의 핵심이 아니다.",
+      "③ Major Economies and World Banks — '주요 경제국과 세계 은행들'이라는 뜻으로, 지문의 핵심이 아니다.",
+      "④ US Foot-dragging in Fighting Climate Change — '기후 변화 대응에서 미국의 질질 끌기'라는 뜻으로, 지문은 개발 은행 대출 확장이 핵심이다.",
+      "⑤ Massive Expansion of World Banks and Lack of the US Capital — '세계 은행들의 대대적인 확장과 미국 자본의 부족'이라는 뜻이다. 대출을 크게 늘려야 하는데 미국이 자본을 안 낸다는 지문과 맞는다."
+     ],
+     "trap": "지문은 개발 은행 대출을 크게 늘려야 하는데 미국이 자본을 안 낸다는 이야기이다. 두 가지가 다 들어간 제목을 골라야 한다.",
+     "trans": "파리 정상회의 지도자들은 세계은행과 아프리카개발은행, 아시아개발은행 등 다자 개발 은행들의 공적 개발 자금 대출을 크게 늘려야 한다는 절박한 필요를 인정했다. 하지만 필요한 만큼 대출을 늘리려면 개발 은행들은 미국과 유럽, 다른 주요 경제국으로부터 더 많은 납입 자본이 필요하다. 그런데 미국 의회는 개발 은행에 자본을 더 넣는 일에 반대하고, 미국의 반대는 지금까지 기후 변화 대응을 위한 세계적인 행동을 막고 있다."
+    },
+    {
+     "no": 23,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What does Jared Diamond's work \"Guns, Germs, and Steel\" primarily focus on?",
+     "passage": "Jared Diamond, a renowned biologist and geographer, has made significant contributions to our understanding of the intricate relationship between geography, the environment, and the development of human societies. His seminal work, \"Guns, Germs, and Steel,\" is a comprehensive exploration that challenges traditional notions of determinism by emphasizing the pivotal role of environmental factors in shaping the course of history. In this groundbreaking work, Diamond delves into the geographical distribution of domesticable plants and animals, arguing that these factors have been instrumental in influencing the rise and fall of civilizations. The availability of these resources, he posits, is not a result of inherent superiority or inferiority but rather a product of environmental conditions. Diamond's approach challenges deterministic perspectives by highlighting the nuanced interplay between human societies and their ecological surroundings.",
+     "options": [
+      "The inherent superiority or inferiority of civilizations",
+      "The universal nature of historical development in the rise and fall of civilization",
+      "The overall insignificance of environmental factors",
+      "The inevitability of ecological surroundings challenged by the deterministic perspective",
+      "The interplay among geography, environment, and the development of human societies"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ The interplay among geography, environment, and the development of human societies** — '지리와 환경, 인간 사회의 발전 사이의 서로 영향을 주고받는 관계'라는 뜻이다. 지문 첫 문장에 그대로 나온다.",
+     "why": [
+      "① The inherent superiority or inferiority of civilizations — '문명의 타고난 우월성이나 열등성'이라는 뜻으로, 지문은 그것이 아니라고 말한다.",
+      "② The universal nature of historical development in the rise and fall of civilization — '문명의 흥망에서 역사 발전의 보편적인 모습'이라는 뜻으로, 지문의 핵심이 아니다.",
+      "③ The overall insignificance of environmental factors — '환경 요인이 대체로 중요하지 않다'는 뜻으로, 지문과 반대이다.",
+      "④ The inevitability of ecological surroundings challenged by the deterministic perspective — '결정론적 관점이 도전하는 생태적 환경의 필연성'이라는 뜻으로 말이 안 된다.",
+      "⑤ The interplay among geography, environment, and the development of human societies — '지리와 환경, 인간 사회의 발전 사이의 서로 영향을 주고받는 관계'라는 뜻이다. 지문 첫 문장에 그대로 나온다."
+     ],
+     "trap": "지문 첫 문장에 '지리와 환경, 인간 사회의 발전 사이의 복잡한 관계'라고 쓰여 있다.",
+     "trans": "유명한 생물학자이자 지리학자인 재러드 다이아몬드는 지리와 환경, 인간 사회의 발전 사이의 복잡한 관계를 이해하는 데 큰 기여를 했다. 그의 대표작 '총, 균, 쇠'는 환경 요인이 역사의 흐름을 만드는 데 얼마나 중요한지를 강조하면서 결정론에 대한 기존 생각을 흔드는 폭넓은 탐구이다. 이 획기적인 책에서 다이아몬드는 길들일 수 있는 식물과 동물의 지리적 분포를 파고들며, 이런 요인들이 문명의 흥망에 큰 영향을 미쳤다고 말한다. 이런 자원이 있는지는 타고난 우월성이나 열등성 때문이 아니라 환경 조건의 결과라고 그는 말한다. 다이아몬드의 접근법은 인간 사회와 그 생태적 환경 사이의 미묘한 서로 영향을 주고받는 관계를 부각하면서 결정론적 관점에 도전한다."
+    },
+    {
+     "no": 24,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "How does Diamond's approach challenge deterministic perspectives?",
+     "passage": "Jared Diamond, a renowned biologist and geographer, has made significant contributions to our understanding of the intricate relationship between geography, the environment, and the development of human societies. His seminal work, \"Guns, Germs, and Steel,\" is a comprehensive exploration that challenges traditional notions of determinism by emphasizing the pivotal role of environmental factors in shaping the course of history. In this groundbreaking work, Diamond delves into the geographical distribution of domesticable plants and animals, arguing that these factors have been instrumental in influencing the rise and fall of civilizations. The availability of these resources, he posits, is not a result of inherent superiority or inferiority but rather a product of environmental conditions. Diamond's approach challenges deterministic perspectives by highlighting the nuanced interplay between human societies and their ecological surroundings.",
+     "options": [
+      "By asserting the dominant nature of history",
+      "By reemphasizing the irrelevancy of environment",
+      "By highlighting the nuanced interplay between human societies and their ecological surroundings",
+      "By suggesting the inevitability of historical outcomes as a result of inherent superiority or inferiority",
+      "By disregarding the role of geography in the development of civilizations"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ By highlighting the nuanced interplay between human societies and their ecological surroundings** — '인간 사회와 그 생태적 환경 사이의 미묘한 서로 영향을 주고받는 관계를 부각함으로써'라는 뜻이다. 지문 마지막 문장에 그대로 나온다.",
+     "why": [
+      "① By asserting the dominant nature of history — '역사의 지배적인 모습을 주장함으로써'라는 뜻으로, 지문과 맞지 않는다.",
+      "② By reemphasizing the irrelevancy of environment — '환경이 중요하지 않다는 것을 다시 강조함으로써'라는 뜻으로, 지문과 반대이다.",
+      "③ By highlighting the nuanced interplay between human societies and their ecological surroundings — '인간 사회와 그 생태적 환경 사이의 미묘한 서로 영향을 주고받는 관계를 부각함으로써'라는 뜻이다. 지문 마지막 문장에 그대로 나온다.",
+      "④ By suggesting the inevitability of historical outcomes as a result of inherent superiority or inferiority — '타고난 우월성이나 열등성 때문에 역사적 결과가 필연적이라고 말함으로써'라는 뜻으로, 지문과 반대이다.",
+      "⑤ By disregarding the role of geography in the development of civilizations — '문명의 발전에서 지리의 역할을 무시함으로써'라는 뜻으로, 지문과 반대이다."
+     ],
+     "trap": "지문 마지막 문장에 '인간 사회와 그 생태적 환경 사이의 미묘한 서로 영향을 주고받는 관계를 부각한다'고 쓰여 있다.",
+     "trans": "유명한 생물학자이자 지리학자인 재러드 다이아몬드는 지리와 환경, 인간 사회의 발전 사이의 복잡한 관계를 이해하는 데 큰 기여를 했다. 그의 대표작 '총, 균, 쇠'는 환경 요인이 역사의 흐름을 만드는 데 얼마나 중요한지를 강조하면서 결정론에 대한 기존 생각을 흔드는 폭넓은 탐구이다. 이 획기적인 책에서 다이아몬드는 길들일 수 있는 식물과 동물의 지리적 분포를 파고들며, 이런 요인들이 문명의 흥망에 큰 영향을 미쳤다고 말한다. 이런 자원이 있는지는 타고난 우월성이나 열등성 때문이 아니라 환경 조건의 결과라고 그는 말한다. 다이아몬드의 접근법은 인간 사회와 그 생태적 환경 사이의 미묘한 서로 영향을 주고받는 관계를 부각하면서 결정론적 관점에 도전한다."
+    },
+    {
+     "no": 25,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the fundamental concept in philosophy that refers to entities with distinct boundaries and properties?",
+     "passage": "In philosophy, the concept of the object serves as a fundamental cornerstone, referring to entities with distinct boundaries and properties. Object-oriented ontology, as proposed by contemporary philosophers, posits that all entities, whether human or non-human, possess equal ontological status. According to this perspective, understanding the agency and existence of objects is crucial for a comprehensive philosophical understanding that goes beyond anthropocentrism. Objects, in this philosophical framework, contribute to the intricate fabric of reality, challenging traditional perspectives that may prioritize human experience over non-human entities. By recognizing the inherent agency of objects, object-oriented ontology offers a more inclusive and expansive worldview that encompasses the diverse manifestations of existence.",
+     "options": [
+      "Subject",
+      "Object",
+      "Predicate",
+      "Abstract",
+      "Concept"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Object** — '대상, 사물'이라는 뜻이다. 지문 첫 문장에 '철학에서 대상이라는 개념은 뚜렷한 경계와 성질을 가진 존재를 가리킨다'고 쓰여 있다.",
+     "why": [
+      "① Subject — '주체'라는 뜻이다. 지문은 대상에 대해 말한다.",
+      "② Object — '대상, 사물'이라는 뜻이다. 지문 첫 문장에 그대로 나온다.",
+      "③ Predicate — '서술어'라는 뜻이다. 지문과 맞지 않는다.",
+      "④ Abstract — '추상적인 것'이라는 뜻이다. 지문과 맞지 않는다.",
+      "⑤ Concept — '개념'이라는 뜻이다. 지문은 대상이라는 개념에 대해 말한다."
+     ],
+     "trap": "지문 첫 문장에 '대상이라는 개념은 뚜렷한 경계와 성질을 가진 존재를 가리킨다'고 쓰여 있다.",
+     "trans": "철학에서 대상이라는 개념은 뚜렷한 경계와 성질을 가진 존재를 가리키는 기본 토대이다. 오늘날 철학자들이 내놓은 대상 중심 존재론은 인간이든 인간이 아니든 모든 존재가 같은 존재론적 지위를 가진다고 말한다. 이 관점에 따르면 대상의 행위와 존재를 이해하는 것은 인간 중심주의를 넘어서는 폭넓은 철학적 이해에 꼭 필요하다. 이 철학적 틀에서 대상은 현실이라는 복잡한 천에 보탬이 되며, 인간의 경험을 인간이 아닌 존재보다 우선시할 수 있는 기존 관점에 도전한다. 대상의 타고난 행위를 인정함으로써 대상 중심 존재론은 존재의 다양한 모습을 아우르는 더 포용적이고 넓은 세계관을 내놓는다."
+    },
+    {
+     "no": 26,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to object-oriented ontology, what is crucial for a comprehensive philosophical understanding?",
+     "passage": "In philosophy, the concept of the object serves as a fundamental cornerstone, referring to entities with distinct boundaries and properties. Object-oriented ontology, as proposed by contemporary philosophers, posits that all entities, whether human or non-human, possess equal ontological status. According to this perspective, understanding the agency and existence of objects is crucial for a comprehensive philosophical understanding that goes beyond anthropocentrism. Objects, in this philosophical framework, contribute to the intricate fabric of reality, challenging traditional perspectives that may prioritize human experience over non-human entities. By recognizing the inherent agency of objects, object-oriented ontology offers a more inclusive and expansive worldview that encompasses the diverse manifestations of existence.",
+     "options": [
+      "Ignoring the agency of objects",
+      "Focusing solely on human entities",
+      "Disregarding the existence of non-human entities",
+      "Understanding the agency and existence of objects",
+      "Rejecting the fabric of reality beyond anthropocentrism"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Understanding the agency and existence of objects** — '대상의 행위와 존재를 이해하는 것'이라는 뜻이다. 지문에 '대상의 행위와 존재를 이해하는 것은 폭넓은 철학적 이해에 꼭 필요하다'고 쓰여 있다.",
+     "why": [
+      "① Ignoring the agency of objects — '대상의 행위를 무시하는 것'이라는 뜻으로, 지문과 반대이다.",
+      "② Focusing solely on human entities — '인간 존재에만 집중하는 것'이라는 뜻으로, 지문과 반대이다.",
+      "③ Disregarding the existence of non-human entities — '인간이 아닌 존재의 존재를 무시하는 것'이라는 뜻으로, 지문과 반대이다.",
+      "④ Understanding the agency and existence of objects — '대상의 행위와 존재를 이해하는 것'이라는 뜻이다. 지문에 그대로 나온다.",
+      "⑤ Rejecting the fabric of reality beyond anthropocentrism — '인간 중심주의 너머의 현실의 천을 거부하는 것'이라는 뜻으로, 지문과 맞지 않는다."
+     ],
+     "trap": "지문에 '대상의 행위와 존재를 이해하는 것은 폭넓은 철학적 이해에 꼭 필요하다'고 쓰여 있다.",
+     "trans": "철학에서 대상이라는 개념은 뚜렷한 경계와 성질을 가진 존재를 가리키는 기본 토대이다. 오늘날 철학자들이 내놓은 대상 중심 존재론은 인간이든 인간이 아니든 모든 존재가 같은 존재론적 지위를 가진다고 말한다. 이 관점에 따르면 대상의 행위와 존재를 이해하는 것은 인간 중심주의를 넘어서는 폭넓은 철학적 이해에 꼭 필요하다. 이 철학적 틀에서 대상은 현실이라는 복잡한 천에 보탬이 되며, 인간의 경험을 인간이 아닌 존재보다 우선시할 수 있는 기존 관점에 도전한다. 대상의 타고난 행위를 인정함으로써 대상 중심 존재론은 존재의 다양한 모습을 아우르는 더 포용적이고 넓은 세계관을 내놓는다."
+    },
+    {
+     "no": 27,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to Absurdism, why is the search for inherent meaning futile?",
+     "passage": "Absurdism, a philosophical outlook associated with thinkers like Albert Camus, contends that the search for inherent meaning or purpose in life is futile. Camus argues that the human condition is characterized by an \"absurd\" clash between the human desire for meaning and the apparent meaninglessness of the universe. In the face of the absurd, Camus suggests embracing life's uncertainties and creating one's own meaning through rebellion and the pursuit of individual values. This perspective stands in contrast to existentialism, which also grapples with questions of meaning but often proposes that individuals must create their own purpose.",
+     "options": [
+      "Because inherent meaning is readily available through human desires",
+      "Because individuals must create their own meanings.",
+      "Because the human condition is characterized by an absurd clash.",
+      "Because existentialism provides definitive answers.",
+      "Because meaning is predetermined by external factors."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Because the human condition is characterized by an absurd clash.** — '인간의 상태는 부조리한 충돌로 이루어져 있기 때문이다'라는 뜻이다. 지문에 '인간의 상태는 의미에 대한 인간의 바람과 우주의 겉보기 무의미함 사이의 부조리한 충돌로 이루어져 있다'고 쓰여 있다.",
+     "why": [
+      "① Because inherent meaning is readily available through human desires — '타고난 의미는 인간의 바람을 통해 쉽게 얻을 수 있기 때문이다'라는 뜻으로, 지문과 반대이다.",
+      "② Because individuals must create their own meanings. — '사람들은 스스로 의미를 만들어야 하기 때문이다'라는 뜻으로, 이것은 부조리에 대한 대응이지 헛된 까닭이 아니다.",
+      "③ Because the human condition is characterized by an absurd clash. — '인간의 상태는 부조리한 충돌로 이루어져 있기 때문이다'라는 뜻이다. 지문에 그대로 나온다.",
+      "④ Because existentialism provides definitive answers. — '실존주의가 확실한 답을 주기 때문이다'라는 뜻으로, 지문과 맞지 않는다.",
+      "⑤ Because meaning is predetermined by external factors. — '의미는 외부 요인에 의해 미리 정해지기 때문이다'라는 뜻으로, 지문과 맞지 않는다."
+     ],
+     "trap": "지문에 '인간의 상태는 의미에 대한 바람과 우주의 무의미함 사이의 부조리한 충돌'이라고 쓰여 있다.",
+     "trans": "알베르 카뮈 같은 사상가와 관련된 철학적 관점인 부조리주의는 삶에서 타고난 의미나 목적을 찾는 일이 헛되다고 주장한다. 카뮈는 인간의 상태가 의미에 대한 인간의 바람과 우주의 겉보기 무의미함 사이의 '부조리한' 충돌로 이루어져 있다고 말한다. 부조리를 앞에 두고 카뮈는 삶의 불확실성을 받아들이고 반항과 개인적 가치 추구를 통해 스스로 의미를 만들자고 말한다. 이 관점은 의미에 대한 물음과도 씨름하지만 대개 사람들이 스스로 목적을 만들어야 한다고 말하는 실존주의와 다르다."
+    },
+    {
+     "no": 28,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "How does Camus suggest individuals respond to the absurd?",
+     "passage": "Absurdism, a philosophical outlook associated with thinkers like Albert Camus, contends that the search for inherent meaning or purpose in life is futile. Camus argues that the human condition is characterized by an \"absurd\" clash between the human desire for meaning and the apparent meaninglessness of the universe. In the face of the absurd, Camus suggests embracing life's uncertainties and creating one's own meaning through rebellion and the pursuit of individual values. This perspective stands in contrast to existentialism, which also grapples with questions of meaning but often proposes that individuals must create their own purpose.",
+     "options": [
+      "By accepting the inherent meaninglessness of the universe",
+      "By searching for a predetermined purpose to embrace life’s uncertainties",
+      "By dissenting from the absurd and creating one's own meaning",
+      "By relying on external factors to determine meaning",
+      "By rebelling against questions of meaningful life altogether"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ By dissenting from the absurd and creating one's own meaning** — '부조리에 맞서고 스스로 의미를 만듦으로써'라는 뜻이다. 지문에 '삶의 불확실성을 받아들이고 반항을 통해 스스로 의미를 만들자'고 쓰여 있다.",
+     "why": [
+      "① By accepting the inherent meaninglessness of the universe — '우주의 타고난 무의미함을 받아들임으로써'라는 뜻으로, 지문은 '불확실성을 받아들이고 스스로 의미를 만들자'고 말한다.",
+      "② By searching for a predetermined purpose to embrace life’s uncertainties — '미리 정해진 목적을 찾아서'라는 뜻으로, 지문과 반대이다.",
+      "③ By dissenting from the absurd and creating one's own meaning — '부조리에 맞서고 스스로 의미를 만듦으로써'라는 뜻이다. 지문의 '반항을 통해 스스로 의미를 만들자'는 말과 맞는다.",
+      "④ By relying on external factors to determine meaning — '외부 요인에 기대어 의미를 정함으로써'라는 뜻으로, 지문과 반대이다.",
+      "⑤ By rebelling against questions of meaningful life altogether — '의미 있는 삶에 대한 물음 자체에 반항함으로써'라는 뜻으로, 지문과 맞지 않는다."
+     ],
+     "trap": "지문은 '반항을 통해 스스로 의미를 만들자'고 말한다. '부조리에 맞서고 스스로 의미를 만든다'는 말이 맞다.",
+     "trans": "알베르 카뮈 같은 사상가와 관련된 철학적 관점인 부조리주의는 삶에서 타고난 의미나 목적을 찾는 일이 헛되다고 주장한다. 카뮈는 인간의 상태가 의미에 대한 인간의 바람과 우주의 겉보기 무의미함 사이의 '부조리한' 충돌로 이루어져 있다고 말한다. 부조리를 앞에 두고 카뮈는 삶의 불확실성을 받아들이고 반항과 개인적 가치 추구를 통해 스스로 의미를 만들자고 말한다. 이 관점은 의미에 대한 물음과도 씨름하지만 대개 사람들이 스스로 목적을 만들어야 한다고 말하는 실존주의와 다르다."
+    },
+    {
+     "no": 29,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "How does James Joyce's use of stream-of-consciousness narration in his magnum opus, \"Ulysses,\" contribute to the exploration of human consciousness in modernist literature?",
+     "passage": "James Joyce, a luminary of modernist literature, wielded language with unprecedented precision to craft narratives that explored the intricate recesses of human consciousness. His magnum opus, \"Ulysses,\" stands as a testament to the profound use of stream-of-consciousness narration, inviting readers to navigate the labyrinthine minds of its characters.",
+     "options": [
+      "By simplifying the complexity of human consciousness",
+      "By circumventing the intricate recesses of human consciousness",
+      "By presenting an indirect narrative structure to explore reader’s mind precisely",
+      "By inviting readers to steer for the complex minds of its characters.",
+      "By avoiding the exploration of human unconsciousness altogether"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ By inviting readers to steer for the complex minds of its characters.** — '독자들이 등장인물의 복잡한 마음을 헤쳐 나가도록 초대함으로써'라는 뜻이다. 지문에 '독자들이 등장인물의 미로 같은 마음을 헤쳐 나가도록 초대한다'고 쓰여 있다.",
+     "why": [
+      "① By simplifying the complexity of human consciousness — '인간 의식의 복잡함을 단순하게 만듦으로써'라는 뜻으로, 지문과 반대이다.",
+      "② By circumventing the intricate recesses of human consciousness — '인간 의식의 복잡한 구석을 피해감으로써'라는 뜻으로, 지문과 반대이다.",
+      "③ By presenting an indirect narrative structure to explore reader’s mind precisely — '독자의 마음을 정확히 탐구하는 간접적인 서사 구조를 보여줌으로써'라는 뜻으로, 지문과 맞지 않는다.",
+      "④ By inviting readers to steer for the complex minds of its characters. — '독자들이 등장인물의 복잡한 마음을 헤쳐 나가도록 초대함으로써'라는 뜻이다. 지문에 그대로 나온다.",
+      "⑤ By avoiding the exploration of human unconsciousness altogether — '인간 무의식의 탐구를 아예 피함으로써'라는 뜻으로, 지문과 반대이다."
+     ],
+     "trap": "지문에 '독자들이 등장인물의 미로 같은 마음을 헤쳐 나가도록 초대한다'고 쓰여 있다.",
+     "trans": "모더니즘 문학의 거장 제임스 조이스는 언어를 전에 없이 정확하게 써서 인간 의식의 복잡한 구석을 탐구하는 이야기를 만들었다. 그의 대표작 '율리시스'는 의식의 흐름 서사를 깊이 있게 쓴 증거이며, 독자들이 등장인물의 미로 같은 마음을 헤쳐 나가도록 초대한다."
+    },
+    {
+     "no": 30,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "How does the concept of survival of the fittest mirror in political ideologies, according to the passage?",
+     "passage": "Evolution, the guiding force of biological processes, extends its tendrils into the realms of sociology and politics. The concept of survival of the fittest, originating in biology, is mirrored in political ideologies where power structures vie for dominance. Societal structures evolve as a response to internal and external pressures, embodying the principle of adaptation. However, in the face of the ecological crisis, the very essence of survival is at stake, prompting a reevaluation of societal paradigms and questioning the sustainability of current political trajectories.",
+     "options": [
+      "Political ideologies have no connection to the concept of survival of the fittest.",
+      "Power structures in politics struggle for ascendancy, embodying the principle of survival of the fittest.",
+      "Survival of the fittest applies to biological evolution.",
+      "Political ideologies prioritize equality over the concept of survival of the fittest through social structures.",
+      "Societal structures have no impact on the adaptation principle in politics."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Power structures in politics struggle for ascendancy, embodying the principle of survival of the fittest.** — '정치의 권력 구조는 우위를 차지하려고 다투며, 적자생존의 원리를 보여 준다'는 뜻이다. 지문에 그대로 나온다.",
+     "why": [
+      "① Political ideologies have no connection to the concept of survival of the fittest. — '정치 이념은 적자생존 개념과 관련이 없다'는 뜻으로, 지문과 반대이다.",
+      "② Power structures in politics struggle for ascendancy, embodying the principle of survival of the fittest. — '정치의 권력 구조는 우위를 차지하려고 다투며 적자생존의 원리를 보여 준다'는 뜻이다. 지문에 그대로 나온다.",
+      "③ Survival of the fittest applies to biological evolution. — '적자생존은 생물학적 진화에만 적용된다'는 뜻으로, 지문은 정치에도 비친다고 말한다.",
+      "④ Political ideologies prioritize equality over the concept of survival of the fittest through social structures. — '정치 이념은 사회 구조를 통해 적자생존보다 평등을 앞세운다'는 뜻으로, 지문과 맞지 않는다.",
+      "⑤ Societal structures have no impact on the adaptation principle in politics. — '사회 구조는 정치의 적응 원리에 영향을 주지 않는다'는 뜻으로, 지문과 반대이다."
+     ],
+     "trap": "지문에 '정치 이념에서는 권력 구조가 우위를 차지하려고 다투며 적자생존이 비친다'고 쓰여 있다.",
+     "trans": "생물학적 과정의 이끄는 힘인 진화는 사회학과 정치학의 영역으로까지 뻗어 나간다. 생물학에서 나온 적자생존이라는 개념은 권력 구조가 우위를 차지하려고 다투는 정치 이념에 비친다. 사회 구조는 안팎의 압력에 대응해 진화하며 적응의 원리를 보여 준다. 하지만 생태 위기를 앞에 두고 생존 자체가 위태로워져서 사회의 틀을 다시 생각하게 되고 지금의 정치 방향이 계속될 수 있는지 묻게 된다."
+    },
+    {
+     "no": 31,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be most correctly inferred from the statement above?",
+     "passage": "A myth, therefore, is true because it is effective, not because it gives us factual information. If, however, it does not give us new insight into the deeper meaning of life, it has failed. If it works, that is, if it forces us to change our minds and hearts, gives us new hope, and compels us to live more fully, it is a valid myth. A myth is essentially a guide; it tells us what we must do in order to live more richly. If we do not apply it to our situation and make the myth a reality in our own lives, it will remain as incomprehensible and remote as the rules of a board game, which often seem confusing and boring until we start to play.",
+     "options": [
+      "Mythology gives us rich sense of living even if it remains incomprehensible.",
+      "We are often confused and bored with a myth because it does not give us factual information.",
+      "Mythology will only transform us if we follow its directives.",
+      "We will be more compelled to lead a rich and full life due to fact of a myth.",
+      "The validity of myth depends on the power of human hearts and minds."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Mythology will only transform us if we follow its directives.** — '신화는 우리가 그 지침을 따를 때만 우리를 변화시킨다'는 뜻이다. 지문에 '신화를 우리 상황에 적용하지 않으면 이해할 수 없는 채로 남는다'고 쓰여 있다.",
+     "why": [
+      "① Mythology gives us rich sense of living even if it remains incomprehensible. — '신화는 이해할 수 없는 채로 남아 있어도 우리에게 풍부한 삶의 느낌을 준다'는 뜻으로, 지문과 반대이다.",
+      "② We are often confused and bored with a myth because it does not give us factual information. — '신화가 사실 정보를 주지 않기 때문에 우리는 자주 혼란스럽고 지루하다'는 뜻으로, 지문은 신화가 사실 정보를 주지 않아서가 아니라 적용하지 않아서 이해가 안 된다고 말한다.",
+      "③ Mythology will only transform us if we follow its directives. — '신화는 우리가 그 지침을 따를 때만 우리를 변화시킨다'는 뜻이다. 지문의 '신화를 적용하지 않으면 이해할 수 없는 채로 남는다'는 말과 맞는다.",
+      "④ We will be more compelled to lead a rich and full life due to fact of a myth. — '신화라는 사실 때문에 우리는 더 풍부하고 충만한 삶을 살게 된다'는 뜻으로, 지문은 신화가 마음을 바꾸고 희망을 줄 때 유효하다고 말한다.",
+      "⑤ The validity of myth depends on the power of human hearts and minds. — '신화의 유효성은 사람의 마음과 정신의 힘에 달려 있다'는 뜻으로, 지문은 신화가 유효하려면 우리를 바꾸어야 한다고 말한다."
+     ],
+     "trap": "지문은 '신화를 우리 상황에 적용하지 않으면 이해할 수 없는 채로 남는다'고 말한다. 신화는 따라야 우리를 바꾼다.",
+     "trans": "그러므로 신화는 사실 정보를 주기 때문이 아니라 효과가 있기 때문에 참이다. 하지만 신화가 삶의 더 깊은 뜻에 대한 새로운 통찰을 주지 않으면 실패한 것이다. 신화가 효과가 있다는 말은, 신화가 우리의 마음과 생각을 바꾸고 새로운 희망을 주며 더 충만하게 살도록 재촉하면 유효한 신화라는 뜻이다. 신화는 기본적으로 안내자이다. 더 풍요롭게 살기 위해 우리가 무엇을 해야 하는지 알려 준다. 신화를 우리 상황에 적용하지 않고 우리 삶에서 신화를 현실로 만들지 않으면, 신화는 보드게임의 규칙처럼 이해할 수 없고 멀게 남을 것이다. 보드게임의 규칙은 직접 해 보기 전까지 자주 헷갈리고 지루해 보인다."
+    },
+    {
+     "no": 32,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following inferences is best supported by the statement made above?",
+     "passage": "Nearly 30 years into global negotiations to address climate change, efforts to control the problem are lagging, reflecting stalled progress toward creating a sustainable trajectory more broadly. Each year of delay adds to the urgency of the problem, and of the need to maintain Earth’s resilience against the most severe effects of global warming. Now, a similar expert consensus is emerging around water security.",
+     "options": [
+      "Most countries seem to understand that neglecting water could undo the progress made on other fronts.",
+      "We are facing a global water crisis that warrants the same level of attention and action as the climate crises.",
+      "The link between climate and water crises point to a broader issue of Earth’s ability of maintaining resilience.",
+      "We have to choose either climate or water for its urgent need of protection before it is too late.",
+      "The severe effects of global warming will be delayed by the critical condition of water security in a near future."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② We are facing a global water crisis that warrants the same level of attention and action as the climate crises.** — '우리는 기후 위기와 같은 수준의 관심과 행동이 필요한 세계적인 물 위기를 마주하고 있다'는 뜻이다. 지문에 '물 안보에 대해서도 비슷한 전문가 합의가 나타나고 있다'고 쓰여 있다.",
+     "why": [
+      "① Most countries seem to understand that neglecting water could undo the progress made on other fronts. — '대부분의 나라가 물을 소홀히 하면 다른 분야의 진전이 무너진다는 것을 아는 것 같다'는 뜻으로, 지문에 없다.",
+      "② We are facing a global water crisis that warrants the same level of attention and action as the climate crises. — '우리는 기후 위기와 같은 수준의 관심과 행동이 필요한 세계적인 물 위기를 마주하고 있다'는 뜻이다. 지문의 '물 안보에 대해서도 비슷한 전문가 합의가 나타나고 있다'는 말과 맞는다.",
+      "③ The link between climate and water crises point to a broader issue of Earth’s ability of maintaining resilience. — '기후 위기와 물 위기의 연결은 지구가 회복력을 유지하는 능력이라는 더 넓은 문제를 가리킨다'는 뜻으로, 지문에 없다.",
+      "④ We have to choose either climate or water for its urgent need of protection before it is too late. — '너무 늦기 전에 기후와 물 중 하나를 골라야 한다'는 뜻으로, 지문과 맞지 않는다.",
+      "⑤ The severe effects of global warming will be delayed by the critical condition of water security in a near future. — '지구 온난화의 심한 영향은 가까운 미래에 물 안보의 위태로운 상황 때문에 늦춰질 것이다'라는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문은 '물 안보에 대해서도 비슷한 전문가 합의가 나타나고 있다'고 말한다. 물 위기도 기후 위기와 같은 관심이 필요하다는 말이 된다.",
+     "trans": "기후 변화에 대응하기 위한 세계 협상이 시작된 지 거의 30년이 되었는데, 문제를 통제하려는 노력은 뒤처지고 있으며, 더 넓게 지속 가능한 궤도를 만들려는 진전도 멈춰 있다. 늦어지는 해마다 문제의 시급함이 커지고, 지구 온난화의 가장 심한 영향에 맞서 지구의 회복력을 유지해야 할 필요도 커진다. 이제 물 안보에 대해서도 비슷한 전문가 합의가 나타나고 있다."
+    },
+    {
+     "no": 33,
+     "points": 4,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What role does intentional ambiguity play in the considerations about the nature of truth in storytelling as discussed in the passage?",
+     "passage": "In the intricate tapestry of literature and the artistic symphony of storytelling, the examination of unreliable narrators becomes a literary odyssey into the dance between truth and perception. Literary analyses, reminiscent of narrative sonnets, delve into characters whose narratives intentionally mislead, inviting readers to question the boundaries of reality and fiction. As literary scholars navigate classic novels and contemporary works, the question of whether unreliable narrators serve as mere plot devices or profound explorations of human subjectivity permeates discussions. The allure of narratives crafted with intentional ambiguity raises considerations about the nature of truth in storytelling and the dynamic relationship between authors, characters, and readers.",
+     "options": [
+      "Intentional ambiguity has no impact on considerations about the nature of truth in storytelling.",
+      "Considerations about the nature of truth in storytelling are irrelevant to intentional ambiguity.",
+      "In the passage, intentional ambiguity raises considerations about the nature of truth in storytelling within the expansive milieu of literature.",
+      "Literary analyses, enriched by narrative sonnets, emphasize the role of intentional ambiguity in the nature of truth in storytelling.",
+      "The intricate dance between truth and perception is accentuated by intentional ambiguity in the passage."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ In the passage, intentional ambiguity raises considerations about the nature of truth in storytelling within the expansive milieu of literature.** — '이 글에서 의도적인 모호함은 문학이라는 넓은 장 안에서 이야기 속 진실의 본질에 대한 생각을 불러일으킨다'는 뜻이다. 지문에 '의도적인 모호함으로 만든 이야기의 매력은 이야기 속 진실의 본질에 대한 생각을 불러일으킨다'고 쓰여 있다.",
+     "why": [
+      "① Intentional ambiguity has no impact on considerations about the nature of truth in storytelling. — '의도적인 모호함은 이야기 속 진실의 본질에 대한 생각에 아무 영향이 없다'는 뜻으로, 지문과 반대이다.",
+      "② Considerations about the nature of truth in storytelling are irrelevant to intentional ambiguity. — '이야기 속 진실의 본질에 대한 생각은 의도적인 모호함과 관련이 없다'는 뜻으로, 지문과 반대이다.",
+      "③ In the passage, intentional ambiguity raises considerations about the nature of truth in storytelling within the expansive milieu of literature. — '이 글에서 의도적인 모호함은 문학이라는 넓은 장 안에서 이야기 속 진실의 본질에 대한 생각을 불러일으킨다'는 뜻이다. 지문에 그대로 나온다.",
+      "④ Literary analyses, enriched by narrative sonnets, emphasize the role of intentional ambiguity in the nature of truth in storytelling. — '서사 소네트로 풍성해진 문학 분석은 이야기 속 진실의 본질에서 의도적인 모호함의 역할을 강조한다'는 뜻으로, 지문은 분석이 아니라 이야기의 매력이 생각을 불러일으킨다고 말한다.",
+      "⑤ The intricate dance between truth and perception is accentuated by intentional ambiguity in the passage. — '진실과 인식 사이의 복잡한 춤은 이 글의 의도적인 모호함으로 더 두드러진다'는 뜻으로, 지문은 춤이 아니라 생각을 불러일으킨다고 말한다."
+     ],
+     "trap": "지문에 '의도적인 모호함으로 만든 이야기의 매력은 이야기 속 진실의 본질에 대한 생각을 불러일으킨다'고 쓰여 있다.",
+     "trans": "문학이라는 복잡한 천과 이야기를 들려주는 예술의 교향곡 속에서, 믿을 수 없는 화자를 살펴보는 일은 진실과 인식 사이의 춤 속으로 들어가는 문학적 여행이 된다. 서사 소네트를 떠올리게 하는 문학 분석은 일부러 오해를 불러일으키는 이야기를 가진 등장인물을 파고들며, 독자들이 현실과 허구의 경계에 의문을 품게 한다. 문학 학자들이 고전 소설과 현대 작품을 살펴보면서, 믿을 수 없는 화자가 단순한 줄거리 장치인지 아니면 인간 주관성에 대한 깊은 탐구인지에 대한 물음이 논의에 스며든다. 의도적인 모호함으로 만든 이야기의 매력은 이야기 속 진실의 본질에 대한 생각과 작가와 등장인물, 독자 사이의 역동적인 관계를 떠올리게 한다."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,975 @@
+{
+ "school": "sookmyung",
+ "schoolKo": "숙명여대",
+ "year": 2026,
+ "kind": "real",
+ "total": 33,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문제지 섹션 표기에서 직접 확인: I·II 각 2.5점, III 17~32번 각 3.5점·33번 4점. 합계 2.5×16+3.5×16+4=100점. 오답 감점 문구 없음. 문제지에 시험 시간·시행일 표기가 없어 60분은 입학처 게시판의 시험 형식 안내(60분·33문항)에 따라 기록했다.",
+ "source": "공식 기출 (숙명여대 입학처 편입학 기출문제 게시판)",
+ "sourceDetail": "공식 문제지 원본 내용. 표제 '2026학년도 편입생모집 영어 필답시험 - 문제유형 A', 7쪽. 게시글 idx 54057, 작성일 2026.03.18. https://admission.sookmyung.ac.kr/admission/html/transfer/previous.asp",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식 정답 없음(4개 연도 게시글 모두 첨부는 영어 2종 + 수학 1종뿐). 전 문항 독립 풀이로 정답을 정했다. 무료 공개 학원 해설 PDF도 찾지 못했다.",
+ "variant": "A형",
+ "blocks": [
+  {
+   "label": "1-4번 동의어 (1~4번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 10,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오. (각 2.5점)",
+   "items": [
+    {
+     "no": 1,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오. (각 2.5점)",
+     "passage": "The editor was so [u]fastidious[/u] about word choice that a single misplaced comma could delay publication for days.",
+     "options": [
+      "excessively careful",
+      "broadly supportive",
+      "openly curious",
+      "unusually hostile",
+      "extremely skeptical"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① excessively careful** — fastidious는 '지나치게 꼼꼼한'이라는 뜻이다. excessively careful도 '지나치게 조심스러운'이라는 뜻이다.",
+     "why": [
+      "① excessively careful — '지나치게 꼼꼼한'이라는 뜻이다. fastidious와 뜻이 같다.",
+      "② broadly supportive — '넓게 지지하는'이라는 뜻이다.",
+      "③ openly curious — '공개적으로 궁금해하는'이라는 뜻이다.",
+      "④ unusually hostile — '유난히 적대적인'이라는 뜻이다.",
+      "⑤ extremely skeptical — '지나치게 회의적인'이라는 뜻이다."
+     ],
+     "trap": "fastidious는 '지나치게 꼼꼼한'이라는 뜻이다. 쉼표 하나 잘못 찍혀도 출판이 며칠 늦어진다는 말과 맞는다.",
+     "trans": "그 편집자는 단어 선택에 너무 꼼꼼해서 쉼표 하나만 잘못 찍혀도 출판이 며칠 늦어질 수 있었다."
+    },
+    {
+     "no": 2,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오. (각 2.5점)",
+     "passage": "Her lecture on quantum computing was remarkably [u]lucid[/u], even for students who had dreaded the topic.",
+     "options": [
+      "clear and easy to follow",
+      "densely technical",
+      "deliberately ambiguous",
+      "wildly speculative",
+      "obviously entertaining"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① clear and easy to follow** — lucid는 '분명하고 이해하기 쉬운'이라는 뜻이다. clear and easy to follow도 '분명하고 따라가기 쉬운'이라는 뜻이다.",
+     "why": [
+      "① clear and easy to follow — '분명하고 따라가기 쉬운'이라는 뜻이다. lucid와 뜻이 같다.",
+      "② densely technical — '빽빽하게 전문적인'이라는 뜻이다. lucid와 반대 뜻이다.",
+      "③ deliberately ambiguous — '일부러 모호한'이라는 뜻이다. lucid와 반대 뜻이다.",
+      "④ wildly speculative — '마구 추측하는'이라는 뜻이다.",
+      "⑤ obviously entertaining — '분명히 재미있는'이라는 뜻이다."
+     ],
+     "trap": "lucid는 '분명하고 이해하기 쉬운'이라는 뜻이다. 두려워하던 학생들에게도 그랬다는 말과 맞는다.",
+     "trans": "양자 컴퓨팅에 대한 그녀의 강의는 그 주제를 두려워하던 학생들에게도 놀랄 만큼 분명하고 이해하기 쉬웠다."
+    },
+    {
+     "no": 3,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오. (각 2.5점)",
+     "passage": "Although the committee expected rapid progress, the project remained [u]indolent[/u], suggesting that the council was not deeply interested in the project.",
+     "options": [
+      "rapidly developing",
+      "carefully supervised",
+      "largely effortless",
+      "slowly grateful",
+      "gradually supported"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ largely effortless** — indolent는 '게으른, 느릿한'이라는 뜻이다. 다섯 가지 중 '대체로 노력이 들지 않는'이라는 뜻의 largely effortless가 가장 가깝다. '게으른'이라는 뜻의 선택지는 없다.",
+     "why": [
+      "① rapidly developing — '빠르게 발전하는'이라는 뜻이다. indolent와 반대 뜻이다.",
+      "② carefully supervised — '꼼꼼히 감독받는'이라는 뜻이다.",
+      "③ largely effortless — '대체로 노력이 들지 않는'이라는 뜻이다. indolent의 '게으른'이라는 뜻에 가장 가깝다.",
+      "④ slowly grateful — '천천히 고마워하는'이라는 뜻으로 말이 안 된다.",
+      "⑤ gradually supported — '점점 지지받는'이라는 뜻이다."
+     ],
+     "trap": "indolent는 '게으른, 느릿한'이라는 뜻이다. 다섯 가지 중 '노력이 들지 않는' 쪽은 largely effortless 하나뿐이다.",
+     "trans": "위원회가 빠른 진전을 기대했지만, 프로젝트는 여전히 느릿했고, 이는 평의회가 그 프로젝트에 깊이 관심이 없다는 것을 보여 주었다.",
+     "needsKimDecision": true,
+     "kimNote": "indolent는 '게으른, 느릿한'이라는 뜻인데, 다섯 가지 중 '게으른'이라는 뜻의 선택지가 없다. 현재 답 ③ largely effortless('대체로 노력이 들지 않는')는 '노력을 안 한다'는 뜻에서 가장 가깝다고 풀이했다. 하지만 effortless는 '노력이 들지 않을 만큼 쉬운'이라는 뜻이라 '게으른'과 뜻이 다르다. ④ slowly grateful, ⑤ gradually supported도 '게으른'과 맞지 않는다. 출제 자체가 어색한 문항으로 보인다."
+    },
+    {
+     "no": 4,
+     "points": 2.5,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오. (각 2.5점)",
+     "passage": "Despite the professor’s serious tone, the students’ constant [u]frivolity[/u] during the seminar suggested that they had little interest in engaging with the complex theories being discussed.",
+     "options": [
+      "respectful attentiveness",
+      "light-hearted behavior",
+      "poor health",
+      "effective participation",
+      "superflous diligence"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② light-hearted behavior** — frivolity는 '가벼운 태도, 장난기'라는 뜻이다. light-hearted behavior도 '가벼운 태도의 행동'이라는 뜻이다.",
+     "why": [
+      "① respectful attentiveness — '존중하는 주의 깊음'이라는 뜻이다. frivolity와 반대 뜻이다.",
+      "② light-hearted behavior — '가벼운 태도의 행동'이라는 뜻이다. frivolity와 뜻이 같다.",
+      "③ poor health — '나쁜 건강'이라는 뜻이다.",
+      "④ effective participation — '효과적인 참여'라는 뜻이다. frivolity와 반대 뜻이다.",
+      "⑤ superflous diligence — 원문 그대로 'superflous diligence'이다. '철자가 틀린 부지런함'이라는 뜻으로 말이 안 된다."
+     ],
+     "trap": "frivolity는 '가벼운 태도'라는 뜻이다. 진지한 교수와 달리 학생들이 가볍게 굴었다는 말이다.",
+     "trans": "교수의 진지한 말투에도 불구하고, 세미나 시간에 학생들이 계속 가볍게 구는 모습은 복잡한 이론에 깊이 관여할 관심이 별로 없다는 것을 보여 주었다."
+    }
+   ]
+  },
+  {
+   "label": "5-16번 빈칸 (5~16번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 30,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+   "items": [
+    {
+     "no": 5,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Despite the promising early results, the research team decided to postpone publication until the data could be ( ) by an independent lab.",
+     "options": [
+      "verifying",
+      "having verified",
+      "to verifying",
+      "verified",
+      "were verifying"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ verified** — '확인될'이라는 뜻이다. '데이터가 독립적인 연구실에서 확인될 때까지'라는 말이 된다. could be 뒤에는 과거분사가 온다.",
+     "why": [
+      "① verifying — '확인하는'이라는 뜻으로, could be 뒤에 올 수 없다.",
+      "② having verified — '이미 확인한 뒤'라는 뜻으로, could be 뒤에 올 수 없다.",
+      "③ to verifying — 말이 안 되는 말이다.",
+      "④ verified — '확인될'이라는 뜻이다. could be verified는 '확인될 수 있다'는 말이 된다.",
+      "⑤ were verifying — '확인하고 있었다'라는 뜻으로, could be 뒤에 올 수 없다."
+     ],
+     "trap": "could be 뒤에는 과거분사가 온다. '확인될'은 verified이다.",
+     "trans": "초기 결과가 좋아 보였지만, 연구팀은 데이터가 독립적인 연구실에서 확인될 때까지 출판을 미루기로 했다."
+    },
+    {
+     "no": 6,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "If the city had invested in flood defenses a decade ago, it ( ) dealing with such catastrophic damage today.",
+     "options": [
+      "will not be",
+      "would not be",
+      "was not",
+      "has not been",
+      "would not have been"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② would not be** — '오늘날 그런 엄청난 피해를 겪지 않았을 것이다'라는 뜻이다. If + 과거완료, would + 동사 원형의 가정법 과거완료 문장이다.",
+     "why": [
+      "① will not be — '앞으로 겪지 않을 것이다'라는 뜻으로, 과거 가정과 맞지 않는다.",
+      "② would not be — '오늘날 겪지 않았을 것이다'라는 뜻이다. 과거 가정 뒤에 오는 말이 된다.",
+      "③ was not — '아니었다'라는 뜻으로, 과거 가정과 맞지 않는다.",
+      "④ has not been — '지금까지 겪지 않았다'는 뜻으로, 과거 가정과 맞지 않는다.",
+      "⑤ would not have been — '그때 겪지 않았을 것이다'라는 뜻으로, '오늘날'이라는 말과 맞지 않는다."
+     ],
+     "trap": "If the city had invested라는 과거 가정 뒤에는 would not be가 와서 '오늘날 겪지 않았을 것이다'라는 말이 된다.",
+     "trans": "도시가 10년 전에 홍수 방어에 투자했더라면 오늘날 그런 엄청난 피해를 겪지 않았을 것이다."
+    },
+    {
+     "no": 7,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "In the upcoming election, no other candidate who has emerged from either the academic sectors or the private policy institutes ( ) the credibility to balance fiscal innovation with long-term community governance.",
+     "options": [
+      "has demonstrated",
+      "have demonstrated",
+      "has been demonstrated",
+      "had demonstrated",
+      "were demonstrating"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① has demonstrated** — '보여 주었다'라는 뜻이다. 주어는 단수인 no other candidate이다. '다른 어떤 후보도 재정 혁신과 장기적인 지역사회 통치를 균형 있게 할 신뢰를 보여 주지 못했다'는 말이 된다.",
+     "why": [
+      "① has demonstrated — 주어가 단수인 no other candidate이므로 has demonstrated가 맞다.",
+      "② have demonstrated — 주어가 단수이므로 have는 맞지 않는다.",
+      "③ has been demonstrated — '보여졌다'는 뜻으로, 후보가 신뢰를 보여 주었다는 말과 맞지 않는다.",
+      "④ had demonstrated — '이미 보여 주었었다'는 뜻으로, '다가오는 선거'라는 말과 맞지 않는다.",
+      "⑤ were demonstrating — 주어가 단수이므로 were는 맞지 않는다."
+     ],
+     "trap": "주어는 단수인 no other candidate이다. has demonstrated가 와야 한다.",
+     "trans": "다가오는 선거에서 학계나 민간 정책 연구소에서 나온 다른 어떤 후보도 재정 혁신과 장기적인 지역사회 통치를 균형 있게 할 신뢰를 보여 주지 못했다."
+    },
+    {
+     "no": 8,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "The interdisciplinary review board ultimately concurred that the machine-learning model exhibited measurable bias, yet the members diverged fiercely ( ) the extent to which its deployment timeline should be curtailed, especially given the conflicting legal and ethical directives governing automated decision systems.",
+     "options": [
+      "by",
+      "at",
+      "from",
+      "to",
+      "over"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ over** — '…을 두고'라는 뜻이다. diverge over는 '~에 대해 의견이 갈리다'라는 뜻이다. '어느 정도까지 배포 일정을 줄여야 하는지를 두고 의견이 크게 갈렸다'는 말이 된다.",
+     "why": [
+      "① by — diverge by라는 말은 없다.",
+      "② at — diverge at이라는 말은 없다.",
+      "③ from — diverge from은 '~에서 갈라지다'라는 뜻으로 맞지 않는다.",
+      "④ to — diverge to라는 말은 없다.",
+      "⑤ over — diverge over는 '~에 대해 의견이 갈리다'라는 뜻이다."
+     ],
+     "trap": "diverge over는 '~에 대해 의견이 갈리다'라는 굳은 말이다.",
+     "trans": "여러 학문을 아우르는 검토 위원회는 결국 기계 학습 모델이 측정할 수 있는 편향을 보인다는 데 동의했지만, 위원들은 특히 자동 의사 결정 체계를 다스리는 법과 윤리의 지침이 서로 충돌하는 상황에서 배포 일정을 어느 정도까지 줄여야 하는지를 두고 격렬하게 의견이 갈렸다."
+    },
+    {
+     "no": 9,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Not only ( ) a detailed timeline, but she also provided evidence for each step in the decision-making process.",
+     "options": [
+      "did she present",
+      "she presented",
+      "has she been presenting",
+      "was she presenting",
+      "she has presented"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① did she present** — '자세한 일정을 보여 주었을 뿐 아니라'라는 뜻이다. Not only가 문장 앞에 오면 주어와 동사의 자리가 바뀐다.",
+     "why": [
+      "① did she present — Not only가 문장 앞에 오면 주어와 동사의 자리가 바뀐다. '자세한 일정을 보여 주었을 뿐 아니라'는 말이 된다.",
+      "② she presented — 자리가 바뀌지 않아 문법이 맞지 않는다.",
+      "③ has she been presenting — 자리는 바뀌었지만 진행형이라 맞지 않는다.",
+      "④ was she presenting — 자리는 바뀌었지만 진행형이라 맞지 않는다.",
+      "⑤ she has presented — 자리가 바뀌지 않아 문법이 맞지 않는다."
+     ],
+     "trap": "Not only가 문장 앞에 오면 주어와 동사의 자리가 바뀐다. did she present가 와야 한다.",
+     "trans": "그녀는 자세한 일정을 보여 주었을 뿐 아니라 의사 결정 과정의 각 단계마다 증거도 내놓았다."
+    },
+    {
+     "no": 10,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Because the survey relied on volunteers, its results should ( ) as representative of the entire population.",
+     "options": [
+      "take not",
+      "not take",
+      "have not taken",
+      "not to take",
+      "not be taken"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ not be taken** — '전체 인구를 대표하는 것으로 받아들여져서는 안 된다'는 뜻이다. should not be taken as는 '~로 받아들여져서는 안 된다'라는 뜻이다.",
+     "why": [
+      "① take not — 말이 안 되는 말이다.",
+      "② not take — '받아들이지 말아야 한다'는 뜻으로, 수동태가 아니라 맞지 않는다.",
+      "③ have not taken — '받아들이지 않았다'는 뜻으로 맞지 않는다.",
+      "④ not to take — '받아들이지 않기 위해'라는 뜻으로 맞지 않는다.",
+      "⑤ not be taken — '받아들여져서는 안 된다'는 뜻이다. should not be taken as라는 말이 된다."
+     ],
+     "trap": "결과는 '받아들여져서는 안 된다'는 수동태이다. should not be taken이 와야 한다.",
+     "trans": "그 조사가 자원봉사자에 기대었기 때문에, 그 결과는 전체 인구를 대표하는 것으로 받아들여져서는 안 된다."
+    },
+    {
+     "no": 11,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Her memoir is unusual in that it ( ) between rigorous historical documentation and dreamlike, almost mythical scenes.",
+     "options": [
+      "had oscillated",
+      "was oscillating",
+      "oscillated",
+      "oscillates",
+      "has been oscillating"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ oscillates** — '오간다'라는 뜻이다. '그 회고록은 엄격한 역사 기록과 꿈같은 장면 사이를 오간다'는 말이 된다. 지금도 그렇다는 현재형이 맞다.",
+     "why": [
+      "① had oscillated — '이미 오갔었다'는 뜻으로, 지금의 모습과 맞지 않는다.",
+      "② was oscillating — '오가고 있었다'는 뜻으로, 지금의 모습과 맞지 않는다.",
+      "③ oscillated — '오갔다'는 뜻으로, 지금의 모습과 맞지 않는다.",
+      "④ oscillates — '오간다'라는 뜻이다. 회고록의 지금 모습과 맞는다.",
+      "⑤ has been oscillating — '계속 오가고 있다'는 뜻으로, 회고록의 모습과 바로 이어지지 않는다."
+     ],
+     "trap": "회고록의 지금 모습을 말하는 현재형 oscillates가 와야 한다.",
+     "trans": "그녀의 회고록은 엄격한 역사 기록과 꿈같고 거의 신화적인 장면 사이를 오간다는 점에서 특이하다."
+    },
+    {
+     "no": 12,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "On the other hand, smelling and tasting are such bodily activities ( ) we have to stretch epistemology to make sense of something so visceral.",
+     "options": [
+      "although",
+      "that",
+      "what",
+      "despite of",
+      "regardless of"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② that** — '냄새 맡기와 맛보기는 너무나 몸의 활동이어서, 우리는 그렇게 본능적인 것을 이해하려고 인식론을 늘려야 한다'는 말이 된다. such ~ that 구문이다.",
+     "why": [
+      "① although — '~이지만'이라는 뜻으로, such와 짝을 이루지 않는다.",
+      "② that — such ~ that 구문으로, '너무나 ~이어서'라는 뜻이다.",
+      "③ what — '무엇'이라는 뜻으로, such와 짝을 이루지 않는다.",
+      "④ despite of — 말이 안 되는 말이다. despite 뒤에는 of가 오지 않는다.",
+      "⑤ regardless of — '~와 상관없이'라는 뜻으로, such와 짝을 이루지 않는다."
+     ],
+     "trap": "such ~ that 구문으로 '너무나 ~이어서'라는 말이 된다.",
+     "trans": "반면에 냄새 맡기와 맛보기는 너무나 몸의 활동이어서, 우리는 그렇게 본능적인 것을 이해하려고 인식론을 늘려야 한다."
+    },
+    {
+     "no": 13,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Long-term projections of pandemic effects remain uncertain because early data have not been systematically ( ) across regions with differing reporting standards.",
+     "options": [
+      "hobbled",
+      "dismissed",
+      "calibrated",
+      "hindered",
+      "isolated"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ calibrated** — '조정되었다, 맞추어졌다'라는 뜻이다. '초기 데이터가 보고 기준이 다른 지역들 사이에서 체계적으로 조정되지 않았다'는 말이 된다.",
+     "why": [
+      "① hobbled — '절뚝거리게 했다'라는 뜻으로, 데이터와 맞지 않는다.",
+      "② dismissed — '기각했다'라는 뜻으로, 데이터가 체계적으로 기각되었다는 말은 맞지 않는다.",
+      "③ calibrated — '조정되었다'라는 뜻이다. 보고 기준이 다른 지역들 사이에서 데이터를 맞추었다는 말이 된다.",
+      "④ hindered — '방해했다'라는 뜻으로, 데이터와 맞지 않는다.",
+      "⑤ isolated — '따로 떼어 놓았다'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "보고 기준이 다른 지역들 사이에서 데이터를 '조정'해야 한다는 말이 와야 한다.",
+     "trans": "유행병 영향에 대한 장기 전망은 여전히 불확실하다. 초기 데이터가 보고 기준이 다른 지역들 사이에서 체계적으로 조정되지 않았기 때문이다."
+    },
+    {
+     "no": 14,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Urban planners noted that the new transportation policy, while publicly framed around environmental stewardship, was actually introduced ( ) relieve mounting pressure on the city’s transit infrastructure and ( ) pre-empt a projected surge in commuter volume over the next decade. Analysts argue that its environmental benefits, though significant, were secondary rather than primary motivations.",
+     "options": [
+      "primarily to … strategically to",
+      "incidentally to … reluctantly to",
+      "minimally to … hypothetically to",
+      "ostensibly to … unpredictably to",
+      "symbolically to … inadvertently to"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① primarily to … strategically to** — '주로 ~하기 위해, 전략적으로 ~하기 위해'라는 뜻이다. '교통 정책은 도시 교통 기반 시설에 대한 커지는 압박을 덜기 위해 주로 도입되었고, 앞으로 10년 동안 통근자 수가 급증할 것을 전략적으로 미리 막기 위해서였다'는 말이 된다.",
+     "why": [
+      "① primarily to … strategically to — '주로 ~하기 위해'와 '전략적으로 ~하기 위해'라는 뜻이다. 환경 혜택이 부차적이었다는 말과 맞는다.",
+      "② incidentally to … reluctantly to — '우연히 ~하기 위해'와 '마지못해 ~하기 위해'라는 뜻으로 맞지 않는다.",
+      "③ minimally to … hypothetically to — '최소한으로 ~하기 위해'와 '가정적으로 ~하기 위해'라는 뜻으로 맞지 않는다.",
+      "④ ostensibly to … unpredictably to — '겉으로는 ~하기 위해'와 '예측할 수 없이 ~하기 위해'라는 뜻으로 맞지 않는다.",
+      "⑤ symbolically to … inadvertently to — '상징적으로 ~하기 위해'와 '의도하지 않게 ~하기 위해'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "환경 혜택이 부차적이었다는 말 뒤에는 '주로 ~하기 위해'라는 말이 와야 한다.",
+     "trans": "도시 계획가들은 새로운 교통 정책이 겉으로는 환경 보호를 앞세웠지만, 실제로는 도시 교통 기반 시설에 대한 커지는 압박을 덜기 위해 주로 도입되었고, 앞으로 10년 동안 통근자 수가 급증할 것을 전략적으로 미리 막기 위해서였다고 말했다. 분석가들은 그 정책의 환경적 혜택이 크기는 했지만 주된 동기가 아니라 부차적인 동기였다고 말한다."
+    },
+    {
+     "no": 15,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "Although the housing subsidy program was promoted as a measure to assist vulnerable residents, internal documents indicate that it was developed chiefly ( ) diverting attention from recent budget mismanagement and ( ) stabilizing the administration’s eroding political base.",
+     "options": [
+      "for the apparent justification of … for the temporary reaction of",
+      "for the secondary effect of … for the partial implication of",
+      "for the rhetorical framing of … for the conditional outcome of",
+      "for the underlying purpose of … for the broader aim of",
+      "for the symbolic purpose of … for the unpredictable result of"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ for the underlying purpose of … for the broader aim of** — '숨은 목적인 ~와 더 넓은 목적인 ~'라는 뜻이다. '주택 보조금 사업은 최근 예산 관리 실패에서 관심을 돌리려는 숨은 목적과 정부의 무너지는 정치적 기반을 안정시키려는 더 넓은 목적으로 주로 만들어졌다'는 말이 된다.",
+     "why": [
+      "① for the apparent justification of … for the temporary reaction of — '겉으로 보이는 정당화'와 '일시적인 반응'이라는 뜻으로, '주로 만들어졌다'는 말과 맞지 않는다.",
+      "② for the secondary effect of … for the partial implication of — '부차적인 효과'와 '일부 함의'라는 뜻으로 맞지 않는다.",
+      "③ for the rhetorical framing of … for the conditional outcome of — '수사적인 틀'과 '조건적인 결과'라는 뜻으로 맞지 않는다.",
+      "④ for the underlying purpose of … for the broader aim of — '숨은 목적'과 '더 넓은 목적'이라는 뜻이다. '주로 만들어졌다'는 말과 맞는다.",
+      "⑤ for the symbolic purpose of … for the unpredictable result of — '상징적인 목적'과 '예측할 수 없는 결과'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "'주로 만들어졌다'는 말 뒤에는 '숨은 목적'과 '더 넓은 목적'이 와야 한다.",
+     "trans": "주택 보조금 사업이 취약한 주민을 돕는 조치로 알려졌지만, 내부 문서는 그 사업이 최근 예산 관리 실패에서 관심을 돌리려는 숨은 목적과 정부의 무너지는 정치적 기반을 안정시키려는 더 넓은 목적으로 주로 만들어졌다고 보여 준다."
+    },
+    {
+     "no": 16,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오. (각 2.5점)",
+     "passage": "The heritage restoration campaign was advertised as a gesture of cultural respect, yet archives show it originated ( ) appeasing influential preservation groups and ( ) securing federal grants tied to historical reconstruction. Observers argue that the cultural narrative served as political packaging.",
+     "options": [
+      "for the ceremonial intention of … for the incidental effect of",
+      "for the expressive symbolism of … for the indirect benefit of",
+      "for the partial rationale of … for the hypothetical prospect of",
+      "for the thematic justification of … for the occasional outcome of",
+      "for the political calculation of … for the financial incentive of"
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ for the political calculation of … for the financial incentive of** — '정치적 계산인 ~와 재정적 유인인 ~'라는 뜻이다. '문화유산 복원 운동은 영향력 있는 보존 단체를 달래려는 정치적 계산과 역사 재건과 연결된 연방 보조금을 확보하려는 재정적 유인에서 시작되었다'는 말이 된다.",
+     "why": [
+      "① for the ceremonial intention of … for the incidental effect of — '의례적인 의도'와 '우연한 효과'라는 뜻으로 맞지 않는다.",
+      "② for the expressive symbolism of … for the indirect benefit of — '표현적인 상징'과 '간접적인 혜택'이라는 뜻으로 맞지 않는다.",
+      "③ for the partial rationale of … for the hypothetical prospect of — '일부 근거'와 '가정적인 전망'이라는 뜻으로 맞지 않는다.",
+      "④ for the thematic justification of … for the occasional outcome of — '주제적인 정당화'와 '가끔의 결과'라는 뜻으로 맞지 않는다.",
+      "⑤ for the political calculation of … for the financial incentive of — '정치적 계산'과 '재정적 유인'이라는 뜻이다. '문화 이야기가 정치적 포장이었다'는 말과 맞는다."
+     ],
+     "trap": "'문화 이야기가 정치적 포장이었다'는 말 뒤에는 '정치적 계산'과 '재정적 유인'이 와야 한다.",
+     "trans": "문화유산 복원 운동은 문화적 존중의 몸짓으로 알려졌지만, 기록을 보면 그 운동은 영향력 있는 보존 단체를 달래려는 정치적 계산과 역사 재건과 연결된 연방 보조금을 확보하려는 재정적 유인에서 시작되었다. 지켜보는 사람들은 문화 이야기가 정치적 포장 역할을 했다고 말한다."
+    }
+   ]
+  },
+  {
+   "label": "17-33번 독해 (17~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 60,
+   "instr": "다음 글을 읽고 물음에 답하시오. (17-32번 각 3.5점; 33번 4점)",
+   "items": [
+    {
+     "no": 17,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best completes the blank?",
+     "passage": "Our department’s new mentoring scheme looked perfect on paper. Each junior researcher was supposed to be paired with a senior colleague for regular one-on-one meetings. In the kickoff session, our director gave an inspiring speech and assured us that the program would be a “top priority.” But as the semester wore on, deadlines multiplied and conference trips piled up. My assigned mentor cancelled three meetings in a row, offering apologies and promises to “reschedule soon.” Eventually I stopped sending reminders. When the director asked for feedback at the end of the year, I explained that the program had basically ( ): no one had officially cancelled it, but almost no meetings were actually happening.",
+     "options": [
+      "taken off",
+      "paid off",
+      "fizzled out",
+      "broken through",
+      "doubled down"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ fizzled out** — '흐지부지되었다, 사그라졌다'라는 뜻이다. '프로그램은 기본적으로 흐지부지되었다. 공식적으로 취소된 사람은 없었지만, 실제로는 거의 모임이 열리지 않았다'는 말이 된다.",
+     "why": [
+      "① taken off — '떠올랐다, 성공했다'는 뜻으로, 모임이 열리지 않았다는 말과 반대이다.",
+      "② paid off — '보람이 있었다'는 뜻으로, 모임이 열리지 않았다는 말과 맞지 않는다.",
+      "③ fizzled out — '흐지부지되었다'는 뜻이다. 공식적으로 취소되지 않았지만 모임이 열리지 않았다는 말과 맞는다.",
+      "④ broken through — '뚫고 나갔다'는 뜻으로 맞지 않는다.",
+      "⑤ doubled down — '더 강하게 밀어붙였다'는 뜻으로 맞지 않는다."
+     ],
+     "trap": "'공식적으로 취소된 사람은 없었지만, 실제로는 거의 모임이 열리지 않았다'는 말 뒤에는 '흐지부지되었다'가 와야 한다.",
+     "trans": "우리 학과의 새로운 멘토링 제도는 종이 위에서는 완벽해 보였다. 각 젊은 연구원은 정기적인 일대일 모임을 위해 선배 동료와 짝을 이루기로 되어 있었다. 시작 모임에서 우리 부장은 고무적인 연설을 하며 그 프로그램이 '최우선 과제'가 될 것이라고 확신시켜 주었다. 하지만 학기가 지나면서 마감일이 늘어나고 학회 출장이 쌓였다. 내 담당 멘토는 세 번 연속 모임을 취소하며 사과하고 '곧 다시 잡겠다'고 약속했다. 결국 나는 알림을 보내는 일을 그만두었다. 연말에 부장이 의견을 물었을 때, 나는 그 프로그램이 기본적으로 흐지부지되었다고 설명했다. 공식적으로 취소한 사람은 없었지만, 실제로는 거의 모임이 열리지 않았다."
+    },
+    {
+     "no": 18,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "From the speaker’s description, what can be inferred about the actual operation of the mentoring program?",
+     "passage": "Our department’s new mentoring scheme looked perfect on paper. Each junior researcher was supposed to be paired with a senior colleague for regular one-on-one meetings. In the kickoff session, our director gave an inspiring speech and assured us that the program would be a “top priority.” But as the semester wore on, deadlines multiplied and conference trips piled up. My assigned mentor cancelled three meetings in a row, offering apologies and promises to “reschedule soon.” Eventually I stopped sending reminders. When the director asked for feedback at the end of the year, I explained that the program had basically ( ): no one had officially cancelled it, but almost no meetings were actually happening.",
+     "options": [
+      "Meetings occurred regularly, but participants found them ineffective.",
+      "The program continued to expand as more mentors joined.",
+      "The director personally supervised most of the mentoring sessions.",
+      "Junior researchers deliberately avoided meeting with their mentors.",
+      "Although officially in place, the program was barely functioning in reality."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ Although officially in place, the program was barely functioning in reality.** — '공식적으로는 있었지만, 실제로는 거의 돌아가지 않았다'는 뜻이다. 지문에 '공식적으로 취소한 사람은 없었지만, 실제로는 거의 모임이 열리지 않았다'고 쓰여 있다.",
+     "why": [
+      "① Meetings occurred regularly, but participants found them ineffective. — '모임은 정기적으로 열렸지만 참가자들이 효과가 없다고 느꼈다'는 뜻으로, 지문은 모임이 열리지 않았다고 말한다.",
+      "② The program continued to expand as more mentors joined. — '멘토가 늘면서 프로그램이 계속 커졌다'는 뜻으로, 지문과 반대이다.",
+      "③ The director personally supervised most of the mentoring sessions. — '부장이 대부분의 멘토링 모임을 직접 감독했다'는 뜻으로, 지문에 없다.",
+      "④ Junior researchers deliberately avoided meeting with their mentors. — '젊은 연구원들이 일부러 멘토를 만나지 않았다'는 뜻으로, 지문은 멘토가 취소했다고 말한다.",
+      "⑤ Although officially in place, the program was barely functioning in reality. — '공식적으로는 있었지만, 실제로는 거의 돌아가지 않았다'는 뜻이다. 지문에 그대로 나온다."
+     ],
+     "trap": "지문에 '공식적으로 취소한 사람은 없었지만, 실제로는 거의 모임이 열리지 않았다'고 쓰여 있다.",
+     "trans": "우리 학과의 새로운 멘토링 제도는 종이 위에서는 완벽해 보였다. 각 젊은 연구원은 정기적인 일대일 모임을 위해 선배 동료와 짝을 이루기로 되어 있었다. 시작 모임에서 우리 부장은 고무적인 연설을 하며 그 프로그램이 '최우선 과제'가 될 것이라고 확신시켜 주었다. 하지만 학기가 지나면서 마감일이 늘어나고 학회 출장이 쌓였다. 내 담당 멘토는 세 번 연속 모임을 취소하며 사과하고 '곧 다시 잡겠다'고 약속했다. 결국 나는 알림을 보내는 일을 그만두었다. 연말에 부장이 의견을 물었을 때, 나는 그 프로그램이 기본적으로 흐지부지되었다고 설명했다. 공식적으로 취소한 사람은 없었지만, 실제로는 거의 모임이 열리지 않았다."
+    },
+    {
+     "no": 19,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, what underlying concern is reflected in the critiques of co-living?",
+     "passage": "In many cities, former office buildings left half‑empty by remote work have been converted into “co-living” complexes. For a monthly fee, residents receive a small private room, access to shared kitchens and lounges, and a calendar full of optional group activities. Advocates claim that this model offers an affordable alternative to traditional apartments while combating the loneliness that often accompanies freelance or fully remote jobs. Residents can cook together, trade professional advice and spontaneously organize language exchanges or film nights.\n  Yet critics argue that co-living can blur the line between home and hustle. Because many complexes market themselves as “productivity-focused communities,” there is subtle pressure to turn every interaction into networking. Tenants who simply want a quiet evening may feel out of place amid constant workshops on personal branding. Some housing activists also worry that the model will encourage investors to prioritize short-term co-living projects over family housing, further tightening rental markets for long-term residents.",
+     "options": [
+      "That co-living communities deliberately suppress informal social initiatives in order to maintain strict communal discipline.",
+      "That the model reinforces the isolation of remote workers by limiting opportunities for interaction with non-residents.",
+      "That the commercial design of co-living prioritizes compactness over communal facilities, undermining the very notion of shared life.",
+      "That the co-living model risks reframing private life as a site of uninterrupted economic self-promotion while redirecting capital away from permanent, family-oriented housing.",
+      "That co-living primarily targets affluent short-term residents, thereby excluding those who lack corporate housing allowances."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ That the co-living model risks reframing private life as a site of uninterrupted economic self-promotion while redirecting capital away from permanent, family-oriented housing.** — '코리빙 모델이 사생활을 끊임없는 경제적 자기 홍보의 장으로 바꿀 위험이 있고, 자본을 영구적이고 가족 중심적인 주택에서 다른 곳으로 돌릴 수 있다'는 뜻이다. 지문의 비판 부분에 그대로 나온다.",
+     "why": [
+      "① That co-living communities deliberately suppress informal social initiatives in order to maintain strict communal discipline. — '코리빙 공동체가 엄격한 공동체 규율을 지키려고 비공식적인 사회 활동을 일부러 억누른다'는 뜻으로, 지문에 없다.",
+      "② That the model reinforces the isolation of remote workers by limiting opportunities for interaction with non-residents. — '그 모델이 원격 근무자의 고립을 더 키운다'는 뜻으로, 지문과 반대이다.",
+      "③ That the commercial design of co-living prioritizes compactness over communal facilities, undermining the very notion of shared life. — '코리빙의 상업적 설계가 공동 시설보다 작게 만드는 것을 앞세운다'는 뜻으로, 지문에 없다.",
+      "④ That the co-living model risks reframing private life as a site of uninterrupted economic self-promotion while redirecting capital away from permanent, family-oriented housing. — '코리빙 모델이 사생활을 끊임없는 경제적 자기 홍보의 장으로 바꿀 위험이 있고, 자본을 영구적이고 가족 중심적인 주택에서 다른 곳으로 돌릴 수 있다'는 뜻이다. 지문의 비판 부분과 맞는다.",
+      "⑤ That co-living primarily targets affluent short-term residents, thereby excluding those who lack corporate housing allowances. — '코리빙이 주로 부유한 단기 거주자를 겨냥한다'는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문 비판 부분에 '모든 만남을 네트워킹으로 바꾸라는 은근한 압박'과 '단기 코리빙 사업을 가족 주택보다 앞세우게 될까 봐 걱정한다'는 말이 나온다.",
+     "trans": "많은 도시에서 원격 근무 때문에 절반이 비어 있던 옛 사무실 건물이 '코리빙' 단지로 바뀌었다. 한 달에 돈을 내면 작은 개인 방과 함께 쓰는 부엌과 휴게실, 선택해서 참여하는 단체 활동이 가득한 일정을 이용할 수 있다. 지지자들은 이 모델이 외로움을 덜어 주면서 전통적인 아파트보다 저렴한 대안이 된다고 말한다. 외로움은 프리랜서나 완전한 원격 근무를 하는 사람들에게 자주 따라다닌다. 주민들은 함께 요리하고, 일에 대한 조언을 나누며, 언어 교환이나 영화의 밤을 즉흥적으로 열 수 있다. 그런데 비평가들은 코리빙이 집과 일 사이의 선을 흐릴 수 있다고 말한다. 많은 단지가 스스로를 '생산성 중심 공동체'라고 알리기 때문에 모든 만남을 네트워킹으로 바꾸라는 은근한 압박이 있다. 조용한 저녁을 원하는 세입자는 개인 브랜드에 대한 워크숍이 계속되는 가운데 어울리지 않는다고 느낄 수 있다. 일부 주택 활동가들은 이 모델이 투자자들이 가족 주택보다 단기 코리빙 사업을 앞세우게 해서 장기 거주자를 위한 임대 시장을 더 조일까 봐 걱정하기도 한다."
+    },
+    {
+     "no": 20,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which interpretation best captures the author's stance toward the rise of co-living complexes?",
+     "passage": "In many cities, former office buildings left half‑empty by remote work have been converted into “co-living” complexes. For a monthly fee, residents receive a small private room, access to shared kitchens and lounges, and a calendar full of optional group activities. Advocates claim that this model offers an affordable alternative to traditional apartments while combating the loneliness that often accompanies freelance or fully remote jobs. Residents can cook together, trade professional advice and spontaneously organize language exchanges or film nights.\n  Yet critics argue that co-living can blur the line between home and hustle. Because many complexes market themselves as “productivity-focused communities,” there is subtle pressure to turn every interaction into networking. Tenants who simply want a quiet evening may feel out of place amid constant workshops on personal branding. Some housing activists also worry that the model will encourage investors to prioritize short-term co-living projects over family housing, further tightening rental markets for long-term residents.",
+     "options": [
+      "The author views co-living as a straightforward solution whose social and economic benefits decisively outweigh any potential drawbacks.",
+      "The author acknowledges co-living’s capacity to counter isolation but remains cautious about its entanglement with commercialization and its potential to exacerbate structural inequities in urban housing.",
+      "The author suggests that co-living is largely responsible for the decline of traditional apartment markets and predicts a rapid shift away from long-term housing.",
+      "The author implies that co-living has generated public backlash severe enough to warrant governmental prohibition in the near future.",
+      "The author regards co-living as a passing trend that owes its popularity solely to remote workers’ temporary lifestyle preferences."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② The author acknowledges co-living’s capacity to counter isolation but remains cautious about its entanglement with commercialization and its potential to exacerbate structural inequities in urban housing.** — '저자는 코리빙이 고립을 덜어 주는 힘을 인정하지만, 상업화와 얽히는 일과 도시 주택의 구조적인 불평등을 더 키울 가능성에 대해 조심스럽게 본다'는 뜻이다. 지문은 장점과 비판을 둘 다 말한다.",
+     "why": [
+      "① The author views co-living as a straightforward solution whose social and economic benefits decisively outweigh any potential drawbacks. — '저자는 코리빙을 사회·경제적 이익이 단점을 확실히 앞서는 간단한 해결책으로 본다'는 뜻으로, 지문은 비판도 말한다.",
+      "② The author acknowledges co-living’s capacity to counter isolation but remains cautious about its entanglement with commercialization and its potential to exacerbate structural inequities in urban housing. — '저자는 코리빙이 고립을 덜어 주는 힘을 인정하지만, 상업화와 얽히는 일과 도시 주택의 구조적인 불평등을 더 키울 가능성에 대해 조심스럽게 본다'는 뜻이다. 지문의 장점과 비판을 둘 다 담고 있다.",
+      "③ The author suggests that co-living is largely responsible for the decline of traditional apartment markets and predicts a rapid shift away from long-term housing. — '저자는 코리빙이 전통적인 아파트 시장의 쇠퇴에 크게 책임이 있다고 말한다'는 뜻으로, 지문에 없다.",
+      "④ The author implies that co-living has generated public backlash severe enough to warrant governmental prohibition in the near future. — '저자는 코리빙이 정부의 금지를 부를 만큼 심한 반발을 일으켰다고 말한다'는 뜻으로, 지문에 없다.",
+      "⑤ The author regards co-living as a passing trend that owes its popularity solely to remote workers’ temporary lifestyle preferences. — '저자는 코리빙을 원격 근무자의 일시적인 생활 방식 때문에 인기를 얻은 지나가는 유행으로 본다'는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문은 코리빙의 장점(고립을 덜어 준다)과 비판(상업화, 임대 시장 조이기)을 둘 다 말한다. 두 쪽을 다 담은 답을 골라야 한다.",
+     "trans": "많은 도시에서 원격 근무 때문에 절반이 비어 있던 옛 사무실 건물이 '코리빙' 단지로 바뀌었다. 한 달에 돈을 내면 작은 개인 방과 함께 쓰는 부엌과 휴게실, 선택해서 참여하는 단체 활동이 가득한 일정을 이용할 수 있다. 지지자들은 이 모델이 외로움을 덜어 주면서 전통적인 아파트보다 저렴한 대안이 된다고 말한다. 외로움은 프리랜서나 완전한 원격 근무를 하는 사람들에게 자주 따라다닌다. 주민들은 함께 요리하고, 일에 대한 조언을 나누며, 언어 교환이나 영화의 밤을 즉흥적으로 열 수 있다. 그런데 비평가들은 코리빙이 집과 일 사이의 선을 흐릴 수 있다고 말한다. 많은 단지가 스스로를 '생산성 중심 공동체'라고 알리기 때문에 모든 만남을 네트워킹으로 바꾸라는 은근한 압박이 있다. 조용한 저녁을 원하는 세입자는 개인 브랜드에 대한 워크숍이 계속되는 가운데 어울리지 않는다고 느낄 수 있다. 일부 주택 활동가들은 이 모델이 투자자들이 가족 주택보다 단기 코리빙 사업을 앞세우게 해서 장기 거주자를 위한 임대 시장을 더 조일까 봐 걱정하기도 한다."
+    },
+    {
+     "no": 21,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best describes the author’s attitude toward streaming history documentaries?",
+     "passage": "Over the past few years, historical documentaries produced by streaming platforms have reached audiences that traditional academic monographs never could. A single series about an ancient empire can be dubbed into dozens of languages and watched by millions within weeks. For historians, this sudden visibility is both exhilarating and unnerving. On the one hand, well‑researched documentaries can introduce complex debates—about colonialism, gender or migration—to viewers who might never pick up a scholarly book. On the other hand, the demands of binge-worthy storytelling often encourage simplified villains, invented dialogue and cliff‑hanger revelations that compress decades of archival work into a handful of dramatic scenes.\n  Some universities now encourage their faculty to serve as consultants for such productions, hoping to inject nuance into the scripts. But these scholars must fight upstream against algorithms that reward outrage and certainty. A careful explanation that scholars disagree about an event rarely performs as well, in recommendation engines, as a bold claim to have “finally solved” a historical mystery. The result is a medium that can democratize access to history even as it risks flattening it.",
+     "options": [
+      "Hostile, insisting they should be avoided entirely",
+      "Uninterested, viewing them as trivial entertainment",
+      "Ambivalent, recognizing their educational potential while warning about oversimplification",
+      "Optimistic, believing that algorithms will favor nuance over drama",
+      "Confident, assuming that they accurately reflect academic consensus"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Ambivalent, recognizing their educational potential while warning about oversimplification** — '양쪽 마음을 가진, 교육적 가능성을 인정하면서도 지나친 단순화에 대해 경고하는'이라는 뜻이다. 지문에 '흥분되기도 하고 불안하기도 하다'고 쓰여 있다.",
+     "why": [
+      "① Hostile, insisting they should be avoided entirely — '적대적이며 아예 피해야 한다고 주장하는'이라는 뜻으로, 지문과 맞지 않는다.",
+      "② Uninterested, viewing them as trivial entertainment — '관심이 없으며 하찮은 오락으로 보는'이라는 뜻으로, 지문과 맞지 않는다.",
+      "③ Ambivalent, recognizing their educational potential while warning about oversimplification — '양쪽 마음을 가진, 교육적 가능성을 인정하면서도 지나친 단순화에 대해 경고하는'이라는 뜻이다. 지문의 '흥분되기도 하고 불안하기도 하다'는 말과 맞는다.",
+      "④ Optimistic, believing that algorithms will favor nuance over drama — '낙관적이며 알고리즘이 드라마보다 미묘함을 앞세울 것이라고 믿는'이라는 뜻으로, 지문과 반대이다.",
+      "⑤ Confident, assuming that they accurately reflect academic consensus — '자신만만하며 학계의 합의를 정확히 보여 준다고 여기는'이라는 뜻으로, 지문과 맞지 않는다."
+     ],
+     "trap": "지문에 '흥분되기도 하고 불안하기도 하다'고 쓰여 있다. 좋은 점과 나쁜 점을 둘 다 보는 태도이다.",
+     "trans": "지난 몇 년 동안 스트리밍 플랫폼이 만든 역사 다큐멘터리는 전통적인 학술 단행본이 결코 닿을 수 없었던 시청자에게 닿았다. 고대 제국에 대한 하나의 시리즈는 수십 개 언어로 더빙되어 몇 주 안에 수백만 명이 볼 수 있다. 역사가들에게 이런 갑작스러운 주목은 흥분되기도 하고 불안하기도 하다. 한편으로 잘 조사된 다큐멘터리는 학술 서적을 결코 집어 들지 않을 시청자에게 식민주의와 젠더, 이주에 대한 복잡한 논쟁을 소개할 수 있다. 다른 한편으로 몰아보기 좋은 이야기에 대한 요구는 단순한 악당과 지어낸 대화, 수십 년의 기록 작업을 몇 개의 극적인 장면으로 압축하는 벼랑 끝 폭로를 부추기는 일이 많다. 일부 대학은 이제 교수들이 그런 제작의 자문 역할을 맡도록 권장하며, 대본에 미묘함을 불어넣기를 바란다. 하지만 이 학자들은 분노와 확신을 보상하는 알고리즘에 맞서 거슬러 올라가며 싸워야 한다. 어떤 사건에 대해 학자들이 의견이 다르다는 조심스러운 설명은 추천 엔진에서 '마침내 역사적 미스터리를 풀었다'는 과감한 주장만큼 잘 되지 않는 일이 드물지 않다. 그 결과 역사를 더 많은 사람이 접할 수 있게 하면서도 역사를 납작하게 만들 위험이 있는 매체가 되었다."
+    },
+    {
+     "no": 22,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, what challenge do scholars face when consulting for such productions?",
+     "passage": "Over the past few years, historical documentaries produced by streaming platforms have reached audiences that traditional academic monographs never could. A single series about an ancient empire can be dubbed into dozens of languages and watched by millions within weeks. For historians, this sudden visibility is both exhilarating and unnerving. On the one hand, well‑researched documentaries can introduce complex debates—about colonialism, gender or migration—to viewers who might never pick up a scholarly book. On the other hand, the demands of binge-worthy storytelling often encourage simplified villains, invented dialogue and cliff‑hanger revelations that compress decades of archival work into a handful of dramatic scenes.\n  Some universities now encourage their faculty to serve as consultants for such productions, hoping to inject nuance into the scripts. But these scholars must fight upstream against algorithms that reward outrage and certainty. A careful explanation that scholars disagree about an event rarely performs as well, in recommendation engines, as a bold claim to have “finally solved” a historical mystery. The result is a medium that can democratize access to history even as it risks flattening it.",
+     "options": [
+      "Platforms rarely allow academics to appear on screen.",
+      "Documentaries never cite the scholars who advise them.",
+      "Historians are forbidden from discussing colonialism or migration.",
+      "Consulting work prevents academics from doing archival research.",
+      "Algorithms tend to reward sensational claims more than nuanced explanations."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ Algorithms tend to reward sensational claims more than nuanced explanations.** — '알고리즘은 미묘한 설명보다 자극적인 주장을 보상하는 경향이 있다'는 뜻이다. 지문에 그대로 나온다.",
+     "why": [
+      "① Platforms rarely allow academics to appear on screen. — '플랫폼이 학자들이 화면에 나오는 것을 거의 허락하지 않는다'는 뜻으로, 지문에 없다.",
+      "② Documentaries never cite the scholars who advise them. — '다큐멘터리는 조언한 학자를 결코 밝히지 않는다'는 뜻으로, 지문에 없다.",
+      "③ Historians are forbidden from discussing colonialism or migration. — '역사가들은 식민주의나 이주에 대해 이야기하는 것이 금지되어 있다'는 뜻으로, 지문과 반대이다.",
+      "④ Consulting work prevents academics from doing archival research. — '자문 일 때문에 학자들이 기록 연구를 못 한다'는 뜻으로, 지문에 없다.",
+      "⑤ Algorithms tend to reward sensational claims more than nuanced explanations. — '알고리즘은 미묘한 설명보다 자극적인 주장을 보상하는 경향이 있다'는 뜻이다. 지문에 그대로 나온다."
+     ],
+     "trap": "지문에 '학자들은 분노와 확신을 보상하는 알고리즘에 맞서 싸워야 한다'고 쓰여 있다.",
+     "trans": "지난 몇 년 동안 스트리밍 플랫폼이 만든 역사 다큐멘터리는 전통적인 학술 단행본이 결코 닿을 수 없었던 시청자에게 닿았다. 고대 제국에 대한 하나의 시리즈는 수십 개 언어로 더빙되어 몇 주 안에 수백만 명이 볼 수 있다. 역사가들에게 이런 갑작스러운 주목은 흥분되기도 하고 불안하기도 하다. 한편으로 잘 조사된 다큐멘터리는 학술 서적을 결코 집어 들지 않을 시청자에게 식민주의와 젠더, 이주에 대한 복잡한 논쟁을 소개할 수 있다. 다른 한편으로 몰아보기 좋은 이야기에 대한 요구는 단순한 악당과 지어낸 대화, 수십 년의 기록 작업을 몇 개의 극적인 장면으로 압축하는 벼랑 끝 폭로를 부추기는 일이 많다. 일부 대학은 이제 교수들이 그런 제작의 자문 역할을 맡도록 권장하며, 대본에 미묘함을 불어넣기를 바란다. 하지만 이 학자들은 분노와 확신을 보상하는 알고리즘에 맞서 거슬러 올라가며 싸워야 한다. 어떤 사건에 대해 학자들이 의견이 다르다는 조심스러운 설명은 추천 엔진에서 '마침내 역사적 미스터리를 풀었다'는 과감한 주장만큼 잘 되지 않는 일이 드물지 않다. 그 결과 역사를 더 많은 사람이 접할 수 있게 하면서도 역사를 납작하게 만들 위험이 있는 매체가 되었다."
+    },
+    {
+     "no": 23,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the main purpose of the facility described in Building 29 at the Johnson Space Center?",
+     "passage": "There’s nothing terribly remarkable about Building 29 at the Johnson Space Center in Houston until you consider that that’s where they will be storing Mars—or at least a pretty good facsimile of it. Spread out inside the sprawling structure will soon be a dead-ringer Mars base, complete with habitat modules, an extraterrestrial greenhouse and even a ground cover of volcanic dust shipped in from Hawaii—about as close as you can get to real Martian dirt without actually visiting the planet. Astronauts training for a Mars mission could spend up to 600 days in this little village, learning to live in an unfamiliar world at least 56 million km from Earth.",
+     "options": [
+      "To simulate lunar gravity for Moon landing practice",
+      "To store volcanic materials collected from Hawaii",
+      "To train astronauts in a Mars-like environment for long-duration missions",
+      "To test new spacecraft engines before launch",
+      "To serve as a visitor center for the public"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ To train astronauts in a Mars-like environment for long-duration missions** — '장기간 임무를 위해 화성 같은 환경에서 우주 비행사를 훈련시키는 것'이라는 뜻이다. 지문에 '화성 임무를 위해 훈련하는 우주 비행사는 이 작은 마을에서 최대 600일을 보낼 수 있다'고 쓰여 있다.",
+     "why": [
+      "① To simulate lunar gravity for Moon landing practice — '달 착륙 연습을 위해 달의 중력을 흉내 내는 것'이라는 뜻으로, 지문은 화성 이야기이다.",
+      "② To store volcanic materials collected from Hawaii — '하와이에서 모은 화산 물질을 보관하는 것'이라는 뜻으로, 지문은 화산 먼지를 바닥재로 쓴다고 말한다.",
+      "③ To train astronauts in a Mars-like environment for long-duration missions — '장기간 임무를 위해 화성 같은 환경에서 우주 비행사를 훈련시키는 것'이라는 뜻이다. 지문과 맞는다.",
+      "④ To test new spacecraft engines before launch — '발사 전에 새 우주선 엔진을 시험하는 것'이라는 뜻으로, 지문에 없다.",
+      "⑤ To serve as a visitor center for the public — '대중을 위한 방문객 센터 역할을 하는 것'이라는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문에 '화성 임무를 위해 훈련하는 우주 비행사는 이 작은 마을에서 최대 600일을 보낼 수 있다'고 쓰여 있다.",
+     "trans": "휴스턴 존슨 우주 센터의 29번 건물에 대해, 그곳이 화성을 보관할 곳이라는 것을 생각하기 전까지는 별로 특별할 것이 없다. 적어도 꽤 그럴듯한 화성의 모사품 말이다. 넓게 펼쳐진 건물 안에는 곧 주거 모듈과 지구 밖 온실, 심지어 하와이에서 들여온 화산 먼지로 된 바닥재까지 갖춘, 똑 닮은 화성 기지가 들어설 것이다. 실제 화성 흙에 가장 가까운 것이다. 화성 임무를 위해 훈련하는 우주 비행사는 이 작은 마을에서 최대 600일을 보내며 지구에서 최소 5천 6백만 킬로미터 떨어진 낯선 세상에서 사는 법을 배울 수 있다."
+    },
+    {
+     "no": 24,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT mentioned in the paragraph above?",
+     "passage": "There’s nothing terribly remarkable about Building 29 at the Johnson Space Center in Houston until you consider that that’s where they will be storing Mars—or at least a pretty good facsimile of it. Spread out inside the sprawling structure will soon be a dead-ringer Mars base, complete with habitat modules, an extraterrestrial greenhouse and even a ground cover of volcanic dust shipped in from Hawaii—about as close as you can get to real Martian dirt without actually visiting the planet. Astronauts training for a Mars mission could spend up to 600 days in this little village, learning to live in an unfamiliar world at least 56 million km from Earth.",
+     "options": [
+      "Building 29 will contain a simulation of a Mars base.",
+      "The simulated Mars ground cover uses volcanic material transported from Hawaii.",
+      "Astronauts may spend several hundred days training inside the facility.",
+      "The Mars simulation site is located on the surface of Mars.",
+      "The facility will include habitat modules and a greenhouse."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ The Mars simulation site is located on the surface of Mars.** — '화성 모사 장소가 화성의 표면에 있다'는 뜻이다. 지문은 휴스턴의 29번 건물 이야기이며, 화성 표면에 있다는 말은 없다.",
+     "why": [
+      "① Building 29 will contain a simulation of a Mars base. — '29번 건물에 화성 기지의 모사가 들어설 것이다'라는 뜻으로, 지문에 나온다.",
+      "② The simulated Mars ground cover uses volcanic material transported from Hawaii. — '모사한 화성의 바닥재는 하와이에서 가져온 화산 물질을 쓴다'는 뜻으로, 지문에 나온다.",
+      "③ Astronauts may spend several hundred days training inside the facility. — '우주 비행사는 시설 안에서 수백 일 동안 훈련할 수 있다'는 뜻으로, 지문에 나온다.",
+      "④ The Mars simulation site is located on the surface of Mars. — '화성 모사 장소가 화성의 표면에 있다'는 뜻이다. 지문은 휴스턴 이야기이며, 이런 말은 없다.",
+      "⑤ The facility will include habitat modules and a greenhouse. — '시설에는 주거 모듈과 온실이 들어갈 것이다'라는 뜻으로, 지문에 나온다."
+     ],
+     "trap": "지문은 휴스턴의 29번 건물 이야기이다. 화성 표면에 있다는 말은 없다.",
+     "trans": "휴스턴 존슨 우주 센터의 29번 건물에 대해, 그곳이 화성을 보관할 곳이라는 것을 생각하기 전까지는 별로 특별할 것이 없다. 적어도 꽤 그럴듯한 화성의 모사품 말이다. 넓게 펼쳐진 건물 안에는 곧 주거 모듈과 지구 밖 온실, 심지어 하와이에서 들여온 화산 먼지로 된 바닥재까지 갖춘, 똑 닮은 화성 기지가 들어설 것이다. 실제 화성 흙에 가장 가까운 것이다. 화성 임무를 위해 훈련하는 우주 비행사는 이 작은 마을에서 최대 600일을 보내며 지구에서 최소 5천 6백만 킬로미터 떨어진 낯선 세상에서 사는 법을 배울 수 있다."
+    },
+    {
+     "no": 25,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the most appropriate title for the passage?",
+     "passage": "There’s nothing terribly remarkable about Building 29 at the Johnson Space Center in Houston until you consider that that’s where they will be storing Mars—or at least a pretty good facsimile of it. Spread out inside the sprawling structure will soon be a dead-ringer Mars base, complete with habitat modules, an extraterrestrial greenhouse and even a ground cover of volcanic dust shipped in from Hawaii—about as close as you can get to real Martian dirt without actually visiting the planet. Astronauts training for a Mars mission could spend up to 600 days in this little village, learning to live in an unfamiliar world at least 56 million km from Earth.",
+     "options": [
+      "Life on Mars: A Scientific Mystery",
+      "Building Earth’s First Mars Training Ground",
+      "The Dangers of Long-Distance Space Travel",
+      "Hawaii’s Secret Role in Space Exploration",
+      "The Future of Greenhouse Technology"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Building Earth’s First Mars Training Ground** — '지구 최초의 화성 훈련장 만들기'라는 뜻이다. 지문은 휴스턴에 화성 기지 모사를 만드는 이야기이다.",
+     "why": [
+      "① Life on Mars: A Scientific Mystery — '화성의 삶: 과학적 미스터리'라는 뜻으로, 지문은 화성에서의 삶 이야기가 아니다.",
+      "② Building Earth’s First Mars Training Ground — '지구 최초의 화성 훈련장 만들기'라는 뜻이다. 휴스턴에 화성 기지 모사를 만드는 지문과 맞는다.",
+      "③ The Dangers of Long-Distance Space Travel — '장거리 우주 여행의 위험'이라는 뜻으로, 지문과 맞지 않는다.",
+      "④ Hawaii’s Secret Role in Space Exploration — '우주 탐사에서 하와이의 숨은 역할'이라는 뜻으로, 지문은 하와이 이야기가 아니다.",
+      "⑤ The Future of Greenhouse Technology — '온실 기술의 미래'라는 뜻으로, 지문과 맞지 않는다."
+     ],
+     "trap": "지문은 휴스턴에 화성 기지 모사를 만드는 이야기이다. '화성 훈련장'이라는 말이 들어간 제목을 골라야 한다.",
+     "trans": "휴스턴 존슨 우주 센터의 29번 건물에 대해, 그곳이 화성을 보관할 곳이라는 것을 생각하기 전까지는 별로 특별할 것이 없다. 적어도 꽤 그럴듯한 화성의 모사품 말이다. 넓게 펼쳐진 건물 안에는 곧 주거 모듈과 지구 밖 온실, 심지어 하와이에서 들여온 화산 먼지로 된 바닥재까지 갖춘, 똑 닮은 화성 기지가 들어설 것이다. 실제 화성 흙에 가장 가까운 것이다. 화성 임무를 위해 훈련하는 우주 비행사는 이 작은 마을에서 최대 600일을 보내며 지구에서 최소 5천 6백만 킬로미터 떨어진 낯선 세상에서 사는 법을 배울 수 있다."
+    },
+    {
+     "no": 26,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, what is the combined contribution of kinesthesia and bodily movement to a person’s spatial awareness?",
+     "passage": "What sensory organs and experiences enable human beings to have their strong feeling for space and for spatial qualities? Answer: kinesthesia, sight, and touch. Movements such as the simple ability to kick one’s legs and stretch one’s arms are basic to the awareness of space. Space is experienced directly as having room in which to move. Moreover, by shifting from one place to another, a person acquires a sense of direction. Forward, backward, and sideways are experientially differentiated, that is, known subconsciously in the act of motion. Space assumes a rough coordinate frame centered on the mobile and purposive self. Human eyes, which have bifocal overlap and stereoscopic capacity, provide people with a vivid space in three dimensions.",
+     "options": [
+      "They allow the person to visually perceive distances with greater accuracy.",
+      "They generate an internal sense of spatial dimensions even without visual input.",
+      "They help establish the bifocal overlap necessary for stereoscopic vision.",
+      "They primarily function to differentiate textures in the surrounding environment.",
+      "They are responsible for translating two-dimensional images into three-dimensional space."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② They generate an internal sense of spatial dimensions even without visual input.** — '보는 것이 없어도 공간의 크기에 대한 내면의 느낌을 만든다'는 뜻이다. 지문에 '다리를 차고 팔을 뻗는 움직임은 공간을 아는 데 기본이다. 공간은 움직일 방이 있다는 것으로 직접 경험된다'고 쓰여 있다.",
+     "why": [
+      "① They allow the person to visually perceive distances with greater accuracy. — '사람이 거리를 눈으로 더 정확히 보게 한다'는 뜻으로, 지문은 움직임 자체에 대해 말한다.",
+      "② They generate an internal sense of spatial dimensions even without visual input. — '보는 것이 없어도 공간의 크기에 대한 내면의 느낌을 만든다'는 뜻이다. 지문의 '움직임은 공간을 아는 데 기본이다'는 말과 맞는다.",
+      "③ They help establish the bifocal overlap necessary for stereoscopic vision. — '입체시를 위해 필요한 양안 겹침을 만드는 데 도움을 준다'는 뜻으로, 지문은 눈의 이야기와 다르다.",
+      "④ They primarily function to differentiate textures in the surrounding environment. — '주로 주변 환경의 질감을 구별하는 역할을 한다'는 뜻으로, 지문에 없다.",
+      "⑤ They are responsible for translating two-dimensional images into three-dimensional space. — '2차원 이미지를 3차원 공간으로 바꾸는 일을 맡는다'는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문에 '다리를 차고 팔을 뻗는 움직임은 공간을 아는 데 기본이다'고 쓰여 있다. 움직임 자체가 공간의 느낌을 만든다.",
+     "trans": "어떤 감각 기관과 경험이 사람에게 공간과 공간적 성질에 대한 강한 느낌을 갖게 하는가? 답: 운동 감각과 시각, 촉각이다. 다리를 차고 팔을 뻗는 것과 같은 단순한 움직임은 공간을 아는 데 기본이다. 공간은 움직일 방이 있다는 것으로 직접 경험된다. 또 한 곳에서 다른 곳으로 옮겨 가면서 사람은 방향 감각을 얻는다. 앞과 뒤, 옆은 경험을 통해 구별된다. 다시 말해 움직이는 행동 속에서 무의식적으로 알려진다. 공간은 움직이고 목적이 있는 자기를 중심으로 한 대략적인 좌표 틀을 가정한다. 양안 겹침과 입체시 능력을 가진 사람의 눈은 사람들에게 3차원의 생생한 공간을 제공한다."
+    },
+    {
+     "no": 27,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the passage primarily concerned with explaining?",
+     "passage": "What sensory organs and experiences enable human beings to have their strong feeling for space and for spatial qualities? Answer: kinesthesia, sight, and touch. Movements such as the simple ability to kick one’s legs and stretch one’s arms are basic to the awareness of space. Space is experienced directly as having room in which to move. Moreover, by shifting from one place to another, a person acquires a sense of direction. Forward, backward, and sideways are experientially differentiated, that is, known subconsciously in the act of motion. Space assumes a rough coordinate frame centered on the mobile and purposive self. Human eyes, which have bifocal overlap and stereoscopic capacity, provide people with a vivid space in three dimensions.",
+     "options": [
+      "The neurological distinctions between sensory and motor systems in spatial cognition",
+      "How visual stereoscopy evolved to dominate human spatial understanding",
+      "The integrated sensory-motor foundations of human perception of space",
+      "Cultural variations in the interpretation of spatial orientation",
+      "Why spatial awareness deteriorates without continuous sensory stimulation"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ The integrated sensory-motor foundations of human perception of space** — '사람이 공간을 인식하는 데 바탕이 되는 감각과 움직임의 통합된 토대'라는 뜻이다. 지문은 운동 감각과 시각, 촉각이 함께 공간의 느낌을 만든다고 말한다.",
+     "why": [
+      "① The neurological distinctions between sensory and motor systems in spatial cognition — '공간 인식에서 감각 체계와 운동 체계 사이의 신경학적 차이'라는 뜻으로, 지문은 차이를 말하지 않는다.",
+      "② How visual stereoscopy evolved to dominate human spatial understanding — '시각적 입체시가 어떻게 진화해서 인간의 공간 이해를 지배하게 되었는지'라는 뜻으로, 지문은 진화를 말하지 않는다.",
+      "③ The integrated sensory-motor foundations of human perception of space — '사람이 공간을 인식하는 데 바탕이 되는 감각과 움직임의 통합된 토대'라는 뜻이다. 지문 전체와 맞는다.",
+      "④ Cultural variations in the interpretation of spatial orientation — '공간 방향을 해석하는 데 나타나는 문화적 차이'라는 뜻으로, 지문에 없다.",
+      "⑤ Why spatial awareness deteriorates without continuous sensory stimulation — '계속되는 감각 자극이 없으면 공간 인식이 왜 나빠지는지'라는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문은 운동 감각과 시각, 촉각이 함께 공간의 느낌을 만든다고 말한다. 감각과 움직임의 통합된 토대가 핵심이다.",
+     "trans": "어떤 감각 기관과 경험이 사람에게 공간과 공간적 성질에 대한 강한 느낌을 갖게 하는가? 답: 운동 감각과 시각, 촉각이다. 다리를 차고 팔을 뻗는 것과 같은 단순한 움직임은 공간을 아는 데 기본이다. 공간은 움직일 방이 있다는 것으로 직접 경험된다. 또 한 곳에서 다른 곳으로 옮겨 가면서 사람은 방향 감각을 얻는다. 앞과 뒤, 옆은 경험을 통해 구별된다. 다시 말해 움직이는 행동 속에서 무의식적으로 알려진다. 공간은 움직이고 목적이 있는 자기를 중심으로 한 대략적인 좌표 틀을 가정한다. 양안 겹침과 입체시 능력을 가진 사람의 눈은 사람들에게 3차원의 생생한 공간을 제공한다."
+    },
+    {
+     "no": 28,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best captures the conceptual focus of the passage?",
+     "passage": "What sensory organs and experiences enable human beings to have their strong feeling for space and for spatial qualities? Answer: kinesthesia, sight, and touch. Movements such as the simple ability to kick one’s legs and stretch one’s arms are basic to the awareness of space. Space is experienced directly as having room in which to move. Moreover, by shifting from one place to another, a person acquires a sense of direction. Forward, backward, and sideways are experientially differentiated, that is, known subconsciously in the act of motion. Space assumes a rough coordinate frame centered on the mobile and purposive self. Human eyes, which have bifocal overlap and stereoscopic capacity, provide people with a vivid space in three dimensions.",
+     "options": [
+      "“The Multisensory Construction of Human Spatial Awareness”",
+      "“Limitations of Human Eyesight in Three-Dimensional Environments”",
+      "“The Role of Conscious Deliberation in Mapping Physical Space”",
+      "“Understanding Directionality through Visual Dominance”",
+      "“The Mechanics of Human Balance and Locomotion”"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① “The Multisensory Construction of Human Spatial Awareness”** — '사람의 공간 인식을 여러 감각이 함께 만드는 일'이라는 뜻이다. 지문은 운동 감각과 시각, 촉각이 함께 공간의 느낌을 만든다고 말한다.",
+     "why": [
+      "① “The Multisensory Construction of Human Spatial Awareness” — '사람의 공간 인식을 여러 감각이 함께 만드는 일'이라는 뜻이다. 지문 전체와 맞는다.",
+      "② “Limitations of Human Eyesight in Three-Dimensional Environments” — '3차원 환경에서 사람 시력의 한계'라는 뜻으로, 지문은 한계를 말하지 않는다.",
+      "③ “The Role of Conscious Deliberation in Mapping Physical Space” — '물리적 공간을 그리는 데 의식적인 생각이 하는 역할'이라는 뜻으로, 지문은 무의식적인 움직임에 대해 말한다.",
+      "④ “Understanding Directionality through Visual Dominance” — '시각이 우세해서 방향을 이해하는 일'이라는 뜻으로, 지문은 시각만으로 방향을 아는 것이 아니라고 말한다.",
+      "⑤ “The Mechanics of Human Balance and Locomotion” — '사람의 균형과 움직임의 원리'라는 뜻으로, 지문은 균형이 아니라 공간 인식에 대해 말한다."
+     ],
+     "trap": "지문은 운동 감각과 시각, 촉각이 함께 공간의 느낌을 만든다고 말한다. '여러 감각이 함께 만드는 공간 인식'이 핵심이다.",
+     "trans": "어떤 감각 기관과 경험이 사람에게 공간과 공간적 성질에 대한 강한 느낌을 갖게 하는가? 답: 운동 감각과 시각, 촉각이다. 다리를 차고 팔을 뻗는 것과 같은 단순한 움직임은 공간을 아는 데 기본이다. 공간은 움직일 방이 있다는 것으로 직접 경험된다. 또 한 곳에서 다른 곳으로 옮겨 가면서 사람은 방향 감각을 얻는다. 앞과 뒤, 옆은 경험을 통해 구별된다. 다시 말해 움직이는 행동 속에서 무의식적으로 알려진다. 공간은 움직이고 목적이 있는 자기를 중심으로 한 대략적인 좌표 틀을 가정한다. 양안 겹침과 입체시 능력을 가진 사람의 눈은 사람들에게 3차원의 생생한 공간을 제공한다."
+    },
+    {
+     "no": 29,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the most likely reason the Seoul Metropolitan Office of Education expanded the “Seoul-type small school” program?",
+     "passage": "Education officials in Seoul are stepping up support for the city's smallest schools, as falling student numbers reshape classrooms across the capital and beyond. The Seoul Metropolitan Office of Education announced Tuesday that 11 elementary schools and one middle school were newly designated as “Seoul-type small schools,” expanding a program launched in 2017 to help such institutions operate more sustainably. Previously, eight schools had received financial support and other benefits under the initiative. “We will continue to provide support through the Seoul-style small school policy so that small schools, in cooperation with their local communities, can grow into ones that satisfy students, parents and teachers alike,” Education Superintendent Jung Keun-sik said.",
+     "options": [
+      "To encourage larger schools to reduce enrollment",
+      "To promote private investment in public education",
+      "To phase out small schools and consolidate them into larger institutions",
+      "To counteract declining student numbers and support schools at risk",
+      "To shift financial resources away from middle schools toward elementary schools"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ To counteract declining student numbers and support schools at risk** — '줄어드는 학생 수에 맞서고 위험에 처한 학교를 돕기 위해'라는 뜻이다. 지문에 '학생 수가 줄면서 교실이 바뀌고 있다'고 쓰여 있다.",
+     "why": [
+      "① To encourage larger schools to reduce enrollment — '큰 학교가 입학을 줄이도록 북돋우기 위해'라는 뜻으로, 지문과 반대이다.",
+      "② To promote private investment in public education — '공교육에 대한 민간 투자를 알리기 위해'라는 뜻으로, 지문에 없다.",
+      "③ To phase out small schools and consolidate them into larger institutions — '작은 학교를 없애고 큰 학교로 합치기 위해'라는 뜻으로, 지문과 반대이다.",
+      "④ To counteract declining student numbers and support schools at risk — '줄어드는 학생 수에 맞서고 위험에 처한 학교를 돕기 위해'라는 뜻이다. 지문의 '학생 수가 줄면서 교실이 바뀌고 있다'는 말과 맞는다.",
+      "⑤ To shift financial resources away from middle schools toward elementary schools — '재정 자원을 중학교에서 초등학교로 옮기기 위해'라는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문에 '학생 수가 줄면서 교실이 바뀌고 있다'고 쓰여 있다. 작은 학교를 돕는 까닭은 학생 수가 줄기 때문이다.",
+     "trans": "서울시 교육 당국은 학생 수가 줄면서 수도와 그 너머의 교실이 바뀌고 있는 가운데, 서울시에서 가장 작은 학교들에 대한 지원을 늘리고 있다. 서울시교육청은 화요일에 초등학교 11곳과 중학교 1곳이 '서울형 작은 학교'로 새로 지정되어, 2017년에 시작된 프로그램이 커졌다고 발표했다. 이 프로그램은 그런 학교들이 더 지속 가능하게 운영되도록 돕기 위한 것이다. 이전에는 8개 학교가 이 사업 아래 재정 지원과 다른 혜택을 받았다. 정근식 교육감은 '서울형 작은 학교 정책을 통해 계속 지원해서 작은 학교들이 지역 사회와 협력해 학생과 학부모, 교사 모두를 만족시키는 학교로 자라나도록 하겠다'고 말했다."
+    },
+    {
+     "no": 30,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Choose the option that best completes the sentence:\n\nThe Seoul Metropolitan Office of Education announced that several schools were newly designated as “Seoul-type small schools,” a move ( ) help these institutions operate more sustainably amid declining student numbers.",
+     "passage": "Education officials in Seoul are stepping up support for the city's smallest schools, as falling student numbers reshape classrooms across the capital and beyond. The Seoul Metropolitan Office of Education announced Tuesday that 11 elementary schools and one middle school were newly designated as “Seoul-type small schools,” expanding a program launched in 2017 to help such institutions operate more sustainably. Previously, eight schools had received financial support and other benefits under the initiative. “We will continue to provide support through the Seoul-style small school policy so that small schools, in cooperation with their local communities, can grow into ones that satisfy students, parents and teachers alike,” Education Superintendent Jung Keun-sik said.",
+     "options": [
+      "which having been intended to",
+      "whose intention is for",
+      "intended to",
+      "which intend for",
+      "being intended for"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ intended to** — '도움이 되려는'이라는 뜻이다. '학생 수가 줄어드는 가운데 이 학교들이 더 지속 가능하게 운영되도록 돕기 위한 조치'라는 말이 된다. a move intended to help는 '돕기 위한 조치'라는 뜻이다.",
+     "why": [
+      "① which having been intended to — 말이 안 되는 말이다.",
+      "② whose intention is for — '그 의도가 ~를 위한 것이다'라는 뜻으로, a move 뒤에 올 수 없다.",
+      "③ intended to — '도움이 되려는'이라는 뜻이다. a move intended to help는 '돕기 위한 조치'라는 말이 된다.",
+      "④ which intend for — 주어가 단수인 a move이므로 intend는 맞지 않는다.",
+      "⑤ being intended for — '돕기 위해 의도된'이라는 뜻으로, 뒤에 help가 오면 말이 안 된다."
+     ],
+     "trap": "a move intended to help는 '돕기 위한 조치'라는 굳은 말이다.",
+     "trans": "서울시 교육 당국은 학생 수가 줄면서 수도와 그 너머의 교실이 바뀌고 있는 가운데, 서울시에서 가장 작은 학교들에 대한 지원을 늘리고 있다. 서울시교육청은 화요일에 초등학교 11곳과 중학교 1곳이 '서울형 작은 학교'로 새로 지정되어, 2017년에 시작된 프로그램이 커졌다고 발표했다. 이 프로그램은 그런 학교들이 더 지속 가능하게 운영되도록 돕기 위한 것이다. 이전에는 8개 학교가 이 사업 아래 재정 지원과 다른 혜택을 받았다. 정근식 교육감은 '서울형 작은 학교 정책을 통해 계속 지원해서 작은 학교들이 지역 사회와 협력해 학생과 학부모, 교사 모두를 만족시키는 학교로 자라나도록 하겠다'고 말했다."
+    },
+    {
+     "no": 31,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, Krasznahorkai’s long, spiralling sentences primarily serve to ( ).",
+     "passage": "When the Swedish Academy announced that a Hungarian novelist had been awarded the world’s most prestigious literary prize for 2025, many headlines focused on a single phrase in the citation: “apocalyptic terror.” The author in question, László Krasznahorkai, has spent four decades writing novels in which history appears to be sliding toward collapse—towns dissolve into rumors, empires rot from within, and unnamed catastrophes advance in slow motion. His early books, such as Satantango and The Melancholy of Resistance, unfold in sentences that spill across pages, circling obsessively around characters who sense disaster but cannot fully grasp its shape.\n  Yet readers and critics alike emphasize that these works are not exercises in pure despair. Krasznahorkai is fascinated by how people search for meaning when institutions have lost credibility and familiar narratives no longer seem to fit. Painters, archivists, monks and failed prophets populate his fiction, each clinging to some fragile conviction about beauty, order or redemption. At the moments when their worlds appear most uninhabitable, the prose lingers on small gestures—a shared cigarette, a fragment of music, a line of calligraphy—that suggest another way of experiencing time.\n  By honoring Krasznahorkai, the Nobel committee also sent a message about the role of literature in an age saturated with crisis reporting. His novels do not offer policy solutions or optimistic slogans. Instead, they demand that readers stay with uncomfortable emotions long enough to imagine what kinds of attention, and what forms of art, could keep human dignity alive when political explanations run out.",
+     "options": [
+      "simplify complex historical events for general readers.",
+      "mirror characters’ inability to fully comprehend looming catastrophe.",
+      "imitate the style of nineteenth-century realist novels.",
+      "speed up the narrative pace to create a sense of urgency.",
+      "reproduce the technical precision of legal documents."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② mirror characters’ inability to fully comprehend looming catastrophe.** — '다가오는 재난을 완전히 이해하지 못하는 등장인물의 모습을 비춘다'는 뜻이다. 지문에 '재난을 느끼지만 그 모습을 완전히 파악하지 못하는 등장인물들 주위를 맴돈다'고 쓰여 있다.",
+     "why": [
+      "① simplify complex historical events for general readers. — '일반 독자를 위해 복잡한 역사적 사건을 단순하게 만든다'는 뜻으로, 지문과 반대이다.",
+      "② mirror characters’ inability to fully comprehend looming catastrophe. — '다가오는 재난을 완전히 이해하지 못하는 등장인물의 모습을 비춘다'는 뜻이다. 지문의 '재난을 느끼지만 그 모습을 완전히 파악하지 못하는 등장인물들'과 맞는다.",
+      "③ imitate the style of nineteenth-century realist novels. — '19세기 사실주의 소설의 문체를 흉내 낸다'는 뜻으로, 지문에 없다.",
+      "④ speed up the narrative pace to create a sense of urgency. — '긴박감을 만들기 위해 이야기의 속도를 높인다'는 뜻으로, 지문과 반대이다.",
+      "⑤ reproduce the technical precision of legal documents. — '법 문서의 기술적 정확함을 그대로 보여 준다'는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문에 '재난을 느끼지만 그 모습을 완전히 파악하지 못하는 등장인물들 주위를 맴돈다'고 쓰여 있다.",
+     "trans": "스웨덴 아카데미가 헝가리 소설가가 2025년 세계에서 가장 권위 있는 문학상을 받았다고 발표했을 때, 많은 기사는 인용문 속 한 구절인 '종말론적 공포'에 주목했다. 그 작가 라슬로 크라스나호르카이는 40년 동안 역사가 무너지는 쪽으로 미끄러지는 듯한 소설을 써 왔다. 마을은 소문으로 흩어지고, 제국은 안에서부터 썩으며, 이름 없는 재난이 느린 동작으로 다가온다. 그의 초기 책들, 이를테면 '사탄탱고'와 '저항의 멜랑콜리'는 페이지를 넘나드는 문장으로 펼쳐지며, 재난을 느끼지만 그 모습을 완전히 파악하지 못하는 등장인물들 주위를 집요하게 맴돈다. 그런데 독자와 비평가 모두 이 작품들이 순수한 절망을 연습한 것이 아니라고 강조한다. 크라스나호르카이는 제도가 신뢰를 잃고 익숙한 이야기가 더 이상 맞지 않을 때 사람들이 어떻게 의미를 찾는지에 매료되어 있다. 화가와 기록 보관자, 수도승과 실패한 예언자들이 그의 소설에 나오며, 각자 아름다움과 질서, 구원에 대한 위태로운 믿음에 매달린다. 그들의 세상이 가장 살기 어려워 보이는 순간, 산문은 함께 피우는 담배와 음악의 한 조각, 서예의 한 줄 같은 작은 몸짓에 머물며 시간을 경험하는 또 다른 방식을 보여 준다. 크라스나호르카이를 기림으로써 노벨 위원회는 위기 보도가 가득한 시대에 문학이 하는 역할에 대해서도 말을 전했다. 그의 소설은 정책 해결책이나 낙관적인 구호를 주지 않는다. 대신 독자들이 불편한 감정과 함께 오래 머물면서, 정치적 설명이 다 떨어졌을 때 어떤 종류의 관심과 어떤 형태의 예술이 인간의 존엄을 살릴 수 있을지 상상하게 한다."
+    },
+    {
+     "no": 32,
+     "points": 3.5,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best describes the paradoxical quality of Krasznahorkai’s fiction highlighted in the passage?",
+     "passage": "When the Swedish Academy announced that a Hungarian novelist had been awarded the world’s most prestigious literary prize for 2025, many headlines focused on a single phrase in the citation: “apocalyptic terror.” The author in question, László Krasznahorkai, has spent four decades writing novels in which history appears to be sliding toward collapse—towns dissolve into rumors, empires rot from within, and unnamed catastrophes advance in slow motion. His early books, such as Satantango and The Melancholy of Resistance, unfold in sentences that spill across pages, circling obsessively around characters who sense disaster but cannot fully grasp its shape.\n  Yet readers and critics alike emphasize that these works are not exercises in pure despair. Krasznahorkai is fascinated by how people search for meaning when institutions have lost credibility and familiar narratives no longer seem to fit. Painters, archivists, monks and failed prophets populate his fiction, each clinging to some fragile conviction about beauty, order or redemption. At the moments when their worlds appear most uninhabitable, the prose lingers on small gestures—a shared cigarette, a fragment of music, a line of calligraphy—that suggest another way of experiencing time.\n  By honoring Krasznahorkai, the Nobel committee also sent a message about the role of literature in an age saturated with crisis reporting. His novels do not offer policy solutions or optimistic slogans. Instead, they demand that readers stay with uncomfortable emotions long enough to imagine what kinds of attention, and what forms of art, could keep human dignity alive when political explanations run out.",
+     "options": [
+      "It avoids politics while being primarily about policy debates.",
+      "It focuses mainly on autobiographical details yet keeps the narrator anonymous.",
+      "It uses simple language to describe highly technical subjects.",
+      "It portrays catastrophic worlds while also attending to moments of fragile beauty.",
+      "It relies on realistic settings but uses entirely fantastical characters."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ It portrays catastrophic worlds while also attending to moments of fragile beauty.** — '파멸적인 세상을 그리면서도 위태로운 아름다움의 순간에도 주목한다'는 뜻이다. 지문에 '이 작품들이 순수한 절망을 연습한 것이 아니다'와 '작은 몸짓에 머물며 시간을 경험하는 또 다른 방식을 보여 준다'고 쓰여 있다.",
+     "why": [
+      "① It avoids politics while being primarily about policy debates. — '정책 논쟁이 주된 내용인데도 정치를 피한다'는 뜻으로, 지문에 없다.",
+      "② It focuses mainly on autobiographical details yet keeps the narrator anonymous. — '주로 자전적인 내용을 다루면서도 화자를 익명으로 둔다'는 뜻으로, 지문에 없다.",
+      "③ It uses simple language to describe highly technical subjects. — '아주 전문적인 주제를 쉬운 말로 말한다'는 뜻으로, 지문에 없다.",
+      "④ It portrays catastrophic worlds while also attending to moments of fragile beauty. — '파멸적인 세상을 그리면서도 위태로운 아름다움의 순간에도 주목한다'는 뜻이다. 지문의 '순수한 절망이 아니다'와 '작은 몸짓에 머물며'라는 말과 맞는다.",
+      "⑤ It relies on realistic settings but uses entirely fantastical characters. — '현실적인 배경에 기대면서도 완전히 환상적인 등장인물을 쓴다'는 뜻으로, 지문에 없다."
+     ],
+     "trap": "지문은 작품이 '순수한 절망'이 아니라고 말하며, 파멸 속에서도 작은 몸짓과 아름다움에 머문다고 말한다.",
+     "trans": "스웨덴 아카데미가 헝가리 소설가가 2025년 세계에서 가장 권위 있는 문학상을 받았다고 발표했을 때, 많은 기사는 인용문 속 한 구절인 '종말론적 공포'에 주목했다. 그 작가 라슬로 크라스나호르카이는 40년 동안 역사가 무너지는 쪽으로 미끄러지는 듯한 소설을 써 왔다. 마을은 소문으로 흩어지고, 제국은 안에서부터 썩으며, 이름 없는 재난이 느린 동작으로 다가온다. 그의 초기 책들, 이를테면 '사탄탱고'와 '저항의 멜랑콜리'는 페이지를 넘나드는 문장으로 펼쳐지며, 재난을 느끼지만 그 모습을 완전히 파악하지 못하는 등장인물들 주위를 집요하게 맴돈다. 그런데 독자와 비평가 모두 이 작품들이 순수한 절망을 연습한 것이 아니라고 강조한다. 크라스나호르카이는 제도가 신뢰를 잃고 익숙한 이야기가 더 이상 맞지 않을 때 사람들이 어떻게 의미를 찾는지에 매료되어 있다. 화가와 기록 보관자, 수도승과 실패한 예언자들이 그의 소설에 나오며, 각자 아름다움과 질서, 구원에 대한 위태로운 믿음에 매달린다. 그들의 세상이 가장 살기 어려워 보이는 순간, 산문은 함께 피우는 담배와 음악의 한 조각, 서예의 한 줄 같은 작은 몸짓에 머물며 시간을 경험하는 또 다른 방식을 보여 준다. 크라스나호르카이를 기림으로써 노벨 위원회는 위기 보도가 가득한 시대에 문학이 하는 역할에 대해서도 말을 전했다. 그의 소설은 정책 해결책이나 낙관적인 구호를 주지 않는다. 대신 독자들이 불편한 감정과 함께 오래 머물면서, 정치적 설명이 다 떨어졌을 때 어떤 종류의 관심과 어떤 형태의 예술이 인간의 존엄을 살릴 수 있을지 상상하게 한다."
+    },
+    {
+     "no": 33,
+     "points": 4,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which statement best explains why, according to the passage, awarding the prize to Krasznahorkai “sent a message about the role of literature in an age saturated with crisis reporting”? [4점]",
+     "passage": "When the Swedish Academy announced that a Hungarian novelist had been awarded the world’s most prestigious literary prize for 2025, many headlines focused on a single phrase in the citation: “apocalyptic terror.” The author in question, László Krasznahorkai, has spent four decades writing novels in which history appears to be sliding toward collapse—towns dissolve into rumors, empires rot from within, and unnamed catastrophes advance in slow motion. His early books, such as Satantango and The Melancholy of Resistance, unfold in sentences that spill across pages, circling obsessively around characters who sense disaster but cannot fully grasp its shape.\n  Yet readers and critics alike emphasize that these works are not exercises in pure despair. Krasznahorkai is fascinated by how people search for meaning when institutions have lost credibility and familiar narratives no longer seem to fit. Painters, archivists, monks and failed prophets populate his fiction, each clinging to some fragile conviction about beauty, order or redemption. At the moments when their worlds appear most uninhabitable, the prose lingers on small gestures—a shared cigarette, a fragment of music, a line of calligraphy—that suggest another way of experiencing time.\n  By honoring Krasznahorkai, the Nobel committee also sent a message about the role of literature in an age saturated with crisis reporting. His novels do not offer policy solutions or optimistic slogans. Instead, they demand that readers stay with uncomfortable emotions long enough to imagine what kinds of attention, and what forms of art, could keep human dignity alive when political explanations run out.",
+     "options": [
+      "Because the committee wished to prioritize European writers over authors from other regions.",
+      "Because his novels provide detailed policy prescriptions for contemporary crises.",
+      "Because his focus on apocalypse perfectly mirrors the media’s constant alarmism.",
+      "Because he had long been universally acclaimed, so the prize was an uncontroversial choice.",
+      "Because his work shows how literature can sustain human dignity by dwelling on crisis without reducing it to slogans or statistics."
+     ],
+     "answer": 5,
+     "answerGrade": "독립 풀이",
+     "key": "**⑤ Because his work shows how literature can sustain human dignity by dwelling on crisis without reducing it to slogans or statistics.** — '그의 작품이 문학이 위기에 머물면서도 그것을 구호나 숫자로 줄이지 않고 인간의 존엄을 지킬 수 있다는 것을 보여 주기 때문이다'라는 뜻이다. 지문에 '그의 소설은 정책 해결책이나 낙관적인 구호를 주지 않는다'와 '인간의 존엄을 살릴 수 있을지 상상하게 한다'고 쓰여 있다.",
+     "why": [
+      "① Because the committee wished to prioritize European writers over authors from other regions. — '위원회가 다른 지역의 작가보다 유럽 작가를 앞세우고 싶었기 때문이다'라는 뜻으로, 지문에 없다.",
+      "② Because his novels provide detailed policy prescriptions for contemporary crises. — '그의 소설이 지금의 위기에 대한 자세한 정책 처방을 주기 때문이다'라는 뜻으로, 지문은 정책 해결책을 주지 않는다고 말한다.",
+      "③ Because his focus on apocalypse perfectly mirrors the media’s constant alarmism. — '그가 종말에 집중하는 것이 언론의 끊임없는 경보와 똑같기 때문이다'라는 뜻으로, 지문과 맞지 않는다.",
+      "④ Because he had long been universally acclaimed, so the prize was an uncontroversial choice. — '그가 오래 전부터 모두에게 칭찬받아서 상이 논란이 없는 선택이었기 때문이다'라는 뜻으로, 지문에 없다.",
+      "⑤ Because his work shows how literature can sustain human dignity by dwelling on crisis without reducing it to slogans or statistics. — '그의 작품이 문학이 위기에 머물면서도 그것을 구호나 숫자로 줄이지 않고 인간의 존엄을 지킬 수 있다는 것을 보여 주기 때문이다'라는 뜻이다. 지문의 '정책 해결책이나 낙관적인 구호를 주지 않는다'와 '인간의 존엄을 살릴 수 있을지 상상하게 한다'는 말과 맞는다."
+     ],
+     "trap": "지문에 '그의 소설은 정책 해결책이나 낙관적인 구호를 주지 않는다'와 '인간의 존엄을 살릴 수 있을지 상상하게 한다'고 쓰여 있다.",
+     "trans": "스웨덴 아카데미가 헝가리 소설가가 2025년 세계에서 가장 권위 있는 문학상을 받았다고 발표했을 때, 많은 기사는 인용문 속 한 구절인 '종말론적 공포'에 주목했다. 그 작가 라슬로 크라스나호르카이는 40년 동안 역사가 무너지는 쪽으로 미끄러지는 듯한 소설을 써 왔다. 마을은 소문으로 흩어지고, 제국은 안에서부터 썩으며, 이름 없는 재난이 느린 동작으로 다가온다. 그의 초기 책들, 이를테면 '사탄탱고'와 '저항의 멜랑콜리'는 페이지를 넘나드는 문장으로 펼쳐지며, 재난을 느끼지만 그 모습을 완전히 파악하지 못하는 등장인물들 주위를 집요하게 맴돈다. 그런데 독자와 비평가 모두 이 작품들이 순수한 절망을 연습한 것이 아니라고 강조한다. 크라스나호르카이는 제도가 신뢰를 잃고 익숙한 이야기가 더 이상 맞지 않을 때 사람들이 어떻게 의미를 찾는지에 매료되어 있다. 화가와 기록 보관자, 수도승과 실패한 예언자들이 그의 소설에 나오며, 각자 아름다움과 질서, 구원에 대한 위태로운 믿음에 매달린다. 그들의 세상이 가장 살기 어려워 보이는 순간, 산문은 함께 피우는 담배와 음악의 한 조각, 서예의 한 줄 같은 작은 몸짓에 머물며 시간을 경험하는 또 다른 방식을 보여 준다. 크라스나호르카이를 기림으로써 노벨 위원회는 위기 보도가 가득한 시대에 문학이 하는 역할에 대해서도 말을 전했다. 그의 소설은 정책 해결책이나 낙관적인 구호를 주지 않는다. 대신 독자들이 불편한 감정과 함께 오래 머물면서, 정치적 설명이 다 떨어졌을 때 어떤 종류의 관심과 어떤 형태의 예술이 인간의 존엄을 살릴 수 있을지 상상하게 한다."
+    }
+   ]
+  }
+ ]
+}
