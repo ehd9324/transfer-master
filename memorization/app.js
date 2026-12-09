@@ -3328,9 +3328,16 @@ function buildStarQuizQueue(keys, type) {
   return out;
 }
 /* 보관함 단어만으로 빠른 퀴즈 (최대 10문제) */
+/* 완전 외움(제외)한 단어는 보관함에 있어도 집중 공부·퀴즈에는 내지 않아요 */
+function starStudyKeys() {
+  return starKeys().filter(function (k) { return !isKnown(k); });
+}
 function startStarQuiz(type) {
-  var keys = starKeys();
-  if (!keys.length) { toast('담아둔 단어가 없어요. 문제 풀다 0을 누르면 담겨요.'); return; }
+  var keys = starStudyKeys();
+  if (!keys.length) {
+    toast(starKeys().length ? '담아둔 단어가 모두 완전 외움(제외) 상태예요' : '담아둔 단어가 없어요. 문제 풀다 0을 누르면 담겨요.');
+    return;
+  }
   var qs = buildStarQuizQueue(keys, type);
   if (!qs.length) { toast('이 유형으로 낼 수 있는 단어가 없어요 — 다른 유형을 골라요.'); return; }
   var queue = qs.slice(0, Math.min(qs.length, 10));
@@ -3339,8 +3346,11 @@ function startStarQuiz(type) {
 }
 /* 보관함 단어만으로 집중 공부 (오늘 공부와 같은 카드 흐름) */
 function startStarSession() {
-  var keys = starKeys().filter(function (k) { return !isKnown(k); });
-  if (!keys.length) { toast('담아둔 단어가 없어요. 문제 풀다 0을 누르면 담겨요.'); return; }
+  var keys = starStudyKeys();
+  if (!keys.length) {
+    toast(starKeys().length ? '담아둔 단어가 모두 완전 외움(제외) 상태예요' : '담아둔 단어가 없어요. 문제 풀다 0을 누르면 담겨요.');
+    return;
+  }
   startKeySession(keys, { fullKinds: true, label: '★ 집중' });
 }
 function renderStarList() {
@@ -3350,8 +3360,9 @@ function renderStarList() {
   noteNav('starList');
   setDday();
   var keys = starKeys();
+  var studyKeys = keys.filter(function (k) { return !isKnown(k); });
   var t = starQuizType();
-  var avail = starQuizAvail(keys, t);
+  var avail = starQuizAvail(studyKeys, t);
   var qn = Math.min(avail, 10);
   var html = '';
   html += '<section class="card">';
@@ -3359,7 +3370,7 @@ function renderStarList() {
   html += '<p class="h2">' + (keys.length ? keys.length + '개를 따로 모았어요' : '아직 담아둔 단어가 없어요') + '</p>';
   html += '<p class="muted">문제 풀다 <kbd>0</kbd>을 누르면 그 단어가 여기 담겨요. <b>완전 외움(제외)</b>과는 따로 모여요.</p>';
   if (keys.length) {
-    html += '<button class="cta" type="button" data-act="star-study">★ 이 단어들만 집중 공부 (' + keys.length + '개)</button>';
+    html += '<button class="cta" type="button" data-act="star-study"' + (studyKeys.length ? '' : ' disabled') + '>★ 이 단어들만 집중 공부 (' + studyKeys.length + '개)</button>';
     html += '<div class="seg dense" role="group" aria-label="보관함 퀴즈 유형">';
     STAR_QUIZ_TYPES.forEach(function (x) {
       html += '<button type="button" data-starquiz="' + x + '" aria-pressed="' + (t === x ? 'true' : 'false') + '">' + QUIZ_TYPE_LABEL[x] + '</button>';
@@ -3367,7 +3378,8 @@ function renderStarList() {
     html += '</div>';
     html += '<button class="btn-quiz" type="button" data-act="star-quiz"' + (avail ? '' : ' disabled') + '>'
       + '★ 이 단어들만 빠른 퀴즈 · ' + QUIZ_TYPE_LABEL[t] + ' ' + qn + '문제</button>';
-    if (!avail) html += '<p class="note warn">이 유형으로 낼 수 있는 단어가 없어요. 다른 유형을 골라요.</p>';
+    if (!studyKeys.length) html += '<p class="note warn">담아둔 단어가 모두 완전 외움(제외) 상태예요. 되돌리면 다시 공부할 수 있어요.</p>';
+    else if (!avail) html += '<p class="note warn">이 유형으로 낼 수 있는 단어가 없어요. 다른 유형을 골라요.</p>';
     else html += '<p class="star-note">담아둔 단어에서만 나와요. 다른 단어는 섞이지 않아요.</p>';
   }
   html += '</section>';
