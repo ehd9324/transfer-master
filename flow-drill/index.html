@@ -507,9 +507,10 @@ footer .kbdnote{font-size:11.5px; color:var(--muted)}
     var isIns = q.type === 'ins';
 
     var opts = q.options.map(function(letter, i){
+      var idxLabel = /^[A-E]$/.test(letter) ? String(i+1) : '';
       return '<button class="opt" data-k="' + (i+1) + '" data-letter="' + esc(letter) + '">' +
         '<span class="tick">정답</span><span class="cross">선택</span>' +
-        '<span class="k">[' + esc(letter) + ']</span><span class="i">' + (i+1) + '</span>' +
+        '<span class="k">[' + esc(letter) + ']</span>' + (idxLabel ? '<span class="i">' + idxLabel + '</span>' : '') +
       '</button>';
     }).join('');
 
