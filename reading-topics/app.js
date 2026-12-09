@@ -178,7 +178,7 @@
     html += '<section class="hero">' +
       '<div class="h-top"><div>' +
       '<h1>독해 주제 28</h1>' +
-      '<div class="sub">편입 독해·논리의 <b>배경지식 26주제</b>와 <b>연결어 반전 전략 27·28</b>을 배경지식 · 핵심 어휘 · 논리 빈칸 · 독해 지문으로 한 번에 정리했습니다. 주제마다 통념을 뒤집는 반전 구조가 들어 있습니다.</div>' +
+      '<div class="sub">편입 독해·논리의 <b>배경지식 26주제</b>와 <b>연결어 반전 전략 27·28</b>을 <b>쉬운 한국어 개념 설명</b> · 핵심 어휘 · 논리 빈칸 · 독해 지문으로 한 번에 정리했습니다. 주제마다 통념을 뒤집는 반전 구조가 들어 있습니다.</div>' +
       '</div></div>' +
       '<div class="hstats">' +
       '<div class="hstat"><span>주제</span><b>26<em>개</em></b></div>' +
@@ -463,7 +463,7 @@
 
     /* ① 배경지식 */
     var bg = t.bg || {};
-    h += '<section class="sec" id="s-bg"><div class="sech"><span class="secn">1</span><span class="sect">배경지식 & 대립 구도</span><span class="secs">한국어 정리</span></div>';
+    h += '<section class="sec" id="s-bg"><div class="sech"><span class="secn">1</span><span class="sect">배경지식 & 대립 구도</span><span class="secs">개념 · 용어 · 공식</span></div>';
 
     /* 개념을 쉬운 한국어로 먼저 */
     if (bg.quick) {
