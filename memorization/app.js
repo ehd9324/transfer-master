@@ -353,13 +353,14 @@ function orderWords(list, order) {
   return shuffle(a);
 }
 
-/* ---------- 새 단어 고르기: 고른 난이도·순서 + 오늘 이미 낸 헷갈림 묶음은 미룸 ---------- */
 /* 고른 범위(난이도·배경지식 28) 안의 단어인가 — 복습·새 단어·퀴즈·진단 모두 이 기준을 씁니다 */
 function inRangeKey(k) {
   var e = BY_WORD[String(k || '').toLowerCase()];
   if (!e) return state.difficulty === 'all';
   return tierMatch(e, state.difficulty);
 }
+
+/* ---------- 새 단어 고르기: 고른 난이도·순서 + 오늘 이미 낸 헷갈림 묶음은 미룸 ---------- */
 function pickNewWords(words, state, today, count, groups, diff, order) {
   var todayIntroduced = {};
   Object.keys(state.prog || {}).forEach(function (w) {
