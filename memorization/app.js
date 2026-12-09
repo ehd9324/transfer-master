@@ -771,6 +771,51 @@ function toast(msg) {
   toast._timer = setTimeout(function () { t.classList.remove('show'); }, 3200);
 }
 
+/* 되돌리기가 붙은 토스트 — '완전 외움 · 제외'할 때 숨은 2번 뜻과 함께 잠깐 띄워요. */
+function hideToastUndo() {
+  var t = el('undotoast');
+  if (t) t.classList.remove('show');
+}
+function toastUndo(msgHtml, actionLabel, onAction, ms) {
+  var t = el('undotoast');
+  if (!t) {
+    t = document.createElement('div');
+    t.id = 'undotoast';
+    t.setAttribute('role', 'status');
+    t.setAttribute('aria-live', 'polite');
+    document.body.appendChild(t);
+  }
+  t.innerHTML = '<span class="ut-msg">' + msgHtml + '</span>'
+    + '<button class="ut-act" type="button">' + actionLabel + '</button>';
+  /* 다음 프레임에 켜야 전환 효과가 보여요 */
+  requestAnimationFrame(function () { t.classList.add('show'); });
+  clearTimeout(toastUndo._timer);
+  var btn = t.querySelector('.ut-act');
+  if (btn) {
+    btn.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      clearTimeout(toastUndo._timer);
+      hideToastUndo();
+      if (onAction) onAction();
+    });
+  }
+  toastUndo._timer = setTimeout(hideToastUndo, ms || 4000);
+}
+/* '완전 외움 · 제외' 공통: 숨은 2번 뜻을 알려 주고, 바로 되돌릴 수 있게 해요. */
+function excludeWithUndo(key, entry) {
+  key = String(key || '').toLowerCase();
+  var e = entry || BY_WORD[key];
+  markKnown(key);
+  var ms = (e && e.ms) || [];
+  var msg = '<b>' + esc(e ? e.w : key) + '</b> 제외됨'
+    + (ms.length ? '<span class="ut-sub">숨은 2번 뜻: ' + esc(ms.join(' / ')) + '</span>' : '');
+  toastUndo(msg, '되돌리기', function () {
+    unmarkKnown(key);
+    toast('다시 출제에 넣었어요 · ' + (e ? e.w : key));
+  }, ms.length ? 4200 : 3200);
+}
+
 /* 피드백 아래 "다음" 버튼: 화면 아래에 고정해서, 해설이 길어도 항상 누를 수 있어요. */
 function clearActionBar() {
   var bar = el('actionbar');
@@ -922,6 +967,14 @@ function recordFail(key, now) {
   p.fails++;
   p.step = 0; /* 틀리면 처음 간격(10분)부터 다시 */
   p.due = nextDue(now.getTime(), 0, nearestExam(now).ts);
+}
+/* 2번 뜻 카드에서 틀렸을 때 — 1번 뜻 통과 상태(succ·step)는 그대로 두고 2번 뜻만 다시 물어요.
+ * 여기서 recordFail을 쓰면 단계가 0으로 돌아가 1번 뜻부터 다시 하게 되니 쓰지 않아요. */
+function recordSense2Fail(key, now) {
+  var p = ensureProg(key);
+  p.fails = (p.fails || 0) + 1;
+  p.sense2Need = 1;  /* 다음 재출제도 2번 뜻만 */
+  p.due = nextDue(now.getTime(), 0, nearestExam(now).ts); /* 10분 뒤 다시 (step은 유지) */
 }
 function starsHtml(p) {
   var n = p ? new Set(p.succDays || []).size : 0;
@@ -1388,9 +1441,26 @@ function topbarHtml(done, total, quitAct) {
 function infoRow(k, vHtml, vClass) {
   return '<div class="line"><span class="k">' + k + '</span><span class="v' + (vClass ? ' ' + vClass : '') + '">' + vHtml + '</span></div>';
 }
+/* 다른 뜻(다의어·추가 뜻) — 맞혔을 때·틀렸을 때·모르겠어요 모두 해설에 함께 보여 줘요. */
+function meanRowsHtml(list) {
+  var out = '';
+  (list || []).forEach(function (m) {
+    if (!m) return;
+    out += '<div class="line othermean"><span class="k">다른 뜻</span><span class="v">' + esc(m) + '</span></div>';
+  });
+  return out;
+}
+/* skip 은 이미 문제로 물어본 뜻의 번호(두 번째 뜻 카드면 0)예요 — 같은 뜻을 두 번 보여 주지 않게. */
+function otherMeansHtml(entry, skip) {
+  var ms = (entry && entry.ms) || [];
+  return meanRowsHtml(ms.filter(function (m, i) { return m && !(skip != null && i === skip); }));
+}
 /* 어원·파생어·연상·예문 — 정답 확인할 때 함께 보여 줘요 */
-function detailsHtml(entry) {
-  var rows = '';
+function detailsHtml(entry, opts) {
+  opts = opts || {};
+  /* 대표 뜻 바로 아래에 다른 뜻을 먼저 (숨은 뜻을 놓치지 않게) */
+  var otherRows = opts.otherRows != null ? opts.otherRows : otherMeansHtml(entry, opts.skipMean);
+  var rows = otherRows;
   if (isBgWord(entry)) rows += infoRow('배경지식 주제', esc(bgTopicTitle(entry.bg)));
   if (entry.tip) rows += infoRow('어원', esc(entry.tip));
   if (entry.der) rows += infoRow('파생어', esc(entry.der));
@@ -1400,7 +1470,7 @@ function detailsHtml(entry) {
       + (entry.ko ? '<span class="sub">' + esc(entry.ko) + '</span>' : ''));
   }
   if (!rows) return '';
-  return '<div class="info">' + rows + '</div>';
+  return '<div class="info' + (otherRows ? ' othermean-box' : '') + '">' + rows + '</div>';
 }
 function leechBoxHtml(entry, key) {
   var p = state.prog[key];
@@ -1572,9 +1642,8 @@ function diagExclude() {
   var w = diag.words[diag.idx];
   if (!w) return;
   var key = String(w.w).toLowerCase();
-  markKnown(key);
+  excludeWithUndo(key, w);
   diag.excluded = (diag.excluded || 0) + 1;
-  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
   UI.answered = true;
   diag.answered = true;
   diagNext();
@@ -1732,8 +1801,7 @@ function confDrillExclude() {
   if (!confDrill || UI.screen !== 'confDrill') return;
   var w = confDrill.queue[confDrill.idx];
   if (!w) return;
-  markKnown(String(w).toLowerCase());
-  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
+  excludeWithUndo(String(w).toLowerCase(), BY_WORD[String(w).toLowerCase()]);
   confDrill.idx++;
   renderConfDrill();
 }
@@ -1806,6 +1874,8 @@ function answerConfDrill(i) {
       + (g.diff[w] ? ' · ' + esc(g.diff[w]) : '') + '</span></div>';
   });
   lines += '</div>';
+  var om = otherMeansHtml(correctEntry);
+  if (om) lines += '<div class="info othermean-box">' + om + '</div>';
   var answerText = '‘' + esc(correctWord) + '’ · ' + esc(correctEntry ? correctEntry.mean : '');
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerText, lines);
@@ -2178,6 +2248,9 @@ function answerPrefixQuiz(i) {
     lines += '<div class="r"><span class="mk2" style="color:var(--text-3)">·</span><span>' + esc(o.w) + ' — ' + esc(prefixLine(q.set, o)) + '</span></div>';
   });
   lines += '</div>';
+  var pEntry = BY_WORD[String(q.target.w).toLowerCase()];
+  var om = otherMeansHtml(pEntry);
+  if (om) lines += '<div class="info othermean-box">' + om + '</div>';
   var fb = el('fb');
   if (fb) fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', '‘' + esc(q.target.w) + '’ · ' + esc(q.target.mean), lines);
   revealFeedback();
@@ -2672,10 +2745,9 @@ function quizSkipKnown() {
   if (!quiz) return;
   var q = quiz.queue[quiz.idx];
   if (!q) return;
-  markKnown(q.key);
+  excludeWithUndo(q.key, q.entry);
   quiz.knownCount = (quiz.knownCount || 0) + 1;
   UI.answered = true;
-  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
   quizNext();
 }
 
@@ -2738,17 +2810,24 @@ function finishQuiz() {
 }
 
 /* ---------- 학습 세션 ---------- */
+/* 1번 뜻을 통과했는데 2번 뜻은 아직 안 외운 단어인가요? */
+function sense2Pending(entry, p) {
+  return !!(entry && entry.ms && entry.ms.length && p && (p.succ || 0) >= 1 && !p.sense2);
+}
 /* 카드 종류: 지금 이 단어의 상태에 맞춰 고름 */
 function cardKindFor(entry, p, dleft) {
   /* 두 번째 뜻: 첫 뜻을 1번 이상 맞혔고, 두 번째 뜻이 있고, 아직 안 배웠으면 별도 카드로 */
-  if (entry.ms && entry.ms.length && (p.succ || 0) >= 1 && !p.sense2) return 'sense2';
+  if (sense2Pending(entry, p)) return 'sense2';
   /* 시험 3일 전이거나 외운 단어는 객관식으로 (실전 연습) */
   if (dleft <= 3 || isMastered(p)) return 'mc';
   if ((p.succ || 0) >= 2 && (entry.syn || entry.ant || []).length) return 'discrim';
   return 'recall';
 }
-/* 목록에서 바로 풀 때: 외운 단어만 객관식, 나머지는 직접 쓰기 */
-function cardKindShort(entry, p) { return isMastered(p) ? 'mc' : 'recall'; }
+/* 목록에서 바로 풀 때: 아직 2번 뜻이 남았으면 그것부터, 외운 단어만 객관식, 나머지는 직접 쓰기 */
+function cardKindShort(entry, p) {
+  if (sense2Pending(entry, p)) return 'sense2';
+  return isMastered(p) ? 'mc' : 'recall';
+}
 
 function buildSessionCards(opts) {
   opts = opts || {};
@@ -2766,13 +2845,22 @@ function buildSessionCards(opts) {
     var entry = BY_WORD[k];
     if (!entry || isKnown(k)) return;
     var p = state.prog[k] || {};
-    var kind = opts.retry ? 'recall'
-      : (opts.keys && !opts.fullKinds ? cardKindShort(entry, p) : cardKindFor(entry, p, dleft));
+    var kind;
+    if (opts.retry) {
+      /* 2번 뜻을 못 맞혀 다시 푸는 거면 또 2번 뜻을 물어요 (1번 뜻으로 되돌아가지 않게) */
+      kind = (p.sense2Need && sense2Pending(entry, p)) ? 'sense2' : 'recall';
+    } else {
+      kind = (opts.keys && !opts.fullKinds) ? cardKindShort(entry, p) : cardKindFor(entry, p, dleft);
+    }
     cards.push({ word: entry, kind: kind, isRetry: !!opts.retry });
   });
   if (!opts.reviewOnly && !opts.keys) {
     var pool = poolStats(state.difficulty);
-    var cap = Math.min(cappedNewCount(state, state.newPerDay, nowMs), pool.left);
+    /* '다음 세트 계속하기'는 하루 목표·복습 예상 상한과 상관없이 새 단어를 한 세트만큼 더 뽑아요.
+     * (상한에 걸리면 세트가 1~2문제로 끝나 버려서요. 그 난이도에 남은 새 단어가 적으면 그만큼만) */
+    var cap = opts.nextSet
+      ? Math.min(state.newPerDay, pool.left)
+      : Math.min(cappedNewCount(state, state.newPerDay, nowMs), pool.left);
     var fresh = pickNewWords(WORDS, state, todayStr(), cap, GROUPS, state.difficulty, state.order);
     fresh.forEach(function (entry) {
       cards.push({ word: entry, kind: 'recall', isNew: true });
@@ -2837,6 +2925,10 @@ function launchSession(cards, opts) {
 function startSession(reviewOnly, leechesOnly) {
   launchSession(buildSessionCards({ reviewOnly: !!reviewOnly, leechesOnly: !!leechesOnly }),
     { label: leechesOnly ? '집중 관리' : (reviewOnly ? '복습' : '') });
+}
+/* 결과 화면의 '다음 세트 계속하기' — 하루 목표를 채웠어도 새 세트(새 단어 newPerDay개 + 복습)를 새로 시작해요. */
+function startNextSet() {
+  launchSession(buildSessionCards({ nextSet: true }), { label: '다음 세트' });
 }
 
 /* 목록·결과 화면에서 특정 단어만 풀기 */
@@ -2938,10 +3030,13 @@ function advanceCard() {
 function showTypedFeedback(entry, key, ok, dontKnow, kind) {
   var right = kind === 'sense2' ? entry.ms[0] : entry.mean;
   var body = '';
-  if (kind === 'sense2' && !ok) {
-    body += '<p class="note">이건 두 번째 뜻이에요. 1번 뜻은 ‘' + esc(entry.mean) + '’.</p>';
+  var opts = { skipMean: null };
+  if (kind === 'sense2') {
+    /* 2번 뜻 카드면 이미 물어본 ms[0] 대신 1번 뜻과 나머지 뜻을 보여 줘요 */
+    opts.otherRows = meanRowsHtml([entry.mean].concat((entry.ms || []).slice(1)));
+    if (!ok) body += '<p class="note">이건 두 번째 뜻이에요. 1번 뜻도 함께 봐요.</p>';
   }
-  body += detailsHtml(entry);
+  body += detailsHtml(entry, opts);
   return feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), esc(right), body);
 }
 
@@ -2970,12 +3065,17 @@ function submitTyped(dontKnow) {
     if (c.kind === 'sense2') {
       var p = ensureProg(key);
       p.sense2 = 1;
+      delete p.sense2Need;
       p.due = nextDue(now.getTime(), Math.max(p.step, 1), nearestExam(now).ts);
     } else if (session.mode === 'retry') {
       recordRetrySuccess(key, now);
     } else {
       recordSuccess(key, now);
     }
+  } else if (c.kind === 'sense2') {
+    /* 2번 뜻을 틀렸다고 1번 뜻으로 되돌리지 않아요 — 다음에도 2번 뜻만 나와요 */
+    recordSense2Fail(key, now);
+    addWrong(key);
   } else {
     recordFail(key, now);
     addWrong(key);
@@ -3070,10 +3170,9 @@ function skipAsKnown() {
   var c = currentCard();
   if (!c) return;
   var key = c.word.w.toLowerCase();
-  markKnown(key);
+  excludeWithUndo(key, c.word);
   session.knownCount = (session.knownCount || 0) + 1;
   UI.answered = true;
-  toast('완전 외움으로 뺐어요 · 다시 나오지 않아요');
   advanceCard();
 }
 
@@ -3134,7 +3233,7 @@ function finishSession(quit) {
   bindSpeak();
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
   el('app').querySelector('[data-act="review-list"]').addEventListener('click', renderReviewList);
-  el('app').querySelector('[data-act="next-set"]').addEventListener('click', function () { startSession(false); });
+  el('app').querySelector('[data-act="next-set"]').addEventListener('click', startNextSet);
   var retryBtn = el('app').querySelector('[data-act="retry"]');
   if (retryBtn) retryBtn.addEventListener('click', function () {
     var keys = wrongKeys.slice();
