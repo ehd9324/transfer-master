@@ -1,0 +1,1141 @@
+{
+ "school": "dongguk",
+ "schoolKo": "동국대",
+ "year": 2024,
+ "kind": "real",
+ "total": 40,
+ "minutes": 70,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "1~8번 2점, 9~10번 2.5점, 11번 3점, 12~13번 2.5점, 14~15번 3점, 16번 2.5점, 17번 2점, 18번 2.5점, 19번 3점, 20~21번 2.5점, 22~23번 3점, 24~27번 2.5점, 28번 3점, 29~31번 2.5점, 32번 3점, 33~35번 2.5점, 36번 3점, 37번 2.5점, 38번 2점, 39번 2.5점, 40번 3점 (합계 100점)",
+ "source": "공식 기출",
+ "sourceDetail": "동국대학교 입학처 편입학 자료실 게시글 BOARD_IDX=31859 (2024.03.12) · 2024.pdf (2024학년도 동국대학교 편입학모집 인문계열 필답고사 문제지 Ⓐ형, 영어 40문항 - 70분; 첨부 ZIP에 인문+자연 2개 PDF 포함, 그중 인문 파일 사용)",
+ "answerGrade": "비공식",
+ "answerSource": "커뮤니티 정답표 '2024학년도 동국대 편입영어-인문계열 정답'(utws.tistory.com/317 첨부, 블로그 작성자 풀이, 비공식) 전 문항 대조 + 전 문항 독립 풀이로 재확인. 동국대는 공식 정답을 어떤 연도도 공개하지 않음.",
+ "blocks": [
+  {
+   "label": "1~4번",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": 1,
+   "points": 8,
+   "instr": "[1-4] Choose the answer that has the closest meaning to the word underlined in each sentence below.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "동의어",
+     "stem": "She does not shy from a fight, and she has a [u]flair[/u] for political theater to make Ted Cruz envious.",
+     "passage": null,
+     "options": [
+      "performance",
+      "imitation",
+      "fulfillment",
+      "aptitude",
+      "apathy"
+     ],
+     "answer": 4,
+     "key": "flair는 '타고난 재능, 솜씨'이다. 정치적 쇼를 잘한다는 흐름이다.",
+     "why": [
+      "① performance '공연, 실행' — 재능이 아니라 행위이다.",
+      "② imitation '모방' — 뜻이 다르다.",
+      "③ fulfillment '성취, 만족' — 뜻이 다르다.",
+      "④ aptitude '재능, 적성' — flair와 뜻이 같다.",
+      "⑤ apathy '무관심' — 반대 뜻이다."
+     ],
+     "trap": "flair를 '재능'으로 알면 바로 풀린다. performance와 헷갈리지 말 것.",
+     "trans": "그녀는 싸움을 피하지 않고, 테드 크루즈가 부러워할 만큼 정치적 쇼에 대한 재능이 있다."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Cultural imperialism is much more subtle than economic imperialism, which is itself less tangible than political and military imperialism, whose excesses are obvious and easy to [u]denounce[/u].",
+     "passage": null,
+     "options": [
+      "exalt",
+      "censure",
+      "improve",
+      "subside",
+      "sustain"
+     ],
+     "answer": 2,
+     "key": "denounce는 '비난하다'이다. 지나친 행위가 분명하고 비난하기 쉽다는 흐름이다.",
+     "why": [
+      "① exalt '높이다, 칭찬하다' — 반대 뜻이다.",
+      "② censure '비난하다' — denounce와 뜻이 같다.",
+      "③ improve '나아지게 하다' — 뜻이 다르다.",
+      "④ subside '가라앉다' — 뜻이 다르다.",
+      "⑤ sustain '유지하다' — 뜻이 다르다."
+     ],
+     "trap": "denounce는 de- + nounce(말하다)에서 왔다. '공개적으로 비난하다'는 뜻이다.",
+     "trans": "문화 제국주의는 경제 제국주의보다 훨씬 더 미묘하고, 경제 제국주의는 그 자체로 정치·군사 제국주의보다 덜 눈에 띈다. 정치·군사 제국주의의 지나친 행위는 분명하고 비난하기 쉽다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "stem": "On a street lined with high-end stores like Chanel and Canada Goose stood a young woman handing out free coffee to lure people into a storefront that has nothing — or maybe everything — to do with [u]conspicuous[/u] consumption.",
+     "passage": null,
+     "options": [
+      "unimpressive",
+      "frugal",
+      "enigmatic",
+      "efficient",
+      "salient"
+     ],
+     "answer": 5,
+     "key": "conspicuous는 '눈에 띄는, 과시적인'이다. 고급 상점 거리의 과시적 소비와 맞는다.",
+     "why": [
+      "① unimpressive '인상적이지 않은' — 반대 뜻이다.",
+      "② frugal '절약하는' — 반대 뜻이다.",
+      "③ enigmatic '수수께끼 같은' — 뜻이 다르다.",
+      "④ efficient '효율적인' — 뜻이 다르다.",
+      "⑤ salient '눈에 띄는, 두드러진' — conspicuous와 뜻이 같다."
+     ],
+     "trap": "conspicuous consumption은 '과시적 소비'라는 굳은 말이다. 눈에 띄게 소비한다는 뜻이다.",
+     "trans": "샤넬이나 캐나다구스 같은 고급 상점이 늘어선 거리에는 무료 커피를 나눠주며 사람들을 매장으로 끌어들이는 젊은 여성이 서 있었다. 그 매장은 과시적 소비와 아무 관련이 없는 듯했고, 어쩌면 모든 관련이 있는 듯했다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Next year could see increasing [u]volatility[/u] as persistent military conflicts and economic uncertainty influence voting in national elections across the globe.",
+     "passage": null,
+     "options": [
+      "unpredictability",
+      "sensibility",
+      "domesticity",
+      "disclosure",
+      "discernability"
+     ],
+     "answer": 1,
+     "key": "volatility는 '변덕스러움, 예측할 수 없음'이다. 군사 충돌과 경제 불확실성이 선거에 영향을 준다는 흐름이다.",
+     "why": [
+      "① unpredictability '예측할 수 없음' — volatility와 뜻이 같다.",
+      "② sensibility '감수성, 분별력' — 뜻이 다르다.",
+      "③ domesticity '가정적임' — 뜻이 다르다.",
+      "④ disclosure '공개, 폭로' — 뜻이 다르다.",
+      "⑤ discernability '알아볼 수 있음' — 뜻이 다르다."
+     ],
+     "trap": "volatility는 주식이나 환율이 오르내리는 '변동성'을 말할 때도 쓰인다. 핵심은 '예측할 수 없이 바뀐다'는 것이다.",
+     "trans": "내년에는 계속되는 군사 충돌과 경제적 불확실성이 전 세계 국가 선거의 투표에 영향을 주면서 변동성이 커질 수 있다."
+    }
+   ]
+  },
+  {
+   "label": "5~8번",
+   "kind": "grammar",
+   "kind_label": "어법",
+   "part": 2,
+   "points": 8,
+   "instr": "[5-8] Identify the LEAST acceptable expression underlined in each passage below.",
+   "items": [
+    {
+     "no": 5,
+     "points": 2,
+     "type": "어법",
+     "stem": "Ⓐ [u]Living with[/u] high unemployment Ⓑ [u]create[/u] a human problem, Ⓒ [u]since[/u] unemployment is very Ⓓ [u]unevenly shared[/u] and causes gigantic losses Ⓔ [u]in output[/u].",
+     "passage": null,
+     "options": [
+      "Living with",
+      "create",
+      "since",
+      "unevenly shared",
+      "in output"
+     ],
+     "answer": 2,
+     "key": "주어는 Living with high unemployment(동명사구, 단수 취급)이다. 동사는 단수형 creates가 되어야 한다.",
+     "why": [
+      "① Living with — 동명사가 주어가 되는 것은 알맞다.",
+      "② create — 주어가 단수인데 복수 동사가 왔다. creates가 정답이다.",
+      "③ since — 이유를 나타내는 접속사로 알맞다.",
+      "④ unevenly shared — '고르지 않게 나눠진다'는 뜻으로 알맞다.",
+      "⑤ in output — losses in output이라는 말이 알맞다."
+     ],
+     "trap": "주어가 길면 동사 수를 틀리기 쉽다. 주어의 머리말은 Living(동명사)이라 단수이다.",
+     "trans": "높은 실업률과 함께 사는 것은 인간의 문제를 만든다. 실업은 매우 고르지 않게 나눠지고 생산에서 막대한 손실을 일으키기 때문이다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "어법",
+     "stem": "It is hard to escape the conclusion Ⓐ [u]which[/u] the government will need to take recourse to the tools of the mixed economy Ⓑ [u]to carry out[/u] the long overdue shift away from Ⓒ [u]export-oriented[/u] to domestically-oriented demand, Ⓓ [u]without which[/u] both German and European economic security Ⓔ [u]are jeopardized[/u].",
+     "passage": null,
+     "options": [
+      "which",
+      "to carry out",
+      "export-oriented",
+      "without which",
+      "are jeopardized"
+     ],
+     "answer": 1,
+     "key": "conclusion 뒤에는 내용을 설명하는 that절이 와야 한다. which는 명사를 꾸미는 관계대명사라 여기서는 어색하다.",
+     "why": [
+      "① which — conclusion의 내용을 이끄는 말은 that이어야 한다. which는 부적절하다.",
+      "② to carry out — 목적을 나타내는 to부정사로 알맞다.",
+      "③ export-oriented — '수출 중심의'라는 뜻으로 알맞다.",
+      "④ without which — '그것 없이는'이라는 뜻으로 알맞다.",
+      "⑤ are jeopardized — 주어가 복수라 복수 동사가 알맞다."
+     ],
+     "trap": "the conclusion which ~처럼 보이지만, 결론의 내용을 말할 때는 that을 쓴다. which는 '그 결론'이라는 명사를 꾸밀 때 쓴다.",
+     "trans": "정부가 혼합 경제의 도구를 써서 수출 중심에서 국내 중심 수요로 오랫동안 미뤄진 전환을 이뤄내야 한다는 결론을 피하기는 어렵다. 그것 없이는 독일과 유럽의 경제적 안전이 모두 위태로워지기 때문이다.",
+     "needsKimDecision": true,
+     "kimNote": "현재 답 ①번 which. 커뮤니티 정답표도 ①이다. conclusion의 내용을 이끄는 that절이 정석이지만, which도 느슨하게는 통용되는 자리라 애매하다는 지적이 나올 수 있다. 김 판단 필요 (현재 답 ① 유지)."
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "어법",
+     "stem": "On a Ⓐ [u]marshy[/u] stretch of the Louisiana coastline, a Ⓑ [u]little-known[/u] company wants to build a $10 billion facility Ⓒ [u]that[/u] would allow the United States Ⓓ [u]export[/u] vast stores of Ⓔ [u]liquefied[/u] natural gas.",
+     "passage": null,
+     "options": [
+      "marshy",
+      "little-known",
+      "that",
+      "export",
+      "liquefied"
+     ],
+     "answer": 4,
+     "key": "allow는 'allow + 사람 + to + 동사' 형태이다. export 앞에 to가 빠졌다.",
+     "why": [
+      "① marshy — '늪지대의'라는 뜻으로 해안선을 꾸미기에 알맞다.",
+      "② little-known — '잘 알려지지 않은'이라는 뜻으로 알맞다.",
+      "③ that — facility를 받는 관계대명사로 알맞다.",
+      "④ export — allow 뒤에는 to export가 와야 한다. to가 빠져서 부적절하다.",
+      "⑤ liquefied — '액화된'이라는 뜻으로 천연가스를 꾸미기에 알맞다."
+     ],
+     "trap": "allow는 let과 다르다. allow 뒤에는 to부정사가 오고, let 뒤에는 동사원형이 온다.",
+     "trans": "루이지애나 해안의 늪지대에서 잘 알려지지 않은 한 회사가 미국이 막대한 양의 액화 천연가스를 수출할 수 있게 하는 100억 달러짜리 시설을 짓고 싶어 한다."
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "어법",
+     "stem": "It is a remarkable fact that Ⓐ [u]any[/u] speaker of a human language can learn and Ⓑ [u]store[/u] in his or her mental lexicon Ⓒ [u]thousand[/u] of words, each Ⓓ [u]of which[/u] is an arbitrary Ⓔ [u]pairing[/u] of sound and meaning.",
+     "passage": null,
+     "options": [
+      "any",
+      "store",
+      "thousand",
+      "of which",
+      "pairing"
+     ],
+     "answer": 3,
+     "key": "수량을 나타낼 때는 thousands of라고 복수형을 쓴다. thousand of는 틀렸다.",
+     "why": [
+      "① any — '어떤 ~라도'라는 뜻으로 알맞다.",
+      "② store — can learn and store라는 병렬 구조로 알맞다.",
+      "③ thousand — thousands of words가 되어야 한다. 단수형은 부적절하다.",
+      "④ of which — each of which라는 말이 알맞다.",
+      "⑤ pairing — '짝짓기, 결합'이라는 명사로 알맞다."
+     ],
+     "trap": "hundred, thousand 같은 말은 숫자 뒤에서는 단수(three thousand)이지만, of 앞에서는 복수(thousands of)이다.",
+     "trans": "인간의 언어를 쓰는 어떤 사람이든 마음속 사전에 수천 개의 단어를 배우고 저장할 수 있다는 것은 놀라운 사실이다. 그 단어 하나하나는 소리와 뜻이 제멋대로 짝지어진 것이다."
+    }
+   ]
+  },
+  {
+   "label": "9~16번",
+   "kind": "cloze",
+   "kind_label": "빈칸 완성",
+   "part": 3,
+   "points": 21.5,
+   "instr": "[9-16] Complete each passage with the best expression.",
+   "items": [
+    {
+     "no": 9,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "Happiness can be brief. Remember how great it felt the last time you got a raise? Do you still feel the same excitement about it today? Probably not. Psychologists have long noted the human tendency to psychologically adapt to new circumstances. Something that initially makes one feel happy soon comes to feel like the ____.",
+     "passage": null,
+     "options": [
+      "enthusiasm",
+      "termination",
+      "tumult",
+      "norm",
+      "enhancement"
+     ],
+     "answer": 4,
+     "key": "새 상황에 적응하면, 처음에 행복하게 했던 것이 곧 '평범한 것'이 된다. 적응이 핵심이다.",
+     "why": [
+      "① enthusiasm '열정' — 적응하면 열정이 식는다는 뜻이 되어야지, 열정이 된다는 말이 아니다.",
+      "② termination '끝' — 행복이 끝난다는 뜻이 아니라 평범해진다는 뜻이다.",
+      "③ tumult '소란, 혼란' — 뜻이 맞지 않는다.",
+      "④ norm '평범한 것, 기준' — 적응해서 평범하게 느껴진다는 뜻과 맞는다.",
+      "⑤ enhancement '높아짐' — 적응하면 느낌이 무뎌지지 높아지지 않는다."
+     ],
+     "trap": "adapt(적응하다)가 핵심 단서이다. 적응하면 특별한 것이 평범해진다.",
+     "trans": "행복은 짧을 수 있다. 지난번에 월급이 올랐을 때 얼마나 좋았는지 기억하는가? 오늘도 그때와 같은 설렘이 느껴지는가? 아마 아닐 것이다. 심리학자들은 인간이 새로운 상황에 심리적으로 적응하려는 경향이 있다는 것을 오래전부터 지적했다. 처음에는 행복하게 하는 것이 곧 평범한 것처럼 느껴지게 된다."
+    },
+    {
+     "no": 10,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "Practicing Stoicism helps us develop the tools to deal as effectively as humanly possible with whatever kicks and punches life throws at us. No matter what happens in our lives — we're ready for anything — we're prepared to take hooks and side-kicks, never give up, and make the best of it. This is the promise of Stoic philosophy. Yet, right now, if you get punched in the face, what's going to happen? You get ____. Like everybody else, you either angrily fight back, or more likely, you start crying.",
+     "passage": null,
+     "options": [
+      "empirical",
+      "emotional",
+      "impassive",
+      "rational",
+      "physical"
+     ],
+     "answer": 2,
+     "key": "얼굴을 맞으면 화가 나서 맞서 싸우거나 운다고 했다. '감정적으로 된다'는 말이 와야 한다.",
+     "why": [
+      "① empirical '경험적인' — 얼굴을 맞은 반응과 맞지 않는다.",
+      "② emotional '감정적인' — 화가 나서 싸우거나 운다는 뒤 내용과 맞는다.",
+      "③ impassive '무표정한, 감정 없는' — 화가 나거나 우는 것과 반대이다.",
+      "④ rational '이성적인' — 화가 나서 싸우는 것과 맞지 않는다.",
+      "⑤ physical '육체적인' — 감정의 반응을 말하는 자리가 아니다."
+     ],
+     "trap": "스토아 철학은 이성적으로 대처하자는 것이지만, 실제로 얼굴을 맞으면 감정적으로 반응한다는 반전이 핵심이다.",
+     "trans": "스토아 철학을 연습하면 인생이 우리에게 던지는 온갖 시련을 인간이 할 수 있는 한 가장 잘 대처하는 도구를 기를 수 있다. 우리 삶에 무슨 일이 일어나든 우리는 무엇이든 준비가 되어 있고, 맞서 싸우고, 절대 포기하지 않고, 최선을 다할 준비가 되어 있다. 이것이 스토아 철학의 약속이다. 하지만 지금 당장 얼굴을 얻어맞는다면 어떻게 될까? 감정적으로 된다. 다른 모든 사람처럼, 화가 나서 맞서 싸우거나, 더 흔하게는 울기 시작한다."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "빈칸 완성",
+     "stem": "The importance of cumulative culture can be seen in almost every aspect of our lives, but one of the clearest examples can be found in the harrowing tales of early European explorers to the Arctic, Americas, Africa, Australia, and Asia. On countless occasions, intrepid and well-prepared adventurers perished or nearly died, while just around the corner, indigenous people who lacked their modern technology were well fed and sheltered. It was our capacity to learn from the experiences of others that gave Homo sapiens an enormous local advantage, with new strategies and innovations built on a platform of ____ discoveries.",
+     "passage": null,
+     "options": [
+      "prior",
+      "forthcoming",
+      "revolutionary",
+      "adventurous",
+      "prospective"
+     ],
+     "answer": 1,
+     "key": "누적 문화는 '앞서 쌓인' 발견 위에 새로운 것을 쌓아가는 것이다. prior는 '이전의'라는 뜻이다.",
+     "why": [
+      "① prior '이전의' — 앞서 쌓인 발견 위에 새것을 쌓는다는 누적 문화의 뜻과 맞는다.",
+      "② forthcoming '다가오는' — 미래의 발견이 아니라 과거의 발견이다.",
+      "③ revolutionary '혁명적인' — 발견의 성격을 말하는 말이 아니다.",
+      "④ adventurous '모험적인' — 뜻이 맞지 않는다.",
+      "⑤ prospective '장래의' — 미래를 말하는 말이라 맞지 않는다."
+     ],
+     "trap": "2023년 11번과 같은 지문이다. 누적 문화의 핵심은 '앞서 쌓인 것'이다.",
+     "trans": "누적 문화가 얼마나 중요한지는 우리 삶의 거의 모든 면에서 볼 수 있지만, 가장 분명한 예는 북극, 아메리카, 아프리카, 오스트레일리아, 아시아로 간 초기 유럽 탐험가들의 끔찍한 이야기에서 찾을 수 있다. 셀 수 없이 많은 경우에 용감하고 준비가 잘 된 모험가들이 죽거나 죽을 뻔했는데, 바로 근처에서는 현대 기술이 없던 원주민들이 잘 먹고 잘 지내고 있었다. 남의 경험에서 배우는 능력이 호모 사피엔스에게 엄청난 이점을 주었고, 그 위에 새로운 방법과 발명이 이전의 발견들을 바탕으로 쌓여갔다."
+    },
+    {
+     "no": 12,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "Intelligent technology can help us overcome many cultural and societal obstacles. If we build them correctly, artificially intelligent machines can become mediators and arbiters, providing communal guidance we can rely upon to be impartial. A group of politically ____ programmers have formed a coalition to build a \"truth machine.\"",
+     "passage": null,
+     "options": [
+      "mutual",
+      "neutral",
+      "obscure",
+      "conservative",
+      "radical"
+     ],
+     "answer": 2,
+     "key": "공평한 안내를 주는 '진실 기계'를 만들려면 정치적으로 '중립적인' 프로그래머가 필요하다.",
+     "why": [
+      "① mutual '서로의' — 정치적 입장을 말하는 말이 아니다.",
+      "② neutral '중립적인' — 공평하다는 앞 내용과 맞는다.",
+      "③ obscure '알려지지 않은' — 뜻이 맞지 않는다.",
+      "④ conservative '보수적인' — 한쪽 입장이 있는 말이라 공평함과 맞지 않는다.",
+      "⑤ radical '급진적인' — 한쪽 입장이 있는 말이라 맞지 않는다."
+     ],
+     "trap": "impartial(공평한)이 핵심 단서이다. 공평한 기계를 만드는 사람은 중립적이어야 한다.",
+     "trans": "똑똑한 기술은 많은 문화적·사회적 장애물을 넘는 데 도움을 줄 수 있다. 제대로 만들면 인공지능 기계는 중재자와 심판이 되어, 공평하다고 믿을 수 있는 공동의 안내를 줄 수 있다. 정치적으로 중립적인 프로그래머들의 모임이 '진실 기계'를 만들기 위해 모였다."
+    },
+    {
+     "no": 13,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "The schooling situation for African Americans was vastly different in the North than it was in the South, even before the Revolutionary War. From these early days, ____. Those who favored freedom for all American Blacks viewed education and emancipation as inextricably connected. \"The truth shall set you free\" was a Bible verse often quoted by educators of the time, who declared that education of African Americans was a necessary step toward emancipation and the fruits of full citizenship. In contrast, many slave owners in the South feared that if slaves learned to write, they would inspire rebellion.",
+     "passage": null,
+     "options": [
+      "the South provided higher education for African Americans unlike the North",
+      "the North was afraid of the rebellion by African Americans",
+      "there was a potent connection between emancipation and education",
+      "the North and the South had a very similar schooling situation for African Americans",
+      "Emancipation was preferred to education to those favoring freedom for all Americans"
+     ],
+     "answer": 3,
+     "key": "뒤 문장이 교육과 해방이 '떼려야 뗄 수 없이 연결'되어 있다고 말한다. 빈칸도 같은 내용이어야 한다.",
+     "why": [
+      "① 남부가 북부와 달리 고등 교육을 제공했다 — 남부 노예주들은 교육을 두려워했다고 했다.",
+      "② 북부가 흑인의 반란을 두려워했다 — 반란을 두려워한 것은 남부 노예주들이다.",
+      "③ 해방과 교육 사이에 강한 연결이 있었다 — 뒤 문장의 inextricably connected와 맞는다.",
+      "④ 북부와 남부의 학교 상황이 아주 비슷했다 — 첫 문장이 크게 달랐다고 했다.",
+      "⑤ 자유를 바란 사람들은 교육보다 해방을 더 좋아했다 — 둘은 연결되어 있다고 했지 어느 하나를 더 좋아했다고 하지 않았다."
+     ],
+     "trap": "뒤 문장의 inextricably connected(떼려야 뗄 수 없이 연결된)가 답을 그대로 알려준다.",
+     "trans": "아프리카계 미국인의 학교 상황은 독립전쟁 이전부터 북부와 남부에서 크게 달랐다. 이 초기부터 해방과 교육 사이에는 강한 연결이 있었다. 모든 미국 흑인의 자유를 바란 사람들은 교육과 해방을 떼려야 뗄 수 없이 연결된 것으로 보았다. '진리가 너희를 자유롭게 하리라'는 당시 교육자들이 자주 인용하던 성경 구절이었고, 그들은 아프리카계 미국인의 교육이 해방과 완전한 시민권의 열매를 향한 필요한 단계라고 말했다. 반대로 남부의 많은 노예주들은 노예가 글을 배우면 반란을 일으킬까 봐 두려워했다."
+    },
+    {
+     "no": 14,
+     "points": 3,
+     "type": "빈칸 완성",
+     "stem": "Imagination often seems unbounded and without constraint. However, if this were the case then it would be more likely to generate falsehoods than truths. Imagination must be constrained in order to provide knowledge. On the other hand, if we want to generate any new knowledge, what we imagine cannot be entirely \"up to us,\" as it must go beyond what we already know. The knowledge-generating capacity of the imagination can be explained by suggesting that ____, allowing for exploratory activity within these constraints. For example, if one wants to know whether a sofa will fit through a door, one must constrain one's imagination to keep the relevant shapes and sizes and the laws of physics fixed, while allowing for exploration of various possible ways of manipulating the sofa.",
+     "passage": null,
+     "options": [
+      "knowledge without imagination should be completely banned",
+      "exploratory knowledge should be entirely left to other people",
+      "the laws of physics should be applied to decide to put the sofa",
+      "some constraints on the imagination are fixed and within our control",
+      "there should be no constrains and control on the imagination"
+     ],
+     "answer": 4,
+     "key": "상상력은 제한이 필요하고, 그 제한 안에서 탐험해야 지식이 생긴다. 제한이 '정해져 있고 우리가 조절할 수 있다'는 말이 와야 한다.",
+     "why": [
+      "① 상상 없는 지식은 완전히 금지되어야 한다 — 글의 주장이 아니다.",
+      "② 탐험적 지식은 전적으로 남에게 맡겨야 한다 — 내용과 관련이 없다.",
+      "③ 물리 법칙을 적용해 소파를 넣을지 정해야 한다 — 소파는 예시일 뿐이다.",
+      "④ 상상력에 대한 일부 제한은 정해져 있고 우리가 조절할 수 있다 — 제한 안에서 탐험한다는 뒤 내용과 맞는다.",
+      "⑤ 상상력에 제한이나 통제가 없어야 한다 — 글은 제한이 필요하다고 했다. 정반대이다."
+     ],
+     "trap": "뒤에 오는 allowing for exploratory activity within these constraints(제한 안에서 탐험하기)가 답의 방향을 알려준다.",
+     "trans": "상상력은 종종 끝이 없고 제한이 없어 보인다. 하지만 정말 그렇다면 진실보다 거짓을 더 많이 만들어낼 것이다. 상상력은 지식을 주려면 제한을 받아야 한다. 반면에 새로운 지식을 만들고 싶다면, 우리가 상상하는 것은 전적으로 '우리 마음대로'일 수는 없다. 이미 아는 것을 넘어서야 하기 때문이다. 상상력이 지식을 만드는 능력은, 상상력에 대한 일부 제한이 정해져 있고 우리가 조절할 수 있으며, 그 제한 안에서 탐험할 수 있다고 말하면 설명할 수 있다. 예를 들어 소파가 문을 통과할지 알고 싶다면, 모양과 크기, 물리 법칙을 그대로 둔 채로 상상력을 제한하면서 소파를 움직이는 여러 방법을 탐험해야 한다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "빈칸 완성",
+     "stem": "The nature of the task can matter more than the nature of the person. Most of us have heard the theory that we each have a preferred learning style, and the more we can use the one that fits, the more we'll remember. Unfortunately, virtually no evidence supports that theory. That doesn't mean that all approaches to studying are equally effective — it's just that the strategy that works best often depends more on the task than on the person. Similarly, ____. We act extraverted when we want to connect with others or seize an opportunity, and we become disciplined when we want to get something done or avoid mistakes.",
+     "passage": null,
+     "options": [
+      "the nature of the person matters more than the nature of the task",
+      "the theory that we each have a preferred learning style proves to be effective",
+      "different parts of our personalities can serve different types of goals",
+      "extraverted people complete the task more than the disciplined",
+      "the strategy that works best can be attributed to the person"
+     ],
+     "answer": 3,
+     "key": "뒤 문장이 '사람들과 연결하고 싶을 때는 외향적으로, 일을 끝내고 싶을 때는 신중하게' 행동한다고 한다. 성격의 다른 부분이 다른 목표에 쓰인다는 뜻이다.",
+     "why": [
+      "① 사람의 본성이 과제의 본성보다 더 중요하다 — 글은 과제 쪽이 더 중요하다고 했다.",
+      "② 선호하는 학습 방식 이론이 효과적이라고 밝혀졌다 — 증거가 거의 없다고 했다.",
+      "③ 성격의 다른 부분이 다른 종류의 목표에 쓰일 수 있다 — 뒤 문장의 두 가지 행동과 맞는다.",
+      "④ 외향적인 사람이 신중한 사람보다 일을 더 잘 끝낸다 — 그런 비교는 본문에 없다.",
+      "⑤ 가장 잘 맞는 전략은 사람의 탓으로 돌릴 수 있다 — 전략은 과제 따라 달라진다고 했다."
+     ],
+     "trap": "Similarly(마찬가지로) 뒤에는 앞 내용과 같은 방향의 말이 온다. 앞에서는 '과제에 따라 전략이 달라진다'고 했다.",
+     "trans": "과제의 성격이 사람의 성격보다 더 중요할 수 있다. 우리 대부분은 각자 선호하는 학습 방식이 있고, 맞는 방식을 쓸수록 더 잘 기억한다는 이론을 들어봤다. 안타깝게도 그 이론을 뒷받침하는 증거는 거의 없다. 그렇다고 모든 공부 방법이 똑같이 효과적이라는 뜻은 아니다. 가장 잘 맞는 방법은 사람보다 과제에 따라 달라지는 경우가 많다는 뜻일 뿐이다. 마찬가지로, 우리 성격의 다른 부분이 다른 종류의 목표에 쓰일 수 있다. 우리는 다른 사람과 연결되고 싶거나 기회를 잡고 싶을 때는 외향적으로 행동하고, 일을 끝내고 싶거나 실수를 피하고 싶을 때는 신중해진다."
+    },
+    {
+     "no": 16,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "In Ise, Japan, the Shinto Grand Shrine is disassembled every twenty years and an exact replica, rebuilt of similar materials, is assembled in the same place. In this form of preservation, perpetuating the building techniques and the ritual act of re-creation matters more than ____. Similarly, the ancient White Horse of Uffington in England was \"re-created\" for centuries by locals.",
+     "passage": null,
+     "options": [
+      "the re-creation of the replica",
+      "the exploration of new materials",
+      "the disassembling of new shrines",
+      "the preserving of the ancient White Horse",
+      "the physical continuity of the structure"
+     ],
+     "answer": 5,
+     "key": "신사는 20년마다 허물고 똑같이 다시 짓는다. 물건 자체가 계속 이어지는 것이 아니라, 짓는 기술과 의식이 이어지는 것이 중요하다.",
+     "why": [
+      "① 모조품을 다시 만드는 것 — 다시 만드는 행위 자체가 중요하다고 했다.",
+      "② 새 재료를 찾는 것 — 비슷한 재료로 다시 짓는다고 했다.",
+      "③ 새 신사를 해체하는 것 — 내용과 맞지 않는다.",
+      "④ the preserving of the ancient White Horse — 백마를 보존하는 것은 다시 만드는 의식과 비슷한 예일 뿐, 덜 중요한 것이 아니다.",
+      "⑤ 건물의 물리적 이어짐 — 20년마다 허물고 다시 지으니 물건이 이어지지 않는다. 기술과 의식이 더 중요하다는 뜻이다."
+     ],
+     "trap": "more than 뒤에는 '덜 중요한 것'이 온다. 신사는 허물고 다시 짓기 때문에 물건 자체의 이어짐은 중요하지 않다.",
+     "trans": "일본 이세에서는 신토 대본궁을 20년마다 해체하고 비슷한 재료로 지은 똑같은 모조품을 같은 자리에 다시 세운다. 이런 형태의 보존에서는 짓는 기술과 다시 만드는 의식을 이어가는 것이 건물의 물리적 이어짐보다 더 중요하다. 마찬가지로 영국의 고대 우핑턴 백마도 수백 년 동안 현지 사람들이 '다시 만들었다'."
+    }
+   ]
+  },
+  {
+   "label": "17~18번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 4.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 17,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "The underlined word (A) [u]aversion[/u] means ____.",
+     "passage": "People consume a range of ingredients to attain a balanced diet. And yet, people can tire of the sameness and out of curiosity desire to experience new tastes and textures. This taste dilemma has developed throughout mammalian history, as humans evolved to adapt to many habitats. Humans are omnivores. Being omnivorous requires exploration and innovation. Yet, as Paul Rozin sees it, exploration and testing can lead to anxiety because of a fear of eating new, foreign food, not knowing whether it will be disgusting or tasty. Rozin has written about this hypothesis of food selection that humans (and rats!) have an (A) [u]aversion[/u] to consuming new foods yet at the same time have a drive to do so. He proposes that there is a paradox surrounding our food choice habits, a form of cognitive dissonance. This dilemma drives humans to eat beyond our biological imperative as we eat more and more variety than is needed for survival.",
+     "options": [
+      "sympathy",
+      "curiosity",
+      "responsibility",
+      "abhorrence",
+      "ethics"
+     ],
+     "answer": 4,
+     "key": "새 음식을 먹는 것이 역겨울지 맛있을지 몰라 불안해진다는 흐름이다. aversion은 '싫어함, 혐오'이다.",
+     "why": [
+      "① sympathy '동정' — 뜻이 다르다.",
+      "② curiosity '호기심' — 새 음식을 먹고 싶어 하는 쪽의 마음이지, 싫어하는 쪽이 아니다.",
+      "③ responsibility '책임' — 뜻이 다르다.",
+      "④ abhorrence '혐오, 싫어함' — aversion과 뜻이 같다.",
+      "⑤ ethics '윤리' — 뜻이 다르다."
+     ],
+     "trap": "aversion과 drive(충동)가 함께 나온다. 새 음식을 싫어하면서도 먹고 싶어 한다는 모순이 이 글의 핵심이다.",
+     "trans": "사람들은 균형 잡힌 식단을 위해 여러 재료를 먹는다. 하지만 사람들은 똑같음에 싫증이 나서 호기심으로 새로운 맛과 식감을 경험하고 싶어 하기도 한다. 이런 맛의 딜레마는 포유류 역사 내내 이어져 왔는데, 인간이 여러 서식지에 적응하도록 진화했기 때문이다. 인간은 잡식동물이다. 잡식동물로 산다는 것은 탐험과 혁신을 필요로 한다. 하지만 폴 로진이 보기에 탐험과 시도는 새로운 외국 음식을 먹는 것에 대한 두려움 때문에 불안을 일으킬 수 있다. 역겨울지 맛있을지 모르기 때문이다. 로진은 인간(그리고 쥐도!)이 새로운 음식을 먹는 것을 싫어하면서도 동시에 그렇게 하고 싶은 충동이 있다는 음식 선택 가설을 썼다. 그는 우리의 음식 선택 습관에 모순이 있으며, 일종의 인지 부조화가 있다고 말한다. 이 딜레마 때문에 인간은 생물학적 필요를 넘어서 생존에 필요한 것보다 훨씬 더 다양한 음식을 먹게 된다."
+    },
+    {
+     "no": 18,
+     "points": 2.5,
+     "type": "제목",
+     "stem": "What is the best title of the passage above?",
+     "passage": "People consume a range of ingredients to attain a balanced diet. And yet, people can tire of the sameness and out of curiosity desire to experience new tastes and textures. This taste dilemma has developed throughout mammalian history, as humans evolved to adapt to many habitats. Humans are omnivores. Being omnivorous requires exploration and innovation. Yet, as Paul Rozin sees it, exploration and testing can lead to anxiety because of a fear of eating new, foreign food, not knowing whether it will be disgusting or tasty. Rozin has written about this hypothesis of food selection that humans (and rats!) have an (A) [u]aversion[/u] to consuming new foods yet at the same time have a drive to do so. He proposes that there is a paradox surrounding our food choice habits, a form of cognitive dissonance. This dilemma drives humans to eat beyond our biological imperative as we eat more and more variety than is needed for survival.",
+     "options": [
+      "The Price Dilemma of Humans Choosing Food",
+      "The Analysis of Ingredients in Food Chain",
+      "The Best Strategy to Attain a Balanced Diet",
+      "The Diversity of Foreign Food and Textures",
+      "The Taste Dilemma of Humans Choosing Food"
+     ],
+     "answer": 5,
+     "key": "글은 새로운 음식을 싫어하면서도 먹고 싶어 하는 '맛의 딜레마'를 다룬다. taste dilemma라는 말이 글에 직접 나온다.",
+     "why": [
+      "① 음식을 고를 때 인간의 가격 딜레마 — 가격 이야기는 없다.",
+      "② 먹이 사슬 속 재료 분석 — 재료 분석이 주제가 아니다.",
+      "③ 균형 잡힌 식단을 위한 가장 좋은 방법 — 방법을 알려주는 글이 아니다.",
+      "④ 외국 음식과 식감의 다양성 — 다양성은 일부 내용일 뿐이다.",
+      "⑤ 음식을 고를 때 인간의 맛 딜레마 — taste dilemma라는 글의 핵심과 맞는다."
+     ],
+     "trap": "제목은 글의 핵심 말을 그대로 쓰는 경우가 많다. taste dilemma가 글에 두 번 나온다.",
+     "trans": "글의 해석은 17번과 같다. [제목] 음식을 고를 때 인간의 맛 딜레마"
+    }
+   ]
+  },
+  {
+   "label": "19~20번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 5.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 19,
+     "points": 3,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "When a pesticide is applied to a population, it affects those individuals that are sensitive to its mode of action. But unless the target population is genetically uniform, individuals are likely to differ in their susceptibility to toxins. If a few individuals have the ability to break down the pesticide, they will be at an enormous selective advantage. These individuals will have a superior ability to survive and reproduce after being exposed to the pesticide, and they will therefore leave more offspring than susceptible individuals will leave. In the next generation, a higher proportion of individuals will be resistant to the pesticide. Thus, (A) ____. When the process is repeated over several generations, a population in which all or most individuals are resistant to the pesticide can be created. This typically leads to a search for newer, even more toxic products.",
+     "options": [
+      "susceptible individuals will multiply",
+      "the pesticide will gradually disappear due to selective advantage of individuals",
+      "those individuals resistant to pesticide will have less offspring",
+      "the application of a pesticide creates a strong selective pressure for resistance to it",
+      "more eco-friendly pesticide will be produced for the susceptible individuals"
+     ],
+     "answer": 4,
+     "key": "살충제에 강한 개체가 살아남아 자손을 많이 남긴다는 흐름이다. 살충제를 뿌리는 것이 저항성에 대한 강한 선택 압력을 만든다는 결론이 와야 한다.",
+     "why": [
+      "① 약한 개체가 번식할 것이다 — 약한 개체는 살아남지 못한다고 했다.",
+      "② 살충제가 점차 사라질 것이다 — 살충제가 사라진다는 말은 본문에 없다.",
+      "③ 강한 개체가 자손을 더 적게 남길 것이다 — 더 많이 남긴다고 했다. 정반대이다.",
+      "④ 살충제를 뿌리는 것이 살충제에 대한 저항성을 향한 강한 선택 압력을 만든다 — 앞의 생존·번식 이야기와 맞고, 뒤의 여러 세대 반복과도 맞는다.",
+      "⑤ 약한 개체를 위해 친환경 살충제가 만들어질 것이다 — 본문에 없는 이야기이다."
+     ],
+     "trap": "Thus(그래서) 뒤에는 앞 내용을 한 문장으로 정리하는 말이 온다. 앞 내용은 '강한 개체가 살아남는다'는 것이다.",
+     "trans": "살충제를 개체군에 뿌리면, 살충제의 작용 방식에 민감한 개체들에게 영향을 준다. 하지만 대상 개체군이 유전적으로 똑같지 않다면, 개체들은 독소에 대한 민감도가 다를 가능성이 크다. 몇몇 개체가 살충제를 분해하는 능력을 갖고 있다면, 그들은 엄청난 선택적 이점을 얻게 된다. 이런 개체들은 살충제에 노출된 뒤 살아남고 번식하는 능력이 더 뛰어나서, 민감한 개체들보다 더 많은 자손을 남기게 된다. 다음 세대에는 살충제에 저항력이 있는 개체의 비율이 더 높아진다. 그래서 살충제를 뿌리는 것은 살충제에 대한 저항성을 향한 강한 선택 압력을 만든다. 이 과정이 여러 세대에 걸쳐 반복되면, 모든 개체 또는 대부분의 개체가 살충제에 저항력을 가진 개체군이 만들어질 수 있다. 이것은 대개 더 새롭고 더 독한 제품을 찾게 만든다."
+    },
+    {
+     "no": 20,
+     "points": 2.5,
+     "type": "제목",
+     "stem": "What is the best title of the passage above?",
+     "passage": "When a pesticide is applied to a population, it affects those individuals that are sensitive to its mode of action. But unless the target population is genetically uniform, individuals are likely to differ in their susceptibility to toxins. If a few individuals have the ability to break down the pesticide, they will be at an enormous selective advantage. These individuals will have a superior ability to survive and reproduce after being exposed to the pesticide, and they will therefore leave more offspring than susceptible individuals will leave. In the next generation, a higher proportion of individuals will be resistant to the pesticide. Thus, (A) ____. When the process is repeated over several generations, a population in which all or most individuals are resistant to the pesticide can be created. This typically leads to a search for newer, even more toxic products.",
+     "options": [
+      "The Evolution of Resistance to Pesticides",
+      "The Universal Effects of Population",
+      "The Uniform Susceptibility of Individuals",
+      "The Selection of Toxic Products in Agriculture",
+      "The Positive Aspects of Toxic Products in Ecology"
+     ],
+     "answer": 1,
+     "key": "글 전체가 살충제에 대한 저항력이 세대를 거치며 어떻게 생겨나는지를 설명한다.",
+     "why": [
+      "① 살충제에 대한 저항력의 진화 — 여러 세대에 걸쳐 저항력이 생긴다는 글의 내용과 맞는다.",
+      "② 개체군의 보편적 영향 — 너무 넓고 글의 핵심이 아니다.",
+      "③ 개체들의 똑같은 민감도 — 글은 개체마다 민감도가 다르다고 했다.",
+      "④ 농업에서 독성 제품의 선택 — 제품을 고른다는 이야기가 아니다.",
+      "⑤ 생태에서 독성 제품의 좋은 점 — 좋은 점을 말하는 글이 아니다."
+     ],
+     "trap": "제목은 글 전체의 흐름을 봐야 한다. '여러 세대에 걸쳐 저항력이 생긴다'가 핵심이다.",
+     "trans": "글의 해석은 19번과 같다. [제목] 살충제에 대한 저항력의 진화"
+    }
+   ]
+  },
+  {
+   "label": "21~23번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 8.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "The concept of sustainability applies to all aspects of life on Earth and is commonly defined within ecological, social and economic contexts. Due to factors such as overpopulation, lack of education, inadequate financial circumstances and the actions of past generations, sustainability can be difficult to achieve. In an ecological context, sustainability is defined as the ability of an ecosystem to maintain ecological processes, functions, biodiversity and productivity into the future. In a social context, sustainability is expressed as meeting the needs of the present without (A) ____ the ability of future generations to meet their own needs. When applied in an economic context, [u]a business is sustainable[/u] if it has adapted its practices for the use of renewable resources and is accountable for the environmental impacts of its activities. To be sustainable, regardless of context, Earth's resources must be used at a rate at which they can be replenished.",
+     "options": [
+      "promising",
+      "improving",
+      "compromising",
+      "expanding",
+      "defining"
+     ],
+     "answer": 3,
+     "key": "지속 가능성은 '미래 세대가 자기 필요를 충족할 능력을 해치지 않으면서' 지금의 필요를 충족하는 것이다. without compromising가 굳은 표현이다.",
+     "why": [
+      "① promising '약속하는' — 미래 세대의 능력을 약속한다는 말이 되지 않는다.",
+      "② improving '나아지게 하는' — 해치지 않는다는 뜻과 맞지 않는다.",
+      "③ compromising '해치는, 손상시키는' — without compromising the ability는 지속 가능성의 잘 알려진 정의와 맞는다.",
+      "④ expanding '넓히는' — 뜻이 맞지 않는다.",
+      "⑤ defining '정의하는' — 뜻이 맞지 않는다."
+     ],
+     "trap": "without 뒤에는 나쁜 뜻의 말이 온다. '미래 세대의 능력을 해치지 않으면서'가 지속 가능성의 정의이다.",
+     "trans": "지속 가능성이라는 개념은 지구상의 모든 삶의 면에 적용되며, 보통 생태적, 사회적, 경제적 맥락에서 정의된다. 인구 과다, 교육 부족, 부족한 재정 상황, 과거 세대의 행동 같은 요인 때문에 지속 가능성을 이루기는 어려울 수 있다. 생태적 맥락에서 지속 가능성은 생태계가 생태적 과정, 기능, 생물 다양성, 생산성을 미래까지 유지하는 능력으로 정의된다. 사회적 맥락에서 지속 가능성은 미래 세대가 자기 필요를 충족할 능력을 해치지 않으면서 현재의 필요를 충족하는 것으로 표현된다. 경제적 맥락에 적용하면, 기업은 재생 가능한 자원을 쓰는 방식으로 관행을 바꾸고 자기 활동이 환경에 미치는 영향에 책임을 질 때 지속 가능하다. 어떤 맥락에서든 지속 가능하려면 지구의 자원은 다시 채워질 수 있는 속도로 써야 한다."
+    },
+    {
+     "no": 22,
+     "points": 3,
+     "type": "NOT true",
+     "stem": "According to the passage, which of the following is NOT true?",
+     "passage": "The concept of sustainability applies to all aspects of life on Earth and is commonly defined within ecological, social and economic contexts. Due to factors such as overpopulation, lack of education, inadequate financial circumstances and the actions of past generations, sustainability can be difficult to achieve. In an ecological context, sustainability is defined as the ability of an ecosystem to maintain ecological processes, functions, biodiversity and productivity into the future. In a social context, sustainability is expressed as meeting the needs of the present without (A) ____ the ability of future generations to meet their own needs. When applied in an economic context, [u]a business is sustainable[/u] if it has adapted its practices for the use of renewable resources and is accountable for the environmental impacts of its activities. To be sustainable, regardless of context, Earth's resources must be used at a rate at which they can be replenished.",
+     "options": [
+      "Sustainability is for the future of ecological processes.",
+      "Sustainability is to use the natural resources at a rate which they can be sustained.",
+      "What the old generations did can make it hard to achieve sustainability",
+      "Financial situations can make it hard to achieve sustainability.",
+      "Sustainability can be applied only to the social and economic growth."
+     ],
+     "answer": 5,
+     "key": "첫 문장이 지속 가능성은 '지구상의 모든 삶의 면'에 적용되며, 생태적·사회적·경제적 맥락에서 정의된다고 했다. 사회·경제에만 적용된다는 말은 거짓이다.",
+     "why": [
+      "① 지속 가능성은 생태적 과정의 미래를 위한 것이다 — 생태계가 미래까지 과정을 유지한다고 했다.",
+      "② 지속 가능성은 자연 자원을 다시 채워질 수 있는 속도로 쓰는 것이다 — 글 마지막 문장과 맞는다.",
+      "③ 과거 세대가 한 일이 지속 가능성을 어렵게 만들 수 있다 — 글에 직접 나온다.",
+      "④ 재정 상황이 지속 가능성을 어렵게 만들 수 있다 — 글에 직접 나온다.",
+      "⑤ 지속 가능성은 사회와 경제 성장에만 적용될 수 있다 — 글은 모든 면에 적용된다고 했다. 거짓이다."
+     ],
+     "trap": "only(오직)라는 말이 보이면 의심할 것. 글은 지속 가능성이 모든 면에 적용된다고 했다.",
+     "trans": "글의 해석은 21번과 같다. [거짓인 것] 지속 가능성은 사회와 경제 성장에만 적용될 수 있다."
+    },
+    {
+     "no": 23,
+     "points": 3,
+     "type": "밑줄 문장 의미",
+     "stem": "According to the passage, what does it mean by the underlined sentence, '[u]a business is sustainable[/u]'?",
+     "passage": "The concept of sustainability applies to all aspects of life on Earth and is commonly defined within ecological, social and economic contexts. Due to factors such as overpopulation, lack of education, inadequate financial circumstances and the actions of past generations, sustainability can be difficult to achieve. In an ecological context, sustainability is defined as the ability of an ecosystem to maintain ecological processes, functions, biodiversity and productivity into the future. In a social context, sustainability is expressed as meeting the needs of the present without (A) ____ the ability of future generations to meet their own needs. When applied in an economic context, [u]a business is sustainable[/u] if it has adapted its practices for the use of renewable resources and is accountable for the environmental impacts of its activities. To be sustainable, regardless of context, Earth's resources must be used at a rate at which they can be replenished.",
+     "options": [
+      "An economic prosperity can be maintained in any circumstances.",
+      "A business can continue to exist in spite of its difficulties.",
+      "A business can use the resources that can be recycled.",
+      "Inadequate financial circumstances can be prevented.",
+      "Earth's resources can be used in the speed of efficiency."
+     ],
+     "answer": 3,
+     "key": "밑줄 문장 바로 뒤에 '재생 가능한 자원을 쓰는 방식으로 관행을 바꾸고 환경 영향에 책임을 진다'고 나온다. 그 뜻에 가장 가까운 것은 ③이다.",
+     "why": [
+      "① 어떤 경우에도 경제적 번영을 유지할 수 있다 — '어떤 경우에도'라는 말이 글에 없다.",
+      "② 어려움에도 불구하고 기업이 계속 존재할 수 있다 — 존재 자체가 아니라 자원 사용 방식이 핵심이다.",
+      "③ 기업이 다시 쓸 수 있는 자원을 쓸 수 있다 — 재생 가능한 자원을 쓴다는 내용과 가장 가깝다.",
+      "④ 부족한 재정 상황을 막을 수 있다 — 재정 이야기가 아니다.",
+      "⑤ 지구 자원을 효율적인 속도로 쓸 수 있다 — 다시 채워질 수 있는 속도가 핵심이지 효율이 아니다."
+     ],
+     "trap": "이 문항은 다섯 선지 모두 글과 완전히 딱 맞지 않는다. 밑줄 문장 뒤에 나오는 '재생 가능한 자원'이라는 말이 가장 가까운 단서이다. 커뮤니티 정답표도 ③이다.",
+     "trans": "글의 해석은 21번과 같다. [밑줄 문장의 뜻] 기업이 다시 쓸 수 있는 자원을 쓸 수 있다.",
+     "needsKimDecision": true,
+     "kimNote": "현재 답 ③번. 다섯 선지 모두 글과 완전히 딱 맞지 않는다. ③ 'A business can use the resources that can be recycled'이 'renewable resources'에 가장 가깝지만, recycled ≠ renewable이다. 커뮤니티 정답표도 ③. 김 판단 필요 (현재 답 ③ 유지)."
+    }
+   ]
+  },
+  {
+   "label": "24~26번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2.5,
+     "type": "주제",
+     "stem": "What is the main idea of the passage?",
+     "passage": "With the rise of modern science new habits of mind developed. The method of the sciences and the image of scientific narratives became unquestioned and reinforced the new habits of mind, becoming an accomplice to those that would best accommodate the new image. These habits of mind became a duplication in the classroom of what the sciences were supposed to be doing in the laboratory. They developed clear and distinct ideas imitating mathematical models that are hypothetical, abstract, ahistorical, and humanly disembodied. Descartes, Newton, Galileo, Locke, and Rousseau are the best examples. The mind was trained to (A) ____ certain logical operations until a habit was developed of reading the world according to those skills. Even if the reading was supposed to be disembodied and therefore objective, the result was that the viewpoints and skills became (B) [u]embodied[/u] in those using them. For the older habits of mind, external cosmologies (now considered outdated) were substituted in all classrooms.",
+     "options": [
+      "Our Inherited Habits of Mind",
+      "The Importance of Scientific Narratives",
+      "The Importance of Mathematical Models.",
+      "The Disappearance of External Cosmologies",
+      "How to Develop the New Science"
+     ],
+     "answer": 1,
+     "key": "글은 현대 과학과 함께 생긴 '새로운 마음의 습관'이 어떻게 만들어지고 이어졌는지를 말한다. 첫 문장이 주제이다.",
+     "why": [
+      "① 우리가 물려받은 마음의 습관 — 현대 과학과 함께 생긴 마음의 습관이 글 전체의 주제이다.",
+      "② 과학 이야기의 중요성 — 과학 이야기는 습관을 만드는 한 부분일 뿐이다.",
+      "③ 수학 모형의 중요성 — 수학 모형은 예를 든 것일 뿐이다.",
+      "④ 외부 우주관의 사라짐 — 마지막에 한 줄만 나올 뿐이다.",
+      "⑤ 새로운 과학을 발전시키는 방법 — 방법을 알려주는 글이 아니다."
+     ],
+     "trap": "주제는 첫 문장에 있다. 'With the rise of modern science new habits of mind developed.'가 글 전체를 이끈다.",
+     "trans": "현대 과학이 일어나면서 새로운 마음의 습관이 생겼다. 과학의 방법과 과학 이야기의 모습은 의심받지 않게 되었고 새로운 마음의 습관을 굳혔으며, 새로운 모습에 가장 잘 맞는 것들의 공범이 되었다. 이런 마음의 습관은 교실에서 과학이 실험실에서 하고 있다고 여겨지는 것을 그대로 따라 하는 것이 되었다. 그들은 가설적이고, 추상적이고, 역사와 무관하고, 인간과 떨어진 수학 모형을 흉내 낸 분명하고 뚜렷한 생각을 길렀다. 데카르트, 뉴턴, 갈릴레오, 로크, 루소가 가장 좋은 예이다. 마음은 그 능력에 따라 세상을 읽는 습관이 생길 때까지 어떤 논리적 조작을 반복하도록 훈련받았다. 그 읽기가 몸과 떨어져 있어서 객관적이라고 여겨졌지만, 결과는 그 관점과 능력이 그것을 쓰는 사람들에게 몸에 배게 되었다는 것이었다. 예전 마음의 습관을 대신해 외부 우주관(이제는 낡았다고 여겨지는)이 모든 교실에 들어왔다."
+    },
+    {
+     "no": 25,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "With the rise of modern science new habits of mind developed. The method of the sciences and the image of scientific narratives became unquestioned and reinforced the new habits of mind, becoming an accomplice to those that would best accommodate the new image. These habits of mind became a duplication in the classroom of what the sciences were supposed to be doing in the laboratory. They developed clear and distinct ideas imitating mathematical models that are hypothetical, abstract, ahistorical, and humanly disembodied. Descartes, Newton, Galileo, Locke, and Rousseau are the best examples. The mind was trained to (A) ____ certain logical operations until a habit was developed of reading the world according to those skills. Even if the reading was supposed to be disembodied and therefore objective, the result was that the viewpoints and skills became (B) [u]embodied[/u] in those using them. For the older habits of mind, external cosmologies (now considered outdated) were substituted in all classrooms.",
+     "options": [
+      "corroborate",
+      "prohibit",
+      "distinguish",
+      "objectify",
+      "repeat"
+     ],
+     "answer": 5,
+     "key": "마음은 어떤 논리적 조작을 '반복'하도록 훈련받았고, 그 결과 습관이 생겼다. until a habit was developed가 단서이다.",
+     "why": [
+      "① corroborate '확실히 하다' — 훈련과 습관의 흐름과 맞지 않는다.",
+      "② prohibit '금지하다' — 뜻이 맞지 않는다.",
+      "③ distinguish '구별하다' — 뜻이 맞지 않는다.",
+      "④ objectify '객관화하다' — 뜻이 맞지 않는다.",
+      "⑤ repeat '반복하다' — 반복해서 훈련받아야 습관이 생긴다는 흐름과 맞는다."
+     ],
+     "trap": "until a habit was developed(습관이 생길 때까지)가 핵심이다. 습관은 반복해서 생긴다.",
+     "trans": "글의 해석은 24번과 같다. [빈칸 (A)] repeat(반복하다)"
+    },
+    {
+     "no": 26,
+     "points": 2.5,
+     "type": "밑줄 어휘",
+     "stem": "The underlined word (B) [u]embodied[/u] means ____.",
+     "passage": "With the rise of modern science new habits of mind developed. The method of the sciences and the image of scientific narratives became unquestioned and reinforced the new habits of mind, becoming an accomplice to those that would best accommodate the new image. These habits of mind became a duplication in the classroom of what the sciences were supposed to be doing in the laboratory. They developed clear and distinct ideas imitating mathematical models that are hypothetical, abstract, ahistorical, and humanly disembodied. Descartes, Newton, Galileo, Locke, and Rousseau are the best examples. The mind was trained to (A) ____ certain logical operations until a habit was developed of reading the world according to those skills. Even if the reading was supposed to be disembodied and therefore objective, the result was that the viewpoints and skills became (B) [u]embodied[/u] in those using them. For the older habits of mind, external cosmologies (now considered outdated) were substituted in all classrooms.",
+     "options": [
+      "performed",
+      "internalized",
+      "unified",
+      "objectified",
+      "unbiased"
+     ],
+     "answer": 2,
+     "key": "관점과 능력이 그것을 쓰는 사람들에게 '몸에 배었다'는 뜻이다. disembodied(몸과 떨어진)와 반대되는 말이다.",
+     "why": [
+      "① performed '수행된' — 몸에 배었다는 뜻이 아니다.",
+      "② internalized '마음속에 받아들여진, 몸에 밴' — 관점과 능력이 사람 안에 들어갔다는 뜻과 맞는다.",
+      "③ unified '하나로 합쳐진' — 뜻이 맞지 않는다.",
+      "④ objectified '객관화된' — disembodied와 같은 방향의 말이라 반대이다.",
+      "⑤ unbiased '편견 없는' — 뜻이 맞지 않는다."
+     ],
+     "trap": "disembodied와 embodied가 짝을 이룬다. 몸과 떨어진 것이 아니라 몸에 밴 것이라는 뜻이다.",
+     "trans": "글의 해석은 24번과 같다. [밑줄 어휘] embodied — internalized(몸에 밴)"
+    }
+   ]
+  },
+  {
+   "label": "27~29번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 8,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 27,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "A key feature particular to stories is that they have the ability to transport the reader. While experiencing stories, one can feel emotionally involved and as if being swept away as a participant. There is some evidence that being transported into a story requires a suspension of disbelief; enjoying Jurassic Park or a Harry Potter tale may involve putting (A) ____ what one knows about the world that contradicts the story. This suspension of disbelief may make one less likely to spot problems in a narrative, as illustrated by a study in which participants read a story and circled any \"false notes\" or parts that did not make sense. Green and Brock refer to this method as \"Pinocchio circling\": just as the puppet's nose signaled when he told a falsehood, authors also leave clues when they are being untruthful. But readers who were more transported by the story (B) ____ fewer \"Pinocchios,\" consistent with the idea that people are less likely to doubt highly transporting stories.",
+     "options": [
+      "aside",
+      "back",
+      "forward",
+      "down",
+      "out"
+     ],
+     "answer": 1,
+     "key": "이야기를 즐기려면 세상에서 아는 것과 어긋나는 것을 '옆으로 치워두어야' 한다. putting aside가 굳은 표현이다.",
+     "why": [
+      "① aside — putting aside는 '치워두다'는 뜻으로, 믿지 않음을 잠시 멈춘다는 내용과 맞는다.",
+      "② back — putting back은 '되돌려놓다'는 뜻이라 맞지 않는다.",
+      "③ forward — putting forward는 '제안하다'는 뜻이라 맞지 않는다.",
+      "④ down — putting down은 '내려놓다, 적다'는 뜻이라 맞지 않는다.",
+      "⑤ out — putting out은 '끄다, 내보내다'는 뜻이라 맞지 않는다."
+     ],
+     "trap": "suspension of disbelief(믿지 않음을 멈춤)가 핵심이다. 아는 것을 치워두어야 이야기에 빠져들 수 있다.",
+     "trans": "이야기의 특별한 핵심 특징은 독자를 데려가는 능력이 있다는 것이다. 이야기를 경험하면서 사람은 감정적으로 빠져들고 마치 참여자가 된 것처럼 휩쓸리는 느낌을 받을 수 있다. 이야기에 빠져드는 것은 믿지 않음을 멈추는 것을 필요로 한다는 증거가 있다. 쥐라기 공원이나 해리 포터 이야기를 즐기는 것은 세상에서 아는 것 중 이야기와 어긋나는 것을 치워두는 것을 필요로 할 수 있다. 믿지 않음을 멈추면 이야기의 문제를 알아차릴 가능성이 줄어들 수 있다. 참가자들이 이야기를 읽고 말이 안 되는 부분이나 '거짓 음표'에 동그라미를 친 연구가 이를 보여준다. 그린과 브록은 이 방법을 '피노키오 동그라미'라고 부른다. 꼭두각시 코가 거짓말을 할 때 신호를 보냈던 것처럼, 작가도 진실이 아닐 때 단서를 남긴다. 하지만 이야기에 더 빠져든 독자는 '피노키오'를 더 적게 발견했고, 이는 사람들이 마음을 크게 움직이는 이야기는 의심할 가능성이 작다는 생각과 맞는다."
+    },
+    {
+     "no": 28,
+     "points": 3,
+     "type": "밑줄 구절 의미",
+     "stem": "According to the passage, what does it mean by the underlined phrase, [u]a suspension of disbelief[/u]?",
+     "passage": "A key feature particular to stories is that they have the ability to transport the reader. While experiencing stories, one can feel emotionally involved and as if being swept away as a participant. There is some evidence that being transported into a story requires [u]a suspension of disbelief[/u]; enjoying Jurassic Park or a Harry Potter tale may involve putting (A) ____ what one knows about the world that contradicts the story. This suspension of disbelief may make one less likely to spot problems in a narrative, as illustrated by a study in which participants read a story and circled any \"false notes\" or parts that did not make sense. Green and Brock refer to this method as \"Pinocchio circling\": just as the puppet's nose signaled when he told a falsehood, authors also leave clues when they are being untruthful. But readers who were more transported by the story (B) ____ fewer \"Pinocchios,\" consistent with the idea that people are less likely to doubt highly transporting stories.",
+     "options": [
+      "to stop believing something empirical",
+      "to continue to disbelieve in something reasonable",
+      "to stop being skeptical about something unreal",
+      "to try to enjoy the stories that make sense",
+      "to try to transport stories into different places"
+     ],
+     "answer": 3,
+     "key": "suspension of disbelief는 '믿지 않음을 잠시 멈추는 것'이다. 현실이 아닌 이야기를 의심하지 않고 받아들이는 것이다.",
+     "why": [
+      "① 경험적인 것을 믿는 것을 멈춘다 — 경험적인 것이 아니라 현실이 아닌 것을 믿는 이야기이다.",
+      "② 합리적인 것을 계속 믿지 않는다 — 계속 믿지 않는 것이 아니라 믿지 않음을 멈추는 것이다.",
+      "③ 현실이 아닌 것에 대해 의심하는 것을 멈춘다 — 이야기 속 비현실적인 것을 의심하지 않고 받아들인다는 뜻과 맞는다.",
+      "④ 말이 되는 이야기를 즐기려고 한다 — 말이 안 되는 부분도 받아들인다는 내용과 맞지 않는다.",
+      "⑤ 이야기를 다른 장소로 옮기려고 한다 — transport의 뜻을 잘못 읽은 것이다."
+     ],
+     "trap": "suspension은 '잠시 멈춤'이다. disbelief(믿지 않음)를 멈춘다는 것은, 의심하지 않고 받아들인다는 뜻이다.",
+     "trans": "글의 해석은 27번과 같다. [밑줄 구절의 뜻] 현실이 아닌 것에 대해 의심하는 것을 멈추는 것"
+    },
+    {
+     "no": 29,
+     "points": 2.5,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "A key feature particular to stories is that they have the ability to transport the reader. While experiencing stories, one can feel emotionally involved and as if being swept away as a participant. There is some evidence that being transported into a story requires [u]a suspension of disbelief[/u]; enjoying Jurassic Park or a Harry Potter tale may involve putting (A) ____ what one knows about the world that contradicts the story. This suspension of disbelief may make one less likely to spot problems in a narrative, as illustrated by a study in which participants read a story and circled any \"false notes\" or parts that did not make sense. Green and Brock refer to this method as \"Pinocchio circling\": just as the puppet's nose signaled when he told a falsehood, authors also leave clues when they are being untruthful. But readers who were more transported by the story (B) ____ fewer \"Pinocchios,\" consistent with the idea that people are less likely to doubt highly transporting stories.",
+     "options": [
+      "prevented",
+      "convinced",
+      "hated",
+      "liked",
+      "spotted"
+     ],
+     "answer": 5,
+     "key": "이야기에 빠져든 독자는 거짓 단서('피노키오')를 '더 적게 발견했다'는 내용이다. 앞 문장의 circled any false notes와 이어진다.",
+     "why": [
+      "① prevented '막았다' — 피노키오를 막았다는 말이 되지 않는다.",
+      "② convinced '확신시켰다' — 뜻이 맞지 않는다.",
+      "③ hated '싫어했다' — 뜻이 맞지 않는다.",
+      "④ liked '좋아했다' — 뜻이 맞지 않는다.",
+      "⑤ spotted '발견했다' — 거짓 단서를 더 적게 발견했다는 뜻과 맞는다."
+     ],
+     "trap": "앞 문장에서 참가자들이 거짓 음표에 '동그라미를 쳤다(circled)'고 했다. 발견했다는 뜻의 말이 와야 한다.",
+     "trans": "글의 해석은 27번과 같다. [빈칸 (B)] spotted(발견했다)"
+    }
+   ]
+  },
+  {
+   "label": "30~32번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 8,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 30,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "Yet in places of intense human activity, most of the forest cover is characterised by discontinuity. This is because only isolated sections, or fragments, remain when trees are cleared for other purposes. This consequence of deforestation is known as forest fragmentation, and it has repercussions that can dramatically impact the sustainability of the whole ecosystems. When the majority of trees are cut down, this leaves isolated patches of wooded land bound by completely different habitats, such as grassland. In the absence of trees, the earth becomes windswept and exposed to the (A) ____. Laid bare to sunlight, these areas experience a rise in temperatures. These new conditions are devastating to herbaceous woodland plants, which cannot survive in these harsh conditions. Forest birds are left without a proper habitat for nesting, and predatory mammals that depend on dense forests no longer have cover to (B) ____ their presence while hunting prey.",
+     "options": [
+      "isolated sections",
+      "elements",
+      "forest",
+      "fragments",
+      "purposes"
+     ],
+     "answer": 2,
+     "key": "나무가 없어지면 땅은 바람이 부는 채로 '자연의 힘(바람, 햇빛)에 그대로 드러나게' 된다. exposed to the elements가 굳은 표현이다.",
+     "why": [
+      "① isolated sections '따로 떨어진 부분' — 노출되는 대상이 아니다.",
+      "② elements '자연의 힘(바람, 비, 햇빛)' — exposed to the elements는 '자연에 그대로 드러난다'는 굳은 표현으로 맞는다.",
+      "③ forest '숲' — 나무가 없어진 뒤라 맞지 않는다.",
+      "④ fragments '조각' — 노출되는 대상이 아니다.",
+      "⑤ purposes '목적' — 뜻이 맞지 않는다."
+     ],
+     "trap": "exposed to the elements는 '바람과 햇빛 같은 자연의 힘에 그대로 노출된다'는 굳은 말이다.",
+     "trans": "하지만 인간 활동이 심한 곳에서는 대부분의 산림이 끊어져 있다. 나무를 다른 목적으로 베어내면 따로 떨어진 부분, 즉 조각만 남기 때문이다. 이런 삼림 벌채의 결과를 산림 단편화라고 하며, 전체 생태계의 지속 가능성에 큰 영향을 줄 수 있다. 대부분의 나무를 베어내면 나무가 있는 땅이 따로 떨어진 채로 초원 같은 완전히 다른 서식지에 둘러싸이게 된다. 나무가 없어지면 땅은 바람이 부는 채로 자연의 힘에 그대로 드러나게 된다. 햇빛에 그대로 드러나면 이 지역은 온도가 오른다. 이런 새로운 조건은 초본 삼림 식물에게 치명적이어서, 가혹한 조건에서는 살아남을 수 없다. 산림 새들은 둥지를 틀 만한 서식지를 잃고, 울창한 숲에 의존하는 포식성 포유류는 먹이를 사냥하면서 자기 존재를 숨길 엄폐물을 더 이상 갖지 못한다."
+    },
+    {
+     "no": 31,
+     "points": 2.5,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "Yet in places of intense human activity, most of the forest cover is characterised by discontinuity. This is because only isolated sections, or fragments, remain when trees are cleared for other purposes. This consequence of deforestation is known as forest fragmentation, and it has repercussions that can dramatically impact the sustainability of the whole ecosystems. When the majority of trees are cut down, this leaves isolated patches of wooded land bound by completely different habitats, such as grassland. In the absence of trees, the earth becomes windswept and exposed to the (A) ____. Laid bare to sunlight, these areas experience a rise in temperatures. These new conditions are devastating to herbaceous woodland plants, which cannot survive in these harsh conditions. Forest birds are left without a proper habitat for nesting, and predatory mammals that depend on dense forests no longer have cover to (B) ____ their presence while hunting prey.",
+     "options": [
+      "expose",
+      "discard",
+      "facilitate",
+      "enhance",
+      "conceal"
+     ],
+     "answer": 5,
+     "key": "포식자는 사냥할 때 자기 존재를 '숨길' 엄폐물이 필요하다. cover to conceal이 핵심이다.",
+     "why": [
+      "① expose '드러내다' — 엄폐물은 존재를 숨기는 것이지 드러내는 것이 아니다.",
+      "② discard '버리다' — 뜻이 맞지 않는다.",
+      "③ facilitate '쉽게 하다' — 뜻이 맞지 않는다.",
+      "④ enhance '높이다' — 뜻이 맞지 않는다.",
+      "⑤ conceal '숨기다' — 사냥할 때 자기 존재를 숨긴다는 뜻과 맞는다."
+     ],
+     "trap": "cover(엄폐물)는 숨기기 위한 것이다. hide와 같은 뜻의 말만 고르면 된다.",
+     "trans": "글의 해석은 30번과 같다. [빈칸 (B)] conceal(숨기다)"
+    },
+    {
+     "no": 32,
+     "points": 3,
+     "type": "NOT true",
+     "stem": "According to the passage, which is NOT true of deforestation?",
+     "passage": "Yet in places of intense human activity, most of the forest cover is characterised by discontinuity. This is because only isolated sections, or fragments, remain when trees are cleared for other purposes. This consequence of deforestation is known as forest fragmentation, and it has repercussions that can dramatically impact the sustainability of the whole ecosystems. When the majority of trees are cut down, this leaves isolated patches of wooded land bound by completely different habitats, such as grassland. In the absence of trees, the earth becomes windswept and exposed to the (A) ____. Laid bare to sunlight, these areas experience a rise in temperatures. These new conditions are devastating to herbaceous woodland plants, which cannot survive in these harsh conditions. Forest birds are left without a proper habitat for nesting, and predatory mammals that depend on dense forests no longer have cover to (B) ____ their presence while hunting prey.",
+     "options": [
+      "Herbaceous woodland plants are destroyed by the strong sunlight.",
+      "Forest birds lose proper places for nesting.",
+      "Predatory mammals cannot find their prey while hunting.",
+      "It can create isolated patches of wooded land with different habitats.",
+      "It results in forest fragmentation and causes a negative impact on ecosystems."
+     ],
+     "answer": 3,
+     "key": "글은 포식자가 '자기 존재를 숨길 엄폐물'을 잃는다고 했다. 먹이를 '찾지 못한다'고 하지 않았다.",
+     "why": [
+      "① 초본 삼림 식물은 강한 햇빛에 파괴된다 — 햇빛에 드러나면 온도가 오르고 식물이 살아남지 못한다고 했다.",
+      "② 산림 새들은 둥지를 틀 곳을 잃는다 — 글에 직접 나온다.",
+      "③ 포식성 포유류는 사냥할 때 먹이를 찾지 못한다 — 글은 먹이를 찾는 것이 아니라 자기 존재를 숨길 엄폐물을 잃는다고 했다. 거짓이다.",
+      "④ 다른 서식지와 함께 따로 떨어진 나무 땅을 만들 수 있다 — 글에 직접 나온다.",
+      "⑤ 산림 단편화를 일으키고 생태계에 나쁜 영향을 준다 — 글에 직접 나온다."
+     ],
+     "trap": "'숨길 엄폐물을 잃는다'와 '먹이를 찾지 못한다'는 다르다. 글에 나온 말을 바꿔놓은 함정이다.",
+     "trans": "글의 해석은 30번과 같다. [거짓인 것] 포식성 포유류는 사냥할 때 먹이를 찾지 못한다."
+    }
+   ]
+  },
+  {
+   "label": "33~34번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 33,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "There are arguments about why faith in 'more education' might be misplaced. The entrepreneur Peter Thiel offers the most provocative version of that case. He claims that higher education is a 'bubble,' arguing that it is '(A) ____' because people do not get 'their money's worth' but go to college 'simply because that's what everybody's doing'. Thiel does not deny that those who are better educated tend to earn more on average. Instead, he is suspicious that we never get to see the counterfactual: how these students would have done without their education. His sense is that many of them would have earned just as much, and that universities are 'just good at identifying talented people rather than (B) ____'. Thiel now offers $100,000 grants to young students who choose to 'skip or stop out of college' to start companies instead. The Thiel Foundation, which manages the grants, points out that its recipients have started sixty companies worth a combined total of over $1.1 billion.",
+     "options": [
+      "enlightened",
+      "overpriced",
+      "meticulous",
+      "educational",
+      "academic"
+     ],
+     "answer": 2,
+     "key": "대학이 거품이라는 이유는 사람들이 '낸 돈만큼 얻지 못하기' 때문이다. 비싸다는 뜻이 와야 한다.",
+     "why": [
+      "① enlightened '깨우친' — 거품의 이유가 될 수 없다.",
+      "② overpriced '너무 비싼' — 낸 돈만큼 얻지 못한다는 내용과 맞는다.",
+      "③ meticulous '꼼꼼한' — 뜻이 맞지 않는다.",
+      "④ educational '교육적인' — 거품의 이유가 될 수 없다.",
+      "⑤ academic '학문의' — 뜻이 맞지 않는다."
+     ],
+     "trap": "'their money's worth'(낸 돈만큼의 가치)가 핵심 단서이다. 돈값을 못 한다는 것은 너무 비싸다는 뜻이다.",
+     "trans": "'더 많은 교육'에 대한 믿음이 잘못된 것일 수 있다는 주장이 있다. 기업가 피터 틸은 그 주장의 가장 도발적인 버전을 내놓는다. 그는 고등 교육이 '거품'이라고 주장한다. 사람들이 '낸 돈만큼 얻지' 못하는데도 '그저 모두가 하니까' 대학에 가기 때문에 '너무 비싸다'는 것이다. 틸은 교육을 더 받은 사람들이 평균적으로 더 많이 버는 경향이 있다는 것을 부인하지 않는다. 대신 그는 우리가 반사실(反事實)을 볼 수 없다는 것을 의심한다. 이 학생들이 교육 없이 어떻게 했을지를 말이다. 그의 생각은 그들 중 많은 사람이 교육을 받지 않았어도 똑같이 많이 벌었을 것이며, 대학은 재능 있는 사람을 찾아내는 데는 능숙할 뿐 가치를 더하는 데는 그렇지 않다는 것이다. 틸은 이제 대학을 '건너뛰거나 그만두고' 회사를 시작하는 젊은 학생들에게 10만 달러의 지원금을 준다. 지원금을 관리하는 틸 재단은 지원금을 받은 사람들이 합쳐서 11억 달러가 넘는 60개의 회사를 시작했다고 말한다."
+    },
+    {
+     "no": 34,
+     "points": 2.5,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "There are arguments about why faith in 'more education' might be misplaced. The entrepreneur Peter Thiel offers the most provocative version of that case. He claims that higher education is a 'bubble,' arguing that it is '(A) ____' because people do not get 'their money's worth' but go to college 'simply because that's what everybody's doing'. Thiel does not deny that those who are better educated tend to earn more on average. Instead, he is suspicious that we never get to see the counterfactual: how these students would have done without their education. His sense is that many of them would have earned just as much, and that universities are 'just good at identifying talented people rather than (B) ____'. Thiel now offers $100,000 grants to young students who choose to 'skip or stop out of college' to start companies instead. The Thiel Foundation, which manages the grants, points out that its recipients have started sixty companies worth a combined total of over $1.1 billion.",
+     "options": [
+      "receiving donations",
+      "adopting the counterfactual theory",
+      "making academic institutes",
+      "starting companies",
+      "adding value"
+     ],
+     "answer": 5,
+     "key": "대학은 재능 있는 사람을 '찾아내는 데는' 능숙하지만, 그들에게 '가치를 더하는 데는' 그렇지 않다는 대조이다.",
+     "why": [
+      "① receiving donations '기부를 받는 것' — 대학의 역할과 맞지 않는다.",
+      "② adopting the counterfactual theory '반사실 이론을 받아들이는 것' — 내용과 맞지 않는다.",
+      "③ making academic institutes '학문 기관을 만드는 것' — 뜻이 맞지 않는다.",
+      "④ starting companies '회사를 시작하는 것' — 학생들이 하는 일이지 대학이 하는 일이 아니다.",
+      "⑤ adding value '가치를 더하는 것' — 재능 있는 사람을 찾아내는 것과 대조되는 말로 맞는다."
+     ],
+     "trap": "rather than 앞뒤는 대조되는 말이어야 한다. '찾아내는 것'과 짝이 되는 말은 '가치를 더하는 것'이다.",
+     "trans": "글의 해석은 33번과 같다. [빈칸 (B)] adding value(가치를 더하는 것)"
+    }
+   ]
+  },
+  {
+   "label": "35~36번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 5.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 35,
+     "points": 2.5,
+     "type": "부적절한 단어",
+     "stem": "Choose the word which is NOT appropriate in the passage.",
+     "passage": "Seven-tenths of the earth's surface lies under water. The great world ocean represents the vast majority of our planet's habitable space, and we depend on it in ways we may Ⓐ [u]never[/u] have paused to reflect on. It is home to perhaps two million species, the bulk of them still Ⓑ [u]unknown[/u] to science. But despite all that, anyone keeping track of contemporary politics could be forgiven for wondering if the ocean is there at all. Remarkably Ⓒ [u]few[/u] of our governments contain Ministries for the Ocean (South Korea and Canada are rare exceptions), and our politicians Ⓓ [u]surely[/u] campaign on ocean-related issues (though fishing did emerge as an issue during the 2016 Brexit referendum). The ocean is governed by a complex body of international law which the average citizen probably knows Ⓔ [u]little[/u] about. Going about your busy life, you might be tempted to file the ocean, its politics and the Law of the Sea in a mental box along with gravity or the internet. Its immense size, and its permanence, might fool you into believing that (A) ____. Such an assumption would be profoundly mistaken. We cannot assume that the ocean will simply go on doing its work of supporting life on earth, or providing us with plentiful supplies of natural resources.",
+     "options": [
+      "never",
+      "unknown",
+      "few",
+      "surely",
+      "little"
+     ],
+     "answer": 4,
+     "key": "글은 정치인들이 바다 문제를 신경 쓰지 않는다고 말한다. '확실히 바다 문제로 선거 운동을 한다'는 surely는 글의 방향과 맞지 않는다.",
+     "why": [
+      "① never — '한 번도 생각해본 적이 없을 수도 있다'는 말로 알맞다.",
+      "② unknown — '아직 과학에 알려지지 않은' 종이 많다는 말로 알맞다.",
+      "③ few — 바다를 담당하는 부처가 있는 정부가 거의 없다는 말로 알맞다.",
+      "④ surely — 정치인들이 바다 문제로 선거 운동을 한다는 말인데, 글은 정치인들이 바다를 무시한다고 말한다. 부적절하다.",
+      "⑤ little — 일반 시민이 국제법을 거의 모른다는 말로 알맞다."
+     ],
+     "trap": "글의 방향은 '바다가 중요한데도 정치가 바다를 무시한다'는 것이다. surely는 정치인이 바다를 챙긴다는 뜻이 되어 방향이 틀어진다.",
+     "trans": "지구 표면의 10분의 7은 물 아래에 있다. 거대한 세계의 바다는 우리 행성의 살 수 있는 공간의 대부분을 차지하고, 우리는 생각해본 적도 없을 만큼 여러 가지로 바다에 의존한다. 바다는 아마 200만 종의 집이며, 그 대부분은 아직 과학에 알려지지 않았다. 그런데도 요즘 정치를 지켜보는 사람이라면 바다가 거기 있는지조차 궁금해하는 것이 용서될 만하다. 놀랍게도 우리 정부 중 바다를 담당하는 부처가 있는 곳은 거의 없고(한국과 캐나다는 드문 예외이다), 우리 정치인들은 분명히 바다 관련 문제로 선거 운동을 한다(2016년 브렉시트 국민투표 때 어업이 문제로 떠오르긴 했다). 바다는 일반 시민이 거의 모르는 복잡한 국제법으로 다스려진다. 바쁜 일상을 보내면서 바다와 바다의 정치, 해양법을 중력이나 인터넷과 함께 머릿속 상자에 넣어두고 싶을 수 있다. 바다의 엄청난 크기와 영원함 때문에 바다가 (A)라고 믿게 될 수도 있다. 그런 생각은 크게 잘못된 것이다. 바다가 지구상의 생명을 지탱하고 우리에게 풍부한 천연자원을 계속 공급할 것이라고 그냥 생각해서는 안 된다.",
+     "needsKimDecision": true,
+     "kimNote": "현재 답 ④번 surely. 정치인들이 바다를 무시한다는 글의 방향상 surely가 부적절하다는 것이 출제 의도이나, surely를 반어·아이러니로 읽으면 적절하다고 볼 여지가 있다. 김 판단 필요 (현재 답 ④ 유지)."
+    },
+    {
+     "no": 36,
+     "points": 3,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "Seven-tenths of the earth's surface lies under water. The great world ocean represents the vast majority of our planet's habitable space, and we depend on it in ways we may Ⓐ [u]never[/u] have paused to reflect on. It is home to perhaps two million species, the bulk of them still Ⓑ [u]unknown[/u] to science. But despite all that, anyone keeping track of contemporary politics could be forgiven for wondering if the ocean is there at all. Remarkably Ⓒ [u]few[/u] of our governments contain Ministries for the Ocean (South Korea and Canada are rare exceptions), and our politicians Ⓓ [u]surely[/u] campaign on ocean-related issues (though fishing did emerge as an issue during the 2016 Brexit referendum). The ocean is governed by a complex body of international law which the average citizen probably knows Ⓔ [u]little[/u] about. Going about your busy life, you might be tempted to file the ocean, its politics and the Law of the Sea in a mental box along with gravity or the internet. Its immense size, and its permanence, might fool you into believing that (A) ____. Such an assumption would be profoundly mistaken. We cannot assume that the ocean will simply go on doing its work of supporting life on earth, or providing us with plentiful supplies of natural resources.",
+     "options": [
+      "the ocean is immune to degradation",
+      "the greater amount of earth's surface is located under water"
+     ],
+     "answer": 1,
+     "note": "원본 공식 PDF(2024.pdf, 6쪽 하단)에 36번 선택지가 ①②만 인쇄되어 있고 ③④⑤가 없음. 7쪽은 37번 선택지부터 시작됨. 원본 자체의 인쇄 누락으로 보이며, 정답은 커뮤니티 정답표 ①. 선택지는 원본에 인쇄된 2개만 수록함.",
+     "key": "바다가 크고 영원해 보여서 '바다는 망가지지 않는다'고 믿게 된다는 흐름이다. 뒤 문장이 '그런 생각은 크게 잘못되었다'고 한다.",
+     "why": [
+      "① the ocean is immune to degradation '바다는 망가지지 않는다' — 크고 영원해 보여서 그렇게 믿게 된다는 흐름과 맞고, 뒤 문장의 '크게 잘못되었다'와도 맞는다.",
+      "② the greater amount of earth's surface is located under water '지구 표면의 대부분은 물 아래에 있다' — 첫 문장에 이미 나온 사실이라 '믿게 된다'는 말이 되지 않는다."
+     ],
+     "trap": "원본 PDF에 ③④⑤ 선택지가 인쇄되어 있지 않다. ①②만으로 풀어야 하며, '크고 영원하다'는 말이 '망가지지 않는다'는 믿음으로 이어진다.",
+     "trans": "글의 해석은 35번과 같다. [빈칸 (A)] the ocean is immune to degradation(바다는 망가지지 않는다)",
+     "needsKimDecision": true,
+     "kimNote": "원본 PDF에 ③④⑤ 선택지 인쇄 누락 (6쪽 하단 ①②만, 7쪽은 37번부터). 2지선다로 유지, 답 ① 명백. 문항 제외·선택지 보충은 안 함. 김 판단 필요 (유지 여부)."
+    }
+   ]
+  },
+  {
+   "label": "37~40번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 10,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "When people blame their violent natures on their animal ancestors, they're showing a basic misunderstanding of animal aggression. For all practical purposes, (A) ____. They will go to great lengths to avoid a physical confrontation, and acts of extreme or fatal violence are rare. It's not that animals don't have anything to fight about; in fact, their lives depend on tough defense of mates, shelters, hiding places, nests, food, and water-resources that are hotly coveted by those that don't have them. The real question is: How much fighting can the average animal afford? If a fight escalates to an exchange of blows, it can easily leave an animal wounded. Though the victor wins the (B) [u]scrimmage[/u], it may lose the ultimate battle for survival if the wound prevents it from finding food or avoiding predators. Fighting, though it may be warranted, makes little biological sense: it's dangerous and time-consuming, and it wastes vast amounts of energy. This is where diplomacy comes in. Natural selection has favored systems that allow an animal to defend its rights without having to jeopardize its own life. In one system, animals divvy up the available space in a habitat into territories. Each territory holder advertises its claim with visual displays, scent marks, or sound and patrols the borders to guard against trespassers. Neighboring claim holders may face off at the \"fence line\" occasionally, but even then, they prefer to stay on their side. In areas where the habitat is in good shape, the system works beautifully; almost every animal has the privacy and space it needs to find food and shelter, court a mate, and, most importantly, pass on its genes. The territory system is also (C) ____; some animals defend an area only when breeding or when they want to keep an abundant source of food all to themselves. The same animals can turn off their security alarms to join a herd at the water hole or when migrating in search of food.",
+     "options": [
+      "animals are more aggressive than humans",
+      "animals tend to give up shelters and nests easily",
+      "animals are diplomats, not warriors",
+      "animals are more individual than social",
+      "animals are more militant than negotiable"
+     ],
+     "answer": 3,
+     "key": "뒤 문장이 동물은 몸싸움을 피하려고 애쓰고, 극단적인 폭력은 드물다고 한다. 동물은 '외교관이지 전사가 아니다'는 말이 와야 한다.",
+     "why": [
+      "① 동물이 인간보다 더 공격적이다 — 글은 동물의 공격성을 오해하고 있다고 했다.",
+      "② 동물이 보금자리와 둥지를 쉽게 포기한다 — 목숨을 걸고 지킨다고 했다.",
+      "③ 동물은 외교관이지 전사가 아니다 — 몸싸움을 피하고 외교로 해결한다는 글 전체의 주장과 맞는다.",
+      "④ 동물이 사회적이기보다 개인적이다 — 내용과 관련이 없다.",
+      "⑤ 동물이 협상보다 호전적이다 — 글과 정반대이다."
+     ],
+     "trap": "글 마지막의 This is where diplomacy comes in(여기서 외교가 등장한다)이 주제를 알려준다.",
+     "trans": "사람들이 자기들의 폭력적인 본성을 동물 조상 탓으로 돌릴 때, 그들은 동물의 공격성에 대해 기본적으로 오해하고 있는 것이다. 실질적으로 동물은 외교관이지 전사가 아니다. 동물은 몸싸움을 피하려고 크게 애쓰고, 극단적이거나 치명적인 폭력은 드물다. 동물에게 싸울 거리가 없다는 것이 아니다. 사실 동물의 삶은 짝, 보금자리, 숨을 곳, 둥지, 먹이, 물을 지키는 데 달려 있고, 그것들은 없는 자들이 간절히 탐내는 것이다. 진짜 문제는 평범한 동물이 싸움을 얼마나 감당할 수 있는가이다. 싸움이 주먹다짐으로 커지면 동물은 쉽게 다칠 수 있다. 승자가 작은 싸움에서는 이겨도, 상처 때문에 먹이를 찾거나 포식자를 피하지 못하면 생존을 위한 마지막 싸움에서는 질 수 있다. 싸움은 정당할 수 있지만 생물학적으로는 별로 말이 되지 않는다. 위험하고 시간이 많이 들고 엄청난 에너지를 낭비하기 때문이다. 여기서 외교가 등장한다. 자연 선택은 동물이 자기 목숨을 위험에 빠뜨리지 않고 권리를 지킬 수 있게 하는 방식을 좋아했다. 한 방식에서는 동물이 서식지의 공간을 영역으로 나눈다. 각 영역 주인은 시각적 표시, 냄새 자국, 소리로 자기 주장을 알리고 경계를 돌아다니며 침입자를 막는다. 이웃한 영역 주인들은 가끔 '울타리 선'에서 마주 보기도 하지만, 그래도 자기 쪽에 머무는 것을 더 좋아한다. 서식지가 좋은 상태인 지역에서는 이 방식이 아름답게 작동한다. 거의 모든 동물이 먹이와 보금자리를 찾고, 짝을 구하고, 가장 중요하게는 유전자를 물려주는 데 필요한 사생활과 공간을 갖는다. 영역 체계는 유연하기도 하다. 어떤 동물은 번식할 때나 풍부한 먹이를 혼자 차지하고 싶을 때만 영역을 지킨다. 같은 동물이 물웅덩이에서 무리에 합류하거나 먹이를 찾아 이동할 때는 경계 경보를 끌 수도 있다."
+    },
+    {
+     "no": 38,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "The underlined word (B) [u]scrimmage[/u] means ____.",
+     "passage": "When people blame their violent natures on their animal ancestors, they're showing a basic misunderstanding of animal aggression. For all practical purposes, (A) ____. They will go to great lengths to avoid a physical confrontation, and acts of extreme or fatal violence are rare. It's not that animals don't have anything to fight about; in fact, their lives depend on tough defense of mates, shelters, hiding places, nests, food, and water-resources that are hotly coveted by those that don't have them. The real question is: How much fighting can the average animal afford? If a fight escalates to an exchange of blows, it can easily leave an animal wounded. Though the victor wins the (B) [u]scrimmage[/u], it may lose the ultimate battle for survival if the wound prevents it from finding food or avoiding predators. Fighting, though it may be warranted, makes little biological sense: it's dangerous and time-consuming, and it wastes vast amounts of energy. This is where diplomacy comes in. Natural selection has favored systems that allow an animal to defend its rights without having to jeopardize its own life. In one system, animals divvy up the available space in a habitat into territories. Each territory holder advertises its claim with visual displays, scent marks, or sound and patrols the borders to guard against trespassers. Neighboring claim holders may face off at the \"fence line\" occasionally, but even then, they prefer to stay on their side. In areas where the habitat is in good shape, the system works beautifully; almost every animal has the privacy and space it needs to find food and shelter, court a mate, and, most importantly, pass on its genes. The territory system is also (C) ____; some animals defend an area only when breeding or when they want to keep an abundant source of food all to themselves. The same animals can turn off their security alarms to join a herd at the water hole or when migrating in search of food.",
+     "options": [
+      "victory",
+      "fight",
+      "affluence",
+      "maturity",
+      "mitigation"
+     ],
+     "answer": 2,
+     "key": "scrimmage는 '작은 싸움, 몸싸움'이다. 앞 문장의 a fight escalates to an exchange of blows와 이어진다.",
+     "why": [
+      "① victory '승리' — 승자는 the victor로 이미 나와 있다.",
+      "② fight '싸움' — scrimmage와 뜻이 같다. 앞 문장의 fight와 이어진다.",
+      "③ affluence '풍요' — 뜻이 다르다.",
+      "④ maturity '성숙' — 뜻이 다르다.",
+      "⑤ mitigation '완화' — 뜻이 다르다."
+     ],
+     "trap": "the victor wins the scrimmage에서 승자와 싸움을 나눠야 한다. victor가 승리자이니 scrimmage는 싸움이다.",
+     "trans": "글의 해석은 37번과 같다. [밑줄 어휘] scrimmage — fight(싸움)"
+    },
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "빈칸 (C)",
+     "stem": "Choose the best answer to fill in the blank (C).",
+     "passage": "When people blame their violent natures on their animal ancestors, they're showing a basic misunderstanding of animal aggression. For all practical purposes, (A) ____. They will go to great lengths to avoid a physical confrontation, and acts of extreme or fatal violence are rare. It's not that animals don't have anything to fight about; in fact, their lives depend on tough defense of mates, shelters, hiding places, nests, food, and water-resources that are hotly coveted by those that don't have them. The real question is: How much fighting can the average animal afford? If a fight escalates to an exchange of blows, it can easily leave an animal wounded. Though the victor wins the (B) [u]scrimmage[/u], it may lose the ultimate battle for survival if the wound prevents it from finding food or avoiding predators. Fighting, though it may be warranted, makes little biological sense: it's dangerous and time-consuming, and it wastes vast amounts of energy. This is where diplomacy comes in. Natural selection has favored systems that allow an animal to defend its rights without having to jeopardize its own life. In one system, animals divvy up the available space in a habitat into territories. Each territory holder advertises its claim with visual displays, scent marks, or sound and patrols the borders to guard against trespassers. Neighboring claim holders may face off at the \"fence line\" occasionally, but even then, they prefer to stay on their side. In areas where the habitat is in good shape, the system works beautifully; almost every animal has the privacy and space it needs to find food and shelter, court a mate, and, most importantly, pass on its genes. The territory system is also (C) ____; some animals defend an area only when breeding or when they want to keep an abundant source of food all to themselves. The same animals can turn off their security alarms to join a herd at the water hole or when migrating in search of food.",
+     "options": [
+      "invincible",
+      "rustic",
+      "competitive",
+      "detrimental",
+      "flexible"
+     ],
+     "answer": 5,
+     "key": "뒤 문장이 어떤 동물은 번식할 때만 영역을 지키고, 같은 동물이 경보를 껐다 켰다 한다고 한다. 영역 체계가 '유연하다'는 뜻이 와야 한다.",
+     "why": [
+      "① invincible '무적의' — 뜻이 맞지 않는다.",
+      "② rustic '시골의' — 뜻이 맞지 않는다.",
+      "③ competitive '경쟁적인' — 영역을 지킨다는 내용과 맞지 않는다.",
+      "④ detrimental '해로운' — 뜻이 맞지 않는다.",
+      "⑤ flexible '유연한' — 상황에 따라 영역을 지켰다가 껐다가 한다는 내용과 맞는다."
+     ],
+     "trap": "also 뒤에는 앞의 내용에 더해지는 말이 온다. 앞에서는 영역 체계가 잘 작동한다고 했고, 뒤에서는 상황에 따라 바뀐다고 했다.",
+     "trans": "글의 해석은 37번과 같다. [빈칸 (C)] flexible(유연한)"
+    },
+    {
+     "no": 40,
+     "points": 3,
+     "type": "추론",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "When people blame their violent natures on their animal ancestors, they're showing a basic misunderstanding of animal aggression. For all practical purposes, (A) ____. They will go to great lengths to avoid a physical confrontation, and acts of extreme or fatal violence are rare. It's not that animals don't have anything to fight about; in fact, their lives depend on tough defense of mates, shelters, hiding places, nests, food, and water-resources that are hotly coveted by those that don't have them. The real question is: How much fighting can the average animal afford? If a fight escalates to an exchange of blows, it can easily leave an animal wounded. Though the victor wins the (B) [u]scrimmage[/u], it may lose the ultimate battle for survival if the wound prevents it from finding food or avoiding predators. Fighting, though it may be warranted, makes little biological sense: it's dangerous and time-consuming, and it wastes vast amounts of energy. This is where diplomacy comes in. Natural selection has favored systems that allow an animal to defend its rights without having to jeopardize its own life. In one system, animals divvy up the available space in a habitat into territories. Each territory holder advertises its claim with visual displays, scent marks, or sound and patrols the borders to guard against trespassers. Neighboring claim holders may face off at the \"fence line\" occasionally, but even then, they prefer to stay on their side. In areas where the habitat is in good shape, the system works beautifully; almost every animal has the privacy and space it needs to find food and shelter, court a mate, and, most importantly, pass on its genes. The territory system is also (C) ____; some animals defend an area only when breeding or when they want to keep an abundant source of food all to themselves. The same animals can turn off their security alarms to join a herd at the water hole or when migrating in search of food.",
+     "options": [
+      "Humans are good at understanding animal aggression.",
+      "Physical violence is less preferred by animals.",
+      "Animals have no privacy even in good shape of habitat.",
+      "Animals advertise their territories exclusively by making noises.",
+      "Animals never fail to turn on their security alarms in all situations."
+     ],
+     "answer": 2,
+     "key": "글은 동물이 몸싸움을 피하려고 애쓰고, 싸움은 위험하고 에너지를 낭비한다고 말한다. 동물은 물리적 폭력을 덜 좋아한다는 것이 추론된다.",
+     "why": [
+      "① 인간은 동물의 공격성을 잘 이해한다 — 글 첫 문장이 인간은 오해하고 있다고 했다.",
+      "② 동물은 물리적 폭력을 덜 좋아한다 — 몸싸움을 피하고 싸움은 말이 안 된다고 했다.",
+      "③ 서식지가 좋아도 동물은 사생활이 없다 — 글은 사생활과 공간을 갖는다고 했다.",
+      "④ 동물은 소리로만 영역을 알린다 — 시각 표시, 냄새 자국, 소리로 알린다고 했다.",
+      "⑤ 동물은 모든 상황에서 경보를 켜는 데 절대 실패하지 않는다 — 경보를 끌 수도 있다고 했다."
+     ],
+     "trap": "추론은 글의 전체 방향에서 나온다. '싸움은 위험하고, 외교로 해결한다'는 것이 이 글의 방향이다.",
+     "trans": "글의 해석은 37번과 같다. [추론] 동물은 물리적 폭력을 덜 좋아한다."
+    }
+   ]
+  }
+ ]
+}
