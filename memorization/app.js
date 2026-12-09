@@ -1232,7 +1232,7 @@ function renderHome() {
   var dleft = daysUntilExam(now);
   var due = dueReviews(nowMs);
   var mastered = masteredCount();
-  var wrongs = wrongList(1).filter(inRangeKey);   /* 홈 카운트는 고른 난이도·배경지식 28 범위 안의 틀린 단어만 세요 (목록 화면은 그대로 전체를 보여요) */
+  var wrongs = wrongList(1).filter(inRangeKey);   /* 홈 카운트는 고른 난이도·배경지식 28 범위 안의 틀린 단어만 세요 (목록 화면도 같은 범위만 보여요) */
   var pool = poolStats(state.difficulty);
   var want = state.newPerDay;
   /* 고른 하루 목표 그대로. 그 범위에 남은 단어가 모자랄 때만 줄어요. */
@@ -3584,8 +3584,8 @@ function renderWrongList(filter) {
   setDday();
   var f = filter || UI.wrongFilter || 'all';
   UI.wrongFilter = (f === 'focus') ? 'focus' : 'all';
-  var all = wrongList(1);
-  var focus = wrongList(LEECH_FAILS);
+  var all = wrongList(1).filter(inRangeKey);   /* 목록도 고른 난이도·배경지식 28 범위 안의 틀린 단어만 보여요 */
+  var focus = wrongList(LEECH_FAILS).filter(inRangeKey);
   var keys = UI.wrongFilter === 'focus' ? focus : all;
   var hide = !!UI.hideMean;
   var html = '<section class="card">';
