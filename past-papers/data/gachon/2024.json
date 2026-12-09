@@ -1,0 +1,1113 @@
+{
+ "school": "gachon",
+ "schoolKo": "가천대",
+ "year": 2024,
+ "kind": "real",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "문제지 표지 배점 표기에서 직접 확인: 1~8번 각 1.2점, 9~13번 각 2.1점, 14~21번 각 2.4점, 22~31번 각 3.1점, 32~40번 각 3.3점. 합계 9.6+10.5+19.2+31+29.7=100점. 오답 감점 문구 없음. 문제지에 시험 시간 표기가 없어 60분은 2026학년도 모집요강(객관식 40문항·60분) 및 2025년 문제지 표기(40문항, 60분)에 따라 기록했다.",
+ "source": "공식 문제지 (가천대 입학처 편입학 공지사항 게시글 첨부파일 직접 다운로드)",
+ "sourceDetail": "2024.pdf (20쪽). 공식 게시글 BOARD_IDX=21315 '2024학년도 편입학 필기고사 문제(영어, 수학)'(2024.11.01 게시) 첨부파일 '2024편입학 영어고사 문제지.pdf' 직접 다운로드. 단일 파일 안에 '영 어 (A)' 1~10쪽 + '영 어 (B)' 11~20쪽. 이 파일은 A형(1~10쪽)만 추출했다.",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식 정답 없음(게시글 첨부는 문제지만 있음). 전 문항 독립 풀이로 정답을 정했다. 무료 공개 학원 해설 PDF도 찾지 못했다.",
+ "variant": "A형",
+ "blocks": [
+  {
+   "label": "1-8번 동의어 (1~8번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 9.6,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "One likely explanation for Grubbe’s neglect is that his initial success with X-ray treatments may have given him false confidence about his understanding of how radiation affects tissues. He was working under a false premise, but his [u]arrogance[/u] made him bold, with regard to his patients’ health and with his own.",
+     "options": [
+      "conceit",
+      "homage",
+      "fiat",
+      "compunction"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① conceit** — arrogance는 '오만, 자만'이라는 뜻이다. conceit도 '자만'이라는 뜻이다.",
+     "why": [
+      "① conceit — '자만'이라는 뜻이다. arrogance와 뜻이 같다.",
+      "② homage — '경의'라는 뜻이다.",
+      "③ fiat — '명령, 포고'라는 뜻이다.",
+      "④ compunction — '양심의 가책'이라는 뜻이다. arrogance와 반대 뜻이다."
+     ],
+     "trap": "arrogance는 '오만'이라는 뜻이다. 오만 때문에 대담해졌다는 말이 와야 한다.",
+     "trans": "그루베가 잊힌 까닭 중 하나로 보이는 것은, X선 치료의 처음 성공이 방사선이 조직에 미치는 영향에 대한 그의 이해에 잘못된 자신감을 주었을 수 있다는 점이다. 그는 잘못된 전제에서 일하고 있었지만, 오만이 그를 대담하게 만들었다. 환자의 건강에 대해서도, 자신의 건강에 대해서도 그랬다."
+    },
+    {
+     "no": 2,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The textile collection amassed by Bess has traditionally been seen as a [u]conspicuous[/u] attempt to display her wealth and position herself at the top of Tudor society. But the latest project suggests the reality is more nuanced: the researchers say the textiles represent an expression of Bess’s creative ingenuity.",
+     "options": [
+      "salient",
+      "sanguine",
+      "reticent",
+      "tangential"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① salient** — conspicuous는 '눈에 띄는'이라는 뜻이다. salient도 '눈에 띄는'이라는 뜻이다.",
+     "why": [
+      "① salient — '눈에 띄는'이라는 뜻이다. conspicuous와 뜻이 같다.",
+      "② sanguine — '낙관적인'이라는 뜻이다.",
+      "③ reticent — '말이 적은'이라는 뜻이다.",
+      "④ tangential — '본질에서 벗어난'이라는 뜻이다."
+     ],
+     "trap": "conspicuous는 '눈에 띄는'이라는 뜻이다. 부를 드러내려는 눈에 띄는 시도라는 말이 와야 한다.",
+     "trans": "베스가 모은 직물 수집품은 전통적으로 그녀의 부를 드러내고 튜더 사회의 꼭대기에 자신을 세우려는 눈에 띄는 시도로 여겨져 왔다. 하지만 최근 연구는 현실이 더 미묘하다고 말한다. 연구자들은 그 직물이 베스의 창의적인 솜씨를 보여 준다고 말한다."
+    },
+    {
+     "no": 3,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "One focused on calling out what many viewers see as [u]egregious[/u] age erasing: the promotion of women age 58, 57, 54 and 53 as paragons of mature beauty whose years have seemingly been smoothed from their faces.",
+     "options": [
+      "prepossessing",
+      "prodigious",
+      "flagrant",
+      "magnanimous"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ flagrant** — egregious는 '지독한, 눈에 띄게 나쁜'이라는 뜻이다. flagrant도 '지독한'이라는 뜻이다.",
+     "why": [
+      "① prepossessing — '호감이 가는'이라는 뜻이다.",
+      "② prodigious — '굉장한'이라는 뜻이다.",
+      "③ flagrant — '지독한, 노골적인'이라는 뜻이다. egregious와 뜻이 같다.",
+      "④ magnanimous — '관대한'이라는 뜻이다."
+     ],
+     "trap": "egregious는 '지독한'이라는 뜻이다. 나이를 지우는 지독한 일이라는 말이 와야 한다.",
+     "trans": "한 가지는 많은 시청자가 지독한 나이 지우기라고 보는 일을 지적했다. 58세, 57세, 54세, 53세 여성들을 성숙한 아름다움의 모범으로 내세우면서, 그들의 나이가 얼굴에서 매끈하게 지워진 것처럼 보이게 하는 일이다."
+    },
+    {
+     "no": 4,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Those creators will have a harder time bringing cases against systems that were trained on their work yet don’t closely imitate it. A judge’s recent decision dismissing part of a copyright lawsuit brought by comedian Sarah Silverman and others against Meta [u]bears[/u] this [u]out[/u].",
+     "options": [
+      "vindicate",
+      "nullify",
+      "conjugate",
+      "prostrate"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① vindicate** — bear out는 '입증하다, 확인해 주다'라는 뜻이다. vindicate도 '입증하다'라는 뜻이다. (원문 밑줄은 bears와 out에 따로 그어져 있고, 가운데 this에는 밑줄이 없다.)",
+     "why": [
+      "① vindicate — '입증하다'라는 뜻이다. bear out과 뜻이 같다.",
+      "② nullify — '무효로 하다'라는 뜻이다.",
+      "③ conjugate — '활용하다'라는 뜻이다.",
+      "④ prostrate — '엎드리게 하다'라는 뜻이다."
+     ],
+     "trap": "bear out은 '입증하다'라는 뜻이다. 판사의 결정이 그 말을 입증한다는 말이 와야 한다.",
+     "trans": "그 창작자들은 자신의 작품으로 학습했지만 그 작품을 가깝게 모방하지는 않는 시스템을 상대로 소송을 내기가 더 어려워질 것이다. 코미디언 세라 실버먼 등이 메타를 상대로 낸 저작권 소송의 일부를 기각한 판사의 최근 결정이 이를 입증한다."
+    },
+    {
+     "no": 5,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "As if I were an excited child on a weekend outing with my father, I clambered up to the top deck for a better view, [u]sheepishly[/u] claiming the front seat with its unobscured prospect.",
+     "options": [
+      "breathlessly",
+      "ponderingly",
+      "timorously",
+      "covertly"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ timorously** — sheepishly는 '수줍게, 쑥스러워하며'라는 뜻이다. timorously도 '소심하게, 겁먹은 듯이'라는 뜻으로, 네 가지 중 가장 가깝다.",
+     "why": [
+      "① breathlessly — '숨 가쁘게'라는 뜻이다.",
+      "② ponderingly — '곰곰이 생각하며'라는 뜻이다.",
+      "③ timorously — '소심하게'라는 뜻이다. sheepishly의 '수줍게'와 가장 가깝다.",
+      "④ covertly — '몰래'라는 뜻이다."
+     ],
+     "trap": "sheepishly는 '수줍게'라는 뜻이다. 다섯 가지 중 소심하다는 뜻이 가장 가깝다.",
+     "trans": "아버지와 주말 나들이를 간 신난 아이처럼, 나는 더 잘 보려고 위층 갑판으로 기어 올라가 수줍게 가리지 않은 전망의 앞자리를 차지했다."
+    },
+    {
+     "no": 6,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "The National Trust, which owns or manages hundreds of country estates and great country houses, was established a century ago on the rising nostalgia for a lost rural paradise. Because so many properties are great houses, it can [u]pander to[/u] a sense of deference to the great landed families.",
+     "options": [
+      "abate",
+      "indulge",
+      "swerve",
+      "exacerbate"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② indulge** — pander to는 '기호에 영합하다, 맞춰 주다'라는 뜻이다. indulge도 '기호를 맞춰 주다'라는 뜻이다.",
+     "why": [
+      "① abate — '줄이다'라는 뜻이다.",
+      "② indulge — '기호를 맞춰 주다'라는 뜻이다. pander to와 뜻이 같다.",
+      "③ swerve — '방향을 틀다'라는 뜻이다.",
+      "④ exacerbate — '악화시키다'라는 뜻이다."
+     ],
+     "trap": "pander to는 '기호에 영합하다'라는 뜻이다. 대지주 가문에 대한 공경심에 영합한다는 말이 와야 한다.",
+     "trans": "수백 채의 시골 저택과 큰 저택을 소유하거나 관리하는 내셔널 트러스트는 100년 전, 사라진 시골 낙원에 대한 커져 가는 향수를 바탕으로 세워졌다. 소유한 곳이 대부분 큰 저택이다 보니, 큰 땅을 가진 가문에 대한 공경심에 영합할 수 있다."
+    },
+    {
+     "no": 7,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Today, migrants are the producers of an enormous digital [u]almanac[/u] of the trek to the United States, documenting the route and its pitfalls in such detail that, in a few stretches, people can find their way on their own, without smugglers.",
+     "options": [
+      "contents",
+      "itinerary",
+      "yearbook",
+      "diagram"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② itinerary** — almanac은 원래 '연감'이지만, 여기서는 이동 경로를 자세히 적은 안내서라는 뜻이다. itinerary는 '여정표, 여행 안내'라는 뜻으로 가장 가깝다.",
+     "why": [
+      "① contents — '내용물'이라는 뜻이다.",
+      "② itinerary — '여정표'라는 뜻이다. 이동 경로를 적은 안내서라는 말과 가장 가깝다.",
+      "③ yearbook — '연감, 졸업 앨범'이라는 뜻이다.",
+      "④ diagram — '도표'라는 뜻이다."
+     ],
+     "trap": "almanac은 여기서는 이동 경로를 자세히 적은 안내서라는 뜻이다. 여정표가 가장 가깝다.",
+     "trans": "오늘날 이주민들은 미국으로 가는 길에 대한 거대한 디지털 안내서를 만드는 사람들이다. 그 길과 그 길의 함정을 아주 자세히 기록해서, 몇몇 구간에서는 사람들이 밀입국 브로커 없이 혼자 길을 찾을 수 있다."
+    },
+    {
+     "no": 8,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "In 1927, the British novelist Elinor Glyn published a short story in Cosmopolitan magazine that would define the [u]nascent[/u] culture of celebrity. Glyn’s story explored the concept of It: the mysterious, indescribable, possibly magical quality that stars and other screen luminaries have and ordinary people don’t.",
+     "options": [
+      "epicurean",
+      "inimical",
+      "spendthrift",
+      "burgeoning"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ burgeoning** — nascent는 '생겨나는, 태동기의'라는 뜻이다. burgeoning도 '급성장하는, 생겨나는'이라는 뜻이다.",
+     "why": [
+      "① epicurean — '쾌락주의의'라는 뜻이다.",
+      "② inimical — '적대적인'이라는 뜻이다.",
+      "③ spendthrift — '낭비벽이 있는'이라는 뜻이다.",
+      "④ burgeoning — '급성장하는, 생겨나는'이라는 뜻이다. nascent와 뜻이 같다."
+     ],
+     "trap": "nascent는 '생겨나는'이라는 뜻이다. 유명인 문화가 생겨나던 시기라는 말이 와야 한다.",
+     "trans": "1927년에 영국 소설가 엘리너 글린은 코스모폴리탄 잡지에 단편을 발표했는데, 그 작품은 당시 생겨나던 유명인 문화를 규정하게 되었다. 글린의 이야기는 '그것'이라는 개념을 탐구했다. 스타와 다른 영화계 유명인들이 갖고 보통 사람들은 갖지 못한, 신비롭고 말로 다할 수 없으며 어쩌면 마법 같은 자질이다."
+    }
+   ]
+  },
+  {
+   "label": "9-11번 문법 (9~11번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 6.3,
+   "instr": "문법적으로 틀린 것을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "문법적으로 틀린 것을 고르시오.",
+     "passage": "The success of modern advertising, its penetration into every corner of American life, ①reflects a culture that has itself chosen illusion ②over reality. At a time when political candidates all have professional image-makers ③attach to their staffs, and the President of the United States can be an actor who once sold shirt collars, all the cultural signs are pointing to more illusions in our lives rather than ④fewer.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ attach** — “have professional image-makers attach to their staffs”는 말이 안 된다. “직원에 딸린 이미지 메이커”라는 뜻이 되어야 하므로 분사 attached가 와야 한다. “have image-makers attached to their staffs”라고 써야 한다.",
+     "why": [
+      "① reflects — 주어가 The success이므로 단수 동사 reflects가 맞다.",
+      "② over reality — “현실보다 환상을”이라는 말이 된다.",
+      "③ attach — “attach to their staffs”는 말이 안 된다. “attached to their staffs”라고 써야 한다.",
+      "④ fewer — “more illusions … rather than fewer(더 많은 환상, 더 적은 환상이 아니라)”이라는 말이 된다."
+     ],
+     "trap": "직원에 딸린 이미지 메이커라는 말이 와야 한다. attach가 아니라 attached가 와야 한다.",
+     "trans": "현대 광고의 성공, 미국 생활 구석구석으로 퍼져 들어간 광고는 스스로 환상을 현실보다 택한 문화를 보여 준다. 정치 후보자들이 모두 전문 이미지 메이커를 직원으로 두고, 미국 대통령이 한때 와이셔츠 깃을 팔던 배우일 수 있는 시대에, 모든 문화적 신호는 우리 삶에 더 적은 환상이 아니라 더 많은 환상이 오고 있음을 가리킨다."
+    },
+    {
+     "no": 10,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "문법적으로 틀린 것을 고르시오.",
+     "passage": "Netflix ①credits its large subscriber base and its recommendation algorithm ②as the reasons that a 22-year-old show like “Six Feet Under” or a once forgotten basic cable legal drama like “Suits” can become a hit on ③their service. Mr. Sarandos said that the company doesn’t have a division for licensing original series ④nor does he see any reason to set one up.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ their** — “their service”에서 their가 가리키는 것은 Netflix이다. Netflix는 단수 회사이므로 its service라고 써야 한다. their는 복수라 틀렸다.",
+     "why": [
+      "① credits — “~의 덕분으로 돌리다”라는 말이 된다.",
+      "② as the reasons — “그 이유로”라는 말이 된다.",
+      "③ their — Netflix는 단수이므로 its가 와야 한다. their는 틀렸다.",
+      "④ nor does he see — “doesn’t have … nor does he see”라는 도치 말이 된다."
+     ],
+     "trap": "Netflix는 단수이다. their가 아니라 its가 와야 한다.",
+     "trans": "넷플릭스는 많은 가입자와 추천 알고리즘이 “식스 핏 언더” 같은 22년 된 드라마나 “슈츠” 같은 한때 잊힌 케이블 법정 드라마가 자사 서비스에서 인기를 얻게 된 이유라고 말한다. 사란도스 씨는 회사가 오리지널 시리즈 판권을 파는 부서가 없으며, 만들 이유도 보지 못한다고 말했다."
+    },
+    {
+     "no": 11,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "문법적으로 틀린 것을 고르시오.",
+     "passage": "But even in January there are bulbs ①pushing up through the soil of my neighbors’ gardens. I feel a new kind of gratitude ②at the unfolding of the English spring, incremental and reassuring, with ③what was yesterday the bare branches of the weeping willow today gently ④gauzed with new leaf: a swipe of yellow ocher, cadmium green, cerulean blue.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② at** — “feel gratitude at the unfolding”에서 gratitude 뒤에는 at이 아니라 for가 와야 한다. “gratitude for the unfolding of the English spring(영국 봄이 펼쳐지는 것에 대한 감사)”이라고 써야 한다. gratitude는 for와 함께 쓴다.",
+     "why": [
+      "① pushing up — “bulbs pushing up through the soil(흙을 뚫고 올라오는 구근)”이라는 말이 된다.",
+      "② at — gratitude 뒤에는 for가 와야 한다. at은 틀렸다.",
+      "③ what was yesterday the bare branches — “어제까지 맨 가지였던 것”이라는 말이 된다.",
+      "④ gauzed — gauze는 “얇은 천으로 덮다”라는 동사로도 쓰인다. “새 잎으로 살짝 덮인”이라는 말이 된다."
+     ],
+     "trap": "gratitude는 for와 함께 쓴다. at이 아니라 for가 와야 한다.",
+     "trans": "하지만 1월에도 이웃 정원의 흙을 뚫고 올라오는 구근이 있다. 나는 영국 봄이 조금씩, 안심스럽게 펼쳐지는 것에 대해 새로운 감사를 느낀다. 어제까지 맨 가지였던 버드나무 가지가 오늘은 새 잎으로 살짝 덮인 채로 말이다. 노란 황토색과 카드뮴 녹색, 하늘색이 살짝 스친 모습이다.",
+     "needsKimDecision": true,
+     "kimNote": "② at(현재 답)와 ④ gauzed 양쪽이 말이 된다. ②번 근거: gratitude는 for와 함께 쓰는 것이 보통이라 at이 어색하다. ④번 근거: gauze를 동사로 쓰는 일은 드물어 'gently gauzed with new leaf'가 틀린 말로 보일 수 있다. 반대로 ④번이 맞다는 근거: gauze는 사전에 동사로도 올라 있다('얇은 천으로 덮다'). 어느 쪽이 출제자가 노린 오류인지 김이 판단해 달라."
+    }
+   ]
+  },
+  {
+   "label": "12-14번 빈칸 (12~14번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 6.6,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 12,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Sheriff Clark in Selma, Ala., cannot be dismissed as a total monster; I am sure he loves his wife and children and likes to get drunk. One has to assume that he is a man like me. But he does not know what drives him to use the club, to menace with the gun and to use the cattle prod. Something awful ____ to a human being to be able to put a cattle prod against a woman’s breasts. What happens to the woman is ghastly. What happens to the man who does it is in some ways much, much worse.",
+     "options": [
+      "must have happened",
+      "could not happen",
+      "should have happened",
+      "will not happen"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① must have happened** — “Something awful must have happened to a human being to be able to put a cattle prod against a woman’s breasts(여성의 가슴에 전기 축산봉을 댈 수 있으려면 그 사람에게 끔찍한 일이 있었음에 틀림없다)”이라는 말이 된다.",
+     "why": [
+      "① must have happened — “끔찍한 일이 있었음에 틀림없다”는 뜻이다. 그런 짓을 할 수 있으려면 그랬을 것이라는 말이 된다.",
+      "② could not happen — “일어날 수 없었다”는 뜻으로 맞지 않는다.",
+      "③ should have happened — “일어났어야 했다”는 뜻으로 맞지 않는다.",
+      "④ will not happen — “일어나지 않을 것이다”는 뜻으로 맞지 않는다."
+     ],
+     "trap": "그런 짓을 할 수 있으려면 끔찍한 일이 있었음에 틀림없다는 말이 와야 한다.",
+     "trans": "앨라배마주 셀마의 클라크 보안관을 완전한 괴물로 치부할 수는 없다. 그는 아내와 자식을 사랑하고 술 마시기를 좋아하는 것이 분명하다. 그는 나와 같은 사람이라고 생각해야 한다. 하지만 그는 왜 곤봉을 쓰고, 총으로 위협하고, 전기 축산봉을 쓰는지 모른다. 여성의 가슴에 전기 축산봉을 댈 수 있으려면 그 사람에게 끔찍한 일이 있었음에 틀림없다. 여성에게 일어나는 일은 끔찍하다. 그 일을 하는 남성에게 일어나는 일은 어떤 면에서는 훨씬 더 나쁘다."
+    },
+    {
+     "no": 13,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The Oscar-winning Nomadland observes an America ____ ignored, or never seen in the first place. The film redirects attention to where the cinematic gaze is usually fleeting, and often made by those inured to passing over service work, alternative living situations, older people, women in general, and particularly older single women uninterested in stagnation, cordiality or disappearance.",
+     "options": [
+      "far more forgotten than",
+      "as well forgotten as",
+      "no less forgotten than",
+      "not so much forgotten as"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ not so much forgotten as** — “an America not so much forgotten as ignored(잊힌 것이 아니라 무시된 미국)”이라는 말이 된다. not so much A as B라는 말이 와야 한다.",
+     "why": [
+      "① far more forgotten than — “훨씬 더 잊힌”이라는 뜻으로, 뒤의 ignored와 이어지지 않는다.",
+      "② as well forgotten as — “잊힌 만큼”이라는 뜻으로 맞지 않는다.",
+      "③ no less forgotten than — “못지않게 잊힌”이라는 뜻으로 맞지 않는다.",
+      "④ not so much forgotten as — “잊힌 것이 아니라 무시된”이라는 뜻이다. not so much A as B라는 말이 된다."
+     ],
+     "trap": "잊힌 것이 아니라 무시된 미국이라는 말이 와야 한다.",
+     "trans": "오스카상을 받은 『노매드랜드』는 잊힌 것이 아니라 무시된 미국, 처음부터 보지 못한 미국을 바라본다. 이 영화는 영화의 시선이 대개 스쳐 지나가는 곳, 서비스업과 다른 삶의 방식, 나이 든 사람들과 여성 일반, 그리고 특히 정체와 우호, 사라짐에 관심이 없는 나이 든 미혼 여성들을 지나치는 데 익숙한 사람들이 만든 곳으로 관심을 돌린다."
+    },
+    {
+     "no": 14,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Gender attitudes do not affect economic reality, but rather ____. The rise of women is not the result of any ideology or political movement; it is a result of the widespread realization, sometime after the Second World War, that families in which women work are families that prosper. And countries in which women work are countries that prosper.",
+     "options": [
+      "part of the other way",
+      "the way of leaning in",
+      "the other way around",
+      "on their own ways"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ the other way around** — “Gender attitudes do not affect economic reality, but rather the other way around(성별 태도가 경제 현실에 영향을 주는 것이 아니라, 오히려 그 반대이다)”이라는 말이 된다.",
+     "why": [
+      "① part of the other way — 말이 안 되는 말이다.",
+      "② the way of leaning in — “적극적으로 나서는 방식”이라는 뜻으로 맞지 않는다.",
+      "③ the other way around — “그 반대”라는 뜻이다. 경제 현실이 성별 태도에 영향을 준다는 말이 된다.",
+      "④ on their own ways — 말이 안 되는 말이다."
+     ],
+     "trap": "성별 태도가 경제에 영향을 주는 것이 아니라 그 반대라는 말이 와야 한다.",
+     "trans": "성별에 대한 태도는 경제 현실에 영향을 주지 않는다. 오히려 그 반대이다. 여성의 부상은 어떤 이념이나 정치 운동의 결과가 아니다. 제2차 세계대전 이후 어느 시점에 널리 깨달은 결과이다. 여성이 일하는 가정은 잘사는 가정이라는 것, 그리고 여성이 일하는 나라는 잘사는 나라라는 것을 깨달은 결과이다."
+    }
+   ]
+  },
+  {
+   "label": "15-22번 빈칸 (15~22번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 19.9,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 15,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "It is widely assumed that the British form a relatively homogeneous society with a strong sense of identity, but it is an assumption that requires considerable ____. For example, in his famous Dictionary of Modern English Usage, Fowler wrote: ‘It must be remembered that no Englishman, or perhaps no Scotsman, calls himself a Briton without a sneaking sense of the ludicrous, or hears himself referred to as a BRITISHER without squirming.’",
+     "options": [
+      "proficiency",
+      "commiseration",
+      "munificence",
+      "qualification"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ qualification** — “an assumption that requires considerable qualification(꽤 많은 조건을 달아야 하는 가정)”이라는 말이 된다. 영국인이 동질적이라는 가정은 그대로 두면 안 되고 조건을 달아야 한다는 뜻이다.",
+     "why": [
+      "① proficiency — “능숙함”이라는 뜻으로 맞지 않는다.",
+      "② commiseration — “동정”이라는 뜻으로 맞지 않는다.",
+      "③ munificence — “후함”이라는 뜻으로 맞지 않는다.",
+      "④ qualification — “조건, 제한”이라는 뜻이다. 가정에 조건을 달아야 한다는 말이 된다."
+     ],
+     "trap": "영국인이 동질적이라는 가정은 조건을 달아야 한다는 말이 와야 한다.",
+     "trans": "영국인은 정체성이 강한 비교적 동질적인 사회를 이룬다고 널리 생각하지만, 그 가정은 꽤 많은 조건을 달아야 한다. 예를 들어 파울러는 유명한 『현대 영어 용법 사전』에서 이렇게 썼다. ‘어떤 영국인도, 어쩌면 어떤 스코틀랜드인도, 우스꽝스럽다는 느낌 없이 스스로를 브리튼인이라고 부르지 않으며, 스스로를 브리티셔라고 불리는 것을 듣고 몸을 비틀지 않는 사람은 없다는 것을 기억해야 한다.’"
+    },
+    {
+     "no": 16,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Even when a first-class author has enjoyed immense success during his lifetime, the majority have never appreciated him so sincerely as they have appreciated second-rate men. He has always been reinforced by the ardour of the passionate few. And in the case of an author who has emerged into glory after his death the happy sequel has been due solely to the ____ of the few. They could not leave him alone; they would not. They kept on savouring him, and talking about him, and buying him.",
+     "options": [
+      "capricious appreciation",
+      "objective conjecture",
+      "intermittent interest",
+      "obstinate perseverance"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ obstinate perseverance** — “due solely to the obstinate perseverance of the few(소수의 고집스러운 끈기 덕분이었다)”이라는 말이 된다. 소수의 열정적인 사람들이 작가를 놓지 않고 계속 읽고 말하고 샀다는 말과 이어진다.",
+     "why": [
+      "① capricious appreciation — “변덕스러운 감상”이라는 뜻으로 맞지 않는다.",
+      "② objective conjecture — “객관적인 추측”이라는 뜻으로 맞지 않는다.",
+      "③ intermittent interest — “간헐적인 관심”이라는 뜻으로, “계속 놓지 않았다”는 말과 맞지 않는다.",
+      "④ obstinate perseverance — “고집스러운 끈기”라는 뜻이다. 소수가 작가를 놓지 않고 계속했다는 말과 맞는다."
+     ],
+     "trap": "소수의 사람들이 작가를 놓지 않고 계속했다는 말이 와야 한다.",
+     "trans": "일류 작가가 살아 있는 동안 큰 성공을 누렸을 때조차, 대다수는 이류 작가를 감상한 만큼 진심으로 그를 감상한 적이 없다. 그는 늘 열정적인 소수의 열정으로 힘을 얻었다. 그리고 죽은 뒤에 영광을 얻은 작가의 경우, 그 행복한 뒤이야기는 전적으로 소수의 고집스러운 끈기 덕분이었다. 그들은 그를 내버려 두지 않았다. 그럴 마음이 없었다. 그들은 계속 그를 음미하고, 그에 대해 말하고, 그의 책을 샀다."
+    },
+    {
+     "no": 17,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Visitors to Takasakiyama threw caramels wrapped in paper to the monkeys ─ a common practice in Japanese zoos, but one the Takasakiyama macaques had never before encountered. In the course of play, some young monkeys discovered how to unwrap the caramels and eat them. The habit was passed on successively to their playmates, their mothers, and the dominant males and finally to the subadult males. The process of the ____ took about three years.",
+     "options": [
+      "transplant",
+      "acculturation",
+      "evolution",
+      "inheritance"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② acculturation** — “The process of the acculturation(문화를 받아들이는 과정)”이라는 말이 된다. 원숭이들이 캐러멜 까는 법을 서로에게서 배우며 퍼뜨렸다는 말이 와야 한다.",
+     "why": [
+      "① transplant — “이식”이라는 뜻으로 맞지 않는다.",
+      "② acculturation — “문화를 받아들임”이라는 뜻이다. 원숭이들이 서로에게서 배워 퍼뜨렸다는 말과 맞는다.",
+      "③ evolution — “진화”라는 뜻으로, 3년 만에 일어날 일이 아니다.",
+      "④ inheritance — “유전”이라는 뜻으로, 배워서 퍼진 것이지 타고난 것이 아니다."
+     ],
+     "trap": "원숭이들이 서로에게서 배워 퍼뜨렸다는 말이 와야 한다. 문화를 받아들인다는 말이 맞는다.",
+     "trans": "다카사키야마를 찾은 사람들은 원숭이들에게 종이에 싼 캐러멜을 던졌다. 일본 동물원에서는 흔한 일이지만, 다카사키야마 원숭이들은 처음 겪는 일이었다. 노는 동안 어린 원숭이 몇 마리가 캐러멜을 까서 먹는 법을 알아냈다. 그 습관은 놀이 친구들과 어미들, 우두머리 수컷들, 그리고 마지막으로 아성체 수컷들에게 차례로 퍼졌다. 문화를 받아들이는 과정은 3년쯤 걸렸다."
+    },
+    {
+     "no": 18,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "If you absolutely must have that sugary drink, try to consume it with a meal, or in one sitting rather than ____ it all day, Dr. Quinonez said: “I would rather you’re a gulper not a sipper.” Drinking water after you’ve finished eating can also help swish out any sugars, she added.",
+     "options": [
+      "nestling",
+      "postponing",
+      "devouring",
+      "contemplating"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ devouring** — “rather than devouring it all day(하루 종일 마셔 대는 것보다)”이라는 말이 된다. 한 번에 마시라는 말과 이어진다. 네 가지 중 음료수를 마시는 행위를 말하는 것은 devouring뿐이다.",
+     "why": [
+      "① nestling — “파묻히다”라는 뜻으로, 음료수를 마시는 말과 맞지 않는다.",
+      "② postponing — “미루다”라는 뜻으로, 마시는 행위가 아니다.",
+      "③ devouring — “마셔 대다, 게걸스럽게 먹다”라는 뜻이다. 하루 종일 마셔 대는 것보다 한 번에 마시라는 말이 된다.",
+      "④ contemplating — “곰곰이 생각하다”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "한 번에 마시라는 말과 이어지는 것은 하루 종일 마셔 대는 것보다 한 번에 마시라는 말이다.",
+     "trans": "단 음료를 꼭 마셔야 한다면, 식사와 함께 마시거나 하루 종일 마셔 대지 말고 한 번에 마셔 보라고 퀴노네즈 박사는 말했다. “나는 당신이 홀짝이는 사람보다 꿀꺽 마시는 사람이었으면 좋겠다.” 식사를 마친 뒤 물을 마시는 것도 당을 씻어 내는 데 도움이 될 수 있다고 그녀는 덧붙였다."
+    },
+    {
+     "no": 19,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "As Haidt, a psychologist, has written, the mere presence of a smartphone in our field of vision is a(n) ____ on our focus. Even a locked phone in our pocket or on the table in front of us screams silently for the shattered fragments of our divided attention.",
+     "options": [
+      "spot",
+      "image",
+      "drain",
+      "gambit"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ drain** — “a drain on our focus(집중력을 갉아먹는 것)”이라는 뜻이다. 스마트폰이 시야에 있기만 해도 집중력이 흩어진다는 말이 와야 한다.",
+     "why": [
+      "① spot — “점, 얼룩”이라는 뜻으로 맞지 않는다.",
+      "② image — “이미지”라는 뜻으로 맞지 않는다.",
+      "③ drain — “갉아먹는 것, 소모”라는 뜻이다. 스마트폰 때문에 집중력이 소모된다는 말이 된다.",
+      "④ gambit — “수단, 책략”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "스마트폰 때문에 집중력이 소모된다는 말이 와야 한다.",
+     "trans": "심리학자 하이트가 쓴 것처럼, 스마트폰 하나가 우리 시야에 있기만 해도 집중력을 갉아먹는다. 주머니나 앞 테이블에 있는 잠긴 전화조차도 갈가리 찢긴 우리의 주의력을 조용히 외치며 부른다."
+    },
+    {
+     "no": 20,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "It is well documented that the Incan people developed domesticated plants and animals that helped them form large settlements. They undertook a tremendous amount of effort to transform dry mountain terrain into land suitable for ____ life.",
+     "options": [
+      "apathetic",
+      "sedentary",
+      "unwonted",
+      "pioneer"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② sedentary** — “land suitable for sedentary life(정착 생활에 알맞은 땅)”이라는 말이 된다. 큰 정착지를 만들었다는 말과 이어진다.",
+     "why": [
+      "① apathetic — “무관심한”이라는 뜻으로 맞지 않는다.",
+      "② sedentary — “정착하는, 한곳에 머무는”이라는 뜻이다. 큰 정착지를 만들었다는 말과 맞는다.",
+      "③ unwonted — “익숙하지 않은”이라는 뜻으로 맞지 않는다.",
+      "④ pioneer — “개척자”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "큰 정착지를 만들었다는 말과 이어지는 것은 정착 생활이다.",
+     "trans": "잉카 사람들이 큰 정착지를 만드는 데 도움이 되는 길들인 식물과 동물을 길렀다는 것은 잘 알려져 있다. 그들은 메마른 산지를 정착 생활에 알맞은 땅으로 바꾸려고 엄청난 노력을 기울였다."
+    },
+    {
+     "no": 21,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "A recast is a form of corrective feedback and is more subtle than other forms of feedback. Although there were many cases of recasts found in the data, they did not appear to be particularly effective. This makes recasts a somewhat ____ concept to deal with, and research often produces mixed results.",
+     "options": [
+      "luculent",
+      "locative",
+      "elusive",
+      "myopic"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ elusive** — “a somewhat elusive concept(다소 잡기 어려운 개념)”이라는 말이 된다. 다시 말하기가 효과적인지 연구 결과가 엇갈린다는 말과 이어진다.",
+     "why": [
+      "① luculent — “명료한”이라는 뜻으로, 연구 결과가 엇갈린다는 말과 맞지 않는다.",
+      "② locative — “장소격의”라는 뜻으로 맞지 않는다.",
+      "③ elusive — “잡기 어려운, 파악하기 힘든”이라는 뜻이다. 효과가 분명하지 않다는 말과 맞는다.",
+      "④ myopic — “근시안적인”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "다시 말하기가 효과적인지 분명하지 않다는 말이 와야 한다.",
+     "trans": "다시 말하기는 고쳐 주는 피드백의 한 형태이며, 다른 피드백보다 더 미묘하다. 자료에서 다시 말하기 사례가 많이 나왔지만, 그것이 특별히 효과적이지는 않은 것으로 보였다. 그래서 다시 말하기는 다루기가 다소 잡기 어려운 개념이 되었고, 연구도 자주 엇갈리는 결과를 낸다."
+    },
+    {
+     "no": 22,
+     "points": 3.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Prior to 2020, the seasonal interplay of mobility and weather conditions existed in a delicate balance manifesting in a winter surge of respiratory bugs. However, this ____ was knocked out of whack by the COVID pandemic, resulting in winter bugs all year long and a change in viral dynamic which the researchers say “may never be the same again.”",
+     "options": [
+      "equilibrium",
+      "vagary",
+      "conundrum",
+      "upheaval"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① equilibrium** — “this equilibrium was knocked out of whack(이 균형이 깨졌다)”이라는 말이 된다. 앞 문장의 “delicate balance(미묘한 균형)”와 이어진다.",
+     "why": [
+      "① equilibrium — “균형”이라는 뜻이다. 앞의 delicate balance와 이어진다.",
+      "② vagary — “변덕”이라는 뜻으로 맞지 않는다.",
+      "③ conundrum — “난제”라는 뜻으로 맞지 않는다.",
+      "④ upheaval — “격변”이라는 뜻으로, “격변이 깨졌다”는 말이 안 된다."
+     ],
+     "trap": "앞 문장의 delicate balance와 이어지는 말은 equilibrium이다.",
+     "trans": "2020년 이전에는 이동과 날씨의 계절적인 서로 작용이 미묘한 균형을 이루어 겨울에 호흡기 질환이 늘어나는 모습으로 나타났다. 하지만 이 균형은 코로나 대유행으로 깨져서, 겨울 질환이 일 년 내내 나타나고 바이러스 양상이 바뀌었으며, 연구자들은 “다시는 예전 같지 않을 수 있다”고 말한다."
+    }
+   ]
+  },
+  {
+   "label": "23-40번 독해 (23~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 57.6,
+   "instr": "다음 글을 읽고 질문에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true of the passage?",
+     "passage": "New brain research has shed light on the function of sleep. Scientists have observed that interstices in the brain expand during sleep, widening pathways through which toxins can be expelled. These spaces form a plumbing system of sorts, known as the glymphatic system, which is what allows cerebrospinal fluid to flow throughout the brain. Slumber effectively opens up this network of channels and crevices, allowing the fluid to clear out toxic materials much more quickly than it does during waking hours. This indicates that sleep functions as kind of protective measure against damage and deterioration.",
+     "options": [
+      "The brain system clears out toxic substances more quickly during sleep.",
+      "Sleep widens the crevices in the brain so that toxins can be effectively expelled.",
+      "Cerebrospinal fluid helps to dispose of toxic materials.",
+      "Sleep floods the brain with fluids that widen the spaces between brain cells."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Sleep floods the brain with fluids that widen the spaces between brain cells.** — 지문에는 잠을 자는 동안 뇌 속 틈이 넓어지고, 그 틈을 통해 뇌척수액이 흘러 독성 물질을 내보낸다고 쓰여 있다. 잠이 뇌에 액체를 가득 채워 틈을 넓힌다는 말은 없다. 틈이 넓어지는 것이 먼저이고 액체가 흐르는 것이다.",
+     "why": [
+      "① The brain system clears out toxic substances more quickly during sleep. — “뇌 시스템이 잠자는 동안 독성 물질을 더 빨리 내보낸다”는 뜻으로, 지문에 그대로 나온다.",
+      "② Sleep widens the crevices in the brain so that toxins can be effectively expelled. — “잠이 뇌의 틈을 넓혀 독소를 효과적으로 내보낸다”는 뜻으로, 지문과 맞는다.",
+      "③ Cerebrospinal fluid helps to dispose of toxic materials. — “뇌척수액이 독성 물질을 없애는 데 도움을 준다”는 뜻으로, 지문과 맞는다.",
+      "④ Sleep floods the brain with fluids that widen the spaces between brain cells. — “잠이 뇌에 액체를 가득 채워 뇌세포 사이의 틈을 넓힌다”는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "지문에는 틈이 넓어지고 액체가 흐른다고 쓰여 있다. 잠이 액체를 채워 틈을 넓힌다는 말은 없다.",
+     "trans": "새로운 뇌 연구는 수면의 기능을 밝혀 주었다. 과학자들은 잠자는 동안 뇌 속 틈이 넓어져 독소를 내보낼 수 있는 통로가 넓어진다고 보았다. 이 틈들은 글림프계라고 알려진 일종의 배관 시스템을 이루며, 뇌척수액이 뇌 전체에 흐를 수 있게 한다. 잠은 이 통로와 틈의 망을 효과적으로 열어 주어, 깨어 있을 때보다 훨씬 더 빨리 액체가 독성 물질을 내보내게 한다. 이는 수면이 손상과 악화에 맞서는 일종의 보호 장치로 작용한다는 뜻이다."
+    },
+    {
+     "no": 24,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (A) and (B)?",
+     "passage": "Is it possible to think of any examples of mutually respectful onscreen romantic relationships between a working-class woman and a middle-class man? Or ones where the working-class woman is physically strong and the man is shy, slightly-built and (A) ____? These comparisons show how conventional notions of masculinity and femininity have been reinforced by class power dynamics. Femininity is often associated with refinement and classiness, embodied by those with capital. While a “real man” is “big and strong”, a “gentleman” doesn’t have to be (B) ____: he has cultural capital and so doesn’t need conventionally masculine physical strength.",
+     "options": [
+      "bold — puny",
+      "demure — beefy",
+      "reserved — scrawny",
+      "impudent — brawny"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② demure — beefy** — (A) demure는 “얌전한, 수줍은”이라는 뜻이다. 몸이 약하고 수줍은 남성이 여성과 대조된다는 말이 된다. (B) beefy는 “근육질의”이라는 뜻이다. 신사는 근육질일 필요가 없다는 말이 된다.",
+     "why": [
+      "① bold — puny — “대담한”과 “왜소한”이라는 뜻으로, 수줍은 남성과 맞지 않는다.",
+      "② demure — beefy — “얌전한”과 “근육질의”이라는 뜻이다. 수줍고 약한 남성과, 신사는 근육질일 필요가 없다는 말이 둘 다 맞는다.",
+      "③ reserved — scrawny — “말이 적은”과 “여윈”이라는 뜻으로, (B)에 여윈 몸이 와야 한다는 말이 안 된다.",
+      "④ impudent — brawny — “뻔뻔한”과 “근육질의”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "수줍고 약한 남성과, 신사는 근육질일 필요가 없다는 말이 와야 한다.",
+     "trans": "노동자 계층 여성과 중산층 남성의 서로 존중하는 화면 속 연애 관계를 떠올릴 수 있을까? 노동자 계층 여성이 육체적으로 강하고 남성이 수줍고 약한 체구에 얌전한 경우는 어떨까? 이런 비교는 남성과 여성에 대한 기존 생각이 계급 권력 관계로 강화되어 왔음을 보여 준다. 여성스러움은 흔히 세련됨과 우아함과 이어지며, 자본을 가진 사람들이 그 모습을 보여 준다. “진짜 남자”는 “크고 강하다”지만, “신사”는 근육질일 필요가 없다. 그는 문화 자본을 갖고 있어 기존의 남성적인 육체적 힘이 필요하지 않기 때문이다."
+    },
+    {
+     "no": 25,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "Social media profiles have become founts of information for recruiters vetting job candidates. Although employers cannot demand access to a job candidate’s social media profiles, employers are within their right to view what is publicly available. There are justifiable reasons to (A) ____ people based on their social media activities. For example, an employer can disqualify someone found to be posting racist jokes.",
+     "options": [
+      "weave out",
+      "weep away",
+      "wash up",
+      "weed out"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ weed out** — “to weed out people(사람들을 걸러내다)”이라는 뜻이다. 소셜미디어 활동으로 사람을 탈락시킬 정당한 이유가 있다는 말이 된다.",
+     "why": [
+      "① weave out — 말이 안 되는 말이다.",
+      "② weep away — “울어 버리다”는 뜻으로 맞지 않는다.",
+      "③ wash up — “씻다, 밀려오다”는 뜻으로 맞지 않는다.",
+      "④ weed out — “걸러내다”라는 뜻이다. 소셜미디어 활동으로 사람을 탈락시킨다는 말이 된다."
+     ],
+     "trap": "소셜미디어 활동으로 사람을 걸러낸다는 말이 와야 한다.",
+     "trans": "소셜미디어 프로필은 구직자를 심사하는 채용 담당자에게 정보의 샘이 되었다. 고용주는 구직자의 소셜미디어 프로필에 들어가게 해 달라고 요구할 수는 없지만, 공개된 것은 볼 권리가 있다. 소셜미디어 활동을 보고 사람을 걸러낼 정당한 이유가 있다. 예를 들어 고용주는 인종차별 농담을 올린 사람을 탈락시킬 수 있다."
+    },
+    {
+     "no": 26,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (A) and (B)?",
+     "passage": "The mayor of Nice was slapped with an indictment complaint yesterday by diverse nonprofit groups. The complainants said that the mayor betrayed the public’s trust and breached some laws of the city. His (A) ____ allege that the mayor is not doing his job of preserving peace and order in the city. The City Council, being in charge of investigating the complaint, should immediately determine if the mayor has indeed been (B) ____ in his duties because the public’s confidence in the government is at stake.",
+     "options": [
+      "revilers — negligent",
+      "detractors — composed",
+      "renegades — remorseful",
+      "apostles — conscientious"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① revilers — negligent** — (A) revilers는 “비난하는 사람들”이라는 뜻이다. 시장을 비난하는 사람들이 시장이 일을 하지 않는다고 주장한다는 말이 된다. (B) negligent는 “소홀한”이라는 뜻이다. 시장이 직무에 소홀했는지 밝혀야 한다는 말이 된다.",
+     "why": [
+      "① revilers — negligent — “비난하는 사람들”과 “소홀한”이라는 뜻이다. 시장을 비난하는 사람들이 직무 소홀을 주장한다는 말이 둘 다 맞는다.",
+      "② detractors — composed — “비방하는 사람들”과 “차분한”이라는 뜻으로, “직무에 차분했다”는 말이 안 된다.",
+      "③ renegades — remorseful — “배신자들”과 “후회하는”이라는 뜻으로 맞지 않는다.",
+      "④ apostles — conscientious — “사도들”과 “성실한”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "시장을 비난하는 사람들이 직무 소홀을 주장한다는 말이 와야 한다.",
+     "trans": "니스 시장은 어제 여러 비영리 단체로부터 고소장을 받았다. 고소인들은 시장이 시민의 신뢰를 저버리고 시의 법 몇 가지를 어겼다고 말했다. 시장을 비난하는 사람들은 시장이 도시의 평화와 질서를 지키는 일을 하지 않고 있다고 주장한다. 고소를 조사하는 시의회는 시장의 직무가 정말 소홀했는지를 바로 밝혀야 한다. 정부의 신뢰가 걸려 있기 때문이다."
+    },
+    {
+     "no": 27,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following underlined (A), (B), (C), and (D) is NOT appropriately used?",
+     "passage": "In the 1940s a movie genre was invented by American filmmakers, which would eventually earn the (A)[u]appellation[/u] “film noir.” The films of this genre are characterized by the use of high-contrast lighting and flashbacks (B)[u]recounted[/u] by omniscient narrators. The heroes of film noir movies are morally ambiguous and cynical about the actions of the people around them. Today, six decades after the introduction of the genre, the popularity of film noir has yet to completely (C)[u]waned[/u]. Many recent movies have (D)[u]paid no heed to[/u] noir techniques, in particular period pieces that evoke an earlier decade.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ (D)** — paid no heed to는 “신경 쓰지 않았다”라는 뜻이다. 지문에는 필름 누아르의 인기가 아직 식지 않았다고 쓰여 있는데, 최근 영화들이 누아르 기법을 신경 쓰지 않았다는 말은 맞지 않는다. 특히 옛 시대를 떠올리게 하는 시대극은 누아르 기법을 쓸 것이기 때문이다. “paid heed to(신경 썼다)”가 와야 한다.",
+     "why": [
+      "① (A) — appellation은 “이름, 호칭”이라는 뜻이다. “필름 누아르라는 이름을 얻었다”는 말이 맞는다.",
+      "② (B) — recounted는 “이야기한”이라는 뜻이다. 전지적 화자가 회상을 이야기한다는 말이 맞는다.",
+      "③ (C) — waned는 “줄어들었다”는 뜻이다. “인기가 아직 완전히 줄지 않았다”는 말이 맞는다.",
+      "④ (D) — paid no heed to는 “신경 쓰지 않았다”는 뜻이다. 인기가 식지 않았다는 말과 맞지 않는다."
+     ],
+     "trap": "인기가 식지 않았다는 말과 최근 영화들이 누아르 기법을 신경 쓰지 않았다는 말은 맞지 않는다.",
+     "trans": "1940년대에 미국 영화인들이 한 영화 장르를 만들었는데, 그 장르는 나중에 “필름 누아르”라는 이름을 얻게 되었다. 이 장르의 영화는 강한 대조를 이루는 조명과 전지적 화자가 이야기하는 회상을 쓰는 것이 특징이다. 필름 누아르 영화의 주인공들은 도덕적으로 모호하고 주변 사람들의 행동에 냉소적이다. 오늘날, 이 장르가 나온 지 60년이 지났지만 필름 누아르의 인기는 아직 완전히 줄지 않았다. 최근 영화 중 많은 작품이 누아르 기법을 신경 쓰지 않았는데, 특히 옛 시대를 떠올리게 하는 시대극이 그렇다.",
+     "needsKimDecision": true,
+     "kimNote": "③번 근거: \"the popularity of film noir has yet to completely waned\" — \"has yet to\" 뒤에는 원형(wane)이 와야 하는데 과거분사(waned)가 와서 문법 오류가 명백하다. ④번 근거: \"Many recent movies have paid no heed to noir techniques\" — 옛 시대를 떠올리게 하는 시대극이 누아르 기법을 안 쓴다는 말이 어색하다는 것이다. 다만 \"paid no heed to\"라는 구 자체는 바르게 쓰였고, 시대극이 어느 시대를 떠올리는지 지문에 특정돼 있지 않아 내용상 모순이라고 단정하기 어렵다. 정답표가 없어 출제 의도를 확정할 수 없다."
+    },
+    {
+     "no": 28,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (A) and (B)?",
+     "passage": "New Age Travellers, one of the crucial sub-cultures, reject urban life, forming communities and moving around the countryside in caravans, to live a natural and simple life. They are the (A) ____ of the 1960’s Hippies. Their transient lifestyle has made them unpopular with the more conservative population. From 1985 they were engaged in repeated (B) ____ with the police who were strongly encouraged by the Conservative government to make life hard for them. The trouble they caused, largely accusations of the pilfering and leaving litter were either untrue or greatly exaggerated. Yet while denounced as ‘unwashed scroungers’, the New Age Travellers have had a profound influence on the whole country. For their supposedly ‘cranky’ views about an imperiled ecology acquired growing acceptance in the 1990s as the population at large began to appreciate the madness of destroying countryside for the sake of yet more cars.",
+     "options": [
+      "inheritors — conspiracy",
+      "descendants — confrontations",
+      "offshoots — liaison",
+      "precursors — skirmishes"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② descendants — confrontations** — (A) descendants는 “후손, 후예”라는 뜻이다. 뉴에이지 여행자들이 1960년대 히피의 후예라는 말이 된다. (B) confrontations는 “충돌”이라는 뜻이다. 경찰과 여러 번 충돌했다는 말이 된다.",
+     "why": [
+      "① inheritors — conspiracy — “상속자들”과 “음모”라는 뜻으로 맞지 않는다.",
+      "② descendants — confrontations — “후예”와 “충돌”이라는 뜻이다. 히피의 후예이고 경찰과 충돌했다는 말이 둘 다 맞는다.",
+      "③ offshoots — liaison — “파생물”과 “연락”이라는 뜻으로 맞지 않는다.",
+      "④ precursors — skirmishes — “선구자들”과 “작은 싸움”이라는 뜻으로, 히피보다 먼저 나온 사람들이라는 말이 되어 맞지 않는다."
+     ],
+     "trap": "1960년대 히피의 후예이고 경찰과 여러 번 충돌했다는 말이 와야 한다.",
+     "trans": "중요한 하위문화 중 하나인 뉴에이지 여행자들은 도시 생활을 거부하고, 공동체를 이루며 캐러밴을 타고 시골을 돌아다니며 자연스럽고 단순한 삶을 산다. 그들은 1960년대 히피의 후예이다. 그들의 떠돌이 생활 방식은 더 보수적인 사람들에게 미움을 샀다. 1985년부터 그들은 경찰과 여러 번 충돌했는데, 경찰은 보수당 정부의 강한 권유로 그들의 삶을 힘들게 했다. 그들이 일으킨 문제, 주로 물건을 훔치고 쓰레기를 버렸다는 고발은 사실이 아니거나 크게 과장된 것이었다. 하지만 ‘씻지 않은 거지’라고 비난받으면서도, 뉴에이지 여행자들은 나라 전체에 깊은 영향을 주었다. 위기에 처한 생태에 대한 그들의 소위 ‘괴짜’ 생각은 1990년대에 점점 받아들여졌는데, 이는 사람들이 더 많은 자동차를 위해 시골을 파괴하는 것이 얼마나 미친 짓인지 깨닫기 시작했기 때문이다."
+    },
+    {
+     "no": 29,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true of “New Age Travellers”?",
+     "passage": "New Age Travellers, one of the crucial sub-cultures, reject urban life, forming communities and moving around the countryside in caravans, to live a natural and simple life. They are the (A) ____ of the 1960’s Hippies. Their transient lifestyle has made them unpopular with the more conservative population. From 1985 they were engaged in repeated (B) ____ with the police who were strongly encouraged by the Conservative government to make life hard for them. The trouble they caused, largely accusations of the pilfering and leaving litter were either untrue or greatly exaggerated. Yet while denounced as ‘unwashed scroungers’, the New Age Travellers have had a profound influence on the whole country. For their supposedly ‘cranky’ views about an imperiled ecology acquired growing acceptance in the 1990s as the population at large began to appreciate the madness of destroying countryside for the sake of yet more cars.",
+     "options": [
+      "Conservative people repudiated their vagrant and insanitary lives.",
+      "They were charged with stealing things, which proved groundless or amplified.",
+      "Their idea of ecological crisis was once considered eccentric.",
+      "Their cranky way of life was eventually absorbed into the mainstream."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Their cranky way of life was eventually absorbed into the mainstream.** — 지문에는 그들의 생태에 대한 ‘괴짜’ 생각이 1990년대에 점점 받아들여졌다고 쓰여 있다. 그들의 삶의 방식 자체가 주류에 스며들었다는 말은 없다. 생각과 삶의 방식을 바꾸어 쓴 것이다.",
+     "why": [
+      "① Conservative people repudiated their vagrant and insanitary lives. — “보수적인 사람들이 그들의 떠돌이 삶과 비위생적인 삶을 거부했다”는 뜻으로, 지문과 맞는다.",
+      "② They were charged with stealing things, which proved groundless or amplified. — “물건을 훔쳤다고 고발받았는데, 사실이 아니거나 과장된 것으로 드러났다”는 뜻으로, 지문과 맞는다.",
+      "③ Their idea of ecological crisis was once considered eccentric. — “생태 위기에 대한 그들의 생각이 한때 괴짜로 여겨졌다”는 뜻으로, 지문과 맞는다.",
+      "④ Their cranky way of life was eventually absorbed into the mainstream. — “그들의 괴짜 삶의 방식이 결국 주류에 스며들었다”는 뜻으로, 지문은 그들의 생각이 받아들여졌다고 말할 뿐 삶의 방식이 주류가 되었다고 말하지 않는다."
+     ],
+     "trap": "지문은 그들의 생각이 받아들여졌다고 말한다. 삶의 방식이 주류가 되었다는 말은 없다.",
+     "trans": "중요한 하위문화 중 하나인 뉴에이지 여행자들은 도시 생활을 거부하고, 공동체를 이루며 캐러밴을 타고 시골을 돌아다니며 자연스럽고 단순한 삶을 산다. 그들은 1960년대 히피의 후예이다. 그들의 떠돌이 생활 방식은 더 보수적인 사람들에게 미움을 샀다. 1985년부터 그들은 경찰과 여러 번 충돌했는데, 경찰은 보수당 정부의 강한 권유로 그들의 삶을 힘들게 했다. 그들이 일으킨 문제, 주로 물건을 훔치고 쓰레기를 버렸다는 고발은 사실이 아니거나 크게 과장된 것이었다. 하지만 ‘씻지 않은 거지’라고 비난받으면서도, 뉴에이지 여행자들은 나라 전체에 깊은 영향을 주었다. 위기에 처한 생태에 대한 그들의 소위 ‘괴짜’ 생각은 1990년대에 점점 받아들여졌는데, 이는 사람들이 더 많은 자동차를 위해 시골을 파괴하는 것이 얼마나 미친 짓인지 깨닫기 시작했기 때문이다."
+    },
+    {
+     "no": 30,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "Is inflation bad? It depends on the circumstances. Fast price increases (A) ____ trouble, but moderate price gains can lead to higher wages and job growth. How does inflation affect the poor? Inflation can be especially hard to (B) ____ for poor households because they spend a bigger chunk of their budgets on necessities like food, housing and gas. Can inflation affect the stock market? Rapid inflation typically means trouble for stocks. (C) ____ assets in general have historically fared badly during inflation booms, while tangible assets like houses have held their value better.",
+     "options": [
+      "deter",
+      "spell",
+      "rescind",
+      "survey"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② spell** — “Fast price increases spell trouble(물가가 빨리 오르면 문제가 생긴다)”이라는 말이 된다. spell은 “~을 뜻하다, 가져오다”라는 뜻이다.",
+     "why": [
+      "① deter — “막다”라는 뜻으로 맞지 않는다.",
+      "② spell — “~을 가져오다”라는 뜻이다. 물가가 빨리 오르면 문제가 생긴다는 말이 된다.",
+      "③ rescind — “취소하다”라는 뜻으로 맞지 않는다.",
+      "④ survey — “조사하다”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "물가가 빨리 오르면 문제가 생긴다는 말이 와야 한다.",
+     "trans": "물가 상승은 나쁜 일일까? 상황에 따라 다르다. 물가가 빨리 오르면 문제가 생기지만, 적당한 물가 상승은 더 높은 임금과 일자리 증가로 이어질 수 있다. 물가 상승은 가난한 사람들에게 어떤 영향을 줄까? 물가 상승은 가난한 가구에 특히 버겁다. 음식과 주거, 가스 같은 필수품에 예산의 더 큰 부분을 쓰기 때문이다. 물가 상승은 주식 시장에 영향을 줄까? 물가가 빠르게 오르면 대개 주식에 문제가 생긴다. 금융 자산은 대체로 물가 상승기에 성적이 나빴지만, 집 같은 실물 자산은 가치를 더 잘 유지했다."
+    },
+    {
+     "no": 31,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (B) and (C)?",
+     "passage": "Is inflation bad? It depends on the circumstances. Fast price increases (A) ____ trouble, but moderate price gains can lead to higher wages and job growth. How does inflation affect the poor? Inflation can be especially hard to (B) ____ for poor households because they spend a bigger chunk of their budgets on necessities like food, housing and gas. Can inflation affect the stock market? Rapid inflation typically means trouble for stocks. (C) ____ assets in general have historically fared badly during inflation booms, while tangible assets like houses have held their value better.",
+     "options": [
+      "beat — Social",
+      "dodge — Real",
+      "shoulder — Financial",
+      "proclaim — Fixed"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ shoulder — Financial** — (B) shoulder는 “짊어지다, 감당하다”라는 뜻이다. 가난한 가구에게 물가 상승을 감당하기가 버겁다는 말이 된다. (C) Financial은 “금융의”라는 뜻이다. 집 같은 실물 자산과 대조되는 금융 자산이라는 말이 된다.",
+     "why": [
+      "① beat — Social — “이기다”와 “사회의”라는 뜻으로 맞지 않는다.",
+      "② dodge — Real — “피하다”와 “실제의”라는 뜻으로 맞지 않는다.",
+      "③ shoulder — Financial — “감당하다”와 “금융의”라는 뜻이다. 물가 상승을 감당하기 버겁고, 실물 자산과 대조되는 금융 자산이라는 말이 둘 다 맞는다.",
+      "④ proclaim — Fixed — “선언하다”와 “고정된”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "가난한 가구에게 물가 상승을 감당하기가 버겁고, 집과 대조되는 것은 금융 자산이라는 말이 와야 한다.",
+     "trans": "물가 상승은 나쁜 일일까? 상황에 따라 다르다. 물가가 빨리 오르면 문제가 생기지만, 적당한 물가 상승은 더 높은 임금과 일자리 증가로 이어질 수 있다. 물가 상승은 가난한 사람들에게 어떤 영향을 줄까? 물가 상승은 가난한 가구에 특히 버겁다. 음식과 주거, 가스 같은 필수품에 예산의 더 큰 부분을 쓰기 때문이다. 물가 상승은 주식 시장에 영향을 줄까? 물가가 빠르게 오르면 대개 주식에 문제가 생긴다. 금융 자산은 대체로 물가 상승기에 성적이 나빴지만, 집 같은 실물 자산은 가치를 더 잘 유지했다."
+    },
+    {
+     "no": 32,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "According to The Framers, intellectual property rights exist to “promote the progress of science and useful arts.” The latest marvels in coding and computing have introduced unseen forms of creation to humanity. But by producing works faster and cheaper, they could reduce demand for human-painted portraits. That, (A) ____, could lead to a decline in artistic progress. A broader thinking of copyright, inspired by what some AI companies are already doing, could ensure that human creators get some recompense when AI consumes their work, processes it and produces new material based on it in a manner current law doesn’t contemplate. But such a shift shouldn’t be so punishing that the AI industry has no room to grow. That way, these tools, (B) ____ human creators, can push the progress of science and useful arts far beyond what the Framers could have imagined.",
+     "options": [
+      "nevertheless",
+      "in comparison",
+      "in turn",
+      "if not"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ in turn** — “That, in turn, could lead to a decline in artistic progress(그러면 그 일은 다시 예술의 발전이 줄어드는 결과로 이어질 수 있다)”이라는 말이 된다. 사람 그린 초상화에 대한 수요가 줄면 예술 발전도 줄어든다는 말이 와야 한다.",
+     "why": [
+      "① nevertheless — “그럼에도”라는 뜻으로 맞지 않는다.",
+      "② in comparison — “비교하면”이라는 뜻으로 맞지 않는다.",
+      "③ in turn — “그러면 다시”라는 뜻이다. 수요가 줄면 예술 발전이 줄어든다는 말이 된다.",
+      "④ if not — “그렇지 않다면”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "수요가 줄면 예술 발전도 줄어든다는 말이 와야 한다.",
+     "trans": "헌법을 만든 사람들에 따르면, 지적 재산권은 “과학과 유용한 예술의 발전을 촉진하기 위해” 존재한다. 코딩과 컴퓨팅의 최신 놀라운 기술은 인류에게 보지 못한 형태의 창작을 가져왔다. 하지만 작품을 더 빠르고 더 싸게 만들면서 사람 그린 초상화에 대한 수요를 줄일 수 있다. 그러면 그 일은 다시 예술의 발전이 줄어드는 결과로 이어질 수 있다. 일부 AI 회사가 이미 하고 있는 일에서 영감을 받은 더 넓은 저작권 생각은, AI가 사람의 작품을 가져가서 가공하고 지금 법이 생각하지 못한 방식으로 새 작품을 만들 때 사람 창작자가 보상을 받도록 할 수 있다. 하지만 그런 변화가 AI 산업이 자랄 여지를 없앨 만큼 가혹해서는 안 된다. 그렇게 되면 이 도구들은 사람 창작자와 함께 과학과 유용한 예술의 발전을 헌법을 만든 사람들이 상상한 것보다 훨씬 더 밀어붙일 수 있다."
+    },
+    {
+     "no": 33,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (B)?",
+     "passage": "According to The Framers, intellectual property rights exist to “promote the progress of science and useful arts.” The latest marvels in coding and computing have introduced unseen forms of creation to humanity. But by producing works faster and cheaper, they could reduce demand for human-painted portraits. That, (A) ____, could lead to a decline in artistic progress. A broader thinking of copyright, inspired by what some AI companies are already doing, could ensure that human creators get some recompense when AI consumes their work, processes it and produces new material based on it in a manner current law doesn’t contemplate. But such a shift shouldn’t be so punishing that the AI industry has no room to grow. That way, these tools, (B) ____ human creators, can push the progress of science and useful arts far beyond what the Framers could have imagined.",
+     "options": [
+      "in return for",
+      "in concert with",
+      "on behalf of",
+      "for all"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② in concert with** — “these tools, in concert with human creators, can push the progress(사람 창작자와 함께 이 도구들이 발전을 밀어붙일 수 있다)”이라는 말이 된다.",
+     "why": [
+      "① in return for — “~의 대가로”라는 뜻으로 맞지 않는다.",
+      "② in concert with — “~와 함께”라는 뜻이다. 도구와 사람 창작자가 함께 발전을 밀어붙인다는 말이 된다.",
+      "③ on behalf of — “~을 대신하여”라는 뜻으로 맞지 않는다.",
+      "④ for all — “~에도 불구하고”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "도구와 사람 창작자가 함께 발전을 밀어붙인다는 말이 와야 한다.",
+     "trans": "헌법을 만든 사람들에 따르면, 지적 재산권은 “과학과 유용한 예술의 발전을 촉진하기 위해” 존재한다. 코딩과 컴퓨팅의 최신 놀라운 기술은 인류에게 보지 못한 형태의 창작을 가져왔다. 하지만 작품을 더 빠르고 더 싸게 만들면서 사람 그린 초상화에 대한 수요를 줄일 수 있다. 그러면 그 일은 다시 예술의 발전이 줄어드는 결과로 이어질 수 있다. 일부 AI 회사가 이미 하고 있는 일에서 영감을 받은 더 넓은 저작권 생각은, AI가 사람의 작품을 가져가서 가공하고 지금 법이 생각하지 못한 방식으로 새 작품을 만들 때 사람 창작자가 보상을 받도록 할 수 있다. 하지만 그런 변화가 AI 산업이 자랄 여지를 없앨 만큼 가혹해서는 안 된다. 그렇게 되면 이 도구들은 사람 창작자와 함께 과학과 유용한 예술의 발전을 헌법을 만든 사람들이 상상한 것보다 훨씬 더 밀어붙일 수 있다."
+    },
+    {
+     "no": 34,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": "One idea gaining support is the “hygiene hypothesis,” which suggests that the human immune system requires contact with a wide range of environmental pathogens in order to strengthen itself.",
+     "stem": "Where would the below sentence best fit?",
+     "passage": "Between 1995 and 2002, the incidence of peanut allergies in young children increased, according to studies by medical allergists. (A) The increase in peanut and other food allergies in adolescents led scientists and doctors to look for possible causes and contributing factors. (B) In a home environment, due to the use of antibacterial soaps and sprays, the area is kept largely sterile. (C) Therefore, the body does not learn to recognize and later combat some harmful viruses and bacterial. (D) The absence of germs to fight, some theorize, leads the immune system to begin focusing on other, more (E) ____ substances such as peanuts, milk, and eggs.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② (B)** — 넣을 문장은 “위생 가설”이다. “인간의 면역계는 강해지려면 여러 환경 병원체와 접촉해야 한다”는 말은, 집안이 항균 비누 때문에 거의 무균 상태라는 (B) 앞이 가장 자연스럽다. (B) 뒤에 “따라서 몸은 해로운 바이러스를 알아보고 싸우는 법을 배우지 못한다”가 이어지기 때문이다.",
+     "why": [
+      "① (A) — (A) 앞에 넣으면 “알레르기가 늘었다”는 말과 가설이 바로 이어지지 않는다.",
+      "② (B) — “면역계는 병원체와 접촉해야 강해진다”는 말 뒤에 “집안은 항균 비누 때문에 거의 무균 상태이다”가 이어진다. 가장 자연스럽다.",
+      "③ (C) — (C) 앞에 넣으면 “따라서”와 이어지지 않는다.",
+      "④ (D) — (D) 앞에 넣으면 가설과 세균이 없다는 말 사이에 거리가 멀다."
+     ],
+     "trap": "위생 가설 뒤에 집안이 무균 상태라는 말이 이어져야 한다. (B) 앞이 맞는다.",
+     "trans": "1995년부터 2002년 사이에 어린아이의 땅콩 알레르기가 늘었다고 의학 알레르기 전문의들의 연구가 말한다. 청소년의 땅콩과 다른 음식 알레르기가 늘자 과학자들과 의사들은 가능한 원인과 영향을 주는 것들을 찾았다. 집안에서는 항균 비누와 스프레이를 써서 그 공간이 대부분 무균 상태로 유지된다. 따라서 몸은 해로운 바이러스와 세균을 알아보고 나중에 싸우는 법을 배우지 못한다. 싸울 세균이 없으면, 어떤 이론에 따르면, 면역계는 땅콩과 우유, 달걀 같은 다른 물질에 집중하기 시작한다."
+    },
+    {
+     "no": 35,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (E)?",
+     "passage": "Between 1995 and 2002, the incidence of peanut allergies in young children increased, according to studies by medical allergists. (A) The increase in peanut and other food allergies in adolescents led scientists and doctors to look for possible causes and contributing factors. (B) In a home environment, due to the use of antibacterial soaps and sprays, the area is kept largely sterile. (C) Therefore, the body does not learn to recognize and later combat some harmful viruses and bacterial. (D) The absence of germs to fight, some theorize, leads the immune system to begin focusing on other, more (E) ____ substances such as peanuts, milk, and eggs.",
+     "options": [
+      "innocuous",
+      "punitive",
+      "conjugal",
+      "inquisitive"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① innocuous** — “other, more innocuous substances(땅콩과 우유, 달걀 같은 다른 더 해롭지 않은 물질)”이라는 말이 된다. 면역계가 해롭지 않은 물질에 집중한다는 말이 와야 한다.",
+     "why": [
+      "① innocuous — “해롭지 않은”이라는 뜻이다. 땅콩과 우유, 달걀 같은 물질과 맞는다.",
+      "② punitive — “벌을 주는”이라는 뜻으로 맞지 않는다.",
+      "③ conjugal — “결혼의”라는 뜻으로 맞지 않는다.",
+      "④ inquisitive — “호기심 많은”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "면역계가 해롭지 않은 물질에 집중한다는 말이 와야 한다.",
+     "trans": "1995년부터 2002년 사이에 어린아이의 땅콩 알레르기가 늘었다고 의학 알레르기 전문의들의 연구가 말한다. 청소년의 땅콩과 다른 음식 알레르기가 늘자 과학자들과 의사들은 가능한 원인과 영향을 주는 것들을 찾았다. 집안에서는 항균 비누와 스프레이를 써서 그 공간이 대부분 무균 상태로 유지된다. 따라서 몸은 해로운 바이러스와 세균을 알아보고 나중에 싸우는 법을 배우지 못한다. 싸울 세균이 없으면, 어떤 이론에 따르면, 면역계는 땅콩과 우유, 달걀 같은 다른 더 해롭지 않은 물질에 집중하기 시작한다."
+    },
+    {
+     "no": 36,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "The effects of meaningful labor during imprisonment demonstrate marked benefits to both the prisoner and society. Some of these benefits take the forms of reduced recidivism, increased job skills and employability, and improved quality of life. In fact, corporations have hired jails to have their inmates perform work from manufacturing to telemarketing. (A) ____, some critics argue that prisoners who work are little more than bonded slaves, earning nothing for their labor and forced to do work that may be beyond their physical or mental capacity. Others are more concerned about the economic factors of noncompetitive labor or issues involved in giving inmates responsibility for critical components of products.",
+     "options": [
+      "That is",
+      "For example",
+      "Similarly",
+      "However"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ However** — 앞 문장은 수감자 노동의 좋은 점을 말하고, 뒤 문장은 비판을 말한다. 대조를 보여 주는 However가 와야 한다.",
+     "why": [
+      "① That is — “즉”이라는 뜻으로, 비판이 좋은 점의 설명이 되어 맞지 않는다.",
+      "② For example — “예를 들어”라는 뜻으로, 비판이 좋은 점의 예가 되어 맞지 않는다.",
+      "③ Similarly — “마찬가지로”라는 뜻으로 맞지 않는다.",
+      "④ However — “하지만”이라는 뜻이다. 좋은 점 뒤에 비판이 온다는 대조가 된다."
+     ],
+     "trap": "좋은 점 뒤에 비판이 온다는 대조가 와야 한다.",
+     "trans": "수감 중 의미 있는 노동의 효과는 수감자와 사회 모두에게 뚜렷한 이득을 보여 준다. 그 이득 중 일부는 재범이 줄고, 직업 기술과 취업 가능성이 늘고, 삶의 질이 좋아지는 모습으로 나타난다. 실제로 기업들은 수감자에게 제조부터 전화 판매까지 일을 시키려고 교도소를 고용했다. 하지만 어떤 비평가들은 일하는 수감자가 노예나 다름없다고 주장한다. 노동에 대한 대가를 받지 못하고, 몸이나 마음의 한계를 넘는 일을 억지로 하기 때문이다. 다른 사람들은 경쟁력이 없는 노동의 경제적 측면이나 수감자에게 제품의 중요한 부분을 맡기는 문제를 더 걱정한다."
+    },
+    {
+     "no": 37,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "The effects of meaningful labor during imprisonment demonstrate marked benefits to both the prisoner and society. Some of these benefits take the forms of reduced recidivism, increased job skills and employability, and improved quality of life. In fact, corporations have hired jails to have their inmates perform work from manufacturing to telemarketing. (A) ____, some critics argue that prisoners who work are little more than bonded slaves, earning nothing for their labor and forced to do work that may be beyond their physical or mental capacity. Others are more concerned about the economic factors of noncompetitive labor or issues involved in giving inmates responsibility for critical components of products.",
+     "options": [
+      "Employment might counteract the dire conditions prisoners experience.",
+      "Prisoners can make a living while working in correctional facilities.",
+      "Employment in jails is detrimental to economic competitiveness of a society.",
+      "Enhancing the inmate labor model would enhance the penal system."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① Employment might counteract the dire conditions prisoners experience.** — “취업이 수감자가 겪는 힘든 상황을 누그러뜨릴 수 있다”는 뜻이다. 지문에는 노동이 재범을 줄이고 삶의 질을 좋게 한다는 말이 나온다.",
+     "why": [
+      "① Employment might counteract the dire conditions prisoners experience. — “취업이 수감자의 힘든 상황을 누그러뜨릴 수 있다”는 뜻으로, 노동의 이득과 맞는다.",
+      "② Prisoners can make a living while working in correctional facilities. — “수감자가 교정 시설에서 일하며 생계를 유지할 수 있다”는 뜻으로, 지문에는 노동에 대한 대가를 받지 못한다고 쓰여 있다. 반대이다.",
+      "③ Employment in jails is detrimental to economic competitiveness of a society. — “교도소 취업이 사회의 경제적 경쟁력에 해롭다”는 뜻으로, 지문에는 그런 말이 없다.",
+      "④ Enhancing the inmate labor model would enhance the penal system. — “수감자 노동 방식을 좋게 하면 형벌 제도도 좋아진다”는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "노동이 재범을 줄이고 삶의 질을 좋게 한다는 말이 지문에 있다.",
+     "trans": "수감 중 의미 있는 노동의 효과는 수감자와 사회 모두에게 뚜렷한 이득을 보여 준다. 그 이득 중 일부는 재범이 줄고, 직업 기술과 취업 가능성이 늘고, 삶의 질이 좋아지는 모습으로 나타난다. 실제로 기업들은 수감자에게 제조부터 전화 판매까지 일을 시키려고 교도소를 고용했다. 하지만 어떤 비평가들은 일하는 수감자가 노예나 다름없다고 주장한다. 노동에 대한 대가를 받지 못하고, 몸이나 마음의 한계를 넘는 일을 억지로 하기 때문이다. 다른 사람들은 경쟁력이 없는 노동의 경제적 측면이나 수감자에게 제품의 중요한 부분을 맡기는 문제를 더 걱정한다."
+    },
+    {
+     "no": 38,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "In the 1950s, scholars believed that the mediated and one-sided nature of parasocial relationships (A) ____ the possibility of mutual give-and-take. Any reciprocal relationship with a television or radio personality could only be “suggested”. At best, viewers could attempt to reach the media personality through the occasional fan mail or by calling in to a TV/radio station. The internet, and particularly social media, has added another dimension to this dynamic. A celebrity’s Instagram profile or an influencer’s YouTube channel often speak directly to those that follow or subscribe to them. The follower or subscriber can reply to their posts and expect a reciprocal reply, even if rarely. These reciprocal encounters (B) ____ the boundaries that separate the real and parasocial, ‘friend’ and ‘celebrity’ and (C) ____ the illusion that fans are involved in a celebrity or media personality’s life. The potential for reciprocity may lead fans to not just believe that the celebrity or media personality is a friend who they “know” in a personal capacity, but also to expect some semblance of accountability. Against this expectation, revelations that contradict the celebrity’s perceived image can produce shock, disappointment, or anger, and in extreme cases, end with fans publicly denouncing their ‘parasocial friend’. In Mulaney’s case, a departure from the super-relatable wife guy image prompted fans to wonder not just “how could he do this to her” but also “how could he do this to us?”",
+     "options": [
+      "facilitated",
+      "precluded",
+      "calculated",
+      "concealed"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② precluded** — “the mediated and one-sided nature of parasocial relationships precluded the possibility of mutual give-and-take(준사회적 관계의 매개되고 일방적인 성격이 서로 주고받는 가능성을 막았다)”이라는 말이 된다.",
+     "why": [
+      "① facilitated — “쉽게 했다”는 뜻으로 반대이다.",
+      "② precluded — “막았다”는 뜻이다. 일방적인 관계라 주고받을 수 없었다는 말이 된다.",
+      "③ calculated — “계산했다”는 뜻으로 맞지 않는다.",
+      "④ concealed — “숨겼다”는 뜻으로 맞지 않는다."
+     ],
+     "trap": "준사회적 관계는 일방적이라 서로 주고받을 수 없었다는 말이 와야 한다.",
+     "trans": "1950년대에 학자들은 준사회적 관계의 매개되고 일방적인 성격이 서로 주고받는 가능성을 막았다고 믿었다. 텔레비전이나 라디오 인물과의 상호 관계는 “암시될” 뿐이었다. 아무리 잘해야 시청자는 가끔 보내는 팬레터나 TV·라디오 방송국에 전화를 걸어 미디어 인물에게 다가가려고 할 수 있었다. 인터넷, 특히 소셜미디어는 이 관계에 또 다른 면을 더했다. 유명인의 인스타그램 프로필이나 인플루언서의 유튜브 채널은 흔히 팔로워나 구독자에게 직접 말한다. 팔로워나 구독자는 그들의 글에 답할 수 있고, 드물게라도 답을 기대할 수 있다. 이런 상호 만남은 현실과 준사회적 관계, ‘친구’와 ‘유명인’을 나누는 경계를 허물고, 팬이 유명인이나 미디어 인물의 삶에 관여하고 있다는 환상을 이어 간다. 상호 작용할 수 있다는 가능성은 팬이 유명인이나 미디어 인물을 개인적으로 “아는” 친구라고 믿을 뿐 아니라, 어느 정도의 책임도 기대하게 할 수 있다. 이런 기대와 달리, 유명인의 이미지와 어긋나는 사실이 드러나면 충격과 실망, 분노를 일으킬 수 있고, 심한 경우 팬이 공개적으로 ‘준사회적 친구’를 비난하며 끝날 수 있다. 멀레이니의 경우, 매우 공감 가는 아내바라기 이미지에서 벗어난 일은 팬들이 “어떻게 그녀에게 이럴 수 있어”뿐 아니라 “어떻게 우리에게 이럴 수 있어”라고 묻게 했다."
+    },
+    {
+     "no": 39,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (B) and (C)?",
+     "passage": "In the 1950s, scholars believed that the mediated and one-sided nature of parasocial relationships (A) ____ the possibility of mutual give-and-take. Any reciprocal relationship with a television or radio personality could only be “suggested”. At best, viewers could attempt to reach the media personality through the occasional fan mail or by calling in to a TV/radio station. The internet, and particularly social media, has added another dimension to this dynamic. A celebrity’s Instagram profile or an influencer’s YouTube channel often speak directly to those that follow or subscribe to them. The follower or subscriber can reply to their posts and expect a reciprocal reply, even if rarely. These reciprocal encounters (B) ____ the boundaries that separate the real and parasocial, ‘friend’ and ‘celebrity’ and (C) ____ the illusion that fans are involved in a celebrity or media personality’s life. The potential for reciprocity may lead fans to not just believe that the celebrity or media personality is a friend who they “know” in a personal capacity, but also to expect some semblance of accountability. Against this expectation, revelations that contradict the celebrity’s perceived image can produce shock, disappointment, or anger, and in extreme cases, end with fans publicly denouncing their ‘parasocial friend’. In Mulaney’s case, a departure from the super-relatable wife guy image prompted fans to wonder not just “how could he do this to her” but also “how could he do this to us?”",
+     "options": [
+      "unsettle — dare",
+      "redraw — efface",
+      "erode — perpetuate",
+      "sustain — circulate"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ erode — perpetuate** — (B) erode는 “허물다”라는 뜻이다. 상호 만남이 현실과 준사회적 관계의 경계를 허문다는 말이 된다. (C) perpetuate는 “이어 가다”라는 뜻이다. 팬이 유명인의 삶에 관여한다는 환상을 이어 간다는 말이 된다.",
+     "why": [
+      "① unsettle — dare — “불안하게 하다”와 “감히 하다”라는 뜻으로 맞지 않는다.",
+      "② redraw — efface — “다시 그리다”와 “지우다”라는 뜻으로, “환상을 지운다”는 말이 안 된다.",
+      "③ erode — perpetuate — “허물다”와 “이어 가다”라는 뜻이다. 경계를 허물고 환상을 이어 간다는 말이 둘 다 맞는다.",
+      "④ sustain — circulate — “유지하다”와 “돌리다”라는 뜻으로, “경계를 유지한다”는 말이 안 된다."
+     ],
+     "trap": "상호 만남이 경계를 허물고 환상을 이어 간다는 말이 와야 한다.",
+     "trans": "1950년대에 학자들은 준사회적 관계의 매개되고 일방적인 성격이 서로 주고받는 가능성을 막았다고 믿었다. 텔레비전이나 라디오 인물과의 상호 관계는 “암시될” 뿐이었다. 아무리 잘해야 시청자는 가끔 보내는 팬레터나 TV·라디오 방송국에 전화를 걸어 미디어 인물에게 다가가려고 할 수 있었다. 인터넷, 특히 소셜미디어는 이 관계에 또 다른 면을 더했다. 유명인의 인스타그램 프로필이나 인플루언서의 유튜브 채널은 흔히 팔로워나 구독자에게 직접 말한다. 팔로워나 구독자는 그들의 글에 답할 수 있고, 드물게라도 답을 기대할 수 있다. 이런 상호 만남은 현실과 준사회적 관계, ‘친구’와 ‘유명인’을 나누는 경계를 허물고, 팬이 유명인이나 미디어 인물의 삶에 관여하고 있다는 환상을 이어 간다. 상호 작용할 수 있다는 가능성은 팬이 유명인이나 미디어 인물을 개인적으로 “아는” 친구라고 믿을 뿐 아니라, 어느 정도의 책임도 기대하게 할 수 있다. 이런 기대와 달리, 유명인의 이미지와 어긋나는 사실이 드러나면 충격과 실망, 분노를 일으킬 수 있고, 심한 경우 팬이 공개적으로 ‘준사회적 친구’를 비난하며 끝날 수 있다. 멀레이니의 경우, 매우 공감 가는 아내바라기 이미지에서 벗어난 일은 팬들이 “어떻게 그녀에게 이럴 수 있어”뿐 아니라 “어떻게 우리에게 이럴 수 있어”라고 묻게 했다."
+    },
+    {
+     "no": 40,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following CANNOT be inferred from the passage?",
+     "passage": "In the 1950s, scholars believed that the mediated and one-sided nature of parasocial relationships (A) ____ the possibility of mutual give-and-take. Any reciprocal relationship with a television or radio personality could only be “suggested”. At best, viewers could attempt to reach the media personality through the occasional fan mail or by calling in to a TV/radio station. The internet, and particularly social media, has added another dimension to this dynamic. A celebrity’s Instagram profile or an influencer’s YouTube channel often speak directly to those that follow or subscribe to them. The follower or subscriber can reply to their posts and expect a reciprocal reply, even if rarely. These reciprocal encounters (B) ____ the boundaries that separate the real and parasocial, ‘friend’ and ‘celebrity’ and (C) ____ the illusion that fans are involved in a celebrity or media personality’s life. The potential for reciprocity may lead fans to not just believe that the celebrity or media personality is a friend who they “know” in a personal capacity, but also to expect some semblance of accountability. Against this expectation, revelations that contradict the celebrity’s perceived image can produce shock, disappointment, or anger, and in extreme cases, end with fans publicly denouncing their ‘parasocial friend’. In Mulaney’s case, a departure from the super-relatable wife guy image prompted fans to wonder not just “how could he do this to her” but also “how could he do this to us?”",
+     "options": [
+      "Mulaney fans find themselves distraught, disappointed, and weirdly offended at his choices.",
+      "When people feel invested in a person, they tend to develop intimacy even at a distance.",
+      "Nowadays, media users can easily form a parasocial bond with celebrities.",
+      "Only isolated, mentally-vulnerable people fall for the lure of parasocial relationships."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Only isolated, mentally-vulnerable people fall for the lure of parasocial relationships.** — “오직 고립되고 마음이 약한 사람들만 준사회적 관계의 유혹에 빠진다”는 뜻이다. 지문에는 그런 말이 없다. “오직”이라는 말이 너무 강하다. 지문은 팬 일반이 준사회적 친구라고 믿을 수 있다고 말한다.",
+     "why": [
+      "① Mulaney fans find themselves distraught, disappointed, and weirdly offended at his choices. — “멀레이니의 팬들은 그의 선택에 당황하고 실망하며 이상하게 불쾌해한다”는 뜻으로, 지문의 충격과 실망, “어떻게 우리에게 이럴 수 있어”와 맞는다.",
+      "② When people feel invested in a person, they tend to develop intimacy even at a distance. — “사람들이 어떤 사람에게 마음을 쏟으면 멀리서도 친밀해지는 경향이 있다”는 뜻으로, 준사회적 관계의 설명과 맞는다.",
+      "③ Nowadays, media users can easily form a parasocial bond with celebrities. — “요즘 미디어 이용자는 유명인과 준사회적 유대를 쉽게 맺을 수 있다”는 뜻으로, 소셜미디어가 상호 만남을 더했다는 말과 맞는다.",
+      "④ Only isolated, mentally-vulnerable people fall for the lure of parasocial relationships. — “오직 고립되고 마음이 약한 사람들만 준사회적 관계의 유혹에 빠진다”는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "지문에는 “오직 고립된 사람만”이라는 말이 없다. 팬 일반에 대한 이야기이다.",
+     "trans": "1950년대에 학자들은 준사회적 관계의 매개되고 일방적인 성격이 서로 주고받는 가능성을 막았다고 믿었다. 텔레비전이나 라디오 인물과의 상호 관계는 “암시될” 뿐이었다. 아무리 잘해야 시청자는 가끔 보내는 팬레터나 TV·라디오 방송국에 전화를 걸어 미디어 인물에게 다가가려고 할 수 있었다. 인터넷, 특히 소셜미디어는 이 관계에 또 다른 면을 더했다. 유명인의 인스타그램 프로필이나 인플루언서의 유튜브 채널은 흔히 팔로워나 구독자에게 직접 말한다. 팔로워나 구독자는 그들의 글에 답할 수 있고, 드물게라도 답을 기대할 수 있다. 이런 상호 만남은 현실과 준사회적 관계, ‘친구’와 ‘유명인’을 나누는 경계를 허물고, 팬이 유명인이나 미디어 인물의 삶에 관여하고 있다는 환상을 이어 간다. 상호 작용할 수 있다는 가능성은 팬이 유명인이나 미디어 인물을 개인적으로 “아는” 친구라고 믿을 뿐 아니라, 어느 정도의 책임도 기대하게 할 수 있다. 이런 기대와 달리, 유명인의 이미지와 어긋나는 사실이 드러나면 충격과 실망, 분노를 일으킬 수 있고, 심한 경우 팬이 공개적으로 ‘준사회적 친구’를 비난하며 끝날 수 있다. 멀레이니의 경우, 매우 공감 가는 아내바라기 이미지에서 벗어난 일은 팬들이 “어떻게 그녀에게 이럴 수 있어”뿐 아니라 “어떻게 우리에게 이럴 수 있어”라고 묻게 했다."
+    }
+   ]
+  }
+ ]
+}
