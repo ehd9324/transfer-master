@@ -1,0 +1,957 @@
+{
+ "school": "sogang",
+ "schoolKo": "서강대",
+ "year": 2023,
+ "kind": "real",
+ "total": 30,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "1~4번 2점, 5~16번 3점, 17~30번 4점 = 100점 (문제지 표기 [문항별 배점: 01-04 2점/ 05-16 3점/ 17-30 4점])",
+ "source": "커뮤니티 자료(비공식)",
+ "sourceDetail": "별편입멘토 블로그(utws.tistory.com/270) 첨부 2023학년도 인문계 학사편입·자연계 공통 영어 문제지(5쪽, 30문항/60분). 서강대 입학처는 편입 기출문제를 제공하지 않음(공식 FAQ 명시).",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 블로그(utws.tistory.com/270) 첨부 '2023학년도 서강대 편입영어 (학사편입-인문계열, 자연계열) 정답' — 커뮤니티 정답표(정답 번호만, 해설 없음), 비공식.",
+ "variant": "학사편입(인문계·자연계 공통 영어)",
+ "blocks": [
+  {
+   "label": "[01-02] 문장 완성 (1~2번)",
+   "kind": "grammar_blank",
+   "kind_label": "문장 완성",
+   "part": "문법",
+   "points": 2,
+   "instr": "Choose the answer that best completes the sentence.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "grammar_blank",
+     "part": "문법",
+     "text": "Timothy might not have needed surgery on his knee, __________ his doctor’s advice to stop playing tackle football.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "had he followed",
+      "was he following",
+      "he had followed",
+      "should he follow",
+      "he was following"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**had he followed** — ‘그의 말을 들었더라면’이라는 가정법 과거완료의 도치이다. ‘만약 ~했더라면’이라는 과거와 반대되는 가정이므로 had + 과거분사가 오고, 도치해서 had가 주어 앞으로 나온다.",
+     "why": [
+      "② was he following — ‘그가 따르고 있었다면’이라는 진행형으로는 ‘수술이 필요 없었을 것’이라는 과거의 가정과 맞지 않는다.",
+      "③ he had followed — 도치가 없어 조건절이 아니라 그냥 평서문이 되어 버린다.",
+      "④ should he follow — ‘지금 따를 것’이라는 현재의 가정이라 과거 일과 맞지 않는다.",
+      "⑤ he was following — 도치도 없고 시제도 과거 진행형이라 가정의 말이 되지 않는다."
+     ],
+     "trap": "‘만약 그가 의사의 말을 들었더라면’이라는 뜻이 들어가야 한다. 수술을 안 해도 됐을 텐데, 말을 안 들어서 수술을 하게 된 것이다.",
+     "trans": "티모시는 무릎 수술을 받지 않아도 됐을지도 모른다, 그가 태클 풋볼을 그만하라는 의사의 말을 들었더라면."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "grammar_blank",
+     "part": "문법",
+     "text": "The insurance company is offering special packages that are __________.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "affordable as they are as comprehensive",
+      "affordable they are as comprehensive",
+      "as affordable are they comprehensive",
+      "as affordable as they are comprehensive",
+      "affordable as comprehensive they are"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**as affordable as they are comprehensive** — ‘가격이 알맞으면서도 내용이 충실한’이라는 뜻으로, as + 형용사 + as ~ 구문이 와야 한다.",
+     "why": [
+      "① affordable as they are as comprehensive — 첫 번째 as가 빠져서 ‘as ~ as’ 구문이 되지 않는다.",
+      "② affordable they are as comprehensive — 첫 as도 없고, 어순도 맞지 않는다.",
+      "③ as affordable are they comprehensive — 두 번째 as가 없고 도치된 어순이라 말이 안 된다.",
+      "⑤ affordable as comprehensive they are — as가 한 번만 있고 어순도 뒤죽박죽이라 말이 안 된다."
+     ],
+     "trap": "as ~ as 구문은 ‘~만큼 ~한’이라는 뜻이다. ‘알맞은 가격인 만큼 내용이 충실하다’는 말이 되어야 한다.",
+     "trans": "그 보험 회사는 가격이 알맞으면서도 내용이 충실한 특별 패키지를 내놓고 있다."
+    }
+   ]
+  },
+  {
+   "label": "[03-04] 동의어 (3~4번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 2,
+   "instr": "Choose the answer that has the closest meaning to the underlined word.",
+   "items": [
+    {
+     "no": 3,
+     "points": 2,
+     "type": "synonym",
+     "part": "어휘",
+     "text": "It naturally [u]behooves[/u] the major stakeholders to become more creative in developing services that encourage travel.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "dispenses",
+      "stipulates",
+      "replenishes",
+      "relegates",
+      "befits"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**befits** — behooves는 ‘~에게 어울린다, 마땅하다’는 뜻이다. befits도 ‘어울린다’는 뜻이다.",
+     "why": [
+      "① dispenses — ‘나눠 주다, 베풀다’라는 뜻으로, ‘어울리다’와 다르다.",
+      "② stipulates — ‘조건으로 정하다, 규정하다’라는 뜻이다.",
+      "③ replenishes — ‘다시 채우다, 보충하다’라는 뜻이다.",
+      "④ relegates — ‘좌천시켜 보내다, 밀어내다’라는 뜻이다."
+     ],
+     "trap": "behooves는 어려운 단어라 뜻을 모르면 찍기 쉽다. ‘당연히 ~하는 게 마땅하다’는 흐름으로 읽어야 한다.",
+     "trans": "주요 이해관계자들이 여행을 북돋는 서비스를 만드는 데 더 창의적이 되는 것은 당연히 마땅한 일이다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "synonym",
+     "part": "어휘",
+     "text": "Not so rarely, there is such a thing as too much education working a [u]detriment[/u].",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "mediocrity",
+      "eminence",
+      "boon",
+      "damage",
+      "turpitude"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**damage** — detriment는 ‘해, 손해’라는 뜻이다. damage도 ‘손해, 피해’라는 뜻이다.",
+     "why": [
+      "① mediocrity — ‘평범함, 보통 수준’이라는 뜻이다.",
+      "② eminence — ‘뛰어남, 명성’이라는 뜻이다.",
+      "③ boon — ‘축복, 이로운 것’이라는 뜻으로, detriment와 반대되는 말이다.",
+      "⑤ turpitude — ‘도덕적 타락, 비열함’이라는 뜻이다."
+     ],
+     "trap": "‘너무 많은 교육이 해가 된다’는 말이 되어야 한다. boon은 뜻이 좋아서 헷갈리기 쉽다.",
+     "trans": "드물지 않게, 너무 많은 교육이 해가 되는 경우도 있다."
+    }
+   ]
+  },
+  {
+   "label": "[05-08] 밑줄 문법 오류 (5~8번)",
+   "kind": "grammar_err",
+   "kind_label": "밑줄 문법",
+   "part": "밑줄문법",
+   "points": 3,
+   "instr": "Which of the underlined parts is grammatically NOT correct?",
+   "items": [
+    {
+     "no": 5,
+     "points": 3,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "The spread of invasive species — meaning species that, [1][u]due to[/u] human activity, [2][u]have come[/u] to negatively dominate a non-native habitat — [3][u]are posing[/u] a significant threat to biodiversity, [4][u]second only to[/u] that of habitat destruction. Though such spread [5][u]has been[/u] a feature of human migration since the beginning of history, the amount of movement occurring today is driving the issue to a crisis point.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ",
+      "Ⓔ"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ are posing → is posing** — 주어가 ‘The spread(확산)’ 단수이므로 동사도 단수 is가 와야 한다.",
+     "why": [
+      "① due to — ‘인간 활동 때문에’라는 뜻으로 맞다.",
+      "② have come — ‘~하게 되었다’는 뜻으로 맞다.",
+      "④ second only to — ‘~ 다음으로 크다’는 뜻으로 맞다.",
+      "⑤ has been — 주어 such spread가 단수라 has가 맞다."
+     ],
+     "trap": "밑줄 부분만 보지 말고 주어가 무엇인지 먼저 찾아야 한다. ‘The spread’라는 단수 주어에 are가 붙어 있다.",
+     "trans": "침입종의 확산, 즉 인간 활동 때문에 원래 살던 곳이 아닌 곳에서 나쁜 쪽으로 우위를 차지하게 된 종들의 확산은 생물 다양성에 큰 위협이 되고 있으며, 이는 서식지 파괴 다음으로 크다. 그런 확산이 역사 시작부터 인간 이동의 한 모습이었던 것은 사실이지만, 오늘날 이동량이 많아지면서 문제는 위기로 치닫고 있다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 6,
+     "points": 3,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "[1][u]According to[/u] the Cleveland Clinic, water is [2][u]essential for[/u] many functions in your body, [3][u]including delivering[/u] oxygen, helping digestion, and creating hormones and neurotransmitters; furthermore, [4][u]up to 60 percent[/u] of the adult human body [5][u]is consisted of[/u] water.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ",
+      "Ⓔ"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**⑤ is consisted of → consists of** — consist는 ‘~로 이루어지다’라는 뜻으로, 수동태가 아니라 능동태 consists of를 쓴다.",
+     "why": [
+      "① According to — ‘~에 따르면’이라는 뜻으로 맞다.",
+      "② essential for — ‘~에 꼭 필요한’이라는 뜻으로 맞다.",
+      "③ including delivering — ‘~을 운반하는 것을 포함해서’라는 뜻으로 맞다.",
+      "④ up to 60 percent — ‘최대 60퍼센트까지’라는 뜻으로 맞다."
+     ],
+     "trap": "consist of는 늘 능동태로 쓴다. ‘is consisted of’라고 쓰면 틀린다.",
+     "trans": "클리블랜드 클리닉에 따르면, 물은 우리 몸의 많은 기능에 꼭 필요하다. 산소를 운반하고, 소화를 돕고, 호르몬과 신경전달물질을 만드는 일을 포함해서 말이다. 게다가 성인의 몸은 최대 60퍼센트까지 물로 이루어져 있다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 7,
+     "points": 3,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "The Black Death, the devastating plague that [1][u]ravaged Europe[/u] in the fourteenth century, left the world [2][u]greatly changed[/u]. For example, in just a few years, one-third of the labor force was lost. [3][u]Because[/u] this shortage, the relationship between landowners and peasants suddenly changed, with power [4][u]shifting[/u] from the former to the latter. For the first time, peasants found themselves in demand, which gave them a degree of leverage they [5][u]had always lacked[/u].",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ",
+      "Ⓔ"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ Because → Because of** — Because 뒤에는 절(주어 + 동사)이 와야 하고, 명사 앞에는 because of를 쓴다.",
+     "why": [
+      "① ravaged Europe — ‘유럽을 휩쓸었다’는 뜻으로 맞다.",
+      "② greatly changed — ‘크게 바뀐’이라는 뜻으로 맞다.",
+      "④ shifting — ‘옮겨가면서’라는 뜻으로 맞다.",
+      "⑤ had always lacked — ‘늘 부족했던’이라는 뜻으로 맞다."
+     ],
+     "trap": "because 뒤에 명사가 바로 오면 틀린다. ‘because this shortage’는 ‘because of this shortage’가 되어야 한다.",
+     "trans": "14세기에 유럽을 휩쓴 무시무시한 역병인 흑사병은 세상을 크게 바꿔 놓았다. 예를 들어, 몇 년 만에 노동력의 3분의 1이 사라졌다. 이 부족 때문에 지주와 농민의 관계가 갑자기 바뀌면서, 권력이 전자에서 후자로 옮겨갔다. 처음으로 농민들은 수요가 생겼고, 그래서 늘 부족했던 힘을 어느 정도 갖게 되었다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 8,
+     "points": 3,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Generally speaking, coffee drinkers tend to have [1][u]a substantially reduced risk[/u] of mortality [2][u]comparing to[/u] non-coffee drinkers. The main evidence [3][u]to date[/u] is [4][u]based largely on[/u] observational cohort studies, in which researchers have compared coffee drinkers and non-coffee drinkers [5][u]over time[/u].",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ",
+      "Ⓔ"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② comparing to → compared to** — ‘커피를 안 마시는 사람들과 비교하면’이라는 뜻으로, 과거분사 compared를 쓴다.",
+     "why": [
+      "① a substantially reduced risk — ‘크게 낮아진 위험’이라는 뜻으로 맞다.",
+      "③ to date — ‘지금까지’라는 뜻으로 맞다.",
+      "④ based largely on — ‘대체로 ~에 근거한’이라는 뜻으로 맞다.",
+      "⑤ over time — ‘시간이 지나면서’라는 뜻으로 맞다."
+     ],
+     "trap": "‘~와 비교하면’은 comparing이 아니라 compared to이다. 능동 분사가 아니라 수동 분사가 온다.",
+     "trans": "일반적으로 커피를 마시는 사람들은 커피를 마시지 않는 사람들과 비교하면 사망 위험이 크게 낮아지는 경향이 있다. 지금까지의 주된 근거는 대체로 관찰 코호트 연구에 바탕을 두고 있는데, 이 연구에서 연구자들은 커피를 마시는 사람들과 마시지 않는 사람들을 시간이 지나면서 비교해 왔다.",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "[09-10] 독해 · 피로 (9~10번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 9,
+     "points": 3,
+     "type": "synonym",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word is the best synonym for the underlined [u]jeopardizes[/u]?",
+     "passage": "Fatigue has become something of a modern-day obsession — yet the more “visibility” it has, the more it can add to our stress and existential discomfort. The corollary of the modern-day ideal of the autonomous individual who “performs” at a high level is the alienated, mentally and physically exhausted individual who can contribute nothing. Fatigue, therefore, is more ordinary, more trivial, and more intensely felt nowadays because it threatens us more than ever and [u]jeopardizes[/u] our sense of self. One of the reasons the COVID-19 pandemic has been so unsettling to so many is that it has reminded us of how fatigue is “a presence lurking inside each of us.”",
+     "options": [
+      "advances",
+      "imperils",
+      "accrues",
+      "extricates",
+      "abrogates"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**imperils** — jeopardize는 ‘위험에 빠뜨리다’는 뜻이다. imperil도 ‘위험에 빠뜨리다’는 뜻이다.",
+     "why": [
+      "① advances — ‘나아가게 하다, 발전시키다’라는 뜻이다.",
+      "③ accrues — ‘쌓이다, 늘어나다’라는 뜻이다.",
+      "④ extricates — ‘빼내다, 구해 내다’라는 뜻이다.",
+      "⑤ abrogates — ‘없애다, 폐지하다’라는 뜻이다."
+     ],
+     "trap": "jeopardize는 ‘자아를 위험하게 한다’는 말이 되어야 한다. ‘위험’이라는 뜻의 단어를 골라야 한다.",
+     "trans": "피로는 요즘의 집착거리가 되었다. 그런데 피로가 눈에 더 잘 띌수록, 피로는 우리의 스트레스와 실존적인 불편함을 더 키울 수 있다. 높은 수준으로 ‘성과를 내는’ 자율적인 개인이라는 요즘의 이상이 낳는 결과는, 소외되고 몸과 마음이 지쳐서 아무것도 할 수 없는 개인이다. 그러니 피로는 요즘 더 흔하고, 더 사소하고, 더 강하게 느껴진다. 피로가 그 어느 때보다 우리를 더 위협하고, 우리의 자아를 위험에 빠뜨리기 때문이다. 코로나19 대유행이 그토록 많은 사람들에게 불안하게 느껴졌던 이유 중 하나는, 피로가 ‘우리 각자 안에 숨어 있는 존재’라는 것을 다시 일깨워 주었기 때문이다."
+    },
+    {
+     "no": 10,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is NOT correct?",
+     "passage": "Fatigue has become something of a modern-day obsession — yet the more “visibility” it has, the more it can add to our stress and existential discomfort. The corollary of the modern-day ideal of the autonomous individual who “performs” at a high level is the alienated, mentally and physically exhausted individual who can contribute nothing. Fatigue, therefore, is more ordinary, more trivial, and more intensely felt nowadays because it threatens us more than ever and jeopardizes our sense of self. One of the reasons the COVID-19 pandemic has been so unsettling to so many is that it has reminded us of how fatigue is “a presence lurking inside each of us.”",
+     "options": [
+      "American doctors have developed new treatments for fatigue.",
+      "With increased awareness, people may be more prone to fatigue.",
+      "The ideal of the autonomous individual contributes to high levels of fatigue.",
+      "Fatigue has become a common and clear sign of the self at risk.",
+      "The COVID-19 pandemic has alerted us to the dangerous reality of fatigue."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① American doctors have developed new treatments for fatigue.** — 지문에는 의사가 새로운 치료법을 만들었다는 말이 아예 없다.",
+     "why": [
+      "② With increased awareness, people may be more prone to fatigue. — 피로가 눈에 잘 띌수록 스트레스와 불편함이 커진다고 했다.",
+      "③ The ideal of the autonomous individual contributes to high levels of fatigue. — ‘성과를 내는’ 자율적인 개인이라는 이상이 지치고 소외된 개인을 낳는다고 했다.",
+      "④ Fatigue has become a common and clear sign of the self at risk. — 피로가 더 흔해지고 자아를 위협한다고 했다.",
+      "⑤ The COVID-19 pandemic has alerted us to the dangerous reality of fatigue. — 대유행이 피로가 우리 안에 숨어 있다는 것을 일깨워 주었다고 했다."
+     ],
+     "trap": "‘지문에 없는 말’을 고르는 문제이다. ①번만 지문에 근거가 전혀 없다.",
+     "trans": "피로는 요즘의 집착거리가 되었다. 그런데 피로가 눈에 더 잘 띌수록, 피로는 우리의 스트레스와 실존적인 불편함을 더 키울 수 있다. 높은 수준으로 ‘성과를 내는’ 자율적인 개인이라는 요즘의 이상이 낳는 결과는, 소외되고 몸과 마음이 지쳐서 아무것도 할 수 없는 개인이다. 그러니 피로는 요즘 더 흔하고, 더 사소하고, 더 강하게 느껴진다. 피로가 그 어느 때보다 우리를 더 위협하고, 우리의 자아를 위험에 빠뜨리기 때문이다. 코로나19 대유행이 그토록 많은 사람들에게 불안하게 느껴졌던 이유 중 하나는, 피로가 ‘우리 각자 안에 숨어 있는 존재’라는 것을 다시 일깨워 주었기 때문이다."
+    }
+   ]
+  },
+  {
+   "label": "[11-14] 빈칸 어휘·문법 (11~14번)",
+   "kind": "vocab",
+   "kind_label": "빈칸",
+   "part": "어휘",
+   "points": 3,
+   "instr": "Choose the best word to fill the blank.",
+   "items": [
+    {
+     "no": 11,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Sean was a staunch __________ of capital punishment until he learned of the many cases in which people who had been executed were later shown to have been innocent.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "opponent",
+      "contestant",
+      "censor",
+      "proponent",
+      "adversary"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**proponent** — ‘사형제도를 열렬히 지지하는 사람’이라는 뜻이다. 억울하게 처형된 사람이 많다는 것을 알고 나서야 생각이 바뀐 것이다.",
+     "why": [
+      "① opponent — ‘반대하는 사람’이라는 뜻이다. 처음부터 반대했다면 ‘알고 나서’라는 말이 맞지 않는다.",
+      "② contestant — ‘경기 참가자, 경쟁자’라는 뜻이다.",
+      "③ censor — ‘검열관’이라는 뜻이다.",
+      "⑤ adversary — ‘적, 반대자’라는 뜻이다."
+     ],
+     "trap": "‘until ~을 알고 나서’라는 말이 중요하다. 처음에는 찬성하다가 나중에 바뀐 것이다.",
+     "trans": "션은 사형제도를 열렬히 지지하는 사람이었다. 그러다 처형된 사람들 중 나중에 무죄였던 것으로 밝혀진 경우가 많다는 것을 알게 되었다."
+    },
+    {
+     "no": 12,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The accounting company was looking for a new auditor from among the applicants who took the official aptitude test yesterday. Not surprisingly, the finalist __________ on the test was selected.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "who earned the highest score",
+      "which produced the highest result",
+      "what resulted in the highest score",
+      "whom showed the highest score",
+      "when was the highest result"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**who earned the highest score** — ‘시험에서 가장 높은 점수를 받은’ 결선 진출자라는 뜻이다. 사람을 받는 말은 who이다.",
+     "why": [
+      "② which produced the highest result — which는 물건을 받는 말이라 사람을 받을 수 없다.",
+      "③ what resulted in the highest score — what은 ‘~한 것’이라는 뜻이라 사람을 받는 관계대명사가 될 수 없다.",
+      "④ whom showed the highest score — whom은 목적격이라 주어 자리에 올 수 없다.",
+      "⑤ when was the highest result — when은 시간을 받는 말이라 사람이 올 자리가 아니다."
+     ],
+     "trap": "빈칸 뒤에 on the test가 있으므로, ‘시험에서 ~한 사람’이라는 관계절이 와야 한다. 사람을 받는 주어격 관계대명사는 who이다.",
+     "trans": "그 회계 회사는 어제 공식 적성 검사를 본 지원자들 중에서 새로운 감사관을 찾고 있었다. 놀랍지 않게도, 시험에서 가장 높은 점수를 받은 결선 진출자가 뽑혔다."
+    },
+    {
+     "no": 13,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "__________ to tree nuts during the manufacturing process, thousands of packages of instant oatmeal had to be recalled, as they posed a serious health risk to people with nut allergies.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "Exposing",
+      "To expose",
+      "Have exposed",
+      "Had been exposed",
+      "Having been exposed"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Having been exposed** — ‘견과류에 노출되었던’이라는 뜻으로, 수동태 완료 분사가 와야 한다. 노출된 것은 오트밀 포장들이기 때문이다.",
+     "why": [
+      "① Exposing — ‘노출시키는’이라는 능동의 뜻이라, 오트밀이 남을 노출시킨다는 말이 되어 버린다.",
+      "② To expose — ‘노출시키기 위해서’라는 뜻이라 말이 맞지 않는다.",
+      "③ Have exposed — ‘노출시켜 왔다’는 뜻의 동사라 문장 맨 앞에 올 수 없다.",
+      "④ Had been exposed — ‘노출되었었다’는 뜻의 동사라 분사구문이 되지 않는다."
+     ],
+     "trap": "분사구문의 주어는 뒤 문장의 주어(포장들)와 같다. 포장들이 ‘노출된’ 것이므로 수동태, 이미 일어난 일이므로 완료형이 와야 한다.",
+     "trans": "만드는 과정에서 견과류에 노출되었던 탓에, 수천 개의 즉석 오트밀 포장을 회수해야 했다. 견과류 알레르기가 있는 사람들에게 심각한 건강 위험이 되었기 때문이다."
+    },
+    {
+     "no": 14,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Race is not a coherent ideology, or a stable experience, or a(n) __________ characteristic; rather, its operations and expressions are repeated, reiterated, and reinvented in the context of social and cultural histories.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "acquired",
+      "innate",
+      "fertile",
+      "immune",
+      "vulnerable"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**innate** — ‘타고난, 날 때부터 있는’이라는 뜻이다. 인종은 일관된 이념도, 안정된 경험도, 타고난 특성도 아니라는 말이다.",
+     "why": [
+      "① acquired — ‘나중에 얻은, 후천적인’이라는 뜻으로, ‘타고난’과 반대되는 말이다.",
+      "③ fertile — ‘비옥한, 생산적인’이라는 뜻이다.",
+      "④ immune — ‘면역이 있는, 영향을 안 받는’이라는 뜻이다.",
+      "⑤ vulnerable — ‘취약한, 상처받기 쉬운’이라는 뜻이다."
+     ],
+     "trap": "‘일관된 것도 아니고, 안정된 것도 아니고, ~ 특성도 아니다’라는 나열이므로, ‘타고난’이라는 말이 와야 한다.",
+     "trans": "인종은 일관된 이념도 아니고, 안정된 경험도 아니고, 타고난 특성도 아니다. 오히려 인종의 작용과 표현은 사회적·문화적 역사의 맥락 속에서 반복되고, 되풀이되고, 다시 만들어진다."
+    }
+   ]
+  },
+  {
+   "label": "[15-16] 독해 · 냉전 (15~16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 15,
+     "points": 3,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which is NOT appropriate in the blank?",
+     "passage": "The chill of the Cold War hangs over Eastern Europe again, with Russian military maneuvers and drills close to Ukraine, and the U.S. warning a possible invasion could take place within days. But diplomats and government leaders have struggled to jump-start moribund talks to __________ war.\n\nThe White House said it still didn’t know if Russian President Vladimir Putin had decided to invade, but said Mr. Putin has assembled all the elements to do so quickly and told Americans in Ukraine to leave within the next 48 hours. U.S. officials said the State Department would announce the evacuation of its embassy in Kyiv. Many analysts had previously believed that any invasion was unlikely to start until after the Winter Olympics in China end on February 20th. The heightened U.S. rhetoric followed new intelligence that showed another increase in Russian troops near the Ukrainian border, “We can’t pinpoint the day at this point, and we can’t pinpoint the hour, but that is a very, very distinct possibility,” U.S. President Joe Bidens national security adviser, Jake Sullivan, said.",
+     "options": [
+      "turn off",
+      "head off",
+      "ward off",
+      "fend off",
+      "stave off"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**turn off** — turn off는 ‘끄다, 전원을 끄다’라는 뜻이라 ‘전쟁을 막다’는 말이 되지 않는다.",
+     "why": [
+      "② head off — ‘미리 막다, 피하다’라는 뜻이라 ‘전쟁을 막다’는 말이 된다.",
+      "③ ward off — ‘막아내다, 물리치다’라는 뜻이라 ‘전쟁을 막다’는 말이 된다.",
+      "④ fend off — ‘막아내다, 방어하다’라는 뜻이라 ‘전쟁을 막다’는 말이 된다.",
+      "⑤ stave off — ‘미루다, 막다’라는 뜻이라 ‘전쟁을 막다’는 말이 된다."
+     ],
+     "trap": "나머지 네 개는 모두 ‘막다, 피하다’는 뜻이지만, turn off만 ‘전원을 끄다’는 뜻이다.",
+     "trans": "냉전의 한기가 동유럽에 다시 드리우고 있다. 러시아의 군사 기동과 훈련이 우크라이나 가까이에서 이어지고 있고, 미국은 며칠 안에 침공이 일어날 수 있다고 경고하고 있다. 그런데 외교관들과 정부 지도자들은 죽어 가는 회담을 다시 살려서 전쟁을 __________ 하느라 애를 쓰고 있다. 백악관은 러시아 대통령 블라디미르 푸틴이 침공을 결정했는지 아직 모른다고 했지만, 푸틴 대통령이 재빨리 그렇게 할 수 있는 모든 요소를 모아 두었고, 우크라이나에 있는 미국인들에게 48시간 안에 떠나라고 했다고 말했다. 미국 관리들은 국무부가 키이우에 있는 대사관의 철수를 발표할 것이라고 말했다. 많은 분석가들은 그동안 침공이 중국의 동계 올림픽이 2월 20일에 끝난 뒤에야 시작될 거라고 믿어 왔다. 미국의 강경한 말은 우크라이나 국경 근처에서 러시아군이 또 늘었다는 새로운 정보 뒤에 나왔다. “지금 이 시점에 날짜를 딱 짚을 수는 없고, 시간도 딱 짚을 수는 없지만, 그건 아주, 아주 뚜렷한 가능성입니다.”라고 미국의 조 바이든 대통령의 국가안보보좌관 제이크 설리번이 말했다."
+    },
+    {
+     "no": 16,
+     "points": 3,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which would be the most appropriate title for the second paragraph?",
+     "passage": "The chill of the Cold War hangs over Eastern Europe again, with Russian military maneuvers and drills close to Ukraine, and the U.S. warning a possible invasion could take place within days. But diplomats and government leaders have struggled to jump-start moribund talks to __________ war.\n\nThe White House said it still didn’t know if Russian President Vladimir Putin had decided to invade, but said Mr. Putin has assembled all the elements to do so quickly and told Americans in Ukraine to leave within the next 48 hours. U.S. officials said the State Department would announce the evacuation of its embassy in Kyiv. Many analysts had previously believed that any invasion was unlikely to start until after the Winter Olympics in China end on February 20th. The heightened U.S. rhetoric followed new intelligence that showed another increase in Russian troops near the Ukrainian border, “We can’t pinpoint the day at this point, and we can’t pinpoint the hour, but that is a very, very distinct possibility,” U.S. President Joe Bidens national security adviser, Jake Sullivan, said.",
+     "options": [
+      "Orthodox Lessons from the Cold War Era",
+      "Ominous Injunction of the Upcoming War",
+      "Uncertainty Surrounding an Imminent War",
+      "Clement Remonstrance in the U.S. Policy",
+      "U.S. Officials 5 Nonchalance over Ukraine"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Uncertainty Surrounding an Imminent War** — 두 번째 단락은 침공이 일어날지, 언제 일어날지 모른다는 불확실한 이야기이다.",
+     "why": [
+      "① Orthodox Lessons from the Cold War Era — 두 번째 단락은 냉전 시대의 교훈을 말하는 글이 아니다.",
+      "② Ominous Injunction of the Upcoming War — ‘다가오는 전쟁에 대한 불길한 명령’이라는 말은 단락 내용과 맞지 않는다.",
+      "④ Clement Remonstrance in the U.S. Policy — ‘미국 정책의 관대한 항의’라는 말은 단락에 없다.",
+      "⑤ U.S. Officials 5 Nonchalance over Ukraine — 미국 관리들은 무관심한 것이 아니라 경고하고 있다."
+     ],
+     "trap": "두 번째 단락은 ‘아직 모른다’, ‘날짜를 딱 짚을 수 없다’는 불확실함이 핵심이다.",
+     "trans": "냉전의 한기가 동유럽에 다시 드리우고 있다. 러시아의 군사 기동과 훈련이 우크라이나 가까이에서 이어지고 있고, 미국은 며칠 안에 침공이 일어날 수 있다고 경고하고 있다. 그런데 외교관들과 정부 지도자들은 죽어 가는 회담을 다시 살려서 전쟁을 __________ 하느라 애를 쓰고 있다. 백악관은 러시아 대통령 블라디미르 푸틴이 침공을 결정했는지 아직 모른다고 했지만, 푸틴 대통령이 재빨리 그렇게 할 수 있는 모든 요소를 모아 두었고, 우크라이나에 있는 미국인들에게 48시간 안에 떠나라고 했다고 말했다. 미국 관리들은 국무부가 키이우에 있는 대사관의 철수를 발표할 것이라고 말했다. 많은 분석가들은 그동안 침공이 중국의 동계 올림픽이 2월 20일에 끝난 뒤에야 시작될 거라고 믿어 왔다. 미국의 강경한 말은 우크라이나 국경 근처에서 러시아군이 또 늘었다는 새로운 정보 뒤에 나왔다. “지금 이 시점에 날짜를 딱 짚을 수는 없고, 시간도 딱 짚을 수는 없지만, 그건 아주, 아주 뚜렷한 가능성입니다.”라고 미국의 조 바이든 대통령의 국가안보보좌관 제이크 설리번이 말했다."
+    }
+   ]
+  },
+  {
+   "label": "[17-19] 독해 · 달리 (17~19번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 17,
+     "points": 4,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word best completes the sentence?",
+     "passage": "Because the work of Salvador Dali is highly admired and his personal life was so checkered, he presents an interesting __________ to art-lovers — whether it is possible to separate art from the artist and to admire the creation despite the unsavory nature of the creator. For example, beginning in the 1930s Dali was suspected of harboring fascist sympathies and admiring Adolph Hitler, oddly and among other obscure reasons, for the dictator’s stand against modern art in favor of classical and heroic art. Soon after, the movement of which Dali was a leader — the Surrealists — expelled him from their ranks due to his perceived extreme right-wing political leanings. However, as is the case with his art, which is abstract and ambiguous, it is difficult to discern whether Dali’s political positions and admiration of Nazi Germany were genuine or an odd satirical pose. George Orwell, his contemporary, took a clear stand on the issue by describing Dali as a “disgusting human being” who was, nonetheless, “an artist of exceptional gifts.”",
+     "options": [
+      "peccadillo",
+      "twinge",
+      "dilemma",
+      "scruple",
+      "upheaval"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**dilemma** — ‘예술과 작가를 떼어 놓고 볼 수 있을지’라는 어려운 문제, 즉 딜레마라는 뜻이다.",
+     "why": [
+      "① peccadillo — ‘작은 잘못, 사소한 죄’라는 뜻이다.",
+      "② twinge — ‘갑작스러운 아픔, 찌릿함’이라는 뜻이다.",
+      "④ scruple — ‘양심의 가책, 거리낌’이라는 뜻이다.",
+      "⑤ upheaval — ‘큰 변화, 격변’이라는 뜻이다."
+     ],
+     "trap": "‘예술은 좋은데 작가는 나쁘면 어떻게 해야 하나’라는 어려운 문제이므로 dilemma가 와야 한다.",
+     "trans": "살바도르 달리의 작품은 크게 사랑받지만 그의 개인사는 무척 파란만장했기 때문에, 그는 미술을 좋아하는 사람들에게 흥미로운 __________을 던진다. 예술과 작가를 떼어 놓고, 작가의 본성이 불쾌한데도 작품을 좋아할 수 있을까 하는 문제이다. 예를 들어, 1930년대부터 달리는 파시스트에 동조하고 아돌프 히틀러를 찬양한다는 의심을 받았다. 이상하게도, 다른 모호한 이유들 중 하나는 독재자가 현대 미술에 반대하고 고전적이고 영웅적인 미술을 편드는 입장이었기 때문이다. 얼마 뒤, 달리가 지도자였던 운동, 즉 초현실주의자들은 그의 극우 정치 성향이 드러났다고 보고 그를 제명했다. 하지만 그의 예술이 추상적이고 모호한 것과 마찬가지로, 달리의 정치적 입장과 나치 독일에 대한 찬양이 진심인지, 아니면 이상한 풍자적 자세인지 알기는 어렵다. 동시대의 조지 오웰은 달리를 “역겨운 인간”이지만 그럼에도 “뛰어난 재능을 가진 예술가”라고 부르며 이 문제에 대해 분명한 입장을 밝혔다."
+    },
+    {
+     "no": 18,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the passage mainly about?",
+     "passage": "Because the work of Salvador Dali is highly admired and his personal life was so checkered, he presents an interesting __________ to art-lovers — whether it is possible to separate art from the artist and to admire the creation despite the unsavory nature of the creator. For example, beginning in the 1930s Dali was suspected of harboring fascist sympathies and admiring Adolph Hitler, oddly and among other obscure reasons, for the dictator’s stand against modern art in favor of classical and heroic art. Soon after, the movement of which Dali was a leader — the Surrealists — expelled him from their ranks due to his perceived extreme right-wing political leanings. However, as is the case with his art, which is abstract and ambiguous, it is difficult to discern whether Dali’s political positions and admiration of Nazi Germany were genuine or an odd satirical pose. George Orwell, his contemporary, took a clear stand on the issue by describing Dali as a “disgusting human being” who was, nonetheless, “an artist of exceptional gifts.”",
+     "options": [
+      "Dali’s opinions of artwork in Nazi Germany",
+      "The stand the Surrealists took against fascism",
+      "George Orwell’s false accusations against Dali",
+      "Dali’s perceived political positions vs. his works",
+      "Nazi Germany’s cultural appropriation of Dali"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Dali’s perceived political positions vs. his works** — 지문은 달리의 정치적 입장과 그의 작품을 떼어 놓고 볼 수 있는지를 다루고 있다.",
+     "why": [
+      "① Dali’s opinions of artwork in Nazi Germany — 달리가 나치 독일 미술을 어떻게 봤는지가 주제가 아니다.",
+      "② The stand the Surrealists took against fascism — 초현실주의자들이 달리를 제명한 것은 일부 내용일 뿐이다.",
+      "③ George Orwell’s false accusations against Dali — 오웰은 달리를 고발한 것이 아니라 입장을 밝힌 것이다.",
+      "⑤ Nazi Germany’s cultural appropriation of Dali — 나치 독일이 달리를 문화적으로 가져갔다는 말이 아니다."
+     ],
+     "trap": "첫 문장이 주제를 알려 준다. ‘예술과 작가를 떼어 놓고 볼 수 있을까’가 글의 중심이다.",
+     "trans": "살바도르 달리의 작품은 크게 사랑받지만 그의 개인사는 무척 파란만장했기 때문에, 그는 미술을 좋아하는 사람들에게 흥미로운 딜레마를 던진다. 예술과 작가를 떼어 놓고, 작가의 본성이 불쾌한데도 작품을 좋아할 수 있을까 하는 문제이다. 예를 들어, 1930년대부터 달리는 파시스트에 동조하고 아돌프 히틀러를 찬양한다는 의심을 받았다. 이상하게도, 다른 모호한 이유들 중 하나는 독재자가 현대 미술에 반대하고 고전적이고 영웅적인 미술을 편드는 입장이었기 때문이다. 얼마 뒤, 달리가 지도자였던 운동, 즉 초현실주의자들은 그의 극우 정치 성향이 드러났다고 보고 그를 제명했다. 하지만 그의 예술이 추상적이고 모호한 것과 마찬가지로, 달리의 정치적 입장과 나치 독일에 대한 찬양이 진심인지, 아니면 이상한 풍자적 자세인지 알기는 어렵다. 동시대의 조지 오웰은 달리를 “역겨운 인간”이지만 그럼에도 “뛰어난 재능을 가진 예술가”라고 부르며 이 문제에 대해 분명한 입장을 밝혔다."
+    },
+    {
+     "no": 19,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, why was it difficult to discern Dali’s opinions?",
+     "passage": "Because the work of Salvador Dali is highly admired and his personal life was so checkered, he presents an interesting __________ to art-lovers — whether it is possible to separate art from the artist and to admire the creation despite the unsavory nature of the creator. For example, beginning in the 1930s Dali was suspected of harboring fascist sympathies and admiring Adolph Hitler, oddly and among other obscure reasons, for the dictator’s stand against modern art in favor of classical and heroic art. Soon after, the movement of which Dali was a leader — the Surrealists — expelled him from their ranks due to his perceived extreme right-wing political leanings. However, as is the case with his art, which is abstract and ambiguous, it is difficult to discern whether Dali’s political positions and admiration of Nazi Germany were genuine or an odd satirical pose. George Orwell, his contemporary, took a clear stand on the issue by describing Dali as a “disgusting human being” who was, nonetheless, “an artist of exceptional gifts.”",
+     "options": [
+      "Dali was reluctant to discuss politics.",
+      "Dali’s public image was ambiguous.",
+      "Dali felt his work speaks for itself.",
+      "Dali’s political posture was right-wing,",
+      "Dali was shielded by his admirers."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**Dali’s public image was ambiguous.** — 달리의 예술이 추상적이고 모호한 것처럼, 그의 정치적 입장이 진심인지 풍자인지 알기 어렵다고 했다.",
+     "why": [
+      "① Dali was reluctant to discuss politics. — 달리가 정치를 말하기 꺼렸다는 말은 지문에 없다.",
+      "③ Dali felt his work speaks for itself. — 달리가 작품이 스스로 말한다고 생각했다는 말은 지문에 없다.",
+      "④ Dali’s political posture was right-wing, — 극우 성향으로 보였다는 말은 있지만, 그것이 ‘알기 어려운 이유’는 아니다.",
+      "⑤ Dali was shielded by his admirers. — 달리를 추종자들이 지켜 주었다는 말은 지문에 없다."
+     ],
+     "trap": "‘그의 예술처럼 추상적이고 모호해서’라는 말이 단서이다. 달리의 모습 자체가 모호하다는 뜻이다.",
+     "trans": "살바도르 달리의 작품은 크게 사랑받지만 그의 개인사는 무척 파란만장했기 때문에, 그는 미술을 좋아하는 사람들에게 흥미로운 딜레마를 던진다. 예술과 작가를 떼어 놓고, 작가의 본성이 불쾌한데도 작품을 좋아할 수 있을까 하는 문제이다. 예를 들어, 1930년대부터 달리는 파시스트에 동조하고 아돌프 히틀러를 찬양한다는 의심을 받았다. 이상하게도, 다른 모호한 이유들 중 하나는 독재자가 현대 미술에 반대하고 고전적이고 영웅적인 미술을 편드는 입장이었기 때문이다. 얼마 뒤, 달리가 지도자였던 운동, 즉 초현실주의자들은 그의 극우 정치 성향이 드러났다고 보고 그를 제명했다. 하지만 그의 예술이 추상적이고 모호한 것과 마찬가지로, 달리의 정치적 입장과 나치 독일에 대한 찬양이 진심인지, 아니면 이상한 풍자적 자세인지 알기는 어렵다. 동시대의 조지 오웰은 달리를 “역겨운 인간”이지만 그럼에도 “뛰어난 재능을 가진 예술가”라고 부르며 이 문제에 대해 분명한 입장을 밝혔다."
+    }
+   ]
+  },
+  {
+   "label": "[20-21] 독해 · 존 화이트 (20~21번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 20,
+     "points": 4,
+     "type": "vocab",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word best completes the sentence?",
+     "passage": "In July 1585, John White stood aboard a ship named the Tyger and watched the coast of North America edge over the horizon. He had accompanied a similar voyage the previous year, but this time he had an additional reason to closely observe the landscape. He, along with several other members of the expedition, had been given specific orders to document crucial information about the plants, animals, landscapes, and people they might __________. As the gentleman-limner, or watercolor painter, for the voyage, White was expected to assist in mapping both the unfamiliar American terrain and the unfamiliar appearance of its people.",
+     "options": [
+      "encounter",
+      "chasten",
+      "entail",
+      "hamper",
+      "trespass"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**encounter** — ‘식물, 동물, 풍경, 사람들을 만날 수도 있었다’는 뜻이다. 마주친다는 말이 와야 한다.",
+     "why": [
+      "② chasten — ‘혼내다, 벌주다’라는 뜻이다.",
+      "③ entail — ‘수반하다, 필요로 하다’라는 뜻이다.",
+      "④ hamper — ‘방해하다’라는 뜻이다.",
+      "⑤ trespass — ‘무단으로 들어가다, 침범하다’라는 뜻이다."
+     ],
+     "trap": "‘식물, 동물, 풍경, 사람들에 대한 중요한 정보를 기록하라’는 명령이므로, 그들을 ‘만날 수도 있었다’는 말이 와야 한다.",
+     "trans": "1585년 7월, 존 화이트는 타이거라는 배에 올라 북아메리카 해안이 지평선 너머로 모습을 드러내는 것을 지켜보았다. 그는 전년도에도 비슷한 항해에 동행한 적이 있었지만, 이번에는 풍경을 자세히 살펴봐야 할 이유가 하나 더 있었다. 그와 원정대의 다른 여러 사람들은 식물, 동물, 풍경, 그리고 그들이 __________ 수도 있는 사람들에 대한 중요한 정보를 기록하라는 분명한 명령을 받았었다. 그 항해의 신사 화가, 즉 수채화 화가로서 화이트는 낯선 아메리카 땅과 낯선 모습의 사람들을 함께 지도에 그리는 일을 돕는 것이 기대되었다."
+    },
+    {
+     "no": 21,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What would John White most likely be doing during the voyage?",
+     "passage": "In July 1585, John White stood aboard a ship named the Tyger and watched the coast of North America edge over the horizon. He had accompanied a similar voyage the previous year, but this time he had an additional reason to closely observe the landscape. He, along with several other members of the expedition, had been given specific orders to document crucial information about the plants, animals, landscapes, and people they might __________. As the gentleman-limner, or watercolor painter, for the voyage, White was expected to assist in mapping both the unfamiliar American terrain and the unfamiliar appearance of its people.",
+     "options": [
+      "Researching how the sailors navigate the oceans",
+      "Learning how to grow exotic plants and flowers",
+      "Going out to hunt and capture indigenous animals",
+      "Keeping a journal on the flora and fauna he found",
+      "Making friends with the chiefs of aboriginal tribes"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Keeping a journal on the flora and fauna he found** — 화이트는 식물, 동물, 풍경, 사람들에 대한 정보를 기록하라는 명령을 받았다.",
+     "why": [
+      "① Researching how the sailors navigate the oceans — 선원들이 바다를 어떻게 항해하는지 연구하라는 말은 지문에 없다.",
+      "② Learning how to grow exotic plants and flowers — 낯선 식물을 기르는 법을 배우라는 말은 지문에 없다.",
+      "③ Going out to hunt and capture indigenous animals — 토착 동물을 사냥하러 나간다는 말은 지문에 없다.",
+      "⑤ Making friends with the chiefs of aboriginal tribes — 원주민 부족의 족장들과 친해지라는 말은 지문에 없다."
+     ],
+     "trap": "‘기록하라’는 명령이 단서이다. 화이트의 일은 보고 기록하는 것이었다.",
+     "trans": "1585년 7월, 존 화이트는 타이거라는 배에 올라 북아메리카 해안이 지평선 너머로 모습을 드러내는 것을 지켜보았다. 그는 전년도에도 비슷한 항해에 동행한 적이 있었지만, 이번에는 풍경을 자세히 살펴봐야 할 이유가 하나 더 있었다. 그와 원정대의 다른 여러 사람들은 식물, 동물, 풍경, 그리고 그들이 만날 수도 있는 사람들에 대한 중요한 정보를 기록하라는 분명한 명령을 받았었다. 그 항해의 신사 화가, 즉 수채화 화가로서 화이트는 낯선 아메리카 땅과 낯선 모습의 사람들을 함께 지도에 그리는 일을 돕는 것이 기대되었다."
+    }
+   ]
+  },
+  {
+   "label": "[22-23] 독해 · 헨리 6세 (22~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 22,
+     "points": 4,
+     "type": "synonym",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word is the best synonym for the underlined [u]venerated[/u]?",
+     "passage": "In life, Henry VI of England lurched from one disaster to the next. Yet, in death, his countrymen [u]venerated[/u] the Plantagenet king — whose inability to provide good government ignited the War of the Roses — as a saint-like figure worthy of religious veneration. How did this happen? Everybody knows that Geoffrey Chaucer’s pilgrims were on the way to St. Thomas Becket’s shrine at Canterbury. Fewer realize that one-hundred years later far more pilgrims were going to Windsor than Canterbury, to the Shrine of Henry VI, whom the seekers credited with working miracles.\n\nYet, politically, Henry VI’s reign had been an unmitigated disaster. Besides lacking the qualities essential for a Medieval monarch, such as strength and fortitude, he was also perpetually “over-subjected and over-wived.” Furthermore, Henry inherited an unwinnable war in France and presided over the “Great Slump” which saw the standard of living throughout England fall precipitously. In time, due to the combined pressure of all these factors, law and order started breaking down in England.\n\nHowever, not long after Henry’s death, people — both poor and rich — were regarding the dead king as a saint, and by 1473 prayers were being said and candles lit before his statue. The reason for this, despite the fact that there was no evidence that the king was so revered in his lifetime, scholars speculate, is due to his generosity and forgiving nature. Also, there was the manner of his death, for Henry was put on trial for a crime he did not commit, was branded a thief of the treasury, and was executed an innocent man.\n\nUltimately, when people looked back on Henry VI’s reign, they appreciated his approach to religion, which emphasized obedience and humility. And, in time, he was considered to be an innocent made to suffer for the “sins of the father,” which made Henry VI, in the public’s imagination, a man “more sinned against, than sinning.”",
+     "options": [
+      "ridiculed",
+      "fabricated",
+      "admired",
+      "aggrieved",
+      "abhorred"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**admired** — venerate는 ‘숭배하다, 깊이 존경하다’는 뜻이다. admired도 ‘존경하다, 좋아하다’는 뜻이다.",
+     "why": [
+      "① ridiculed — ‘비웃다, 조롱하다’라는 뜻이다.",
+      "② fabricated — ‘만들어 내다, 꾸며 내다’라는 뜻이다.",
+      "④ aggrieved — ‘억울해하는, 분개하는’이라는 뜻이다.",
+      "⑤ abhorred — ‘몹시 싫어하다’라는 뜻이다."
+     ],
+     "trap": "죽은 뒤에 백성들이 헨리 6세를 성인처럼 ‘숭배했다’는 말이 되어야 한다.",
+     "trans": "살아 있을 때 헨리 6세는 한 재난에서 다음 재난으로 비틀거렸다. 그런데 죽은 뒤에 백성들은 장미 전쟁을 일으킨, 좋은 정치를 하지 못했던 플랜태저넷 왕을 성인 같은 모습으로 숭배했는데, 종교적으로 숭배할 만한 인물로 여겼다. 어떻게 이런 일이 일어났을까? 누구나 제프리 초서의 순례자들이 캔터베리의 성 토머스 베켓의 성지로 가고 있었다는 것을 안다. 100년 뒤에는 캔터베리보다 윈저로 가는 순례자가 훨씬 더 많았고, 그들은 기적을 일으킨다고 순례자들이 믿었던 헨리 6세의 성지로 갔다. 그런데 정치적으로 헨리 6세의 통치는 그야말로 재앙이었다. 힘과 용기 같은 중세 군주에게 꼭 필요한 자질이 부족했던 데다, 그는 늘 “지나치게 복종하고 지나치게 아내에게 휘둘리는” 사람이었다. 게다가 헨리는 프랑스에서 이길 수 없는 전쟁을 물려받았고, 영국 전역의 생활 수준이 급격히 떨어진 “대침체”를 겪었다. 시간이 지나면서 이런 요인들이 모두 겹쳐 영국에서는 법과 질서가 무너지기 시작했다. 그러나 헨리가 죽은 지 얼마 되지 않아 가난한 사람도 부유한 사람도 죽은 왕을 성인으로 여기기 시작했고, 1473년에는 그의 동상 앞에서 기도가 드려지고 촛불이 켜졌다. 그 이유가 무엇인지, 학자들은 그가 살아 있을 때 그렇게 숭배받았다는 증거가 없는데도 그의 관대하고 용서하는 성품 때문이라고 짐작한다. 또 그의 죽음 방식도 있었다. 헨리는 저지르지 않은 죄로 재판을 받고, 국고의 도둑이라는 낙인이 찍혀, 무죄인 채로 처형당했다. 결국 사람들이 헨리 6세의 통치를 돌아보았을 때, 그들은 복종과 겸손을 강조한 그의 종교적 태도를 높이 샀다. 그리고 시간이 지나면서 그는 “아버지의 죄” 때문에 고통을 당한 무죄한 사람으로 여겨졌고, 그래서 헨리 6세는 사람들의 상상 속에서 “죄를 짓기보다 죄를 당한” 사람이 되었다."
+    },
+    {
+     "no": 23,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is correct according to the passage?",
+     "passage": "In life, Henry VI of England lurched from one disaster to the next. Yet, in death, his countrymen [u]venerated[/u] the Plantagenet king — whose inability to provide good government ignited the War of the Roses — as a saint-like figure worthy of religious veneration. How did this happen? Everybody knows that Geoffrey Chaucer’s pilgrims were on the way to St. Thomas Becket’s shrine at Canterbury. Fewer realize that one-hundred years later far more pilgrims were going to Windsor than Canterbury, to the Shrine of Henry VI, whom the seekers credited with working miracles.\n\nYet, politically, Henry VI’s reign had been an unmitigated disaster. Besides lacking the qualities essential for a Medieval monarch, such as strength and fortitude, he was also perpetually “over-subjected and over-wived.” Furthermore, Henry inherited an unwinnable war in France and presided over the “Great Slump” which saw the standard of living throughout England fall precipitously. In time, due to the combined pressure of all these factors, law and order started breaking down in England.\n\nHowever, not long after Henry’s death, people — both poor and rich — were regarding the dead king as a saint, and by 1473 prayers were being said and candles lit before his statue. The reason for this, despite the fact that there was no evidence that the king was so revered in his lifetime, scholars speculate, is due to his generosity and forgiving nature. Also, there was the manner of his death, for Henry was put on trial for a crime he did not commit, was branded a thief of the treasury, and was executed an innocent man.\n\nUltimately, when people looked back on Henry VI’s reign, they appreciated his approach to religion, which emphasized obedience and humility. And, in time, he was considered to be an innocent made to suffer for the “sins of the father,” which made Henry VI, in the public’s imagination, a man “more sinned against, than sinning.”",
+     "options": [
+      "Henry VI was the most notorious Plantagenet king.",
+      "Henry VI helped put a stop to the War of the Roses.",
+      "Henry VI regularly made pilgrimages to Canterbury.",
+      "Henry VI was credited with reviving the English economy.",
+      "Henry VI was known as being generous and forgiving."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Henry VI was known as being generous and forgiving.** — 학자들은 그의 관대하고 용서하는 성품 때문에 성인이 되었다고 짐작한다고 했다.",
+     "why": [
+      "① Henry VI was the most notorious Plantagenet king. — ‘가장 악명 높은’이라는 말은 지문에 없다.",
+      "② Henry VI helped put a stop to the War of the Roses. — 오히려 그의 무능이 장미 전쟁을 일으켰다고 했다.",
+      "③ Henry VI regularly made pilgrimages to Canterbury. — 순례자들이 헨리 6세의 성지로 간 것이지, 헨리가 순례를 간 것이 아니다.",
+      "④ Henry VI was credited with reviving the English economy. — 헨리는 ‘대침체’를 겪었지 경제를 살린 것이 아니다."
+     ],
+     "trap": "‘학자들은 ~라고 짐작한다’는 문장이 단서이다. 관대하고 용서하는 성품이 이유였다.",
+     "trans": "살아 있을 때 헨리 6세는 한 재난에서 다음 재난으로 비틀거렸다. 그런데 죽은 뒤에 백성들은 장미 전쟁을 일으킨, 좋은 정치를 하지 못했던 플랜태저넷 왕을 성인 같은 모습으로 숭배했는데, 종교적으로 숭배할 만한 인물로 여겼다. 어떻게 이런 일이 일어났을까? 누구나 제프리 초서의 순례자들이 캔터베리의 성 토머스 베켓의 성지로 가고 있었다는 것을 안다. 100년 뒤에는 캔터베리보다 윈저로 가는 순례자가 훨씬 더 많았고, 그들은 기적을 일으킨다고 순례자들이 믿었던 헨리 6세의 성지로 갔다. 그런데 정치적으로 헨리 6세의 통치는 그야말로 재앙이었다. 힘과 용기 같은 중세 군주에게 꼭 필요한 자질이 부족했던 데다, 그는 늘 “지나치게 복종하고 지나치게 아내에게 휘둘리는” 사람이었다. 게다가 헨리는 프랑스에서 이길 수 없는 전쟁을 물려받았고, 영국 전역의 생활 수준이 급격히 떨어진 “대침체”를 겪었다. 시간이 지나면서 이런 요인들이 모두 겹쳐 영국에서는 법과 질서가 무너지기 시작했다. 그러나 헨리가 죽은 지 얼마 되지 않아 가난한 사람도 부유한 사람도 죽은 왕을 성인으로 여기기 시작했고, 1473년에는 그의 동상 앞에서 기도가 드려지고 촛불이 켜졌다. 그 이유가 무엇인지, 학자들은 그가 살아 있을 때 그렇게 숭배받았다는 증거가 없는데도 그의 관대하고 용서하는 성품 때문이라고 짐작한다. 또 그의 죽음 방식도 있었다. 헨리는 저지르지 않은 죄로 재판을 받고, 국고의 도둑이라는 낙인이 찍혀, 무죄인 채로 처형당했다. 결국 사람들이 헨리 6세의 통치를 돌아보았을 때, 그들은 복종과 겸손을 강조한 그의 종교적 태도를 높이 샀다. 그리고 시간이 지나면서 그는 “아버지의 죄” 때문에 고통을 당한 무죄한 사람으로 여겨졌고, 그래서 헨리 6세는 사람들의 상상 속에서 “죄를 짓기보다 죄를 당한” 사람이 되었다."
+    }
+   ]
+  },
+  {
+   "label": "24번 순서 배열",
+   "kind": "reorder",
+   "kind_label": "순서 배열",
+   "part": "논리",
+   "points": 4,
+   "instr": "Reorder the following sentences in the best way to form a coherent passage.",
+   "items": [
+    {
+     "no": 24,
+     "points": 4,
+     "type": "reorder",
+     "part": "논리",
+     "text": null,
+     "stem": "Reorder the following sentences in the best way to form a coherent passage.",
+     "passage": "Ⓐ In like manner, another novelist, Graham Greene, in The Power and the Glory — a novel about a disgraced priest’s struggle with religious faith — refers to his protagonist solely as “the whiskey priest.”\nⒷ A technique writers use to abstract a story and prevent it from being rooted in or identified with a particular point in time is to refrain from giving its protagonists proper names.\nⒸ In this way, by featuring nameless characters, stories like these are able to transcend specificity and become more fable-like and timeless.\nⒹ In doing so, such writers imbue their story with a greater sense of universal significance.\nⒺ For example, in his short story “The Penal Colony” Franz Kafka refers to characters in a prison camp not by name but according to the function they perform, such as “the condemned” or “the officer.”",
+     "options": [
+      "Ⓑ, Ⓓ, Ⓐ, Ⓒ, Ⓔ",
+      "Ⓓ, Ⓐ, Ⓑ, Ⓒ, Ⓔ",
+      "Ⓑ, Ⓔ, Ⓐ, Ⓒ, Ⓓ",
+      "Ⓒ, Ⓔ, Ⓑ, Ⓐ, Ⓓ",
+      "Ⓑ, Ⓓ, Ⓔ, Ⓐ, Ⓒ"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Ⓑ, Ⓔ, Ⓐ, Ⓒ, Ⓓ** — Ⓑ가 기법을 먼저 말하고, Ⓔ가 카프카의 예를 들고, Ⓐ가 그린의 예를 들고, Ⓒ가 ‘이런 식으로’라는 말로 묶고, Ⓓ가 ‘그렇게 해서’라는 말로 끝맺는다.",
+     "why": [
+      "① Ⓑ, Ⓓ, Ⓐ, Ⓒ, Ⓔ — Ⓓ의 ‘In doing so(그렇게 해서)’는 Ⓒ 뒤에 와야 하는데 Ⓑ 바로 뒤에 왔다.",
+      "② Ⓓ, Ⓐ, Ⓑ, Ⓒ, Ⓔ — Ⓓ가 맨 앞에 올 수 없다. ‘그렇게 해서’라는 말은 앞에 말이 있어야 한다.",
+      "④ Ⓒ, Ⓔ, Ⓑ, Ⓐ, Ⓓ — Ⓒ의 ‘In this way(이런 식으로)’는 앞의 예를 받은 말이라 맨 앞에 올 수 없다.",
+      "⑤ Ⓑ, Ⓓ, Ⓔ, Ⓐ, Ⓒ — Ⓓ가 Ⓔ보다 앞에 왔다. ‘그렇게 해서’라는 말은 Ⓒ의 ‘이런 식으로’ 뒤에 와야 한다."
+     ],
+     "trap": "‘In like manner(마찬가지로)’와 ‘In this way(이런 식으로)’, ‘In doing so(그렇게 해서)’ 같은 연결 말이 순서를 알려 준다. Ⓔ의 ‘예를 들어’가 Ⓑ 바로 뒤에 오는 것이 자연스럽다.",
+     "trans": "Ⓑ 작가들이 이야기를 추상적으로 만들고, 특정한 시점에 뿌리내리거나 특정한 시점과 동일시되지 않게 하는 기법 하나는 주인공들에게 고유명사를 붙이지 않는 것이다. Ⓔ 예를 들어, 단편 “유형지에서”에서 프란츠 카프카는 감옥 수용소의 인물들을 이름으로 부르지 않고 그들이 맡은 역할에 따라 “선고받은 자”나 “장교”라고 부른다. Ⓐ 마찬가지로, 또 다른 소설가 그레이엄 그린은 『권력과 영광』에서, 즉 신앙과 씨름하는 타락한 사제의 이야기를 다룬 소설에서 주인공을 오직 “위스키 신부”라고만 부른다. Ⓒ 이런 식으로, 이름 없는 인물을 내세워서 이런 이야기들은 구체성을 넘어서서 우화처럼 되고 시간을 초월하게 된다. Ⓓ 그렇게 해서, 그런 작가들은 자신의 이야기에 더 큰 보편적 의미를 불어넣는다."
+    }
+   ]
+  },
+  {
+   "label": "[25-27] 독해 · 소련 (25~27번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 25,
+     "points": 4,
+     "type": "synonym",
+     "part": "어휘",
+     "text": null,
+     "stem": "Which word is the best synonym for the underlined [u]denounced[/u]?",
+     "passage": "At the end of December 1922, the Union of Soviet Socialist Republics (USSR) was born. A little more than five years after the end of the Russian Revolution that brought the Tsarist Empire to an end, a multi-ethnic nation-state that promised a socialist future and the protection of national identity was established out of the chaos of civil war. Vladimir Lenin, the creator and first leader of the Soviet Union, had [u]denounced[/u] Tsarist Russia for holding Russians and non-Russians in a “prison of nations.” His new Soviet Union would unite the exploited masses of the old Tsarist lands in a country that was “national in form, socialist in content.” The economic and political systems were to follow a socialist line of development in the pursuit of leading the people to communism, but the culture and traditions of the individual Soviet republics would be allowed to continue. The Russification of the Tsarist era was over, as was the Russian chauvinism that Lenin despised.\n\nHowever, as was so often the case in Soviet history, the reality of this new way of life didn’t live up to the promises made by the Party bosses in Moscow. What emerged was a huge nation that forced millions of people into a federation initially made up of Russia, Ukraine, Byelorussia, and the Transcaucasian republics of Armenia, Azerbaijan, and Georgia. Over the next two decades, the USSR became the worlds largest country (building on what was already the worlds largest country, Russia) as new republics were added from the lands that surrounded Russia and that had made up the old Tsarist empire. These included the Baltic States, which were incorporated against their will as part of the Nazi-Soviet pact signed in August 1939. By the end of the 1940s, the Soviet Union was one of two nuclear superpowers, and it remained in a cold war with the other superpower — the United States — until Mikhail Gorbachev oversaw the breakup and collapse of the Soviet Union in December 1991.",
+     "options": [
+      "demoted",
+      "expunged",
+      "outmoded",
+      "sundered",
+      "rebuked"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**rebuked** — denounce는 ‘공개적으로 비난하다, 규탄하다’는 뜻이다. rebuke도 ‘비난하다, 꾸짖다’는 뜻이다.",
+     "why": [
+      "① demoted — ‘강등시키다, 지위를 낮추다’라는 뜻이다.",
+      "② expunged — ‘지우다, 삭제하다’라는 뜻이다.",
+      "③ outmoded — ‘구식의, 시대에 뒤진’이라는 뜻이다.",
+      "④ sundered — ‘갈라놓다, 찢다’라는 뜻이다."
+     ],
+     "trap": "레닌이 차르 러시아를 ‘민족들의 감옥’이라고 ‘규탄했다’는 말이 되어야 한다.",
+     "trans": "1922년 12월 말, 소비에트 사회주의 공화국 연방(소련)이 태어났다. 차르 제국을 끝낸 러시아 혁명이 끝난 지 5년 남짓 지나서, 사회주의 미래와 민족 정체성의 보호를 약속하는 다민족 국가가 내전의 혼란 속에서 세워졌다. 소련의 창시자이자 초대 지도자인 블라디미르 레닌은 차르 러시아가 러시아인과 비러시아인을 “민족들의 감옥”에 가두었다고 규탄했었다. 그의 새로운 소련은 착취당하던 옛 차르 땅의 대중을 “형식은 민족적이고, 내용은 사회주의적인” 나라로 묶을 것이었다. 경제와 정치 체제는 사람들을 공산주의로 이끄는 사회주의 노선을 따를 것이었지만, 각 소련 공화국의 문화와 전통은 계속 이어지도록 할 것이었다. 차르 시대의 러시아화는 끝났고, 레닌이 싫어했던 러시아 쇼비니즘도 끝났다. 하지만 소련 역사에서 흔히 그랬듯이, 이 새로운 삶의 현실은 모스크바의 당 간부들이 한 약속에 미치지 못했다. 나타난 것은 수백만 명을 억지로 거대한 연방에 묶은 나라이었다. 처음에는 러시아, 우크라이나, 벨로루시, 그리고 아르메니아, 아제르바이잔, 조지아의 자카프카스 공화국들로 이루어졌다. 그 뒤 20년 동안 소련은 세계에서 가장 큰 나라가 되었다. 이미 세계에서 가장 큰 나라였던 러시아를 바탕으로, 러시아를 둘러싸고 옛 차르 제국을 이루었던 땅들에서 새로운 공화국들이 더해지면서 말이다. 여기에는 1939년 8월에 체결된 나치-소련 조약의 일부로 자기 뜻에 반해 편입된 발트 3국도 포함되었다. 1940년대 말까지 소련은 두 핵 강대국 중 하나였고, 미하일 고르바초프가 1991년 12월에 소련의 해체와 붕괴를 지켜보기까지 다른 강대국인 미국과 냉전을 이어갔다."
+    },
+    {
+     "no": 26,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is correct according to the passage?",
+     "passage": "At the end of December 1922, the Union of Soviet Socialist Republics (USSR) was born. A little more than five years after the end of the Russian Revolution that brought the Tsarist Empire to an end, a multi-ethnic nation-state that promised a socialist future and the protection of national identity was established out of the chaos of civil war. Vladimir Lenin, the creator and first leader of the Soviet Union, had [u]denounced[/u] Tsarist Russia for holding Russians and non-Russians in a “prison of nations.” His new Soviet Union would unite the exploited masses of the old Tsarist lands in a country that was “national in form, socialist in content.” The economic and political systems were to follow a socialist line of development in the pursuit of leading the people to communism, but the culture and traditions of the individual Soviet republics would be allowed to continue. The Russification of the Tsarist era was over, as was the Russian chauvinism that Lenin despised.\n\nHowever, as was so often the case in Soviet history, the reality of this new way of life didn’t live up to the promises made by the Party bosses in Moscow. What emerged was a huge nation that forced millions of people into a federation initially made up of Russia, Ukraine, Byelorussia, and the Transcaucasian republics of Armenia, Azerbaijan, and Georgia. Over the next two decades, the USSR became the worlds largest country (building on what was already the worlds largest country, Russia) as new republics were added from the lands that surrounded Russia and that had made up the old Tsarist empire. These included the Baltic States, which were incorporated against their will as part of the Nazi-Soviet pact signed in August 1939. By the end of the 1940s, the Soviet Union was one of two nuclear superpowers, and it remained in a cold war with the other superpower — the United States — until Mikhail Gorbachev oversaw the breakup and collapse of the Soviet Union in December 1991.",
+     "options": [
+      "Russia’s communist empire was brought down by a revolution in 1922.",
+      "Vladimir Lenin warned that the Soviet Union would become a ‘prison of nations.’",
+      "The early USSR promised that Soviet republics could keep their national identity.",
+      "The Baltic states joined the USSR in order to be protected from Nazi aggression.",
+      "Vladimir Lenin blamed the Tsar for the ultimate downfall of the USSR."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**The early USSR promised that Soviet republics could keep their national identity.** — 초기 소련은 사회주의 미래와 민족 정체성의 보호를 약속했다고 했다.",
+     "why": [
+      "① Russia’s communist empire was brought down by a revolution in 1922. — 1922년은 소련이 태어난 해이지, 혁명으로 무너진 해가 아니다.",
+      "② Vladimir Lenin warned that the Soviet Union would become a ‘prison of nations.’ — ‘민족들의 감옥’은 차르 러시아를 가리키는 말이지 소련이 될 거라는 경고가 아니다.",
+      "④ The Baltic states joined the USSR in order to be protected from Nazi aggression. — 발트 3국은 자기 뜻에 반해 편입되었다고 했다.",
+      "⑤ Vladimir Lenin blamed the Tsar for the ultimate downfall of the USSR. — 레닌이 차르를 탓했다는 말은 지문에 없다."
+     ],
+     "trap": "‘약속했다’는 말이 나오는 첫 단락이 단서이다. 소련은 민족 정체성을 지켜 주겠다고 약속했다.",
+     "trans": "1922년 12월 말, 소비에트 사회주의 공화국 연방(소련)이 태어났다. 차르 제국을 끝낸 러시아 혁명이 끝난 지 5년 남짓 지나서, 사회주의 미래와 민족 정체성의 보호를 약속하는 다민족 국가가 내전의 혼란 속에서 세워졌다. 소련의 창시자이자 초대 지도자인 블라디미르 레닌은 차르 러시아가 러시아인과 비러시아인을 “민족들의 감옥”에 가두었다고 규탄했었다. 그의 새로운 소련은 착취당하던 옛 차르 땅의 대중을 “형식은 민족적이고, 내용은 사회주의적인” 나라로 묶을 것이었다. 경제와 정치 체제는 사람들을 공산주의로 이끄는 사회주의 노선을 따를 것이었지만, 각 소련 공화국의 문화와 전통은 계속 이어지도록 할 것이었다. 차르 시대의 러시아화는 끝났고, 레닌이 싫어했던 러시아 쇼비니즘도 끝났다. 하지만 소련 역사에서 흔히 그랬듯이, 이 새로운 삶의 현실은 모스크바의 당 간부들이 한 약속에 미치지 못했다. 나타난 것은 수백만 명을 억지로 거대한 연방에 묶은 나라이었다. 처음에는 러시아, 우크라이나, 벨로루시, 그리고 아르메니아, 아제르바이잔, 조지아의 자카프카스 공화국들로 이루어졌다. 그 뒤 20년 동안 소련은 세계에서 가장 큰 나라가 되었다. 이미 세계에서 가장 큰 나라였던 러시아를 바탕으로, 러시아를 둘러싸고 옛 차르 제국을 이루었던 땅들에서 새로운 공화국들이 더해지면서 말이다. 여기에는 1939년 8월에 체결된 나치-소련 조약의 일부로 자기 뜻에 반해 편입된 발트 3국도 포함되었다. 1940년대 말까지 소련은 두 핵 강대국 중 하나였고, 미하일 고르바초프가 1991년 12월에 소련의 해체와 붕괴를 지켜보기까지 다른 강대국인 미국과 냉전을 이어갔다."
+    },
+    {
+     "no": 27,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which statement best summarizes the article?",
+     "passage": "At the end of December 1922, the Union of Soviet Socialist Republics (USSR) was born. A little more than five years after the end of the Russian Revolution that brought the Tsarist Empire to an end, a multi-ethnic nation-state that promised a socialist future and the protection of national identity was established out of the chaos of civil war. Vladimir Lenin, the creator and first leader of the Soviet Union, had [u]denounced[/u] Tsarist Russia for holding Russians and non-Russians in a “prison of nations.” His new Soviet Union would unite the exploited masses of the old Tsarist lands in a country that was “national in form, socialist in content.” The economic and political systems were to follow a socialist line of development in the pursuit of leading the people to communism, but the culture and traditions of the individual Soviet republics would be allowed to continue. The Russification of the Tsarist era was over, as was the Russian chauvinism that Lenin despised.\n\nHowever, as was so often the case in Soviet history, the reality of this new way of life didn’t live up to the promises made by the Party bosses in Moscow. What emerged was a huge nation that forced millions of people into a federation initially made up of Russia, Ukraine, Byelorussia, and the Transcaucasian republics of Armenia, Azerbaijan, and Georgia. Over the next two decades, the USSR became the worlds largest country (building on what was already the worlds largest country, Russia) as new republics were added from the lands that surrounded Russia and that had made up the old Tsarist empire. These included the Baltic States, which were incorporated against their will as part of the Nazi-Soviet pact signed in August 1939. By the end of the 1940s, the Soviet Union was one of two nuclear superpowers, and it remained in a cold war with the other superpower — the United States — until Mikhail Gorbachev oversaw the breakup and collapse of the Soviet Union in December 1991.",
+     "options": [
+      "The USSR lost its way when it embraced national socialism.",
+      "The USSR began with great idealism but soon betrayed it.",
+      "The USSR was conceived as and remained a “prison nation.”",
+      "The USSR was reluctant to incorporate the Baltic States.",
+      "The USSR was the fullest expression of the Russian identity."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**The USSR began with great idealism but soon betrayed it.** — 소련은 큰 이상으로 시작했지만, 현실은 약속을 지키지 못했다고 했다.",
+     "why": [
+      "① The USSR lost its way when it embraced national socialism. — 소련이 ‘국가 사회주의’를 받아들였다는 말은 지문에 없다.",
+      "③ The USSR was conceived as and remained a “prison nation.” — ‘민족들의 감옥’은 차르 러시아를 가리키는 말이지 소련이 아니다.",
+      "④ The USSR was reluctant to incorporate the Baltic States. — 소련은 발트 3국을 억지로 편입했지, 꺼렸다는 말이 아니다.",
+      "⑤ The USSR was the fullest expression of the Russian identity. — 소련이 러시아 정체성을 가장 잘 보여 줬다는 말은 지문에 없다."
+     ],
+     "trap": "글의 흐름이 ‘큰 약속으로 시작 → 현실은 약속과 달랐다’는 이야기이다. 첫 단락과 두 번째 단락을 함께 봐야 한다.",
+     "trans": "1922년 12월 말, 소비에트 사회주의 공화국 연방(소련)이 태어났다. 차르 제국을 끝낸 러시아 혁명이 끝난 지 5년 남짓 지나서, 사회주의 미래와 민족 정체성의 보호를 약속하는 다민족 국가가 내전의 혼란 속에서 세워졌다. 소련의 창시자이자 초대 지도자인 블라디미르 레닌은 차르 러시아가 러시아인과 비러시아인을 “민족들의 감옥”에 가두었다고 규탄했었다. 그의 새로운 소련은 착취당하던 옛 차르 땅의 대중을 “형식은 민족적이고, 내용은 사회주의적인” 나라로 묶을 것이었다. 경제와 정치 체제는 사람들을 공산주의로 이끄는 사회주의 노선을 따를 것이었지만, 각 소련 공화국의 문화와 전통은 계속 이어지도록 할 것이었다. 차르 시대의 러시아화는 끝났고, 레닌이 싫어했던 러시아 쇼비니즘도 끝났다. 하지만 소련 역사에서 흔히 그랬듯이, 이 새로운 삶의 현실은 모스크바의 당 간부들이 한 약속에 미치지 못했다. 나타난 것은 수백만 명을 억지로 거대한 연방에 묶은 나라이었다. 처음에는 러시아, 우크라이나, 벨로루시, 그리고 아르메니아, 아제르바이잔, 조지아의 자카프카스 공화국들로 이루어졌다. 그 뒤 20년 동안 소련은 세계에서 가장 큰 나라가 되었다. 이미 세계에서 가장 큰 나라였던 러시아를 바탕으로, 러시아를 둘러싸고 옛 차르 제국을 이루었던 땅들에서 새로운 공화국들이 더해지면서 말이다. 여기에는 1939년 8월에 체결된 나치-소련 조약의 일부로 자기 뜻에 반해 편입된 발트 3국도 포함되었다. 1940년대 말까지 소련은 두 핵 강대국 중 하나였고, 미하일 고르바초프가 1991년 12월에 소련의 해체와 붕괴를 지켜보기까지 다른 강대국인 미국과 냉전을 이어갔다."
+    }
+   ]
+  },
+  {
+   "label": "[28-30] 독해 · 신사 (28~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 28,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which person could be a gentleman due to his profession?",
+     "passage": "The concept of the nineteenth-century Gentleman is a complex one, though it is one which is, as one recent critic has noted, “the necessary link in any analysis of mid-Victorian ways of thinking and behaving.” The Victorians themselves were not certain what a gentleman was, of what his essential characteristics were, or of how long it took to become one. Why, then, were so many of them so anxious to be recognized as one?\n\nMembers of the British aristocracy were gentlemen by right of birth (although it was also emphasized, paradoxically enough, that birth alone could not make a man a gentleman), while the new industrial and mercantile elites, in the face of opposition from the aristocracy, inevitably attempted to have themselves designated as gentlemen as a natural consequence of their growing wealth and influence. Other Victorians — clergy belonging to the Church of England, army officers, members of Parliament — were recognized as gentlemen by virtue of their occupations, while members of numerous other eminently respectable professions — engineers, for example — were not.\n\nThe concept of the gentleman was not merely a social or class designation. There was also a moral component inherent in the concept which made it a difficult and ambiguous thing for the Victorians themselves to attempt to define, though there were innumerable attempts, many of them predicated upon the revival in the nineteenth century of a chivalric moral code derived from the feudal past. Sir Walter Scott defined this concept of the gentleman repeatedly in his enormously influential Waverley Novels, and the code of the gentleman - and abuses of it — appear repeatedly in Victorian fiction.\n\nEventually, the Victorians settled on a compromise: by the latter part of the century, it was almost universally accepted that the recipient of a traditional liberal education based largely on Latin at one of the elite public schools Eton, Harrow, Rugby, and so on - would be recognized as a gentleman, no matter what his origins had been.",
+     "options": [
+      "a clergyman",
+      "a novelist",
+      "a celebrity",
+      "a sailor",
+      "an engineer"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**a clergyman** — 영국 국교회 성직자는 직업 덕분에 신사로 인정받았다고 했다.",
+     "why": [
+      "② a novelist — 소설가가 직업 덕분에 신사가 된다는 말은 지문에 없다.",
+      "③ a celebrity — 유명인이 신사가 된다는 말은 지문에 없다.",
+      "④ a sailor — 선원이 신사가 된다는 말은 지문에 없다.",
+      "⑤ an engineer — 기술자는 오히려 신사로 인정받지 못했다고 했다."
+     ],
+     "trap": "‘직업 덕분에 신사로 인정받았다’는 사람들의 목록이 단서이다. 성직자, 육군 장교, 국회의원이 나온다.",
+     "trans": "19세기 신사라는 개념은 복잡한 것이다. 한 최근 비평가가 말했듯이, 이 개념은 “빅토리아 시대 중기의 사고방식과 행동 방식을 분석할 때 꼭 필요한 연결 고리”이다. 빅토리아 시대 사람들은 스스로 신사가 무엇인지, 신사의 본질적인 특성이 무엇인지, 신사가 되려면 얼마나 걸리는지조차 확신하지 못했다. 그런데 왜 그토록 많은 사람들이 신사로 인정받고 싶어 안달이었을까? 영국 귀족들은 태어날 때부터 신사였다. 비록 태어나는 것만으로는 신사가 될 수 없다는 점도 역설적이게도 강조되었지만, 새로운 산업과 상업 엘리트들은 귀족들의 반대에도 불구하고, 커지는 부와 영향력의 자연스러운 결과로 자신들이 신사로 지정되도록 애썼다. 다른 빅토리아 시대 사람들, 즉 영국 국교회의 성직자, 육군 장교, 국회의원들은 직업 덕분에 신사로 인정받았지만, 그 밖에 존경받는 직업에 종사하는 많은 사람들, 예를 들어 기술자들은 신사로 인정받지 못했다. 신사라는 개념은 단순한 사회적 지위나 계급 표시가 아니었다. 그 개념에는 도덕적인 부분도 들어 있었고, 그래서 빅토리아 시대 사람들 스스로 정의하기 어렵고 모호한 것이었다. 정의하려는 시도는 셀 수 없이 많았고, 그 중 많은 시도는 19세기에 봉건 시대에서 이어진 기사도적 도덕 규범이 부활한 데 바탕을 두었다. 월터 스콧 경은 그의 엄청난 영향력을 가진 웨이벌리 소설들에서 이 신사 개념을 거듭 정의했고, 신사의 규범과 그 규범의 남용은 빅토리아 시대 소설에 거듭 등장한다. 결국 빅토리아 시대 사람들은 타협점에 이르렀다. 세기 후반에는 이튼, 해로, 럭비 같은 명문 공립학교에서 라틴어를 중심으로 한 전통적인 교양 교육을 받은 사람은 출신이 어떻든 신사로 인정받는다는 것이 거의 보편적으로 받아들여졌다."
+    },
+    {
+     "no": 29,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is correct about the designation of “gentleman” according to the passage?",
+     "passage": "The concept of the nineteenth-century Gentleman is a complex one, though it is one which is, as one recent critic has noted, “the necessary link in any analysis of mid-Victorian ways of thinking and behaving.” The Victorians themselves were not certain what a gentleman was, of what his essential characteristics were, or of how long it took to become one. Why, then, were so many of them so anxious to be recognized as one?\n\nMembers of the British aristocracy were gentlemen by right of birth (although it was also emphasized, paradoxically enough, that birth alone could not make a man a gentleman), while the new industrial and mercantile elites, in the face of opposition from the aristocracy, inevitably attempted to have themselves designated as gentlemen as a natural consequence of their growing wealth and influence. Other Victorians — clergy belonging to the Church of England, army officers, members of Parliament — were recognized as gentlemen by virtue of their occupations, while members of numerous other eminently respectable professions — engineers, for example — were not.\n\nThe concept of the gentleman was not merely a social or class designation. There was also a moral component inherent in the concept which made it a difficult and ambiguous thing for the Victorians themselves to attempt to define, though there were innumerable attempts, many of them predicated upon the revival in the nineteenth century of a chivalric moral code derived from the feudal past. Sir Walter Scott defined this concept of the gentleman repeatedly in his enormously influential Waverley Novels, and the code of the gentleman - and abuses of it — appear repeatedly in Victorian fiction.\n\nEventually, the Victorians settled on a compromise: by the latter part of the century, it was almost universally accepted that the recipient of a traditional liberal education based largely on Latin at one of the elite public schools Eton, Harrow, Rugby, and so on - would be recognized as a gentleman, no matter what his origins had been.",
+     "options": [
+      "It was a title that can only be gotten at birth.",
+      "It morphed into a compromised social convention.",
+      "It was exclusive to industrialists and merchants.",
+      "It was probably invented by Walter Scott.",
+      "It was condemned by the Church of England."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**It morphed into a compromised social convention.** — 결국 빅토리아 시대 사람들은 타협점에 이르러, 명문 공립학교 교육을 받은 사람을 신사로 인정하게 되었다고 했다.",
+     "why": [
+      "① It was a title that can only be gotten at birth. — 태어나는 것만으로는 신사가 될 수 없다고 했다.",
+      "③ It was exclusive to industrialists and merchants. — 산업가와 상인들만의 것이 아니라, 귀족과 성직자, 장교 등도 신사였다.",
+      "④ It was probably invented by Walter Scott. — 스콧은 신사 개념을 정의한 것이지, 만들어 낸 것이 아니다.",
+      "⑤ It was condemned by the Church of England. — 영국 국교회가 신사 개념을 비난했다는 말은 지문에 없다."
+     ],
+     "trap": "마지막 단락이 단서이다. ‘결국 빅토리아 시대 사람들은 타협점에 이르렀다’는 말이 핵심이다.",
+     "trans": "19세기 신사라는 개념은 복잡한 것이다. 한 최근 비평가가 말했듯이, 이 개념은 “빅토리아 시대 중기의 사고방식과 행동 방식을 분석할 때 꼭 필요한 연결 고리”이다. 빅토리아 시대 사람들은 스스로 신사가 무엇인지, 신사의 본질적인 특성이 무엇인지, 신사가 되려면 얼마나 걸리는지조차 확신하지 못했다. 그런데 왜 그토록 많은 사람들이 신사로 인정받고 싶어 안달이었을까? 영국 귀족들은 태어날 때부터 신사였다. 비록 태어나는 것만으로는 신사가 될 수 없다는 점도 역설적이게도 강조되었지만, 새로운 산업과 상업 엘리트들은 귀족들의 반대에도 불구하고, 커지는 부와 영향력의 자연스러운 결과로 자신들이 신사로 지정되도록 애썼다. 다른 빅토리아 시대 사람들, 즉 영국 국교회의 성직자, 육군 장교, 국회의원들은 직업 덕분에 신사로 인정받았지만, 그 밖에 존경받는 직업에 종사하는 많은 사람들, 예를 들어 기술자들은 신사로 인정받지 못했다. 신사라는 개념은 단순한 사회적 지위나 계급 표시가 아니었다. 그 개념에는 도덕적인 부분도 들어 있었고, 그래서 빅토리아 시대 사람들 스스로 정의하기 어렵고 모호한 것이었다. 정의하려는 시도는 셀 수 없이 많았고, 그 중 많은 시도는 19세기에 봉건 시대에서 이어진 기사도적 도덕 규범이 부활한 데 바탕을 두었다. 월터 스콧 경은 그의 엄청난 영향력을 가진 웨이벌리 소설들에서 이 신사 개념을 거듭 정의했고, 신사의 규범과 그 규범의 남용은 빅토리아 시대 소설에 거듭 등장한다. 결국 빅토리아 시대 사람들은 타협점에 이르렀다. 세기 후반에는 이튼, 해로, 럭비 같은 명문 공립학교에서 라틴어를 중심으로 한 전통적인 교양 교육을 받은 사람은 출신이 어떻든 신사로 인정받는다는 것이 거의 보편적으로 받아들여졌다."
+    },
+    {
+     "no": 30,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most consistent with the passage?",
+     "passage": "The concept of the nineteenth-century Gentleman is a complex one, though it is one which is, as one recent critic has noted, “the necessary link in any analysis of mid-Victorian ways of thinking and behaving.” The Victorians themselves were not certain what a gentleman was, of what his essential characteristics were, or of how long it took to become one. Why, then, were so many of them so anxious to be recognized as one?\n\nMembers of the British aristocracy were gentlemen by right of birth (although it was also emphasized, paradoxically enough, that birth alone could not make a man a gentleman), while the new industrial and mercantile elites, in the face of opposition from the aristocracy, inevitably attempted to have themselves designated as gentlemen as a natural consequence of their growing wealth and influence. Other Victorians — clergy belonging to the Church of England, army officers, members of Parliament — were recognized as gentlemen by virtue of their occupations, while members of numerous other eminently respectable professions — engineers, for example — were not.\n\nThe concept of the gentleman was not merely a social or class designation. There was also a moral component inherent in the concept which made it a difficult and ambiguous thing for the Victorians themselves to attempt to define, though there were innumerable attempts, many of them predicated upon the revival in the nineteenth century of a chivalric moral code derived from the feudal past. Sir Walter Scott defined this concept of the gentleman repeatedly in his enormously influential Waverley Novels, and the code of the gentleman - and abuses of it — appear repeatedly in Victorian fiction.\n\nEventually, the Victorians settled on a compromise: by the latter part of the century, it was almost universally accepted that the recipient of a traditional liberal education based largely on Latin at one of the elite public schools Eton, Harrow, Rugby, and so on - would be recognized as a gentleman, no matter what his origins had been.",
+     "options": [
+      "The era was a time of great liberalism and immortality.",
+      "The Church of England was declining in influence.",
+      "Writers and artists were critical of the aristocracy.",
+      "Class designation was an important part of Victorian life.",
+      "The era was nostalgic for a past that never really existed."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Class designation was an important part of Victorian life.** — 신사로 인정받는 일이 그토록 중요했던 시대라는 것이 글 전체의 내용이다.",
+     "why": [
+      "① The era was a time of great liberalism and immortality. — ‘위대한 자유주의와 불멸의 시대’라는 말은 지문에 없다.",
+      "② The Church of England was declining in influence. — 영국 국교회의 영향력이 줄었다는 말은 지문에 없다.",
+      "③ Writers and artists were critical of the aristocracy. — 작가와 예술가들이 귀족을 비판했다는 말은 지문에 없다.",
+      "⑤ The era was nostalgic for a past that never really existed. — 실재하지 않은 과거를 그리워했다는 말은 지문에 없다."
+     ],
+     "trap": "글 전체가 ‘신사라는 칭호를 받으려는’ 사람들의 이야기로 이루어져 있다. 계급 표시가 빅토리아 시대 삶에서 중요했다는 말이 글과 가장 잘 맞는다.",
+     "trans": "19세기 신사라는 개념은 복잡한 것이다. 한 최근 비평가가 말했듯이, 이 개념은 “빅토리아 시대 중기의 사고방식과 행동 방식을 분석할 때 꼭 필요한 연결 고리”이다. 빅토리아 시대 사람들은 스스로 신사가 무엇인지, 신사의 본질적인 특성이 무엇인지, 신사가 되려면 얼마나 걸리는지조차 확신하지 못했다. 그런데 왜 그토록 많은 사람들이 신사로 인정받고 싶어 안달이었을까? 영국 귀족들은 태어날 때부터 신사였다. 비록 태어나는 것만으로는 신사가 될 수 없다는 점도 역설적이게도 강조되었지만, 새로운 산업과 상업 엘리트들은 귀족들의 반대에도 불구하고, 커지는 부와 영향력의 자연스러운 결과로 자신들이 신사로 지정되도록 애썼다. 다른 빅토리아 시대 사람들, 즉 영국 국교회의 성직자, 육군 장교, 국회의원들은 직업 덕분에 신사로 인정받았지만, 그 밖에 존경받는 직업에 종사하는 많은 사람들, 예를 들어 기술자들은 신사로 인정받지 못했다. 신사라는 개념은 단순한 사회적 지위나 계급 표시가 아니었다. 그 개념에는 도덕적인 부분도 들어 있었고, 그래서 빅토리아 시대 사람들 스스로 정의하기 어렵고 모호한 것이었다. 정의하려는 시도는 셀 수 없이 많았고, 그 중 많은 시도는 19세기에 봉건 시대에서 이어진 기사도적 도덕 규범이 부활한 데 바탕을 두었다. 월터 스콧 경은 그의 엄청난 영향력을 가진 웨이벌리 소설들에서 이 신사 개념을 거듭 정의했고, 신사의 규범과 그 규범의 남용은 빅토리아 시대 소설에 거듭 등장한다. 결국 빅토리아 시대 사람들은 타협점에 이르렀다. 세기 후반에는 이튼, 해로, 럭비 같은 명문 공립학교에서 라틴어를 중심으로 한 전통적인 교양 교육을 받은 사람은 출신이 어떻든 신사로 인정받는다는 것이 거의 보편적으로 받아들여졌다."
+    }
+   ]
+  }
+ ]
+}

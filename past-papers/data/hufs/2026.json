@@ -1,0 +1,1513 @@
+{
+ "school": "hufs",
+ "schoolKo": "한국외대",
+ "year": 2026,
+ "kind": "real",
+ "total": 50,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "1~13번 각 1점, 14~17번 각 1.5점, 18~30번 각 2점, 31~40번 각 2.5점, 41~50번 각 3점 = 100점 (표지 [배점 1-13: 각 1점; 14-17: 각 1.5점; 18-30: 각 2점; 31-40: 각 2.5점; 41-50: 각 3점. 총 100점] 표기 기준). 표지에 오답 감점 문구 없음.",
+ "source": "공식 기출",
+ "sourceDetail": "한국외대 입학처 자료실(편입) 공식 게시글 첨부파일 (BBS_SEQ=20709), 2026학년도 T1-1 A형, 학사편입 인문계 영어 50문항, 7쪽. 스캔본(텍스트층 없음) — 200 dpi 렌더링 이미지로 직접 대조해 전사.",
+ "answerGrade": "독립 풀이",
+ "answerSource": "독립 풀이. 공식 정답이 없고, 무료 공개된 학원·커뮤니티 정답표도 찾지 못했다.",
+ "variant": "T1-1 A형",
+ "blocks": [
+  {
+   "label": "[1-4] 어휘 빈칸 (1~4번)",
+   "kind": "blank",
+   "kind_label": "어휘 빈칸",
+   "part": "어휘",
+   "points": 1,
+   "instr": "Choose the one that best completes the sentence.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "Despite the chaos surrounding her, she maintained a remarkable _______, responding to each crisis with steady nerves.",
+     "passage": null,
+     "options": [
+      "evanescence",
+      "equanimity",
+      "animosity",
+      "futility"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**equanimity** — ‘평정, 침착함’이라는 뜻이다. 혼란 속에서도 침착함을 유지했다는 말이다.",
+     "why": [
+      "① evanescence — ‘사라짐, 덧없음’이라는 뜻이다.",
+      "② equanimity — ‘평정, 침착함’이라는 뜻이다. ‘responding to each crisis with steady nerves(침착하게 각 위기에 대응하다)’와 이어진다.",
+      "③ animosity — ‘적의, 반감’이라는 뜻이다.",
+      "④ futility — ‘무용함, 헛됨’이라는 뜻이다."
+     ],
+     "trap": "‘responding to each crisis with steady nerves(침착하게 각 위기에 대응하다)’가 단서이다. 침착함이라는 뜻이어야 한다.",
+     "trans": "그녀를 둘러싼 혼란에도 불구하고 그녀는 놀라운 평정을 유지하며 침착하게 각 위기에 대응했다."
+    },
+    {
+     "no": 2,
+     "points": 1,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "She delivered her critique in a _______ tone, careful not to offend senior scholars.",
+     "passage": null,
+     "options": [
+      "brazen",
+      "diffident",
+      "peremptory",
+      "strident"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**diffident** — ‘자신 없어 하는, 주저하는’이라는 뜻이다. 선배 학자들을 화나게 하지 않으려고 조심스럽게 비판했다는 말이다.",
+     "why": [
+      "① brazen — ‘뻔뻔한, 대담한’이라는 뜻이다.",
+      "② diffident — ‘자신 없어 하는, 주저하는’이라는 뜻이다. ‘careful not to offend(화나게 하지 않으려고 조심스러운)’과 이어진다.",
+      "③ peremptory — ‘독단적인, 명령조인’이라는 뜻이다.",
+      "④ strident — ‘귀에 거슬리는, 날카로운’이라는 뜻이다."
+     ],
+     "trap": "‘careful not to offend senior scholars(선배 학자들을 화나게 하지 않으려고 조심스러운)’가 단서이다. 조심스럽고 주저하는 어조라는 뜻이다.",
+     "trans": "그녀는 선배 학자들을 화나게 하지 않으려고 조심스럽게 주저하는 어조로 비판을 전했다."
+    },
+    {
+     "no": 3,
+     "points": 1,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "His apology was _______, filled with polished phrases but lacking any genuine sense of remorse.",
+     "passage": null,
+     "options": [
+      "palpable",
+      "forthright",
+      "unfeigned",
+      "perfunctory"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**perfunctory** — ‘형식적인, 대충 하는’이라는 뜻이다. 세련된 말로 가득하지만 진정한 후회가 없는 사과라는 말이다.",
+     "why": [
+      "① palpable — ‘분명한, 느낄 수 있는’이라는 뜻이다.",
+      "② forthright — ‘솔직한, 직설적인’이라는 뜻이다.",
+      "③ unfeigned — ‘꾸밈없는, 진실한’이라는 뜻이다. 반대이다.",
+      "④ perfunctory — ‘형식적인, 대충 하는’이라는 뜻이다. ‘lacking any genuine sense of remorse(진정한 후회가 없다)’와 이어진다."
+     ],
+     "trap": "‘lacking any genuine sense of remorse(진정한 후회가 없다)’가 단서이다. 형식적인 사과라는 뜻이다.",
+     "trans": "그의 사과는 형식적이었고, 세련된 말로 가득했지만 진정한 후회는 없었다."
+    },
+    {
+     "no": 4,
+     "points": 1,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "The wealthy donor was _______, giving large sums of money to charities without expecting anything in return.",
+     "passage": null,
+     "options": [
+      "banal",
+      "callous",
+      "munificent",
+      "insatiable"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**munificent** — ‘후한, 아낌없이 베푸는’이라는 뜻이다. 대가 없이 자선 단체에 큰돈을 주는 부유한 기부자라는 말이다.",
+     "why": [
+      "① banal — ‘진부한, 평범한’이라는 뜻이다.",
+      "② callous — ‘무감각한, 냉담한’이라는 뜻이다. 반대이다.",
+      "③ munificent — ‘후한, 아낌없이 베푸는’이라는 뜻이다. ‘giving large sums of money to charities without expecting anything in return(대가 없이 자선 단체에 큰돈을 주다)’과 이어진다.",
+      "④ insatiable — ‘만족할 줄 모르는’이라는 뜻이다."
+     ],
+     "trap": "‘giving large sums of money to charities without expecting anything in return(대가 없이 자선 단체에 큰돈을 주다)’가 단서이다. 후하다는 뜻이어야 한다.",
+     "trans": "그 부유한 기부자는 후해서 대가 없이 자선 단체에 큰돈을 주었다."
+    }
+   ]
+  },
+  {
+   "label": "[5-9] 동의어 (5~9번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 1,
+   "instr": "Choose the one that best replaces the underlined word.",
+   "items": [
+    {
+     "no": 5,
+     "points": 1,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "She had no [u]compunction[/u] about revealing her friend's secret to get ahead.",
+     "passage": null,
+     "options": [
+      "inertia",
+      "cacophony",
+      "qualms",
+      "refinement"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**qualms** — compunction은 ‘양심의 가책, 거리낌’이라는 뜻이다. 네 보기 중에서는 ‘양심의 가책’이라는 뜻의 qualms가 가장 가깝다.",
+     "why": [
+      "① inertia — ‘관성, 무기력’이라는 뜻이다.",
+      "② cacophony — ‘불협화음’이라는 뜻이다.",
+      "③ qualms — ‘양심의 가책, 거리낌’이라는 뜻이다. compunction과 뜻이 같다.",
+      "④ refinement — ‘세련됨, 정제’이라는 뜻이다."
+     ],
+     "trap": "‘about revealing her friend's secret(친구의 비밀을 밝히는 것에 대해)’가 단서이다. 양심의 가책이라는 뜻이다.",
+     "trans": "그녀는 앞서 나가기 위해 친구의 비밀을 밝히는 것에 대해 양심의 가책을 느끼지 않았다."
+    },
+    {
+     "no": 6,
+     "points": 1,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "She accepted the new assignment with [u]alacrity[/u], eager to learn and contribute.",
+     "passage": null,
+     "options": [
+      "deferment",
+      "petulance",
+      "promptitude",
+      "torpor"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**promptitude** — alacrity는 ‘기꺼이, 재빨리’라는 뜻이다. 네 보기 중에서는 ‘신속함, 재빠름’이라는 뜻의 promptitude가 가장 가깝다.",
+     "why": [
+      "① deferment — ‘연기, 미룸’이라는 뜻이다.",
+      "② petulance — ‘짜증, 심술’이라는 뜻이다.",
+      "③ promptitude — ‘신속함, 재빠름’이라는 뜻이다. alacrity와 뜻이 같다.",
+      "④ torpor — ‘무기력, 나른함’이라는 뜻이다. 반대이다."
+     ],
+     "trap": "‘eager to learn and contribute(배우고 기여하고 싶어 했다)’가 단서이다. 기꺼이 받아들였다는 뜻이다.",
+     "trans": "그녀는 배우고 기여하고 싶어 하며 새로운 과제를 기꺼이 받아들였다."
+    },
+    {
+     "no": 7,
+     "points": 1,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "A single overlooked variable can [u]vitiate[/u] the results of an otherwise rigorous experiment.",
+     "passage": null,
+     "options": [
+      "annul",
+      "exculpate",
+      "explicate",
+      "reprimand"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**annul** — vitiate는 ‘망치다, 무효로 만들다’라는 뜻이다. 네 보기 중에서는 ‘무효로 만들다’라는 뜻의 annul이 가장 가깝다.",
+     "why": [
+      "① annul — ‘무효로 만들다, 취소하다’라는 뜻이다. vitiate와 뜻이 같다.",
+      "② exculpate — ‘무죄로 하다, 변호하다’라는 뜻이다.",
+      "③ explicate — ‘설명하다, 풀이하다’라는 뜻이다.",
+      "④ reprimand — ‘꾸짖다, 질책하다’라는 뜻이다."
+     ],
+     "trap": "‘A single overlooked variable(간과된 단 하나의 변수)’와 ‘an otherwise rigorous experiment(그 외에는 엄격한 실험)’가 단서이다. 결과를 망친다는 뜻이다.",
+     "trans": "간과된 단 하나의 변수가 그 외에는 엄격한 실험의 결과를 망칠 수 있다."
+    },
+    {
+     "no": 8,
+     "points": 1,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "With funding frozen, the renovation plans remained in [u]abeyance[/u] until inspectors approved safety reports.",
+     "passage": null,
+     "options": [
+      "purgatory",
+      "quiescence",
+      "equilibrium",
+      "suspension"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**suspension** — abeyance는 ‘보류, 중단’이라는 뜻이다. 네 보기 중에서는 ‘중단, 보류’라는 뜻의 suspension이 가장 가깝다.",
+     "why": [
+      "① purgatory — ‘연옥, 고통스러운 상태’라는 뜻이다.",
+      "② quiescence — ‘정적, 고요함’이라는 뜻이다.",
+      "③ equilibrium — ‘균형, 평형’이라는 뜻이다.",
+      "④ suspension — ‘중단, 보류’라는 뜻이다. abeyance와 뜻이 같다."
+     ],
+     "trap": "‘With funding frozen(자금이 동결된 채로)’과 ‘until inspectors approved safety reports(검사관이 안전 보고서를 승인할 때까지)’가 단서이다. 보류 상태라는 뜻이다.",
+     "trans": "자금이 동결된 채로 보수 계획은 검사관이 안전 보고서를 승인할 때까지 보류 상태로 남아 있었다."
+    },
+    {
+     "no": 9,
+     "points": 1,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "The author aims to [u]adumbrate[/u] the key argument without revealing every detail.",
+     "passage": null,
+     "options": [
+      "enervate",
+      "confabulate",
+      "controvert",
+      "delineate"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**delineate** — adumbrate는 ‘개략을 그리다, 윤곽을 보여 주다’라는 뜻이다. 네 보기 중에서는 ‘묘사하다, 개요를 그리다’라는 뜻의 delineate가 가장 가깝다.",
+     "why": [
+      "① enervate — ‘약화시키다’라는 뜻이다.",
+      "② confabulate — ‘지어내다, 꾸며 말하다’라는 뜻이다.",
+      "③ controvert — ‘반박하다’라는 뜻이다.",
+      "④ delineate — ‘묘사하다, 개요를 그리다’라는 뜻이다. adumbrate와 뜻이 같다."
+     ],
+     "trap": "‘without revealing every detail(모든 세부 사항을 밝히지 않고)’이 단서이다. 핵심 논쟁의 개요만 그린다는 뜻이다.",
+     "trans": "저자는 모든 세부 사항을 밝히지 않고 핵심 논쟁의 개요를 그리는 것을 목표로 한다."
+    }
+   ]
+  },
+  {
+   "label": "[10-13] 문맥 동의어 (10~13번)",
+   "kind": "synonym",
+   "kind_label": "문맥 동의어",
+   "part": "어휘",
+   "points": 1,
+   "instr": "Choose the one that is closest in meaning to the CONTEXTUAL meaning of the underlined word.",
+   "items": [
+    {
+     "no": 10,
+     "points": 1,
+     "type": "문맥 동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "The author submitted the first [u]draft[/u] of her novel before revising it carefully.",
+     "passage": null,
+     "options": [
+      "current",
+      "enlistment",
+      "version",
+      "sketch"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**version** — draft는 여기서 ‘초고, 초안’이라는 뜻이다. 소설의 첫 초고를 제출했다는 말이다.",
+     "why": [
+      "① current — ‘현재의, 흐름’이라는 뜻이다.",
+      "② enlistment — ‘입대, 등록’이라는 뜻이다.",
+      "③ version — ‘판, 초고’라는 뜻이다. 문맥에서 draft와 뜻이 같다.",
+      "④ sketch — ‘스케치, 개요’라는 뜻이다."
+     ],
+     "trap": "‘before revising it carefully(신중하게 고치기 전에)’가 단서이다. 아직 다듬지 않은 초고라는 뜻이다.",
+     "trans": "저자는 소설을 신중하게 고치기 전에 첫 초고를 제출했다."
+    },
+    {
+     "no": 11,
+     "points": 1,
+     "type": "문맥 동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "Researchers identified [u]minute[/u] differences in responses across similar conditions.",
+     "passage": null,
+     "options": [
+      "punctilious",
+      "tiny",
+      "precise",
+      "detailed"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**tiny** — minute는 여기서 ‘아주 작은’이라는 뜻이다. 비슷한 조건에서 응답의 아주 작은 차이를 발견했다는 말이다.",
+     "why": [
+      "① punctilious — ‘꼼꼼한, 세심한’이라는 뜻이다.",
+      "② tiny — ‘아주 작은’이라는 뜻이다. 문맥에서 minute와 뜻이 같다.",
+      "③ precise — ‘정확한’이라는 뜻이다.",
+      "④ detailed — ‘자세한’이라는 뜻이다."
+     ],
+     "trap": "‘differences in responses across similar conditions(비슷한 조건에서 응답의 차이)’가 단서이다. 아주 작은 차이라는 뜻이다.",
+     "trans": "연구자들은 비슷한 조건에서 응답의 아주 작은 차이를 발견했다."
+    },
+    {
+     "no": 12,
+     "points": 1,
+     "type": "문맥 동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "The beauty of the desert with its endless golden dunes and unbroken horizon was truly [u]singular[/u].",
+     "passage": null,
+     "options": [
+      "exceptional",
+      "individual",
+      "odd",
+      "bizarre"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**exceptional** — singular는 여기서 ‘비범한, 뛰어난’이라는 뜻이다. 사막의 아름다움이 정말 비범했다는 말이다.",
+     "why": [
+      "① exceptional — ‘비범한, 뛰어난’이라는 뜻이다. 문맥에서 singular와 뜻이 같다.",
+      "② individual — ‘개인의, 개별적인’이라는 뜻이다.",
+      "③ odd — ‘이상한, 기묘한’이라는 뜻이다.",
+      "④ bizarre — ‘기이한’이라는 뜻이다."
+     ],
+     "trap": "‘The beauty of the desert(사막의 아름다움)’와 ‘truly(정말로)’가 단서이다. 아름다움이 비범하다는 뜻이다.",
+     "trans": "끝없는 황금빛 모래 언덕과 끊기지 않은 지평선을 가진 사막의 아름다움은 정말 비범했다."
+    },
+    {
+     "no": 13,
+     "points": 1,
+     "type": "문맥 동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "Integrity and resilience are the essential qualities that [u]mark[/u] a great leader.",
+     "passage": null,
+     "options": [
+      "record",
+      "soil",
+      "deface",
+      "designate"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**designate** — mark는 여기서 ‘특징짓다, 나타내다’라는 뜻이다. 성실성과 회복력이 위대한 지도자를 특징짓는 자질이라는 말이다.",
+     "why": [
+      "① record — ‘기록하다’라는 뜻이다.",
+      "② soil — ‘더럽히다, 흙’이라는 뜻이다.",
+      "③ deface — ‘훼손하다’라는 뜻이다.",
+      "④ designate — ‘나타내다, 특징짓다’라는 뜻이다. 문맥에서 mark와 뜻이 같다."
+     ],
+     "trap": "‘the essential qualities(필수적인 자질)’가 단서이다. 자질이 지도자를 특징짓는다는 뜻이다.",
+     "trans": "성실성과 회복력은 위대한 지도자를 특징짓는 필수적인 자질이다."
+    }
+   ]
+  },
+  {
+   "label": "[14-15] 문장 동의어 (14~15번)",
+   "kind": "synonym",
+   "kind_label": "문장 동의어",
+   "part": "어휘",
+   "points": 1.5,
+   "instr": "Choose the one that is closest in meaning to the given sentence.",
+   "items": [
+    {
+     "no": 14,
+     "points": 1.5,
+     "type": "문장 동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "The company cannot afford to delay its response to climate regulations any further.",
+     "passage": null,
+     "options": [
+      "The company has already responded adequately to climate regulations.",
+      "The company need not expedite its response to climate change policies.",
+      "The company must respond to climate mandates without further delay.",
+      "The company is financially incapable of responding to climate laws."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③** — ‘그 회사는 기후 규제에 대한 대응을 더 이상 미룰 여유가 없다’는 뜻이다. 더 미루지 말고 대응해야 한다는 말이다.",
+     "why": [
+      "① The company has already responded adequately to climate regulations. — 회사가 이미 기후 규제에 충분히 대응했다는 뜻이다. 원문은 아직 대응하지 않았다고 말한다.",
+      "② The company need not expedite its response to climate change policies. — 회사가 대응을 서두를 필요가 없다는 뜻이다. 원문과 반대이다.",
+      "③ The company must respond to climate mandates without further delay. — 회사가 더 이상 미루지 말고 기후 관련 명령에 대응해야 한다는 뜻이다. 원문과 뜻이 같다.",
+      "④ The company is financially incapable of responding to climate laws. — 회사가 기후 법에 대응할 돈이 없다는 뜻이다. 원문은 돈이 없다는 말이 아니라 미룰 여유가 없다는 말이다."
+     ],
+     "trap": "‘cannot afford to delay(미룰 여유가 없다)’와 ‘any further(더 이상)’가 단서이다. 더 미루지 말고 대응해야 한다는 뜻이다.",
+     "trans": "그 회사는 기후 규제에 대한 대응을 더 이상 미룰 여유가 없다."
+    },
+    {
+     "no": 15,
+     "points": 1.5,
+     "type": "문장 동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "Neither the committee's clarification nor its subsequent revision proved sufficient to render the policy less ambiguous.",
+     "passage": null,
+     "options": [
+      "The policy became unambiguous after the committee clarified and revised it.",
+      "Either the clarification or the revision removed the ambiguity of the policy.",
+      "Both the clarification and the revision failed to make the policy any clearer.",
+      "The revision disambiguated the policy more effectively than the clarification did."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③** — ‘위원회의 설명도 그 뒤의 개정도 정책을 덜 모호하게 만드는 데 충분하지 않았다’는 뜻이다. 둘 다 정책을 더 분명하게 만들지 못했다는 말이다.",
+     "why": [
+      "① The policy became unambiguous after the committee clarified and revised it. — 설명과 개정 뒤에 정책이 모호하지 않게 되었다는 뜻이다. 원문과 반대이다.",
+      "② Either the clarification or the revision removed the ambiguity of the policy. — 설명이나 개정 중 하나가 모호함을 없앴다는 뜻이다. 원문과 반대이다.",
+      "③ Both the clarification and the revision failed to make the policy any clearer. — 설명과 개정 둘 다 정책을 더 분명하게 만들지 못했다는 뜻이다. 원문과 뜻이 같다.",
+      "④ The revision disambiguated the policy more effectively than the clarification did. — 개정이 설명보다 더 효과적으로 정책을 분명하게 했다는 뜻이다. 원문은 그런 비교를 하지 않는다."
+     ],
+     "trap": "‘Neither ~ nor ~(~도 ~도 아니다)’와 ‘proved sufficient to render the policy less ambiguous(정책을 덜 모호하게 만드는 데 충분했다)’의 부정이 단서이다. 둘 다 충분하지 않았다는 뜻이다.",
+     "trans": "위원회의 설명도 그 뒤의 개정도 정책을 덜 모호하게 만드는 데 충분하지 않았다."
+    }
+   ]
+  },
+  {
+   "label": "[16-17] 문장 완성 (16~17번)",
+   "kind": "grammar_blank",
+   "kind_label": "문장 완성",
+   "part": "문법",
+   "points": 1.5,
+   "instr": "Choose the one that best completes the sentence.",
+   "items": [
+    {
+     "no": 16,
+     "points": 1.5,
+     "type": "문장 완성",
+     "part": "문법",
+     "text": null,
+     "stem": "The book was thick enough and my progress _______ got impatient and started peeking ahead.",
+     "passage": null,
+     "options": [
+      "slow enough that I",
+      "that I slow enough",
+      "enough that I slow",
+      "slow that enough I"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① slow enough that I** — ‘내 진도가 너무 느려서 내가 조급해졌다’는 뜻이다. ‘slow enough that I got impatient(내가 조급해질 만큼 느렸다)’라는 말과 이어진다.",
+     "why": [
+      "① slow enough that I — ‘내가 ~할 만큼 느렸다’라는 맞는 말이다.",
+      "② that I slow enough — 어순이 틀렸다.",
+      "③ enough that I slow — 어순이 틀렸다.",
+      "④ slow that enough I — 어순이 틀렸다."
+     ],
+     "trap": "‘thick enough(충분히 두꺼웠다)’와 ‘got impatient and started peeking ahead(조급해져서 앞을 슬쩍 보기 시작했다)’가 단서이다. ‘slow enough that’이라는 말이 와야 한다.",
+     "trans": "그 책은 충분히 두꺼웠고 내 진도는 내가 조급해져서 앞을 슬쩍 보기 시작할 만큼 느렸다."
+    },
+    {
+     "no": 17,
+     "points": 1.5,
+     "type": "문장 완성",
+     "part": "문법",
+     "text": null,
+     "stem": "If you have a heart, lock it carefully away like a treasure and _______ or you will be lost.",
+     "passage": null,
+     "options": [
+      "do not let anyone know it",
+      "let it anyone do not know",
+      "do not know anyone let it",
+      "let anyone do know it not"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① do not let anyone know it** — ‘아무에게도 알리지 마라’는 뜻이다. ‘lock it carefully away like a treasure and do not let anyone know it(보물처럼 조심스럽게 간직하고 아무에게도 알리지 마라)’이라는 말과 이어진다.",
+     "why": [
+      "① do not let anyone know it — ‘아무에게도 알리지 마라’라는 맞는 말이다.",
+      "② let it anyone do not know — 어순이 틀렸다.",
+      "③ do not know anyone let it — 어순이 틀렸다.",
+      "④ let anyone do know it not — 어순이 틀렸다."
+     ],
+     "trap": "‘lock it carefully away like a treasure(보물처럼 조심스럽게 간직하라)’와 ‘or you will be lost(그렇지 않으면 길을 잃을 것이다)’가 단서이다. 명령문 ‘do not let anyone know it’이 와야 한다.",
+     "trans": "마음이 있다면 보물처럼 조심스럽게 간직하고 아무에게도 알리지 마라. 그렇지 않으면 길을 잃을 것이다."
+    }
+   ]
+  },
+  {
+   "label": "[18-19] 밑줄 어법 (18~19번)",
+   "kind": "grammar_err",
+   "kind_label": "밑줄 어법",
+   "part": "문법",
+   "points": 2,
+   "instr": "Choose the one that makes the sentence grammatically INCORRECT.",
+   "items": [
+    {
+     "no": 18,
+     "points": 2,
+     "type": "밑줄 어법",
+     "part": "문법",
+     "text": "While the theory remains [1][u]controversial[/u], many scholars consider it [2][u]to be[/u] influential, particularly [3][u]in shaping[/u] how researchers [4][u]approaching[/u] the problem.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ approaching** — ‘how researchers approach the problem(연구자들이 문제에 접근하는 방식)’이 되어야 한다. how 뒤에는 주어와 동사가 오므로 ‘approaching’은 틀린 말이다.",
+     "why": [
+      "① controversial — ‘While the theory remains controversial(이론이 여전히 논란이 되고 있는 동안)’는 맞는 말이다.",
+      "② to be — ‘consider it to be influential(그것이 영향력이 있다고 여기다)’는 맞는 말이다.",
+      "③ in shaping — ‘in shaping how researchers approach the problem(연구자들이 문제에 접근하는 방식을 만드는 데 있어)’은 맞는 말이다.",
+      "④ approaching — 틀린 말이다. how 뒤에 주어와 동사가 와야 하므로 ‘approach’가 되어야 한다."
+     ],
+     "trap": "‘how researchers approaching the problem’에서 how 뒤에 오는 말이 단서이다. how 뒤에는 주어와 동사가 와야 한다.",
+     "trans": "이론이 여전히 논란이 되고 있는 동안에도 많은 학자들은 그것이 영향력이 있다고 여기는데, 특히 연구자들이 문제에 접근하는 방식을 만드는 데 있어 그렇다.\n\n[문제] 밑줄 친 부분 중 어법상 틀린 것은?",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "밑줄 어법",
+     "part": "문법",
+     "text": "She must [1][u]have worked[/u] on the project all night; she appeared [2][u]exhausted[/u] but [3][u]had been completed[/u] a significant portion [4][u]of[/u] her new experiment.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ had been completed** — ‘그녀는 실험의 상당 부분을 끝냈다’는 뜻이므로 능동태인 ‘had completed’가 되어야 한다. 수동태인 ‘had been completed’는 틀린 말이다.",
+     "why": [
+      "① have worked — ‘She must have worked on the project all night(그녀는 밤새 그 프로젝트를 했음이 틀림없다)’는 맞는 말이다.",
+      "② exhausted — ‘she appeared exhausted(그녀는 지쳐 보였다)’는 맞는 말이다.",
+      "③ had been completed — 틀린 말이다. 그녀가 끝냈다는 뜻이므로 능동태 ‘had completed’가 되어야 한다.",
+      "④ of — ‘a significant portion of her new experiment(새 실험의 상당 부분)’는 맞는 말이다."
+     ],
+     "trap": "‘she appeared exhausted but(그녀는 지쳐 보였지만)’ 뒤에 오는 말이 단서이다. 그녀가 일을 끝냈다는 뜻이므로 능동태가 와야 한다.",
+     "trans": "그녀는 밤새 그 프로젝트를 했음이 틀림없다. 그녀는 지쳐 보였지만 새 실험의 상당 부분을 끝냈다.\n\n[문제] 밑줄 친 부분 중 어법상 틀린 것은?",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "[20-21] 문법 오류 (20~21번)",
+   "kind": "grammar_err",
+   "kind_label": "문법 오류",
+   "part": "문법",
+   "points": 2,
+   "instr": "Choose the one that is grammatically INCORRECT.",
+   "items": [
+    {
+     "no": 20,
+     "points": 2,
+     "type": "문법 오류",
+     "part": "문법",
+     "text": null,
+     "stem": "다음 중 어법상 틀린 것은?",
+     "passage": null,
+     "options": [
+      "By the time the conference starts tomorrow, the organizers will have finalized all the arrangements.",
+      "She has been working on the project for three months before submitting her report.",
+      "The team had completed the initial tests before the new equipment arrived.",
+      "The researchers will have published their findings in a leading journal by next week."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**②** — ‘보고서를 제출하기 전에 3개월 동안 그 프로젝트를 하고 있었다’는 과거의 일이다. 현재완료진행형인 ‘has been working’이 아니라 과거완료진행형인 ‘had been working’이 되어야 한다.",
+     "why": [
+      "① By the time the conference starts tomorrow, the organizers will have finalized all the arrangements. — ‘내일 회의가 시작될 때까지 주최 측은 모든 준비를 마칠 것이다’라는 맞는 말이다.",
+      "② She has been working on the project for three months before submitting her report. — 틀린 말이다. 과거의 일을 말하므로 ‘had been working’이 되어야 한다.",
+      "③ The team had completed the initial tests before the new equipment arrived. — ‘새 장비가 도착하기 전에 팀은 초기 검사를 마쳤다’라는 맞는 말이다.",
+      "④ The researchers will have published their findings in a leading journal by next week. — ‘연구자들은 다음 주까지 유명 학술지에 연구 결과를 발표할 것이다’라는 맞는 말이다."
+     ],
+     "trap": "‘before submitting her report(보고서를 제출하기 전에)’가 단서이다. 이미 끝난 과거의 일을 말하므로 과거완료가 와야 한다.",
+     "trans": "그녀는 보고서를 제출하기 전에 3개월 동안 그 프로젝트를 하고 있었다."
+    },
+    {
+     "no": 21,
+     "points": 2,
+     "type": "문법 오류",
+     "part": "문법",
+     "text": null,
+     "stem": "다음 중 어법상 틀린 것은?",
+     "passage": null,
+     "options": [
+      "What had I been expecting from him?",
+      "What does the lack of things he likes tell you about him?",
+      "What remains surprising is about which professor is teaching the course.",
+      "What is less clear is who among the creators earns a living by creating."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③** — ‘놀라운 것은 어느 교수가 그 강의를 가르치는지에 대한 것이다’라는 뜻이 되려면 ‘What remains surprising is which professor is teaching the course’가 되어야 한다. ‘is about which professor is teaching’이라는 말은 어법상 틀린 말이다.",
+     "why": [
+      "① What had I been expecting from him? — ‘나는 그에게 무엇을 기대하고 있었나?’라는 맞는 말이다.",
+      "② What does the lack of things he likes tell you about him? — ‘그가 좋아하는 것이 없다는 것은 그에 대해 무엇을 말해 주는가?’라는 맞는 말이다.",
+      "③ What remains surprising is about which professor is teaching the course. — 틀린 말이다. ‘is about which ~ is’라는 말은 쓸 수 없다.",
+      "④ What is less clear is who among the creators earns a living by creating. — ‘덜 분명한 것은 창작자 중 누가 창작으로 생계를 유지하는가이다’라는 맞는 말이다."
+     ],
+     "trap": "‘What remains surprising is(놀라운 것은 ~이다)’ 뒤에 오는 말이 단서이다. 보어 자리에는 명사절이 와야 하는데 ‘about which ~ is’라는 말은 쓸 수 없다.",
+     "trans": "놀라운 것은 어느 교수가 그 강의를 가르치는지에 대한 것이다."
+    }
+   ]
+  },
+  {
+   "label": "[22-23] 독해 · 반추 (22~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 22,
+     "points": 2,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "Rumination involves repetitive thinking or dwelling on negative feelings and their causes and consequences. The repetitive, negative aspect of rumination can contribute to the development of depression or anxiety and worsen existing conditions. When a person who is in a depressed mood ruminates, they are more likely to remember negative things that happened to them in the past. They interpret situations in their current lives more negatively, and they are more hopeless about the future. The preoccupation with problems also makes it difficult to move forward and allow for a focus on problem solving. Research has found that the most important way that a person's past experiences, especially traumatic life events, led to depression or anxiety was by leading a person to ruminate and blame themselves for the problem. \"Depression and anxiety are not simple conditions and there is no single cause,\" a researcher noted. \"While we can't change a person's family history or their life experiences, it is possible to help a person to change the way they think and to teach them (A)[u]positive coping strategies that can assuage and reduce stress[/u]",
+     "options": [
+      "Negative Effects of Rumination on Mental Health",
+      "Family, Experience, and Rumination",
+      "Pros and Cons of Rumination",
+      "Genetic Factors Contributing to Rumination"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① Negative Effects of Rumination on Mental Health** — 글은 반추가 정신 건강에 미치는 부정적인 영향이 중심이다. 우울증이나 불안을 악화시킨다는 이야기이다.",
+     "why": [
+      "① Negative Effects of Rumination on Mental Health — ‘반추가 정신 건강에 미치는 부정적인 영향’이라는 뜻이다. 글 전체의 중심이다.",
+      "② Family, Experience, and Rumination — 가족과 경험, 반추가 글의 중심이 아니다. 과거 경험은 원인 중 하나일 뿐이다.",
+      "③ Pros and Cons of Rumination — 반추의 장단점을 다루는 글이 아니다. 부정적인 면만 다룬다.",
+      "④ Genetic Factors Contributing to Rumination — 반추에 기여하는 유전적 요인이 글의 중심이 아니다."
+     ],
+     "trap": "‘The repetitive, negative aspect of rumination can contribute to the development of depression or anxiety and worsen existing conditions(반추의 반복적이고 부정적인 측면은 우울증이나 불안의 발생에 기여하고 기존 상태를 악화시킬 수 있다)’가 단서이다.",
+     "trans": "반추는 부정적인 감정과 그 원인, 결과에 대해 반복적으로 생각하거나 곱씹는 것을 말한다. 반추의 반복적이고 부정적인 측면은 우울증이나 불안의 발생에 기여하고 기존 상태를 악화시킬 수 있다. 우울한 기분에 있는 사람이 반추를 하면 과거에 일어났던 부정적인 일들을 더 잘 기억하게 된다. 그들은 현재 삶의 상황을 더 부정적으로 해석하고, 미래에 대해 더 절망적이다. 문제에 대한 집착은 앞으로 나아가고 문제 해결에 집중하는 것을 어렵게 만든다. 연구에 따르면 한 사람의 과거 경험, 특히 충격적인 삶의 사건이 우울증이나 불안으로 이어진 가장 중요한 방식은 그 사람이 반추하고 그 문제를 자기 탓으로 돌리게 하는 것이었다. 한 연구자는 “우울증과 불안은 단순한 상태가 아니며 단일한 원인도 없다”고 말했다. “한 사람의 가족력이나 삶의 경험을 바꿀 수는 없지만, 그 사람이 생각하는 방식을 바꾸도록 돕고 스트레스를 완화하고 줄일 수 있는 긍정적인 대처 전략을 가르치는 것은 가능하다.”\n\n[문제] Which of the following is the best title for the passage?"
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to (A)?",
+     "passage": "Rumination involves repetitive thinking or dwelling on negative feelings and their causes and consequences. The repetitive, negative aspect of rumination can contribute to the development of depression or anxiety and worsen existing conditions. When a person who is in a depressed mood ruminates, they are more likely to remember negative things that happened to them in the past. They interpret situations in their current lives more negatively, and they are more hopeless about the future. The preoccupation with problems also makes it difficult to move forward and allow for a focus on problem solving. Research has found that the most important way that a person's past experiences, especially traumatic life events, led to depression or anxiety was by leading a person to ruminate and blame themselves for the problem. \"Depression and anxiety are not simple conditions and there is no single cause,\" a researcher noted. \"While we can't change a person's family history or their life experiences, it is possible to help a person to change the way they think and to teach them (A)[u]positive coping strategies that can assuage and reduce stress[/u]",
+     "options": [
+      "beneficial routines to reduce stress which can be manipulated by their family",
+      "helpful reaction techniques that relieve and reduce their mental burden",
+      "strategic processes they can implement to mitigate life experiences",
+      "ways to systematically cope with reduced stress levels"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**②** — (A)는 ‘스트레스를 완화하고 줄일 수 있는 긍정적인 대처 전략’이라는 뜻이다. 정신적 부담을 덜어 주고 줄이는 데 도움이 되는 반응 기법이라는 말이다.",
+     "why": [
+      "① beneficial routines to reduce stress which can be manipulated by their family — ‘가족이 조종할 수 있는 스트레스를 줄이는 유익한 일과’라는 뜻이다. 가족이 조종한다는 말이 글에 없다.",
+      "② helpful reaction techniques that relieve and reduce their mental burden — ‘정신적 부담을 덜어 주고 줄이는 데 도움이 되는 반응 기법’이라는 뜻이다. (A)와 뜻이 같다.",
+      "③ strategic processes they can implement to mitigate life experiences — ‘삶의 경험을 완화하기 위해 실행할 수 있는 전략적 과정’이라는 뜻이다. (A)는 삶의 경험이 아니라 스트레스를 다룬다.",
+      "④ ways to systematically cope with reduced stress levels — ‘줄어든 스트레스 수준에 체계적으로 대처하는 방법’이라는 뜻이다. (A)는 스트레스를 줄이는 방법이지, 줄어든 스트레스에 대처하는 방법이 아니다."
+     ],
+     "trap": "‘positive coping strategies that can assuage and reduce stress(스트레스를 완화하고 줄일 수 있는 긍정적인 대처 전략)’이 단서이다.",
+     "trans": "반추는 부정적인 감정과 그 원인, 결과에 대해 반복적으로 생각하거나 곱씹는 것을 말한다. 반추의 반복적이고 부정적인 측면은 우울증이나 불안의 발생에 기여하고 기존 상태를 악화시킬 수 있다. 우울한 기분에 있는 사람이 반추를 하면 과거에 일어났던 부정적인 일들을 더 잘 기억하게 된다. 그들은 현재 삶의 상황을 더 부정적으로 해석하고, 미래에 대해 더 절망적이다. 문제에 대한 집착은 앞으로 나아가고 문제 해결에 집중하는 것을 어렵게 만든다. 연구에 따르면 한 사람의 과거 경험, 특히 충격적인 삶의 사건이 우울증이나 불안으로 이어진 가장 중요한 방식은 그 사람이 반추하고 그 문제를 자기 탓으로 돌리게 하는 것이었다. 한 연구자는 “우울증과 불안은 단순한 상태가 아니며 단일한 원인도 없다”고 말했다. “한 사람의 가족력이나 삶의 경험을 바꿀 수는 없지만, 그 사람이 생각하는 방식을 바꾸도록 돕고 스트레스를 완화하고 줄일 수 있는 긍정적인 대처 전략을 가르치는 것은 가능하다.”\n\n[문제] Which of the following is closest in meaning to (A)?"
+    }
+   ]
+  },
+  {
+   "label": "[24-25] 독해 · 영국의 상태 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "The Condition-of-England question refers to a social debate in the Victorian Era that centered on the dehumanizing effects of the Industrial Revolution on the working class. It led to the emergence of a subgenre of Victorian literature that sought to address these conditions. While a general reader might focus on the romantic plotlines of Elizabeth Gaskell or Charles Dickens, scholars analyze these texts as proto-sociological tools used to diagnose a fracturing society. The concept originated with Thomas Carlyle in 1839, but it was perfected by \"Social Problem\" novelists who used the medium to bridge the widening gap between the two \"nations\": the extremely wealthy and the impoverished. Gaskell's North and South (1854–1855) illustrated this class conflict by pitting a refined agrarian heroine against a hard-nosed mill owner, thereby highlighting the violent tensions between labor unions and factory owners. This field is difficult to master because it requires an interdisciplinary grasp of 19th-century political economy, Malthusian theory, and the specific legislative debates of the 1840s. These novels weren't just stories; they were sophisticated attempts to intervene in Parliament's policymaking and were designed to humanize the people behind the poverty statistics for a middle-class audience.",
+     "options": [
+      "The Romantic Plotlines in Victorian Fiction",
+      "An Introduction to Condition-of-England Literature",
+      "A Report on Parliamentary Debates of the 1840s",
+      "Labor Unions in Condition-of-England Literature"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② An Introduction to Condition-of-England Literature** — 글은 ‘영국의 상태’ 문학을 소개하는 내용이 중심이다. 그 개념과 작가, 작품을 설명한다.",
+     "why": [
+      "① The Romantic Plotlines in Victorian Fiction — 빅토리아 시대 소설의 낭만적인 줄거리가 글의 중심이 아니다.",
+      "② An Introduction to Condition-of-England Literature — ‘영국의 상태 문학 소개’라는 뜻이다. 글 전체의 중심이다.",
+      "③ A Report on Parliamentary Debates of the 1840s — 1840년대 의회 토론에 대한 보고서가 아니라, 그 문학이 중심이다.",
+      "④ Labor Unions in Condition-of-England Literature — 노동조합이 글의 중심이 아니다."
+     ],
+     "trap": "‘The Condition-of-England question refers to a social debate in the Victorian Era(‘영국의 상태’ 문제는 빅토리아 시대의 사회적 논쟁을 가리킨다)’가 단서이다.",
+     "trans": "‘영국의 상태’ 문제는 산업혁명이 노동 계급에 미친 비인간적인 영향에 초점을 맞춘 빅토리아 시대의 사회적 논쟁을 가리킨다. 이는 이런 상태를 다루려는 빅토리아 시대 문학의 하위 장르가 등장하는 계기가 되었다. 일반 독자는 엘리자베스 개스켈이나 찰스 디킨스의 낭만적인 줄거리에 집중할 수 있지만, 학자들은 이런 글을 분열하는 사회를 진단하는 데 쓰이는 원시 사회학적 도구로 분석한다. 이 개념은 1839년 토머스 칼라일이 처음 만들었지만, ‘사회 문제’ 소설가들이 이를 완성했다. 그들은 극도로 부유한 사람들과 가난한 사람들, 두 ‘국가’ 사이의 커지는 격차를 좁히기 위해 이 매체를 사용했다. 개스켈의 ‘남과 북’(1854–1855)은 세련된 농촌 여주인공을 냉정한 방앗간 주인과 대립시켜 이런 계급 갈등을 보여 주었고, 노동조합과 공장 소유주 사이의 격렬한 긴장을 부각했다. 이 분야는 19세기 정치 경제학과 맬서스 이론, 1840년대의 특정 입법 토론에 대한 학제적 이해가 필요하기 때문에 익히기 어렵다. 이런 소설은 단순한 이야기가 아니었다. 의회의 정책 결정에 개입하려는 정교한 시도였고, 중산층 독자를 위해 빈곤 통계 뒤에 있는 사람들을 인간화하려는 목적이었다.\n\n[문제] Which of the following is the best title for the passage?"
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "The Condition-of-England question refers to a social debate in the Victorian Era that centered on the dehumanizing effects of the Industrial Revolution on the working class. It led to the emergence of a subgenre of Victorian literature that sought to address these conditions. While a general reader might focus on the romantic plotlines of Elizabeth Gaskell or Charles Dickens, scholars analyze these texts as proto-sociological tools used to diagnose a fracturing society. The concept originated with Thomas Carlyle in 1839, but it was perfected by \"Social Problem\" novelists who used the medium to bridge the widening gap between the two \"nations\": the extremely wealthy and the impoverished. Gaskell's North and South (1854–1855) illustrated this class conflict by pitting a refined agrarian heroine against a hard-nosed mill owner, thereby highlighting the violent tensions between labor unions and factory owners. This field is difficult to master because it requires an interdisciplinary grasp of 19th-century political economy, Malthusian theory, and the specific legislative debates of the 1840s. These novels weren't just stories; they were sophisticated attempts to intervene in Parliament's policymaking and were designed to humanize the people behind the poverty statistics for a middle-class audience.",
+     "options": [
+      "General readers primarily use Victorian novels to diagnose the fractures in society.",
+      "Thomas Carlyle perfected the \"Social Problem\" novel in 1839 to bridge the gap between classes.",
+      "\"Social Problem\" novels were intended to influence Parliament and change how the middle class viewed the poor.",
+      "Gaskell's North and South was written to show that agrarian life was superior to industrial labor."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ \"Social Problem\" novels were intended to influence Parliament and change how the middle class viewed the poor.** — ‘의회 정책 결정에 개입하려는 정교한 시도였고, 중산층 독자를 위해 빈곤 통계 뒤에 있는 사람들을 인간화하려는 목적이었다’고 글에 있다.",
+     "why": [
+      "① General readers primarily use Victorian novels to diagnose the fractures in society. — 사회의 균열을 진단하는 것은 학자들이지, 일반 독자가 아니다. 일반 독자는 낭만적인 줄거리에 집중한다.",
+      "② Thomas Carlyle perfected the \"Social Problem\" novel in 1839 to bridge the gap between classes. — 칼라일은 1839년에 개념을 처음 만들었고, ‘사회 문제’ 소설가들이 이를 완성했다. 칼라일이 완성한 것이 아니다.",
+      "③ \"Social Problem\" novels were intended to influence Parliament and change how the middle class viewed the poor. — ‘they were sophisticated attempts to intervene in Parliament's policymaking and were designed to humanize the people behind the poverty statistics for a middle-class audience’라고 글에 있다.",
+      "④ Gaskell's North and South was written to show that agrarian life was superior to industrial labor. — 농촌 생활이 산업 노동보다 우월하다는 것을 보여 주려고 쓴 소설이 아니다. 계급 갈등을 보여 주려는 것이다."
+     ],
+     "trap": "‘they were sophisticated attempts to intervene in Parliament's policymaking(의회의 정책 결정에 개입하려는 정교한 시도였다)’이 단서이다.",
+     "trans": "‘영국의 상태’ 문제는 산업혁명이 노동 계급에 미친 비인간적인 영향에 초점을 맞춘 빅토리아 시대의 사회적 논쟁을 가리킨다. 이는 이런 상태를 다루려는 빅토리아 시대 문학의 하위 장르가 등장하는 계기가 되었다. 일반 독자는 엘리자베스 개스켈이나 찰스 디킨스의 낭만적인 줄거리에 집중할 수 있지만, 학자들은 이런 글을 분열하는 사회를 진단하는 데 쓰이는 원시 사회학적 도구로 분석한다. 이 개념은 1839년 토머스 칼라일이 처음 만들었지만, ‘사회 문제’ 소설가들이 이를 완성했다. 그들은 극도로 부유한 사람들과 가난한 사람들, 두 ‘국가’ 사이의 커지는 격차를 좁히기 위해 이 매체를 사용했다. 개스켈의 ‘남과 북’(1854–1855)은 세련된 농촌 여주인공을 냉정한 방앗간 주인과 대립시켜 이런 계급 갈등을 보여 주었고, 노동조합과 공장 소유주 사이의 격렬한 긴장을 부각했다. 이 분야는 19세기 정치 경제학과 맬서스 이론, 1840년대의 특정 입법 토론에 대한 학제적 이해가 필요하기 때문에 익히기 어렵다. 이런 소설은 단순한 이야기가 아니었다. 의회의 정책 결정에 개입하려는 정교한 시도였고, 중산층 독자를 위해 빈곤 통계 뒤에 있는 사람들을 인간화하려는 목적이었다.\n\n[문제] According to the passage, which of the following is true?"
+    }
+   ]
+  },
+  {
+   "label": "[26-27] 독해 · 인지 오프로딩 (26~27번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2,
+     "type": "주요 주제",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the major topic of the passage?",
+     "passage": "Is there a difference between remembering information versus remembering where to find it? Cognitive offloading, the act of delegating mental work to external tools, should concern anyone who values their own intelligence. When given the choice between thinking through a problem or letting technology handle it, we typically choose the tool, even when we're perfectly capable of succeeding on our own. This is a problem. The traditional argument for cognitive offloading has always been straightforward: There is no point in learning facts which you can look up instantly when you can save your mental energy for higher-order thinking. This framing misunderstands how the brain works. Knowledge isn't separate from thinking. It's the foundation that thinking requires. Across every subject domain, expertise depends on having vast amounts of information readily accessible in working memory—not theoretically accessible through an AI search, but immediately present in your mind. For example, a doctor diagnosing a patient relies on the instant availability of relevant content knowledge. If you only remember where information exists, but you don't actually know it, you have the illusion of knowledge without the substance. AI may be making us feel knowledgeable because we can quickly retrieve information, but this doesn't allow us to develop the internalized understanding that enables genuine expertise.",
+     "options": [
+      "The best way to remember expert knowledge",
+      "A common misunderstanding of how AI works",
+      "The threat to cognitive offloading posed by AI use",
+      "The way AI makes us feel smarter than we really are"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ The way AI makes us feel smarter than we really are** — 글은 AI가 우리를 실제보다 더 똑똑하다고 느끼게 만든다는 것이 중심이다. 정보를 외우지 않고 찾아보는 것이 진짜 전문성이 아니라는 이야기이다.",
+     "why": [
+      "① The best way to remember expert knowledge — 전문가 지식을 기억하는 가장 좋은 방법이 글의 중심이 아니다.",
+      "② A common misunderstanding of how AI works — AI가 어떻게 작동하는지에 대한 흔한 오해가 아니라, AI가 우리를 똑똑하다고 느끼게 한다는 것이 중심이다.",
+      "③ The threat to cognitive offloading posed by AI use — AI 사용이 인지 오프로딩에 가하는 위협이 아니라, 그 반대이다. 인지 오프로딩이 문제이다.",
+      "④ The way AI makes us feel smarter than we really are — ‘AI가 우리를 실제보다 더 똑똑하다고 느끼게 만드는 방식’이라는 뜻이다. 글 전체의 중심이다."
+     ],
+     "trap": "‘AI may be making us feel knowledgeable because we can quickly retrieve information, but this doesn't allow us to develop the internalized understanding that enables genuine expertise(AI는 정보를 빨리 찾을 수 있기 때문에 우리를 지식이 있는 것처럼 느끼게 할 수 있지만, 이는 진짜 전문성을 가능하게 하는 내면화된 이해를 발달시키지 못한다)’가 단서이다.",
+     "trans": "정보를 기억하는 것과 정보를 어디서 찾을 수 있는지 기억하는 것 사이에 차이가 있는가? 인지 오프로딩, 즉 정신적 일을 외부 도구에 맡기는 행위는 자신의 지능을 소중히 여기는 사람이라면 누구나 걱정해야 할 일이다. 문제를 곰곰이 생각할지, 기술을 맡길지 선택하라고 하면 우리는 보통 도구를 선택한다. 심지어 스스로 성공할 수 있는 경우에도 그렇다. 이것이 문제이다. 인지 오프로딩에 대한 전통적인 주장은 항상 간단했다. 즉시 찾아볼 수 있는 사실을 배우는 것은 의미가 없으니 정신적 에너지를 고차원적 사고에 아껴 두라는 것이다. 이런 생각은 뇌가 어떻게 작동하는지를 잘못 이해한 것이다. 지식은 사고와 별개가 아니다. 사고에 필요한 토대이다. 모든 주제 영역에서 전문성은 방대한 양의 정보를 작업 기억에서 바로 꺼낼 수 있는 데 달려 있다. AI 검색으로 이론적으로 접근할 수 있는 것이 아니라, 마음속에 바로 있어야 한다. 예를 들어 환자를 진단하는 의사는 관련 내용 지식에 즉시 접근하는 데 의존한다. 정보가 어디에 있는지만 기억하고 실제로 알지 못하면 실체 없는 지식의 환상만 갖게 된다. AI는 정보를 빨리 찾을 수 있기 때문에 우리를 지식이 있는 것처럼 느끼게 할 수 있지만, 이는 진짜 전문성을 가능하게 하는 내면화된 이해를 발달시키지 못한다.\n\n[문제] Which of the following is the major topic of the passage?"
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "Is there a difference between remembering information versus remembering where to find it? Cognitive offloading, the act of delegating mental work to external tools, should concern anyone who values their own intelligence. When given the choice between thinking through a problem or letting technology handle it, we typically choose the tool, even when we're perfectly capable of succeeding on our own. This is a problem. The traditional argument for cognitive offloading has always been straightforward: There is no point in learning facts which you can look up instantly when you can save your mental energy for higher-order thinking. This framing misunderstands how the brain works. Knowledge isn't separate from thinking. It's the foundation that thinking requires. Across every subject domain, expertise depends on having vast amounts of information readily accessible in working memory—not theoretically accessible through an AI search, but immediately present in your mind. For example, a doctor diagnosing a patient relies on the instant availability of relevant content knowledge. If you only remember where information exists, but you don't actually know it, you have the illusion of knowledge without the substance. AI may be making us feel knowledgeable because we can quickly retrieve information, but this doesn't allow us to develop the internalized understanding that enables genuine expertise.",
+     "options": [
+      "People tend to use technology even when it is not needed.",
+      "There is no need to memorize facts if you can look them up easily.",
+      "Higher-order thinking is independent of internalized knowledge.",
+      "Genuine expertise depends on knowing where to find needed information."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① People tend to use technology even when it is not needed.** — ‘문제를 곰곰이 생각할지, 기술을 맡길지 선택하라고 하면 우리는 보통 도구를 선택한다. 심지어 스스로 성공할 수 있는 경우에도 그렇다’고 글에 있다.",
+     "why": [
+      "① People tend to use technology even when it is not needed. — ‘we typically choose the tool, even when we're perfectly capable of succeeding on our own’이라고 글에 있다.",
+      "② There is no need to memorize facts if you can look them up easily. — 글에 없는 말이다. 이는 전통적인 주장으로, 글은 이 주장이 잘못되었다고 말한다.",
+      "③ Higher-order thinking is independent of internalized knowledge. — 글에 없는 말이다. 지식은 사고의 토대라고 글에 있다. 반대이다.",
+      "④ Genuine expertise depends on knowing where to find needed information. — 글에 없는 말이다. 진짜 전문성은 정보를 마음속에 바로 가지고 있는 데 달려 있다고 글에 있다. 반대이다."
+     ],
+     "trap": "‘we typically choose the tool, even when we're perfectly capable of succeeding on our own(우리는 보통 도구를 선택한다. 심지어 스스로 성공할 수 있는 경우에도 그렇다)’이 단서이다.",
+     "trans": "정보를 기억하는 것과 정보를 어디서 찾을 수 있는지 기억하는 것 사이에 차이가 있는가? 인지 오프로딩, 즉 정신적 일을 외부 도구에 맡기는 행위는 자신의 지능을 소중히 여기는 사람이라면 누구나 걱정해야 할 일이다. 문제를 곰곰이 생각할지, 기술을 맡길지 선택하라고 하면 우리는 보통 도구를 선택한다. 심지어 스스로 성공할 수 있는 경우에도 그렇다. 이것이 문제이다. 인지 오프로딩에 대한 전통적인 주장은 항상 간단했다. 즉시 찾아볼 수 있는 사실을 배우는 것은 의미가 없으니 정신적 에너지를 고차원적 사고에 아껴 두라는 것이다. 이런 생각은 뇌가 어떻게 작동하는지를 잘못 이해한 것이다. 지식은 사고와 별개가 아니다. 사고에 필요한 토대이다. 모든 주제 영역에서 전문성은 방대한 양의 정보를 작업 기억에서 바로 꺼낼 수 있는 데 달려 있다. AI 검색으로 이론적으로 접근할 수 있는 것이 아니라, 마음속에 바로 있어야 한다. 예를 들어 환자를 진단하는 의사는 관련 내용 지식에 즉시 접근하는 데 의존한다. 정보가 어디에 있는지만 기억하고 실제로 알지 못하면 실체 없는 지식의 환상만 갖게 된다. AI는 정보를 빨리 찾을 수 있기 때문에 우리를 지식이 있는 것처럼 느끼게 할 수 있지만, 이는 진짜 전문성을 가능하게 하는 내면화된 이해를 발달시키지 못한다.\n\n[문제] According to the passage, which of the following is true?"
+    }
+   ]
+  },
+  {
+   "label": "[28-30] 독해 · 파인 다이닝 (28~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 28,
+     "points": 2,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title of the passage?",
+     "passage": "When people picture fine dining, they typically think of small portions. Renowned chef Paul Bocuse once humorously commented, \"Fine dining is nothing on the plate and everything on the bill.\" Diners often wonder why fine dining restaurants have small portions. Do (A)[u]they[/u] not provide value for money? (B)[u]They[/u] surely do. But the value is not about the amount of food. It's the entire dining experience. Fine dining restaurants prioritize premium and freshest ingredients. (C)[u]They[/u] source these ingredients locally or import them. However, (D)[u]they[/u] come at a significant cost, especially when considering seasonal fare. Small portions help to manage these costs effectively. Fine dining restaurants often offer tasting menus or degustation menus. These menus feature seven to eight courses in a single setting. Further, each course is diverse in style, taste, and texture. If restaurants were to serve multiple courses in regular portions, they might overwhelm diners. When diners sample smaller portions, they can engage most or all of their senses. In essence, small portions make the dining experience more engaging, immersive, and more memorable. The art of plating is also intrinsic to fine dining. Such attention to refinement is only possible if the portion is small. Chefs get ample space on the plate to arrange meal components precisely. But why is aesthetic plating an essential part of fine dining? A beautifully plated dish stimulates diners' sense of sight, increases their appetite, and enhances their perception of flavor and quality. It also makes them more excited to taste the meal. Therefore, aesthetic plating is (E)_______ to taste and flavor, uplifting the overall fine dining experience.",
+     "options": [
+      "Tasting Menus: The Future of Fine Dining",
+      "Smaller Portions with Less Value in Fine Dining",
+      "The Art of Aesthetic Plating in Fine Dining",
+      "Fine Dining: Beyond Quantity to Experience"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Fine Dining: Beyond Quantity to Experience** — 글은 파인 다이닝이 양이 아니라 경험에 관한 것이라는 것이 중심이다. 작은 양과 아름다운 플레이팅이 경험을 더 좋게 만든다는 이야기이다.",
+     "why": [
+      "① Tasting Menus: The Future of Fine Dining — 테이스팅 메뉴가 파인 다이닝의 미래라는 글이 아니다.",
+      "② Smaller Portions with Less Value in Fine Dining — 작은 양이 가치가 적다는 글이 아니다. 오히려 가치가 있다고 말한다. 반대이다.",
+      "③ The Art of Aesthetic Plating in Fine Dining — 아름다운 플레이팅만 다루는 글이 아니다. 글 전체의 중심은 경험이다.",
+      "④ Fine Dining: Beyond Quantity to Experience — ‘파인 다이닝: 양을 넘어 경험으로’라는 뜻이다. 글 전체의 중심이다."
+     ],
+     "trap": "‘But the value is not about the amount of food. It's the entire dining experience(하지만 가치는 음식의 양에 관한 것이 아니다. 전체 식사 경험이다)’가 단서이다.",
+     "trans": "사람들이 파인 다이닝을 떠올리면 보통 작은 양을 생각한다. 유명한 셰프 폴 보퀴즈는 한 번 유머러스하게 “파인 다이닝은 접시에는 아무것도 없고 청구서에는 모든 것이 있다”고 말했다. 식사하는 사람들은 파인 다이닝 식당이 왜 작은 양을 내는지 자주 궁금해한다. 파인 다이닝 식당이 가성비를 제공하지 않는 것일까? 물론 제공한다. 하지만 가치는 음식의 양에 관한 것이 아니다. 전체 식사 경험이다. 파인 다이닝 식당은 최고급의 가장 신선한 재료를 우선시한다. 그들은 이런 재료를 지역에서 조달하거나 수입한다. 하지만 제철 음식을 생각하면 상당한 비용이 든다. 작은 양은 이런 비용을 효과적으로 관리하는 데 도움이 된다. 파인 다이닝 식당은 종종 테이스팅 메뉴나 디거스테이션 메뉴를 제공한다. 이런 메뉴는 한 번에 7~8가지 코스를 선보인다. 또 각 코스는 스타일과 맛, 질감이 다양하다. 식당이 여러 코스를 일반 양으로 낸다면 식사하는 사람들을 압도할 수 있다. 식사하는 사람들이 더 작은 양을 맛보면 대부분 또는 모든 감각을 활용할 수 있다. 본질적으로 작은 양은 식사 경험을 더 몰입감 있고, 더 기억에 남게 만든다. 플레이팅의 예술도 파인 다이닝의 본질이다. 이런 세련됨에 대한 관심은 양이 작을 때만 가능하다. 셰프는 접시에 식사 구성 요소를 정확하게 배치할 충분한 공간을 얻는다. 하지만 왜 아름다운 플레이팅이 파인 다이닝의 필수적인 부분일까? 아름답게 차려진 요리는 식사하는 사람의 시각을 자극하고, 식욕을 높이고, 맛과 품질에 대한 인식을 향상시킨다. 또한 요리를 맛보고 싶어 더 설레게 한다. 따라서 아름다운 플레이팅은 맛과 풍미에 대한 동등한 동반자이며, 전체 파인 다이닝 경험을 끌어올린다.\n\n[문제] Which of the following is the best title of the passage?"
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "지칭",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is different from the others in what it refers to?",
+     "passage": "When people picture fine dining, they typically think of small portions. Renowned chef Paul Bocuse once humorously commented, \"Fine dining is nothing on the plate and everything on the bill.\" Diners often wonder why fine dining restaurants have small portions. Do (A)[u]they[/u] not provide value for money? (B)[u]They[/u] surely do. But the value is not about the amount of food. It's the entire dining experience. Fine dining restaurants prioritize premium and freshest ingredients. (C)[u]They[/u] source these ingredients locally or import them. However, (D)[u]they[/u] come at a significant cost, especially when considering seasonal fare. Small portions help to manage these costs effectively. Fine dining restaurants often offer tasting menus or degustation menus. These menus feature seven to eight courses in a single setting. Further, each course is diverse in style, taste, and texture. If restaurants were to serve multiple courses in regular portions, they might overwhelm diners. When diners sample smaller portions, they can engage most or all of their senses. In essence, small portions make the dining experience more engaging, immersive, and more memorable. The art of plating is also intrinsic to fine dining. Such attention to refinement is only possible if the portion is small. Chefs get ample space on the plate to arrange meal components precisely. But why is aesthetic plating an essential part of fine dining? A beautifully plated dish stimulates diners' sense of sight, increases their appetite, and enhances their perception of flavor and quality. It also makes them more excited to taste the meal. Therefore, aesthetic plating is (E)_______ to taste and flavor, uplifting the overall fine dining experience.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ (D)** — (A), (B), (C)는 모두 파인 다이닝 식당을 가리킨다. (D)만 재료를 가리킨다.",
+     "why": [
+      "① (A) — ‘Do (A)they not provide value for money?’에서 they는 파인 다이닝 식당이다.",
+      "② (B) — ‘(B)They surely do’에서 They는 파인 다이닝 식당이다.",
+      "③ (C) — ‘(C)They source these ingredients locally’에서 They는 파인 다이닝 식당이다.",
+      "④ (D) — ‘However, (D)they come at a significant cost’에서 they는 재료(ingredients)이다. 다른 세 개와 가리키는 것이 다르다."
+     ],
+     "trap": "‘(C)They source these ingredients locally or import them(그들은 이런 재료를 지역에서 조달하거나 수입한다)’와 ‘However, (D)they come at a significant cost(하지만 그것들은 상당한 비용이 든다)’가 단서이다. (D)의 they는 재료이다.",
+     "trans": "사람들이 파인 다이닝을 떠올리면 보통 작은 양을 생각한다. 유명한 셰프 폴 보퀴즈는 한 번 유머러스하게 “파인 다이닝은 접시에는 아무것도 없고 청구서에는 모든 것이 있다”고 말했다. 식사하는 사람들은 파인 다이닝 식당이 왜 작은 양을 내는지 자주 궁금해한다. 파인 다이닝 식당이 가성비를 제공하지 않는 것일까? 물론 제공한다. 하지만 가치는 음식의 양에 관한 것이 아니다. 전체 식사 경험이다. 파인 다이닝 식당은 최고급의 가장 신선한 재료를 우선시한다. 그들은 이런 재료를 지역에서 조달하거나 수입한다. 하지만 제철 음식을 생각하면 상당한 비용이 든다. 작은 양은 이런 비용을 효과적으로 관리하는 데 도움이 된다. 파인 다이닝 식당은 종종 테이스팅 메뉴나 디거스테이션 메뉴를 제공한다. 이런 메뉴는 한 번에 7~8가지 코스를 선보인다. 또 각 코스는 스타일과 맛, 질감이 다양하다. 식당이 여러 코스를 일반 양으로 낸다면 식사하는 사람들을 압도할 수 있다. 식사하는 사람들이 더 작은 양을 맛보면 대부분 또는 모든 감각을 활용할 수 있다. 본질적으로 작은 양은 식사 경험을 더 몰입감 있고, 더 기억에 남게 만든다. 플레이팅의 예술도 파인 다이닝의 본질이다. 이런 세련됨에 대한 관심은 양이 작을 때만 가능하다. 셰프는 접시에 식사 구성 요소를 정확하게 배치할 충분한 공간을 얻는다. 하지만 왜 아름다운 플레이팅이 파인 다이닝의 필수적인 부분일까? 아름답게 차려진 요리는 식사하는 사람의 시각을 자극하고, 식욕을 높이고, 맛과 품질에 대한 인식을 향상시킨다. 또한 요리를 맛보고 싶어 더 설레게 한다. 따라서 아름다운 플레이팅은 맛과 풍미에 대한 동등한 동반자이며, 전체 파인 다이닝 경험을 끌어올린다.\n\n[문제] Which of the following is different from the others in what it refers to?"
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits into (E)?",
+     "passage": "When people picture fine dining, they typically think of small portions. Renowned chef Paul Bocuse once humorously commented, \"Fine dining is nothing on the plate and everything on the bill.\" Diners often wonder why fine dining restaurants have small portions. Do (A)[u]they[/u] not provide value for money? (B)[u]They[/u] surely do. But the value is not about the amount of food. It's the entire dining experience. Fine dining restaurants prioritize premium and freshest ingredients. (C)[u]They[/u] source these ingredients locally or import them. However, (D)[u]they[/u] come at a significant cost, especially when considering seasonal fare. Small portions help to manage these costs effectively. Fine dining restaurants often offer tasting menus or degustation menus. These menus feature seven to eight courses in a single setting. Further, each course is diverse in style, taste, and texture. If restaurants were to serve multiple courses in regular portions, they might overwhelm diners. When diners sample smaller portions, they can engage most or all of their senses. In essence, small portions make the dining experience more engaging, immersive, and more memorable. The art of plating is also intrinsic to fine dining. Such attention to refinement is only possible if the portion is small. Chefs get ample space on the plate to arrange meal components precisely. But why is aesthetic plating an essential part of fine dining? A beautifully plated dish stimulates diners' sense of sight, increases their appetite, and enhances their perception of flavor and quality. It also makes them more excited to taste the meal. Therefore, aesthetic plating is (E)_______ to taste and flavor, uplifting the overall fine dining experience.",
+     "options": [
+      "a costly supplement",
+      "an equal companion",
+      "an optional garnish",
+      "a decorative feature"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② an equal companion** — ‘동등한 동반자’라는 뜻이다. 아름다운 플레이팅은 맛과 풍미와 동등한 동반자라는 말이다. 플레이팅이 맛을 더 좋게 만든다고 글에 있다.",
+     "why": [
+      "① a costly supplement — ‘비싼 보충물’이라는 뜻이다.",
+      "② an equal companion — ‘동등한 동반자’라는 뜻이다. ‘aesthetic plating is an equal companion to taste and flavor(아름다운 플레이팅은 맛과 풍미에 대한 동등한 동반자이다)’라고 이어진다.",
+      "③ an optional garnish — ‘선택적인 장식’이라는 뜻이다. 플레이팅은 필수적인 부분이라고 글에 있다. 반대이다.",
+      "④ a decorative feature — ‘장식적인 특징’이라는 뜻이다. 플레이팅은 단순한 장식이 아니라 맛과 풍미를 높인다고 글에 있다."
+     ],
+     "trap": "‘a beautifully plated dish stimulates diners' sense of sight, increases their appetite, and enhances their perception of flavor and quality(아름답게 차려진 요리는 식사하는 사람의 시각을 자극하고, 식욕을 높이고, 맛과 품질에 대한 인식을 향상시킨다)’가 단서이다. 플레이팅은 맛과 동등한 동반자라는 뜻이다.",
+     "trans": "사람들이 파인 다이닝을 떠올리면 보통 작은 양을 생각한다. 유명한 셰프 폴 보퀴즈는 한 번 유머러스하게 “파인 다이닝은 접시에는 아무것도 없고 청구서에는 모든 것이 있다”고 말했다. 식사하는 사람들은 파인 다이닝 식당이 왜 작은 양을 내는지 자주 궁금해한다. 파인 다이닝 식당이 가성비를 제공하지 않는 것일까? 물론 제공한다. 하지만 가치는 음식의 양에 관한 것이 아니다. 전체 식사 경험이다. 파인 다이닝 식당은 최고급의 가장 신선한 재료를 우선시한다. 그들은 이런 재료를 지역에서 조달하거나 수입한다. 하지만 제철 음식을 생각하면 상당한 비용이 든다. 작은 양은 이런 비용을 효과적으로 관리하는 데 도움이 된다. 파인 다이닝 식당은 종종 테이스팅 메뉴나 디거스테이션 메뉴를 제공한다. 이런 메뉴는 한 번에 7~8가지 코스를 선보인다. 또 각 코스는 스타일과 맛, 질감이 다양하다. 식당이 여러 코스를 일반 양으로 낸다면 식사하는 사람들을 압도할 수 있다. 식사하는 사람들이 더 작은 양을 맛보면 대부분 또는 모든 감각을 활용할 수 있다. 본질적으로 작은 양은 식사 경험을 더 몰입감 있고, 더 기억에 남게 만든다. 플레이팅의 예술도 파인 다이닝의 본질이다. 이런 세련됨에 대한 관심은 양이 작을 때만 가능하다. 셰프는 접시에 식사 구성 요소를 정확하게 배치할 충분한 공간을 얻는다. 하지만 왜 아름다운 플레이팅이 파인 다이닝의 필수적인 부분일까? 아름답게 차려진 요리는 식사하는 사람의 시각을 자극하고, 식욕을 높이고, 맛과 품질에 대한 인식을 향상시킨다. 또한 요리를 맛보고 싶어 더 설레게 한다. 따라서 아름다운 플레이팅은 맛과 풍미에 대한 동등한 동반자이며, 전체 파인 다이닝 경험을 끌어올린다.\n\n[문제] Which of the following best fits into (E)?"
+    }
+   ]
+  },
+  {
+   "label": "[31-32] 독해 · 유황 동굴 (31~32번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 31,
+     "points": 2.5,
+     "type": "주요 주제",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the major topic of the passage?",
+     "passage": "Serban Sarbu thought he'd seen it all, until he stepped into Sulfur Cave. Here, he uncovered a thriving ecosystem, home to over 111,000 spiders entangled in the world's largest spider web. The web spans approximately 1,140 square feet, roughly the size of a small home. It hangs in a low, narrow passage within a network of limestone rooms carved by the Sarantaporos River. \"To find so many spiders in one spot in a cave, that was a great surprise,\" Sarbu told reporters. \"So, what's keeping them alive?\" Caves are generally devoid of life. The absence of light means no photosynthesis, so no green plants and very little organic matter for animals to feed on. Cave-dwelling creatures are often small, blind, and slow to conserve every bit of energy they can, so there should be no spiders. The cave's unusual abundance of life is fueled by its sulfur-rich environment. This gives an opportunity for microbes to live, using the chemical energy that's produced from the oxidation of hydrogen sulfide. In addition to spiders, the cave is also home to other creatures such as centipedes, bats, and the insect larvae of flies. Once these larvae mature, many of the adult flies get trapped in the webs and get eaten by the spiders.",
+     "options": [
+      "A description of a thriving underground home for bats",
+      "An explanation for the presence of spiders in the cave",
+      "The relationship between photosynthesis and microbe life",
+      "An account of spiders' roles in flourishing ecosystems"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② An explanation for the presence of spiders in the cave** — 글은 동굴에 거미가 있는 이유를 설명하고 있다. 유황이 풍부한 환경이 미생물을 살게 하고, 그 미생물이 먹이가 된다는 이야기이다.",
+     "why": [
+      "① A description of a thriving underground home for bats — 박쥐의 번성하는 지하 서식지를 묘사하는 글이 아니다. 박쥐는 잠깐 언급될 뿐이다.",
+      "② An explanation for the presence of spiders in the cave — ‘동굴에 거미가 있는 이유에 대한 설명’이라는 뜻이다. 글 전체의 중심이다.",
+      "③ The relationship between photosynthesis and microbe life — 광합성과 미생물의 관계가 글의 중심이 아니다. 동굴에는 광합성이 없다고 글에 있다.",
+      "④ An account of spiders' roles in flourishing ecosystems — 거미가 번성하는 생태계에서 하는 역할이 아니라, 거미가 동굴에 있는 이유가 중심이다."
+     ],
+     "trap": "‘So, what's keeping them alive?(그렇다면 무엇이 그들을 살게 하는가?)’와 ‘The cave's unusual abundance of life is fueled by its sulfur-rich environment(동굴의 이례적인 생명의 풍요로움은 유황이 풍부한 환경에서 비롯된다)’가 단서이다.",
+     "trans": "세르반 사르부는 유황 동굴에 들어서기 전까지는 모든 것을 다 본 줄 알았다. 여기서 그는 세계에서 가장 큰 거미줄에 얽힌 111,000마리가 넘는 거미가 사는 번성하는 생태계를 발견했다. 그 거미줄은 약 1,140평방피트로, 작은 집 크기 정도이다. 사라타포로스 강이 깎아 만든 석회암 방들의 네트워크 안에 있는 낮고 좁은 통로에 걸려 있다. “동굴 한곳에서 이렇게 많은 거미를 찾다니, 정말 놀라운 일이었다”고 사르부는 기자들에게 말했다. “그렇다면 무엇이 그들을 살게 하는가?” 동굴은 대체로 생명이 없다. 빛이 없으면 광합성이 없어서 초록 식물이 없고 동물이 먹을 유기물도 거의 없다. 동굴에 사는 생물은 에너지를 조금이라도 아끼기 위해 종종 작고, 눈이 없고, 느리다. 그래서 거미가 있어서는 안 된다. 동굴의 이례적인 생명의 풍요로움은 유황이 풍부한 환경에서 비롯된다. 이는 황화수소의 산화에서 생기는 화학 에너지를 이용해 미생물이 살 수 있는 기회를 준다. 거미 외에도 동굴에는 지네와 박쥐, 파리의 곤충 유충 같은 다른 생물도 산다. 이 유충이 성숙하면 성체 파리 중 많은 수가 거미줄에 갇혀 거미에게 먹힌다.\n\n[문제] Which of the following is the major topic of the passage?"
+    },
+    {
+     "no": 32,
+     "points": 2.5,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "Serban Sarbu thought he'd seen it all, until he stepped into Sulfur Cave. Here, he uncovered a thriving ecosystem, home to over 111,000 spiders entangled in the world's largest spider web. The web spans approximately 1,140 square feet, roughly the size of a small home. It hangs in a low, narrow passage within a network of limestone rooms carved by the Sarantaporos River. \"To find so many spiders in one spot in a cave, that was a great surprise,\" Sarbu told reporters. \"So, what's keeping them alive?\" Caves are generally devoid of life. The absence of light means no photosynthesis, so no green plants and very little organic matter for animals to feed on. Cave-dwelling creatures are often small, blind, and slow to conserve every bit of energy they can, so there should be no spiders. The cave's unusual abundance of life is fueled by its sulfur-rich environment. This gives an opportunity for microbes to live, using the chemical energy that's produced from the oxidation of hydrogen sulfide. In addition to spiders, the cave is also home to other creatures such as centipedes, bats, and the insect larvae of flies. Once these larvae mature, many of the adult flies get trapped in the webs and get eaten by the spiders.",
+     "options": [
+      "Photosynthesis provides most of the organic matter in Sulfur Cave.",
+      "When hydrogen sulfide oxidizes, energy is produced.",
+      "Typical animals that live in caves have excellent night-vision.",
+      "The spiders feed primarily on centipedes that the web ensnares."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② When hydrogen sulfide oxidizes, energy is produced.** — ‘황화수소의 산화에서 생기는 화학 에너지를 이용해 미생물이 산다’고 글에 있다.",
+     "why": [
+      "① Photosynthesis provides most of the organic matter in Sulfur Cave. — 동굴에는 빛이 없어 광합성이 없다고 글에 있다. 반대이다.",
+      "② When hydrogen sulfide oxidizes, energy is produced. — ‘using the chemical energy that's produced from the oxidation of hydrogen sulfide’라고 글에 있다.",
+      "③ Typical animals that live in caves have excellent night-vision. — 동굴 생물은 종종 작고, 눈이 없고, 느리다고 글에 있다. 반대이다.",
+      "④ The spiders feed primarily on centipedes that the web ensnares. — 거미줄에 갇혀 거미에게 먹히는 것은 성체 파리이지, 지네가 아니다."
+     ],
+     "trap": "‘using the chemical energy that's produced from the oxidation of hydrogen sulfide(황화수소의 산화에서 생기는 화학 에너지를 이용해)’가 단서이다.",
+     "trans": "세르반 사르부는 유황 동굴에 들어서기 전까지는 모든 것을 다 본 줄 알았다. 여기서 그는 세계에서 가장 큰 거미줄에 얽힌 111,000마리가 넘는 거미가 사는 번성하는 생태계를 발견했다. 그 거미줄은 약 1,140평방피트로, 작은 집 크기 정도이다. 사라타포로스 강이 깎아 만든 석회암 방들의 네트워크 안에 있는 낮고 좁은 통로에 걸려 있다. “동굴 한곳에서 이렇게 많은 거미를 찾다니, 정말 놀라운 일이었다”고 사르부는 기자들에게 말했다. “그렇다면 무엇이 그들을 살게 하는가?” 동굴은 대체로 생명이 없다. 빛이 없으면 광합성이 없어서 초록 식물이 없고 동물이 먹을 유기물도 거의 없다. 동굴에 사는 생물은 에너지를 조금이라도 아끼기 위해 종종 작고, 눈이 없고, 느리다. 그래서 거미가 있어서는 안 된다. 동굴의 이례적인 생명의 풍요로움은 유황이 풍부한 환경에서 비롯된다. 이는 황화수소의 산화에서 생기는 화학 에너지를 이용해 미생물이 살 수 있는 기회를 준다. 거미 외에도 동굴에는 지네와 박쥐, 파리의 곤충 유충 같은 다른 생물도 산다. 이 유충이 성숙하면 성체 파리 중 많은 수가 거미줄에 갇혀 거미에게 먹힌다.\n\n[문제] According to the passage, which of the following is true?"
+    }
+   ]
+  },
+  {
+   "label": "[33-34] 독해 · 잠보니 (33~34번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 33,
+     "points": 2.5,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the best title for the passage?",
+     "passage": "When maintaining ice for winter sports, a specialized machine, named the Zamboni after its inventor, is used. Operating a Zamboni involves the precise management of its sharp blade's pitch and depth to manipulate the ice's crystalline structure for specific athletic needs. While spectators see a simple tractor moving around the ice, the Certified Ice Technician (CIT) behind the wheel is performing high-stakes mechanical engineering involving friction physics. The blade must be sharp and angled enough to remove exactly 1/32nd of an inch of \"scowed\" ice, the damaged, snowy top layer, without striking the underlying refrigeration pipes. The hidden genius of the machine is the wash-water system, which uses hydrostatic pressure to deep-clean the pores of the ice before a fresh layer of hot water, about 60°C, is applied. Using hot water is counterintuitive to the layperson, but it's essential because it contains less dissolved air, creating a denser, clearer, and faster ice surface. In professional arenas, the CIT must be skilled enough to tune the ice for different uses: harder, colder ice for ice hockey and thicker, softer ice for figure skating. Mastering this requires an understanding of thermodynamics and the mechanical tolerances of the conditioning deck.",
+     "options": [
+      "The Science of Professional Ice Resurfacing",
+      "A Historical Overview of the Zamboni Invention",
+      "Essential Maintenance Tips for Modern Skating Rinks",
+      "Comparing Hockey Rinks to Figure Skating Surfaces"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① The Science of Professional Ice Resurfacing** — 글은 전문적인 얼음 표면 정리의 과학이 중심이다. 잠보니 기계의 작동 원리와 얼음 조정 방법을 설명한다.",
+     "why": [
+      "① The Science of Professional Ice Resurfacing — ‘전문적인 얼음 표면 정리의 과학’이라는 뜻이다. 글 전체의 중심이다.",
+      "② A Historical Overview of the Zamboni Invention — 잠보니 발명의 역사적 개요가 아니라, 작동 원리가 중심이다.",
+      "③ Essential Maintenance Tips for Modern Skating Rinks — 현대 스케이트장의 필수 유지 관리 요령만 다루는 글이 아니다.",
+      "④ Comparing Hockey Rinks to Figure Skating Surfaces — 하키 링크와 피겨스케이팅 표면을 비교하는 것이 글의 중심이 아니다."
+     ],
+     "trap": "‘Operating a Zamboni involves the precise management of its sharp blade's pitch and depth(잠보니를 운전하는 것은 날카로운 날의 각도와 깊이를 정밀하게 관리하는 일이다)’가 단서이다.",
+     "trans": "겨울 스포츠용 얼음을 유지할 때 발명가의 이름을 딴 잠보니라는 특수 기계가 쓰인다. 잠보니를 운전하는 것은 날카로운 날의 각도와 깊이를 정밀하게 관리해 특정 운동에 필요한 얼음의 결정 구조를 조절하는 일이다. 관중은 얼음 위를 돌아다니는 단순한 트랙터만 보지만, 운전석에 앉은 공인 얼음 기술자(CIT)는 마찰 물리학을 이용한 고위험 기계 공학을 수행하고 있다. 날은 손상된 눈 같은 윗층인 ‘긁힌’ 얼음을 정확히 1/32인치만큼 제거할 수 있을 만큼 날카롭고 각도가 맞아야 하며, 아래의 냉동 파이프를 건드려서는 안 된다. 이 기계의 숨겨진 재주는 세척수 시스템으로, 약 60°C의 뜨거운 물의 새 층을 바르기 전에 정수압을 이용해 얼음의 구멍을 깊이 청소한다. 뜨거운 물을 쓰는 것은 일반인에게는 직관에 반하지만, 뜨거운 물은 용해된 공기가 적어 더 단단하고, 더 맑고, 더 빠른 얼음 표면을 만들기 때문에 필수적이다. 전문 경기장에서는 CIT가 용도에 맞게 얼음을 조정할 수 있을 만큼 숙련되어야 한다. 아이스하키용으로는 더 단단하고 차가운 얼음, 피겨스케이팅용으로는 더 두껍고 부드러운 얼음이다. 이를 익히려면 열역학과 컨디셔닝 데크의 기계적 허용 오차에 대한 이해가 필요하다.\n\n[문제] What is the best title for the passage?"
+    },
+    {
+     "no": 34,
+     "points": 2.5,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is NOT true?",
+     "passage": "When maintaining ice for winter sports, a specialized machine, named the Zamboni after its inventor, is used. Operating a Zamboni involves the precise management of its sharp blade's pitch and depth to manipulate the ice's crystalline structure for specific athletic needs. While spectators see a simple tractor moving around the ice, the Certified Ice Technician (CIT) behind the wheel is performing high-stakes mechanical engineering involving friction physics. The blade must be sharp and angled enough to remove exactly 1/32nd of an inch of \"scowed\" ice, the damaged, snowy top layer, without striking the underlying refrigeration pipes. The hidden genius of the machine is the wash-water system, which uses hydrostatic pressure to deep-clean the pores of the ice before a fresh layer of hot water, about 60°C, is applied. Using hot water is counterintuitive to the layperson, but it's essential because it contains less dissolved air, creating a denser, clearer, and faster ice surface. In professional arenas, the CIT must be skilled enough to tune the ice for different uses: harder, colder ice for ice hockey and thicker, softer ice for figure skating. Mastering this requires an understanding of thermodynamics and the mechanical tolerances of the conditioning deck.",
+     "options": [
+      "The wash-water system utilizes hydrostatic pressure to clean the pores of the ice.",
+      "CITs must adjust the blade depth to avoid hitting the refrigeration pipes.",
+      "Cold water is used during resurfacing to create a denser and faster ice surface.",
+      "Hockey requires a harder and colder ice surface than figure skating does."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Cold water is used during resurfacing to create a denser and faster ice surface.** — 글은 약 60°C의 뜨거운 물을 쓴다고 말한다. 차가운 물을 쓴다는 말은 반대이다.",
+     "why": [
+      "① The wash-water system utilizes hydrostatic pressure to clean the pores of the ice. — ‘uses hydrostatic pressure to deep-clean the pores of the ice’라고 글에 있다.",
+      "② CITs must adjust the blade depth to avoid hitting the refrigeration pipes. — ‘without striking the underlying refrigeration pipes’라고 글에 있다.",
+      "③ Cold water is used during resurfacing to create a denser and faster ice surface. — 글에 없는 말이다. ‘a fresh layer of hot water, about 60°C, is applied’이라고 글에 있다. 반대이다.",
+      "④ Hockey requires a harder and colder ice surface than figure skating does. — ‘harder, colder ice for ice hockey and thicker, softer ice for figure skating’이라고 글에 있다."
+     ],
+     "trap": "‘a fresh layer of hot water, about 60°C, is applied(약 60°C의 뜨거운 물의 새 층이 발라진다)’가 단서이다.",
+     "trans": "겨울 스포츠용 얼음을 유지할 때 발명가의 이름을 딴 잠보니라는 특수 기계가 쓰인다. 잠보니를 운전하는 것은 날카로운 날의 각도와 깊이를 정밀하게 관리해 특정 운동에 필요한 얼음의 결정 구조를 조절하는 일이다. 관중은 얼음 위를 돌아다니는 단순한 트랙터만 보지만, 운전석에 앉은 공인 얼음 기술자(CIT)는 마찰 물리학을 이용한 고위험 기계 공학을 수행하고 있다. 날은 손상된 눈 같은 윗층인 ‘긁힌’ 얼음을 정확히 1/32인치만큼 제거할 수 있을 만큼 날카롭고 각도가 맞아야 하며, 아래의 냉동 파이프를 건드려서는 안 된다. 이 기계의 숨겨진 재주는 세척수 시스템으로, 약 60°C의 뜨거운 물의 새 층을 바르기 전에 정수압을 이용해 얼음의 구멍을 깊이 청소한다. 뜨거운 물을 쓰는 것은 일반인에게는 직관에 반하지만, 뜨거운 물은 용해된 공기가 적어 더 단단하고, 더 맑고, 더 빠른 얼음 표면을 만들기 때문에 필수적이다. 전문 경기장에서는 CIT가 용도에 맞게 얼음을 조정할 수 있을 만큼 숙련되어야 한다. 아이스하키용으로는 더 단단하고 차가운 얼음, 피겨스케이팅용으로는 더 두껍고 부드러운 얼음이다. 이를 익히려면 열역학과 컨디셔닝 데크의 기계적 허용 오차에 대한 이해가 필요하다.\n\n[문제] According to the passage, which of the following is NOT true?"
+    }
+   ]
+  },
+  {
+   "label": "[35-37] 독해 · 약시 (35~37번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 35,
+     "points": 2.5,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "A research team at the Massachusetts Institute of Technology (MIT) may have found an effective cure for a common kind of vision loss. In their study, the MIT team tested whether anesthetizing a faulty retina could reboot vision, and it actually worked. The study focused on a particular kind of vision impairment called amblyopia, more commonly known as the lazy eye. Amblyopia typically starts in childhood when another underlying condition causes communication to break down between the eyes and the brain. In patients with amblyopia, the brain gradually becomes dependent on the \"good\" eye, causing vision in the unused eye to decline. Typical treatments include eye drops, eye patches, or even surgery if an underlying condition is causing the amblyopia. (A)_______, these methods aren't always successful, (B)_______ if the patients are inconsistent with topical treatments or have already reached adulthood. The team's new experimental treatment offers a different approach, one that doesn't require patients to remember daily medication. In the study, the researchers anesthetized the retinas in mice's lazy eyes with a chemical called tetrodotoxin. After the treatment disabled the eyes for two days, researchers saw restored visual responses in the mice's visual cortexes, the area of the brain which processes information from the eyes. In other words, the bad eye could be inactivated and brought back to life, meaning the researchers found what is essentially a biological reset button.",
+     "options": [
+      "A Potential New Cure for Amblyopia",
+      "A Comparative Analysis of Amblyopia Treatments",
+      "An MIT Study on Childhood Vision Disorders",
+      "The Impact of Tetrodotoxin on Human Eyes"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① A Potential New Cure for Amblyopia** — 글은 약시의 잠재적인 새 치료법이 중심이다. MIT 연구팀이 망막을 마취해 시력을 되돌리는 실험을 했다는 이야기이다.",
+     "why": [
+      "① A Potential New Cure for Amblyopia — ‘약시의 잠재적인 새 치료법’이라는 뜻이다. 글 전체의 중심이다.",
+      "② A Comparative Analysis of Amblyopia Treatments — 약시 치료법을 비교 분석하는 글이 아니다.",
+      "③ An MIT Study on Childhood Vision Disorders — 아동 시력 장애에 대한 MIT 연구만 다루는 글이 아니다. 새 치료법이 중심이다.",
+      "④ The Impact of Tetrodotoxin on Human Eyes — 테트로도톡신이 사람의 눈에 미치는 영향이 아니라, 쥐 실험이 중심이다."
+     ],
+     "trap": "‘A research team at the Massachusetts Institute of Technology (MIT) may have found an effective cure for a common kind of vision loss(MIT 연구팀이 흔한 시력 상실의 효과적인 치료법을 찾았을 수 있다)’가 단서이다.",
+     "trans": "매사추세츠 공과대학교(MIT)의 한 연구팀이 흔한 시력 상실의 효과적인 치료법을 찾았을 수 있다. 연구에서 MIT 연구팀은 망막을 마취하면 시력이 다시 돌아오는지 시험했고, 실제로 효과가 있었다. 이 연구는 약시, 즉 약한 눈으로 더 잘 알려진 특정 시력 장애에 초점을 맞췄다. 약시는 보통 어린 시절에 다른 기저 질환으로 눈과 뇌 사이의 소통이 끊기면서 시작된다. 약시 환자는 뇌가 점점 ‘좋은’ 눈에 의존하게 되어 쓰지 않는 눈의 시력이 떨어진다. 일반적인 치료법은 안약이나 안대, 기저 질환이 약시를 일으키는 경우 수술까지 포함한다. 하지만 이런 방법은 항상 성공하는 것은 아니며, 특히 환자가 바르는 치료를 꾸준히 하지 않거나 이미 성인이 된 경우 그렇다. 연구팀의 새 실험 치료법은 다른 접근법을 제공한다. 환자가 매일 약을 기억할 필요가 없는 방법이다. 연구에서 연구자들은 테트로도톡신이라는 화학물질로 쥐의 약한 눈에 있는 망막을 마취했다. 치료로 눈이 이틀 동안 작동하지 않게 된 뒤 연구자들은 쥐의 시각 피질, 즉 눈에서 오는 정보를 처리하는 뇌의 영역에서 회복된 시각 반응을 보았다. 다시 말해 나쁜 눈을 비활성화했다가 다시 살릴 수 있었고, 연구자들은 본질적으로 생물학적 리셋 버튼을 찾은 것이다.\n\n[문제] Which of the following is the best title for the passage?"
+    },
+    {
+     "no": 36,
+     "points": 2.5,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "A research team at the Massachusetts Institute of Technology (MIT) may have found an effective cure for a common kind of vision loss. In their study, the MIT team tested whether anesthetizing a faulty retina could reboot vision, and it actually worked. The study focused on a particular kind of vision impairment called amblyopia, more commonly known as the lazy eye. Amblyopia typically starts in childhood when another underlying condition causes communication to break down between the eyes and the brain. In patients with amblyopia, the brain gradually becomes dependent on the \"good\" eye, causing vision in the unused eye to decline. Typical treatments include eye drops, eye patches, or even surgery if an underlying condition is causing the amblyopia. (A)_______, these methods aren't always successful, (B)_______ if the patients are inconsistent with topical treatments or have already reached adulthood. The team's new experimental treatment offers a different approach, one that doesn't require patients to remember daily medication. In the study, the researchers anesthetized the retinas in mice's lazy eyes with a chemical called tetrodotoxin. After the treatment disabled the eyes for two days, researchers saw restored visual responses in the mice's visual cortexes, the area of the brain which processes information from the eyes. In other words, the bad eye could be inactivated and brought back to life, meaning the researchers found what is essentially a biological reset button.",
+     "options": [
+      "Amblyopia without underlying conditions is best treated by surgery.",
+      "Anesthetizing the mice's retinas with tetrodotoxin temporarily disabled the eyes.",
+      "Tetrodotoxin is currently the standard chemical used in pediatric eye drops.",
+      "Amblyopia causes the brain to become increasingly dependent on the weaker eye."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Anesthetizing the mice's retinas with tetrodotoxin temporarily disabled the eyes.** — ‘치료로 눈이 이틀 동안 작동하지 않게 된 뒤’라고 글에 있다. 테트로도톡신으로 마취한 뒤 눈이 일시적으로 작동하지 않았다는 말이다.",
+     "why": [
+      "① Amblyopia without underlying conditions is best treated by surgery. — 수술은 기저 질환이 약시를 일으키는 경우에 한다고 글에 있다. 반대이다.",
+      "② Anesthetizing the mice's retinas with tetrodotoxin temporarily disabled the eyes. — ‘After the treatment disabled the eyes for two days’라고 글에 있다.",
+      "③ Tetrodotoxin is currently the standard chemical used in pediatric eye drops. — 테트로도톡신이 소아용 안약의 표준 화학물질이라는 말이 글에 없다.",
+      "④ Amblyopia causes the brain to become increasingly dependent on the weaker eye. — 뇌는 ‘좋은’ 눈에 의존하게 된다고 글에 있다. 약한 눈이 아니다. 반대이다."
+     ],
+     "trap": "‘After the treatment disabled the eyes for two days(치료로 눈이 이틀 동안 작동하지 않게 된 뒤)’가 단서이다.",
+     "trans": "매사추세츠 공과대학교(MIT)의 한 연구팀이 흔한 시력 상실의 효과적인 치료법을 찾았을 수 있다. 연구에서 MIT 연구팀은 망막을 마취하면 시력이 다시 돌아오는지 시험했고, 실제로 효과가 있었다. 이 연구는 약시, 즉 약한 눈으로 더 잘 알려진 특정 시력 장애에 초점을 맞췄다. 약시는 보통 어린 시절에 다른 기저 질환으로 눈과 뇌 사이의 소통이 끊기면서 시작된다. 약시 환자는 뇌가 점점 ‘좋은’ 눈에 의존하게 되어 쓰지 않는 눈의 시력이 떨어진다. 일반적인 치료법은 안약이나 안대, 기저 질환이 약시를 일으키는 경우 수술까지 포함한다. 하지만 이런 방법은 항상 성공하는 것은 아니며, 특히 환자가 바르는 치료를 꾸준히 하지 않거나 이미 성인이 된 경우 그렇다. 연구팀의 새 실험 치료법은 다른 접근법을 제공한다. 환자가 매일 약을 기억할 필요가 없는 방법이다. 연구에서 연구자들은 테트로도톡신이라는 화학물질로 쥐의 약한 눈에 있는 망막을 마취했다. 치료로 눈이 이틀 동안 작동하지 않게 된 뒤 연구자들은 쥐의 시각 피질, 즉 눈에서 오는 정보를 처리하는 뇌의 영역에서 회복된 시각 반응을 보았다. 다시 말해 나쁜 눈을 비활성화했다가 다시 살릴 수 있었고, 연구자들은 본질적으로 생물학적 리셋 버튼을 찾은 것이다.\n\n[문제] According to the passage, which of the following is true?"
+    },
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following ordered pairs best fits into (A) and (B)?",
+     "passage": "A research team at the Massachusetts Institute of Technology (MIT) may have found an effective cure for a common kind of vision loss. In their study, the MIT team tested whether anesthetizing a faulty retina could reboot vision, and it actually worked. The study focused on a particular kind of vision impairment called amblyopia, more commonly known as the lazy eye. Amblyopia typically starts in childhood when another underlying condition causes communication to break down between the eyes and the brain. In patients with amblyopia, the brain gradually becomes dependent on the \"good\" eye, causing vision in the unused eye to decline. Typical treatments include eye drops, eye patches, or even surgery if an underlying condition is causing the amblyopia. (A)_______, these methods aren't always successful, (B)_______ if the patients are inconsistent with topical treatments or have already reached adulthood. The team's new experimental treatment offers a different approach, one that doesn't require patients to remember daily medication. In the study, the researchers anesthetized the retinas in mice's lazy eyes with a chemical called tetrodotoxin. After the treatment disabled the eyes for two days, researchers saw restored visual responses in the mice's visual cortexes, the area of the brain which processes information from the eyes. In other words, the bad eye could be inactivated and brought back to life, meaning the researchers found what is essentially a biological reset button.",
+     "options": [
+      "Therefore — particularly",
+      "Moreover — notably",
+      "However — especially",
+      "Nevertheless — rarely"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**(A) However, (B) especially** — (A)는 ‘하지만’이라는 뜻이다. 일반적인 치료법이 있지만 항상 성공하는 것은 아니라는 말이다. (B)는 ‘특히’라는 뜻이다. 환자가 바르는 치료를 꾸준히 하지 않거나 이미 성인이 된 경우에 그렇다는 말이다.",
+     "why": [
+      "① Therefore — particularly — (A) ‘그러므로’라는 뜻이다. 일반적인 치료법을 소개한 뒤 ‘그러므로’라고 이어지면 맞지 않는다.",
+      "② Moreover — notably — (A) ‘게다가’라는 뜻이다. 일반적인 치료법을 소개한 뒤 ‘게다가’라고 이어지면 맞지 않는다.",
+      "③ However — especially — (A) ‘하지만’이라는 뜻이다. ‘these methods aren't always successful(이런 방법은 항상 성공하는 것은 아니다)’이라고 이어진다. (B) ‘특히’라는 뜻이다. ‘if the patients are inconsistent with topical treatments or have already reached adulthood(환자가 바르는 치료를 꾸준히 하지 않거나 이미 성인이 된 경우)’와 이어진다.",
+      "④ Nevertheless — rarely — (A) ‘그럼에도 불구하고’라는 뜻이다. (B) ‘드물게’라는 뜻이다."
+     ],
+     "trap": "(A)는 ‘these methods aren't always successful(이런 방법은 항상 성공하는 것은 아니다)’가 단서이다. 일반적인 치료법과 반대되는 내용이라는 뜻이다. (B)는 ‘if the patients are inconsistent with topical treatments or have already reached adulthood(환자가 바르는 치료를 꾸준히 하지 않거나 이미 성인이 된 경우)’가 단서이다. 특히 그런 경우라는 뜻이다.",
+     "trans": "매사추세츠 공과대학교(MIT)의 한 연구팀이 흔한 시력 상실의 효과적인 치료법을 찾았을 수 있다. 연구에서 MIT 연구팀은 망막을 마취하면 시력이 다시 돌아오는지 시험했고, 실제로 효과가 있었다. 이 연구는 약시, 즉 약한 눈으로 더 잘 알려진 특정 시력 장애에 초점을 맞췄다. 약시는 보통 어린 시절에 다른 기저 질환으로 눈과 뇌 사이의 소통이 끊기면서 시작된다. 약시 환자는 뇌가 점점 ‘좋은’ 눈에 의존하게 되어 쓰지 않는 눈의 시력이 떨어진다. 일반적인 치료법은 안약이나 안대, 기저 질환이 약시를 일으키는 경우 수술까지 포함한다. 하지만 이런 방법은 항상 성공하는 것은 아니며, 특히 환자가 바르는 치료를 꾸준히 하지 않거나 이미 성인이 된 경우 그렇다. 연구팀의 새 실험 치료법은 다른 접근법을 제공한다. 환자가 매일 약을 기억할 필요가 없는 방법이다. 연구에서 연구자들은 테트로도톡신이라는 화학물질로 쥐의 약한 눈에 있는 망막을 마취했다. 치료로 눈이 이틀 동안 작동하지 않게 된 뒤 연구자들은 쥐의 시각 피질, 즉 눈에서 오는 정보를 처리하는 뇌의 영역에서 회복된 시각 반응을 보았다. 다시 말해 나쁜 눈을 비활성화했다가 다시 살릴 수 있었고, 연구자들은 본질적으로 생물학적 리셋 버튼을 찾은 것이다.\n\n[문제] Which of the following ordered pairs best fits into (A) and (B)?"
+    }
+   ]
+  },
+  {
+   "label": "[38-40] 독해 · 공감 피로 (38~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 38,
+     "points": 2.5,
+     "type": "주요 목적",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the main purpose of the passage?",
+     "passage": "Compassion fade refers to the tendency for people to help less as the number of individuals in need increases. Research has repeatedly shown that people are more willing to donate to a single identified victim than to a group, even when the group is clearly described and shown in a picture. Many studies confirm that larger beneficiary groups are linked to lower helping intentions and smaller donations. One major explanation is the affective bias perspective. According to this view, individuals are represented in the mind more vividly and coherently than groups. A single victim can more easily capture attention and imagination, triggering stronger emotional reactions. In contrast, a group strains people's capacity for attention and mental imagery, leading to a fragmented picture of those in need and a weaker emotional response. A second, and more strongly supported, explanation is the motivated choice perspective. Here, people are seen as managing their emotions to balance personal goals and perceived costs. As the number of victims increases, people anticipate greater monetary and psychological demands, such as feeling overwhelmed or believing their help is just a (A)_______. To avoid these uncomfortable feelings and high perceived costs, they may withdraw from compassion and become less willing to help. Taken together, these perspectives suggest that compassion fade reflects not just a failure to feel but a strategic regulation of emotion and cost.",
+     "options": [
+      "To show that emotional reactions can be overcome by using images",
+      "To describe how charities design fundraising advertisements",
+      "To argue that laboratory research on donations cannot be trusted",
+      "To explain the reasons behind compassion fade"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ To explain the reasons behind compassion fade** — 글은 공감 피로 뒤에 있는 이유를 설명하고 있다. 정서적 편향 관점과 동기적 선택 관점, 두 가지 설명을 다룬다.",
+     "why": [
+      "① To show that emotional reactions can be overcome by using images — 이미지를 이용해 정서적 반응을 극복할 수 있다는 글이 아니다.",
+      "② To describe how charities design fundraising advertisements — 자선 단체가 모금 광고를 어떻게 만드는지 설명하는 글이 아니다.",
+      "③ To argue that laboratory research on donations cannot be trusted — 기부에 대한 실험실 연구를 믿을 수 없다고 주장하는 글이 아니다.",
+      "④ To explain the reasons behind compassion fade — ‘공감 피로 뒤에 있는 이유를 설명하다’라는 뜻이다. 글 전체의 중심이다."
+     ],
+     "trap": "‘One major explanation is the affective bias perspective(한 가지 주요 설명은 정서적 편향 관점이다)’와 ‘A second, and more strongly supported, explanation is the motivated choice perspective(두 번째 설명은, 그리고 더 강하게 지지받는 설명은, 동기적 선택 관점이다)’가 단서이다.",
+     "trans": "공감 피로는 도움이 필요한 사람의 수가 늘어날수록 사람들이 덜 돕는 경향을 말한다. 연구에 따르면 사람들은 집단보다 한 명의 확인된 피해자에게 기부할 의향이 더 높다. 집단이 분명하게 설명되고 사진으로 보여지더라도 그렇다. 많은 연구에서 수혜자 집단이 클수록 돕겠다는 의도가 낮아지고 기부금이 적어진다는 것이 확인되었다. 한 가지 주요 설명은 정서적 편향 관점이다. 이 관점에 따르면 개인은 집단보다 마음속에 더 생생하고 일관되게 표현된다. 한 명의 피해자는 관심과 상상력을 더 쉽게 사로잡아 더 강한 정서적 반응을 촉발할 수 있다. 반대로 집단은 사람들의 관심과 정신적 이미지 능력에 부담을 주어 도움이 필요한 사람들에 대한 단편적인 그림과 더 약한 정서적 반응을 낳는다. 두 번째 설명은, 그리고 더 강하게 지지받는 설명은, 동기적 선택 관점이다. 여기서 사람들은 개인적인 목표와 지각된 비용의 균형을 맞추기 위해 감정을 관리하는 것으로 보인다. 피해자의 수가 늘어날수록 사람들은 압도감을 느끼거나 자신의 도움이 그저 물 한 방울에 불과하다고 믿는 등 더 큰 금전적·심리적 부담을 예상한다. 이런 불편한 감정과 높은 지각된 비용을 피하기 위해 그들은 공감에서 물러나 덜 돕게 될 수 있다. 이 두 관점을 함께 보면 공감 피로는 단순히 느끼지 못하는 실패가 아니라 감정과 비용의 전략적 조절을 보여 준다.\n\n[문제] What is the main purpose of the passage?"
+    },
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "Compassion fade refers to the tendency for people to help less as the number of individuals in need increases. Research has repeatedly shown that people are more willing to donate to a single identified victim than to a group, even when the group is clearly described and shown in a picture. Many studies confirm that larger beneficiary groups are linked to lower helping intentions and smaller donations. One major explanation is the affective bias perspective. According to this view, individuals are represented in the mind more vividly and coherently than groups. A single victim can more easily capture attention and imagination, triggering stronger emotional reactions. In contrast, a group strains people's capacity for attention and mental imagery, leading to a fragmented picture of those in need and a weaker emotional response. A second, and more strongly supported, explanation is the motivated choice perspective. Here, people are seen as managing their emotions to balance personal goals and perceived costs. As the number of victims increases, people anticipate greater monetary and psychological demands, such as feeling overwhelmed or believing their help is just a (A)_______. To avoid these uncomfortable feelings and high perceived costs, they may withdraw from compassion and become less willing to help. Taken together, these perspectives suggest that compassion fade reflects not just a failure to feel but a strategic regulation of emotion and cost.",
+     "options": [
+      "People are more willing to donate to a single identified victim than to a group.",
+      "The affective bias perspective considers donors' perceived costs and personal goals.",
+      "The motivated choice perspective claims individual victims are represented with more descriptive details.",
+      "The affective bias perspective has stronger empirical support than the motivated choice perspective."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① People are more willing to donate to a single identified victim than to a group.** — ‘사람들은 집단보다 한 명의 확인된 피해자에게 기부할 의향이 더 높다’고 글에 있다.",
+     "why": [
+      "① People are more willing to donate to a single identified victim than to a group. — ‘people are more willing to donate to a single identified victim than to a group’이라고 글에 있다.",
+      "② The affective bias perspective considers donors' perceived costs and personal goals. — 지각된 비용과 개인적인 목표를 고려하는 것은 동기적 선택 관점이지, 정서적 편향 관점이 아니다.",
+      "③ The motivated choice perspective claims individual victims are represented with more descriptive details. — 개인 피해자가 더 자세하게 표현된다는 것은 정서적 편향 관점이지, 동기적 선택 관점이 아니다.",
+      "④ The affective bias perspective has stronger empirical support than the motivated choice perspective. — 더 강하게 지지받는 것은 동기적 선택 관점이라고 글에 있다. 반대이다."
+     ],
+     "trap": "‘Research has repeatedly shown that people are more willing to donate to a single identified victim than to a group’이라는 문장이 단서이다.",
+     "trans": "공감 피로는 도움이 필요한 사람의 수가 늘어날수록 사람들이 덜 돕는 경향을 말한다. 연구에 따르면 사람들은 집단보다 한 명의 확인된 피해자에게 기부할 의향이 더 높다. 집단이 분명하게 설명되고 사진으로 보여지더라도 그렇다. 많은 연구에서 수혜자 집단이 클수록 돕겠다는 의도가 낮아지고 기부금이 적어진다는 것이 확인되었다. 한 가지 주요 설명은 정서적 편향 관점이다. 이 관점에 따르면 개인은 집단보다 마음속에 더 생생하고 일관되게 표현된다. 한 명의 피해자는 관심과 상상력을 더 쉽게 사로잡아 더 강한 정서적 반응을 촉발할 수 있다. 반대로 집단은 사람들의 관심과 정신적 이미지 능력에 부담을 주어 도움이 필요한 사람들에 대한 단편적인 그림과 더 약한 정서적 반응을 낳는다. 두 번째 설명은, 그리고 더 강하게 지지받는 설명은, 동기적 선택 관점이다. 여기서 사람들은 개인적인 목표와 지각된 비용의 균형을 맞추기 위해 감정을 관리하는 것으로 보인다. 피해자의 수가 늘어날수록 사람들은 압도감을 느끼거나 자신의 도움이 그저 물 한 방울에 불과하다고 믿는 등 더 큰 금전적·심리적 부담을 예상한다. 이런 불편한 감정과 높은 지각된 비용을 피하기 위해 그들은 공감에서 물러나 덜 돕게 될 수 있다. 이 두 관점을 함께 보면 공감 피로는 단순히 느끼지 못하는 실패가 아니라 감정과 비용의 전략적 조절을 보여 준다.\n\n[문제] According to the passage, which of the following is true?"
+    },
+    {
+     "no": 40,
+     "points": 2.5,
+     "type": "빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits into (A)?",
+     "passage": "Compassion fade refers to the tendency for people to help less as the number of individuals in need increases. Research has repeatedly shown that people are more willing to donate to a single identified victim than to a group, even when the group is clearly described and shown in a picture. Many studies confirm that larger beneficiary groups are linked to lower helping intentions and smaller donations. One major explanation is the affective bias perspective. According to this view, individuals are represented in the mind more vividly and coherently than groups. A single victim can more easily capture attention and imagination, triggering stronger emotional reactions. In contrast, a group strains people's capacity for attention and mental imagery, leading to a fragmented picture of those in need and a weaker emotional response. A second, and more strongly supported, explanation is the motivated choice perspective. Here, people are seen as managing their emotions to balance personal goals and perceived costs. As the number of victims increases, people anticipate greater monetary and psychological demands, such as feeling overwhelmed or believing their help is just a (A)_______. To avoid these uncomfortable feelings and high perceived costs, they may withdraw from compassion and become less willing to help. Taken together, these perspectives suggest that compassion fade reflects not just a failure to feel but a strategic regulation of emotion and cost.",
+     "options": [
+      "drop in the bucket",
+      "bird of the feather",
+      "piece of cake",
+      "stitch in time"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① drop in the bucket** — ‘물 한 방울’이라는 뜻이다. 피해자가 많아지면 자신의 도움이 그저 물 한 방울에 불과하다고 믿는다는 말이다.",
+     "why": [
+      "① drop in the bucket — ‘물 한 방울, 아주 작은 부분’이라는 뜻이다. ‘believing their help is just a drop in the bucket(자신의 도움이 그저 물 한 방울에 불과하다고 믿다)’이라고 이어진다.",
+      "② bird of the feather — ‘같은 부류의 사람’이라는 뜻이다.",
+      "③ piece of cake — ‘아주 쉬운 일’이라는 뜻이다.",
+      "④ stitch in time — ‘때맞춘 바느질’이라는 뜻이다."
+     ],
+     "trap": "‘As the number of victims increases, people anticipate greater monetary and psychological demands(피해자의 수가 늘어날수록 사람들은 더 큰 금전적·심리적 부담을 예상한다)’가 단서이다. 자신의 도움이 아주 작다고 느낀다는 뜻이다.",
+     "trans": "공감 피로는 도움이 필요한 사람의 수가 늘어날수록 사람들이 덜 돕는 경향을 말한다. 연구에 따르면 사람들은 집단보다 한 명의 확인된 피해자에게 기부할 의향이 더 높다. 집단이 분명하게 설명되고 사진으로 보여지더라도 그렇다. 많은 연구에서 수혜자 집단이 클수록 돕겠다는 의도가 낮아지고 기부금이 적어진다는 것이 확인되었다. 한 가지 주요 설명은 정서적 편향 관점이다. 이 관점에 따르면 개인은 집단보다 마음속에 더 생생하고 일관되게 표현된다. 한 명의 피해자는 관심과 상상력을 더 쉽게 사로잡아 더 강한 정서적 반응을 촉발할 수 있다. 반대로 집단은 사람들의 관심과 정신적 이미지 능력에 부담을 주어 도움이 필요한 사람들에 대한 단편적인 그림과 더 약한 정서적 반응을 낳는다. 두 번째 설명은, 그리고 더 강하게 지지받는 설명은, 동기적 선택 관점이다. 여기서 사람들은 개인적인 목표와 지각된 비용의 균형을 맞추기 위해 감정을 관리하는 것으로 보인다. 피해자의 수가 늘어날수록 사람들은 압도감을 느끼거나 자신의 도움이 그저 물 한 방울에 불과하다고 믿는 등 더 큰 금전적·심리적 부담을 예상한다. 이런 불편한 감정과 높은 지각된 비용을 피하기 위해 그들은 공감에서 물러나 덜 돕게 될 수 있다. 이 두 관점을 함께 보면 공감 피로는 단순히 느끼지 못하는 실패가 아니라 감정과 비용의 전략적 조절을 보여 준다.\n\n[문제] Which of the following best fits into (A)?"
+    }
+   ]
+  },
+  {
+   "label": "[41-42] 독해 · 눈치 (41~42번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 41,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is NOT true?",
+     "passage": "Have you ever wanted to have the ineffable quality that makes some people effortlessly popular? Perhaps you need to brush up on your nunchi, a traditional Korean concept of situational awareness. Nunchi is the art of understanding what people are thinking or feeling, a quality held by those who are sensitive to the dynamics within a given group. Koreans cultivate nunchi from a young age. Kids in Korea know the word by age three. They usually learn it in the negative. If everyone is standing on the right side of the escalator and a kid is lounging on the left, the parent will say, \"Why don't you have any nunchi?\" It's partly about not being rude, but it's also partly \"(A)[u]Why are you not plugged into your environment?[/u]\" The word nunchi translates to \"eye-measure,\" a sort of sizing-up not of individuals but of the overall context and atmosphere of a situation. It's applicable to about every possible social setting. In action, nunchi involves noticing who, in any given context, is speaking, listening, interrupting, apologizing, or rolling their eyes. From there, one can make potentially useful assessments about the nature of relationships and hierarchies within the group, the overall mood, and how to behave accordingly. As the truly skilled discern such cues intuitively even as they're constantly in flux, Koreans don't say someone has \"good\" nunchi, but \"quick\" nunchi, the ability to rapidly process changing social information.",
+     "options": [
+      "Korean children typically understand the term nunchi by age three.",
+      "Nunchi is used primarily in Korea to teach children how to speak politely.",
+      "Practicing nunchi involves observing subtle social behaviors such as eye-rolling gestures.",
+      "Skilled nunchi involves interpreting social cues even as group dynamics are constantly changing."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Nunchi is used primarily in Korea to teach children how to speak politely.** — 글은 눈치가 부분적으로는 무례하지 않은 것과 관련이 있지만, 주로 예의 바르게 말하는 법을 가르치는 데 쓰인다고 말하지 않는다. 눈치는 상황 인식의 기술이다.",
+     "why": [
+      "① Korean children typically understand the term nunchi by age three. — ‘Kids in Korea know the word by age three’라고 글에 있다.",
+      "② Nunchi is used primarily in Korea to teach children how to speak politely. — 글에 없는 말이다. 눈치는 ‘the art of understanding what people are thinking or feeling(사람들이 무엇을 생각하거나 느끼는지 이해하는 기술)’이라고 글에 있다.",
+      "③ Practicing nunchi involves observing subtle social behaviors such as eye-rolling gestures. — ‘noticing who, in any given context, is speaking, listening, interrupting, apologizing, or rolling their eyes’라고 글에 있다.",
+      "④ Skilled nunchi involves interpreting social cues even as group dynamics are constantly changing. — ‘the truly skilled discern such cues intuitively even as they're constantly in flux’라고 글에 있다."
+     ],
+     "trap": "‘Nunchi is the art of understanding what people are thinking or feeling(눈치는 사람들이 무엇을 생각하거나 느끼는지 이해하는 기술이다)’이 단서이다. 예의 바르게 말하는 법이 아니라 상황 인식이라는 뜻이다.",
+     "trans": "어떤 사람들을 아무 노력 없이도 인기 있게 만드는 말로 표현할 수 없는 자질을 갖고 싶었던 적이 있는가? 아마 한국의 전통적인 상황 인식 개념인 눈치를 갈고닦을 필요가 있을 것이다. 눈치는 사람들이 무엇을 생각하거나 느끼는지 이해하는 기술로, 주어진 집단 안의 역학에 민감한 사람들이 가진 자질이다. 한국인들은 어릴 때부터 눈치를 기른다. 한국의 아이들은 세 살이면 이 단어를 안다. 보통 부정적인 방식으로 배운다. 모두가 에스컬레이터 오른쪽에 서 있는데 아이가 왼쪽에 느긋하게 서 있으면 부모는 “너는 왜 눈치가 없니?”라고 말한다. 이는 부분적으로는 무례하지 않은 것과 관련이 있지만, 부분적으로는 “왜 너는 환경에 접속되어 있지 않니?”라는 뜻이기도 하다. 눈치라는 단어는 ‘눈으로 재다’로 번역되는데, 개인이 아니라 상황의 전체 맥락과 분위기를 가늠하는 일종의 것이다. 거의 모든 사회적 상황에 적용할 수 있다. 실제로 눈치는 주어진 맥락에서 누가 말하고, 듣고, 끼어들고, 사과하고, 눈을 굴리는지를 알아차리는 것을 말한다. 거기서부터 집단 안의 관계와 위계의 성격, 전체 분위기, 그에 맞게 행동하는 방법에 대해 유용한 판단을 내릴 수 있다. 진정으로 능숙한 사람들은 이런 단서를 끊임없이 변하는 와중에도 직관적으로 알아차리기 때문에 한국인들은 누군가에게 ‘좋은’ 눈치가 있다고 말하지 않고 ‘빠른’ 눈치가 있다고 말한다. 이는 변화하는 사회 정보를 빠르게 처리하는 능력이다.\n\n[문제] According to the passage, which of the following is NOT true?"
+    },
+    {
+     "no": 42,
+     "points": 3,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to (A)?",
+     "passage": "Have you ever wanted to have the ineffable quality that makes some people effortlessly popular? Perhaps you need to brush up on your nunchi, a traditional Korean concept of situational awareness. Nunchi is the art of understanding what people are thinking or feeling, a quality held by those who are sensitive to the dynamics within a given group. Koreans cultivate nunchi from a young age. Kids in Korea know the word by age three. They usually learn it in the negative. If everyone is standing on the right side of the escalator and a kid is lounging on the left, the parent will say, \"Why don't you have any nunchi?\" It's partly about not being rude, but it's also partly \"(A)[u]Why are you not plugged into your environment?[/u]\" The word nunchi translates to \"eye-measure,\" a sort of sizing-up not of individuals but of the overall context and atmosphere of a situation. It's applicable to about every possible social setting. In action, nunchi involves noticing who, in any given context, is speaking, listening, interrupting, apologizing, or rolling their eyes. From there, one can make potentially useful assessments about the nature of relationships and hierarchies within the group, the overall mood, and how to behave accordingly. As the truly skilled discern such cues intuitively even as they're constantly in flux, Koreans don't say someone has \"good\" nunchi, but \"quick\" nunchi, the ability to rapidly process changing social information.",
+     "options": [
+      "Why don't you speak up and dominate the conversation",
+      "Why don't you follow the law like everyone else",
+      "Why aren't you sensitive to the context of the situation",
+      "Why aren't you physically connected to the people around you"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③** — (A)는 ‘왜 너는 환경에 접속되어 있지 않니?’라는 뜻이다. 상황의 맥락에 민감하지 않다는 말이다.",
+     "why": [
+      "① Why don't you speak up and dominate the conversation — ‘왜 나서서 대화를 주도하지 않니?’라는 뜻이다. (A)는 그런 말이 아니다.",
+      "② Why don't you follow the law like everyone else — ‘왜 다른 사람들처럼 법을 지키지 않니?’라는 뜻이다. (A)는 법이 아니라 상황 인식에 관한 말이다.",
+      "③ Why aren't you sensitive to the context of the situation — ‘왜 너는 상황의 맥락에 민감하지 않니?’라는 뜻이다. (A)와 뜻이 같다.",
+      "④ Why aren't you physically connected to the people around you — ‘왜 너는 주변 사람들과 물리적으로 연결되어 있지 않니?’라는 뜻이다. (A)는 물리적인 연결이 아니라 상황 인식에 관한 말이다."
+     ],
+     "trap": "‘It's partly about not being rude, but it's also partly “Why are you not plugged into your environment?”(이는 부분적으로는 무례하지 않은 것과 관련이 있지만, 부분적으로는 “왜 너는 환경에 접속되어 있지 않니?”라는 뜻이기도 하다)’가 단서이다. 환경에 대한 인식이 없다는 뜻이다.",
+     "trans": "어떤 사람들을 아무 노력 없이도 인기 있게 만드는 말로 표현할 수 없는 자질을 갖고 싶었던 적이 있는가? 아마 한국의 전통적인 상황 인식 개념인 눈치를 갈고닦을 필요가 있을 것이다. 눈치는 사람들이 무엇을 생각하거나 느끼는지 이해하는 기술로, 주어진 집단 안의 역학에 민감한 사람들이 가진 자질이다. 한국인들은 어릴 때부터 눈치를 기른다. 한국의 아이들은 세 살이면 이 단어를 안다. 보통 부정적인 방식으로 배운다. 모두가 에스컬레이터 오른쪽에 서 있는데 아이가 왼쪽에 느긋하게 서 있으면 부모는 “너는 왜 눈치가 없니?”라고 말한다. 이는 부분적으로는 무례하지 않은 것과 관련이 있지만, 부분적으로는 “왜 너는 환경에 접속되어 있지 않니?”라는 뜻이기도 하다. 눈치라는 단어는 ‘눈으로 재다’로 번역되는데, 개인이 아니라 상황의 전체 맥락과 분위기를 가늠하는 일종의 것이다. 거의 모든 사회적 상황에 적용할 수 있다. 실제로 눈치는 주어진 맥락에서 누가 말하고, 듣고, 끼어들고, 사과하고, 눈을 굴리는지를 알아차리는 것을 말한다. 거기서부터 집단 안의 관계와 위계의 성격, 전체 분위기, 그에 맞게 행동하는 방법에 대해 유용한 판단을 내릴 수 있다. 진정으로 능숙한 사람들은 이런 단서를 끊임없이 변하는 와중에도 직관적으로 알아차리기 때문에 한국인들은 누군가에게 ‘좋은’ 눈치가 있다고 말하지 않고 ‘빠른’ 눈치가 있다고 말한다. 이는 변화하는 사회 정보를 빠르게 처리하는 능력이다.\n\n[문제] Which of the following is closest in meaning to (A)?"
+    }
+   ]
+  },
+  {
+   "label": "[43-44] 독해 · AI 감지 (43~44번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 43,
+     "points": 3,
+     "type": "주요 주제",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the major topic of the passage?",
+     "passage": "Read the \"how to spot undisclosed AI\" guides online and you'll receive a lot of contradictory advice. Both repetition and variation are supposed to be indicators of AI writing, as are both the use of \"dive in\" and the absence of \"dive in.\" Even AI detection tool providers acknowledge that, because AI models are evolving and \"human writing varies widely,\" they cannot guarantee accuracy. Not that this has stopped a cottage industry of online \"experts\" declaring that they can just tell when something apparently written by a person was really generated by AI. The idea that we have an innate ability to sense human depth in words is an illusion. An Ipsos poll of 9,000 people published last month found that 97 percent of people couldn't tell the difference between an AI-generated song and a human-made one. And last year, a University of Pittsburgh survey of more than 1,600 people asked to read poetry written by humans and AI found they were more likely to guess the AI-generated poems had been written by people. These studies run counter to the idea many of us have that we can instinctively tell when something is AI. It's true that the best writing has a tangible warmth or strangeness that would be hard to replicate. But a lot of writing is not like this. The world is full of bland text, much of it used to train large language models. Generative AI text is just reflecting that reality back at us.",
+     "options": [
+      "The impact of the rapid evolution of AI on the online expert industry",
+      "The specific linguistic forms that distinguish AI from human writing",
+      "A comparative analysis of the warmth and strangeness in human and AI poetry",
+      "The fallacy that AI-generated content can be reliably identified"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ The fallacy that AI-generated content can be reliably identified** — 글은 AI가 만든 콘텐츠를 확실히 알아볼 수 있다는 생각이 잘못되었다는 것이 중심이다. 사람들이 AI와 사람이 쓴 것을 구별하지 못한다는 연구 결과를 다룬다.",
+     "why": [
+      "① The impact of the rapid evolution of AI on the online expert industry — AI의 빠른 발전이 온라인 전문가 산업에 미친 영향이 글의 중심이 아니다.",
+      "② The specific linguistic forms that distinguish AI from human writing — AI와 사람이 쓴 글을 구별하는 특정 언어 형태가 아니라, 구별할 수 없다는 것이 중심이다.",
+      "③ A comparative analysis of the warmth and strangeness in human and AI poetry — 사람과 AI 시의 따뜻함과 낯섦을 비교 분석하는 글이 아니다.",
+      "④ The fallacy that AI-generated content can be reliably identified — ‘AI가 만든 콘텐츠를 확실히 알아볼 수 있다는 잘못된 생각’이라는 뜻이다. 글 전체의 중심이다."
+     ],
+     "trap": "‘The idea that we have an innate ability to sense human depth in words is an illusion(우리는 글에서 인간의 깊이를 느낄 수 있는 타고난 능력이 있다는 생각은 환상이다)’이 단서이다.",
+     "trans": "온라인에서 ‘공개되지 않은 AI를 알아보는 방법’ 안내를 읽어 보면 모순되는 조언을 많이 받게 될 것이다. 반복과 변화 둘 다 AI 글쓰기의 지표라고 하고, ‘dive in’이라는 말을 쓰는 것과 쓰지 않는 것 둘 다 그렇다고 한다. AI 감지 도구 제공업체조차 AI 모델이 발전하고 ‘사람의 글쓰기는 매우 다양하기’ 때문에 정확성을 보장할 수 없다고 인정한다. 그렇다고 해서 온라인 ‘전문가’들이 사람이 쓴 것처럼 보이는 것이 사실은 AI가 만든 것임을 단번에 알 수 있다고 선언하는 작은 산업이 멈춘 것은 아니다. 우리는 글에서 인간의 깊이를 느낄 수 있는 타고난 능력이 있다는 생각은 환상이다. 지난달 발표된 9,000명을 대상으로 한 입소스 여론 조사에 따르면 97퍼센트의 사람들이 AI가 만든 노래와 사람이 만든 노래를 구별하지 못했다. 그리고 지난해 피츠버그 대학교가 1,600명이 넘는 사람들을 대상으로 사람이 쓴 시와 AI가 쓴 시를 읽게 한 조사에서는 AI가 만든 시를 사람이 쓴 것이라고 추측할 가능성이 더 높았다. 이런 연구들은 우리가 AI인 것을 본능적으로 알 수 있다는 생각에 반한다. 최고의 글에는 복제하기 어려운 만질 수 있는 따뜻함이나 낯섦이 있다는 것은 사실이다. 하지만 많은 글이 그렇지 않다. 세상은 무미건조한 글로 가득하고, 그 중 많은 부분이 대규모 언어 모델을 훈련하는 데 쓰였다. 생성형 AI 글은 그 현실을 우리에게 되돌려 보여 줄 뿐이다.\n\n[문제] What is the major topic of the passage?"
+    },
+    {
+     "no": 44,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is NOT true?",
+     "passage": "Read the \"how to spot undisclosed AI\" guides online and you'll receive a lot of contradictory advice. Both repetition and variation are supposed to be indicators of AI writing, as are both the use of \"dive in\" and the absence of \"dive in.\" Even AI detection tool providers acknowledge that, because AI models are evolving and \"human writing varies widely,\" they cannot guarantee accuracy. Not that this has stopped a cottage industry of online \"experts\" declaring that they can just tell when something apparently written by a person was really generated by AI. The idea that we have an innate ability to sense human depth in words is an illusion. An Ipsos poll of 9,000 people published last month found that 97 percent of people couldn't tell the difference between an AI-generated song and a human-made one. And last year, a University of Pittsburgh survey of more than 1,600 people asked to read poetry written by humans and AI found they were more likely to guess the AI-generated poems had been written by people. These studies run counter to the idea many of us have that we can instinctively tell when something is AI. It's true that the best writing has a tangible warmth or strangeness that would be hard to replicate. But a lot of writing is not like this. The world is full of bland text, much of it used to train large language models. Generative AI text is just reflecting that reality back at us.",
+     "options": [
+      "In the University of Pittsburgh survey, readers were less likely to believe AI-generated poems were human-authored.",
+      "AI detection tool providers cannot guarantee high accuracy rates because AI models evolve over time.",
+      "The Ipsos poll revealed that the vast majority of people could not distinguish between human-made and AI-generated music.",
+      "AI text often appears bland because it reflects the dullness of much of the human data used to train it."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① In the University of Pittsburgh survey, readers were less likely to believe AI-generated poems were human-authored.** — 글은 피츠버그 대학교 조사에서 사람들이 AI가 만든 시를 사람이 쓴 것이라고 추측할 가능성이 더 높았다고 말한다. 덜 믿었다는 말은 반대이다.",
+     "why": [
+      "① In the University of Pittsburgh survey, readers were less likely to believe AI-generated poems were human-authored. — 글에 없는 말이다. ‘they were more likely to guess the AI-generated poems had been written by people’이라고 글에 있다. 반대이다.",
+      "② AI detection tool providers cannot guarantee high accuracy rates because AI models evolve over time. — ‘they cannot guarantee accuracy’라고 글에 있다.",
+      "③ The Ipsos poll revealed that the vast majority of people could not distinguish between human-made and AI-generated music. — ‘97 percent of people couldn't tell the difference between an AI-generated song and a human-made one’이라고 글에 있다.",
+      "④ AI text often appears bland because it reflects the dullness of much of the human data used to train it. — ‘The world is full of bland text, much of it used to train large language models. Generative AI text is just reflecting that reality back at us’라고 글에 있다."
+     ],
+     "trap": "‘they were more likely to guess the AI-generated poems had been written by people(AI가 만든 시를 사람이 쓴 것이라고 추측할 가능성이 더 높았다)’이 단서이다.",
+     "trans": "온라인에서 ‘공개되지 않은 AI를 알아보는 방법’ 안내를 읽어 보면 모순되는 조언을 많이 받게 될 것이다. 반복과 변화 둘 다 AI 글쓰기의 지표라고 하고, ‘dive in’이라는 말을 쓰는 것과 쓰지 않는 것 둘 다 그렇다고 한다. AI 감지 도구 제공업체조차 AI 모델이 발전하고 ‘사람의 글쓰기는 매우 다양하기’ 때문에 정확성을 보장할 수 없다고 인정한다. 그렇다고 해서 온라인 ‘전문가’들이 사람이 쓴 것처럼 보이는 것이 사실은 AI가 만든 것임을 단번에 알 수 있다고 선언하는 작은 산업이 멈춘 것은 아니다. 우리는 글에서 인간의 깊이를 느낄 수 있는 타고난 능력이 있다는 생각은 환상이다. 지난달 발표된 9,000명을 대상으로 한 입소스 여론 조사에 따르면 97퍼센트의 사람들이 AI가 만든 노래와 사람이 만든 노래를 구별하지 못했다. 그리고 지난해 피츠버그 대학교가 1,600명이 넘는 사람들을 대상으로 사람이 쓴 시와 AI가 쓴 시를 읽게 한 조사에서는 AI가 만든 시를 사람이 쓴 것이라고 추측할 가능성이 더 높았다. 이런 연구들은 우리가 AI인 것을 본능적으로 알 수 있다는 생각에 반한다. 최고의 글에는 복제하기 어려운 만질 수 있는 따뜻함이나 낯섦이 있다는 것은 사실이다. 하지만 많은 글이 그렇지 않다. 세상은 무미건조한 글로 가득하고, 그 중 많은 부분이 대규모 언어 모델을 훈련하는 데 쓰였다. 생성형 AI 글은 그 현실을 우리에게 되돌려 보여 줄 뿐이다.\n\n[문제] According to the passage, which of the following is NOT true?"
+    }
+   ]
+  },
+  {
+   "label": "[45-47] 독해 · 태양광 사막 (45~47번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 45,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "Recent research in the Talatan Desert suggests solar energy's impact extends beyond clean power generation. At the Gonghe Photovoltaic Park in Qinghai Province, China, solar installations are actively transforming barren wastelands into burgeoning ecosystems. By examining 57 ecological indicators through a framework for assessing environmental change called the DPSIR framework, researchers have discovered that solar panels function as a catalyst for soil restoration and climatic change. The physical structure of the solar arrays creates a unique microclimate. By providing consistent shade, the panels lower ground temperatures and trap moisture, effectively reducing the rapid evaporation that typically prevents desert life from flourishing. This shift in humidity and temperature supports the growth of microscopic organisms and vegetation, leading to a measurable increase in soil health. Quantitatively, areas sheltered by panels achieved an ecological health score of 0.4393, a stark contrast to the 0.2802 rating of the surrounding untouched desert. This transition from desert wasteland to vibrant habitat challenges the perception of deserts as lifeless expanses. Instead, solar farms can serve a dual purpose: generating sustainable electricity while simultaneously facilitating ecological recovery. Although these preliminary findings are promising, scholars emphasize the necessity of long-term observation to gauge the effects on wildlife and regional weather patterns over several decades. Ultimately, the responsible development of solar infrastructure may prove that energy innovation and environmental healing are (A)_______, but rather deeply interconnected paths toward a stable future.",
+     "options": [
+      "The Economic Growth of China's Solar Industry",
+      "Solar Panels Turn Deserts into Healthy Ecosystems",
+      "Desert Solar Parks Overcome Ecological Failures",
+      "Measuring Solar Energy Output in Barren Wastelands"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Solar Panels Turn Deserts into Healthy Ecosystems** — 글은 태양광 패널이 사막을 건강한 생태계로 바꾼다는 것이 중심이다. 패널이 그늘을 만들어 습도를 유지하고 토양을 회복시킨다는 이야기이다.",
+     "why": [
+      "① The Economic Growth of China's Solar Industry — 중국 태양광 산업의 경제 성장이 글의 중심이 아니다.",
+      "② Solar Panels Turn Deserts into Healthy Ecosystems — ‘태양광 패널이 사막을 건강한 생태계로 바꾼다’는 뜻이다. 글 전체의 중심이다.",
+      "③ Desert Solar Parks Overcome Ecological Failures — 사막 태양광 발전소가 생태적 실패를 극복한다는 글이 아니다. 사막을 생태계로 바꾼다는 것이 중심이다.",
+      "④ Measuring Solar Energy Output in Barren Wastelands — 황무지에서 태양광 에너지 생산량을 측정하는 것이 글의 중심이 아니다."
+     ],
+     "trap": "‘solar installations are actively transforming barren wastelands into burgeoning ecosystems(태양광 설비가 황무지를 번성하는 생태계로 활발히 바꾸고 있다)’가 단서이다.",
+     "trans": "탈라탄 사막의 최근 연구에 따르면 태양광 에너지의 영향은 깨끗한 전력 생산을 넘어선다. 중국 칭하이성 궁허 태양광 발전소에서 태양광 설비가 황무지를 번성하는 생태계로 활발히 바꾸고 있다. 환경 변화를 평가하는 틀인 DPSIR 틀을 통해 57개의 생태 지표를 살펴본 연구자들은 태양광 패널이 토양 복원과 기후 변화의 촉매 역할을 한다는 것을 발견했다. 태양광 배열의 물리적 구조는 독특한 미기후를 만든다. 패널은 꾸준한 그늘을 제공해 지면 온도를 낮추고 습기를 가두어, 사막 생물이 번성하는 것을 보통 막는 빠른 증발을 효과적으로 줄인다. 습도와 온도의 이런 변화는 미생물과 식물의 성장을 돕고, 토양 건강이 측정 가능하게 좋아지게 한다. 수치로 보면 패널이 가려준 지역은 생태 건강 점수 0.4393을 달성했는데, 이는 주변의 손대지 않은 사막의 0.2802와 뚜렷한 대조를 이룬다. 사막 황무지에서 활기찬 서식지로의 이런 변화는 사막을 생명이 없는 넓은 땅으로 보는 인식에 도전한다. 대신 태양광 발전소는 지속 가능한 전기를 만들면서 동시에 생태 회복을 돕는 이중 목적을 수행할 수 있다. 이런 예비 결과가 유망하지만, 학자들은 수십 년에 걸쳐 야생 생물과 지역 날씨 패턴에 미치는 영향을 가늠하기 위해 장기 관찰이 필요하다고 강조한다. 궁극적으로 태양광 기반 시설의 책임 있는 개발은 에너지 혁신과 환경 치유가 서로 배타적이지 않고, 안정적인 미래로 가는 깊이 연결된 길이라는 것을 증명할 수 있다.\n\n[문제] Which of the following is the best title for the passage?"
+    },
+    {
+     "no": 46,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "Recent research in the Talatan Desert suggests solar energy's impact extends beyond clean power generation. At the Gonghe Photovoltaic Park in Qinghai Province, China, solar installations are actively transforming barren wastelands into burgeoning ecosystems. By examining 57 ecological indicators through a framework for assessing environmental change called the DPSIR framework, researchers have discovered that solar panels function as a catalyst for soil restoration and climatic change. The physical structure of the solar arrays creates a unique microclimate. By providing consistent shade, the panels lower ground temperatures and trap moisture, effectively reducing the rapid evaporation that typically prevents desert life from flourishing. This shift in humidity and temperature supports the growth of microscopic organisms and vegetation, leading to a measurable increase in soil health. Quantitatively, areas sheltered by panels achieved an ecological health score of 0.4393, a stark contrast to the 0.2802 rating of the surrounding untouched desert. This transition from desert wasteland to vibrant habitat challenges the perception of deserts as lifeless expanses. Instead, solar farms can serve a dual purpose: generating sustainable electricity while simultaneously facilitating ecological recovery. Although these preliminary findings are promising, scholars emphasize the necessity of long-term observation to gauge the effects on wildlife and regional weather patterns over several decades. Ultimately, the responsible development of solar infrastructure may prove that energy innovation and environmental healing are (A)_______, but rather deeply interconnected paths toward a stable future.",
+     "options": [
+      "The DPSIR framework was used to calculate the electrical efficiency of the panels.",
+      "The physical structure of solar arrays helps retain ground moisture by providing shade.",
+      "Areas without solar panels showed higher ecological health scores than sheltered areas.",
+      "The preliminary findings preclude the need for a long-term study on the effects of solar panels."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② The physical structure of solar arrays helps retain ground moisture by providing shade.** — ‘패널은 꾸준한 그늘을 제공해 지면 온도를 낮추고 습기를 가둔다’고 글에 있다.",
+     "why": [
+      "① The DPSIR framework was used to calculate the electrical efficiency of the panels. — DPSIR 틀은 환경 변화를 평가하는 틀이지, 패널의 전기 효율을 계산하는 틀이 아니다.",
+      "② The physical structure of solar arrays helps retain ground moisture by providing shade. — ‘By providing consistent shade, the panels lower ground temperatures and trap moisture’라고 글에 있다.",
+      "③ Areas without solar panels showed higher ecological health scores than sheltered areas. — 패널이 가려준 지역이 0.4393, 손대지 않은 사막이 0.2802라고 글에 있다. 반대이다.",
+      "④ The preliminary findings preclude the need for a long-term study on the effects of solar panels. — 학자들은 장기 관찰이 필요하다고 강조했다고 글에 있다. 반대이다."
+     ],
+     "trap": "‘By providing consistent shade, the panels lower ground temperatures and trap moisture(꾸준한 그늘을 제공해 패널은 지면 온도를 낮추고 습기를 가둔다)’가 단서이다.",
+     "trans": "탈라탄 사막의 최근 연구에 따르면 태양광 에너지의 영향은 깨끗한 전력 생산을 넘어선다. 중국 칭하이성 궁허 태양광 발전소에서 태양광 설비가 황무지를 번성하는 생태계로 활발히 바꾸고 있다. 환경 변화를 평가하는 틀인 DPSIR 틀을 통해 57개의 생태 지표를 살펴본 연구자들은 태양광 패널이 토양 복원과 기후 변화의 촉매 역할을 한다는 것을 발견했다. 태양광 배열의 물리적 구조는 독특한 미기후를 만든다. 패널은 꾸준한 그늘을 제공해 지면 온도를 낮추고 습기를 가두어, 사막 생물이 번성하는 것을 보통 막는 빠른 증발을 효과적으로 줄인다. 습도와 온도의 이런 변화는 미생물과 식물의 성장을 돕고, 토양 건강이 측정 가능하게 좋아지게 한다. 수치로 보면 패널이 가려준 지역은 생태 건강 점수 0.4393을 달성했는데, 이는 주변의 손대지 않은 사막의 0.2802와 뚜렷한 대조를 이룬다. 사막 황무지에서 활기찬 서식지로의 이런 변화는 사막을 생명이 없는 넓은 땅으로 보는 인식에 도전한다. 대신 태양광 발전소는 지속 가능한 전기를 만들면서 동시에 생태 회복을 돕는 이중 목적을 수행할 수 있다. 이런 예비 결과가 유망하지만, 학자들은 수십 년에 걸쳐 야생 생물과 지역 날씨 패턴에 미치는 영향을 가늠하기 위해 장기 관찰이 필요하다고 강조한다. 궁극적으로 태양광 기반 시설의 책임 있는 개발은 에너지 혁신과 환경 치유가 서로 배타적이지 않고, 안정적인 미래로 가는 깊이 연결된 길이라는 것을 증명할 수 있다.\n\n[문제] According to the passage, which of the following is true?"
+    },
+    {
+     "no": 47,
+     "points": 3,
+     "type": "빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits into (A)?",
+     "passage": "Recent research in the Talatan Desert suggests solar energy's impact extends beyond clean power generation. At the Gonghe Photovoltaic Park in Qinghai Province, China, solar installations are actively transforming barren wastelands into burgeoning ecosystems. By examining 57 ecological indicators through a framework for assessing environmental change called the DPSIR framework, researchers have discovered that solar panels function as a catalyst for soil restoration and climatic change. The physical structure of the solar arrays creates a unique microclimate. By providing consistent shade, the panels lower ground temperatures and trap moisture, effectively reducing the rapid evaporation that typically prevents desert life from flourishing. This shift in humidity and temperature supports the growth of microscopic organisms and vegetation, leading to a measurable increase in soil health. Quantitatively, areas sheltered by panels achieved an ecological health score of 0.4393, a stark contrast to the 0.2802 rating of the surrounding untouched desert. This transition from desert wasteland to vibrant habitat challenges the perception of deserts as lifeless expanses. Instead, solar farms can serve a dual purpose: generating sustainable electricity while simultaneously facilitating ecological recovery. Although these preliminary findings are promising, scholars emphasize the necessity of long-term observation to gauge the effects on wildlife and regional weather patterns over several decades. Ultimately, the responsible development of solar infrastructure may prove that energy innovation and environmental healing are (A)_______, but rather deeply interconnected paths toward a stable future.",
+     "options": [
+      "not mutually exclusive",
+      "aligned with each other",
+      "acting in opposition",
+      "not intertwined"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① not mutually exclusive** — ‘서로 배타적이지 않다’라는 뜻이다. 에너지 혁신과 환경 치유는 서로 배타적이지 않고, 오히려 깊이 연결된 길이라는 말이다.",
+     "why": [
+      "① not mutually exclusive — ‘서로 배타적이지 않다’라는 뜻이다. ‘energy innovation and environmental healing are not mutually exclusive, but rather deeply interconnected paths(에너지 혁신과 환경 치유는 서로 배타적이지 않고, 오히려 깊이 연결된 길이다)’라고 이어진다.",
+      "② aligned with each other — ‘서로 정렬된’이라는 뜻이다. ‘but rather(오히려)’와 이어지지 않는다.",
+      "③ acting in opposition — ‘반대로 작용하는’이라는 뜻이다. ‘깊이 연결된 길’과 맞지 않는다.",
+      "④ not intertwined — ‘얽혀 있지 않다’라는 뜻이다. ‘깊이 연결된 길’과 반대이다."
+     ],
+     "trap": "‘but rather deeply interconnected paths toward a stable future(오히려 안정적인 미래로 가는 깊이 연결된 길이다)’가 단서이다. 배타적이지 않다는 뜻이어야 한다.",
+     "trans": "탈라탄 사막의 최근 연구에 따르면 태양광 에너지의 영향은 깨끗한 전력 생산을 넘어선다. 중국 칭하이성 궁허 태양광 발전소에서 태양광 설비가 황무지를 번성하는 생태계로 활발히 바꾸고 있다. 환경 변화를 평가하는 틀인 DPSIR 틀을 통해 57개의 생태 지표를 살펴본 연구자들은 태양광 패널이 토양 복원과 기후 변화의 촉매 역할을 한다는 것을 발견했다. 태양광 배열의 물리적 구조는 독특한 미기후를 만든다. 패널은 꾸준한 그늘을 제공해 지면 온도를 낮추고 습기를 가두어, 사막 생물이 번성하는 것을 보통 막는 빠른 증발을 효과적으로 줄인다. 습도와 온도의 이런 변화는 미생물과 식물의 성장을 돕고, 토양 건강이 측정 가능하게 좋아지게 한다. 수치로 보면 패널이 가려준 지역은 생태 건강 점수 0.4393을 달성했는데, 이는 주변의 손대지 않은 사막의 0.2802와 뚜렷한 대조를 이룬다. 사막 황무지에서 활기찬 서식지로의 이런 변화는 사막을 생명이 없는 넓은 땅으로 보는 인식에 도전한다. 대신 태양광 발전소는 지속 가능한 전기를 만들면서 동시에 생태 회복을 돕는 이중 목적을 수행할 수 있다. 이런 예비 결과가 유망하지만, 학자들은 수십 년에 걸쳐 야생 생물과 지역 날씨 패턴에 미치는 영향을 가늠하기 위해 장기 관찰이 필요하다고 강조한다. 궁극적으로 태양광 기반 시설의 책임 있는 개발은 에너지 혁신과 환경 치유가 서로 배타적이지 않고, 안정적인 미래로 가는 깊이 연결된 길이라는 것을 증명할 수 있다.\n\n[문제] Which of the following best fits into (A)?"
+    }
+   ]
+  },
+  {
+   "label": "[48-50] 독해 · 독서와 뇌 (48~50번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "Read the following passages and answer the questions.",
+   "items": [
+    {
+     "no": 48,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "Scientists have proven in the past that reading stimulates many different parts of the brain. In a 2006 study, for example, research participants read the words \"perfume\" and \"coffee,\" and the part of their brains devoted to the sense of smell lit up. Such studies have focused on brain activity while a person is reading, but a new study suggests that reading doesn't just make a fleeting impression. It may make long-term changes to the brain. The study out of Emory University asked 21 undergraduates to come in for fMRIs over 19 days. For the first five days, researchers took baseline fMRIs of the students' brains. Over the following nine days, the participants read 30 pages of Robert Harris' novel Pompeii at night. After finishing the novel, the participants continued to come in for fMRIs for five more days. The fMRIs after the reading assignments revealed heightened connectivity in the left temporal cortex, the area of the brain associated with receptivity for language. Heightened connectivity in other parts of the brain suggested that readers may experience embodied semantics, a process in which brain connectivity during a thought-about action mirrors the connectivity that occurs during the actual action. \"The neural changes that we found associated with physical sensation and movement systems suggest that reading a novel can transport you into the body of the protagonist,\" said the author of the study. \"We already knew that good stories can put you in someone else's shoes (A)_______. Now we're seeing that something may also be happening (B)_______.\"",
+     "options": [
+      "Reading and Language Learning",
+      "Using fMRIs for Reading Development",
+      "Process of Imagination in Reading",
+      "Effects of Reading on Brain Activity"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Effects of Reading on Brain Activity** — 글은 독서가 뇌 활동에 미치는 영향이 중심이다. 독서가 뇌에 장기적인 변화를 만든다는 연구를 다룬다.",
+     "why": [
+      "① Reading and Language Learning — 독서와 언어 학습이 글의 중심이 아니다.",
+      "② Using fMRIs for Reading Development — fMRI를 이용한 독서 발달이 아니라, 독서가 뇌에 미치는 영향이 중심이다.",
+      "③ Process of Imagination in Reading — 독서에서의 상상 과정만 다루는 글이 아니다.",
+      "④ Effects of Reading on Brain Activity — ‘독서가 뇌 활동에 미치는 영향’이라는 뜻이다. 글 전체의 중심이다."
+     ],
+     "trap": "‘reading doesn't just make a fleeting impression. It may make long-term changes to the brain(독서는 단지 덧없는 인상만 남기는 것이 아니다. 뇌에 장기적인 변화를 만들 수 있다)’이 단서이다.",
+     "trans": "과학자들은 과거에 독서가 뇌의 여러 부분을 자극한다는 것을 증명했다. 예를 들어 2006년 연구에서 참가자들은 ‘향수’와 ‘커피’라는 단어를 읽었고, 후각을 담당하는 뇌의 부분이 활성화되었다. 이런 연구는 사람이 읽는 동안의 뇌 활동에 초점을 맞췄지만, 새로운 연구에 따르면 독서는 단지 덧없는 인상만 남기는 것이 아니다. 뇌에 장기적인 변화를 만들 수 있다. 에모리 대학교의 연구는 21명의 학부생에게 19일 동안 fMRI 촬영을 받으러 오라고 했다. 처음 5일 동안 연구자들은 학생들의 뇌에 대한 기준 fMRI를 찍었다. 그 뒤 9일 동안 참가자들은 밤에 로버트 해리스의 소설 ‘폼페이’를 30쪽씩 읽었다. 소설을 다 읽은 뒤 참가자들은 5일 더 fMRI 촬영을 받으러 계속 왔다. 독서 과제 뒤의 fMRI는 언어 수용과 관련된 뇌의 영역인 왼쪽 측두엽 피질에서 높아진 연결성을 보여 주었다. 뇌의 다른 부분에서 높아진 연결성은 독자가 체화된 의미, 즉 생각한 행동 중의 뇌 연결성이 실제 행동 중의 연결성을 비추는 과정을 경험할 수 있음을 시사했다. “신체 감각과 움직임 체계와 관련된 신경 변화는 소설을 읽으면 주인공의 몸속으로 이동할 수 있음을 시사한다”고 연구의 저자는 말했다. “좋은 이야기가 비유적으로 다른 사람의 입장이 되어 보게 할 수 있다는 것은 이미 알고 있었다. 이제 우리는 생물학적으로도 비슷한 일이 일어날 수 있음을 보고 있다.”\n\n[문제] Which of the following is the best title for the passage?"
+    },
+    {
+     "no": 49,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is NOT true of the Emory University study?",
+     "passage": "Scientists have proven in the past that reading stimulates many different parts of the brain. In a 2006 study, for example, research participants read the words \"perfume\" and \"coffee,\" and the part of their brains devoted to the sense of smell lit up. Such studies have focused on brain activity while a person is reading, but a new study suggests that reading doesn't just make a fleeting impression. It may make long-term changes to the brain. The study out of Emory University asked 21 undergraduates to come in for fMRIs over 19 days. For the first five days, researchers took baseline fMRIs of the students' brains. Over the following nine days, the participants read 30 pages of Robert Harris' novel Pompeii at night. After finishing the novel, the participants continued to come in for fMRIs for five more days. The fMRIs after the reading assignments revealed heightened connectivity in the left temporal cortex, the area of the brain associated with receptivity for language. Heightened connectivity in other parts of the brain suggested that readers may experience embodied semantics, a process in which brain connectivity during a thought-about action mirrors the connectivity that occurs during the actual action. \"The neural changes that we found associated with physical sensation and movement systems suggest that reading a novel can transport you into the body of the protagonist,\" said the author of the study. \"We already knew that good stories can put you in someone else's shoes (A)_______. Now we're seeing that something may also be happening (B)_______.\"",
+     "options": [
+      "It was conducted on 21 undergraduate students for 19 days.",
+      "It suggests reading may bring out the phenomenon of embodied semantics.",
+      "It checked the brain activities of the participants before they started reading.",
+      "Its participants had to read the novel every night for five days."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Its participants had to read the novel every night for five days.** — 참가자들은 9일 동안 밤에 소설을 30쪽씩 읽었다. 5일 동안 읽었다는 말은 틀렸다. 5일은 소설을 다 읽은 뒤 fMRI 촬영을 받으러 온 기간이다.",
+     "why": [
+      "① It was conducted on 21 undergraduate students for 19 days. — ‘asked 21 undergraduates to come in for fMRIs over 19 days’라고 글에 있다.",
+      "② It suggests reading may bring out the phenomenon of embodied semantics. — ‘readers may experience embodied semantics’라고 글에 있다.",
+      "③ It checked the brain activities of the participants before they started reading. — ‘For the first five days, researchers took baseline fMRIs’라고 글에 있다.",
+      "④ Its participants had to read the novel every night for five days. — 글에 없는 말이다. 참가자들은 9일 동안 밤에 소설을 읽었다."
+     ],
+     "trap": "‘Over the following nine days, the participants read 30 pages of Robert Harris' novel Pompeii at night(그 뒤 9일 동안 참가자들은 밤에 로버트 해리스의 소설 ‘폼페이’를 30쪽씩 읽었다)’가 단서이다.",
+     "trans": "과학자들은 과거에 독서가 뇌의 여러 부분을 자극한다는 것을 증명했다. 예를 들어 2006년 연구에서 참가자들은 ‘향수’와 ‘커피’라는 단어를 읽었고, 후각을 담당하는 뇌의 부분이 활성화되었다. 이런 연구는 사람이 읽는 동안의 뇌 활동에 초점을 맞췄지만, 새로운 연구에 따르면 독서는 단지 덧없는 인상만 남기는 것이 아니다. 뇌에 장기적인 변화를 만들 수 있다. 에모리 대학교의 연구는 21명의 학부생에게 19일 동안 fMRI 촬영을 받으러 오라고 했다. 처음 5일 동안 연구자들은 학생들의 뇌에 대한 기준 fMRI를 찍었다. 그 뒤 9일 동안 참가자들은 밤에 로버트 해리스의 소설 ‘폼페이’를 30쪽씩 읽었다. 소설을 다 읽은 뒤 참가자들은 5일 더 fMRI 촬영을 받으러 계속 왔다. 독서 과제 뒤의 fMRI는 언어 수용과 관련된 뇌의 영역인 왼쪽 측두엽 피질에서 높아진 연결성을 보여 주었다. 뇌의 다른 부분에서 높아진 연결성은 독자가 체화된 의미, 즉 생각한 행동 중의 뇌 연결성이 실제 행동 중의 연결성을 비추는 과정을 경험할 수 있음을 시사했다. “신체 감각과 움직임 체계와 관련된 신경 변화는 소설을 읽으면 주인공의 몸속으로 이동할 수 있음을 시사한다”고 연구의 저자는 말했다. “좋은 이야기가 비유적으로 다른 사람의 입장이 되어 보게 할 수 있다는 것은 이미 알고 있었다. 이제 우리는 생물학적으로도 비슷한 일이 일어날 수 있음을 보고 있다.”\n\n[문제] According to the passage, which of the following is NOT true of the Emory University study?"
+    },
+    {
+     "no": 50,
+     "points": 3,
+     "type": "빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following ordered pairs best fits into (A) and (B)?",
+     "passage": "Scientists have proven in the past that reading stimulates many different parts of the brain. In a 2006 study, for example, research participants read the words \"perfume\" and \"coffee,\" and the part of their brains devoted to the sense of smell lit up. Such studies have focused on brain activity while a person is reading, but a new study suggests that reading doesn't just make a fleeting impression. It may make long-term changes to the brain. The study out of Emory University asked 21 undergraduates to come in for fMRIs over 19 days. For the first five days, researchers took baseline fMRIs of the students' brains. Over the following nine days, the participants read 30 pages of Robert Harris' novel Pompeii at night. After finishing the novel, the participants continued to come in for fMRIs for five more days. The fMRIs after the reading assignments revealed heightened connectivity in the left temporal cortex, the area of the brain associated with receptivity for language. Heightened connectivity in other parts of the brain suggested that readers may experience embodied semantics, a process in which brain connectivity during a thought-about action mirrors the connectivity that occurs during the actual action. \"The neural changes that we found associated with physical sensation and movement systems suggest that reading a novel can transport you into the body of the protagonist,\" said the author of the study. \"We already knew that good stories can put you in someone else's shoes (A)_______. Now we're seeing that something may also be happening (B)_______.\"",
+     "options": [
+      "figuratively — biologically",
+      "scientifically — literally",
+      "empathetically — psychologically",
+      "theoretically — ideologically"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**(A) figuratively, (B) biologically** — (A)는 ‘비유적으로’라는 뜻이다. 좋은 이야기가 비유적으로 다른 사람의 입장이 되어 보게 한다는 말이다. (B)는 ‘생물학적으로’라는 뜻이다. 이제 생물학적으로도 비슷한 일이 일어나고 있다는 말이다.",
+     "why": [
+      "① figuratively — biologically — (A) ‘비유적으로’라는 뜻이다. ‘good stories can put you in someone else's shoes figuratively(좋은 이야기가 비유적으로 다른 사람의 입장이 되어 보게 할 수 있다)’라고 이어진다. (B) ‘생물학적으로’라는 뜻이다. ‘something may also be happening biologically(생물학적으로도 비슷한 일이 일어나고 있을 수 있다)’라고 이어진다.",
+      "② scientifically — literally — (A) ‘과학적으로’라는 뜻이다. (B) ‘문자 그대로’라는 뜻이다.",
+      "③ empathetically — psychologically — (A) ‘공감적으로’라는 뜻이다. (B) ‘심리적으로’라는 뜻이다.",
+      "④ theoretically — ideologically — (A) ‘이론적으로’라는 뜻이다. (B) ‘이념적으로’라는 뜻이다."
+     ],
+     "trap": "(A)는 ‘put you in someone else's shoes(다른 사람의 입장이 되어 보게 하다)’가 단서이다. 비유적인 표현이라는 뜻이다. (B)는 ‘The neural changes that we found(우리가 발견한 신경 변화)’가 단서이다. 생물학적인 변화라는 뜻이다.",
+     "trans": "과학자들은 과거에 독서가 뇌의 여러 부분을 자극한다는 것을 증명했다. 예를 들어 2006년 연구에서 참가자들은 ‘향수’와 ‘커피’라는 단어를 읽었고, 후각을 담당하는 뇌의 부분이 활성화되었다. 이런 연구는 사람이 읽는 동안의 뇌 활동에 초점을 맞췄지만, 새로운 연구에 따르면 독서는 단지 덧없는 인상만 남기는 것이 아니다. 뇌에 장기적인 변화를 만들 수 있다. 에모리 대학교의 연구는 21명의 학부생에게 19일 동안 fMRI 촬영을 받으러 오라고 했다. 처음 5일 동안 연구자들은 학생들의 뇌에 대한 기준 fMRI를 찍었다. 그 뒤 9일 동안 참가자들은 밤에 로버트 해리스의 소설 ‘폼페이’를 30쪽씩 읽었다. 소설을 다 읽은 뒤 참가자들은 5일 더 fMRI 촬영을 받으러 계속 왔다. 독서 과제 뒤의 fMRI는 언어 수용과 관련된 뇌의 영역인 왼쪽 측두엽 피질에서 높아진 연결성을 보여 주었다. 뇌의 다른 부분에서 높아진 연결성은 독자가 체화된 의미, 즉 생각한 행동 중의 뇌 연결성이 실제 행동 중의 연결성을 비추는 과정을 경험할 수 있음을 시사했다. “신체 감각과 움직임 체계와 관련된 신경 변화는 소설을 읽으면 주인공의 몸속으로 이동할 수 있음을 시사한다”고 연구의 저자는 말했다. “좋은 이야기가 비유적으로 다른 사람의 입장이 되어 보게 할 수 있다는 것은 이미 알고 있었다. 이제 우리는 생물학적으로도 비슷한 일이 일어날 수 있음을 보고 있다.”\n\n[문제] Which of the following ordered pairs best fits into (A) and (B)?"
+    }
+   ]
+  }
+ ]
+}
