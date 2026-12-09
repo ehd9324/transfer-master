@@ -325,6 +325,11 @@ html[data-theme="dark"] .badge.grey{background:var(--chip-bg); color:var(--faint
 .ink-surface{position:relative}
 .ink-cv{position:absolute; top:0; left:0; background:transparent; touch-action:pan-x pan-y; -webkit-user-select:none; user-select:none; pointer-events:none; z-index:5}
 #examRoot.ink-on .ink-cv{pointer-events:auto}
+/* 선택지(.opts) 위 필기: opts 캔버스는 기본 pointer-events:none을 유지하고,
+   펜이 호버했을 때만 ink-armed 클래스가 붙어 pointer-events:auto가 된다.
+   (두 규칙은 specificity가 같으므로, 뒤에 오는 armed 규칙이 이긴다.) */
+#examRoot.ink-on .ink-cv[data-ink-surface="opts"]{pointer-events:none}
+#examRoot.ink-on .ink-cv.ink-armed{pointer-events:auto}
 </style>
 </head>
 <body>
@@ -967,11 +972,15 @@ function handleAct(act, el) {
 /* ---------------- 필기 (Apple Pencil) ----------------
    vocab-new 연습장의 드로잉 엔진(Pointer Events + DPR 보정 + 스트로크 배열 +
    전체 다시 그리기 + destination-out 지우개)을 가져오고, 국민대용으로 새로 설계:
-   - 문항별 오버레이 캔버스 (지문 .pb 안 + 각 .qcard의 .stem/.qtext 래퍼 안)
+   - 문항별 오버레이 캔버스 (지문 .pb 안 + 각 .qcard의 .stem/.qtext 래퍼 안 + .opts)
    - 문항별 localStorage 저장 (키 kookmin.ink.mock{mock}.q{q})
    - 펜 전용 고정 (pointerType!=='pen'이면 return, 손가락은 스크롤)
    - 형광펜(노랑, multiply / 다크에서는 source-over) 신규
-   - 선택지(.opts) 위 필기는 v1에서 제외 (답안 탭과 충돌)
+   - 선택지(.opts) 위 필기 (choices-ink): .opts에도 표면을 바인딩하되,
+     opts 캔버스는 기본 pointer-events:none을 유지하고 펜 호버 시에만
+     ink-armed 클래스로 pointer-events:auto가 된다. 호버 없이 바로 닿는
+     펜은 .opts의 capture 단계 pointerdown 폴백이 가로채서 스트로크를 시작한다.
+     손가락/마우스는 절대 가로채지 않는다 (펜만 그리기, 손가락은 답 선택).
    - 저장 키 kookmin.mock1.v1 / kookmin.mock2.v1 / kookmin.mock.sel.v1, 답안 상태 S는 건드리지 않음 */
 var INK = {on:false, color:'black', width:2, hl:false, erase:false,
   strokesByKey:{}, drawing:false, cur:null, curKey:null, curSurface:null, curCv:null,
@@ -988,11 +997,11 @@ function inkKey(q){ return 'kookmin.ink.mock' + MOCK_NO + '.q' + q; }
 function inkLoad(key){
   try {
     var raw = localStorage.getItem(key);
-    if (!raw) return {passage:[], card:[]};
+    if (!raw) return {passage:[], card:[], opts:[]};
     var o = JSON.parse(raw);
-    if (!o || typeof o !== 'object') return {passage:[], card:[]};
-    return {passage: Array.isArray(o.passage) ? o.passage : [], card: Array.isArray(o.card) ? o.card : []};
-  } catch (e) { return {passage:[], card:[]}; }
+    if (!o || typeof o !== 'object') return {passage:[], card:[], opts:[]};
+    return {passage: Array.isArray(o.passage) ? o.passage : [], card: Array.isArray(o.card) ? o.card : [], opts: Array.isArray(o.opts) ? o.opts : []};
+  } catch (e) { return {passage:[], card:[], opts:[]}; }
 }
 function inkStrokes(key, surf){
   var rec = INK.strokesByKey[key];
@@ -1003,9 +1012,9 @@ function inkStrokes(key, surf){
 function inkSave(key){
   var rec = INK.strokesByKey[key];
   if (!rec) return;
-  if (!rec.passage.length && !rec.card.length) { try { localStorage.removeItem(key); } catch (e) {} return; }
+  if (!rec.passage.length && !rec.card.length && !rec.opts.length) { try { localStorage.removeItem(key); } catch (e) {} return; }
   try {
-    localStorage.setItem(key, JSON.stringify({v:1, passage:rec.passage, card:rec.card, savedAt:Date.now()}));
+    localStorage.setItem(key, JSON.stringify({v:1, passage:rec.passage, card:rec.card, opts:rec.opts, savedAt:Date.now()}));
   } catch (e) { toast('필기 저장에 실패했어요 — 저장 공간을 확인해주세요', 2600); }
 }
 function inkDefaultKey(){
@@ -1084,7 +1093,12 @@ function inkDown(e){
   if (!INK.on) return;
   if (e.pointerType !== 'pen') return; /* 펜 전용 — 손바닥·손가락 무시, 손가락은 스크롤로 */
   e.preventDefault();
-  var cv = e.currentTarget;
+  inkStartStroke(e, e.currentTarget);
+}
+/* 스트로크 시작 부분만 분리: inkDown(캔버스 직접)과 opts 폴백(.opts capture
+   pointerdown — 이때 e.currentTarget은 .opts 컨테이너라 캔버스를 인자로 받는다)이 함께 쓴다.
+   inkPos는 e.target이 버튼이면 clientX/Y - canvas rect로 계산하므로 좌표가 맞는다. */
+function inkStartStroke(e, cv){
   try { if (e.pointerId !== undefined) cv.setPointerCapture(e.pointerId); } catch (err) {}
   var key = cv.getAttribute('data-ink-key');
   var surf = cv.getAttribute('data-ink-surface');
@@ -1102,15 +1116,22 @@ function inkMove(e){
   if (e.pointerType !== 'pen') return; /* 펜 전용 — 손가락은 스크롤 */
   e.preventDefault();
   var cv = INK.curCv; if (!cv) return;
-  INK.cur.pts.push(inkPos(e, cv));
+  var p = inkPos(e, cv);
+  var pts = INK.cur.pts;
+  /* opts 표면은 캔버스와 표면 양쪽에 move 리스너가 있어 같은 이벤트가 두 번 들어올 수 있다.
+     같은 좌표가 연속으로 들어오면 0-length 선분이 되므로 한 번만 찍는다. */
+  if (pts.length && pts[pts.length - 1][0] === p[0] && pts[pts.length - 1][1] === p[1]) return;
+  pts.push(p);
   var ctx = cv.getContext('2d');
-  if (ctx) { var n = INK.cur.pts.length; if (n >= 2) inkDrawSegment(ctx, INK.cur, n - 1); } /* 증분 그리기 */
+  if (ctx) { var n = pts.length; if (n >= 2) inkDrawSegment(ctx, INK.cur, n - 1); } /* 증분 그리기 */
 }
 function inkUp(){
   if (!INK.drawing) return;
   INK.drawing = false;
   var key = INK.curKey;
+  var cv = INK.curCv;
   INK.cur = null; INK.curCv = null;
+  if (cv) cv.classList.remove('ink-armed'); /* opts: 스트로크 끝나면 armed 해제 (펜 호버가 다시 arm) */
   if (key) inkSave(key); /* 스트로크 종료 시 저장 */
 }
 function inkBindSurface(surfaceEl, key, surfName){
@@ -1125,6 +1146,37 @@ function inkBindSurface(surfaceEl, key, surfName){
   cv.addEventListener('pointermove', inkMove);
   cv.addEventListener('pointerup', inkUp);
   cv.addEventListener('pointercancel', inkUp);
+  if (surfName === 'opts') {
+    /* --- 선택지 위 필기: 펜 호버 활성화 (주 경로) ---
+       opts 캔버스는 기본 pointer-events:none이라 호버 이벤트가 캔버스에 닿지 않는다.
+       그래서 표면(.opts 컨테이너)에 달아, 버튼에서 버블링되는 호버 이벤트로 arm한다.
+       Apple Pencil은 닿기 전에 호버 pointermove를 보내므로 닿을 때쯤엔 이미 armed 상태다. */
+    var armOpts = function (e){ if (INK.on && e.pointerType === 'pen') cv.classList.add('ink-armed'); };
+    var disarmOpts = function (){ cv.classList.remove('ink-armed'); };
+    surfaceEl.addEventListener('pointerover', armOpts);
+    surfaceEl.addEventListener('pointermove', armOpts);
+    surfaceEl.addEventListener('pointerleave', disarmOpts);
+    surfaceEl.addEventListener('pointerup', disarmOpts);
+    surfaceEl.addEventListener('pointercancel', disarmOpts);
+    /* move/up을 표면에도 달아 둔다: 폴백에서 setPointerCapture가 실패하면
+       버튼으로 들어온 move/up이 표면까지 버블링돼 스트로크가 이어진다.
+       capture 성공 시에는 캔버스 리스너와 같은 이벤트가 두 번 들어오므로
+       inkMove의 중복점 가드가 받는다. inkUp은 drawing 가드로 이중 저장을 막는다. */
+    surfaceEl.addEventListener('pointermove', inkMove);
+    surfaceEl.addEventListener('pointerup', inkUp);
+    surfaceEl.addEventListener('pointercancel', inkUp);
+    /* --- 직접 닿기 폴백 (보조 경로): 호버 없이 바로 닿는 펜 ---
+       capture 단계에서 가로채 펜일 때만 preventDefault + stopPropagation으로
+       답안 클릭을 막고, 캔버스를 armed로 바꾸고, 스트로크를 직접 시작한다.
+       손가락/마우스는 return만 하고 아무것도 막지 않으므로 답 선택이 그대로 동작한다. */
+    surfaceEl.addEventListener('pointerdown', function (e){
+      if (!INK.on || e.pointerType !== 'pen') return;
+      e.preventDefault();
+      e.stopPropagation();
+      cv.classList.add('ink-armed');
+      inkStartStroke(e, cv);
+    }, true);
+  }
   inkSizeCanvas(cv, surfaceEl);
   inkRedraw(cv, inkStrokes(key, surfName));
   if (typeof ResizeObserver !== 'undefined') {
@@ -1148,6 +1200,8 @@ function inkMountAll(){
     var qn = +card.getAttribute('data-card');
     var surf = $('.ink-surface', card);
     if (surf) inkBindSurface(surf, inkKey(qn), 'card');
+    var opts = $('.opts', card);
+    if (opts) inkBindSurface(opts, inkKey(qn), 'opts');
   });
   inkToolUI();
   var tools = $('#inkTools'); if (tools) tools.hidden = !INK.on;
@@ -1175,12 +1229,13 @@ function inkUndo(){
 function inkClearCurrent(){
   var key = INK.lastKey || inkDefaultKey();
   if (!key) return;
-  var p = inkStrokes(key, 'passage'), c = inkStrokes(key, 'card');
-  if (!p.length && !c.length) { toast('지울 필기가 없어요', 1600); return; }
-  p.length = 0; c.length = 0;
+  var p = inkStrokes(key, 'passage'), c = inkStrokes(key, 'card'), o = inkStrokes(key, 'opts');
+  if (!p.length && !c.length && !o.length) { toast('지울 필기가 없어요', 1600); return; }
+  p.length = 0; c.length = 0; o.length = 0;
   try { localStorage.removeItem(key); } catch (e) {}
   inkRedrawSurface(key, 'passage');
   inkRedrawSurface(key, 'card');
+  inkRedrawSurface(key, 'opts');
   toast('Q' + key.split('.q')[1] + ' 필기를 지웠어요', 1800);
 }
 function inkShowUI(inExam){
@@ -1195,6 +1250,7 @@ function inkShowUI(inExam){
 }
 function toggleInk(){
   INK.on = !INK.on;
+  $$('.ink-cv.ink-armed').forEach(function (cv){ cv.classList.remove('ink-armed'); });
   var er = document.getElementById('examRoot');
   if (er) er.classList.toggle('ink-on', INK.on);
   inkShowUI(true);
