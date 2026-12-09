@@ -3890,7 +3890,18 @@ function boot() {
       + '<p class="muted">앱을 다시 켜 보세요. (words.json이 필요해요)</p></section>';
   });
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
+    /* sw.js는 HTTP 캐시에서 꺼내지 않아요 (iOS Safari가 옛 워커를 붙들지 않게) */
+    var hadController = !!navigator.serviceWorker.controller;
+    var reloadedForNewWorker = false;
+    /* 옛 워커가 새 워커로 교체되면, 홈 화면일 때 한 번만 새로고침해서 최신 words.json으로 다시 그려요.
+     * 문제를 푸는 중이면 방해하지 않고 다음에 열 때 반영돼요. */
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadController || reloadedForNewWorker) return;
+      if (UI.screen !== 'home' && UI.screen !== 'boot') return;
+      reloadedForNewWorker = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () {});
   }
 }
 if (typeof document !== 'undefined') {

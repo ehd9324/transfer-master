@@ -1,44 +1,66 @@
-/* 단어 외우기 — 오프라인용 서비스 워커
- * 앱 셸(index/app/sw/manifest)은 network-first: 온라인이면 새 코드를 바로 받아요.
- * 단어 데이터(words.json, confusables.json, prefixes.json)와 아이콘은 cache-first: 오프라인에서도 바로 떠요.
+/* 단어 외우기 — 오프라인용 서비스 워커 (v14)
+ * 앱 셸과 단어 데이터(words.json, confusables.json, prefixes.json)는 모두 network-first:
+ * 온라인이면 언제나 서버의 최신 파일을 받아요. (HTTP 캐시도 건너뛰어요)
+ * 오프라인일 때만 캐시를 써요. 아이콘 png만 cache-first예요.
+ *
+ * v13까지는 단어 데이터를 cache-first로 줘서, 예전 캐시가 남은 기기에서는
+ * 새 code가 떠도 옛 words.json(4,912단어)이 계속 내려왔어요.
+ * v14는 업데이트로 새 워커가 켜질 때 이미 열려 있던 화면을 한 번 새로고침해서
+ * 옛 캐시로 그려진 화면(4,912단어·배경지식 0단어)이 바로 최신 데이터로 바뀌게 해요.
  */
-var CACHE = 'memapp-v13';
+var CACHE = 'memapp-v14';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
-  'icon-192.png', 'icon-512.png', 'confusables.json', 'prefixes.json'
+  'icon-192.png', 'icon-512.png'
 ];
-/* 단어 데이터: 설치를 붙잡지 않고 뒤에서 캐시해요. (앱이 켜질 때 어차피 받아서 캐시되요) */
-var LAZY = ['words.json'];
+/* 단어 데이터: 설치 때 CORE와 함께(같은 Promise.all 안에서) 캐시해요.
+ * 한 파일이 실패해도 설치는 그대로 진행되고, 다음 접속의 fetch에서 다시 받아 갱신돼요. */
+var DATA = ['words.json', 'confusables.json', 'prefixes.json'];
+
+function precache(cache, file) {
+  return fetch(new Request(file, { cache: 'reload' })).then(function (res) {
+    if (res && res.ok) return cache.put(file, res.clone());
+  }).catch(function () {});
+}
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
     caches.open(CACHE).then(function (c) {
-      var jobs = CORE.map(function (f) {
-        return fetch(new Request(f, { cache: 'reload' })).then(function (res) {
-          if (res && res.ok) return c.put(f, res.clone());
-        }).catch(function () {});
-      });
-      return Promise.all(jobs).then(function () {
-        LAZY.forEach(function (f) { c.add(new Request(f, { cache: 'reload' })).catch(function () {}); });
-      });
+      var files = CORE.concat(DATA);
+      return Promise.all(files.map(function (f) { return precache(c, f); }));
     }).then(function () { return self.skipWaiting(); })
   );
 });
 
+/* 새 버전이 켜질 때: 옛 캐시를 지우고, 이미 열려 있던 화면은 한 번 새로고침해요.
+ * (옛 캐시로 그려진 화면이 옛 words.json을 계속 보여 주는 걸 막아요.
+ *  처음 설치일 때는 지울 옛 캐시가 없으니 새로고침하지 않아요.) */
 self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (keys) {
-      return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
-    }).then(function () { return self.clients.claim(); })
+      var oldKeys = keys.filter(function (k) { return k !== CACHE; });
+      var upgrading = oldKeys.length > 0;
+      return Promise.all(oldKeys.map(function (k) { return caches.delete(k); }))
+        .then(function () { return self.clients.claim(); })
+        .then(function () {
+          if (!upgrading) return;
+          return self.clients.matchAll({ type: 'window' }).then(function (list) {
+            list.forEach(function (client) {
+              try { client.navigate(client.url); } catch (err) {}
+            });
+          }).catch(function () {});
+        });
+    })
   );
 });
 
-function isShell(request) {
+/* network-first 대상: 앱 셸 + 단어 데이터 */
+function isFresh(request) {
   if (request.mode === 'navigate') return true;
   var p = '';
   try { p = new URL(request.url).pathname; } catch (e) { return false; }
-  return /(\/|^)(index\.html|app\.js|sw\.js|manifest\.webmanifest)$/.test(p);
+  return /(\/|^)(index\.html|app\.js|sw\.js|manifest\.webmanifest|words\.json|confusables\.json|prefixes\.json)$/.test(p);
 }
 
 self.addEventListener('fetch', function (e) {
@@ -48,7 +70,7 @@ self.addEventListener('fetch', function (e) {
   try { sameOrigin = new URL(req.url).origin === self.location.origin; } catch (err) { sameOrigin = false; }
   if (!sameOrigin) return;
 
-  if (isShell(req)) {
+  if (isFresh(req)) {
     /* network-first: HTTP 캐시도 건너뛰고 서버의 최신 파일을 받아요 (새 배포가 바로 반영) */
     e.respondWith(
       fetch(req, { cache: 'no-store' }).then(function (res) {
@@ -59,14 +81,15 @@ self.addEventListener('fetch', function (e) {
         return res;
       }).catch(function () {
         return caches.match(req).then(function (hit) {
-          return hit || caches.match('index.html') || caches.match('./index.html');
+          if (hit) return hit;
+          return caches.match('index.html') || caches.match('./index.html');
         });
       })
     );
     return;
   }
 
-  /* cache-first (단어 데이터·아이콘) */
+  /* cache-first (아이콘 png만) */
   e.respondWith(
     caches.match(req).then(function (hit) {
       if (hit) return hit;
