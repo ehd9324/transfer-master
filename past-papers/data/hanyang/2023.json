@@ -1,0 +1,1302 @@
+{
+ "school": "hanyang",
+ "schoolKo": "한양대",
+ "year": 2023,
+ "kind": "real",
+ "total": 40,
+ "minutes": 70,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문항별 [n점] 표기 전수 합산 = 100점 (앱 1~13번 2점, 14~16번 3점, 17번 2점, 18번 3점, 19~22번 2점, 23번 3점, 24번 3점, 25번 2점, 26번 2점, 27번 3점, 28~40번 3점). 문제지 표지(스캔본)에는 시간·감점 문구가 보이지 않으며, 70분·감점 없음은 수집 기록(SOURCES.md) 기준이다. 앱 번호 = 문제지 번호 − 1 (문제지 1번은 유형표시 문항으로 앱에서 제외).",
+ "source": "공식 기출",
+ "sourceDetail": "한양대 입학처 기출문제 게시판 공식 문제지 PDF (2023학년도, 서울 계열공통 A형, 스캔본 10쪽). 정답은 별편입멘토 블로그 학원 정답지 PDF를 대조해 독립적으로 다시 풀어 확인했다.",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 블로그 학원 정답지 PDF (2023학년도, ‘인문A형’ 표기) + 독립 풀이 대조. 전 문항 학원 답과 독립 풀이 일치.",
+ "variant": "A형(서울 계열공통)",
+ "blocks": [
+  {
+   "label": "2번 밑줄 어법 (앱 1번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 2,
+   "instr": "밑줄 친 부분 중 어법상 틀린 것은?",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "밑줄 어법",
+     "part": "문법",
+     "text": "Saturated [1][u]with[/u] semantic ambiguity, melodrama [2][u]as[/u] it generally is used today [3][u]refer to[/u] a set of subgenres that remain [4][u]close to[/u] the heart and hearth and emphasize a register of [5][u]heightened[/u] emotionalism and sentimentality.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ refer → refers** — 주어가 단수인 melodrama이므로 동사는 3인칭 단수 refers가 되어야 한다.",
+     "why": [
+      "① with — 전치사 with는 ‘~로 가득 찬’이라는 뜻으로 Saturated with semantic ambiguity(의미의 모호함으로 가득 찬)라는 말이 맞다.",
+      "② as — as it generally is used today(오늘날 일반적으로 쓰이는 대로)라는 말이 맞다. as는 ‘~대로’라는 뜻의 접속사이다.",
+      "③ refer to — 주어 melodrama가 단수인데 동사 refer가 복수형 그대로 쓰였다. refers to가 되어야 한다.",
+      "④ close to — close to the heart and hearth(마음과 가정에 가까운)라는 말이 맞다.",
+      "⑤ heightened — heightened emotionalism(고조된 감정주의)이라는 말이 맞다. 명사를 꾸미는 형용사이다."
+     ],
+     "trap": "멜로드라마는 한 단어의 뜻이 하나가 아니므로, 주어가 단수인데 동사가 복수형으로 쓰인 곳을 찾으면 된다.",
+     "trans": "의미의 모호함으로 가득 찬 멜로드라마는, 오늘날 일반적으로 쓰이는 대로, 마음과 가정에 가깝게 남아 있으면서 고조된 감정주의와 감상주의를 강조하는 하위 장르들의 집합을 가리킨다.",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "[3-8] 동의어 (앱 2~7번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 12,
+   "instr": "밑줄 친 단어의 뜻과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The evolution of language is one of the oldest puzzles in psychology. It generated such [u]acrimonious[/u] and unproductive debate in the nineteenth century that the French linguistics society introduced a formal ban on all papers dealing with this topic.",
+     "passage": null,
+     "options": [
+      "placid",
+      "caustic",
+      "garrulous",
+      "inconsequential",
+      "judicious"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**caustic** — acrimonious는 ‘신랄한, 독설적인’이라는 뜻이다. 논쟁이 험악했다는 말이다.",
+     "why": [
+      "① placid — ‘차분한, 평온한’이라는 뜻이다. 신랄함과 반대이다.",
+      "② caustic — ‘신랄한, 톡 쏘는’이라는 뜻이다. acrimonious와 뜻이 같다.",
+      "③ garrulous — ‘수다스러운’이라는 뜻이다. 말투가 신랄하다는 뜻이 아니다.",
+      "④ inconsequential — ‘중요하지 않은’이라는 뜻이다. 논쟁의 성질과 맞지 않는다.",
+      "⑤ judicious — ‘현명한, 분별 있는’이라는 뜻이다. 신랄함과 반대이다."
+     ],
+     "trap": "‘unproductive debate(비생산적인 논쟁)’라는 말이 논쟁이 좋지 않은 방향으로 갔다는 것을 알려준다. 그 방향과 맞는 단어를 골라야 한다.",
+     "trans": "언어의 진화는 심리학에서 가장 오래된 수수께끼 중 하나이다. 그것은 19세기에 너무나 신랄하고 비생산적인 논쟁을 일으켜서, 프랑스 언어학회가 이 주제를 다루는 모든 논문에 대해 공식적인 금지 조치를 도입했다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The quantity and quality of housing consumed has a large impact on household well-being. Substandard and crowded housing can have significant adverse effects on households as a result of exposure to allergens, toxins, lead paint, poor lighting, and poor heating. These effects are especially important for children, who are more vulnerable to the [u]pernicious[/u] consequences of poor housing.",
+     "passage": null,
+     "options": [
+      "absurd",
+      "haphazard",
+      "unforeseen",
+      "deleterious",
+      "auspicious"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**deleterious** — pernicious는 ‘해로운, 치명적인’이라는 뜻이다. 아이들이 더 취약하다는 말이다.",
+     "why": [
+      "① absurd — ‘말도 안 되는, 터무니없는’이라는 뜻이다. 해롭다는 뜻이 아니다.",
+      "② haphazard — ‘되는대로의, 무계획적인’이라는 뜻이다. 해롭다는 뜻이 아니다.",
+      "③ unforeseen — ‘예상하지 못한’이라는 뜻이다. 해롭다는 뜻이 아니다.",
+      "④ deleterious — ‘해로운’이라는 뜻이다. pernicious와 뜻이 같다.",
+      "⑤ auspicious — ‘길조인, 좋은 징조의’라는 뜻이다. 해롭다는 뜻과 반대이다."
+     ],
+     "trap": "‘more vulnerable(더 취약한)’라는 말이 아이들이 나쁜 결과를 더 크게 받는다는 것을 알려준다. 그 결과의 성질과 맞는 단어를 골라야 한다.",
+     "trans": "소비되는 주택의 양과 질은 가구의 복지에 큰 영향을 미친다. 열악하고 과밀한 주택은 알레르기 유발 물질, 독소, 납 페인트, 열악한 조명, 열악한 난방에 노출된 결과로 가구에 큰 해로운 영향을 미칠 수 있다. 이러한 영향은 특히 어린이에게 중요한데, 어린이는 열악한 주택의 해로운 결과에 더 취약하기 때문이다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The city responded with a growing chorus of car horns. Along the street, I saw people pouring out of stores and apartment buildings with a flag, a banner, or a bullhorn in their hands. Karim and his friends were [u]exuberant[/u]. “That was the best match of the World Cup!” Karim exclaimed.",
+     "passage": null,
+     "options": [
+      "exhilarated",
+      "abstemious",
+      "pedantic",
+      "mendacious",
+      "magnanimous"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**exhilarated** — exuberant는 ‘기쁨에 넘치는, 들뜬’이라는 뜻이다. 월드컵 최고의 경기를 보고 외치는 장면이다.",
+     "why": [
+      "① exhilarated — ‘기쁨에 들뜬’이라는 뜻이다. exuberant와 뜻이 같다.",
+      "② abstemious — ‘절제하는, 금욕적인’이라는 뜻이다. 들뜬 기쁨과 맞지 않는다.",
+      "③ pedantic — ‘지식 자랑하는, 고리타분한’이라는 뜻이다. 기쁨과 맞지 않는다.",
+      "④ mendacious — ‘거짓말하는’이라는 뜻이다. 기쁨과 맞지 않는다.",
+      "⑤ magnanimous — ‘관대한, 아량이 넓은’이라는 뜻이다. 들뜬 기쁨과 맞지 않는다."
+     ],
+     "trap": "‘That was the best match of the World Cup!(월드컵 최고의 경기였어!)’라는 외침이 친구들의 기분을 알려준다.",
+     "trans": "도시는 점점 커지는 자동차 경적 소리로 답했다. 거리를 따라, 나는 사람들이 깃발, 현수막, 확성기를 손에 들고 상점과 아파트 건물에서 쏟아져 나오는 것을 보았다. 카림과 그의 친구들은 기쁨에 들떠 있었다. “그건 월드컵 최고의 경기였어!” 카림이 외쳤다."
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "High-status individuals are more inclined to display positive emotions such as satisfaction, happiness, or love in social settings than are low-status individuals. This [u]proclivity[/u] tends to increase sociability and cooperation, thus strengthening affective ties in social collectivities.",
+     "passage": null,
+     "options": [
+      "contrition",
+      "pugnaciousness",
+      "propensity",
+      "aspiration",
+      "complicity"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**propensity** — proclivity는 ‘경향, 성향’이라는 뜻이다. 지위가 높은 사람이 긍정적인 감정을 더 잘 드러낸다는 말이다.",
+     "why": [
+      "① contrition — ‘후회, 자책’이라는 뜻이다. 경향이라는 뜻이 아니다.",
+      "② pugnaciousness — ‘호전성, 싸움 잘하는 성질’이라는 뜻이다. 경향이라는 뜻이 아니다.",
+      "③ propensity — ‘경향, 성향’이라는 뜻이다. proclivity와 뜻이 같다.",
+      "④ aspiration — ‘열망, 포부’라는 뜻이다. 경향이라는 뜻이 아니다.",
+      "⑤ complicity — ‘공모, 연루’라는 뜻이다. 경향이라는 뜻이 아니다."
+     ],
+     "trap": "‘are more inclined to display(더 잘 드러내는 경향이 있다)’라는 말이 바로 앞 문장에 있다. 그 말을 다른 말로 바꾼 것을 골라야 한다.",
+     "trans": "지위가 높은 사람들은 지위가 낮은 사람들보다 사회적 상황에서 만족, 행복, 사랑 같은 긍정적인 감정을 드러내는 경향이 더 크다. 이러한 경향은 사교성과 협력을 늘리는 경향이 있어, 사회적 집단에서 정서적 유대를 강화한다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Professionalism and bureaucracy shield contemporary death-for-profit workers, administrators, and executives so that they may staff cruel systems without experiencing feelings of [u]culpability[/u], not to mention empathy or curiosity.",
+     "passage": null,
+     "options": [
+      "impunity",
+      "immunity",
+      "exoneration",
+      "impeccability",
+      "accountability"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**accountability** — culpability는 ‘책임, 죄책감’이라는 뜻이다. 잔인한 제도에 있으면서도 죄책감을 느끼지 않는다는 말이다.",
+     "why": [
+      "① impunity — ‘처벌받지 않음, 면책’이라는 뜻이다. 죄책감이라는 뜻이 아니다.",
+      "② immunity — ‘면역, 면제’라는 뜻이다. 죄책감이라는 뜻이 아니다.",
+      "③ exoneration — ‘무죄 판정, 면죄’라는 뜻이다. 죄책감이라는 뜻이 아니다.",
+      "④ impeccability — ‘완벽함, 흠없음’이라는 뜻이다. 죄책감이라는 뜻이 아니다.",
+      "⑤ accountability — ‘책임, 책임감’이라는 뜻이다. culpability와 뜻이 같다."
+     ],
+     "trap": "‘without experiencing feelings of ____(____의 감정을 느끼지 않으면서)’라는 말 뒤에 ‘공감이나 호기심은 말할 것도 없이’라는 말이 이어진다. 죄책감 같은 마음의 부담과 맞는 단어를 골라야 한다.",
+     "trans": "전문성과 관료제는 현대의 죽음으로 돈을 버는 일꾼, 관리자, 경영진을 보호해서, 그들이 공감이나 호기심은 말할 것도 없이 죄책감을 느끼지 않으면서 잔인한 제도를 채울 수 있게 한다."
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The experience is unsettling, as if voyeuristic, and also [u]uncanny[/u], like a brief time travel, and absurdly pleasing.",
+     "passage": null,
+     "options": [
+      "tepid",
+      "eerie",
+      "plain",
+      "onerous",
+      "cataclysmic"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**eerie** — uncanny는 ‘섬뜩한, 기이한’이라는 뜻이다. 불안하면서도 기분 좋다는 말이다.",
+     "why": [
+      "① tepid — ‘미지근한, 열의 없는’이라는 뜻이다. 섬뜩하다는 뜻이 아니다.",
+      "② eerie — ‘섬뜩한, 기이한’이라는 뜻이다. uncanny와 뜻이 같다.",
+      "③ plain — ‘평범한, 단순한’이라는 뜻이다. 섬뜩하다는 뜻과 반대이다.",
+      "④ onerous — ‘부담스러운, 힘든’이라는 뜻이다. 섬뜩하다는 뜻이 아니다.",
+      "⑤ cataclysmic — ‘대격변의, 파괴적인’이라는 뜻이다. 섬뜩하다는 뜻이 아니다."
+     ],
+     "trap": "‘unsettling(불안하게 하는)’과 ‘absurdly pleasing(터무니없이 기분 좋은)’이라는 말이 함께 있다. 불안하면서도 묘한 느낌과 맞는 단어를 골라야 한다.",
+     "trans": "그 경험은 마치 훔쳐보는 것 같은 느낌으로 마음을 불편하게 하고, 또 섬뜩하기도 하며, 마치 잠깐의 시간 여행 같고, 터무니없이 기분 좋기도 하다."
+    }
+   ]
+  },
+  {
+   "label": "[9-24] 빈칸 (앱 8~13번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 12,
+   "instr": "빈칸에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 8,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "The government has decided to issue stimulus checks because it believes they will ____ some of the country's economic problems.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "nettle",
+      "prolong",
+      "palliate",
+      "intensify",
+      "aggravate"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**palliate** — palliate는 ‘완화하다, 덜어주다’라는 뜻이다. 경기 부양 수표를 주면 경제 문제가 나아진다는 말이다.",
+     "why": [
+      "① nettle — ‘짜증 나게 하다, 성가시게 하다’라는 뜻이다. 경제 문제를 나아지게 한다는 말과 맞지 않는다.",
+      "② prolong — ‘길게 끌다, 연장하다’라는 뜻이다. 경제 문제를 더 오래 가게 한다는 말이 되어 맞지 않는다.",
+      "③ palliate — ‘완화하다, 덜어주다’라는 뜻이다. 부양 수표가 경제 문제를 덜어준다는 말이 맞다.",
+      "④ intensify — ‘심하게 하다, 강화하다’라는 뜻이다. 경제 문제를 더 심하게 한다는 말이 되어 맞지 않는다.",
+      "⑤ aggravate — ‘악화시키다’라는 뜻이다. 경제 문제를 더 나쁘게 한다는 말이 되어 맞지 않는다."
+     ],
+     "trap": "‘stimulus checks(경기 부양 수표)’를 주는 이유는 경제를 좋게 하려는 것이다. 문제를 좋게 하는 뜻의 단어를 골라야 한다.",
+     "trans": "정부는 경기 부양 수표가 나라의 경제 문제 중 일부를 완화할 것이라고 믿기 때문에 수표를 발행하기로 결정했다."
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "While the notion of “identity” is normally applied to individuals, it can also be a collective concept, extending to groups, communities and even countries in relation to their various ethnic, religious and cultural entities. As a result, individuals may feel personally ____ when they perceive that others—who they believe share their identity clashes—are being ill-treated.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "injured",
+      "elated",
+      "endorsed",
+      "isolated",
+      "flattered"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**injured** — injured는 ‘상처받은’이라는 뜻이다. 같은 정체성을 가진 사람들이 나쁜 대우를 받는 것을 보면 자신이 상처받는다는 말이다.",
+     "why": [
+      "① injured — ‘상처받은’이라는 뜻이다. 같은 정체성의 사람들이 ill-treated(나쁜 대우를 받는 것)를 보면 자신이 상처받는다는 말이 맞다.",
+      "② elated — ‘기뻐하는, 들뜬’이라는 뜻이다. 나쁜 대우를 보는데 기뻐한다는 말은 맞지 않는다.",
+      "③ endorsed — ‘지지받은, 승인받은’이라는 뜻이다. 나쁜 대우를 보는 상황과 맞지 않는다.",
+      "④ isolated — ‘고립된’이라는 뜻이다. 상처받는다는 말과 맞지 않는다.",
+      "⑤ flattered — ‘기분 좋아진, 아첨받은’이라는 뜻이다. 나쁜 대우를 보는데 기분이 좋아진다는 말은 맞지 않는다."
+     ],
+     "trap": "‘ill-treated(나쁜 대우를 받는)’라는 말이 단서이다. 같은 정체성을 가진 사람이 나쁜 대우를 받으면 어떤 기분이 드는지 생각하면 된다.",
+     "trans": "‘정체성’이라는 개념은 보통 개인에게 적용되지만, 다양한 민족, 종교, 문화적 실체와 관련하여 집단, 공동체, 심지어 나라에도 적용될 수 있는 집단적 개념이기도 하다. 그 결과, 사람들은 자기와 같은 정체성을 공유한다고 믿는 다른 사람들이 나쁜 대우를 받는다고 느끼면 개인적으로 상처를 받을 수 있다."
+    },
+    {
+     "no": 10,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "To the eye of an artist, every object has possibilities for artistic expression, and nothing in life is ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "translucent",
+      "anomalous",
+      "prodigious",
+      "phenomenal",
+      "quotidian"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**quotidian** — quotidian은 ‘일상적인, 평범한’이라는 뜻이다. 예술가의 눈에는 모든 것이 평범하지 않다는 말이다.",
+     "why": [
+      "① translucent — ‘반투명한’이라는 뜻이다. 모든 사물이 예술적 가능성을 가진다는 말과 맞지 않는다.",
+      "② anomalous — ‘비정상적인, 예외적인’이라는 뜻이다. 평범하지 않다는 뜻과 맞지 않는다.",
+      "③ prodigious — ‘엄청난, 놀라운’이라는 뜻이다. 평범하지 않다는 뜻과 맞지 않는다.",
+      "④ phenomenal — ‘놀라운, 경이로운’이라는 뜻이다. 평범하지 않다는 뜻과 맞지 않는다.",
+      "⑤ quotidian — ‘일상적인, 평범한’이라는 뜻이다. 예술가의 눈에는 삶에서 평범한 것이 하나도 없다는 말이 맞다."
+     ],
+     "trap": "‘every object has possibilities for artistic expression(모든 사물이 예술적 표현의 가능성을 가진다)’라는 말이 단서이다. 모든 사물이 특별하다는 뜻이므로, 그 반대인 ‘평범한’이라는 말이 빈칸에 들어가야 한다.",
+     "trans": "예술가의 눈에는 모든 사물이 예술적 표현의 가능성을 가지고 있고, 삶에서 평범한 것은 하나도 없다."
+    },
+    {
+     "no": 11,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "As with the rising seas, rising temperatures have begun to narrow the margins of our inhabitation, this time in the hot continental interiors. Until now, human beings have been spreading, from our beginnings in Africa, out across the globe—slowly at first, and then much faster. But a period of ____ is setting in as we lose parts of the habitable earth.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "dispersal",
+      "expansion",
+      "cultivation",
+      "contraction",
+      "fortification"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**contraction** — contraction은 ‘축소, 줄어듦’이라는 뜻이다. 살 수 있는 땅이 줄어들고 있다는 말이다.",
+     "why": [
+      "① dispersal — ‘흩어짐, 분산’이라는 뜻이다. 살 수 있는 땅이 줄어든다는 말과 맞지 않는다.",
+      "② expansion — ‘확장, 넓어짐’이라는 뜻이다. 살 수 있는 땅이 줄어든다는 말과 반대이다.",
+      "③ cultivation — ‘재배, 경작’이라는 뜻이다. 살 수 있는 땅이 줄어든다는 말과 맞지 않는다.",
+      "④ contraction — ‘축소, 줄어듦’이라는 뜻이다. 인간이 살 수 있는 땅이 줄어드는 시기가 오고 있다는 말이 맞다.",
+      "⑤ fortification — ‘요새화, 강화’이라는 뜻이다. 살 수 있는 땅이 줄어든다는 말과 맞지 않는다."
+     ],
+     "trap": "‘narrow the margins of our inhabitation(우리가 사는 곳의 여유를 좁히다)’와 ‘lose parts of the habitable earth(살 수 있는 땅의 일부를 잃다)’라는 말이 단서이다. 줄어든다는 뜻의 단어를 골라야 한다.",
+     "trans": "해수면이 오르는 것과 마찬가지로, 기온이 오르면서 우리가 사는 곳의 여유가 좁아지기 시작했다. 이번에는 더운 대륙 내륙에서이다. 지금까지 인간은 아프리카에서 시작해 지구 전체로 퍼져 나갔다. 처음에는 천천히, 그리고 나서 훨씬 더 빠르게. 그러나 살 수 있는 땅의 일부를 잃으면서 축소의 시기가 다가오고 있다."
+    },
+    {
+     "no": 12,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "There's a ____ quality to our relationship with animals, in which sentiment and brutality exist side by side. Half the dogs in America will receive Christmas presents this year, yet few of us pause to consider the miserable life of the pig—an animal easily as intelligent as a dog—that becomes the Christmas ham.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "schizoid",
+      "redeeming",
+      "sluggish",
+      "distant",
+      "univalent"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**schizoid** — schizoid는 ‘분열적인, 두 가지가 공존하는’이라는 뜻이다. 감정과 잔인함이 나란히 있다는 말이다.",
+     "why": [
+      "① schizoid — ‘분열적인, 모순된 두 면이 있는’이라는 뜻이다. 감정과 잔인함이 나란히 있다는 말이 맞다.",
+      "② redeeming — ‘구원하는, 보상하는’이라는 뜻이다. 감정과 잔인함이 나란히 있다는 말과 맞지 않는다.",
+      "③ sluggish — ‘느린, 굼뜬’이라는 뜻이다. 감정과 잔인함이 나란히 있다는 말과 맞지 않는다.",
+      "④ distant — ‘먼, 거리감 있는’이라는 뜻이다. 감정과 잔인함이 나란히 있다는 말과 맞지 않는다.",
+      "⑤ univalent — ‘하나의 가치만 가진’이라는 뜻이다. 두 가지가 나란히 있다는 말과 반대이다."
+     ],
+     "trap": "‘sentiment and brutality exist side by side(감정과 잔인함이 나란히 있다)’라는 말이 단서이다. 서로 모순되는 두 가지가 함께 있다는 뜻의 단어를 골라야 한다.",
+     "trans": "동물과의 관계에는 감정과 잔인함이 나란히 존재하는 분열적인 면이 있다. 미국의 개 중 절반은 올해 크리스마스 선물을 받을 것이지만, 개만큼 쉽게 똑똑한 동물인 돼지가 크리스마스 햄이 되는 비참한 삶에 대해 잠시 생각하는 사람은 거의 없다."
+    },
+    {
+     "no": 13,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Erickson and Schiffman have suggested that the acceptance of the idea of a limited number of basic qualities can ____ our understanding of taste. In other words, if you accept that sweet, sour, salty, and bitter are the only tastes we can detect, then all kinds of taste sensations will be classified into one of these pre-existing categories. In the study of food tasting, they found that many of the mixtures of basic tastes, ones that were distinct from the four basic tastes, were viewed as a single taste.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "stimulate",
+      "confirm",
+      "prejudice",
+      "enhance",
+      "complicate"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**prejudice** — prejudice는 ‘편견을 갖게 하다, 선입견을 심다’라는 뜻이다. 기본 맛이 몇 개뿐이라는 생각을 받아들이면 맛에 대한 이해가 편향된다는 말이다.",
+     "why": [
+      "① stimulate — ‘자극하다, 북돋우다’라는 뜻이다. 맛에 대한 이해를 편향시킨다는 말과 맞지 않는다.",
+      "② confirm — ‘확인하다, 확증하다’라는 뜻이다. 맛에 대한 이해를 편향시킨다는 말과 맞지 않는다.",
+      "③ prejudice — ‘편견을 갖게 하다’라는 뜻이다. 기본 맛의 개수가 정해져 있다는 생각을 받아들이면 모든 맛이 그 틀에 맞춰 분류되어 이해가 편향된다는 말이 맞다.",
+      "④ enhance — ‘향상시키다, 높이다’라는 뜻이다. 맛에 대한 이해를 편향시킨다는 말과 맞지 않는다.",
+      "⑤ complicate — ‘복잡하게 만들다’라는 뜻이다. 맛에 대한 이해를 편향시킨다는 말과 맞지 않는다."
+     ],
+     "trap": "‘all kinds of taste sensations will be classified into one of these pre-existing categories(모든 종류의 맛 감각이 이미 있는 범주 중 하나로 분류될 것이다)’라는 말이 단서이다. 미리 정해진 틀에 맞춰 본다는 것은 이해가 편향된다는 뜻이다.",
+     "trans": "에릭슨과 쉬프만은 기본적인 맛의 수가 제한되어 있다는 생각을 받아들이면 맛에 대한 우리의 이해에 편견이 생길 수 있다고 제안했다. 다시 말해, 달콤한 맛, 신 맛, 짠 맛, 쓴 맛이 우리가 느낄 수 있는 유일한 맛이라고 받아들인다면, 모든 종류의 맛 감각은 이미 있는 범주 중 하나로 분류될 것이다. 음식 맛보기 연구에서, 그들은 네 가지 기본 맛과 달랐던 기본 맛들의 많은 혼합물이 하나의 맛으로 여겨졌다는 것을 발견했다."
+    }
+   ]
+  },
+  {
+   "label": "[9-24] 빈칸 (앱 14~19번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 16,
+   "instr": "빈칸에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 14,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "According to the self-perception theory of Bern, the way we perceive ourselves depends to a significant extent on how we imagine that others see us. In other words, the perception of ourselves results in part from how others do react to us. It follows that misinterpreting others' behavior and attitude toward us, including misinterpreting their facial expression when they are interacting with us, might result in the construction of an inaccurate social self, and ultimately in a biased view of ourselves. For instance, socially anxious individuals erroneously decoding contempt in the faces of people with whom they are interacting, might end up believing that ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "they deserve contempt",
+      "they need to overcome self-criticism",
+      "they seldom misinterpret interactions",
+      "there exists a systematic bias in decoding facial expressions",
+      "there exists a close relationship between self-perception and the level of self-confidence"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**they deserve contempt** — ‘그들은 경멸을 받을 만하다’라는 뜻이다. 상대의 얼굴에서 경멸을 잘못 읽어낸 사람은 자신이 경멸을 받을 만하다고 믿게 된다는 말이다.",
+     "why": [
+      "① they deserve contempt — ‘그들은 경멸을 받을 만하다’라는 뜻이다. 상대의 얼굴에서 경멸을 잘못 읽어낸 사람은 자신이 경멸당할 만하다고 믿게 된다는 말이 맞다.",
+      "② they need to overcome self-criticism — ‘그들은 자기 비판을 극복해야 한다’라는 뜻이다. 경멸을 잘못 읽어낸 결과와 맞지 않는다.",
+      "③ they seldom misinterpret interactions — ‘그들은 상호작용을 거의 잘못 해석하지 않는다’라는 뜻이다. 잘못 해석한다는 글 내용과 반대이다.",
+      "④ there exists a systematic bias in decoding facial expressions — ‘표정을 해독하는 데 체계적인 편향이 존재한다’라는 뜻이다. 글 전체의 요지이지, 사회적 불안이 있는 사람이 믿게 되는 내용이 아니다.",
+      "⑤ there exists a close relationship between self-perception and the level of self-confidence — ‘자기 인식과 자신감 수준 사이에 밀접한 관계가 있다’라는 뜻이다. 경멸을 잘못 읽어낸 결과와 맞지 않는다."
+     ],
+     "trap": "‘erroneously decoding contempt(경멸을 잘못 읽어내는 것)’이라는 말이 단서이다. 경멸을 잘못 읽어낸 사람이 무엇을 믿게 되는지 생각하면 된다.",
+     "trans": "번의 자기 인식 이론에 따르면, 우리가 자신을 인식하는 방식은 다른 사람들이 우리를 어떻게 본다고 상상하는지에 크게 좌우된다. 다시 말해, 자신에 대한 인식은 부분적으로 다른 사람들이 우리에게 어떻게 반응하는지에서 비롯된다. 따라서 다른 사람들의 행동과 태도를 잘못 해석하면, 다른 사람들과 상호작용할 때 그들의 표정을 잘못 해석하는 것을 포함해서, 부정확한 사회적 자아가 만들어지고 결국 자신에 대한 편향된 관점이 생길 수 있다. 예를 들어, 상호작용하는 사람들의 얼굴에서 경멸을 잘못 읽어내는 사회적으로 불안한 사람들은 자신이 경멸을 받을 만하다고 믿게 될 수도 있다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "People all over the world, regardless of culture or gender, are motivated to positively affirm themselves; however, the way they do so varies, depending on the specific cultural background and context within which they live. For example, at least in the United States, people tend to exhibit ____. If you receive a good grade in class, you are more inclined to say that you earned that good grade because of hard work or because you are intelligent. In other words, you attribute the cause of the good grade to something internal to you. If you receive a bad grade, however, you are more inclined to say that the teacher didn't do a good job teaching the material, or there were too many things going on in your life during the semester that prevented you from putting enough effort into the class. In other words, you attribute the cause of the bad grade to something external to you.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "a problem of sensitivity",
+      "a sign of doubleness",
+      "a pattern of misconduct",
+      "a self-serving bias",
+      "an intolerable behavior"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**a self-serving bias** — ‘자기에게 유리한 편향’이라는 뜻이다. 좋은 일은 자기 탓으로, 나쁜 일은 남 탓으로 돌린다는 말이다.",
+     "why": [
+      "① a problem of sensitivity — ‘민감성의 문제’라는 뜻이다. 좋은 일은 자기 탓으로, 나쁜 일은 남 탓으로 돌린다는 말과 맞지 않는다.",
+      "② a sign of doubleness — ‘이중성의 표시’라는 뜻이다. 좋은 일은 자기 탓으로, 나쁜 일은 남 탓으로 돌린다는 말과 맞지 않는다.",
+      "③ a pattern of misconduct — ‘나쁜 행동의 패턴’이라는 뜻이다. 좋은 일은 자기 탓으로, 나쁜 일은 남 탓으로 돌린다는 말과 맞지 않는다.",
+      "④ a self-serving bias — ‘자기에게 유리한 편향’이라는 뜻이다. 좋은 성적은 자신의 노력 탓으로, 나쁜 성적은 선생님이나 상황 탓으로 돌린다는 말이 맞다.",
+      "⑤ an intolerable behavior — ‘참을 수 없는 행동’이라는 뜻이다. 좋은 일은 자기 탓으로, 나쁜 일은 남 탓으로 돌린다는 말과 맞지 않는다."
+     ],
+     "trap": "‘attribute the cause of the good grade to something internal to you(좋은 성적의 원인을 자기 내부의 것으로 돌린다)’와 ‘attribute the cause of the bad grade to something external to you(나쁜 성적의 원인을 자기 외부의 것으로 돌린다)’라는 말이 단서이다. 좋은 것은 자기 탓으로, 나쁜 것은 남 탓으로 돌리는 편향을 가리키는 말을 골라야 한다.",
+     "trans": "전 세계 모든 사람들은 문화나 성별과 관계없이 자신을 긍정적으로 확언하려는 동기를 가지고 있다. 그러나 그 방식은 그들이 사는 특정한 문화적 배경과 맥락에 따라 다르다. 예를 들어, 적어도 미국에서는 사람들은 자기에게 유리한 편향을 보이는 경향이 있다. 수업에서 좋은 성적을 받으면, 열심히 공부했기 때문이거나 똑똑하기 때문에 좋은 성적을 받았다고 말하는 경향이 더 크다. 다시 말해, 좋은 성적의 원인을 자기 내부의 것으로 돌리는 것이다. 그러나 나쁜 성적을 받으면, 선생님이 수업을 잘 가르치지 못했거나 학기 중에 수업에 충분히 노력하지 못하게 한 일이 너무 많았다고 말하는 경향이 더 크다. 다시 말해, 나쁜 성적의 원인을 자기 외부의 것으로 돌리는 것이다."
+    },
+    {
+     "no": 16,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "The letter attributed to Mozart was almost certainly an invention of Friedrich Rochlitz, the journalist and critic who edited the magazine in which it first appeared. And Schlosser's account of his conversation with Beethoven was almost certainly copied consciously or unconsciously from Rochlitz's letter; the two are just too similar for any other interpretation to be plausible. Contemporaries believed, however, these accounts were ____ not because they corresponded to how Mozart or Beethoven composed, nor even probably because they corresponded to what Mozart or Beethoven said, but because they represented what, in nineteenth-century eyes, the composers ought to have said. In short, they tell us a great deal about the thinking of the Romantic period, but little about Mozart, Beethoven, or the compositional process.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "lucid",
+      "spurious",
+      "esoteric",
+      "fastidious",
+      "authentic"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**authentic** — authentic는 ‘진짜의, 진품인’이라는 뜻이다. 당시 사람들은 이 기록들이 진짜라고 믿었다는 말이다.",
+     "why": [
+      "① lucid — ‘명료한, 이해하기 쉬운’이라는 뜻이다. 진짜라고 믿었다는 말과 맞지 않는다.",
+      "② spurious — ‘가짜의, 위조의’라는 뜻이다. 당시 사람들이 진짜라고 믿었다는 말과 반대이다.",
+      "③ esoteric — ‘난해한, 소수만 아는’이라는 뜻이다. 진짜라고 믿었다는 말과 맞지 않는다.",
+      "④ fastidious — ‘까다로운, 예민한’이라는 뜻이다. 진짜라고 믿었다는 말과 맞지 않는다.",
+      "⑤ authentic — ‘진짜의, 진품인’이라는 뜻이다. 당시 사람들은 이 기록들이 모차르트나 베토벤이 실제로 작곡하고 말한 것과 일치하기 때문에 진짜라고 믿었다는 말이 맞다."
+     ],
+     "trap": "‘not because they corresponded to how Mozart or Beethoven composed(모차르트나 베토벤이 작곡한 방식과 일치해서가 아니다)’라는 말이 단서이다. ‘~해서가 아니다’라는 말 뒤에는 믿은 이유가 나온다. 당시 사람들이 기록을 무엇이라고 믿었는지 생각하면 된다.",
+     "trans": "모차르트의 것으로 알려진 편지는 거의 확실히 프리드리히 로흘리츠가 지어낸 것이었다. 그는 그 편지가 처음 실린 잡지를 편집한 언론인이자 비평가였다. 그리고 베토벤과의 대화를 다룬 슐로서의 기록도 거의 확실히 로흘리츠의 편지를 의식적으로든 무의식적으로든 베낀 것이었다. 두 기록은 너무 비슷해서 다른 해석은 가능하지 않다. 그러나 당시 사람들은 이 기록들이 모차르트나 베토벤이 작곡한 방식과 일치해서가 아니라, 심지어 아마도 모차르트나 베토벤이 말한 것과 일치해서도 아니라, 19세기 사람들의 눈에 작곡가들이 말했어야 할 것을 보여주었기 때문에 진짜라고 믿었다. 요컨대, 이 기록들은 낭만주의 시대의 사고방식에 대해서는 많은 것을 알려주지만, 모차르트, 베토벤, 작곡 과정에 대해서는 거의 알려주지 않는다."
+    },
+    {
+     "no": 17,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "When we say that the state exercises political authority, what do we mean? Political authority has two sides to it. On the one side, people generally recognize it as authority, in other words as having the right to command them to behave in certain ways. When people obey the law, for instance, they usually do so because they think that the body that made the law has a right to do so, and they have a corresponding duty to comply. On the other side, people who refuse to obey are compelled to do so by the threat of sanctions—lawbreakers are liable to be caught and punished. And these two aspects are ____. If most people don't obey the law most of the time because they don't believe in its legitimacy, the system would not work: then there should be a huge number of law-enforcement officers to enforce the law on them. Equally, those who do keep the law out of a sense of obligation are encouraged to do so by knowing that people who break it are likely to be punished.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "incompatible",
+      "intuitive",
+      "negotiable",
+      "irrelevant",
+      "complementary"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**complementary** — complementary는 ‘서로 보완하는’이라는 뜻이다. 권위를 인정하는 면과 처벌의 위협이라는 면이 함께 작용한다는 말이다.",
+     "why": [
+      "① incompatible — ‘양립할 수 없는, 모순되는’이라는 뜻이다. 두 면이 함께 작용한다는 말과 반대이다.",
+      "② intuitive — ‘직관적인’이라는 뜻이다. 두 면의 관계와 맞지 않는다.",
+      "③ negotiable — ‘협상할 수 있는’이라는 뜻이다. 두 면의 관계와 맞지 않는다.",
+      "④ irrelevant — ‘관계없는’이라는 뜻이다. 두 면이 함께 작용한다는 말과 반대이다.",
+      "⑤ complementary — ‘서로 보완하는’이라는 뜻이다. 법을 지키는 이유가 권위를 인정해서이기도 하고 처벌이 두려워서이기도 하며, 두 면이 함께 제도를 지탱한다는 말이 맞다."
+     ],
+     "trap": "‘If most people don't obey the law most of the time because they don't believe in its legitimacy, the system would not work(대부분의 사람이 법의 정당성을 믿지 않아서 법을 지키지 않는다면 제도는 작동하지 않을 것이다)’라는 말이 단서이다. 권위를 인정하는 면만으로는 부족하고 처벌의 위협도 함께 있어야 제도가 돌아간다는 뜻이다.",
+     "trans": "국가가 정치적 권위를 행사한다고 할 때 우리는 무슨 뜻으로 말하는 것일까? 정치적 권위에는 두 가지 면이 있다. 한 면으로, 사람들은 일반적으로 그것을 권위로 인식한다. 다시 말해, 사람들에게 특정한 방식으로 행동하라고 명령할 권리가 있다고 인식한다. 예를 들어 사람들이 법을 지킬 때, 그들은 대개 법을 만든 기관이 그렇게 할 권리가 있고, 자신은 그에 따를 의무가 있다고 생각하기 때문에 그렇게 한다. 다른 한 면으로, 복종을 거부하는 사람들은 제재의 위협으로 그렇게 하도록 강제된다. 법을 어기는 사람은 잡혀서 처벌받을 수 있다. 그리고 이 두 가지 면은 서로 보완한다. 대부분의 사람이 법의 정당성을 믿지 않아서 대부분의 시간 법을 지키지 않는다면 제도는 작동하지 않을 것이다. 그러면 법을 집행할 엄청난 수의 법 집행관이 필요할 것이다. 마찬가지로, 의무감 때문에 법을 지키는 사람들도 법을 어기는 사람이 처벌받을 가능성이 높다는 것을 알기 때문에 그렇게 하도록 격려받는다."
+    },
+    {
+     "no": 18,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Though the impulse to find some universal traits is well intentioned, it may also be ____. We can only know our own internal experience, after all, but we still want to project that experience onto others, to feel that their minds reflect our own. Of course, sometimes there are good reasons for deeming other people's behavior “abnormal,” and asking them to change. The question is where to draw the line—when another person's way of living or thinking can be invalidated, and by whom, using what measurements.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "timid",
+      "hubristic",
+      "laudable",
+      "whimsical",
+      "prohibitive"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**hubristic** — hubristic은 ‘오만한, 자만하는’이라는 뜻이다. 자기 경험을 남에게 투영하는 것은 오만할 수 있다는 말이다.",
+     "why": [
+      "① timid — ‘소심한, 겁 많은’이라는 뜻이다. 자기 경험을 남에게 투영하는 것과 맞지 않는다.",
+      "② hubristic — ‘오만한, 자만하는’이라는 뜻이다. 자기 내면 경험만 알면서 남의 마음도 자기와 같다고 여기는 것은 오만할 수 있다는 말이 맞다.",
+      "③ laudable — ‘칭찬할 만한’이라는 뜻이다. 좋은 의도라는 말과 겹치고, ‘may also be(또한 ~일 수 있다)’ 뒤에 오는 반대되는 뜻과 맞지 않는다.",
+      "④ whimsical — ‘변덕스러운, 엉뚱한’이라는 뜻이다. 자기 경험을 남에게 투영하는 것과 맞지 않는다.",
+      "⑤ prohibitive — ‘금지하는, 막는’이라는 뜻이다. 자기 경험을 남에게 투영하는 것과 맞지 않는다."
+     ],
+     "trap": "‘well intentioned(선의의)’이라는 말 뒤에 ‘it may also be ____(그것은 또한 ____일 수도 있다)’라는 말이 이어진다. 선의와 반대되는 뜻, 즉 오만하다는 뜻의 단어를 골라야 한다.",
+     "trans": "보편적인 특징을 찾으려는 충동은 선의에서 나온 것이지만, 오만할 수도 있다. 결국 우리는 자신의 내면 경험만 알 수 있지만, 그래도 그 경험을 다른 사람에게 투영하고 싶어 하고, 다른 사람의 마음이 우리 자신의 마음을 반영한다고 느끼고 싶어 한다. 물론 때로는 다른 사람의 행동을 ‘비정상적’이라고 여기고 바꾸라고 요구할 만한 좋은 이유가 있다. 문제는 선을 어디에 그을 것인가이다. 다른 사람의 삶의 방식이나 사고방식을 무효화할 수 있는 경우는 언제이며, 누가, 어떤 기준으로 그렇게 할 수 있는가이다."
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "A number of studies have examined music and language by studying children during language acquisition. There is evidence that low-level auditory processing at the level of the brain stem is related to literacy skills in children; those individuals who respond to speech sounds in an early or intermediate fashion display higher achievement in reading than those individuals who are delayed in their responses. There are also recent findings that link musical discrimination abilities to reading ability. In a series of studies with school-aged children, scientists found that the ability to discriminate melodies is ____ phonological skills, which is a prerequisite for reading ability. Moreover, they find that children with specific reading disability are impaired in both melodic and rhythmic tasks.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "opposed to",
+      "symbolic of",
+      "different from",
+      "predictive of",
+      "comparable to"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**predictive of** — predictive of는 ‘~을 예측하게 하는’이라는 뜻이다. 멜로디를 구별하는 능력이 음운 능력을 예측한다는 말이다.",
+     "why": [
+      "① opposed to — ‘~와 반대되는’이라는 뜻이다. 멜로디 구별 능력이 음운 능력과 반대된다는 말은 맞지 않는다.",
+      "② symbolic of — ‘~을 상징하는’이라는 뜻이다. 멜로디 구별 능력이 음운 능력을 상징한다는 말은 맞지 않는다.",
+      "③ different from — ‘~와 다른’이라는 뜻이다. 멜로디 구별 능력이 음운 능력과 다르다는 말은 맞지 않는다.",
+      "④ predictive of — ‘~을 예측하게 하는’이라는 뜻이다. 멜로디를 잘 구별하는 아이가 음운 능력도 좋고 읽기 능력도 좋다는 말이 맞다.",
+      "⑤ comparable to — ‘~와 비슷한’이라는 뜻이다. 멜로디 구별 능력이 음운 능력과 비슷하다는 말은 맞지 않는다."
+     ],
+     "trap": "‘those individuals who respond to speech sounds in an early or intermediate fashion display higher achievement in reading(말소리에 일찍 또는 중간 정도로 반응하는 아이들이 읽기에서 더 높은 성취를 보인다)’라는 말이 단서이다. 한 능력이 다른 능력을 미리 알려준다는 뜻의 말을 골라야 한다.",
+     "trans": "여러 연구가 언어 습득 과정에 있는 아이들을 연구하면서 음악과 언어를 살펴보았다. 뇌간 수준의 낮은 수준의 청각 처리가 어린이의 문해 능력과 관련이 있다는 증거가 있다. 말소리에 일찍 또는 중간 정도로 반응하는 아이들은 반응이 늦은 아이들보다 읽기에서 더 높은 성취를 보인다. 음악적 구별 능력과 읽기 능력을 연결하는 최근 연구 결과도 있다. 학령기 어린이를 대상으로 한 일련의 연구에서, 과학자들은 멜로디를 구별하는 능력이 읽기 능력의 전제 조건인 음운 능력을 예측하게 한다는 것을 발견했다. 더욱이, 특정한 읽기 장애가 있는 어린이는 멜로디와 리듬 과제 모두에서 어려움을 겪는다는 것을 발견했다."
+    }
+   ]
+  },
+  {
+   "label": "[9-24] 빈칸 (앱 20~23번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 9,
+   "instr": "빈칸에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 20,
+     "points": 2,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "The Dunning-Kruger effect is a type of cognitive bias in which people believe ____. Researchers David Dunning and Justin Kruger have found out that in many cases, incompetence does not leave people disoriented, perplexed, or cautious. Instead, the incompetent are often blessed with an inappropriate confidence, buoyed by something that feels to them like knowledge.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "they are lost when they are not",
+      "they are incapable of learning",
+      "they are smarter and more capable than they are",
+      "they are more ignorant and incompetent than other people",
+      "those with social authority are less likely to err than those without"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**they are smarter and more capable than they are** — ‘그들은 실제보다 더 똑똑하고 더 유능하다’라는 뜻이다. 무능한 사람이 자신을 과대평가한다는 말이다.",
+     "why": [
+      "① they are lost when they are not — ‘그들은 길을 잃지 않았는데도 길을 잃었다고 생각한다’라는 뜻이다. 무능한 사람이 자신을 과대평가한다는 말과 맞지 않는다.",
+      "② they are incapable of learning — ‘그들은 배울 수 없다’라는 뜻이다. 무능한 사람이 자신을 과대평가한다는 말과 맞지 않는다.",
+      "③ they are smarter and more capable than they are — ‘그들은 실제보다 더 똑똑하고 더 유능하다’라는 뜻이다. 무능한 사람이 부적절한 자신감을 가진다는 말이 맞다.",
+      "④ they are more ignorant and incompetent than other people — ‘그들은 다른 사람보다 더 무지하고 더 무능하다’라는 뜻이다. 무능한 사람이 자신을 과소평가한다는 말이 되어 맞지 않는다.",
+      "⑤ those with social authority are less likely to err than those without — ‘사회적 권위가 있는 사람들은 그렇지 않은 사람들보다 실수할 가능성이 낮다’라는 뜻이다. 무능한 사람의 자기 평가와 맞지 않는다."
+     ],
+     "trap": "‘the incompetent are often blessed with an inappropriate confidence(무능한 사람들은 종종 부적절한 자신감을 가진다)’라는 말이 단서이다. 무능한데도 자신감이 넘친다는 것은 자신을 실제보다 높게 본다는 뜻이다.",
+     "trans": "더닝-크루거 효과는 사람들이 실제보다 더 똑똑하고 더 유능하다고 믿는 인지 편향의 한 종류이다. 연구자 데이비드 더닝과 저스틴 크루거는 많은 경우에 무능함이 사람들을 방향 감각을 잃거나, 당황하거나, 조심스럽게 만들지 않는다는 것을 발견했다. 대신, 무능한 사람들은 종종 부적절한 자신감을 가지는데, 이는 그들에게 지식처럼 느껴지는 무언가에 의해 뒷받침된다."
+    },
+    {
+     "no": 21,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Building rapport involves developing a harmonious relationship with another person and conveying understanding and acceptance towards that person. Law enforcement officers use rapport-building to help gather information from witnesses. Nevertheless, rapport-building, in some situations, can work to contaminate eyewitness testimony. Research shows that rapport-building subjects were almost three times as likely to ____ a false accusation compared to subjects who did not undergo rapport-building.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "deny",
+      "detect",
+      "oppose",
+      "confront",
+      "corroborate"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**corroborate** — corroborate는 ‘확증하다, 뒷받침하다’라는 뜻이다. 라포를 쌓은 사람이 거짓 고소를 인정했다는 말이다.",
+     "why": [
+      "① deny — ‘부인하다’라는 뜻이다. 거짓 고소를 부인했다는 말은 라포가 증언을 오염시킨다는 말과 맞지 않는다.",
+      "② detect — ‘감지하다, 알아내다’라는 뜻이다. 거짓 고소를 알아냈다는 말은 라포가 증언을 오염시킨다는 말과 맞지 않는다.",
+      "③ oppose — ‘반대하다’라는 뜻이다. 거짓 고소에 반대했다는 말은 라포가 증언을 오염시킨다는 말과 맞지 않는다.",
+      "④ confront — ‘맞서다, 직면하다’라는 뜻이다. 거짓 고소에 맞섰다는 말은 라포가 증언을 오염시킨다는 말과 맞지 않는다.",
+      "⑤ corroborate — ‘확증하다, 뒷받침하다’라는 뜻이다. 라포를 쌓은 사람이 거짓 고소를 인정해 주었다는 말이 맞다."
+     ],
+     "trap": "‘can work to contaminate eyewitness testimony(목격자 증언을 오염시키는 작용을 할 수 있다)’라는 말이 단서이다. 라포가 증언을 나쁘게 만든다는 뜻이므로, 거짓 고소를 인정하는 방향의 단어를 골라야 한다.",
+     "trans": "라포를 쌓는 것은 다른 사람과 조화로운 관계를 발전시키고 그 사람에 대한 이해와 수용을 전달하는 것을 포함한다. 법 집행관은 목격자로부터 정보를 수집하는 데 라포 쌓기를 활용한다. 그럼에도 불구하고 라포 쌓기는 어떤 상황에서는 목격자 증언을 오염시키는 작용을 할 수 있다. 연구에 따르면 라포를 쌓은 사람들은 라포를 쌓지 않은 사람들에 비해 거짓 고소를 확증할 가능성이 거의 세 배나 높았다."
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "In the short story On Exactitude in Science, Jorge Luis Borges describes cartographers who seek to create the perfect map—one that includes every possible detail of the country it represents. However, this innocent premise leads to an absurd conclusion: the fully detailed map of the country must be the size of the country itself, which makes it impractical for anyone to use. Borges' allegory illustrates an important computational principle. Namely, ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "perfect maps mirror not just important features of the world, but every aspect of it",
+      "the world is too complex an entity to be faithfully represented by a one-dimensional map",
+      "short story writers have a limited understanding of the way cartographers produce a map",
+      "human cartographers are prone to make mistakes, so computers should be used to create an adequate map",
+      "useful representations pick out a manageable subset of details that are relevant to some purpose"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**useful representations pick out a manageable subset of details that are relevant to some purpose** — ‘유용한 표상은 어떤 목적에 맞는, 다룰 수 있는 일부 세부 사항만을 골라낸다’라는 뜻이다. 완벽한 지도가 쓸모없는 이유와 반대되는 말이다.",
+     "why": [
+      "① perfect maps mirror not just important features of the world, but every aspect of it — ‘완벽한 지도는 세상의 중요한 특징뿐 아니라 모든 면을 반영한다’라는 뜻이다. 완벽한 지도가 나라만큼 커져서 쓸모없어진다는 말과 반대이다.",
+      "② the world is too complex an entity to be faithfully represented by a one-dimensional map — ‘세상은 1차원 지도로 충실히 표현하기에는 너무 복잡한 존재이다’라는 뜻이다. 글은 지도가 1차원이라서 문제라는 말을 하지 않는다.",
+      "③ short story writers have a limited understanding of the way cartographers produce a map — ‘단편 소설 작가들은 지도 제작자가 지도를 만드는 방식을 제대로 이해하지 못한다’라는 뜻이다. 글은 작가의 이해를 문제 삼지 않는다.",
+      "④ human cartographers are prone to make mistakes, so computers should be used to create an adequate map — ‘인간 지도 제작자는 실수하기 쉬우므로 컴퓨터를 써서 적절한 지도를 만들어야 한다’라는 뜻이다. 글은 인간의 실수를 말하지 않는다.",
+      "⑤ useful representations pick out a manageable subset of details that are relevant to some purpose — ‘유용한 표상은 어떤 목적에 맞는, 다룰 수 있는 일부 세부 사항만을 골라낸다’라는 뜻이다. 모든 세부 사항을 다 넣으면 지도가 쓸모없어지므로, 목적에 맞는 일부만 골라야 한다는 말이 맞다."
+     ],
+     "trap": "‘the fully detailed map of the country must be the size of the country itself, which makes it impractical for anyone to use(완전히 자세한 지도는 나라 자체만큼 커야 하므로 누구에게도 쓸모가 없다)’라는 말이 단서이다. 쓸모 있는 표상은 그 반대여야 한다.",
+     "trans": "호르헤 루이스 보르헤스의 단편 소설 ‘과학에서의 정확성에 관하여’에서, 지도 제작자들은 그 나라의 모든 세부 사항을 포함하는 완벽한 지도를 만들려고 한다. 그러나 이 순진한 전제는 터무니없는 결론으로 이어진다. 완전히 자세한 지도는 나라 자체만큼 커야 하며, 그래서 누구에게도 쓸모가 없게 된다. 보르헤스의 우화는 중요한 계산 원리를 보여준다. 즉, 유용한 표상은 어떤 목적에 맞는, 다룰 수 있는 일부 세부 사항만을 골라낸다는 것이다."
+    },
+    {
+     "no": 23,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "One thing that artists, poets, and novelists have in common is that they are especially good at using metaphor (“It is the East and Juliet is the sun”). It is as if their brains are set up to make links between seemingly unrelated domains—like the sun and a beautiful young woman. When you hear “Juliet is the sun” you don't say, “Does that mean she is an enormous glowing ball of fire?” You say, instead, “She is warm like the sun, nurturing like the sun, radiant like the sun.” Your brain instantly finds the right links highlighting the most salient and beautiful aspects of Juliet. In other words, just as synesthesia involves making ____ links between seemingly unrelated perceptual entities like colors and numbers, metaphor involves making links between seemingly unrelated “conceptual” realms. Perhaps this isn't just a coincidence. Perhaps the higher incidence of synesthesia in artists is rooted deep in the architecture of their brains.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "inevitable",
+      "objective",
+      "arbitrary",
+      "systematic",
+      "undeniable"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**arbitrary** — arbitrary는 ‘자의적인, 우연적인’이라는 뜻이다. 공감각은 색과 숫자처럼 서로 관련 없어 보이는 것을 자의적으로 연결한다는 말이다.",
+     "why": [
+      "① inevitable — ‘피할 수 없는, 필연적인’이라는 뜻이다. 공감각의 연결이 필연적이라는 말은 맞지 않는다.",
+      "② objective — ‘객관적인’이라는 뜻이다. 공감각의 연결이 객관적이라는 말은 맞지 않는다.",
+      "③ arbitrary — ‘자의적인, 우연적인’이라는 뜻이다. 색과 숫자처럼 서로 관련 없어 보이는 지각 대상을 자의적으로 연결한다는 말이 맞다.",
+      "④ systematic — ‘체계적인’이라는 뜻이다. 공감각의 연결이 체계적이라는 말은 맞지 않는다.",
+      "⑤ undeniable — ‘부인할 수 없는’이라는 뜻이다. 공감각의 연결이 부인할 수 없다는 말은 맞지 않는다."
+     ],
+     "trap": "‘seemingly unrelated perceptual entities like colors and numbers(색과 숫자처럼 서로 관련 없어 보이는 지각 대상)’라는 말이 단서이다. 관련 없어 보이는 것들을 연결한다는 것은 그 연결이 자의적이라는 뜻이다.",
+     "trans": "예술가, 시인, 소설가가 공통으로 가진 한 가지는 은유를 특히 잘 쓴다는 것이다(“동쪽이여, 줄리엣은 태양이다”). 그들의 뇌는 태양과 아름다운 젊은 여성처럼 서로 관련 없어 보이는 영역 사이에 연결을 만드는 것처럼 되어 있다. “줄리엣은 태양이다”라는 말을 들으면 “그게 그녀가 거대한 불타는 공이라는 뜻인가?”라고 말하지 않는다. 대신 “그녀는 태양처럼 따뜻하고, 태양처럼 보살피고, 태양처럼 빛난다”라고 말한다. 당신의 뇌는 줄리엣의 가장 두드러지고 아름다운 면을 부각하는 올바른 연결을 즉시 찾는다. 다시 말해, 공감각이 색과 숫자처럼 서로 관련 없어 보이는 지각 대상 사이에 자의적인 연결을 만드는 것처럼, 은유는 서로 관련 없어 보이는 ‘개념적’ 영역 사이에 연결을 만드는 것이다. 이것은 우연이 아닐지도 모른다. 예술가들에게 공감각이 더 자주 나타나는 것은 어쩌면 그들의 뇌 구조 깊이 뿌리박혀 있기 때문일지도 모른다."
+    }
+   ]
+  },
+  {
+   "label": "25번 독해 (앱 24번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "다음 글의 내용과 가장 가까운 것은?",
+   "items": [
+    {
+     "no": 24,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것은?",
+     "passage": "In 1633, Galileo Galilei, the greatest scientist of his age, was summoned to appear before the Inquisition in Rome, the dreaded Holy Office. The Church suspected him of heresy. And what had he done? He had shown scientifically that the Earth must rotate about the Sun and not vice versa. More importantly, for this theologically inconvenient fact has been known since the time of Copernicus a century before, Galileo had published his ideas not in the Latin accessible only to the ruling classes, but in common Italian and thus available to all who could read. Today he would have used the World Wide Web. Galileo's trial was the most notorious episode in the continuing battle between religion and science: it was essentially an argument about the degree to which the church would concede to science the power to interpret the world.",
+     "options": [
+      "The church wanted to strengthen its doctrines with scientific knowledge.",
+      "The greatest danger that Galileo posed for the Church was easier access for the public to scientific truths.",
+      "Galileo's story confirms that science was truly in the service of religion.",
+      "Both Copernicus and Galileo published their work in Latin.",
+      "Galileo's scientific discovery was made by contradicting Copernicus' theory."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**The greatest danger that Galileo posed for the Church was easier access for the public to scientific truths.** — 갈릴레오가 교회에 가장 큰 위협이 된 것은 대중이 과학적 진실에 더 쉽게 접근하게 했다는 점이다.",
+     "why": [
+      "① The church wanted to strengthen its doctrines with scientific knowledge. — ‘교회는 과학 지식으로 교리를 강화하고 싶어 했다’라는 뜻이다. 글은 교회가 과학을 막으려 했다고 말한다. 반대이다.",
+      "② The greatest danger that Galileo posed for the Church was easier access for the public to scientific truths. — ‘갈릴레오가 교회에 가한 가장 큰 위험은 대중이 과학적 진실에 더 쉽게 접근하게 한 것이었다’라는 뜻이다. 갈릴레오는 지배층만 아는 라틴어가 아니라 일반 이탈리아어로 글을 써서 읽을 수 있는 모든 사람이 볼 수 있게 했다는 말이 맞다.",
+      "③ Galileo's story confirms that science was truly in the service of religion. — ‘갈릴레오의 이야기는 과학이 정말로 종교에 봉사했음을 확인해 준다’라는 뜻이다. 글은 종교와 과학의 싸움을 말하지, 과학이 종교에 봉사했다는 말을 하지 않는다.",
+      "④ Both Copernicus and Galileo published their work in Latin. — ‘코페르니쿠스와 갈릴레오 둘 다 라틴어로 저작을 발표했다’라는 뜻이다. 갈릴레오는 라틴어가 아니라 일반 이탈리아어로 발표했다는 말이 있다. 반대이다.",
+      "⑤ Galileo's scientific discovery was made by contradicting Copernicus' theory. — ‘갈릴레오의 과학적 발견은 코페르니쿠스의 이론에 반대함으로써 이루어졌다’라는 뜻이다. 글은 갈릴레오가 코페르니쿠스 이후 알려진 사실을 보여줬다고 말하지, 코페르니쿠스에 반대했다고 말하지 않는다."
+     ],
+     "trap": "‘published his ideas not in the Latin accessible only to the ruling classes, but in common Italian and thus available to all who could read(지배층만 아는 라틴어가 아니라 일반 이탈리아어로 발표해서 읽을 수 있는 모든 사람이 볼 수 있게 했다)’라는 말이 단서이다.",
+     "trans": "1633년, 당대 최고의 과학자 갈릴레오 갈릴레이는 로마의 종교재판소, 무서운 성청 앞에 출두하라는 소환을 받았다. 교회는 그를 이단 혐의로 의심했다. 그런데 그는 무슨 짓을 했던 것일까? 그는 지구가 태양 주위를 돌아야 하며 그 반대가 아니라는 것을 과학적으로 보여주었다. 더 중요한 것은, 이 신학적으로 불편한 사실은 1세기 전 코페르니쿠스 시대부터 알려져 왔는데, 갈릴레오는 자신의 생각을 지배층만 접근할 수 있는 라틴어가 아니라 일반 이탈리아어로 발표해서 읽을 수 있는 모든 사람이 볼 수 있게 했다는 점이다. 오늘날이라면 그는 월드 와이드 웹을 사용했을 것이다. 갈릴레오의 재판은 종교와 과학 사이의 계속되는 싸움에서 가장 악명 높은 사건이었다. 그것은 본질적으로 교회가 과학에 세상을 해석할 권력을 어느 정도까지 양보할 것인가에 대한 논쟁이었다.\n\n[문제] 다음 글의 내용과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "26번 빈칸 (앱 25번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 2,
+   "instr": "빈칸에 공통으로 들어갈 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 25,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "빈칸에 공통으로 들어갈 가장 적절한 것은?",
+     "passage": "The conventional case for the fairness of majority rule is that it is not really the rule of a fixed group—The Majority—on all issues; instead it is the rule of shifting majorities, as the losers at one time or one issue join with others and become part of the governing coalition at another time or another issue. So the argument for the majority principle connects it with the value of ____: you cooperate when you lose in part because members of the current majority will cooperate when you win and they lose. The result will be a fair system of mutually beneficial cooperation. But when a prejudiced majority excludes, refuses to inform itself about, or even seeks to thwart the preferences of the minority, then majority rule loses its link with the ideal of ____, and so its moral authority.",
+     "options": [
+      "justice",
+      "majority",
+      "diversity",
+      "reciprocity",
+      "liberty"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**reciprocity** — reciprocity는 ‘상호성, 주고받음’이라는 뜻이다. 질 때는 협력하고 이길 때는 상대가 협력해 준다는 말이다.",
+     "why": [
+      "① justice — ‘정의’라는 뜻이다. 질 때 협력하고 이길 때 협력을 받는다는 말과 직접 맞지 않는다.",
+      "② majority — ‘다수’라는 뜻이다. 다수결의 가치라는 말이 글의 흐름과 맞지 않는다.",
+      "③ diversity — ‘다양성’이라는 뜻이다. 질 때 협력하고 이길 때 협력을 받는다는 말과 맞지 않는다.",
+      "④ reciprocity — ‘상호성, 주고받음’이라는 뜻이다. 질 때 협력하는 이유는 이길 때 지금 다수인 사람들이 협력해 줄 것이기 때문이라는 말이 맞다.",
+      "⑤ liberty — ‘자유’라는 뜻이다. 질 때 협력하고 이길 때 협력을 받는다는 말과 맞지 않는다."
+     ],
+     "trap": "‘you cooperate when you lose in part because members of the current majority will cooperate when you win and they lose(당신이 질 때 협력하는 것은, 당신이 이기고 그들이 질 때 지금 다수인 사람들이 협력할 것이기 때문이다)’라는 말이 단서이다. 주고받는다는 뜻의 단어를 골라야 한다.",
+     "trans": "다수결이 공정하다는 일반적인 주장은, 다수결이 모든 문제에서 고정된 집단, 즉 다수파의 지배가 아니라는 것이다. 대신 그것은 유동적인 다수파의 지배이다. 한 번 또는 한 문제에서 진 사람들이 다른 사람들과 합쳐서 다른 때나 다른 문제에서 통치 연합의 일부가 되기 때문이다. 그래서 다수결 원칙에 대한 주장은 그것을 상호성의 가치와 연결한다. 당신이 질 때 협력하는 것은 부분적으로 당신이 이기고 그들이 질 때 지금 다수인 사람들이 협력할 것이기 때문이다. 그 결과는 상호 이익이 되는 협력의 공정한 제도가 될 것이다. 그러나 편견을 가진 다수가 소수파를 배제하거나, 소수파에 대해 알려고 하지 않거나, 심지어 소수파의 선호를 방해하려고 하면, 다수결은 상호성이라는 이상과의 연결을 잃고, 그래서 도덕적 권위도 잃는다.\n\n[문제] 빈칸에 공통으로 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[27-28] 빈칸 (A), (B) (앱 26~27번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 5,
+   "instr": "빈칸 (A), (B)에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "빈칸 (A), (B)에 들어갈 가장 적절한 것은?",
+     "passage": "In 2020, 3.5 billion people used a smartphone, which means around 45 percent of the world's population potentially interacts with social media through those devices. Social media platforms, of course, do not present content in a (A)____ fashion. Algorithmic machine learning determines which images appear to us: On Instagram, for example, six major factors (including frequency of use, timeliness of posting, number and activity of followers) determine whether an image floats to the top of our feed or (B)____ in obscurity. Algorithms make assumptions about the relationships between the accounts a person most reacts to, based on posts liked, private messages sent and received, and stories watched.",
+     "options": [
+      "neutral — languishes",
+      "negative — creeps",
+      "partial — delights",
+      "subversive — slumps",
+      "detrimental — withers"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**(A) neutral, (B) languishes** — (A)는 ‘중립적인’이라는 뜻이다. 소셜 미디어는 내용을 중립적으로 보여주지 않는다는 말이다. (B)는 ‘시들어 가다, 주목받지 못하고 사라지다’라는 뜻이다. 이미지가 피드 위로 떠오르거나 주목받지 못하고 사라진다는 말이다.",
+     "why": [
+      "① neutral — languishes — (A) ‘중립적인’이라는 뜻이다. 소셜 미디어는 내용을 중립적으로 보여주지 않는다는 말이 맞다. (B) ‘시들어 가다, 주목받지 못하고 사라지다’라는 뜻이다. 이미지가 피드 위로 떠오르거나 주목받지 못하고 사라진다는 말이 맞다.",
+      "② negative — creeps — (A) ‘부정적인’이라는 뜻이다. 소셜 미디어가 내용을 부정적으로 보여준다는 말은 글과 맞지 않는다. (B) ‘기어다니다’라는 뜻이다. 이미지가 사라진다는 말과 맞지 않는다.",
+      "③ partial — delights — (A) ‘부분적인, 편파적인’이라는 뜻이다. (B) ‘기쁘게 하다’라는 뜻이다. 이미지가 사라진다는 말과 맞지 않는다.",
+      "④ subversive — slumps — (A) ‘전복적인’이라는 뜻이다. (B) ‘급락하다’라는 뜻이다. 이미지가 주목받지 못하고 사라진다는 말과 맞지 않는다.",
+      "⑤ detrimental — withers — (A) ‘해로운’이라는 뜻이다. 소셜 미디어가 내용을 해롭게 보여준다는 말은 글과 맞지 않는다. (B)는 맞지만 (A)가 틀렸다."
+     ],
+     "trap": "‘Algorithmic machine learning determines which images appear to us(알고리즘 기계 학습이 어떤 이미지가 우리에게 보이는지를 정한다)’라는 말이 단서이다. 알고리즘이 정한다는 것은 중립적으로 보여주지 않는다는 뜻이다.",
+     "trans": "2020년에 35억 명이 스마트폰을 사용했는데, 이는 전 세계 인구의 약 45퍼센트가 그 기기를 통해 소셜 미디어와 상호작용할 수 있다는 뜻이다. 소셜 미디어 플랫폼은 물론 내용을 중립적인 방식으로 보여주지 않는다. 알고리즘 기계 학습이 어떤 이미지가 우리에게 보이는지를 정한다. 예를 들어 인스타그램에서는 사용 빈도, 게시 시점, 팔로워 수와 활동을 포함한 여섯 가지 주요 요소가 이미지가 피드 위로 떠오를지 아니면 주목받지 못하고 사라질지를 결정한다. 알고리즘은 좋아요를 누른 게시물, 주고받은 쪽지, 본 스토리를 바탕으로, 사람이 가장 많이 반응하는 계정 사이의 관계에 대해 가정을 세운다.\n\n[문제] 빈칸 (A), (B)에 들어갈 가장 적절한 것은?"
+    },
+    {
+     "no": 27,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": null,
+     "stem": "빈칸 (A), (B)에 들어갈 가장 적절한 것은?",
+     "passage": "We found several significant changes in the brains of fathers from prenatal to postpartum that did not emerge within the childless men we followed across the same time period. In both the Spanish and Californian samples, fathers' brain changes appeared in regions of the cortex that contribute to visual processing, attention and empathy toward the baby. The degree of brain plasticity in fathers may be linked with how much they interact with their baby. Although fathers in many parts of the world are increasingly taking part in child care, paternal involvement varies widely across different men. This range of involvement may explain why we found more (A)____ brain changes in these fathers compared with those observed in first-time mothers. In fact, brain changes in fathers were almost half the magnitude of the changes observed in the mothers. Social, cultural and psychological factors that determine how much fathers engage with their children may, in turn, influence changes to the fathering brain. Indeed, Spanish fathers, who, on average, have more generous paternity leaves than fathers have in the U.S., displayed more (B)____ changes in brain regions that support goal-directed attention, which may help fathers attune to their infants' cues, compared with Californian fathers. This finding raises the question of whether family policies that boost how much time dads spend on infant care during the early postpartum period may help support the development of the fathering brain. On the flip side, perhaps men who show more remodeling of the brain and hormones are also more motivated to participate in hands-on care.",
+     "options": [
+      "wide — temporary",
+      "subtle — pronounced",
+      "substantial — uncertain",
+      "immediate — salient",
+      "noticeable — intangible"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**(A) subtle, (B) pronounced** — (A)는 ‘미묘한, 작은’이라는 뜻이다. 아버지의 뇌 변화가 엄마보다 작았다는 말이다. (B)는 ‘뚜렷한’이라는 뜻이다. 스페인 아버지들이 목표 지향적 주의와 관련된 뇌 부위에서 더 뚜렷한 변화를 보였다는 말이다.",
+     "why": [
+      "① wide — temporary — (A) ‘넓은’이라는 뜻이다. 뇌 변화가 엄마보다 작았다는 말과 맞지 않는다. (B) ‘일시적인’이라는 뜻이다. 스페인 아버지들의 뇌 변화가 더 뚜렷했다는 말과 맞지 않는다.",
+      "② subtle — pronounced — (A) ‘미묘한, 작은’이라는 뜻이다. 아버지의 뇌 변화가 처음 엄마가 된 사람들의 뇌 변화보다 작았다는 말이 맞다. (B) ‘뚜렷한’이라는 뜻이다. 스페인 아버지들이 목표 지향적 주의를 돕는 뇌 부위에서 더 뚜렷한 변화를 보였다는 말이 맞다.",
+      "③ substantial — uncertain — (A) ‘상당한’이라는 뜻이다. 아버지의 뇌 변화가 엄마보다 작았다는 말과 반대이다. (B) ‘불확실한’이라는 뜻이다. 스페인 아버지들의 뇌 변화가 더 뚜렷했다는 말과 맞지 않는다.",
+      "④ immediate — salient — (A) ‘즉각적인’이라는 뜻이다. 뇌 변화가 엄마보다 작았다는 말과 맞지 않는다. (B)는 맞지만 (A)가 틀렸다.",
+      "⑤ noticeable — intangible — (A) ‘눈에 띄는’이라는 뜻이다. 아버지의 뇌 변화가 엄마보다 작았다는 말과 맞지 않는다. (B) ‘만질 수 없는’이라는 뜻이다. 스페인 아버지들의 뇌 변화가 더 뚜렷했다는 말과 맞지 않는다."
+     ],
+     "trap": "‘brain changes in fathers were almost half the magnitude of the changes observed in the mothers(아버지의 뇌 변화는 엄마들에게서 관찰된 변화 크기의 거의 절반이었다)’라는 말이 (A)의 단서이다. ‘Spanish fathers displayed more ____ changes(스페인 아버지들은 더 ____ 변화를 보였다)’라는 말 뒤에 ‘goal-directed attention(목표 지향적 주의)’이 이어지므로, (B)는 더 크고 뚜렷했다는 뜻이어야 한다.",
+     "trans": "우리는 출산 전부터 출산 후까지 아버지들의 뇌에서 몇 가지 중요한 변화를 발견했는데, 이는 같은 기간 동안 우리가 따라온 아이가 없는 남성들에게서는 나타나지 않았다. 스페인과 캘리포니아 표본 모두에서 아버지들의 뇌 변화는 시각 처리, 주의, 아기에 대한 공감에 기여하는 대뇌 피질 부위에서 나타났다. 아버지의 뇌 가소성 정도는 아기와 얼마나 상호작용하는지와 관련이 있을 수 있다. 세계 여러 곳에서 아버지들이 육아에 점점 더 참여하고 있지만, 아버지의 참여도는 남성마다 크게 다르다. 이러한 참여도의 차이가 우리가 이 아버지들에게서 처음 엄마가 된 사람들에게서 관찰된 것보다 더 미묘한 뇌 변화를 발견한 이유일 수 있다. 사실, 아버지의 뇌 변화는 엄마들에게서 관찰된 변화 크기의 거의 절반이었다. 아버지가 자녀와 얼마나 교류하는지를 결정하는 사회적, 문화적, 심리적 요인은 차례로 아버지의 뇌 변화에 영향을 미칠 수 있다. 실제로, 평균적으로 미국의 아버지들보다 더 관대한 출산 휴가를 가진 스페인 아버지들은 목표 지향적 주의를 돕는 뇌 부위에서 더 뚜렷한 변화를 보였는데, 이는 아버지가 아기의 신호에 주의를 기울이는 데 도움이 될 수 있다. 캘리포니아 아버지들과 비교한 것이다. 이 결과는 출산 초기 산후 기간 동안 아빠가 영아 돌봄에 보내는 시간을 늘리는 가족 정책이 아버지의 뇌 발달을 돕는 데 도움이 될 수 있는지를 묻는 질문을 제기한다. 반대로, 뇌와 호르몬의 변화가 더 많이 나타나는 남성은 직접 돌봄에 참여하려는 동기도 더 클 수 있다.\n\n[문제] 빈칸 (A), (B)에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "29번 순서 배열 (앱 28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "논리",
+   "points": 3,
+   "instr": "주어진 글 다음에 이어질 순서로 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 28,
+     "points": 3,
+     "type": "순서 배열",
+     "part": "논리",
+     "text": null,
+     "stem": "주어진 글 다음에 이어질 순서로 가장 적절한 것은?",
+     "passage": "People already know how to use grammar, of course; they've been doing it since they were two.\n\n(A) In other words, our tacit sense of which words go together can break down when a sentence gets complicated, and our fingers can produce an error we would never accept if we had enough time and memory to take in the sentence at a glance.\n(B) But the unconscious mastery of language that is our birthright as humans is not enough to allow us to write good sentences.\n(C) Learning how to bring the units of language into consciousness can allow a writer to reason his way to a grammatically consistent sentence when his intuitions fail him, and to diagnose the problem when he knows something is wrong with the sentence but can't put his finger on what it is.",
+     "options": [
+      "(C)-(B)-(A)",
+      "(C)-(A)-(B)",
+      "(B)-(C)-(A)",
+      "(B)-(A)-(C)",
+      "(A)-(B)-(C)"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**(B)-(A)-(C)** — (B)가 무의식적인 언어 능숙함만으로는 좋은 글을 쓸 수 없다고 말하고, (A)가 ‘다시 말해’로 그 문제를 설명하고, (C)가 의식적으로 언어를 다루는 법을 배우는 해결책을 말한다.",
+     "why": [
+      "① (C)-(B)-(A) — (C)는 해결책을 말하는데, 문제 제기도 하기 전에 해결책이 나올 수 없다.",
+      "② (C)-(A)-(B) — (C)는 해결책을 말하는데, 문제 제기도 하기 전에 해결책이 나올 수 없다.",
+      "③ (B)-(C)-(A) — (B) 뒤에 (C)가 오면 (A)의 ‘In other words(다시 말해)’가 가리키는 말이 없어진다. (A)는 (B)를 설명하는 말이다.",
+      "④ (B)-(A)-(C) — (B)가 무의식적인 언어 능숙함만으로는 좋은 글을 쓸 수 없다고 말하고, (A)가 ‘다시 말해’로 그 문제를 설명하고, (C)가 의식적으로 언어를 다루는 법을 배우는 해결책을 말한다.",
+      "⑤ (A)-(B)-(C) — (A)는 ‘In other words(다시 말해)’로 시작하는데, 앞에 설명할 말이 없다. 주어진 글 뒤에 바로 올 수 없다."
+     ],
+     "trap": "‘In other words(다시 말해)’로 시작하는 (A)는 앞에 설명할 말이 있어야 한다. (B)의 ‘not enough(충분하지 않다)’가 그 설명 대상이다.",
+     "trans": "사람들은 물론 문법을 쓰는 법을 이미 알고 있다. 두 살 때부터 그렇게 해왔기 때문이다.\n\n(B) 그러나 인간으로서 타고난 언어에 대한 무의식적인 능숙함만으로는 좋은 문장을 쓸 수 있게 해주지 않는다. (A) 다시 말해, 어떤 단어들이 함께 어울리는지에 대한 우리의 암묵적인 감각은 문장이 복잡해지면 무너질 수 있고, 문장을 한눈에 받아들일 충분한 시간과 기억이 있다면 결코 받아들이지 않을 실수를 우리 손가락이 만들어낼 수 있다. (C) 언어의 단위를 의식 속으로 가져오는 법을 배우면, 직관이 실패할 때 작가가 문법적으로 일관된 문장에 이르기까지 추론할 수 있게 하고, 문장에 문제가 있다는 것을 알지만 무엇이 문제인지 짚어낼 수 없을 때 그 문제를 진단할 수 있게 한다.\n\n[문제] 주어진 글 다음에 이어질 순서로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "30번 태도 (앱 29번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "다음 글에 나타난 저자의 “sarcasm”에 대한 태도로 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 29,
+     "points": 3,
+     "type": "태도",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글에 나타난 저자의 “sarcasm”에 대한 태도로 가장 적절한 것은?",
+     "passage": "If I were to tell you that sarcasm is one of our most powerful linguistic tools, your first response might reasonably be, yeah right! Perhaps you'd even simply assume that I was indulging in a little irony myself. We are often reminded, after all, of Oscar Wilde's jibe that “sarcasm is the lowest form of wit” while forgetting that the famous twister of words immediately qualified his statement by adding “but the highest form of intelligence.” Parents or teachers of teenagers, in particular, may find it hard to believe that this linguistic quirk is a sign of a flexible and inventive mind. Yet that is exactly what psychologists and neuroscientists have been arguing. They have found that sarcasm requires the brain to jump through numerous hoops to arrive at a correct interpretation, requiring more brainpower than literal statements. And although it is often dismissed as juvenile snark, sarcasm is actually evidence of maturity—as it takes years for a child's developing brain to fully grasp and master it. The mental effort pays off. Sarcasm allows us to add much-needed nuance to our interactions, softening the blows of our insults or adding a playful tease to a compliment. There is even some evidence that it can prime us to be more creative and that it can help us to vent negative emotions when we're feeling down.",
+     "options": [
+      "ironic",
+      "critical",
+      "enthusiastic",
+      "ambivalent",
+      "indifferent"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**enthusiastic** — enthusiastic는 ‘열광적인, 매우 긍정적인’이라는 뜻이다. 저자는 비꼼이 강력한 도구이며 성숙의 증거라고 말한다.",
+     "why": [
+      "① ironic — ‘비꼬는, 반어적인’이라는 뜻이다. 저자의 태도가 비꼬는 것이라는 말은 맞지 않는다.",
+      "② critical — ‘비판적인’이라는 뜻이다. 저자는 비꼼을 비판하지 않고 오히려 좋게 말한다.",
+      "③ enthusiastic — ‘열광적인, 매우 긍정적인’이라는 뜻이다. 비꼼은 가장 강력한 언어 도구 중 하나이며, 성숙의 증거이고, 창의성을 높여준다는 말이 맞다.",
+      "④ ambivalent — ‘양면적인, 상반된 감정을 가진’이라는 뜻이다. 저자는 비꼼에 대해 일관되게 좋게 말한다.",
+      "⑤ indifferent — ‘무관심한’이라는 뜻이다. 저자는 비꼼에 대해 길게 열정적으로 말한다."
+     ],
+     "trap": "‘sarcasm is one of our most powerful linguistic tools(비꼼은 우리의 가장 강력한 언어 도구 중 하나이다)’와 ‘sarcasm is actually evidence of maturity(비꼼은 실제로 성숙의 증거이다)’라는 말이 단서이다.",
+     "trans": "내가 비꼼이 우리의 가장 강력한 언어 도구 중 하나라고 말한다면, 당신의 첫 반응은 아마도 “그래, 그렇지!”일 것이다. 아마 당신은 내가 스스로 약간의 반어를 쓰고 있다고 생각할지도 모른다. 우리는 결국 오스카 와일드의 “비꼼은 재치의 가장 낮은 형태이다”라는 농담을 자주 떠올리면서, 그 유명한 말장난의 대가가 “그러나 지성의 가장 높은 형태이다”라고 덧붙여서 자신의 말을 즉시 수식했다는 것을 잊곤 한다. 특히 십 대의 부모나 교사는 이 언어적 특성이 유연하고 창의적인 마음의 표시라는 것을 믿기 어려워할 수 있다. 그러나 그것이 바로 심리학자와 신경과학자들이 주장해 온 것이다. 그들은 비꼼이 올바른 해석에 도달하기 위해 뇌가 여러 단계를 거쳐야 하며, 문자 그대로의 말보다 더 많은 뇌의 힘을 필요로 한다는 것을 발견했다. 비꼼이 종종 유치한 비아냥으로 치부되기는 하지만, 비꼼은 실제로 성숙의 증거이다. 아이의 발달 중인 뇌가 그것을 완전히 파악하고 숙달하는 데 몇 년이 걸리기 때문이다. 정신적 노력은 보상을 준다. 비꼼은 우리가 상호작용에 꼭 필요한 뉘앙스를 더할 수 있게 해주며, 모욕의 타격을 부드럽게 하거나 칭찬에 장난스러운 놀림을 더해준다. 비꼼이 우리를 더 창의적으로 만들어줄 수 있고, 기분이 안 좋을 때 부정적인 감정을 해소하는 데 도움이 될 수 있다는 증거도 있다.\n\n[문제] 다음 글에 나타난 저자의 “sarcasm”에 대한 태도로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[31-32] 독해 (앱 30~31번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글의 내용과 거리가 가장 먼 것은?",
+   "items": [
+    {
+     "no": 30,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 거리가 가장 [u]먼[/u] 것은?",
+     "passage": "Looking to history for early uses of sign language in the education of deaf children, there is relatively little information beyond isolated descriptions of particular individuals and the occasional writings of several educational pioneers. For the most part, it appears that early efforts at deaf education involved a focus on language learning through reading and writing, what later came to be called the natural method, rather than either sign or speech. In the late 1400s, for example, the Dutch Humanist Rudolphus Agricola described a deaf person who had been taught to read and write, thus offering one of the first suggestions that deaf individuals could be educated effectively. His work was later elaborated by the Italian mathematician and physician Girolamo Cardano, who, in a 1575 book, advocated for the education of deaf children, citing their ability to “speak by writing” and “hear by reading.” The Spanish Benedictine monk Pedro Ponce de Leon also is frequently noted as at least a candidate for the title of “father of deaf education.” In Spain during the Renaissance, as in ancient Rome, sons could only inherit the wealth and power of aristocratic families if they were literate; thus, it was important that young deaf men acquire literacy skills. Ponce de Leon was highly regarded in this respect, and in his writings he described teaching the congenitally deaf sons of the nobility to read and write in Spanish, Latin, and Greek.",
+     "options": [
+      "Not much has been known about the history of sign language in the education of deaf children.",
+      "Early efforts at deaf education focused mainly on language learning through reading and writing.",
+      "Rudolphus Agricola suggested that a deaf person could be taught to read and write effectively.",
+      "Ponce de Leon argued that the congenitally deaf sons of the nobility be exempt from reading and writing.",
+      "To inherit the wealth and power of aristocratic families, sons in Renaissance Spain had to be literate."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Ponce de Leon argued that the congenitally deaf sons of the nobility be exempt from reading and writing.** — 폰세 데 레온은 귀족의 선천적 농아 아들들에게 읽고 쓰기를 가르쳤다고 글에 나온다. 읽고 쓰기를 면제해야 한다고 주장했다는 말은 글과 반대이다.",
+     "why": [
+      "① Not much has been known about the history of sign language in the education of deaf children. — ‘농아 아동 교육에서 수어의 역사에 대해서는 알려진 것이 많지 않다’라는 뜻이다. 글 첫 문장과 맞다.",
+      "② Early efforts at deaf education focused mainly on language learning through reading and writing. — ‘농아 교육의 초기 노력은 주로 읽고 쓰기를 통한 언어 학습에 초점을 맞췄다’라는 뜻이다. 글과 맞다.",
+      "③ Rudolphus Agricola suggested that a deaf person could be taught to read and write effectively. — ‘루돌푸스 아그리콜라는 농아인이 읽고 쓰는 것을 효과적으로 배울 수 있다고 제안했다’라는 뜻이다. 글과 맞다.",
+      "④ Ponce de Leon argued that the congenitally deaf sons of the nobility be exempt from reading and writing. — ‘폰세 데 레온은 귀족의 선천적 농아 아들들이 읽고 쓰기를 면제받아야 한다고 주장했다’라는 뜻이다. 글은 그가 그들에게 읽고 쓰기를 가르쳤다고 말한다. 반대이므로 가장 거리가 멀다.",
+      "⑤ To inherit the wealth and power of aristocratic families, sons in Renaissance Spain had to be literate. — ‘르네상스 시대 스페인에서 귀족 가문의 부와 권력을 상속받으려면 아들들은 글을 읽을 줄 알아야 했다’라는 뜻이다. 글과 맞다."
+     ],
+     "trap": "‘in his writings he described teaching the congenitally deaf sons of the nobility to read and write(그는 자신의 글에서 귀족의 선천적 농아 아들들에게 읽고 쓰기를 가르쳤다고 설명했다)’라는 말이 단서이다. 가르쳤다는 말과 면제해야 한다는 말은 반대이다.",
+     "trans": "농아 아동 교육에서 수어의 초기 사용을 역사에서 찾아보면, 특정 개인에 대한 단편적인 설명과 몇몇 교육 개척자들의 가끔씩의 글을 제외하고는 알려진 정보가 비교적 적다. 대체로, 농아 교육의 초기 노력은 수어나 말보다는 나중에 자연적 방법이라고 불리게 된 읽고 쓰기를 통한 언어 학습에 초점을 맞춘 것으로 보인다. 예를 들어, 1400년대 후반에 네덜란드 인문주의자 루돌푸스 아그리콜라는 읽고 쓰는 법을 배운 농아인을 설명했고, 이를 통해 농아인이 효과적으로 교육받을 수 있다는 최초의 제안 중 하나를 내놓았다. 그의 작업은 나중에 이탈리아 수학자이자 의사인 지롤라모 카르다노에 의해 발전되었는데, 그는 1575년 책에서 농아 아동 교육에 찬성하면서 그들이 “쓰기로 말하고” “읽기로 듣는” 능력을 언급했다. 스페인의 베네딕토회 수도사 페드로 폰세 데 레온도 “농아 교육의 아버지”라는 칭호의 후보자로 자주 언급된다. 르네상스 시대 스페인에서는 고대 로마에서와 마찬가지로, 아들들이 글을 읽을 줄 알아야만 귀족 가문의 부와 권력을 상속받을 수 있었다. 따라서 젊은 농아 남성들이 문해 능력을 갖추는 것이 중요했다. 폰세 데 레온은 이 점에서 높이 평가받았고, 그의 글에서 그는 귀족의 선천적 농아 아들들에게 스페인어, 라틴어, 그리스어로 읽고 쓰는 법을 가르쳤다고 설명했다.\n\n[문제] 다음 글의 내용과 거리가 가장 먼 것은?"
+    },
+    {
+     "no": 31,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 거리가 가장 [u]먼[/u] 것은?",
+     "passage": "Count Dracula is one of the most instantly recognizable characters in literature, but his fame has been generated less by Bram Stoker's 1897 novel than by a multitude of secondary incarnations. Few books have been mined so thoroughly and so repeatedly by the media. In many ways, Dracula is a singular text, uniquely positioned in its sheer cultural reach. Literature, after all, is only one of Dracula's habitations. The story had a long gestation in the oral tradition of folklore before it fired Stoker's imagination, existing as a novel and a stage play for only a few decades before enjoying its full flower in the age of the moving image—perhaps an inevitable development given the way Stoker fueled his narrative with indelible, incandescent images. In a sense, cinematic adaptations represent a return to Dracula's preliterary roots. Stylistically, the book is not distinguished and only sporadically rises above the level of the commercial fiction standards of its time. Stoker was highly literate, but not a littérateur; language, to Stoker, was primarily in the service of one end: the transmission of an ingenious, dreamlike story, fortified with unforgettable imagery.",
+     "options": [
+      "The story of Dracula did not originate from Bram Stoker.",
+      "Stoker's novel has been an inspiration for film adaptations.",
+      "Stoker used literary language to create striking imagery.",
+      "Various cultural forms have made Count Dracula world-famous.",
+      "Stoker's novel broke new ground with its stylistic invention and thematic novelty."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Stoker's novel broke new ground with its stylistic invention and thematic novelty.** — ‘스토커의 소설은 문체적 발명과 주제적 새로움으로 새로운 길을 열었다’라는 뜻이다. 글은 문체적으로 뛰어나지 않다고 말한다. 반대이다.",
+     "why": [
+      "① The story of Dracula did not originate from Bram Stoker. — ‘드라큘라 이야기는 브램 스토커에게서 시작되지 않았다’라는 뜻이다. 이야기는 민속 구전 전통에서 오랫동안 다듬어졌다는 말과 맞다.",
+      "② Stoker's novel has been an inspiration for film adaptations. — ‘스토커의 소설은 영화 각색의 영감이 되어 왔다’라는 뜻이다. 영화 시대에 꽃을 피웠다는 말과 맞다.",
+      "③ Stoker used literary language to create striking imagery. — ‘스토커는 강렬한 이미지를 만들기 위해 문학적 언어를 사용했다’라는 뜻이다. ‘indelible, incandescent images(지울 수 없는, 불타는 이미지)’라는 말과 맞다.",
+      "④ Various cultural forms have made Count Dracula world-famous. — ‘다양한 문화 형식이 드라큘라 백작을 세계적으로 유명하게 만들었다’라는 뜻이다. 소설, 연극, 영화 등 여러 형태가 그를 유명하게 했다는 말과 맞다.",
+      "⑤ Stoker's novel broke new ground with its stylistic invention and thematic novelty. — ‘스토커의 소설은 문체적 발명과 주제적 새로움으로 새로운 길을 열었다’라는 뜻이다. 글은 ‘Stylistically, the book is not distinguished(문체적으로 이 책은 뛰어나지 않다)’라고 말한다. 반대이므로 가장 거리가 멀다."
+     ],
+     "trap": "‘Stylistically, the book is not distinguished and only sporadically rises above the level of the commercial fiction standards of its time(문체적으로 이 책은 뛰어나지 않고, 당대 상업 소설의 수준을 가끔만 넘어선다)’라는 말이 단서이다.",
+     "trans": "드라큘라 백작은 문학에서 가장 즉시 알아볼 수 있는 인물 중 하나이지만, 그의 명성은 브램 스토커의 1897년 소설보다는 수많은 2차적 변형에서 비롯되었다. 미디어가 이토록 철저하고 반복적으로 채굴한 책은 거의 없다. 여러 면에서 드라큘라는 독특한 텍스트로, 그 순전한 문화적 영향력 면에서 독보적인 위치에 있다. 결국 문학은 드라큘라가 사는 곳 중 하나일 뿐이다. 이 이야기는 스토커의 상상력을 자극하기 전에 민속 구전 전통에서 오랫동안 다듬어졌고, 소설과 연극으로 수십 년만 존재하다가 움직이는 이미지의 시대에 만개했다. 스토커가 지울 수 없는 불타는 이미지로 이야기를 채웠다는 점을 생각하면 어쩌면 필연적인 발전이었을 것이다. 어떤 면에서 영화 각색은 드라큘라의 문자 이전의 뿌리로의 회귀를 보여준다. 문체적으로 이 책은 뛰어나지 않고, 당대 상업 소설의 수준을 가끔만 넘어선다. 스토커는 문해력이 매우 높았지만 문학가는 아니었다. 스토커에게 언어는 주로 한 가지 목적, 즉 잊을 수 없는 이미지로 강화된 기발하고 꿈같은 이야기를 전달하는 데 쓰였다.\n\n[문제] 다음 글의 내용과 거리가 가장 먼 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[33-34] 독해 (앱 32~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 32,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "In the mid-1950s, the notion of ‘African history’ ____. Beyond the speculative writings of a few African American intellectuals, the collections of oral traditions published by mission-educated Africans, and a handful of equally obscure translations of old Arabic chronicles, there was little or no scholarly engagement with the history of the continent. The study of Africa was dominated by the discipline of social anthropology, whose practitioners, if often highly sympathetic to African cultures, tended to portray them as timeless and unchanging. That part of the continent that did possess an established literate culture and therefore a recoverable past, the area to the north of the Sahara desert, was generally considered to belong more to the Mediterranean or the Arab world than to ‘black Africa’ to the south. Africa, in short, was deemed to be a realm apart, a continent without a history and whose future progress rested upon the continuation of European trusteeship. Then came a revolution in thinking. As European colonialism crumbled, the recovery of the African past emerged as an integral part of the recovery of African sovereignty. From a tiny group of pioneers in the 1950s, the corps of Africanist historians expanded dramatically in subsequent decades, successfully forcing African history onto university curricula in Europe, in North America, and in Africa itself. In the face of a skeptical scholarly establishment and lacking much of the documentary evidence available to historians of other parts of the world, Africanists utilized a range of innovative sources and methods in order to give voice to peoples condemned by colonialism and by Eurocentrism to silence. In doing so, they achieved much: ‘humanizing’ Africa by reintegrating the continent into the broad sweep of history, while simultaneously enriching the academic discipline itself.",
+     "options": [
+      "barely existed",
+      "was significantly distorted",
+      "was dramatically redefined",
+      "was strongly influenced by European colonists",
+      "spread rapidly among African American intellectuals"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**barely existed** — ‘거의 존재하지 않았다’라는 뜻이다. 1950년대 중반에는 ‘아프리카 역사’라는 개념이 거의 없었다는 말이다.",
+     "why": [
+      "① barely existed — ‘거의 존재하지 않았다’라는 뜻이다. 그 뒤에 ‘there was little or no scholarly engagement with the history of the continent(대륙의 역사에 대한 학문적 관심은 거의 또는 전혀 없었다)’라는 말이 이어진다. 맞다.",
+      "② was significantly distorted — ‘크게 왜곡되었다’라는 뜻이다. ‘아프리카 역사’라는 개념이 왜곡되었다는 말은 글과 맞지 않는다.",
+      "③ was dramatically redefined — ‘극적으로 다시 정의되었다’라는 뜻이다. 1950년대 중반에 이미 다시 정의되었다는 말은 글과 맞지 않는다. 다시 정의된 것은 그 뒤의 사고의 혁명 이후이다.",
+      "④ was strongly influenced by European colonists — ‘유럽 식민주의자들에게 크게 영향을 받았다’라는 뜻이다. ‘아프리카 역사’라는 개념이 식민주의자에게 영향을 받았다는 말은 글과 맞지 않는다.",
+      "⑤ spread rapidly among African American intellectuals — ‘아프리카계 미국인 지식인들 사이에 빠르게 퍼졌다’라는 뜻이다. 글은 소수의 아프리카계 미국인 지식인들의 글을 언급할 뿐, 개념이 빠르게 퍼졌다고 말하지 않는다."
+     ],
+     "trap": "‘there was little or no scholarly engagement with the history of the continent(대륙의 역사에 대한 학문적 관심은 거의 또는 전혀 없었다)’라는 말이 단서이다. 1950년대 중반에는 ‘아프리카 역사’가 거의 없었다는 뜻이다.",
+     "trans": "1950년대 중반, ‘아프리카 역사’라는 개념은 거의 존재하지 않았다. 소수의 아프리카계 미국인 지식인들의 사변적인 글, 선교 교육을 받은 아프리카인들이 출판한 구전 전통 모음집, 그리고 똑같이 잘 알려지지 않은 오래된 아랍 연대기의 번역본 몇 권을 제외하고는, 대륙의 역사에 대한 학문적 관심은 거의 또는 전혀 없었다. 아프리카 연구는 사회인류학이 지배했는데, 그 학자들은 아프리카 문화에 종종 매우 공감하면서도 그들을 시대를 초월하고 변하지 않는 것으로 묘사하는 경향이 있었다. 확립된 문자 문화를 가지고 있어 회복 가능한 과거를 가진 대륙의 그 부분, 즉 사하라 사막 북쪽 지역은 일반적으로 남쪽의 ‘흑인 아프리카’보다는 지중해나 아랍 세계에 더 속하는 것으로 여겨졌다. 요컨대 아프리카는 별개의 영역, 역사가 없는 대륙으로 여겨졌고, 그 미래의 진보는 유럽의 신탁 통치가 계속되는 데 달려 있었다. 그러다 사고의 혁명이 일어났다. 유럽 식민주의가 무너지면서, 아프리카 과거의 회복은 아프리카 주권의 회복의 필수적인 부분으로 떠올랐다. 1950년대의 소수의 개척자 집단에서 시작해, 아프리카학 역사가들의 수는 그 후 수십 년 동안 극적으로 늘어났고, 유럽, 북아메리카, 그리고 아프리카 자체의 대학 교육과정에 아프리카 역사를 성공적으로 포함시켰다. 회의적인 학계의 기득권에 직면하고 다른 지역 역사가들에게 제공되는 문서 증거가 많이 부족한 상황에서, 아프리카학자들은 식민주의와 유럽중심주의에 의해 침묵을 강요당한 사람들에게 목소리를 주기 위해 다양한 혁신적인 자료와 방법을 활용했다. 그렇게 하면서 그들은 많은 것을 성취했다. 대륙을 역사의 큰 흐름에 다시 통합함으로써 아프리카를 ‘인간화’하고, 동시에 학문 분야 자체를 풍요롭게 했다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    },
+    {
+     "no": 33,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "In the mid-1950s, the notion of ‘African history’ ____. Beyond the speculative writings of a few African American intellectuals, the collections of oral traditions published by mission-educated Africans, and a handful of equally obscure translations of old Arabic chronicles, there was little or no scholarly engagement with the history of the continent. The study of Africa was dominated by the discipline of social anthropology, whose practitioners, if often highly sympathetic to African cultures, tended to portray them as timeless and unchanging. That part of the continent that did possess an established literate culture and therefore a recoverable past, the area to the north of the Sahara desert, was generally considered to belong more to the Mediterranean or the Arab world than to ‘black Africa’ to the south. Africa, in short, was deemed to be a realm apart, a continent without a history and whose future progress rested upon the continuation of European trusteeship. Then came a revolution in thinking. As European colonialism crumbled, the recovery of the African past emerged as an integral part of the recovery of African sovereignty. From a tiny group of pioneers in the 1950s, the corps of Africanist historians expanded dramatically in subsequent decades, successfully forcing African history onto university curricula in Europe, in North America, and in Africa itself. In the face of a skeptical scholarly establishment and lacking much of the documentary evidence available to historians of other parts of the world, Africanists utilized a range of innovative sources and methods in order to give voice to peoples condemned by colonialism and by Eurocentrism to silence. In doing so, they achieved much: ‘humanizing’ Africa by reintegrating the continent into the broad sweep of history, while simultaneously enriching the academic discipline itself.",
+     "options": [
+      "Much scholarly effort was made to record the history of Africa including the collection of speculative writings and oral traditions in the mid-1950s.",
+      "The literate culture in the north of Africa vanished with the collapse of European colonialism.",
+      "Africanist historians mainly used documentary evidence to recover the forgotten African past.",
+      "The rapid increase of Africanist historians since the 1960s made it possible to introduce African history into university curricular in several continents.",
+      "Social anthropologists who studied Africa often depicted its cultures as complex and vibrant."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**The rapid increase of Africanist historians since the 1960s made it possible to introduce African history into university curricular in several continents.** — ‘1960년대 이후 아프리카학 역사가들의 급격한 증가로 여러 대륙의 대학 교육과정에 아프리카 역사를 도입할 수 있게 되었다’라는 뜻이다.",
+     "why": [
+      "① Much scholarly effort was made to record the history of Africa including the collection of speculative writings and oral traditions in the mid-1950s. — ‘1950년대 중반에 사변적인 글과 구전 전통을 수집하는 것을 포함해 아프리카 역사를 기록하려는 많은 학문적 노력이 있었다’라는 뜻이다. 글은 학문적 관심이 거의 또는 전혀 없었다고 말한다. 반대이다.",
+      "② The literate culture in the north of Africa vanished with the collapse of European colonialism. — ‘북아프리카의 문자 문화는 유럽 식민주의의 붕괴와 함께 사라졌다’라는 뜻이다. 글은 그런 말을 하지 않는다.",
+      "③ Africanist historians mainly used documentary evidence to recover the forgotten African past. — ‘아프리카학 역사가들은 잊힌 아프리카 과거를 되찾기 위해 주로 문서 증거를 사용했다’라는 뜻이다. 글은 그들이 문서 증거가 많이 부족했고 혁신적인 자료와 방법을 활용했다고 말한다. 반대이다.",
+      "④ The rapid increase of Africanist historians since the 1960s made it possible to introduce African history into university curricular in several continents. — ‘1960년대 이후 아프리카학 역사가들의 급격한 증가로 여러 대륙의 대학 교육과정에 아프리카 역사를 도입할 수 있게 되었다’라는 뜻이다. ‘the corps of Africanist historians expanded dramatically in subsequent decades, successfully forcing African history onto university curricula in Europe, in North America, and in Africa itself’라는 말과 맞다.",
+      "⑤ Social anthropologists who studied Africa often depicted its cultures as complex and vibrant. — ‘아프리카를 연구한 사회인류학자들은 종종 그 문화를 복잡하고 활기찬 것으로 묘사했다’라는 뜻이다. 글은 그들이 아프리카 문화를 시대를 초월하고 변하지 않는 것으로 묘사했다고 말한다. 반대이다."
+     ],
+     "trap": "‘From a tiny group of pioneers in the 1950s, the corps of Africanist historians expanded dramatically in subsequent decades, successfully forcing African history onto university curricula in Europe, in North America, and in Africa itself(1950년대의 소수의 개척자 집단에서 시작해, 아프리카학 역사가들의 수는 그 후 수십 년 동안 극적으로 늘어났고, 유럽, 북아메리카, 그리고 아프리카 자체의 대학 교육과정에 아프리카 역사를 성공적으로 포함시켰다)’라는 말이 단서이다.",
+     "trans": "1950년대 중반, ‘아프리카 역사’라는 개념은 거의 존재하지 않았다. 소수의 아프리카계 미국인 지식인들의 사변적인 글, 선교 교육을 받은 아프리카인들이 출판한 구전 전통 모음집, 그리고 똑같이 잘 알려지지 않은 오래된 아랍 연대기의 번역본 몇 권을 제외하고는, 대륙의 역사에 대한 학문적 관심은 거의 또는 전혀 없었다. 아프리카 연구는 사회인류학이 지배했는데, 그 학자들은 아프리카 문화에 종종 매우 공감하면서도 그들을 시대를 초월하고 변하지 않는 것으로 묘사하는 경향이 있었다. 확립된 문자 문화를 가지고 있어 회복 가능한 과거를 가진 대륙의 그 부분, 즉 사하라 사막 북쪽 지역은 일반적으로 남쪽의 ‘흑인 아프리카’보다는 지중해나 아랍 세계에 더 속하는 것으로 여겨졌다. 요컨대 아프리카는 별개의 영역, 역사가 없는 대륙으로 여겨졌고, 그 미래의 진보는 유럽의 신탁 통치가 계속되는 데 달려 있었다. 그러다 사고의 혁명이 일어났다. 유럽 식민주의가 무너지면서, 아프리카 과거의 회복은 아프리카 주권의 회복의 필수적인 부분으로 떠올랐다. 1950년대의 소수의 개척자 집단에서 시작해, 아프리카학 역사가들의 수는 그 후 수십 년 동안 극적으로 늘어났고, 유럽, 북아메리카, 그리고 아프리카 자체의 대학 교육과정에 아프리카 역사를 성공적으로 포함시켰다. 회의적인 학계의 기득권에 직면하고 다른 지역 역사가들에게 제공되는 문서 증거가 많이 부족한 상황에서, 아프리카학자들은 식민주의와 유럽중심주의에 의해 침묵을 강요당한 사람들에게 목소리를 주기 위해 다양한 혁신적인 자료와 방법을 활용했다. 그렇게 하면서 그들은 많은 것을 성취했다. 대륙을 역사의 큰 흐름에 다시 통합함으로써 아프리카를 ‘인간화’하고, 동시에 학문 분야 자체를 풍요롭게 했다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[35-36] 독해 (앱 34~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 34,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "All societies are full of emotions. Liberal democracies are no exception. The story of any day or week in the life of even a relatively stable democracy would include a host of emotions—anger, fear, sympathy, disgust, envy, guilt, grief, many forms of love. Some of these episodes of emotion have little to do with political principles or the public culture, but others are different: they take as their object the nation, the nation's goals, its institutions and leaders, its geography, and one's fellow citizens seen as fellow inhabitants of a common public space. Such public emotions, frequently intense, have large-scale consequences for the nation's progress toward its goals. They can give the pursuit of those goals new vigor and depth, but they can also [u]derail[/u] that pursuit, introducing or reinforcing divisions, hierarchies, and forms of neglect or obtuseness. Sometimes people suppose that only fascist or aggressive societies are intensely emotional and that only such societies need to focus on the cultivation of emotions. Those beliefs are both mistaken and dangerous. They are mistaken, because all societies need to think about the stability of their political culture over time and the security of cherished values in times of stress. All societies, then, need to think about compassion for loss, anger at injustice, the limiting of envy and disgust in favor of inclusive sympathy. Ceding the terrain of emotion-shaping to antiliberal forces gives them a huge advantage in the people's hearts and risks making people think of liberal values as tepid and boring.",
+     "options": [
+      "Liberal democratic societies need to imbue their values with greater emotion.",
+      "Anger and fear are emotions not suited for liberal democratic societies.",
+      "Patriotism is the most valuable emotion in liberal democratic societies.",
+      "Some societies are less democratic because they are more emotionally oriented.",
+      "Authoritarian societies attempt to suppress collective emotions because they tend to be subversive."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Liberal democratic societies need to imbue their values with greater emotion.** — ‘자유민주주의 사회는 그 가치에 더 큰 감정을 불어넣어야 한다’라는 뜻이다. 감정을 반자유주의 세력에 넘겨주면 안 된다는 말이다.",
+     "why": [
+      "① Liberal democratic societies need to imbue their values with greater emotion. — ‘자유민주주의 사회는 그 가치에 더 큰 감정을 불어넣어야 한다’라는 뜻이다. ‘Ceding the terrain of emotion-shaping to antiliberal forces gives them a huge advantage(감정을 형성하는 영역을 반자유주의 세력에 넘겨주면 그들에게 큰 이점이 된다)’라는 말과 맞다.",
+      "② Anger and fear are emotions not suited for liberal democratic societies. — ‘분노와 두려움은 자유민주주의 사회에 맞지 않는 감정이다’라는 뜻이다. 글은 모든 사회가 감정으로 가득 차 있고, 분노와 두려움도 민주주의 사회의 일상이라고 말한다. 반대이다.",
+      "③ Patriotism is the most valuable emotion in liberal democratic societies. — ‘애국심은 자유민주주의 사회에서 가장 가치 있는 감정이다’라는 뜻이다. 글은 애국심을 언급하지 않는다.",
+      "④ Some societies are less democratic because they are more emotionally oriented. — ‘어떤 사회는 감정에 더 치우쳐 있기 때문에 덜 민주적이다’라는 뜻이다. 글은 감정이 많은 사회가 덜 민주적이라고 말하지 않는다. 모든 사회가 감정으로 가득 차 있다고 말한다.",
+      "⑤ Authoritarian societies attempt to suppress collective emotions because they tend to be subversive. — ‘권위주의 사회는 집단 감정이 전복적이기 때문에 그것을 억누르려고 한다’라는 뜻이다. 글은 권위주의 사회를 언급하지 않는다."
+     ],
+     "trap": "‘Ceding the terrain of emotion-shaping to antiliberal forces gives them a huge advantage in the people's hearts and risks making people think of liberal values as tepid and boring(감정을 형성하는 영역을 반자유주의 세력에 넘겨주면 사람들의 마음에서 그들에게 큰 이점이 되고, 자유주의 가치를 미지근하고 지루하게 여기게 만들 위험이 있다)’라는 말이 단서이다.",
+     "trans": "모든 사회는 감정으로 가득 차 있다. 자유민주주의도 예외가 아니다. 비교적 안정된 민주주의 국가의 하루나 일주일 이야기에도 분노, 두려움, 공감, 혐오, 질투, 죄책감, 슬픔, 여러 형태의 사랑 등 수많은 감정이 들어 있을 것이다. 이러한 감정의 일부는 정치적 원칙이나 공공 문화와 거의 관련이 없지만, 다른 일부는 다르다. 그것들은 국가, 국가의 목표, 제도와 지도자, 지리, 그리고 공통의 공공 공간에 함께 사는 동료 시민들을 대상으로 삼는다. 이러한 공공 감정은 종종 강렬하며, 국가가 목표를 향해 나아가는 데 큰 영향을 미친다. 그것들은 목표 추구에 새로운 활력과 깊이를 줄 수 있지만, 그 추구를 탈선시켜 분열, 위계, 무시나 둔감함을 도입하거나 강화할 수도 있다. 때로 사람들은 파시스트나 공격적인 사회만이 강렬하게 감정적이며, 그런 사회만이 감정의 함양에 집중할 필요가 있다고 생각한다. 그러한 믿음은 틀렸고 위험하다. 틀린 이유는, 모든 사회가 시간이 지남에 따라 정치 문화의 안정성과 스트레스를 받는 시기에 소중한 가치의 안전에 대해 생각할 필요가 있기 때문이다. 따라서 모든 사회는 상실에 대한 연민, 부정의에 대한 분노, 포용적 공감을 위해 질투와 혐오를 제한하는 것에 대해 생각할 필요가 있다. 감정을 형성하는 영역을 반자유주의 세력에 넘겨주면 사람들의 마음에서 그들에게 큰 이점이 되고, 자유주의 가치를 미지근하고 지루하게 여기게 만들 위험이 있다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    },
+    {
+     "no": 35,
+     "points": 3,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]derail[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "All societies are full of emotions. Liberal democracies are no exception. The story of any day or week in the life of even a relatively stable democracy would include a host of emotions—anger, fear, sympathy, disgust, envy, guilt, grief, many forms of love. Some of these episodes of emotion have little to do with political principles or the public culture, but others are different: they take as their object the nation, the nation's goals, its institutions and leaders, its geography, and one's fellow citizens seen as fellow inhabitants of a common public space. Such public emotions, frequently intense, have large-scale consequences for the nation's progress toward its goals. They can give the pursuit of those goals new vigor and depth, but they can also [u]derail[/u] that pursuit, introducing or reinforcing divisions, hierarchies, and forms of neglect or obtuseness. Sometimes people suppose that only fascist or aggressive societies are intensely emotional and that only such societies need to focus on the cultivation of emotions. Those beliefs are both mistaken and dangerous. They are mistaken, because all societies need to think about the stability of their political culture over time and the security of cherished values in times of stress. All societies, then, need to think about compassion for loss, anger at injustice, the limiting of envy and disgust in favor of inclusive sympathy. Ceding the terrain of emotion-shaping to antiliberal forces gives them a huge advantage in the people's hearts and risks making people think of liberal values as tepid and boring.",
+     "options": [
+      "assist",
+      "thwart",
+      "diversify",
+      "propagate",
+      "recalibrate"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**thwart** — thwart는 ‘방해하다, 좌절시키다’라는 뜻이다. 감정이 목표 추구를 탈선시킨다는 말이다.",
+     "why": [
+      "① assist — ‘돕다, 지원하다’라는 뜻이다. 목표 추구를 방해한다는 말과 반대이다.",
+      "② thwart — ‘방해하다, 좌절시키다’라는 뜻이다. 감정이 목표 추구를 탈선시킨다는 말과 맞다.",
+      "③ diversify — ‘다양하게 하다’라는 뜻이다. 목표 추구를 방해한다는 말과 맞지 않는다.",
+      "④ propagate — ‘퍼뜨리다, 전파하다’라는 뜻이다. 목표 추구를 방해한다는 말과 맞지 않는다.",
+      "⑤ recalibrate — ‘다시 조정하다’라는 뜻이다. 목표 추구를 방해한다는 말과 맞지 않는다."
+     ],
+     "trap": "‘They can give the pursuit of those goals new vigor and depth, but they can also derail that pursuit(그것들은 목표 추구에 새로운 활력과 깊이를 줄 수 있지만, 그 추구를 탈선시킬 수도 있다)’라는 말이 단서이다. ‘but(그러나)’ 뒤에 오는 반대되는 뜻을 골라야 한다.",
+     "trans": "모든 사회는 감정으로 가득 차 있다. 자유민주주의도 예외가 아니다. 비교적 안정된 민주주의 국가의 하루나 일주일 이야기에도 분노, 두려움, 공감, 혐오, 질투, 죄책감, 슬픔, 여러 형태의 사랑 등 수많은 감정이 들어 있을 것이다. 이러한 감정의 일부는 정치적 원칙이나 공공 문화와 거의 관련이 없지만, 다른 일부는 다르다. 그것들은 국가, 국가의 목표, 제도와 지도자, 지리, 그리고 공통의 공공 공간에 함께 사는 동료 시민들을 대상으로 삼는다. 이러한 공공 감정은 종종 강렬하며, 국가가 목표를 향해 나아가는 데 큰 영향을 미친다. 그것들은 목표 추구에 새로운 활력과 깊이를 줄 수 있지만, 그 추구를 탈선시켜 분열, 위계, 무시나 둔감함을 도입하거나 강화할 수도 있다. 때로 사람들은 파시스트나 공격적인 사회만이 강렬하게 감정적이며, 그런 사회만이 감정의 함양에 집중할 필요가 있다고 생각한다. 그러한 믿음은 틀렸고 위험하다. 틀린 이유는, 모든 사회가 시간이 지남에 따라 정치 문화의 안정성과 스트레스를 받는 시기에 소중한 가치의 안전에 대해 생각할 필요가 있기 때문이다. 따라서 모든 사회는 상실에 대한 연민, 부정의에 대한 분노, 포용적 공감을 위해 질투와 혐오를 제한하는 것에 대해 생각할 필요가 있다. 감정을 형성하는 영역을 반자유주의 세력에 넘겨주면 사람들의 마음에서 그들에게 큰 이점이 되고, 자유주의 가치를 미지근하고 지루하게 여기게 만들 위험이 있다.\n\n[문제] 밑줄 친 “derail”의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[37-38] 독해 (앱 36~37번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 36,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 제목으로 가장 적절한 것은?",
+     "passage": "Though of pre-democratic origins, tragic theatre emerged as an alternate site of democratic politics in the wake of Athens' democratic revolution. So popular was tragedy that in the fifth century BCE alone, over a thousand tragedies were produced in Athens. As storytellers and as political philosophers, the tragedians educated theatre audiences in issues of morality, politics, philosophy, and the arts. They structured their plots around conflicts, of law and nature, mortal and divine, male and female, family and the state, the inside and outside, partly in order to (A)[u]expose[/u] the argumentative nature of democracy. By depicting the outbreak and resolution of such conflicts, tragedians would teach their audience that life is (B)[u]ephemeral[/u], and how knowledge of that in turn triggers a search for certainty and immortality that frequently induces arrogance, conflict and downfall. Tragedy helped check the forces that were (C)[u]unleashed[/u] when Athens first became a democracy. It demonstrated anew the fragile balance between order and chaos that had emerged in the aftermath of the democratic revolution. By revealing to the polis that no single voice or way of life was absolute or wholly true, tragedy reminded audiences that even the greatest among them was not (D)[u]fallible[/u]. Tragic insights, articulated on stage away from the pressures of everyday existence and the limitations of reality, urged audiences to reflect upon and empathise with each other's imperfections. (E)[u]Inflected[/u] back into the polis, the ideas in tragedies reinforced democratic freedom both at the personal level of the psyche, and at the collective level, seeping into other democratic institutions and practices.",
+     "options": [
+      "Democracy and Its Tragic Nature",
+      "The Death of Tragedy in Democracy",
+      "Tragedy as the Nemesis of Democracy",
+      "Tragedy as a Consequence of Democracy",
+      "The Symbiosis Between Tragedy and Democracy"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**The Symbiosis Between Tragedy and Democracy** — ‘비극과 민주주의 사이의 공생’이라는 뜻이다. 비극은 민주주의에서 나왔고, 다시 민주주의의 자유를 강화했다는 말이다.",
+     "why": [
+      "① Democracy and Its Tragic Nature — ‘민주주의와 그 비극적 본성’이라는 뜻이다. 글은 민주주의의 비극적 본성을 말하지 않는다. 비극과 민주주의가 서로 영향을 주고받는다고 말한다.",
+      "② The Death of Tragedy in Democracy — ‘민주주의 속 비극의 죽음’이라는 뜻이다. 글은 비극이 죽었다고 말하지 않는다. 비극은 민주주의를 강화했다고 말한다.",
+      "③ Tragedy as the Nemesis of Democracy — ‘민주주의의 천적(응징자)으로서의 비극’이라는 뜻이다. 글은 비극이 민주주의를 벌주는 존재라고 말하지 않는다. 비극은 민주주의를 돕는다고 말한다.",
+      "④ Tragedy as a Consequence of Democracy — ‘민주주의의 결과로서의 비극’이라는 뜻이다. 비극은 민주주의보다 먼저 있었고, 민주주의의 결과만은 아니라는 말이 글에 있다. 또 비극이 민주주의를 강화했다는 말도 있어 한쪽 방향만으로는 부족하다.",
+      "⑤ The Symbiosis Between Tragedy and Democracy — ‘비극과 민주주의 사이의 공생’이라는 뜻이다. 비극은 민주 혁명 뒤에 민주 정치의 또 다른 장이 되었고, 비극의 생각들은 다시 민주주의의 자유를 강화했다는 말이 맞다."
+     ],
+     "trap": "‘tragic theatre emerged as an alternate site of democratic politics(비극 극장은 민주 정치의 또 다른 장으로 떠올랐다)’와 ‘the ideas in tragedies reinforced democratic freedom(비극 속 생각들은 민주주의의 자유를 강화했다)’라는 말이 단서이다. 서로 주고받는 관계라는 뜻의 제목을 골라야 한다.",
+     "trans": "비극 극장은 민주주의 이전에 기원을 두었지만, 아테네의 민주 혁명 뒤에 민주 정치의 또 다른 장으로 떠올랐다. 비극은 너무나 인기가 많아서 기원전 5세기에만 아테네에서 1,000편이 넘는 비극이 만들어졌다. 이야기꾼이자 정치 철학자로서 비극 작가들은 도덕, 정치, 철학, 예술의 문제에 대해 극장 관객을 교육했다. 그들은 법과 자연, 필멸자와 신, 남성과 여성, 가족과 국가, 안과 밖의 갈등을 중심으로 줄거리를 구성했는데, 부분적으로는 민주주의의 논쟁적인 본질을 드러내기 위해서였다. 그러한 갈등의 발생과 해결을 묘사함으로써 비극 작가들은 관객에게 삶은 덧없으며, 그 앎이 다시 확실성과 불멸에 대한 탐구를 촉발하는데, 이는 자주 오만, 갈등, 몰락을 불러온다는 것을 가르쳤다. 비극은 아테네가 처음 민주주의가 되었을 때 풀려난 힘들을 견제하는 데 도움이 되었다. 비극은 민주 혁명 이후에 나타난 질서와 혼돈 사이의 깨지기 쉬운 균형을 새롭게 보여주었다. 어떤 목소리나 삶의 방식도 절대적이거나 완전히 옳지 않다는 것을 폴리스에 밝힘으로써, 비극은 관객에게 그들 중 가장 위대한 사람조차도 실수할 수 없다는 것을 상기시켰다. 일상생활의 압박과 현실의 한계에서 떨어져 무대 위에서 표현된 비극적 통찰은 관객에게 서로의 불완전함에 대해 되돌아보고 공감하도록 촉구했다. 폴리스로 다시 굽어 들어간 비극 속 생각들은 개인의 정신 수준과 집단 수준 모두에서 민주주의의 자유를 강화했고, 다른 민주적 제도와 관행 속으로 스며들었다.\n\n[문제] 윗글의 제목으로 가장 적절한 것은?"
+    },
+    {
+     "no": 37,
+     "points": 3,
+     "type": "어휘 쓰임",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 (A) ~ (E) 중에서 문맥상 낱말의 쓰임이 가장 적절하지 [u]않은[/u] 것은?",
+     "passage": "Though of pre-democratic origins, tragic theatre emerged as an alternate site of democratic politics in the wake of Athens' democratic revolution. So popular was tragedy that in the fifth century BCE alone, over a thousand tragedies were produced in Athens. As storytellers and as political philosophers, the tragedians educated theatre audiences in issues of morality, politics, philosophy, and the arts. They structured their plots around conflicts, of law and nature, mortal and divine, male and female, family and the state, the inside and outside, partly in order to (A)[u]expose[/u] the argumentative nature of democracy. By depicting the outbreak and resolution of such conflicts, tragedians would teach their audience that life is (B)[u]ephemeral[/u], and how knowledge of that in turn triggers a search for certainty and immortality that frequently induces arrogance, conflict and downfall. Tragedy helped check the forces that were (C)[u]unleashed[/u] when Athens first became a democracy. It demonstrated anew the fragile balance between order and chaos that had emerged in the aftermath of the democratic revolution. By revealing to the polis that no single voice or way of life was absolute or wholly true, tragedy reminded audiences that even the greatest among them was not (D)[u]fallible[/u]. Tragic insights, articulated on stage away from the pressures of everyday existence and the limitations of reality, urged audiences to reflect upon and empathise with each other's imperfections. (E)[u]Inflected[/u] back into the polis, the ideas in tragedies reinforced democratic freedom both at the personal level of the psyche, and at the collective level, seeping into other democratic institutions and practices.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E)"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**(D)** — (D) fallible은 ‘실수할 수 있는’이라는 뜻이다. ‘even the greatest among them was not fallible(그들 중 가장 위대한 사람조차도 실수할 수 없었다)’는 말은 ‘어떤 목소리나 삶의 방식도 절대적이거나 완전히 옳지 않다’는 말과 맞지 않는다. ‘실수할 수 있었다’고 해야 하므로 fallible이 들어갈 자리에 infallible이 와야 한다.",
+     "why": [
+      "① (A) — expose는 ‘드러내다’라는 뜻이다. 비극이 민주주의의 논쟁적인 본질을 드러냈다는 말은 맞다.",
+      "② (B) — ephemeral은 ‘덧없는, 짧은’이라는 뜻이다. 삶이 덧없다는 말은 맞다.",
+      "③ (C) — unleashed는 ‘풀어놓은, 해방한’이라는 뜻이다. 아테네가 민주주의가 되었을 때 풀려난 힘들이라는 말은 맞다.",
+      "④ (D) — fallible은 ‘실수할 수 있는’이라는 뜻이다. ‘even the greatest among them was not fallible(그들 중 가장 위대한 사람조차도 실수할 수 없었다)’라는 말은 ‘어떤 목소리나 삶의 방식도 절대적이거나 완전히 옳지 않다’는 말과 맞지 않는다. 가장 위대한 사람도 실수할 수 있다는 말이 되어야 하므로 (D)가 가장 적절하지 않다.",
+      "⑤ (E) — Inflected는 ‘굽어진, 굴절된’이라는 뜻이다. 비극 속 생각들이 폴리스로 다시 굽어 들어갔다는 말은 맞다."
+     ],
+     "trap": "‘By revealing to the polis that no single voice or way of life was absolute or wholly true(어떤 목소리나 삶의 방식도 절대적이거나 완전히 옳지 않다는 것을 폴리스에 밝힘으로써)’라는 말이 단서이다. 그 뒤에는 ‘가장 위대한 사람도 실수할 수 있다’는 말이 와야 한다.",
+     "trans": "비극 극장은 민주주의 이전에 기원을 두었지만, 아테네의 민주 혁명 뒤에 민주 정치의 또 다른 장으로 떠올랐다. 비극은 너무나 인기가 많아서 기원전 5세기에만 아테네에서 1,000편이 넘는 비극이 만들어졌다. 이야기꾼이자 정치 철학자로서 비극 작가들은 도덕, 정치, 철학, 예술의 문제에 대해 극장 관객을 교육했다. 그들은 법과 자연, 필멸자와 신, 남성과 여성, 가족과 국가, 안과 밖의 갈등을 중심으로 줄거리를 구성했는데, 부분적으로는 민주주의의 논쟁적인 본질을 드러내기 위해서였다. 그러한 갈등의 발생과 해결을 묘사함으로써 비극 작가들은 관객에게 삶은 덧없으며, 그 앎이 다시 확실성과 불멸에 대한 탐구를 촉발하는데, 이는 자주 오만, 갈등, 몰락을 불러온다는 것을 가르쳤다. 비극은 아테네가 처음 민주주의가 되었을 때 풀려난 힘들을 견제하는 데 도움이 되었다. 비극은 민주 혁명 이후에 나타난 질서와 혼돈 사이의 깨지기 쉬운 균형을 새롭게 보여주었다. 어떤 목소리나 삶의 방식도 절대적이거나 완전히 옳지 않다는 것을 폴리스에 밝힘으로써, 비극은 관객에게 그들 중 가장 위대한 사람조차도 실수할 수 없다는 것을 상기시켰다. 일상생활의 압박과 현실의 한계에서 떨어져 무대 위에서 표현된 비극적 통찰은 관객에게 서로의 불완전함에 대해 되돌아보고 공감하도록 촉구했다. 폴리스로 다시 굽어 들어간 비극 속 생각들은 개인의 정신 수준과 집단 수준 모두에서 민주주의의 자유를 강화했고, 다른 민주적 제도와 관행 속으로 스며들었다.\n\n[문제] 밑줄 친 (A) ~ (E) 중에서 문맥상 낱말의 쓰임이 가장 적절하지 않은 것은?",
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "[39-40] 독해 (앱 38~39번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 38,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": null,
+     "stem": "밑줄 친 빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "Humans have lived in the Amazon Basin—a vast river-drainage system roughly the size of the continental United States—for around 10,000 years. Researchers had thought that before the arrival of Europeans in the sixteenth century, all Amazonians lived in small, nomadic tribes that had little impact on the world around them. And although early European visitors described a landscape filled with towns and villages, later explorers were unable to find these sites.\n\nBy the twentieth century, archaeologists had yet to confirm the rumors, and argued that the Amazon's nutrient-poor soil would have been unable to support large-scale agriculture, and that it would have prevented tropical civilizations—similar to those found in Central America and southeast Asia—from arising in the Amazon. By the 2000s, however, archaeological opinion was beginning to shift. Some researchers suggested that unusually high concentrations of domesticated plants, along with patches of unusually nutrient-rich soil that could have been created by people, might indicate that ____.",
+     "options": [
+      "the Amazon Basin was hostile to human life",
+      "ancient Amazonians shaped their environment",
+      "ancient Amazonians led migratory life in the region",
+      "early European visitors settled down in the Amazon Basin",
+      "the introduction of European civilization decimated indigenous life"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**ancient Amazonians shaped their environment** — ‘고대 아마존 사람들은 환경을 바꾸었다’라는 뜻이다. 사람이 만든 듯한 식물과 비옥한 토양이 있다는 말이다.",
+     "why": [
+      "① the Amazon Basin was hostile to human life — ‘아마존 분지는 인간의 삶에 적대적이었다’라는 뜻이다. 인간이 1만 년 동안 살았다는 말과 반대이다.",
+      "② ancient Amazonians shaped their environment — ‘고대 아마존 사람들은 환경을 바꾸었다’라는 뜻이다. 사람이 만들었을 수 있는 재배 식물과 비옥한 토양이 있다는 말이 맞다.",
+      "③ ancient Amazonians led migratory life in the region — ‘고대 아마존 사람들은 그 지역에서 이동 생활을 했다’라는 뜻이다. 작은 유목 부족으로 살았다는 것은 옛날 생각이고, 새로운 증거는 그와 반대되는 말을 한다.",
+      "④ early European visitors settled down in the Amazon Basin — ‘초기 유럽 방문자들은 아마존 분지에 정착했다’라는 뜻이다. 방문자들이 마을을 묘사했다는 말은 있지만 정착했다는 말은 없다.",
+      "⑤ the introduction of European civilization decimated indigenous life — ‘유럽 문명의 도입이 원주민의 삶을 파괴했다’라는 뜻이다. 글은 유럽 문명의 도입이 원주민을 파괴했다는 말을 하지 않는다."
+     ],
+     "trap": "‘unusually high concentrations of domesticated plants, along with patches of unusually nutrient-rich soil that could have been created by people(비정상적으로 높은 농도의 재배 식물과, 사람이 만들었을 수 있는 비정상적으로 영양이 풍부한 토양)’라는 말이 단서이다. 사람이 환경을 바꾸었다는 뜻이다.",
+     "trans": "인간은 대략 미국 본토 크기의 거대한 강 유역 시스템인 아마존 분지에서 약 1만 년 동안 살아왔다. 연구자들은 16세기에 유럽인들이 도착하기 전에는 모든 아마존 사람들이 주변 세상에 거의 영향을 미치지 않는 작은 유목 부족으로 살았다고 생각했다. 초기 유럽 방문자들이 마을과 촌락으로 가득한 풍경을 묘사했지만, 나중의 탐험가들은 그 장소를 찾지 못했다.\n\n20세기가 되자 고고학자들은 아직 소문을 확인하지 못했고, 아마존의 영양이 부족한 토양은 대규모 농업을 지탱할 수 없었을 것이며, 중앙아메리카와 동남아시아에서 발견되는 것과 비슷한 열대 문명이 아마존에서 생겨나는 것을 막았을 것이라고 주장했다. 그러나 2000년대가 되자 고고학적 의견이 바뀌기 시작했다. 일부 연구자들은 비정상적으로 높은 농도의 재배 식물과, 사람이 만들었을 수 있는 비정상적으로 영양이 풍부한 토양이 고대 아마존 사람들이 환경을 바꾸었다는 것을 보여줄 수 있다고 제안했다.\n\n[문제] 밑줄 친 빈칸에 들어갈 가장 적절한 것은?"
+    },
+    {
+     "no": 39,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 가까운 것은?",
+     "passage": "Humans have lived in the Amazon Basin—a vast river-drainage system roughly the size of the continental United States—for around 10,000 years. Researchers had thought that before the arrival of Europeans in the sixteenth century, all Amazonians lived in small, nomadic tribes that had little impact on the world around them. And although early European visitors described a landscape filled with towns and villages, later explorers were unable to find these sites.\n\nBy the twentieth century, archaeologists had yet to confirm the rumors, and argued that the Amazon's nutrient-poor soil would have been unable to support large-scale agriculture, and that it would have prevented tropical civilizations—similar to those found in Central America and southeast Asia—from arising in the Amazon. By the 2000s, however, archaeological opinion was beginning to shift. Some researchers suggested that unusually high concentrations of domesticated plants, along with patches of unusually nutrient-rich soil that could have been created by people, might indicate that ____.",
+     "options": [
+      "The Amazon Basin is a dry region.",
+      "No humans inhabited the Amazon Basin.",
+      "Early European visitors witnessed a flourishing civilization in the Amazon Basin.",
+      "Nutrient-poor soil is the evidence of heavy human cultivation in the Amazon Basin.",
+      "The Amazon Basin is the only region where a vibrant tropical civilization was developed and sustained."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Early European visitors witnessed a flourishing civilization in the Amazon Basin.** — ‘초기 유럽 방문자들은 아마존 분지에서 번성하는 문명을 목격했다’라는 뜻이다. 마을과 촌락으로 가득한 풍경을 묘사했다는 말이다.",
+     "why": [
+      "① The Amazon Basin is a dry region. — ‘아마존 분지는 건조한 지역이다’라는 뜻이다. 글은 아마존이 거대한 강 유역 시스템이라고 말한다. 반대이다.",
+      "② No humans inhabited the Amazon Basin. — ‘아마존 분지에는 인간이 살지 않았다’라는 뜻이다. 인간이 1만 년 동안 살았다는 말과 반대이다.",
+      "③ Early European visitors witnessed a flourishing civilization in the Amazon Basin. — ‘초기 유럽 방문자들은 아마존 분지에서 번성하는 문명을 목격했다’라는 뜻이다. ‘early European visitors described a landscape filled with towns and villages(초기 유럽 방문자들은 마을과 촌락으로 가득한 풍경을 묘사했다)’라는 말과 맞다.",
+      "④ Nutrient-poor soil is the evidence of heavy human cultivation in the Amazon Basin. — ‘영양이 부족한 토양은 아마존 분지에서 인간의 대규모 경작의 증거이다’라는 뜻이다. 글은 영양이 풍부한 토양이 사람의 손길의 증거일 수 있다고 말한다. 반대이다.",
+      "⑤ The Amazon Basin is the only region where a vibrant tropical civilization was developed and sustained. — ‘아마존 분지는 활기찬 열대 문명이 발달하고 유지된 유일한 지역이다’라는 뜻이다. 글은 중앙아메리카와 동남아시아에도 비슷한 열대 문명이 있었다고 말한다. 반대이다."
+     ],
+     "trap": "‘early European visitors described a landscape filled with towns and villages(초기 유럽 방문자들은 마을과 촌락으로 가득한 풍경을 묘사했다)’라는 말이 단서이다.",
+     "trans": "인간은 대략 미국 본토 크기의 거대한 강 유역 시스템인 아마존 분지에서 약 1만 년 동안 살아왔다. 연구자들은 16세기에 유럽인들이 도착하기 전에는 모든 아마존 사람들이 주변 세상에 거의 영향을 미치지 않는 작은 유목 부족으로 살았다고 생각했다. 초기 유럽 방문자들이 마을과 촌락으로 가득한 풍경을 묘사했지만, 나중의 탐험가들은 그 장소를 찾지 못했다.\n\n20세기가 되자 고고학자들은 아직 소문을 확인하지 못했고, 아마존의 영양이 부족한 토양은 대규모 농업을 지탱할 수 없었을 것이며, 중앙아메리카와 동남아시아에서 발견되는 것과 비슷한 열대 문명이 아마존에서 생겨나는 것을 막았을 것이라고 주장했다. 그러나 2000년대가 되자 고고학적 의견이 바뀌기 시작했다. 일부 연구자들은 비정상적으로 높은 농도의 재배 식물과, 사람이 만들었을 수 있는 비정상적으로 영양이 풍부한 토양이 고대 아마존 사람들이 환경을 바꾸었다는 것을 보여줄 수 있다고 제안했다.\n\n[문제] 윗글의 내용과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "41번 독해 (앱 40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "다음 글의 내용과 거리가 가장 먼 것은?",
+   "items": [
+    {
+     "no": 40,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 거리가 가장 [u]먼[/u] 것은?",
+     "passage": "In the nineteenth century, the landscape artist's prominent role in the exploration of the American continent was as diverse as the era's great adventure itself. In style, it ran the gamut from the simple topographical description of the earlier western expeditions to the baroque glorification of the great surveys of the seventies. The locale ranged from desert heat through the climatic extremes of the South American tropics to the icy expanses of the Arctic. The artist was explorer, scientist, educator, frontiersman, and minister. He ran arduous risks and suffered extreme hardships which certified his “heroic” status. This heroism became a kind of tour de force in the vicinity of art.\n\nIn Europe, the tour de force generally received its scale from the artist's ambition, set resplendently within a major tradition. In America, it consisted in simply “getting there.” The artist became the hero of his own journey—which replaced the heroic themes of mythology—by vanquishing physical obstacles en route to a destination. The ambition of the artistic enterprise was substituted by the ambition of the artist's quest itself. In this displacement of the heroic from the work of art to the persona of the artist lay, perhaps, part of the attraction of unexplored territory for the American artist at mid-century.",
+     "options": [
+      "The style and locale of art was wide-ranging and diverse in nineteenth-century America.",
+      "Landscape artists participated in the exploration of the American continent.",
+      "American artists had different artistic ambition from European ones.",
+      "American artists focused on their own quest instead of mythical heroes.",
+      "In America, the importance of art eclipsed that of the artist himself."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**In America, the importance of art eclipsed that of the artist himself.** — ‘미국에서는 예술의 중요성이 예술가 자신의 중요성을 앞질렀다’라는 뜻이다. 글은 예술가의 중요성이 예술 작품의 중요성을 앞질렀다고 말한다. 반대이다.",
+     "why": [
+      "① The style and locale of art was wide-ranging and diverse in nineteenth-century America. — ‘19세기 미국에서 예술의 양식과 장소는 폭넓고 다양했다’라는 뜻이다. ‘it ran the gamut from the simple topographical description ... to the baroque glorification(단순한 지형 묘사에서 바로크적 찬양까지 다양했다)’라는 말과 맞다.",
+      "② Landscape artists participated in the exploration of the American continent. — ‘풍경화가들은 미국 대륙 탐험에 참여했다’라는 뜻이다. ‘the landscape artist's prominent role in the exploration of the American continent(미국 대륙 탐험에서 풍경화가의 중요한 역할)’라는 말과 맞다.",
+      "③ American artists had different artistic ambition from European ones. — ‘미국 예술가들은 유럽 예술가들과 다른 예술적 야망을 가졌다’라는 뜻이다. 유럽에서는 야망이 위대한 전통 속에 있었고, 미국에서는 ‘그곳에 도착하는 것’ 자체였다는 말과 맞다.",
+      "④ American artists focused on their own quest instead of mythical heroes. — ‘미국 예술가들은 신화적 영웅 대신 자신의 탐구에 집중했다’라는 뜻이다. ‘The artist became the hero of his own journey—which replaced the heroic themes of mythology(예술가는 자기 여정의 영웅이 되었고, 이는 신화의 영웅적 주제를 대신했다)’라는 말과 맞다.",
+      "⑤ In America, the importance of art eclipsed that of the artist himself. — ‘미국에서는 예술의 중요성이 예술가 자신의 중요성을 앞질렀다’라는 뜻이다. 글은 ‘The ambition of the artistic enterprise was substituted by the ambition of the artist's quest itself(예술 사업의 야망은 예술가 자신의 탐구의 야망으로 대체되었다)’라고 말한다. 예술가가 예술보다 중요해졌다는 뜻이므로 반대이다. 가장 거리가 멀다."
+     ],
+     "trap": "‘The ambition of the artistic enterprise was substituted by the ambition of the artist's quest itself(예술 사업의 야망은 예술가 자신의 탐구의 야망으로 대체되었다)’라는 말이 단서이다. 예술보다 예술가가 더 중요해졌다는 뜻이다.",
+     "trans": "19세기에, 풍경화가가 미국 대륙 탐험에서 맡은 중요한 역할은 그 시대의 위대한 모험 자체만큼이나 다양했다. 양식 면에서, 그것은 초기 서부 탐험대의 단순한 지형 묘사에서 70년대 위대한 측량의 바로크적 찬양에 이르기까지 다양했다. 장소는 사막의 더위에서 남미 열대의 극단적인 기후를 거쳐 북극의 얼음 지대까지 다양했다. 예술가는 탐험가, 과학자, 교육자, 개척자, 목사였다. 그는 힘든 위험을 무릅쓰고 극심한 고난을 겪었으며, 이는 그의 ‘영웅적’ 지위를 확증했다. 이러한 영웅주의는 예술 부근에서 일종의 투르 드 포스가 되었다.\n\n유럽에서는 투르 드 포스가 대개 예술가의 야망에서 그 규모를 받았고, 위대한 전통 속에 화려하게 자리 잡았다. 미국에서는 그것은 단순히 ‘그곳에 도착하는 것’으로 이루어졌다. 예술가는 자기 여정의 영웅이 되었고, 이는 신화의 영웅적 주제를 대신했다. 목적지에 이르는 길에 있는 물리적 장애물을 극복함으로써 말이다. 예술 사업의 야망은 예술가 자신의 탐구의 야망으로 대체되었다. 영웅적인 것이 예술 작품에서 예술가의 인물로 이동한 것에서, 19세기 중반 미국 예술가에게 미개척 영토가 가진 매력의 일부가 있었을지도 모른다.\n\n[문제] 다음 글의 내용과 거리가 가장 먼 것은?"
+    }
+   ]
+  }
+ ]
+}

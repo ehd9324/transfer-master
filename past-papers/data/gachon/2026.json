@@ -1,0 +1,1109 @@
+{
+ "school": "gachon",
+ "schoolKo": "가천대",
+ "year": 2026,
+ "kind": "real",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "문제지 표지 표기에서 직접 확인: 1~8번 각 1.2점, 9~13번 각 2.1점, 14~21번 각 2.4점, 22~31번 각 3.1점, 32~40번 각 3.3점. 합계 9.6+10.5+19.2+31+29.7=100점. 시험 시간은 문제지에 표기 없음 — 2026 모집요강 기준 영어 40문항·60분으로 기록한다. 오답 감점 문구 없음.",
+ "source": "공식 문제지 (가천대 입학처 편입학 공지사항 게시글 첨부파일 직접 다운로드)",
+ "sourceDetail": "2026.pdf (11쪽, 표제 '영 어', 단일형 — A/B 표기 없음). 정답표는 게시글 첨부에 없어 독립 풀이로 정답을 정했다.",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식 정답표가 없어 전 문항 독립 풀이로 정답을 정했다. 공식 정답이 나오면 대조가 필요하다.",
+ "variant": "단일형",
+ "blocks": [
+  {
+   "label": "1-8번 동의어 (1~8번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "어휘",
+   "points": 9.6,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "While the Reverend Cyril Grasby is tall, thin and grey, Superintendent Arthur Juggers is squat and [u]florid[/u].",
+     "options": [
+      "sallow",
+      "ruddy",
+      "corpulent",
+      "scrawny"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② ruddy** — florid는 '붉은 기가 도는, 불그레한'이라는 뜻이다. ruddy도 '붉은'이라는 뜻이다.",
+     "why": [
+      "① sallow — '누렇게 뜬'이라는 뜻이다.",
+      "② ruddy — '붉은'이라는 뜻이다. florid와 뜻이 같다.",
+      "③ corpulent — '뚱뚱한'이라는 뜻이다.",
+      "④ scrawny — '여윈'이라는 뜻이다."
+     ],
+     "trap": "florid는 '붉은 기가 도는'이라는 뜻이다. 키가 작고 붉은 얼굴이라는 말이 와야 한다.",
+     "trans": "사이어릴 그라스비 목사는 키가 크고 마르고 회색빛이지만, 아서 저거스 경감은 키가 작고 불그레하다."
+    },
+    {
+     "no": 2,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "They sketched and painted side by side. They read quietly, favoring works by Dostoyevsky, Kerouac and Vonnegut. They sat on logs and [u]grumbled[/u] about how TikTok was dumbing down their generation.",
+     "options": [
+      "scribbled",
+      "debated",
+      "complained",
+      "chanted"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ complained** — grumbled은 '투덜거렸다, 불평했다'라는 뜻이다. complained도 '불평했다'라는 뜻이다.",
+     "why": [
+      "① scribbled — '휘갈겨 썼다'라는 뜻이다.",
+      "② debated — '토론했다'라는 뜻이다.",
+      "③ complained — '불평했다'라는 뜻이다. grumbled과 뜻이 같다.",
+      "④ chanted — '합창했다'라는 뜻이다."
+     ],
+     "trap": "grumbled은 '투덜거렸다'라는 뜻이다. 틱톡이 자기 세대를 멍청하게 만든다고 불평했다는 말이 와야 한다.",
+     "trans": "그들은 나란히 앉아 스케치하고 그림을 그렸다. 그들은 조용히 책을 읽었고, 도스토옙스키와 케루악, 보네거트의 작품을 좋아했다. 그들은 통나무에 앉아 틱톡이 자기 세대를 어떻게 멍청하게 만들고 있는지 투덜거렸다."
+    },
+    {
+     "no": 3,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Coogler drew from vampire lore and a beloved great uncle’s passion for delta blues music to draw the lines between the Black American experience, past, present, and future in Sinners, set on one [u]sweltering[/u] 1932 day in Clarksdale, Mississippi.",
+     "options": [
+      "baking",
+      "savage",
+      "prosaic",
+      "haunting"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① baking** — sweltering은 '무덥게 찌는'이라는 뜻이다. baking도 '무덥게 타는'이라는 뜻이다.",
+     "why": [
+      "① baking — '무덥게 타는'이라는 뜻이다. sweltering과 뜻이 같다.",
+      "② savage — '야만적인'이라는 뜻이다.",
+      "③ prosaic — '평범한'이라는 뜻이다.",
+      "④ haunting — '마음에 남는'이라는 뜻이다."
+     ],
+     "trap": "sweltering은 '무덥게 찌는'이라는 뜻이다. 1932년 어느 무더운 날이라는 말이 와야 한다.",
+     "trans": "쿠글러는 뱀파이어 전설과 사랑하는 큰할아버지의 델타 블루스 음악에 대한 열정에서 가져와, 미시시피주 클락스데일의 무덥게 찌는 1932년 어느 날을 배경으로 한 『시너스』에서 흑인 미국인의 경험, 과거와 현재, 미래 사이의 선을 그렸다."
+    },
+    {
+     "no": 4,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "In the face of Japanese automotive “invasion,” Chrysler runs populist commercials in which Lee Iaocca joins the simple folk who buy his cars as the jingle “Born in America” blares in the background. Seeking to capitalize on the popularity of Bruce Springsteen’s Born in the USA album, these ads [u]gloss over[/u] Springsteen’s ironic lyrics.",
+     "options": [
+      "elucidate",
+      "denigrate",
+      "scrutinize",
+      "downplay"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ downplay** — gloss over는 '슬쩍 넘어가다, 가볍게 다루다'라는 뜻이다. downplay도 '가볍게 여기다'라는 뜻이다.",
+     "why": [
+      "① elucidate — '밝혀 설명하다'라는 뜻이다.",
+      "② denigrate — '깎아내리다'라는 뜻이다.",
+      "③ scrutinize — '자세히 살펴보다'라는 뜻이다.",
+      "④ downplay — '가볍게 여기다'라는 뜻이다. gloss over와 뜻이 같다."
+     ],
+     "trap": "gloss over는 '슬쩍 넘어가다'라는 뜻이다. 스프링스틴의 아이러니한 가사를 슬쩍 넘어간다는 말이 와야 한다.",
+     "trans": "일본 자동차 “침략”에 직면해 크라이슬러는 대중적인 광고를 내보낸다. 그 광고에서 리 아이아코카는 “미국에서 태어났다”는 징글이 배경에서 울리는 가운데 자신의 차를 사는 평범한 사람들과 함께한다. 브루스 스프링스틴의 『Born in the USA』 앨범의 인기를 이용하려는 이 광고들은 스프링스틴의 아이러니한 가사를 슬쩍 넘어간다."
+    },
+    {
+     "no": 5,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Think of an ecosystem as a Jenga pillar. Each piece─microbes, birds, trees, insects, animals, fungi─comes together to form the larger, interwined structure. People can knock out a Jenga block or two, but tamper with those components enough and the system will collapse. As ecologists well know, small changes in the environment─cutting down a few patches of forest, causing a local species to go extinct─can create [u]ripple effect[/u] and potentially disastrous effects on the broader environment.",
+     "options": [
+      "cascading",
+      "entrenching",
+      "tinkering",
+      "meandering"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① cascading** — ripple effect는 '파급 효과'라는 뜻이다. cascading도 '계단식으로 퍼져 나가는'이라는 뜻이다. 밑줄은 'ripple effect' 전체이다(tamper가 아니다).",
+     "why": [
+      "① cascading — '계단식으로 퍼져 나가는'이라는 뜻이다. ripple effect와 뜻이 같다.",
+      "② entrenching — '깊이 박는'이라는 뜻이다.",
+      "③ tinkering — '만지작거리는'이라는 뜻이다.",
+      "④ meandering — '구불구불 흐르는'이라는 뜻이다."
+     ],
+     "trap": "밑줄은 'ripple effect'이다. 작은 변화가 파급 효과를 만든다는 말이 와야 한다.",
+     "trans": "생태계를 젱가 탑으로 생각해 보라. 미생물, 새, 나무, 곤충, 동물, 균류 같은 각 조각이 모여 더 큰, 서로 얽힌 구조를 이룬다. 사람들은 젱가 블록 한두 개를 빼낼 수 있지만, 그 구성 요소를 충분히 건드리면 시스템은 무너진다. 생태학자들이 잘 알듯이, 환경의 작은 변화, 몇 군데 숲을 베어 내거나 지역 종을 멸종시키는 일은 파급 효과를 만들고 더 넓은 환경에 잠재적으로 재앙적인 영향을 줄 수 있다."
+    },
+    {
+     "no": 6,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "Despite the actor’s profession that melodrama was the antithesis of art, his campy performance on the play’s opening night was undoubtedly [u]overly sentimental[/u].",
+     "options": [
+      "perfunctory",
+      "austere",
+      "maudlin",
+      "servile"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ maudlin** — overly sentimental은 '지나치게 감상적인'이라는 뜻이다. maudlin도 '지나치게 감상적인'이라는 뜻이다.",
+     "why": [
+      "① perfunctory — '형식적인'이라는 뜻이다.",
+      "② austere — '엄격한'이라는 뜻이다.",
+      "③ maudlin — '지나치게 감상적인'이라는 뜻이다. overly sentimental과 뜻이 같다.",
+      "④ servile — '비굴한'이라는 뜻이다."
+     ],
+     "trap": "overly sentimental은 '지나치게 감상적인'이라는 뜻이다. 연극 첫날 밤 그의 과장된 연기가 지나치게 감상적이었다는 말이 와야 한다.",
+     "trans": "멜로드라마가 예술의 정반대라고 배우가 주장했음에도, 연극 첫날 밤 그의 과장된 연기는 의심할 여지 없이 지나치게 감상적이었다."
+    },
+    {
+     "no": 7,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "In Cornwall, in the far south west, there is a reviving sense of Celtic identity, and a romantic affinity with their cousins, the people of Brittany in north-west France, persists. In the north of England, in the words of one MP, people are ‘warm, friendly, quick-tempered and [u]insular[/u]’.",
+     "options": [
+      "provincial",
+      "magnanimous",
+      "introverted",
+      "collected"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① provincial** — insular은 '섬처럼 고립된, 편협한'이라는 뜻이다. provincial도 '지방적인, 편협한'이라는 뜻이다.",
+     "why": [
+      "① provincial — '지방적인, 편협한'이라는 뜻이다. insular과 뜻이 같다.",
+      "② magnanimous — '관대한'이라는 뜻이다.",
+      "③ introverted — '내향적인'이라는 뜻이다.",
+      "④ collected — '침착한'이라는 뜻이다."
+     ],
+     "trap": "insular은 '고립된, 편협한'이라는 뜻이다. 북부 잉글랜드 사람들이 따뜻하고 친절하지만 편협하다는 말이 와야 한다.",
+     "trans": "극남서부 콘월에서는 켈트 정체성에 대한 감각이 되살아나고 있으며, 프랑스 북서부 브르타뉴 사람들과의 낭만적인 친밀감이 이어지고 있다. 잉글랜드 북부에서는 한 국회의원의 말에 따르면 사람들이 ‘따뜻하고, 친절하고, 성질이 급하고, 편협하다’."
+    },
+    {
+     "no": 8,
+     "points": 1.2,
+     "type": "동의어",
+     "part": "어휘",
+     "text": null,
+     "stem": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+     "passage": "This Trump administration originally favored the elimination of the Education Department, a defensible fate for something created in 1979 by Jimmy Carter as a [u]gratuity[/u] for the National Education Association, the teachers union, which gave him its first presidential endorsement.",
+     "options": [
+      "deterrent",
+      "compensation",
+      "credential",
+      "allegiance"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② compensation** — gratuity는 '사례금, 보답'이라는 뜻이다. compensation도 '보상'이라는 뜻이다.",
+     "why": [
+      "① deterrent — '억제책'이라는 뜻이다.",
+      "② compensation — '보상'이라는 뜻이다. gratuity와 뜻이 같다.",
+      "③ credential — '자격증'이라는 뜻이다.",
+      "④ allegiance — '충성'이라는 뜻이다."
+     ],
+     "trap": "gratuity는 '사례금, 보답'이라는 뜻이다. 교육부가 교사 노조에 대한 보답으로 만들어졌다는 말이 와야 한다.",
+     "trans": "트럼프 행정부는 원래 교육부를 없애는 것을 선호했다. 1979년 지미 카터가 교사 노조인 전국교육협회에 대한 사례금으로 만든 것에 대한 방어할 만한 운명이다. 그 협회는 그에게 첫 대선 지지를 주었다."
+    }
+   ]
+  },
+  {
+   "label": "9-11번 문법 (9~11번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 6.3,
+   "instr": "문법적으로 틀린 것을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "문법적으로 틀린 것을 고르시오.",
+     "passage": "As you can imagine, especially in a prison where there was heavy emphasis on rehabilitation, an inmate ①smiled upon if he demonstrated an unusually intense interest in books. There ②were a sizable number of well-read inmates, especially the popular debaters. Some were said by many to be practically walking encyclopedias. They were almost celebrities. No university would ask any student to devour literature ③as I did when this new world opened to me, ④of being able to read and understand.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ of being** — “of being able to read and understand”는 말이 안 된다. “새로운 세계가 열렸을 때 읽고 이해할 수 있게 된 것”이라는 말은 “of being”이 아니라 “in being”이나 “for being”으로 써야 한다.",
+     "why": [
+      "① smiled upon — “호감을 받았다”는 뜻이다. 수동태가 맞는다.",
+      "② were — “There were a sizable number(상당수가 있었다)”라는 말이 된다.",
+      "③ as I did — “내가 그랬던 것처럼”이라는 말이 된다.",
+      "④ of being — “of being able to read and understand”는 말이 안 된다. “of being”이 틀렸다."
+     ],
+     "trap": "“of being”은 말이 안 된다. 읽고 이해할 수 있게 된 것을 말하려면 다른 전치사가 와야 한다.",
+     "trans": "상상할 수 있듯이, 특히 재활에 큰 비중을 둔 교도소에서는, 책에 유난히 강한 관심을 보인 수감자는 호감을 받았다. 박식한 수감자가 상당수 있었고, 특히 인기 있는 토론자들이 그랬다. 어떤 이들은 사실상 걸어 다니는 백과사전이라고들 했다. 그들은 거의 유명인이나 다름없었다. 이 새로운 세계가 열렸을 때 읽고 이해할 수 있게 된 것처럼, 어떤 대학도 학생에게 문학을 탐독하라고 요구하지 않을 것이다."
+    },
+    {
+     "no": 10,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "문법적으로 틀린 것을 고르시오.",
+     "passage": "Designers are expected to constantly curate a public-facing identity: to brand themselves, stay visible, and make ①it all look effortless. “It started getting into everyone’s ②brains,” Mira Joyce says of the online design scene of the 2010s. Personal branding became a kind of silent arms race, one ③whose self-promotion had to be strategic but appear spontaneous. Irony and sarcasm became tools ④to manage that contradiction.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ whose** — arms race는 자기 홍보를 할 수 없다. “one whose self-promotion”은 말이 안 된다. arms race의 자기 홍보가 아니라, 디자이너의 자기 홍보가 와야 한다.",
+     "why": [
+      "① it all — “make it all look effortless(모든 것이 수월해 보이게 하다)”라는 말이 된다.",
+      "② brains — “It started getting into everyone’s brains(모두의 머릿속에 스며들기 시작했다)”라는 말이 된다.",
+      "③ whose — arms race는 자기 홍보를 할 수 없다. “whose self-promotion”은 말이 안 된다.",
+      "④ to manage — “tools to manage that contradiction(그 모순을 다루는 도구)”라는 말이 된다."
+     ],
+     "trap": "arms race는 자기 홍보를 할 수 없다. whose가 가리키는 말이 틀렸다.",
+     "trans": "디자이너들은 대중을 향한 정체성을 끊임없이 다듬어야 한다. 자신을 브랜드화하고, 눈에 띄고, 모든 것이 수월해 보이게 해야 한다. “그것이 모두의 머릿속에 스며들기 시작했다”고 미라 조이스는 2010년대 온라인 디자인 장면에 대해 말한다. 개인 브랜딩은 일종의 조용한 군비 경쟁이 되었고, 그 경쟁에서는 자기 홍보가 전략적이어야 하면서도 자발적으로 보여야 했다. 아이러니와 풍자는 그 모순을 다루는 도구가 되었다."
+    },
+    {
+     "no": 11,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "문법적으로 틀린 것을 고르시오.",
+     "passage": "When the heyday of mass market paperbacks ①was has been debated by industry veterans, but it is generally acknowledged ②to have run from the late 1960s into the mid-’90s. Mass market paperback sales jumped from $656.5 million in 1975 to ③nearly $811 million in 1979, easily ④outsold hardcovers and the new, upcoming format, trade paperback.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① was has been** — “was has been debated”는 말이 안 된다. was와 has been이 함께 올 수 없다. “has been debated”라고 써야 한다.",
+     "why": [
+      "① was has been — “was has been debated”는 말이 안 된다. was와 has been이 함께 올 수 없다.",
+      "② to have run — “to have run from the late 1960s into the mid-’90s(1960년대 후반부터 1990년대 중반까지 이어졌다)”라는 말이 된다.",
+      "③ nearly — “nearly $811 million(약 8억 1,100만 달러)”이라는 말이 된다.",
+      "④ outsold — “easily outsold hardcovers(양장본을 쉽게 앞질렀다)”라는 말이 된다."
+     ],
+     "trap": "was와 has been이 함께 올 수 없다. has been debated라고 써야 한다.",
+     "trans": "대중 시장 페이퍼백의 전성기가 언제였는지는 업계 원로들이 논쟁해 왔지만, 일반적으로 1960년대 후반부터 1990년대 중반까지 이어졌다고 인정된다. 대중 시장 페이퍼백 판매량은 1975년 6억 5,650만 달러에서 1979년 약 8억 1,100만 달러로 뛰어올라, 양장본과 새로 등장한 포맷인 트레이드 페이퍼백을 쉽게 앞질렀다."
+    }
+   ]
+  },
+  {
+   "label": "12-14번 빈칸 (12~14번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 6.6,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 12,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "It would be naïve to think creative workers are playing on anything resembling a level field here, ____, the jaw-dropping sums being invested in A.I. and the extent to which tech giants have already transformed cultural production.",
+     "options": [
+      "both",
+      "while",
+      "whether",
+      "given"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ given** — “given the jaw-dropping sums being invested in A.I.(AI에 투자되는 놀라운 액수를 고려하면)”이라는 말이 된다. 공평한 경기장에서 일한다고 생각하는 것은 순진하다는 말이 이어진다.",
+     "why": [
+      "① both — “둘 다”라는 뜻으로 맞지 않는다.",
+      "② while — “~하는 동안”이라는 뜻으로 맞지 않는다.",
+      "③ whether — “~인지”라는 뜻으로 맞지 않는다.",
+      "④ given — “~을 고려하면”이라는 뜻이다. AI에 투자되는 액수를 고려하면 공평한 경기장이 아니라는 말이 된다."
+     ],
+     "trap": "AI에 투자되는 놀라운 액수를 고려하면 공평한 경기장이 아니라는 말이 와야 한다.",
+     "trans": "창작자들이 여기서 공평한 경기장에서 일하고 있다고 생각하는 것은 순진한 일이다. AI에 투자되는 놀라운 액수와 기술 대기업들이 이미 문화 생산을 얼마나 바꿔 놓았는지를 고려하면 말이다."
+    },
+    {
+     "no": 13,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The meritocratic conviction that people deserve whatever riches the market bestows on their talents makes solidarity an almost impossible project. For why do the successful owe anything to the less-advantaged members of society? The answer to this question depends on recognizing that, ____, we are not self-made and self-sufficient; finding ourselves in a society that prizes our talents is our good fortune, not our due.",
+     "options": [
+      "for all our striving",
+      "by dint of our strenuous efforts",
+      "due to our innate capability",
+      "with the stellar academic credentials"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① for all our striving** — “for all our striving, we are not self-made and self-sufficient(아무리 애써도 우리는 자수성가한 것이 아니고 자족적이지 않다)”이라는 말이 된다. 재능이 인정받는 사회에 있다는 것은 행운이라는 말과 이어진다.",
+     "why": [
+      "① for all our striving — “아무리 애써도”라는 뜻이다. 아무리 애써도 자수성가한 것이 아니라는 말이 된다.",
+      "② by dint of our strenuous efforts — “힘든 노력 덕분에”라는 뜻으로 반대이다.",
+      "③ due to our innate capability — “타고난 능력 때문에”라는 뜻으로 반대이다.",
+      "④ with the stellar academic credentials — “뛰어난 학력으로”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "아무리 애써도 우리는 자수성가한 것이 아니라는 말이 와야 한다.",
+     "trans": "사람들이 시장에서 재능에 대해 주는 부를 받을 자격이 있다는 능력주의적 믿음은 연대를 거의 불가능한 일로 만든다. 성공한 사람들이 왜 사회의 덜 유리한 사람들에게 빚을 져야 하는가? 이 질문에 대한 답은 아무리 애써도 우리는 자수성가한 것이 아니고 자족적이지 않다는 것을 깨닫는 데 달려 있다. 우리 재능을 귀하게 여기는 사회에 있다는 것은 우리의 행운이지 당연한 권리가 아니다."
+    },
+    {
+     "no": 14,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Unlike plebeians who lived in small houses and were able to keep warm, the nobleman and the king inhabited palaces of a grandeur corresponding with their social position, in order to prove that they were greater than other men. They received their guests in vast halls like roller-skating rinks; they marched in solemn processions along galleries as long and as draughty as Alpine tunnels. ____, a great man in those days had to spend a great deal of his time in performing solemn symbolical charades.",
+     "options": [
+      "Despite his being",
+      "Being what he was",
+      "To be as he was",
+      "Were he what he was"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Being what he was** — “Being what he was, a great man in those days had to spend a great deal of his time in performing solemn symbolical charades(그런 사람이었기에, 당시 위대한 사람은 엄숙한 상징적 연극을 하는 데 많은 시간을 보내야 했다)”이라는 말이 된다.",
+     "why": [
+      "① Despite his being — “그럼에도 불구하고”라는 뜻으로 맞지 않는다.",
+      "② Being what he was — “그런 사람이었기에”라는 뜻이다. 위대한 사람은 엄숙한 연극을 해야 했다는 말이 된다.",
+      "③ To be as he was — “그가 그랬던 것처럼 되기 위해”라는 뜻으로 맞지 않는다.",
+      "④ Were he what he was — “그가 그랬던 사람이었다면”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "그런 사람이었기에 위대한 사람은 엄숙한 연극을 해야 했다는 말이 와야 한다.",
+     "trans": "작은 집에 살며 따뜻하게 지낼 수 있었던 평민과 달리, 귀족과 왕은 사회적 지위에 걸맞은 웅장한 궁전에 살았다. 다른 사람들보다 위대하다는 것을 보여 주기 위해서였다. 그들은 롤러스케이트장 같은 거대한 홀에서 손님을 맞았다. 알프스 터널만큼 길고 바람이 드는 갤러리를 따라 엄숙한 행렬로 걸었다. 그런 사람이었기에, 당시 위대한 사람은 엄숙한 상징적 연극을 하는 데 많은 시간을 보내야 했다."
+    }
+   ]
+  },
+  {
+   "label": "15-22번 빈칸 (15~22번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 19.9,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 15,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "In his study of Fredrick Douglass' career as a major figure in the movement to abolish slavery and as a spokesman for Black Rights, Waldo Martin has provoked controversy by contending that Douglass also deserves a prominent place in the intellectual history of the United States because he exemplified so many strands of nineteenth-century thought: romanticism, idealism, liberal humanism, and a belief in progress. But this very argument provides ____ for those who claim that most of Douglass' ideas, being so representative of their times, are now obsolete.",
+     "options": [
+      "impediment",
+      "aphorism",
+      "ammunition",
+      "dogma"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ ammunition** — “this very argument provides ammunition for those who claim that most of Douglass’ ideas are now obsolete(이 주장 자체가 더글러스의 생각이 이제 시대에 뒤떨어졌다고 주장하는 사람들에게 탄약을 제공한다)”이라는 말이 된다. 더글러스의 생각이 시대를 잘 보여 준다는 말은, 이제 낡았다고 주장하는 사람들의 근거가 된다.",
+     "why": [
+      "① impediment — “방해물”이라는 뜻으로 맞지 않는다.",
+      "② aphorism — “격언”이라는 뜻으로 맞지 않는다.",
+      "③ ammunition — “탄약”이라는 뜻이다. 주장하는 사람들에게 근거를 준다는 말이 된다.",
+      "④ dogma — “독단”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "더글러스의 생각이 시대를 잘 보여 준다는 말은, 이제 낡았다고 주장하는 사람들에게 근거가 된다는 말이 와야 한다.",
+     "trans": "노예제 폐지 운동의 주요 인물이자 흑인 권리의 대변인으로서 프레드릭 더글러스의 생애를 연구한 월도 마틴은, 더글러스가 19세기 사상의 많은 갈래, 낭만주의와 이상주의, 자유주의적 인본주의, 진보에 대한 믿음을 잘 보여 주었기 때문에 미국 지성사에서도 중요한 자리를 차지할 자격이 있다고 주장해 논란을 불러일으켰다. 하지만 바로 이 주장은 더글러스의 생각 대부분이 시대를 너무 잘 보여 주기 때문에 이제는 시대에 뒤떨어졌다고 주장하는 사람들에게 탄약을 제공한다."
+    },
+    {
+     "no": 16,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "Despite the commercial and cultural giant it would become, MTV’s launch was ____. It was set up with a view to capitalising on the burgeoning market in cable TV, but parent company Warner Amex was sceptical. The initial broadcasts were to the New Jersey area only, and founding executives recall an uphill battle for approval and resources.",
+     "options": [
+      "ostentatious",
+      "inauspicious",
+      "fortuitous",
+      "lucrative"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② inauspicious** — “MTV’s launch was inauspicious(MTV의 출발은 불길했다)”이라는 말이 된다. 모회사가 회의적이었고, 처음 방송은 뉴저지 지역만, 승인과 자원을 얻기 위해 힘든 싸움을 했다는 말과 이어진다.",
+     "why": [
+      "① ostentatious — “과시하는”이라는 뜻으로 맞지 않는다.",
+      "② inauspicious — “불길한”이라는 뜻이다. 출발이 불길했다는 말이 된다.",
+      "③ fortuitous — “우연한”이라는 뜻으로 맞지 않는다.",
+      "④ lucrative — “수익이 많은”이라는 뜻으로 반대이다."
+     ],
+     "trap": "MTV의 출발이 불길했다는 말이 와야 한다.",
+     "trans": "나중에 상업적·문화적으로 거인이 될 것이었음에도, MTV의 출발은 불길했다. 급성장하는 케이블 TV 시장을 이용하기 위해 세워졌지만, 모회사 워너 아멕스는 회의적이었다. 처음 방송은 뉴저지 지역만 대상으로 했고, 창업 임원들은 승인과 자원을 얻기 위한 힘든 싸움을 떠올린다."
+    },
+    {
+     "no": 17,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "In the nineteenth century the wide application of advanced mechanical printing techniques made it possible for newspaper owners to print newspapers cheaply and in mass quantities, but unlike many other mechanized industries where machines ____ workers, the new printing machines required trained compositors to run them, thereby increasing the demand for skilled printing labor.",
+     "options": [
+      "isolated",
+      "reversed",
+      "stanched",
+      "marginalized"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ marginalized** — “where machines marginalized workers(기계가 노동자를 밀어낸 산업)”이라는 말이 된다. 다른 산업에서는 기계가 노동자를 밀어냈지만, 새 인쇄기는 숙련된 식자공이 필요했다는 말이 된다.",
+     "why": [
+      "① isolated — “고립시켰다”는 뜻으로 맞지 않는다.",
+      "② reversed — “뒤집었다”는 뜻으로 맞지 않는다.",
+      "③ stanched — “막았다”는 뜻으로 맞지 않는다.",
+      "④ marginalized — “밀어냈다”는 뜻이다. 기계가 노동자를 밀어낸 산업과 달리, 새 인쇄기는 숙련공이 필요했다는 말이 된다."
+     ],
+     "trap": "다른 산업에서는 기계가 노동자를 밀어냈지만, 새 인쇄기는 숙련공이 필요했다는 말이 와야 한다.",
+     "trans": "19세기에 발달된 기계 인쇄 기술이 널리 쓰이면서 신문사 주인들은 신문을 싸고 대량으로 찍을 수 있게 되었다. 하지만 기계가 노동자를 밀어낸 다른 많은 기계화 산업과 달리, 새 인쇄기는 이를 운용할 훈련된 식자공이 필요했고, 그 때문에 숙련 인쇄 노동에 대한 수요가 늘어났다."
+    },
+    {
+     "no": 18,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The book is dead, I keep hearing as I sit writing yet another in a room lined with them. Technology has killed it. The libraries of the world are doomed to become museums, storage facilities for a form as antediluvian as cave paintings. Americans, however, tend to bring an either or mentality to most things, from politics to prose. The invention of television led to predictions about the ____ of radio. The making of movies was to be the death knell of live theater; recorded music, the end of concerts. All these forms still exist─sometimes overshadowed by their siblings, but not smothered by them.",
+     "options": [
+      "demise",
+      "stasis",
+      "resurrection",
+      "metamorphosis"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① demise** — “predictions about the demise of radio(라디오의 종말에 대한 예측)”이라는 말이 된다. 책이 죽었다는 말, 텔레비전의 등장이 라디오의 끝을 예고했다는 말과 이어진다.",
+     "why": [
+      "① demise — “종말”이라는 뜻이다. 텔레비전의 등장이 라디오의 종말을 예고했다는 말이 된다.",
+      "② stasis — “정체”라는 뜻으로 맞지 않는다.",
+      "③ resurrection — “부활”이라는 뜻으로 반대이다.",
+      "④ metamorphosis — “변형”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "텔레비전의 등장이 라디오의 종말을 예고했다는 말이 와야 한다.",
+     "trans": "“책은 죽었다”는 말을 나는 책으로 둘러싸인 방에 앉아 또 한 권을 쓰면서 계속 듣는다. 기술이 책을 죽였다. 세계의 도서관들은 동굴 벽화만큼이나 낡은 형태를 보관하는 박물관이 될 운명이다. 하지만 미국인들은 정치에서 산문에 이르기까지 대부분의 것에 이분법적인 사고를 가져오는 경향이 있다. 텔레비전의 발명은 라디오의 종말에 대한 예측을 낳았다. 영화의 등장은 생생한 연극의 종말이 될 것이었고, 녹음 음악은 콘서트의 끝이 될 것이었다. 이런 형태들은 모두 아직 존재한다. 때로는 형제들에게 가려지기도 하지만, 질식하지는 않았다."
+    },
+    {
+     "no": 19,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The real test is when we Asian Americans have the luxury of making mediocre movies. And after having made mediocre movies, we would be rewarded with the opportunity to make even more mediocre movies, just as Hollywood continues to make enormous numbers of mediocre movies about white people, and specifically white men. That is one measure of ____─the right to be mediocre and rewarded for it, rather than the demand to be exceptional just to be seen.",
+     "options": [
+      "artistic constraint",
+      "poetic justice",
+      "equality",
+      "independence"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ equality** — “That is one measure of equality(그것이 평등의 한 척도이다)”이라는 말이 된다. 평범한 영화를 만들고도 보상을 받는 권리, 보이기 위해 뛰어나야 한다는 요구가 아니라, 평등을 말하는 것이다.",
+     "why": [
+      "① artistic constraint — “예술적 제약”이라는 뜻으로 맞지 않는다.",
+      "② poetic justice — “권선징악”이라는 뜻으로 맞지 않는다.",
+      "③ equality — “평등”이라는 뜻이다. 평범해도 보상을 받는 것이 평등의 척도라는 말이 된다.",
+      "④ independence — “독립”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "평범한 영화를 만들고도 보상을 받는 것이 평등의 척도라는 말이 와야 한다.",
+     "trans": "진짜 시험은 우리 아시아계 미국인들이 평범한 영화를 만들 여유를 갖게 될 때이다. 평범한 영화를 만든 뒤에는 더 많은 평범한 영화를 만들 기회를 보상으로 받게 될 것이다. 할리우드가 백인, 특히 백인 남성에 대해 엄청나게 많은 평범한 영화를 계속 만드는 것처럼 말이다. 그것이 평등의 한 척도이다. 보이기 위해 뛰어나야 한다는 요구가 아니라, 평범해도 보상을 받을 권리 말이다."
+    },
+    {
+     "no": 20,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "It can seem inevitable that A.I. will rewrite the future of the arts─a natural consequence of the tools’ technical and economic momentum. But the impacts of technological change are always shaped by ____. If we believe and behave as though A.I. dominance is a forgone conclusion, we risk making it so. Instead, we should support the creative workers who are fighting for a different outcome.",
+     "options": [
+      "industrial revolution",
+      "human action",
+      "financial demand",
+      "societal necessity"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② human action** — “the impacts of technological change are always shaped by human action(기술 변화의 영향은 언제나 인간의 행동에 의해 형성된다)”이라는 말이 된다. AI의 지배를 기정사실로 여기고 행동하면 그렇게 될 위험이 있다는 말과 이어진다.",
+     "why": [
+      "① industrial revolution — “산업 혁명”이라는 뜻으로 맞지 않는다.",
+      "② human action — “인간의 행동”이라는 뜻이다. 기술 변화의 영향은 인간의 행동에 의해 형성된다는 말이 된다.",
+      "③ financial demand — “재정적 수요”라는 뜻으로 맞지 않는다.",
+      "④ societal necessity — “사회적 필요”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "기술 변화의 영향은 인간의 행동에 의해 형성된다는 말이 와야 한다.",
+     "trans": "AI가 예술의 미래를 다시 쓸 것이라는 것은 피할 수 없어 보일 수 있다. 도구의 기술적·경제적 추진력의 자연스러운 결과이다. 하지만 기술 변화의 영향은 언제나 인간의 행동에 의해 형성된다. AI의 지배를 기정사실로 여기고 그렇게 행동하면, 그렇게 될 위험이 있다. 대신 우리는 다른 결과를 위해 싸우는 창작자들을 지지해야 한다."
+    },
+    {
+     "no": 21,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The bulk of World Cup tickets will have to be purchased by American-based fans in the midst of a(n) ____. When push comes to shove, how many will be forced to concede that spending thousands of dollars on just 90 minutes of soccer pales in comparison to the responsibility of providing health care for the family or putting means on the table?",
+     "options": [
+      "security clearance",
+      "affordability crisis",
+      "economic prosperity",
+      "political upheaval"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② affordability crisis** — “in the midst of an affordability crisis(물가 위기 한가운데서)”이라는 말이 된다. 축구에 수천 달러를 쓰는 것이 가족의 의료비나 식탁에 음식을 올리는 책임에 비하면 작다는 말과 이어진다.",
+     "why": [
+      "① security clearance — “보안 심사”라는 뜻으로 맞지 않는다.",
+      "② affordability crisis — “물가 위기”라는 뜻이다. 물가 위기 한가운데서 월드컵 표를 사야 한다는 말이 된다.",
+      "③ economic prosperity — “경제적 번영”이라는 뜻으로 반대이다.",
+      "④ political upheaval — “정치적 격변”이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "물가 위기 한가운데서 월드컵 표를 사야 한다는 말이 와야 한다.",
+     "trans": "월드컵 표의 대부분은 물가 위기 한가운데서 미국에 사는 팬들이 사야 할 것이다. 막상 닥치면, 90분 축구에 수천 달러를 쓰는 것이 가족의 의료비를 마련하거나 식탁에 음식을 올리는 책임에 비하면 작다는 것을 인정해야 하는 사람이 몇이나 될까?"
+    },
+    {
+     "no": 22,
+     "points": 3.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+     "passage": "The fact that the word “rage bait” exists and has seen such a dramatic surge in usage means we’re increasingly aware of the ____ we can be drawn into online. Before, the internet was focused on grabbing our attention by sparking curiosity in exchange for clicks, but now we’ve seen a dramatic shift to it hijacking and influencing our emotions, and how we respond.",
+     "options": [
+      "media addictions",
+      "performative gestures",
+      "manipulation tactics",
+      "cautionary tales"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ manipulation tactics** — “the manipulation tactics we can be drawn into online(온라인에서 우리가 빠져들 수 있는 조종 전술)”이라는 말이 된다. 인터넷이 우리의 감정을 빼앗고 영향을 미친다는 말과 이어진다.",
+     "why": [
+      "① media addictions — “미디어 중독”이라는 뜻으로 맞지 않는다.",
+      "② performative gestures — “과시적인 몸짓”이라는 뜻으로 맞지 않는다.",
+      "③ manipulation tactics — “조종 전술”이라는 뜻이다. 온라인에서 우리가 빠져드는 조종 전술이라는 말이 된다.",
+      "④ cautionary tales — “교훈적인 이야기”라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "온라인에서 우리가 빠져드는 조종 전술이라는 말이 와야 한다.",
+     "trans": "“분노 유도”라는 단어가 존재하고 사용량이 급격히 늘었다는 사실은 우리가 온라인에서 빠져들 수 있는 조종 전술을 점점 더 잘 알고 있다는 뜻이다. 예전에는 인터넷이 클릭을 대가로 호기심을 자극해 우리의 주의를 끄는 데 초점이 맞춰져 있었지만, 이제는 인터넷이 우리의 감정을 빼앗고 영향을 미치며 우리가 어떻게 반응하는지를 바꾸는 쪽으로 극적으로 바뀌었다."
+    }
+   ]
+  },
+  {
+   "label": "23-40번 독해 (23~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 57.6,
+   "instr": "다음 글을 읽고 질문에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (A) and (B)?",
+     "passage": "Back in 2000, this rural school bustled with sixty students; today, only five remain. In the past, the school had offered volleyball, badminton, and soccer as after-school programs, but such extravagances required a critical mass. I wandered the school, which felt like a museum of childhood (A)____: an unlit but well-stocked gymnasium, a darkened cafeteria outfitted with a little proscenium stage, enormous forsaken playgrounds, ballfields gone wild. The only apparent (B)____ to the demographic reality was a robotic apparatus for playing Ping-Pong by yourself.",
+     "options": [
+      "mutations — remedy",
+      "artifacts — concession",
+      "vestiges — resistance",
+      "souvenirs — indifference"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② artifacts — concession** — (A) artifacts는 '유물'이라는 뜻이다. 학교가 어린 시절의 유물 박물관처럼 느껴졌다는 말이 된다. (B) concession은 '인정, 양보'라는 뜻이다. 인구 현실에 대한 유일한 인정이 혼자 탁구를 치는 로봇 장치였다는 말이 된다.",
+     "why": [
+      "① mutations — remedy — '돌연변이'와 '치료'라는 뜻으로 맞지 않는다.",
+      "② artifacts — concession — '유물'과 '인정'이라는 뜻이다. 어린 시절의 유물 박물관, 인구 현실에 대한 유일한 인정이라는 말이 둘 다 맞는다.",
+      "③ vestiges — resistance — '흔적'과 '저항'이라는 뜻으로 맞지 않는다.",
+      "④ souvenirs — indifference — '기념품'과 '무관심'이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "학교가 어린 시절의 유물 박물관처럼 느껴졌고, 인구 현실에 대한 유일한 인정이 혼자 탁구를 치는 로봇이었다는 말이 와야 한다.",
+     "trans": "2000년에 이 시골 학교는 60명의 학생들로 북적였다. 오늘날에는 다섯 명만 남아 있다. 과거에 학교는 방과 후 프로그램으로 배구와 배드민턴, 축구를 제공했지만, 그런 사치는 어느 정도 인원이 필요했다. 나는 학교를 돌아다녔는데, 어린 시절의 유물 박물관처럼 느껴졌다. 불이 꺼졌지만 잘 갖춰진 체육관, 작은 프로시니엄 무대가 있는 어두운 식당, 버려진 거대한 운동장, 야생으로 돌아간 야구장. 인구 현실에 대한 유일한 인정은 혼자 탁구를 치는 로봇 장치였다."
+    },
+    {
+     "no": 24,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "The public schools in Britain were vital to the establishment of a particular set of values in the dominant professional middle classes. These values were reflected in the novel Tom Brown’s Schooldays by Thomas Hughes, written in tribute to his own happy time at Rugby School. Its emphasis is on the making of gentlemen to enter one of the professions: law, medicine, the Church, the Civil Service or the colonial service. The concept of ‘service’, even if it only involved entering a profitable profession, was central to the public school ethos. A career in commerce was not to be considered. As a result of such values, the public school system was traditional in its view of learning and deeply resistant to science and technology. Most public schools were located in the ‘timeless’ countryside, away from the vulgarity of industrial cities.",
+     "options": [
+      "Public schools were deliberately designed to prevent students from entering industrial professions.",
+      "The decline of science education in Britain can be mainly attributed to public schools.",
+      "The public school ethos helped sustain a professional elite opposed to commercial priorities.",
+      "Most middle-class families opposed industrialization on moral grounds."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ The public school ethos helped sustain a professional elite opposed to commercial priorities.** — '공립학교의 정신이 상업적 우선순위에 반대하는 전문직 엘리트를 유지하는 데 도움이 되었다'는 뜻이다. 지문에는 상업 분야의 직업은 고려 대상이 아니었고, 공립학교는 과학과 기술에 깊이 저항했다고 쓰여 있다.",
+     "why": [
+      "① Public schools were deliberately designed to prevent students from entering industrial professions. — '공립학교는 학생들이 산업 직종에 들어가는 것을 막기 위해 의도적으로 설계되었다'는 뜻으로, 지문에는 그런 말이 없다.",
+      "② The decline of science education in Britain can be mainly attributed to public schools. — '영국 과학 교육의 쇠퇴는 주로 공립학교 탓이다'는 뜻으로, 지문에는 쇠퇴에 대한 말이 없다.",
+      "③ The public school ethos helped sustain a professional elite opposed to commercial priorities. — '공립학교의 정신이 상업적 우선순위에 반대하는 전문직 엘리트를 유지하는 데 도움이 되었다'는 뜻이다. 상업 분야의 직업은 고려 대상이 아니었다는 말과 맞는다.",
+      "④ Most middle-class families opposed industrialization on moral grounds. — '대부분의 중산층 가정은 도덕적 이유로 산업화를 반대했다'는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "공립학교는 상업 분야의 직업을 고려하지 않았고 과학과 기술에 저항했다는 말이 지문에 있다.",
+     "trans": "영국의 공립학교는 지배적인 전문직 중산층의 특정 가치관을 세우는 데 매우 중요했다. 이런 가치관은 토머스 휴즈의 소설 『톰 브라운의 학창 시절』에 반영되어 있는데, 이는 휴즈가 럭비 학교에서 보낸 행복한 시절에 대한 헌사이다. 그 소설의 초점은 법과 의학, 교회, 공무원, 식민지 공무 같은 전문직에 들어갈 신사를 만드는 데 있다. ‘봉사’라는 개념은, 비록 그것이 수익이 나는 직업에 들어가는 것에 불과했더라도, 공립학교 정신의 중심이었다. 상업 분야의 직업은 고려 대상이 아니었다. 이런 가치관의 결과로 공립학교 시스템은 학습에 대한 관점이 전통적이었고 과학과 기술에 깊이 저항했다. 대부분의 공립학교는 산업 도시의 천박함에서 벗어난 ‘시간이 멈춘’ 시골에 있었다."
+    },
+    {
+     "no": 25,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the most appropriate title of the passage?",
+     "passage": "As a science, oceanography is still in its infancy. “More is known about the dark side of the moon than is known about the depths of the oceans,” writes the sea explorer David Helvarg. Yet large numbers of people know the sea in other ways, through the arts and literature. From the beginning of the nineteenth century, fiction has been imagining undersea worlds that explorers were unable to reach. Rachel Carson, who did as much as anyone to open up the marine sciences, was inspired by the arts and literature. She wrote in 1951 that humans were destined to return to the sea from which they had emerged eons earlier, but this time they would do so “mentally and imaginatively.” This cultural turn to the sea began in the late eighteenth and early nineteenth centuries, and by now there is a vast trove of writing, painting, and music that awaits examination.",
+     "options": [
+      "The Sea in Science and Arts",
+      "Why Oceanography Remains a Young Science",
+      "The Hidden Depths of the Ocean",
+      "Rachel Carson’s Vision of the Sea"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① The Sea in Science and Arts** — '과학과 예술 속의 바다'라는 뜻이다. 지문은 해양학이 아직 초기 단계라는 말로 시작해, 사람들이 예술과 문학을 통해 바다를 안다는 말로 이어진다.",
+     "why": [
+      "① The Sea in Science and Arts — '과학과 예술 속의 바다'라는 뜻이다. 해양학과 예술·문학을 통해 바다를 아는 내용을 다룬다는 말과 맞는다.",
+      "② Why Oceanography Remains a Young Science — '해양학이 왜 아직 어린 과학으로 남아 있는가'라는 뜻으로, 지문은 그 이유를 말하지 않는다.",
+      "③ The Hidden Depths of the Ocean — '바다의 숨겨진 깊이'라는 뜻으로, 지문은 바다의 깊이를 말하지 않는다.",
+      "④ Rachel Carson’s Vision of the Sea — '레이첼 카슨의 바다에 대한 비전'이라는 뜻으로, 카슨은 지문의 일부만 차지한다."
+     ],
+     "trap": "지문은 해양학이라는 과학과 예술·문학을 통해 바다를 아는 내용을 다룬다.",
+     "trans": "과학으로서 해양학은 아직 초기 단계이다. “달의 뒷면보다 바다의 깊이에 대해 알려진 것이 더 적다”고 해양 탐험가 데이비드 헬바그는 쓴다. 하지만 많은 사람들이 예술과 문학을 통해 다른 방식으로 바다를 안다. 19세기 초부터 소설은 탐험가들이 도달할 수 없었던 해저 세계를 상상해 왔다. 해양 과학을 여는 데 누구 못지않게 이바지한 레이첼 카슨은 예술과 문학에서 영감을 받았다. 그녀는 1951년에 인간이 아주 오래 전에 나왔던 바다로 돌아갈 운명이라고 썼다. 하지만 이번에는 “정신적으로, 상상 속에서” 돌아갈 것이라고 했다. 바다로의 이런 문화적 전환은 18세기 후반과 19세기 초에 시작되었고, 이제는 검토를 기다리는 방대한 글과 그림, 음악이 있다."
+    },
+    {
+     "no": 26,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (A) and (B)?",
+     "passage": "Speaking to publishing insiders and readers, one word that cropped up repeatedly was escapism. The world is exhausting, so readers are seeking (A)____ rather than reality. Some are disillusioned; the voracious reading of the past decade didn’t transform the world as many hoped. “I think there is definitely a sense of fatigue,” says Holly Harley, editorial director at publisher Head of Zeus. “The news is terrible. People feel (B)____. That escapism is why we’re seeing such a rise in romantasy.”",
+     "options": [
+      "refuge — overloaded",
+      "confrontation — strained",
+      "fantasy — intrigued",
+      "ethics — bored"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① refuge — overloaded** — (A) refuge는 '피난처'라는 뜻이다. 독자들이 현실이 아니라 피난처를 찾는다는 말이 된다. (B) overloaded는 '지친, 과부하된'이라는 뜻이다. 뉴스가 끔찍해서 사람들이 지쳤다는 말이 된다.",
+     "why": [
+      "① refuge — overloaded — '피난처'와 '지친'이라는 뜻이다. 현실이 아니라 피난처를 찾고, 뉴스가 끔찍해서 지쳤다는 말이 둘 다 맞는다.",
+      "② confrontation — strained — '대면'과 '긴장된'이라는 뜻으로 맞지 않는다.",
+      "③ fantasy — intrigued — '환상'과 '흥미를 느낀'이라는 뜻으로 맞지 않는다.",
+      "④ ethics — bored — '윤리'와 '지루한'이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "독자들이 현실이 아니라 피난처를 찾고, 뉴스가 끔찍해서 지쳤다는 말이 와야 한다.",
+     "trans": "출판계 내부자들과 독자들에게 물었을 때, 반복해서 나온 한 단어는 현실 도피였다. 세상은 지치는 곳이라 독자들은 현실이 아니라 피난처를 찾고 있다. 어떤 이들은 실망했다. 지난 10년의 탐독이 많은 사람이 바랐던 대로 세상을 바꾸지 못했다. “피로감이 분명히 있다”고 출판사 헤드 오브 제우스의 편집장 홀리 할리는 말한다. “뉴스가 끔찍하다. 사람들은 지쳤다. 그런 현실 도피 때문에 로맨타지가 이렇게 늘어나는 것이다.”"
+    },
+    {
+     "no": 27,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined (A)?",
+     "passage": "For Anthony Hopkins devotees, that percussive tone is precisely what marks him out─the hard, (A)[u]peremptory[/u] music of his speech. You hear it all over the place. In “Silence of the Lambs” (1991), when Starling is on the trail of a killer and desperate for guidance, Lecter, played by Hopkins, inquires simply, “What does he do, this man you seek?” He and Starling are conversing one to one, through the bars of a cage, but his diction is as crisp as a breadstick.",
+     "options": [
+      "desultory",
+      "deferential",
+      "inquisitive",
+      "imperious"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ imperious** — peremptory는 '단호한, 거만한'이라는 뜻이다. imperious도 '거만한, 단호한'이라는 뜻이다.",
+     "why": [
+      "① desultory — '산만한'이라는 뜻이다.",
+      "② deferential — '공손한'이라는 뜻으로 반대이다.",
+      "③ inquisitive — '호기심 많은'이라는 뜻이다.",
+      "④ imperious — '거만한, 단호한'이라는 뜻이다. peremptory와 뜻이 같다."
+     ],
+     "trap": "peremptory는 '단호한, 거만한'이라는 뜻이다. 홉킨스의 말투가 단호하다는 말이 와야 한다.",
+     "trans": "앤서니 홉킨스 팬들에게 그 타악기 같은 어조는 바로 그를 돋보이게 하는 것이다. 그의 말투에서 나는 단단하고 단호한 음악이다. 어디에서나 들을 수 있다. 『양들의 침묵』(1991)에서 스탈링이 살인자를 쫓으며 간절히 조언을 구할 때, 홉킨스가 연기한 렉터는 간단히 묻는다. “당신이 찾는 이 남자는 무슨 일을 하나요?” 그와 스탈링은 우리 철창을 사이에 두고 일대일로 대화하지만, 그의 발음은 빵 막대기처럼 또렷하다."
+    },
+    {
+     "no": 28,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best summarizes the main point of the passage?",
+     "passage": "For Anthony Hopkins devotees, that percussive tone is precisely what marks him out─the hard, (A)[u]peremptory[/u] music of his speech. You hear it all over the place. In “Silence of the Lambs” (1991), when Starling is on the trail of a killer and desperate for guidance, Lecter, played by Hopkins, inquires simply, “What does he do, this man you seek?” He and Starling are conversing one to one, through the bars of a cage, but his diction is as crisp as a breadstick.",
+     "options": [
+      "Hopkins’ acting is defined by his forceful and precise articulation.",
+      "Hopkins typically plays aristocratic figures who disdain the lower class.",
+      "Screen acting requires a subtle reduction in vocal projection.",
+      "Hopkins’ success relies on improvising dialogue rather than the script."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① Hopkins’ acting is defined by his forceful and precise articulation.** — '홉킨스의 연기는 강하고 정확한 발음으로 정의된다'는 뜻이다. 지문은 홉킨스의 타악기 같은 어조와 빵 막대기처럼 또렷한 발음을 말한다.",
+     "why": [
+      "① Hopkins’ acting is defined by his forceful and precise articulation. — '홉킨스의 연기는 강하고 정확한 발음으로 정의된다'는 뜻이다. 타악기 같은 어조와 또렷한 발음이라는 말과 맞는다.",
+      "② Hopkins typically plays aristocratic figures who disdain the lower class. — '홉킨스는 보통 하층 계급을 멸시하는 귀족 인물을 연기한다'는 뜻으로, 지문에는 그런 말이 없다.",
+      "③ Screen acting requires a subtle reduction in vocal projection. — '영화 연기는 목소리를 살짝 줄여야 한다'는 뜻으로, 지문에는 그런 말이 없다.",
+      "④ Hopkins’ success relies on improvising dialogue rather than the script. — '홉킨스의 성공은 대본이 아니라 즉흥 대사에 달려 있다'는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "지문은 홉킨스의 타악기 같은 어조와 또렷한 발음을 말한다.",
+     "trans": "앤서니 홉킨스 팬들에게 그 타악기 같은 어조는 바로 그를 돋보이게 하는 것이다. 그의 말투에서 나는 단단하고 단호한 음악이다. 어디에서나 들을 수 있다. 『양들의 침묵』(1991)에서 스탈링이 살인자를 쫓으며 간절히 조언을 구할 때, 홉킨스가 연기한 렉터는 간단히 묻는다. “당신이 찾는 이 남자는 무슨 일을 하나요?” 그와 스탈링은 우리 철창을 사이에 두고 일대일로 대화하지만, 그의 발음은 빵 막대기처럼 또렷하다."
+    },
+    {
+     "no": 29,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined (A)?",
+     "passage": "Social Networking Site (SNS) addiction is a subcategory of the technology spectrum of addictions and is defined as a user’s maladaptive psychological state of dependency on the use of an SNS. SNS addiction is manifested through an obsessive pattern of seeking and using this SNS such that these acts (A)[u]infringe[/u] normal functioning and produce a range of typical behavioral addiction symptoms, including withdrawal, relapse, and mood modification.",
+     "options": [
+      "conjecture",
+      "facilitate",
+      "compromise",
+      "presume"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ compromise** — infringe는 '침해하다, 방해하다'라는 뜻이다. compromise도 '해치다'라는 뜻이다. 중독 행위가 정상적인 기능을 해친다는 말이 된다.",
+     "why": [
+      "① conjecture — '추측하다'라는 뜻이다.",
+      "② facilitate — '쉽게 하다'라는 뜻으로 반대이다.",
+      "③ compromise — '해치다'라는 뜻이다. infringe와 뜻이 같다.",
+      "④ presume — '추정하다'라는 뜻이다."
+     ],
+     "trap": "infringe는 '침해하다'라는 뜻이다. 중독 행위가 정상적인 기능을 해친다는 말이 와야 한다.",
+     "trans": "소셜 네트워킹 사이트(SNS) 중독은 기술 중독 범주의 하위 범주이며, SNS 사용에 대한 사용자의 부적응적인 심리적 의존 상태로 정의된다. SNS 중독은 SNS를 찾고 사용하는 강박적인 패턴으로 나타나며, 그런 행위가 정상적인 기능을 침해하고 금단과 재발, 기분 변화 같은 전형적인 행동 중독 증상을 일으킨다."
+    },
+    {
+     "no": 30,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, what is the primary criterion that distinguishes SNS addiction from normal SNS use?",
+     "passage": "Social Networking Site (SNS) addiction is a subcategory of the technology spectrum of addictions and is defined as a user’s maladaptive psychological state of dependency on the use of an SNS. SNS addiction is manifested through an obsessive pattern of seeking and using this SNS such that these acts (A)[u]infringe[/u] normal functioning and produce a range of typical behavioral addiction symptoms, including withdrawal, relapse, and mood modification.",
+     "options": [
+      "The user's ability to generate income through the SNS platform",
+      "The detrimental intrusion of obsessive usage into the user's daily life",
+      "The exclusivity of the addiction to a single specific SNS",
+      "Digital interactions as a coping mechanism"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② The detrimental intrusion of obsessive usage into the user's daily life** — '강박적인 사용이 사용자의 일상생활에 해롭게 침투하는 것'이라는 뜻이다. 지문에는 중독 행위가 정상적인 기능을 침해하고 금단과 재발, 기분 변화 같은 증상을 일으킨다고 쓰여 있다.",
+     "why": [
+      "① The user's ability to generate income through the SNS platform — 'SNS 플랫폼을 통해 수익을 내는 사용자의 능력'이라는 뜻으로, 지문에는 그런 말이 없다.",
+      "② The detrimental intrusion of obsessive usage into the user’s daily life — '강박적인 사용이 사용자의 일상생활에 해롭게 침투하는 것'이라는 뜻이다. 정상적인 기능을 침해한다는 말과 맞는다.",
+      "③ The exclusivity of the addiction to a single specific SNS — '특정 SNS 하나에만 중독되는 것'이라는 뜻으로, 지문에는 그런 말이 없다.",
+      "④ Digital interactions as a coping mechanism — '대처 수단으로서의 디지털 상호작용'이라는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "지문에는 중독 행위가 정상적인 기능을 침해하고 중독 증상을 일으킨다고 쓰여 있다.",
+     "trans": "소셜 네트워킹 사이트(SNS) 중독은 기술 중독 범주의 하위 범주이며, SNS 사용에 대한 사용자의 부적응적인 심리적 의존 상태로 정의된다. SNS 중독은 SNS를 찾고 사용하는 강박적인 패턴으로 나타나며, 그런 행위가 정상적인 기능을 침해하고 금단과 재발, 기분 변화 같은 전형적인 행동 중독 증상을 일으킨다."
+    },
+    {
+     "no": 31,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "A new study of a colony of meerkats provides insights into the effects of dominance on a male meerkat’s level of testosterone. The study showed that the (A)[u]dominant[/u] male of the meerkat colony had blood levels of testosterone that were, on average, about double those of the colony’s non-dominant males. Alpha, or dominant, male dogs also have higher levels of testosterone than non-dominant males. The study also found that the male offspring of dominant male meerkats were born with higher testosterone levels than male offspring of non-dominant males.",
+     "options": [
+      "High testosterone levels are the sole cause of a male meerkat becoming dominant",
+      "A male meerkat’s dominance may have a biological link to his father’s status in the colony.",
+      "Dominant male dogs are genetically unrelated to dominant male meerkats.",
+      "Non-dominant male meerkats cannot produce offspring due to low testosterone."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② A male meerkat’s dominance may have a biological link to his father’s status in the colony.** — '수컷 미어캣의 지배력은 아버지의 서열과 생물학적으로 연결될 수 있다'는 뜻이다. 지문에는 지배적인 수컷 미어캣의 수컷 새끼가 지배적이지 않은 수컷의 새끼보다 더 높은 테스토스테론 수치로 태어났다고 쓰여 있다.",
+     "why": [
+      "① High testosterone levels are the sole cause of a male meerkat becoming dominant — '높은 테스토스테론 수치가 수컷 미어캣이 지배적이 되는 유일한 원인이다'는 뜻으로, 지문에는 유일한 원인이라는 말이 없다.",
+      "② A male meerkat’s dominance may have a biological link to his father’s status in the colony. — '수컷 미어캣의 지배력은 아버지의 서열과 생물학적으로 연결될 수 있다'는 뜻이다. 지배적인 수컷의 새끼가 더 높은 테스토스테론 수치로 태어났다는 말과 맞는다.",
+      "③ Dominant male dogs are genetically unrelated to dominant male meerkats. — '지배적인 수컷 개는 지배적인 수컷 미어캣과 유전적으로 관련이 없다'는 뜻으로, 지문에는 그런 말이 없다.",
+      "④ Non-dominant male meerkats cannot produce offspring due to low testosterone. — '지배적이지 않은 수컷 미어캣은 낮은 테스토스테론 때문에 새끼를 낳을 수 없다'는 뜻으로, 지문에는 그런 말이 없다."
+     ],
+     "trap": "지배적인 수컷 미어캣의 새끼가 더 높은 테스토스테론 수치로 태어났다는 말이 지문에 있다.",
+     "trans": "미어캣 무리에 대한 새로운 연구는 지배력이 수컷 미어캣의 테스토스테론 수치에 미치는 영향에 대한 통찰을 제공한다. 그 연구는 미어캣 무리의 지배적인 수컷이 지배적이지 않은 수컷보다 평균 약 두 배의 혈중 테스토스테론 수치를 보였다. 알파, 즉 지배적인 수컷 개도 지배적이지 않은 수컷보다 테스토스테론 수치가 더 높다. 그 연구는 또 지배적인 수컷 미어캣의 수컷 새끼가 지배적이지 않은 수컷의 수컷 새끼보다 더 높은 테스토스테론 수치로 태어났다는 것을 알았다."
+    },
+    {
+     "no": 32,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined (A)?",
+     "passage": "A new study of a colony of meerkats provides insights into the effects of dominance on a male meerkat’s level of testosterone. The study showed that the (A)[u]dominant[/u] male of the meerkat colony had blood levels of testosterone that were, on average, about double those of the colony’s non-dominant males. Alpha, or dominant, male dogs also have higher levels of testosterone than non-dominant males. The study also found that the male offspring of dominant male meerkats were born with higher testosterone levels than male offspring of non-dominant males.",
+     "options": [
+      "solicitous",
+      "preeminent",
+      "stalwart",
+      "ascetic"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② preeminent** — dominant는 '지배적인, 우세한'이라는 뜻이다. preeminent도 '뛰어난, 우세한'이라는 뜻이다.",
+     "why": [
+      "① solicitous — '세심한'이라는 뜻이다.",
+      "② preeminent — '뛰어난, 우세한'이라는 뜻이다. dominant와 뜻이 같다.",
+      "③ stalwart — '굳건한'이라는 뜻이다.",
+      "④ ascetic — '금욕적인'이라는 뜻이다."
+     ],
+     "trap": "dominant는 '지배적인'이라는 뜻이다. 지배적인 수컷이 다른 수컷보다 테스토스테론이 두 배라는 말이 와야 한다.",
+     "trans": "미어캣 무리에 대한 새로운 연구는 지배력이 수컷 미어캣의 테스토스테론 수치에 미치는 영향에 대한 통찰을 제공한다. 그 연구는 미어캣 무리의 지배적인 수컷이 지배적이지 않은 수컷보다 평균 약 두 배의 혈중 테스토스테론 수치를 보였다. 알파, 즉 지배적인 수컷 개도 지배적이지 않은 수컷보다 테스토스테론 수치가 더 높다. 그 연구는 또 지배적인 수컷 미어캣의 수컷 새끼가 지배적이지 않은 수컷의 수컷 새끼보다 더 높은 테스토스테론 수치로 태어났다는 것을 알았다."
+    },
+    {
+     "no": 33,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined (A)?",
+     "passage": "Downing Street’s director of communications unveiled that the government would be reducing the briefings from two to one a day, and would sometimes replace the single briefing with a press conference. Attendance at press conferences will also be widened to include content creators and sector journalists. The chief executive of the Society of Editors said: “Regular, open and robust questioning of government is a cornerstone of democratic (A)[u]accountability[/u]. The briefing has for many years provided journalists with a vital opportunity to challenge those in power and to seek clarity on fast-moving and often complex matters of public interest. Replacing routine, journalist-led questioning with government-controlled press conferences risks limiting who can ask questions and which issues are addressed. Expanding attendance should not come (B)____ experienced political reporters being able to ask informed and challenging questions.”",
+     "options": [
+      "transparency",
+      "legitimacy",
+      "credibility",
+      "answerability"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ answerability** — accountability는 '책임'이라는 뜻이다. answerability도 '책임을 지는 것'이라는 뜻이다.",
+     "why": [
+      "① transparency — '투명성'이라는 뜻이다.",
+      "② legitimacy — '정당성'이라는 뜻이다.",
+      "③ credibility — '신뢰성'이라는 뜻이다.",
+      "④ answerability — '책임을 지는 것'이라는 뜻이다. accountability와 뜻이 같다."
+     ],
+     "trap": "accountability는 '책임'이라는 뜻이다. 정부에 대한 정기적이고 공개적인 질문이 민주적 책임의 초석이라는 말이 와야 한다.",
+     "trans": "다우닝가 홍보국장은 정부가 브리핑을 하루 두 번에서 한 번으로 줄이고, 때로는 그 한 번의 브리핑을 기자회견으로 대체할 것이라고 밝혔다. 기자회견 참석도 콘텐츠 제작자와 분야 기자를 포함하도록 넓어질 것이다. 편집자 협회 최고경영자는 말했다. “정부에 대한 정기적이고 공개적이며 강도 높은 질문은 민주적 책임의 초석이다. 브리핑은 수년 동안 기자들에게 권력자를 추궁하고 빠르게 변하고 종종 복잡한 공익 문제에 대해 명확히 할 기회를 제공해 왔다. 일상적인 기자 주도 질문을 정부가 통제하는 기자회견으로 대체하면 누가 질문할 수 있고 어떤 문제가 다뤄지는지가 제한될 위험이 있다. 참석을 넓히는 것이 경험 많은 정치 기자들이 알고 도전적인 질문을 할 수 있는 능력을 해쳐서는 안 된다.”"
+    },
+    {
+     "no": 34,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (B)?",
+     "passage": "Downing Street’s director of communications unveiled that the government would be reducing the briefings from two to one a day, and would sometimes replace the single briefing with a press conference. Attendance at press conferences will also be widened to include content creators and sector journalists. The chief executive of the Society of Editors said: “Regular, open and robust questioning of government is a cornerstone of democratic (A)[u]accountability[/u]. The briefing has for many years provided journalists with a vital opportunity to challenge those in power and to seek clarity on fast-moving and often complex matters of public interest. Replacing routine, journalist-led questioning with government-controlled press conferences risks limiting who can ask questions and which issues are addressed. Expanding attendance should not come (B)____ experienced political reporters being able to ask informed and challenging questions.”",
+     "options": [
+      "in favor of",
+      "in deference to",
+      "at the expense of",
+      "under the pretext of"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ at the expense of** — “Expanding attendance should not come at the expense of experienced political reporters being able to ask informed and challenging questions(참석을 넓히는 것이 경험 많은 정치 기자들이 알고 도전적인 질문을 할 수 있는 능력을 해쳐서는 안 된다)”이라는 말이 된다.",
+     "why": [
+      "① in favor of — '~을 지지하여'라는 뜻으로 맞지 않는다.",
+      "② in deference to — '~을 존중하여'라는 뜻으로 맞지 않는다.",
+      "③ at the expense of — '~을 해쳐서'라는 뜻이다. 참석을 넓히는 것이 경험 많은 기자들의 질문 능력을 해쳐서는 안 된다는 말이 된다.",
+      "④ under the pretext of — '~을 핑계로'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "참석을 넓히는 것이 경험 많은 정치 기자들의 질문 능력을 해쳐서는 안 된다는 말이 와야 한다.",
+     "trans": "다우닝가 홍보국장은 정부가 브리핑을 하루 두 번에서 한 번으로 줄이고, 때로는 그 한 번의 브리핑을 기자회견으로 대체할 것이라고 밝혔다. 기자회견 참석도 콘텐츠 제작자와 분야 기자를 포함하도록 넓어질 것이다. 편집자 협회 최고경영자는 말했다. “정부에 대한 정기적이고 공개적이며 강도 높은 질문은 민주적 책임의 초석이다. 브리핑은 수년 동안 기자들에게 권력자를 추궁하고 빠르게 변하고 종종 복잡한 공익 문제에 대해 명확히 할 기회를 제공해 왔다. 일상적인 기자 주도 질문을 정부가 통제하는 기자회견으로 대체하면 누가 질문할 수 있고 어떤 문제가 다뤄지는지가 제한될 위험이 있다. 참석을 넓히는 것이 경험 많은 정치 기자들이 알고 도전적인 질문을 할 수 있는 능력을 해쳐서는 안 된다.”"
+    },
+    {
+     "no": 35,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blanks (A) and (C)?",
+     "passage": "Cake baking, like painting or ceramics, is an art honed with time. That’s why my latest recipe, a persimmon cake, feels like such a celebration of (A)____. Arriving at this moist, bouncy recipe was not easy. Along the way, there were many flops that came out too boring or too bland. There was the version with soggy persimmons and soggier cake. Another started with butter creamed with sugar, the classic way, but the crumb was tough and greasy. For one test, I (B)[u]macerated[/u] the fresh fruit in maple syrup and spooned it over a yellow sponge cake, which felt like (C)____ because it wasn’t a persimmon cake, really─just a cake with persimmons.",
+     "options": [
+      "growth — cheating",
+      "talent — magic",
+      "taste — genius",
+      "fame — excuse"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① growth — cheating** — (A) growth는 '성장'이라는 뜻이다. 케이크 굽기가 시간과 함께 다듬어지는 예술이라는 말이 이어진다. (C) cheating은 '속임수'라는 뜻이다. 감 케이크가 아니라 감을 얹은 케이크에 불과했기 때문에 속임수처럼 느껴졌다는 말이 된다.",
+     "why": [
+      "① growth — cheating — '성장'과 '속임수'라는 뜻이다. 시간이 다듬은 예술의 성장, 감을 얹은 케이크는 속임수 같았다는 말이 둘 다 맞는다.",
+      "② talent — magic — '재능'과 '마법'이라는 뜻으로 맞지 않는다.",
+      "③ taste — genius — '맛'과 '천재성'이라는 뜻으로 맞지 않는다.",
+      "④ fame — excuse — '명성'과 '변명'이라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "케이크 굽기가 시간과 함께 다듬어지는 예술이라는 말과, 감 케이크가 아니라 감을 얹은 케이크에 불과했다는 말이 와야 한다.",
+     "trans": "케이크 굽기는 그림이나 도자기와 마찬가지로 시간과 함께 다듬어지는 예술이다. 그래서 나의 최신 레시피인 감 케이크는 성장의 축제처럼 느껴진다. 촉촉하고 탄력 있는 이 레시피에 도달하는 것은 쉽지 않았다. 그 과정에서 너무 지루하거나 밋밋하게 나온 실패작이 많았다. 축축한 감과 더 축축한 케이크가 된 버전도 있었다. 또 다른 버전은 고전적인 방법으로 설탕과 버터를 섞어 시작했지만, 부스러기가 질기고 기름졌다. 한 번의 실험에서는 신선한 과일을 메이플 시럽에 절여 노란 스펀지 케이크 위에 얹었는데, 그것은 속임수처럼 느껴졌다. 정말 감 케이크가 아니라 감을 얹은 케이크에 불과했기 때문이다."
+    },
+    {
+     "no": 36,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined (B)?",
+     "passage": "Cake baking, like painting or ceramics, is an art honed with time. That’s why my latest recipe, a persimmon cake, feels like such a celebration of (A)____. Arriving at this moist, bouncy recipe was not easy. Along the way, there were many flops that came out too boring or too bland. There was the version with soggy persimmons and soggier cake. Another started with butter creamed with sugar, the classic way, but the crumb was tough and greasy. For one test, I (B)[u]macerated[/u] the fresh fruit in maple syrup and spooned it over a yellow sponge cake, which felt like (C)____ because it wasn’t a persimmon cake, really─just a cake with persimmons.",
+     "options": [
+      "glazed",
+      "steamed",
+      "soaked",
+      "kneaded"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ soaked** — macerated는 '액체에 담가 부드럽게 하다'라는 뜻이다. soaked도 '담그다'라는 뜻이다.",
+     "why": [
+      "① glazed — '윤을 내다'라는 뜻이다.",
+      "② steamed — '찌다'라는 뜻이다.",
+      "③ soaked — '담그다'라는 뜻이다. macerated와 뜻이 같다.",
+      "④ kneaded — '반죽하다'라는 뜻이다."
+     ],
+     "trap": "macerated는 '액체에 담가 부드럽게 하다'라는 뜻이다. 신선한 과일을 메이플 시럽에 담갔다는 말이 와야 한다.",
+     "trans": "케이크 굽기는 그림이나 도자기와 마찬가지로 시간과 함께 다듬어지는 예술이다. 그래서 나의 최신 레시피인 감 케이크는 성장의 축제처럼 느껴진다. 촉촉하고 탄력 있는 이 레시피에 도달하는 것은 쉽지 않았다. 그 과정에서 너무 지루하거나 밋밋하게 나온 실패작이 많았다. 축축한 감과 더 축축한 케이크가 된 버전도 있었다. 또 다른 버전은 고전적인 방법으로 설탕과 버터를 섞어 시작했지만, 부스러기가 질기고 기름졌다. 한 번의 실험에서는 신선한 과일을 메이플 시럽에 절여 노란 스펀지 케이크 위에 얹었는데, 그것은 속임수처럼 느껴졌다. 정말 감 케이크가 아니라 감을 얹은 케이크에 불과했기 때문이다."
+    },
+    {
+     "no": 37,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "While some accomplishments are easy to measure, others, such as cognitive performance, are harder. It is not clear how to measure cognitive performance in childhood. Dr. Güllich said that most of the highest achievers “were not among the best of their age when they were young, but they demonstrated a marked increase in performance improvement around the middle part of their careers.” She offered three hypotheses. First, children who try a range of activities may have a better chance of finding one that they are exceptionally good at. Second, someone may develop a higher capacity for learning after being challenged early in life by a variety of tasks and situations. Third, children who put all their eggs in one basket (A)____ developing overuse injuries or burning out mentally. “Many of them drop out prematurely, because this pattern of engagement is associated with increased risk,” Dr. Güllich said. “Maybe you’re much better in another discipline, but you will never get to know because you haven’t tried it out.”",
+     "options": [
+      "Early specialization guarantees higher achievement in competitive fields.",
+      "Cognitive abilities peak only in early childhood.",
+      "Success should be measured by quantifiable standards.",
+      "Exploring multiple disciplines may reduce the possibility of missed potential."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Exploring multiple disciplines may reduce the possibility of missed potential.** — '여러 분야를 탐색하면 잠재력을 놓칠 가능성을 줄일 수 있다'는 뜻이다. 지문에는 여러 활동을 해 본 아이들이 자기가 유난히 잘하는 것을 찾을 가능성이 더 크고, 한 가지에만 매달리면 다른 분야에서 더 잘할 수 있다는 것을 알지 못할 수 있다고 쓰여 있다.",
+     "why": [
+      "① Early specialization guarantees higher achievement in competitive fields. — '조기 전문화는 경쟁 분야에서 더 높은 성취를 보장한다'는 뜻으로, 지문과 반대이다.",
+      "② Cognitive abilities peak only in early childhood. — '인지 능력은 유년기에만 최고조에 달한다'는 뜻으로, 지문에는 그런 말이 없다.",
+      "③ Success should be measured by quantifiable standards. — '성공은 수치화할 수 있는 기준으로 측정해야 한다'는 뜻으로, 지문에는 그런 말이 없다.",
+      "④ Exploring multiple disciplines may reduce the possibility of missed potential. — '여러 분야를 탐색하면 잠재력을 놓칠 가능성을 줄일 수 있다'는 뜻이다. 여러 활동을 해 본 아이들이 잘하는 것을 찾을 가능성이 크다는 말과 맞는다."
+     ],
+     "trap": "여러 활동을 해 본 아이들이 자기가 잘하는 것을 찾을 가능성이 크다는 말이 지문에 있다.",
+     "trans": "어떤 성취는 측정하기 쉽지만, 인지 능력 같은 다른 성취는 더 어렵다. 어린 시절의 인지 능력을 어떻게 측정해야 할지 분명하지 않다. 귈리히 박사는 가장 높은 성취자 대부분이 “어렸을 때 자기 또래 중 최고는 아니었지만, 경력 중반 무렵 성과 향상에서 눈에 띄는 증가를 보였다”고 말했다. 그녀는 세 가지 가설을 제시했다. 첫째, 여러 활동을 해 본 아이들은 자기가 유난히 잘하는 것을 찾을 가능성이 더 크다. 둘째, 어린 시절 여러 과제와 상황에 도전받은 사람은 학습 능력이 더 높아질 수 있다. 셋째, 모든 달걀을 한 바구니에 담는 아이들은 과사용 부상을 입거나 정신적으로 탈진할 위험이 있다. “그들 중 많은 사람이 조기에 그만두는데, 이런 참여 방식은 위험 증가와 관련이 있기 때문이다”고 귈리히 박사는 말했다. “어쩌면 당신은 다른 분야에서 훨씬 더 잘할 수 있지만, 해 보지 않았기 때문에 알 수 없다.”"
+    },
+    {
+     "no": 38,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "While some accomplishments are easy to measure, others, such as cognitive performance, are harder. It is not clear how to measure cognitive performance in childhood. Dr. Güllich said that most of the highest achievers “were not among the best of their age when they were young, but they demonstrated a marked increase in performance improvement around the middle part of their careers.” She offered three hypotheses. First, children who try a range of activities may have a better chance of finding one that they are exceptionally good at. Second, someone may develop a higher capacity for learning after being challenged early in life by a variety of tasks and situations. Third, children who put all their eggs in one basket (A)____ developing overuse injuries or burning out mentally. “Many of them drop out prematurely, because this pattern of engagement is associated with increased risk,” Dr. Güllich said. “Maybe you’re much better in another discipline, but you will never get to know because you haven’t tried it out.”",
+     "options": [
+      "step out of",
+      "run the risk of",
+      "are immune to",
+      "get even with"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② run the risk of** — “children who put all their eggs in one basket run the risk of developing overuse injuries or burning out mentally(모든 달걀을 한 바구니에 담는 아이들은 과사용 부상을 입거나 정신적으로 탈진할 위험이 있다)”이라는 말이 된다.",
+     "why": [
+      "① step out of — '~에서 벗어나다'라는 뜻으로 맞지 않는다.",
+      "② run the risk of — '~할 위험이 있다'라는 뜻이다. 한 가지에만 매달리는 아이들은 부상을 입거나 탈진할 위험이 있다는 말이 된다.",
+      "③ are immune to — '~에 면역이다'라는 뜻으로 반대이다.",
+      "④ get even with — '~에게 복수하다'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "한 가지에만 매달리는 아이들은 부상을 입거나 탈진할 위험이 있다는 말이 와야 한다.",
+     "trans": "어떤 성취는 측정하기 쉽지만, 인지 능력 같은 다른 성취는 더 어렵다. 어린 시절의 인지 능력을 어떻게 측정해야 할지 분명하지 않다. 귈리히 박사는 가장 높은 성취자 대부분이 “어렸을 때 자기 또래 중 최고는 아니었지만, 경력 중반 무렵 성과 향상에서 눈에 띄는 증가를 보였다”고 말했다. 그녀는 세 가지 가설을 제시했다. 첫째, 여러 활동을 해 본 아이들은 자기가 유난히 잘하는 것을 찾을 가능성이 더 크다. 둘째, 어린 시절 여러 과제와 상황에 도전받은 사람은 학습 능력이 더 높아질 수 있다. 셋째, 모든 달걀을 한 바구니에 담는 아이들은 과사용 부상을 입거나 정신적으로 탈진할 위험이 있다. “그들 중 많은 사람이 조기에 그만두는데, 이런 참여 방식은 위험 증가와 관련이 있기 때문이다”고 귈리히 박사는 말했다. “어쩌면 당신은 다른 분야에서 훨씬 더 잘할 수 있지만, 해 보지 않았기 때문에 알 수 없다.”"
+    },
+    {
+     "no": 39,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most appropriate for the blank (A)?",
+     "passage": "Without posttraining, A.I. cannot reliably interact with humans. Internal (A)____ at OpenAI have occasionally shown people what is behind the mask, such as in 2024, when a buggy version of ChatGPT produced Shakespearean pastiche, delivering a flamboyant, nonsensical response to a simple question. Recently, Google’s Gemini overtook ChatGPT models in public evaluations of A.I. capabilities. Still, OpenAI retains a huge pre-existing user base, a deep expertise in posttraining and, above all, an enormous trove of A.I.-human interactions, which cannot be replicated easily by other firms. For, to win the hearts of consumers, you can’t just build a capable A.I. You must somehow take your alien intelligence and turn it into a trusted companion. You must build a durable, permanent, trustworthy bridge between the human and the machine. And this has been ChatGPT’s (B)[u]edge[/u] from the start.",
+     "options": [
+      "glitches",
+      "hacks",
+      "launches",
+      "clusters"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① glitches** — “Internal glitches at OpenAI have occasionally shown people what is behind the mask(OpenAI 내부의 결함이 가끔 사람들에게 가면 뒤에 있는 것을 보여 주었다)”이라는 말이 된다. 2024년 오류가 있는 ChatGPT 버전이 셰익스피어풍 모방시를 만들었다는 말과 이어진다.",
+     "why": [
+      "① glitches — '결함'이라는 뜻이다. 내부 결함이 가면 뒤에 있는 것을 보여 주었다는 말이 된다.",
+      "② hacks — '해킹'이라는 뜻으로 맞지 않는다.",
+      "③ launches — '출시'라는 뜻으로 맞지 않는다.",
+      "④ clusters — '무리'라는 뜻으로 맞지 않는다."
+     ],
+     "trap": "OpenAI 내부의 결함이 가끔 가면 뒤에 있는 것을 보여 주었다는 말이 와야 한다.",
+     "trans": "후훈련이 없으면 AI는 인간과 안정적으로 상호작용할 수 없다. OpenAI 내부의 결함은 가끔 사람들에게 가면 뒤에 있는 것을 보여 주었다. 2024년 오류가 있는 ChatGPT 버전이 셰익스피어풍 모방시를 만들어, 간단한 질문에 화려하고 엉뚱한 답을 내놓은 경우가 그렇다. 최근 구글의 제미니는 AI 능력에 대한 공개 평가에서 ChatGPT 모델을 앞질렀다. 그럼에도 OpenAI는 이미 거대한 사용자층과 후훈련에 대한 깊은 전문성, 무엇보다 다른 기업이 쉽게 따라 할 수 없는 방대한 AI-인간 상호작용 기록을 보유하고 있다. 소비자의 마음을 얻으려면 유능한 AI를 만드는 것만으로는 안 된다. 어떻게든 낯선 지능을 가져다가 신뢰할 수 있는 동반자로 바꿔야 한다. 인간과 기계 사이에 튼튼하고 영구적이며 신뢰할 수 있는 다리를 놓아야 한다. 그리고 이것이 처음부터 ChatGPT의 강점이었다."
+    },
+    {
+     "no": 40,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined (B)?",
+     "passage": "Without posttraining, A.I. cannot reliably interact with humans. Internal (A)____ at OpenAI have occasionally shown people what is behind the mask, such as in 2024, when a buggy version of ChatGPT produced Shakespearean pastiche, delivering a flamboyant, nonsensical response to a simple question. Recently, Google’s Gemini overtook ChatGPT models in public evaluations of A.I. capabilities. Still, OpenAI retains a huge pre-existing user base, a deep expertise in posttraining and, above all, an enormous trove of A.I.-human interactions, which cannot be replicated easily by other firms. For, to win the hearts of consumers, you can’t just build a capable A.I. You must somehow take your alien intelligence and turn it into a trusted companion. You must build a durable, permanent, trustworthy bridge between the human and the machine. And this has been ChatGPT’s (B)[u]edge[/u] from the start.",
+     "options": [
+      "quirk",
+      "criticism",
+      "advantage",
+      "slogan"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ advantage** — edge는 '강점, 우위'라는 뜻이다. advantage도 '강점'이라는 뜻이다.",
+     "why": [
+      "① quirk — '버릇'이라는 뜻이다.",
+      "② criticism — '비판'이라는 뜻이다.",
+      "③ advantage — '강점'이라는 뜻이다. edge와 뜻이 같다.",
+      "④ slogan — '표어'라는 뜻이다."
+     ],
+     "trap": "edge는 '강점'이라는 뜻이다. 인간과 기계 사이의 다리를 놓는 것이 처음부터 ChatGPT의 강점이었다는 말이 와야 한다.",
+     "trans": "후훈련이 없으면 AI는 인간과 안정적으로 상호작용할 수 없다. OpenAI 내부의 결함은 가끔 사람들에게 가면 뒤에 있는 것을 보여 주었다. 2024년 오류가 있는 ChatGPT 버전이 셰익스피어풍 모방시를 만들어, 간단한 질문에 화려하고 엉뚱한 답을 내놓은 경우가 그렇다. 최근 구글의 제미니는 AI 능력에 대한 공개 평가에서 ChatGPT 모델을 앞질렀다. 그럼에도 OpenAI는 이미 거대한 사용자층과 후훈련에 대한 깊은 전문성, 무엇보다 다른 기업이 쉽게 따라 할 수 없는 방대한 AI-인간 상호작용 기록을 보유하고 있다. 소비자의 마음을 얻으려면 유능한 AI를 만드는 것만으로는 안 된다. 어떻게든 낯선 지능을 가져다가 신뢰할 수 있는 동반자로 바꿔야 한다. 인간과 기계 사이에 튼튼하고 영구적이며 신뢰할 수 있는 다리를 놓아야 한다. 그리고 이것이 처음부터 ChatGPT의 강점이었다."
+    }
+   ]
+  }
+ ]
+}

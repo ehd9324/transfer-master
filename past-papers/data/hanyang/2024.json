@@ -1,0 +1,1121 @@
+{
+ "school": "hanyang",
+ "schoolKo": "한양대",
+ "year": 2024,
+ "kind": "real",
+ "total": 35,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문항별 [n점] 표기 전수 합산 = 100점 (1~8번 2점, 9~15번 3점, 16번 2점, 17번 4점, 18번 4점, 19번 3점, 20번 3점, 21~25번 3점, 26번 4점, 27번 3점, 28번 4점, 29번 3점, 30번 3점, 31번 3점, 32번 2점, 33번 3점, 34번 4점, 35번 3점). 표지에 오답 감점 없음이 명시되어 있다.",
+ "source": "공식 기출",
+ "sourceDetail": "한양대 입학처 기출문제 게시판 공식 문제지 PDF (2024학년도, 인문계열 A형). 정답은 별편입멘토 블로그 학원 정답지 PDF를 대조해 독립적으로 다시 풀어 확인했다.",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 블로그 학원 정답지 PDF (2024학년도, ‘인문·자연 공통’ 표기 — 학원 주장, 미검증) + 독립 풀이 대조. 34번은 학원 답과 독립 풀이가 달라 needsKimDecision 처리.",
+ "variant": "A형(인문)",
+ "blocks": [
+  {
+   "label": "[1-8] 동의어 (1~8번)",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 16,
+   "instr": "밑줄 친 단어의 뜻과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Unsubstantiated claims often suggest that internet memes related to psychiatric symptoms visually depict and promote aversive behaviour (e.g., self harm), leading to an [u]exacerbation[/u] of symptoms.",
+     "passage": null,
+     "options": [
+      "abatement",
+      "alleviation",
+      "aggravation",
+      "ambivalence",
+      "amelioration"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**aggravation** — exacerbation은 ‘악화’라는 뜻이다. 증상이 더 나빠진다는 말이다.",
+     "why": [
+      "① abatement — ‘줄어듦, 감소’라는 뜻이다. 악화와 반대이다.",
+      "② alleviation — ‘완화, 덜어줌’이라는 뜻이다. 악화와 반대이다.",
+      "③ aggravation — ‘악화’라는 뜻이다. exacerbation과 뜻이 같다.",
+      "④ ambivalence — ‘양면 감정, 모순된 마음’이라는 뜻이다.",
+      "⑤ amelioration — ‘개선, 나아짐’이라는 뜻이다. 악화와 반대이다."
+     ],
+     "trap": "보기 다섯 개 중 셋이 ‘좋아지는’ 쪽 말이다. 밑줄 낱말이 ‘나빠지는’ 쪽인지 ‘좋아지는’ 쪽인지 먼저 정해야 한다.",
+     "trans": "근거 없는 주장들은 인터넷 밈이 정신과 증상과 관련된 내용을 눈으로 보여 주고 부추겨서 증상을 악화시킨다고 자주 말한다."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The diplomat’s [u]perspicacity[/u] in navigating complex international negotiations was complimented. His keen insight to discern underlying intentions and nuances proved invaluable in securing advantageous agreements.",
+     "passage": null,
+     "options": [
+      "obtuseness",
+      "sagacity",
+      "ineptitude",
+      "credence",
+      "verboseness"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**sagacity** — perspicacity는 ‘통찰력, 꿰뚫어 보는 힘’이라는 뜻이다. 숨은 의도를 알아보는 눈과 이어진다.",
+     "why": [
+      "① obtuseness — ‘둔함, 무딤’이라는 뜻이다. 통찰력과 반대이다.",
+      "② sagacity — ‘현명함, 통찰력’이라는 뜻이다. perspicacity와 뜻이 같다.",
+      "③ ineptitude — ‘무능, 서투름’이라는 뜻이다.",
+      "④ credence — ‘믿음, 신뢰’라는 뜻이다.",
+      "⑤ verboseness — ‘말이 많음’이라는 뜻이다."
+     ],
+     "trap": "‘keen insight(예리한 통찰)’가 바로 뒤에 나온다. 밑줄 낱말도 같은 뜻이어야 한다.",
+     "trans": "그 외교관이 복잡한 국제 협상을 헤쳐 나가는 통찰력은 칭찬을 받았다. 숨은 의도와 뉘앙스를 알아보는 그의 예리한 통찰은 유리한 합의를 이끌어 내는 데 값을 매길 수 없을 만큼 도움이 되었다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "For most of the twentieth century, the evolutionary origin of feathers had been a classic but [u]intractable[/u] problem. Decades of efforts to explain feathers as adaptations for flight derived from elongated scales had failed to yield any significant empirical support.",
+     "passage": null,
+     "options": [
+      "stubborn",
+      "enervating",
+      "debilitating",
+      "preventable",
+      "counterproductive"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**stubborn** — intractable은 ‘고집 센, 다루기 힘든’이라는 뜻이다. 수십 년 동안 풀리지 않은 문제라는 말과 이어진다.",
+     "why": [
+      "① stubborn — ‘고집 센, 다루기 힘든’이라는 뜻이다. intractable과 뜻이 같다.",
+      "② enervating — ‘기운을 빼는, 쇠약하게 하는’이라는 뜻이다.",
+      "③ debilitating — ‘약하게 만드는’이라는 뜻이다.",
+      "④ preventable — ‘막을 수 있는’이라는 뜻이다.",
+      "⑤ counterproductive — ‘역효과를 내는’이라는 뜻이다."
+     ],
+     "trap": "‘수십 년의 노력이 실패했다’는 말이 단서이다. 풀리지 않는 문제라는 뜻이 되어야 한다.",
+     "trans": "20세기 대부분 동안, 깃털이 진화적으로 어디에서 왔는지는 전형적이면서도 다루기 힘든 문제였다. 길쭉한 비늘에서 나온 비행 적응으로 깃털을 설명하려는 수십 년의 노력은 뚜렷한 실험적 뒷받침을 얻지 못했다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The company’s [u]nefarious[/u] activities were eventually exposed, revealing a series of unethical and illegal practices. These actions, under the guise of legitimacy, had caused significant harm to customers and the environment.",
+     "passage": null,
+     "options": [
+      "mundane",
+      "sedentary",
+      "altruistic",
+      "subversive",
+      "malevolent"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**malevolent** — nefarious는 ‘사악한, 극악한’이라는 뜻이다. 비윤리적이고 불법적인 행위라는 말과 이어진다.",
+     "why": [
+      "① mundane — ‘평범한, 일상적인’이라는 뜻이다.",
+      "② sedentary — ‘앉아서 하는, 움직임이 적은’이라는 뜻이다.",
+      "③ altruistic — ‘이타적인’이라는 뜻이다. 사악함과 반대이다.",
+      "④ subversive — ‘전복적인, 뒤엎으려는’이라는 뜻이다. 나쁘긴 하지만 ‘사악한’과는 다르다.",
+      "⑤ malevolent — ‘악의를 가진, 사악한’이라는 뜻이다. nefarious와 뜻이 같다."
+     ],
+     "trap": "‘unethical and illegal(비윤리적이고 불법적인)’이 바로 뒤에 나온다. 밑줄 낱말도 나쁜 뜻이어야 한다.",
+     "trans": "그 회사의 사악한 활동은 결국 드러났고, 비윤리적이고 불법적인 행위가 잇달아 밝혀졌다. 이런 행동은 합법적인 것처럼 보이면서도 고객과 환경에 큰 해를 끼쳤다."
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The industrialization of food in the nineteenth century was a major [u]impetus[/u] for the introduction of salt into human diets. The dramatic expansion of the vegetable and fruit canning industry in the late nineteenth and early twentieth centuries saw the increasing use of salt, and sugar, for their preservative qualities.",
+     "passage": null,
+     "options": [
+      "disclosure",
+      "dealbreaker",
+      "inducement",
+      "impediment",
+      "compromise"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**inducement** — impetus는 ‘자극, 추진력’이라는 뜻이다. 소금이 식단에 들어오게 된 계기라는 말이다.",
+     "why": [
+      "① disclosure — ‘공개, 폭로’라는 뜻이다.",
+      "② dealbreaker — ‘협상을 깨뜨리는 것’이라는 뜻이다.",
+      "③ inducement — ‘자극, 유인’이라는 뜻이다. impetus와 뜻이 같다.",
+      "④ impediment — ‘방해, 장애물’이라는 뜻이다. 추진력과 반대이다. 철자가 비슷해 끌리지만 뜻이 반대이다.",
+      "⑤ compromise — ‘타협’이라는 뜻이다."
+     ],
+     "trap": "impediment는 철자가 비슷하지만 뜻이 정반대이다. ‘계기가 되었다’는 흐름을 확인해야 한다.",
+     "trans": "19세기 식품 산업화는 소금이 사람의 식단에 들어오는 큰 계기가 되었다. 19세기 말과 20세기 초에 채소·과일 통조림 산업이 크게 늘면서, 보존 효과 때문에 소금과 설탕이 점점 더 많이 쓰이게 되었다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Advocates of reducing animal agriculture have proposed the names “slaughter-free,” “cruelty-free,” “animal-free” and “clean meat.” But traditional meat producers have rejected these as [u]pejorative[/u] to conventional products.",
+     "passage": null,
+     "options": [
+      "abrogative",
+      "denigratory",
+      "congenial",
+      "dispassionate",
+      "inviolable"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**denigratory** — pejorative는 ‘비하하는, 깎아내리는’이라는 뜻이다. 기존 제품에 해가 된다고 여겨 거부했다는 말과 이어진다.",
+     "why": [
+      "① abrogative — ‘폐지하는, 없애는’이라는 뜻이다.",
+      "② denigratory — ‘비방하는, 깎아내리는’이라는 뜻이다. pejorative와 뜻이 같다.",
+      "③ congenial — ‘마음에 드는, 잘 맞는’이라는 뜻이다.",
+      "④ dispassionate — ‘감정에 치우치지 않는, 공정한’이라는 뜻이다.",
+      "⑤ inviolable — ‘침해할 수 없는, 신성한’이라는 뜻이다."
+     ],
+     "trap": "‘rejected(거부했다)’가 단서이다. 기존 제품에 안 좋은 말이라서 거부했다는 뜻이 되어야 한다.",
+     "trans": "축산업을 줄이자는 사람들은 ‘도살 없는’, ‘잔인함 없는’, ‘동물 없는’, ‘깨끗한 고기’라는 이름을 제안했다. 하지만 전통적인 고기 생산업자들은 이런 이름이 기존 제품에 해가 된다며 거부했다."
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "The professor’s lectures were known for their [u]abstruse[/u] content, often delving into subjects that were obscure and beyond the comprehension of the average student. His expertise in these arcane topics, while impressive, sometimes alienated those not well-versed in the field.",
+     "passage": null,
+     "options": [
+      "recondite",
+      "malicious",
+      "flamboyant",
+      "substantive",
+      "pedagogical"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**recondite** — abstruse는 ‘난해한, 이해하기 어려운’이라는 뜻이다. ‘obscure(알기 어려운)’와 같은 말이다.",
+     "why": [
+      "① recondite — ‘난해한, 이해하기 어려운’이라는 뜻이다. abstruse와 뜻이 같다.",
+      "② malicious — ‘악의 있는’이라는 뜻이다.",
+      "③ flamboyant — ‘화려한, 요란한’이라는 뜻이다.",
+      "④ substantive — ‘실질적인, 내용이 있는’이라는 뜻이다.",
+      "⑤ pedagogical — ‘교육의, 가르치는’이라는 뜻이다."
+     ],
+     "trap": "바로 뒤에 ‘obscure and beyond the comprehension(알기 어렵고 이해를 넘어서는)’이 나온다. 같은 뜻이어야 한다.",
+     "trans": "그 교수의 강의는 난해한 내용으로 유명했는데, 종종 평범한 학생이 이해할 수 없는 알기 어려운 주제를 깊이 파고들었다. 이런 심오한 주제에 대한 그의 전문성은 인상적이었지만, 그 분야에 익숙하지 않은 사람들을 가끔 멀어지게 했다."
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "동의어",
+     "part": "동의어",
+     "text": null,
+     "stem": "Her penchant for [u]veracity[/u] made her a standout journalist. Her dedication to the truth was unwavering, ensuring that her reports were always factual and reliable.",
+     "passage": null,
+     "options": [
+      "mendacity",
+      "honesty",
+      "artifice",
+      "falsity",
+      "erudition"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**honesty** — veracity는 ‘진실함, 정확함’이라는 뜻이다. 진실에 대한 헌신이라는 말과 이어진다.",
+     "why": [
+      "① mendacity — ‘거짓말, 허위’라는 뜻이다. 진실함과 반대이다.",
+      "② honesty — ‘정직함, 진실함’이라는 뜻이다. veracity와 뜻이 같다.",
+      "③ artifice — ‘속임수, 교묘함’이라는 뜻이다.",
+      "④ falsity — ‘거짓, 허위’라는 뜻이다. 진실함과 반대이다.",
+      "⑤ erudition — ‘박식함, 학식’이라는 뜻이다."
+     ],
+     "trap": "보기 다섯 개 중 둘(①·④)이 정반대 뜻이다. ‘truth(진실)’가 단서이다.",
+     "trans": "진실을 좋아하는 그녀의 성향은 그녀를 돋보이는 기자로 만들었다. 진실에 대한 그녀의 헌신은 흔들리지 않았고, 그래서 그녀의 보도는 늘 사실에 맞고 믿을 만했다."
+    }
+   ]
+  },
+  {
+   "label": "[9-15] 빈칸 (9~15번)",
+   "kind": "blank",
+   "kind_label": "빈칸",
+   "part": "어휘",
+   "points": 21,
+   "instr": "빈칸에 들어갈 가장 적절한 것을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Isaac Newton defined the mass of a body as ‘the quantity of matter’ it contains, which begs the question of what matter is or how its ‘quantity’ can be measured. The problem is that, though we can define some quantities in terms of more fundamental quantities (e.g., speed in terms of distance and time), some concepts are so fundamental that any such attempt leads to a(n) ____ definition like that just stated. To escape from this, we can define such quantities ‘operationally’, by which we mean that we describe what they do — i.e., how they operate rather than what they are.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "figurative",
+      "empirical",
+      "circular",
+      "hypothetical",
+      "lexical"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**circular** — ‘물질의 양’으로 질량을 정의하면, ‘물질’이 무엇인지 다시 물어야 한다. 같은 자리로 돌아오는 순환 정의라는 뜻이다.",
+     "why": [
+      "① figurative — ‘비유적인’이라는 뜻이다. 정의가 비유라는 말이 아니다.",
+      "② empirical — ‘경험에 바탕을 둔’이라는 뜻이다.",
+      "③ circular — ‘순환하는, 같은 자리로 돌아오는’이라는 뜻이다. ‘물질’을 ‘물질의 양’으로 정의하면 같은 자리를 맴돈다.",
+      "④ hypothetical — ‘가정적인’이라는 뜻이다.",
+      "⑤ lexical — ‘단어의, 사전적인’이라는 뜻이다."
+     ],
+     "trap": "‘begs the question(다시 묻게 만든다)’이 단서이다. 정의를 해도 같은 질문으로 돌아간다는 뜻이다.",
+     "trans": "아이작 뉴턴은 물체의 질량을 ‘그것이 담고 있는 물질의 양’이라고 정의했는데, 그러면 물질이 무엇인지, 그 ‘양’을 어떻게 잴 수 있는지가 다시 문제가 된다. 문제는, 어떤 양은 더 기본적인 양으로 정의할 수 있지만(예: 거리를 시간으로 나눈 속도), 어떤 개념은 너무 기본적이라서 그렇게 정의하려고 하면 방금 말한 것과 같은 순환 정의가 된다는 점이다. 이를 피하려고, 우리는 이런 양을 ‘조작적으로’ 정의할 수 있다. 즉, 그것이 무엇인지가 아니라 무엇을 하는지, 어떻게 작동하는지를 말하는 것이다."
+    },
+    {
+     "no": 10,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "In the heated debate, his arguments were marked by ____. Each point was delivered with a harshness and severity that seemed to go beyond mere disagreement. His tone was not just critical, but also biting and caustic, indicating a deep-seated frustration and irritability with the opposing viewpoints, which added a layer of tension to the discussion.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "languor",
+      "geniality",
+      "asperity",
+      "subterfuge",
+      "contrition"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**asperity** — asperity는 ‘신랄함, 거침’이라는 뜻이다. 거칠고 신랄한 말투라는 말과 이어진다.",
+     "why": [
+      "① languor — ‘나른함, 무기력’이라는 뜻이다. 거친 말투와 반대이다.",
+      "② geniality — ‘다정함, 상냥함’이라는 뜻이다. 신랄함과 반대이다.",
+      "③ asperity — ‘신랄함, 거침’이라는 뜻이다. ‘harshness and severity(거침과 엄격함)’와 같은 말이다.",
+      "④ subterfuge — ‘속임수, 핑계’라는 뜻이다.",
+      "⑤ contrition — ‘후회, 뉘우침’이라는 뜻이다."
+     ],
+     "trap": "‘harshness(거침)’, ‘biting and caustic(신랄하고 신랄한)’가 단서이다. 부드러운 말은 답이 될 수 없다.",
+     "trans": "뜨거운 논쟁에서 그의 주장은 신랄함으로 가득했다. 각각의 지적은 그저 의견이 다르다는 수준을 넘어선 거침과 엄격함으로 전달되었다. 그의 말투는 비판적일 뿐 아니라 신랄하고 톡 쏘아서, 반대 의견에 대한 깊이 자리 잡은 좌절과 짜증을 보여 주었고, 이는 논쟁에 긴장을 더했다."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Today we live with calendars at hand but, at the same time, we live with the feeling that everything in history occurs without particular regard for its chronology, and that even music is a sort of warehouse of samples, whose shelf life—whose relative permanence or oblivion, whose chronological placement—is ultimately ____ because, when we get down to it, it can be pushed around according to our inner needs and desires as listeners, performers, and composers.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "irrelevant",
+      "elucidating",
+      "miscellaneous",
+      "circumscribed",
+      "self-explanatory"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**irrelevant** — 연대기는 우리의 마음대로 앞뒤로 옮길 수 있으니, 결국 연대기는 중요하지 않다는 뜻이다.",
+     "why": [
+      "① irrelevant — ‘중요하지 않은, 관련 없는’이라는 뜻이다. 연대를 마음대로 옮길 수 있다는 말과 이어진다.",
+      "② elucidating — ‘설명해 주는’이라는 뜻이다. 연대가 설명을 해 준다는 말이 아니다.",
+      "③ miscellaneous — ‘여러 가지가 섞인’이라는 뜻이다.",
+      "④ circumscribed — ‘범위가 정해진, 제한된’이라는 뜻이다.",
+      "⑤ self-explanatory — ‘스스로 설명되는, 말 그대로 분명한’이라는 뜻이다."
+     ],
+     "trap": "‘it can be pushed around according to our inner needs(우리의 마음대로 옮길 수 있다)’가 단서이다. 마음대로 옮길 수 있으면 연대는 중요하지 않다.",
+     "trans": "오늘날 우리는 달력을 손에 들고 살지만, 동시에 역사의 모든 일이 연대와는 별 관계없이 일어난다는 느낌 속에서 산다. 음악조차도 샘플들의 창고 같은 것이고, 그 샘플들의 유통 기한, 즉 얼마나 오래 남는지, 잊히는지, 연대순으로 어디에 놓이는지는 결국 중요하지 않다. 따지고 보면, 듣는 사람, 연주하는 사람, 작곡하는 사람으로서 우리의 마음과 바람에 따라 앞뒤로 옮길 수 있기 때문이다."
+    },
+    {
+     "no": 12,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "Throughout the entire Charlie Chan film series one finds a constant return to the problems and solutions posed by modern technology, such that Chan’s solving of the mystery in film after film depends on his ability to utilize (or else uncover the criminal use of) technological devices: microscopes, phonographs, picture wires, photoelectric cells, radiographs, laboratory experiments, ultraviolet film projection, and so on. It is important to note here that these moments of gadgetry are not ____ to the narratives; indeed, they routinely constitute the most distinctive parts of each film.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "intrinsic",
+      "favorable",
+      "conducive",
+      "peripheral",
+      "consequent"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**peripheral** — ‘주변적인, 곁다리’라는 뜻이다. ‘not peripheral(곁다리가 아니다)’ 뒤에 ‘오히려 가장 특징적인 부분이다’라는 말이 이어진다.",
+     "why": [
+      "① intrinsic — ‘본질적인’이라는 뜻이다. ‘본질적이지 않다’고 하면 뒤의 ‘가장 특징적인 부분’과 어울리지 않는다.",
+      "② favorable — ‘호의적인, 유리한’이라는 뜻이다.",
+      "③ conducive — ‘도움이 되는’이라는 뜻이다.",
+      "④ peripheral — ‘주변적인, 곁다리인’이라는 뜻이다. ‘곁다리가 아니다. 오히려 가장 특징적인 부분이다’라는 말이 이어진다.",
+      "⑤ consequent — ‘그 결과 생기는’이라는 뜻이다."
+     ],
+     "trap": "뒤에 ‘indeed(실제로), they routinely constitute the most distinctive parts(늘 가장 특징적인 부분을 이룬다)’가 나온다. ‘곁다리가 아니다’라는 말이 와야 한다.",
+     "trans": "찰리 챈 영화 시리즈 전체를 보면, 현대 기술이 던지는 문제와 해법으로 늘 되돌아가는 것을 알 수 있다. 영화마다 챈이 미스터리를 푸는 것은 현미경, 축음기, 사진 전선, 광전 셀, 엑스레이 사진, 실험실 실험, 자외선 영화 투사 같은 기술 기기를 쓰거나(혹은 범죄자가 이를 쓰는 것을 밝혀내거나) 하는 능력에 달려 있다. 여기서 중요한 것은, 이런 기기 장면들이 이야기의 곁다리가 아니라는 점이다. 오히려 그것들은 늘 각 영화에서 가장 특징적인 부분을 이룬다."
+    },
+    {
+     "no": 13,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "어휘",
+     "text": "Though I have read so much, I am a bad reader. I read slowly and I am ____. I find it difficult to leave a book, however bad and however much it bores me, unfinished. I could count on my fingers the number of books that I have not read from cover to cover.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "an efficient scroller",
+      "a choosy bibliophile",
+      "a poor skipper",
+      "a rapid peruser",
+      "a thoughtful perceiver"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**a poor skipper** — ‘건너뛰기를 잘 못하는 사람’이라는 뜻이다. 책을 끝까지 다 읽는다는 말과 이어진다.",
+     "why": [
+      "① an efficient scroller — ‘효율적으로 훑어보는 사람’이라는 뜻이다. 다 읽는 사람과 반대이다.",
+      "② a choosy bibliophile — ‘까다로운 책 애호가’라는 뜻이다.",
+      "③ a poor skipper — ‘건너뛰기를 잘 못하는 사람’이라는 뜻이다. 아무리 재미없는 책도 끝까지 읽는다는 말과 이어진다.",
+      "④ a rapid peruser — ‘빠르게 훑어보는 사람’이라는 뜻이다. 천천히 읽는다는 말과 반대이다.",
+      "⑤ a thoughtful perceiver — ‘생각이 깊은 감상자’라는 뜻이다."
+     ],
+     "trap": "‘I read slowly(천천히 읽는다)’와 ‘책을 끝내지 않고 두기 어렵다’가 단서이다. 건너뛰지 못하는 사람이라는 뜻이 되어야 한다.",
+     "trans": "나는 많이 읽었지만, 책을 잘 읽는 사람은 아니다. 천천히 읽고, 건너뛰기를 잘 못한다. 아무리 나쁘고 아무리 지루한 책이라도 끝내지 않고 두기가 어렵다. 처음부터 끝까지 다 읽지 않은 책이 몇 권인지 손가락으로 셀 수 있을 정도이다."
+    },
+    {
+     "no": 14,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "The evolution of jazz music, from its roots in the early 20th century to its myriad contemporary forms, reflects the dynamic nature of this genre. Originating within African American communities, jazz combined elements of blues, ragtime, and European music to create a unique and expressive sound. Improvisation is a defining characteristic of jazz, allowing musicians to spontaneously create and vary melodies, harmonies, and rhythms during performances. This element of improvisation makes each jazz performance a unique experience. Over the decades, jazz has evolved to include influences from other genres such as funk, rock, and even classical music. The enduring appeal of jazz lies in its ability to ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "embrace diversity and innovation",
+      "sustain a connection to its socio-political origins",
+      "selectively exclude contemporary components of music",
+      "explore commercial trends while retaining its essence",
+      "adhere to traditional components of African American music"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**embrace diversity and innovation** — 재즈는 여러 음악을 받아들이며 계속 바뀌어 왔다. 다양성과 새로움을 받아들이는 힘이라는 뜻이다.",
+     "why": [
+      "① embrace diversity and innovation — ‘다양성과 새로움을 받아들이다’라는 뜻이다. 여러 장르의 영향을 받아들여 왔다는 말과 이어진다.",
+      "② sustain a connection to its socio-political origins — ‘사회·정치적 뿌리와의 연결을 유지하다’라는 뜻이다. 지문은 뿌리와의 연결이 아니라 변화를 말한다.",
+      "③ selectively exclude contemporary components of music — ‘요즘 음악 요소를 골라서 빼다’라는 뜻이다. 받아들인다는 말과 반대이다.",
+      "④ explore commercial trends while retaining its essence — ‘본질을 지키면서 상업적 흐름을 살피다’라는 뜻이다. 지문은 상업적 흐름을 말하지 않는다.",
+      "⑤ adhere to traditional components of African American music — ‘아프리카계 미국 음악의 전통 요소에 매달리다’라는 뜻이다. 계속 바뀌어 왔다는 말과 반대이다."
+     ],
+     "trap": "‘evolved to include influences from other genres(다른 장르의 영향을 받아들이며 발전했다)’가 단서이다. 받아들이고 바꾸는 힘이라는 뜻이 되어야 한다.",
+     "trans": "20세기 초의 뿌리에서 오늘날의 수많은 형태로 이어진 재즈 음악의 발전은 이 장르의 역동적인 성격을 보여 준다. 아프리카계 미국인 공동체에서 시작된 재즈는 블루스, 랙타임, 유럽 음악의 요소를 합쳐서 독특하고 표현력이 풍부한 소리를 만들었다. 즉흥 연주는 재즈의 특징으로, 음악가가 연주 중에 멜로디, 화성, 리듬을 즉석에서 만들고 바꾸게 한다. 즉흥 연주 덕분에 재즈 공연은 매번 색다른 경험이 된다. 수십 년 동안 재즈는 펑크, 록, 심지어 클래식 음악 같은 다른 장르의 영향도 받아들이며 발전해 왔다. 재즈가 오래 사랑받는 이유는 다양성과 새로움을 받아들이는 힘에 있다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "논리빈칸",
+     "part": "논리",
+     "text": "We have a tendency to think that people who agree with us are brilliant and insightful, and that those who disagree with us could use a little help in seeing reality for what it is. As George Carlin put it, “Have you ever noticed that anybody driving slower than you is an idiot, and anyone going faster than you is a maniac?” This propensity to believe that we see the world accurately, while anyone who has a different opinion is benighted, ____. As psychologist Lee Ross has argued, if I see the world as it is and you disagree with me, then I have only a few possible interpretations of your behavior: You might be incompetent, you might be irrational, or you might be mistaken. Whatever the case, I can’t reason with you.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "fuels conflicts",
+      "relieves stress",
+      "minimizes risk",
+      "inspires action",
+      "triggers delusions"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**fuels conflicts** — ‘내가 옳고 너는 틀렸다’고 믿으면, 남과 다투게 된다. 뒤에 ‘I can’t reason with you(너와는 이야기할 수 없다)’가 이어진다.",
+     "why": [
+      "① fuels conflicts — ‘갈등에 불을 붙이다’라는 뜻이다. 다른 의견을 가진 사람을 무능하거나 비합리적이라고 여기면 다툼이 생긴다는 말과 이어진다.",
+      "② relieves stress — ‘스트레스를 덜어 주다’라는 뜻이다. 지문은 스트레스를 말하지 않는다.",
+      "③ minimizes risk — ‘위험을 줄이다’라는 뜻이다. 지문은 위험을 말하지 않는다.",
+      "④ inspires action — ‘행동하게 자극하다’라는 뜻이다.",
+      "⑤ triggers delusions — ‘망상을 일으키다’라는 뜻이다. ‘망상’이라는 말은 지문보다 훨씬 세다."
+     ],
+     "trap": "뒤에 ‘I can’t reason with you(너와는 이야기할 수 없다)’가 나온다. 남과 이야기를 못 하게 되니 다툼이 생긴다는 뜻이다.",
+     "trans": "우리는 우리에게 동의하는 사람은 똑똑하고 통찰력이 있다고 생각하고, 동의하지 않는 사람은 현실을 제대로 보는 데 도움이 조금 필요하다고 생각하는 경향이 있다. 조지 칼린의 말대로, “나보다 느리게 운전하는 사람은 다 바보이고, 나보다 빠르게 운전하는 사람은 다 미친 사람이라는 걸 알아챈 적 있어?” 이렇게 내가 세상을 정확히 본다고 믿고, 다른 의견을 가진 사람은 무지하다고 믿는 경향은 갈등에 불을 붙인다. 심리학자 리 로스의 말대로, 내가 세상을 있는 그대로 보고 있는데 네가 나와 의견이 다르면, 너의 행동을 해석할 방법은 몇 가지뿐이다. 네가 무능하거나, 비합리적이거나, 틀렸을 수 있다. 어느 쪽이든, 나는 너와 이야기할 수 없다."
+    }
+   ]
+  },
+  {
+   "label": "16번 심경 변화 (16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "다음 글에 드러난 ‘I’의 심경 변화로 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 16,
+     "points": 2,
+     "type": "심경 변화",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글에 드러난 ‘I’의 심경 변화로 가장 적절한 것은?",
+     "passage": "After years of meticulous research and relentless fieldwork, the discovery I had been chasing seemed to elude me. I sat in my office surrounded by piles of data, the red numbers on the digital clock glaring at me, a reminder of another day slipping by. The weight of expectation bore down on my shoulders, my ambition turning into an oppressive shadow. My breathing was shallow, my focus scattered. The university had invested heavily in my work, and here I was about to admit that my theory was incorrect. I decided to take a walk to clear my head. As I wandered through the empty campus, the words of my mentor came to mind: “Science is not a pursuit of affirmation, but an exploration of the unknown. Each wrong turn is a step towards the truth.” Suddenly, it all made sense. The pressure dissipated as I realized that my “failure” was actually a valuable finding. A sense of liberation replaced the anxiety. With renewed vigor, I understood that acknowledging my theory’s flaws would contribute to the greater body of knowledge. I returned to my office not with a sense of defeat, but with the satisfaction of contributing a piece to the ever-expanding puzzle of science.",
+     "options": [
+      "hopeful → disillusioned",
+      "frustrated → enlightened",
+      "confident → hesitant",
+      "impatient → contented",
+      "curious → resigned"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**frustrated → enlightened** — 처음에는 연구가 안 풀려 답답했지만, 스승의 말을 떠올린 뒤 실패가 값진 발견이라는 것을 깨달았다.",
+     "why": [
+      "① hopeful → disillusioned — 처음부터 희망적이었다는 말이 아니다. 처음에는 기대가 무거워 답답했다.",
+      "② frustrated → enlightened — ‘좌절감에서 깨달음으로’라는 뜻이다. 처음에는 답답하고 초조했지만, 마지막에는 실패가 값진 발견이라는 것을 깨달았다.",
+      "③ confident → hesitant — 처음부터 자신만만했다는 말이 아니다.",
+      "④ impatient → contented — 조급했다는 말이 글에 없다.",
+      "⑤ curious → resigned — 호기심에서 체념으로 바뀌었다는 말이 아니다. 마지막은 만족감이다."
+     ],
+     "trap": "‘pressure dissipated(압박이 사라졌다)’, ‘A sense of liberation replaced the anxiety(해방감이 불안을 대신했다)’가 단서이다. 마지막 감정이 좋아졌다는 뜻이다.",
+     "trans": "수년간의 꼼꼼한 연구와 끊임없는 현장 조사 끝에, 내가 쫓던 발견은 잡히지 않는 듯했다. 나는 자료 더미에 둘러싸여 사무실에 앉아 있었다. 디지털 시계의 빨간 숫자가 나를 노려보며 또 하루가 지나간다는 것을 알려 주었다. 기대의 무게가 어깨를 눌렀고, 나의 야망은 억압적인 그림자가 되었다. 숨은 얕았고, 집중은 흩어졌다. 대학은 나의 연구에 크게 투자했는데, 나는 내 이론이 틀렸다는 것을 인정하려 하고 있었다. 머리를 식히려고 산책을 하기로 했다. 텅 빈 캠퍼스를 거닐 때 스승의 말이 떠올랐다. “과학은 확신을 좇는 것이 아니라, 미지의 것을 탐험하는 것이다. 잘못된 방향으로 가는 한 걸음 한 걸음도 진실을 향한 한 걸음이다.” 갑자기 모든 것이 이해되었다. 나의 ‘실패’가 사실은 값진 발견이라는 것을 깨닫자 압박이 사라졌다. 해방감이 불안을 대신했다. 새로운 활력을 얻어, 나는 내 이론의 결함을 인정하는 것이 더 큰 지식의 몸에 보탬이 된다는 것을 알았다. 나는 패배감에 젖어서가 아니라, 계속 커지는 과학의 퍼즐에 한 조각을 보탠다는 만족감을 안고 사무실로 돌아왔다.\n\n[문제] 글에 드러난 ‘나’의 심경 변화로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "17번 요지 (17번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글의 요지로 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 17,
+     "points": 4,
+     "type": "요지",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 요지로 가장 적절한 것은?",
+     "passage": "Organized work, and the customs, practices and institutions, along with the tightly woven affective fabric of wishes, dreads and ambitions, that sustain it, provides the means for societies to maintain themselves continuously in being, maintaining themselves through the maintenance of exertion itself. Societies may project aims for themselves through five-year plans and vaguer ambitions for ever-greater dominion over the natural and human world, but this imperial expansiveness is not really projective in that it must in fact remain open and incomplete, since completion of a society’s aim would produce exhaustion, inertia and dissipation. Societies bound by the mythos of work as collective striving grow in order to remain the same, or not to decay and disappear. By the same token, they remain in being through exerting themselves. Work always aims at some kind of completion, cessation or remission: keeping a society ‘working’ in the way that projects of work do aims at ongoing incompletion, or the work only of keeping itself at work in being.",
+     "options": [
+      "Societies are sustained by the open-ended incompletion of work.",
+      "The importance of work-life balance cannot be overemphasized.",
+      "Civilization was achieved thanks to myths about the value of work.",
+      "Goals must be set realistically to minimize overexertion and burnout.",
+      "A productive society accounts for the long-term effects of its polices."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**Societies are sustained by the open-ended incompletion of work.** — 사회는 일이 끝없이 이어지면서 유지된다. 일이 끝나면 사회도 지치고 사라진다는 말이다.",
+     "why": [
+      "① Societies are sustained by the open-ended incompletion of work. — ‘사회는 일의 끝없는 미완성으로 유지된다’는 뜻이다. ‘keeping itself at work in being(존재하면서 계속 일하는 것)’이라는 글의 핵심과 같다.",
+      "② The importance of work-life balance cannot be overemphasized. — ‘일과 삶의 균형’이라는 말은 지문에 없다.",
+      "③ Civilization was achieved thanks to myths about the value of work. — ‘문명이 신화 덕분에 이루어졌다’는 말이 아니다. 신화는 사회를 묶는 말일 뿐이다.",
+      "④ Goals must be set realistically to minimize overexertion and burnout. — ‘현실적인 목표’라는 말은 지문에 없다.",
+      "⑤ A productive society accounts for the long-term effects of its polices. — ‘polices’는 원문 그대로 둔 오타이다(‘policies’로 보임). ‘장기적인 효과’라는 말도 지문에 없다."
+     ],
+     "trap": "‘keeping itself at work in being(존재하면서 계속 일하는 것)’, ‘ongoing incompletion(계속되는 미완성)’이 단서이다.",
+     "trans": "조직된 일, 그리고 그것을 떠받치는 관습, 관행, 제도와 소망, 두려움, 야망이 촘촘히 얽힌 감정의 짜임은 사회가 계속 존재할 수 있게 한다. 사회는 애쓰는 일을 계속하면서 스스로를 유지한다. 사회는 5개년 계획이나 자연과 인간 세계를 더 크게 지배하겠다는 막연한 야망을 통해 스스로 목표를 세울 수 있지만, 이런 제국적인 팽창은 사실 목표를 향하는 것이 아니다. 목표가 완성되면 지치고, 정체되고, 흩어져 버리기 때문에, 목표는 열린 채로, 미완성인 채로 있어야 한다. 일을 함께 애쓰는 일이라는 신화로 묶인 사회는 그대로 있기 위해, 즉 썩고 사라지지 않기 위해 성장한다. 같은 이유로, 사회는 애쓰면서 존재를 유지한다. 일은 늘 어떤 완성, 멈춤, 해소를 향한다. 일의 기획이 하는 대로 사회를 ‘일하게’ 유지한다는 것은 계속되는 미완성을 향한다는 뜻, 즉 존재하면서 계속 일하는 일만을 한다는 뜻이다.\n\n[문제] 글의 요지로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "18번 순서 배열 (18번)",
+   "kind": "reorder",
+   "kind_label": "순서 배열",
+   "part": "논리",
+   "points": 4,
+   "instr": "주어진 글 다음에 이어질 순서로 가장 적절한 것은?",
+   "items": [
+    {
+     "no": 18,
+     "points": 4,
+     "type": "순서 배열",
+     "part": "논리",
+     "text": null,
+     "stem": "주어진 글 다음에 이어질 순서로 가장 적절한 것은?",
+     "passage": "In craftsmanship we are able to judge how well someone performs by looking at the concrete results of their labors. To displaced or discarded workers, those results at least make legible why they have been cast aside; the quality of Indian software programs and Chinese manufactured goods are solid facts.\n\n(A) But in fact the bureaucratic machinery chases after something quite intangible; one can quantify what kinds of work seem autonomous, for example, but not what specifically an autonomous act is. Craftsmanship requires mastering and owning a particular domain of knowledge; this new version of talent is not content-specific or content-determined.\n(B) Cutting-edge firms and flexible organizations need people who can learn new skills rather than cling to old competencies. The dynamic organization emphasizes the ability to process and interpret changing bodies of information and practice.\n(C) It might seem that the meritocracy machinery of testing and on-the-job evaluation is equally solid. The measures, after all, are standardized, with numbers often taking the place of names on tests to assure objectivity.",
+     "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**(C)-(A)-(B)** — (C)가 ‘능력주의 기계도 똑같이 견고해 보인다’고 이어 받고, (A)가 ‘하지만 사실은’에서 반박하고, (B)가 ‘첨단 기업은’으로 새로운 화제로 넘어간다.",
+     "why": [
+      "① (A)-(C)-(B) — (A)의 ‘But in fact(하지만 사실은)’는 (C)의 ‘It might seem(그렇게 보일지 모른다)’ 뒤에 와야 한다. 주어진 글 바로 뒤에는 올 수 없다.",
+      "② (B)-(A)-(C) — (B)가 맨 앞에 올 수 없다. ‘Cutting-edge firms(첨단 기업)’은 앞에 나온 말과 이어지지 않는다.",
+      "③ (B)-(C)-(A) — (B)가 맨 앞에 올 수 없다.",
+      "④ (C)-(A)-(B) — (C)가 주어진 글의 ‘구체적인 결과는 견고하다’는 말을 받아 ‘능력주의 기계도 견고해 보인다’고 이어 받고, (A)가 ‘하지만 사실은’에서 반박하고, (B)가 ‘첨단 기업은’으로 넘어간다.",
+      "⑤ (C)-(B)-(A) — (A)의 ‘But in fact’는 (B) 뒤가 아니라 (C) 바로 뒤에 와야 한다."
+     ],
+     "trap": "‘It might seem(그렇게 보일지 모른다)’과 ‘But in fact(하지만 사실은)’가 순서의 열쇠이다. (C)가 먼저, (A)가 그 뒤이다.",
+     "trans": "장인 정신에서는 누군가가 일을 얼마나 잘하는지 그 노동의 구체적인 결과를 보고 판단할 수 있다. 쫓겨나거나 버려진 일꾼들에게도, 그런 결과는 그들이 왜 내쳐졌는지를 적어도 알 수 있게 한다. 인도 소프트웨어 프로그램의 질과 중국산 공산품의 질은 견고한 사실이다. (C) 능력주의 기계, 즉 시험과 현장 평가의 기계도 똑같이 견고해 보일지 모른다. 그 측정법은 표준화되어 있고, 객관성을 보장하려고 시험에서 이름 대신 숫자가 쓰이곤 한다. (A) 하지만 사실 관료제 기계는 눈에 보이지 않는 것을 쫓는다. 예를 들어, 어떤 종류의 일이 자율적으로 보이는지는 잴 수 있지만, 자율적인 행동 하나하나가 무엇인지는 잴 수 없다. 장인 정신은 특정 지식 영역을 익히고 자기 것으로 만드는 것을 요구한다. 이런 새로운 재능은 내용에 따라 정해지지 않는다. (B) 첨단 기업과 유연한 조직은 낡은 능력에 매달리기보다 새로운 기술을 배울 수 있는 사람을 필요로 한다. 역동적인 조직은 바뀌는 정보와 관행을 처리하고 해석하는 능력을 강조한다.\n\n[문제] 주어진 글 다음에 이어질 순서로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[19-20] 제목 (19~20번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 19,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 제목으로 가장 적절한 것을 고르시오.",
+     "passage": "We should see death as it really is: the limit that gives form to our lives. It’s both wrong and unhelpful to see death as a confinement, as an unfair stoppage of our projects. Things that go on endlessly lose their value. An Epicurean tip for getting through difficulties is to remember that pain comes to an end. Well, death is “this too shall pass” taken to its logical conclusion. Another Epicurean tip for getting through tough times is to remember the goods of life, like friendship and conversation. Well, death provides the shapeliness to time that makes these pleasures substantial. The sooner we stop thinking of death as a mere transition and come to terms with it as an absolute end, the sooner we can start enduring our temporary bouts of suffering and enjoying our precious encounters with beauty. Without a container, life could never be full, let alone overflowing.",
+     "options": [
+      "Why Death is the Great Equalizer",
+      "Strategies to Reduce Anxiety about Death",
+      "Embrace the Grim Reaper: Death Improves Life",
+      "How to Cope with the Meaninglessness of Life",
+      "Lessons from Epicure: The Beauty of Uncertainty"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Embrace the Grim Reaper: Death Improves Life** — 죽음은 삶을 더 낫게 만든다. 죽음 덕분에 삶의 즐거움이 값지게 된다는 말이다.",
+     "why": [
+      "① Why Death is the Great Equalizer — ‘죽음이 모두를 평등하게 만든다’는 말은 지문에 없다.",
+      "② Strategies to Reduce Anxiety about Death — ‘죽음 불안을 줄이는 방법’이라는 말이 아니다. 죽음을 받아들이면 삶이 좋아진다는 말이다.",
+      "③ Embrace the Grim Reaper: Death Improves Life — ‘저승사자를 받아들여라: 죽음은 삶을 낫게 한다’는 뜻이다. 죽음이 시간에 형태를 주어 즐거움을 값지게 한다는 글의 핵심과 같다.",
+      "④ How to Cope with the Meaninglessness of Life — ‘삶의 무의미함에 대처하는 법’이라는 말이 아니다.",
+      "⑤ Lessons from Epicure: The Beauty of Uncertainty — ‘불확실성의 아름다움’이라는 말은 지문에 없다."
+     ],
+     "trap": "‘death provides the shapeliness to time that makes these pleasures substantial(죽음은 시간에 형태를 주어 즐거움을 값지게 한다)’이 단서이다.",
+     "trans": "죽음은 있는 그대로 보아야 한다. 죽음은 우리 삶에 형태를 주는 한계이다. 죽음을 가둠으로, 우리 계획이 부당하게 멈추는 것으로 보는 것은 틀렸고 도움이 되지 않는다. 끝없이 이어지는 것은 가치를 잃는다. 어려움을 헤쳐 나가는 에피쿠로스식 비결 중 하나는 고통도 끝난다는 것을 기억하는 것이다. 죽음은 ‘이 또한 지나가리라’를 끝까지 밀고 간 것이다. 힘든 시기를 헤쳐 나가는 또 다른 에피쿠로스식 비결은 우정이나 대화 같은 삶의 좋은 것들을 기억하는 것이다. 죽음은 시간에 형태를 주어 이런 즐거움을 값지게 한다. 죽음을 그저 지나가는 것으로 생각하지 않고 절대적인 끝으로 받아들이면, 일시적인 고통을 견디고 아름다움과의 소중한 만남을 즐기기 시작할 수 있다. 담는 그릇이 없으면 삶은 가득 찰 수 없고, 넘칠 수는 더더욱 없다.\n\n[문제] 글의 제목으로 가장 적절한 것은?"
+    },
+    {
+     "no": 20,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 제목으로 가장 적절한 것을 고르시오.",
+     "passage": "The difficulty in discussing ownership as one of the major factors of human existence and experience is that little data exist. Most of those who have examined economics, whether they were concerned philosophically with man, or materialistically with property, have had many of their thoughts molded by written history. But written history does not encompass the experience of man. At best, it plunges into the past only briefly. The written record is confined to the last five or six thousand years of human experience. By the time we find learned men examining property and property relationships, we are in the historic period and these men are dealing with the findings of the historians. Nearly all the early historians were men who looked at government and war as the major factors which mold human social order. They entered the story at a point where the fundamental guidelines were disappearing in a welter of working relationships already aged and warped with custom.",
+     "options": [
+      "The Epic Saga of Property Wars",
+      "Oral Histories of Ownership: Tales of Social Order",
+      "The Illusion of Ownership: How History Shapes Economic Thought",
+      "Ownership: A Historical Perspective Limited by Written Records",
+      "An Interdisciplinary Approach to Ownership Through the Ages"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Ownership: A Historical Perspective Limited by Written Records** — 소유권에 대한 논의는 기록된 역사에만 갇혀 있다. 기록은 인간 경험의 아주 일부만 담기 때문이다.",
+     "why": [
+      "① The Epic Saga of Property Wars — ‘재산 전쟁의 대서사시’라는 말은 지문에 없다.",
+      "② Oral Histories of Ownership: Tales of Social Order — ‘소유권의 구전 역사’라는 말은 지문에 없다. 지문은 기록된 역사의 한계를 말한다.",
+      "③ The Illusion of Ownership: How History Shapes Economic Thought — ‘소유권의 환상’이라는 말이 아니다.",
+      "④ Ownership: A Historical Perspective Limited by Written Records — ‘소유권: 기록된 역사에 갇힌 역사적 관점’이라는 뜻이다. 기록은 인간 경험의 마지막 5~6천 년만 담는다는 말과 같다.",
+      "⑤ An Interdisciplinary Approach to Ownership Through the Ages — ‘시대를 아우르는 학제 간 접근’이라는 말이 아니다."
+     ],
+     "trap": "‘written history does not encompass the experience of man(기록된 역사는 인간의 경험을 다 담지 못한다)’이 단서이다. 제목은 ‘기록된 역사에 갇힌 관점’이라는 핵심을 담아야 한다.",
+     "trans": "소유권을 인간의 존재와 경험의 큰 요인 중 하나로 논하기 어려운 것은 자료가 거의 없기 때문이다. 경제를 연구한 사람들 대부분은 철학적으로 인간에 관심을 두었든, 물질적으로 재산에 관심을 두었든, 그 생각이 기록된 역사에 의해 빚어졌다. 하지만 기록된 역사는 인간의 경험을 다 담지 못한다. 아무리 잘해 봐야 과거를 잠깐 들여다볼 뿐이다. 기록은 인간 경험의 마지막 5천 년이나 6천 년으로 한정된다. 학식 있는 사람들이 재산과 재산 관계를 연구하는 것을 보게 될 때쯤에는 이미 역사 시대에 들어서 있고, 이들은 역사가들의 발견을 다루고 있다. 초기의 역사가들은 거의 모두 정부와 전쟁을 인간 사회 질서를 빚는 큰 요인으로 본 사람들이었다. 이들은 근본적인 지침이 이미 낡고 관습에 물들어 사라져 가던 시점에 이야기에 들어섰다.\n\n[문제] 글의 제목으로 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[21-26] 내용 가장 가까운 것 (21~26번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 19,
+   "instr": "[21-26] 다음 글의 내용과 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "Emotions have a big influence on how we process the information coming in through our senses. We all have the experience of being in a good mood and noticing sunny skies and chirping birds, or being in a bad mood and noticing dark clouds and pigeon crap all over the place. Our emotions color what we notice and how we experience them. Emotions are housed deep in the brain below its surface. These regions are called limbic areas. The limbic brain is responsible for our joys and fears, our happiness and sadness, our delights and disgusts. It is closely linked with the autonomic nervous system. This part of the brain is “autonomic” because it does its work tirelessly behind the scenes without our even being aware that it is humming along. The autonomic nervous system controls our heart rate and blood pressure and sweating responses, and links our brain and body in emotional experiences.",
+     "options": [
+      "Positive moods highlight the unpleasant darker aspects of things.",
+      "Sweating responses are mainly controlled by the conscious part of the brain.",
+      "The limbic areas of the brain are located on the outer layer of the brain.",
+      "The limbic system in the brain is primarily responsible for logical reasoning.",
+      "The autonomic nervous system regulates responses like heart rate in relation to emotional experiences."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**The autonomic nervous system regulates responses like heart rate in relation to emotional experiences.** — 자율신경계는 감정 경험과 관련해 심박수 같은 반응을 조절한다고 했다.",
+     "why": [
+      "① Positive moods highlight the unpleasant darker aspects of things. — ‘좋은 기분은 불쾌하고 어두운 면을 부각시킨다’는 뜻이다. 지문과 반대이다. 기분이 좋으면 맑은 하늘과 새를 알아차린다고 했다.",
+      "② Sweating responses are mainly controlled by the conscious part of the brain. — ‘땀 반응은 주로 의식적인 뇌 부분이 조절한다’는 뜻이다. 지문과 반대이다. 자율신경계가 자각 없이 일한다고 했다.",
+      "③ The limbic areas of the brain are located on the outer layer of the brain. — ‘변연계는 뇌의 바깥층에 있다’는 뜻이다. 지문과 반대이다. 뇌 표면 아래 깊은 곳에 있다고 했다.",
+      "④ The limbic system in the brain is primarily responsible for logical reasoning. — ‘변연계는 주로 논리적 추론을 맡는다’는 뜻이다. 지문과 다르다. 변연계는 기쁨과 두려움 같은 감정을 맡는다고 했다.",
+      "⑤ The autonomic nervous system regulates responses like heart rate in relation to emotional experiences. — ‘자율신경계는 감정 경험과 관련해 심박수 같은 반응을 조절한다’는 뜻이다. 지문과 같다."
+     ],
+     "trap": "‘below its surface(표면 아래)’, ‘without our even being aware(우리가 알아차리지도 못한 채)’ 같은 말을 정확히 읽어야 한다. 반대말 보기가 많다.",
+     "trans": "감정은 우리의 감각을 통해 들어오는 정보를 처리하는 방식에 큰 영향을 준다. 기분이 좋을 때는 맑은 하늘과 지저귀는 새를 알아차리고, 기분이 나쁠 때는 어두운 구름과 여기저기 있는 비둘기 배설물을 알아차리는 경험은 누구나 있다. 우리의 감정은 우리가 무엇을 알아차리는지, 그리고 그것을 어떻게 느끼는지를 물들인다. 감정은 뇌 표면 아래 깊은 곳에 자리한다. 이 영역을 변연계라고 부른다. 변연계는 우리의 기쁨과 두려움, 행복과 슬픔, 즐거움과 혐오감을 맡고 있다. 이는 자율신경계와 밀접하게 연결되어 있다. 뇌의 이 부분은 ‘자율적’이다. 우리가 알아차리지도 못한 채 뒤에서 끊임없이 일하기 때문이다. 자율신경계는 심박수와 혈압과 땀 반응을 조절하고, 감정 경험에서 뇌와 몸을 연결한다.\n\n[문제] 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 22,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "The city of Rome first became the seat of a republic governed by a senate with members drawn from notable families and by elected magistrates or consuls. As the Roman armies conquered more and more of Italy and beyond, the populace struggled to maintain a governmental system that could administer efficiently and that could satisfy both the landed aristocracy (patricians) and the general class of free citizens (plebs). A crisis eventually arose in the first century B.C.E. that resulted in the assumption of dictatorial power by the military leader Julius Caesar. Although he was assassinated, his rule ushered in the Roman Empire and a succession of emperors beginning with Augustus Caesar in 27 B.C.E. The breadth and complexity of the Empire demanded new construction practices capable of producing very large buildings relatively quickly and economically.",
+     "options": [
+      "The Roman Empire started immediately after the city of Rome was founded.",
+      "The Roman Republic was initially led by a senate, elected consuls and the common plebeians.",
+      "The Roman Republic successfully managed the needs of both patricians and plebeians throughout its expansion without much internal conflict.",
+      "After Julius Caesar’s assassination, there was a long period without an emperor before the Roman Empire began.",
+      "Roman architecture evolved as their political system changed from a republic to an empire."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Roman architecture evolved as their political system changed from a republic to an empire.** — 정치 체제가 공화국에서 제국으로 바뀌면서 로마 건축도 발전했다는 것이 글의 흐름이다.",
+     "why": [
+      "① The Roman Empire started immediately after the city of Rome was founded. — ‘로마 제국은 로마시가 세워진 직후 시작되었다’는 뜻이다. 지문과 다르다. 로마시는 처음에 공화국의 중심지였다.",
+      "② The Roman Republic was initially led by a senate, elected consuls and the common plebeians. — ‘로마 공화국은 처음에 원로원, 선출된 집정관, 평민 일반이 이끌었다’는 뜻이다. 지문과 다르다. 원로원은 명문가 출신으로 뽑았다고 했다.",
+      "③ The Roman Republic successfully managed the needs of both patricians and plebeians throughout its expansion without much internal conflict. — ‘로마 공화국은 팽창 내내 파트리키우스와 플레브스의 필요를 큰 갈등 없이 잘 다뤘다’는 뜻이다. 지문과 다르다. 두 계층을 모두 만족시키는 체제를 유지하려고 애썼고, 결국 위기가 일어났다고 했다.",
+      "④ After Julius Caesar’s assassination, there was a long period without an emperor before the Roman Empire began. — ‘율리우스 카이사르 암살 뒤 로마 제국이 시작되기까지 황제가 없는 긴 시기가 있었다’는 뜻이다. 지문과 다르다. 그의 통치가 제국을 열었다고 했다.",
+      "⑤ Roman architecture evolved as their political system changed from a republic to an empire. — ‘정치 체제가 공화국에서 제국으로 바뀌면서 로마 건축이 발전했다’는 뜻이다. 제국의 넓이와 복잡함이 새로운 건축 방식을 요구했다는 글의 흐름과 같다."
+     ],
+     "trap": "‘The breadth and complexity of the Empire demanded new construction practices(제국의 넓이와 복잡함이 새로운 건축 방식을 요구했다)’가 단서이다.",
+     "trans": "로마시는 처음에 명문가 출신으로 뽑은 원로원과 선출된 행정관, 즉 집정관이 다스리는 공화국의 중심지가 되었다. 로마 군대가 이탈리아와 그 너머를 점점 더 많이 정복하면서, 사람들은 효율적으로 다스릴 수 있고 토지 귀족(파트리키우스)과 자유 시민 일반 계층(플레브스)을 모두 만족시킬 수 있는 정부 체제를 유지하려고 애썼다. 기원전 1세기에 위기가 일어나 군사 지도자 율리우스 카이사르가 독재 권력을 쥐게 되었다. 그는 암살당했지만, 그의 통치는 로마 제국과 기원전 27년 아우구스투스 카이사르부터 이어진 황제들의 계보를 열었다. 제국의 넓이와 복잡함은 아주 큰 건물을 비교적 빠르고 경제적으로 지을 수 있는 새로운 건축 방식을 요구했다.\n\n[문제] 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 23,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "Van Gogh was right in saying that the method he had chosen could be compared to that of the caricaturist. Caricature had always been ‘expressionist’, for the caricaturist plays with the likeness of his victim, and distorts it to express just what he feels about his fellow man. As long as these distortions of nature sailed under the flag of humour nobody seemed to find them difficult to understand. Humorous art was a field in which everything was permitted, because people did not approach it with the prejudices they reserved for Art with a capital A. But the idea of a serious caricature, of an art which deliberately changed the appearance of things not to express a sense of superiority, but maybe love, or admiration, or fear, proved indeed a stumbling block as Van Gogh had predicted. Yet there is nothing inconsistent about it. It is the sober truth that our feelings about things do colour the way in which we see them and, even more, the forms which we remember. Everyone must have experienced how different the same place may look when we are happy and when we are sad.",
+     "options": [
+      "Van Gogh claimed that his method was entirely distinct from that of a caricaturist.",
+      "Van Gogh had anticipated that serious caricature was readily accepted without much skepticism.",
+      "Caricature, according to Van Gogh, strictly adheres to realistic portrayals without distortion.",
+      "Caricature is described as ‘expressionist’ because it distorts likenesses to express the artist’s feelings.",
+      "Van Gogh believed that altering appearances in art to convey emotions like love or fear was generally accepted without controversy."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Caricature is described as ‘expressionist’ because it distorts likenesses to express the artist’s feelings.** — 캐리커처는 작가가 느끼는 것을 표현하려고 모습을 왜곡하기 때문에 ‘표현주의적’이라고 했다.",
+     "why": [
+      "① Van Gogh claimed that his method was entirely distinct from that of a caricaturist. — ‘반 고흐는 자신의 방법이 캐리커처 화가의 방법과 완전히 다르다고 주장했다’는 뜻이다. 지문과 반대이다. 반 고흐는 자신의 방법을 캐리커처 화가의 방법에 비유했다.",
+      "② Van Gogh had anticipated that serious caricature was readily accepted without much skepticism. — ‘반 고흐는 진지한 캐리커처가 의심 없이 쉽게 받아들여질 것으로 예상했다’는 뜻이다. 지문과 반대이다. 진지한 캐리커처는 걸림돌이 될 것이라고 예견했다고 했다.",
+      "③ Caricature, according to Van Gogh, strictly adheres to realistic portrayals without distortion. — ‘반 고흐에 따르면 캐리커처는 왜곡 없이 사실적인 묘사에 엄격히 따른다’는 뜻이다. 지문과 반대이다. 캐리커처 화가는 모습을 가지고 놀며 왜곡한다고 했다.",
+      "④ Caricature is described as ‘expressionist’ because it distorts likenesses to express the artist’s feelings. — ‘캐리커처는 작가의 감정을 표현하려고 모습을 왜곡하기 때문에 ‘표현주의적’이라고 묘사된다’는 뜻이다. 지문과 같다.",
+      "⑤ Van Gogh believed that altering appearances in art to convey emotions like love or fear was generally accepted without controversy. — ‘반 고흐는 사랑이나 두려움 같은 감정을 전하려고 예술에서 모습을 바꾸는 것이 논쟁 없이 받아들여진다고 믿었다’는 뜻이다. 지문과 반대이다. 이는 걸림돌이 되었다고 했다."
+     ],
+     "trap": "지문 첫 문장과 ‘Caricature had always been ‘expressionist’’ 부분이 단서이다.",
+     "trans": "반 고흐가 자신이 선택한 방법이 캐리커처 화가의 방법과 비교될 수 있다고 한 것은 옳았다. 캐리커처는 늘 ‘표현주의적’이었다. 캐리커처 화가는 희생자의 모습을 가지고 놀면서, 동료 인간에 대해 느끼는 것을 표현하려고 그것을 왜곡하기 때문이다. 이런 자연의 왜곡이 유머라는 깃발 아래 항해하는 한, 누구도 그것을 이해하기 어렵다고 여기지 않았다. 유머러스한 예술은 모든 것이 허용되는 분야였다. 사람들은 대문자로 쓴 예술에 대해 가지고 있던 편견을 가지고 유머 예술에 다가가지 않았기 때문이다. 하지만 진지한 캐리커처, 즉 우월감을 표현하기 위해서가 아니라 어쩌면 사랑이나 존경, 두려움을 표현하려고 사물의 모습을 일부러 바꾸는 예술이라는 생각은 반 고흐가 예견한 대로 정말 걸림돌이 되었다. 그런데 여기에는 모순이 없다. 우리가 사물에 대해 느끼는 감정이 우리가 사물을 보는 방식을 물들이고, 더 나아가 우리가 기억하는 형태를 물들인다는 것은 차분한 진실이다. 행복할 때와 슬플 때 같은 장소가 얼마나 다르게 보이는지 누구나 경험해 보았을 것이다.\n\n[문제] 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 24,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "My principal objection to the refusal to call history a science is that it justifies and perpetuates the rift between the so-called ‘two cultures’. The rift itself is a product of this ancient prejudice, based on a class structure of English society which itself belongs to the past; and I am myself not convinced that the chasm which separates the historian from the geologist is any deeper or more unbridgeable than the chasm which separates the geologist from the physicist. But the way to mend the rift is not, in my view, to teach elementary science to historians or elementary history to scientists. This is a blind alley into which we have been led by muddled thinking. After all, scientists themselves do not behave in this way. I have never heard of engineers being advised to attend elementary classes in botany.",
+     "options": [
+      "The rift between history and science, in the author’s view, can be bridged by incorporating more science into history education.",
+      "The division between ‘two cultures’ for the author is a product of the contemporary class structure of English society.",
+      "According to the author, the gap between historians and geologists is significantly greater than that between geologists and physicists.",
+      "The author argues that the refusal to recognize history as a science reinforces an outdated divide between history and science.",
+      "The author’s main objection to classifying history as a science is that it would create a larger divide between different academic disciplines."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**The author argues that the refusal to recognize history as a science reinforces an outdated divide between history and science.** — 역사를 과학으로 인정하지 않는 것은 오래된 갈림을 굳힌다고 했다.",
+     "why": [
+      "① The rift between history and science, in the author’s view, can be bridged by incorporating more science into history education. — ‘저자의 생각에 역사와 과학 사이의 균열은 역사 교육에 과학을 더 넣어 메울 수 있다’는 뜻이다. 지문과 반대이다. 저자는 그것이 막다른 길이라고 했다.",
+      "② The division between ‘two cultures’ for the author is a product of the contemporary class structure of English society. — ‘저자에게 ‘두 문화’의 갈림은 오늘날 영국 사회 계급 구조의 산물이다’는 뜻이다. 지문과 다르다. 과거에 속하는 계급 구조에 바탕을 둔 오래된 편견의 산물이라고 했다.",
+      "③ According to the author, the gap between historians and geologists is significantly greater than that between geologists and physicists. — ‘저자에 따르면 역사학자와 지질학자 사이의 간격은 지질학자와 물리학자 사이의 간격보다 훨씬 크다’는 뜻이다. 지문과 반대이다. 저자는 그 간격이 더 깊다고 생각하지 않는다고 했다.",
+      "④ The author argues that the refusal to recognize history as a science reinforces an outdated divide between history and science. — ‘저자는 역사를 과학으로 인정하지 않는 것이 역사와 과학 사이의 오래된 갈림을 굳힌다고 주장한다’는 뜻이다. 지문과 같다.",
+      "⑤ The author’s main objection to classifying history as a science is that it would create a larger divide between different academic disciplines. — ‘저자가 역사를 과학으로 분류하는 것에 반대하는 주된 이유는 그것이 학문 분야 사이에 더 큰 갈림을 만들 것이기 때문이다’는 뜻이다. 지문과 반대이다. 저자는 역사를 과학이라고 부르기를 거부하는 것에 반대한다."
+     ],
+     "trap": "‘My principal objection to the refusal to call history a science is that it justifies and perpetuates the rift(역사를 과학이라고 부르기를 거부하는 것에 대한 나의 주된 반대는 그것이 균열을 정당화하고 이어 가게 한다는 점이다)’가 단서이다. ①번과 ⑤번은 ‘거부’의 방향을 뒤집은 함정이다.",
+     "trans": "역사를 과학이라고 부르기를 거부하는 것에 대한 나의 주된 반대는, 그것이 이른바 ‘두 문화’ 사이의 균열을 정당화하고 이어 가게 한다는 점이다. 균열 자체가 이 오래된 편견의 산물인데, 이 편견은 과거에 속하는 영국 사회의 계급 구조에 바탕을 두고 있다. 나는 역사학자와 지질학자를 가르는 틈이 지질학자와 물리학자를 가르는 틈보다 더 깊거나 메울 수 없다고는 생각하지 않는다. 하지만 그 균열을 메우는 길은, 내 생각에, 역사학자에게 기초 과학을 가르치거나 과학자에게 기초 역사를 가르치는 것이 아니다. 이는 혼란스러운 생각에 이끌려 들어선 막다른 길이다. 결국 과학자들도 그렇게 행동하지 않는다. 공학자들에게 기초 식물학 수업을 들으라는 말을 들어 본 적이 없다.\n\n[문제] 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 25,
+     "points": 3,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "Pythagoras, as everyone knows, said that “all things are numbers.” This statement, interpreted in a modern way, is logically nonsense, but what he meant was not exactly nonsense. He discovered the importance of numbers in music, and the connection which he established between music and arithmetic survives in the mathematical terms “harmonic mean” and “harmonic progression.” He thought of numbers as shapes, as they appear on dice or playing cards. We still speak of squares and cubes of numbers, which are terms that we owe to him. He also spoke of oblong numbers, triangular numbers, pyramidal numbers, and so on. These were the numbers of pebbles required to make the shapes in question. He presumably thought of the world as atomic, and of bodies as built up of molecules composed of atoms arranged in various shapes. In this way he hoped to make arithmetic the fundamental study in physics as in aesthetics.",
+     "options": [
+      "Pythagoras’s statement “all things are numbers” aligns perfectly with modern logical interpretations.",
+      "Pythagoras believed that numbers had no practical application beyond their mathematical properties.",
+      "Pythagoras’s view of the atomic structure of the world suggested that bodies were composed of molecules arranged in various shapes.",
+      "The idea of shaping numbers into oblong, triangular, and pyramidal forms was developed by mathematicians after Pythagoras.",
+      "Pythagoras’s teachings primarily targeted philosophical concepts, leaving arithmetic’s integration into physics and aesthetics to others."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**Pythagoras’s view of the atomic structure of the world suggested that bodies were composed of molecules arranged in various shapes.** — 피타고라스는 세상이 원자로 이루어져 있고 몸은 여러 모양으로 배열된 분자로 이루어져 있다고 생각했다고 했다.",
+     "why": [
+      "① Pythagoras’s statement “all things are numbers” aligns perfectly with modern logical interpretations. — ‘피타고라스의 “모든 것은 수이다”라는 말은 현대의 논리적 해석과 완전히 들어맞는다’는 뜻이다. 지문과 반대이다. 현대적으로 보면 논리적으로 말이 안 된다고 했다.",
+      "② Pythagoras believed that numbers had no practical application beyond their mathematical properties. — ‘피타고라스는 수가 수학적 성질 말고는 실제 쓰임이 없다고 믿었다’는 뜻이다. 지문과 반대이다. 음악에서 수의 중요성을 발견했고 산술을 물리학의 기본 연구로 만들려 했다고 했다.",
+      "③ Pythagoras’s view of the atomic structure of the world suggested that bodies were composed of molecules arranged in various shapes. — ‘피타고라스의 세상 원자 구조에 대한 생각은 몸이 여러 모양으로 배열된 분자로 이루어졌다는 것을 보여 준다’는 뜻이다. 지문과 같다.",
+      "④ The idea of shaping numbers into oblong, triangular, and pyramidal forms was developed by mathematicians after Pythagoras. — ‘수를 직사각형, 삼각형, 피라미드 모양으로 만드는 생각은 피타고라스 이후 수학자들이 발전시켰다’는 뜻이다. 지문과 반대이다. 피타고라스 본인이 그런 말을 했다고 했다.",
+      "⑤ Pythagoras’s teachings primarily targeted philosophical concepts, leaving arithmetic’s integration into physics and aesthetics to others. — ‘피타고라스의 가르침은 주로 철학적 개념을 겨냥했고, 산술을 물리학과 미학에 엮는 일은 다른 사람에게 맡겼다’는 뜻이다. 지문과 반대이다. 산술을 물리학의 기본 연구로 만들려 했다고 했다."
+     ],
+     "trap": "‘He presumably thought of the world as atomic, and of bodies as built up of molecules composed of atoms arranged in various shapes(그는 세상이 원자로 이루어져 있고, 몸은 여러 모양으로 배열된 원자로 이루어진 분자로 이루어져 있다고 생각한 듯하다)’가 단서이다.",
+     "trans": "피타고라스는 누구나 알듯이 “모든 것은 수이다”라고 말했다. 이 말을 현대적으로 해석하면 논리적으로 말이 안 되지만, 그가 뜻한 것은 정확히 말이 안 되는 것은 아니었다. 그는 음악에서 수의 중요성을 발견했고, 그가 세운 음악과 산술의 연결은 ‘조화 평균’과 ‘조화 수열’이라는 수학 용어에 남아 있다. 그는 수를 주사위나 카드에 보이는 모양으로 생각했다. 우리는 지금도 수의 제곱과 세제곱이라는 말을 쓰는데, 이는 그에게서 온 말이다. 그는 직사각형 수, 삼각형 수, 피라미드 수 같은 말도 했다. 이는 그 모양을 만드는 데 필요한 조약돌의 개수였다. 그는 세상이 원자로 이루어져 있고, 몸은 여러 모양으로 배열된 원자로 이루어진 분자로 이루어져 있다고 생각한 듯하다. 이렇게 그는 산술을 미학에서처럼 물리학에서도 기본 연구로 만들려 했다.\n\n[문제] 글의 내용과 가장 가까운 것을 고르시오."
+    },
+    {
+     "no": 26,
+     "points": 4,
+     "type": "내용 일치",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 가장 가까운 것을 고르시오.",
+     "passage": "The greatest minds in the physics community are probably those working on the unresolved problem of how quantum physics can be applied to the extremely powerful forces of gravity that are believed to exist inside black holes, and which played a vital part in the early evolution of our universe. However, the fundamental ideas of quantum physics are really not rocket science: their challenge is more to do with their unfamiliarity than their intrinsic difficulty. We have to abandon some of the ideas of how the world works that we have all acquired from our observation and experience, but once we have done so, replacing them with the new concepts required to understand quantum physics is more an exercise for the imagination than the intellect. Moreover, it is quite possible to understand how the principles of quantum mechanics underlie many everyday phenomena, without using the complex mathematical analysis needed for a full professional treatment.",
+     "options": [
+      "The principles of quantum mechanics cannot be understood without complex mathematical analysis.",
+      "Quantum physics has little relevance to the powerful gravitational forces in black holes and the early universe.",
+      "The greatest minds in physics focus mainly on the application of quantum physics to everyday phenomena.",
+      "Quantum physics is about the intellectual challenge usually associated with complex scientific theories like “rocket science.”",
+      "Quantum physics is less about complexity and more about reimagining familiar concepts."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Quantum physics is less about complexity and more about reimagining familiar concepts.** — 양자 물리학은 복잡함보다 익숙한 생각을 새로 상상하는 것에 가깝다고 했다.",
+     "why": [
+      "① The principles of quantum mechanics cannot be understood without complex mathematical analysis. — ‘양자역학의 원리는 복잡한 수학 분석 없이는 이해할 수 없다’는 뜻이다. 지문과 반대이다. 복잡한 수학 분석 없이도 이해할 수 있다고 했다.",
+      "② Quantum physics has little relevance to the powerful gravitational forces in black holes and the early universe. — ‘양자 물리학은 블랙홀 안의 강한 중력이나 초기 우주와 관련이 별로 없다’는 뜻이다. 지문과 반대이다. 바로 그 문제를 가장 위대한 두뇌들이 연구한다고 했다.",
+      "③ The greatest minds in physics focus mainly on the application of quantum physics to everyday phenomena. — ‘물리학에서 가장 위대한 두뇌들은 주로 양자 물리학을 일상 현상에 적용하는 데 집중한다’는 뜻이다. 지문과 다르다. 이들은 양자 물리학을 블랙홀 안의 중력과 초기 우주에 적용하는 문제를 연구한다고 했다.",
+      "④ Quantum physics is about the intellectual challenge usually associated with complex scientific theories like “rocket science.” — ‘양자 물리학은 “로켓 과학” 같은 복잡한 과학 이론과 흔히 연결되는 지적인 도전에 관한 것이다’는 뜻이다. 지문과 반대이다. 양자 물리학의 기본 생각은 로켓 과학이 아니라고 했다.",
+      "⑤ Quantum physics is less about complexity and more about reimagining familiar concepts. — ‘양자 물리학은 복잡함보다 익숙한 개념을 새로 상상하는 것에 더 가깝다’는 뜻이다. ‘more an exercise for the imagination than the intellect(지성보다 상상력의 연습에 가깝다)’라는 글과 같다."
+     ],
+     "trap": "‘their challenge is more to do with their unfamiliarity than their intrinsic difficulty(그 어려움은 본질적인 난이도보다 낯섦과 더 관련이 있다)’가 단서이다.",
+     "trans": "물리학계에서 가장 위대한 두뇌들은 아마 블랙홀 안에 있다고 믿어지는 아주 강한 중력과 우리 우주의 초기 진화에 중요한 역할을 한 중력에 양자 물리학을 어떻게 적용할 수 있는지에 대한 풀리지 않은 문제를 연구하고 있을 것이다. 하지만 양자 물리학의 기본 생각은 사실 로켓 과학이 아니다. 그 어려움은 본질적인 난이도보다 낯섦과 더 관련이 있다. 우리는 관찰과 경험에서 얻은 세상이 어떻게 돌아가는지에 대한 생각을 버려야 한다. 일단 그렇게 하면, 양자 물리학을 이해하는 데 필요한 새로운 개념으로 바꾸는 것은 지성보다 상상력의 연습에 가깝다. 게다가, 전문적인 수준의 완전한 설명에 필요한 복잡한 수학 분석을 쓰지 않고도 양자역학의 원리가 많은 일상 현상의 바탕에 어떻게 깔려 있는지 이해하는 것은 충분히 가능하다.\n\n[문제] 글의 내용과 가장 가까운 것을 고르시오."
+    }
+   ]
+  },
+  {
+   "label": "27번 NOT true (27번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "다음 글의 내용과 거리가 가장 먼 것은?",
+   "items": [
+    {
+     "no": 27,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "다음 글의 내용과 거리가 가장 [u]먼[/u] 것은?",
+     "passage": "One of the things that made most Italians finally accept that they were unified, and gradually made them feel as if they belonged to the same people, was that they began eating the same thing. It was a process in which pasta and to some extent pizza played a central role. In the mid-1800s, pasta and pizza were mostly regional specialties, poor man’s food from Naples and the surrounding area. After Italy’s unification, immigrants from the country’s poor south flocked to cities in the north searching for work. They took their favorite food with them and poor man’s food soon became everyone’s favorite. As John Dickie writes in his book Delizia, one of the most remarkable traits of the Italians’ love of food today is how democratic it is. In the past, the rich and the poor, the people living in the cities and the countryside, lived on completely different diets; today it’s likely that their children and grandchildren share the same knowledge and appreciation of tasty cooking. Everyone dreams about the same bowl of pasta, although the sauce varies slightly from region to region.",
+     "options": [
+      "Food was crucial to the formation of Italian national identity.",
+      "Pasta and pizza were once associated with specific regions.",
+      "Pasta went national when rural labor moved to the cities.",
+      "Diet remains an important marker of class origin in Italy.",
+      "Local differences in pasta sauces can still be found across Italy."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**Diet remains an important marker of class origin in Italy.** — 오늘날 이탈리아에서는 부자와 가난한 사람이 같은 음식 지식을 나눈다. 식단이 계급 출신의 표지라는 말은 과거 이야기이다.",
+     "why": [
+      "① Food was crucial to the formation of Italian national identity. — ‘음식은 이탈리아 국민 정체성을 만드는 데 결정적이었다’는 뜻이다. 지문과 같다. 같은 음식을 먹기 시작하면서 같은 민족이라는 느낌을 갖게 되었다고 했다.",
+      "② Pasta and pizza were once associated with specific regions. — ‘파스타와 피자는 한때 특정 지역과 관련이 있었다’는 뜻이다. 지문과 같다. 나폴리 지역의 특산품이었다고 했다.",
+      "③ Pasta went national when rural labor moved to the cities. — ‘시골 노동자가 도시로 옮기면서 파스타가 전국 음식이 되었다’는 뜻이다. 지문과 같다. 남부 이민자들이 좋아하는 음식을 북부 도시로 가져왔다고 했다.",
+      "④ Diet remains an important marker of class origin in Italy. — ‘식단은 이탈리아에서 여전히 계급 출신의 중요한 표지이다’는 뜻이다. 지문과 다르다. 과거에는 부자와 가난한 사람의 식단이 완전히 달랐지만, 오늘날에는 자녀와 손자녀가 같은 지식과 감상을 나눈다고 했다.",
+      "⑤ Local differences in pasta sauces can still be found across Italy. — ‘파스타 소스의 지역 차이는 이탈리아 전역에서 여전히 찾아볼 수 있다’는 뜻이다. 지문과 같다. 소스는 지역마다 조금씩 다르다고 했다."
+     ],
+     "trap": "‘In the past(과거에는)’와 ‘today(오늘날)’를 구분해야 한다. 과거의 계급 식단을 오늘날 이야기로 바꾼 것이 함정이다.",
+     "trans": "대부분의 이탈리아인이 마침내 통일되었다는 것을 받아들이고, 차츰 같은 민족에 속한다는 느낌을 갖게 된 이유 중 하나는 그들이 같은 것을 먹기 시작했다는 점이다. 파스타와 어느 정도는 피자가 그 중심에 있었다. 1800년대 중반, 파스타와 피자는 대부분 나폴리 지역의 지역 특산품, 가난한 사람의 음식이었다. 이탈리아가 통일된 뒤, 남부의 가난한 지역에서 온 이민자들이 일자리를 찾아 북부의 도시로 몰려들었다. 이들은 좋아하는 음식을 가져왔고, 가난한 사람의 음식은 곧 모두의 최애 음식이 되었다. 존 디키가 그의 책 『Delizia』에서 쓰듯이, 오늘날 이탈리아인의 음식 사랑에서 가장 눈에 띄는 특징 중 하나는 그것이 얼마나 민주적인가 하는 점이다. 과거에는 부자와 가난한 사람, 도시 사람과 시골 사람이 완전히 다른 식단을 먹었다. 오늘날에는 그들의 자녀와 손자녀가 맛있는 요리에 대한 같은 지식과 감상을 나눌 가능성이 높다. 모두가 같은 파스타 한 그릇을 꿈꾼다. 다만 소스는 지역마다 조금씩 다를 뿐이다.\n\n[문제] 글의 내용과 거리가 가장 먼 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[28-29] 독해 · 균형감각 (28~29번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 7,
+   "instr": "[28-29] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 28,
+     "points": 4,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "The sense of balance was ignored in the treatises of antiquity, as well as in the dozens of Renaissance and Baroque representations and allegories of the senses. For centuries the body’s relationship to the world was thought to be mediated only by our ability to smell, see, hear, taste or touch. The claim that we have five senses, and only those, was prevalent in Europe, America, and much of Asia. This is partly owing to the fact that the distinction between up and down and right and left seems so obvious to us that we appreciate its importance only when we feel dizzy or lose ground. As with friends we speak of well only after they are dead, we recognize the goodness of our more integrative senses when we miss them. We do not do so [u]on a whim[/u], but because the regulating principle of our vital clock, like that of our internal compass, cannot be perceived except through the intervention of a dissonance, through the natural or artificial production of an unbalancing bodily phenomenon.\n\nFrom the beginning of the nineteenth century, theories of perception began to deal with sensory qualities other than the classical senses. The sensation of pain, for example, which later became known as nociception, was associated with the sense of touch, while thirst, hunger and the urge to urinate were some of the subjects of endocrinology. To some extent, medicine and physiology began to distinguish between ways of accessing the outside world and the perception of processes occurring, as it were, from the skin inwards. However, when it came to the sense related to the passage of time or that of equilibrium it was not very clear to what extent these sensations referred to ‘the outside’ or ‘the inside.’ Nor did it seem obvious that they were purely individual sensations, or that they could vary according to habit or custom.",
+     "options": [
+      "For centuries, theories of perception focused on the five senses.",
+      "The sense of balance was an object of study since the Renaissance and Baroque periods.",
+      "Theories of perception advanced qualitatively at the beginning of the nineteenth century.",
+      "Nineteenth-century theorists drew connections between the sense of touch and the sensation of pain.",
+      "Nineteenth-century theorists were unsure whether sensations related to the sense of balance were completely individual."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**The sense of balance was an object of study since the Renaissance and Baroque periods.** — 균형감각은 고대 논문에서도, 르네상스와 바로크 시대의 묘사에서도 무시되었다고 했다.",
+     "why": [
+      "① For centuries, theories of perception focused on the five senses. — ‘수 세기 동안 지각 이론은 다섯 가지 감각에 집중했다’는 뜻이다. 지문과 같다. 몸과 세상의 관계는 다섯 가지 감각으로만 이루어진다고 여겨졌다고 했다.",
+      "② The sense of balance was an object of study since the Renaissance and Baroque periods. — ‘균형감각은 르네상스와 바로크 시대부터 연구 대상이었다’는 뜻이다. 지문과 반대이다. 고대의 논문에서도, 르네상스와 바로크 시대의 묘사에서도 무시되었다고 했다.",
+      "③ Theories of perception advanced qualitatively at the beginning of the nineteenth century. — ‘지각 이론은 19세기 초에 질적으로 발전했다’는 뜻이다. 지문과 같다. 19세기 초부터 고전적인 감각 이외의 감각적 성질을 다루기 시작했다고 했다.",
+      "④ Nineteenth-century theorists drew connections between the sense of touch and the sensation of pain. — ‘19세기 이론가들은 촉각과 고통의 감각을 연결했다’는 뜻이다. 지문과 같다. 고통의 감각은 촉각과 연결되었다고 했다.",
+      "⑤ Nineteenth-century theorists were unsure whether sensations related to the sense of balance were completely individual. — ‘19세기 이론가들은 균형감각과 관련된 감각이 완전히 개인적인지 확신하지 못했다’는 뜻이다. 지문과 같다. 그것이 순전히 개인적인 감각인지 분명해 보이지 않았다고 했다."
+     ],
+     "trap": "‘The sense of balance was ignored(균형감각은 무시되었다)’가 단서이다. ‘연구 대상이었다’는 말은 정반대이다.",
+     "trans": "균형감각은 고대의 논문에서도, 르네상스와 바로크 시대의 감각에 대한 수십 가지 묘사와 우화에서도 무시되었다. 수 세기 동안 몸과 세상의 관계는 냄새 맡기, 보기, 듣기, 맛보기, 만지기로만 이루어진다고 여겨졌다. 다섯 가지 감각만 있고 그것뿐이라는 주장은 유럽, 미국, 아시아 대부분에서 널리 퍼져 있었다. 이는 부분적으로 위아래와 좌우의 구분이 우리에게 너무나 당연해서, 어지럽거나 땅을 잃었다고 느낄 때만 그 중요성을 깨닫기 때문이다. 죽은 뒤에야 비로소 좋게 말하는 친구처럼, 우리는 통합 감각의 소중함을 그것을 잃을 때 알아본다. 우리는 그것을 변덕으로 하는 것이 아니라, 몸 안의 시계와 나침반을 다스리는 원리가 불협화음을 통해서만, 즉 몸의 균형을 깨뜨리는 현상을 자연적으로나 인위적으로 만들어 내야만 느낄 수 있기 때문이다.\n\n19세기 초부터, 지각 이론은 고전적인 감각 이외의 감각적 성질을 다루기 시작했다. 예를 들어 고통의 감각은 나중에 통각으로 알려졌는데, 촉각과 연결되었다. 갈증, 배고픔, 소변을 보고 싶은 충동은 내분비학의 주제 중 일부였다. 어느 정도 의학와 생리학은 바깥 세상에 다가가는 방식과 피부 안쪽에서 일어나는 과정의 지각을 구분하기 시작했다. 하지만 시간의 흐름과 관련된 감각이나 평형감각에 대해서는, 이런 감각이 ‘바깥’을 가리키는지 ‘안쪽’을 가리키는지 어느 정도인지는 분명하지 않았다. 또 그것이 순전히 개인적인 감각인지, 습관이나 관습에 따라 달라질 수 있는지도 분명해 보이지 않았다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 29,
+     "points": 3,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]on a whim[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "The sense of balance was ignored in the treatises of antiquity, as well as in the dozens of Renaissance and Baroque representations and allegories of the senses. For centuries the body’s relationship to the world was thought to be mediated only by our ability to smell, see, hear, taste or touch. The claim that we have five senses, and only those, was prevalent in Europe, America, and much of Asia. This is partly owing to the fact that the distinction between up and down and right and left seems so obvious to us that we appreciate its importance only when we feel dizzy or lose ground. As with friends we speak of well only after they are dead, we recognize the goodness of our more integrative senses when we miss them. We do not do so [u]on a whim[/u], but because the regulating principle of our vital clock, like that of our internal compass, cannot be perceived except through the intervention of a dissonance, through the natural or artificial production of an unbalancing bodily phenomenon.\n\nFrom the beginning of the nineteenth century, theories of perception began to deal with sensory qualities other than the classical senses. The sensation of pain, for example, which later became known as nociception, was associated with the sense of touch, while thirst, hunger and the urge to urinate were some of the subjects of endocrinology. To some extent, medicine and physiology began to distinguish between ways of accessing the outside world and the perception of processes occurring, as it were, from the skin inwards. However, when it came to the sense related to the passage of time or that of equilibrium it was not very clear to what extent these sensations referred to ‘the outside’ or ‘the inside.’ Nor did it seem obvious that they were purely individual sensations, or that they could vary according to habit or custom.",
+     "options": [
+      "to make ends meet",
+      "as food for thought",
+      "once in a blue moon",
+      "off the top of one’s head",
+      "by the skin of one’s teeth"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**off the top of one’s head** — on a whim은 ‘충동적으로, 변덕으로’라는 뜻이다. ‘off the top of one’s head(즉흥적으로, 생각나는 대로)’가 가장 가깝다.",
+     "why": [
+      "① to make ends meet — ‘겨우 먹고 살다, 수지를 맞추다’라는 뜻이다. 변덕과는 관련이 없다.",
+      "② as food for thought — ‘생각할 거리’라는 뜻이다. 변덕과는 관련이 없다.",
+      "③ once in a blue moon — ‘아주 가끔’이라는 뜻이다. ‘가끔’과 ‘충동적으로’는 다르다.",
+      "④ off the top of one’s head — ‘즉흥적으로, 생각나는 대로’라는 뜻이다. 충동적으로 한다는 on a whim과 가장 가깝다.",
+      "⑤ by the skin of one’s teeth — ‘간신히, 아슬아슬하게’라는 뜻이다. 변덕과는 관련이 없다."
+     ],
+     "trap": "나머지 네 보기는 모두 익숙한 관용구이지만 뜻이 전혀 다르다. ‘충동적으로’라는 뜻을 가진 보기를 찾아야 한다.",
+     "trans": "균형감각은 고대의 논문에서도, 르네상스와 바로크 시대의 감각에 대한 수십 가지 묘사와 우화에서도 무시되었다. 수 세기 동안 몸과 세상의 관계는 냄새 맡기, 보기, 듣기, 맛보기, 만지기로만 이루어진다고 여겨졌다. 다섯 가지 감각만 있고 그것뿐이라는 주장은 유럽, 미국, 아시아 대부분에서 널리 퍼져 있었다. 이는 부분적으로 위아래와 좌우의 구분이 우리에게 너무나 당연해서, 어지럽거나 땅을 잃었다고 느낄 때만 그 중요성을 깨닫기 때문이다. 죽은 뒤에야 비로소 좋게 말하는 친구처럼, 우리는 통합 감각의 소중함을 그것을 잃을 때 알아본다. 우리는 그것을 변덕으로 하는 것이 아니라, 몸 안의 시계와 나침반을 다스리는 원리가 불협화음을 통해서만, 즉 몸의 균형을 깨뜨리는 현상을 자연적으로나 인위적으로 만들어 내야만 느낄 수 있기 때문이다.\n\n[문제] 밑줄 친 on a whim의 뜻과 가장 가까운 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[30-31] 독해 · 거짓 기억 (30~31번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "[30-31] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 30,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "The phenomenon of false memories, a captivating subject in cognitive psychology, explores the fallibility and malleability of human memory. This concept, popularized by Elizabeth Loftus’s groundbreaking research, demonstrates that our memories are not always accurate reflections of reality. False memories refer to the psychological instances where people recall events differently from the way they happened or, in some cases, recall events that never occurred at all. Loftus’s experiments, particularly the “Lost in the Mall” technique, revealed how suggestible memories can be. In these experiments, subjects were implanted with false memories of being lost in a shopping mall as children. Astonishingly, many subjects recalled this fabricated event with vivid details, demonstrating the ease with which false memories can be created. This research has profound implications, particularly in the legal field, where eyewitness testimonies can be crucial. The formation of false memories involves complex cognitive processes. Factors such as suggestion, social pressure, and the malleability of memory during recall contribute to this phenomenon. These memories can be as detailed and vivid as true memories, making them indistinguishable from actual experiences in the mind of the individual. False memory research highlights the ____ nature of memory. Rather than being a passive storage of facts, memory is an active and dynamic process, susceptible to distortion. This understanding has significant implications for various fields, including psychology, legal studies, and even history, where the reliability of memory is of paramount importance.",
+     "options": [
+      "The phenomenon of false memories indicates the potential for memories to be distorted or fabricated.",
+      "Memory is a dynamic process that can be influenced by factors like suggestion and social pressure.",
+      "False memories can be as detailed and graphic as true memories.",
+      "Loftus’s “Lost in the Mall” experiment involved implanting people with fabricated memories of childhood events.",
+      "Loftus’s research confirmed the reliability of eyewitness testimonies in many legal scenarios."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**Loftus’s research confirmed the reliability of eyewitness testimonies in many legal scenarios.** — 로프터스의 연구는 목격자 증언이 믿을 만하다는 것을 보여 준 것이 아니라, 기억이 왜곡될 수 있어 증언이 위험하다는 것을 보여 주었다.",
+     "why": [
+      "① The phenomenon of false memories indicates the potential for memories to be distorted or fabricated. — ‘거짓 기억 현상은 기억이 왜곡되거나 조작될 수 있다는 것을 보여 준다’는 뜻이다. 지문과 같다.",
+      "② Memory is a dynamic process that can be influenced by factors like suggestion and social pressure. — ‘기억은 암시나 사회적 압력 같은 요인에 영향을 받을 수 있는 역동적인 과정이다’는 뜻이다. 지문과 같다.",
+      "③ False memories can be as detailed and graphic as true memories. — ‘거짓 기억은 진짜 기억만큼 자세하고 생생할 수 있다’는 뜻이다. 지문과 같다.",
+      "④ Loftus’s “Lost in the Mall” experiment involved implanting people with fabricated memories of childhood events. — ‘로프터스의 ‘쇼핑몰에서 길을 잃다’ 실험은 사람들에게 어린 시절 사건에 대한 조작된 기억을 심는 것이었다’는 뜻이다. 지문과 같다.",
+      "⑤ Loftus’s research confirmed the reliability of eyewitness testimonies in many legal scenarios. — ‘로프터스의 연구는 많은 법적 상황에서 목격자 증언의 믿을 만함을 확인했다’는 뜻이다. 지문과 반대이다. 거짓 기억 연구는 목격자 증언이 결정적일 수 있는 법률 분야에서 깊은 시사점을 갖는다고 했다. 즉, 증언이 틀릴 수 있다는 말이다."
+     ],
+     "trap": "‘profound implications, particularly in the legal field, where eyewitness testimonies can be crucial(목격자 증언이 결정적일 수 있는 법률 분야에서 깊은 시사점을 갖는다)’이 단서이다. 기억이 틀릴 수 있으니 증언을 조심해야 한다는 말이다.",
+     "trans": "거짓 기억이라는 현상은 인지심리학에서 흥미로운 주제로, 인간 기억의 오류 가능성과 가변성을 탐구한다. 이 개념은 엘리자베스 로프터스의 획기적인 연구로 널리 알려졌는데, 우리의 기억이 늘 현실을 정확히 반영하는 것은 아니라는 것을 보여 준다. 거짓 기억이란 사람들이 사건을 실제로 일어난 것과 다르게 떠올리거나, 어떤 경우에는 아예 일어나지 않은 사건을 떠올리는 심리적 사례를 말한다. 로프터스의 실험, 특히 ‘쇼핑몰에서 길을 잃다’ 기법은 거짓 기억이 얼마나 쉽게 심어지는지를 보여 주었다. 이 실험에서는 피실험자들에게 어릴 때 쇼핑몰에서 길을 잃었다는 거짓 기억이 심어졌다. 놀랍게도 많은 피실험자가 이 조작된 사건을 생생한 세부 사항과 함께 떠올렸고, 이는 거짓 기억이 얼마나 쉽게 만들어지는지를 보여 주었다. 이 연구는 목격자 증언이 결정적일 수 있는 법률 분야에서 깊은 시사점을 갖는다. 거짓 기억의 형성은 복잡한 인지 과정을 거친다. 암시, 사회적 압력, 떠올리는 동안 기억이 가변적이라는 점 같은 요인이 이 현상에 기여한다. 이런 기억은 진짜 기억만큼 자세하고 생생할 수 있어, 개인의 마음속에서는 실제 경험과 구별할 수 없다. 거짓 기억 연구는 기억의 ____한 본질을 보여 준다. 사실의 수동적인 저장이 아니라, 기억은 왜곡되기 쉬운 능동적이고 역동적인 과정이다. 이런 이해는 심리학, 법률 연구, 심지어 역사까지 여러 분야에 중요한 시사점을 갖는다. 기억의 신뢰성이 가장 중요하기 때문이다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    },
+    {
+     "no": 31,
+     "points": 3,
+     "type": "어휘빈칸",
+     "part": "독해",
+     "text": null,
+     "stem": "빈칸에 들어갈 가장 적절한 것은?",
+     "passage": "The phenomenon of false memories, a captivating subject in cognitive psychology, explores the fallibility and malleability of human memory. This concept, popularized by Elizabeth Loftus’s groundbreaking research, demonstrates that our memories are not always accurate reflections of reality. False memories refer to the psychological instances where people recall events differently from the way they happened or, in some cases, recall events that never occurred at all. Loftus’s experiments, particularly the “Lost in the Mall” technique, revealed how suggestible memories can be. In these experiments, subjects were implanted with false memories of being lost in a shopping mall as children. Astonishingly, many subjects recalled this fabricated event with vivid details, demonstrating the ease with which false memories can be created. This research has profound implications, particularly in the legal field, where eyewitness testimonies can be crucial. The formation of false memories involves complex cognitive processes. Factors such as suggestion, social pressure, and the malleability of memory during recall contribute to this phenomenon. These memories can be as detailed and vivid as true memories, making them indistinguishable from actual experiences in the mind of the individual. False memory research highlights the ____ nature of memory. Rather than being a passive storage of facts, memory is an active and dynamic process, susceptible to distortion. This understanding has significant implications for various fields, including psychology, legal studies, and even history, where the reliability of memory is of paramount importance.",
+     "options": [
+      "stable",
+      "reflective",
+      "submissive",
+      "replicated",
+      "reconstructive"
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**reconstructive** — reconstructive는 ‘재구성하는’이라는 뜻이다. 기억은 떠올릴 때마다 다시 만들어지는 능동적인 과정이라는 말과 이어진다.",
+     "why": [
+      "① stable — ‘안정적인, 변하지 않는’이라는 뜻이다. 기억은 역동적이고 왜곡되기 쉽다는 말과 반대이다.",
+      "② reflective — ‘반성적인, 비추는’이라는 뜻이다. 기억의 본질과 관련이 없다.",
+      "③ submissive — ‘복종하는, 순종적인’이라는 뜻이다. 기억의 본질과 관련이 없다.",
+      "④ replicated — ‘복제된, 그대로 복사된’이라는 뜻이다. 기억이 그대로 복사되는 것이 아니라 왜곡되기 쉽다고 했다.",
+      "⑤ reconstructive — ‘재구성하는’이라는 뜻이다. 기억은 사실의 수동적인 저장이 아니라, 떠올릴 때마다 다시 만들어지는 능동적이고 역동적인 과정이라는 말과 이어진다."
+     ],
+     "trap": "바로 뒤에 ‘Rather than being a passive storage of facts, memory is an active and dynamic process, susceptible to distortion(사실의 수동적인 저장이 아니라, 왜곡되기 쉬운 능동적이고 역동적인 과정이다)’이 나온다.",
+     "trans": "거짓 기억이라는 현상은 인지심리학에서 흥미로운 주제로, 인간 기억의 오류 가능성과 가변성을 탐구한다. 이 개념은 엘리자베스 로프터스의 획기적인 연구로 널리 알려졌는데, 우리의 기억이 늘 현실을 정확히 반영하는 것은 아니라는 것을 보여 준다. 거짓 기억이란 사람들이 사건을 실제로 일어난 것과 다르게 떠올리거나, 어떤 경우에는 아예 일어나지 않은 사건을 떠올리는 심리적 사례를 말한다. 로프터스의 실험, 특히 ‘쇼핑몰에서 길을 잃다’ 기법은 거짓 기억이 얼마나 쉽게 심어지는지를 보여 주었다. 이 실험에서는 피실험자들에게 어릴 때 쇼핑몰에서 길을 잃었다는 거짓 기억이 심어졌다. 놀랍게도 많은 피실험자가 이 조작된 사건을 생생한 세부 사항과 함께 떠올렸고, 이는 거짓 기억이 얼마나 쉽게 만들어지는지를 보여 주었다. 이 연구는 목격자 증언이 결정적일 수 있는 법률 분야에서 깊은 시사점을 갖는다. 거짓 기억의 형성은 복잡한 인지 과정을 거친다. 암시, 사회적 압력, 떠올리는 동안 기억이 가변적이라는 점 같은 요인이 이 현상에 기여한다. 이런 기억은 진짜 기억만큼 자세하고 생생할 수 있어, 개인의 마음속에서는 실제 경험과 구별할 수 없다. 거짓 기억 연구는 기억의 ____한 본질을 보여 준다. 사실의 수동적인 저장이 아니라, 기억은 왜곡되기 쉬운 능동적이고 역동적인 과정이다. 이런 이해는 심리학, 법률 연구, 심지어 역사까지 여러 분야에 중요한 시사점을 갖는다. 기억의 신뢰성이 가장 중요하기 때문이다.\n\n[문제] 빈칸에 들어갈 가장 적절한 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[32-33] 독해 · 개구리 색 (32~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[32-33] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 32,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "part": "독해",
+     "text": null,
+     "stem": "밑줄 친 [u]conspicuous[/u]의 뜻과 가장 가까운 것은?",
+     "passage": "Over 8,000 frog and toad species hop and croak around the globe. They are masters of adaptation and have a range of unique survival strategies. However, according to the IUCN Red List, amphibians are the second most threatened group on our planet and undisputedly the most threatened vertebrate class with 40.7% of threatened species. Ongoing habitat loss, climate change and the pandemic chytrid disease are some of the main drivers that contribute to the threat to amphibians. However, why some species are more vulnerable than others remains largely unknown. Frogs and toads are not always brown and green, but exhibit an incredible range of colours, patterns and even textures that did not develop by chance. Some species blend in seamlessly with their surroundings not to be detected, while others use [u]conspicuous[/u] colours and patterns (aposematism) as a warning signal to shout: “Don’t touch me, I’m poisonous and inedible!” But colour does not only function as a visual signal as they show.\n\nBeyond camouflage and aposematism, colour and particularly the melanisation measured as lightness plays a crucial role in regulating body temperature. Colour-based thermoregulation is increasingly supported for insect groups, which, like anurans, depend on absorbing sunlight to heat up and maintain their body temperature. The relationship between colour lightness, physiology and distribution is conceptualized in the thermal melanism hypothesis stating that darker coloured organisms are favoured to live in colder regions as they heat up faster whereas lighter coloured ones benefit from the prevention of overheating in warmer regions.",
+     "options": [
+      "implicit",
+      "unnoticeable",
+      "unique",
+      "evident",
+      "vague"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**evident** — conspicuous는 ‘눈에 띄는, 분명한’이라는 뜻이다. ‘Don’t touch me(만지지 마)’라는 경고 신호라는 말과 이어진다.",
+     "why": [
+      "① implicit — ‘암시된, 은근한’이라는 뜻이다. 눈에 띄는 것과 반대이다.",
+      "② unnoticeable — ‘눈에 띄지 않는’이라는 뜻이다. 눈에 띄는 것과 반대이다.",
+      "③ unique — ‘독특한, 유일한’이라는 뜻이다. 눈에 띈다는 뜻과는 다르다.",
+      "④ evident — ‘분명한, 눈에 띄는’이라는 뜻이다. conspicuous와 뜻이 같다.",
+      "⑤ vague — ‘모호한, 희미한’이라는 뜻이다. 눈에 띄는 것과 반대이다."
+     ],
+     "trap": "‘as a warning signal to shout: “Don’t touch me(경고 신호로 외친다: “만지지 마”)’가 단서이다. 눈에 띄어야 경고가 된다.",
+     "trans": "전 세계에 8,000종이 넘는 개구리와 두꺼비가 뛰고 울고 있다. 이들은 적응의 달인으로, 여러 가지 독특한 생존 전략을 가지고 있다. 하지만 IUCN 적색 목록에 따르면, 양서류는 지구상에서 두 번째로 위협받는 집단이며, 위협받는 종이 40.7%로 척추동물 중 가장 위협받는 강이다. 계속되는 서식지 파괴, 기후 변화, 키트리드병의 대유행이 양서류를 위협하는 주요 원인 중 일부이다. 하지만 왜 어떤 종이 다른 종보다 더 취약한지는 대체로 알려지지 않았다. 개구리와 두꺼비는 늘 갈색과 녹색인 것만은 아니며, 우연히 생긴 것이 아닌 놀라운 범위의 색, 무늬, 심지어 질감을 보여 준다. 어떤 종은 눈에 띄지 않게 주변 환경과 자연스럽게 섞이고, 어떤 종은 눈에 띄는 색과 무늬(경고색)를 경고 신호로 써서 “만지지 마, 나는 독이 있고 먹을 수 없어!”라고 외친다. 하지만 색은 눈으로 보는 신호로만 작용하지 않는다.\n\n위장술과 경고색을 넘어서, 색, 특히 밝기로 잰 멜라닌 침착은 체온을 조절하는 데 중요한 역할을 한다. 색에 바탕을 둔 체온 조절은 양서류처럼 햇빛을 흡수해 몸을 데우고 체온을 유지하는 곤충 집단에서 점점 더 뒷받침되고 있다. 색의 밝기, 생리, 분포 사이의 관계는 열 멜라닌 가설로 개념화된다. 이 가설은 더 어두운 색의 생물이 더 빨리 데워지므로 더 추운 지역에 사는 것이 유리하고, 더 밝은 색의 생물은 더 따뜻한 지역에서 과열을 막는 데 유리하다고 말한다.\n\n[문제] 밑줄 친 conspicuous의 뜻과 가장 가까운 것은?"
+    },
+    {
+     "no": 33,
+     "points": 3,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "Over 8,000 frog and toad species hop and croak around the globe. They are masters of adaptation and have a range of unique survival strategies. However, according to the IUCN Red List, amphibians are the second most threatened group on our planet and undisputedly the most threatened vertebrate class with 40.7% of threatened species. Ongoing habitat loss, climate change and the pandemic chytrid disease are some of the main drivers that contribute to the threat to amphibians. However, why some species are more vulnerable than others remains largely unknown. Frogs and toads are not always brown and green, but exhibit an incredible range of colours, patterns and even textures that did not develop by chance. Some species blend in seamlessly with their surroundings not to be detected, while others use [u]conspicuous[/u] colours and patterns (aposematism) as a warning signal to shout: “Don’t touch me, I’m poisonous and inedible!” But colour does not only function as a visual signal as they show.\n\nBeyond camouflage and aposematism, colour and particularly the melanisation measured as lightness plays a crucial role in regulating body temperature. Colour-based thermoregulation is increasingly supported for insect groups, which, like anurans, depend on absorbing sunlight to heat up and maintain their body temperature. The relationship between colour lightness, physiology and distribution is conceptualized in the thermal melanism hypothesis stating that darker coloured organisms are favoured to live in colder regions as they heat up faster whereas lighter coloured ones benefit from the prevention of overheating in warmer regions.",
+     "options": [
+      "Amphibians are the most threatened vertebrate group on Earth.",
+      "The coloring of frogs and toads serves purposes beyond just being a visual cue.",
+      "Frogs and toads possess a variety of strategies for survival.",
+      "The reason why certain species are more susceptible to threats than others is still largely a mystery.",
+      "The thermal melanism hypothesis suggests that the colour of mammal groups plays a significant role in their ability to regulate body temperature."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**The thermal melanism hypothesis suggests that the colour of mammal groups plays a significant role in their ability to regulate body temperature.** — 열 멜라닌 가설은 포유류가 아니라 곤충 집단에서 색에 바탕을 둔 체온 조절을 말한다고 했다.",
+     "why": [
+      "① Amphibians are the most threatened vertebrate group on Earth. — ‘양서류는 지구에서 가장 위협받는 척추동물 집단이다’는 뜻이다. 지문과 같다. ‘가장 위협받는 척추동물 강’이라고 했다.",
+      "② The coloring of frogs and toads serves purposes beyond just being a visual cue. — ‘개구리와 두꺼리의 색은 눈으로 보는 신호를 넘어서는 구실을 한다’는 뜻이다. 지문과 같다. 색은 체온 조절에도 중요한 역할을 한다고 했다.",
+      "③ Frogs and toads possess a variety of strategies for survival. — ‘개구리와 두꺼비는 여러 가지 생존 전략을 가지고 있다’는 뜻이다. 지문과 같다.",
+      "④ The reason why certain species are more susceptible to threats than others is still largely a mystery. — ‘왜 어떤 종이 다른 종보다 위협에 더 취약한지는 여전히 대체로 알 수 없다’는 뜻이다. 지문과 같다.",
+      "⑤ The thermal melanism hypothesis suggests that the colour of mammal groups plays a significant role in their ability to regulate body temperature. — ‘열 멜라닌 가설은 포유류 집단의 색이 체온 조절 능력에 중요한 역할을 한다고 말한다’는 뜻이다. 지문과 다르다. 색에 바탕을 둔 체온 조절은 곤충 집단에서 뒷받침된다고 했다. ‘mammal(포유류)’이 함정이다."
+     ],
+     "trap": "‘Colour-based thermoregulation is increasingly supported for insect groups(색에 바탕을 둔 체온 조절은 곤충 집단에서 점점 더 뒷받침되고 있다)’가 단서이다. ‘mammal’이 ‘insect’로 바뀐 것이 함정이다.",
+     "trans": "전 세계에 8,000종이 넘는 개구리와 두꺼비가 뛰고 울고 있다. 이들은 적응의 달인으로, 여러 가지 독특한 생존 전략을 가지고 있다. 하지만 IUCN 적색 목록에 따르면, 양서류는 지구상에서 두 번째로 위협받는 집단이며, 위협받는 종이 40.7%로 척추동물 중 가장 위협받는 강이다. 계속되는 서식지 파괴, 기후 변화, 키트리드병의 대유행이 양서류를 위협하는 주요 원인 중 일부이다. 하지만 왜 어떤 종이 다른 종보다 더 취약한지는 대체로 알려지지 않았다. 개구리와 두꺼비는 늘 갈색과 녹색인 것만은 아니며, 우연히 생긴 것이 아닌 놀라운 범위의 색, 무늬, 심지어 질감을 보여 준다. 어떤 종은 눈에 띄지 않게 주변 환경과 자연스럽게 섞이고, 어떤 종은 눈에 띄는 색과 무늬(경고색)를 경고 신호로 써서 “만지지 마, 나는 독이 있고 먹을 수 없어!”라고 외친다. 하지만 색은 눈으로 보는 신호로만 작용하지 않는다.\n\n위장술과 경고색을 넘어서, 색, 특히 밝기로 잰 멜라닌 침착은 체온을 조절하는 데 중요한 역할을 한다. 색에 바탕을 둔 체온 조절은 양서류처럼 햇빛을 흡수해 몸을 데우고 체온을 유지하는 곤충 집단에서 점점 더 뒷받침되고 있다. 색의 밝기, 생리, 분포 사이의 관계는 열 멜라닌 가설로 개념화된다. 이 가설은 더 어두운 색의 생물이 더 빨리 데워지므로 더 추운 지역에 사는 것이 유리하고, 더 밝은 색의 생물은 더 따뜻한 지역에서 과열을 막는 데 유리하다고 말한다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?"
+    }
+   ]
+  },
+  {
+   "label": "[34-35] 독해 · 기초 모델 (34~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 7,
+   "instr": "[34-35] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 34,
+     "points": 4,
+     "type": "NOT true",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 내용과 가장 거리가 [u]먼[/u] 것은?",
+     "passage": "Foundation models are large, pre-trained models that act as the basis or initial point for diverse machine learning tasks. These models undergo training on extensive datasets to acquire patterns, features, and representations beneficial for a broad array of downstream applications. Technologically speaking, foundation models are not novel as they rely on self-supervised learning and deep neural networks, concepts that have been around for years. However, the very large scale and scope of foundation models in recent years have pushed the boundaries regarding what is achievable. Their potency stems from scale that requires advancements in computer hardware, and accessibility of a significantly larger pool of training data. This led them to an exceptional level of homogenization. Indeed, researchers and developers can exploit the knowledge acquired by foundation models and adapt it to a diverse range of tasks without training from scratch, thanks to different approaches of transfer learning. Certainly, their robustness to domain shifts and out-of-distribution data remains questionable. Foundational models are transforming the fields of natural language processing and computer vision by exhibiting zero-shot and few-shot generalization capabilities. This can extend their applicability to tasks that go beyond what they were exposed to during their training. When these models are scaled up and trained with vast text datasets, their zero- and few-shot performances match, and in some instances, even surpass that of fine-tuned models.",
+     "options": [
+      "Foundation models serve as a starting point for various machine learning tasks.",
+      "The mechanisms of foundation models are new, and recent advancements in scale and scope have significantly expanded their capabilities.",
+      "The effectiveness of foundation models is attributed to their extensive training on large datasets and advancements in computer hardware.",
+      "Foundation models are altering natural language processing by showcasing zero-shot and few-shot generalization capabilities.",
+      "The very large scale and scope of foundation models allow researchers to apply the knowledge gained from these models to a diverse range of tasks."
+     ],
+     "answer": 5,
+     "answerGrade": "비공식",
+     "key": "**The mechanisms of foundation models are new, and recent advancements in scale and scope have significantly expanded their capabilities.** — 기초 모델의 작동 방식은 새롭지 않다. 자기지도 학습과 심층 신경망은 수년 전부터 있던 개념이라고 했다. 다만 학원 정답지는 ⑤번을 답으로 했다.",
+     "why": [
+      "① Foundation models serve as a starting point for various machine learning tasks. — ‘기초 모델은 여러 머신러닝 작업의 출발점이 된다’는 뜻이다. 지문과 같다. ‘act as the basis or initial point(바탕, 즉 출발점이 된다)’라고 했다.",
+      "② The mechanisms of foundation models are new, and recent advancements in scale and scope have significantly expanded their capabilities. — ‘기초 모델의 작동 방식은 새롭고, 규모와 범위의 최근 발전이 그 능력을 크게 넓혔다’는 뜻이다. 앞부분이 지문과 정반대이다. ‘technologically speaking, foundation models are not novel(기술적으로 말하면, 기초 모델은 새롭지 않다)’고 했다.",
+      "③ The effectiveness of foundation models is attributed to their extensive training on large datasets and advancements in computer hardware. — ‘기초 모델의 효과는 방대한 데이터셋으로 훈련한 것과 컴퓨터 하드웨어 발전 덕분이다’는 뜻이다. 지문과 같다. ‘Their potency stems from scale that requires advancements in computer hardware, and accessibility of a significantly larger pool of training data(그 힘은 하드웨어 발전과 훨씬 더 큰 훈련 데이터 풀에 대한 접근이 필요한 규모에서 나온다)’라고 했다.",
+      "④ Foundation models are altering natural language processing by showcasing zero-shot and few-shot generalization capabilities. — ‘기초 모델은 제로샷과 퓨샷 일반화 능력을 보이며 자연어 처리를 바꾸고 있다’는 뜻이다. 지문과 같다.",
+      "⑤ The very large scale and scope of foundation models allow researchers to apply the knowledge gained from these models to a diverse range of tasks. — ‘기초 모델의 아주 큰 규모와 범위는 연구자들이 이 모델에서 얻은 지식을 다양한 작업에 적용하게 한다’는 뜻이다. 지문과 같다. ‘researchers and developers can exploit the knowledge acquired by foundation models and adapt it to a diverse range of tasks(연구자와 개발자는 기초 모델이 배운 지식을 활용하고 다양한 작업에 맞게 쓸 수 있다)’라고 했다."
+     ],
+     "trap": "②번은 앞절이 틀렸고 뒷절이 맞은, 반반 보기이다. ⑤번은 지문과 그대로 같다. 학원 정답지는 ⑤번을 답으로 했다.",
+     "trans": "기초 모델은 크고 미리 훈련된 모델로, 여러 머신러닝 작업의 바탕, 즉 출발점이 된다. 이 모델들은 방대한 데이터셋으로 훈련되어, 여러 하위 작업에 도움이 되는 패턴, 특징, 표현을 배운다. 기술적으로 말하면, 기초 모델은 새롭지 않다. 자기지도 학습과 심층 신경망에 바탕을 두는데, 이는 수년 전부터 있던 개념이다. 하지만 최근 몇 년간 기초 모델의 아주 큰 규모와 범위는 할 수 있는 일의 한계를 밀어붙였다. 그 힘은 하드웨어의 발전과 훨씬 더 큰 훈련 데이터 풀에 대한 접근이 필요한 규모에서 나온다. 이는 예외적인 수준의 동질화로 이어졌다. 실제로 연구자와 개발자는 기초 모델이 배운 지식을 활용하고, 전이 학습의 여러 접근법을 통해 처음부터 훈련하지 않고도 다양한 작업에 맞게 쓸 수 있다. 물론, 영역 변화와 분포 외 데이터에 대한 강건함은 여전히 의심스럽다. 기초 모델은 제로샷과 퓨샷 일반화 능력을 보이며 자연어 처리와 컴퓨터 비전 분야를 바꾸고 있다. 이는 훈련 중에 본 것을 넘어서는 작업에도 적용할 수 있게 한다. 이런 모델을 키우고 방대한 텍스트 데이터셋으로 훈련하면, 제로샷과 퓨샷 성능은 미세 조정된 모델과 맞먹고, 어떤 경우에는 이를 뛰어넘기도 한다.\n\n[문제] 윗글의 내용과 가장 거리가 먼 것은?",
+     "needsKimDecision": true,
+     "kimNote": "학원 정답지는 ⑤번이다. 하지만 ⑤번 ‘기초 모델의 아주 큰 규모와 범위는 연구자들이 이 모델에서 얻은 지식을 다양한 작업에 적용하게 한다’는 지문의 ‘researchers and developers can exploit the knowledge acquired by foundation models and adapt it to a diverse range of tasks’와 그대로 같다. ②번 앞절 ‘기초 모델의 작동 방식은 새롭다’는 지문의 ‘technologically speaking, foundation models are not novel(기술적으로 말하면, 기초 모델은 새롭지 않다)’과 정반대이다. 독립 풀이로는 ②번이 가장 먼 보기이다. 학원 답(⑤번)을 일단 유지하고, 김이 정해 주면 바꾼다."
+    },
+    {
+     "no": 35,
+     "points": 3,
+     "type": "제목",
+     "part": "독해",
+     "text": null,
+     "stem": "윗글의 제목으로 가장 적절한 것은?",
+     "passage": "Foundation models are large, pre-trained models that act as the basis or initial point for diverse machine learning tasks. These models undergo training on extensive datasets to acquire patterns, features, and representations beneficial for a broad array of downstream applications. Technologically speaking, foundation models are not novel as they rely on self-supervised learning and deep neural networks, concepts that have been around for years. However, the very large scale and scope of foundation models in recent years have pushed the boundaries regarding what is achievable. Their potency stems from scale that requires advancements in computer hardware, and accessibility of a significantly larger pool of training data. This led them to an exceptional level of homogenization. Indeed, researchers and developers can exploit the knowledge acquired by foundation models and adapt it to a diverse range of tasks without training from scratch, thanks to different approaches of transfer learning. Certainly, their robustness to domain shifts and out-of-distribution data remains questionable. Foundational models are transforming the fields of natural language processing and computer vision by exhibiting zero-shot and few-shot generalization capabilities. This can extend their applicability to tasks that go beyond what they were exposed to during their training. When these models are scaled up and trained with vast text datasets, their zero- and few-shot performances match, and in some instances, even surpass that of fine-tuned models.",
+     "options": [
+      "The Evolution and Impact of Foundation Models in Machine Learning",
+      "Exploring the Impact of Fine-tuned Models",
+      "Can Traditional Methods Surpass Foundation Models?",
+      "The Declining Significance of Large Datasets in Advanced Machine Learning",
+      "Superiority of Zero- and Few-shot Performances in Unsupervised Models"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**The Evolution and Impact of Foundation Models in Machine Learning** — 기초 모델이 어떻게 발전했고 머신러닝에 어떤 영향을 미쳤는지가 글 전체의 주제이다.",
+     "why": [
+      "① The Evolution and Impact of Foundation Models in Machine Learning — ‘머신러닝에서 기초 모델의 발전과 영향’이라는 뜻이다. 기초 모델의 바탕, 규모, 힘, 쓰임을 두루 다룬 글의 제목으로 가장 적절하다.",
+      "② Exploring the Impact of Fine-tuned Models — ‘미세 조정된 모델의 영향 살펴보기’라는 뜻이다. 미세 조정된 모델은 글 마지막에 잠깐 나올 뿐 중심이 아니다.",
+      "③ Can Traditional Methods Surpass Foundation Models? — ‘전통적인 방법이 기초 모델을 뛰어넘을 수 있을까?’라는 뜻이다. 지문은 이런 질문을 다루지 않는다.",
+      "④ The Declining Significance of Large Datasets in Advanced Machine Learning — ‘고급 머신러닝에서 방대한 데이터셋의 중요성이 줄어들고 있다’는 뜻이다. 지문과 반대이다. 방대한 데이터가 힘의 원천이라고 했다.",
+      "⑤ Superiority of Zero- and Few-shot Performances in Unsupervised Models — ‘비지도 모델에서 제로샷과 퓨샷 성능의 우월성’이라는 뜻이다. 제로샷과 퓨샷은 글의 일부일 뿐이고, ‘비지도 모델’이라는 말도 지문과 다르다."
+     ],
+     "trap": "②번과 ⑤번은 글의 일부만 떼어 온 보기이다. 글 전체를 아우르는 제목을 골라야 한다.",
+     "trans": "기초 모델은 크고 미리 훈련된 모델로, 여러 머신러닝 작업의 바탕, 즉 출발점이 된다. 이 모델들은 방대한 데이터셋으로 훈련되어, 여러 하위 작업에 도움이 되는 패턴, 특징, 표현을 배운다. 기술적으로 말하면, 기초 모델은 새롭지 않다. 자기지도 학습과 심층 신경망에 바탕을 두는데, 이는 수년 전부터 있던 개념이다. 하지만 최근 몇 년간 기초 모델의 아주 큰 규모와 범위는 할 수 있는 일의 한계를 밀어붙였다. 그 힘은 하드웨어의 발전과 훨씬 더 큰 훈련 데이터 풀에 대한 접근이 필요한 규모에서 나온다. 이는 예외적인 수준의 동질화로 이어졌다. 실제로 연구자와 개발자는 기초 모델이 배운 지식을 활용하고, 전이 학습의 여러 접근법을 통해 처음부터 훈련하지 않고도 다양한 작업에 맞게 쓸 수 있다. 물론, 영역 변화와 분포 외 데이터에 대한 강건함은 여전히 의심스럽다. 기초 모델은 제로샷과 퓨샷 일반화 능력을 보이며 자연어 처리와 컴퓨터 비전 분야를 바꾸고 있다. 이는 훈련 중에 본 것을 넘어서는 작업에도 적용할 수 있게 한다. 이런 모델을 키우고 방대한 텍스트 데이터셋으로 훈련하면, 제로샷과 퓨샷 성능은 미세 조정된 모델과 맞먹고, 어떤 경우에는 이를 뛰어넘기도 한다.\n\n[문제] 윗글의 제목으로 가장 적절한 것은?"
+    }
+   ]
+  }
+ ]
+}
