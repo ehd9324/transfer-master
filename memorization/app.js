@@ -1232,7 +1232,7 @@ function renderHome() {
   var dleft = daysUntilExam(now);
   var due = dueReviews(nowMs);
   var mastered = masteredCount();
-  var wrongs = wrongList(1);
+  var wrongs = wrongList(1).filter(inRangeKey);   /* 홈 카운트는 고른 난이도·배경지식 28 범위 안의 틀린 단어만 세요 (목록 화면은 그대로 전체를 보여요) */
   var pool = poolStats(state.difficulty);
   var want = state.newPerDay;
   /* 고른 하루 목표 그대로. 그 범위에 남은 단어가 모자랄 때만 줄어요. */
@@ -2952,18 +2952,28 @@ function buildSessionCards(opts) {
   return cards;
 }
 
-function renderEmptySession() {
+function renderEmptySession(opts) {
   UI.screen = 'empty';
   clearActionBar();
   setBack(renderHome);
   noteNav('empty');
   var narrowed = state.difficulty && state.difficulty !== 'all';
+  /* 틀린 단어 연습에서 낼 단어가 없을 때: 복습/새 단어 얘기가 아니라 틀린 단어가 없다는 뜻으로 보여요.
+   * (오늘 공부·퀴즈 등 다른 빈 화면은 기존 문구 그대로예요.) */
+  var wrongDrill = !!(opts && opts.label === '틀린 단어 연습');
   var html = '<section class="card center">';
-  html += '<p class="h2">' + (narrowed ? '이 범위에는 지금 낼 단어가 없어요' : '오늘 할 공부가 없어요 🎉') + '</p>';
-  html += '<p class="muted">' + (narrowed
-    ? '<b>' + diffLabel(state.difficulty) + '</b> 범위에 지금 복습할 단어도, 새 단어도 없어요.<br>전체 범위로 바꾸면 바로 시작할 수 있어요.'
-    : '복습할 시간이 되면 다시 알려드릴게요.<br>내일 아침에 다시 와요.') + '</p>';
-  if (narrowed) {
+  if (wrongDrill) {
+    html += '<p class="h2">' + (narrowed ? '이 범위에는 지금 틀린 단어가 없어요' : '지금 틀린 단어가 없어요') + '</p>';
+    html += '<p class="muted">' + (narrowed
+      ? '<b>' + diffLabel(state.difficulty) + '</b> 범위에는 지금 틀린 단어가 없어요.'
+      : '틀린 단어가 없어요. 아주 좋아요.') + '</p>';
+  } else {
+    html += '<p class="h2">' + (narrowed ? '이 범위에는 지금 낼 단어가 없어요' : '오늘 할 공부가 없어요 🎉') + '</p>';
+    html += '<p class="muted">' + (narrowed
+      ? '<b>' + diffLabel(state.difficulty) + '</b> 범위에 지금 복습할 단어도, 새 단어도 없어요.<br>전체 범위로 바꾸면 바로 시작할 수 있어요.'
+      : '복습할 시간이 되면 다시 알려드릴게요.<br>내일 아침에 다시 와요.') + '</p>';
+  }
+  if (narrowed && !wrongDrill) {
     html += '<button class="cta" type="button" data-act="all-start">전체 범위로 바꾸고 시작하기</button>';
   }
   html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button></section>';
@@ -3005,7 +3015,7 @@ function beginSession(cards, opts) {
 
 function launchSession(cards, opts) {
   opts = opts || {};
-  if (!cards.length) { renderEmptySession(); return; }
+  if (!cards.length) { renderEmptySession(opts); return; }
   if (!opts.retry && sleepNudgeNeeded(new Date())) { renderNightGate(cards, opts); return; }
   beginSession(cards, opts);
 }
