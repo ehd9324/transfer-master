@@ -54,6 +54,9 @@
     --r-md: 16px;
     --r-sm: 12px;
     --tap: rgba(17, 24, 39, .04);
+    --star: #7C5CFF;
+    --star-weak: #F1EDFF;
+    --star-line: rgba(124, 92, 255, .34);
   }
   [data-theme="dark"] {
     --bg: #101014;
@@ -78,6 +81,9 @@
     --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 26px rgba(0, 0, 0, .32);
     --shadow-btn: 0 6px 16px rgba(0, 0, 0, .45);
     --tap: rgba(255, 255, 255, .06);
+    --star: #A98CFF;
+    --star-weak: #221D3A;
+    --star-line: rgba(169, 140, 255, .36);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
@@ -285,6 +291,39 @@
   .seg-bg .cnt { font-size: 11.5px; font-weight: 600; color: var(--text-3); }
   .seg-bg[aria-pressed="true"] { background: var(--blue-weak); border-color: transparent; color: var(--blue); }
   .seg-bg[aria-pressed="true"] .cnt { color: var(--blue); opacity: .8; }
+
+  /* ★ 안 외워지는 단어 — 문제 화면 토글 · 홈 보관함 카드 */
+  .btn-star {
+    width: 100%; margin-top: 6px; min-height: 44px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px dashed var(--star-line); background: transparent; color: var(--star);
+    font-family: var(--sans); font-size: 13.5px; font-weight: 700; letter-spacing: -0.02em;
+    padding: 0 12px;
+  }
+  .btn-star .st { font-size: 15px; line-height: 1; }
+  .btn-star .cnt { font-size: 11.5px; font-weight: 700; opacity: .85; font-variant-numeric: tabular-nums; }
+  .btn-star kbd { background: rgba(124, 92, 255, .13); color: var(--star); }
+  .btn-star[aria-pressed="true"] { background: var(--star-weak); border-style: solid; }
+  .btn-star:active { background: var(--star-weak); }
+  [data-theme="dark"] .btn-star kbd { background: rgba(169, 140, 255, .18); }
+  .star-card {
+    width: 100%; display: flex; flex-direction: column; gap: 5px; text-align: left;
+    background: var(--star-weak); border: 1px solid var(--star-line);
+    border-radius: var(--r-lg); padding: 16px 18px;
+    font-family: var(--sans); color: var(--text);
+  }
+  .star-card:active { filter: brightness(.985); }
+  .sc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .sc-k { font-size: 13px; font-weight: 700; color: var(--star); letter-spacing: -0.01em; }
+  .sc-n { font-size: 24px; font-weight: 700; color: var(--star); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+  .sc-n small { font-size: 12.5px; font-weight: 600; margin-left: 2px; letter-spacing: 0; }
+  .sc-sub { font-size: 13px; line-height: 1.55; color: var(--text-2); letter-spacing: -0.01em; }
+  .sc-sub kbd { background: rgba(124, 92, 255, .14); color: var(--star); }
+  [data-theme="dark"] .sc-sub kbd { background: rgba(169, 140, 255, .18); }
+  .sc-go { font-size: 12.5px; font-weight: 700; color: var(--star); margin-top: 2px; }
+  .star-mini { color: var(--star); background: var(--star-weak); }
+  .star-mini[aria-pressed="true"] { background: var(--star); color: #fff; }
+  .star-note { font-size: 12.5px; line-height: 1.55; color: var(--text-3); letter-spacing: -0.01em; }
 
   /* ---------- 세그먼트 ---------- */
   .seg {
