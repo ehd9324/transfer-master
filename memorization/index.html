@@ -400,6 +400,8 @@
   }
   [data-theme="dark"] .seg button[aria-pressed="true"] { background: var(--surface-3); box-shadow: none; }
   .seg.dense button { font-size: 13px; padding: 8px 0; min-height: 38px; letter-spacing: -0.02em; }
+  /* 답하는 방식 세그먼트: '4지선다 고르기'가 390px에서도 한 줄로 들어가게 */
+  .seg.answer button { font-size: 11.5px; padding: 8px 2px; min-height: 38px; letter-spacing: -0.03em; white-space: nowrap; }
   /* 퀴즈 유형처럼 항목이 많은 세그먼트는 두 줄로 접어요 (390px에서도 잘리지 않게) */
   .seg.wrap { flex-wrap: wrap; }
   .seg.wrap button { flex: 0 0 calc(33.333% - 3px); }
@@ -579,6 +581,32 @@
   .fb-explain .r .mk2 { flex: 0 0 12px; font-weight: 700; }
   .fb-explain .r .mk2.ok { color: var(--green); }
   .fb-explain .r .mk2.no { color: var(--red); }
+  /* 4지선다 채점 뒤 '보기별 원래 단어' 표 */
+  .srcmap {
+    display: flex; flex-direction: column; gap: 5px;
+    background: var(--surface); border-radius: 12px; padding: 10px 12px;
+    border: 1px solid var(--line);
+  }
+  .srcmap .srcmap-k {
+    font-size: 11px; font-weight: 700; color: var(--text-3); letter-spacing: 0;
+    margin: 0 0 1px;
+  }
+  .srcmap .r { font-size: 12.5px; line-height: 1.5; }
+  .srcmap .r.mine { color: var(--text); font-weight: 600; }
+  .srcmap .qen { font-size: 13.5px; }
+  /* '조금 애매했어요 · 다시 복습' — 맞혔는데 확실하지 않을 때 */
+  .hesitant { display: flex; flex-direction: column; gap: 7px; margin-top: 2px; }
+  .btn-hesitant {
+    width: 100%; min-height: 46px; padding: 11px 14px;
+    border-radius: 14px; background: var(--amber-weak); color: var(--text);
+    font-size: 14px; font-weight: 700; letter-spacing: -0.01em;
+    border: 1px solid rgba(224, 140, 0, .32);
+  }
+  .btn-hesitant:active:not(:disabled) { filter: brightness(.97); }
+  .btn-hesitant.done {
+    background: var(--surface-2); color: var(--text-3);
+    font-weight: 600; border-color: transparent;
+  }
 
   /* 하단 고정 다음 버튼 */
   .actionbar {
@@ -730,11 +758,14 @@
   @media (min-width: 700px) {
     .card { padding: 24px; }
     main { padding-top: 14px; gap: 16px; }
+    /* 답하는 방식은 넓은 화면에서 다른 세그먼트와 같은 크기로 */
+    .seg.answer button { font-size: 13px; letter-spacing: -0.02em; }
   }
   @media (max-width: 370px) {
     header h1 { font-size: 17px; }
     .dday { font-size: 11px; padding: 4px 8px; }
     .header-in { gap: 8px; }
+    .seg.answer button { font-size: 11px; letter-spacing: -0.04em; }
   }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }

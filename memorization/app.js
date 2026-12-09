@@ -438,8 +438,9 @@ function shuffle(arr) {
  * 4) 그래도 부족하면 서로 비슷한 오답을 피하는 조건만 풀고,
  *    마지막에는 품사 조건만 풀어요. (뜻이 겹치지 않는다는 규칙은 끝까지 지켜요.)
  */
-function buildMcOptions(entry, words, byWord, nearOnly) {
-  var correctText = entry.mean;
+function buildMcOptions(entry, words, byWord, nearOnly, targetMean) {
+  /* targetMean을 주면 그 뜻을 정답으로 하는 보기를 만들어요 ('두 번째 뜻' 카드를 4지선다로 낼 때) */
+  var correctText = targetMean || entry.mean;
   var opts = [{ text: correctText, correct: true, why: '정답이에요.' }];
   var usedExact = {};
   usedExact[normKo(correctText)] = 1;
@@ -524,7 +525,7 @@ function buildMcOptions(entry, words, byWord, nearOnly) {
 function blankState() {
   return { v: 1, diagDone: false, diag: {}, diagCount: 20, prog: {}, known: {}, star: {}, newPerDay: 30,
     difficulty: 'all', order: 'random', targetExam: 'auto', quizType: 'mean', quizCount: 10,
-    studyMode: 'mix', created: dayStr(new Date()) };
+    studyMode: 'mix', answerMode: 'write', created: dayStr(new Date()) };
 }
 function loadState() {
   try {
@@ -544,6 +545,7 @@ function loadState() {
         if (QUIZ_TYPES.indexOf(s.quizType) === -1) s.quizType = 'mean';
         if (QUIZ_COUNTS.indexOf(s.quizCount) === -1) s.quizCount = 10;
         if (s.studyMode !== 'newOnly' && s.studyMode !== 'newFirst') s.studyMode = 'mix';
+        if (s.answerMode !== 'mc' && s.answerMode !== 'mix') s.answerMode = 'write';
         if ([10, 20, 40].indexOf(s.diagCount) === -1) s.diagCount = 20;
         return s;
       }
@@ -885,6 +887,77 @@ function feedbackPanel(ok, statusHtml, answerHtml, bodyHtml) {
     + '<div class="fb-top"><div class="fb-status"><span>' + (ok ? '✓' : '✕') + '</span>' + statusHtml + '</div>'
     + '<div class="fb-answer">' + answerHtml + '</div></div>'
     + (bodyHtml || '') + '</div>';
+}
+
+/* ---------- 4지선다 고르기: 채점 뒤 '보기 → 원래 단어' 표 ----------
+ * 고르기 전에는 절대 그리지 않아요. 보기만 보고 정답을 찍을 수 있으면 안 되니까,
+ * 채점(선택·모르겠어요) 뒤에만 '이 보기는 실제로 어느 단어의 뜻이었는지'를 보여 줘요.
+ * (운으로 맞혔다 해도 다른 보기가 무슨 단어였는지 남아서 헷갈림이 그 자리에서 풀려요.)
+ */
+function mcSourceMapHtml(entry, opts, pickedIdx, sense2) {
+  var rows = '';
+  (opts || []).forEach(function (o, i) {
+    if (o.correct) {
+      rows += '<div class="r"><span class="mk2 ok">✓</span><span>‘' + esc(o.text) + '’ — <b class="qen">'
+        + esc(entry.w) + '</b>' + (sense2 ? '의 두 번째 뜻' : '의 뜻') + '</span></div>';
+      return;
+    }
+    if (!o.word) return;
+    var mine = (i === pickedIdx);
+    rows += '<div class="r' + (mine ? ' mine' : '') + '"><span class="mk2' + (mine ? ' no' : '') + '">'
+      + (mine ? '✕' : '·') + '</span><span>‘' + esc(o.text) + '’ — 원래 <b class="qen">'
+      + esc(o.word) + '</b>의 뜻</span></div>';
+  });
+  if (!rows) return '';
+  return '<div class="fb-explain srcmap"><p class="srcmap-k">보기별 원래 단어</p>' + rows + '</div>';
+}
+
+/* '조금 애매했어요 · 다시 복습' — 맞혔지만 확실하지 않은 단어를 다시 잡는 버튼.
+ * 맞힘으로 기록된 걸 되돌리고(내일 오전 9시 예약 취소) 10분 뒤 + 이번 세션 조금 뒤에 다시 물어요. */
+function hesitantBoxHtml() {
+  return '<div class="hesitant">'
+    + '<button class="btn-hesitant" type="button" id="hesitant">조금 애매했어요 · 다시 복습</button>'
+    + '<p class="note center">운으로 맞혔거나 뜻이 흐릿하면 눌러요. 잠시 뒤에 한 번 더 나와요.</p>'
+    + '</div>';
+}
+function bindHesitant() {
+  var b = el('hesitant');
+  if (b) b.addEventListener('click', markHesitant);
+}
+function markHesitant() {
+  if (!session || !UI.answered) return;
+  var c = currentCard();
+  if (!c) return;
+  var key = String(c.word.w).toLowerCase();
+  var now = new Date();
+  if (!session.hesitant) session.hesitant = {};
+  if (session.hesitant[key]) { toast('이미 다시 볼 단어에 넣었어요'); return; }
+  session.hesitant[key] = 1;
+  var p = ensureProg(key);
+  if (c.kind === 'sense2' || c.mcSense2) {
+    /* 두 번째 뜻은 1번 뜻 통과 상태(succ·step)를 건드리지 않고 그 카드만 다시 물어요 */
+    delete p.sense2;
+    p.sense2Need = 1;
+  } else {
+    p.succ = Math.max(0, (p.succ || 0) - 1);
+    var d = todayStr();
+    var at = (p.succDays || []).indexOf(d);
+    if (at !== -1) p.succDays.splice(at, 1);
+    p.step = Math.max(0, (p.step || 0) - 1);
+  }
+  p.due = nextDue(now.getTime(), 0, nearestExam(now).ts);   /* 10분 뒤 다시 */
+  if (session.correct > 0) session.correct--;
+  /* 이번 세션에서 세 장 뒤에 한 번 더 (마지막 카드면 바로 뒤) */
+  var at2 = Math.min(session.cards.length, session.idx + 3);
+  session.cards.splice(at2, 0, { word: c.word, kind: c.kind, isNew: c.isNew, isRetry: c.isRetry, mcSense2: c.mcSense2, mcByMode: c.mcByMode });
+  session.total = session.cards.length;
+  saveState(state);
+  var b = el('hesitant');
+  if (b) { b.disabled = true; b.classList.add('done'); b.textContent = '다시 볼 단어에 넣었어요 ✓'; }
+  var wrap = el('app') ? el('app').querySelector('.hesitant') : null;
+  var note = wrap ? wrap.querySelector('.note') : null;
+  if (note) note.innerHTML = '곧 이 세션에서 한 번 더 나오고, 10분 뒤 복습에도 들어가요.';
+  toast('조금 뒤에 한 번 더 나와요');
 }
 
 /* ---------- 테마 (라이트 / 다크) ---------- */
@@ -1251,6 +1324,7 @@ function modeNoteHtml(m, dueN, cap) {
 /* 홈의 '오늘 공부' 카드 — 공부 방식을 고르고 바로 시작 */
 function startCardHtml(dueN, cap) {
   var m = studyMode();
+  var am = answerMode();
   var html = '<section class="card tight start-card">';
   html += '<p class="card-k">오늘 공부</p>';
   html += '<div class="seg dense" role="group" aria-label="공부 방식">';
@@ -1259,6 +1333,14 @@ function startCardHtml(dueN, cap) {
   });
   html += '</div>';
   html += '<p class="note">' + modeNoteHtml(m, dueN, cap) + '</p>';
+  html += '<div class="divider"></div>';
+  html += '<p class="card-k">답하는 방식</p>';
+  html += '<div class="seg answer" role="group" aria-label="답하는 방식">';
+  ANSWER_MODES.forEach(function (o) {
+    html += '<button type="button" data-answermode="' + o[0] + '" aria-pressed="' + (am === o[0] ? 'true' : 'false') + '">' + o[1] + '</button>';
+  });
+  html += '</div>';
+  html += '<p class="note">' + answerModeNoteHtml() + '</p>';
   var none = m !== 'mix' && !cap;
   html += '<button class="cta" type="button" data-act="start"' + (none ? ' disabled' : '') + '>'
     + (m === 'newOnly' ? (cap ? '새 단어 ' + cap + '개 시작하기' : '새 단어가 없어요') : '오늘 공부 시작하기') + '</button>';
@@ -1475,6 +1557,12 @@ function bindHome() {
   el('app').querySelectorAll('[data-mode]').forEach(function (b) {
     b.addEventListener('click', function () {
       state.studyMode = b.getAttribute('data-mode');
+      saveState(state); renderHomeKeepScroll();
+    });
+  });
+  el('app').querySelectorAll('[data-answermode]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.answerMode = b.getAttribute('data-answermode');
       saveState(state); renderHomeKeepScroll();
     });
   });
@@ -3101,6 +3189,35 @@ function buildSessionCards(opts) {
   }
   /* 기본은 복습 먼저, '새 단어부터'는 새 단어(확인 카드 포함) 먼저 */
   cards = opts.newFirst ? freshCards.concat(reviewCards) : reviewCards.concat(freshCards);
+  /* 홈에서 고른 답하는 방식을 마지막에 입혀요 ('다음 세트'·목록에서 시작해도 같은 방식을 따라요) */
+  cards = applyAnswerMode(cards, opts);
+  return cards;
+}
+
+/* 홈에서 고른 답하는 방식을 카드에 입혀요.
+ * - mc: 직접 쓰기 카드를 4지선다로 바꾸고, '두 번째 뜻' 카드도 그 뜻을 정답으로 하는 4지선다로 내요
+ * - mix: 4지선다와 직접 쓰기를 번갈아 넣어요
+ * 채점·해설은 그대로: 고른 뒤에만 보기별 원래 단어를 보여 주고, 맞혀도 '조금 애매했어요'로 되돌릴 수 있어요.
+ */
+function applyAnswerMode(cards, opts) {
+  opts = opts || {};
+  var mode = opts.answerMode || answerMode();
+  if (mode === 'write') return cards;
+  var n = 0;
+  cards.forEach(function (c) {
+    var isSense = c.kind === 'sense2';
+    if (!isSense && (c.kind === 'mc' || c.kind === 'discrim')) { n++; return; }
+    var wantMc = (mode === 'mc') || (n % 2 === 0);
+    n++;
+    if (!wantMc) return;
+    if (isSense && !((c.word.ms || [])[0])) return;   /* 2번째 뜻이 없으면 그대로 둬요 */
+    if (isSense) c.mcSense2 = 1;
+    c.mcByMode = 1;   /* 답하는 방식 때문에 4지선다가 된 카드 (라벨을 '복습'으로) */
+    c.kind = 'mc';
+    /* 보기는 그릴 때 하나만 만들어요 (30장을 미리 만들면 시작이 느려져요).
+     * 단어 6,557개 전수 확인 결과 보기를 4개 만들지 못하는 단어는 없었고,
+     * 만에 하나 못 만들면 그 카드만 직접 쓰기로 그려요 (renderCard). */
+  });
   return cards;
 }
 
@@ -3201,6 +3318,18 @@ function startNewOnlySession() {
 function studyMode() {
   return (state.studyMode === 'newOnly' || state.studyMode === 'newFirst') ? state.studyMode : 'mix';
 }
+/* 답하는 방식: write = 뜻 직접 쓰기 · mc = 4지선다 고르기 · mix = 섞어서 */
+var ANSWER_MODES = [['write', '뜻 직접 쓰기'], ['mc', '4지선다 고르기'], ['mix', '섞어서']];
+function answerMode() {
+  var m = state.answerMode;
+  return (m === 'mc' || m === 'mix') ? m : 'write';
+}
+function answerModeNoteHtml() {
+  var m = answerMode();
+  if (m === 'mc') return '시험처럼 <b>네 개 중에 골라요</b>. 채점 뒤에 오답 보기가 원래 무슨 단어였는지 보여 줘요.';
+  if (m === 'mix') return '한 문제씩 <b>직접 쓰기와 4지선다</b>가 번갈아 나와요.';
+  return '뜻을 <b>직접 써 봐요</b>. 핵심 뜻만 맞아도 정답이에요.';
+}
 function startToday() {
   var m = studyMode();
   if (m === 'newOnly') startNewOnlySession();
@@ -3234,11 +3363,25 @@ function renderCard() {
   var entry = c.word;
   var key = entry.w.toLowerCase();
   var p = state.prog[key];
-  var kindLabel = c.isRetry ? '다시 풀기'
-    : (session.mode === 'drill' ? '틀린 단어 연습'
-      : (c.kind === 'sense2' ? '두 번째 뜻' : c.kind === 'mc' ? '실전 객관식'
-        : c.kind === 'discrim' ? '헷갈리는 단어' : (c.isNew ? '새 단어' : '복습')));
-  var kindClass = c.isNew ? 'blue' : (c.kind === 'mc' || c.kind === 'discrim' ? '' : 'green');
+  /* 4지선다 카드인지 먼저 정하고, 보기를 만들 수 없으면 뜻 직접 쓰기로 되돌려요.
+   * (상단 라벨·키보드 1~4·보기 렌더가 모두 이 값 하나를 따라가게) */
+  var opts = null;
+  var isMc = (c.kind === 'mc' || c.kind === 'discrim');
+  /* 두 번째 뜻을 4지선다로 내는 카드(mcSense2)는 정답이 entry.ms[0]이에요 */
+  var askedMean = c.mcSense2 ? ((entry.ms || [])[0] || entry.mean) : entry.mean;
+  if (isMc) {
+    opts = (c._opts && c._opts.length === 4) ? c._opts : buildMcOptions(entry, WORDS, BY_WORD, true, c.mcSense2 ? askedMean : null);
+    if (!opts || opts.length < 4) { isMc = false; opts = null; }
+    c._opts = opts;
+  }
+  var kindLabel;
+  if (c.isRetry) kindLabel = '다시 풀기';
+  else if (session.mode === 'drill') kindLabel = '틀린 단어 연습';
+  else if (c.kind === 'sense2' || c.mcSense2) kindLabel = '두 번째 뜻';
+  else if (c.isNew) kindLabel = '새 단어';
+  else if (c.mcByMode || !isMc) kindLabel = '복습';
+  else kindLabel = (c.kind === 'mc' ? '실전 객관식' : '헷갈리는 단어');
+  var kindClass = c.isNew ? 'blue' : (isMc ? '' : 'green');
 
   var html = topbarHtml(session.idx, session.total, 'quit');
   html += '<section class="card">';
@@ -3253,10 +3396,10 @@ function renderCard() {
   if (isLeech(p)) {
     html += '<div class="leech"><span>⚠️ 이 단어는 ' + (p.fails || 0) + '번 틀렸어요. <b>연상</b> ' + esc(entry.assoc || entry.tip || '') + '</span></div>';
   }
-  if (c.kind === 'mc' || c.kind === 'discrim') {
-    html += '<p class="prompt">' + (c.kind === 'discrim' ? '뜻이 비슷한 단어들과 견줘 봐요.' : '시험처럼 4개 중에 골라요.') + '</p>';
-    var opts = buildMcOptions(entry, WORDS, BY_WORD, true);
-    c._opts = opts;
+  if (isMc) {
+    html += '<p class="prompt">' + (c.mcSense2
+      ? '1번 뜻은 <b>' + esc(entry.mean) + '</b>. 지금은 <b>두 번째 뜻</b>을 골라요.'
+      : (c.kind === 'discrim' ? '뜻이 비슷한 단어들과 견줘 봐요.' : '시험처럼 4개 중에 골라요.')) + '</p>';
     html += '<div class="opts">';
     opts.forEach(function (o, i) {
       html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
@@ -3281,7 +3424,7 @@ function renderCard() {
   el('app').querySelector('[data-act="quit"]').addEventListener('click', function () { finishSession(true); });
   var knownBtn = el('known');
   if (knownBtn) knownBtn.addEventListener('click', skipAsKnown);
-  if (c.kind === 'mc' || c.kind === 'discrim') {
+  if (isMc) {
     el('app').querySelectorAll('.opt').forEach(function (b) {
       b.addEventListener('click', function () { answerMc(parseInt(b.getAttribute('data-i'), 10), b); });
     });
@@ -3318,6 +3461,7 @@ function showTypedFeedback(entry, key, ok, dontKnow, kind) {
     if (!ok) body += '<p class="note">이건 두 번째 뜻이에요. 1번 뜻도 함께 봐요.</p>';
   }
   body += detailsHtml(entry, opts);
+  if (ok) body += hesitantBoxHtml();
   return feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), esc(right), body);
 }
 
@@ -3365,6 +3509,7 @@ function submitTyped(dontKnow) {
   var fb = el('fb');
   fb.innerHTML = showTypedFeedback(entry, key, ok, dontKnow, c.kind) + leechBoxHtml(entry, key);
   revealFeedback();
+  bindHesitant();
   var checkBtn = el('check'); if (checkBtn) checkBtn.disabled = true;
   var dkBtn = el('dontknow'); if (dkBtn) dkBtn.disabled = true;
   var knBtn = el('known'); if (knBtn) knBtn.disabled = true;
@@ -3390,19 +3535,28 @@ function answerMc(i, btn) {
     else if (bi === i) b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  var body = '';
-  if (!ok) {
-    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
-      + josa(picked.text, '은', '는') + ' ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
-  }
-  body += detailsHtml(entry);
+  var body = mcSourceMapHtml(entry, opts, i, !!c.mcSense2) + detailsHtml(entry, c.mcSense2
+    ? { otherRows: meanRowsHtml([entry.mean].concat((entry.ms || []).slice(1))) }
+    : {});
+  if (ok) body += hesitantBoxHtml();
   var fb = el('fb');
-  fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', esc(entry.mean), body) + leechBoxHtml(entry, key);
+  fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요',
+    esc(c.mcSense2 ? ((entry.ms || [])[0] || entry.mean) : entry.mean), body) + leechBoxHtml(entry, key);
   revealFeedback();
+  bindHesitant();
   if (ok) {
     session.correct++;
-    if (session.mode === 'retry') recordRetrySuccess(key, now);
+    if (c.mcSense2) {
+      /* 두 번째 뜻을 맞혔어요 — 1번 뜻 진도(succ·step)는 그대로 두고 2번 뜻만 통과 처리 */
+      var p2 = ensureProg(key);
+      p2.sense2 = 1;
+      delete p2.sense2Need;
+      p2.due = successDue(now, Math.max(p2.step || 0, 1));
+    } else if (session.mode === 'retry') recordRetrySuccess(key, now);
     else recordSuccess(key, now);
+  } else if (c.mcSense2) {
+    recordSense2Fail(key, now);
+    addWrong(key);
   } else {
     recordFail(key, now);
     addWrong(key);
@@ -3428,9 +3582,14 @@ function answerMcUnknown() {
     else b.classList.add('dim');
   });
   var fb = el('fb');
-  fb.innerHTML = feedbackPanel(false, '괜찮아요', esc(entry.mean), detailsHtml(entry)) + leechBoxHtml(entry, key);
+  fb.innerHTML = feedbackPanel(false, '괜찮아요',
+    esc(c.mcSense2 ? ((entry.ms || [])[0] || entry.mean) : entry.mean),
+    mcSourceMapHtml(entry, opts, -1, !!c.mcSense2) + detailsHtml(entry, c.mcSense2
+      ? { otherRows: meanRowsHtml([entry.mean].concat((entry.ms || []).slice(1))) }
+      : {})) + leechBoxHtml(entry, key);
   revealFeedback();
-  recordFail(key, now);
+  if (c.mcSense2) recordSense2Fail(key, now);
+  else recordFail(key, now);
   addWrong(key);
   saveState(state);
   disableCardButtons();
@@ -3476,6 +3635,7 @@ function finishSession(quit) {
   });
   var wrongKeys = (sess.wrongKeys || []).filter(function (k) { return !!BY_WORD[k]; });
   var skipped = sess.knownCount || 0;
+  var hesitantN = sess.hesitant ? Object.keys(sess.hesitant).length : 0;
   UI.screen = 'result'; UI.answered = false; UI.nextFn = null;
   setBack(renderHome);
   noteNav('result');
@@ -3488,7 +3648,9 @@ function finishSession(quit) {
   html += '<div class="result-row"><span>내일 복습할 단어</span><b>약 ' + dueTomorrow + '개</b></div>';
   if (wrongKeys.length) html += '<div class="result-row"><span>이번에 틀린 단어</span><b class="red">' + wrongKeys.length + '개</b></div>';
   if (skipped) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + skipped + '개</b></div>';
+  if (hesitantN) html += '<div class="result-row"><span>애매해서 다시 보는 단어</span><b>' + hesitantN + '개</b></div>';
   if (quit) html += '<p class="note">여기까지 푼 결과는 그대로 저장됐어요. 틀린 단어는 복습 목록과 틀린 단어에 남아 있어요.</p>';
+  if (hesitantN) html += '<p class="note">‘조금 애매했어요’로 표시한 ' + hesitantN + '개는 10분 뒤 복습에 다시 나와요.</p>';
   html += '<p class="muted">🌙 오늘 저녁에 배운 단어는 내일 아침에 다시 보면 더 잘 외워져요. <b>잠도 공부예요 — 7~8시간 자요.</b></p>';
   html += '</section>';
 
