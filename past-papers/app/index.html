@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>편입 기출 풀이 — 17개교 통합</title>
+<meta name="description" content="17개교 편입영어 기출을 학교·연도별로 골라 직접 풀고 채점하는 앱입니다.">
+<meta name="theme-color" content="#1d4e89">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:,">
+<script>/* 테마 선적용 — 새로고침 때 흰 화면이 번쩍이지 않게 */
+try { var _t = localStorage.getItem("pp.theme"); if (_t === "dark") document.documentElement.setAttribute("data-theme", "dark"); } catch (e) {}</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="in">
+    <button class="logo" id="logoBtn" type="button">편입 기출 풀이<small>17개교 · 학교를 골라 연도별로 풀기</small></button>
+    <span class="spacer"></span>
+    <button class="themebtn" id="themeBtn" type="button" aria-label="밝기·어둡기 바꾸기">🌙 다크</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section data-view="home" id="homeRoot" class="on"></section>
+  <section data-view="school" id="schoolRoot"></section>
+  <section data-view="exam" id="examRoot"></section>
+  <section data-view="result" id="resultRoot"></section>
+</main>
+
+<div id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
