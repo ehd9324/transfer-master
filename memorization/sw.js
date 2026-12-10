@@ -1,4 +1,4 @@
-/* 단어 외우기 — 오프라인용 서비스 워커 (v21)
+/* 단어 외우기 — 오프라인용 서비스 워커 (v22)
  * 앱 셸과 단어 데이터(words.json, confusables.json, prefixes.json)는 모두 network-first:
  * 온라인이면 언제나 서버의 최신 파일을 받아요. (HTTP 캐시도 건너뛰어요)
  * 오프라인일 때만 캐시를 써요. 아이콘 png만 cache-first예요.
@@ -22,8 +22,10 @@
  * 뜻이 흐릿하던 distinction 예문도 바로잡았어요.
  * 4지선다는 채점 뒤에만 오답 보기의 원래 단어를 보여 주고(정답 티 없음),
  * 맞혔어도 '조금 애매했어요 · 다시 복습'을 누르면 10분 뒤·이번 세션에 다시 나와요.
+ * v22는 연상 문장 3,173개에서 정답 뜻을 빼고 어원·장면으로 유추하게 다시 썼어요.
+ * embroil·partnership의 어원 칸에 남아 있던 검수용 메모 문장도 바로잡았어요.
  */
-var CACHE = 'memapp-v21';
+var CACHE = 'memapp-v22';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
