@@ -1,0 +1,1456 @@
+{
+ "school": "soongsil",
+ "schoolKo": "숭실대",
+ "year": 2025,
+ "kind": "real",
+ "total": 50,
+ "minutes": 90,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "[1-10] 1점 / [11-20] 1.5점 / [21-35] 2점 / [36-45] 2.5점 / [46-50] 4점 (합계 100점)",
+ "source": "공식 기출",
+ "sourceDetail": "숭실대학교 입학처 기출문제 게시판 게시글 number=126 (게시 2025.03.13) · 2025학년도 숭실대학교 편입학 시험 문제 (인문계) 영어 (6쪽, 50문항)",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식·학원 정답지 없음. 직접 풀어서 정한 답",
+ "blocks": [
+  {
+   "label": "1~2번",
+   "kind": "grammar_err",
+   "kind_label": "어법 오류 찾기",
+   "part": "어법",
+   "points": 1,
+   "instr": "[1-2] Choose the one that is grammatically NOT correct.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1,
+     "type": "grammar_err",
+     "part": "어법",
+     "text": "The study of the Gothic ①offers a forum for ②discussing some of the key issues of American society, ③included gender and the nation’s ④continuing drama of race.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ included → including** — ‘…을 포함하여’라는 능동의 뜻이므로 현재분사 including이 와야 한다.",
+     "why": [
+      "① offers — 주어 The study에 단수 동사로 맞다.",
+      "② discussing — for 뒤에는 동명사가 와야 하는데, discussing이 맞다.",
+      "④ continuing — drama를 꾸미는 현재분사로 맞다."
+     ],
+     "trap": "‘주요 문제들을 논의하는 장’을 제공하는 고딕 연구에는 성별과 인종의 지속되는 드라마를 포함해 미국 사회의 핵심 문제들이 담겨 있다.",
+     "trans": "‘주요 문제들을 논의하는 장’을 제공하는 고딕 연구에는 성별과 인종의 지속되는 드라마를 포함해 미국 사회의 핵심 문제들이 담겨 있다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 2,
+     "points": 1,
+     "type": "grammar_err",
+     "part": "어법",
+     "text": "The conception of reality ①what the reform movement was based is nowhere more dramatically illustrated ②than in the activities of the New York City Tract Society, whose members, numbering in the thousands, ③attempted to help the city’s poor by ④distributing a religious tract to every family in the city once a month.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① what → on which** — ‘개혁 운동이 기반을 둔 현실에 대한 개념’이므로, be based on ‘~uc5d0 기반을 둔다’의 on이 필요하다.",
+     "why": [
+      "② than — ‘nowhere more ~ than’ 구문으로 맞다.",
+      "③ attempted — 과거 동사로 맞다.",
+      "④ distributing — by 뒤에는 동명사가 와야 하는데, distributing이 맞다."
+     ],
+     "trap": "‘개혁 운동이 기반을 둔 현실에 대한 개념’은 뉴욕 시 전도 협회의 활동에서 어느 곳보다도 극적으로 드러난다. 그 협회의 회원은 수천 명에 달했는데, 한 달에 한 번씩 시의 모든 가정에 종교 전단지를 나눠어 시의 가난한 사람들을 돕으려고 했다.",
+     "trans": "‘개혁 운동이 기반을 둔 현실에 대한 개념’은 뉴욕 시 전도 협회의 활동에서 어느 곳보다도 극적으로 드러난다. 그 협회의 회원은 수천 명에 달했는데, 한 달에 한 번씩 시의 모든 가정에 종교 전단지를 나눠어 시의 가난한 사람들을 돕으려고 했다.",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "3~6번",
+   "kind": "vocab",
+   "kind_label": "빈칸 어휘",
+   "part": "어휘",
+   "points": 1,
+   "instr": "[3-6] Choose the most appropriate word for the blank.",
+   "items": [
+    {
+     "no": 3,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The government implemented new policies to __________ the negative effects of climate change on agriculture.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "encourage",
+      "mitigate",
+      "neglect",
+      "amplify"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**mitigate** — ‘완화하다, 줄이다’라는 뜻이다.",
+     "why": [
+      "① encourage(장려하다) — 나쁜 영향을 ‘장려한다’는 말이 안 된다.",
+      "③ neglect(무시하다) — 정부가 나쁜 영향을 무시하려고 정책을 만든 것이 아니다.",
+      "④ amplify(크게 하다) — 나쁜 영향을 크게 하는 것은 정책의 목적과 반대다."
+     ],
+     "trap": "‘나쁜 영향을 줄이다’는 뜻의 말이 와야 한다. 정부는 정책을 만들어 영향을 줄이려고 한다.",
+     "trans": "정부는 기후 변화가 농업에 미치는 나쁜 영향을 줄이기 위해 새로운 정책을 시행했다."
+    },
+    {
+     "no": 4,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "During the meeting, the manager asked the team to submit a _______ version for the final decision.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "premature",
+      "obscure",
+      "detailed",
+      "disdainful"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**detailed** — ‘자세한’이라는 뜻이다.",
+     "why": [
+      "① premature(성른 것) — 최종 결정에는 성른 문서가 아니라 완성된 문서가 필요하다.",
+      "② obscure(알기 어려운) — 알기 어려운 문서는 결정에 도움이 안 된다.",
+      "④ disdainful(경멸하는) — 문서의 성격과 맞지 않는다."
+     ],
+     "trap": "‘최종 결정을 위한 문서’이므로 내용이 자세한 문서여야 한다.",
+     "trans": "회의 중에 관리자는 팀에게 최종 결정을 위해 자세한 버전을 제출해 달라고 했다."
+    },
+    {
+     "no": 5,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The scientist was praised for her ability to simplify complex concepts into ________ terms for the public.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "simple",
+      "ambiguous",
+      "condescending",
+      "distorted"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**simple** — ‘간단한’이라는 뜻이다.",
+     "why": [
+      "② ambiguous(애매한) — 애매한 말은 일반 사람이 이해하기 어렵다.",
+      "③ condescending(거만한) — 거만한 말은 칭찬받을 일이 아니다.",
+      "④ distorted(왜곡된) — 왜곡된 말은 정확한 설명이 아니다."
+     ],
+     "trap": "‘복잡한 개념을 간단하게 만든다’는 말과 같은 뜻의 말이 와야 한다.",
+     "trans": "그 과학자는 복잡한 개념을 일반 대중을 위해 간단한 말로 바꾸는 능력으로 칭찬받았다."
+    },
+    {
+     "no": 6,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The teacher encouraged the students to __________ their ideas openly during the discussion.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "suppress",
+      "express",
+      "surprise",
+      "discourage"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**express** — ‘표현하다’라는 뜻이다.",
+     "why": [
+      "① suppress(억누르다) — ‘어렵게 표현하라’고 격려하는 말과 반대다.",
+      "③ surprise(놀라게 하다) — 생각을 놀라게 한다는 말이 안 된다.",
+      "④ discourage(좌절시키다) — ‘격려했다’는 말과 반대다."
+     ],
+     "trap": "‘토론 중에 어렵게’ 생각을 내놓으라는 말이므로 ‘표현하다’가 와야 한다.",
+     "trans": "선생님은 학생들이 토론 중에 자신의 생각을 솔직하게 표현하도록 격려했다."
+    }
+   ]
+  },
+  {
+   "label": "7~10번",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 1,
+   "instr": "[7-10] Choose the expression closest in meaning to the underlined.",
+   "items": [
+    {
+     "no": 7,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "The protesters’ demands were met with [u]indifference[/u] by the authorities, who refused to address their concerns.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "empathy",
+      "favor",
+      "disregard",
+      "hostility"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**disregard** — indifference는 ‘무관심’, disregard는 ‘무시함’이다.",
+     "why": [
+      "① empathy(공감) — 무관심과 반대되는 뜻이다.",
+      "② favor(호의) — 좋아하는 마음이라 무관심과 다르다.",
+      "④ hostility(적대감) — 미워하는 마음이라 무관심과 다르다."
+     ],
+     "trap": "‘당국이 요구에 답하지 않았다’는 말이 뒤에 나온다. 무관심은 신경을 쓰지 않는 것이다.",
+     "trans": "시위대의 요구는 당국으로부터 무관심으로 맞닥뜨려졌고, 당국은 그들의 우려를 다루기를 거부했다."
+    },
+    {
+     "no": 8,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "The new policy was met with [u]skepticism[/u] by the public, as many doubted its effectiveness.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "approval",
+      "distrust",
+      "interest",
+      "neutrality"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**distrust** — skepticism은 ‘의심’, distrust는 ‘믿지 않음’이다.",
+     "why": [
+      "① approval(찬성) — 의심과 반대되는 뜻이다.",
+      "③ interest(관심) — 관심이 있는 것과 의심은 다르다.",
+      "④ neutrality(중립) — 양쪽 다 서지 않는 것으로 의심과 다르다."
+     ],
+     "trap": "‘많은 사람이 그 효과를 의심했다’는 말이 뒤에 나온다. 의심은 믿지 않는 마음이다.",
+     "trans": "새 정책은 대중으로부터 회의적인 반응을 받았다. 많은 사람들이 그 효과를 의심했기 때문이다."
+    },
+    {
+     "no": 9,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "The company announced a [u]remunerative[/u] deal that would significantly increase their annual revenue.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "lucrative",
+      "questionable",
+      "complex",
+      "tentative"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**lucrative** — remunerative는 ‘돈이 되는’, lucrative는 ‘수익이 큰’이다.",
+     "why": [
+      "② questionable(의심스러운) — 수입과 관계가 없다.",
+      "③ complex(복잡한) — 거래가 복잡하다는 말이 아니다.",
+      "④ tentative(임시적인) — 아직 정해지지 않은 것으로 수입과 관계가 없다."
+     ],
+     "trap": "‘연간 수입을 크게 늘릴 것’이라는 말이 뒤에 나온다. 돈이 되는 거래라는 뜻이다.",
+     "trans": "그 회사는 연간 수익을 크게 늘릴 수 있는 돈이 되는 거래를 발표했다."
+    },
+    {
+     "no": 10,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "The region is known for its [u]arid[/u] climate, with very little rainfall throughout the year.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "extreme",
+      "humid",
+      "fertile",
+      "dry"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**dry** — arid는 ‘마른’, dry는 ‘건조한’이다.",
+     "why": [
+      "① extreme(극단적인) — 심한 정도를 말하지 마른 기후를 말하지 않는다.",
+      "② humid(습한) — 마른 것과 반대되는 뜻이다.",
+      "③ fertile(비옥한) — 땅이 기름다는 뜻으로 마른 기후와 다르다."
+     ],
+     "trap": "‘일 년 내내 비가 거의 오지 않는다’는 말이 뒤에 나온다. 비가 안 오면 마르다.",
+     "trans": "그 지역은 일 년 내내 비가 거의 오지 않는 메마른 기후로 알려져 있다."
+    }
+   ]
+  },
+  {
+   "label": "11~13번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[11-13] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 11,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best replaces (A)?",
+     "passage": "The significance of a sensory act is not necessarily unitary. The way in which a doctor touches a patient during a physical examination, for example, may be taken as primarily a data-gathering process or may have personal meaning for the participants. However, as we will examine on medicine, it also has a particular social history and an important symbolic significance. Even sensory acts that have recognized social functions have many shades of meaning. A handshake may be variously interpreted as a gesture of friendliness, an attempt to dominate, an act of condescension, an invitation to intimacy, a show of equality, a bridging of differences, the sealing of a contract, or a (A)[u]breach of etiquette[/u]. When the Australian Prime Minster Julia Gillard shook hands with Queen Elizabeth II instead of curtsying she was technically committing a breach of etiquette. Within the cultural context of Australia’s former status as a British colony, however, what might seem like a simple social gaffe was instead an important symbolic gesture of equality and modernity. When Queen Elizabeth shook hands with a former commander of the Irish Republican Army, the act had very different connotations: it was seen as a dramatic act of reconciliation, “the ultimate handshake” between persons representing two old enemies. If the eighteenth-century wit Sydney Smith is a reliable guide, a considerable variety of handshaking styles and significations existed in his day. As Constance Classen points out, the “high official” handshake consisted of “a rapid short shake, near the chin,” and in the clerical handshake only one finger was held out, while in the “rustic handshake,” “your hand is seized in an iron grasp, betokening rude health, warm heart and a distance from the Metropolis; but producing a sense of relief on your part when you find your hand released and your fingers unbroken.” The range of connotations that can be communicated by a simple handshake demonstrates that tactile acts are not simply the physical labour that allows us to engage in other socially meaningful acts, such as writing books or creating art, but potentially highly meaningful in themselves.",
+     "options": [
+      "result",
+      "violation",
+      "abiding",
+      "inflammation"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**violation** — breach of etiquette는 ‘예의를 어기는 일’이다. violation도 ‘어김’이다.",
+     "why": [
+      "① result(결과) — 예의를 어기는 일은 결과가 아니다.",
+      "③ abiding(지속되는) — ‘어김’과 관계가 없다.",
+      "④ inflammation(염증) — 몸이 붓는 병과 관계가 없다."
+     ],
+     "trap": "‘예의를 어기는 일’이라는 의미가 와야 한다. 길라드 총리가 절 대신 악수를 했을 때 ‘예의를 어겼다’고 글에 나온다.",
+     "trans": "감각적인 행동의 뜻이 꼭 하나만 있는 것은 아니다. 예를 들어 의사가 몸을 검사할 때 환자를 만지는 일은 주로 정보를 모으는 일로 볼 수도 있고, 그 자리에 있는 사람들에게 개인적인 뜻이 있을 수도 있다. 하지만 의학을 살펴보면, 만지는 일에는 특별한 사회적인 역사와 중요한 상징적인 뜻도 있다. 이미 사회적인 역할이 있다고 알려진 감각적인 행동도 뜻이 여러 가지로 나뉜다. 악수는 친근함을 보이는 몸짓, 남을 누르려는 시도, 얕보는 행동, 친해지자는 초대, 평등을 보이는 일, 차이를 메우는 일, 약속을 굳게 하는 일, 또는 예의를 어기는 일로 다르게 받아들여질 수 있다. 오스트레일리아 총리 줄리아 길라드가 엘리자베스 2세 여왕 앞에서 절을 하는 대신 악수를 했을 때, 엄밀히 말하면 예의를 어긴 것이었다. 하지만 오스트레일리아가 예전에 영국 식민지였다는 배경을 생각하면, 단순한 실수처럼 보이는 일이 오히려 평등과 새로움을 보여주는 중요한 상징적인 몸짓이었다. 엘리자베스 여왕이 아일랜드 공화국군 옛 지휘관과 악수했을 때는 그 행동의 뜻이 아주 달랐다. 그것은 두 오랜 적을 대표하는 사람들 사이의 극적인 화해, 즉 “궁극의 악수”로 보였다. 18세기 재치 있는 작가 시드니 스미스의 말이 믿을 만하다면, 그 시대에는 악수하는 방식과 그 뜻이 아주 다양했다. 콘스탄스 클라센이 말하길, “고위 관리”의 악수는 “턱 가까이에서 빠르고 짧게 흔드는 것”으로 이루어졌고, 성직자의 악수에서는 손가락 하나만 내밀었으며, “시골식 악수”에서는 “네 손이 쇠 같은 힘으로 꽉 잡혀, 거친 건강과 따뜻한 마음, 그리고 수도에서 멀리 떨어져 있음을 보여주지만, 손이 풀리고 손가락이 부러지지 않은 것을 보고 네가 안도감을 느끼게 된다.” 단순한 악수로 전할 수 있는 뜻이 이렇게 다양하다는 것은, 몸으로 하는 행동이 책을 쓰거나 예술을 만드는 것처럼 다른 뜻 있는 일을 하게 해 주는 단순한 몸의 노동이 아니라, 그 자체로 아주 뜻이 깊을 수 있다는 것을 보여준다."
+    },
+    {
+     "no": 12,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following are NOT mentioned as social functions of a handshake?",
+     "passage": "The significance of a sensory act is not necessarily unitary. The way in which a doctor touches a patient during a physical examination, for example, may be taken as primarily a data-gathering process or may have personal meaning for the participants. However, as we will examine on medicine, it also has a particular social history and an important symbolic significance. Even sensory acts that have recognized social functions have many shades of meaning. A handshake may be variously interpreted as a gesture of friendliness, an attempt to dominate, an act of condescension, an invitation to intimacy, a show of equality, a bridging of differences, the sealing of a contract, or a (A)[u]breach of etiquette[/u]. When the Australian Prime Minster Julia Gillard shook hands with Queen Elizabeth II instead of curtsying she was technically committing a breach of etiquette. Within the cultural context of Australia’s former status as a British colony, however, what might seem like a simple social gaffe was instead an important symbolic gesture of equality and modernity. When Queen Elizabeth shook hands with a former commander of the Irish Republican Army, the act had very different connotations: it was seen as a dramatic act of reconciliation, “the ultimate handshake” between persons representing two old enemies. If the eighteenth-century wit Sydney Smith is a reliable guide, a considerable variety of handshaking styles and significations existed in his day. As Constance Classen points out, the “high official” handshake consisted of “a rapid short shake, near the chin,” and in the clerical handshake only one finger was held out, while in the “rustic handshake,” “your hand is seized in an iron grasp, betokening rude health, warm heart and a distance from the Metropolis; but producing a sense of relief on your part when you find your hand released and your fingers unbroken.” The range of connotations that can be communicated by a simple handshake demonstrates that tactile acts are not simply the physical labour that allows us to engage in other socially meaningful acts, such as writing books or creating art, but potentially highly meaningful in themselves.",
+     "options": [
+      "a sign of affection",
+      "a display of deception",
+      "a manifestation of reconciliation",
+      "a demonstration of power"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**a display of deception** — 글에서 악수를 ‘속이는 행동’이라고 한 곳은 없다.",
+     "why": [
+      "① a sign of affection(친근함의 표시) — ‘건깍의 모습’이 글에 나온다.",
+      "③ a manifestation of reconciliation(화해의 표현) — 여왕이 예찬의 적과 악수한 일이 ‘화해의 행동’이라고 나온다.",
+      "④ a demonstration of power(힘의 과시) — ‘남을 누르려는 시도’가 글에 나온다."
+     ],
+     "trap": "‘NOT mentioned’ 문제이므로 글에 없는 것을 고른다. 글에 나온 악수의 역할 목록에 ‘속임’은 없다.",
+     "trans": "글의 해석은 11번과 같다. [언급되지 않은 것] 속임을 보이는 것."
+    },
+    {
+     "no": 13,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would best describe the purpose of this writing?",
+     "passage": "The significance of a sensory act is not necessarily unitary. The way in which a doctor touches a patient during a physical examination, for example, may be taken as primarily a data-gathering process or may have personal meaning for the participants. However, as we will examine on medicine, it also has a particular social history and an important symbolic significance. Even sensory acts that have recognized social functions have many shades of meaning. A handshake may be variously interpreted as a gesture of friendliness, an attempt to dominate, an act of condescension, an invitation to intimacy, a show of equality, a bridging of differences, the sealing of a contract, or a (A)[u]breach of etiquette[/u]. When the Australian Prime Minster Julia Gillard shook hands with Queen Elizabeth II instead of curtsying she was technically committing a breach of etiquette. Within the cultural context of Australia’s former status as a British colony, however, what might seem like a simple social gaffe was instead an important symbolic gesture of equality and modernity. When Queen Elizabeth shook hands with a former commander of the Irish Republican Army, the act had very different connotations: it was seen as a dramatic act of reconciliation, “the ultimate handshake” between persons representing two old enemies. If the eighteenth-century wit Sydney Smith is a reliable guide, a considerable variety of handshaking styles and significations existed in his day. As Constance Classen points out, the “high official” handshake consisted of “a rapid short shake, near the chin,” and in the clerical handshake only one finger was held out, while in the “rustic handshake,” “your hand is seized in an iron grasp, betokening rude health, warm heart and a distance from the Metropolis; but producing a sense of relief on your part when you find your hand released and your fingers unbroken.” The range of connotations that can be communicated by a simple handshake demonstrates that tactile acts are not simply the physical labour that allows us to engage in other socially meaningful acts, such as writing books or creating art, but potentially highly meaningful in themselves.",
+     "options": [
+      "to show a unitary sense of a handshake",
+      "to introduce various types of body gestures",
+      "to correct the Queen Elizabeth’s style of handshaking",
+      "to explain the diverse roles of tactile acts"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**to explain the diverse roles of tactile acts** — 글은 시작부터 끝까지 만지는 행동의 여러 가지 의미를 설명한다.",
+     "why": [
+      "① to show a unitary sense of a handshake(악수의 하나로 통합된 의미) — 글 첫 문장이 ‘의미가 꼭 하나만 있는 것은 아니다’라고 한다. 정반대이다.",
+      "② to introduce various types of body gestures(여러 종류의 몸짓) — 글은 악수 외의 몸짓을 소개하지 않는다.",
+      "③ to correct the Queen Elizabeth’s style of handshaking(여왕의 악수 방식을 바로잡는 것) — 여왕의 악수를 바로잡자는 글이 아니다."
+     ],
+     "trap": "글의 목적은 글 전체를 봐야 알 수 있다. 시작에서 ‘감각적인 행동의 의미는 꼭 하나만 있는 것은 아니다’라고 하고, 마지막에서 만지는 행동이 ‘그 자체로 아주 의미가 깊을 수 있다’고 마무리한다.",
+     "trans": "글의 해석은 11번과 같다. [목적] 만지는 행동의 다양한 역할을 설명하는 것"
+    }
+   ]
+  },
+  {
+   "label": "14~15번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[14-15] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 14,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to (A)?",
+     "passage": "There is another feather—or rather collection of feathers—kept in a box at the headquarters of Britain’s biggest conservation charity. They tell a different, yet equally symbolic story. These feathers are not public display. If you make an appointment to view the archives of the Royal Society for the Protection of Birds (RSPB), and if you are lucky enough to gain entrance, this box might (or might not) be brought out to you by the librarian. The RSPB is a (A)[u]behemoth[/u]—a charity with over 1.1 million members, 224 nature reserves spread over 160,000 hectares, 2,000 staff and some 12,000 volunteers. It has an annual income of over ￡140 million and it wields great political power. Its business today is international nature conservation, whether peregrine falcons, pygmy fruit bats or Sumatran rhinos. But its leading figures tend to be bird lovers—and the majority of these have, historically, been men. In Britain, birds tend to belong, instinctively it seems, to the boys. It was not always so. The RSPB was founded by women—women with an unusually singular purpose. There were going to stamp out the fashion for feathers in hats. For half a century, from the 1870s to 1920s, wild bird species were systematically slaughtered around the world for the millinery trade in one of the most lucrative commodity markets on earth. At its peak, the trade was worth a staggering ￡20 million a year to Britain—around ￡204 million in today’s money. In 1891, as the insatiable fashion for feathers stepped up yet another gear, two exclusively women’s groups—one in Crydon, one in Manchester—banded together to save the birds. They gave themselves an ambitious title—the Society for the Protection of Birds—and their determination was rewarded with a Royal Charter in 1904.",
+     "options": [
+      "inactive institution",
+      "strict association",
+      "large organization",
+      "intimate relation"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**large organization** — behemoth는 ‘거대한 것’이다. 뒤에 회원 110만 명, 직원 2,000명이라는 큰 규모가 나온다.",
+     "why": [
+      "① inactive institution(활동하지 않는 기관) — RSPB는 전 세계적으로 활동하는 단체이다.",
+      "② strict association(엄격한 협회) — ‘엄격하다’는 뜻이 글에 없다.",
+      "④ intimate relation(친밀한 관계) — 큰 단체를 말하는 것이 아니다."
+     ],
+     "trap": "(A) 뒤에 나오는 숫자를 보면 큰 규모인 것을 알 수 있다. 회원이 110만 명이 넘고, 직원과 자원봉사자도 많다.",
+     "trans": "영국에서 가장 큰 자연 보호 단체의 본부에는 상자 안에 보관된 또 다른 깃털, 아니 깃털 모음이 있다. 그것들은 다르고, 그만큼 상징적인 이야기를 들려준다. 이 깃털들은 일반에 공개되지 않는다. 영국 왕립조류보호협회(RSPB)의 자료실을 보겠다고 약속을 잡고, 운이 좋아서 들어갈 수 있게 되면, 사서가 이 상자를 꺼내 보여줄 수도 있고, 아닐 수도 있다. RSPB는 거대한 단체로, 회원 110만 명이 넘고, 16만 헥타르에 펼쳐진 자연 보호 구역 224곳, 직원 2,000명, 자원봉사자 12,000명쯤이 있다. 한 해 수입이 1억 4천만 파운드가 넘고, 정치적인 힘도 크다. 오늘날 RSPB의 일은 송골매, 작은 과일박쥐, 수마트라코뿔소 같은 국제적인 자연 보호이다. 하지만 RSPB를 이끄는 사람들은 대체로 새를 좋아하는 사람들이고, 역사적으로 보면 그 대부분이 남자였다. 영국에서는 새가 본능적으로 남자 아이들의 것인 듯하다. 하지만 항상 그런 것은 아니었다. RSPB는 여성들이 세웠다. 여성들은 유별나게 분명한 목적이 있었다. 모자에 깃털을 다는 유행을 없애려는 것이었다. 1870년대부터 1920년대까지 50년 동안, 야생 조류가 전 세계에서 모자 장식용 깃털 거래를 위해 조직적으로 잡혔다. 이 거래는 지구에서 가장 돈을 많이 버는 상품 시장 중 하나였다. 전성기에는 이 거래가 영국에 한 해 2천만 파운드, 오늘날 돈으로 약 2억 4백만 파운드의 가치가 있었다. 1891년, 깃털에 대한 끝없는 유행이 한층 더 심해지자, 여성들만으로 이루어진 두 단체(하나는 크로이던, 하나는 맨체스터)가 새를 구하려고 힘을 합쳤다. 그들은 “조류보호협회”라는 큰 이름을 스스로 정했고, 그들의 결심은 1904년 왕실 인가로 보상을 받았다."
+    },
+    {
+     "no": 15,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true about the RSPB?",
+     "passage": "There is another feather—or rather collection of feathers—kept in a box at the headquarters of Britain’s biggest conservation charity. They tell a different, yet equally symbolic story. These feathers are not public display. If you make an appointment to view the archives of the Royal Society for the Protection of Birds (RSPB), and if you are lucky enough to gain entrance, this box might (or might not) be brought out to you by the librarian. The RSPB is a (A)[u]behemoth[/u]—a charity with over 1.1 million members, 224 nature reserves spread over 160,000 hectares, 2,000 staff and some 12,000 volunteers. It has an annual income of over ￡140 million and it wields great political power. Its business today is international nature conservation, whether peregrine falcons, pygmy fruit bats or Sumatran rhinos. But its leading figures tend to be bird lovers—and the majority of these have, historically, been men. In Britain, birds tend to belong, instinctively it seems, to the boys. It was not always so. The RSPB was founded by women—women with an unusually singular purpose. There were going to stamp out the fashion for feathers in hats. For half a century, from the 1870s to 1920s, wild bird species were systematically slaughtered around the world for the millinery trade in one of the most lucrative commodity markets on earth. At its peak, the trade was worth a staggering ￡20 million a year to Britain—around ￡204 million in today’s money. In 1891, as the insatiable fashion for feathers stepped up yet another gear, two exclusively women’s groups—one in Crydon, one in Manchester—banded together to save the birds. They gave themselves an ambitious title—the Society for the Protection of Birds—and their determination was rewarded with a Royal Charter in 1904.",
+     "options": [
+      "It had collected diverse feathers for easy public access.",
+      "It had preserved and protected only bird feathers.",
+      "It had made profits in the international trade of feathers.",
+      "It had shown its interests in conflict with women wearing hats with feathers."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ — RSPB는 모자에 깃털을 다는 유행을 없애려고 여성들이 세웠다. 그 유행을 좋아하는 여성들과 맞서는 관계였다.",
+     "why": [
+      "① It had collected diverse feathers for easy public access. — 깃털은 일반에 공개되지 않는다고 글 시작에 나온다.",
+      "② It had preserved and protected only bird feathers. — RSPB의 일은 국제적인 자연 보호이지, 깃털만 보호하는 것이 아니다.",
+      "③ It had made profits in the international trade of feathers. — 깃털 거래로 돈을 번 것은 거래상이지, RSPB가 아니다."
+     ],
+     "trap": "RSPB를 세운 여성들의 목적을 보면 답을 알 수 있다. 그들은 모자에 깃털을 다는 유행을 없애려고 했다.",
+     "trans": "글의 해석은 14번과 같다. [RSPB에 대한 참인 내용] RSPB는 깃털 모자를 쓰는 여성들과 맞서는 이해관계에 있었다."
+    }
+   ]
+  },
+  {
+   "label": "16~18번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[16-18] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 16,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which title best captures the main theme of this text?",
+     "passage": "Moni the chimpanzee, newly arrived at the Dutch zoo, unexpectedly lost her baby. Zoë Goldsborough, a graduate student studying chimp jealousy, discovered Moni one winter morning sitting alone on a high tree stump, cradling carefully something (A)__________ in her arms. Upon closer inspection, Goldsborough realized it was a lifeless newborn. The keepers, initially skeptical, tried unsuccessfully to take the baby from Moni. Another female chimp named Tushi, who had previously experienced a miscarriage, began lingering near Moni. Tushi had gained fame years before for (B)__________ a drone during a documentary filming. For two days, she stayed close to Moni, who continued holding the tiny body. Eventually, during a struggle with the keepers, the baby fell from Moni’s grasp, and Tushi grabbed it, refusing to return it. This led to Moni becoming extremely distressed, especially when the keepers isolated Tushi in a separate room. Goldsborough struggled to interpret their behavior. While Moni seemed driven by maternal attachment, a feeling humans readily understand, Tushi might have been responding to memories of her own loss. However, it remained unclear whether either chimp truly comprehended the baby’s death. They may have believed the baby would revive. This uncertainty is notable, considering chimpanzees are among our closest relatives in the animal kingdom.",
+     "options": [
+      "The Complex Emotions of Zoo Chimpanzees",
+      "Understanding Death: A Human Perspective",
+      "Maternal Instincts in Captive Chimps",
+      "A Graduate Student’s Zoo Observations"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**The Complex Emotions of Zoo Chimpanzees** — 글 전체가 동물원 침팬지의 복잡한 감정(애착, 슬픔, 죽음에 대한 이해)을 다룬다.",
+     "why": [
+      "② Understanding Death: A Human Perspective — 사람의 관점에서 죽음을 이해하는 글이 아니다.",
+      "③ Maternal Instincts in Captive Chimps — 모니의 애착뿐만 아니라 투시의 행동과 죽음에 대한 이해도 다룬다.",
+      "④ A Graduate Student’s Zoo Observations — 대학원생의 관찰이 주제가 아니라 침팬지의 감정이 주제이다."
+     ],
+     "trap": "제목은 글 전체를 봐야 정한다. 글은 모니와 투시의 행동을 통해 침팬지의 감정을 이야기한다.",
+     "trans": "네덜란드 동물원에 새로 온 침팬지 모니가 뜻밖에도 아기를 잃었다. 침팬지의 질투를 공부하는 대학원생 조이 골즈버러는 어느 겨울 아침, 모니가 높은 나무 그루터기에 혼자 앉아 팔에 무엇인가 움직이지 않는 것을 조심스럽게 안고 있는 것을 발견했다. 가까이서 보니 그것은 숨이 멎은 갓난아기였다. 사육사들은 처음에는 믿지 않았지만, 아기를 모니에게서 떼어내려고 했으나 실패했다. 예전에 유산을 경험한 적이 있는 또 다른 암컷 침팬지 투시는 모니 곁에 머물기 시작했다. 투시는 몇 년 전 다큐멘터리를 찍는 동안 드론을 공격한 일로 유명해졌다. 이틀 동안 투시는 작은 몸을 계속 안고 있는 모니 곁에 머물렀다. 결국 사육사들과 실랑이를 벌이다 아기가 모니 손에서 떨어졌고, 투시가 아기를 낚아채 돌려주지 않았다. 이 때문에 모니는 몹시 괴로워했고, 특히 사육사들이 투시를 다른 방에 따로 가두었을 때 더 괴로워했다. 골즈버러는 그들의 행동을 이해하기 어려워했다. 모니는 엄마로서의 애착에 이끌리는 듯했고, 이는 사람이 쉽게 이해할 수 있는 감정이지만, 투시는 자기 자신의 상실에 대한 기억에 반응하고 있었을 수도 있다. 하지만 두 침팬지 중 어느 쪽도 아기의 죽음을 정말로 이해했는지는 분명하지 않았다. 그들은 아기가 다시 살아날 것이라고 믿었을 수도 있다. 침팬지가 동물 중에서 사람과 가장 가까운 친척이라는 점을 생각하면, 이 불확실함은 주목할 만하다."
+    },
+    {
+     "no": 17,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "In blank (A), which expression best completes the text?",
+     "passage": "Moni the chimpanzee, newly arrived at the Dutch zoo, unexpectedly lost her baby. Zoë Goldsborough, a graduate student studying chimp jealousy, discovered Moni one winter morning sitting alone on a high tree stump, cradling carefully something (A)__________ in her arms. Upon closer inspection, Goldsborough realized it was a lifeless newborn. The keepers, initially skeptical, tried unsuccessfully to take the baby from Moni. Another female chimp named Tushi, who had previously experienced a miscarriage, began lingering near Moni. Tushi had gained fame years before for (B)__________ a drone during a documentary filming. For two days, she stayed close to Moni, who continued holding the tiny body. Eventually, during a struggle with the keepers, the baby fell from Moni’s grasp, and Tushi grabbed it, refusing to return it. This led to Moni becoming extremely distressed, especially when the keepers isolated Tushi in a separate room. Goldsborough struggled to interpret their behavior. While Moni seemed driven by maternal attachment, a feeling humans readily understand, Tushi might have been responding to memories of her own loss. However, it remained unclear whether either chimp truly comprehended the baby’s death. They may have believed the baby would revive. This uncertainty is notable, considering chimpanzees are among our closest relatives in the animal kingdom.",
+     "options": [
+      "lively",
+      "motionless",
+      "friendly",
+      "litigious"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**motionless** — 다음 문장에 ‘숨이 멎은 갓난아기’였다고 나온다. 움직이지 않는 것이 와야 한다.",
+     "why": [
+      "① lively(활기 찬) — 숨이 멎은 아기와 맞지 않는다.",
+      "③ friendly(친절한) — 아기의 상태를 말하는 말이 아니다.",
+      "④ litigious(송a9을 좋아하는) — 아기와 관계가 없다."
+     ],
+     "trap": "빈칸 뒤의 문장을 보면 답을 알 수 있다. ‘가까이 보니 숨이 멎은 갓난아기였다’고 나온다.",
+     "trans": "글의 해석은 16번과 같다. [(A)] 움직이지 않는"
+    },
+    {
+     "no": 18,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (B)?",
+     "passage": "Moni the chimpanzee, newly arrived at the Dutch zoo, unexpectedly lost her baby. Zoë Goldsborough, a graduate student studying chimp jealousy, discovered Moni one winter morning sitting alone on a high tree stump, cradling carefully something (A)__________ in her arms. Upon closer inspection, Goldsborough realized it was a lifeless newborn. The keepers, initially skeptical, tried unsuccessfully to take the baby from Moni. Another female chimp named Tushi, who had previously experienced a miscarriage, began lingering near Moni. Tushi had gained fame years before for (B)__________ a drone during a documentary filming. For two days, she stayed close to Moni, who continued holding the tiny body. Eventually, during a struggle with the keepers, the baby fell from Moni’s grasp, and Tushi grabbed it, refusing to return it. This led to Moni becoming extremely distressed, especially when the keepers isolated Tushi in a separate room. Goldsborough struggled to interpret their behavior. While Moni seemed driven by maternal attachment, a feeling humans readily understand, Tushi might have been responding to memories of her own loss. However, it remained unclear whether either chimp truly comprehended the baby’s death. They may have believed the baby would revive. This uncertainty is notable, considering chimpanzees are among our closest relatives in the animal kingdom.",
+     "options": [
+      "attacking",
+      "simmering",
+      "rotting",
+      "trespassing"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**attacking** — 침팬지가 드론을 공격한 일로 유명해졌다는 말이 된다.",
+     "why": [
+      "② simmering(보글보글 끓는) — 드론과 관계가 없다.",
+      "③ rotting(썩는) — 드론이 썩는다는 말이 안 된다.",
+      "④ trespassing(무단으로 들어가는) — 드론에게 무단 침입한다는 말이 안 된다."
+     ],
+     "trap": "‘드론’과 어울리는 동사는 ‘공격하다’이다. 침팬지가 드론을 공격해서 유명해졌다는 흐름이 된다.",
+     "trans": "글의 해석은 16번과 같다. [(B)] 공격하는"
+    }
+   ]
+  },
+  {
+   "label": "19~20번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[19-20] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 19,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true?",
+     "passage": "There is no near-contemporary source of Anglo-Saxon origin. The reason is obvious enough: the Germanic peoples were illiterate during their first two centuries in Britain. So their early fortunes can only be glimpsed through the hostile eyes of Britons, through the ill-informed eyes of foreigners, and by means of their own half-remembered traditions. Until the late sixth century, informed guesswork must make do for history. Archaeology provides the first clue, for it shows that there were Germanic warriors in Britain some years before 410. Late Roman cemeteries, especially along the Lower Thames Valley from Oxfordshire to the Essex coast, have produced burials with belt-fittings of a type worn by Frankish and Saxon mercenaries in the Roman army. If such troops were settled in Britain, as they certainly were in Gaul, the mid-fifth-century invaders may have joined relatives who had come two or three generations back. Sunken huts with gable-posts are characteristic of English settlement in the fifth and sixth centuries, and over two hundred of these have been found at a huge site near Mucking on the Thames estuary. It has been suggested that this complex housed mercenaries who were settled in c. 400 to guard the approach to London. If so, the continuous history of Anglo-Saxon settlement begins under Roman rule. The English of later centuries dated their ancestors’ arrival some decades after this, and it does seem to have been from the 430s onwards that Germanic settlers arrived in large numbers. Before considering this remarkable process, it must be asked who the invaders were and what they were like. The first question is answered, almost as well as any modern scholar can answer it, in a startlingly well-informed passage quoted by Bede from an unknown source: “They came from three very powerful Germanic tribes, the Saxons, Angles and Jutes.”",
+     "options": [
+      "Late Roman cemeteries were exclusively for the Roman warriors.",
+      "Roman relics display the presence of German traders in 400.",
+      "Roman warriors appear to wear belt-fittings, living in sunken huts with gable-posts around 400.",
+      "The invaders are easily identified as the Saxons, the Angles, and the Jutes."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ — 글 마지막에 침입자가 ‘색슨족, 앵글족, 주트족’이라는 인용문이 나온다.",
+     "why": [
+      "① Late Roman cemeteries were exclusively for the Roman warriors. — 무덤에서 나온 것은 프랑크족과 색슨족 용병의 허리띠 장식이지, 로마 전사만의 무덤이 아니다.",
+      "② Roman relics display the presence of German traders in 400. — 유물이 보여주는 것은 상인이 아니라 전사(용병)이다.",
+      "③ Roman warriors appear to wear belt-fittings, living in sunken huts with gable-posts around 400. — 허리띠 장식은 프랑크족·색슨족 용병의 것이고, 움집은 영국인 정착지의 특징이다. 둘을 한뷨어 섞어 놓은 말이다."
+     ],
+     "trap": "‘참인 것’ 문제는 선지를 하나씩 글과 대조해 보면 된다. 마지막 문단의 인용문에 침입자의 정체가 나온다.",
+     "trans": "앵글로색슨족이 남긴, 그 시대와 가까운 자료는 없다. 이유는 분명하다. 게르만 민족은 영국에 온 뒤 처음 200년 동안 글을 몰랐다. 그래서 그들의 초기 역사는 영국 사람들의 적대적인 눈, 외국인들의 잘 알지 못하는 눈, 그리고 그들 자신의 어렴풋이 기억되는 전통을 통해서만 어렴풋이 볼 수 있다. 6세기 후반까지는, 아는 것을 바탕으로 한 추측이 역사를 대신해야 했다. 고고학이 첫 단서를 준다. 고고학에 따르면 410년 몇 년 전부터 영국에 게르만 전사들이 있었다. 후기 로마 시대의 무덤들, 특히 옥스퍼드셔에서 에식스 해안까지 이어지는 템스강 하류 계곡에서는 로마군에서 프랑크족과 색슨족 용병이 차던 종류의 허리띠 장식이 달린 무덤들이 나왔다. 그런 군대가 영국에 정착했다면, 갈리아에서는 확실히 그랬듯이, 5세기 중반의 침입자들은 두세 세대 전에 온 친척들과 합류했을 수 있다. 박공지붕 기둥이 있는 땅을 파서 만든 움집은 5~6세기 영국인 정착지의 특징이며, 템스강 하구의 머킹 근처 거대한 유적에서 200채가 넘게 발견되었다. 이 단지가 400년쯤 런던으로 가는 길을 지키기 위해 정착한 용병들을 수용했다는 의견이 있다. 그렇다면 앵글로색슨족 정착의 이어지는 역사는 로마의 통치 아래에서 시작된다. 후대 영국 사람들은 조상들이 도착한 시기를 이보다 수십 년 뒤로 보았고, 실제로 430년대 이후부터 게르만 정착민들이 대거 도착한 것으로 보인다. 이 놀라운 과정을 살펴보기 전에, 침입자들이 누구였고 어떤 사람들이었는지 물어야 한다. 첫 번째 질문에 대한 답은, 현대 학자가 답할 수 있는 것만큼이나 잘, 베드가 출처를 알 수 없는 글에서 인용한 놀라울 정도로 잘 알려진 구절에 있다. “그들은 세 개의 아주 강력한 게르만 부족, 색슨족, 앵글족, 주트족에서 왔다.”"
+    },
+    {
+     "no": 20,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would be the purpose?",
+     "passage": "There is no near-contemporary source of Anglo-Saxon origin. The reason is obvious enough: the Germanic peoples were illiterate during their first two centuries in Britain. So their early fortunes can only be glimpsed through the hostile eyes of Britons, through the ill-informed eyes of foreigners, and by means of their own half-remembered traditions. Until the late sixth century, informed guesswork must make do for history. Archaeology provides the first clue, for it shows that there were Germanic warriors in Britain some years before 410. Late Roman cemeteries, especially along the Lower Thames Valley from Oxfordshire to the Essex coast, have produced burials with belt-fittings of a type worn by Frankish and Saxon mercenaries in the Roman army. If such troops were settled in Britain, as they certainly were in Gaul, the mid-fifth-century invaders may have joined relatives who had come two or three generations back. Sunken huts with gable-posts are characteristic of English settlement in the fifth and sixth centuries, and over two hundred of these have been found at a huge site near Mucking on the Thames estuary. It has been suggested that this complex housed mercenaries who were settled in c. 400 to guard the approach to London. If so, the continuous history of Anglo-Saxon settlement begins under Roman rule. The English of later centuries dated their ancestors’ arrival some decades after this, and it does seem to have been from the 430s onwards that Germanic settlers arrived in large numbers. Before considering this remarkable process, it must be asked who the invaders were and what they were like. The first question is answered, almost as well as any modern scholar can answer it, in a startlingly well-informed passage quoted by Bede from an unknown source: “They came from three very powerful Germanic tribes, the Saxons, Angles and Jutes.”",
+     "options": [
+      "to contrast the two different histories about the origin of the Germanic people",
+      "to reveal the Anglo-Saxon settlement beginning under Gaulish rule",
+      "to correct the evidence from the Roman cemeteries",
+      "to explain the lack of historical records about the Germanic invasion"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**to explain the lack of historical records about the Germanic invasion** — 글은 ‘그 시대와 가까운 자료가 없다’는 말로 시작해, 자료가 없는 이유와 고고학으로 알 수 있는 것을 설명한다.",
+     "why": [
+      "① to contrast the two different histories about the origin of the Germanic people — 글은 두 가지 다른 역사를 대조하지 않는다.",
+      "② to reveal the Anglo-Saxon settlement beginning under Gaulish rule — 정착은 ‘로마의 통치 아래에서’ 시작된다고 나온다. 갈리아가 아니다.",
+      "③ to correct the evidence from the Roman cemeteries — 무덤의 증거를 바로잡자는 글이 아니다. 오히려 무덤이 첫 단서라고 한다."
+     ],
+     "trap": "글의 목적은 첫 문단을 보면 알 수 있다. ‘그 시대와 가까운 자료가 없다. 게르만 민족은 글을 몰랐다’라고 나온다.",
+     "trans": "글의 해석은 19번과 같다. [목적] 게르만 침입에 대한 역사 기록이 없는 이유를 설명하는 것"
+    }
+   ]
+  },
+  {
+   "label": "21~23번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[21-23] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is best for the title?",
+     "passage": "What made English the world language? Behind its success story there are two main factors: first, the expansion and influence of British colonial power―by the late nineteenth century the British Empire covered a considerable part of the earth’s land surface, and subjects of the British monarch totalled nearly a quarter of the world’s population; second, the status of the United States of America as the leading economic, military and scientific power of the twentieth century. And there are yet other contributing factors. One is the increasing need for international communication as a result of modern technology: such innovations as the telephone, radio, television, jetliner transport and computers each introduced a step-change in the potential for international communication. Air traffic controllers all over the world use English when talking to pilots, whether Russian or Danish or Chinese, and whether at John F. Kennedy or Schiphol or Narita airport. And, of course, in information technology, (A)[u]American English is king[/u]. Yet another factor: in countries or groups of countries where people have several or many different first languages, English may be the preferred lingua franca because it is felt to be neutral ground. In the global economy, many multinationals have adopted English as the workplace vernacular. Half of all Russian business is said to be conducted in English. In the European Union (EU), the practical “working language” in communication across language barriers is usually English, often reluctantly adopted as the only language that is sufficiently widely used. Across the EU (excluding the British Isles), nine out of ten students choose to study English as a foreign language. English is said to permeate EU institutional activities and many areas of cultural and economic life more and more thoroughly. Today, it is hardly possible to pursue an international career without English. As a window on the world, English is looked upon as the best means to achieve economic, social and political success.",
+     "options": [
+      "The Lingua Franca Paradox: English’s Reluctant Dominance in a Multilingual World",
+      "The Power of British Empire: The Sole Engine of English Language Proliferation",
+      "English Ascendant: Historical Imperialism, Economic Power, and Technological Necessity",
+      "Global Vernacular: The Structure of the English Language"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**English Ascendant: Historical Imperialism, Economic Power, and Technological Necessity** — 글은 영국 식민 세력, 미국의 경제·과학 힘, 그리고 기술 발전이 영어를 세계어로 만들었다고 설명한다.",
+     "why": [
+      "① The Lingua Franca Paradox: English’s Reluctant Dominance in a Multilingual World — ‘역설’이 주제가 아니다. EU의 마지못한 채택은 글의 일부일 뿐이다.",
+      "② The Power of British Empire: The Sole Engine of English Language Proliferation — 영국 제국만이 원인이 아니다. 미국과 기술도 큰 원인이라고 나온다.",
+      "④ Global Vernacular: The Structure of the English Language — 영어의 구조를 다룬 글이 아니다."
+     ],
+     "trap": "제목은 글 전체를 봐야 정한다. 글은 영어가 세계어가 된 이유를 역사, 경제, 기술 세 가지로 설명한다.",
+     "trans": "무엇이 영어를 세계 공용어로 만들었을까? 그 성공 뒤에는 두 가지 주요 요인이 있다. 첫째, 영국 식민 세력의 팽창과 영향이다. 19세기 후반까지 대영제국은 지구 땅의 상당 부분을 차지했고, 영국 군주의 신민은 세계 인구의 거의 4분의 1에 달했다. 둘째, 20세기에 미국이 최고의 경제, 군사, 과학 강국이 된 것이다. 또 다른 요인들이 있다. 하나는 현대 기술로 인해 국제 소통의 필요성이 커진 것이다. 전화, 라디오, 텔레비전, 제트 여객기 수송, 컴퓨터 같은 혁신은 각각 국제 소통의 가능성을 크게 바꾸었다. 전 세계의 항공 교통 관제사들은 조종사와 이야기할 때 영어를 쓴다. 조종사가 러시아인이든 덴마크인이든 중국인이든, 공항이 존 F. 케네디든 스히폴이든 나리타든 상관없다. 그리고 물론 정보 기술 분야에서는 미국 영어가 왕이다. 또 다른 요인은, 여러 개 또는 많은 모국어를 쓰는 나라나 나라들에서는 영어가 중립적인 자리라고 느껴져서 선호되는 공통어로 쓰일 수 있다는 점이다. 세계 경제에서 많은 다국적 기업은 영어를 직장의 공용어로 채택했다. 러시아 사업의 절반은 영어로 이루어진다고 한다. 유럽연합(EU)에서는 언어 장벽을 넘는 소통에서 실질적인 “업무 언어”가 보통 영어이며, 충분히 널리 쓰이는 유일한 언어라 마지못해 채택되는 경우가 많다. EU 전역(영국 제도 제외)에서 학생 10명 중 9명이 외국어로 영어를 공부하겠다고 선택한다. 영어는 EU 기관의 활동과 문화, 경제 생활의 많은 영역에 점점 더 깊이 스며든다고 한다. 오늘날 영어가 없으면 국제적인 직업을 갖기가 거의 불가능하다. 세상을 보는 창으로, 영어는 경제, 사회, 정치적인 성공을 이루는 가장 좋은 수단으로 여겨진다."
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best interprets (A)?",
+     "passage": "What made English the world language? Behind its success story there are two main factors: first, the expansion and influence of British colonial power―by the late nineteenth century the British Empire covered a considerable part of the earth’s land surface, and subjects of the British monarch totalled nearly a quarter of the world’s population; second, the status of the United States of America as the leading economic, military and scientific power of the twentieth century. And there are yet other contributing factors. One is the increasing need for international communication as a result of modern technology: such innovations as the telephone, radio, television, jetliner transport and computers each introduced a step-change in the potential for international communication. Air traffic controllers all over the world use English when talking to pilots, whether Russian or Danish or Chinese, and whether at John F. Kennedy or Schiphol or Narita airport. And, of course, in information technology, (A)[u]American English is king[/u]. Yet another factor: in countries or groups of countries where people have several or many different first languages, English may be the preferred lingua franca because it is felt to be neutral ground. In the global economy, many multinationals have adopted English as the workplace vernacular. Half of all Russian business is said to be conducted in English. In the European Union (EU), the practical “working language” in communication across language barriers is usually English, often reluctantly adopted as the only language that is sufficiently widely used. Across the EU (excluding the British Isles), nine out of ten students choose to study English as a foreign language. English is said to permeate EU institutional activities and many areas of cultural and economic life more and more thoroughly. Today, it is hardly possible to pursue an international career without English. As a window on the world, English is looked upon as the best means to achieve economic, social and political success.",
+     "options": [
+      "American media subtly colonizes global digital discourse.",
+      "American English dominates IT, not all global communication.",
+      "Organizations strategically promote American English globally.",
+      "American English naturally emerges as dialect of innovation."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**American English dominates IT, not all global communication.** — (A)는 ‘정보 기술 분야에서는 미국 영어가 왕이다’는 문장이다. 정보 기술 분야에 한정된 말이다.",
+     "why": [
+      "① American media subtly colonizes global digital discourse. — 글에 미국 미디어가 식민지화한다는 말은 없다.",
+      "③ Organizations strategically promote American English globally. — 기관이 전략적으로 홍보한다는 말은 없다.",
+      "④ American English naturally emerges as dialect of innovation. — 자연스럽게 나온다는 말은 글에 없다."
+     ],
+     "trap": "(A)가 나온 문장의 범위를 보면 된다. ‘정보 기술 분야에서’라는 말이 앞에 있다. 모든 소통을 말하는 것이 아니다.",
+     "trans": "글의 해석은 21번과 같다. [(A)] 미국 영어는 정보 기술 분야를 장악한다. 모든 소통을 장악한다는 뜻은 아니다."
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true?",
+     "passage": "What made English the world language? Behind its success story there are two main factors: first, the expansion and influence of British colonial power―by the late nineteenth century the British Empire covered a considerable part of the earth’s land surface, and subjects of the British monarch totalled nearly a quarter of the world’s population; second, the status of the United States of America as the leading economic, military and scientific power of the twentieth century. And there are yet other contributing factors. One is the increasing need for international communication as a result of modern technology: such innovations as the telephone, radio, television, jetliner transport and computers each introduced a step-change in the potential for international communication. Air traffic controllers all over the world use English when talking to pilots, whether Russian or Danish or Chinese, and whether at John F. Kennedy or Schiphol or Narita airport. And, of course, in information technology, (A)[u]American English is king[/u]. Yet another factor: in countries or groups of countries where people have several or many different first languages, English may be the preferred lingua franca because it is felt to be neutral ground. In the global economy, many multinationals have adopted English as the workplace vernacular. Half of all Russian business is said to be conducted in English. In the European Union (EU), the practical “working language” in communication across language barriers is usually English, often reluctantly adopted as the only language that is sufficiently widely used. Across the EU (excluding the British Isles), nine out of ten students choose to study English as a foreign language. English is said to permeate EU institutional activities and many areas of cultural and economic life more and more thoroughly. Today, it is hardly possible to pursue an international career without English. As a window on the world, English is looked upon as the best means to achieve economic, social and political success.",
+     "options": [
+      "English replaces local languages in all EU communication.",
+      "EU reluctantly adopts English, yet it’s widely studied and pervasive.",
+      "Tech drives English spread; history, economy less important.",
+      "English creates uniform global linguistic standard."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② — 글에 ‘EU의 실질적인 업무 언어는 보통 영어이며, 자주 마지못하게 채택된다’고 나오고, ‘학생 10명 중 9명이 영어를 공부한다’, ‘영어가 EU 기관과 문화·경제 생활에 점점 더 깊이 스며든다’고 나온다.",
+     "why": [
+      "① English replaces local languages in all EU communication. — 영어가 모든 EU 소통에서 현지 언어를 대체한다는 말은 글에 없다.",
+      "③ Tech drives English spread; history, economy less important. — 글은 역사와 경제를 두 가지 주요 요인이라고 한다. 기술만이 중요한 것이 아니다.",
+      "④ English creates uniform global linguistic standard. — 영어가 전 세계에 하나의 같은 언어 기준을 만든다는 말은 글에 없다."
+     ],
+     "trap": "선지를 하나씩 글과 대조해 보면 된다. EU에 대한 부분에 ‘마지못하게 채택된다’, ‘학생 10명 중 9명이 영어를 공부한다’고 나온다.",
+     "trans": "글의 해석은 21번과 같다. [참인 것] EU는 영어를 마지못하게 채택하지만, 영어는 널리 공부되고 곳곳에 스며 있다."
+    }
+   ]
+  },
+  {
+   "label": "24~26번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[24-26] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What triggered João’s transformation into a pathologically generous person?",
+     "passage": "In his previous life, João—a chubby man with pointy ears and arched black eyebrows—had been stern and serious, prone to squirreling money away. But after suffering a health crisis in 1990, at age 49, he wanted to live differently. “I saw death from close up,” he would often say. “Now I want to be in high spirits.” And nothing made him happier than giving. To those who didn’t know him well, he must have seemed like the embodiment of selflessness—the Saint Francis of Rio de Janeiro. What’s most interesting about João’s story, though, is that his new outlook resulted not from a spiritual awakening but from brain damage caused by a stroke. Among other symptoms, he became a chronic insomniac and lost his sex drive; he started forgetting things and had trouble focusing; his movements slowed. And, his neurologist says, he became “pathologically generous”—compulsively driven to give. His carefree attitude toward money led to confrontations with his family, especially his brother-in-law, who co-owned the french-fry cart. But even when his family berated him, and the cart went out of business, and he was reduced to living on his mother’s pension, João refused to stop. Giving simply made him too happy. (João died of kidney failure in 1999. His doctor provided only his first name, to protect the family’s privacy.) The history of neuroscience is littered with patients whose behavior changed in bizarre ways after they suffered brain damage. Some people could no longer recognize animals, or couldn’t speak but could still sing. For neuroscientists, these cases offer opportunities: by studying how people’s behaviors change after brain injuries, they gain insight into what role the injured areas play in everyday tasks. And so it was with João—researchers hoped that his compulsive giving could shed light on normal generosity, helping them understand why human beings give and why, biologically, giving feels good.",
+     "options": [
+      "a spiritual awakening",
+      "brain damage caused by a stroke",
+      "financial success",
+      "a new career opportunity"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**brain damage caused by a stroke** — 글에 ‘새로운 태도는 영적인 깨달음이 아니라 뇌졸중으로 인한 뇌 손상에서 비롯되었다’고 나온다.",
+     "why": [
+      "① a spiritual awakening(영적인 깨달음) — 글은 ‘영적인 깨달음이 아니다’라고 분명히 말한다.",
+      "③ financial success(재정적인 성공) — 돈을 벌어 성공했다는 말은 글에 없다.",
+      "④ a new career opportunity(새로운 직업 기회) — 새 직업에 대한 말은 글에 없다."
+     ],
+     "trap": "‘무엇이 변화를 일으였는가’는 문장 바로 뒤에 답이 나온다. ‘영적인 깨달음이 아니라 뇌졸중으로 인한 뇌 손상’이라고 나온다.",
+     "trans": "예전 삶에서 주앙은 통통하고 귀가 뾰족하고 검은 눈썹이 활처럼 휘어진 남자로, 엄격하고 진지했으며 돈을 차곡차곡 모으는 편이었다. 하지만 1990년 49세에 건강 위기를 겪은 뒤, 그는 다르게 살고 싶어 했다. 그는 자주 이렇게 말했다. “죽음을 가까이서 보았어. 이제는 기분 좋게 살고 싶어.” 그리고 주는 것만큼 그를 행복하게 하는 것은 없었다. 그를 잘 모르는 사람들에게 그는 이타심의 화신, 곧 리우데자네이루의 성 프란치스코처럼 보였을 것이다. 하지만 주앙의 이야기에서 가장 흥미로운 점은, 그의 새로운 삶의 태도가 영적인 깨달음이 아니라 뇌졸중으로 인한 뇌 손상에서 비롯되었다는 점이다. 다른 증상들 가운데 그는 만성 불면증이 되었고 성욕을 잃었으며, 물건을 잊기 시작했고 집중하는 데 어려움을 겪었으며, 움직임이 느려졌다. 그리고 신경과 의사의 말에 따르면 그는 “병적으로 너그러운” 사람이 되었다. 즉, 강박적으로 주려는 마음에 이끌렸다. 돈에 대한 그의 태평한 태도는 가족, 특히 감자튀김 카트를 함께 소유한 매부와 다툼을 일으켰다. 하지만 가족이 그를 꾸짖고, 카트 장사가 망하고, 그가 어머니의 연금으로 살아야 하게 되었을 때도 주앙은 멈추지 않았다. 주는 일이 그저 그를 너무 행복하게 했다. (주앙은 1999년 신부전으로 사망했다. 의사는 가족의 사생활을 보호하기 위해 이름만 알려주었다.) 신경과학의 역사는 뇌 손상을 입은 뒤 행동이 기이하게 바뀐 환자들로 가득하다. 어떤 사람들은 동물을 더 이상 알아보지 못했고, 어떤 사람들은 말을 못 하게 되었지만 노래는 부를 수 있었다. 신경과학자들에게 이런 사례는 기회이다. 뇌 손상 뒤 사람들의 행동이 어떻게 변하는지 연구함으로써, 손상된 부위가 일상적인 일에서 어떤 역할을 하는지 알 수 있기 때문이다. 주앙의 경우도 마찬가지였다. 연구자들은 그의 강박적인 베풂이 정상적인 너그러움을 밝히는 데 도움이 되어, 사람들이 왜 주는지, 그리고 생물학적으로 주는 일이 왜 기분 좋은지를 이해하게 되기를 바랐다."
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following was NOT a symptom João experienced after his stroke?",
+     "passage": "In his previous life, João—a chubby man with pointy ears and arched black eyebrows—had been stern and serious, prone to squirreling money away. But after suffering a health crisis in 1990, at age 49, he wanted to live differently. “I saw death from close up,” he would often say. “Now I want to be in high spirits.” And nothing made him happier than giving. To those who didn’t know him well, he must have seemed like the embodiment of selflessness—the Saint Francis of Rio de Janeiro. What’s most interesting about João’s story, though, is that his new outlook resulted not from a spiritual awakening but from brain damage caused by a stroke. Among other symptoms, he became a chronic insomniac and lost his sex drive; he started forgetting things and had trouble focusing; his movements slowed. And, his neurologist says, he became “pathologically generous”—compulsively driven to give. His carefree attitude toward money led to confrontations with his family, especially his brother-in-law, who co-owned the french-fry cart. But even when his family berated him, and the cart went out of business, and he was reduced to living on his mother’s pension, João refused to stop. Giving simply made him too happy. (João died of kidney failure in 1999. His doctor provided only his first name, to protect the family’s privacy.) The history of neuroscience is littered with patients whose behavior changed in bizarre ways after they suffered brain damage. Some people could no longer recognize animals, or couldn’t speak but could still sing. For neuroscientists, these cases offer opportunities: by studying how people’s behaviors change after brain injuries, they gain insight into what role the injured areas play in everyday tasks. And so it was with João—researchers hoped that his compulsive giving could shed light on normal generosity, helping them understand why human beings give and why, biologically, giving feels good.",
+     "options": [
+      "chronic insomnia",
+      "trouble focusing",
+      "increased sex drive",
+      "slower movements"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**increased sex drive** — 글에 ‘성욕을 잃었다’고 나온다. 성욕이 커졌다는 말은 글에 없다.",
+     "why": [
+      "① chronic insomnia(만성 불면증) — ‘만성 불면증이 되었다’고 글에 나온다.",
+      "② trouble focusing(집중하기 어려움) — ‘집중하는 데 어려움을 겪었다’고 글에 나온다.",
+      "④ slower movements(늦어진 움직임) — ‘움직임이 늦어졌다’고 글에 나온다."
+     ],
+     "trap": "‘NOT a symptom’ 문제이므로 글에 나온 증상을 하나씩 지워 나가면 된다. 성욕은 잃었다고 나오지 커졌다고 나오지 않는다.",
+     "trans": "글의 해석은 24번과 같다. [증상이 아닌 것] 커진 성욕"
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "João’s story became an opportunity for neuroscientists to study how brain injuries can affect behavior, offering insights into why humans __________.",
+     "passage": "In his previous life, João—a chubby man with pointy ears and arched black eyebrows—had been stern and serious, prone to squirreling money away. But after suffering a health crisis in 1990, at age 49, he wanted to live differently. “I saw death from close up,” he would often say. “Now I want to be in high spirits.” And nothing made him happier than giving. To those who didn’t know him well, he must have seemed like the embodiment of selflessness—the Saint Francis of Rio de Janeiro. What’s most interesting about João’s story, though, is that his new outlook resulted not from a spiritual awakening but from brain damage caused by a stroke. Among other symptoms, he became a chronic insomniac and lost his sex drive; he started forgetting things and had trouble focusing; his movements slowed. And, his neurologist says, he became “pathologically generous”—compulsively driven to give. His carefree attitude toward money led to confrontations with his family, especially his brother-in-law, who co-owned the french-fry cart. But even when his family berated him, and the cart went out of business, and he was reduced to living on his mother’s pension, João refused to stop. Giving simply made him too happy. (João died of kidney failure in 1999. His doctor provided only his first name, to protect the family’s privacy.) The history of neuroscience is littered with patients whose behavior changed in bizarre ways after they suffered brain damage. Some people could no longer recognize animals, or couldn’t speak but could still sing. For neuroscientists, these cases offer opportunities: by studying how people’s behaviors change after brain injuries, they gain insight into what role the injured areas play in everyday tasks. And so it was with João—researchers hoped that his compulsive giving could shed light on normal generosity, helping them understand why human beings give and why, biologically, giving feels good.",
+     "options": [
+      "enjoy being generous",
+      "sing when they cannot speak",
+      "recognize animals differently",
+      "recover from strokes"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**enjoy being generous** — 글 마지막에 ‘사람들이 왜 주는지, 그리고 생물학적으로 주는 일이 왜 기분이 좋은지를 이해하는 데 도움이 될 것’이라고 나온다.",
+     "why": [
+      "② sing when they cannot speak(말을 못 할 때 노래를 부르는 것) — 다른 환자의 이야기이지 주앙의 이야기가 아니다.",
+      "③ recognize animals differently(동물을 다르게 알아보는 것) — 이것도 다른 환자의 이야기이다.",
+      "④ recover from strokes(뇌졸중에서 회복하는 것) — 글은 뇌졸중에서 회복하는 방법을 다루지 않는다."
+     ],
+     "trap": "빈칸이 있는 문장의 뒤부분을 보면 된다. ‘사람들이 왜 주고, 주는 일이 생물학적으로 왜 기분이 좋은지’를 이해하고 싶어 했다고 나온다.",
+     "trans": "글의 해석은 24번과 같다. [빈칸] 너그럽게 주는 것을 즐기는 이유"
+    }
+   ]
+  },
+  {
+   "label": "27~29번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[27-29] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 27,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is best for the title?",
+     "passage": "A deep childhood bond, a lingering longing and the concept of “inyeon” form the backdrop of Past Lives―an achingly beautiful epic love story about two Korean childhood sweethearts who reconnect decades later―which was this year’s breakout hit at the Sundance Film Festival. But just what is inyeon? The Korean word refers to (A)[u]“something special”[/u] between two people, explained Past Lives writer/director Celine Song. The South Korean-born Canadian playwright and filmmaker said that having an inyeon means “you are connected to each other in lives before this one and also that you will be connected in the lives after this one. And in every lifetime, it’s going to mean something a little different.” The word inyeon first appeared in 1281 in Samgukyusa, a collection of legends, folktales and historical accounts relating to the ancient Three Kingdoms of Korea (Goguryeo, Baekje, and Silla), according to Jennifer Jung-Kim, a lecturer at UCLA in Korean and East Asian studies. “It is a Buddhist term, so it likely was used even for centuries before then,” she said. Christina Hong Huber, a Korean American licensed clinical psychologist, expanded, saying that inyeon is “a powerful and appealing notion that two people are destined to meet, possibly over multiple lifetimes.” Indeed, the film’s heroine, Nora (played by Greta Lee), tells her future husband Arthur (John Magaro) one evening: “It’s an inyeon if two strangers even walk by each other in the street and their clothes accidentally brush, because it means there must have been something between them in their past lives. If two people get married, they say it’s because there are then 8,000 layers of inyeon over 8,000 lifetimes.” The pair go on to marry in Manhattan after meeting at a writers’ retreat. Inyeon, written as 인연 in Korean, was derived from the Sanskrit words hetu and pratyay. “It can be understood as the sum of one’s actions that directly and indirectly lead to a specific reaction,” Jung-Kim noted. Essentially, inyeon means fate, karma or destiny, the lecturer concluded.",
+     "options": [
+      "Inyeon: Karmic Threads Weaving Past and Present Lives",
+      "The Science of Destiny: Concealing Inyeon’s Genetic Code",
+      "Inyeon in Hollywood: Revolutionizing American Cinema",
+      "Linguistic Origins: The Etymology of Inyeon in Modern Korean"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**Inyeon: Karmic Threads Weaving Past and Present Lives** — 글 전체가 인연이란 무엇인지, 전생과 현생을 엮는 운명의 실인지를 설명한다.",
+     "why": [
+      "② The Science of Destiny: Concealing Inyeon’s Genetic Code — 인연의 유전자를 다룬 글이 아니다.",
+      "③ Inyeon in Hollywood: Revolutionizing American Cinema — 영화가 인연을 소개하는 계기일 뿐이지, 영화 산업을 바꾸는 글이 아니다.",
+      "④ Linguistic Origins: The Etymology of Inyeon in Modern Korean — 어원은 글의 일부일 뿐이지, 전체 주제가 아니다."
+     ],
+     "trap": "제목은 글 전체를 봐야 정한다. 글은 인연의 뜻, 역사, 어원을 모두 다루지만 핵심은 ‘전생과 현생을 엮는 연결’이다.",
+     "trans": "어린 시절의 깊은 유대, 오래 남는 그리움, 그리고 “인연”이라는 개념이 영화 《패스트 라이브즈》의 배경이다. 이 영화는 수십 년 뒤 다시 만나는 두 한국인 어린 시절 연인에 대한 애절할 만큼 아름다운 서사시 같은 사랑 이야기로, 올해 선댄스 영화제에서 크게 주목받은 작품이었다. 그런데 인연이란 정확히 무엇일까? 《패스트 라이브즈》의 작가이자 감독인 셀린 송은 한국말 인연이 두 사람 사이의 “특별한 무언가”를 뜻한다고 설명했다. 한국에서 태어나 캐나다에서 활동하는 극작가이자 영화감독인 그는 인연이 있다는 것은 “전생에도 서로 연결되어 있었고, 다음 생에도 연결될 것이라는 뜻이다. 그리고 매 생마다 그 뜻이 조금씩 달라질 것이다”라고 말했다. UCLA에서 한국학과 동아시아학을 가르치는 제니퍼 정김 강사에 따르면, 인연이라는 말은 1281년 고구려, 백제, 신라 고대 삼국과 관련된 전설, 민담, 역사 기록 모음인 《삼국유사》에 처음 나왔다. “불교 용어이므로 그보다 수세기 전부터 쓰였을 가능성이 있다”고 그는 말했다. 한국계 미국인 임상심리학자 크리스티나 홍 후버는 인연이 “두 사람이 여러 생에 걸쳐 만날 운명이라는 강력하고 매력적인 생각”이라고 설명했다. 실제로 영화의 여주인공 노라(그레타 리 분)는 어느 저녁 미래의 남편 아서(존 마가로 분)에게 이렇게 말한다. “두 낯선 사람이 길에서 스쳐 지나가다가 옷이 우연히 스치기만 해도 인연이야. 전생에 그들 사이에 무언가가 있었음이 틀림없다는 뜻이니까. 두 사람이 결혼한다면, 8,000생에 걸쳐 8,000겹의 인연이 있기 때문이라고 해.” 두 사람은 작가 수련회에서 만나 맨해튼에서 결혼한다. 한국어로 인연이라고 쓰는 이 말은 산스크리트어 헤투와 프라티야에서 나왔다. “직접적으로나 간접적으로나 특정한 반응을 일으키는 자기 행동의 총합으로 이해할 수 있다”고 정김은 말했다. 본질적으로 인연은 운명, 업보, 또는 숙명을 뜻한다고 강사는 마무리했다."
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best interprets (A)?",
+     "passage": "A deep childhood bond, a lingering longing and the concept of “inyeon” form the backdrop of Past Lives―an achingly beautiful epic love story about two Korean childhood sweethearts who reconnect decades later―which was this year’s breakout hit at the Sundance Film Festival. But just what is inyeon? The Korean word refers to (A)[u]“something special”[/u] between two people, explained Past Lives writer/director Celine Song. The South Korean-born Canadian playwright and filmmaker said that having an inyeon means “you are connected to each other in lives before this one and also that you will be connected in the lives after this one. And in every lifetime, it’s going to mean something a little different.” The word inyeon first appeared in 1281 in Samgukyusa, a collection of legends, folktales and historical accounts relating to the ancient Three Kingdoms of Korea (Goguryeo, Baekje, and Silla), according to Jennifer Jung-Kim, a lecturer at UCLA in Korean and East Asian studies. “It is a Buddhist term, so it likely was used even for centuries before then,” she said. Christina Hong Huber, a Korean American licensed clinical psychologist, expanded, saying that inyeon is “a powerful and appealing notion that two people are destined to meet, possibly over multiple lifetimes.” Indeed, the film’s heroine, Nora (played by Greta Lee), tells her future husband Arthur (John Magaro) one evening: “It’s an inyeon if two strangers even walk by each other in the street and their clothes accidentally brush, because it means there must have been something between them in their past lives. If two people get married, they say it’s because there are then 8,000 layers of inyeon over 8,000 lifetimes.” The pair go on to marry in Manhattan after meeting at a writers’ retreat. Inyeon, written as 인연 in Korean, was derived from the Sanskrit words hetu and pratyay. “It can be understood as the sum of one’s actions that directly and indirectly lead to a specific reaction,” Jung-Kim noted. Essentially, inyeon means fate, karma or destiny, the lecturer concluded.",
+     "options": [
+      "karmic attraction between individuals in the present life",
+      "predestined connection across multiple lives, from brief to profound",
+      "fate intertwining two lives into an intense romantic bond",
+      "spiritual kinship from childhood, persisting as lifelong affinity"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**predestined connection across multiple lives, from brief to profound** — (A)가 있는 문장 뒤에 ‘전생에도 연결되었고 다음 생에도 연결될 것’이라고 나오고, 노라의 대사에서 옷이 스치는 일부터 결혼까지 다양한 정도의 연결이 나온다.",
+     "why": [
+      "① karmic attraction between individuals in the present life — 현생에만 한정된 말이지만, 인연은 전생과 다음 생까지 엮는다.",
+      "③ fate intertwining two lives into an intense romantic bond — 연인 관계에만 한정된 말이지만, 글은 낯선 사람의 옷 스쳨도 인연이라고 한다.",
+      "④ spiritual kinship from childhood, persisting as lifelong affinity — 어린 시절부터의 연결이라는 말은 글에 없다."
+     ],
+     "trap": "(A)는 ‘두 사람 사이의 특별한 무언가’라는 말이다. 뒤에 나오는 설명을 보면 전생과 다음 생을 엮는 연결이라는 것을 알 수 있다.",
+     "trans": "글의 해석은 27번과 같다. [(A)] 여러 생에 걸쳐 정해진 연결. 가벼운 만남부터 깊은 결혼까지"
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT mentioned?",
+     "passage": "A deep childhood bond, a lingering longing and the concept of “inyeon” form the backdrop of Past Lives―an achingly beautiful epic love story about two Korean childhood sweethearts who reconnect decades later―which was this year’s breakout hit at the Sundance Film Festival. But just what is inyeon? The Korean word refers to (A)[u]“something special”[/u] between two people, explained Past Lives writer/director Celine Song. The South Korean-born Canadian playwright and filmmaker said that having an inyeon means “you are connected to each other in lives before this one and also that you will be connected in the lives after this one. And in every lifetime, it’s going to mean something a little different.” The word inyeon first appeared in 1281 in Samgukyusa, a collection of legends, folktales and historical accounts relating to the ancient Three Kingdoms of Korea (Goguryeo, Baekje, and Silla), according to Jennifer Jung-Kim, a lecturer at UCLA in Korean and East Asian studies. “It is a Buddhist term, so it likely was used even for centuries before then,” she said. Christina Hong Huber, a Korean American licensed clinical psychologist, expanded, saying that inyeon is “a powerful and appealing notion that two people are destined to meet, possibly over multiple lifetimes.” Indeed, the film’s heroine, Nora (played by Greta Lee), tells her future husband Arthur (John Magaro) one evening: “It’s an inyeon if two strangers even walk by each other in the street and their clothes accidentally brush, because it means there must have been something between them in their past lives. If two people get married, they say it’s because there are then 8,000 layers of inyeon over 8,000 lifetimes.” The pair go on to marry in Manhattan after meeting at a writers’ retreat. Inyeon, written as 인연 in Korean, was derived from the Sanskrit words hetu and pratyay. “It can be understood as the sum of one’s actions that directly and indirectly lead to a specific reaction,” Jung-Kim noted. Essentially, inyeon means fate, karma or destiny, the lecturer concluded.",
+     "options": [
+      "the potential tension between inyeon and individual agency in shaping one’s life trajectory",
+      "the linguistic evolution of inyeon from its Sanskrit roots to its current usage in Korean culture",
+      "the application of inyeon to non-romantic relationships and platonic encounters in daily life",
+      "the first introduction of inyeon in ancient Korean literature"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① — 글에 인연과 개인의 자유 의지 사이의 긴장에 대한 말은 없다.",
+     "why": [
+      "② the linguistic evolution of inyeon from its Sanskrit roots — 인연이 산스크리트어 헤투와 프라티야에서 나왔다고 글에 나온다.",
+      "③ the application of inyeon to non-romantic relationships — 낯선 사람이 길에서 스치는 것도 인연이라고 글에 나온다.",
+      "④ the first introduction of inyeon in ancient Korean literature — 인연이 1281년 삼국유사에 처음 나왔다고 글에 나온다."
+     ],
+     "trap": "‘NOT mentioned’ 문제이므로 선지를 하나씩 글과 대조해 보면 된다. ②③④은 글에 나오지만, ①의 내용은 글에 없다.",
+     "trans": "글의 해석은 27번과 같다. [언급되지 않은 것] 인연과 개인의 자유 의지 사이의 긴장"
+    }
+   ]
+  },
+  {
+   "label": "30~32번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[30-32] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 30,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What would be the best title?",
+     "passage": "Plants died, generation after generation, for millions of years. They died in swamps where they could not decay, instead sinking and accumulating into layers of peat that were eventually squeezed and pressed into harder and drier layers of coal. Three-hundred million years later, about 1,100 years before the present, the ground above those long-dead plants was within the area claimed by the first kings of England. Because of these two developments, one geological and one historical, we can talk about England’s coal deposits. People living above and on these deposits, most easily accessible along the valleys of the Tyne and Wear Rivers near to the city of Newcastle, had been using them for unknown centuries when they started to ship some southwards during the thirteenth century. The growing city of London, where so many English people came during the long reign of Queen Elizabeth, soon used more of this coal than anywhere else. Coal, London’s people found, was a remarkable resource—we could equally call it a gift—but a gift that also brought heavy costs. Many of these costs fell on those who earned their livings transforming this coal inside the ground into something that could be burned in a fireplace or furnace. Coal mining offered wages to people in areas with cold climates, poor soils and no large cities, but it might have been nearly intolerable work. (A)________ descended into the dark earth—increasingly far downwards as mines were progressively deepened—crouching and lying down as they hacked the coal away. Others, often their wives or children, then carried or pulled it in baskets upwards towards the light of day, returning again and again for more. Under the best of conditions this must have been very hard work indeed, and conditions must have been very often beset by difficulties like bumpy or wet surfaces. Sometimes, and it is impossible to know how often, roofs collapsed or gases caught fire. We know of a few such mine disasters because outsiders or visitors described them, but most must have been unrecorded.",
+     "options": [
+      "The Use of Dead Plants",
+      "The Investment in Coal Mining",
+      "The Altering Trend of Coal Consumption",
+      "The Condition of Mining"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**The Condition of Mining** — 글의 뒷부분은 광부들이 어떤 환경에서 얼마나 힘들게 일했는지를 자세히 다룬다. 첫 문단의 석탄 생성과 사용 이야기는 그 배경이다.",
+     "why": [
+      "① The Use of Dead Plants(죽은 식물의 사용) — 석탄이 어떻게 생겼는지만 다룬 제목으로는 글의 뒷부분(광부의 일하는 환경)을 담지 못한다.",
+      "② The Investment in Coal Mining(석탄 채굴에 대한 투자) — 글에 투자에 대한 말은 없다.",
+      "③ The Altering Trend of Coal Consumption(석탄 소비의 변하는 추세) — 소비가 어떻게 변했는지를 다룬 글이 아니다."
+     ],
+     "trap": "제목은 글 전체를 봐야 정한다. 글은 석탄이 어떻게 생겼고 쓰였는지를 설명하다가, 광부들의 힘든 일을 길게 다룬다. 그래서 광산의 상황을 다룬 제목이 가장 잘 맞는다.",
+     "trans": "식물은 수백만 년 동안 대를 이어 죽었다. 식물들은 썩지 못하는 늪에서 죽었고, 대신 가라앉아 이탄층으로 쌓이다가 결국 눌리고 압축되어 더 단단하고 마른 석탄층이 되었다. 3억 년 뒤, 지금으로부터 약 1,100년 전에 그 오래전에 죽은 식물들 위의 땅은 잉글랜드 초대 왕들이 차지한 지역 안에 있었다. 지질학적인 일과 역사적인 일, 이 두 가지 발전 덕분에 우리는 잉글랜드의 석탄 매장지에 대해 말할 수 있다. 이 매장지 위와 그곳에 사는 사람들, 특히 뉴캐슬시 근처 타인강과 위어강 계곡을 따라 가장 쉽게 닿을 수 있는 곳에 사는 사람들은 13세기에 석탄을 남쪽으로 보내기 시작했을 때 이미 알 수 없는 수세기 동안 석탄을 써 왔다. 엘리자베스 여왕의 긴 재위 기간 동안 수많은 영국 사람들이 모여든 성장하는 도시 런던은 곧 다른 어느 곳보다 이 석탄을 더 많이 쓰게 되었다. 런던 사람들은 석탄이 놀라운 자원이라는 것을 알았다. 우리는 그것을 선물이라고 부를 수도 있다. 하지만 무거운 대가를 가져오는 선물이기도 했다. 그 대가의 대부분은 땅속에서 이 석탄을 벽난로나 화로에서 태울 수 있는 것으로 바꾸어 생계를 이어가는 사람들에게 떨어졌다. 석탄 채굴은 춥고, 토양이 나쁘고, 큰 도시가 없는 지역의 사람들에게 임금을 주었지만, 거의 견딜 수 없는 일일 수도 있었다. 광부들이 점점 더 깊어지는 광산 속으로 어두운 땅속으로 내려갔다. 쪼그리고 앉거나 누워서 석탄을 캐냈다. 다른 사람들, 흔히 그들의 아내나 아이들은 바구니에 석탄을 담아 빛이 있는 지상으로 끌어올렸고, 더 가져오기 위해 계속 돌아왔다. 가장 좋은 조건에서도 이것은 정말로 아주 힘든 일이었을 것이고, 울퉁불퉁하거나 젖은 표면 같은 어려움에 자주 시달렸을 것이다. 때로는, 얼마나 자주였는지는 알 수 없지만, 지붕이 무너지거나 가스에 불이 붙었다. 몇몇 광산 사고는 외부인이나 방문객이 묘사했기 때문에 우리가 알고 있지만, 대부분은 기록되지 않았을 것이다.",
+     "needsKimDecision": true,
+     "kimNote": "제목 문제. 현재 답은 ④ The Condition of Mining(글 뒷부분의 광부들 일하는 환경 묘사가 가장 길고 자세함). 다만 ① The Use of Dead Plants도 앞부분(식물이 석탄이 되어 쓰이는 과정)을 가리켜 말이 된다. 어느 쪽이 출제 의도인지 김 판단 필요."
+    },
+    {
+     "no": 31,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (A)?",
+     "passage": "Plants died, generation after generation, for millions of years. They died in swamps where they could not decay, instead sinking and accumulating into layers of peat that were eventually squeezed and pressed into harder and drier layers of coal. Three-hundred million years later, about 1,100 years before the present, the ground above those long-dead plants was within the area claimed by the first kings of England. Because of these two developments, one geological and one historical, we can talk about England’s coal deposits. People living above and on these deposits, most easily accessible along the valleys of the Tyne and Wear Rivers near to the city of Newcastle, had been using them for unknown centuries when they started to ship some southwards during the thirteenth century. The growing city of London, where so many English people came during the long reign of Queen Elizabeth, soon used more of this coal than anywhere else. Coal, London’s people found, was a remarkable resource—we could equally call it a gift—but a gift that also brought heavy costs. Many of these costs fell on those who earned their livings transforming this coal inside the ground into something that could be burned in a fireplace or furnace. Coal mining offered wages to people in areas with cold climates, poor soils and no large cities, but it might have been nearly intolerable work. (A)________ descended into the dark earth—increasingly far downwards as mines were progressively deepened—crouching and lying down as they hacked the coal away. Others, often their wives or children, then carried or pulled it in baskets upwards towards the light of day, returning again and again for more. Under the best of conditions this must have been very hard work indeed, and conditions must have been very often beset by difficulties like bumpy or wet surfaces. Sometimes, and it is impossible to know how often, roofs collapsed or gases caught fire. We know of a few such mine disasters because outsiders or visitors described them, but most must have been unrecorded.",
+     "options": [
+      "inspectors",
+      "laborers",
+      "women and children",
+      "buyers"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**laborers** — (A) 뒤에 ‘어두운 땅속으로 내려가 석탄을 캐냈다’고 나온다. 석탄을 캐는 사람은 광부이다.",
+     "why": [
+      "① inspectors(검사관) — 석탄을 캐는 사람이 아니다.",
+      "③ women and children(여성과 아이들) — 그들은 다음 문장의 ‘Others’로 나오며, 석탄을 나르는 역할이다.",
+      "④ buyers(구매자) — 석탄을 사는 사람이 광산 속으로 내려가지 않는다."
+     ],
+     "trap": "빈칸 뒤의 문장을 보면 된다. ‘어두운 땅속으로 내려가 석탄을 캐냈다’는 일을 하는 사람은 광부이다.",
+     "trans": "글의 해석은 30번과 같다. [(A)] 광부들"
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true?",
+     "passage": "Plants died, generation after generation, for millions of years. They died in swamps where they could not decay, instead sinking and accumulating into layers of peat that were eventually squeezed and pressed into harder and drier layers of coal. Three-hundred million years later, about 1,100 years before the present, the ground above those long-dead plants was within the area claimed by the first kings of England. Because of these two developments, one geological and one historical, we can talk about England’s coal deposits. People living above and on these deposits, most easily accessible along the valleys of the Tyne and Wear Rivers near to the city of Newcastle, had been using them for unknown centuries when they started to ship some southwards during the thirteenth century. The growing city of London, where so many English people came during the long reign of Queen Elizabeth, soon used more of this coal than anywhere else. Coal, London’s people found, was a remarkable resource—we could equally call it a gift—but a gift that also brought heavy costs. Many of these costs fell on those who earned their livings transforming this coal inside the ground into something that could be burned in a fireplace or furnace. Coal mining offered wages to people in areas with cold climates, poor soils and no large cities, but it might have been nearly intolerable work. (A)________ descended into the dark earth—increasingly far downwards as mines were progressively deepened—crouching and lying down as they hacked the coal away. Others, often their wives or children, then carried or pulled it in baskets upwards towards the light of day, returning again and again for more. Under the best of conditions this must have been very hard work indeed, and conditions must have been very often beset by difficulties like bumpy or wet surfaces. Sometimes, and it is impossible to know how often, roofs collapsed or gases caught fire. We know of a few such mine disasters because outsiders or visitors described them, but most must have been unrecorded.",
+     "options": [
+      "English Kings capitalized on the findings of coal deposits.",
+      "Londoners had used coal most in the Elizabethan period.",
+      "People hired in coal mines make more profit than anywhere.",
+      "Mine disasters had been well documented."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② — 글에 ‘엘리자베스 여왕의 긴 재위 기간 동안 모여든 성장하는 도시 런던은 곧 다른 어느 곳보다도 이 석탄을 더 많이 썼다’고 나온다.",
+     "why": [
+      "① English Kings capitalized on the findings of coal deposits. — 왕들이 석탄 매장지를 이용해 이익을 봤다는 말은 글에 없다. 왕이 차지한 지역이라는 말만 나온다.",
+      "③ People hired in coal mines make more profit than anywhere. — 글은 광산에 임금을 줬다고 했을 뿐, 그 임금이 다른 곳보다 많다는 말은 없다.",
+      "④ Mine disasters had been well documented. — 글은 ‘대부분의 사고는 기록되지 않았을 것’이라고 한다. 정반대이다."
+     ],
+     "trap": "선지를 하나씩 글과 대조해 보면 된다. 런던에 대한 부분에 ‘엘리자베스 여왕의 재위 기간’과 ‘다른 어느 곳보다도 더 많이 썼다’고 나온다.",
+     "trans": "글의 해석은 30번과 같다. [참인 것] 런던 사람들은 엘리자베스 여왕 시대에 석탄을 가장 많이 썼다."
+    }
+   ]
+  },
+  {
+   "label": "33~35번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[33-35] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 33,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is best for the title?",
+     "passage": "One thing we notice, comparing the varieties of English now spoken in the United States with those in Britain, is that there is much less variation between one speaker and another, sometimes even if they live on opposite sides of the vast American continent. (A) ____, Britain, where English has been established for 1,500 years, shows noticeable differences between the speech of neighbouring counties or even neighbouring cities. To take an extreme case, one of the present authors has had the experience of taking a two-and-a-half-hour train journey north from Lancaster to Glasgow, and finding the speech of his taxi-driver, a friendly conversationalist, totally incomprehensible. To take the opposite case, a native of California can speak to a native of Ohio, born and brought up 2,000 miles to the east, without either of them noticing major differences of dialect or accent. This difference is not difficult to explain. Over the centuries, most people in the British Isles have spent all their lives in the localities where they were born. Until the nineteenth century, there was comparatively little movement and mixing of population, even though the British Isles are small enough to fit comfortably inside the single American state of Texas. But in the United States, where the nineteenth century saw an enormous expansion and movement of the English-speaking population, a life of exploring new opportunities in new regions has been traditional and normal. By the standards of world history, the new states of the Midwest and the Far West were settled in an amazingly short period of time, aided by the speed of transportation by rail. It is no surprise that the areas of the United States that do show noticeable variation of dialect are close to the eastern seaboard, in the 13 original states that won independence from Britain. These states were settled before the advent of modern communications, and in them are the well-known dialectal areas of New England (the Northeast) and the Southern States (the “Old South”).",
+     "options": [
+      "English in Crisis: Homogeneity vs. Diversity",
+      "American English: Evolution from British Roots",
+      "History of English: Immigration and Railroad",
+      "Nomadism vs. Rootedness: US and UK Linguistic Patterns"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**Nomadism vs. Rootedness: US and UK Linguistic Patterns** — 글은 미국 사람들의 이동(유목 생활)과 영국 사람들의 정착(한 곳에 살기)을 대조하며 언어 차이를 설명한다.",
+     "why": [
+      "① English in Crisis: Homogeneity vs. Diversity — 영어가 위기에 처했다는 글이 아니다.",
+      "② American English: Evolution from British Roots — 미국 영어가 영국 영어에서 어떻게 변했는지를 다룬 글이 아니다.",
+      "③ History of English: Immigration and Railroad — 이민과 철도는 이유의 일부일 뿐이지, 글 전체의 주제가 아니다."
+     ],
+     "trap": "제목은 글 전체를 봐야 정한다. 글은 미국은 사람들이 이동해서 말의 차이가 적고, 영국은 사람들이 한 곳에 살아서 말의 차이가 크다고 설명한다.",
+     "trans": "지금 미국에서 쓰이는 영어의 여러 형태를 영국의 영어와 비교할 때 우리가 알아차리는 한 가지는, 화자 사이의 차이가 훨씬 적다는 점이다. 때로는 광활한 미국 대륙의 반대편에 사는 사람들 사이에서도 그렇다. 반면에, 영어가 1,500년 동안 자리 잡은 영국은 이웃한 주나 심지어 이웃한 도시 사람들의 말 사이에서도 눈에 띄는 차이를 보인다. 극단적인 예를 들면, 이 글의 저자 중 한 사람은 랭커스터에서 글래스고까지 북쪽으로 기차를 타고 두 시간 반을 간 뒤, 친근하게 말을 거는 택시 기사의 말을 전혀 이해할 수 없었던 경험이 있다. 반대의 예를 들면, 캘리포니아 출신 사람은 동쪽으로 2,000마일 떨어진 오하이오에서 태어나 자란 사람과 사투리나 억양의 큰 차이도 느끼지 못한 채 이야기할 수 있다. 이 차이는 설명하기 어렵지 않다. 수세기 동안 영국 제도에 사는 대부분의 사람들은 태어난 지역에서 평생을 보냈다. 19세기까지는 인구의 이동과 섞임이 비교적 적었다. 영국 제도는 미국 텍사스주 하나 안에 편안히 들어갈 만큼 작음에도 그렇다. 하지만 미국에서는 19세기에 영어 사용 인구가 크게 팽창하고 이동하면서, 새로운 지역에서 새로운 기회를 찾는 삶이 전통적이고 정상적인 일이 되었다. 세계 역사의 기준으로 볼 때, 중서부와 극서부의 새로운 주들은 철도 수송의 속도 덕분에 놀라울 정도로 짧은 기간에 정착되었다. 미국에서 사투리의 눈에 띄는 차이가 나타나는 지역이 동부 해안 가까이, 영국으로부터 독립을 쟁취한 13개의 원래 주에 있다는 것은 놀라운 일이 아니다. 이들 주는 현대 통신이 등장하기 전에 정착되었고, 그곳에는 뉴잉글랜드(북동부)와 남부 주(“옛 남부”)라는 잘 알려진 방언 지역이 있다."
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (A)?",
+     "passage": "One thing we notice, comparing the varieties of English now spoken in the United States with those in Britain, is that there is much less variation between one speaker and another, sometimes even if they live on opposite sides of the vast American continent. (A) ____, Britain, where English has been established for 1,500 years, shows noticeable differences between the speech of neighbouring counties or even neighbouring cities. To take an extreme case, one of the present authors has had the experience of taking a two-and-a-half-hour train journey north from Lancaster to Glasgow, and finding the speech of his taxi-driver, a friendly conversationalist, totally incomprehensible. To take the opposite case, a native of California can speak to a native of Ohio, born and brought up 2,000 miles to the east, without either of them noticing major differences of dialect or accent. This difference is not difficult to explain. Over the centuries, most people in the British Isles have spent all their lives in the localities where they were born. Until the nineteenth century, there was comparatively little movement and mixing of population, even though the British Isles are small enough to fit comfortably inside the single American state of Texas. But in the United States, where the nineteenth century saw an enormous expansion and movement of the English-speaking population, a life of exploring new opportunities in new regions has been traditional and normal. By the standards of world history, the new states of the Midwest and the Far West were settled in an amazingly short period of time, aided by the speed of transportation by rail. It is no surprise that the areas of the United States that do show noticeable variation of dialect are close to the eastern seaboard, in the 13 original states that won independence from Britain. These states were settled before the advent of modern communications, and in them are the well-known dialectal areas of New England (the Northeast) and the Southern States (the “Old South”).",
+     "options": [
+      "Therefore",
+      "In addition",
+      "By contrast",
+      "For instance"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**By contrast** — 앞 문장은 미국의 말 차이가 적다고 했고, 뒤에는 영국의 말 차이가 크다고 나온다. 반대되는 내용이므로 ‘그에 비해’라는 말이 와야 한다.",
+     "why": [
+      "① Therefore(그래서) — 앞 내용의 결과가 아니다.",
+      "② In addition(그리고) — 또 다른 이야기를 더하는 것이 아니라 반대되는 내용이다.",
+      "④ For instance(예를 들면) — 영국의 예를 드는 것이 아니라 미국과 반대되는 경우를 말하는 것이다."
+     ],
+     "trap": "빈칸 앞뒤의 내용이 반대되는지 보면 된다. 앞에서는 미국의 말 차이가 적다고 하고, 뒤에서는 영국의 말 차이가 크다고 한다.",
+     "trans": "글의 해석은 33번과 같다. [(A)] 그에 비해"
+    },
+    {
+     "no": 35,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true?",
+     "passage": "One thing we notice, comparing the varieties of English now spoken in the United States with those in Britain, is that there is much less variation between one speaker and another, sometimes even if they live on opposite sides of the vast American continent. (A) ____, Britain, where English has been established for 1,500 years, shows noticeable differences between the speech of neighbouring counties or even neighbouring cities. To take an extreme case, one of the present authors has had the experience of taking a two-and-a-half-hour train journey north from Lancaster to Glasgow, and finding the speech of his taxi-driver, a friendly conversationalist, totally incomprehensible. To take the opposite case, a native of California can speak to a native of Ohio, born and brought up 2,000 miles to the east, without either of them noticing major differences of dialect or accent. This difference is not difficult to explain. Over the centuries, most people in the British Isles have spent all their lives in the localities where they were born. Until the nineteenth century, there was comparatively little movement and mixing of population, even though the British Isles are small enough to fit comfortably inside the single American state of Texas. But in the United States, where the nineteenth century saw an enormous expansion and movement of the English-speaking population, a life of exploring new opportunities in new regions has been traditional and normal. By the standards of world history, the new states of the Midwest and the Far West were settled in an amazingly short period of time, aided by the speed of transportation by rail. It is no surprise that the areas of the United States that do show noticeable variation of dialect are close to the eastern seaboard, in the 13 original states that won independence from Britain. These states were settled before the advent of modern communications, and in them are the well-known dialectal areas of New England (the Northeast) and the Southern States (the “Old South”).",
+     "options": [
+      "Longer English usage leads to linguistic homogeneity.",
+      "Rapid settlement creates distinct regional dialects.",
+      "Geographical size determines linguistic variation.",
+      "Limited mobility fosters speech pattern differences."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ — 글에 영국 제도의 사람들은 수세기 동안 태어난 곳에서 평생을 보냈고, 19세기까지 인구의 이동과 섞임이 비교적 적었다고 나온다. 이것이 영국의 말 차이를 만든 이유이다.",
+     "why": [
+      "① Longer English usage leads to linguistic homogeneity. — 글은 영국이 영어를 오래 썼지만 말의 차이가 크다고 한다. 정반대이다.",
+      "② Rapid settlement creates distinct regional dialects. — 미국 중서부와 극서부는 짧은 기간에 빨리 정착됐지만 말의 차이가 적다고 나온다.",
+      "③ Geographical size determines linguistic variation. — 글은 영국 제도가 작지만 말의 차이가 크다고 한다. 크기가 결정한다는 말은 아니다."
+     ],
+     "trap": "선지를 하나씩 글과 대조해 보면 된다. 영국 사람들이 한 곳에서 평생을 보냈다는 부분이 핵심이다.",
+     "trans": "글의 해석은 33번과 같다. [참인 것] 이동이 적으면 말의 차이가 커진다."
+    }
+   ]
+  },
+  {
+   "label": "36~37번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[36-37] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 36,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest meaning to (1)?",
+     "passage": "Global anthropogenic impacts, such as increases in carbon dioxide in the atmosphere and disturbance to the nitrogen cycle, do not just happen but are consequences, intended or otherwise, of decisions taken by human minds. In nature, as we have always understood it, the (A)[u]forces[/u] of nature are unconscious and involuntary; no decisions are made, so to comprehend humanity as a geological force we need to consider its distinctive quality, its (1)volitional element. Humankind is perhaps better described not as a geological force but as a geological power, because we have to consider its ability to make decisions as well as its ability to transform matter. Unlike forces of nature, it is a power that can be withheld as well as exercised. So for the first time in Earth’s 4.5 billion-year history we have a non-physical (B)[u]force[/u] (which brings about physical effects) mixed in with physical forces, although it is not so much added to the pre-existing natural (C)[u]forces[/u] but in some sense infuses them and modifies their operation. And this new force can be integrated only imperfectly into the system of geodynamics used to explain the geological evolution of the planet. The uncertainty about how this new force will behave is the primary reason for the wide variation in projections of global warming over the twenty-first century. And it now seems certain that as long as humans are on the planet all future epochs, eras, periods, and so on will be hybrids of physical (D)[u]forces[/u] and this new power. No wonder there has been deep uneasiness in some sections of the geology profession about adding this weird division to official geochronology.",
+     "options": [
+      "willful",
+      "dissenting",
+      "consenting",
+      "forced"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**willful** — volitional은 ‘의지의, 자발적인’이라는 뜻이다. willful은 ‘의지적인, 고집을 부리는’이라는 뜻으로 가장 가깝다.",
+     "why": [
+      "② dissenting(반대하는) — 다른 의견을 내는 것으로 의지와 관계가 없다.",
+      "③ consenting(동의하는) — 동의하는 것으로 의지적인 요소와 다르다.",
+      "④ forced(강요된) — 어찰해서 시키는 것으로 자발적인 것과 반대다."
+     ],
+     "trap": "‘자연의 힘은 의식이 없고 저절로 일어나지만, 인간은 결정을 내린다’는 문맥을 보면 된다. 의지로 결정하는 요소라는 뜻이다.",
+     "trans": "대기 중 이산화탄소의 증가나 질소 순환의 교란 같은 전 지구적인 인간 활동의 영향은 그냥 생기는 것이 아니라, 사람의 마음이 내린 결정의 결과이다. 그 결정이 의도된 것이든 아니든 그렇다. 우리가 항상 이해해 온 자연에서 자연의 힘은 의식이 없고 저절로 일어난다. 결정은 내려지지 않는다. 그래서 인류를 지질학적인 힘으로 이해하려면 그 독특한 성질, 즉 의지적인 요소를 생각해야 한다. 인류는 지질학적인 힘이라기보다는 지질학적인 권력으로 설명하는 것이 더 나을 수 있다. 물질을 바꾸는 능력뿐 아니라 결정을 내리는 능력도 생각해야 하기 때문이다. 자연의 힘과 달리, 그것은 행사할 수도 있고 보류할 수도 있는 권력이다. 그래서 지구의 45억 년 역사에서 처음으로 우리는 물리적인 힘을 가져오는 비물리적인 힘을 물리적인 힘과 섞어서 갖게 되었다. 이 새로운 힘은 원래 있던 자연의 힘에 더해지는 것이 아니라, 어떤 의미에서는 그 힘들에 스며들어 그 작용을 바꾼다. 그리고 이 새로운 힘은 지구의 지질학적 진화를 설명하는 데 쓰이는 지구동력학 체계에 불완전하게만 들어맞는다. 이 새로운 힘이 어떻게 행동할지 모른다는 불확실성이 21세기 지구 온난화 예측이 크게 다른 주된 이유이다. 그리고 이제 인간이 지구에 있는 한, 앞으로의 모든 지질 시대, 시기, 기간 등은 물리적인 힘과 이 새로운 권력의 혼합이 될 것이 거의 확실해 보인다. 공식 지질 연표에 이 이상한 구분을 추가하는 것에 대해 지질학계 일부에서 깊은 불안이 있다는 것은 놀라운 일이 아니다."
+    },
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is DIFFERENT from the others?",
+     "passage": "Global anthropogenic impacts, such as increases in carbon dioxide in the atmosphere and disturbance to the nitrogen cycle, do not just happen but are consequences, intended or otherwise, of decisions taken by human minds. In nature, as we have always understood it, the (A)[u]forces[/u] of nature are unconscious and involuntary; no decisions are made, so to comprehend humanity as a geological force we need to consider its distinctive quality, its (1)volitional element. Humankind is perhaps better described not as a geological force but as a geological power, because we have to consider its ability to make decisions as well as its ability to transform matter. Unlike forces of nature, it is a power that can be withheld as well as exercised. So for the first time in Earth’s 4.5 billion-year history we have a non-physical (B)[u]force[/u] (which brings about physical effects) mixed in with physical forces, although it is not so much added to the pre-existing natural (C)[u]forces[/u] but in some sense infuses them and modifies their operation. And this new force can be integrated only imperfectly into the system of geodynamics used to explain the geological evolution of the planet. The uncertainty about how this new force will behave is the primary reason for the wide variation in projections of global warming over the twenty-first century. And it now seems certain that as long as humans are on the planet all future epochs, eras, periods, and so on will be hybrids of physical (D)[u]forces[/u] and this new power. No wonder there has been deep uneasiness in some sections of the geology profession about adding this weird division to official geochronology.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**(B)** — (A)의 forces, (C)의 forces, (D)의 forces는 모두 ‘자연의 물리적인 힘’을 말한다. 그런데 (B)의 force는 ‘인간의 결정에서 나오는 비물리적인 힘’이다.",
+     "why": [
+      "① (A) — ‘자연의 힘은 의식이 없고 저절로 일어난다’는 자연의 힘이다.",
+      "③ (C) — ‘원래 있던 자연의 힘’이라고 나온다.",
+      "④ (D) — ‘물리적인 힘’이라고 나온다."
+     ],
+     "trap": "‘DIFFERENT’ 문제이므로 다른 것 하나를 찾으면 된다. (A)(C)(D)는 자연의 물리적인 힘이지만, (B)는 글에서 ‘비물리적인 힘(물리적인 효과를 가져오는)’이라고 설명된다.",
+     "trans": "글의 해석은 36번과 같다. [다른 것] (B)"
+    }
+   ]
+  },
+  {
+   "label": "38~39번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[38-39] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 38,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is one of the primary benefits of using facial-recognition technology in law enforcement?",
+     "passage": "Facial-recognition systems use artificial intelligence (AI) to match images to identities. Retrospective facial recognition of the sort being used to pursue rioters compares CCTV footage with suspects; real-time use involves live images being compared with the faces of people who have been placed on “watch lists.” The technology was used during King Charles’s coronation in 2023. Last year the South Wales Police scanned the faces of more than 819,000 people. In Haringey in north London, around 133 facial scans are performed every minute. Surveys suggest that Britons accept the arguments for facial recognition. A poll taken in March by the Centre for Emerging Technology and Security and the Alan Turing Institute found that 60% of Britons are comfortable with the police’s use of the technology in real time to identify criminals in a crowd. That share is likely to have risen as a result of the riots. Scouring images to find troublemakers takes a lot longer if only humans are involved. The South Wales police force identifies 200 suspects every month using the technology; without facial recognition it takes 14 days on average to find a suspect. Sir Keir Starmer, the prime minister, has pledged to increase use of the technology in response to the disorder this summer. That adds urgency to questions about how it is regulated. The Investigatory Powers Act, which regulates some forms of surveillance, was recently amended to allow government agencies to use AI to process data sets when there is “no expectation of privacy.” But Karen Yeung, a professor of law at Birmingham University, points out that there is no legislation specifically covering facial recognition. “Police forces are guided by a complex patchwork of regulation, which in effect means there is little oversight on the use of the technology.”",
+     "options": [
+      "It enables faster identification of suspects compared to human efforts alone.",
+      "It eliminates the need for CCTV cameras.",
+      "It reduces the overall cost of law enforcement.",
+      "It ensures complete privacy for individuals."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① — 글에 ‘사원들을 찾는 일은 사람만으로는 훨씬 더 오래 걸린다’, ‘얼굴 인식이 없으면 용의자를 찾는 데 평균 14일이 걸린다’고 나온다.",
+     "why": [
+      "② It eliminates the need for CCTV cameras. — 글은 CCTV가 필요 없어진다고 하지 않는다. 오히려 CCTV 영상과 비교한다고 나온다.",
+      "③ It reduces the overall cost of law enforcement. — 비용에 대한 말은 글에 없다.",
+      "④ It ensures complete privacy for individuals. — 글은 개인의 사생활을 완전히 보장한다고 하지 않는다."
+     ],
+     "trap": "이점을 묻는 문제이므로 글에서 ‘빨리’라는 말을 찾으면 된다. 사람만으로 찾는 것보다 빨리 찾을 수 있다고 나온다.",
+     "trans": "얼굴 인식 시스템은 인공지능(AI)을 써서 이미지와 사람을 맞춘다. 폭도들을 쫓는 데 쓰이는 것과 같은 사후 얼굴 인식은 CCTV 영상을 용의자들과 비교한다. 실시간 사용은 생생한 이미지를 “감시 명단”에 오른 사람들의 얼굴과 비교하는 것이다. 이 기술은 2023년 찰스 왕의 대관식 때 쓰였다. 지난해 사우스웨일스 경찰은 81만 9천 명이 넘는 사람들의 얼굴을 스캔했다. 런던 북부 해링이에서는 1분에 약 133번의 얼굴 스캔이 이루어진다. 조사에 따르면 영국 사람들은 얼굴 인식에 대한 주장을 받아들이는 것으로 보인다. 신흥기술안보센터와 앨런 튜링 연구소가 3월에 한 여론 조사에서는 영국 사람의 60%가 군중 속에서 범죄자를 식별하기 위해 경찰이 이 기술을 실시간으로 쓰는 것에 편안함을 느끼는 것으로 나타났다. 폭동으로 인해 그 비율은 더 올랐을 가능성이 있다. 말썽꾸러기를 찾으려고 이미지를 뒤지는 일은 사람만으로는 훨씬 오래 걸린다. 사우스웨일스 경찰은 이 기술을 써서 매달 200명의 용의자를 식별한다. 얼굴 인식이 없으면 용의자를 찾는 데 평균 14일이 걸린다. 키어 스타머 총리(서 키어 스타머)는 올여름의 소란에 대응해 이 기술의 사용을 늘리겠다고 약속했다. 이 때문에 이 기술이 어떻게 규제되는지에 대한 질문이 더 시급해졌다. 일부 감시를 규제하는 수사권법은 최근 정부 기관이 “사생활에 대한 기대가 없을 때” AI를 써서 자료를 처리할 수 있도록 바뀌었다. 하지만 버밍엄대학교 법학 교수 카렌 융은 얼굴 인식을 특별히 다루는 법이 없다고 지적한다. “경찰은 복잡하게 얽힌 규제의 영향을 받는데, 이는 사실상 기술 사용에 대한 감독이 거의 없다는 뜻이다.”"
+    },
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is a key concern regarding the regulation of facial-recognition technology?",
+     "passage": "Facial-recognition systems use artificial intelligence (AI) to match images to identities. Retrospective facial recognition of the sort being used to pursue rioters compares CCTV footage with suspects; real-time use involves live images being compared with the faces of people who have been placed on “watch lists.” The technology was used during King Charles’s coronation in 2023. Last year the South Wales Police scanned the faces of more than 819,000 people. In Haringey in north London, around 133 facial scans are performed every minute. Surveys suggest that Britons accept the arguments for facial recognition. A poll taken in March by the Centre for Emerging Technology and Security and the Alan Turing Institute found that 60% of Britons are comfortable with the police’s use of the technology in real time to identify criminals in a crowd. That share is likely to have risen as a result of the riots. Scouring images to find troublemakers takes a lot longer if only humans are involved. The South Wales police force identifies 200 suspects every month using the technology; without facial recognition it takes 14 days on average to find a suspect. Sir Keir Starmer, the prime minister, has pledged to increase use of the technology in response to the disorder this summer. That adds urgency to questions about how it is regulated. The Investigatory Powers Act, which regulates some forms of surveillance, was recently amended to allow government agencies to use AI to process data sets when there is “no expectation of privacy.” But Karen Yeung, a professor of law at Birmingham University, points out that there is no legislation specifically covering facial recognition. “Police forces are guided by a complex patchwork of regulation, which in effect means there is little oversight on the use of the technology.”",
+     "options": [
+      "The Investigatory Powers Act bans its use entirely.",
+      "There is no public support for its use by the police.",
+      "The technology is unable to match images to identities accurately.",
+      "There is no legislation specifically governing facial-recognition technology."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ — 글 마지막 문단에 ‘얼굴 인식을 특별히 다루는 법이 없다’고 나온다.",
+     "why": [
+      "① The Investigatory Powers Act bans its use entirely. — 수사권법은 사용을 금지하는 것이 아니라 AI로 자료를 처리할 수 있게 바뀌다고 나온다.",
+      "② There is no public support for its use by the police. — 글은 영국 사람의 60%가 경찰의 사용을 편안하게 생각한다고 한다. 정반대이다.",
+      "③ The technology is unable to match images to identities accurately. — 글에 정확하지 않다는 말은 없다."
+     ],
+     "trap": "규제에 대한 우력은 글 마지막 문단을 보면 된다. ‘얼굴 인식을 특별히 다루는 법이 없다’, ‘실질적으로 감독이 거의 없다’고 나온다.",
+     "trans": "글의 해석은 38번과 같다. [규제 문제] 얼굴 인식을 특별히 관리하는 법이 없다."
+    }
+   ]
+  },
+  {
+   "label": "40~42번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[40-42] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 40,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What was the primary challenge faced by the Malagasy baobab tree?",
+     "passage": "The Malagasy baobab tree, with its distinctive thick trunks and small branches, is a unique feature of Madagascar’s landscape. Surprisingly, this tree has persisted despite facing a significant challenge: the extinction of its primary seed dispersers. Scientists believe that giant tortoises and gorilla-sized giant lemurs, which once roamed the island, were crucial for spreading the baobab’s large seeds. With their extinction over a thousand years ago due to human activity, the baobab’s survival seemed unlikely. However, research conducted by Seheno Andriantsaralaza at the University of Antananarivo in Madagascar and Onja Razafindratsima at the University of California, Berkeley, has shed light on how these trees have managed to endure. The researchers and their team conducted fieldwork in western Madagascar, monitoring 15 tree canopies to identify potential new seed dispersers. They employed various methods, including camera traps placed near seed-containing fruits on the ground and examination of animal feces for seeds. Their findings, published in the journal Biotropica, revealed that a native rodent, the western tuft-tailed rat, interacted with the baobab fruits. Camera footage captured these rats handling whole fruits on several occasions. Although the cameras didn’t record the rats opening the fruits, the team discovered 13 chewed fruits with missing seeds, indicating seed removal by an animal. Further investigation yielded crucial evidence: baobab seeds were found in seven different piles of bush-pig dung. This discovery is particularly ironic, as bush pigs are believed to have been introduced to Madagascar by humans between 1,000 and 5,000 years ago, coinciding with the extinction of the original seed dispersers. The bush pigs’ arrival proved to be a stroke of luck for the baobabs. Studies have confirmed that the passage through the bush pigs’ digestive system does not negatively impact seed germination. This finding highlights the complex role of introduced species in ecosystems. While often viewed negatively, the Malagasy bush pigs have become essential for the survival of a native species. Similar relationships are suspected in other regions, such as the potential role of European rabbits in seed dispersal for plants lacking native distributors in South America. Dr. Andriantsaralaza suggests that a comprehensive assessment of the ecological role of introduced species is necessary before considering eradication efforts. This research underscores the intricate and sometimes unexpected interactions within ecosystems.",
+     "options": [
+      "the extinction of its original seed dispersers",
+      "competition from other tree species",
+      "climate change and habitat loss",
+      "disease and infestation"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**the extinction of its original seed dispersers** — 글 첫 문단에 ‘씨앙을 퍼뜨리는 주요 동물이 멸종했다는 큰 어려움에도 불구하고 살아남았다’고 나온다.",
+     "why": [
+      "② competition from other tree species(다른 나무와의 경쟁) — 다른 나무와의 경쟁에 대한 말은 글에 없다.",
+      "③ climate change and habitat loss(기후 변화와 서식지 손실) — 기후 변화에 대한 말은 글에 없다.",
+      "④ disease and infestation(병과 해충) — 병이나 해충에 대한 말은 글에 없다."
+     ],
+     "trap": "‘primary challenge’는 글 첫 문단에 나온다. ‘씨앙을 퍼뜨리는 주요 동물의 멸종’이 바로 그것이다.",
+     "trans": "마다가스카르 바오밥나무는 특유의 굵은 줄기와 작은 가지로 마다가스카르 풍경의 독특한 특징이다. 놀랍게도 이 나무는 큰 어려움, 즉 씨앗을 퍼뜨리는 주요 동물이 멸종했음에도 살아남았다. 과학자들은 한때 이 섬을 돌아다니던 거대한 거북이와 고릴라만 한 거대한 여우원숭이가 바오밥의 큰 씨앗을 퍼뜨리는 데 중요했다고 믿는다. 인간 활동 때문에 1,000년도 더 전에 이들이 멸종하면서 바오밥이 살아남기는 어려워 보였다. 하지만 마다가스카르 안타나나리보대학교의 세헤노 안드리안차랄라자와 캘리포니아대학교 버클리 캠퍼스의 온자 라자핀드라치마가 한 연구는 이 나무들이 어떻게 버텨 왔는지를 밝혔다. 연구자들과 그 팀은 마다가스카르 서부에서 현장 조사를 하며 15그루 나무의 윗부분을 살펴보면서 새로운 씨앗 퍼뜨림 동물을 찾았다. 그들은 땅에 떨어진 씨앗이 든 열매 근처에 카메라 덫을 설치하고 동물의 배설물을 살펴 씨앗을 찾는 등 여러 방법을 썼다. 학술지 《바이오트로피카》에 실린 연구 결과, 마다가스카르 고유 설치류인 서부 술꼬리쥐가 바오밥 열매와 상호작용한다는 것이 밝혀졌다. 카메라 영상에는 이 쥐들이 통째 열매를 만지는 모습이 여러 번 찍혔다. 카메라가 쥐들이 열매를 여는 모습을 찍지는 못했지만, 연구팀은 씨앗이 빠진 채 씹힌 열매 13개를 발견했고, 이는 동물이 씨앗을 가져갔다는 것을 보여준다. 더 조사한 결과 결정적인 증거가 나왔다. 덤불돼지 배설물 더미 7곳에서 바오밥 씨앗이 발견되었다. 이 발견은 특히 아이러니하다. 덤불돼지는 1,000년에서 5,000년 전 사이에 인간이 마다가스카르에 들여온 것으로 보이는데, 이는 원래 씨앗 퍼뜨림 동물이 멸종한 시기와 겹치기 때문이다. 덤불돼지의 도착은 바오밥에게 행운이 되었다. 연구에 따르면 덤불돼지의 소화 기관을 통과하는 것이 씨앗이 싹트는 데 나쁜 영향을 주지 않는 것으로 확인되었다. 이 발견은 생태계에서 들어온 종이 하는 복잡한 역할을 보여준다. 들어온 종은 흔히 나쁘게 보이지만, 마다가스카르 덤불돼지는 토종 종의 생존에 필수적이 되었다. 남미에서 토종 퍼뜨림 동물이 없는 식물의 씨앗 퍼뜨림에 유럽 토끼가 하는 역할처럼, 다른 지역에서도 비슷한 관계가 있을 것으로 보인다. 안드리안차랄라자 박사는 들어온 종을 없애는 것을 생각하기 전에 그 종의 생태적 역할을 종합적으로 살펴봐야 한다고 말한다. 이 연구는 생태계 안의 복잡하고 때로는 뜻밖의 상호작용을 보여준다."
+    },
+    {
+     "no": 41,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What surprising discovery did the researchers make regarding the baobab seeds?",
+     "passage": "The Malagasy baobab tree, with its distinctive thick trunks and small branches, is a unique feature of Madagascar’s landscape. Surprisingly, this tree has persisted despite facing a significant challenge: the extinction of its primary seed dispersers. Scientists believe that giant tortoises and gorilla-sized giant lemurs, which once roamed the island, were crucial for spreading the baobab’s large seeds. With their extinction over a thousand years ago due to human activity, the baobab’s survival seemed unlikely. However, research conducted by Seheno Andriantsaralaza at the University of Antananarivo in Madagascar and Onja Razafindratsima at the University of California, Berkeley, has shed light on how these trees have managed to endure. The researchers and their team conducted fieldwork in western Madagascar, monitoring 15 tree canopies to identify potential new seed dispersers. They employed various methods, including camera traps placed near seed-containing fruits on the ground and examination of animal feces for seeds. Their findings, published in the journal Biotropica, revealed that a native rodent, the western tuft-tailed rat, interacted with the baobab fruits. Camera footage captured these rats handling whole fruits on several occasions. Although the cameras didn’t record the rats opening the fruits, the team discovered 13 chewed fruits with missing seeds, indicating seed removal by an animal. Further investigation yielded crucial evidence: baobab seeds were found in seven different piles of bush-pig dung. This discovery is particularly ironic, as bush pigs are believed to have been introduced to Madagascar by humans between 1,000 and 5,000 years ago, coinciding with the extinction of the original seed dispersers. The bush pigs’ arrival proved to be a stroke of luck for the baobabs. Studies have confirmed that the passage through the bush pigs’ digestive system does not negatively impact seed germination. This finding highlights the complex role of introduced species in ecosystems. While often viewed negatively, the Malagasy bush pigs have become essential for the survival of a native species. Similar relationships are suspected in other regions, such as the potential role of European rabbits in seed dispersal for plants lacking native distributors in South America. Dr. Andriantsaralaza suggests that a comprehensive assessment of the ecological role of introduced species is necessary before considering eradication efforts. This research underscores the intricate and sometimes unexpected interactions within ecosystems.",
+     "options": [
+      "They could germinate without passing through an animal’s digestive system.",
+      "They were dispersed by wind currents.",
+      "They were being consumed by insects.",
+      "They were found in bush-pig dung."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**They were found in bush-pig dung.** — 글에 ‘덤불돼지 배설물 더미 7곳에서 바오밥 씨앙이 발견되었다’고 나온다.",
+     "why": [
+      "① They could germinate without passing through an animal’s digestive system. — 글은 동물의 소화 기관을 거치는 것이 싹아 나는 데 나쁘 영향을 주지 않는다고 한다. 거치지 않고도 싹이 튼다는 말은 아니다.",
+      "② They were dispersed by wind currents. — 바람에 의해 퍼진다는 말은 글에 없다.",
+      "③ They were being consumed by insects. — 곤충이 먹는다는 말은 글에 없다."
+     ],
+     "trap": "‘놀라운 발견’은 글 세 번째 문단에 나온다. 덤불돼지 배설물에서 씨앙이 발견되었다는 내용이다.",
+     "trans": "글의 해석은 40번과 같다. [놀라운 발견] 바오밥 씨앙이 덤불돼지 배설물에서 발견되었다."
+    },
+    {
+     "no": 42,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the main point Dr. Andriantsaralaza makes about introduced species?",
+     "passage": "The Malagasy baobab tree, with its distinctive thick trunks and small branches, is a unique feature of Madagascar’s landscape. Surprisingly, this tree has persisted despite facing a significant challenge: the extinction of its primary seed dispersers. Scientists believe that giant tortoises and gorilla-sized giant lemurs, which once roamed the island, were crucial for spreading the baobab’s large seeds. With their extinction over a thousand years ago due to human activity, the baobab’s survival seemed unlikely. However, research conducted by Seheno Andriantsaralaza at the University of Antananarivo in Madagascar and Onja Razafindratsima at the University of California, Berkeley, has shed light on how these trees have managed to endure. The researchers and their team conducted fieldwork in western Madagascar, monitoring 15 tree canopies to identify potential new seed dispersers. They employed various methods, including camera traps placed near seed-containing fruits on the ground and examination of animal feces for seeds. Their findings, published in the journal Biotropica, revealed that a native rodent, the western tuft-tailed rat, interacted with the baobab fruits. Camera footage captured these rats handling whole fruits on several occasions. Although the cameras didn’t record the rats opening the fruits, the team discovered 13 chewed fruits with missing seeds, indicating seed removal by an animal. Further investigation yielded crucial evidence: baobab seeds were found in seven different piles of bush-pig dung. This discovery is particularly ironic, as bush pigs are believed to have been introduced to Madagascar by humans between 1,000 and 5,000 years ago, coinciding with the extinction of the original seed dispersers. The bush pigs’ arrival proved to be a stroke of luck for the baobabs. Studies have confirmed that the passage through the bush pigs’ digestive system does not negatively impact seed germination. This finding highlights the complex role of introduced species in ecosystems. While often viewed negatively, the Malagasy bush pigs have become essential for the survival of a native species. Similar relationships are suspected in other regions, such as the potential role of European rabbits in seed dispersal for plants lacking native distributors in South America. Dr. Andriantsaralaza suggests that a comprehensive assessment of the ecological role of introduced species is necessary before considering eradication efforts. This research underscores the intricate and sometimes unexpected interactions within ecosystems.",
+     "options": [
+      "Their ecological roles should be carefully studied before considering eradication.",
+      "They should be eradicated immediately to protect native species.",
+      "They rarely have any significant impact on native ecosystems.",
+      "They are always harmful to native ecosystems."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① — 글 마지막에 ‘들어온 종을 없애는 것을 생각하기 전에 그 종의 생태적 역할을 종합적으로 살펴봐야 한다’고 나온다.",
+     "why": [
+      "② They should be eradicated immediately to protect native species. — 글은 지금 당장 없애야 한다고 하지 않는다. 정반대이다.",
+      "③ They rarely have any significant impact on native ecosystems. — 글은 덤불돼지가 토종 종의 생존에 필수적이 되었다고 한다.",
+      "④ They are always harmful to native ecosystems. — 글은 들어온 종이 항상 해롭다는 것이 아니라고 한다."
+     ],
+     "trap": "글 마지막 문단을 보면 된다. 박사는 들어온 종을 없애기 전에 그 종의 역할을 종합적으로 살펴봐야 한다고 말한다.",
+     "trans": "글의 해석은 40번과 같다. [주요 내용] 들어온 종의 역할을 없애기 전에 자세히 연구해야 한다."
+    }
+   ]
+  },
+  {
+   "label": "43~45번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[43-45] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 43,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is best for the title?",
+     "passage": "As party invitations fill our calendars and chocolate ads take over our screens during the holiday season, temptations to indulge can feel omnipresent and all-powerful. But this year a neologism is taking over social media that puts a name to this kind of distraction: “food noise.” This trendy (A)[u]term[/u] could transform the way people see weight loss, turning what for decades has been an internal battle of willpower into an external problem with biological and psychological roots that scientists are only beginning to understand. Contributing to this shift is the widespread adoption of weight loss drugs like Ozempic. Given the way these drugs work, it’s not surprising that they quiet thoughts about food: they imitate the hormone GLP-1, which makes people feel full, in addition to slowing the emptying of the stomach and increasing insulin production to control blood sugar. As a result, many users report fewer urges to eat something sugary, fast. They fixate on food less, and so they’re less vulnerable near the dessert table. But the reasons people have grasped onto the term “food noise” to describe what was once considered a mere test of willpower are more complex. Dr. Travis Masterson and Daisuke Hayashi at Penn State University published the first study on food noise in the journal Nutrients last year, recommending that medical professionals adopt the (B)[u]term[/u] to describe an increased susceptibility to eating cues, “leading to food-related intrusive thoughts and maladaptive eating behaviors.” While responding to cues to eat is normal―in evolutionary (C)[u]terms[/u], those who find food are more likely to survive and pass on their genes―people who struggle with food noise experience a state “where it has become problematic and maybe difficult to overcome those feelings and thoughts,” Masterson said. Hayashi, who is conducting research into the viral spread of the (D)[u]term[/u] on TikTok, said “food noise” took off last year, around the time when GLP-1 drugs were beginning to be prescribed more widely after many versions were approved by the FDA for weight loss in 2021.",
+     "options": [
+      "Food Noise: The New Buzzword Reshaping Our Understanding of Weight Loss",
+      "Ozempic and GLP-1 Drugs: A Revolution in Appetite Control",
+      "The Evolution of Willpower: From Internal Struggle to External Factors",
+      "Holiday Temptations: Navigating the Season of Indulgence"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**Food Noise: The New Buzzword Reshaping Our Understanding of Weight Loss** — 글 전체가 ‘푸드 노이즈’라는 신조어가 체중 감량을 보는 방식을 어떻게 바꾸고 있는지를 다룬다.",
+     "why": [
+      "② Ozempic and GLP-1 Drugs: A Revolution in Appetite Control — 오젠픽과 GLP-1 약은 글의 일부일 뿐이지, 전체 주제가 아니다.",
+      "③ The Evolution of Willpower: From Internal Struggle to External Factors — 의지력의 변화는 글의 일부 내용일 뿐이지, ‘푸드 노이즈’가 주제이다.",
+      "④ Holiday Temptations: Navigating the Season of Indulgence — 연말연시 유혹은 글 첫 문장에만 나오는 도입 내용이다."
+     ],
+     "trap": "제목은 글 전체를 봐야 정한다. 글은 ‘푸드 노이즈’라는 말을 중심으로 체중 감량에 대한 생각이 어떻게 바뀌고 있는지를 이야기한다.",
+     "trans": "연말연시 파티 초대가 달력을 채우고 초콜릿 광고가 화면을 차지하면, 마음껏 먹고 싶은 유혹이 어디에나 있고 아주 강하게 느껴질 수 있다. 하지만 올해 소셜미디어에서는 이런 종류의 산만함에 이름을 붙이는 신조어가 퍼지고 있다. 바로 “푸드 노이즈”이다. 이 유행하는 용어는 사람들이 체중 감량을 보는 방식을 바꿀 수 있다. 수십 년 동안 의지력의 내면적인 싸움이었던 것을, 과학자들이 이제 막 이해하기 시작한 생물학적, 심리학적 뿌리를 가진 외부의 문제로 바꾸는 것이다. 이런 변화에는 오젬픽 같은 체중 감량 약의 널리 쓰임도 한몫한다. 이 약들이 작용하는 방식을 보면, 음식에 대한 생각이 조용해지는 것은 놀라운 일이 아니다. 이 약들은 GLP-1이라는 호르몬을 흉내 낸다. 이 호르몬은 배가 부르게 느끼게 하고, 위가 비는 속도를 늦추고, 혈당을 조절하기 위해 인슐린 생산을 늘린다. 그 결과 많은 사용자가 달콤한 것을 빨리 먹고 싶은 충동이 줄었다고 말한다. 음식에 덜 집착하게 되고, 디저트 테이블 근처에서도 덜 흔들린다. 하지만 사람들이 한때 그저 의지력의 시험이라고 여겼던 것을 설명하려고 “푸드 노이즈”라는 용어를 붙잡은 이유는 더 복잡하다. 펜실베이니아주립대학교의 트래비스 매스터슨 박사와 하야시 다이스케는 지난해 학술지 《뉴트리언츠》에 푸드 노이즈에 대한 첫 연구를 발표하며, 의료 전문가들이 이 용어를 써서 먹는 신호에 더 쉽게 반응하게 되는 상태, 즉 “음식과 관련된 침입적인 생각과 부적응적인 식습관으로 이어지는 상태”를 설명할 것을 권했다. 먹는 신호에 반응하는 것은 정상이다. 진화의 관점에서 보면 음식을 찾는 사람이 살아남아 유전자를 물려줄 가능성이 더 크다. 하지만 푸드 노이즈로 어려움을 겪는 사람들은 매스터슨의 말처럼 “문제가 되고 그 느낌과 생각을 극복하기 어려워진 상태”를 경험한다. 틱톡에서 이 용어가 퍼지는 것을 연구하는 하야시는 “푸드 노이즈”가 지난해, GLP-1 약의 여러 종류가 2021년 미국 식품의약국(FDA)의 체중 감량 승인을 받은 뒤 더 널리 처방되기 시작한 무렵에 퍼지기 시작했다고 말했다."
+    },
+    {
+     "no": 44,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which one of the following does NOT refer to the same thing?",
+     "passage": "As party invitations fill our calendars and chocolate ads take over our screens during the holiday season, temptations to indulge can feel omnipresent and all-powerful. But this year a neologism is taking over social media that puts a name to this kind of distraction: “food noise.” This trendy (A)[u]term[/u] could transform the way people see weight loss, turning what for decades has been an internal battle of willpower into an external problem with biological and psychological roots that scientists are only beginning to understand. Contributing to this shift is the widespread adoption of weight loss drugs like Ozempic. Given the way these drugs work, it’s not surprising that they quiet thoughts about food: they imitate the hormone GLP-1, which makes people feel full, in addition to slowing the emptying of the stomach and increasing insulin production to control blood sugar. As a result, many users report fewer urges to eat something sugary, fast. They fixate on food less, and so they’re less vulnerable near the dessert table. But the reasons people have grasped onto the term “food noise” to describe what was once considered a mere test of willpower are more complex. Dr. Travis Masterson and Daisuke Hayashi at Penn State University published the first study on food noise in the journal Nutrients last year, recommending that medical professionals adopt the (B)[u]term[/u] to describe an increased susceptibility to eating cues, “leading to food-related intrusive thoughts and maladaptive eating behaviors.” While responding to cues to eat is normal―in evolutionary (C)[u]terms[/u], those who find food are more likely to survive and pass on their genes―people who struggle with food noise experience a state “where it has become problematic and maybe difficult to overcome those feelings and thoughts,” Masterson said. Hayashi, who is conducting research into the viral spread of the (D)[u]term[/u] on TikTok, said “food noise” took off last year, around the time when GLP-1 drugs were beginning to be prescribed more widely after many versions were approved by the FDA for weight loss in 2021.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**(C)** — (A)의 term, (B)의 term, (D)의 term은 모두 ‘푸드 노이즈’라는 용어를 가리킨다. 그런데 (C)의 terms는 ‘in evolutionary terms(진화의 관점에서)’라는 말의 일부로, ‘관점에서’라는 뜻이다.",
+     "why": [
+      "① (A) — ‘이 유행하는 용어(term)’는 ‘푸드 노이즈’를 가리킨다.",
+      "② (B) — ‘의료 전문가가 이 용어(term)를 쓰라’는 ‘푸드 노이즈’를 가리킨다.",
+      "④ (D) — ‘틱톡에서 이 용어(term)가 퍼지는 것’은 ‘푸드 노이즈’를 가리킨다."
+     ],
+     "trap": "‘NOT refer to the same thing’ 문제이므로 다른 것 하나를 찾으면 된다. (A)(B)(D)는 ‘푸드 노이즈’라는 용어이지만, (C)는 ‘in terms(관점에서)’라는 다른 표현이다.",
+     "trans": "글의 해석은 43번과 같다. [다른 것] (C)"
+    },
+    {
+     "no": 45,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true?",
+     "passage": "As party invitations fill our calendars and chocolate ads take over our screens during the holiday season, temptations to indulge can feel omnipresent and all-powerful. But this year a neologism is taking over social media that puts a name to this kind of distraction: “food noise.” This trendy (A)[u]term[/u] could transform the way people see weight loss, turning what for decades has been an internal battle of willpower into an external problem with biological and psychological roots that scientists are only beginning to understand. Contributing to this shift is the widespread adoption of weight loss drugs like Ozempic. Given the way these drugs work, it’s not surprising that they quiet thoughts about food: they imitate the hormone GLP-1, which makes people feel full, in addition to slowing the emptying of the stomach and increasing insulin production to control blood sugar. As a result, many users report fewer urges to eat something sugary, fast. They fixate on food less, and so they’re less vulnerable near the dessert table. But the reasons people have grasped onto the term “food noise” to describe what was once considered a mere test of willpower are more complex. Dr. Travis Masterson and Daisuke Hayashi at Penn State University published the first study on food noise in the journal Nutrients last year, recommending that medical professionals adopt the (B)[u]term[/u] to describe an increased susceptibility to eating cues, “leading to food-related intrusive thoughts and maladaptive eating behaviors.” While responding to cues to eat is normal―in evolutionary (C)[u]terms[/u], those who find food are more likely to survive and pass on their genes―people who struggle with food noise experience a state “where it has become problematic and maybe difficult to overcome those feelings and thoughts,” Masterson said. Hayashi, who is conducting research into the viral spread of the (D)[u]term[/u] on TikTok, said “food noise” took off last year, around the time when GLP-1 drugs were beginning to be prescribed more widely after many versions were approved by the FDA for weight loss in 2021.",
+     "options": [
+      "“Food noise” shifts the perception of weight loss from an internal to an external issue.",
+      "Ozempic eliminates “food noise” by manipulating brain reward centers.",
+      "“Food noise” research predates and led to GLP-1 drug development.",
+      "Medical professionals coined “food noise” to describe GLP-1 drug efficacy."
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① — 글에 ‘푸드 노이즈’라는 용어가 ‘수십 년 동안 의지력의 내면적인 싸움이었던 것을 생물학적, 심리학적 뿌리를 가진 외부의 문제로 바꾸고 있다’고 나온다.",
+     "why": [
+      "② Ozempic eliminates “food noise” by manipulating brain reward centers. — 글은 오젠픽이 뇌의 보상 중추를 조작해 푸드 노이즈를 없앤다고 하지 않는다.",
+      "③ “Food noise” research predates and led to GLP-1 drug development. — 푸드 노이즈 연구가 GLP-1 약 개발보다 먼저였고 약 개발을 이끌었다는 말은 글에 없다.",
+      "④ Medical professionals coined “food noise” to describe GLP-1 drug efficacy. — 의료 전문가가 푸드 노이즈라는 말을 만들어 GLP-1 약의 효과를 설명했다는 말은 글에 없다."
+     ],
+     "trap": "선지를 하나씩 글과 대조해 보면 된다. 글 첫 부분에 ‘내면적인 의지력의 싸움을 외부의 문제로 바꾸는 것’이라고 나온다.",
+     "trans": "글의 해석은 43번과 같다. [참인 것] ‘푸드 노이즈’는 체중 감량을 내면의 문제가 아닌 외부의 문제로 보게 한다."
+    }
+   ]
+  },
+  {
+   "label": "46~47번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[46-47] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 46,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best completes (A)?",
+     "passage": "Our constitution does not copy the laws of neighbouring states; we are rather a pattern to others than imitators ourselves. Its administration (A) ____; this is why it is called a democracy. If we look to the laws, they afford equal justice to all in their private differences; if no social standing, advancement in public life falls to reputation for capacity, class considerations not being allowed to interfere with merit; nor again does poverty bar the way, if a man is able to serve the state, he is not hindered by the obscurity of his condition. The freedom which we enjoy in our government extends also to our ordinary life. There, far from exercising a jealous surveillance over each other, we do not feel called upon to be angry with our neighbour for doing what he likes, or even to indulge in those injurious looks which cannot fail to be offensive, although they inflict no positive penalty. But all this ease in our private relations does not make us lawless as citizens. Against this fear is our chief safeguard, teaching us to obey the magistrates and the laws, particularly such as regard the protection of the injured, whether they are actually on the statute book, or belong to that code which, although unwritten, yet cannot be broken without acknowledged disgrace.",
+     "options": [
+      "favors aristocratic traditions",
+      "favors the many instead of the few",
+      "falls into the hands of privileged few",
+      "follows strict hierarchical principles"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**favors the many instead of the few** — 뒤 문장에 ‘이래서 민주주의라고 불린다’고 나온다. 민주주의는 소수가 아닌 다수에게 이록이 되는 제도이다.",
+     "why": [
+      "① favors aristocratic traditions(귀족의 전통을 선호한다) — 민주주의와 맞지 않는다.",
+      "③ falls into the hands of privileged few(특권을 가진 소수의 손에 들어간다) — 민주주의와 정반대이다.",
+      "④ follows strict hierarchical principles(엄격한 위계 원칙을 따른다) — 민주주의와 맞지 않는다."
+     ],
+     "trap": "빈칸 뒤의 문장을 보면 된다. ‘이래서 민주주의라고 불린다’고 나온다. 민주주의는 다수를 위한 제도이다.",
+     "trans": "우리의 헌법은 이웃 나라의 법을 베끼지 않는다. 우리는 오히려 남이 본받아야 할 본보기이며, 흉내 내는 사람이 아니다. 그 운영은 소수가 아니라 다수의 손에 달려 있다. 이것이 민주주의라고 불리는 이유이다. 법을 보면, 법은 개인 사이의 차이에서 모두에게 평등한 정의를 준다. 사회적 지위가 없어도, 공직에서 나아가는 일은 능력에 대한 평판에 따라 이루어진다. 계급을 따지는 일은 실력을 방해하지 못한다. 또 가난하다고 해서 길이 막히지도 않는다. 어떤 사람이 국가에 봉사할 수 있으면, 그의 처지가 보잘것없다고 해서 막히지 않는다. 우리가 정부에서 누리는 자유는 일상생활에도 이어진다. 그곳에서는 서로를 질투하며 감시하지 않고, 이웃이 자기 마음대로 한다고 해서 화를 내야 한다고 느끼지도 않으며, 실제로 벌을 주지는 않지만 분명히 기분 나쁜, 해로운 눈빛을 보낼 생각도 하지 않는다. 하지만 사적인 관계에서의 이런 편안함이 우리를 시민으로서 법 없는 사람으로 만들지는 않는다. 이런 두려움에 맞서는 우리의 가장 큰 안전장치는, 법관과 법에 복종하는 것을 가르치는 것이다. 특히 다친 사람을 보호하는 법에 복종하는 것이며, 그 법이 실제로 법전에 있든, 쓰여 있지 않지만 어기면 분명히 부끄러운 일이 되는 법에 속하든 그렇다."
+    },
+    {
+     "no": 47,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the relationship between social standing and public advancement?",
+     "passage": "Our constitution does not copy the laws of neighbouring states; we are rather a pattern to others than imitators ourselves. Its administration (A) ____; this is why it is called a democracy. If we look to the laws, they afford equal justice to all in their private differences; if no social standing, advancement in public life falls to reputation for capacity, class considerations not being allowed to interfere with merit; nor again does poverty bar the way, if a man is able to serve the state, he is not hindered by the obscurity of his condition. The freedom which we enjoy in our government extends also to our ordinary life. There, far from exercising a jealous surveillance over each other, we do not feel called upon to be angry with our neighbour for doing what he likes, or even to indulge in those injurious looks which cannot fail to be offensive, although they inflict no positive penalty. But all this ease in our private relations does not make us lawless as citizens. Against this fear is our chief safeguard, teaching us to obey the magistrates and the laws, particularly such as regard the protection of the injured, whether they are actually on the statute book, or belong to that code which, although unwritten, yet cannot be broken without acknowledged disgrace.",
+     "options": [
+      "Social standing is the primary factor in public advancement.",
+      "Public advancement depends solely on wealth and class.",
+      "Merit determines advancement regardless of class considerations.",
+      "Public advancement is restricted to those of noble birth."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ — 글에 ‘공직에서 나아가는 일은 능력에 대한 평판에 따라 이루어지고, 계급을 따지는 일은 실력을 방해하지 못한다’고 나온다.",
+     "why": [
+      "① Social standing is the primary factor in public advancement. — 글은 사회적 지위가 가장 중요한 요소라고 하지 않는다. 정반대이다.",
+      "② Public advancement depends solely on wealth and class. — 글은 ‘가난하다고 해서 길이 막히지 않는다’고 한다.",
+      "④ Public advancement is restricted to those of noble birth. — 글은 귀족 출신에게만 허용된다고 하지 않는다."
+     ],
+     "trap": "글 첫 문단의 가운데를 보면 된다. ‘계급을 따지는 일은 실력을 방해하지 못한다’, ‘가난하다고 해서 길이 막히지 않는다’고 나온다.",
+     "trans": "글의 해석은 46번과 같다. [사회적 지위와 공직 진출] 실력이 진출을 결정하고, 계급은 관계가 없다."
+    }
+   ]
+  },
+  {
+   "label": "48~50번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[48-50] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 48,
+     "points": 4,
+     "type": "grammar_err",
+     "part": "어법",
+     "text": null,
+     "stem": "Which of the following is grammatically NOT correct?",
+     "passage": "Where do pesticides fit into the picture of environmental disease? We have seen that they now contaminate soil, water, and food, that they have the power to make our streams fishless and our gardens and woodlands silent and birdless. (1) Man, however much he may like to pretend the contrary, is part of nature. Can he escape a pollution that is now so thoroughly (A)[u]distributed[/u] throughout our world? We know that even single exposures to these chemicals, if the amount is large enough, can precipitate acute poisoning. (2) But this is not the major problem. The sudden illness or death of farmers, spraymen, pilots, and others exposed to appreciable quantities of pesticides is tragic and should not occur. For the population as a whole, we must be more concerned with (가)the [u]delayed effects[/u] of absorbing small amount of the pesticides that invisibly contaminate our world. Responsible public health officials have pointed out that the biological effects of chemicals are (B)[u]cumulative[/u] over long periods of time, and that the hazard to the individual may depend on the sum of the exposures (C)[u]receiving[/u] throughout his lifetime. (3) It is human nature to shrug off what may seem to us a vague threat of future disaster. “Men are naturally most impressed by diseases which have obvious manifestations,” says a wise physician, Dr. Rene Dubos, “yet some of their worst enemies creep on them unobtrusively.” But there is also an ecology of the world within our bodies. (4) In this unseen world (D)[u]minute[/u] causes produce mighty effects; the effect, moreover, is often seemingly unrelated to the cause, appearing in a part of the body remote from the area where the original injury was sustained. When one is concerned with the mysterious and wonderful functioning of the human body, cause and effect are seldom simple and easily demonstrated relationships. They may be widely separated both in space and time. To discover the agent of disease and death depends on a patient piecing together of many seemingly distinct and unrelated facts developed through a vast amount of research in widely separated fields.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**(C) receiving → received** — ‘평생 받은 노출의 합’이라는 수동의 뜻이므로 과거분사 received가 와야 한다.",
+     "why": [
+      "① (A) distributed — ‘세상 곳곳에 퍼져 있는 오염’이라는 수동의 뜻으로 과거분사가 맞다.",
+      "② (B) cumulative — ‘오랜 시간에 걸쳐 쌓이는’이라는 형용사로 맞다.",
+      "④ (D) minute — ‘아주 작은 원인’이라는 형용사로 맞다."
+     ],
+     "trap": "‘노출을 받는다’는 수동의 뜻인지, 능동의 뜻인지 보면 된다. 사람은 노출을 ‘받는’ 쪽이므로 과거분사 received가 와야 한다.",
+     "trans": "농약은 환경 질병이라는 그림에서 어디에 들어맞을까? 우리는 농약이 이제 토양, 물, 음식을 오염시키고, 개울에서 물고기를 없애고, 정원과 숲을 조용하고 새 없는 곳으로 만들 힘이 있다는 것을 보았다. (1) 인간은 아무리 그렇지 않은 척하고 싶어도 자연의 일부이다. 지금 우리 세상 곳곳에 그토록 철저히 퍼져 있는 오염에서 벗어날 수 있을까? 한 번만 이 화학 물질에 노출되어도, 양이 충분히 많으면 급성 중독을 일으킬 수 있다는 것을 우리는 안다. (2) 하지만 이것이 가장 큰 문제는 아니다. 상당한 양의 농약에 노출된 농부, 살포 작업자, 조종사 등이 갑자기 아프거나 죽는 것은 비극이며 일어나서는 안 된다. 전체 인구로 볼 때, 우리는 보이지 않게 우리 세상을 오염시키는 농약을 소량 흡수함으로써 생기는 지연된 효과에 더 관심을 가져야 한다. 책임 있는 공중 보건 당국자들은 화학 물질의 생물학적 영향이 오랜 시간에 걸쳐 누적되며, 개인에게 미치는 위험은 평생 받는 노출의 총합에 달려 있을 수 있다고 지적했다. (3) 막연한 미래 재앙의 위협처럼 보이는 것을 무시하는 것은 인간의 본성이다. 현명한 의사 르네 뒤보 박사는 “사람들은 당연히 분명한 증상이 나타나는 질병에 가장 큰 인상을 받는다. 하지만 그들의 최악의 적 중 일부는 눈에 띄지 않게 다가온다”고 말한다. 하지만 우리 몸 안의 세상에도 생태계가 있다. (4) 이 보이지 않는 세상에서는 아주 작은 원인이 거대한 효과를 낳는다. 그 효과는 종종 원인과 관계가 없어 보이고, 원래 다친 곳에서 먼 몸의 부위에 나타난다. 인체의 신비하고 놀라운 작용을 생각할 때, 원인과 결과는 드물게 단순하고 쉽게 증명되는 관계이다. 원인과 결과는 공간적으로나 시간적으로나 멀리 떨어져 있을 수 있다. 질병과 죽음의 원인을 발견하는 일은, 아주 다른 분야에서 이루어진 방대한 연구를 통해 나온 겉보기에는 다르고 관련 없어 보이는 많은 사실들을 참을성 있게 맞추는 데 달려 있다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 49,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in?\nFor these very reasons the danger is easily ignored.",
+     "passage": "Where do pesticides fit into the picture of environmental disease? We have seen that they now contaminate soil, water, and food, that they have the power to make our streams fishless and our gardens and woodlands silent and birdless. (1) Man, however much he may like to pretend the contrary, is part of nature. Can he escape a pollution that is now so thoroughly (A)[u]distributed[/u] throughout our world? We know that even single exposures to these chemicals, if the amount is large enough, can precipitate acute poisoning. (2) But this is not the major problem. The sudden illness or death of farmers, spraymen, pilots, and others exposed to appreciable quantities of pesticides is tragic and should not occur. For the population as a whole, we must be more concerned with (가)the [u]delayed effects[/u] of absorbing small amount of the pesticides that invisibly contaminate our world. Responsible public health officials have pointed out that the biological effects of chemicals are (B)[u]cumulative[/u] over long periods of time, and that the hazard to the individual may depend on the sum of the exposures (C)[u]receiving[/u] throughout his lifetime. (3) It is human nature to shrug off what may seem to us a vague threat of future disaster. “Men are naturally most impressed by diseases which have obvious manifestations,” says a wise physician, Dr. Rene Dubos, “yet some of their worst enemies creep on them unobtrusively.” But there is also an ecology of the world within our bodies. (4) In this unseen world (D)[u]minute[/u] causes produce mighty effects; the effect, moreover, is often seemingly unrelated to the cause, appearing in a part of the body remote from the area where the original injury was sustained. When one is concerned with the mysterious and wonderful functioning of the human body, cause and effect are seldom simple and easily demonstrated relationships. They may be widely separated both in space and time. To discover the agent of disease and death depends on a patient piecing together of many seemingly distinct and unrelated facts developed through a vast amount of research in widely separated fields.",
+     "options": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "(4)"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**(4)** — ‘이러한 이유로 위험은 쉽게 무시된다’는 문장은 앞의 이유들, 즉 지연된 효과, 누적되는 영향, 그리고 인간이 막연한 위협을 무시하는 본성을 모두 정리한 뒤에 와야 한다. 그 자리가 (4), 즉 ‘몸 안의 세계에도 생태계가 있다’는 문장 앞이다.",
+     "why": [
+      "① (1) — ‘인간은 자연의 일부이다’는 문장 앞에는 위험을 무시하는 이유가 아직 나오지 않았다.",
+      "② (2) — ‘하지만 이것이 가장 큰 문제는 아니다’는 문장 앞에는 지연된 효과와 누적에 대한 설명이 아직 없다.",
+      "③ (3) — ‘인간의 본성은 막연한 위협을 무시하는 것이다’는 문장 앞에는 인간의 본성에 대한 설명이 아직 없다."
+     ],
+     "trap": "‘For these very reasons(이러한 이유로)’라는 말은 앞에 여러 이유가 나와야 쓸 수 있다. 지연된 효과, 누적되는 영향, 인간의 본성이 모두 나온 뒤에 와야 한다. 그 자리가 (4)이다.",
+     "trans": "글의 해석은 48번과 같다. [문장 삽입] ‘이러한 이유로 위험은 쉽게 무시된다’는 문장은 (4)에 들어간다."
+    },
+    {
+     "no": 50,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would best explain (가)?",
+     "passage": "Where do pesticides fit into the picture of environmental disease? We have seen that they now contaminate soil, water, and food, that they have the power to make our streams fishless and our gardens and woodlands silent and birdless. (1) Man, however much he may like to pretend the contrary, is part of nature. Can he escape a pollution that is now so thoroughly (A)[u]distributed[/u] throughout our world? We know that even single exposures to these chemicals, if the amount is large enough, can precipitate acute poisoning. (2) But this is not the major problem. The sudden illness or death of farmers, spraymen, pilots, and others exposed to appreciable quantities of pesticides is tragic and should not occur. For the population as a whole, we must be more concerned with (가)the [u]delayed effects[/u] of absorbing small amount of the pesticides that invisibly contaminate our world. Responsible public health officials have pointed out that the biological effects of chemicals are (B)[u]cumulative[/u] over long periods of time, and that the hazard to the individual may depend on the sum of the exposures (C)[u]receiving[/u] throughout his lifetime. (3) It is human nature to shrug off what may seem to us a vague threat of future disaster. “Men are naturally most impressed by diseases which have obvious manifestations,” says a wise physician, Dr. Rene Dubos, “yet some of their worst enemies creep on them unobtrusively.” But there is also an ecology of the world within our bodies. (4) In this unseen world (D)[u]minute[/u] causes produce mighty effects; the effect, moreover, is often seemingly unrelated to the cause, appearing in a part of the body remote from the area where the original injury was sustained. When one is concerned with the mysterious and wonderful functioning of the human body, cause and effect are seldom simple and easily demonstrated relationships. They may be widely separated both in space and time. To discover the agent of disease and death depends on a patient piecing together of many seemingly distinct and unrelated facts developed through a vast amount of research in widely separated fields.",
+     "options": [
+      "Humans could be poisoned by toxic spill of pesticides.",
+      "Humans exposed to pesticide can face sudden illness and immediate death.",
+      "Humans can find the agent of disease and death by themselves.",
+      "Humans cannot trace the original cause of health crisis."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ — (가)는 ‘보이지 않게 세상을 오염시키는 농약을 소량 흡수함으로써 생기는 지연된 효과’이다. 효과가 오래 뒤에 나타나고 원인과 멀리 떨어져 나타나기 때문에, 건강 문제의 원래 원인을 추적하기 어렵다.",
+     "why": [
+      "① Humans could be poisoned by toxic spill of pesticides. — 독성 물질이 쏑려지는 사고에 대한 말은 글에 없다.",
+      "② Humans exposed to pesticide can face sudden illness and immediate death. — 갑작스러운 질병과 즉곹적인 죽음은 글에서 ‘가장 큰 문제가 아니다’고 한 급성 중독 이야기이다. (가)는 지연된 효과이다.",
+      "③ Humans can find the agent of disease and death by themselves. — 글 마지막에 질병의 원인을 찾는 일은 방대한 연구를 통해 많은 사실을 참을성 있게 맞추는 일이라고 한다. 혼자서 쉽게 찾을 수 있다는 말이 아니다."
+     ],
+     "trap": "‘지연된 효과’라는 말이 핵심이다. 효과가 나중에 나타나면 원인을 찾기 어렵다. 글 마지막에 원인과 결과가 ‘공간적으로나 시간적으로나 멀리 떨어져 있을 수 있다’고 나온다.",
+     "trans": "글의 해석은 48번과 같다. [(가) 설명] 지연된 효과 때문에 사람은 건강 위기의 원래 원인을 추적하기 어렵다."
+    }
+   ]
+  }
+ ]
+}

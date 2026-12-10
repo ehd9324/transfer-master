@@ -1,0 +1,1090 @@
+{
+ "school": "dongguk",
+ "schoolKo": "동국대",
+ "year": 2025,
+ "kind": "real",
+ "total": 40,
+ "minutes": 70,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "1~4번 2점, 5번 2.5점, 6번 2점, 7~8번 2.5점, 9번 2.5점, 10~11번 3점, 12~14번 2.5점, 15번 3점, 16~19번 2.5점, 20번 3점, 21~22번 2.5점, 23번 3점, 24번 2점, 25~26번 2.5점, 27번 2점, 28번 3점, 29번 2점, 30번 2.5점, 31번 3점, 32번 2.5점, 33번 2점, 34번 3점, 35번 2.5점, 36번 3점, 37번 2.5점, 38번 2점, 39번 2.5점, 40번 3점 (합계 100점)",
+ "source": "공식 기출",
+ "sourceDetail": "동국대학교 입학처 편입학 자료실 게시글 BOARD_IDX=34438 (2025.04.08) · 2025.pdf (2025학년도 동국대학교 편입학모집 인문계열 필답고사 문제지 Ⓐ형, 영어 40문항 - 70분)",
+ "answerGrade": "비공식",
+ "answerSource": "커뮤니티 정답표 '2025학년도 동국대 편입영어-인문A형 정답'(utws.tistory.com/334 첨부, 블로그 작성자 풀이, 비공식) 전 문항 대조 + 전 문항 독립 풀이로 재확인. 23번은 정답표(⑤)와 독립 풀이(④)가 달라 독립 풀이 답 ④를 수록하고 needsKimDecision으로 표시. 동국대는 공식 정답을 어떤 연도도 공개하지 않음.",
+ "blocks": [
+  {
+   "label": "1~4번",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": 1,
+   "points": 8,
+   "instr": "[1-4] Choose the answer that has the closest meaning to the word underlined in each sentence below.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Since the release of ChatGPT to the public two years ago, we have been [u]awash[/u] in extreme claims about the potential benefits and threats of large language models and generative A.I.",
+     "passage": null,
+     "options": [
+      "distributed",
+      "diagnosed",
+      "inundated",
+      "advanced",
+      "stared"
+     ],
+     "answer": 3,
+     "key": "awash는 '가득 차 있는, 넘치는'이다. 극단적인 주장이 넘쳐난다는 흐름이다.",
+     "why": [
+      "① distributed '나눠진' — 뜻이 다르다.",
+      "② diagnosed '진단된' — 뜻이 다르다.",
+      "④ advanced '발전된' — 뜻이 다르다.",
+      "⑤ stared '쳐다본' — 뜻이 다르다."
+     ],
+     "trap": "awash는 wash(씻다)에서 왔다. '물에 잠긴 듯 가득한' 느낌이다. inundated도 '홍수가 난, 넘치는'이다.",
+     "trans": "ChatGPT가 대중에게 공개된 지 2년이 지난 지금, 우리는 거대 언어 모델과 생성형 AI의 잠재적인 이점과 위협에 대한 극단적인 주장에 휩싸여 있다."
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Johann Wilhelm Stolting was an [u]eccentric[/u] 19th-century German immigrant who slept in a coffin, spoke seven languages and supported himself by selling homemade buttons.",
+     "passage": null,
+     "options": [
+      "genetic",
+      "intimate",
+      "exaggerated",
+      "dominant",
+      "weird"
+     ],
+     "answer": 5,
+     "key": "eccentric은 '별난, 괴짜 같은'이다. 관 속에서 자고 집에서 만든 단추를 팔았다는 내용이 별난 사람임을 보여준다.",
+     "why": [
+      "① genetic '유전의' — 뜻이 다르다.",
+      "② intimate '친밀한' — 뜻이 다르다.",
+      "③ exaggerated '과장된' — 뜻이 다르다.",
+      "④ dominant '지배적인' — 뜻이 다르다."
+     ],
+     "trap": "eccentric은 '중심에서 벗어난'이라는 뜻에서 '별난'이 되었다.",
+     "trans": "요한 빌헬름 스톨팅은 19세기 독일 이민자로, 별난 사람이었다. 그는 관 속에서 자고, 일곱 가지 언어를 말하고, 집에서 만든 단추를 팔아 생계를 유지했다."
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Google chief enginner, Ray Kurzweil, [u]expounding[/u] a theory that is prevalent in Silicon Valley, sees known human history ending due to the rapid growth of technological development.",
+     "passage": null,
+     "options": [
+      "promoting",
+      "criticizing",
+      "introducing",
+      "supporting",
+      "explaining"
+     ],
+     "answer": 5,
+     "key": "expounding은 '설명하고 있는'이다. 이론을 풀어 설명한다는 흐름이다.",
+     "why": [
+      "① promoting '홍보하는, 추진하는' — 뜻이 다르다.",
+      "② criticizing '비판하는' — 반대 뜻이다.",
+      "③ introducing '소개하는' — 이론을 처음 내놓는 말이 아니다.",
+      "④ supporting '지지하는' — 뜻이 다르다."
+     ],
+     "trap": "expound는 '자세히 설명하다'이다. explain과 거의 같은 뜻이다.",
+     "trans": "구글의 수석 엔지니어 레이 커즈와일은 실리콘밸리에서 널리 퍼진 이론을 설명하면서, 기술 발전이 빠르게 커지면서 인류의 알려진 역사가 끝날 것이라고 본다."
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "동의어",
+     "stem": "Environmentalists who oppose vehicle over-use could be [u]assuaged[/u] by Templeton, as he is depicting a system that is more fuel-efficient than now.",
+     "passage": null,
+     "options": [
+      "implemented",
+      "underestimated",
+      "assessed",
+      "alleviated",
+      "provoked"
+     ],
+     "answer": 4,
+     "key": "assuaged는 '달래진, 누그러진'이다. 차량 과다 사용에 반대하는 환경론자들이 달래질 수 있다는 흐름이다.",
+     "why": [
+      "① implemented '실행된' — 뜻이 다르다.",
+      "② underestimated '과소평가된' — 뜻이 다르다.",
+      "③ assessed '평가된' — 뜻이 다르다.",
+      "⑤ provoked '자극한' — 반대 뜻이다."
+     ],
+     "trap": "assuage는 '달래다, 누그러뜨리다'이다. alleviate도 '덜하게 하다'이다.",
+     "trans": "템플턴은 지금보다 연료 효율이 더 좋은 시스템을 그리고 있기 때문에, 차량 과다 사용에 반대하는 환경론자들도 그를 통해 달래질 수 있을 것이다."
+    }
+   ]
+  },
+  {
+   "label": "5~8번",
+   "kind": "grammar",
+   "kind_label": "어법",
+   "part": 2,
+   "points": 9.5,
+   "instr": "[5-8] Identify the LEAST acceptable expression underlined in each passage below.",
+   "items": [
+    {
+     "no": 5,
+     "points": 2.5,
+     "type": "어법",
+     "stem": "Individuals who Ⓐ [u]break through[/u] by inventing a new paradigm are almost always either very young men or very new to the field Ⓑ [u]whose paradigm[/u] they change. These are the men who, Ⓒ [u]are little committed[/u] by prior practice to the traditional rules of normal science, are particularly Ⓓ [u]likely to[/u] see that those rules no longer define Ⓔ [u]a playable game[/u] and conceive another set that can replace them.",
+     "passage": null,
+     "options": [
+      "break through",
+      "whose paradigm",
+      "are little committed",
+      "likely to",
+      "a playable game"
+     ],
+     "answer": 3,
+     "key": "'are little committed'는 어색하다. 'who,' 뒤에 오는 are 때문에 문장이 어색해지고, 'little committed'도 자연스러운 말이 아니다. 원문(쿤)은 'being little committed'라는 분사 구문이다.",
+     "why": [
+      "① break through — '돌파하다'는 말이 새 패러다임을 만드는 맥락에 알맞다.",
+      "② whose paradigm — '그 분야의 패러다임'이라는 말로 알맞다.",
+      "④ likely to — '그럴 가능성이 크다'는 말로 알맞다.",
+      "⑤ a playable game — '할 수 있는 게임'이라는 말로 알맞다."
+     ],
+     "trap": "원문은 쿤의 『과학혁명의 구조』 문장이다. 'being little committed'를 'are little committed'로 바꾼 것이 어색한 부분이다.",
+     "trans": "새 패러다임을 만들어내며 돌파하는 사람들은 거의 언제나 아주 젊은 사람이거나 그 분야에 들어온 지 얼마 안 된 사람들이다. 그들은 예전의 연습에 의해 정상 과학의 전통적인 규칙에 거의 얽매이지 않은 사람들이라, 그 규칙들이 더 이상 할 수 있는 게임을 정해주지 않는다는 것을 특히 잘 보고, 그 규칙들을 대신할 다른 규칙을 떠올릴 수 있다."
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "어법",
+     "stem": "Relationships are beautiful, tricky things that Ⓐ [u]affect[/u] our well-being every bit as Ⓑ [u]much[/u] as what we eat and whether we get enough sleep. That's Ⓒ [u]why[/u] The New York Times's Well section takes relationships seriously, Ⓓ [u]tapping[/u] some of the world's leading researchers and therapists for guidance about what strengthens our friendships, marriages and family relationships — and what threatens Ⓔ [u]that[/u] bonds.",
+     "passage": null,
+     "options": [
+      "affect",
+      "much",
+      "why",
+      "tapping",
+      "that"
+     ],
+     "answer": 5,
+     "key": "'what threatens that bonds'에서 that은 단수인데 bonds는 복수이다. 'those bonds'라고 해야 맞다.",
+     "why": [
+      "① affect — '영향을 미치다'는 말로 알맞다.",
+      "② much — 'every bit as much as'는 '만큼이나'라는 말로 알맞다.",
+      "③ why — '그래서'라는 말로 알맞다.",
+      "④ tapping — '활용하는'이라는 말로 알맞다."
+     ],
+     "trap": "that은 단수, those는 복수이다. bonds는 복수이므로 that이 틀렸다.",
+     "trans": "관계는 아름답고도 까다로운 것으로, 우리가 무엇을 먹고 잠을 충분히 자는지만큼이나 우리의 건강에 영향을 미친다. 그래서 뉴욕타임스 Well 섹션은 관계를 진지하게 다루며, 우정, 결혼, 가족 관계를 튼튼하게 하는 것과 위협하는 것에 대해 세계 최고의 연구자들과 치료사들의 도움을 받는다."
+    },
+    {
+     "no": 7,
+     "points": 2.5,
+     "type": "어법",
+     "stem": "Some modern scientists believe that the impact Ⓐ [u]which[/u] a gigantic meteor crashed Ⓑ [u]into[/u] the Earth millions of years ago Ⓒ [u]set off[/u] the chain of events Ⓓ [u]that[/u] Ⓔ [u]led to[/u] the extinction of the dinosaurs and the close of the Age of Reptiles.",
+     "passage": null,
+     "options": [
+      "which",
+      "into",
+      "set off",
+      "that",
+      "led to"
+     ],
+     "answer": 1,
+     "key": "'the impact which a gigantic meteor crashed into the Earth'에서 which는 맞지 않다. 운석이 지구에 충돌한 '충격'이라는 뜻이 되려면 'the impact of a gigantic meteor crashing into the Earth'처럼 of나 분사 구문이 와야 한다.",
+     "why": [
+      "② into — '지구에 충돌했다'는 말로 알맞다.",
+      "③ set off — '일으켰다'는 말로 알맞다.",
+      "④ that — '공룡 멸종으로 이어진 사건들'이라는 말로 알맞다.",
+      "⑤ led to — '이어졌다'는 말로 알맞다."
+     ],
+     "trap": "which는 관계대명사인데, 이 자리에서는 '충격'을 설명하는 말이 아니라 'of + 명사'나 분사가 와야 한다.",
+     "trans": "일부 현대 과학자들은 수백만 년 전 거대한 운석이 지구에 충돌한 충격이 공룡 멸종과 파충류 시대의 끝으로 이어진 일련의 사건들을 일으켰다고 믿는다."
+    },
+    {
+     "no": 8,
+     "points": 2.5,
+     "type": "어법",
+     "stem": "Ⓐ [u]In response[/u] Pfizer, like many companies, focused its development efforts more and more exclusively Ⓑ [u]on drugs[/u] that Ⓒ [u]they[/u] promised a big payoff, Ⓓ [u]hoping[/u] to make up in volume Ⓔ [u]what[/u] they lost in profit margins.",
+     "passage": null,
+     "options": [
+      "In response",
+      "on drugs",
+      "they",
+      "hoping",
+      "what"
+     ],
+     "answer": 3,
+     "key": "'drugs that they promised a big payoff'에서 they는 가리키는 말이 분명하지 않다. 약은 약속할 수 없고, 앞에서는 Pfizer를 'its'로 받았다. they는 틀렸다.",
+     "why": [
+      "① In response — '이에 대응해'라는 말로 알맞다.",
+      "② on drugs — '약에 집중했다'는 말로 알맞다.",
+      "④ hoping — '바라면서'라는 말로 알맞다.",
+      "⑤ what — '잃은 만큼을 만회한다'는 말로 알맞다."
+     ],
+     "trap": "they는 복수 대명사인데, 약(drugs)이 약속을 할 수는 없다. 앞 문장의 its(Pfizer의)와도 맞지 않는다.",
+     "trans": "이에 대응해 화이자는 다른 많은 회사들처럼 개발 노력을 점점 더 큰 수익을 약속하는 약에만 집중했는데, 이익률에서 잃은 것을 양으로 만회하기를 바랐다."
+    }
+   ]
+  },
+  {
+   "label": "9~16번",
+   "kind": "cloze",
+   "kind_label": "빈칸 완성",
+   "part": 3,
+   "points": 21.5,
+   "instr": "[9-16] Complete each passage with the best expression.",
+   "items": [
+    {
+     "no": 9,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "We tend to think of myths as rather silly old stories about the adventures and misadventures of gods, warriors, and demons, invented by primitive people to explain a world they could not understand in our modern, scientific sense. But it is a mistake to dismiss these stories as trivial and old-fashioned, with no more important meaning for humanity. Scholars such as Joseph Campbell and Claude Lévi-Strauss have shown that common themes in myths from many diverse cultures speak to us about the universal concerns of all people and about ways of thought that all humans share. As we move increasingly toward a unified world—a global village, as it has been called—it is important to see how much basic human nature we all share. The systematic study of mythology reveals important points about the human psyche, about ____ human motivations, fears and thought patterns.",
+     "passage": null,
+     "options": [
+      "universal",
+      "equivocal",
+      "dormant",
+      "adventurous",
+      "scientific"
+     ],
+     "answer": 1,
+     "key": "신화는 모든 사람의 보편적인 관심사를 말해준다고 했다. 인간의 동기, 두려움, 생각 패턴은 '보편적인(universal)' 것이다.",
+     "why": [
+      "② equivocal '모호한' — 신화가 말해주는 것은 보편적인 것이지 모호한 것이 아니다.",
+      "③ dormant '잠자는' — 뜻이 맞지 않는다.",
+      "④ adventurous '모험적인' — 동기·두려움과 맞지 않는다.",
+      "⑤ scientific '과학적인' — 신화 연구가 말해주는 것은 인간 심리에 대한 것이지 과학적인 것이 아니다."
+     ],
+     "trap": "바로 앞 문장에 'universal concerns of all people'이 나온다. 같은 단어가 빈칸의 힌트이다.",
+     "trans": "우리는 신화를 신, 전사, 악마의 모험과 불운에 대한 다소 바보 같은 옛날이야기라고 생각하는 경향이 있다. 원시인들이 현대의 과학적인 의미로는 이해할 수 없었던 세상을 설명하려고 지어낸 이야기 말이다. 하지만 이런 이야기를 하찮고 구식이라고 무시하는 것은 실수이다. 인간에게 더 이상 중요한 의미가 없다고 말이다. 조지프 캠벨과 클로드 레비스트로스 같은 학자들은 여러 다양한 문화의 신화에 나오는 공통된 주제가 모든 사람의 보편적인 관심사와 모든 인간이 공유하는 사고방식에 대해 우리에게 말해준다고 보여주었다. 우리가 점점 더 통일된 세상, 이른바 지구촌으로 나아감에 따라, 우리가 얼마나 많은 기본적인 인간 본성을 공유하는지를 아는 것이 중요하다. 신화를 체계적으로 연구하면 인간의 마음, 보편적인 인간의 동기, 두려움, 사고 패턴에 대한 중요한 점을 알 수 있다."
+    },
+    {
+     "no": 10,
+     "points": 3,
+     "type": "빈칸 완성",
+     "stem": "Many of us tend to feel uncomfortable making requests of anyone beyond our “inner circle” of family and close friends. But in doing so we vastly underestimate the responsiveness of “weak ties”—our acquaintances and people we don’t know very well. Weak ties are extremely valuable because they are the bridges between social circles. Novel information, new solutions to problems, and other resources travel across these bridges. We also vastly underestimate the responsiveness of “dormant ties”—the connections we once had that we haven’t maintained. For example, most people wouldn’t even consider reaching out to a high school classmate they haven’t seen in twenty-five years to ask for a job lead; we assume such attempts to reconnect would be rejected, or that our former classmate would resent our reaching out only to ask for a favor. But most people in your past would actually welcome hearing from—and helping—you, according to organizational researchers. The passage of time doesn’t erase a ____ history of understanding, emotions, and trust.",
+     "passage": null,
+     "options": [
+      "rejected",
+      "problematic",
+      "resentful",
+      "shared",
+      "meaningless"
+     ],
+     "answer": 4,
+     "key": "시간이 지나도 없어지지 않는 것은 함께 쌓은 이해, 감정, 신뢰의 '역사'이다. shared history(함께한 역사)가 맞다.",
+     "why": [
+      "① rejected '거절된' — 시간이 지나도 없어지지 않는 것은 거절된 역사가 아니다.",
+      "② problematic '문제가 있는' — 뜻이 맞지 않는다.",
+      "③ resentful '원망하는' — 시간이 지나도 없어지지 않는 것은 원망하는 역사가 아니다.",
+      "⑤ meaningless '무의미한' — 반대 뜻이다."
+     ],
+     "trap": "뒤에 'understanding, emotions, and trust'가 온다. 함께 쌓은 것이라는 뜻이 와야 한다.",
+     "trans": "우리 중 많은 사람들은 가족과 가까운 친구라는 '속마음의 원' 밖에 있는 사람에게 부탁하는 것을 불편하게 느끼는 경향이 있다. 하지만 그렇게 하면서 우리는 '약한 유대'—아는 사람들과 잘 모르는 사람들—의 반응을 크게 과소평가한다. 약한 유대는 사회 집단 사이의 다리이기 때문에 매우 귀중하다. 새로운 정보, 문제에 대한 새로운 해결책, 다른 자원들이 이 다리를 건너 이동한다. 우리는 또한 '휴면 유대'—예전에 있었지만 유지하지 못한 관계—의 반응도 크게 과소평가한다. 예를 들어, 대부분의 사람들은 25년 동안 보지 못한 고등학교 동창에게 일자리 정보를 물어보려고 연락하는 것을 생각조차 하지 않을 것이다. 다시 연락하려는 시도가 거절당하거나, 예전 동창이 부탁하려고만 연락한다고 원망할 것이라고 생각한다. 하지만 조직 연구자들에 따르면, 과거의 대부분의 사람들은 당신에게서 연락을 받고 도움을 주는 것을 실제로 반길 것이다. 시간이 지난다고 해서 함께한 이해, 감정, 신뢰의 역사가 지워지지는 않는다."
+    },
+    {
+     "no": 11,
+     "points": 3,
+     "type": "빈칸 완성",
+     "stem": "We are often told that there is no innovation without competition, which is absurd given that most of the greatest innovations in science and technology have resulted from the sharing of research across academic silos, national borders, and language barriers. In truth, ____. Personally, I have been asked to sign an awfully large number of nondisclosure agreements from other researchers terrified that their ideas will get out. But in truth, I’ve found this approach counterproductive.",
+     "passage": null,
+     "options": [
+      "all great inventions were made in private",
+      "no great innovations occur in isolation",
+      "all great innovations were blocked with obstacles",
+      "most researchers are connected with agreements",
+      "great innovations were possible with potential users"
+     ],
+     "answer": 2,
+     "key": "가장 위대한 혁신은 연구를 공유한 결과라고 했다. '위대한 혁신은 고립 속에서 일어나지 않는다'가 맞다.",
+     "why": [
+      "① all great inventions were made in private — 혼자서 만들었다는 말은 글과 반대이다.",
+      "③ all great innovations were blocked with obstacles — 장애물에 막혔다는 말은 글에 없다.",
+      "④ most researchers are connected with agreements — 비밀 유지 계약은 오히려 혁신을 막는다고 했다.",
+      "⑤ great innovations were possible with potential users — 잠재적 사용자는 글에 나오지 않는다."
+     ],
+     "trap": "In truth 뒤에는 앞 문장의 주장(경쟁 없이는 혁신이 없다는 말은 말이 안 된다)을 뒷받침하는 말이 와야 한다.",
+     "trans": "우리는 경쟁 없이는 혁신이 없다고 자주 듣는데, 이는 말이 안 된다. 과학과 기술에서 가장 위대한 혁신의 대부분은 학문 분야, 국경, 언어 장벽을 넘어 연구를 공유한 결과이기 때문이다. 사실, 위대한 혁신은 고립 속에서 일어나지 않는다. 개인적으로 나는 다른 연구자들에게서 그들의 아이디어가 새어나갈까 봐 두려워하는 비밀 유지 계약에 서명해달라는 요청을 끔찍할 정도로 많이 받았다. 하지만 사실, 나는 이 접근법이 오히려 역효과를 낸다는 것을 알았다."
+    },
+    {
+     "no": 12,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "We all have been blessed with intellect. It is up to us to develop what we have been given. The true intellectual does not gloat in what she knows, for no one has the capacity to know everything, and only the fool pretends otherwise. Knowledge has no finish line. Instead, as with life, it is merely a perpetual marathon full of potential and pitfalls. Intellect is not to be celebrated; it should be constantly and humbly improved. The more one learns, the more one understands that he or she actually knows very little. Mastering one topic means very little in the sense that ____. There is no better way to travel the journey of life than with a book held greedily in hand.",
+     "passage": null,
+     "options": [
+      "the topic has failed to attract the attention of non-intellectuals",
+      "the topic was not discussed in public schools",
+      "true intellectuals should dismiss others’ achievements",
+      "there definitely should be a shortcut to reach the mastery",
+      "an infinite amount of new topics remain alive and waiting to be tackled"
+     ],
+     "answer": 5,
+     "key": "하나의 주제를 잘 안다고 해도 별 의미가 없는 이유는, 배울 새로운 주제가 끝없이 남아 있기 때문이다.",
+     "why": [
+      "① the topic has failed to attract the attention of non-intellectuals — 지식인이 아닌 사람들의 관심은 글의 주제가 아니다.",
+      "② the topic was not discussed in public schools — 공립학교 이야기는 글에 없다.",
+      "③ true intellectuals should dismiss others’ achievements — 남의 성취를 무시하라는 말은 글과 반대이다.",
+      "④ there definitely should be a shortcut to reach the mastery — 지름길이 있어야 한다는 말은 글과 맞지 않는다."
+     ],
+     "trap": "'Knowledge has no finish line'(지식에는 결승선이 없다)이 바로 앞 문장의 힌트이다.",
+     "trans": "우리는 모두 지성을 타고났다. 주어진 것을 계발하는 것은 우리에게 달려 있다. 진정한 지성인은 자신이 아는 것을 자랑하지 않는다. 아무도 모든 것을 알 수 있는 능력이 없고, 바보만이 그렇지 않다고 흉내 내기 때문이다. 지식에는 결승선이 없다. 대신, 삶과 마찬가지로, 지식은 그저 끝없는 마라톤일 뿐이며, 가능성과 함정이 가득하다. 지성은 축하받아야 할 것이 아니라, 끊임없이 겸손하게 발전시켜야 할 것이다. 배우면 배울수록 자신이 실제로 아는 것이 거의 없다는 것을 더 많이 깨닫게 된다. 하나의 주제를 잘 안다는 것은, 셀 수 없이 많은 새로운 주제가 살아서 도전받기를 기다리고 있다는 점에서 별 의미가 없다. 책을 탐욕스럽게 손에 들고 인생의 여정을 여행하는 것보다 더 좋은 방법은 없다."
+    },
+    {
+     "no": 13,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "The crux of the problem, he asserts, is that ____ to yield to facts condemns us to terrible paths. Twisting reality to amplify one’s convictions only serves to kill off any possibility of rational discussion, leaving us more divided and less informed.",
+     "passage": null,
+     "options": [
+      "adequacy",
+      "eagerness",
+      "unwillingness",
+      "relentlessness",
+      "aptitude"
+     ],
+     "answer": 3,
+     "key": "사실에 굴복하기를 꺼리는 것이 우리를 끔찍한 길로 이끈다는 흐름이다. unwillingness(꺼림, unwillingness to yield)가 맞다.",
+     "why": [
+      "① adequacy '충분함' — 사실에 굴복하는 것이 충분하다는 말은 맞지 않는다.",
+      "② eagerness '열의' — 사실에 굴복하려는 열의는 글의 방향과 맞지 않는다.",
+      "④ relentlessness '끈질김' — 뜻이 맞지 않는다.",
+      "⑤ aptitude '재능' — 뜻이 맞지 않는다."
+     ],
+     "trap": "뒤 문장에 '현실을 비틀어 자기 확신을 키우는 것은 이성적인 토론을 죽인다'고 나온다. 사실에 굴복하지 않으려는 태도가 문제이다.",
+     "trans": "문제의 핵심은, 그가 주장하기를, 사실에 굴복하기를 꺼리는 것이 우리를 끔찍한 길로 이끈다는 것이다. 현실을 비틀어 자신의 확신을 키우는 것은 이성적인 토론의 가능성을 죽일 뿐이며, 우리를 더 분열되고 덜 아는 상태로 남긴다."
+    },
+    {
+     "no": 14,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "There is a (fine) line between humor and offence. Most of us like to believe that we know the difference and understand where to draw the line in terms of what we laugh at. Yet we are often surprised to find that where we choose to draw the line differs from our friends, our family, our colleagues, and strangers. As there is no universal agreement, understanding what it is right or wrong to laugh at has long been--and continues to be-- ____.",
+     "passage": null,
+     "options": [
+      "impaired",
+      "postponed",
+      "contested",
+      "undermined",
+      "declined"
+     ],
+     "answer": 3,
+     "key": "무엇을 비웃는 것이 옳은지에 대해 모두가 동의하지 않는다고 했다. 오랫동안 '논쟁이 되어 온(contested)' 것이다.",
+     "why": [
+      "① impaired '손상된' — 뜻이 맞지 않는다.",
+      "② postponed '미뤄진' — 뜻이 맞지 않는다.",
+      "④ undermined '약해진' — 뜻이 맞지 않는다.",
+      "⑤ declined '줄어든' — 뜻이 맞지 않는다."
+     ],
+     "trap": "'As there is no universal agreement'(모두가 동의하는 바가 없으므로)가 힌트이다.",
+     "trans": "유머와 모욕 사이에는 (아주 미세한) 선이 있다. 우리 대부분은 그 차이를 알고, 무엇을 비웃을지 선을 어디에 그어야 하는지 안다고 믿고 싶어 한다. 하지만 우리는 종종 선을 긋는 위치가 친구, 가족, 동료, 낯선 사람과 다르다는 것을 알고 놀란다. 모두가 동의하는 바가 없으므로, 무엇을 비웃는 것이 옳고 그른지 이해하는 것은 오랫동안 논쟁이 되어 왔고, 지금도 계속 논쟁이 되고 있다."
+    },
+    {
+     "no": 15,
+     "points": 3,
+     "type": "빈칸 완성",
+     "stem": "The need to assimilate values and lifestyle of the host culture has become a growing conflict. Multiculturalists suggest that there should be a model of partial assimilation in which immigrants retain some of their customs, beliefs, and language. There is pressure to ____ rather than to maintain their cultural identities, however, and these conflicts are greatly determined by the community to which one migrates.",
+     "passage": null,
+     "options": [
+      "assert",
+      "conform",
+      "presume",
+      "uphold",
+      "preserve"
+     ],
+     "answer": 2,
+     "key": "자기 문화를 지키기보다 '순응하라는(conform) 압력'이 있다는 흐름이다. 주인 문화에 맞추라는 압력이다.",
+     "why": [
+      "① assert '주장하다' — 압력을 받아 주장하라는 말은 맞지 않는다.",
+      "③ presume '추측하다' — 뜻이 맞지 않는다.",
+      "④ uphold '지키다' — 자기 문화를 지키는 쪽은 rather than 뒤에 나온다.",
+      "⑤ preserve '보존하다' — 자기 문화를 보존하는 쪽은 rather than 뒤에 나온다."
+     ],
+     "trap": "rather than to maintain their cultural identities(자기 문화 정체성을 지키기보다) 뒤에 오는 말과 반대되는 말이 빈칸에 와야 한다.",
+     "trans": "주인 문화의 가치와 생활 방식을 받아들여야 한다는 필요성이 커지는 갈등이 되었다. 다문화주의자들은 이민자들이 자신의 관습, 신념, 언어 중 일부를 유지하는 부분 동화 모델이 있어야 한다고 제안한다. 하지만 자기 문화 정체성을 지키기보다 순응하라는 압력이 있고, 이런 갈등은 이민을 가는 지역 사회에 따라 크게 정해진다."
+    },
+    {
+     "no": 16,
+     "points": 2.5,
+     "type": "빈칸 완성",
+     "stem": "This idea rings equally true in friendship. If you have a long-standing relationship of any consequence with someone, conflict will arise. This is a fact. You simply can’t go through life with someone and not face ____ -- not if it’s a real relationship.",
+     "passage": null,
+     "options": [
+      "prohibition",
+      "supplement",
+      "adversity",
+      "complement",
+      "persistence"
+     ],
+     "answer": 3,
+     "key": "진짜 관계라면 갈등을 피할 수 없다고 했다. 살아가면서 '역경(adversity)'을 마주하지 않을 수 없다는 말이다.",
+     "why": [
+      "① prohibition '금지' — 갈등을 마주한다는 말과 맞지 않는다.",
+      "② supplement '보충' — 뜻이 맞지 않는다.",
+      "④ complement '보완' — 뜻이 맞지 않는다.",
+      "⑤ persistence '끈기' — 갈등을 마주한다는 말과 맞지 않는다."
+     ],
+     "trap": "바로 앞 문장에 'conflict will arise'(갈등이 생긴다)가 나온다. 갈등과 같은 뜻의 말이 와야 한다.",
+     "trans": "이 생각은 우정에서도 똑같이 맞다. 누군가와 오랫동안 의미 있는 관계를 맺고 있다면, 갈등이 생길 것이다. 이것은 사실이다. 누군가와 함께 살아가면서 역경을 마주하지 않을 수는 없다. 진짜 관계라면 말이다."
+    }
+   ]
+  },
+  {
+   "label": "17~19번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 17,
+     "points": 2.5,
+     "type": "제목",
+     "stem": "What is the best title of the passage above?",
+     "passage": "The word culture Ⓐ [u]refers[/u] to a \"group of people who through a process of learning can share perceptions of the world that influences their beliefs, values, norms, and rules, which eventually affect behavior.\" We learn culture from our families, our schools, our peers, our religions, and our nations. It ultimately influences what we believe, what we value, what we consider \"normal,\" and what rules we live by. Each of these impacts how we interact and behave with others. This influence is often emphasized when we deal with someone from a culture that Ⓑ [u]consents to[/u] ours, which is known as intercultural communication. At a local Ethiopian restaurant, you express interest in some strips of meat or stew, so the server recommends tibs and doro wot. Your friend Merrill, seated next to you, suddenly blurts out their concern about the price of gasoline. A little Ⓒ [u]embarrassed[/u], you remark, \"Gee, that came out of left field.\" As Americans steeped in baseball culture, you get this idiom that refers to anything (A) ____. Your Ⓓ [u]confused[/u] Ethiopian waiter, raised in rural Mosebo Village, asks, \"Why cannot the gas come from the right or middle field?\" One of the most interesting things about studying communication is locating the origins of misunderstandings and intercultural differences are Ⓔ [u]common[/u] culprits.",
+     "options": [
+      "Idioms Are Crucial in Ethiopia",
+      "Oral Communications Are Preferred to Body Languages",
+      "Baseball Terms Represent Cultural Differences",
+      "Culture Is Universal Regardless of Race, Gender, and Age",
+      "Communication Is Cultural"
+     ],
+     "answer": 5,
+     "key": "이 글은 문화가 의사소통 방식을 정하고, 문화가 다르면 오해가 생긴다고 말한다. '의사소통은 문화적이다'가 가장 알맞은 제목이다.",
+     "why": [
+      "① Idioms Are Crucial in Ethiopia — 에티오피아 관용구가 글의 중심이 아니다.",
+      "② Oral Communications Are Preferred to Body Languages — 말과 몸짓을 비교하는 글이 아니다.",
+      "③ Baseball Terms Represent Cultural Differences — 야구 용어는 하나의 예일 뿐이다.",
+      "④ Culture Is Universal Regardless of Race, Gender, and Age — 문화가 보편적이라는 말이 아니라 문화마다 다르다는 글이다."
+     ],
+     "trap": "마지막 문장 'intercultural differences are common culprits'(문화 간 차이가 흔한 원인이다)가 글의 중심이다.",
+     "trans": "문화라는 말은 '학습 과정을 통해 세상에 대한 인식을 공유할 수 있는 사람들의 집단으로, 그 인식은 그들의 믿음, 가치, 규범, 규칙에 영향을 주고, 결국 행동에 영향을 미친다'는 뜻이다. 우리는 가족, 학교, 친구, 종교, 나라에서 문화를 배운다. 문화는 궁극적으로 우리가 무엇을 믿고, 무엇을 소중히 여기고, 무엇을 '정상'이라고 생각하고, 어떤 규칙대로 사는지에 영향을 미친다. 이 모든 것은 우리가 다른 사람들과 어떻게 교류하고 행동하는지에 영향을 미친다. 이런 영향은 우리가 우리와 다른 문화에서 온 사람을 대할 때 흔히 강조되며, 이를 문화 간 의사소통이라고 한다. 동네 에티오피아 식당에서 고기 조각이나 스튜에 관심을 보이면, 종업원은 팁스와 도로 왓을 추천한다. 옆에 앉은 친구 메릴이 갑자기 휘발유 가격에 대해 걱정한다고 말한다. 조금 당황해서 당신은 '어머, 그건 뜻밖의 말이네'라고 말한다. 야구 문화에 익숙한 미국인으로서 당신은 이 관용구가 뜻밖의 일을 가리킨다는 것을 안다. 시골 모세보 마을에서 자란 어리둥절한 에티오피아 웨이터는 '왜 가스가 오른쪽이나 가운데 필드에서는 나올 수 없나요?'라고 묻는다. 의사소통을 공부하면서 가장 재미있는 것 중 하나는 오해의 기원을 찾는 것이며, 문화 간 차이는 흔한 원인이다."
+    },
+    {
+     "no": 18,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "The word culture Ⓐ [u]refers[/u] to a \"group of people who through a process of learning can share perceptions of the world that influences their beliefs, values, norms, and rules, which eventually affect behavior.\" We learn culture from our families, our schools, our peers, our religions, and our nations. It ultimately influences what we believe, what we value, what we consider \"normal,\" and what rules we live by. Each of these impacts how we interact and behave with others. This influence is often emphasized when we deal with someone from a culture that Ⓑ [u]consents to[/u] ours, which is known as intercultural communication. At a local Ethiopian restaurant, you express interest in some strips of meat or stew, so the server recommends tibs and doro wot. Your friend Merrill, seated next to you, suddenly blurts out their concern about the price of gasoline. A little Ⓒ [u]embarrassed[/u], you remark, \"Gee, that came out of left field.\" As Americans steeped in baseball culture, you get this idiom that refers to anything (A) ____. Your Ⓓ [u]confused[/u] Ethiopian waiter, raised in rural Mosebo Village, asks, \"Why cannot the gas come from the right or middle field?\" One of the most interesting things about studying communication is locating the origins of misunderstandings and intercultural differences are Ⓔ [u]common[/u] culprits.",
+     "options": [
+      "social and political",
+      "calculated and mathematical",
+      "normal and predicted",
+      "random or unanticipated",
+      "articulate and elaborate"
+     ],
+     "answer": 4,
+     "key": "'came out of left field'는 뜻밖의 말이 갑자기 나왔다는 뜻이다. '무작위적이거나 예상하지 못한(random or unanticipated)' 것이 맞다.",
+     "why": [
+      "① social and political — 사회·정치적인 일이라는 말이 아니다.",
+      "② calculated and mathematical — 계산된 일이라는 말과 반대이다.",
+      "③ normal and predicted — 정상적이고 예상된 일이라는 말과 반대이다.",
+      "⑤ articulate and elaborate — 분명하고 정교한 일이라는 말이 아니다."
+     ],
+     "trap": "에티오피아 웨이터가 '왜 가스가 오른쪽이나 가운데 필드에서는 나올 수 없냐'고 묻는 장면이 힌트이다. 야구장 왼쪽 필드에서 갑자기 나온 말이라는 뜻이다.",
+     "trans": "글의 해석은 17번과 같다. [(A) 빈칸에는 '뜻밖의 일, 예상하지 못한 일'이 들어간다.]"
+    },
+    {
+     "no": 19,
+     "points": 2.5,
+     "type": "부적절한 단어",
+     "stem": "Choose the expression which is NOT appropriate in the passage.",
+     "passage": "The word culture Ⓐ [u]refers[/u] to a \"group of people who through a process of learning can share perceptions of the world that influences their beliefs, values, norms, and rules, which eventually affect behavior.\" We learn culture from our families, our schools, our peers, our religions, and our nations. It ultimately influences what we believe, what we value, what we consider \"normal,\" and what rules we live by. Each of these impacts how we interact and behave with others. This influence is often emphasized when we deal with someone from a culture that Ⓑ [u]consents to[/u] ours, which is known as intercultural communication. At a local Ethiopian restaurant, you express interest in some strips of meat or stew, so the server recommends tibs and doro wot. Your friend Merrill, seated next to you, suddenly blurts out their concern about the price of gasoline. A little Ⓒ [u]embarrassed[/u], you remark, \"Gee, that came out of left field.\" As Americans steeped in baseball culture, you get this idiom that refers to anything (A) ____. Your Ⓓ [u]confused[/u] Ethiopian waiter, raised in rural Mosebo Village, asks, \"Why cannot the gas come from the right or middle field?\" One of the most interesting things about studying communication is locating the origins of misunderstandings and intercultural differences are Ⓔ [u]common[/u] culprits.",
+     "options": [
+      "refers",
+      "consents to",
+      "embarrassed",
+      "confused",
+      "common"
+     ],
+     "answer": 2,
+     "key": "'a culture that consents to ours'에서 consents to는 '동의하다'는 뜻인데, 문화가 다른 문화에 동의한다는 말은 맞지 않다. 'differs from(다르다)' 같은 말이 와야 한다.",
+     "why": [
+      "① refers — 'culture refers to(문화는 ~을 말한다)'는 말로 알맞다.",
+      "③ embarrassed — '조금 당황해서'라는 말로 알맞다.",
+      "④ confused — '어리둥절한 웨이터'라는 말로 알맞다.",
+      "⑤ common — '흔한 원인'이라는 말로 알맞다."
+     ],
+     "trap": "consent to는 사람이나 단체가 제안에 동의할 때 쓰는 말이다. 문화끼리는 동의하지 않는다.",
+     "trans": "글의 해석은 17번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "20~22번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 8,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 20,
+     "points": 3,
+     "type": "제목",
+     "stem": "What is the best title of the passage above?",
+     "passage": "Life is a complex dance of emotions, experiences, and all that lies in between. You know, the way joy and grief perform their harmonious, yet chaotic, dance on the stage of our existence. It's a fascinating thing, isn't it? The way these seemingly Ⓐ [u]opposite[/u] emotions blend and intertwine, creating a deeper understanding of the human experience. It's like a/an (A) ____. We're all aboard, spinning around on the spiral of life. With each rotation, we encounter new feelings, new challenges, and new lessons to be learned. It can be quite dizzying at times, but it's also exhilarating. As I spin through this cosmic carnival, I've realized that life is not Ⓑ [u]linear[/u] at all. It's not a simple progression from happiness to sadness, from laughter to tears. Instead, it's an array of emotions that dance and blend together, creating a rich and varied symphony. Take the ocean, for example. The waves don't stop crashing on the shore--they recede and engulf, a constant reminder of the process and power of change. Our hearts are like that, too. We might try to hold back the tide of emotions, but they Ⓒ [u]refuse[/u] to be contained. Instead, they surge and swirl, blending happiness and sadness into a beautiful, bittersweet concoction. Now, you might be wondering how we can make sense of all this Ⓓ [u]chaos[/u]. Well, I can say what does it for me. It's in the small moments--those fleeting instances where I find solace in the in-between, where laughter and tears coexist. It's there, in the twilight of our experiences, that we uncover the essence of life. As I traverse through the unknown, I learn to embrace the chaos. I cultivate resilience, tenderness, and a newfound appreciation for the beauty that lies in the complex dance of emotions. It's like walking through a dense forest, Ⓔ [u]sure[/u] of where the path may lead, just to discover the most breathtaking clearing at the end of the path. In this acceptance of life's unpredictable fluctuations, I find wisdom and healing.",
+     "options": [
+      "The Best Strategies to Keep Balances: Order and Harmony",
+      "The Regular Cycles of Life: Linear and Straight",
+      "How to Predict the Rhythms of Life: Chaos and Disorder",
+      "How to Crack Down the Mystery of Life: Science and Humanities",
+      "The Human Experience: The Ebbs and Tides of Joy, Sorrow and Beyond"
+     ],
+     "answer": 5,
+     "key": "이 글은 기쁨과 슬픔이 섞여 춤추듯 오가는 인생의 경험을 말한다. '인간의 경험: 기쁨과 슬픔의 밀물과 썰물'이 가장 알맞다.",
+     "why": [
+      "① The Best Strategies to Keep Balances — 균형을 지키는 방법을 알려주는 글이 아니다.",
+      "② The Regular Cycles of Life — 인생이 규칙적이고 직선적이라는 말은 글과 반대이다.",
+      "③ How to Predict the Rhythms of Life — 인생의 리듬을 예측하는 방법을 말하는 글이 아니다.",
+      "④ How to Crack Down the Mystery of Life — 과학과 인문학으로 인생의 신비를 파헤치는 글이 아니다."
+     ],
+     "trap": "'It's like a/an (A)' 뒤에 오는 'carousel'(회전목마)과 'the spiral of life'가 글의 중심 이미지이다.",
+     "trans": "인생은 감정과 경험, 그리고 그 사이에 있는 모든 것의 복잡한 춤이다. 기쁨과 슬픔이 우리 존재의 무대에서 조화롭지만 혼란스럽게 춤을 추는 모습 말이다. 참 신기하지 않은가? 이렇게 겉보기에 반대되는 감정들이 섞이고 얽혀서 인간 경험에 대한 더 깊은 이해를 만들어내는 모습 말이다. 마치 회전목마를 타는 것 같다. 우리는 모두 인생의 나선 위에서 빙빙 돌고 있다. 한 바퀴 돌 때마다 새로운 느낌, 새로운 도전, 새로운 교훈을 만난다. 때로는 어지러울 수도 있지만, 신나기도 하다. 이 우주의 축제를 돌면서 나는 인생이 전혀 직선적이지 않다는 것을 깨달았다. 행복에서 슬픔으로, 웃음에서 눈물로 이어지는 단순한 진행이 아니다. 대신, 감정들이 춤추고 섞이며 풍부하고 다양한 교향곡을 만들어내는 모습이다. 바다를 예로 들어보자. 파도는 해안에 부딪치는 것을 멈추지 않는다. 파도는 물러갔다가 덮치며, 변화의 과정과 힘을 계속 일깨워준다. 우리의 마음도 그렇다. 감정의 물결을 막으려고 할 수도 있지만, 감정은 담기지 않기를 거부한다. 대신, 감정은 밀려오고 소용돌이치며 행복과 슬픔을 아름답고도 씁쓸한 혼합물로 섞는다. 이제, 이 모든 혼란을 어떻게 이해할 수 있는지 궁금할 수도 있다. 나에게 무엇이 도움이 되는지 말할 수 있다. 작은 순간, 그 찰나의 순간에서 나는 위안을 찾는다. 웃음과 눈물이 함께 있는 그 사이에서 말이다. 바로 거기, 우리 경험의 황혼 속에서 우리는 인생의 본질을 발견한다. 알 수 없는 곳을 헤쳐 나가면서 나는 혼란을 받아들이는 법을 배운다. 나는 회복력, 부드러움, 감정의 복잡한 춤 속에 있는 아름다움에 대한 새로운 감사를 키운다. 마치 울창한 숲을 걷는 것 같다. 길이 어디로 이어질지 확신하지 못한 채, 길 끝에서 가장 숨 막히는 빈터를 발견하기 위해 말이다. 인생의 예측할 수 없는 변화를 받아들이면서 나는 지혜와 치유를 찾는다."
+    },
+    {
+     "no": 21,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "Life is a complex dance of emotions, experiences, and all that lies in between. You know, the way joy and grief perform their harmonious, yet chaotic, dance on the stage of our existence. It's a fascinating thing, isn't it? The way these seemingly Ⓐ [u]opposite[/u] emotions blend and intertwine, creating a deeper understanding of the human experience. It's like a/an (A) ____. We're all aboard, spinning around on the spiral of life. With each rotation, we encounter new feelings, new challenges, and new lessons to be learned. It can be quite dizzying at times, but it's also exhilarating. As I spin through this cosmic carnival, I've realized that life is not Ⓑ [u]linear[/u] at all. It's not a simple progression from happiness to sadness, from laughter to tears. Instead, it's an array of emotions that dance and blend together, creating a rich and varied symphony. Take the ocean, for example. The waves don't stop crashing on the shore--they recede and engulf, a constant reminder of the process and power of change. Our hearts are like that, too. We might try to hold back the tide of emotions, but they Ⓒ [u]refuse[/u] to be contained. Instead, they surge and swirl, blending happiness and sadness into a beautiful, bittersweet concoction. Now, you might be wondering how we can make sense of all this Ⓓ [u]chaos[/u]. Well, I can say what does it for me. It's in the small moments--those fleeting instances where I find solace in the in-between, where laughter and tears coexist. It's there, in the twilight of our experiences, that we uncover the essence of life. As I traverse through the unknown, I learn to embrace the chaos. I cultivate resilience, tenderness, and a newfound appreciation for the beauty that lies in the complex dance of emotions. It's like walking through a dense forest, Ⓔ [u]sure[/u] of where the path may lead, just to discover the most breathtaking clearing at the end of the path. In this acceptance of life's unpredictable fluctuations, I find wisdom and healing.",
+     "options": [
+      "spaceship",
+      "carousel",
+      "lighthouse",
+      "weather forecaster",
+      "odometer"
+     ],
+     "answer": 2,
+     "key": "인생은 빙빙 도는 나선(spiral)이고, 'cosmic carnival(우주의 축제)'이라고 했다. 회전목마(carousel)가 맞다.",
+     "why": [
+      "① spaceship — 우주선은 빙빙 도는 이미지가 아니다.",
+      "③ lighthouse — 등대는 도는 이미지가 아니다.",
+      "④ weather forecaster — 일기예보관은 글과 맞지 않는다.",
+      "⑤ odometer — 주행 거리계는 글과 맞지 않는다."
+     ],
+     "trap": "'spinning around on the spiral of life'(인생의 나선 위에서 빙빙 돈다)가 바로 뒤에 나온다.",
+     "trans": "글의 해석은 20번과 같다. [(A) 빈칸에는 '회전목마'가 들어간다.]"
+    },
+    {
+     "no": 22,
+     "points": 2.5,
+     "type": "부적절한 단어",
+     "stem": "Choose the word which is NOT appropriate in the passage.",
+     "passage": "Life is a complex dance of emotions, experiences, and all that lies in between. You know, the way joy and grief perform their harmonious, yet chaotic, dance on the stage of our existence. It's a fascinating thing, isn't it? The way these seemingly Ⓐ [u]opposite[/u] emotions blend and intertwine, creating a deeper understanding of the human experience. It's like a/an (A) ____. We're all aboard, spinning around on the spiral of life. With each rotation, we encounter new feelings, new challenges, and new lessons to be learned. It can be quite dizzying at times, but it's also exhilarating. As I spin through this cosmic carnival, I've realized that life is not Ⓑ [u]linear[/u] at all. It's not a simple progression from happiness to sadness, from laughter to tears. Instead, it's an array of emotions that dance and blend together, creating a rich and varied symphony. Take the ocean, for example. The waves don't stop crashing on the shore--they recede and engulf, a constant reminder of the process and power of change. Our hearts are like that, too. We might try to hold back the tide of emotions, but they Ⓒ [u]refuse[/u] to be contained. Instead, they surge and swirl, blending happiness and sadness into a beautiful, bittersweet concoction. Now, you might be wondering how we can make sense of all this Ⓓ [u]chaos[/u]. Well, I can say what does it for me. It's in the small moments--those fleeting instances where I find solace in the in-between, where laughter and tears coexist. It's there, in the twilight of our experiences, that we uncover the essence of life. As I traverse through the unknown, I learn to embrace the chaos. I cultivate resilience, tenderness, and a newfound appreciation for the beauty that lies in the complex dance of emotions. It's like walking through a dense forest, Ⓔ [u]sure[/u] of where the path may lead, just to discover the most breathtaking clearing at the end of the path. In this acceptance of life's unpredictable fluctuations, I find wisdom and healing.",
+     "options": [
+      "opposite",
+      "linear",
+      "refuse",
+      "chaos",
+      "sure"
+     ],
+     "answer": 5,
+     "key": "이 글은 인생이 예측할 수 없다고 말한다. 'dense forest, sure of where the path may lead'(길이 어디로 이어질지 확신하며)에서 sure는 글의 방향과 맞지 않는다. 'unsure(확신하지 못하는)'가 와야 한다.",
+     "why": [
+      "① opposite — '반대되는 감정'이라는 말로 알맞다.",
+      "② linear — '인생은 직선적이지 않다'는 말로 알맞다.",
+      "③ refuse — '감정이 담기지 않기를 거부한다'는 말로 알맞다.",
+      "④ chaos — '혼란을 받아들인다'는 말로 알맞다."
+     ],
+     "trap": "마지막 문장에 'life's unpredictable fluctuations'(인생의 예측할 수 없는 변화)가 나온다.",
+     "trans": "글의 해석은 20번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "23~25번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3,
+     "type": "주제",
+     "stem": "What is the main idea of the passage?",
+     "passage": "Growing up, Thanksgiving was always—by far—my favorite holiday on the American civic calendar. It still is today. And while I have fond memories of playing football on Thanksgiving Day with childhood friends and eating turkey legs smothered in gravy, it was obvious to me at a fairly young age that Thanksgiving is about far Ⓐ [u]more[/u] than that. Thanksgiving is, as the name implies, about gratitude—a defining ideal of both the specific American tradition and the broader Judeo-Christian civilizational inheritance from which our nation cannot be Ⓑ [u]separated[/u]. While the first modern Thanksgiving does indeed go back all the way to William Bradford and the other (A) [u]intrepid[/u] Pilgrims who landed in Plymouth Colony in 1620, Thanksgiving first Ⓒ [u]officially[/u] entered the American canon on Oct. 3, 1789. It was on that day, barely five months after he commenced his tenure as the first president of the United States, that George Washington issued his famous Thanksgiving Proclamation. Just as Bradford and the Pilgrims prostrated themselves before our Creator to express their gratitude upon Ⓓ [u]successfully[/u] landing in Plymouth Colony, so too did Washington declare a solemn day of gratitude for all Americans of the then-nascent republic to thank our Creator \"for the civil and religious liberty with which we are blessed, and the means we have of acquiring and diffusing useful knowledge; and in general for all the great and various favors which he hath been pleased to confer upon us.\" America was founded as an ecumenical biblically based country, and it stands to reason that a day rooted in gratitude is so Ⓔ [u]peripheral[/u] to our collective identity.",
+     "options": [
+      "William Bradford and the Pilgrims contributed to build America.",
+      "Americans enjoy eating turkey and playing football on Thanksgiving Day.",
+      "Plymouth Colony is a cultural center in America.",
+      "Gratitude is American's defining ideal.",
+      "Judeo-Christian beliefs were more influential than other religions in America."
+     ],
+     "answer": 4,
+     "needsKimDecision": true,
+     "kimNote": "커뮤니티 정답표는 ⑤번이라고 하는데, 글에 '유대-기독교 신앙이 다른 종교보다 더 영향력이 있었다'는 비교는 없고, '감사는 미국의 결정적인 이상'이라는 말이 글에 직접 나와서 ④번으로 바꿨어. 정답표가 틀린 것 같은데 확인이 필요해.",
+     "key": "이 글은 추수감사절이 곧 감사이며, 감사는 미국 전통과 유대-기독교 문명 유산의 '결정적인 이상(defining ideal)'이라고 말한다. '감사는 미국의 결정적인 이상이다'가 글의 중심이다.",
+     "why": [
+      "① William Bradford and the Pilgrims contributed to build America. — 브래드퍼드와 순례자는 역사의 한 부분일 뿐 글의 중심이 아니다.",
+      "② Americans enjoy eating turkey and playing football on Thanksgiving Day. — 칠면조와 축구는 추억일 뿐이다.",
+      "③ Plymouth Colony is a cultural center in America. — 플리머스 식민지가 문화 중심이라는 말은 글에 없다.",
+      "⑤ Judeo-Christian beliefs were more influential than other religions in America. — 유대-기독교 신앙이 다른 종교보다 더 영향력이 있었다는 비교는 글에 없다. 글은 미국이 '보편적인 성경에 바탕을 둔 나라'로 세워졌다고 할 뿐이다."
+     ],
+     "trap": "글의 두 번째 문장 'Thanksgiving is, as the name implies, about gratitude—a defining ideal'이 바로 중심 문장이다.",
+     "trans": "자라면서 추수감사절은 단연 내가 가장 좋아하는 미국 공휴일이었다. 지금도 그렇다. 추수감사절에 어릴 적 친구들과 축구를 하고 그레이비 소스를 뿌린 칠면조 다리를 먹은 좋은 추억이 있지만, 나는 상당히 어린 나이에 추수감사절이 그보다 훨씬 더 큰 의미라는 것을 알았다. 추수감사절은 이름이 말해주듯이 감사에 관한 것이다. 감사는 특정한 미국 전통과, 우리나라가 분리될 수 없는 더 넓은 유대-기독교 문명 유산, 두 가지 모두의 결정적인 이상이다. 첫 번째 현대 추수감사절은 실제로 윌리엄 브래드퍼드와 1620년 플리머스 식민지에 상륙한 다른 용감한 순례자들까지 거슬러 올라가지만, 추수감사절이 공식적으로 미국의 전통에 들어간 것은 1789년 10월 3일이었다. 그날은 그가 미국의 첫 대통령으로 임기를 시작한 지 겨우 다섯 달이 지난 날로, 조지 워싱턴이 유명한 추수감사절 선언을 발표한 날이었다. 브래드퍼드와 순례자들이 플리머스 식민지에 성공적으로 상륙한 것에 대해 창조주 앞에 엎드려 감사를 표한 것처럼, 워싱턴도 당시 새로 생긴 공화국의 모든 미국인을 위해 엄숙한 감사의 날을 선언하며 창조주께 '우리가 받은 시민적·종교적 자유와 유용한 지식을 얻고 퍼뜨리는 방법, 그리고 일반적으로 우리에게 베풀어주신 모든 크고 다양한 은혜'에 감사했다. 미국은 보편적인 성경에 바탕을 둔 나라로 세워졌고, 감사에 뿌리를 둔 날이 우리 공동의 정체성에 중심이라는 것은 당연하다."
+    },
+    {
+     "no": 24,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "The underlined word (A) [u]intrepid[/u] means ____.",
+     "passage": "Growing up, Thanksgiving was always—by far—my favorite holiday on the American civic calendar. It still is today. And while I have fond memories of playing football on Thanksgiving Day with childhood friends and eating turkey legs smothered in gravy, it was obvious to me at a fairly young age that Thanksgiving is about far Ⓐ [u]more[/u] than that. Thanksgiving is, as the name implies, about gratitude—a defining ideal of both the specific American tradition and the broader Judeo-Christian civilizational inheritance from which our nation cannot be Ⓑ [u]separated[/u]. While the first modern Thanksgiving does indeed go back all the way to William Bradford and the other (A) [u]intrepid[/u] Pilgrims who landed in Plymouth Colony in 1620, Thanksgiving first Ⓒ [u]officially[/u] entered the American canon on Oct. 3, 1789. It was on that day, barely five months after he commenced his tenure as the first president of the United States, that George Washington issued his famous Thanksgiving Proclamation. Just as Bradford and the Pilgrims prostrated themselves before our Creator to express their gratitude upon Ⓓ [u]successfully[/u] landing in Plymouth Colony, so too did Washington declare a solemn day of gratitude for all Americans of the then-nascent republic to thank our Creator \"for the civil and religious liberty with which we are blessed, and the means we have of acquiring and diffusing useful knowledge; and in general for all the great and various favors which he hath been pleased to confer upon us.\" America was founded as an ecumenical biblically based country, and it stands to reason that a day rooted in gratitude is so Ⓔ [u]peripheral[/u] to our collective identity.",
+     "options": [
+      "cowardly",
+      "valiant",
+      "retrospective",
+      "ingenious",
+      "grandiloquent"
+     ],
+     "answer": 2,
+     "key": "intrepid는 '용감한, 두려움 없는'이다. 플리머스에 상륙한 순례자를 묘사하는 말이다.",
+     "why": [
+      "① cowardly '겁 많은' — 반대 뜻이다.",
+      "③ retrospective '회고하는' — 뜻이 다르다.",
+      "④ ingenious '기발한' — 뜻이 다르다.",
+      "⑤ grandiloquent '과장된 말을 쓰는' — 뜻이 다르다."
+     ],
+     "trap": "intrepid는 in-(아닌) + trepid(두려워하는)에서 왔다. '두려움이 없는'이라는 뜻이다.",
+     "trans": "글의 해석은 23번과 같다."
+    },
+    {
+     "no": 25,
+     "points": 2.5,
+     "type": "부적절한 단어",
+     "stem": "Choose the word which is NOT appropriate in the passage.",
+     "passage": "Growing up, Thanksgiving was always—by far—my favorite holiday on the American civic calendar. It still is today. And while I have fond memories of playing football on Thanksgiving Day with childhood friends and eating turkey legs smothered in gravy, it was obvious to me at a fairly young age that Thanksgiving is about far Ⓐ [u]more[/u] than that. Thanksgiving is, as the name implies, about gratitude—a defining ideal of both the specific American tradition and the broader Judeo-Christian civilizational inheritance from which our nation cannot be Ⓑ [u]separated[/u]. While the first modern Thanksgiving does indeed go back all the way to William Bradford and the other (A) [u]intrepid[/u] Pilgrims who landed in Plymouth Colony in 1620, Thanksgiving first Ⓒ [u]officially[/u] entered the American canon on Oct. 3, 1789. It was on that day, barely five months after he commenced his tenure as the first president of the United States, that George Washington issued his famous Thanksgiving Proclamation. Just as Bradford and the Pilgrims prostrated themselves before our Creator to express their gratitude upon Ⓓ [u]successfully[/u] landing in Plymouth Colony, so too did Washington declare a solemn day of gratitude for all Americans of the then-nascent republic to thank our Creator \"for the civil and religious liberty with which we are blessed, and the means we have of acquiring and diffusing useful knowledge; and in general for all the great and various favors which he hath been pleased to confer upon us.\" America was founded as an ecumenical biblically based country, and it stands to reason that a day rooted in gratitude is so Ⓔ [u]peripheral[/u] to our collective identity.",
+     "options": [
+      "more",
+      "separated",
+      "officially",
+      "successfully",
+      "peripheral"
+     ],
+     "answer": 5,
+     "key": "이 글은 감사가 미국인의 정체성에 중심이라고 말한다. '주변적인(peripheral)'은 글의 방향과 맞지 않는다. '중심적인(central)'이 와야 한다.",
+     "why": [
+      "① more — '그것보다 훨씬 더'라는 말로 알맞다.",
+      "② separated — '분리될 수 없는'이라는 말로 알맞다.",
+      "③ officially — '공식적으로 들어갔다'는 말로 알맞다.",
+      "④ successfully — '성공적으로 상륙했다'는 말로 알맞다."
+     ],
+     "trap": "마지막 문장은 '감사에 뿌리를 둔 날이 우리 정체성에 중심이다'라는 뜻이 되어야 한다.",
+     "trans": "글의 해석은 23번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "26~28번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2.5,
+     "type": "주제",
+     "stem": "What is the main idea of the passage?",
+     "passage": "In his 2008 book, Risk: The Science and Politics of Fear, Canadian academic Dan Gardner sought to trace humanity's various ills to one source—our inability to accurately evaluate risk. He posits that the 24-hour news cycle—and the (A) [u]havoc[/u] it has wreaked on our psyches—has created a dynamic which has increasingly skewed our judgement of what is or is not dangerous and risks proximate to our lives. As a result, according to Gardner, we are now a global village united by our anxieties as much as our shared experiences. When geneticist and computational biologist Christopher Mason and I started writing The Age of Prediction, we wanted to consider how the artificial intelligence (AI) revolution could fundamentally transform even human activities—from the most fundamental to the most complex. At the same time, we wanted to explore how AI could reshape our perception and emotions, the kind of second-order impact analysis that Gardner so powerfully conducted. Risk is another word for uncertainty. It is a foundational element to how we understand the world, underpinning many of the important decisions in our lives. Although we are living through the early days of the AI revolution, perhaps the most widespread and profound impact will be how this technology transforms our approach to risk. What will be crucial is recognizing that AI's ability to help us perceive the future will alter our lives in ways that people are only just beginning to grasp.",
+     "options": [
+      "How AI Is Redefining Our Understanding of Risk",
+      "Alternative Ways to Live Completely Free from Uncertainty",
+      "How AI-Related Businesses Are Widespread",
+      "Why Dan Gardner and Christopher Mason Are in Conflicts",
+      "The Uncertainty of AIs in Reducing Risks"
+     ],
+     "answer": 1,
+     "key": "이 글은 AI 혁명이 위험에 대한 우리의 이해와 접근 방식을 어떻게 바꾸는지를 말한다. 'AI가 위험에 대한 우리의 이해를 어떻게 새롭게 정의하는가'가 중심이다.",
+     "why": [
+      "② Alternative Ways to Live Completely Free from Uncertainty — 불확실성에서 완전히 자유롭게 사는 방법을 말하는 글이 아니다.",
+      "③ How AI-Related Businesses Are Widespread — AI 사업이 퍼졌다는 글이 아니다.",
+      "④ Why Dan Gardner and Christopher Mason Are in Conflicts — 두 사람이 갈등한다는 말은 글에 없다.",
+      "⑤ The Uncertainty of AIs in Reducing Risks — AI가 위험을 줄이는 데 불확실하다는 글이 아니다."
+     ],
+     "trap": "마지막 문장 'how this technology transforms our approach to risk'(이 기술이 위험에 대한 우리의 접근 방식을 어떻게 바꾸는가)가 중심이다.",
+     "trans": "2008년 책 『위험: 두려움의 과학과 정치』에서 캐나다 학자 댄 가드너는 인류의 여러 병폐를 하나의 원인, 즉 위험을 정확히 평가하지 못하는 것에서 찾으려고 했다. 그는 24시간 뉴스 사이클과, 그것이 우리 마음에 끼친 큰 피해가 무엇이 위험하고 무엇이 우리 삶에 가까운 위험인지에 대한 판단을 점점 더 왜곡하는 상황을 만들었다고 말한다. 그 결과, 가드너에 따르면, 우리는 이제 공유된 경험만큼이나 불안으로 뭉친 지구촌이 되었다. 유전학자이자 계산 생물학자인 크리스토퍼 메이슨과 내가 『예측의 시대』를 쓰기 시작했을 때, 우리는 인공지능(AI) 혁명이 가장 기본적인 것부터 가장 복잡한 것까지 인간 활동을 근본적으로 어떻게 바꿀 수 있을지 생각하고 싶었다. 동시에, 우리는 AI가 우리의 인식과 감정을 어떻게 바꿀 수 있을지, 가드너가 그토록 힘 있게 했던 2차 영향 분석을 탐구하고 싶었다. 위험은 불확실성의 다른 말이다. 위험은 우리가 세상을 이해하는 방식의 기본 요소이며, 우리 삶의 많은 중요한 결정의 바탕이 된다. 우리는 AI 혁명의 초기를 살고 있지만, 아마도 가장 널리 퍼지고 깊은 영향은 이 기술이 위험에 대한 우리의 접근 방식을 바꾸는 것일 것이다. 중요한 것은 AI가 미래를 보는 데 도움을 주는 능력이 사람들이 이제 막 깨닫기 시작한 방식으로 우리의 삶을 바꿀 것이라는 점을 아는 것이다."
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "The underlined word (A) [u]havoc[/u] means ____.",
+     "passage": "In his 2008 book, Risk: The Science and Politics of Fear, Canadian academic Dan Gardner sought to trace humanity's various ills to one source—our inability to accurately evaluate risk. He posits that the 24-hour news cycle—and the (A) [u]havoc[/u] it has wreaked on our psyches—has created a dynamic which has increasingly skewed our judgement of what is or is not dangerous and risks proximate to our lives. As a result, according to Gardner, we are now a global village united by our anxieties as much as our shared experiences. When geneticist and computational biologist Christopher Mason and I started writing The Age of Prediction, we wanted to consider how the artificial intelligence (AI) revolution could fundamentally transform even human activities—from the most fundamental to the most complex. At the same time, we wanted to explore how AI could reshape our perception and emotions, the kind of second-order impact analysis that Gardner so powerfully conducted. Risk is another word for uncertainty. It is a foundational element to how we understand the world, underpinning many of the important decisions in our lives. Although we are living through the early days of the AI revolution, perhaps the most widespread and profound impact will be how this technology transforms our approach to risk. What will be crucial is recognizing that AI's ability to help us perceive the future will alter our lives in ways that people are only just beginning to grasp.",
+     "options": [
+      "blessing",
+      "system",
+      "devastation",
+      "harmony",
+      "expectation"
+     ],
+     "answer": 3,
+     "key": "havoc은 '큰 피해, 파괴'이다. 24시간 뉴스 사이클이 우리 마음에 끼친 혼란을 말한다.",
+     "why": [
+      "① blessing '축복' — 반대 뜻이다.",
+      "② system '체계' — 뜻이 다르다.",
+      "④ harmony '조화' — 반대 뜻이다.",
+      "⑤ expectation '기대' — 뜻이 다르다."
+     ],
+     "trap": "'wreak havoc'(큰 피해를 입히다)은 자주 함께 쓰는 말이다.",
+     "trans": "글의 해석은 26번과 같다."
+    },
+    {
+     "no": 28,
+     "points": 3,
+     "type": "추론",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "In his 2008 book, Risk: The Science and Politics of Fear, Canadian academic Dan Gardner sought to trace humanity's various ills to one source—our inability to accurately evaluate risk. He posits that the 24-hour news cycle—and the (A) [u]havoc[/u] it has wreaked on our psyches—has created a dynamic which has increasingly skewed our judgement of what is or is not dangerous and risks proximate to our lives. As a result, according to Gardner, we are now a global village united by our anxieties as much as our shared experiences. When geneticist and computational biologist Christopher Mason and I started writing The Age of Prediction, we wanted to consider how the artificial intelligence (AI) revolution could fundamentally transform even human activities—from the most fundamental to the most complex. At the same time, we wanted to explore how AI could reshape our perception and emotions, the kind of second-order impact analysis that Gardner so powerfully conducted. Risk is another word for uncertainty. It is a foundational element to how we understand the world, underpinning many of the important decisions in our lives. Although we are living through the early days of the AI revolution, perhaps the most widespread and profound impact will be how this technology transforms our approach to risk. What will be crucial is recognizing that AI's ability to help us perceive the future will alter our lives in ways that people are only just beginning to grasp.",
+     "options": [
+      "Risk has nothing to do with uncertainty.",
+      "Gardner believed humans’ ills came from their impotence to understand risk.",
+      "Gardner thought the 24-hour news cycle would keep human mind peaceful.",
+      "AI revolutions have reached their full blooming stages.",
+      "AIs are not expected to help humans perceive the future."
+     ],
+     "answer": 2,
+     "key": "가드너는 인류의 여러 병폐를 '위험을 정확히 평가하지 못하는 것'에서 찾았다. '인간의 병폐는 위험을 이해하지 못하는 데서 왔다'는 말이 맞다.",
+     "why": [
+      "① Risk has nothing to do with uncertainty. — 글은 위험이 곧 불확실성이라고 했다. 정반대이다.",
+      "③ Gardner thought the 24-hour news cycle would keep human mind peaceful. — 뉴스 사이클은 판단을 왜곡한다고 했다. 정반대이다.",
+      "④ AI revolutions have reached their full blooming stages. — 글은 AI 혁명의 초기라고 했다.",
+      "⑤ AIs are not expected to help humans perceive the future. — 글은 AI가 미래를 보는 데 도움을 줄 것이라고 했다. 정반대이다."
+     ],
+     "trap": "첫 문장 'trace humanity's various ills to one source—our inability to accurately evaluate risk'가 답의 근거이다.",
+     "trans": "글의 해석은 26번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "29~31번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 29,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "The underlined expression (A) [u]critical acclaim[/u] means ____.",
+     "passage": "Predicting whether a movie will be a success is perhaps the \"Holy Grail\" of most film-makers and especially the big movie studios. While (A) [u]critical acclaim[/u] is always welcome, in the end it is important that a movie makes money. For the big studios─now increasingly owned by massive global corporations─making movies that deliver wide profit margins is the ultimate metric of performance. Movies increasingly depend on non-theatrical sources for revenues. This fact does not diminish the continuing significance of solid box office performance. When a movie hits top spot at the box office, not only does this deliver direct revenue yield, it can further promote other income sources over time. A high public profile means not only that its potential as an attractive choice for repeat viewing on other platforms (B) ____ but that its potential to yield sequels might rise, too. In the end, (C) [u]nothing breeds success like success[/u]. This maxim is probably the main reason why the major movie studios really like making sequels to highly successful movies and really like to hire star actors with a track record of appearing in blockbuster films that generally do well at the box office.",
+     "options": [
+      "disapproving comments",
+      "praise from critics",
+      "crucial arguments",
+      "essential claims",
+      "adverse judgements from critics"
+     ],
+     "answer": 2,
+     "key": "critical acclaim은 '비평가들의 호평'이다. 영화가 돈을 버는 것과는 다른, 비평가의 칭찬을 말한다.",
+     "why": [
+      "① disapproving comments '못마땅한 말' — 반대 뜻이다.",
+      "③ crucial arguments '중요한 주장' — 뜻이 다르다.",
+      "④ essential claims '필수적인 주장' — 뜻이 다르다.",
+      "⑤ adverse judgements from critics '비평가들의 나쁜 평가' — 반대 뜻이다."
+     ],
+     "trap": "acclaim은 '칭찬, 호평'이다. critical은 여기서 '비평의'라는 뜻이다.",
+     "trans": "영화가 성공할지 예측하는 것은 아마도 대부분의 영화 제작자, 특히 큰 영화 스튜디오의 '성배'일 것이다. 비평가들의 호평은 언제나 반갑지만, 결국 영화가 돈을 버는 것이 중요하다. 이제 점점 더 거대한 세계 기업들이 소유하는 큰 스튜디오에게 넓은 이익률을 가져다주는 영화를 만드는 것은 성과의 가장 중요한 기준이다. 영화는 점점 더 극장 밖 수입원에 의존한다. 이 사실이 탄탄한 흥행 성적의 계속되는 중요성을 줄이지는 않는다. 영화가 흥행 1위에 오르면, 직접적인 수입을 가져다줄 뿐 아니라 시간이 지나며 다른 수입원을 더 키울 수도 있다. 대중에게 널리 알려졌다는 것은 다른 플랫폼에서 반복해서 볼 만한 선택지로서의 가능성이 커진다는 뜻일 뿐 아니라 후속작을 만들 가능성이 커진다는 뜻이기도 하다. 결국, 성공만큼 성공을 낳는 것은 없다. 이 격언은 아마도 큰 영화 스튜디오가 크게 성공한 영화의 후속작을 만드는 것을 정말 좋아하고, 흥행이 잘 되는 대작 영화에 출연한 경력이 있는 스타 배우를 고용하는 것을 정말 좋아하는 가장 큰 이유일 것이다."
+    },
+    {
+     "no": 30,
+     "points": 2.5,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "Predicting whether a movie will be a success is perhaps the \"Holy Grail\" of most film-makers and especially the big movie studios. While (A) [u]critical acclaim[/u] is always welcome, in the end it is important that a movie makes money. For the big studios─now increasingly owned by massive global corporations─making movies that deliver wide profit margins is the ultimate metric of performance. Movies increasingly depend on non-theatrical sources for revenues. This fact does not diminish the continuing significance of solid box office performance. When a movie hits top spot at the box office, not only does this deliver direct revenue yield, it can further promote other income sources over time. A high public profile means not only that its potential as an attractive choice for repeat viewing on other platforms (B) ____ but that its potential to yield sequels might rise, too. In the end, (C) [u]nothing breeds success like success[/u]. This maxim is probably the main reason why the major movie studios really like making sequels to highly successful movies and really like to hire star actors with a track record of appearing in blockbuster films that generally do well at the box office.",
+     "options": [
+      "diminishes",
+      "increases",
+      "yields",
+      "performs",
+      "attracts"
+     ],
+     "answer": 2,
+     "key": "'not only that its potential ... (B) but that its potential to yield sequels might rise, too'에서 rise와 짝을 이루는 말은 increases이다. '반복해서 볼 만한 선택지로서의 가능성이 커진다'는 뜻이다.",
+     "why": [
+      "① diminishes '줄어든다' — 반대 뜻이다.",
+      "③ yields '낸다' — '가능성이 낸다'는 말이 맞지 않는다.",
+      "④ performs '수행한다' — '가능성이 수행한다'는 말이 맞지 않는다.",
+      "⑤ attracts '끈다' — '가능성이 끈다'는 말이 맞지 않는다."
+     ],
+     "trap": "'not only A but B' 구조에서, 뒤의 'might rise'(오를지도 모른다)와 앞의 말이 같은 방향이어야 한다.",
+     "trans": "글의 해석은 29번과 같다. [(B) 빈칸에는 '커진다'가 들어간다.]"
+    },
+    {
+     "no": 31,
+     "points": 3,
+     "type": "밑줄 구절 의미",
+     "stem": "What is the point of the underlined expression (C) [u]nothing breeds success like success[/u] in this context?",
+     "passage": "Predicting whether a movie will be a success is perhaps the \"Holy Grail\" of most film-makers and especially the big movie studios. While (A) [u]critical acclaim[/u] is always welcome, in the end it is important that a movie makes money. For the big studios─now increasingly owned by massive global corporations─making movies that deliver wide profit margins is the ultimate metric of performance. Movies increasingly depend on non-theatrical sources for revenues. This fact does not diminish the continuing significance of solid box office performance. When a movie hits top spot at the box office, not only does this deliver direct revenue yield, it can further promote other income sources over time. A high public profile means not only that its potential as an attractive choice for repeat viewing on other platforms (B) ____ but that its potential to yield sequels might rise, too. In the end, (C) [u]nothing breeds success like success[/u]. This maxim is probably the main reason why the major movie studios really like making sequels to highly successful movies and really like to hire star actors with a track record of appearing in blockbuster films that generally do well at the box office.",
+     "options": [
+      "to imply the importance of boosting income sources over time",
+      "to imply the importance of non-theatrical sources.",
+      "to imply the importance of the ability to predict which actors will be successful.",
+      "to imply that a movie is more important than money.",
+      "to imply that hiring star actors is more important than making sequels."
+     ],
+     "answer": 1,
+     "key": "'nothing breeds success like success'(성공만큼 성공을 낳는 것은 없다)는 성공한 영화가 더 많은 수입과 후속작, 스타 배우로 이어진다는 말이다. '시간이 지나며 수입원을 늘리는 것의 중요성'을 말하는 것이다.",
+     "why": [
+      "② to imply the importance of non-theatrical sources. — 극장 밖 수입원은 앞부분의 이야기일 뿐, 이 격언의 뜻이 아니다.",
+      "③ to imply the importance of the ability to predict which actors will be successful. — 배우를 예측하는 능력이 아니라 성공이 성공을 낳는다는 말이다.",
+      "④ to imply that a movie is more important than money. — 영화가 돈보다 중요하다는 말이 아니다.",
+      "⑤ to imply that hiring star actors is more important than making sequels. — 스타 배우 고용이 후속작보다 중요하다는 말이 아니다. 둘 다 성공이 낳는 결과이다."
+     ],
+     "trap": "바로 앞 문장 'it can further promote other income sources over time'(시간이 지나며 다른 수입원을 더 키울 수 있다)이 격언의 뜻을 알려준다.",
+     "trans": "글의 해석은 29번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "32~34번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 32,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "Many of our activities (arguing, solving problems, budgeting time, etc.) are metaphorical in nature. The metaphorical concepts that characterize those activities (A) ____ our present reality. New metaphors have the power to create a new reality. This can begin to happen when we start to comprehend our experience in terms of a metaphor, and it becomes a deeper reality when we begin to act in terms of it. If a new metaphor enters the conceptual system that we base our actions on, it will alter that conceptual system and the perceptions and actions that the system gives (B) ____ to. Much of cultural change arises from the introduction of new metaphorical concepts and the loss of old ones. For example, the Westernization of cultures throughout the world is partly a matter of introducing the TIME IS MONEY metaphor into those cultures.",
+     "options": [
+      "structure",
+      "distort",
+      "demolish",
+      "economize",
+      "understand"
+     ],
+     "answer": 1,
+     "key": "'The metaphorical concepts that characterize those activities (A) our present reality'에서 빈칸에는 '구성하다(structure)'가 와야 한다. 은유 개념이 우리의 현실을 구성한다는 뜻이다.",
+     "why": [
+      "② distort '왜곡하다' — 은유가 현실을 왜곡한다는 말이 아니다.",
+      "③ demolish '부수다' — 뜻이 맞지 않는다.",
+      "④ economize '절약하다' — 뜻이 맞지 않는다.",
+      "⑤ understand '이해하다' — 은유 개념이 현실을 이해한다는 말이 맞지 않는다."
+     ],
+     "trap": "이 지문은 레이코프와 존슨의 은유 이론에서 온 것이다. 은유는 현실을 '구성(structure)'한다.",
+     "trans": "우리의 많은 활동(논쟁, 문제 해결, 시간 예산 짜기 등)은 본질적으로 은유적이다. 이런 활동을 특징짓는 은유 개념이 우리의 현재 현실을 구성한다. 새 은유는 새로운 현실을 만들 힘이 있다. 이는 우리가 은유의 관점에서 경험을 이해하기 시작할 때 일어나기 시작하고, 우리가 은유의 관점에서 행동하기 시작할 때 더 깊은 현실이 된다. 새 은유가 우리가 행동의 바탕을 삼는 개념 체계에 들어가면, 그 개념 체계와 그 체계가 일으키는 인식과 행동을 바꿀 것이다. 문화 변화의 많은 부분은 새 은유 개념이 들어오고 오래된 은유가 사라지는 데서 생긴다. 예를 들어, 전 세계 문화의 서구화는 부분적으로 '시간은 돈이다' 은유를 그런 문화에 들여오는 문제이다."
+    },
+    {
+     "no": 33,
+     "points": 2,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "Many of our activities (arguing, solving problems, budgeting time, etc.) are metaphorical in nature. The metaphorical concepts that characterize those activities (A) ____ our present reality. New metaphors have the power to create a new reality. This can begin to happen when we start to comprehend our experience in terms of a metaphor, and it becomes a deeper reality when we begin to act in terms of it. If a new metaphor enters the conceptual system that we base our actions on, it will alter that conceptual system and the perceptions and actions that the system gives (B) ____ to. Much of cultural change arises from the introduction of new metaphorical concepts and the loss of old ones. For example, the Westernization of cultures throughout the world is partly a matter of introducing the TIME IS MONEY metaphor into those cultures.",
+     "options": [
+      "bias",
+      "rise",
+      "aim",
+      "cause",
+      "lease"
+     ],
+     "answer": 2,
+     "key": "'the perceptions and actions that the system gives (B) to'에서 빈칸에는 'rise'가 와야 한다. 'give rise to'는 '~을 일으키다'라는 말이다.",
+     "why": [
+      "① bias '편향' — 'give bias to'는 말이 되지 않는다.",
+      "③ aim '목표' — 'give aim to'는 말이 되지 않는다.",
+      "④ cause '원인' — 'give cause to'는 이 자리에서 맞지 않는다.",
+      "⑤ lease '임대' — 뜻이 맞지 않는다."
+     ],
+     "trap": "'give rise to'는 '~을 낳다, 일으키다'라는 자주 쓰는 말이다.",
+     "trans": "글의 해석은 32번과 같다. [(B) 빈칸에는 '일으키다'가 들어간다.]"
+    },
+    {
+     "no": 34,
+     "points": 3,
+     "type": "내용 일치",
+     "stem": "According to the passage, which is true?",
+     "passage": "Many of our activities (arguing, solving problems, budgeting time, etc.) are metaphorical in nature. The metaphorical concepts that characterize those activities (A) ____ our present reality. New metaphors have the power to create a new reality. This can begin to happen when we start to comprehend our experience in terms of a metaphor, and it becomes a deeper reality when we begin to act in terms of it. If a new metaphor enters the conceptual system that we base our actions on, it will alter that conceptual system and the perceptions and actions that the system gives (B) ____ to. Much of cultural change arises from the introduction of new metaphorical concepts and the loss of old ones. For example, the Westernization of cultures throughout the world is partly a matter of introducing the TIME IS MONEY metaphor into those cultures.",
+     "options": [
+      "We should introduce new metaphors in order to develop the conceptual system.",
+      "Metaphor functions better when we are in nature.",
+      "Human activities like arguing, solving problems and budgeting time are irrelevant.",
+      "Changing culture can preclude changing metaphor.",
+      "The metaphor, ‘time is money’, can be applicable only to the Western culture."
+     ],
+     "answer": 1,
+     "key": "새 은유는 새로운 현실을 만들고 개념 체계를 바꿀 수 있다고 했다. '개념 체계를 발전시키기 위해 새 은유를 들여와야 한다'는 말이 맞다.",
+     "why": [
+      "② Metaphor functions better when we are in nature. — 자연에 있을 때 은유가 더 잘 작용한다는 말은 글에 없다.",
+      "③ Human activities like arguing, solving problems and budgeting time are irrelevant. — 논쟁, 문제 해결, 시간 예산은 은유적이라는 말이지, 중요하지 않다는 말이 아니다.",
+      "④ Changing culture can preclude changing metaphor. — 글은 새 은유가 문화 변화를 가져온다고 했다. 반대이다.",
+      "⑤ The metaphor, ‘time is money’, can be applicable only to the Western culture. — '시간은 돈이다' 은유는 서구화 과정에서 다른 문화에도 들어간다고 했다. 서양에만 쓸 수 있다는 말과 반대이다."
+     ],
+     "trap": "'New metaphors have the power to create a new reality'(새 은유는 새로운 현실을 만들 힘이 있다)가 근거이다.",
+     "trans": "글의 해석은 32번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "35~37번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 8,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 35,
+     "points": 2.5,
+     "type": "빈칸 (A)",
+     "stem": "Choose the best answer to fill in the blank (A).",
+     "passage": "AI's effects on human knowledge are paradoxical. On the one hand, AI intermediaries can navigate and analyze bodies of data vaster than the unaided human mind could have previously imagined. On the other, this power—the ability to engage with vast bodies of data—may also accentuate forms of (A) ____ and error. AI is capable of exploiting human passions more effectively than traditional propaganda. Having tailored itself to individual preferences and instincts, AI draws out responses its creator or user desires. Similarly, the deployment of AI intermediaries may also amplify inherent biases, even if these AI intermediaries are technically under human control. The dynamics of market competition prompt social media platforms and search engines to present information that users find most compelling. As a result, information that users are believed to want to see is prioritized, (B) ____ a representative picture of reality.",
+     "options": [
+      "convolution",
+      "operation",
+      "manipulation",
+      "technology",
+      "social media"
+     ],
+     "answer": 3,
+     "key": "AI는 인간의 열정을 이용해 원하는 반응을 끌어낸다고 했다. '조작(manipulation)과 오류의 형태'가 맞다.",
+     "why": [
+      "① convolution '꼬임, 복잡함' — 뜻이 맞지 않는다.",
+      "② operation '작동, 수술' — 뜻이 맞지 않는다.",
+      "④ technology '기술' — '기술과 오류의 형태'는 글의 흐름과 맞지 않는다.",
+      "⑤ social media '소셜 미디어' — '소셜 미디어와 오류의 형태'는 글의 흐름과 맞지 않는다."
+     ],
+     "trap": "뒤 문장 'AI is capable of exploiting human passions'(AI는 인간의 열정을 이용할 수 있다)가 힌트이다.",
+     "trans": "AI가 인간 지식에 미치는 영향은 역설적이다. 한편으로, AI 중개자는 도움받지 않은 인간의 마음이 예전에 상상할 수 있었던 것보다 훨씬 방대한 데이터를 탐색하고 분석할 수 있다. 다른 한편으로, 이 힘, 즉 방대한 데이터를 다루는 능력은 조작과 오류의 형태를 더 키울 수도 있다. AI는 전통적인 선전보다 인간의 열정을 더 효과적으로 이용할 수 있다. 개인의 취향과 본능에 맞춘 AI는 만든 사람이나 사용자가 원하는 반응을 끌어낸다. 마찬가지로, AI 중개자를 배치하면 인간의 통제 아래에 기술적으로 있어도 내재된 편향을 키울 수도 있다. 시장 경쟁의 역학은 소셜 미디어 플랫폼과 검색 엔진이 사용자가 가장 끌린다고 느끼는 정보를 보여주게 한다. 그 결과, 사용자가 보고 싶어 한다고 여겨지는 정보가 우선되며, 현실의 대표적인 그림을 왜곡한다."
+    },
+    {
+     "no": 36,
+     "points": 3,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "AI's effects on human knowledge are paradoxical. On the one hand, AI intermediaries can navigate and analyze bodies of data vaster than the unaided human mind could have previously imagined. On the other, this power—the ability to engage with vast bodies of data—may also accentuate forms of (A) ____ and error. AI is capable of exploiting human passions more effectively than traditional propaganda. Having tailored itself to individual preferences and instincts, AI draws out responses its creator or user desires. Similarly, the deployment of AI intermediaries may also amplify inherent biases, even if these AI intermediaries are technically under human control. The dynamics of market competition prompt social media platforms and search engines to present information that users find most compelling. As a result, information that users are believed to want to see is prioritized, (B) ____ a representative picture of reality.",
+     "options": [
+      "distorting",
+      "assessing",
+      "censuring",
+      "pouncing",
+      "deducing"
+     ],
+     "answer": 1,
+     "key": "사용자가 보고 싶어 한다고 여겨지는 정보가 우선되면, 현실의 대표적인 그림이 '왜곡(distorting)'된다는 뜻이다.",
+     "why": [
+      "② assessing '평가하는' — 현실의 그림을 평가한다는 말이 맞지 않는다.",
+      "③ censuring '비난하는' — 뜻이 맞지 않는다.",
+      "④ pouncing '덮치는' — 뜻이 맞지 않는다.",
+      "⑤ deducing '추론하는' — 뜻이 맞지 않는다."
+     ],
+     "trap": "'information that users are believed to want to see is prioritized'(사용자가 보고 싶어 한다고 여겨지는 정보가 우선된다) 뒤에 오는 말은 현실과 멀어지는 뜻이어야 한다.",
+     "trans": "글의 해석은 35번과 같다. [(B) 빈칸에는 '왜곡하는'이 들어간다.]"
+    },
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "NOT true",
+     "stem": "According to the passage, which is NOT true?",
+     "passage": "AI's effects on human knowledge are paradoxical. On the one hand, AI intermediaries can navigate and analyze bodies of data vaster than the unaided human mind could have previously imagined. On the other, this power—the ability to engage with vast bodies of data—may also accentuate forms of (A) ____ and error. AI is capable of exploiting human passions more effectively than traditional propaganda. Having tailored itself to individual preferences and instincts, AI draws out responses its creator or user desires. Similarly, the deployment of AI intermediaries may also amplify inherent biases, even if these AI intermediaries are technically under human control. The dynamics of market competition prompt social media platforms and search engines to present information that users find most compelling. As a result, information that users are believed to want to see is prioritized, (B) ____ a representative picture of reality.",
+     "options": [
+      "AI can be swayed by the dynamics of market competition.",
+      "AI can tailor itself to individual preferences and instincts.",
+      "AI can pull out the responses that its creator wants.",
+      "AI is free from any bias if it is under human control.",
+      "AI can abuse human passions more effectively than traditional propaganda."
+     ],
+     "answer": 4,
+     "key": "글은 AI 중개자가 인간의 통제 아래에 있어도 'inherent biases(내재된 편향)'를 키울 수 있다고 했다. '인간의 통제 아래 있으면 AI는 편향에서 자유롭다'는 말은 거짓이다.",
+     "why": [
+      "① AI can be swayed by the dynamics of market competition. — 시장 경쟁이 소셜 미디어와 검색 엔진에 영향을 준다고 했다. 맞다.",
+      "② AI can tailor itself to individual preferences and instincts. — 개인 취향과 본능에 맞춘다고 했다. 맞다.",
+      "③ AI can pull out the responses that its creator wants. — 만든 사람이나 사용자가 원하는 반응을 끌어낸다고 했다. 맞다.",
+      "⑤ AI can abuse human passions more effectively than traditional propaganda. — 전통 선전보다 효과적으로 인간의 열정을 이용할 수 있다고 했다. 맞다."
+     ],
+     "trap": "'even if these AI intermediaries are technically under human control'(기술적으로 인간의 통제 아래에 있어도)이라는 말이 힌트이다.",
+     "trans": "글의 해석은 35번과 같다."
+    }
+   ]
+  },
+  {
+   "label": "38~40번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": 4,
+   "points": 7.5,
+   "instr": "[17-40] Read each passage below and answer the questions that follow.",
+   "items": [
+    {
+     "no": 38,
+     "points": 2,
+     "type": "밑줄 어휘",
+     "stem": "The underlined word (A) [u]prosthetic[/u] means ____.",
+     "passage": "In the 1970 article \"The Uncanny Valley,\" Masahiro Mori made the case that \"human beings themselves lie at the final goal of robotics.\" Mori argues that up to a point, as robots appear more humanlike in movement and physical form, human responsiveness to and empathy for the machine increases. However, at a certain point, the positive responsiveness turns to revulsion (the valley). Mori uses the example of the (A) [u]prosthetic[/u] hand designed to look like it has veins, tendons, muscles, and fingerprints to describe this valley: \"This kind of prosthetic hand is too real, and when we notice it is prosthetic, there is a sense of strangeness.\" This is a \"negative familiarity.\" Mori's thesis is that as robots are designed to look and move like human beings, the closer the resemblance, the higher the peaks and valleys of the uncanny (that is, the greater the resemblance to humanity, the greater the risk of a deep repulsion toward the machine on the part of the human). Thus, he urges designs that offer a sense of familiarity but that nonetheless preserve a perceptible (B) ____ from the human.",
+     "options": [
+      "sensational",
+      "fragile",
+      "virtuous",
+      "artificial",
+      "sensible"
+     ],
+     "answer": 4,
+     "key": "prosthetic은 '인공의, 보철의'이다. 혈관, 힘줄, 근육, 지문까지 있는 의수(인공 손)를 말한다.",
+     "why": [
+      "① sensational '감각적인' — 뜻이 다르다.",
+      "② fragile '부서지기 쉬운' — 뜻이 다르다.",
+      "③ virtuous '덕이 있는' — 뜻이 다르다.",
+      "⑤ sensible '분별 있는' — 뜻이 다르다."
+     ],
+     "trap": "prosthetic hand는 '의수'이다. 진짜 손처럼 보이지만 인공이라는 것이 무서운 골짜기의 예이다.",
+     "trans": "1970년 글 '무서운 골짜기'에서 마사히로 모리는 '인간 자체가 로봇 공학의 최종 목표에 있다'고 주장했다. 모리는 어느 지점까지는 로봇이 움직임과 몸의 형태에서 인간처럼 보일수록 기계에 대한 인간의 반응과 공감이 커진다고 말한다. 하지만 어느 지점에서 긍정적인 반응이 혐오(골짜기)로 바뀐다. 모리는 이 골짜기를 설명하기 위해 혈관, 힘줄, 근육, 지문이 있는 것처럼 보이게 만든 의수(인공 손)의 예를 든다. '이런 종류의 의수는 너무 진짜 같아서, 의수라는 것을 알아차리면 이상한 느낌이 든다.' 이것은 '부정적인 친숙함'이다. 모리의 주장은 로봇이 인간처럼 보이고 움직이도록 디자인될수록, 비슷함이 클수록 무서운 골짜기의 봉우리와 골짜기가 더 높아진다는 것이다. 즉, 인간과 비슷할수록 인간 쪽에서 기계에 대한 깊은 혐오감이 생길 위험이 더 크다는 것이다. 그래서 그는 친숙함을 주면서도 인간과의 알아볼 수 있는 차이를 지키는 디자인을 권한다."
+    },
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "빈칸 (B)",
+     "stem": "Choose the best answer to fill in the blank (B).",
+     "passage": "In the 1970 article \"The Uncanny Valley,\" Masahiro Mori made the case that \"human beings themselves lie at the final goal of robotics.\" Mori argues that up to a point, as robots appear more humanlike in movement and physical form, human responsiveness to and empathy for the machine increases. However, at a certain point, the positive responsiveness turns to revulsion (the valley). Mori uses the example of the (A) [u]prosthetic[/u] hand designed to look like it has veins, tendons, muscles, and fingerprints to describe this valley: \"This kind of prosthetic hand is too real, and when we notice it is prosthetic, there is a sense of strangeness.\" This is a \"negative familiarity.\" Mori's thesis is that as robots are designed to look and move like human beings, the closer the resemblance, the higher the peaks and valleys of the uncanny (that is, the greater the resemblance to humanity, the greater the risk of a deep repulsion toward the machine on the part of the human). Thus, he urges designs that offer a sense of familiarity but that nonetheless preserve a perceptible (B) ____ from the human.",
+     "options": [
+      "difference",
+      "resemblance",
+      "design",
+      "positivity",
+      "responsiveness"
+     ],
+     "answer": 1,
+     "key": "모리는 로봇이 인간과 똑같이 보이지만 '알아볼 수 있는 차이(difference)'를 남기는 디자인을 권한다. '인간과의 차이'가 맞다.",
+     "why": [
+      "② resemblance '비슷함' — 인간과 비슷함을 남기라는 말이 아니라 차이를 남기라는 말이다.",
+      "③ design '디자인' — '알아볼 수 있는 디자인'은 말이 맞지 않는다.",
+      "④ positivity '긍정성' — 뜻이 맞지 않는다.",
+      "⑤ responsiveness '반응' — 뜻이 맞지 않는다."
+     ],
+     "trap": "'nonetheless preserve a perceptible (B) from the human'(그럼에도 인간과의 알아볼 수 있는 (B)를 지킨다)'에서 from the human 뒤에 오는 말은 '차이'이다.",
+     "trans": "글의 해석은 38번과 같다. [(B) 빈칸에는 '차이'가 들어간다.]"
+    },
+    {
+     "no": 40,
+     "points": 3,
+     "type": "주제",
+     "stem": "What is the main idea of the passage?",
+     "passage": "In the 1970 article \"The Uncanny Valley,\" Masahiro Mori made the case that \"human beings themselves lie at the final goal of robotics.\" Mori argues that up to a point, as robots appear more humanlike in movement and physical form, human responsiveness to and empathy for the machine increases. However, at a certain point, the positive responsiveness turns to revulsion (the valley). Mori uses the example of the (A) [u]prosthetic[/u] hand designed to look like it has veins, tendons, muscles, and fingerprints to describe this valley: \"This kind of prosthetic hand is too real, and when we notice it is prosthetic, there is a sense of strangeness.\" This is a \"negative familiarity.\" Mori's thesis is that as robots are designed to look and move like human beings, the closer the resemblance, the higher the peaks and valleys of the uncanny (that is, the greater the resemblance to humanity, the greater the risk of a deep repulsion toward the machine on the part of the human). Thus, he urges designs that offer a sense of familiarity but that nonetheless preserve a perceptible (B) ____ from the human.",
+     "options": [
+      "The final goal of human beings is the era of perfect robotics.",
+      "We have to create robots that appear humanlike as much as possible.",
+      "First, we have to increase our empathy for the machine.",
+      "It is not a good idea to make robots look as humanlike as possible.",
+      "We must make sure that positive responsiveness should turn into revulsion."
+     ],
+     "answer": 4,
+     "key": "모리는 로봇이 인간처럼 보일수록 호감이 혐오로 바뀔 수 있다고 했다. '로봇을 인간처럼 보이게 만드는 것은 좋은 생각이 아니다'가 중심이다.",
+     "why": [
+      "① The final goal of human beings is the era of perfect robotics. — 글은 인간이 로봇 공학의 최종 목표라고 했지, 완벽한 로봇 시대가 목표라고 하지 않았다.",
+      "② We have to create robots that appear humanlike as much as possible. — 글과 반대이다.",
+      "③ First, we have to increase our empathy for the machine. — 기계에 대한 공감을 먼저 키우라는 말이 아니다.",
+      "⑤ We must make sure that positive responsiveness should turn into revulsion. — 긍정적인 반응이 혐오로 바뀌게 해야 한다는 말은 글과 반대이다."
+     ],
+     "trap": "마지막 문장 'he urges designs that offer a sense of familiarity but that nonetheless preserve a perceptible difference'(그는 친숙함을 주면서도 인간과의 차이를 지키는 디자인을 권한다)가 중심이다.",
+     "trans": "글의 해석은 38번과 같다."
+    }
+   ]
+  }
+ ]
+}

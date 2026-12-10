@@ -1,0 +1,1454 @@
+{
+ "school": "soongsil",
+ "schoolKo": "숭실대",
+ "year": 2024,
+ "kind": "real",
+ "total": 50,
+ "minutes": 90,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "[1-10] 1점 / [11-20] 1.5점 / [21-35] 2점 / [36-45] 2.5점 / [46-50] 4점 (합계 100점)",
+ "source": "공식 기출",
+ "sourceDetail": "숭실대학교 입학처 편입학 자료실 게시글(글번호 123) 첨부 2024학년도 편입학 필답고사 인문계 문제지(6쪽, 표지 없음, 50문항, 스캔본). 숭실대는 어떤 연도도 공식 정답을 공개하지 않음.",
+ "answerGrade": "비공식",
+ "answerSource": "별편입멘토 티스토리 블로그(utws.tistory.com/321, 2026-02-11) 첨부 '숭실대-2024-편입영어-인문계열-기출문제-정답지.pdf' — 학원 정답지, 비공식. 공식 정답표는 없음(입학처는 정답을 공개하지 않음).",
+ "blocks": [
+  {
+   "label": "1~2번",
+   "kind": "grammar_err",
+   "kind_label": "밑줄문법",
+   "part": "밑줄문법",
+   "points": 1,
+   "instr": "[1-2] Choose the one that is grammatically NOT correct.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Early in the COVID-19 pandemic, doctors [1][u]noticed[/u] that for what was originally [2][u]described[/u] as a respiratory virus, SARS-CoV-2 [3][u]seemed[/u] to have a strong effect on the brain, [4][u]caused[/u] everything from loss of taste and smell and brain fog to, in serious cases, stroke.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ caused → causing** — '뇌에 강한 영향을 미치며, 미각과 후각 상실부터 심한 경우 뇌졸중까지 일으킨다'는 뜻이 되려면 현재분사 causing이 와야 한다.",
+     "why": [
+      "① noticed — '의사들이 알아챘다'는 과거 시제로 맞다.",
+      "② described — '호흡기 바이러스라고 하던'이라는 과거분사로 맞다.",
+      "③ seemed — '강한 영향을 미치는 것처럼 보였다'는 동사로 맞다."
+     ],
+     "trap": "'seemed to have a strong effect on the brain, caused everything...'에서 caused는 문장의 동사가 하나 더 있는 것처럼 된다. '영향을 미치며 ...을 일으킨다'는 뜻으로 현재분사 causing이 와야 한다. ('for what'은 문제지에 적힌 그대로이다.)",
+     "trans": "코로나19 대유행 초기에 의사들은 원래 호흡기 바이러스라고 하던 사스-코브-2가 뇌에 강한 영향을 미치며, 미각과 후각 상실, 뇌 안개부터 심한 경우 뇌졸중까지 일으킨다는 것을 알아챘다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 2,
+     "points": 1,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "With so many [1]us [u]living[/u] longer, there is a [2][u]posing[/u] problem for many aging societies. Especially, the recruitment of [3][u]nursing[/u] staff has not [4][u]keeping[/u] pace with the rapid rise in the elderly population.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ keeping → kept** — '보조를 맞추지 못했다'는 뜻이 되려면 과거분사 kept가 와야 한다.",
+     "why": [
+      "① us — '우리 중 많은 사람이'라는 뜻으로 대명사가 쓰인 자리이다.",
+      "② posing — '다가오는 문제'라는 뜻으로 쓰인 자리이다.",
+      "③ nursing — '간호 인력'이라는 뜻으로 맞다."
+     ],
+     "trap": "④ 'has not keeping pace'는 말이 안 된다. have 뒤에는 과거분사 kept가 와야 한다. ('so many us'의 of 빠짐과 'posing'은 문제지에 적힌 그대로이며, 이 문항에서 물은 틀린 곳이 아니다.)",
+     "trans": "우리 중 많은 사람이 더 오래 살면서, 나이가 든 사회가 많은 곳에 다가오는 문제가 생겼다. 특히 간호 인력 뽑기가 노인 인구가 빠르게 느는 속도를 따라가지 못했다.",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "3~6번",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 1,
+   "instr": "[3-6] Choose the most appropriate word for the blank.",
+   "items": [
+    {
+     "no": 3,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Salesforce says it derives its benchmarks for online traffic and spending from data flowing through its Commerce Cloud e-commerce service, which it says ____ a window into the behavior of 1.5 billion people in 60 countries traversing thousands of e-commerce sites.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "provides",
+      "eliminates",
+      "interprets",
+      "alleviates"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**provides** — '제공한다'라는 뜻이다.",
+     "why": [
+      "② eliminates(없앤다) — 창을 없앤다는 말이 아니다.",
+      "③ interprets(해석한다) — 창을 해석한다는 말이 아니다.",
+      "④ alleviates(덜어 준다) — 창을 덜어 준다는 말이 아니다."
+     ],
+     "trap": "'15억 명의 행동을 들여다볼 수 있는 창을 제공한다'는 말이 와야 한다.",
+     "trans": "세일즈포스는 온라인 방문과 지출에 대한 기준을 커머스 클라우드 전자상거래 서비스를 통해 흐르는 자료에서 얻는다고 말하는데, 이는 60개국 15억 명이 수천 개의 전자상거래 사이트를 돌아다니는 행동을 들여다볼 수 있는 창을 제공한다고 한다."
+    },
+    {
+     "no": 4,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Generative AI technology can create more jobs than it is expected to eliminate even as its ability to ____ the job market has been discussed widely on social media sites.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "boost",
+      "wreck",
+      "merge",
+      "proliferate"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**wreck** — '망가뜨린다'라는 뜻이다.",
+     "why": [
+      "① boost(북돋운다) — 일자리를 북돋운다는 말이 아니다. 뒤에 '일자리 시장을 망가뜨린다'는 말이 와야 한다.",
+      "③ merge(합친다) — 일자리 시장을 합친다는 말이 아니다.",
+      "④ proliferate(늘어난다) — 일자리 시장이 늘어난다는 말이 아니다."
+     ],
+     "trap": "'생성형 AI가 일자리를 없앨 수 있다는 말이 소셜 미디어에서 널리 이야기되었다'는 말이 와야 한다. 일자리를 망가뜨린다는 wreck이 맞다.",
+     "trans": "생성형 AI 기술은 일자리를 없앨 수 있다는 말이 소셜 미디어 사이트에서 널리 이야기되고 있지만, 없앨 수 있는 것보다 더 많은 일자리를 만들 수 있다."
+    },
+    {
+     "no": 5,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Within the Ursa Minor constellation lies an extraordinary planetary system that defies conventional expectations. Halla, a planet found in close proximity to the red giant star Baekdu, ____ despite being situated at a distance that is deemed impossible for its survival.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "exhausts",
+      "exists",
+      "exonerates",
+      "extorts"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**exists** — '있다, 존재한다'라는 뜻이다.",
+     "why": [
+      "① exhausts(다 써 버린다) — 행성이 다 써 버린다는 말이 아니다.",
+      "③ exonerates(무죄로 한다) — 행성을 무죄로 한다는 말이 아니다.",
+      "④ extorts(빼앗는다) — 행성이 빼앗는다는 말이 아니다."
+     ],
+     "trap": "'살 수 없다고 여겨지는 거리에도 불구하고 행성이 있다'는 말이 와야 한다.",
+     "trans": "작은곰자리 안에는 보통 생각과 다른 놀라운 행성계가 있다. 백두라는 적색 거성 가까이에 있는 행성 할라는, 살아남을 수 없다고 여겨지는 거리에 있는데도 있다."
+    },
+    {
+     "no": 6,
+     "points": 1,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Drug developers have long needed to ____ clinical trials to improve the safety, efficacy, and adoption of new therapies among historically underrepresented groups.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "diversify",
+      "exclude",
+      "impede",
+      "scour"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**diversify** — '다양하게 만든다'라는 뜻이다.",
+     "why": [
+      "② exclude(빼 버린다) — 임상 시험에서 빼 버린다는 말이 아니다.",
+      "③ impede(막는다) — 임상 시험을 막는다는 말이 아니다.",
+      "④ scour(샅샅이 뒤진다) — 임상 시험을 뒤진다는 말이 아니다."
+     ],
+     "trap": "'오랫동안 소외된 사람들 사이에서 새 치료법이 안전하고 잘 듣고 널리 쓰이게 하려면 임상 시험을 다양하게 만들어야 한다'는 말이 와야 한다.",
+     "trans": "약 개발자들은 오랫동안 소외된 사람들 사이에서 새 치료법이 안전하고, 효과가 있고, 널리 쓰이게 하려고 임상 시험을 다양하게 만들어야 했다."
+    }
+   ]
+  },
+  {
+   "label": "7~10번",
+   "kind": "synonym",
+   "kind_label": "동의어",
+   "part": "동의어",
+   "points": 1,
+   "instr": "[7-10] Choose the expression closest in meaning to the underlined.",
+   "items": [
+    {
+     "no": 7,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "Holiday shoppers in the U.S. are seeking out the best deals and strategically [u]nabbing[/u] the deepest discounts ahead of Cyber Monday, according to data from retailer websites aggregated by third parties.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "disposing",
+      "grabbing",
+      "overhauling",
+      "spreading"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**grabbing** — '꽉 잡는, 챙기는'이라는 뜻이다.",
+     "why": [
+      "① disposing(버리는) — 할인을 버린다는 말이 아니다.",
+      "③ overhauling(뜯어고치는) — 할인을 뜯어고친다는 말이 아니다.",
+      "④ spreading(퍼뜨리는) — 할인을 퍼뜨린다는 말이 아니다."
+     ],
+     "trap": "nabbing은 '꽉 잡아 챙긴다'는 뜻이다. 가장 큰 할인을 챙긴다는 말이므로 grabbing이 가장 가깝다.",
+     "trans": "미국의 명절 쇼핑객들은 사이버 먼데이 전에 가장 좋은 가격을 찾고 가장 큰 할인을 전략적으로 챙기고 있다고, 소매점 웹사이트 자료를 모은 제3자 자료에 나와 있다."
+    },
+    {
+     "no": 8,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "Global household wealth fell last year for the first time since the financial crisis in 2008, as inflation and the [u]appreciation[/u] of the US dollar wiped some $11.3 trillion off assets.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "default",
+      "mean",
+      "strength",
+      "participation"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**strength** — '힘, 강함'이라는 뜻이다.",
+     "why": [
+      "① default(채무 불이행) — 달러의 힘이 아니라 빚을 못 갚는다는 말이다.",
+      "② mean(평균) — 평균이라는 뜻이라 달러의 힘과 맞지 않는다.",
+      "④ participation(참여) — 참여한다는 뜻이라 달러의 힘과 맞지 않는다."
+     ],
+     "trap": "appreciation은 '가치가 올라감, 강해짐'이라는 뜻이다. 달러가 강해졌다는 말이므로 strength가 가장 가깝다.",
+     "trans": "지난해 전 세계 가계 자산은 2008년 금융 위기 이후 처음으로 줄었는데, 이는 인플레이션과 미국 달러가 강해지면서 자산에서 약 11조 3천억 달러가 사라졌기 때문이다."
+    },
+    {
+     "no": 9,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "A series of detailed investigation could not provide any information on his [u]spurious[/u] claims.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "deceitful",
+      "genuine",
+      "ossified",
+      "vehement"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**deceitful** — '속이는, 거짓된'이라는 뜻이다.",
+     "why": [
+      "② genuine(진짜의) — 진짜 주장이라는 뜻이라 거짓 주장과 반대이다.",
+      "③ ossified(굳어진) — 굳어졌다는 뜻이라 거짓 주장과 맞지 않는다.",
+      "④ vehement(격렬한) — 격렬하다는 뜻이라 거짓 주장과 맞지 않는다."
+     ],
+     "trap": "spurious는 '거짓된, 가짜의'라는 뜻이다. deceitful과 뜻이 같다.",
+     "trans": "자세한 조사 여러 건이 그의 거짓된 주장에 대한 어떤 정보도 줄 수 없었다."
+    },
+    {
+     "no": 10,
+     "points": 1,
+     "type": "synonym",
+     "part": "동의어",
+     "text": "Sean used to make [u]facetious[/u] remarks even in serious circumstances.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "arid",
+      "funny",
+      "inadequate",
+      "placid"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**funny** — '웃긴'이라는 뜻이다.",
+     "why": [
+      "① arid(메마른) — 메마른 말이라는 뜻이라 웃긴 말과 맞지 않는다.",
+      "③ inadequate(부족한) — 부족하다는 뜻이라 웃긴 말과 맞지 않는다.",
+      "④ placid(조용한) — 조용하다는 뜻이라 웃긴 말과 맞지 않는다."
+     ],
+     "trap": "facetious는 '웃기려고 하는, 장난스러운'이라는 뜻이다. funny와 뜻이 같다.",
+     "trans": "션은 진지한 상황에서도 웃긴 말을 하곤 했다."
+    }
+   ]
+  },
+  {
+   "label": "11~13번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[11-13] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 11,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "The underlined (1) in the sentence means",
+     "passage": "I was raised in one of those university-based, liberal elite families that politicians like to ridicule. In my childhood, every human being—regardless of gender—was exactly alike (1) [u]under the skin[/u], and I mean exactly, barring his or her different opportunities. My parents wasted no opportunity to bring this point home. One Christmas, I received a Barbie doll and a softball glove. Another brought a green enamel glove, which baked tiny cakes by the heat of a lightbulb, and also a set of steel-tipped darts and competition-quality dartboard. Did I mention the year of the chemistry set and the ballerina doll? It wasn't until I became a parent—I should say, a parent of two boys—I realized I had been fed a line and swallowed it like a sucker (barring the part about opportunities, which I still believe). This dawned on me during my older son's dinosaur phase, which began when he was about two-and-a half. Oh, he loved dinosaurs, all right, but only the blood-swilling carnivores. Plant-eaters were wimps and losers, and he refused to wear a T-shirt marred by a picture of a stegosaur. I looked down at him one day, as he was snarling around my feet and doing his toddler best to gnaw off my right leg, and I thought: This goes a lot deeper than culture. Raising children tends to bring on (2) [u]this kind of politically incorrect reaction[/u]. Another friend came to the same conclusion watching a son determinedly bite his breakfast toast into the shape of a pistol with which he hoped would blow away—or at least terrify—his younger brother. Once you get past the guilt part—Did I do this? Should I have bought him that plastic allosaur with the oversized teeth?—such revelations can lead you to consider the far more interesting field of gender biology, where the questions take different shape: Does love of carnage begin in culture or genetics, and which drives which? Do the gender roles of our culture reflect an underlying biology, and, in turn, does the way we behave influence that biology?",
+     "options": [
+      "if not unfairly discriminated",
+      "despite the racial differences",
+      "beneath apparent differences",
+      "at the moment of one’s birth"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ beneath apparent differences** — '겉으로 보이는 차이 아래'라는 뜻이다.",
+     "why": [
+      "① if not unfairly discriminated — '차별받지 않는다면'이라는 말이 아니다.",
+      "② despite the racial differences — 글은 인종 차이 이야기가 아니다.",
+      "④ at the moment of one’s birth — '태어나는 순간'이라는 말이 아니다."
+     ],
+     "trap": "'under the skin'은 '속으로는'이라는 뜻이다. 겉으로 보이는 차이 아래에서는 똑같다는 말이다.",
+     "trans": "나는 정치인들이 놀리기 좋아하는, 대학을 중심으로 한 자유주의 상류층 가정 중 한 곳에서 자랐다. 어릴 때 나는 성별과 상관없이 모든 사람이 속으로는 똑같다고 생각했다. 정말 똑같다는 뜻이다. 다른 기회만 빼고 말이다. 부모님은 이 점을 알려 줄 기회를 하나도 놓치지 않았다. 어느 크리스마스에는 바비 인형과 소프트볼 글러브를 받았다. 또 다른 해에는 전구 열로 작은 케이크를 굽는 초록색 에나멜 글러브와, 강철촉 다트와 대회용 다트판을 받았다. 화학 세트와 발레리나 인형을 받은 해도 말했나? 내가 부모가 되고 나서야—두 아들의 부모라고 해야겠다—나는 거짓말을 듣고 바보처럼 그대로 믿었다는 것을 깨달았다. 기회에 대한 부분은 빼고, 그 부분은 지금도 믿는다. 이는 큰아들의 공룡 시기 때 깨달았다. 공룡 시기는 큰아들이 두 살 반쯤 되었을 때 시작되었다. 오, 그는 공룡을 정말 좋아했지만, 피를 마시는 육식 공룡만 좋아했다. 풀 먹는 공룡은 약하고 지는 놈이었고, 그는 스테고사우루스 그림이 있는 티셔츠를 입지 않으려고 했다. 어느 날 나는 아래를 내려다보았는데, 그는 내 발 주위에서 으르렁거리며 아기답게 내 오른쪽 다리를 갉아 먹으려고 애쓰고 있었고, 나는 생각했다. 이는 문화보다 훨씬 더 깊은 곳에서 온다. 아이를 키우다 보면 (2) 이런 정치적으로 올바르지 않은 반응이 나오기 쉽다. 또 다른 친구도 아들이 아침 식사용 토스트를 권총 모양으로 깨물어 동생을 쏘아 버리거나—적어도 겁주기를—바라는 것을 보고 같은 결론에 이르렀다. 죄책감을 넘어서면—내가 이렇게 만든 걸까? 그 커다란 이빨을 가진 플라스틱 알로사우루스를 사 줘야 했을까?—이런 깨달음은 훨씬 더 재미있는 성별 생물학이라는 분야로 이어질 수 있다. 그곳에서는 물음이 다른 모양을 띤다. 살육에 대한 사랑은 문화에서 시작되는가, 유전자에서 시작되는가, 그리고 어느 쪽이 어느 쪽을 이끄는가? 우리 문화의 성 역할은 그 밑에 있는 생물학을 보여 주는가, 그리고 반대로 우리가 행동하는 방식이 그 생물학에 영향을 주는가?"
+    },
+    {
+     "no": 12,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "The underlined (2) refers to",
+     "passage": "I was raised in one of those university-based, liberal elite families that politicians like to ridicule. In my childhood, every human being—regardless of gender—was exactly alike (1) [u]under the skin[/u], and I mean exactly, barring his or her different opportunities. My parents wasted no opportunity to bring this point home. One Christmas, I received a Barbie doll and a softball glove. Another brought a green enamel glove, which baked tiny cakes by the heat of a lightbulb, and also a set of steel-tipped darts and competition-quality dartboard. Did I mention the year of the chemistry set and the ballerina doll? It wasn't until I became a parent—I should say, a parent of two boys—I realized I had been fed a line and swallowed it like a sucker (barring the part about opportunities, which I still believe). This dawned on me during my older son's dinosaur phase, which began when he was about two-and-a half. Oh, he loved dinosaurs, all right, but only the blood-swilling carnivores. Plant-eaters were wimps and losers, and he refused to wear a T-shirt marred by a picture of a stegosaur. I looked down at him one day, as he was snarling around my feet and doing his toddler best to gnaw off my right leg, and I thought: This goes a lot deeper than culture. Raising children tends to bring on (2) [u]this kind of politically incorrect reaction[/u]. Another friend came to the same conclusion watching a son determinedly bite his breakfast toast into the shape of a pistol with which he hoped would blow away—or at least terrify—his younger brother. Once you get past the guilt part—Did I do this? Should I have bought him that plastic allosaur with the oversized teeth?—such revelations can lead you to consider the far more interesting field of gender biology, where the questions take different shape: Does love of carnage begin in culture or genetics, and which drives which? Do the gender roles of our culture reflect an underlying biology, and, in turn, does the way we behave influence that biology?",
+     "options": [
+      "the parents’ unusual sense of gender equality.",
+      "the boy’s infatuation with the blood-swilling carnivores.",
+      "the son’s violent behavior being something more than culture.",
+      "a son’s biting his toast into the shape of a pistol."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ the son’s violent behavior being something more than culture.**",
+     "why": [
+      "① the parents’ unusual sense of gender equality — 부모의 성별 평등 의식이 아니라, 아이를 키우면서 생긴 반응 이야기이다.",
+      "② the boy’s infatuation with the blood-swilling carnivores — 공룡에 빠진 것이 아니라, 그 행동이 문화보다 깊다는 깨달음 이야기이다.",
+      "④ a son’s biting his toast into the shape of a pistol — 토스트를 권총 모양으로 깨문 것은 친구의 아들 이야기이다."
+     ],
+     "trap": "글쓴이는 아들이 다리를 갉아 먹으려고 하는 것을 보고 '이는 문화보다 훨씬 더 깊은 곳에서 온다'고 생각했다. 아이를 키우다 보면 이런 반응이 나온다는 말이다.",
+     "trans": "나는 정치인들이 놀리기 좋아하는, 대학을 중심으로 한 자유주의 상류층 가정 중 한 곳에서 자랐다. 어릴 때 나는 성별과 상관없이 모든 사람이 속으로는 똑같다고 생각했다. 정말 똑같다는 뜻이다. 다른 기회만 빼고 말이다. 부모님은 이 점을 알려 줄 기회를 하나도 놓치지 않았다. 어느 크리스마스에는 바비 인형과 소프트볼 글러브를 받았다. 또 다른 해에는 전구 열로 작은 케이크를 굽는 초록색 에나멜 글러브와, 강철촉 다트와 대회용 다트판을 받았다. 화학 세트와 발레리나 인형을 받은 해도 말했나? 내가 부모가 되고 나서야—두 아들의 부모라고 해야겠다—나는 거짓말을 듣고 바보처럼 그대로 믿었다는 것을 깨달았다. 기회에 대한 부분은 빼고, 그 부분은 지금도 믿는다. 이는 큰아들의 공룡 시기 때 깨달았다. 공룡 시기는 큰아들이 두 살 반쯤 되었을 때 시작되었다. 오, 그는 공룡을 정말 좋아했지만, 피를 마시는 육식 공룡만 좋아했다. 풀 먹는 공룡은 약하고 지는 놈이었고, 그는 스테고사우루스 그림이 있는 티셔츠를 입지 않으려고 했다. 어느 날 나는 아래를 내려다보았는데, 그는 내 발 주위에서 으르렁거리며 아기답게 내 오른쪽 다리를 갉아 먹으려고 애쓰고 있었고, 나는 생각했다. 이는 문화보다 훨씬 더 깊은 곳에서 온다. 아이를 키우다 보면 (2) 이런 정치적으로 올바르지 않은 반응이 나오기 쉽다. 또 다른 친구도 아들이 아침 식사용 토스트를 권총 모양으로 깨물어 동생을 쏘아 버리거나—적어도 겁주기를—바라는 것을 보고 같은 결론에 이르렀다. 죄책감을 넘어서면—내가 이렇게 만든 걸까? 그 커다란 이빨을 가진 플라스틱 알로사우루스를 사 줘야 했을까?—이런 깨달음은 훨씬 더 재미있는 성별 생물학이라는 분야로 이어질 수 있다. 그곳에서는 물음이 다른 모양을 띤다. 살육에 대한 사랑은 문화에서 시작되는가, 유전자에서 시작되는가, 그리고 어느 쪽이 어느 쪽을 이끄는가? 우리 문화의 성 역할은 그 밑에 있는 생물학을 보여 주는가, 그리고 반대로 우리가 행동하는 방식이 그 생물학에 영향을 주는가?"
+    },
+    {
+     "no": 13,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true about the author?",
+     "passage": "I was raised in one of those university-based, liberal elite families that politicians like to ridicule. In my childhood, every human being—regardless of gender—was exactly alike (1) [u]under the skin[/u], and I mean exactly, barring his or her different opportunities. My parents wasted no opportunity to bring this point home. One Christmas, I received a Barbie doll and a softball glove. Another brought a green enamel glove, which baked tiny cakes by the heat of a lightbulb, and also a set of steel-tipped darts and competition-quality dartboard. Did I mention the year of the chemistry set and the ballerina doll? It wasn't until I became a parent—I should say, a parent of two boys—I realized I had been fed a line and swallowed it like a sucker (barring the part about opportunities, which I still believe). This dawned on me during my older son's dinosaur phase, which began when he was about two-and-a half. Oh, he loved dinosaurs, all right, but only the blood-swilling carnivores. Plant-eaters were wimps and losers, and he refused to wear a T-shirt marred by a picture of a stegosaur. I looked down at him one day, as he was snarling around my feet and doing his toddler best to gnaw off my right leg, and I thought: This goes a lot deeper than culture. Raising children tends to bring on (2) [u]this kind of politically incorrect reaction[/u]. Another friend came to the same conclusion watching a son determinedly bite his breakfast toast into the shape of a pistol with which he hoped would blow away—or at least terrify—his younger brother. Once you get past the guilt part—Did I do this? Should I have bought him that plastic allosaur with the oversized teeth?—such revelations can lead you to consider the far more interesting field of gender biology, where the questions take different shape: Does love of carnage begin in culture or genetics, and which drives which? Do the gender roles of our culture reflect an underlying biology, and, in turn, does the way we behave influence that biology?",
+     "options": [
+      "We don’t know whether she loved a Barbie doll when a kid.",
+      "Her older son hated a stegosaur because it is a plant-eater.",
+      "She bought her son a plastic allosaur.",
+      "She is now confused about the driving force of the gender roles."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ She bought her son a plastic allosaur.** — 정답지는 이 문장이 사실이 아니라고 본다.",
+     "why": [
+      "① We don’t know whether she loved a Barbie doll when a kid — 글에 바비 인형을 받았다고만 했지 좋아했는지는 나오지 않는다. 참이다.",
+      "② Her older son hated a stegosaur because it is a plant-eater — 초식 공룡은 약하고 지는 놈이라 싫어했다고 했다. 참이다.",
+      "④ She is now confused about the driving force of the gender roles — 글쓴이는 '문화가 먼저인지 유전자가 먼저인지, 어느 쪽이 어느 쪽을 이끄는지'라는 물음을 던지며 답을 찾고 있다. 정답지 기준으로는 참이다."
+     ],
+     "trap": "글쓴이는 '그 플라스틱 알로사우루스를 사 줘야 했을까?'라고 말한다. 사 준 것으로 읽을 수도 있고, 사 주지 않았을까 후회하는 말로 읽을 수도 있다. 정답지는 ③번을 답으로 본다. 내 풀이는 ④번이 틀렸다고 보았다.",
+     "trans": "나는 정치인들이 놀리기 좋아하는, 대학을 중심으로 한 자유주의 상류층 가정 중 한 곳에서 자랐다. 어릴 때 나는 성별과 상관없이 모든 사람이 속으로는 똑같다고 생각했다. 정말 똑같다는 뜻이다. 다른 기회만 빼고 말이다. 부모님은 이 점을 알려 줄 기회를 하나도 놓치지 않았다. 어느 크리스마스에는 바비 인형과 소프트볼 글러브를 받았다. 또 다른 해에는 전구 열로 작은 케이크를 굽는 초록색 에나멜 글러브와, 강철촉 다트와 대회용 다트판을 받았다. 화학 세트와 발레리나 인형을 받은 해도 말했나? 내가 부모가 되고 나서야—두 아들의 부모라고 해야겠다—나는 거짓말을 듣고 바보처럼 그대로 믿었다는 것을 깨달았다. 기회에 대한 부분은 빼고, 그 부분은 지금도 믿는다. 이는 큰아들의 공룡 시기 때 깨달았다. 공룡 시기는 큰아들이 두 살 반쯤 되었을 때 시작되었다. 오, 그는 공룡을 정말 좋아했지만, 피를 마시는 육식 공룡만 좋아했다. 풀 먹는 공룡은 약하고 지는 놈이었고, 그는 스테고사우루스 그림이 있는 티셔츠를 입지 않으려고 했다. 어느 날 나는 아래를 내려다보았는데, 그는 내 발 주위에서 으르렁거리며 아기답게 내 오른쪽 다리를 갉아 먹으려고 애쓰고 있었고, 나는 생각했다. 이는 문화보다 훨씬 더 깊은 곳에서 온다. 아이를 키우다 보면 (2) 이런 정치적으로 올바르지 않은 반응이 나오기 쉽다. 또 다른 친구도 아들이 아침 식사용 토스트를 권총 모양으로 깨물어 동생을 쏘아 버리거나—적어도 겁주기를—바라는 것을 보고 같은 결론에 이르렀다. 죄책감을 넘어서면—내가 이렇게 만든 걸까? 그 커다란 이빨을 가진 플라스틱 알로사우루스를 사 줘야 했을까?—이런 깨달음은 훨씬 더 재미있는 성별 생물학이라는 분야로 이어질 수 있다. 그곳에서는 물음이 다른 모양을 띤다. 살육에 대한 사랑은 문화에서 시작되는가, 유전자에서 시작되는가, 그리고 어느 쪽이 어느 쪽을 이끄는가? 우리 문화의 성 역할은 그 밑에 있는 생물학을 보여 주는가, 그리고 반대로 우리가 행동하는 방식이 그 생물학에 영향을 주는가?",
+     "needsKimDecision": true,
+     "kimNote": "학원 정답은 ③번('아들에게 플라스틱 알로사우루스를 사 주었다'는 말이 사실이 아니다)이다. 하지만 글에 '그 플라스틱 알로사우루스를 사 줘야 했을까?'라는 말이 나와서, 사 준 것으로 읽을 수 있다. 반대로 ④번('성 역할의 원동력이 무엇인지 지금 헷갈린다')은 글쓴이가 아직 답을 찾고 있다는 뜻으로 읽을 수도 있다. 어느 쪽이 틀린 말인지 김이 정해줘."
+    }
+   ]
+  },
+  {
+   "label": "14~15번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[14-15] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 14,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT appropriate?",
+     "passage": "China's youth are seen as key to growth in the country's huge consumer market. (1) [u]But[/u] as the economy struggles post-Covid and companies pull back on hiring, the jobless rate for those aged 16 to 24 hit a record 22% in June before authorities halted the data, amplifying concerns the real number could be even higher. But rather than pulling back on spending, Gen Z consumers are instead re-evaluating their priorities. Many are splashing out on relatively affordable experiences rather than scooping up big-ticket items like gadgets or working toward longer-term financial goals, such as building up savings or buying a home. Overseas travel is out of reach for many, but domestic hotspots are booming. (2) [u]So[/u] is China's box office, which is setting records. The number of Chinese Gen Zs who want to drop out of the rat race—a movement known as “lying flat”—has grown in the past 18 months as a response to the ultra-competitive job market, said Zak Dychtwald, founder of trend research company Young China Group. People are still spending in traditional sectors. Consumption data was strong in the first half of 2023, and (3) [u]even if[/u] retail sales undershoot expectations, companies are likely to top margin estimates for the second half given leaner cost structures and reduced inventory burdens, according to Bloomberg Intelligence. (4) [u]Therefore[/u], retailers with large youth customer bases in China have either voiced concerns over the uncertainties surrounding China's recovery, or are relying on discounts and promotions to support sales. When they do shop, some young Chinese are being more cautious than they have in stronger economic times.",
+     "options": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "(4)"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ (4) Therefore** — '그러므로'라는 말이 어울리지 않는다.",
+     "why": [
+      "① (1) But — '경제가 힘든데도'라는 대조 말이 맞다.",
+      "② (2) So — '국내 여행지가 붐을 이루는 것처럼 영화 흥행도 그렇다'는 말이 맞다.",
+      "③ (3) even if — '소매 판매가 예상에 못 미치더라도'라는 양보 말이 맞다."
+     ],
+     "trap": "(4) 앞 문장은 소비 자료가 좋고 회사들이 이익 예상을 넘을 것이라는 말이다. 그 뒤에 '그러므로 소매점들이 걱정을 말한다'는 말은 이어지지 않는다. 오히려 '하지만'이라는 말이 어울리는 자리이다.",
+     "trans": "중국의 젊은이들은 중국의 거대한 소비 시장이 자라는 데 중요한 열쇠로 여겨진다. (1) 하지만 코로나 뒤에 경제가 힘들어지고 회사들이 사람을 덜 뽑으면서, 16세에서 24세 사이의 실업률은 6월에 22%라는 기록을 찍었고, 그 뒤 당국이 자료를 내놓지 않아서 실제 숫자가 더 클 수 있다는 걱정이 커졌다. 하지만 지출을 줄이기보다, Z세대 소비자들은 오히려 무엇을 먼저 살지 다시 생각하고 있다. 많은 사람이 기계 같은 비싼 물건을 사거나 저축을 늘리거나 집을 사는 것처럼 오래 걸리는 돈 목표를 세우기보다, 비교적 싸게 즐길 수 있는 경험에 돈을 쓰고 있다. 해외여행은 많은 사람에게 닿지 않지만, 국내 여행지는 붐을 이루고 있다. (2) 중국의 영화 흥행도 그렇다. 기록을 세우고 있다. 치열한 경쟁의 일자리 시장에서 벗어나고 싶어 하는 중국의 Z세대 수—'탕핑(가만히 눕기)'이라고 하는 움직임—는 지난 18개월 동안 늘었다고, 트렌드 연구 회사 영 차이나 그룹의 설립자 잭 다이치월드가 말했다. 사람들은 여전히 전통적인 분야에서 돈을 쓰고 있다. 2023년 상반기 소비 자료는 좋았고, (3) 소매 판매가 예상에 못 미치더라도, 회사들은 비용이 줄고 재고 부담이 적어져서 하반기 이익 예상을 넘을 것으로 보인다고 블룸버그 인텔리전스가 말했다. (4) 그러므로 중국에서 젊은 손님이 많은 소매점들은 중국의 회복이 불확실하다는 걱정을 말하거나, 판매를 돕기 위해 할인과 판촉에 기대고 있다. 젊은 중국인들은 쇼핑을 할 때, 경제가 더 좋았을 때보다 더 조심스러워하고 있다."
+    },
+    {
+     "no": 15,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true?",
+     "passage": "China's youth are seen as key to growth in the country's huge consumer market. (1) But as the economy struggles post-Covid and companies pull back on hiring, the jobless rate for those aged 16 to 24 hit a record 22% in June before authorities halted the data, amplifying concerns the real number could be even higher. But rather than pulling back on spending, Gen Z consumers are instead re-evaluating their priorities. Many are splashing out on relatively affordable experiences rather than scooping up big-ticket items like gadgets or working toward longer-term financial goals, such as building up savings or buying a home. Overseas travel is out of reach for many, but domestic hotspots are booming. (2) So is China's box office, which is setting records. The number of Chinese Gen Zs who want to drop out of the rat race—a movement known as “lying flat”—has grown in the past 18 months as a response to the ultra-competitive job market, said Zak Dychtwald, founder of trend research company Young China Group. People are still spending in traditional sectors. Consumption data was strong in the first half of 2023, and (3) even if retail sales undershoot expectations, companies are likely to top margin estimates for the second half given leaner cost structures and reduced inventory burdens, according to Bloomberg Intelligence. (4) Therefore, retailers with large youth customer bases in China have either voiced concerns over the uncertainties surrounding China's recovery, or are relying on discounts and promotions to support sales. When they do shop, some young Chinese are being more cautious than they have in stronger economic times.",
+     "options": [
+      "The jobless rate for people aged 16 to 24 may be higher than 22%.",
+      "Most Gen Z consumers are more interested in domestic hotspots than overseas travel.",
+      "The number of employment has steadily increased during the post-Covid.",
+      "Some retailers expect sales increase with discounts and promotions."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ The number of employment has steadily increased during the post-Covid.**",
+     "why": [
+      "① The jobless rate for people aged 16 to 24 may be higher than 22% — 글에 실제 실업률이 22%보다 클 수 있다고 했다. 참이다.",
+      "② Most Gen Z consumers are more interested in domestic hotspots than overseas travel — 해외여행은 닿지 않지만 국내 여행지는 붐을 이룬다고 했다. 참이다.",
+      "④ Some retailers expect sales increase with discounts and promotions — 소매점들이 할인과 판촉에 기대어 판매를 돕는다고 했다. 참이다."
+     ],
+     "trap": "글에 회사들이 사람을 덜 뽑고 실업률이 기록을 찍었다고 했다. 일자리가 꾸준히 늘었다는 말은 반대이다.",
+     "trans": "중국의 젊은이들은 중국의 거대한 소비 시장이 자라는 데 중요한 열쇠로 여겨진다. (1) 하지만 코로나 뒤에 경제가 힘들어지고 회사들이 사람을 덜 뽑으면서, 16세에서 24세 사이의 실업률은 6월에 22%라는 기록을 찍었고, 그 뒤 당국이 자료를 내놓지 않아서 실제 숫자가 더 클 수 있다는 걱정이 커졌다. 하지만 지출을 줄이기보다, Z세대 소비자들은 오히려 무엇을 먼저 살지 다시 생각하고 있다. 많은 사람이 기계 같은 비싼 물건을 사거나 저축을 늘리거나 집을 사는 것처럼 오래 걸리는 돈 목표를 세우기보다, 비교적 싸게 즐길 수 있는 경험에 돈을 쓰고 있다. 해외여행은 많은 사람에게 닿지 않지만, 국내 여행지는 붐을 이루고 있다. (2) 중국의 영화 흥행도 그렇다. 기록을 세우고 있다. 치열한 경쟁의 일자리 시장에서 벗어나고 싶어 하는 중국의 Z세대 수—'탕핑(가만히 눕기)'이라고 하는 움직임—는 지난 18개월 동안 늘었다고, 트렌드 연구 회사 영 차이나 그룹의 설립자 잭 다이치월드가 말했다. 사람들은 여전히 전통적인 분야에서 돈을 쓰고 있다. 2023년 상반기 소비 자료는 좋았고, (3) 소매 판매가 예상에 못 미치더라도, 회사들은 비용이 줄고 재고 부담이 적어져서 하반기 이익 예상을 넘을 것으로 보인다고 블룸버그 인텔리전스가 말했다. (4) 그러므로 중국에서 젊은 손님이 많은 소매점들은 중국의 회복이 불확실하다는 걱정을 말하거나, 판매를 돕기 위해 할인과 판촉에 기대고 있다. 젊은 중국인들은 쇼핑을 할 때, 경제가 더 좋았을 때보다 더 조심스러워하고 있다."
+    }
+   ]
+  },
+  {
+   "label": "16~18번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[16-18] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 16,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is best for the title?",
+     "passage": "The study of acquired aphasia has been an important area of research in understanding the relationship between the brain and language. Aphasia is the neurological term for any language disorder that results from brain damage caused by disease or trauma. In the second half of the nineteenth century, significant scientific advances were made in localizing language in the brain based on the study of people with aphasia. In the 1860s, the French surgeon Paul Broca proposed that language is localized in the left hemisphere of the brain, and more specifically in the front part of the left hemisphere (now called Broca's area). At a scientific meeting in Paris, he claimed that we speak with the left hemisphere. Broca's claim was based on a study of his patients who suffered language deficits after brain injury to the left frontal lobe. A decade later, Carl Wernicke, a German neurologist, described another variety of aphasia that occurred in patients with lesions in areas of the left temporal lobe, now known as Wernicke's area. Lateralization is the term used to refer to the localization of function to one hemisphere of the brain. Language is lateralized to the left hemisphere, and the left hemisphere appears to be the language hemisphere from infancy on. Most aphasics do not show total language loss. Rather, different aspects of language are selectively impaired, and the kind of impairment is generally related to the location of the brain damage. Because of this damage-deficit correlation, research on patients with aphasia has provided a great deal of information about how language is organized in the brain. Patients with injuries to Broca's area may have Broca's aphasia, as it is often called today. Broca's aphasia is characterized by labored speech and certain kinds of word-finding difficulties, but it is primarily a disorder that affects a person's ability to form sentences with the rules of syntax. Unlike Broca's patients, people with Wernicke's aphasia produce fluent speech with good intonation, and they may largely adhere to the rules of syntax. However, their language is often semantically incoherent.",
+     "options": [
+      "Acquired Aphasia",
+      "Lateralization",
+      "Aphasic Phases",
+      "Brain Plasticity"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① Acquired Aphasia**",
+     "why": [
+      "② Lateralization — 편측화는 글의 한 부분일 뿐이다.",
+      "③ Aphasic Phases — 실어증의 단계는 글에 나오지 않는다.",
+      "④ Brain Plasticity — 뇌의 유연성은 글 주제가 아니다."
+     ],
+     "trap": "글 전체가 후천성 실어증과 뇌 속 언어 위치를 다룬다.",
+     "trans": "후천성 실어증 연구는 뇌와 언어 사이의 관계를 이해하는 데 중요한 연구 분야가 되어 왔다. 실어증은 질병이나 외상으로 인한 뇌 손상에서 오는 모든 언어 장애를 뜻하는 신경학 용어이다. 19세기 후반에 실어증 환자를 연구하면서 언어의 뇌 속 위치를 찾는 데 큰 과학적 발전이 있었다. 1860년대에 프랑스 외과 의사 폴 브로카는 언어가 뇌의 왼쪽 반구에, 더 정확히는 왼쪽 반구의 앞부분(지금은 브로카 영역이라고 한다)에 있다고 주장했다. 파리의 과학 모임에서 그는 우리가 왼쪽 반구로 말한다고 주장했다. 브로카의 주장은 왼쪽 전두엽에 뇌 손상을 입은 뒤 언어에 문제가 생긴 환자들을 연구한 데서 나왔다. 10년 뒤 독일 신경학자 카를 베르니케는 왼쪽 측두엽에 병이 생긴 환자들에게 나타나는 또 다른 실어증을 설명했다. 지금은 베르니케 영역이라고 한다. 편측화는 어떤 기능이 뇌의 한쪽 반구에 자리 잡는 것을 뜻하는 말이다. 언어는 왼쪽 반구에 자리 잡고 있으며, 왼쪽 반구는 태어날 때부터 언어 반구인 것으로 보인다. 대부분의 실어증 환자는 언어를 모두 잃지 않는다. 오히려 언어의 다른 면이 골라서 손상되고, 어떤 면이 손상되는지는 대개 뇌 손상이 어디에 있는지에 따라 달라진다. 이런 손상과 결핍의 관계 때문에 실어증 환자를 연구하면서 언어가 뇌에서 어떻게 짜여 있는지에 대한 많은 정보를 얻을 수 있었다. 브로카 영역에 손상을 입은 환자는 오늘날 흔히 브로카 실어증이라고 하는 증상이 생길 수 있다. 브로카 실어증은 말이 힘들고 어떤 종류의 단어 찾기가 어렵다는 특징이 있지만, 주로 문법 규칙에 따라 문장을 만드는 힘이 손상되는 장애이다. 브로카 환자와 달리 베르니케 실어증 환자는 억양이 좋고 유창하게 말하고, 문법 규칙을 대체로 지킨다. 하지만 그들의 언어는 뜻이 잘 맞지 않는 경우가 많다."
+    },
+    {
+     "no": 17,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT mentioned about Broca’s aphasia?",
+     "passage": "The study of acquired aphasia has been an important area of research in understanding the relationship between the brain and language. Aphasia is the neurological term for any language disorder that results from brain damage caused by disease or trauma. In the second half of the nineteenth century, significant scientific advances were made in localizing language in the brain based on the study of people with aphasia. In the 1860s, the French surgeon Paul Broca proposed that language is localized in the left hemisphere of the brain, and more specifically in the front part of the left hemisphere (now called Broca's area). At a scientific meeting in Paris, he claimed that we speak with the left hemisphere. Broca's claim was based on a study of his patients who suffered language deficits after brain injury to the left frontal lobe. A decade later, Carl Wernicke, a German neurologist, described another variety of aphasia that occurred in patients with lesions in areas of the left temporal lobe, now known as Wernicke's area. Lateralization is the term used to refer to the localization of function to one hemisphere of the brain. Language is lateralized to the left hemisphere, and the left hemisphere appears to be the language hemisphere from infancy on. Most aphasics do not show total language loss. Rather, different aspects of language are selectively impaired, and the kind of impairment is generally related to the location of the brain damage. Because of this damage-deficit correlation, research on patients with aphasia has provided a great deal of information about how language is organized in the brain. Patients with injuries to Broca's area may have Broca's aphasia, as it is often called today. Broca's aphasia is characterized by labored speech and certain kinds of word-finding difficulties, but it is primarily a disorder that affects a person's ability to form sentences with the rules of syntax. Unlike Broca's patients, people with Wernicke's aphasia produce fluent speech with good intonation, and they may largely adhere to the rules of syntax. However, their language is often semantically incoherent.",
+     "options": [
+      "semantic inconsistency",
+      "word retrieval difficulties",
+      "agrammatic sentence",
+      "non-fluent speech"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① semantic inconsistency**",
+     "why": [
+      "② word retrieval difficulties — 브로카 실어증은 단어를 찾기 어렵다고 했다. 글에 나온다.",
+      "③ agrammatic sentence — 브로카 실어증은 문법 규칙에 따라 문장을 만드는 힘이 손상된다고 했다. 글에 나온다.",
+      "④ non-fluent speech — 브로카 실어증은 말이 힘들다고 했다. 글에 나온다."
+     ],
+     "trap": "'뜻이 잘 맞지 않는다'는 말은 베르니케 실어증에 대한 말이지, 브로카 실어증에 대한 말이 아니다.",
+     "trans": "후천성 실어증 연구는 뇌와 언어 사이의 관계를 이해하는 데 중요한 연구 분야가 되어 왔다. 실어증은 질병이나 외상으로 인한 뇌 손상에서 오는 모든 언어 장애를 뜻하는 신경학 용어이다. 19세기 후반에 실어증 환자를 연구하면서 언어의 뇌 속 위치를 찾는 데 큰 과학적 발전이 있었다. 1860년대에 프랑스 외과 의사 폴 브로카는 언어가 뇌의 왼쪽 반구에, 더 정확히는 왼쪽 반구의 앞부분(지금은 브로카 영역이라고 한다)에 있다고 주장했다. 파리의 과학 모임에서 그는 우리가 왼쪽 반구로 말한다고 주장했다. 브로카의 주장은 왼쪽 전두엽에 뇌 손상을 입은 뒤 언어에 문제가 생긴 환자들을 연구한 데서 나왔다. 10년 뒤 독일 신경학자 카를 베르니케는 왼쪽 측두엽에 병이 생긴 환자들에게 나타나는 또 다른 실어증을 설명했다. 지금은 베르니케 영역이라고 한다. 편측화는 어떤 기능이 뇌의 한쪽 반구에 자리 잡는 것을 뜻하는 말이다. 언어는 왼쪽 반구에 자리 잡고 있으며, 왼쪽 반구는 태어날 때부터 언어 반구인 것으로 보인다. 대부분의 실어증 환자는 언어를 모두 잃지 않는다. 오히려 언어의 다른 면이 골라서 손상되고, 어떤 면이 손상되는지는 대개 뇌 손상이 어디에 있는지에 따라 달라진다. 이런 손상과 결핍의 관계 때문에 실어증 환자를 연구하면서 언어가 뇌에서 어떻게 짜여 있는지에 대한 많은 정보를 얻을 수 있었다. 브로카 영역에 손상을 입은 환자는 오늘날 흔히 브로카 실어증이라고 하는 증상이 생길 수 있다. 브로카 실어증은 말이 힘들고 어떤 종류의 단어 찾기가 어렵다는 특징이 있지만, 주로 문법 규칙에 따라 문장을 만드는 힘이 손상되는 장애이다. 브로카 환자와 달리 베르니케 실어증 환자는 억양이 좋고 유창하게 말하고, 문법 규칙을 대체로 지킨다. 하지만 그들의 언어는 뜻이 잘 맞지 않는 경우가 많다."
+    },
+    {
+     "no": 18,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true?",
+     "passage": "The study of acquired aphasia has been an important area of research in understanding the relationship between the brain and language. Aphasia is the neurological term for any language disorder that results from brain damage caused by disease or trauma. In the second half of the nineteenth century, significant scientific advances were made in localizing language in the brain based on the study of people with aphasia. In the 1860s, the French surgeon Paul Broca proposed that language is localized in the left hemisphere of the brain, and more specifically in the front part of the left hemisphere (now called Broca's area). At a scientific meeting in Paris, he claimed that we speak with the left hemisphere. Broca's claim was based on a study of his patients who suffered language deficits after brain injury to the left frontal lobe. A decade later, Carl Wernicke, a German neurologist, described another variety of aphasia that occurred in patients with lesions in areas of the left temporal lobe, now known as Wernicke's area. Lateralization is the term used to refer to the localization of function to one hemisphere of the brain. Language is lateralized to the left hemisphere, and the left hemisphere appears to be the language hemisphere from infancy on. Most aphasics do not show total language loss. Rather, different aspects of language are selectively impaired, and the kind of impairment is generally related to the location of the brain damage. Because of this damage-deficit correlation, research on patients with aphasia has provided a great deal of information about how language is organized in the brain. Patients with injuries to Broca's area may have Broca's aphasia, as it is often called today. Broca's aphasia is characterized by labored speech and certain kinds of word-finding difficulties, but it is primarily a disorder that affects a person's ability to form sentences with the rules of syntax. Unlike Broca's patients, people with Wernicke's aphasia produce fluent speech with good intonation, and they may largely adhere to the rules of syntax. However, their language is often semantically incoherent.",
+     "options": [
+      "Aphasia may result from either disease or trauma.",
+      "The study of Broca’s area preceded to that of Wernike’s area.",
+      "Broca’s area and Wernicke’s area are the same lobe of the brain.",
+      "Most aphasics show selective impairment of different aspects of language."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ Broca's area and Wernicke's area are the same lobe of the brain.** — 브로카 영역은 왼쪽 반구의 앞부분(전두엽), 베르니케 영역은 왼쪽 측두엽이라 같은 뇌엽이 아니다. (학원 정답지는 ①을 답으로 적고 있으나, 지문 첫 문단에 질병·외상으로 인한 뇌 손상에서 온다고 적혀 있어 ①은 맞는 말이라 학원키가 틀렸다.)",
+     "why": [
+      "① Aphasia may result from either disease or trauma — 글 첫 부분에 실어증은 질병이나 외상으로 인한 뇌 손상에서 오는 언어 장애라고 했다. 맞는 말이다.",
+      "② The study of Broca's area preceded to that of Wernicke's area — 브로카가 1860년대, 베르니케가 10년 뒤라고 했다. 참이다.",
+      "④ Most aphasics show selective impairment of different aspects of language — 글에 대부분의 실어증 환자는 언어의 일부만 선택적으로 손상된다고 했다. 참이다."
+     ],
+     "trap": "학원 정답지가 ①을 답으로 적고 있으나 지문과 모순된다. Broca 영역(전두엽)과 Wernicke 영역(측두엽)은 다른 뇌엽이므로 ③이 NOT true의 정답이다.",
+     "trans": "후천성 실어증 연구는 뇌와 언어 사이의 관계를 이해하는 데 중요한 연구 분야가 되어 왔다. 실어증은 질병이나 외상으로 인한 뇌 손상에서 오는 모든 언어 장애를 뜻하는 신경학 용어이다. 19세기 후반에 실어증 환자를 연구하면서 언어의 뇌 속 위치를 찾는 데 큰 과학적 발전이 있었다. 1860년대에 프랑스 외과 의사 폴 브로카는 언어가 뇌의 왼쪽 반구에, 더 정확히는 왼쪽 반구의 앞부분(지금은 브로카 영역이라고 한다)에 있다고 주장했다. 파리의 과학 모임에서 그는 우리가 왼쪽 반구로 말한다고 주장했다. 브로카의 주장은 왼쪽 전두엽에 뇌 손상을 입은 뒤 언어에 문제가 생긴 환자들을 연구한 데서 나왔다. 10년 뒤 독일 신경학자 카를 베르니케는 왼쪽 측두엽에 병이 생긴 환자들에게 나타나는 또 다른 실어증을 설명했다. 지금은 베르니케 영역이라고 한다. 편측화는 어떤 기능이 뇌의 한쪽 반구에 자리 잡는 것을 뜻하는 말이다. 언어는 왼쪽 반구에 자리 잡고 있으며, 왼쪽 반구는 태어날 때부터 언어 반구인 것으로 보인다. 대부분의 실어증 환자는 언어를 모두 잃지 않는다. 오히려 언어의 다른 면이 골라서 손상되고, 어떤 면이 손상되는지는 대개 뇌 손상이 어디에 있는지에 따라 달라진다. 이런 손상과 결핍의 관계 때문에 실어증 환자를 연구하면서 언어가 뇌에서 어떻게 짜여 있는지에 대한 많은 정보를 얻을 수 있었다. 브로카 영역에 손상을 입은 환자는 오늘날 흔히 브로카 실어증이라고 하는 증상이 생길 수 있다. 브로카 실어증은 말이 힘들고 어떤 종류의 단어 찾기가 어렵다는 특징이 있지만, 주로 문법 규칙에 따라 문장을 만드는 힘이 손상되는 장애이다. 브로카 환자와 달리 베르니케 실어증 환자는 억양이 좋고 유창하게 말하고, 문법 규칙을 대체로 지킨다. 하지만 그들의 언어는 뜻이 잘 맞지 않는 경우가 많다."
+    }
+   ]
+  },
+  {
+   "label": "19~20번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[19-20] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 19,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is far from the line of demarcation between the supermarket and a traditional marketplace?",
+     "passage": "There are some major differences between the supermarket and a traditional marketplace. The cacophony of a traditional market has given way to programmed, innocuous music, punctuated by enthusiastically intoned commercials. A stroll through a traditional market offers an array of sensuous aromas; if you are conscious of smelling something in a supermarket, there is a problem. The life and death matter of eating, expressed in traditional markets by the sale of vegetables with stems and roots and by hanging animal carcasses, is purged from the supermarket, where food is processed somewhere else, or at least trimmed out of sight. But the most fundamental difference between a traditional market and the places through which you push your cart is that in a modern retail setting nearly all the selling is done without people. The product is totally dissociated from the personality of any particular person selling it—with the possible exception of those who appear in its advertising. The supermarket purges sociability, which slows down sales. It allows manufacturers to control the way they present their products to the world. It replaces people with packages. Packages are an inescapable part of modern life. They are omnipresent and invisible, deplored and ignored. During most of your waking moments, there are one or more packages within your field of vision. Packages are so ubiquitous that they slip beneath conscious notice, though many packages are designed so that people will respond to them even if theyre not paying attention. Once you begin pushing the shopping cart, it matters little whether you are in a supermarket, a discount store, or a warehouse club. The important thing is that you are among packages: expressive packages intended to engage your emotions, ingenious packages that make a product useful, informative packages that help you understand what you want and what you're getting. Historically, packages are what made self-service retailing possible, and in turn such stores increased the number and variety of items people buy. Now a world without packages is unimaginable.",
+     "options": [
+      "auditory experience",
+      "olfactory experience",
+      "public hygiene",
+      "packaging"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ public hygiene**",
+     "why": [
+      "① auditory experience — 전통 시장의 시끄러운 소리와 슈퍼마켓의 음악이 글에 나온다. 경계선에 관한 말이다.",
+      "② olfactory experience — 전통 시장의 냄새와 슈퍼마켓의 냄새가 글에 나온다. 경계선에 관한 말이다.",
+      "④ packaging — 포장이 사람을 대신한다는 말이 글에 나온다. 경계선에 관한 말이다."
+     ],
+     "trap": "공공 위생은 글에 나오지 않는다. 소리, 냄새, 포장은 모두 슈퍼마켓과 전통 시장의 차이를 보여 주는 말이다.",
+     "trans": "슈퍼마켓과 전통 시장 사이에는 몇 가지 큰 차이가 있다. 전통 시장의 시끄러운 소리는 계획된, 해롭지 않은 음악으로 바뀌었고, 열정적으로 말하는 광고가 그 사이사이에 나온다. 전통 시장을 거닐면 여러 가지 감각적인 냄새가 난다. 슈퍼마켓에서 냄새가 난다고 느끼면 문제가 있는 것이다. 먹는 일이라는 삶과 죽음의 문제는 전통 시장에서 줄기와 뿌리가 달린 채소를 팔고 동물 사체를 걸어 놓는 것으로 드러나지만, 슈퍼마켓에서는 사라졌다. 슈퍼마켓에서는 음식이 다른 곳에서 가공되거나, 적어도 보이지 않는 곳에서 다듬어진다. 하지만 전통 시장과 카트를 밀고 다니는 곳 사이의 가장 근본적인 차이는, 요즘 소매점에서는 거의 모든 판매가 사람 없이 이루어진다는 점이다. 상품은 파는 사람의 개성과 완전히 떨어져 있다. 광고에 나오는 사람은 예외일 수 있다. 슈퍼마켓은 사교성을 없애는데, 사교성은 판매를 느리게 한다. 슈퍼마켓은 제조사가 자기 상품을 세상에 보여 주는 방식을 통제하게 한다. 사람을 포장으로 바꾼다. 포장은 현대 생활에서 피할 수 없는 부분이다. 포장은 어디에나 있고 눈에 띄지 않으며, 싫어하면서도 무시한다. 깨어 있는 대부분의 시간 동안 시야 안에 포장이 하나 이상 있다. 포장은 너무 흔해서 의식하지 않고 지나치지만, 많은 포장은 사람들이 주의를 기울이지 않아도 반응하게 만들어졌다. 쇼핑 카트를 밀기 시작하면 슈퍼마켓에 있든, 할인점에 있든, 창고형 매장에 있든 별로 중요하지 않다. 중요한 것은 포장 속에 있다는 점이다. 감정을 끌어들이려는 표현력 있는 포장, 상품을 쓸모 있게 만드는 기발한 포장, 원하는 것과 얻는 것이 무엇인지 이해하게 돕는 정보를 주는 포장이다. 역사적으로 포장은 셀프서비스 소매를 가능하게 했고, 그런 가게들은 사람들이 사는 물건의 수와 종류를 늘렸다. 이제 포장이 없는 세상은 상상할 수 없다."
+    },
+    {
+     "no": 20,
+     "points": 1.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is true?",
+     "passage": "There are some major differences between the supermarket and a traditional marketplace. The cacophony of a traditional market has given way to programmed, innocuous music, punctuated by enthusiastically intoned commercials. A stroll through a traditional market offers an array of sensuous aromas; if you are conscious of smelling something in a supermarket, there is a problem. The life and death matter of eating, expressed in traditional markets by the sale of vegetables with stems and roots and by hanging animal carcasses, is purged from the supermarket, where food is processed somewhere else, or at least trimmed out of sight. But the most fundamental difference between a traditional market and the places through which you push your cart is that in a modern retail setting nearly all the selling is done without people. The product is totally dissociated from the personality of any particular person selling it—with the possible exception of those who appear in its advertising. The supermarket purges sociability, which slows down sales. It allows manufacturers to control the way they present their products to the world. It replaces people with packages. Packages are an inescapable part of modern life. They are omnipresent and invisible, deplored and ignored. During most of your waking moments, there are one or more packages within your field of vision. Packages are so ubiquitous that they slip beneath conscious notice, though many packages are designed so that people will respond to them even if theyre not paying attention. Once you begin pushing the shopping cart, it matters little whether you are in a supermarket, a discount store, or a warehouse club. The important thing is that you are among packages: expressive packages intended to engage your emotions, ingenious packages that make a product useful, informative packages that help you understand what you want and what you're getting. Historically, packages are what made self-service retailing possible, and in turn such stores increased the number and variety of items people buy. Now a world without packages is unimaginable.",
+     "options": [
+      "Packages are ubiquitous and literally invisible.",
+      "Packages are deceptive as well as informative.",
+      "Packages are expressive and humble.",
+      "Packages enabled self-service retailing."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ Packages enabled self-service retailing.**",
+     "why": [
+      "① Packages are ubiquitous and literally invisible — 포장은 어디에나 있지만 '글자 그대로 보이지 않는다'는 말이 아니다. 어디에나 있고 눈에 띄지 않는다는 말이다.",
+      "② Packages are deceptive as well as informative — 포장이 속인다는 말은 글에 없다. 정보를 준다고만 했다.",
+      "③ Packages are expressive and humble — 포장이 표현력 있고 겸손하다는 말은 글에 없다. 표현력 있고 기발하다고 했다."
+     ],
+     "trap": "글에 '역사적으로 포장은 셀프서비스 소매를 가능하게 했다'고 했다.",
+     "trans": "슈퍼마켓과 전통 시장 사이에는 몇 가지 큰 차이가 있다. 전통 시장의 시끄러운 소리는 계획된, 해롭지 않은 음악으로 바뀌었고, 열정적으로 말하는 광고가 그 사이사이에 나온다. 전통 시장을 거닐면 여러 가지 감각적인 냄새가 난다. 슈퍼마켓에서 냄새가 난다고 느끼면 문제가 있는 것이다. 먹는 일이라는 삶과 죽음의 문제는 전통 시장에서 줄기와 뿌리가 달린 채소를 팔고 동물 사체를 걸어 놓는 것으로 드러나지만, 슈퍼마켓에서는 사라졌다. 슈퍼마켓에서는 음식이 다른 곳에서 가공되거나, 적어도 보이지 않는 곳에서 다듬어진다. 하지만 전통 시장과 카트를 밀고 다니는 곳 사이의 가장 근본적인 차이는, 요즘 소매점에서는 거의 모든 판매가 사람 없이 이루어진다는 점이다. 상품은 파는 사람의 개성과 완전히 떨어져 있다. 광고에 나오는 사람은 예외일 수 있다. 슈퍼마켓은 사교성을 없애는데, 사교성은 판매를 느리게 한다. 슈퍼마켓은 제조사가 자기 상품을 세상에 보여 주는 방식을 통제하게 한다. 사람을 포장으로 바꾼다. 포장은 현대 생활에서 피할 수 없는 부분이다. 포장은 어디에나 있고 눈에 띄지 않으며, 싫어하면서도 무시한다. 깨어 있는 대부분의 시간 동안 시야 안에 포장이 하나 이상 있다. 포장은 너무 흔해서 의식하지 않고 지나치지만, 많은 포장은 사람들이 주의를 기울이지 않아도 반응하게 만들어졌다. 쇼핑 카트를 밀기 시작하면 슈퍼마켓에 있든, 할인점에 있든, 창고형 매장에 있든 별로 중요하지 않다. 중요한 것은 포장 속에 있다는 점이다. 감정을 끌어들이려는 표현력 있는 포장, 상품을 쓸모 있게 만드는 기발한 포장, 원하는 것과 얻는 것이 무엇인지 이해하게 돕는 정보를 주는 포장이다. 역사적으로 포장은 셀프서비스 소매를 가능하게 했고, 그런 가게들은 사람들이 사는 물건의 수와 종류를 늘렸다. 이제 포장이 없는 세상은 상상할 수 없다."
+    }
+   ]
+  },
+  {
+   "label": "21~23번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[21-23] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the most suitable option to fill in the blank (A)?",
+     "passage": "Proteins are produced in tiny factories inside the cells of the body. Biologists call them ribosomes. These factories get going when they receive a message that “tells” them to make a certain protein. Each such message is generated using DNA. A DNA sequence that corresponds to the relevant protein sequence is copied onto another molecule, appropriately called a “messenger,” which transmits a form of the sequence to the ribosomes. The messenger molecules, called messenger RNA (ribonucleic acid), are another kind of nucleic acid sequence. The DNA sequences are therefore a kind of template, a specific sequence of nucleotides that can be transcribed to produce the message that is then translated into an amino-acid sequence when the protein is made. That process is called “gene expression.” This terminology gives the impression that the whole process is implicit in the gene, or at least in the information that the gene holds, which simply needs to be “expressed.” But it is a little ( A ) to say, as we often do, that the DNA sequence “determines” the protein. In fact, the DNA just sits there, and occasionally the cell reads off from it a sequence that it needs, in order to get some protein produced. This looks very much like my hi-fi equipment reading the digital information on a CD to generate the real “action”: the music. So the first step in the reductionist chain of cause and effect is not a simple causal event at all. When a sequence is read off, that is an important event, which initiates a whole series of subsequent events. These are physical events. True. But it is the process of reading that matters, as well as the object that is read. This process involves certain systems of proteins. If we wish to identify an agent of the action, it must be those systems. They “read” the DNA code. DNA does nothing outside the context of a cell containing these protein systems, just as the CD can do nothing without the CD reader. So, we have the paradox that proteins are required for the machinery to read the code to produce the proteins.",
+     "options": [
+      "odd",
+      "rude",
+      "natural",
+      "succinct"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① odd** — '이상한, 어색한'이라는 뜻이다.",
+     "why": [
+      "② rude(무례한) — 무례하다는 말이 아니다.",
+      "③ natural(자연스러운) — 자연스럽다는 말은 반대이다. DNA가 단백질을 결정한다고 말하는 것은 어색하다고 했다.",
+      "④ succinct(간결한) — 간결하다는 말이 아니다."
+     ],
+     "trap": "DNA가 단백질을 '결정한다'고 말하는 것은 조금 어색하다고 글은 말한다. DNA는 그저 가만히 있고 세포가 읽어내기 때문이다.",
+     "trans": "단백질은 몸의 세포 안에 있는 작은 공장에서 만들어진다. 생물학자들은 이를 리보솜이라고 부른다. 이 공장들은 어떤 단백질을 만들라는 메시지를 받으면 일을 시작한다. 그런 메시지는 각각 DNA를 써서 만들어진다. 관련 단백질 순서에 맞는 DNA 순서는 또 다른 분자에 복사되는데, 이를 알맞게 '전령'이라고 부른다. 이 전령은 그 순서의 한 형태를 리보솜에 전한다. 전령 RNA(리보핵산)라고 하는 전령 분자는 또 다른 종류의 핵산 순서이다. 그래서 DNA 순서는 일종의 틀이며, 특정한 뉴클레오티드 순서가 전사되어 메시지가 되고, 단백질이 만들어질 때 그 메시지가 아미노산 순서로 번역된다. 이 과정을 '유전자 발현'이라고 한다. 이 말은 전체 과정이 유전자 안에, 적어도 유전자가 가진 정보 안에 들어 있어서 그저 '발현'되기만 하면 된다는 인상을 준다. 하지만 우리가 흔히 말하듯이 DNA 순서가 단백질을 '결정한다'고 말하는 것은 조금 (A)이다. 사실 DNA는 그저 가만히 있고, 가끔 세포가 필요한 순서를 DNA에서 읽어내어 단백질을 만들게 한다. 이는 내 하이파이 장비가 CD에 있는 디지털 정보를 읽어 진짜 '행동'인 음악을 만들어 내는 것과 매우 비슷하다. 그래서 원인과 결과의 단순한 사슬에서 첫 단계는 단순한 원인 사건이 전혀 아니다. 순서가 읽히면, 이는 중요한 사건이며, 그 뒤에 이어지는 일련의 사건을 시작한다. 이는 물리적인 사건이다. 맞다. 하지만 중요한 것은 읽는 과정이지, 읽히는 대상만이 아니다. 이 과정에는 어떤 단백질 체계가 관여한다. 이 행동의 주체를 찾고 싶다면, 그 체계여야 한다. 그 체계가 DNA 코드를 '읽는다'. DNA는 이런 단백질 체계를 가진 세포 밖에서는 아무것도 하지 못한다. CD가 CD 재생기 없이는 아무것도 할 수 없는 것과 마찬가지이다. 그래서 단백질을 만드는 코드를 읽는 기계에는 단백질이 필요하다는 역설이 생긴다."
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the role of messenger RNA in the process of gene expression?",
+     "passage": "Proteins are produced in tiny factories inside the cells of the body. Biologists call them ribosomes. These factories get going when they receive a message that “tells” them to make a certain protein. Each such message is generated using DNA. A DNA sequence that corresponds to the relevant protein sequence is copied onto another molecule, appropriately called a “messenger,” which transmits a form of the sequence to the ribosomes. The messenger molecules, called messenger RNA (ribonucleic acid), are another kind of nucleic acid sequence. The DNA sequences are therefore a kind of template, a specific sequence of nucleotides that can be transcribed to produce the message that is then translated into an amino-acid sequence when the protein is made. That process is called “gene expression.” This terminology gives the impression that the whole process is implicit in the gene, or at least in the information that the gene holds, which simply needs to be “expressed.” But it is a little ( A ) to say, as we often do, that the DNA sequence “determines” the protein. In fact, the DNA just sits there, and occasionally the cell reads off from it a sequence that it needs, in order to get some protein produced. This looks very much like my hi-fi equipment reading the digital information on a CD to generate the real “action”: the music. So the first step in the reductionist chain of cause and effect is not a simple causal event at all. When a sequence is read off, that is an important event, which initiates a whole series of subsequent events. These are physical events. True. But it is the process of reading that matters, as well as the object that is read. This process involves certain systems of proteins. If we wish to identify an agent of the action, it must be those systems. They “read” the DNA code. DNA does nothing outside the context of a cell containing these protein systems, just as the CD can do nothing without the CD reader. So, we have the paradox that proteins are required for the machinery to read the code to produce the proteins.",
+     "options": [
+      "It codes for amino acids directly.",
+      "It reads the DNA code.",
+      "It folds DNA threads in the nucleus.",
+      "It transmits DNA sequences to ribosomes."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ It transmits DNA sequences to ribosomes.**",
+     "why": [
+      "① It codes for amino acids directly — 전령 RNA가 아미노산을 직접 암호로 만든다는 말이 아니다.",
+      "② It reads the DNA code — DNA 코드를 읽는 것은 단백질 체계이다.",
+      "③ It folds DNA threads in the nucleus — DNA 실을 접는다는 말은 글에 없다."
+     ],
+     "trap": "글에 전령 RNA는 DNA 순서를 리보솜에 전한다고 했다.",
+     "trans": "단백질은 몸의 세포 안에 있는 작은 공장에서 만들어진다. 생물학자들은 이를 리보솜이라고 부른다. 이 공장들은 어떤 단백질을 만들라는 메시지를 받으면 일을 시작한다. 그런 메시지는 각각 DNA를 써서 만들어진다. 관련 단백질 순서에 맞는 DNA 순서는 또 다른 분자에 복사되는데, 이를 알맞게 '전령'이라고 부른다. 이 전령은 그 순서의 한 형태를 리보솜에 전한다. 전령 RNA(리보핵산)라고 하는 전령 분자는 또 다른 종류의 핵산 순서이다. 그래서 DNA 순서는 일종의 틀이며, 특정한 뉴클레오티드 순서가 전사되어 메시지가 되고, 단백질이 만들어질 때 그 메시지가 아미노산 순서로 번역된다. 이 과정을 '유전자 발현'이라고 한다. 이 말은 전체 과정이 유전자 안에, 적어도 유전자가 가진 정보 안에 들어 있어서 그저 '발현'되기만 하면 된다는 인상을 준다. 하지만 우리가 흔히 말하듯이 DNA 순서가 단백질을 '결정한다'고 말하는 것은 조금 (A)이다. 사실 DNA는 그저 가만히 있고, 가끔 세포가 필요한 순서를 DNA에서 읽어내어 단백질을 만들게 한다. 이는 내 하이파이 장비가 CD에 있는 디지털 정보를 읽어 진짜 '행동'인 음악을 만들어 내는 것과 매우 비슷하다. 그래서 원인과 결과의 단순한 사슬에서 첫 단계는 단순한 원인 사건이 전혀 아니다. 순서가 읽히면, 이는 중요한 사건이며, 그 뒤에 이어지는 일련의 사건을 시작한다. 이는 물리적인 사건이다. 맞다. 하지만 중요한 것은 읽는 과정이지, 읽히는 대상만이 아니다. 이 과정에는 어떤 단백질 체계가 관여한다. 이 행동의 주체를 찾고 싶다면, 그 체계여야 한다. 그 체계가 DNA 코드를 '읽는다'. DNA는 이런 단백질 체계를 가진 세포 밖에서는 아무것도 하지 못한다. CD가 CD 재생기 없이는 아무것도 할 수 없는 것과 마찬가지이다. 그래서 단백질을 만드는 코드를 읽는 기계에는 단백질이 필요하다는 역설이 생긴다."
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the best title for the text?",
+     "passage": "Proteins are produced in tiny factories inside the cells of the body. Biologists call them ribosomes. These factories get going when they receive a message that “tells” them to make a certain protein. Each such message is generated using DNA. A DNA sequence that corresponds to the relevant protein sequence is copied onto another molecule, appropriately called a “messenger,” which transmits a form of the sequence to the ribosomes. The messenger molecules, called messenger RNA (ribonucleic acid), are another kind of nucleic acid sequence. The DNA sequences are therefore a kind of template, a specific sequence of nucleotides that can be transcribed to produce the message that is then translated into an amino-acid sequence when the protein is made. That process is called “gene expression.” This terminology gives the impression that the whole process is implicit in the gene, or at least in the information that the gene holds, which simply needs to be “expressed.” But it is a little ( A ) to say, as we often do, that the DNA sequence “determines” the protein. In fact, the DNA just sits there, and occasionally the cell reads off from it a sequence that it needs, in order to get some protein produced. This looks very much like my hi-fi equipment reading the digital information on a CD to generate the real “action”: the music. So the first step in the reductionist chain of cause and effect is not a simple causal event at all. When a sequence is read off, that is an important event, which initiates a whole series of subsequent events. These are physical events. True. But it is the process of reading that matters, as well as the object that is read. This process involves certain systems of proteins. If we wish to identify an agent of the action, it must be those systems. They “read” the DNA code. DNA does nothing outside the context of a cell containing these protein systems, just as the CD can do nothing without the CD reader. So, we have the paradox that proteins are required for the machinery to read the code to produce the proteins.",
+     "options": [
+      "Unraveling the Genetic Tapestry of Disease: Exploring Mechanisms and Challenges in Medical Research",
+      "Revolutionizing Genetics: Recombinant DNA Technology and Gene Editing in the 21st Century",
+      "Decoding the Symphony of Gene Expression: Proteins, Ribosomes, and the Intricacies of DNA",
+      "Genetic Determinism, Personal Traits, and the Influence of Environment: Navigating the Complex Landscape of Human Identity"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ Decoding the Symphony of Gene Expression: Proteins, Ribosomes, and the Intricacies of DNA**",
+     "why": [
+      "① Unraveling the Genetic Tapestry of Disease: Exploring Mechanisms and Challenges in Medical Research — 글은 질병의 유전학을 다루지 않는다.",
+      "② Revolutionizing Genetics: Recombinant DNA Technology and Gene Editing in the 21st Century — 글은 유전자 편집 기술을 다루지 않는다.",
+      "④ Genetic Determinism, Personal Traits, and the Influence of Environment: Navigating the Complex Landscape of Human Identity — 글은 성격과 환경을 다루지 않는다."
+     ],
+     "trap": "글은 유전자 발현, 단백질, 리보솜, DNA의 복잡한 모습을 다룬다.",
+     "trans": "단백질은 몸의 세포 안에 있는 작은 공장에서 만들어진다. 생물학자들은 이를 리보솜이라고 부른다. 이 공장들은 어떤 단백질을 만들라는 메시지를 받으면 일을 시작한다. 그런 메시지는 각각 DNA를 써서 만들어진다. 관련 단백질 순서에 맞는 DNA 순서는 또 다른 분자에 복사되는데, 이를 알맞게 '전령'이라고 부른다. 이 전령은 그 순서의 한 형태를 리보솜에 전한다. 전령 RNA(리보핵산)라고 하는 전령 분자는 또 다른 종류의 핵산 순서이다. 그래서 DNA 순서는 일종의 틀이며, 특정한 뉴클레오티드 순서가 전사되어 메시지가 되고, 단백질이 만들어질 때 그 메시지가 아미노산 순서로 번역된다. 이 과정을 '유전자 발현'이라고 한다. 이 말은 전체 과정이 유전자 안에, 적어도 유전자가 가진 정보 안에 들어 있어서 그저 '발현'되기만 하면 된다는 인상을 준다. 하지만 우리가 흔히 말하듯이 DNA 순서가 단백질을 '결정한다'고 말하는 것은 조금 (A)이다. 사실 DNA는 그저 가만히 있고, 가끔 세포가 필요한 순서를 DNA에서 읽어내어 단백질을 만들게 한다. 이는 내 하이파이 장비가 CD에 있는 디지털 정보를 읽어 진짜 '행동'인 음악을 만들어 내는 것과 매우 비슷하다. 그래서 원인과 결과의 단순한 사슬에서 첫 단계는 단순한 원인 사건이 전혀 아니다. 순서가 읽히면, 이는 중요한 사건이며, 그 뒤에 이어지는 일련의 사건을 시작한다. 이는 물리적인 사건이다. 맞다. 하지만 중요한 것은 읽는 과정이지, 읽히는 대상만이 아니다. 이 과정에는 어떤 단백질 체계가 관여한다. 이 행동의 주체를 찾고 싶다면, 그 체계여야 한다. 그 체계가 DNA 코드를 '읽는다'. DNA는 이런 단백질 체계를 가진 세포 밖에서는 아무것도 하지 못한다. CD가 CD 재생기 없이는 아무것도 할 수 없는 것과 마찬가지이다. 그래서 단백질을 만드는 코드를 읽는 기계에는 단백질이 필요하다는 역설이 생긴다."
+    }
+   ]
+  },
+  {
+   "label": "24~26번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[24-26] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to (1)?",
+     "passage": "A few days later I found two of the black yearlings at another carcass. One grabbed a piece of meat, tossed it in the air, then leaped up and caught it in his jaws. He dropped it and pounced on it like it was alive and trying to get away. After that he ran off with the meat, threw it up again, and caught it on the run. I later began a list of games young wolves play and called this the tossing game. Another black yearling ran in and chased the first one. The lead brother dropped the meat and the other black grabbed it. When he ran off with it, the first yearling chased him. They reversed the chase and the second black pursued the first. Then the lead black suddenly stopped and lay down in tall grass. As the other wolf ran in, the one hiding in the grass jumped up and wrestled him to the ground. I called that the ambush game. Later, as the two stood side by side, one brother suddenly ran off. That looked like a dare for his brother to chase him. The other black accepted the challenge and went after him at top speed. The two took turns chasing each other in straight lines and in zigzag patterns, a game of catch me if you can. They ran, pranced, and twirled around in front of each other. It did not matter who chased whom, the point of all that playing was not to win, the point was to have fun. The best word to describe the behavior of the yearlings was (1) [u]exuberant[/u]. As I watched them, I had a thought: they loved being wolves. All that play served a purpose. I later saw a cow elk chase one of the yearlings. Although she could outrun the wolf in a straight-out race, he zigzagged back and forth so nimbly that she soon gave up in frustration. The vigorous play chasing had prepared him to outmaneuver the cow. At times the yearlings actively invited elk to chase them. I saw them do play bows in front of elk to get them to initiate a pursuit, then easily get away using the tricks they had perfected during their play sessions. It was like they were showing off.",
+     "options": [
+      "abject",
+      "animated",
+      "lugubrious",
+      "apathetic"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② animated** — '생기 넘치는'이라는 뜻이다.",
+     "why": [
+      "① abject(비참한) — 비참하다는 뜻이라 생기 넘침과 반대이다.",
+      "③ lugubrious(슬픈) — 슬프다는 뜻이라 생기 넘침과 맞지 않는다.",
+      "④ apathetic(무관심한) — 관심이 없다는 뜻이라 생기 넘침과 반대이다."
+     ],
+     "trap": "exuberant는 '생기 넘치는'이라는 뜻이다. animated와 뜻이 같다.",
+     "trans": "며칠 뒤 나는 다른 사체에서 검은 한 살배기 늑대 두 마리를 보았다. 한 마리가 고기 한 조각을 물고 공중에 던진 뒤 뛰어올라 턱으로 잡았다. 그는 고기를 떨어뜨리고 살아서 도망가려는 것처럼 덮쳤다. 그 뒤 고기를 물고 달아나서 다시 던져 올리고 달리면서 잡았다. 나는 나중에 어린 늑대들이 하는 놀이 목록을 만들기 시작했고, 이를 던지기 놀이라고 불렀다. 또 다른 검은 한 살배기가 달려 들어와 첫 번째 늑대를 쫓았다. 앞장선 형이 고기를 떨어뜨리자 다른 검은 늑대가 잡았다. 그가 고기를 물고 달아나자 첫 번째 한 살배기가 쫓았다. 그들은 쫓는 방향을 바꾸어 두 번째 검은 늑대가 첫 번째를 쫓았다. 그러다 앞장선 검은 늑대가 갑자기 멈추고 키 큰 풀에 누웠다. 다른 늑대가 달려오자 풀에 숨은 늑대가 벌떡 일어나 그를 땅에 눕혔다. 나는 이를 매복 놀이라고 불렀다. 나중에 둘이 나란히 서 있을 때, 한 형제가 갑자기 달아났다. 이는 형제에게 쫓아오라고 부추기는 것처럼 보였다. 다른 검은 늑대는 도전을 받아들여 최고 속도로 뒤쫓았다. 둘은 직선과 지그재그로 번갈아 쫓으며 '날 잡아 봐' 놀이를 했다. 그들은 서로 앞에서 달리고, 자랑하듯 걷고, 빙글빙글 돌았다. 누가 누구를 쫓든 중요하지 않았다. 그 놀이의 목적은 이기는 것이 아니라 즐기는 것이었다. 한 살배기들의 행동을 설명하는 가장 좋은 말은 (1) 생기 넘치는 것이었다. 그들을 보면서 나는 생각했다. 그들은 늑대인 것을 좋아했다. 그 모든 놀이는 목적이 있었다. 나는 나중에 암사슴 한 마리가 한 살배기 한 마리를 쫓는 것을 보았다. 암사슴은 직선 달리기에서는 늑대보다 빨랐지만, 늑대는 지그재그로 너무 민첩하게 움직여서 암사슴은 곧 좌절하며 포기했다. 힘차게 쫓는 놀이는 늑대가 암사슴을 따돌릴 준비를 하게 했다. 때로 한 살배기들은 사슴이 자신을 쫓도록 적극적으로 초대했다. 나는 그들이 사슴 앞에서 놀이하듯 몸을 숙여 사슴이 추격을 시작하게 한 뒤, 놀이 시간에 익힌 재주로 쉽게 빠져나가는 것을 보았다. 마치 자랑하는 것 같았다."
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which game is NOT introduced in the text?",
+     "passage": "A few days later I found two of the black yearlings at another carcass. One grabbed a piece of meat, tossed it in the air, then leaped up and caught it in his jaws. He dropped it and pounced on it like it was alive and trying to get away. After that he ran off with the meat, threw it up again, and caught it on the run. I later began a list of games young wolves play and called this the tossing game. Another black yearling ran in and chased the first one. The lead brother dropped the meat and the other black grabbed it. When he ran off with it, the first yearling chased him. They reversed the chase and the second black pursued the first. Then the lead black suddenly stopped and lay down in tall grass. As the other wolf ran in, the one hiding in the grass jumped up and wrestled him to the ground. I called that the ambush game. Later, as the two stood side by side, one brother suddenly ran off. That looked like a dare for his brother to chase him. The other black accepted the challenge and went after him at top speed. The two took turns chasing each other in straight lines and in zigzag patterns, a game of catch me if you can. They ran, pranced, and twirled around in front of each other. It did not matter who chased whom, the point of all that playing was not to win, the point was to have fun. The best word to describe the behavior of the yearlings was (1) [u]exuberant[/u]. As I watched them, I had a thought: they loved being wolves. All that play served a purpose. I later saw a cow elk chase one of the yearlings. Although she could outrun the wolf in a straight-out race, he zigzagged back and forth so nimbly that she soon gave up in frustration. The vigorous play chasing had prepared him to outmaneuver the cow. At times the yearlings actively invited elk to chase them. I saw them do play bows in front of elk to get them to initiate a pursuit, then easily get away using the tricks they had perfected during their play sessions. It was like they were showing off.",
+     "options": [
+      "the stalking game",
+      "the tossing game",
+      "the ambush game",
+      "the catch-me-if-you-can game"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① the stalking game**",
+     "why": [
+      "② the tossing game — 고기를 던지는 놀이가 글에 나온다.",
+      "③ the ambush game — 풀에 숨어 덮치는 놀이가 글에 나온다.",
+      "④ the catch-me-if-you-can game — '날 잡아 봐' 놀이가 글에 나온다."
+     ],
+     "trap": "글에 나오는 놀이는 던지기 놀이, 매복 놀이, '날 잡아 봐' 놀이이다. 스토킹 놀이는 나오지 않는다.",
+     "trans": "며칠 뒤 나는 다른 사체에서 검은 한 살배기 늑대 두 마리를 보았다. 한 마리가 고기 한 조각을 물고 공중에 던진 뒤 뛰어올라 턱으로 잡았다. 그는 고기를 떨어뜨리고 살아서 도망가려는 것처럼 덮쳤다. 그 뒤 고기를 물고 달아나서 다시 던져 올리고 달리면서 잡았다. 나는 나중에 어린 늑대들이 하는 놀이 목록을 만들기 시작했고, 이를 던지기 놀이라고 불렀다. 또 다른 검은 한 살배기가 달려 들어와 첫 번째 늑대를 쫓았다. 앞장선 형이 고기를 떨어뜨리자 다른 검은 늑대가 잡았다. 그가 고기를 물고 달아나자 첫 번째 한 살배기가 쫓았다. 그들은 쫓는 방향을 바꾸어 두 번째 검은 늑대가 첫 번째를 쫓았다. 그러다 앞장선 검은 늑대가 갑자기 멈추고 키 큰 풀에 누웠다. 다른 늑대가 달려오자 풀에 숨은 늑대가 벌떡 일어나 그를 땅에 눕혔다. 나는 이를 매복 놀이라고 불렀다. 나중에 둘이 나란히 서 있을 때, 한 형제가 갑자기 달아났다. 이는 형제에게 쫓아오라고 부추기는 것처럼 보였다. 다른 검은 늑대는 도전을 받아들여 최고 속도로 뒤쫓았다. 둘은 직선과 지그재그로 번갈아 쫓으며 '날 잡아 봐' 놀이를 했다. 그들은 서로 앞에서 달리고, 자랑하듯 걷고, 빙글빙글 돌았다. 누가 누구를 쫓든 중요하지 않았다. 그 놀이의 목적은 이기는 것이 아니라 즐기는 것이었다. 한 살배기들의 행동을 설명하는 가장 좋은 말은 (1) 생기 넘치는 것이었다. 그들을 보면서 나는 생각했다. 그들은 늑대인 것을 좋아했다. 그 모든 놀이는 목적이 있었다. 나는 나중에 암사슴 한 마리가 한 살배기 한 마리를 쫓는 것을 보았다. 암사슴은 직선 달리기에서는 늑대보다 빨랐지만, 늑대는 지그재그로 너무 민첩하게 움직여서 암사슴은 곧 좌절하며 포기했다. 힘차게 쫓는 놀이는 늑대가 암사슴을 따돌릴 준비를 하게 했다. 때로 한 살배기들은 사슴이 자신을 쫓도록 적극적으로 초대했다. 나는 그들이 사슴 앞에서 놀이하듯 몸을 숙여 사슴이 추격을 시작하게 한 뒤, 놀이 시간에 익힌 재주로 쉽게 빠져나가는 것을 보았다. 마치 자랑하는 것 같았다."
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What purpose did the vigorous play chasing serve for the yearlings?",
+     "passage": "A few days later I found two of the black yearlings at another carcass. One grabbed a piece of meat, tossed it in the air, then leaped up and caught it in his jaws. He dropped it and pounced on it like it was alive and trying to get away. After that he ran off with the meat, threw it up again, and caught it on the run. I later began a list of games young wolves play and called this the tossing game. Another black yearling ran in and chased the first one. The lead brother dropped the meat and the other black grabbed it. When he ran off with it, the first yearling chased him. They reversed the chase and the second black pursued the first. Then the lead black suddenly stopped and lay down in tall grass. As the other wolf ran in, the one hiding in the grass jumped up and wrestled him to the ground. I called that the ambush game. Later, as the two stood side by side, one brother suddenly ran off. That looked like a dare for his brother to chase him. The other black accepted the challenge and went after him at top speed. The two took turns chasing each other in straight lines and in zigzag patterns, a game of catch me if you can. They ran, pranced, and twirled around in front of each other. It did not matter who chased whom, the point of all that playing was not to win, the point was to have fun. The best word to describe the behavior of the yearlings was (1) [u]exuberant[/u]. As I watched them, I had a thought: they loved being wolves. All that play served a purpose. I later saw a cow elk chase one of the yearlings. Although she could outrun the wolf in a straight-out race, he zigzagged back and forth so nimbly that she soon gave up in frustration. The vigorous play chasing had prepared him to outmaneuver the cow. At times the yearlings actively invited elk to chase them. I saw them do play bows in front of elk to get them to initiate a pursuit, then easily get away using the tricks they had perfected during their play sessions. It was like they were showing off.",
+     "options": [
+      "to win against other wolves",
+      "to showcase their strength",
+      "to stay healthy",
+      "to learn how to run away from attackers"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ to learn how to run away from attackers**",
+     "why": [
+      "① to win against other wolves — 글에 놀이의 목적은 이기는 것이 아니라고 했다.",
+      "② to showcase their strength — 힘을 보여 주는 것이 목적이라고 하지 않았다.",
+      "③ to stay healthy — 건강을 지키는 것이 목적이라고 하지 않았다."
+     ],
+     "trap": "힘차게 쫓는 놀이는 늑대가 암사슴을 따돌리는 데 도움이 되었다. 놀이는 공격자를 따돌리는 법을 배우게 했다.",
+     "trans": "며칠 뒤 나는 다른 사체에서 검은 한 살배기 늑대 두 마리를 보았다. 한 마리가 고기 한 조각을 물고 공중에 던진 뒤 뛰어올라 턱으로 잡았다. 그는 고기를 떨어뜨리고 살아서 도망가려는 것처럼 덮쳤다. 그 뒤 고기를 물고 달아나서 다시 던져 올리고 달리면서 잡았다. 나는 나중에 어린 늑대들이 하는 놀이 목록을 만들기 시작했고, 이를 던지기 놀이라고 불렀다. 또 다른 검은 한 살배기가 달려 들어와 첫 번째 늑대를 쫓았다. 앞장선 형이 고기를 떨어뜨리자 다른 검은 늑대가 잡았다. 그가 고기를 물고 달아나자 첫 번째 한 살배기가 쫓았다. 그들은 쫓는 방향을 바꾸어 두 번째 검은 늑대가 첫 번째를 쫓았다. 그러다 앞장선 검은 늑대가 갑자기 멈추고 키 큰 풀에 누웠다. 다른 늑대가 달려오자 풀에 숨은 늑대가 벌떡 일어나 그를 땅에 눕혔다. 나는 이를 매복 놀이라고 불렀다. 나중에 둘이 나란히 서 있을 때, 한 형제가 갑자기 달아났다. 이는 형제에게 쫓아오라고 부추기는 것처럼 보였다. 다른 검은 늑대는 도전을 받아들여 최고 속도로 뒤쫓았다. 둘은 직선과 지그재그로 번갈아 쫓으며 '날 잡아 봐' 놀이를 했다. 그들은 서로 앞에서 달리고, 자랑하듯 걷고, 빙글빙글 돌았다. 누가 누구를 쫓든 중요하지 않았다. 그 놀이의 목적은 이기는 것이 아니라 즐기는 것이었다. 한 살배기들의 행동을 설명하는 가장 좋은 말은 (1) 생기 넘치는 것이었다. 그들을 보면서 나는 생각했다. 그들은 늑대인 것을 좋아했다. 그 모든 놀이는 목적이 있었다. 나는 나중에 암사슴 한 마리가 한 살배기 한 마리를 쫓는 것을 보았다. 암사슴은 직선 달리기에서는 늑대보다 빨랐지만, 늑대는 지그재그로 너무 민첩하게 움직여서 암사슴은 곧 좌절하며 포기했다. 힘차게 쫓는 놀이는 늑대가 암사슴을 따돌릴 준비를 하게 했다. 때로 한 살배기들은 사슴이 자신을 쫓도록 적극적으로 초대했다. 나는 그들이 사슴 앞에서 놀이하듯 몸을 숙여 사슴이 추격을 시작하게 한 뒤, 놀이 시간에 익힌 재주로 쉽게 빠져나가는 것을 보았다. 마치 자랑하는 것 같았다."
+    }
+   ]
+  },
+  {
+   "label": "27~29번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[27-29] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 27,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What was the primary meaning of the word “drugs” before the late nineteenth century?",
+     "passage": "This report from the dying days of the nineteenth century is cited by the Oxford English Dictionary as the earliest example of the secondary meaning of the word “drugs”—today, perhaps, its primary meaning—“a substance with intoxicating, stimulant or narcotic effects used for cultural, recreational or other non-medical purposes.” Prior to this point, “drugs” had referred generally to all medications. Over the previous decades, intoxicating or mind-altering drugs had often been grouped together, but a qualifying adjective such as “poisonous,” “inebriating,” “dangerous” or “addictive” had been required to make the meaning clear. With the twentieth century, the single word “drugs” came to incorporate all these meanings implicitly. “Drugs” became a shorthand for a collection of substances that, when not used under appropriate medical supervision, carried the risk of self-poisoning, addiction or mental illness. The only official objection to the new meaning of “drugs” came from the American Pharmaceutical Association, who were concerned that their legitimate trade was being tarnished. But the new usage of “drugs” caught on, and was soon freighted with meanings and associations that extended far beyond the pharmaceutical trade. The new century saw the rising tide of what became known as the Progressive Era, a dynamic vision of modernity in which the benefits and risks of drugs were sharply recalibrated. The hallmarks of the new movement were the expansion of government, the growth of citizen and community activism, and the replacement of laissez-faire politics and economics with state intervention and regulation. Despite its name, the great successes of the Progressive Era were achieved by mobilising coalitions from across the political spectrum, uniting progressive and conservative interests against a shared enemy: the overweening might of industry, empire and plutocracy. Alcohol prohibition in the United States, perhaps the era's most ambitious project, was a case in point, achieved by an alliance of progressive forces—temperance campaigners, the women's movement, working men's societies, labour unions and the medical profession—with the conservative voices of the churches and the old Puritan elites. For some, it was a campaign for social justice against the breweries and distillers who were eroding the social fabric for private profit; for others, it was a moral crusade to rid society of the evils of drink. Behind both lay the shared conviction that intoxication, whether by alcohol or other drugs, was running out of control, and threatening the civilised society of the future.",
+     "options": [
+      "intoxicating substances for recreational purposes",
+      "medications in general",
+      "narcotic substances used for medical purposes",
+      "mind-altering drugs with specific adjectives for clarity"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② medications in general**",
+     "why": [
+      "① intoxicating substances for recreational purposes — 이는 'drugs'의 새 뜻이다. 옛 뜻이 아니다.",
+      "③ narcotic substances used for medical purposes — 마취 물질을 의료용으로 쓴다는 말은 글에 없다.",
+      "④ mind-altering drugs with specific adjectives for clarity — 이는 옛날에 뜻을 분명히 하던 방식이지, 'drugs' 자체의 옛 뜻이 아니다."
+     ],
+     "trap": "글에 이 시점 이전에 'drugs'는 대개 모든 약을 뜻했다고 했다.",
+     "trans": "19세기가 저물어 가던 시기의 이 보고서는 옥스퍼드 영어 사전에서 'drugs'라는 단어의 두 번째 뜻, 오늘날에는 어쩌면 첫 번째 뜻인 '문화, 여가 또는 다른 비의료 목적으로 쓰이는, 취하게 하거나 자극하거나 마취 효과가 있는 물질'의 가장 이른 예로 인용된다. 이 시점 이전에 'drugs'는 대개 모든 약을 뜻했다. 그 전 수십 년 동안 취하게 하거나 마음을 바꾸는 약은 종종 함께 묶였지만, 뜻을 분명히 하려면 '독이 있는', '취하게 하는', '위험한', '중독성이 있는' 같은 꾸미는 말이 필요했다. 20세기가 되면서 'drugs'라는 한 단어가 이런 뜻을 모두 암묵적으로 담게 되었다. 'drugs'는 적절한 의료 감독 없이 쓰면 스스로 중독되거나 중독되거나 정신 질환에 걸릴 위험이 있는 물질들의 모음을 줄여 부르는 말이 되었다. 'drugs'의 새 뜻에 대한 유일한 공식 반대는 미국 제약 협회에서 나왔는데, 그들은 정당한 장사가 더럽혀질까 걱정했다. 하지만 'drugs'의 새 쓰임은 퍼졌고, 곧 제약업을 훨씬 넘어서는 뜻과 연상을 담게 되었다. 새 세기는 진보 시대라고 알려지게 된 것의 물결이 커지는 것을 보았는데, 이는 약의 좋은 점과 위험이 날카롭게 다시 재는 역동적인 근대 모습이었다. 새 운동의 특징은 정부의 커짐, 시민과 지역사회 행동의 성장, 그리고 자유방임 정치와 경제를 국가 개입과 규제로 바꾼 것이었다. 이름과 달리, 진보 시대의 큰 성공은 정치 스펙트럼 전체에서 모인 연합을 움직여서 이룬 것이었다. 진보와 보수의 이익을 산업, 제국, 금권 정치라는 공동의 적에 맞서 하나로 모았다. 미국의 금주법은 어쩌면 그 시대의 가장 야심 찬 사업이었는데, 진보 세력—절제 운동가, 여성 운동, 노동자 단체, 노동조합, 의료계—과 교회와 옛 청교도 상류층의 보수 목소리가 손잡아 이룬 것이었다. 어떤 사람에게는 이는 사적인 이익을 위해 사회를 갉아먹는 양조장과 증류주 업자에 맞서 사회 정의를 위한 운동이었고, 다른 사람에게는 술의 악에서 사회를 구하려는 도덕 운동이었다. 두 가지 뒤에는 술이든 다른 약이든 취하는 것이 통제에서 벗어나 미래의 문명 사회를 위협하고 있다는 공통된 확신이 있었다."
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Who opposed the casual use of terms like “drug evil” and “drug habit,” and why?",
+     "passage": "This report from the dying days of the nineteenth century is cited by the Oxford English Dictionary as the earliest example of the secondary meaning of the word “drugs”—today, perhaps, its primary meaning—“a substance with intoxicating, stimulant or narcotic effects used for cultural, recreational or other non-medical purposes.” Prior to this point, “drugs” had referred generally to all medications. Over the previous decades, intoxicating or mind-altering drugs had often been grouped together, but a qualifying adjective such as “poisonous,” “inebriating,” “dangerous” or “addictive” had been required to make the meaning clear. With the twentieth century, the single word “drugs” came to incorporate all these meanings implicitly. “Drugs” became a shorthand for a collection of substances that, when not used under appropriate medical supervision, carried the risk of self-poisoning, addiction or mental illness. The only official objection to the new meaning of “drugs” came from the American Pharmaceutical Association, who were concerned that their legitimate trade was being tarnished. But the new usage of “drugs” caught on, and was soon freighted with meanings and associations that extended far beyond the pharmaceutical trade. The new century saw the rising tide of what became known as the Progressive Era, a dynamic vision of modernity in which the benefits and risks of drugs were sharply recalibrated. The hallmarks of the new movement were the expansion of government, the growth of citizen and community activism, and the replacement of laissez-faire politics and economics with state intervention and regulation. Despite its name, the great successes of the Progressive Era were achieved by mobilising coalitions from across the political spectrum, uniting progressive and conservative interests against a shared enemy: the overweening might of industry, empire and plutocracy. Alcohol prohibition in the United States, perhaps the era's most ambitious project, was a case in point, achieved by an alliance of progressive forces—temperance campaigners, the women's movement, working men's societies, labour unions and the medical profession—with the conservative voices of the churches and the old Puritan elites. For some, it was a campaign for social justice against the breweries and distillers who were eroding the social fabric for private profit; for others, it was a moral crusade to rid society of the evils of drink. Behind both lay the shared conviction that intoxication, whether by alcohol or other drugs, was running out of control, and threatening the civilised society of the future.",
+     "options": [
+      "the government, due to concerns about public health",
+      "the American Pharmaceutical Association, concerned about their trade",
+      "the Progressive Era activists, aiming for social justice",
+      "the alcohol and tobacco conglomerates, protecting their interests"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② the American Pharmaceutical Association, concerned about their trade**",
+     "why": [
+      "① the government, due to concerns about public health — 정부가 반대했다는 말은 글에 없다.",
+      "③ the Progressive Era activists, aiming for social justice — 진보 시대 활동가들이 반대했다는 말이 아니다.",
+      "④ the alcohol and tobacco conglomerates, protecting their interests — 술과 담배 회사가 반대했다는 말은 글에 없다."
+     ],
+     "trap": "글에 'drugs'의 새 뜻에 대한 유일한 공식 반대는 미국 제약 협회에서 나왔고, 그들은 정당한 장사가 더럽혀질까 걱정했다고 했다.",
+     "trans": "19세기가 저물어 가던 시기의 이 보고서는 옥스퍼드 영어 사전에서 'drugs'라는 단어의 두 번째 뜻, 오늘날에는 어쩌면 첫 번째 뜻인 '문화, 여가 또는 다른 비의료 목적으로 쓰이는, 취하게 하거나 자극하거나 마취 효과가 있는 물질'의 가장 이른 예로 인용된다. 이 시점 이전에 'drugs'는 대개 모든 약을 뜻했다. 그 전 수십 년 동안 취하게 하거나 마음을 바꾸는 약은 종종 함께 묶였지만, 뜻을 분명히 하려면 '독이 있는', '취하게 하는', '위험한', '중독성이 있는' 같은 꾸미는 말이 필요했다. 20세기가 되면서 'drugs'라는 한 단어가 이런 뜻을 모두 암묵적으로 담게 되었다. 'drugs'는 적절한 의료 감독 없이 쓰면 스스로 중독되거나 중독되거나 정신 질환에 걸릴 위험이 있는 물질들의 모음을 줄여 부르는 말이 되었다. 'drugs'의 새 뜻에 대한 유일한 공식 반대는 미국 제약 협회에서 나왔는데, 그들은 정당한 장사가 더럽혀질까 걱정했다. 하지만 'drugs'의 새 쓰임은 퍼졌고, 곧 제약업을 훨씬 넘어서는 뜻과 연상을 담게 되었다. 새 세기는 진보 시대라고 알려지게 된 것의 물결이 커지는 것을 보았는데, 이는 약의 좋은 점과 위험이 날카롭게 다시 재는 역동적인 근대 모습이었다. 새 운동의 특징은 정부의 커짐, 시민과 지역사회 행동의 성장, 그리고 자유방임 정치와 경제를 국가 개입과 규제로 바꾼 것이었다. 이름과 달리, 진보 시대의 큰 성공은 정치 스펙트럼 전체에서 모인 연합을 움직여서 이룬 것이었다. 진보와 보수의 이익을 산업, 제국, 금권 정치라는 공동의 적에 맞서 하나로 모았다. 미국의 금주법은 어쩌면 그 시대의 가장 야심 찬 사업이었는데, 진보 세력—절제 운동가, 여성 운동, 노동자 단체, 노동조합, 의료계—과 교회와 옛 청교도 상류층의 보수 목소리가 손잡아 이룬 것이었다. 어떤 사람에게는 이는 사적인 이익을 위해 사회를 갉아먹는 양조장과 증류주 업자에 맞서 사회 정의를 위한 운동이었고, 다른 사람에게는 술의 악에서 사회를 구하려는 도덕 운동이었다. 두 가지 뒤에는 술이든 다른 약이든 취하는 것이 통제에서 벗어나 미래의 문명 사회를 위협하고 있다는 공통된 확신이 있었다."
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What marked the Progressive Era’s approach to drugs and alcohol?",
+     "passage": "This report from the dying days of the nineteenth century is cited by the Oxford English Dictionary as the earliest example of the secondary meaning of the word “drugs”—today, perhaps, its primary meaning—“a substance with intoxicating, stimulant or narcotic effects used for cultural, recreational or other non-medical purposes.” Prior to this point, “drugs” had referred generally to all medications. Over the previous decades, intoxicating or mind-altering drugs had often been grouped together, but a qualifying adjective such as “poisonous,” “inebriating,” “dangerous” or “addictive” had been required to make the meaning clear. With the twentieth century, the single word “drugs” came to incorporate all these meanings implicitly. “Drugs” became a shorthand for a collection of substances that, when not used under appropriate medical supervision, carried the risk of self-poisoning, addiction or mental illness. The only official objection to the new meaning of “drugs” came from the American Pharmaceutical Association, who were concerned that their legitimate trade was being tarnished. But the new usage of “drugs” caught on, and was soon freighted with meanings and associations that extended far beyond the pharmaceutical trade. The new century saw the rising tide of what became known as the Progressive Era, a dynamic vision of modernity in which the benefits and risks of drugs were sharply recalibrated. The hallmarks of the new movement were the expansion of government, the growth of citizen and community activism, and the replacement of laissez-faire politics and economics with state intervention and regulation. Despite its name, the great successes of the Progressive Era were achieved by mobilising coalitions from across the political spectrum, uniting progressive and conservative interests against a shared enemy: the overweening might of industry, empire and plutocracy. Alcohol prohibition in the United States, perhaps the era's most ambitious project, was a case in point, achieved by an alliance of progressive forces—temperance campaigners, the women's movement, working men's societies, labour unions and the medical profession—with the conservative voices of the churches and the old Puritan elites. For some, it was a campaign for social justice against the breweries and distillers who were eroding the social fabric for private profit; for others, it was a moral crusade to rid society of the evils of drink. Behind both lay the shared conviction that intoxication, whether by alcohol or other drugs, was running out of control, and threatening the civilised society of the future.",
+     "options": [
+      "laissez-faire politics and economic policies",
+      "strict state intervention and regulation",
+      "opposition from the pharmaceutical industry",
+      "isolationist attitudes towards global trade"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② strict state intervention and regulation**",
+     "why": [
+      "① laissez-faire politics and economic policies — 자유방임 정치와 경제를 국가 개입으로 바꾼다고 했다. 반대이다.",
+      "③ opposition from the pharmaceutical industry — 제약업의 반대가 진보 시대의 특징이라는 말이 아니다.",
+      "④ isolationist attitudes towards global trade — 고립주의는 글에 나오지 않는다."
+     ],
+     "trap": "글에 진보 시대의 특징은 정부의 커짐, 시민 행동의 성장, 자유방임 정치와 경제를 국가 개입과 규제로 바꾼 것이라고 했다.",
+     "trans": "19세기가 저물어 가던 시기의 이 보고서는 옥스퍼드 영어 사전에서 'drugs'라는 단어의 두 번째 뜻, 오늘날에는 어쩌면 첫 번째 뜻인 '문화, 여가 또는 다른 비의료 목적으로 쓰이는, 취하게 하거나 자극하거나 마취 효과가 있는 물질'의 가장 이른 예로 인용된다. 이 시점 이전에 'drugs'는 대개 모든 약을 뜻했다. 그 전 수십 년 동안 취하게 하거나 마음을 바꾸는 약은 종종 함께 묶였지만, 뜻을 분명히 하려면 '독이 있는', '취하게 하는', '위험한', '중독성이 있는' 같은 꾸미는 말이 필요했다. 20세기가 되면서 'drugs'라는 한 단어가 이런 뜻을 모두 암묵적으로 담게 되었다. 'drugs'는 적절한 의료 감독 없이 쓰면 스스로 중독되거나 중독되거나 정신 질환에 걸릴 위험이 있는 물질들의 모음을 줄여 부르는 말이 되었다. 'drugs'의 새 뜻에 대한 유일한 공식 반대는 미국 제약 협회에서 나왔는데, 그들은 정당한 장사가 더럽혀질까 걱정했다. 하지만 'drugs'의 새 쓰임은 퍼졌고, 곧 제약업을 훨씬 넘어서는 뜻과 연상을 담게 되었다. 새 세기는 진보 시대라고 알려지게 된 것의 물결이 커지는 것을 보았는데, 이는 약의 좋은 점과 위험이 날카롭게 다시 재는 역동적인 근대 모습이었다. 새 운동의 특징은 정부의 커짐, 시민과 지역사회 행동의 성장, 그리고 자유방임 정치와 경제를 국가 개입과 규제로 바꾼 것이었다. 이름과 달리, 진보 시대의 큰 성공은 정치 스펙트럼 전체에서 모인 연합을 움직여서 이룬 것이었다. 진보와 보수의 이익을 산업, 제국, 금권 정치라는 공동의 적에 맞서 하나로 모았다. 미국의 금주법은 어쩌면 그 시대의 가장 야심 찬 사업이었는데, 진보 세력—절제 운동가, 여성 운동, 노동자 단체, 노동조합, 의료계—과 교회와 옛 청교도 상류층의 보수 목소리가 손잡아 이룬 것이었다. 어떤 사람에게는 이는 사적인 이익을 위해 사회를 갉아먹는 양조장과 증류주 업자에 맞서 사회 정의를 위한 운동이었고, 다른 사람에게는 술의 악에서 사회를 구하려는 도덕 운동이었다. 두 가지 뒤에는 술이든 다른 약이든 취하는 것이 통제에서 벗어나 미래의 문명 사회를 위협하고 있다는 공통된 확신이 있었다."
+    }
+   ]
+  },
+  {
+   "label": "30~32번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[30-32] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 30,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to Jennifer Jenkins, what impact did the Copyright Term Extension Act have on the public’s access to cultural heritage?",
+     "passage": "An early version of Mickey Mouse may soon be everywhere: on shirts, in movies, onstage making crude remarks and shaking his hips in little white trousers. As of Monday, the iteration of Mickey Mouse from the 1928 movie Steamboat Willie—the mischievous rodent who uses a goose as a trombone—is available in the public domain in America. Later depictions of the character are still under copyright. But the change is a major moment that Disney fought hard to postpone. In 1998, Congress extended copyright periods for a range of works. The Copyright Term Extension Act—sometimes called the “Mickey Mouse Protection Act” due to Disney's role in lobbying Congress—lengthened the period of copyright for many materials published before 1978 to 95 years. That law “transferred wealth to a tiny subset of rights owners,” Jennifer Jenkins, a clinical law professor at Duke University and the director of Duke's Center for the Study of the Public Domain, told me in an email, and “stymied” the public's ability to access and build on American cultural heritage. Disney itself has a complicated relationship with copyright: Although the company has a vested interest in retaining the rights to its inventions, it has also benefited greatly from public-domain works. Some of its hits are based on existing intellectual property; think of the fairy tales underlying major movies, or the Hamlet plotlines in the Lion King franchise. Its movies draw on sources including Lewis Carroll, the Brothers Grimm, Victor Hugo, and Hans Christian Andersen, Jenkins explained. A spokesperson for Disney told me, “We will, of course, continue to protect our rights in the more modern versions of Mickey Mouse and other works that remain subject to copyright, as well as work to safeguard against consumer confusion caused by unauthorized uses of Mickey and our other iconic characters.” A purpose of copyright laws is to stimulate the creation of new works, Paul Heald, a law professor and an expert on copyright at the University of Illinois, told me. Copyright laws assure artists that if they create something, they can enjoy exclusive rights to it for a period of time after its release. But the length of that period is a balancing act. If copyright laws are too restrictive, Heald said, that can curb creative expression. More works being in the public domain is not only good for creativity, he told me—“it's part of the plan of the Framers of the Constitution.”",
+     "options": [
+      "It increased access to cultural heritage.",
+      "It had no impact on access to cultural heritage.",
+      "It thwarted the public’s ability to access cultural heritage.",
+      "It transferred wealth to cultural heritage."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ It thwarted the public’s ability to access cultural heritage.**",
+     "why": [
+      "① It increased access to cultural heritage — 글에 대중이 문화 유산에 접하는 힘을 막았다고 했다. 반대이다.",
+      "② It had no impact on access to cultural heritage — 영향이 없었다는 말이 아니다. 막았다고 했다.",
+      "④ It transferred wealth to cultural heritage — 부를 문화 유산에 넘겼다는 말이 아니다. 소수의 권리자에게 넘겼다고 했다."
+     ],
+     "trap": "글에 그 법이 대중이 미국의 문화 유산에 접하고 그 위에 쌓을 수 있는 힘을 막았다고 했다.",
+     "trans": "미키 마우스의 이른 모습이 곧 어디에나 나타날 수 있다. 셔츠에도, 영화에도, 무대에서도, 조잡한 말을 하며 작은 흰 바지를 입고 엉덩이를 흔들면서 말이다. 월요일부터 1928년 영화 증기선 윌리(거위를 트롬본처럼 쓰는 장난꾸러기 쥐)에 나온 미키 마우스는 미국에서 공공 영역에 들어갔다. 그 인물의 나중 모습은 여전히 저작권이 있다. 하지만 이 변화는 디즈니가 미루려고 애쓴 큰 순간이다. 1998년에 의회는 여러 작품의 저작권 기간을 늘렸다. 저작권 기간 연장법은—디즈니가 의회에 압력을 넣은 역할 때문에 '미키 마우스 보호법'이라고도 한다—1978년 이전에 나온 많은 자료의 저작권 기간을 95년으로 늘렸다. 그 법은 '소수의 권리자에게 부를 넘겼고', 듀크대 임상 법학 교수이자 듀크대 공공 영역 연구 센터장인 제니퍼 젱킨스가 이메일로 내게 말했듯이, '대중이 미국의 문화 유산을 접하고 그 위에 쌓을 수 있는 힘을 막았다'. 디즈니 자체도 저작권과 복잡한 관계가 있다. 회사가 자기 발명의 권리를 지키는 데 이해관계가 있지만, 공공 영역 작품에서도 크게 도움을 받았다. 디즈니의 히트작 중 일부는 이미 있는 지적 재산을 바탕으로 한다. 큰 영화의 바탕이 된 동화나 라이온 킹 시리즈의 햄릿 이야기를 생각해 보라. 디즈니 영화는 루이스 캐럴, 그림 형제, 빅토르 위고, 한스 크리스티안 안데르센 같은 출처에서 가져왔다고 젱킨스는 설명했다. 디즈니 대변인은 내게 말했다. '우리는 물론 미키 마우스의 더 새로운 모습과 저작권이 남아 있는 다른 작품들에 대한 권리를 계속 지키고, 미키와 우리의 다른 상징적인 인물들을 허락 없이 써서 소비자를 헷갈리게 하는 일을 막기 위해 일할 것이다.' 저작권법의 목적 중 하나는 새 작품이 만들어지게 북돋우는 것이라고, 일리노이대 법학 교수이자 저작권 전문가인 폴 힐드가 내게 말했다. 저작권법은 예술가에게 무언가를 만들면 나온 뒤 일정 기간 동안 혼자 쓸 권리를 누릴 수 있다고 보장한다. 하지만 그 기간의 길이는 균형을 맞추는 일이다. 저작권법이 너무 엄격하면 창작 표현을 막을 수 있다고 힐드는 말했다. 더 많은 작품이 공공 영역에 있는 것은 창작에 좋을 뿐 아니라, 그가 내게 말했듯이 '헌법을 만든 사람들의 계획의 일부'이다."
+    },
+    {
+     "no": 31,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is mentioned as a complication in Disney's relationship with copyright?",
+     "passage": "An early version of Mickey Mouse may soon be everywhere: on shirts, in movies, onstage making crude remarks and shaking his hips in little white trousers. As of Monday, the iteration of Mickey Mouse from the 1928 movie Steamboat Willie—the mischievous rodent who uses a goose as a trombone—is available in the public domain in America. Later depictions of the character are still under copyright. But the change is a major moment that Disney fought hard to postpone. In 1998, Congress extended copyright periods for a range of works. The Copyright Term Extension Act—sometimes called the “Mickey Mouse Protection Act” due to Disney's role in lobbying Congress—lengthened the period of copyright for many materials published before 1978 to 95 years. That law “transferred wealth to a tiny subset of rights owners,” Jennifer Jenkins, a clinical law professor at Duke University and the director of Duke's Center for the Study of the Public Domain, told me in an email, and “stymied” the public's ability to access and build on American cultural heritage. Disney itself has a complicated relationship with copyright: Although the company has a vested interest in retaining the rights to its inventions, it has also benefited greatly from public-domain works. Some of its hits are based on existing intellectual property; think of the fairy tales underlying major movies, or the Hamlet plotlines in the Lion King franchise. Its movies draw on sources including Lewis Carroll, the Brothers Grimm, Victor Hugo, and Hans Christian Andersen, Jenkins explained. A spokesperson for Disney told me, “We will, of course, continue to protect our rights in the more modern versions of Mickey Mouse and other works that remain subject to copyright, as well as work to safeguard against consumer confusion caused by unauthorized uses of Mickey and our other iconic characters.” A purpose of copyright laws is to stimulate the creation of new works, Paul Heald, a law professor and an expert on copyright at the University of Illinois, told me. Copyright laws assure artists that if they create something, they can enjoy exclusive rights to it for a period of time after its release. But the length of that period is a balancing act. If copyright laws are too restrictive, Heald said, that can curb creative expression. More works being in the public domain is not only good for creativity, he told me—“it's part of the plan of the Framers of the Constitution.”",
+     "options": [
+      "Disney has no interest in retaining the rights to its inventions.",
+      "Disney has never benefited from public-domain works.",
+      "Disney's hits are not based on existing intellectual property.",
+      "Disney has benefited from public-domain works but wants to protect its inventions."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ Disney has benefited from public-domain works but wants to protect its inventions.**",
+     "why": [
+      "① Disney has no interest in retaining the rights to its inventions — 디즈니는 자기 발명의 권리를 지키는 데 이해관계가 있다고 했다. 반대이다.",
+      "② Disney has never benefited from public-domain works — 디즈니는 공공 영역 작품에서 크게 도움을 받았다고 했다. 반대이다.",
+      "③ Disney's hits are not based on existing intellectual property — 히트작 중 일부는 이미 있는 지적 재산을 바탕으로 한다고 했다. 반대이다."
+     ],
+     "trap": "글에 디즈니는 자기 권리를 지키고 싶어 하지만 공공 영역 작품에서도 크게 도움을 받았다고 했다. 이것이 디즈니와 저작권의 복잡한 관계이다.",
+     "trans": "미키 마우스의 이른 모습이 곧 어디에나 나타날 수 있다. 셔츠에도, 영화에도, 무대에서도, 조잡한 말을 하며 작은 흰 바지를 입고 엉덩이를 흔들면서 말이다. 월요일부터 1928년 영화 증기선 윌리(거위를 트롬본처럼 쓰는 장난꾸러기 쥐)에 나온 미키 마우스는 미국에서 공공 영역에 들어갔다. 그 인물의 나중 모습은 여전히 저작권이 있다. 하지만 이 변화는 디즈니가 미루려고 애쓴 큰 순간이다. 1998년에 의회는 여러 작품의 저작권 기간을 늘렸다. 저작권 기간 연장법은—디즈니가 의회에 압력을 넣은 역할 때문에 '미키 마우스 보호법'이라고도 한다—1978년 이전에 나온 많은 자료의 저작권 기간을 95년으로 늘렸다. 그 법은 '소수의 권리자에게 부를 넘겼고', 듀크대 임상 법학 교수이자 듀크대 공공 영역 연구 센터장인 제니퍼 젱킨스가 이메일로 내게 말했듯이, '대중이 미국의 문화 유산을 접하고 그 위에 쌓을 수 있는 힘을 막았다'. 디즈니 자체도 저작권과 복잡한 관계가 있다. 회사가 자기 발명의 권리를 지키는 데 이해관계가 있지만, 공공 영역 작품에서도 크게 도움을 받았다. 디즈니의 히트작 중 일부는 이미 있는 지적 재산을 바탕으로 한다. 큰 영화의 바탕이 된 동화나 라이온 킹 시리즈의 햄릿 이야기를 생각해 보라. 디즈니 영화는 루이스 캐럴, 그림 형제, 빅토르 위고, 한스 크리스티안 안데르센 같은 출처에서 가져왔다고 젱킨스는 설명했다. 디즈니 대변인은 내게 말했다. '우리는 물론 미키 마우스의 더 새로운 모습과 저작권이 남아 있는 다른 작품들에 대한 권리를 계속 지키고, 미키와 우리의 다른 상징적인 인물들을 허락 없이 써서 소비자를 헷갈리게 하는 일을 막기 위해 일할 것이다.' 저작권법의 목적 중 하나는 새 작품이 만들어지게 북돋우는 것이라고, 일리노이대 법학 교수이자 저작권 전문가인 폴 힐드가 내게 말했다. 저작권법은 예술가에게 무언가를 만들면 나온 뒤 일정 기간 동안 혼자 쓸 권리를 누릴 수 있다고 보장한다. 하지만 그 기간의 길이는 균형을 맞추는 일이다. 저작권법이 너무 엄격하면 창작 표현을 막을 수 있다고 힐드는 말했다. 더 많은 작품이 공공 영역에 있는 것은 창작에 좋을 뿐 아니라, 그가 내게 말했듯이 '헌법을 만든 사람들의 계획의 일부'이다."
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is a consequence of works entering the public domain, according to Paul Heald?",
+     "passage": "An early version of Mickey Mouse may soon be everywhere: on shirts, in movies, onstage making crude remarks and shaking his hips in little white trousers. As of Monday, the iteration of Mickey Mouse from the 1928 movie Steamboat Willie—the mischievous rodent who uses a goose as a trombone—is available in the public domain in America. Later depictions of the character are still under copyright. But the change is a major moment that Disney fought hard to postpone. In 1998, Congress extended copyright periods for a range of works. The Copyright Term Extension Act—sometimes called the “Mickey Mouse Protection Act” due to Disney's role in lobbying Congress—lengthened the period of copyright for many materials published before 1978 to 95 years. That law “transferred wealth to a tiny subset of rights owners,” Jennifer Jenkins, a clinical law professor at Duke University and the director of Duke's Center for the Study of the Public Domain, told me in an email, and “stymied” the public's ability to access and build on American cultural heritage. Disney itself has a complicated relationship with copyright: Although the company has a vested interest in retaining the rights to its inventions, it has also benefited greatly from public-domain works. Some of its hits are based on existing intellectual property; think of the fairy tales underlying major movies, or the Hamlet plotlines in the Lion King franchise. Its movies draw on sources including Lewis Carroll, the Brothers Grimm, Victor Hugo, and Hans Christian Andersen, Jenkins explained. A spokesperson for Disney told me, “We will, of course, continue to protect our rights in the more modern versions of Mickey Mouse and other works that remain subject to copyright, as well as work to safeguard against consumer confusion caused by unauthorized uses of Mickey and our other iconic characters.” A purpose of copyright laws is to stimulate the creation of new works, Paul Heald, a law professor and an expert on copyright at the University of Illinois, told me. Copyright laws assure artists that if they create something, they can enjoy exclusive rights to it for a period of time after its release. But the length of that period is a balancing act. If copyright laws are too restrictive, Heald said, that can curb creative expression. More works being in the public domain is not only good for creativity, he told me—“it's part of the plan of the Framers of the Constitution.”",
+     "options": [
+      "increased control by big companies",
+      "limitation of creative expression",
+      "enrichment of public domain that benefits creativity",
+      "a loss of copyright protection for artists"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ enrichment of public domain that benefits creativity**",
+     "why": [
+      "① increased control by big companies — 큰 회사가 더 통제한다는 말은 글에 없다.",
+      "② limitation of creative expression — 저작권법이 너무 엄격하면 창작 표현이 막힌다고 했다. 공공 영역이 커지면 반대이다.",
+      "④ a loss of copyright protection for artists — 예술가의 저작권 보호가 사라진다는 말이 아니다."
+     ],
+     "trap": "글에 더 많은 작품이 공공 영역에 있는 것은 창작에 좋다고 힐드가 말했다.",
+     "trans": "미키 마우스의 이른 모습이 곧 어디에나 나타날 수 있다. 셔츠에도, 영화에도, 무대에서도, 조잡한 말을 하며 작은 흰 바지를 입고 엉덩이를 흔들면서 말이다. 월요일부터 1928년 영화 증기선 윌리(거위를 트롬본처럼 쓰는 장난꾸러기 쥐)에 나온 미키 마우스는 미국에서 공공 영역에 들어갔다. 그 인물의 나중 모습은 여전히 저작권이 있다. 하지만 이 변화는 디즈니가 미루려고 애쓴 큰 순간이다. 1998년에 의회는 여러 작품의 저작권 기간을 늘렸다. 저작권 기간 연장법은—디즈니가 의회에 압력을 넣은 역할 때문에 '미키 마우스 보호법'이라고도 한다—1978년 이전에 나온 많은 자료의 저작권 기간을 95년으로 늘렸다. 그 법은 '소수의 권리자에게 부를 넘겼고', 듀크대 임상 법학 교수이자 듀크대 공공 영역 연구 센터장인 제니퍼 젱킨스가 이메일로 내게 말했듯이, '대중이 미국의 문화 유산을 접하고 그 위에 쌓을 수 있는 힘을 막았다'. 디즈니 자체도 저작권과 복잡한 관계가 있다. 회사가 자기 발명의 권리를 지키는 데 이해관계가 있지만, 공공 영역 작품에서도 크게 도움을 받았다. 디즈니의 히트작 중 일부는 이미 있는 지적 재산을 바탕으로 한다. 큰 영화의 바탕이 된 동화나 라이온 킹 시리즈의 햄릿 이야기를 생각해 보라. 디즈니 영화는 루이스 캐럴, 그림 형제, 빅토르 위고, 한스 크리스티안 안데르센 같은 출처에서 가져왔다고 젱킨스는 설명했다. 디즈니 대변인은 내게 말했다. '우리는 물론 미키 마우스의 더 새로운 모습과 저작권이 남아 있는 다른 작품들에 대한 권리를 계속 지키고, 미키와 우리의 다른 상징적인 인물들을 허락 없이 써서 소비자를 헷갈리게 하는 일을 막기 위해 일할 것이다.' 저작권법의 목적 중 하나는 새 작품이 만들어지게 북돋우는 것이라고, 일리노이대 법학 교수이자 저작권 전문가인 폴 힐드가 내게 말했다. 저작권법은 예술가에게 무언가를 만들면 나온 뒤 일정 기간 동안 혼자 쓸 권리를 누릴 수 있다고 보장한다. 하지만 그 기간의 길이는 균형을 맞추는 일이다. 저작권법이 너무 엄격하면 창작 표현을 막을 수 있다고 힐드는 말했다. 더 많은 작품이 공공 영역에 있는 것은 창작에 좋을 뿐 아니라, 그가 내게 말했듯이 '헌법을 만든 사람들의 계획의 일부'이다."
+    }
+   ]
+  },
+  {
+   "label": "33~35번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[33-35] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 33,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the most suitable option for (A) / (B)?",
+     "passage": "Solar and wind power hit a new record this year, generating more U.S. power than coal for the first five months of 2023, according to preliminary data from the Energy Information Administration (EIA). It's the first time on record that wind and solar have out-produced coal for five months, according to industry publication, E&E News, which first calculated the ( A ). Official EIA data, which is released with a ( B ), shows wind and solar energy out-producing coal for January, February and March, while real-time figures “indicate that same trend continued in April and May,” EIA spokesperson Chris Higginbotham said in an email. When hydroelectric power is counted among the renewable mix, that record stretches to over six months, with renewables beating out coal starting last October, according to the EIA. “From a production-cost perspective, renewables are the cheapest thing to use—wind and solar. So, we're going to see more and more of these records,” said Ram Rajagopal, a professor of civil and environmental engineering at Stanford University. The figure marks a new high for clean power and a steep decline in coal-fired power generation, which as recently as 10 years ago made up 40% of the nation's electricity. And while the monthly figures are preliminary and could be revised in the coming months, according to the EIA, more renewables in the pipeline mean that coal power is set to keep falling. “We expect that the United States will generate less electricity from coal this year than in any year this century,” EIA Administrator Joe DeCarolis said in May. “As electricity providers generate more electricity from renewable sources, we see electricity generated from coal decline over the next year and a half.” For years, coal power has been declining, pushed out by increasingly cheap natural gas—also a fossil fuel—driven by a hydraulic fracturing boom. But coal saw a brief resurgence last year when natural gas prices shot up in the wake of Russia's invasion of Ukraine, leading some utilities in the U.S. and Europe to sign on coal-powered generators. Globally, coal use reached a new high in 2022, however, its bounceback has been short-lived in the U.S., as coal plants in the country retire at a steady pace. Six coal-fueled generating units have been closed so far this year.",
+     "options": [
+      "figures / contest",
+      "sanctions / lag",
+      "sanctions / contest",
+      "figures / lag"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ figures / lag**",
+     "why": [
+      "① figures / contest — (B)에 'contest(경쟁)'가 어울리지 않는다. 공식 자료는 늦게 나온다고 했다.",
+      "② sanctions / lag — (A)에 'sanctions(제재)'가 어울리지 않는다. E&E 뉴스가 계산한 것은 수치이다.",
+      "③ sanctions / contest — (A)도 (B)도 맞지 않는다."
+     ],
+     "trap": "(A)는 E&E 뉴스가 처음 계산한 수치(figures)이고, (B)는 공식 EIA 자료가 늦게 나온다는 말(lag)이다.",
+     "trans": "태양광과 풍력은 올해 새 기록을 세웠는데, 미국 에너지정보청(EIA)의 초기 자료에 따르면 2023년 첫 5개월 동안 석탄보다 더 많은 미국 전력을 만들었다. 업계 간행물 E&E 뉴스가 처음으로 (A)를 계산했는데, 이에 따르면 풍력과 태양광이 5개월 동안 석탄보다 더 많이 만든 것은 기록상 처음이다. 공식 EIA 자료는 (B)를 두고 나오는데, 1월, 2월, 3월에 풍력과 태양 에너지가 석탄보다 더 많이 만들었다고 보여 주며, 실시간 수치는 '4월과 5월에도 같은 흐름이 이어졌다'고 EIA 대변인 크리스 히긴보텀이 이메일로 말했다. 수력 발전을 재생 에너지에 포함하면 그 기록은 6개월 넘게 이어지는데, EIA에 따르면 재생 에너지가 지난 10월부터 석탄을 이기기 시작했다. '생산 비용으로 보면 재생 에너지는 가장 싸게 쓸 수 있는 것이다. 풍력과 태양광이다. 그래서 이런 기록을 점점 더 많이 보게 될 것'이라고 스탠퍼드대 토목환경공학 교수 람 라자고팔이 말했다. 이 수치는 깨끗한 전력의 새 최고치이자 석탄 화력 발전의 가파른 감소를 보여 준다. 석탄 화력 발전은 10년 전만 해도 나라 전기의 40%를 차지했다. EIA에 따르면 월별 수치는 초기 수치라 앞으로 몇 달 안에 바뀔 수 있지만, 준비 중인 재생 에너지가 더 많아지면서 석탄 전력은 계속 줄어들 것으로 보인다. '미국이 올해 석탄에서 만드는 전기는 금세기 어떤 해보다 적을 것으로 보인다'고 EIA 청장 조 디캐롤리스가 5월에 말했다. '전기 회사가 재생 에너지에서 더 많은 전기를 만들면, 앞으로 1년 반 동안 석탄에서 만드는 전기가 줄어드는 것을 볼 수 있다.' 수년 동안 석탄 전력은 줄어들었는데, 수압 파쇄 붐으로 점점 더 싸진 천연가스—역시 화석 연료—가 석탄을 밀어냈기 때문이다. 하지만 석탄은 지난해 잠깐 되살아났다. 러시아의 우크라이나 침공 뒤에 천연가스 가격이 치솟으면서 미국과 유럽의 일부 전력 회사가 석탄 발전기를 쓰기 시작했기 때문이다. 전 세계적으로 석탄 사용은 2022년에 새 최고치를 찍었지만, 미국에서는 석탄 발전소가 꾸준히 문을 닫으면서 그 반등은 짧게 끝났다. 올해 들어 지금까지 석탄 발전기 6기가 문을 닫았다."
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "When does the EIA expect the United States to generate less electricity from coal than in any year this century?",
+     "passage": "Solar and wind power hit a new record this year, generating more U.S. power than coal for the first five months of 2023, according to preliminary data from the Energy Information Administration (EIA). It's the first time on record that wind and solar have out-produced coal for five months, according to industry publication, E&E News, which first calculated the ( A ). Official EIA data, which is released with a ( B ), shows wind and solar energy out-producing coal for January, February and March, while real-time figures “indicate that same trend continued in April and May,” EIA spokesperson Chris Higginbotham said in an email. When hydroelectric power is counted among the renewable mix, that record stretches to over six months, with renewables beating out coal starting last October, according to the EIA. “From a production-cost perspective, renewables are the cheapest thing to use—wind and solar. So, we're going to see more and more of these records,” said Ram Rajagopal, a professor of civil and environmental engineering at Stanford University. The figure marks a new high for clean power and a steep decline in coal-fired power generation, which as recently as 10 years ago made up 40% of the nation's electricity. And while the monthly figures are preliminary and could be revised in the coming months, according to the EIA, more renewables in the pipeline mean that coal power is set to keep falling. “We expect that the United States will generate less electricity from coal this year than in any year this century,” EIA Administrator Joe DeCarolis said in May. “As electricity providers generate more electricity from renewable sources, we see electricity generated from coal decline over the next year and a half.” For years, coal power has been declining, pushed out by increasingly cheap natural gas—also a fossil fuel—driven by a hydraulic fracturing boom. But coal saw a brief resurgence last year when natural gas prices shot up in the wake of Russia's invasion of Ukraine, leading some utilities in the U.S. and Europe to sign on coal-powered generators. Globally, coal use reached a new high in 2022, however, its bounceback has been short-lived in the U.S., as coal plants in the country retire at a steady pace. Six coal-fueled generating units have been closed so far this year.",
+     "options": [
+      "by the end of the next century",
+      "by the end of 2022",
+      "by the end of 2023",
+      "within the next 10 years"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ by the end of 2023**",
+     "why": [
+      "① by the end of the next century — 다음 세기 말이라는 말이 아니다. 올해 이야기이다.",
+      "② by the end of 2022 — 2022년 말이라는 말이 아니다. 올해(2023년) 이야기이다.",
+      "④ within the next 10 years — 앞으로 10년 안에라는 말이 아니다."
+     ],
+     "trap": "글에 EIA 청장은 '미국이 올해 석탄에서 만드는 전기는 금세기 어떤 해보다 적을 것'이라고 했다. '올해'는 2023년이다.",
+     "trans": "태양광과 풍력은 올해 새 기록을 세웠는데, 미국 에너지정보청(EIA)의 초기 자료에 따르면 2023년 첫 5개월 동안 석탄보다 더 많은 미국 전력을 만들었다. 업계 간행물 E&E 뉴스가 처음으로 (A)를 계산했는데, 이에 따르면 풍력과 태양광이 5개월 동안 석탄보다 더 많이 만든 것은 기록상 처음이다. 공식 EIA 자료는 (B)를 두고 나오는데, 1월, 2월, 3월에 풍력과 태양 에너지가 석탄보다 더 많이 만들었다고 보여 주며, 실시간 수치는 '4월과 5월에도 같은 흐름이 이어졌다'고 EIA 대변인 크리스 히긴보텀이 이메일로 말했다. 수력 발전을 재생 에너지에 포함하면 그 기록은 6개월 넘게 이어지는데, EIA에 따르면 재생 에너지가 지난 10월부터 석탄을 이기기 시작했다. '생산 비용으로 보면 재생 에너지는 가장 싸게 쓸 수 있는 것이다. 풍력과 태양광이다. 그래서 이런 기록을 점점 더 많이 보게 될 것'이라고 스탠퍼드대 토목환경공학 교수 람 라자고팔이 말했다. 이 수치는 깨끗한 전력의 새 최고치이자 석탄 화력 발전의 가파른 감소를 보여 준다. 석탄 화력 발전은 10년 전만 해도 나라 전기의 40%를 차지했다. EIA에 따르면 월별 수치는 초기 수치라 앞으로 몇 달 안에 바뀔 수 있지만, 준비 중인 재생 에너지가 더 많아지면서 석탄 전력은 계속 줄어들 것으로 보인다. '미국이 올해 석탄에서 만드는 전기는 금세기 어떤 해보다 적을 것으로 보인다'고 EIA 청장 조 디캐롤리스가 5월에 말했다. '전기 회사가 재생 에너지에서 더 많은 전기를 만들면, 앞으로 1년 반 동안 석탄에서 만드는 전기가 줄어드는 것을 볼 수 있다.' 수년 동안 석탄 전력은 줄어들었는데, 수압 파쇄 붐으로 점점 더 싸진 천연가스—역시 화석 연료—가 석탄을 밀어냈기 때문이다. 하지만 석탄은 지난해 잠깐 되살아났다. 러시아의 우크라이나 침공 뒤에 천연가스 가격이 치솟으면서 미국과 유럽의 일부 전력 회사가 석탄 발전기를 쓰기 시작했기 때문이다. 전 세계적으로 석탄 사용은 2022년에 새 최고치를 찍었지만, 미국에서는 석탄 발전소가 꾸준히 문을 닫으면서 그 반등은 짧게 끝났다. 올해 들어 지금까지 석탄 발전기 6기가 문을 닫았다."
+    },
+    {
+     "no": 35,
+     "points": 2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What led to a brief resurgence of coal power last year?",
+     "passage": "Solar and wind power hit a new record this year, generating more U.S. power than coal for the first five months of 2023, according to preliminary data from the Energy Information Administration (EIA). It's the first time on record that wind and solar have out-produced coal for five months, according to industry publication, E&E News, which first calculated the ( A ). Official EIA data, which is released with a ( B ), shows wind and solar energy out-producing coal for January, February and March, while real-time figures “indicate that same trend continued in April and May,” EIA spokesperson Chris Higginbotham said in an email. When hydroelectric power is counted among the renewable mix, that record stretches to over six months, with renewables beating out coal starting last October, according to the EIA. “From a production-cost perspective, renewables are the cheapest thing to use—wind and solar. So, we're going to see more and more of these records,” said Ram Rajagopal, a professor of civil and environmental engineering at Stanford University. The figure marks a new high for clean power and a steep decline in coal-fired power generation, which as recently as 10 years ago made up 40% of the nation's electricity. And while the monthly figures are preliminary and could be revised in the coming months, according to the EIA, more renewables in the pipeline mean that coal power is set to keep falling. “We expect that the United States will generate less electricity from coal this year than in any year this century,” EIA Administrator Joe DeCarolis said in May. “As electricity providers generate more electricity from renewable sources, we see electricity generated from coal decline over the next year and a half.” For years, coal power has been declining, pushed out by increasingly cheap natural gas—also a fossil fuel—driven by a hydraulic fracturing boom. But coal saw a brief resurgence last year when natural gas prices shot up in the wake of Russia's invasion of Ukraine, leading some utilities in the U.S. and Europe to sign on coal-powered generators. Globally, coal use reached a new high in 2022, however, its bounceback has been short-lived in the U.S., as coal plants in the country retire at a steady pace. Six coal-fueled generating units have been closed so far this year.",
+     "options": [
+      "the closure of coal-fueled generating units",
+      "a decline in renewable energy production",
+      "a boom in hydroelectric power",
+      "the increase in natural gas prices following Russia’s invasion of Ukraine"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ the increase in natural gas prices following Russia’s invasion of Ukraine**",
+     "why": [
+      "① the closure of coal-fueled generating units — 석탄 발전기가 문을 닫는 것은 석탄이 줄어드는 까닭이지 되살아나는 까닭이 아니다.",
+      "② a decline in renewable energy production — 재생 에너지 생산이 줄었다는 말은 글에 없다.",
+      "③ a boom in hydroelectric power — 수력 발전 붐은 글에 나오지 않는다."
+     ],
+     "trap": "글에 러시아의 우크라이나 침공 뒤에 천연가스 가격이 치솟으면서 석탄이 잠깐 되살아났다고 했다.",
+     "trans": "태양광과 풍력은 올해 새 기록을 세웠는데, 미국 에너지정보청(EIA)의 초기 자료에 따르면 2023년 첫 5개월 동안 석탄보다 더 많은 미국 전력을 만들었다. 업계 간행물 E&E 뉴스가 처음으로 (A)를 계산했는데, 이에 따르면 풍력과 태양광이 5개월 동안 석탄보다 더 많이 만든 것은 기록상 처음이다. 공식 EIA 자료는 (B)를 두고 나오는데, 1월, 2월, 3월에 풍력과 태양 에너지가 석탄보다 더 많이 만들었다고 보여 주며, 실시간 수치는 '4월과 5월에도 같은 흐름이 이어졌다'고 EIA 대변인 크리스 히긴보텀이 이메일로 말했다. 수력 발전을 재생 에너지에 포함하면 그 기록은 6개월 넘게 이어지는데, EIA에 따르면 재생 에너지가 지난 10월부터 석탄을 이기기 시작했다. '생산 비용으로 보면 재생 에너지는 가장 싸게 쓸 수 있는 것이다. 풍력과 태양광이다. 그래서 이런 기록을 점점 더 많이 보게 될 것'이라고 스탠퍼드대 토목환경공학 교수 람 라자고팔이 말했다. 이 수치는 깨끗한 전력의 새 최고치이자 석탄 화력 발전의 가파른 감소를 보여 준다. 석탄 화력 발전은 10년 전만 해도 나라 전기의 40%를 차지했다. EIA에 따르면 월별 수치는 초기 수치라 앞으로 몇 달 안에 바뀔 수 있지만, 준비 중인 재생 에너지가 더 많아지면서 석탄 전력은 계속 줄어들 것으로 보인다. '미국이 올해 석탄에서 만드는 전기는 금세기 어떤 해보다 적을 것으로 보인다'고 EIA 청장 조 디캐롤리스가 5월에 말했다. '전기 회사가 재생 에너지에서 더 많은 전기를 만들면, 앞으로 1년 반 동안 석탄에서 만드는 전기가 줄어드는 것을 볼 수 있다.' 수년 동안 석탄 전력은 줄어들었는데, 수압 파쇄 붐으로 점점 더 싸진 천연가스—역시 화석 연료—가 석탄을 밀어냈기 때문이다. 하지만 석탄은 지난해 잠깐 되살아났다. 러시아의 우크라이나 침공 뒤에 천연가스 가격이 치솟으면서 미국과 유럽의 일부 전력 회사가 석탄 발전기를 쓰기 시작했기 때문이다. 전 세계적으로 석탄 사용은 2022년에 새 최고치를 찍었지만, 미국에서는 석탄 발전소가 꾸준히 문을 닫으면서 그 반등은 짧게 끝났다. 올해 들어 지금까지 석탄 발전기 6기가 문을 닫았다."
+    }
+   ]
+  },
+  {
+   "label": "36~37번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[36-37] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 36,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which option is best for (A)?",
+     "passage": "It's a disarmingly simple description of a pop star: a cool person who gives off an amazing vibe. But it's an image he's been chasing for a long time. As a teenager, Jungkook decided to join BTS because he was so impressed by the English-speaking and rap skills of the group's leader, RM. He used to upload covers of his favorite pop songs on SoundCloud, and regularly gushes about the likes of Justin Bieber, Usher, and Ariana Grande. The first time I saw him perform live, he flew through a stadium, suspended by a cable over tens of thousands of fans, his vocals so stable you'd think he was reclining on a chaise. But underpinning this desire for coolness is an equally old obsession with excellence. The title of Golden immediately evokes Jungkook's best-known nickname: the golden maknae. Coined by RM, it refers to his status as the youngest (“maknae,” in Korean) member, who seems to be preternaturally talented at everything he does. Not only is Jungkook a powerful dancer and a strong vocalist, but he also excels at drawing, painting, songwriting, archery, wrestling, sprinting, swimming—a compilation of him simply being good at stuff has more than 18 million views on YouTube. When it comes to his main job as a performer, he's a known ( A ) who is exacting about his work. So expectations have been high for Golden, the release of which was preceded by two singles, the U.K. garage track “Seven (feat. Latto),” which set a Spotify record for the fastest song to reach 1 billion streams, and the early-2000s throwback “3D (feat. Jack Harlow).” But I wasn't prepared for the stunning main track, “Standing Next to You,” which brings to mind Parliament-Funkadelic and Michael Jackson. It's not quite like any song that Jungkook or BTS have done before.",
+     "options": [
+      "sloth",
+      "perfectionist",
+      "assistant",
+      "easy-goer"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② perfectionist** — '완벽을 추구하는 사람'이라는 뜻이다.",
+     "why": [
+      "① sloth(게으른 사람) — 게으른 사람이라는 말이 아니다. 일에 엄격하다고 했다.",
+      "③ assistant(조수) — 조수라는 말이 아니다.",
+      "④ easy-goer(느긋한 사람) — 느긋한 사람이라는 말이 아니다. 일에 엄격하다고 했다."
+     ],
+     "trap": "글에 정국은 자기 일에 엄격한 사람으로 알려져 있다고 했다. 완벽을 추구하는 사람이라는 말이 와야 한다.",
+     "trans": "팝스타에 대한 설명은 놀랄 만큼 단순하다. 멋진 분위기를 내는 멋진 사람이다. 하지만 이는 그가 오래전부터 쫓아온 모습이다. 10대에 정국은 그룹의 리더 RM의 영어와 랩 실력에 너무 감명받아 BTS에 들어가기로 했다. 그는 좋아하는 팝송을 커버해 사운드클라우드에 올리곤 했고, 저스틴 비버, 어셔, 아리아나 그란데 같은 가수를 늘 칭찬했다. 그가 라이브로 공연하는 것을 처음 봤을 때, 그는 수만 명의 팬 위에서 케이블에 매달려 경기장을 날아다녔고, 목소리는 너무 안정적이어서 긴 의자에 기대어 있는 것처럼 보였다. 하지만 멋짐에 대한 이런 바람 뒤에는 잘하고 싶다는 똑같이 오래된 집착이 있다. Golden이라는 제목은 정국의 가장 잘 알려진 별명인 황금 막내를 바로 떠올리게 한다. RM이 지은 이 별명은 막내(한국어로 가장 어린 사람)인 그의 지위를 뜻하는데, 그는 무엇이든 타고나게 잘하는 것처럼 보인다. 정국은 파워풀한 댄서이자 강한 보컬일 뿐 아니라 그림, 회화, 작곡, 양궁, 레슬링, 달리기, 수영도 잘한다. 그가 그저 무엇이든 잘한다는 것을 모은 영상은 유튜브에서 1,800만 회 넘게 보았다. 연기자로서 본업에 있어서는 그는 자기 일에 엄격한 (A)로 알려져 있다. 그래서 Golden에 대한 기대는 높았다. Golden은 두 개의 싱글 뒤에 나왔는데, 영국 개러지 곡 'Seven (feat. Latto)'은 10억 스트리밍에 가장 빨리 도달한 노래로 스포티파이 기록을 세웠고, 2000년대 초반을 떠올리게 하는 '3D (feat. Jack Harlow)'도 있었다. 하지만 나는 멋진 타이틀곡 'Standing Next to You'에 준비가 되어 있지 않았다. 이 곡은 팔리아먼트-펑카델릭과 마이클 잭슨을 떠올리게 한다. 정국이나 BTS가 전에 했던 어떤 노래와도 아주 다르다."
+    },
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which statement among the following is NOT true?",
+     "passage": "It's a disarmingly simple description of a pop star: a cool person who gives off an amazing vibe. But it's an image he's been chasing for a long time. As a teenager, Jungkook decided to join BTS because he was so impressed by the English-speaking and rap skills of the group's leader, RM. He used to upload covers of his favorite pop songs on SoundCloud, and regularly gushes about the likes of Justin Bieber, Usher, and Ariana Grande. The first time I saw him perform live, he flew through a stadium, suspended by a cable over tens of thousands of fans, his vocals so stable you'd think he was reclining on a chaise. But underpinning this desire for coolness is an equally old obsession with excellence. The title of Golden immediately evokes Jungkook's best-known nickname: the golden maknae. Coined by RM, it refers to his status as the youngest (“maknae,” in Korean) member, who seems to be preternaturally talented at everything he does. Not only is Jungkook a powerful dancer and a strong vocalist, but he also excels at drawing, painting, songwriting, archery, wrestling, sprinting, swimming—a compilation of him simply being good at stuff has more than 18 million views on YouTube. When it comes to his main job as a performer, he's a known ( A ) who is exacting about his work. So expectations have been high for Golden, the release of which was preceded by two singles, the U.K. garage track “Seven (feat. Latto),” which set a Spotify record for the fastest song to reach 1 billion streams, and the early-2000s throwback “3D (feat. Jack Harlow).” But I wasn't prepared for the stunning main track, “Standing Next to You,” which brings to mind Parliament-Funkadelic and Michael Jackson. It's not quite like any song that Jungkook or BTS have done before.",
+     "options": [
+      "In his teens, Jungkook joined BTS impressed by RM’s English and rap skills.",
+      "Jungkook regularly shared pop song covers on SoundCloud, admiring artists like Justin Bieber.",
+      "Jungkook excels at dancing, singing, drawing, painting, songwriting, archery, wrestling, sprinting, and swimming.",
+      "“Standing Next to You” follows a similar vein as Jungkook’s and BTS’s prior works."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ “Standing Next to You” follows a similar vein as Jungkook’s and BTS’s prior works.**",
+     "why": [
+      "① In his teens, Jungkook joined BTS impressed by RM’s English and rap skills — 10대에 RM의 영어와 랩 실력에 감명받아 BTS에 들어갔다고 했다. 참이다.",
+      "② Jungkook regularly shared pop song covers on SoundCloud, admiring artists like Justin Bieber — 팝송 커버를 사운드클라우드에 올리고 저스틴 비버를 칭찬했다고 했다. 참이다.",
+      "③ Jungkook excels at dancing, singing, drawing, painting, songwriting, archery, wrestling, sprinting, and swimming — 춤, 노래, 그림, 회화, 작곡, 양궁, 레슬링, 달리기, 수영을 잘한다고 했다. 참이다."
+     ],
+     "trap": "글에 'Standing Next to You'는 정국이나 BTS가 전에 했던 어떤 노래와도 아주 다르다고 했다.",
+     "trans": "팝스타에 대한 설명은 놀랄 만큼 단순하다. 멋진 분위기를 내는 멋진 사람이다. 하지만 이는 그가 오래전부터 쫓아온 모습이다. 10대에 정국은 그룹의 리더 RM의 영어와 랩 실력에 너무 감명받아 BTS에 들어가기로 했다. 그는 좋아하는 팝송을 커버해 사운드클라우드에 올리곤 했고, 저스틴 비버, 어셔, 아리아나 그란데 같은 가수를 늘 칭찬했다. 그가 라이브로 공연하는 것을 처음 봤을 때, 그는 수만 명의 팬 위에서 케이블에 매달려 경기장을 날아다녔고, 목소리는 너무 안정적이어서 긴 의자에 기대어 있는 것처럼 보였다. 하지만 멋짐에 대한 이런 바람 뒤에는 잘하고 싶다는 똑같이 오래된 집착이 있다. Golden이라는 제목은 정국의 가장 잘 알려진 별명인 황금 막내를 바로 떠올리게 한다. RM이 지은 이 별명은 막내(한국어로 가장 어린 사람)인 그의 지위를 뜻하는데, 그는 무엇이든 타고나게 잘하는 것처럼 보인다. 정국은 파워풀한 댄서이자 강한 보컬일 뿐 아니라 그림, 회화, 작곡, 양궁, 레슬링, 달리기, 수영도 잘한다. 그가 그저 무엇이든 잘한다는 것을 모은 영상은 유튜브에서 1,800만 회 넘게 보았다. 연기자로서 본업에 있어서는 그는 자기 일에 엄격한 (A)로 알려져 있다. 그래서 Golden에 대한 기대는 높았다. Golden은 두 개의 싱글 뒤에 나왔는데, 영국 개러지 곡 'Seven (feat. Latto)'은 10억 스트리밍에 가장 빨리 도달한 노래로 스포티파이 기록을 세웠고, 2000년대 초반을 떠올리게 하는 '3D (feat. Jack Harlow)'도 있었다. 하지만 나는 멋진 타이틀곡 'Standing Next to You'에 준비가 되어 있지 않았다. 이 곡은 팔리아먼트-펑카델릭과 마이클 잭슨을 떠올리게 한다. 정국이나 BTS가 전에 했던 어떤 노래와도 아주 다르다."
+    }
+   ]
+  },
+  {
+   "label": "38~39번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[38-39] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 38,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is best for the title?",
+     "passage": "AI was at the center of the dispute that ground Hollywood to a halt this summer, when both writers and actors took to the picket lines in a historic double strike. When writing tools like ChatGPT and AI image-generation tools like Midjourney emerged, Hollywood creatives became worried that AI was going to take their jobs. After months of negotiations, the guilds representing each profession carved out protections against a future version of Hollywood created mostly via AI. But some filmmakers worry that those protections aren't robust enough. Earlier this year, ChatGPT gained usage in Hollywood writers' rooms, especially to generate new pilot ideas for new shows more cheaply. In response, the Writers Guild of America demanded—and eventually secured—protections against studios using AI to write or edit scripts, or creating scripts with ChatGPT and then paying writers a lower wage to adapt them. The contracts won't prohibit the use of ChatGPT in script writing: Writers can choose to use AI as a tool for research or ideas generation. But crucially, the writers will always be compensated for their work, and remain at the center of the process. Meanwhile, actors became similarly worried that studios wanted to replace them with “digital replicas.” Instead of paying actors, studios could scan their bodies, pay them for a day's work, and then fill out scenes using AI technology. After a months-long stalemate, the producers eventually agreed to a consent-based model in which actors must unambiguously opt in to being scanned and creating a digital likeness of themselves. The actors will also be entitled to full residuals for the digital replica's appearances. However, some actors are still calling for outright bans of synthetic performers, and worry that the contract they signed contains loopholes to allow AI to increasingly encroach on their jobs.",
+     "options": [
+      "AI and the Hollywood Strikes",
+      "Hollywood Taken Over by AI",
+      "AI and Computer Graphics",
+      "The Battle for Intellectual Property"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① AI and the Hollywood Strikes**",
+     "why": [
+      "② Hollywood Taken Over by AI — 할리우드가 AI에게 점령당했다는 말이 아니다. 파업이 주제이다.",
+      "③ AI and Computer Graphics — 컴퓨터 그래픽이 주제가 아니다.",
+      "④ The Battle for Intellectual Property — 지적 재산권 싸움이 주제가 아니다."
+     ],
+     "trap": "글은 AI 때문에 일어난 할리우드 작가·배우 파업과 그 뒤의 계약을 다룬다.",
+     "trans": "AI는 올여름 할리우드를 멈추게 한 분쟁의 중심에 있었다. 작가와 배우가 모두 역사적인 동시 파업으로 피켓 시위에 나섰다. 챗GPT 같은 글쓰기 도구와 미드저니 같은 AI 이미지 만들기 도구가 나오자, 할리우드 창작자들은 AI가 자기 일자리를 빼앗을까 걱정하게 되었다. 몇 달의 협상 뒤에 각 직업을 대표하는 조합은 AI로 대부분 만들어지는 미래 할리우드에 맞서 보호 장치를 마련했다. 하지만 어떤 영화인들은 그 보호 장치가 충분히 강하지 않다고 걱정한다. 올해 초 챗GPT는 할리우드 작가실에서 쓰이기 시작했는데, 특히 새 방송의 새 파일럿 아이디어를 더 싸게 만드는 데 쓰였다. 이에 미국 작가 조합은 스튜디오가 AI로 각본을 쓰거나 고치거나, 챗GPT로 각본을 만든 뒤 작가에게 적은 임금을 주고 각색하게 하는 일에 맞서 보호 장치를 요구했고, 결국 얻어냈다. 계약은 각본 쓰기에 챗GPT를 쓰는 것을 금지하지 않을 것이다. 작가는 연구나 아이디어를 내는 도구로 AI를 쓰기로 선택할 수 있다. 하지만 중요한 것은 작가가 자기 일에 대해 늘 보상을 받고 과정의 중심에 남는다는 점이다. 한편 배우들도 스튜디오가 배우를 '디지털 복제본'으로 바꾸려 한다고 비슷하게 걱정하게 되었다. 배우에게 돈을 주는 대신 스튜디오는 배우의 몸을 스캔하고 하루 일한 값을 준 뒤 AI 기술로 장면을 채울 수 있었다. 몇 달 동안 교착 상태가 이어진 뒤 제작자들은 배우가 스캔되고 자기 모습의 디지털 복제본이 만들어지는 것에 분명히 동의해야 한다는, 동의에 바탕을 둔 방식을 결국 받아들였다. 배우들은 디지털 복제본이 나오는 것에 대한 남은 돈도 전부 받을 수 있다. 하지만 어떤 배우들은 여전히 합성 배우를 완전히 금지해 달라고 요구하고 있으며, 그들이 맺은 계약에 AI가 자기 일자리를 점점 더 침범할 수 있게 하는 구멍이 있다고 걱정한다."
+    },
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true?",
+     "passage": "AI was at the center of the dispute that ground Hollywood to a halt this summer, when both writers and actors took to the picket lines in a historic double strike. When writing tools like ChatGPT and AI image-generation tools like Midjourney emerged, Hollywood creatives became worried that AI was going to take their jobs. After months of negotiations, the guilds representing each profession carved out protections against a future version of Hollywood created mostly via AI. But some filmmakers worry that those protections aren't robust enough. Earlier this year, ChatGPT gained usage in Hollywood writers' rooms, especially to generate new pilot ideas for new shows more cheaply. In response, the Writers Guild of America demanded—and eventually secured—protections against studios using AI to write or edit scripts, or creating scripts with ChatGPT and then paying writers a lower wage to adapt them. The contracts won't prohibit the use of ChatGPT in script writing: Writers can choose to use AI as a tool for research or ideas generation. But crucially, the writers will always be compensated for their work, and remain at the center of the process. Meanwhile, actors became similarly worried that studios wanted to replace them with “digital replicas.” Instead of paying actors, studios could scan their bodies, pay them for a day's work, and then fill out scenes using AI technology. After a months-long stalemate, the producers eventually agreed to a consent-based model in which actors must unambiguously opt in to being scanned and creating a digital likeness of themselves. The actors will also be entitled to full residuals for the digital replica's appearances. However, some actors are still calling for outright bans of synthetic performers, and worry that the contract they signed contains loopholes to allow AI to increasingly encroach on their jobs.",
+     "options": [
+      "Some filmmakers are still not satisfied with the protections against AI.",
+      "Writers are worried about receiving lower wage due to the scripts generated by AI.",
+      "The new contracts will ban the use of AI in script writing and editing.",
+      "The producers will need actors’ approval of the use of digital replicas."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ The new contracts will ban the use of AI in script writing and editing.**",
+     "why": [
+      "① Some filmmakers are still not satisfied with the protections against AI — 어떤 영화인들은 보호 장치가 충분히 강하지 않다고 걱정한다고 했다. 참이다.",
+      "② Writers are worried about receiving lower wage due to the scripts generated by AI — 챗GPT로 각본을 만든 뒤 작가에게 적은 임금을 주고 각색하게 할까 걱정했다고 했다. 참이다.",
+      "④ The producers will need actors’ approval of the use of digital replicas — 배우가 분명히 동의해야 스캔할 수 있다고 했다. 참이다."
+     ],
+     "trap": "글에 계약은 각본 쓰기에 챗GPT를 쓰는 것을 금지하지 않을 것이라고 했다.",
+     "trans": "AI는 올여름 할리우드를 멈추게 한 분쟁의 중심에 있었다. 작가와 배우가 모두 역사적인 동시 파업으로 피켓 시위에 나섰다. 챗GPT 같은 글쓰기 도구와 미드저니 같은 AI 이미지 만들기 도구가 나오자, 할리우드 창작자들은 AI가 자기 일자리를 빼앗을까 걱정하게 되었다. 몇 달의 협상 뒤에 각 직업을 대표하는 조합은 AI로 대부분 만들어지는 미래 할리우드에 맞서 보호 장치를 마련했다. 하지만 어떤 영화인들은 그 보호 장치가 충분히 강하지 않다고 걱정한다. 올해 초 챗GPT는 할리우드 작가실에서 쓰이기 시작했는데, 특히 새 방송의 새 파일럿 아이디어를 더 싸게 만드는 데 쓰였다. 이에 미국 작가 조합은 스튜디오가 AI로 각본을 쓰거나 고치거나, 챗GPT로 각본을 만든 뒤 작가에게 적은 임금을 주고 각색하게 하는 일에 맞서 보호 장치를 요구했고, 결국 얻어냈다. 계약은 각본 쓰기에 챗GPT를 쓰는 것을 금지하지 않을 것이다. 작가는 연구나 아이디어를 내는 도구로 AI를 쓰기로 선택할 수 있다. 하지만 중요한 것은 작가가 자기 일에 대해 늘 보상을 받고 과정의 중심에 남는다는 점이다. 한편 배우들도 스튜디오가 배우를 '디지털 복제본'으로 바꾸려 한다고 비슷하게 걱정하게 되었다. 배우에게 돈을 주는 대신 스튜디오는 배우의 몸을 스캔하고 하루 일한 값을 준 뒤 AI 기술로 장면을 채울 수 있었다. 몇 달 동안 교착 상태가 이어진 뒤 제작자들은 배우가 스캔되고 자기 모습의 디지털 복제본이 만들어지는 것에 분명히 동의해야 한다는, 동의에 바탕을 둔 방식을 결국 받아들였다. 배우들은 디지털 복제본이 나오는 것에 대한 남은 돈도 전부 받을 수 있다. 하지만 어떤 배우들은 여전히 합성 배우를 완전히 금지해 달라고 요구하고 있으며, 그들이 맺은 계약에 AI가 자기 일자리를 점점 더 침범할 수 있게 하는 구멍이 있다고 걱정한다."
+    }
+   ]
+  },
+  {
+   "label": "40~42번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[40-42] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 40,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (A)?",
+     "passage": "For the Greeks, beauty was a virtue: A kind of excellence. Persons then were assumed to be what we now have to call—lamely, enviously—whole persons. If it did occur to the Greeks to distinguish between a person's “inside” and “outside,” they still expected that inner beauty would be matched by beauty of the other kind. The well-born young Athenians who gathered around Socrates found it quite paradoxical that their hero was so intelligent, so brave, so honorable, so seductive—and so ugly. One of Socrates' main pedagogical acts was to be ugly—and teach those innocent, no doubt splendid-looking disciples of his how full of ( A ) life really was. They may have resisted Socrates' lesson. We do not. Several thousand years later, we are more wary of (1) [u]the enchantments of beauty[/u]. We not only split off—with the greatest facility—the “inside” (character, intellect) from the “outside” (looks); but we are actually surprised when someone who is beautiful is also intelligent, talented, good. It was principally the influence of Christianity that deprived beauty of the central place it had in classical ideals of human excellence. By limiting excellence (virtus in Latin) to moral virtue only, Christianity set beauty adrift—as an alienated, arbitrary, superficial enchantment. And beauty has continued to lose prestige. For close to two centuries it has become a convention to attribute beauty to only one of the two sexes: The sex which, however Fair, is always Second. Associating beauty with women has put beauty even further on the defensive, morally. A beautiful woman, we say in English. But a handsome man. “Handsome” is the masculine equivalent of—and refusal of—a compliment which has accumulated certain demeaning overtones, by being reserved for women only. That one can call a man “beautiful” in French and in Italian suggests that Catholic countries—unlike those countries shaped by the Protestant version of Christianity—still retain some vestiges of the pagan admiration for beauty. But the difference, if one exists, is of degree only. In every modern country that is Christian or post-Christian, women are the beautiful sex—to the detriment of the notion of beauty as well as of women.",
+     "options": [
+      "ambiguities",
+      "dangers",
+      "blessings",
+      "paradoxes"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ paradoxes** — '모순'이라는 뜻이다.",
+     "why": [
+      "① ambiguities(모호함) — 모호하다는 말이 아니다. 삶이 모순으로 가득하다는 말이다.",
+      "② dangers(위험) — 위험하다는 말이 아니다.",
+      "③ blessings(축복) — 축복이라는 말이 아니다."
+     ],
+     "trap": "글에 소크라테스는 똑똑하고 용감하고 명예롭고 매력적이면서도 못생겼다고 했다. 삶이 모순으로 가득하다는 말이 와야 한다.",
+     "trans": "그리스 사람에게 아름다움은 미덕, 곧 뛰어난 점이었다. 당시 사람들은 지금 우리가 어색하게, 부럽게 '온전한 사람'이라고 불러야 하는 존재라고 여겨졌다. 그리스 사람이 사람의 '속'과 '겉'을 나누어 생각했다면, 그들은 속의 아름다움이 다른 쪽의 아름다움과 어울릴 것이라고 여전히 여겼다. 소크라테스 주위에 모인 잘 태어난 젊은 아테네 사람들은 자기들의 영웅이 똑똑하고, 용감하고, 명예롭고, 매력적이면서도 못생겼다는 것이 아주 모순된다고 느꼈다. 소크라테스의 주요 교육 행위 중 하나는 못생긴 채로 있는 것이었고, 순진하고 분명 멋지게 생긴 제자들에게 삶이 (A)로 얼마나 가득한지를 가르치는 것이었다. 그들은 소크라테스의 가르침에 저항했을 수 있다. 우리는 그렇지 않다. 수천 년 뒤 우리는 (1) 아름다움의 마법에 더 조심스러워졌다. 우리는 '속'(성격, 지성)과 '겉'(모습)을 나눌 뿐 아니라, 아름다운 사람이 똑똑하고 재능 있고 착하기도 하면 실제로 놀란다. 아름다움이 고전적인 인간 뛰어남의 이상에서 중심 자리를 잃은 것은 주로 기독교의 영향 때문이었다. 뛰어남(라틴어로 virtus)을 도덕적 미덕으로만 한정하면서 기독교는 아름다움을 표류하게 했다. 소외되고, 멋대로이고, 겉만 번지르르한 마법처럼 말이다. 그리고 아름다움은 계속 위신을 잃었다. 2백 년 가까이 아름다움을 두 성 중 한쪽에만 돌리는 것이 관습이 되었다. 아무리 공정해도 언제나 두 번째인 성 말이다. 아름다움을 여성과 연결한 것은 아름다움을 도덕적으로 더 수세에 몰리게 했다. 영어에서는 아름다운 여자라고 말한다. 하지만 잘생긴 남자라고 말한다. '잘생긴'은 남성에 해당하는 말이자, 여성에게만 쓰이면서 깎아내리는 뜻이 쌓인 칭찬을 거부하는 말이다. 프랑스어와 이탈리아어로 남자를 '아름답다'고 부를 수 있다는 것은 가톨릭 나라들이—기독교의 개신교 버전으로 이루어진 나라들과 달리—아름다움에 대한 이교도의 존경의 흔적을 아직 간직하고 있음을 보여 준다. 하지만 차이가 있다면 정도의 차이일 뿐이다. 기독교이거나 기독교 이후인 모든 현대 나라에서 여성은 아름다운 성이다. 이는 아름다움이라는 생각과 여성 모두에게 해가 된다."
+    },
+    {
+     "no": 41,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "The underlined (1) suggests from the context that",
+     "passage": "For the Greeks, beauty was a virtue: A kind of excellence. Persons then were assumed to be what we now have to call—lamely, enviously—whole persons. If it did occur to the Greeks to distinguish between a person's “inside” and “outside,” they still expected that inner beauty would be matched by beauty of the other kind. The well-born young Athenians who gathered around Socrates found it quite paradoxical that their hero was so intelligent, so brave, so honorable, so seductive—and so ugly. One of Socrates' main pedagogical acts was to be ugly—and teach those innocent, no doubt splendid-looking disciples of his how full of ( A ) life really was. They may have resisted Socrates' lesson. We do not. Several thousand years later, we are more wary of (1) [u]the enchantments of beauty[/u]. We not only split off—with the greatest facility—the “inside” (character, intellect) from the “outside” (looks); but we are actually surprised when someone who is beautiful is also intelligent, talented, good. It was principally the influence of Christianity that deprived beauty of the central place it had in classical ideals of human excellence. By limiting excellence (virtus in Latin) to moral virtue only, Christianity set beauty adrift—as an alienated, arbitrary, superficial enchantment. And beauty has continued to lose prestige. For close to two centuries it has become a convention to attribute beauty to only one of the two sexes: The sex which, however Fair, is always Second. Associating beauty with women has put beauty even further on the defensive, morally. A beautiful woman, we say in English. But a handsome man. “Handsome” is the masculine equivalent of—and refusal of—a compliment which has accumulated certain demeaning overtones, by being reserved for women only. That one can call a man “beautiful” in French and in Italian suggests that Catholic countries—unlike those countries shaped by the Protestant version of Christianity—still retain some vestiges of the pagan admiration for beauty. But the difference, if one exists, is of degree only. In every modern country that is Christian or post-Christian, women are the beautiful sex—to the detriment of the notion of beauty as well as of women.",
+     "options": [
+      "visual attraction has an amazing power of love.",
+      "physical beauty can be quite deceptive and misleading.",
+      "only those who have beautiful minds can be trusted.",
+      "intelligent people hardly take care of their looks."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② physical beauty can be quite deceptive and misleading.**",
+     "why": [
+      "① visual attraction has an amazing power of love — 보는 매력이 사랑의 놀라운 힘이 있다는 말이 아니다.",
+      "③ only those who have beautiful minds can be trusted — 마음이 아름다운 사람만 믿을 수 있다는 말이 아니다.",
+      "④ intelligent people hardly take care of their looks — 똑똑한 사람이 외모를 돌보지 않는다는 말이 아니다."
+     ],
+     "trap": "글에 우리는 아름다움의 마법에 더 조심스러워졌다고 했다. 아름다움이 사람을 속이고 잘못 이끌 수 있다는 뜻이다.",
+     "trans": "그리스 사람에게 아름다움은 미덕, 곧 뛰어난 점이었다. 당시 사람들은 지금 우리가 어색하게, 부럽게 '온전한 사람'이라고 불러야 하는 존재라고 여겨졌다. 그리스 사람이 사람의 '속'과 '겉'을 나누어 생각했다면, 그들은 속의 아름다움이 다른 쪽의 아름다움과 어울릴 것이라고 여전히 여겼다. 소크라테스 주위에 모인 잘 태어난 젊은 아테네 사람들은 자기들의 영웅이 똑똑하고, 용감하고, 명예롭고, 매력적이면서도 못생겼다는 것이 아주 모순된다고 느꼈다. 소크라테스의 주요 교육 행위 중 하나는 못생긴 채로 있는 것이었고, 순진하고 분명 멋지게 생긴 제자들에게 삶이 (A)로 얼마나 가득한지를 가르치는 것이었다. 그들은 소크라테스의 가르침에 저항했을 수 있다. 우리는 그렇지 않다. 수천 년 뒤 우리는 (1) 아름다움의 마법에 더 조심스러워졌다. 우리는 '속'(성격, 지성)과 '겉'(모습)을 나눌 뿐 아니라, 아름다운 사람이 똑똑하고 재능 있고 착하기도 하면 실제로 놀란다. 아름다움이 고전적인 인간 뛰어남의 이상에서 중심 자리를 잃은 것은 주로 기독교의 영향 때문이었다. 뛰어남(라틴어로 virtus)을 도덕적 미덕으로만 한정하면서 기독교는 아름다움을 표류하게 했다. 소외되고, 멋대로이고, 겉만 번지르르한 마법처럼 말이다. 그리고 아름다움은 계속 위신을 잃었다. 2백 년 가까이 아름다움을 두 성 중 한쪽에만 돌리는 것이 관습이 되었다. 아무리 공정해도 언제나 두 번째인 성 말이다. 아름다움을 여성과 연결한 것은 아름다움을 도덕적으로 더 수세에 몰리게 했다. 영어에서는 아름다운 여자라고 말한다. 하지만 잘생긴 남자라고 말한다. '잘생긴'은 남성에 해당하는 말이자, 여성에게만 쓰이면서 깎아내리는 뜻이 쌓인 칭찬을 거부하는 말이다. 프랑스어와 이탈리아어로 남자를 '아름답다'고 부를 수 있다는 것은 가톨릭 나라들이—기독교의 개신교 버전으로 이루어진 나라들과 달리—아름다움에 대한 이교도의 존경의 흔적을 아직 간직하고 있음을 보여 준다. 하지만 차이가 있다면 정도의 차이일 뿐이다. 기독교이거나 기독교 이후인 모든 현대 나라에서 여성은 아름다운 성이다. 이는 아름다움이라는 생각과 여성 모두에게 해가 된다."
+    },
+    {
+     "no": 42,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best captures the author's attitude toward the association of beauty with women in modern times?",
+     "passage": "For the Greeks, beauty was a virtue: A kind of excellence. Persons then were assumed to be what we now have to call—lamely, enviously—whole persons. If it did occur to the Greeks to distinguish between a person's “inside” and “outside,” they still expected that inner beauty would be matched by beauty of the other kind. The well-born young Athenians who gathered around Socrates found it quite paradoxical that their hero was so intelligent, so brave, so honorable, so seductive—and so ugly. One of Socrates' main pedagogical acts was to be ugly—and teach those innocent, no doubt splendid-looking disciples of his how full of ( A ) life really was. They may have resisted Socrates' lesson. We do not. Several thousand years later, we are more wary of (1) [u]the enchantments of beauty[/u]. We not only split off—with the greatest facility—the “inside” (character, intellect) from the “outside” (looks); but we are actually surprised when someone who is beautiful is also intelligent, talented, good. It was principally the influence of Christianity that deprived beauty of the central place it had in classical ideals of human excellence. By limiting excellence (virtus in Latin) to moral virtue only, Christianity set beauty adrift—as an alienated, arbitrary, superficial enchantment. And beauty has continued to lose prestige. For close to two centuries it has become a convention to attribute beauty to only one of the two sexes: The sex which, however Fair, is always Second. Associating beauty with women has put beauty even further on the defensive, morally. A beautiful woman, we say in English. But a handsome man. “Handsome” is the masculine equivalent of—and refusal of—a compliment which has accumulated certain demeaning overtones, by being reserved for women only. That one can call a man “beautiful” in French and in Italian suggests that Catholic countries—unlike those countries shaped by the Protestant version of Christianity—still retain some vestiges of the pagan admiration for beauty. But the difference, if one exists, is of degree only. In every modern country that is Christian or post-Christian, women are the beautiful sex—to the detriment of the notion of beauty as well as of women.",
+     "options": [
+      "It is a fair sign of female empowerment.",
+      "It shows that the Greek notion of beauty is now restored.",
+      "It shows that women’s beauty mirrors their moral excellence.",
+      "It undermines the dignity of women and the notion of beauty."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ It undermines the dignity of women and the notion of beauty.**",
+     "why": [
+      "① It is a fair sign of female empowerment — 여성이 힘을 얻었다는 공정한 표시라는 말이 아니다. 반대이다.",
+      "② It shows that the Greek notion of beauty is now restored — 그리스의 아름다움 생각이 다시 살아났다는 말이 아니다.",
+      "③ It shows that women’s beauty mirrors their moral excellence — 여성의 아름다움이 도덕적 뛰어남을 보여 준다는 말이 아니다."
+     ],
+     "trap": "글 마지막에 여성은 아름다운 성인데, 이는 아름다움이라는 생각과 여성 모두에게 해가 된다고 했다.",
+     "trans": "그리스 사람에게 아름다움은 미덕, 곧 뛰어난 점이었다. 당시 사람들은 지금 우리가 어색하게, 부럽게 '온전한 사람'이라고 불러야 하는 존재라고 여겨졌다. 그리스 사람이 사람의 '속'과 '겉'을 나누어 생각했다면, 그들은 속의 아름다움이 다른 쪽의 아름다움과 어울릴 것이라고 여전히 여겼다. 소크라테스 주위에 모인 잘 태어난 젊은 아테네 사람들은 자기들의 영웅이 똑똑하고, 용감하고, 명예롭고, 매력적이면서도 못생겼다는 것이 아주 모순된다고 느꼈다. 소크라테스의 주요 교육 행위 중 하나는 못생긴 채로 있는 것이었고, 순진하고 분명 멋지게 생긴 제자들에게 삶이 (A)로 얼마나 가득한지를 가르치는 것이었다. 그들은 소크라테스의 가르침에 저항했을 수 있다. 우리는 그렇지 않다. 수천 년 뒤 우리는 (1) 아름다움의 마법에 더 조심스러워졌다. 우리는 '속'(성격, 지성)과 '겉'(모습)을 나눌 뿐 아니라, 아름다운 사람이 똑똑하고 재능 있고 착하기도 하면 실제로 놀란다. 아름다움이 고전적인 인간 뛰어남의 이상에서 중심 자리를 잃은 것은 주로 기독교의 영향 때문이었다. 뛰어남(라틴어로 virtus)을 도덕적 미덕으로만 한정하면서 기독교는 아름다움을 표류하게 했다. 소외되고, 멋대로이고, 겉만 번지르르한 마법처럼 말이다. 그리고 아름다움은 계속 위신을 잃었다. 2백 년 가까이 아름다움을 두 성 중 한쪽에만 돌리는 것이 관습이 되었다. 아무리 공정해도 언제나 두 번째인 성 말이다. 아름다움을 여성과 연결한 것은 아름다움을 도덕적으로 더 수세에 몰리게 했다. 영어에서는 아름다운 여자라고 말한다. 하지만 잘생긴 남자라고 말한다. '잘생긴'은 남성에 해당하는 말이자, 여성에게만 쓰이면서 깎아내리는 뜻이 쌓인 칭찬을 거부하는 말이다. 프랑스어와 이탈리아어로 남자를 '아름답다'고 부를 수 있다는 것은 가톨릭 나라들이—기독교의 개신교 버전으로 이루어진 나라들과 달리—아름다움에 대한 이교도의 존경의 흔적을 아직 간직하고 있음을 보여 준다. 하지만 차이가 있다면 정도의 차이일 뿐이다. 기독교이거나 기독교 이후인 모든 현대 나라에서 여성은 아름다운 성이다. 이는 아름다움이라는 생각과 여성 모두에게 해가 된다."
+    }
+   ]
+  },
+  {
+   "label": "43~45번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[43-45] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 43,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (A)?",
+     "passage": "A political concept of resistance implies a struggle against a force of power and violence by those who suffer under it, that is, it includes an analysis and recognition of the superiority of that power, and the aim to dismantle that power. Much of what today goes by the name of resistance, however, is retaliation against the enemy, a counter-move in what is seen as ( A ) of (violent) action and reaction, attack and counter-attack between designated opponents. The aim is not to dismantle power, the aim is victory over the enemy, that is, gathering enough power on one's own side to overpower the other side. Hence the crucial question is less what ( B ) are than where the consideration of history begins, that is, which is the “original” action to which the second is but a counter-move. Thus it was reported in the news that Palestinians were throwing stones and Israeli settlers were shooting, “but it is unclear as yet who began.” That is, the concept of “resistance” becomes part of the ideologizing structure of justifying one's own action (or the actions of those with whom the subject identifies), where the other's action preceding ours is said to be the cause of—or to have given us cause for—violent action on our part. It is why every military force in the world is called a “defence” force, governed by a civil ministry of defence that explains what the current military action is a defence against. Thus a British Falklands war is a defensive war, and sinking the Argentinian warship General Belgrano a defensive action against its hostile change of course, just as bombing Iraq is but retaliation in defence of an already attacked Kuwait and a justified response to Sadam Hussein's failure to respond to the UN's ultimatum. In fact, ( C ) history, we will find that there never has been an aggressive move in the world, since there always was some previous action or event considered by one or the other party to have been the “cause” for “retaliation.”",
+     "options": [
+      "the chronological sequence",
+      "the diplomatic clashes",
+      "the military strategies",
+      "the mutual destructions"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① the chronological sequence** — '시간 순서'라는 뜻이다.",
+     "why": [
+      "② the diplomatic clashes — 외교 충돌이라는 말이 아니다. 행동과 반응의 순서 이야기이다.",
+      "③ the military strategies — 군사 전략이라는 말이 아니다.",
+      "④ the mutual destructions — 서로를 파괴한다는 말이 아니다."
+     ],
+     "trap": "글은 행동과 반응, 공격과 반격이 시간 순서대로 이어진다고 말한다. 어느 것이 먼저였는지가 중요하다는 뜻이다.",
+     "trans": "정치적인 저항 개념은 그 힘과 폭력 아래에서 고통받는 사람들이 힘과 폭력에 맞서 싸우는 것을 뜻한다. 곧 그 힘의 우월함을 분석하고 인정하며, 그 힘을 허무는 것을 목표로 한다. 하지만 오늘날 저항이라고 불리는 것의 대부분은 적에 대한 보복, 곧 지정된 상대 사이의 (폭력적인) 행동과 반응, 공격과 반격의 (A) 속에서 상대의 움직임에 맞서는 움직임이다. 목표는 힘을 허무는 것이 아니라 적을 이기는 것, 곧 자기 쪽에 상대보다 강한 힘을 모으는 것이다. 그래서 중요한 물음은 (B)가 무엇인지보다 역사를 생각하는 것이 어디에서 시작되는지, 곧 두 번째 행동이 맞서는 움직임에 불과한 '처음' 행동이 무엇인지이다. 그래서 뉴스에서는 팔레스타인 사람들이 돌을 던지고 이스라엘 정착민들이 총을 쏘았다고 보도하면서도 '누가 먼저 시작했는지는 아직 분명하지 않다'고 했다. 곧 '저항'이라는 개념은 자기 행동(또는 주체가 동일시하는 사람들의 행동)을 정당화하는 이데올로기 구조의 일부가 되는데, 그곳에서는 우리보다 먼저 일어난 상대의 행동이 우리 쪽 폭력 행동의 까닭이라고, 또는 우리에게 폭력 행동의 까닭을 주었다고 말한다. 그래서 세상의 모든 군대는 '방위' 부대라고 불리며, 국방을 맡은 민간 부처가 지금의 군사 행동이 무엇에 대한 방위인지 설명한다. 그래서 영국의 포클랜드 전쟁은 방어 전쟁이고, 아르헨티나 군함 벨그라노 장군함을 가라앉힌 것은 적대적인 방향 전환에 대한 방어 행동이며, 이라크를 폭격한 것은 이미 공격받은 쿠웨이트를 지키기 위한 보복이자 사담 후세인이 유엔의 최후통첩에 답하지 않은 것에 대한 정당한 대응이다. 사실 (C) 역사를 보면, 세상에는 공격적인 행동이 한 번도 없었음을 알 수 있다. 언제나 한쪽이나 다른 쪽이 '보복'의 '까닭'으로 여긴 이전의 행동이나 사건이 있었기 때문이다."
+    },
+    {
+     "no": 44,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (B)?",
+     "passage": "A political concept of resistance implies a struggle against a force of power and violence by those who suffer under it, that is, it includes an analysis and recognition of the superiority of that power, and the aim to dismantle that power. Much of what today goes by the name of resistance, however, is retaliation against the enemy, a counter-move in what is seen as ( A ) of (violent) action and reaction, attack and counter-attack between designated opponents. The aim is not to dismantle power, the aim is victory over the enemy, that is, gathering enough power on one's own side to overpower the other side. Hence the crucial question is less what ( B ) are than where the consideration of history begins, that is, which is the “original” action to which the second is but a counter-move. Thus it was reported in the news that Palestinians were throwing stones and Israeli settlers were shooting, “but it is unclear as yet who began.” That is, the concept of “resistance” becomes part of the ideologizing structure of justifying one's own action (or the actions of those with whom the subject identifies), where the other's action preceding ours is said to be the cause of—or to have given us cause for—violent action on our part. It is why every military force in the world is called a “defence” force, governed by a civil ministry of defence that explains what the current military action is a defence against. Thus a British Falklands war is a defensive war, and sinking the Argentinian warship General Belgrano a defensive action against its hostile change of course, just as bombing Iraq is but retaliation in defence of an already attacked Kuwait and a justified response to Sadam Hussein's failure to respond to the UN's ultimatum. In fact, ( C ) history, we will find that there never has been an aggressive move in the world, since there always was some previous action or event considered by one or the other party to have been the “cause” for “retaliation.”",
+     "options": [
+      "the diplomatic gestures",
+      "the human instinct",
+      "the power relations",
+      "the international politics"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ the power relations** — '힘의 관계'라는 뜻이다.",
+     "why": [
+      "① the diplomatic gestures — 외교 제스처라는 말이 아니다.",
+      "② the human instinct — 사람의 본능이라는 말이 아니다.",
+      "④ the international politics — 국제 정치라는 말이 아니다."
+     ],
+     "trap": "글은 저항이 힘과 폭력에 맞서는 싸움이라고 했다. 중요한 물음은 힘의 관계가 무엇인지보다 역사가 어디에서 시작되는지이다.",
+     "trans": "정치적인 저항 개념은 그 힘과 폭력 아래에서 고통받는 사람들이 힘과 폭력에 맞서 싸우는 것을 뜻한다. 곧 그 힘의 우월함을 분석하고 인정하며, 그 힘을 허무는 것을 목표로 한다. 하지만 오늘날 저항이라고 불리는 것의 대부분은 적에 대한 보복, 곧 지정된 상대 사이의 (폭력적인) 행동과 반응, 공격과 반격의 (A) 속에서 상대의 움직임에 맞서는 움직임이다. 목표는 힘을 허무는 것이 아니라 적을 이기는 것, 곧 자기 쪽에 상대보다 강한 힘을 모으는 것이다. 그래서 중요한 물음은 (B)가 무엇인지보다 역사를 생각하는 것이 어디에서 시작되는지, 곧 두 번째 행동이 맞서는 움직임에 불과한 '처음' 행동이 무엇인지이다. 그래서 뉴스에서는 팔레스타인 사람들이 돌을 던지고 이스라엘 정착민들이 총을 쏘았다고 보도하면서도 '누가 먼저 시작했는지는 아직 분명하지 않다'고 했다. 곧 '저항'이라는 개념은 자기 행동(또는 주체가 동일시하는 사람들의 행동)을 정당화하는 이데올로기 구조의 일부가 되는데, 그곳에서는 우리보다 먼저 일어난 상대의 행동이 우리 쪽 폭력 행동의 까닭이라고, 또는 우리에게 폭력 행동의 까닭을 주었다고 말한다. 그래서 세상의 모든 군대는 '방위' 부대라고 불리며, 국방을 맡은 민간 부처가 지금의 군사 행동이 무엇에 대한 방위인지 설명한다. 그래서 영국의 포클랜드 전쟁은 방어 전쟁이고, 아르헨티나 군함 벨그라노 장군함을 가라앉힌 것은 적대적인 방향 전환에 대한 방어 행동이며, 이라크를 폭격한 것은 이미 공격받은 쿠웨이트를 지키기 위한 보복이자 사담 후세인이 유엔의 최후통첩에 답하지 않은 것에 대한 정당한 대응이다. 사실 (C) 역사를 보면, 세상에는 공격적인 행동이 한 번도 없었음을 알 수 있다. 언제나 한쪽이나 다른 쪽이 '보복'의 '까닭'으로 여긴 이전의 행동이나 사건이 있었기 때문이다."
+    },
+    {
+     "no": 45,
+     "points": 2.5,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (C)?",
+     "passage": "A political concept of resistance implies a struggle against a force of power and violence by those who suffer under it, that is, it includes an analysis and recognition of the superiority of that power, and the aim to dismantle that power. Much of what today goes by the name of resistance, however, is retaliation against the enemy, a counter-move in what is seen as ( A ) of (violent) action and reaction, attack and counter-attack between designated opponents. The aim is not to dismantle power, the aim is victory over the enemy, that is, gathering enough power on one's own side to overpower the other side. Hence the crucial question is less what ( B ) are than where the consideration of history begins, that is, which is the “original” action to which the second is but a counter-move. Thus it was reported in the news that Palestinians were throwing stones and Israeli settlers were shooting, “but it is unclear as yet who began.” That is, the concept of “resistance” becomes part of the ideologizing structure of justifying one's own action (or the actions of those with whom the subject identifies), where the other's action preceding ours is said to be the cause of—or to have given us cause for—violent action on our part. It is why every military force in the world is called a “defence” force, governed by a civil ministry of defence that explains what the current military action is a defence against. Thus a British Falklands war is a defensive war, and sinking the Argentinian warship General Belgrano a defensive action against its hostile change of course, just as bombing Iraq is but retaliation in defence of an already attacked Kuwait and a justified response to Sadam Hussein's failure to respond to the UN's ultimatum. In fact, ( C ) history, we will find that there never has been an aggressive move in the world, since there always was some previous action or event considered by one or the other party to have been the “cause” for “retaliation.”",
+     "options": [
+      "demystifying",
+      "viewing",
+      "recognizing",
+      "consulting"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ consulting** — '들여다보는, 살펴보는'이라는 뜻이다.",
+     "why": [
+      "① demystifying(신비를 벗기는) — 신비를 벗긴다는 말이 아니다.",
+      "② viewing(보는) — 보는 것만으로는 부족하다. 역사를 살펴본다는 말이 와야 한다.",
+      "③ recognizing(인정하는) — 인정한다는 말이 아니다."
+     ],
+     "trap": "'역사를 살펴보면, 세상에는 공격적인 행동이 한 번도 없었다는 것을 알 수 있다'는 말이 와야 한다.",
+     "trans": "정치적인 저항 개념은 그 힘과 폭력 아래에서 고통받는 사람들이 힘과 폭력에 맞서 싸우는 것을 뜻한다. 곧 그 힘의 우월함을 분석하고 인정하며, 그 힘을 허무는 것을 목표로 한다. 하지만 오늘날 저항이라고 불리는 것의 대부분은 적에 대한 보복, 곧 지정된 상대 사이의 (폭력적인) 행동과 반응, 공격과 반격의 (A) 속에서 상대의 움직임에 맞서는 움직임이다. 목표는 힘을 허무는 것이 아니라 적을 이기는 것, 곧 자기 쪽에 상대보다 강한 힘을 모으는 것이다. 그래서 중요한 물음은 (B)가 무엇인지보다 역사를 생각하는 것이 어디에서 시작되는지, 곧 두 번째 행동이 맞서는 움직임에 불과한 '처음' 행동이 무엇인지이다. 그래서 뉴스에서는 팔레스타인 사람들이 돌을 던지고 이스라엘 정착민들이 총을 쏘았다고 보도하면서도 '누가 먼저 시작했는지는 아직 분명하지 않다'고 했다. 곧 '저항'이라는 개념은 자기 행동(또는 주체가 동일시하는 사람들의 행동)을 정당화하는 이데올로기 구조의 일부가 되는데, 그곳에서는 우리보다 먼저 일어난 상대의 행동이 우리 쪽 폭력 행동의 까닭이라고, 또는 우리에게 폭력 행동의 까닭을 주었다고 말한다. 그래서 세상의 모든 군대는 '방위' 부대라고 불리며, 국방을 맡은 민간 부처가 지금의 군사 행동이 무엇에 대한 방위인지 설명한다. 그래서 영국의 포클랜드 전쟁은 방어 전쟁이고, 아르헨티나 군함 벨그라노 장군함을 가라앉힌 것은 적대적인 방향 전환에 대한 방어 행동이며, 이라크를 폭격한 것은 이미 공격받은 쿠웨이트를 지키기 위한 보복이자 사담 후세인이 유엔의 최후통첩에 답하지 않은 것에 대한 정당한 대응이다. 사실 (C) 역사를 보면, 세상에는 공격적인 행동이 한 번도 없었음을 알 수 있다. 언제나 한쪽이나 다른 쪽이 '보복'의 '까닭'으로 여긴 이전의 행동이나 사건이 있었기 때문이다."
+    }
+   ]
+  },
+  {
+   "label": "46~47번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[46-47] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 46,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (A) / (B)?",
+     "passage": "If it is essential that a teacher like his pupils, it is also important that he know them. A teacher must not expect the young to be like himself nor the people he knows. He must learn the pattern of their thoughts and emotions. If he does this, he will understand many of the strange things they do and will be able to forget some of the unpardonable actions of his students. How can a teacher know his students thoroughly? Mainly by close ( A ) with them. He can give them a party occasionally or play games with them. Listen to them when they think you are doing something else, and try to discover how their emotions and minds really function. You can also learn a great deal about them by remembering your own youth. The more you can remember of the earliest days of your life, the better you can understand the young. Some of the least successful teachers of general subjects are men and women who, even when they were boys and girls, studied very much and seldom played rough or silly games. Often they enjoyed themselves the most when they tried to be like the teachers. Such young people often receive good grades and then hesitate to go into rude world to earn a living by adventurous competition. They enter the teaching profession, and are surprised when they dislike so much of it. Sometimes they are extremely effective with bright, hard-working boys and girls who remind them of themselves. They ( B ) all their ambitions on such pupils, training them to win prizes of money for future education and to pass difficult examinations. But they seldom work well with ordinary pupils, who fill the average class, because they themselves have never been either ordinary or young.",
+     "options": [
+      "association / project",
+      "cooperation / endow",
+      "observation / fathom",
+      "orchestration / underscore"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① association / project**",
+     "why": [
+      "② cooperation / endow — '협력'과 '주다'는 말이 어울리지 않는다. 학생과 가까이 지낸다는 말이 와야 한다.",
+      "③ observation / fathom — '관찰'과 '헤아리다'는 말이 어울리지 않는다.",
+      "④ orchestration / underscore — '조율'과 '강조하다'는 말이 어울리지 않는다."
+     ],
+     "trap": "(A)에는 '가까이 지낸다'는 뜻의 association이, (B)에는 '꿈을 건다'는 뜻의 project가 와야 한다. 교사는 학생과 가까이 지내며, 그런 학생에게 모든 꿈을 건다고 했다.",
+     "trans": "교사가 학생을 좋아하는 것이 꼭 필요하다면, 학생을 아는 것도 중요하다. 교사는 젊은이가 자기와 같거나 자기가 아는 사람과 같기를 바라서는 안 된다. 교사는 젊은이의 생각과 감정의 모습을 배워야 한다. 그렇게 하면 학생들이 하는 이상한 일 중 많은 것을 이해할 수 있고, 학생들의 용서할 수 없는 행동 중 일부를 잊을 수 있다. 교사는 어떻게 학생을 속속들이 알 수 있을까? 주로 학생과 가까이 (A)하면서 알 수 있다. 가끔 파티를 열어 주거나 함께 게임을 할 수 있다. 학생들이 네가 다른 일을 하고 있다고 생각할 때 학생들의 말을 듣고, 그들의 감정과 마음이 실제로 어떻게 움직이는지 알아보려고 해 보라. 자기 젊었을 때를 기억하면서도 학생에 대해 많이 배울 수 있다. 자기 삶의 가장 이른 날을 많이 기억할수록 젊은이를 더 잘 이해할 수 있다. 일반 과목 교사 중 가장 성공하지 못한 사람들 중 일부는 어릴 때조차 공부를 많이 하고 거칠거나 바보 같은 놀이를 거의 하지 않은 남녀이다. 그들은 교사처럼 되려고 애쓸 때 가장 즐거웠다. 그런 젊은이는 좋은 성적을 받는 경우가 많고, 모험적인 경쟁으로 생계를 꾸리기 위해 거친 세상에 나가기를 주저한다. 그들은 교직에 들어가서 그 일을 많이 싫어한다는 것에 놀란다. 때로 그들은 자기와 닮은 밝고 열심히 일하는 남녀 학생에게는 매우 효과적이다. 그들은 그런 학생에게 (B) 모든 꿈을 걸고, 미래 교육을 위한 상금을 받고 어려운 시험에 합격하도록 가르친다. 하지만 그들은 평범한 학생과는 잘 지내지 못하는 경우가 많다. 평범한 학생이 평균 반을 채우기 때문이다. 그들 자신이 평범하거나 젊었던 적이 없기 때문이다."
+    },
+    {
+     "no": 47,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true?",
+     "passage": "If it is essential that a teacher like his pupils, it is also important that he know them. A teacher must not expect the young to be like himself nor the people he knows. He must learn the pattern of their thoughts and emotions. If he does this, he will understand many of the strange things they do and will be able to forget some of the unpardonable actions of his students. How can a teacher know his students thoroughly? Mainly by close ( A ) with them. He can give them a party occasionally or play games with them. Listen to them when they think you are doing something else, and try to discover how their emotions and minds really function. You can also learn a great deal about them by remembering your own youth. The more you can remember of the earliest days of your life, the better you can understand the young. Some of the least successful teachers of general subjects are men and women who, even when they were boys and girls, studied very much and seldom played rough or silly games. Often they enjoyed themselves the most when they tried to be like the teachers. Such young people often receive good grades and then hesitate to go into rude world to earn a living by adventurous competition. They enter the teaching profession, and are surprised when they dislike so much of it. Sometimes they are extremely effective with bright, hard-working boys and girls who remind them of themselves. They ( B ) all their ambitions on such pupils, training them to win prizes of money for future education and to pass difficult examinations. But they seldom work well with ordinary pupils, who fill the average class, because they themselves have never been either ordinary or young.",
+     "options": [
+      "Loving students and knowing them should go together in education.",
+      "Your childhood memories can help you understand students.",
+      "Some teachers have troubles working with ordinary students.",
+      "Good teachers try their hardest to be a perfect role-model."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ Good teachers try their hardest to be a perfect role-model.**",
+     "why": [
+      "① Loving students and knowing them should go together in education — 글 첫 문장에 교사가 학생을 좋아하고 아는 것이 모두 중요하다고 했다. 참이다.",
+      "② Your childhood memories can help you understand students — 자기 젊었을 때를 기억하면 학생을 이해하는 데 도움이 된다고 했다. 참이다.",
+      "③ Some teachers have troubles working with ordinary students — 어떤 교사들은 평범한 학생과 잘 지내지 못한다고 했다. 참이다."
+     ],
+     "trap": "글은 좋은 교사가 완벽한 본보기가 되려고 애쓴다는 말을 하지 않는다. 오히려 교사처럼 되려고 애쓰던 젊은이가 교사가 되어 어려움을 겪는다고 했다.",
+     "trans": "교사가 학생을 좋아하는 것이 꼭 필요하다면, 학생을 아는 것도 중요하다. 교사는 젊은이가 자기와 같거나 자기가 아는 사람과 같기를 바라서는 안 된다. 교사는 젊은이의 생각과 감정의 모습을 배워야 한다. 그렇게 하면 학생들이 하는 이상한 일 중 많은 것을 이해할 수 있고, 학생들의 용서할 수 없는 행동 중 일부를 잊을 수 있다. 교사는 어떻게 학생을 속속들이 알 수 있을까? 주로 학생과 가까이 (A)하면서 알 수 있다. 가끔 파티를 열어 주거나 함께 게임을 할 수 있다. 학생들이 네가 다른 일을 하고 있다고 생각할 때 학생들의 말을 듣고, 그들의 감정과 마음이 실제로 어떻게 움직이는지 알아보려고 해 보라. 자기 젊었을 때를 기억하면서도 학생에 대해 많이 배울 수 있다. 자기 삶의 가장 이른 날을 많이 기억할수록 젊은이를 더 잘 이해할 수 있다. 일반 과목 교사 중 가장 성공하지 못한 사람들 중 일부는 어릴 때조차 공부를 많이 하고 거칠거나 바보 같은 놀이를 거의 하지 않은 남녀이다. 그들은 교사처럼 되려고 애쓸 때 가장 즐거웠다. 그런 젊은이는 좋은 성적을 받는 경우가 많고, 모험적인 경쟁으로 생계를 꾸리기 위해 거친 세상에 나가기를 주저한다. 그들은 교직에 들어가서 그 일을 많이 싫어한다는 것에 놀란다. 때로 그들은 자기와 닮은 밝고 열심히 일하는 남녀 학생에게는 매우 효과적이다. 그들은 그런 학생에게 (B) 모든 꿈을 걸고, 미래 교육을 위한 상금을 받고 어려운 시험에 합격하도록 가르친다. 하지만 그들은 평범한 학생과는 잘 지내지 못하는 경우가 많다. 평범한 학생이 평균 반을 채우기 때문이다. 그들 자신이 평범하거나 젊었던 적이 없기 때문이다."
+    }
+   ]
+  },
+  {
+   "label": "48~50번",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[48-50] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 48,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which one is the best place for the following sentence? “The words card and cod are homophones in the Bostonian version of that dialect.”",
+     "passage": "The origins of many regional dialects of American English can be traced to the people who settled in North America in the seventeenth and eighteenth centuries. Because they came from different parts of England, these early settlers already spoke different dialects of English, and these differences were carried to the original thirteen American colonies. By the time of the American Revolution, there were three major dialect regions in the British colonies: the Northern dialect spoken in New England and around the Hudson River, the Midland dialect spoken in Pennsylvania, and the Southern dialect. These dialects differed from one another and from the English spoken in England in systematic ways. Some of the changes that occurred in British English spread to the colonies; others did not. ( A ) How dialects develop is illustrated by the pronunciation of words with an r in different parts of United States. As early as the eighteenth century, the British in southern England were dropping their r's before consonants and at the ends of words. ( B ) By the end of the eighteenth century, r-drop was a general rule among many of the early settlers in New England and the southern Atlantic seaboard. Close commercial ties were maintained between the New England colonies and London, and Southerners sent their children to England to be educated, which reinforced the r-drop rule. The r-less dialect is still spoken today in Boston, New York, and Savannah, Georgia. (1) ____ later settlers came from northern England, where the r had been retained; as the frontier moved westward, so did the r. ( C ) Pioneers from all three dialect areas spread westward. The mingling of their dialects leveled many of their dialect differences, which is why the English used in large sections of the Midwest and the West is similar. ( D )",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② (B)**",
+     "why": [
+      "① (A) — (A) 뒤에는 방언이 어떻게 발달하는지 설명하는 문장이 온다. 'card와 cod가 보스턴 방언에서는 동음이의어이다'라는 말과 이어지지 않는다.",
+      "③ (C) — (C) 뒤에는 개척자들이 서쪽으로 퍼졌다는 말이 온다. r을 빼는 말과 이어지지 않는다.",
+      "④ (D) — (D)는 글 맨 끝이다. 보스턴 방언 예시가 글 끝에 어울리지 않는다."
+     ],
+     "trap": "'card와 cod가 보스턴 방언에서는 동음이의어이다'라는 말은 r을 빼는 것을 설명하는 예시이다. 영국 남부에서 r을 빼기 시작했다는 말 뒤에 오는 (B) 자리가 가장 알맞다.",
+     "trans": "미국 영어의 많은 지역 방언의 기원은 17세기와 18세기에 북아메리카에 정착한 사람들에게서 찾을 수 있다. 이른 정착민들은 영국의 다른 지역에서 왔기 때문에 이미 다른 영어 방언을 말했고, 이런 차이는 원래 13개 미국 식민지로 이어졌다. 미국 독립 혁명 무렵 영국 식민지에는 세 가지 주요 방언 지역이 있었다. 뉴잉글랜드와 허드슨 강 주위에서 쓰는 북부 방언, 펜실베이니아에서 쓰는 중부 방언, 그리고 남부 방언이다. 이 방언들은 서로 다르고, 영국에서 쓰는 영어와도 체계적으로 달랐다. 영국 영어에서 일어난 변화 중 일부는 식민지로 퍼졌고, 다른 일부는 퍼지지 않았다. (A) 방언이 어떻게 발달하는지는 미국 여러 지역에서 r이 들어간 단어의 발음을 보면 알 수 있다. 18세기 초부터 영국 남부의 영국 사람들은 자음 앞과 단어 끝에서 r을 빼고 말했다. (B) 18세기 말까지 r을 빼는 것은 뉴잉글랜드와 남부 대서양 해안의 많은 이른 정착민 사이에서 일반적인 규칙이 되었다. 뉴잉글랜드 식민지와 런던 사이에는 긴밀한 상업 관계가 유지되었고, 남부 사람들은 자녀를 영국으로 보내 교육받게 했는데, 이는 r을 빼는 규칙을 강화했다. r이 없는 방언은 오늘날에도 보스턴, 뉴욕, 조지아주 서배너에서 쓰인다. (1) 하지만 나중 정착민들은 r이 남아 있던 영국 북부에서 왔고, 개척지가 서쪽으로 움직이면서 r도 서쪽으로 움직였다. (C) 세 방언 지역 출신의 개척자들이 모두 서쪽으로 퍼졌다. 그들의 방언이 섞이면서 방언 차이 중 많은 것이 사라졌고, 그래서 중서부와 서부의 넓은 지역에서 쓰이는 영어가 비슷하다. (D)"
+    },
+    {
+     "no": 49,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fits in (1)?",
+     "passage": "The origins of many regional dialects of American English can be traced to the people who settled in North America in the seventeenth and eighteenth centuries. Because they came from different parts of England, these early settlers already spoke different dialects of English, and these differences were carried to the original thirteen American colonies. By the time of the American Revolution, there were three major dialect regions in the British colonies: the Northern dialect spoken in New England and around the Hudson River, the Midland dialect spoken in Pennsylvania, and the Southern dialect. These dialects differed from one another and from the English spoken in England in systematic ways. Some of the changes that occurred in British English spread to the colonies; others did not. ( A ) How dialects develop is illustrated by the pronunciation of words with an r in different parts of United States. As early as the eighteenth century, the British in southern England were dropping their r's before consonants and at the ends of words. ( B ) By the end of the eighteenth century, r-drop was a general rule among many of the early settlers in New England and the southern Atlantic seaboard. Close commercial ties were maintained between the New England colonies and London, and Southerners sent their children to England to be educated, which reinforced the r-drop rule. The r-less dialect is still spoken today in Boston, New York, and Savannah, Georgia. (1) ____ later settlers came from northern England, where the r had been retained; as the frontier moved westward, so did the r. ( C ) Pioneers from all three dialect areas spread westward. The mingling of their dialects leveled many of their dialect differences, which is why the English used in large sections of the Midwest and the West is similar. ( D )",
+     "options": [
+      "However",
+      "Furthermore",
+      "Accordingly",
+      "Consequently"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① However**",
+     "why": [
+      "② Furthermore — '게다가'라는 말이 아니다. r이 없는 방언 이야기 뒤에 r이 남아 있던 북부 정착민 이야기가 나온다. 대조가 와야 한다.",
+      "③ Accordingly — '그래서'라는 말이 아니다. 앞 문장의 결과가 아니다.",
+      "④ Consequently — '결과적으로'라는 말이 아니다. 앞 문장의 결과가 아니다."
+     ],
+     "trap": "앞 문장은 r이 없는 방언이 오늘날에도 보스턴 등에서 쓰인다는 말이다. 뒤 문장은 r이 남아 있던 북부에서 온 나중 정착민 이야기이다. 대조를 나타내는 However가 와야 한다.",
+     "trans": "미국 영어의 많은 지역 방언의 기원은 17세기와 18세기에 북아메리카에 정착한 사람들에게서 찾을 수 있다. 이른 정착민들은 영국의 다른 지역에서 왔기 때문에 이미 다른 영어 방언을 말했고, 이런 차이는 원래 13개 미국 식민지로 이어졌다. 미국 독립 혁명 무렵 영국 식민지에는 세 가지 주요 방언 지역이 있었다. 뉴잉글랜드와 허드슨 강 주위에서 쓰는 북부 방언, 펜실베이니아에서 쓰는 중부 방언, 그리고 남부 방언이다. 이 방언들은 서로 다르고, 영국에서 쓰는 영어와도 체계적으로 달랐다. 영국 영어에서 일어난 변화 중 일부는 식민지로 퍼졌고, 다른 일부는 퍼지지 않았다. (A) 방언이 어떻게 발달하는지는 미국 여러 지역에서 r이 들어간 단어의 발음을 보면 알 수 있다. 18세기 초부터 영국 남부의 영국 사람들은 자음 앞과 단어 끝에서 r을 빼고 말했다. (B) 18세기 말까지 r을 빼는 것은 뉴잉글랜드와 남부 대서양 해안의 많은 이른 정착민 사이에서 일반적인 규칙이 되었다. 뉴잉글랜드 식민지와 런던 사이에는 긴밀한 상업 관계가 유지되었고, 남부 사람들은 자녀를 영국으로 보내 교육받게 했는데, 이는 r을 빼는 규칙을 강화했다. r이 없는 방언은 오늘날에도 보스턴, 뉴욕, 조지아주 서배너에서 쓰인다. (1) 하지만 나중 정착민들은 r이 남아 있던 영국 북부에서 왔고, 개척지가 서쪽으로 움직이면서 r도 서쪽으로 움직였다. (C) 세 방언 지역 출신의 개척자들이 모두 서쪽으로 퍼졌다. 그들의 방언이 섞이면서 방언 차이 중 많은 것이 사라졌고, 그래서 중서부와 서부의 넓은 지역에서 쓰이는 영어가 비슷하다. (D)"
+    },
+    {
+     "no": 50,
+     "points": 4,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true?",
+     "passage": "The origins of many regional dialects of American English can be traced to the people who settled in North America in the seventeenth and eighteenth centuries. Because they came from different parts of England, these early settlers already spoke different dialects of English, and these differences were carried to the original thirteen American colonies. By the time of the American Revolution, there were three major dialect regions in the British colonies: the Northern dialect spoken in New England and around the Hudson River, the Midland dialect spoken in Pennsylvania, and the Southern dialect. These dialects differed from one another and from the English spoken in England in systematic ways. Some of the changes that occurred in British English spread to the colonies; others did not. ( A ) How dialects develop is illustrated by the pronunciation of words with an r in different parts of United States. As early as the eighteenth century, the British in southern England were dropping their r's before consonants and at the ends of words. ( B ) By the end of the eighteenth century, r-drop was a general rule among many of the early settlers in New England and the southern Atlantic seaboard. Close commercial ties were maintained between the New England colonies and London, and Southerners sent their children to England to be educated, which reinforced the r-drop rule. The r-less dialect is still spoken today in Boston, New York, and Savannah, Georgia. (1) ____ later settlers came from northern England, where the r had been retained; as the frontier moved westward, so did the r. ( C ) Pioneers from all three dialect areas spread westward. The mingling of their dialects leveled many of their dialect differences, which is why the English used in large sections of the Midwest and the West is similar. ( D )",
+     "options": [
+      "Different dialects of British English from early settlers resulted in three major dialects in American English by the end of the eighteenth centuries.",
+      "Sound changes in American English tended to spread to British English.",
+      "The r-drop is still observed in Boston and New York today.",
+      "People in the Midwest and the West share the general linguistic rule, including r-retention."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② Sound changes in American English tended to spread to British English.**",
+     "why": [
+      "① Different dialects of British English from early settlers resulted in three major dialects in American English by the end of the eighteenth centuries — 이른 정착민들이 가져온 영국 방언 차이로 미국 독립 혁명 무렵 세 가지 주요 방언 지역이 생겼다고 했다. 참이다.",
+      "③ The r-drop is still observed in Boston and New York today — r이 없는 방언이 오늘날에도 보스턴, 뉴욕에서 쓰인다고 했다. 참이다.",
+      "④ People in the Midwest and the West share the general linguistic rule, including r-retention — 중서부와 서부의 넓은 지역에서 쓰이는 영어가 비슷하다고 했다. 참이다."
+     ],
+     "trap": "글은 영국 영어의 변화 중 일부가 식민지로 퍼졌다고 했다. 미국 영어의 소리 변화가 영국 영어로 퍼졌다는 말은 반대이다.",
+     "trans": "미국 영어의 많은 지역 방언의 기원은 17세기와 18세기에 북아메리카에 정착한 사람들에게서 찾을 수 있다. 이른 정착민들은 영국의 다른 지역에서 왔기 때문에 이미 다른 영어 방언을 말했고, 이런 차이는 원래 13개 미국 식민지로 이어졌다. 미국 독립 혁명 무렵 영국 식민지에는 세 가지 주요 방언 지역이 있었다. 뉴잉글랜드와 허드슨 강 주위에서 쓰는 북부 방언, 펜실베이니아에서 쓰는 중부 방언, 그리고 남부 방언이다. 이 방언들은 서로 다르고, 영국에서 쓰는 영어와도 체계적으로 달랐다. 영국 영어에서 일어난 변화 중 일부는 식민지로 퍼졌고, 다른 일부는 퍼지지 않았다. (A) 방언이 어떻게 발달하는지는 미국 여러 지역에서 r이 들어간 단어의 발음을 보면 알 수 있다. 18세기 초부터 영국 남부의 영국 사람들은 자음 앞과 단어 끝에서 r을 빼고 말했다. (B) 18세기 말까지 r을 빼는 것은 뉴잉글랜드와 남부 대서양 해안의 많은 이른 정착민 사이에서 일반적인 규칙이 되었다. 뉴잉글랜드 식민지와 런던 사이에는 긴밀한 상업 관계가 유지되었고, 남부 사람들은 자녀를 영국으로 보내 교육받게 했는데, 이는 r을 빼는 규칙을 강화했다. r이 없는 방언은 오늘날에도 보스턴, 뉴욕, 조지아주 서배너에서 쓰인다. (1) 하지만 나중 정착민들은 r이 남아 있던 영국 북부에서 왔고, 개척지가 서쪽으로 움직이면서 r도 서쪽으로 움직였다. (C) 세 방언 지역 출신의 개척자들이 모두 서쪽으로 퍼졌다. 그들의 방언이 섞이면서 방언 차이 중 많은 것이 사라졌고, 그래서 중서부와 서부의 넓은 지역에서 쓰이는 영어가 비슷하다. (D)"
+    }
+   ]
+  }
+ ]
+}

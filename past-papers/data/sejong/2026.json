@@ -1,0 +1,1641 @@
+{
+ "school": "sejong",
+ "schoolKo": "세종대",
+ "year": 2026,
+ "kind": "real",
+ "total": 60,
+ "minutes": 100,
+ "maxScore": 200,
+ "penalty": -0.25,
+ "choices": 4,
+ "pointNote": "Part I(어휘 10×2.8) + Part II(유추 5×3.8) + Part III(빈칸문법 15×3.2) + Part IV(밑줄문법 15×2.8) + Part V(독해 15×4.2) = 200.0점 · 오답감점(-1/4: Part I -0.70, Part II -0.95, Part III -0.80, Part IV -0.70, Part V -1.05)",
+ "source": "공식 기출",
+ "sourceDetail": "세종대학교 입학처 공개 2026학년도 편입학 필답고사 인문계 A형 문제지(6쪽, 60문항). 문제지 1쪽 배점표로 파트 구성·배점 직접 확인. 공식·학원 정답지 없음.",
+ "answerGrade": "독립 풀이",
+ "answerSource": "공식·학원 정답지 없음. 직접 풀어서 정한 답. 전 문항을 처음부터 다시 풀어 대조함(두 번 풀이 결과 일치, 불일치 0건).",
+ "blocks": [
+  {
+   "label": "Part I · 어휘 (1~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 2.8,
+   "instr": "주어진 문장의 빈칸에 들어갈 가장 알맞은 단어를 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Many literary works feature deeply moving narratives about family trauma, loss and illness, the ____ of the old body, and the longing for a divine presence.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "drizzle",
+      "frailty",
+      "thistle",
+      "precinct"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**frailty** — '연약함, 약함'이라는 뜻이다.",
+     "why": [
+      "① drizzle(이슬비) — 비가 오는 말이라 늙은 몸과 맞지 않는다.",
+      "③ thistle(엉겅퀴) — 가시 있는 풀이라 몸의 상태와 맞지 않는다.",
+      "④ precinct(구역, 선거구) — 장소를 나누는 말이라 몸과 맞지 않는다."
+     ],
+     "trap": "가족의 아픔, 상실, 병에 이어 '늙은 몸의 ____'이 온다. 몸이 약해지는 말이 와야 한다.",
+     "trans": "많은 문학 작품은 가족의 아픔, 상실과 병, 늙은 몸의 연약함, 그리고 신이 계시기를 바라는 마음을 깊이 감동적으로 그린다."
+    },
+    {
+     "no": 2,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Rescuers in the air tracked down the location of the dog and rappelled about 20 feet down the slope to ____ the pup.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "exhort",
+      "optimize",
+      "malign",
+      "retrieve"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**retrieve** — '찾아내다, 구해 내다'라는 뜻이다.",
+     "why": [
+      "① exhort(권하다, 독려하다) — 말로 부추기는 뜻이라 개를 구하는 일과 맞지 않는다.",
+      "② optimize(가장 좋게 만들다) — 더 좋게 다듬는 뜻이라 구조와 맞지 않는다.",
+      "③ malign(나쁘게 말하다) — 험담하는 뜻이라 구조와 맞지 않는다."
+     ],
+     "trap": "구조대원이 경사면을 20피트나 내려간 건 강아지를 '구하러' 간 것이다.",
+     "trans": "하늘에서 구조대원들이 개의 위치를 찾아냈고, 강아지를 구해 내기 위해 경사면을 20피트쯤 내려갔다."
+    },
+    {
+     "no": 3,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "While no state law exists, some cities have ____ dictating when holiday lights must be removed.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "strain",
+      "ordinances",
+      "parole",
+      "theses"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**ordinances** — '조례, 법령'이라는 뜻이다.",
+     "why": [
+      "① strain(긴장, 부담) — 몸이나 마음이 힘든 상태라 법과 맞지 않는다.",
+      "③ parole(가석방) — 감옥에서 일찍 나오는 제도라 전등과 맞지 않는다.",
+      "④ theses(논문들, 주장들) — 글·주장을 뜻해 법과 맞지 않는다."
+     ],
+     "trap": "주의 법이 없어도 도시가 '언제 전등을 떼야 하는지 정하는' 것은 도시의 법령이다.",
+     "trans": "주의 법은 없지만, 어떤 도시들은 명절 전등을 언제 떼야 하는지를 정하는 조례를 가지고 있다."
+    },
+    {
+     "no": 4,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "It is noteworthy that around one in five urban older women reported that they did not ____ in anyone about family or personal problems.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "condescend",
+      "confide",
+      "conciliate",
+      "conform"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**confide** — '털어놓다, 속마음을 말하다'라는 뜻이다.",
+     "why": [
+      "① condescend(굽신거리며 대하다) — 잘난 체하며 낮춰 대하는 뜻이라 속마음을 말하는 일과 맞지 않는다.",
+      "③ conciliate(달래어 화해시키다) — 싸움을 풀어 주는 뜻이라 속마음을 말하는 일과 맞지 않는다.",
+      "④ conform(따르다, 맞추다) — 규칙에 맞추는 뜻이라 속마음을 말하는 일과 맞지 않는다."
+     ],
+     "trap": "'did not ____ in anyone about family or personal problems' — 누구에게도 가족이나 개인 문제를 '말하지 않았다'는 말이다.",
+     "trans": "도시 노인 여성 다섯 명 중 한 명꼴로, 가족이나 개인 문제에 대해 누구에게도 속마음을 털어놓지 않았다고 답한 사람이 있었다는 점이 눈에 띈다."
+    },
+    {
+     "no": 5,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "I went to a school where we had to speak English all the time, but outside school hours I ____ to my mother tongue, Korean, in no time.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "smeared",
+      "harried",
+      "clamped",
+      "reverted"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**reverted** — '되돌아갔다'라는 뜻이다.",
+     "why": [
+      "① smeared(발랐다, 칠했다) — 물감을 바르는 뜻이라 말과 맞지 않는다.",
+      "② harried(괴롭혔다) — 괴롭히는 뜻이라 말과 맞지 않는다.",
+      "③ clamped(꽉 조였다) — 꽉 죄는 뜻이라 말과 맞지 않는다."
+     ],
+     "trap": "학교에서는 영어로 말해야 했지만, 학교 밖에서는 '모국어 한국어로 금방 되돌아갔다'는 말이다.",
+     "trans": "나는 하루 종일 영어를 써야 하는 학교에 다녔지만, 학교 밖에서는 금방 모국어인 한국어로 되돌아갔다."
+    },
+    {
+     "no": 6,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "These questions are ____ to the issue being discussed. So let's disregard them for now.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "contaminated",
+      "possessive",
+      "extraneous",
+      "fleeting"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**extraneous** — '본 주제와 상관없는'이라는 뜻이다.",
+     "why": [
+      "① contaminated(오염된) — 더러워진 뜻이라 질문과 맞지 않는다.",
+      "② possessive(소유욕이 강한) — 자기 것으로 가지려는 뜻이라 질문과 맞지 않는다.",
+      "④ fleeting(금방 지나가는) — 짧게 지나가는 뜻이라 질문과 맞지 않는다."
+     ],
+     "trap": "'So let's disregard them for now(지금은 무시하자)' — 논의 중인 문제와 상관없는 질문이기 때문이다.",
+     "trans": "이 질문들은 지금 논의 중인 문제와 상관없다. 그러니 지금은 무시하자."
+    },
+    {
+     "no": 7,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "It's only in the last year our business has become ____. Before that, we were just managing to cover our production costs.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "juvenile",
+      "feudal",
+      "lucrative",
+      "impudent"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**lucrative** — '돈이 잘 되는, 이익이 큰'이라는 뜻이다.",
+     "why": [
+      "① juvenile(어린, 청소년의) — 어린이라는 뜻이라 사업과 맞지 않는다.",
+      "② feudal(봉건 시대의) — 옛날 봉건 제도와 관련 있어 사업과 맞지 않는다.",
+      "④ impudent(건방진) — 버릇없는 태도라 사업이 잘되는 말과 맞지 않는다."
+     ],
+     "trap": "'Before that, we were just managing to cover our production costs(그전에는 겨우 생산비만 맞추고 있었다)' — 이제는 돈을 벌게 되었다는 말이다.",
+     "trans": "우리 사업은 지난 1년 동안만 돈이 잘 되게 되었다. 그전에는 겨우 생산비를 맞추고 있었다."
+    },
+    {
+     "no": 8,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "Owing to the welfare budget cuts and the protracted war, the government's public health program had to be ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "curtailed",
+      "overwhelmed",
+      "saturated",
+      "indulged"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**curtailed** — '줄였다'라는 뜻이다.",
+     "why": [
+      "② overwhelmed(압도당했다) — 감당 못 할 만큼 밀려왔다는 뜻이라 예산을 줄이는 말과 맞지 않는다.",
+      "③ saturated(포화되었다) — 가득 차 더 못 들어간다는 뜻이라 예산을 줄이는 말과 맞지 않는다.",
+      "④ indulged(마음껏 즐겼다) — 하고 싶은 대로 했다는 뜻이라 예산을 줄이는 말과 맞지 않는다."
+     ],
+     "trap": "'Owing to the welfare budget cuts(복지 예산 삭감 때문에)' — 돈이 줄었으니 공공 보건 사업도 줄여야 했다.",
+     "trans": "복지 예산 삭감과 오래 끈 전쟁 때문에, 정부의 공공 보건 사업은 줄여야 했다."
+    },
+    {
+     "no": 9,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The basic argument of Zionism — that the Jews are not safe — was ____ by the death of six million of them during the Holocaust.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "fumbled",
+      "oscillated",
+      "shrouded",
+      "vindicated"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**vindicated** — '(옳다고) 증명되었다'라는 뜻이다.",
+     "why": [
+      "① fumbled(더듬거렸다) — 손으로 더듬거나 실수했다는 뜻이라 주장과 맞지 않는다.",
+      "② oscillated(흔들렸다) — 왔다 갔다 했다는 뜻이라 주장과 맞지 않는다.",
+      "③ shrouded(가려졌다) — 가려져 안 보였다는 뜻이라 주장과 맞지 않는다."
+     ],
+     "trap": "시오니즘의 기본 주장은 '유대인은 안전하지 않다'는 것이다. 600만 명이 죽은 일은 그 주장이 옳았음을 슬프게도 보여 주었다.",
+     "trans": "시오니즘의 기본 주장, 즉 유대인은 안전하지 않다는 주장은 홀로코스트 때 600만 명이 죽으면서 옳다고 증명되었다."
+    },
+    {
+     "no": 10,
+     "points": 2.8,
+     "type": "vocab",
+     "part": "어휘",
+     "text": "The world's poorest country faces the ____ scourges of civil war, famine, and a cholera outbreak.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "diminutive",
+      "simultaneous",
+      "parenthetic",
+      "pacific"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**simultaneous** — '동시에 일어나는'이라는 뜻이다.",
+     "why": [
+      "① diminutive(아주 작은) — 크기가 작다는 뜻이라 재앙이 한꺼번에 오는 말과 맞지 않는다.",
+      "③ parenthetic(괄호 속의) — 곁다리로 덧붙인 말이라 재앙과 맞지 않는다.",
+      "④ pacific(평화로운) — 조용하고 평화롭다는 뜻이라 전쟁·기근과 맞지 않는다."
+     ],
+     "trap": "내전, 기근, 콜레라까지 한꺼번에 닥쳤다는 말이다. '동시에'라는 뜻이 와야 한다.",
+     "trans": "세계에서 가장 가난한 나라는 내전, 기근, 콜레라 발생이라는 재앙을 동시에 겪고 있다."
+    }
+   ]
+  },
+  {
+   "label": "Part II · 어휘관계 추론 (11~15번)",
+   "kind": "analogy",
+   "kind_label": "어휘관계",
+   "part": "어휘관계",
+   "points": 3.8,
+   "instr": "보기와 같이 주어진 단어 쌍과 가장 유사한 관계를 가진 단어 쌍을 고르시오.",
+   "items": [
+    {
+     "no": 11,
+     "points": 3.8,
+     "type": "analogy",
+     "part": "어휘관계",
+     "text": "nestling : bird ::",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "calf : cow",
+      "stallion : horse",
+      "cat : feline",
+      "sheep : mutton"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**calf : cow** — '송아지 : 소'이다. 새끼 : 어른 동물의 관계이다.",
+     "why": [
+      "② stallion : horse — 종마는 수컷 말이지 '새끼 말'이 아니다.",
+      "③ cat : feline — 고양이는 고양잇과 동물이지만 '새끼 : 어른'의 관계가 아니다.",
+      "④ sheep : mutton — 양은 살아 있는 동물, mutton은 양고기라 새끼 관계가 아니다."
+     ],
+     "trap": "nestling은 어린 새, 즉 새의 새끼이다. 소의 새끼는 송아지(calf)이다.",
+     "trans": "nestling(새끼 새)은 bird(새)의 새끼이고, calf(송아지)는 cow(소)의 새끼이다. 둘 다 '새끼 : 어른 동물'의 관계이다."
+    },
+    {
+     "no": 12,
+     "points": 3.8,
+     "type": "analogy",
+     "part": "어휘관계",
+     "text": "prejudice : discrimination ::",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "cognition : ignorance",
+      "defect : malfunction",
+      "compliance : behavior",
+      "exclusion : stereotype"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**defect : malfunction** — '결함 : 고장'이다. 속의 결함이 밖으로 드러나는 결과의 관계이다.",
+     "why": [
+      "① cognition : ignorance — 인지는 생각하는 과정이고 무지는 아는 것이 없는 상태라, 원인·결과의 관계가 아니다.",
+      "③ compliance : behavior — 따르는 것은 행동의 한 종류라, 원인과 결과의 관계가 아니다.",
+      "④ exclusion : stereotype — 순서가 반대이다. 고정관념이 배척을 낳지, 배척이 고정관념을 낳는 것이 아니다."
+     ],
+     "trap": "편견(마음속 생각)이 차별(밖으로 드러나는 행동)을 낳는다. 결함(속의 문제)이 고장(밖으로 드러나는 문제)을 낳는 것과 같은 관계이다.",
+     "trans": "prejudice(편견)는 discrimination(차별)을 낳고, defect(결함)는 malfunction(고장)을 낳는다. 둘 다 '속의 원인 : 밖으로 드러나는 결과'의 관계이다."
+    },
+    {
+     "no": 13,
+     "points": 3.8,
+     "type": "analogy",
+     "part": "어휘관계",
+     "text": "encryption : security ::",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "surveillance : privacy",
+      "vaccination : immunity",
+      "intake : digestion",
+      "automation : application"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**vaccination : immunity** — '백신 접종 : 면역'이다. ~을 하면 ~이 생긴다는 관계이다.",
+     "why": [
+      "① surveillance : privacy — 감시는 사생활을 빼앗지, 사생활을 만들어 주지 않는다.",
+      "③ intake : digestion — 먹는 것이 소화를 낳기는 하지만, '보호막을 만들어 주는' 관계가 아니다.",
+      "④ automation : application — 자동화는 적용이 아니라, 일을 자동으로 하게 하는 방법이다."
+     ],
+     "trap": "암호화는 보안을 만들어 주고, 백신 접종은 면역을 만들어 준다.",
+     "trans": "encryption(암호화)은 security(보안)를 만들어 주고, vaccination(백신 접종)은 immunity(면역)를 만들어 준다. 둘 다 '수단 : 그 수단이 주는 보호'의 관계이다."
+    },
+    {
+     "no": 14,
+     "points": 3.8,
+     "type": "analogy",
+     "part": "어휘관계",
+     "text": "meticulous : precise ::",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "durable : tremendous",
+      "diligent : assiduous",
+      "scarce : eliminated",
+      "rigid : flexible"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**diligent : assiduous** — '부지런한 : 부지런한'이다. 뜻이 같은 말끼리의 관계이다.",
+     "why": [
+      "① durable : tremendous — 오래가는 것과 엄청난 것은 뜻이 다르다.",
+      "③ scarce : eliminated — 부족한 것과 없애 버린 것은 뜻이 다르다.",
+      "④ rigid : flexible — 딱딱한 것과 유연한 것은 뜻이 반대이다."
+     ],
+     "trap": "meticulous와 precise는 둘 다 '꼼꼼하고 정확하다'는 뜻이다. 뜻이 같은 쌍을 고른다.",
+     "trans": "meticulous(꼼꼼한)는 precise(정확한)와 뜻이 같고, diligent(부지런한)는 assiduous(부지런한)와 뜻이 같다. 둘 다 '뜻이 같은 말끼리'의 관계이다."
+    },
+    {
+     "no": 15,
+     "points": 3.8,
+     "type": "analogy",
+     "part": "어휘관계",
+     "text": "jurisprudence : law ::",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "epistemology : knowledge",
+      "ontology : persuasion",
+      "arithmetic : articulation",
+      "cartography : design"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**epistemology : knowledge** — '인식론 : 지식'이다. ~에 대한 학문·연구의 관계이다.",
+     "why": [
+      "② ontology : persuasion — 존재론은 존재에 대한 학문이지 설득에 대한 학문이 아니다.",
+      "③ arithmetic : articulation — 산수는 계산에 대한 학문이지 발음·표현에 대한 학문이 아니다.",
+      "④ cartography : design — 지도 제작은 지도에 대한 학문이지 디자인에 대한 학문이 아니다."
+     ],
+     "trap": "법학(jurisprudence)은 법에 대한 학문이다. 지식에 대한 학문은 인식론(epistemology)이다.",
+     "trans": "jurisprudence(법학)는 law(법)에 대한 학문이고, epistemology(인식론)는 knowledge(지식)에 대한 학문이다. 둘 다 '학문 : 그 학문이 다루는 것'의 관계이다."
+    }
+   ],
+   "example": "night : moon :: → ③ day : sun (정답은 ③번입니다)"
+  },
+  {
+   "label": "Part III · 빈칸 문법·구문 (16~30번)",
+   "kind": "grammar_blank",
+   "kind_label": "빈칸문법",
+   "part": "빈칸문법",
+   "points": 3.2,
+   "instr": "주어진 문장의 빈칸에 들어갈 가장 알맞은 표현을 고르시오.",
+   "items": [
+    {
+     "no": 16,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "____ of objects we care for are on show.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "An only fraction of millions",
+      "Only fractions of million",
+      "Only a fraction of the millions",
+      "Only fractions of the million"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**Only a fraction of the millions** — '우리가 아끼는 수백만 개의 물건 중 일부만'이다.",
+     "why": [
+      "① An only fraction of millions — only의 자리가 틀렸다. 'Only a fraction'이 맞다.",
+      "② Only fractions of million — million 뒤에 of가 오려면 the millions가 되어야 한다.",
+      "④ Only fractions of the million — '수백만 개'라는 뜻이 안 된다. the millions가 되어야 한다."
+     ],
+     "trap": "'우리가 아끼는 수백만 개의 물건 중 일부만 전시되어 있다'는 말이다. only a fraction of the millions가 맞다.",
+     "trans": "우리가 아끼는 수백만 개의 물건 중 일부만 전시되어 있다."
+    },
+    {
+     "no": 17,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "His regime became ____ to 20%, and nationwide protests calling for his resignation sparked.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "unstable approval rating that dropped",
+      "unstable so that dropped approval rating",
+      "so unstable that his approval rating dropped",
+      "approval that dropped his unstable rating"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**so unstable that his approval rating dropped** — '너무 불안정해서 그의 지지율이 떨어졌다'는 뜻이다.",
+     "why": [
+      "① unstable approval rating that dropped — '정권이 불안정한 지지율이 되었다'는 말이 되어 말이 안 된다.",
+      "② unstable so that dropped approval rating — so that 뒤에 주어·동사가 없어 문장이 안 된다.",
+      "④ approval that dropped his unstable rating — '지지율이 불안정한 평판을 떨어뜨렸다'는 말이 되어 뜻이 안 맞는다."
+     ],
+     "trap": "'became ____ to 20%' — 지지율이 20%까지 떨어졌다는 말이 되려면 'so ~ that ... dropped' 구문이 와야 한다.",
+     "trans": "그의 정권은 너무 불안정해져서 그의 지지율이 20%까지 떨어졌고, 사임을 요구하는 전국적인 시위가 일어났다."
+    },
+    {
+     "no": 18,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "Scholarships are awarded not only to students with excellent academic performance but also to ____ dedication in various areas such as extracurricular activities and volunteer service.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "students demonstrate",
+      "those who demonstrate",
+      "who demonstrate",
+      "they demonstrate"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**those who demonstrate** — '열정을 보여 주는 사람들'이다.",
+     "why": [
+      "① students demonstrate — '장학금을 ~에게 준다' 뒤에 문장이 오면 말이 안 된다. 사람(명사)이 와야 한다.",
+      "③ who demonstrate — who만으로는 명사가 안 된다. those who가 되어야 한다.",
+      "④ they demonstrate — they는 대명사라 'to they'라는 말이 안 된다."
+     ],
+     "trap": "'not only to students ... but also to ____' — to 뒤에는 사람(명사)이 와야 한다. '열정을 보여 주는 사람들'은 those who demonstrate이다.",
+     "trans": "장학금은 성적이 뛰어난 학생들에게만 주는 것이 아니라, 과외 활동이나 봉사 활동 같은 여러 분야에서 열정을 보여 주는 사람들에게도 준다."
+    },
+    {
+     "no": 19,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "The Spanish had originally brought chocolate to Europe more than 100 years before, but ____ it in Britain.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "it was Sloane who popularized",
+      "Sloane was who popularized",
+      "it is Sloane that was popularized",
+      "Sloane is that was popularized"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**it was Sloane who popularized** — '슬론이 영국에서 (초콜릿을) 널리 알린 사람이다'라는 강조 구문이다.",
+     "why": [
+      "② Sloane was who popularized — 'Sloane was who'라는 말이 안 된다.",
+      "③ it is Sloane that was popularized — '슬론이 널리 알려졌다'는 뜻이 되어, 초콜릿을 알린 사람이 슬론이라는 말과 맞지 않는다.",
+      "④ Sloane is that was popularized — 문장이 안 된다."
+     ],
+     "trap": "과거 일이라 it was ~ who ... 구문이 와야 한다. '바로 슬론이 영국에서 초콜릿을 널리 알렸다'는 말이다.",
+     "trans": "스페인 사람들은 그보다 100년도 더 전에 초콜릿을 유럽에 처음 가져왔지만, 영국에서 초콜릿을 널리 알린 사람은 슬론이었다."
+    },
+    {
+     "no": 20,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "As she keeps apologizing for no reason, I can't help ____ kinder to herself.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "but wish she were",
+      "wish she was",
+      "to wish she were",
+      "but wishing she was"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**but wish she were** — '자신에게 더 친절하기를 바랄 수밖에 없다'는 뜻이다. can't help but + 동사가 와야 한다.",
+     "why": [
+      "② wish she was — can't help 뒤에 wish가 바로 오지 않는다. but이 빠졌다.",
+      "③ to wish she were — can't help to wish라는 말이 안 된다.",
+      "④ but wishing she was — wishing이 오면 문장이 안 된다. wish(동사 원형)가 와야 한다."
+     ],
+     "trap": "can't help but + 동사 원형은 '~하지 않을 수 없다'는 뜻이다. 가정법이라 were가 온다.",
+     "trans": "그녀는 이유도 없이 계속 사과를 하니, 나는 그녀가 자신에게 더 친절하기를 바랄 수밖에 없다."
+    },
+    {
+     "no": 21,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "Dickens organised a series of amateur performances in London, Birmingham, and Manchester, in which ____ featured, in an attempt to fund the purchase of the birthplace.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "another figure contemporary noting literal",
+      "another literary contemporary noting figure",
+      "other figures contemporary noted literal",
+      "other noted contemporary literary figures"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**other noted contemporary literary figures** — '그 시대의 이름난 다른 문학가들'이다.",
+     "why": [
+      "① another figure contemporary noting literal — 단수 figure에 형용사 순서가 틀렸고, noting도 어색하다.",
+      "② another literary contemporary noting figure — 어순이 틀렸고 noting figure라는 말도 어색하다.",
+      "③ other figures contemporary noted literal — 형용사 순서가 틀렸고 literal이 어색하다."
+     ],
+     "trap": "'in which ____ featured(그 공연에 ~가 나왔다)' — 복수 명사에 형용사가 other - noted - contemporary - literary 순으로 와야 한다.",
+     "trans": "디킨스는 런던, 버밍엄, 맨체스터에서 일련의 아마추어 공연을 열었는데, 그 공연에는 그 시대의 이름난 다른 문학가들이 나와서, 생가(태어난 집)를 사기 위한 돈을 모으려 했다."
+    },
+    {
+     "no": 22,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "Adult fleas average 2mm in size and are wingless insects, found ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "except for everywhere the Arctic",
+      "everywhere the Arctic except for",
+      "everywhere except the Arctic",
+      "except the Arctic everywhere"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**everywhere except the Arctic** — '북극을 빼고 어디에나'라는 뜻이다.",
+     "why": [
+      "① except for everywhere the Arctic — except for 뒤에 everywhere가 오면 말이 안 된다.",
+      "② everywhere the Arctic except for — 어순이 틀렸다. except for 뒤에 올 말이 없다.",
+      "④ except the Arctic everywhere — 어순이 틀렸다. everywhere가 맨 앞에 와야 한다."
+     ],
+     "trap": "'found ____' — '북극을 빼고 어디에서나 발견된다'는 말이다.",
+     "trans": "어른 벼룩은 크기가 평균 2mm이고 날개가 없는 벌레로, 북극을 빼고 어디에서나 발견된다."
+    },
+    {
+     "no": 23,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "____ common assumptions, the test does not require much higher-level math, although some can be helpful.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "In contrary",
+      "In contrast",
+      "Contrast to",
+      "Contrary to"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**Contrary to** — '일반적인 생각과 달리'라는 뜻이다.",
+     "why": [
+      "① In contrary — contrary는 명사가 아니라 형용사라 in 뒤에 올 수 없다.",
+      "② In contrast — '대조적으로'라는 뜻이지만, 뒤에 명사(common assumptions)가 바로 오지 않는다. in contrast to가 되어야 한다.",
+      "③ Contrast to — contrast는 동사라 문장 맨 앞에 올 수 없다."
+     ],
+     "trap": "'____ common assumptions, the test does not require ...' — '일반적인 생각과 달리, 이 시험은 ~을 요구하지 않는다'는 말이다.",
+     "trans": "일반적인 생각과 달리, 이 시험은 높은 수준의 수학을 많이 요구하지 않는다. 물론 도움이 되는 경우도 있다."
+    },
+    {
+     "no": 24,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "It's ____ to place your holiday gift orders and ensure free city-wide delivery by June 24.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "almost last your chance",
+      "almost your last chance",
+      "most last your chance",
+      "most your last chance"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**almost your last chance** — '거의 마지막 기회'라는 뜻이다.",
+     "why": [
+      "① almost last your chance — last 뒤에 your chance가 와야 한다. 어순이 틀렸다.",
+      "③ most last your chance — most는 '가장'이라는 뜻이라 '거의'라는 말과 맞지 않고, 어순도 틀렸다.",
+      "④ most your last chance — most는 '거의'라는 뜻이 아니다. almost가 와야 한다."
+     ],
+     "trap": "'It's ____ to place your holiday gift orders' — '명절 선물을 주문할 거의 마지막 기회이다'라는 말이다.",
+     "trans": "6월 24일까지 명절 선물을 주문하면 시내 어디든 무료로 배달받을 수 있는 거의 마지막 기회이다."
+    },
+    {
+     "no": 25,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "When that system varies across cultures, ____.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "does the experience of emotion",
+      "so the experience of emotion does",
+      "does the experience of emotion do",
+      "so does the experience of emotion"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**so does the experience of emotion** — '감정을 느끼는 경험도 마찬가지이다'라는 뜻이다. so + does + 주어의 도치 구문이다.",
+     "why": [
+      "① does the experience of emotion — 앞 문장과 이어지는 so가 빠져서 말이 안 된다.",
+      "② so the experience of emotion does — so 뒤에 주어가 바로 오면 도치가 안 된다.",
+      "③ does the experience of emotion do — do가 두 번 나와 말이 안 된다."
+     ],
+     "trap": "'When that system varies across cultures, ____' — 앞 내용이 달라지면 감정 경험도 달라진다는 말이다. so does ~ 구문이 와야 한다.",
+     "trans": "그 체계가 문화마다 달라지면, 감정을 느끼는 경험도 마찬가지이다."
+    },
+    {
+     "no": 26,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "The Queen asks, \"Mirror, mirror, who is ____?\"",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "prettier them of all",
+      "the prettier them of all",
+      "the prettiest all of them",
+      "the prettiest of them all"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**the prettiest of them all** — '그들 중에서 가장 예쁜 (사람)'이라는 뜻이다. 최상급 + of them all 구문이다.",
+     "why": [
+      "① prettier them of all — prettier는 비교급이라 '가장'이라는 뜻이 안 되고, the도 빠졌다.",
+      "② the prettier them of all — 비교급이라 '가장'이라는 뜻이 안 된다. 최상급 prettiest가 와야 한다.",
+      "③ the prettiest all of them — 어순이 틀렸다. of them all이 되어야 한다."
+     ],
+     "trap": "거울아 거울아, '이 세상에서 누가 가장 예쁘냐'는 말이다. 최상급 the prettiest of them all이 와야 한다.",
+     "trans": "여왕은 묻는다. \"거울아, 거울아, 그들 중에서 누가 가장 예쁘냐?\""
+    },
+    {
+     "no": 27,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "Gen Z is ____ not as people in love, but as people analyzing love.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "more comfortable positioning themselves",
+      "themselves more positioning comfortable",
+      "positioning more comfortable themselves",
+      "themselves positioning more comfortable"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**more comfortable positioning themselves** — '자신을 자리매김하는 것이 더 편하다'는 뜻이다.",
+     "why": [
+      "② themselves more positioning comfortable — 어순이 틀렸다. themselves가 맨 앞에 올 수 없다.",
+      "③ positioning more comfortable themselves — 어순이 틀렸다. more comfortable이 positioning 앞에 와야 한다.",
+      "④ themselves positioning more comfortable — 어순이 틀렸다."
+     ],
+     "trap": "'Gen Z is ____ not as people in love, but as people analyzing love' — '사랑에 빠진 사람이 아니라 사랑을 분석하는 사람으로 자리매김하는 것이 더 편하다'는 말이다.",
+     "trans": "Z세대는 사랑에 빠진 사람으로 자리매김하는 것이 아니라, 사랑을 분석하는 사람으로 자리매김하는 것이 더 편하다."
+    },
+    {
+     "no": 28,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "By bringing people and nature together through schools' programs, online resources, and more, we're working to give people across the U.K., ____, the support and tools to safeguard nature in towns and cities.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "they are no matter who",
+      "they are who no matter",
+      "no matter who they are",
+      "no matter they are who"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**no matter who they are** — '그들이 누구이든 상관없이'라는 뜻이다.",
+     "why": [
+      "① they are no matter who — no matter가 뒤에 오면 말이 안 된다.",
+      "② they are who no matter — 어순이 틀렸다.",
+      "④ no matter they are who — no matter 뒤에 who가 와야 한다."
+     ],
+     "trap": "'give people across the U.K., ____, the support' — '영국 전역의 사람들, 그들이 누구이든 상관없이, 에게 도움을 준다'는 말이다.",
+     "trans": "학교 프로그램, 온라인 자료 등을 통해 사람들과 자연을 이어 주면서, 우리는 영국 전역의 사람들에게, 그들이 누구이든 상관없이, 마을과 도시의 자연을 지킬 수 있는 도움과 도구를 주려고 애쓰고 있다."
+    },
+    {
+     "no": 29,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "They were ____ older than anyone expected.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "hundreds of thousands of years",
+      "hundred of thousands of years",
+      "hundred of thousand year",
+      "hundreds of thousands year"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**hundreds of thousands of years** — '수십만 년'이라는 뜻이다. hundred/thousand 뒤에 s가 붙고, 뒤의 명사도 복수가 된다.",
+     "why": [
+      "② hundred of thousands of years — hundred 뒤에 s가 빠져서 말이 안 된다.",
+      "③ hundred of thousand year — hundred와 thousand 뒤에 s가 빠졌고, year도 단수라 틀렸다.",
+      "④ hundreds of thousands year — year가 단수라 틀렸다. 복수 years가 와야 한다."
+     ],
+     "trap": "'They were ____ older than anyone expected' — '누구도 예상한 것보다 수십만 년 더 늙었다'는 말이다.",
+     "trans": "그들은 누구도 예상한 것보다 수십만 년 더 늙었다."
+    },
+    {
+     "no": 30,
+     "points": 3.2,
+     "type": "grammar_blank",
+     "part": "빈칸문법",
+     "text": "Most are harmless, and ____, but some are destructive and chew through furniture and roof timbers.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "helpful a few",
+      "a few helpful",
+      "few helpful are",
+      "a few helpful are"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**a few helpful are** — '몇몇은 도움이 된다'는 뜻이다. a few + 형용사 + be동사 구문이다.",
+     "why": [
+      "① helpful a few — 어순이 틀렸다. helpful이 a few 앞에 올 수 없다.",
+      "② a few helpful — 뒤에 be동사가 빠져서 문장이 안 된다.",
+      "③ few helpful are — few는 '거의 없다'는 뜻이라, '몇몇은 도움이 된다'는 말과 맞지 않는다."
+     ],
+     "trap": "'Most are harmless, and ____, but some are destructive' — '대부분은 해가 없고, 몇몇은 도움이 되지만, 어떤 것들은 파괴적이다'는 말이다.",
+     "trans": "대부분은 해가 없고, 몇몇은 도움이 되지만, 어떤 것들은 파괴적이어서 가구와 지붕 목재를 갉아 먹는다."
+    }
+   ]
+  },
+  {
+   "label": "Part IV · 밑줄 문법 오류 찾기 (31~45번)",
+   "kind": "grammar_err",
+   "kind_label": "밑줄문법",
+   "part": "밑줄문법",
+   "points": 2.8,
+   "instr": "다음 밑줄 친 부분 중 틀린 것을 고르시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "After a grueling day's work and her [1][u]two-mile[/u] walk home, Elizabeth, usually too tired [2][u]to eat,[/u] wished only [3][u]to lie[/u] her tiny body on her cot and [4][u]sleep.[/u]",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ to lie → to lay** — '그녀의 작은 몸을 눕히다'는 타동사 lay가 와야 한다. lie는 '눕다(자동사)'라 목적어를 받을 수 없다.",
+     "why": [
+      "① two-mile — '2마일짜리'라는 뜻으로 walk를 꾸며 주어 맞다.",
+      "② to eat, — '너무 피곤해서 먹을 수 없었다'는 뜻으로 맞다.",
+      "④ sleep. — '자고 싶었다'는 뜻으로 맞다."
+     ],
+     "trap": "'wished only to ____ her tiny body on her cot' — 몸을 '눕히다'는 lay이다. lie는 '내가 눕다'라는 뜻이라 목적어(her tiny body)를 받을 수 없다.",
+     "trans": "힘든 하루 일과 2마일 걷기를 마친 뒤, 엘리자베스는 보통 너무 피곤해서 먹지도 못하고, 작은 몸을 침대에 눕히고 자는 것만을 바랐다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 32,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Pitcairn, a volcanic speck of rock [1][u]less[/u] than two square miles in area and [2][u]inhabited[/u] by only nine families, has a fascination for the outside world out of all [3][u]proportion[/u] to [4][u]their[/u] size.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ their → its** — Pitcairn은 섬 하나(단수)이다. 단수 명사를 받는 대명사는 its가 와야 한다.",
+     "why": [
+      "① less — '2제곱마일도 안 되는'이라는 뜻으로 맞다.",
+      "② inhabited — '아홉 가족만이 사는'이라는 뜻으로 맞다.",
+      "③ proportion — 'out of all proportion to(크기에 비해 지나치게)'라는 관용 표현으로 맞다."
+     ],
+     "trap": "주어가 섬 하나(Pitcairn)이므로 '그 크기'는 its size이다. their는 여러 개를 가리킬 때 쓴다.",
+     "trans": "2제곱마일도 안 되는 작은 화산 바위 섬으로 아홉 가족만이 사는 핏케언 섬은, 그 크기에 비하면 지나치게도 바깥 세상 사람들의 관심을 끈다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 33,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Extroverts are people who turn their attention to [1][u]what[/u] is going on [2][u]outside[/u] themselves; introverts are people who turn their attention [3][u]inward,[/u] [4][u]dwelled[/u] on their own feelings.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ dwelled → dwell** — 앞의 turn과 나란히 오는 동사라 현재형 dwell이 와야 한다. dwelled는 과거형이다.",
+     "why": [
+      "① what — '자기 바깥에서 일어나는 일'에 주의를 돌린다는 뜻으로 맞다.",
+      "② outside — '바깥'이라는 뜻으로 맞다.",
+      "③ inward, — '안으로' 주의를 돌린다는 뜻으로 맞다."
+     ],
+     "trap": "'turn their attention inward, ____ on their own feelings' — turn과 나란한 동사가 와야 한다. 과거형 dwelled가 오면 시제가 어긋난다.",
+     "trans": "외향적인 사람들은 자기 바깥에서 일어나는 일에 주의를 돌리는 사람들이고, 내향적인 사람들은 주의를 안으로 돌려 자기 감정에만 머무는 사람들이다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 34,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "It was a long and difficult road she had traveled, [1][u]but[/u] it [2][u]led[/u] to the presidential platform [3][u]that[/u] she read her poem \"On the Pulse of Morning\" to an audience of millions [4][u]on[/u] that cold January day in 1993.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ that → where (또는 on which)** — 시를 읽은 '장소'는 연단이다. 장소를 가리키는 관계사 where가 와야 한다. that은 여기서 할 일이 없다.",
+     "why": [
+      "① but — '길고 힘든 길이었지만, 결국 ~에 이르렀다'는 반대 말이므로 but이 맞다.",
+      "② led — '그 길이 ~로 이어졌다'는 뜻으로 맞다.",
+      "④ on — 'on that cold January day(그 추운 1월의 어느 날)'라는 날짜 표현으로 맞다."
+     ],
+     "trap": "'the presidential platform that she read her poem' — she read her poem에서 her poem이 목적어이다. that이 받을 자리가 없으므로, 장소를 가리키는 where가 와야 한다.",
+     "trans": "그녀가 걸어온 길은 길고도 힘들었지만, 그 길은 그녀가 그 추운 1993년 1월의 어느 날 수백만 명의 청중 앞에서 'On the Pulse of Morning'이라는 시를 읽은 대통령의 연단으로 이어졌다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 35,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "[1][u]Removing[/u] full spools of linen thread from the frames [2][u]where[/u] they were spun and replacing them with empty [3][u]one,[/u] she worked [4][u]swiftly[/u] under the baleful eye of the factory overseer.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ one, → ones** — 앞에 나온 spools(실타래들, 복수)를 받는 말이므로 복수형 ones가 와야 한다.",
+     "why": [
+      "① Removing — '가득 찬 실타래를 빼내고'라는 뜻으로 맞다.",
+      "② where — 실이 '감긴 틀'이라는 장소를 가리켜 맞다.",
+      "④ swiftly — '재빨리' 일했다는 뜻으로 맞다."
+     ],
+     "trap": "'replacing them with empty ____' — them은 복수(spools)이다. 빈 실타래'들'이므로 ones가 와야 한다.",
+     "trans": "실이 감긴 틀에서 가득 찬 아마실 실타래를 빼내고 빈 실타래들로 바꾸어 끼우면서, 그녀는 공장 감독의 무서운 눈 아래에서 재빨리 일했다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 36,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Scientists still haven't [1][u]found[/u] the \"fountain of youth,\" but they have been [2][u]getting[/u] closer to [3][u]understand[/u] [4][u]aging.[/u]",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ understand → understanding** — 전치사 to 뒤에는 동명사(-ing)가 와야 한다. to understand가 아니라 to understanding이 맞다.",
+     "why": [
+      "① found — '아직 찾지 못했다'는 뜻으로 맞다.",
+      "② getting — '~에 가까워지고 있다'는 뜻으로 맞다.",
+      "④ aging. — '늙는 것'이라는 뜻으로 맞다."
+     ],
+     "trap": "'getting closer to ____ aging' — to는 전치사(to + 명사)이므로 뒤에 동명사 understanding이 와야 한다.",
+     "trans": "과학자들은 아직 '젊음의 샘'을 찾지 못했지만, 늙는다는 것이 무엇인지 이해하는 데 점점 가까워지고 있다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 37,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "[1][u]Life expectancy[/u] is the average [2][u]number[/u] of years that a person [3][u]will[/u] live. Two thousand years ago, the Romans [4][u]have been living[/u] only an average of 22 years.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ have been living → lived** — '2천 년 전'이라는 과거 시점이므로 과거형 lived가 와야 한다. 현재완료 have been living은 틀렸다.",
+     "why": [
+      "① Life expectancy — '평균 수명'이라는 뜻으로 맞다.",
+      "② number — '평균 연수'라는 뜻으로 맞다.",
+      "③ will — '사람이 살 연수'라는 미래의 뜻으로 맞다."
+     ],
+     "trap": "'Two thousand years ago, the Romans ____ only an average of 22 years' — 2천 년 전 일이라 과거형이 와야 한다.",
+     "trans": "평균 수명은 사람이 살 평균 연수이다. 2천 년 전, 로마 사람들은 평균 22년밖에 살지 못했다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 38,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "What [1][u]distinguishes[/u] language processing applications from [2][u]other[/u] data processing systems [3][u]are[/u] [4][u]their[/u] use of knowledge of language.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ are → is** — 주어는 'What distinguishes ~ (언어 처리 앱을 구별해 주는 것)'로 단수 취급이다. 동사도 단수 is가 와야 한다.",
+     "why": [
+      "① distinguishes — '구별해 준다'는 뜻으로 맞다.",
+      "② other — '다른' 자료 처리 시스템이라는 뜻으로 맞다.",
+      "④ their — 언어 처리 앱들의 '그들의' 쓰임이라는 뜻으로 맞다."
+     ],
+     "trap": "주어가 What ~ 절(단수)이므로 동사는 is이다. are는 복수 주어에 쓴다.",
+     "trans": "언어 처리 앱을 다른 자료 처리 시스템과 구별해 주는 것은 언어에 대한 지식을 쓴다는 점이다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 39,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Not [1][u]only people[/u] say more [2][u]when telling[/u] the truth but [3][u]each sentence[/u] they put together is [4][u]more complex[/u] and longer.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① only people → do people (Not only do people say more ...)** — 문장 맨 앞에 Not only가 오면 뒤에 do를 넣어 어순을 바꿔야 한다(도치). 'Not only people say more'라고 쓰면 틀렸다.",
+     "why": [
+      "② when telling — '진실을 말할 때'라는 뜻으로 맞다.",
+      "③ each sentence — '그들이 만드는 문장 하나하나'라는 뜻으로 맞다.",
+      "④ more complex — '더 복잡하다'는 뜻으로 맞다."
+     ],
+     "trap": "Not only ~ but ... 구문에서 Not only가 문장 맨 앞에 오면 'Not only do + 주어 + 동사'처럼 도치를 해야 한다.",
+     "trans": "사람들은 진실을 말할 때 더 많이 말할 뿐만 아니라, 그들이 만드는 문장 하나하나도 더 복잡하고 더 길어진다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 40,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Our history has been a constant struggle to [1][u]survive[/u] the rigors of our environment. [2][u]Though[/u] this struggle, we often look at the world as an [3][u]opponent[/u] to be conquered, dominated, and [4][u]exploited.[/u]",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Though → Through** — '이런 고난을 겪으면서'라는 뜻이다. Though(비록 ~이지만)가 아니라 Through(~을 통해)가 와야 한다.",
+     "why": [
+      "① survive — '살아남기 위해'라는 뜻으로 맞다.",
+      "③ opponent — '상대, 적'이라는 뜻으로 맞다.",
+      "④ exploited. — '착취당해야 할 것'이라는 뜻으로 맞다."
+     ],
+     "trap": "'____ this struggle, we often look at the world as an opponent' — 고난을 '통해' 세상을 본다는 말이므로 Through가 맞다.",
+     "trans": "우리 역사는 우리 환경의 가혹함을 이겨 내고 살아남으려는 끊임없는 싸움이었다. 이런 싸움을 겪으면서, 우리는 종종 세상을 정복하고, 지배하고, 착취해야 할 상대로 본다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 41,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "He called the moment in the Mall [1][u]when[/u] he became the last person [2][u]to complete[/u] [3][u]this year's[/u] race \"the most [4][u]emotion[/u] of my life.\"",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ emotion → emotional (the most emotional moment)** — '내 인생에서 가장 감동적인 순간'이라는 뜻이다. 명사 emotion이 아니라 형용사 emotional이 와야 한다.",
+     "why": [
+      "① when — '그가 ~하게 된 순간'이라는 뜻으로 맞다.",
+      "② to complete — '경주를 마친 마지막 사람'이라는 뜻으로 맞다.",
+      "③ this year's — '올해의' 경주라는 뜻으로 맞다."
+     ],
+     "trap": "'the most ____ of my life' — '내 인생에서 가장 감동적인 (순간)'이라는 말이므로 형용사 emotional이 와야 한다.",
+     "trans": "그는 쇼핑몰에서 올해 경주를 마친 마지막 사람이 된 순간을 '내 인생에서 가장 감동적인 순간'이라고 불렀다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 42,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "[1][u]Over[/u] the last 15 years or so, a new approach [2][u]has been emerged[/u] to analyze [3][u]the key components[/u] of the internal structure of [4][u]the sun.[/u]",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② has been emerged → has emerged** — emerge는 '나타나다'라는 자동사라 수동태가 안 된다. has emerged가 맞다.",
+     "why": [
+      "① Over — '지난 15년 동안'이라는 뜻으로 맞다.",
+      "③ the key components — '핵심 요소들'이라는 뜻으로 맞다.",
+      "④ the sun. — '태양의' 내부 구조라는 뜻으로 맞다."
+     ],
+     "trap": "emerge는 '스스로 나타나다'는 뜻이라 수동태(be + 과거분사)로 쓸 수 없다.",
+     "trans": "지난 15년쯤 동안, 태양 내부 구조의 핵심 요소를 분석하는 새로운 방법이 나타났다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 43,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "After [1][u]achieving[/u] its independence from Spain following a [2][u]prolonging[/u] resistance and [3][u]much[/u] bloodshed, the Dutch Republic became a proud place eager to move [4][u]on.[/u]",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② prolonging → prolonged** — '오래 끈 저항'이라는 뜻이다. 명사(resistance)를 꾸미는 말은 과거분사 prolonged가 와야 한다. prolonging은 '오래 끌게 하는'이라는 뜻이라 어색하다.",
+     "why": [
+      "① achieving — '독립을 이룬 뒤'라는 뜻으로 맞다.",
+      "③ much — '많은 피'라는 뜻으로 맞다.",
+      "④ on. — '앞으로 나아가다(move on)'라는 뜻으로 맞다."
+     ],
+     "trap": "'a ____ resistance' — 저항을 꾸미는 말은 '오래 이어진'이라는 뜻의 prolonged이다.",
+     "trans": "스페인에서 독립한 뒤, 오래 끈 저항과 많은 피를 흘린 끝에 네덜란드 공화국은 앞으로 나아가고 싶어 하는 자랑스러운 나라가 되었다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 44,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Any display of affection, [1][u]such as[/u] holding hands in public, [2][u]is[/u] regarded as [3][u]unseemly[/u] by the island's ruling council, [4][u]that[/u] has passed laws banning such behavior.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ that → which** — 앞에 쉼표가 있는 계속되는 설명(비제한 용법)에서는 관계대명사 that을 쓸 수 없다. which가 와야 한다.",
+     "why": [
+      "① such as — '예를 들면'이라는 뜻으로 맞다.",
+      "② is — '여겨진다'는 뜻으로 맞다.",
+      "③ unseemly — '보기 좋지 않은'이라는 뜻으로 맞다."
+     ],
+     "trap": "'the island's ruling council, ____ has passed laws' — 쉼표 뒤에 이어지는 설명에는 that이 아니라 which가 온다.",
+     "trans": "손을 잡는 것과 같은 애정 표현은 그 섬의 통치 위원회가 보기에 적절하지 않은 것으로 여겨지는데, 위원회는 그런 행동을 금지하는 법을 통과시켰다.",
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 45,
+     "points": 2.8,
+     "type": "grammar_err",
+     "part": "밑줄문법",
+     "text": "Fandom culture [1][u]refers to[/u] the phenomenon [2][u]in[/u] which people [3][u]voluntary[/u] choose a certain celebrity or genre and [4][u]come[/u] together to create a specific 'acceptance' culture.",
+     "stem": null,
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ voluntary → voluntarily** — 동사 choose를 꾸미는 말은 부사 voluntarily가 와야 한다. 형용사 voluntary는 틀렸다.",
+     "why": [
+      "① refers to — '~을 가리킨다'는 뜻으로 맞다.",
+      "② in — 'in which(~하는)'라는 뜻으로 맞다.",
+      "④ come — '함께 모인다'는 뜻으로 맞다."
+     ],
+     "trap": "'people ____ choose' — choose(동사)를 꾸미려면 부사 voluntarily가 와야 한다.",
+     "trans": "팬덤 문화란 사람들이 자발적으로 특정 유명인이나 장르를 고르고 함께 모여서 특정한 '받아들임' 문화를 만드는 현상을 말한다.",
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "Part V · 장문 독해 (46~48번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4.2,
+   "instr": "주어진 글을 읽고 물음에 가장 알맞은 답을 고르시오.",
+   "items": [
+    {
+     "no": 46,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is most suitable for the blank (A)?",
+     "passage": "If the last one hundred years is associated with anything, it is technological change. In transportation, for example, we have gone from the horse and buggy to the space shuttle. In medicine, diseases that could not even have been recognized a few years ago are now being diagnosed with sophisticated equipment and treated with genetic therapy, laser surgery, or newly synthesized drugs. How has so much been done in such a short time? The answer is that it hasn't. In such a short time, that is. Of course, it is true that countless great advances have been made in our lifetimes. Yet, it is just as true that today's technological \"miracles\" are based on concepts of engineering, biology, physics, and chemistry that were discovered hundreds if not thousands of years ago. Thus, today's (A) ____ achievements should not be viewed in isolation. They are the fruit of our technological inheritance that has been accumulated over centuries. As Albert Einstein wrote when reflecting on his lifetime of work, \"My inner and outer life is built upon the labors of my fellow men, both living and dead.\"",
+     "options": [
+      "unprecedented",
+      "unnecessary",
+      "unreliable",
+      "unscrambled"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**unprecedented** — '전례 없는, 전에 없던'이라는 뜻이다.",
+     "why": [
+      "② unnecessary(불필요한) — '필요 없다'는 뜻이라, 지난 100년의 기술 발전이 '필요 없다'는 말과 맞지 않는다.",
+      "③ unreliable(믿을 수 없는) — '믿을 수 없다'는 뜻이라 업적과 맞지 않는다.",
+      "④ unscrambled(뒤섞이지 않은) — '뒤섞이지 않았다'는 뜻이라 업적과 맞지 않는다."
+     ],
+     "trap": "오늘날의 기술 '기적'은 수백 년 전부터 쌓인 과학 개념 위에 세워진 것이다. 그래도 오늘날의 업적 자체는 '전에 없던' 것이다.",
+     "trans": "지난 100년이 무엇과 관련이 있다면, 그것은 기술 변화이다. 교통을 예로 들면, 우리는 마차에서 우주 왕복선까지 왔다. 의학에서는 몇 년 전만 해도 알아차리지도 못했던 병을 이제는 정교한 장비로 진단하고 유전자 치료, 레이저 수술, 새로 합성한 약으로 치료한다. 이렇게 짧은 시간에 어떻게 이렇게 많은 일을 했을까? 답은, 하지 않았다는 것이다. 이렇게 짧은 시간에는 말이다. 물론 우리 살아생전에 셀 수 없이 많은 큰 발전이 있었던 것은 사실이다. 하지만 오늘날의 기술 '기적'이 수백 년, 아니 수천 년 전에 발견된 공학, 생물학, 물리학, 화학의 개념에 바탕을 두고 있다는 것도 똑같이 사실이다. 그러므로 오늘날의 전례 없는 업적은 따로 떼어 놓고 봐서는 안 된다. 그것은 수백 년 동안 쌓여 온 우리 기술 유산의 열매이다. 알베르트 아인슈타인은 평생의 일을 돌아보며 이렇게 썼다. '내 안팎의 삶은 살아 있든 죽었든 내 동료들의 노고 위에 세워졌다.'"
+    },
+    {
+     "no": 47,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is implied by Einstein's quote in this passage?",
+     "passage": "If the last one hundred years is associated with anything, it is technological change. In transportation, for example, we have gone from the horse and buggy to the space shuttle. In medicine, diseases that could not even have been recognized a few years ago are now being diagnosed with sophisticated equipment and treated with genetic therapy, laser surgery, or newly synthesized drugs. How has so much been done in such a short time? The answer is that it hasn't. In such a short time, that is. Of course, it is true that countless great advances have been made in our lifetimes. Yet, it is just as true that today's technological \"miracles\" are based on concepts of engineering, biology, physics, and chemistry that were discovered hundreds if not thousands of years ago. Thus, today's (A) ____ achievements should not be viewed in isolation. They are the fruit of our technological inheritance that has been accumulated over centuries. As Albert Einstein wrote when reflecting on his lifetime of work, \"My inner and outer life is built upon the labors of my fellow men, both living and dead.\"",
+     "options": [
+      "Individual achievement is more important than collective effort.",
+      "Personal work is independent of prior knowledge.",
+      "Scientific and technological progress is cumulative.",
+      "His work is mostly self-contained."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Scientific and technological progress is cumulative.** — '과학과 기술의 발전은 쌓여서 이루어진다'는 뜻이다.",
+     "why": [
+      "① Individual achievement is more important than collective effort. — 아인슈타인은 자기 삶이 동료들의 노고 위에 세워졌다고 했다. 반대이다.",
+      "② Personal work is independent of prior knowledge. — '내 삶은 다른 사람들의 노고 위에 세워졌다'는 말과 반대이다.",
+      "④ His work is mostly self-contained. — 자기 혼자 이룬 것이 아니라 다른 사람들의 노고를 바탕으로 했다고 했다."
+     ],
+     "trap": "아인슈타인 인용: '내 안팎의 삶은 동료들의 노고 위에 세워졌다.' 즉, 한 사람의 일도 그전 사람들의 일 위에 쌓인 것이다.",
+     "trans": "지난 100년이 무엇과 관련이 있다면, 그것은 기술 변화이다. 교통을 예로 들면, 우리는 마차에서 우주 왕복선까지 왔다. 의학에서는 몇 년 전만 해도 알아차리지도 못했던 병을 이제는 정교한 장비로 진단하고 유전자 치료, 레이저 수술, 새로 합성한 약으로 치료한다. 이렇게 짧은 시간에 어떻게 이렇게 많은 일을 했을까? 답은, 하지 않았다는 것이다. 이렇게 짧은 시간에는 말이다. 물론 우리 살아생전에 셀 수 없이 많은 큰 발전이 있었던 것은 사실이다. 하지만 오늘날의 기술 '기적'이 수백 년, 아니 수천 년 전에 발견된 공학, 생물학, 물리학, 화학의 개념에 바탕을 두고 있다는 것도 똑같이 사실이다. 그러므로 오늘날의 전례 없는 업적은 따로 떼어 놓고 봐서는 안 된다. 그것은 수백 년 동안 쌓여 온 우리 기술 유산의 열매이다. 알베르트 아인슈타인은 평생의 일을 돌아보며 이렇게 썼다. '내 안팎의 삶은 살아 있든 죽었든 내 동료들의 노고 위에 세워졌다.'"
+    },
+    {
+     "no": 48,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is true?",
+     "passage": "If the last one hundred years is associated with anything, it is technological change. In transportation, for example, we have gone from the horse and buggy to the space shuttle. In medicine, diseases that could not even have been recognized a few years ago are now being diagnosed with sophisticated equipment and treated with genetic therapy, laser surgery, or newly synthesized drugs. How has so much been done in such a short time? The answer is that it hasn't. In such a short time, that is. Of course, it is true that countless great advances have been made in our lifetimes. Yet, it is just as true that today's technological \"miracles\" are based on concepts of engineering, biology, physics, and chemistry that were discovered hundreds if not thousands of years ago. Thus, today's (A) ____ achievements should not be viewed in isolation. They are the fruit of our technological inheritance that has been accumulated over centuries. As Albert Einstein wrote when reflecting on his lifetime of work, \"My inner and outer life is built upon the labors of my fellow men, both living and dead.\"",
+     "options": [
+      "Most technological advances have been made independently during the last one hundred years.",
+      "Modern technological achievements are strictly the result of discoveries made in the twentieth century.",
+      "Today's technological \"miracles\" are based on scientific concepts developed over many centuries.",
+      "Albert Einstein believed that individual genius is more important than collective human effort in scientific progress."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Today's technological \"miracles\" are based on scientific concepts developed over many centuries.** — 글에 그대로 나와 있다.",
+     "why": [
+      "① Most technological advances have been made independently during the last one hundred years. — 글은 오늘날의 기적이 수백 년 전 개념에 바탕을 둔다고 했다. 반대이다.",
+      "② Modern technological achievements are strictly the result of discoveries made in the twentieth century. — 수백 년, 수천 년 전 개념이라고 했다.",
+      "④ Albert Einstein believed that individual genius is more important than collective human effort in scientific progress. — 인용문은 개인의 천재성보다 동료들의 노고를 강조한다. 반대이다."
+     ],
+     "trap": "'today's technological miracles are based on concepts ... discovered hundreds if not thousands of years ago'라는 문장을 그대로 읽으면 된다.",
+     "trans": "지난 100년이 무엇과 관련이 있다면, 그것은 기술 변화이다. 교통을 예로 들면, 우리는 마차에서 우주 왕복선까지 왔다. 의학에서는 몇 년 전만 해도 알아차리지도 못했던 병을 이제는 정교한 장비로 진단하고 유전자 치료, 레이저 수술, 새로 합성한 약으로 치료한다. 이렇게 짧은 시간에 어떻게 이렇게 많은 일을 했을까? 답은, 하지 않았다는 것이다. 이렇게 짧은 시간에는 말이다. 물론 우리 살아생전에 셀 수 없이 많은 큰 발전이 있었던 것은 사실이다. 하지만 오늘날의 기술 '기적'이 수백 년, 아니 수천 년 전에 발견된 공학, 생물학, 물리학, 화학의 개념에 바탕을 두고 있다는 것도 똑같이 사실이다. 그러므로 오늘날의 전례 없는 업적은 따로 떼어 놓고 봐서는 안 된다. 그것은 수백 년 동안 쌓여 온 우리 기술 유산의 열매이다. 알베르트 아인슈타인은 평생의 일을 돌아보며 이렇게 썼다. '내 안팎의 삶은 살아 있든 죽었든 내 동료들의 노고 위에 세워졌다.'"
+    }
+   ],
+   "passage": "If the last one hundred years is associated with anything, it is technological change. In transportation, for example, we have gone from the horse and buggy to the space shuttle. In medicine, diseases that could not even have been recognized a few years ago are now being diagnosed with sophisticated equipment and treated with genetic therapy, laser surgery, or newly synthesized drugs. How has so much been done in such a short time? The answer is that it hasn't. In such a short time, that is. Of course, it is true that countless great advances have been made in our lifetimes. Yet, it is just as true that today's technological \"miracles\" are based on concepts of engineering, biology, physics, and chemistry that were discovered hundreds if not thousands of years ago. Thus, today's (A) ____ achievements should not be viewed in isolation. They are the fruit of our technological inheritance that has been accumulated over centuries. As Albert Einstein wrote when reflecting on his lifetime of work, \"My inner and outer life is built upon the labors of my fellow men, both living and dead.\"",
+   "trans": "지난 100년이 무엇과 관련이 있다면, 그것은 기술 변화이다. 교통을 예로 들면, 우리는 마차에서 우주 왕복선까지 왔다. 의학에서는 몇 년 전만 해도 알아차리지도 못했던 병을 이제는 정교한 장비로 진단하고 유전자 치료, 레이저 수술, 새로 합성한 약으로 치료한다. 이렇게 짧은 시간에 어떻게 이렇게 많은 일을 했을까? 답은, 하지 않았다는 것이다. 이렇게 짧은 시간에는 말이다. 물론 우리 살아생전에 셀 수 없이 많은 큰 발전이 있었던 것은 사실이다. 하지만 오늘날의 기술 '기적'이 수백 년, 아니 수천 년 전에 발견된 공학, 생물학, 물리학, 화학의 개념에 바탕을 두고 있다는 것도 똑같이 사실이다. 그러므로 오늘날의 전례 없는 업적은 따로 떼어 놓고 봐서는 안 된다. 그것은 수백 년 동안 쌓여 온 우리 기술 유산의 열매이다. 알베르트 아인슈타인은 평생의 일을 돌아보며 이렇게 썼다. '내 안팎의 삶은 살아 있든 죽었든 내 동료들의 노고 위에 세워졌다.'",
+   "wc": 185
+  },
+  {
+   "label": "Part V · 장문 독해 (49~52번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4.2,
+   "instr": "주어진 글을 읽고 물음에 가장 알맞은 답을 고르시오.",
+   "items": [
+    {
+     "no": 49,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What was the federal budget for Indian education in the late 19th century mainly used for?",
+     "passage": "The U.S. federal government moved to fill the educational gap created by the withdrawal of many mission schools for Indians. In 1870, Congress initiated an annual appropriation of $100,000 for Indian education. By 1893, the annual appropriation had risen to $2.3 million. The bulk of the money went to establishing day schools on or near Indian villages and later on reservations. By 1870, 48 day schools were in operation, and the number had risen to 147 by 1900; the majority were on reservations in the Great Plains. [1] But reformers were not entirely satisfied with day schools. The reservation environment, to which the child returned daily, undermined the process of assimilation. [2] By the end of the 1870s, policy makers were promoting reservation boarding schools as a solution to the shortcomings of the day schools; they viewed these schools — and the resultant separation of Indian children from their families — as a superior context for changing children's attitudes, values, and habits. [3] Like the day schools, which still received support, the majority of reservation boarding schools were built in the Great Plains. As the idea of reservation boarding schools took hold, so too did the idea of federally operated schools off reservations. These schools followed the model of Richard Henry Pratt's Carlisle Indian Industrial School, founded in Pennsylvania in 1879, with an initial enrollment recruited from the Plains. The children received instruction in academic subjects (English, math, and geography) and also worked on manual labor projects. [4] The objectives were to instill a work ethic, individualism, and other tenets of American civilization and to suppress all that was Indian.",
+     "options": [
+      "It was mainly allocated for buying school supplies and operating the boarding houses.",
+      "It was primarily dedicated to establishing and operating Indian provincial offices of education.",
+      "It was mainly spent on setting up day schools on Indian villages and reservations.",
+      "It was primarily used for improving the living conditions of Indian villages near schools on reservations."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ It was mainly spent on setting up day schools on Indian villages and reservations.** — '돈의 대부분은 주간 학교를 세우는 데 쓰였다'고 글에 나와 있다.",
+     "why": [
+      "① It was mainly allocated for buying school supplies and operating the boarding houses. — 글은 학교 물품이나 기숙사 운영 얘기를 하지 않았다.",
+      "② It was primarily dedicated to establishing and operating Indian provincial offices of education. — 글에 교육청 사무소 얘기가 없다.",
+      "④ It was primarily used for improving the living conditions of Indian villages near schools on reservations. — 글은 마을 생활 조건을 좋게 했다고 하지 않았다."
+     ],
+     "trap": "'The bulk of the money went to establishing day schools on or near Indian villages and later on reservations'라는 문장을 그대로 읽으면 된다.",
+     "trans": "미국 연방 정부는 많은 선교 학교가 인디언들을 위해 운영하던 학교에서 물러나면서 생긴 교육의 빈틈을 메우려고 나섰다. 1870년, 의회는 인디언 교육을 위해 해마다 10만 달러를 내기 시작했다. 1893년에는 해마다 내는 돈이 230만 달러까지 올랐다. 돈의 대부분은 인디언 마을 안이나 근처, 나중에는 보호 구역에 주간 학교를 세우는 데 쓰였다. 1870년에는 48개의 주간 학교가 운영되고 있었고, 1900년에는 147개로 늘었다. 대부분은 대평원의 보호 구역에 있었다. [1] 하지만 개혁가들은 주간 학교에 완전히 만족하지 않았다. 아이가 매일 돌아가는 보호 구역 환경은 동화 과정을 무너뜨렸다. [2] 1870년대 말에는 정책 결정자들이 주간 학교의 단점을 해결하는 방법으로 보호 구역 기숙 학교를 추진하고 있었다. 그들은 이 학교들, 그리고 그로 인해 인디언 아이들이 가족과 떨어지게 되는 것을 아이들의 태도, 가치, 습관을 바꾸는 데 더 좋은 환경으로 보았다. [3] 여전히 지원을 받던 주간 학교처럼, 보호 구역 기숙 학교의 대부분도 대평원에 세워졌다. 보호 구역 기숙 학교라는 생각이 자리 잡으면서, 보호 구역 밖에 있는 연방 운영 학교라는 생각도 함께 자리 잡았다. 이 학교들은 1879년 펜실베이니아에 세워진 리처드 헨리 프랫의 칼라일 인디언 산업 학교를 본떴는데, 처음 학생들은 대평원에서 모집했다. 아이들은 학과목(영어, 수학, 지리)을 배우고 육체 노동 프로젝트도 했다. [4] 목표는 근면함, 개인주의, 미국 문명의 다른 가르침을 심어 주고, 인디언적인 것은 모두 없애는 것이었다."
+    },
+    {
+     "no": 50,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What was the objective of federally operated schools off reservations?",
+     "passage": "The U.S. federal government moved to fill the educational gap created by the withdrawal of many mission schools for Indians. In 1870, Congress initiated an annual appropriation of $100,000 for Indian education. By 1893, the annual appropriation had risen to $2.3 million. The bulk of the money went to establishing day schools on or near Indian villages and later on reservations. By 1870, 48 day schools were in operation, and the number had risen to 147 by 1900; the majority were on reservations in the Great Plains. [1] But reformers were not entirely satisfied with day schools. The reservation environment, to which the child returned daily, undermined the process of assimilation. [2] By the end of the 1870s, policy makers were promoting reservation boarding schools as a solution to the shortcomings of the day schools; they viewed these schools — and the resultant separation of Indian children from their families — as a superior context for changing children's attitudes, values, and habits. [3] Like the day schools, which still received support, the majority of reservation boarding schools were built in the Great Plains. As the idea of reservation boarding schools took hold, so too did the idea of federally operated schools off reservations. These schools followed the model of Richard Henry Pratt's Carlisle Indian Industrial School, founded in Pennsylvania in 1879, with an initial enrollment recruited from the Plains. The children received instruction in academic subjects (English, math, and geography) and also worked on manual labor projects. [4] The objectives were to instill a work ethic, individualism, and other tenets of American civilization and to suppress all that was Indian.",
+     "options": [
+      "To prepare the Indian students for higher education",
+      "To instill American values into the Indian students and eradicate all that was Indian in them",
+      "To undermine the process of assimilating the Indian students into American culture",
+      "To provide the Indian students with the best educational environment by reuniting them with their families"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② To instill American values into the Indian students and eradicate all that was Indian in them** — '미국 문명을 심고 인디언적인 것을 없애는 것'이 목표였다고 글에 나와 있다.",
+     "why": [
+      "① To prepare the Indian students for higher education — 글에 고등 교육을 준비시켰다는 말이 없다.",
+      "③ To undermine the process of assimilating the Indian students into American culture — 반대이다. 동화를 촉진하려는 것이었다.",
+      "④ To provide the Indian students with the best educational environment by reuniting them with their families — 반대이다. 가족과 떼어놓는 것이었다."
+     ],
+     "trap": "'The objectives were to instill a work ethic, individualism, and other tenets of American civilization and to suppress all that was Indian'이라는 문장을 그대로 읽으면 된다.",
+     "trans": "미국 연방 정부는 많은 선교 학교가 인디언들을 위해 운영하던 학교에서 물러나면서 생긴 교육의 빈틈을 메우려고 나섰다. 1870년, 의회는 인디언 교육을 위해 해마다 10만 달러를 내기 시작했다. 1893년에는 해마다 내는 돈이 230만 달러까지 올랐다. 돈의 대부분은 인디언 마을 안이나 근처, 나중에는 보호 구역에 주간 학교를 세우는 데 쓰였다. 1870년에는 48개의 주간 학교가 운영되고 있었고, 1900년에는 147개로 늘었다. 대부분은 대평원의 보호 구역에 있었다. [1] 하지만 개혁가들은 주간 학교에 완전히 만족하지 않았다. 아이가 매일 돌아가는 보호 구역 환경은 동화 과정을 무너뜨렸다. [2] 1870년대 말에는 정책 결정자들이 주간 학교의 단점을 해결하는 방법으로 보호 구역 기숙 학교를 추진하고 있었다. 그들은 이 학교들, 그리고 그로 인해 인디언 아이들이 가족과 떨어지게 되는 것을 아이들의 태도, 가치, 습관을 바꾸는 데 더 좋은 환경으로 보았다. [3] 여전히 지원을 받던 주간 학교처럼, 보호 구역 기숙 학교의 대부분도 대평원에 세워졌다. 보호 구역 기숙 학교라는 생각이 자리 잡으면서, 보호 구역 밖에 있는 연방 운영 학교라는 생각도 함께 자리 잡았다. 이 학교들은 1879년 펜실베이니아에 세워진 리처드 헨리 프랫의 칼라일 인디언 산업 학교를 본떴는데, 처음 학생들은 대평원에서 모집했다. 아이들은 학과목(영어, 수학, 지리)을 배우고 육체 노동 프로젝트도 했다. [4] 목표는 근면함, 개인주의, 미국 문명의 다른 가르침을 심어 주고, 인디언적인 것은 모두 없애는 것이었다."
+    },
+    {
+     "no": 51,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is [u]NOT[/u] true?",
+     "passage": "The U.S. federal government moved to fill the educational gap created by the withdrawal of many mission schools for Indians. In 1870, Congress initiated an annual appropriation of $100,000 for Indian education. By 1893, the annual appropriation had risen to $2.3 million. The bulk of the money went to establishing day schools on or near Indian villages and later on reservations. By 1870, 48 day schools were in operation, and the number had risen to 147 by 1900; the majority were on reservations in the Great Plains. [1] But reformers were not entirely satisfied with day schools. The reservation environment, to which the child returned daily, undermined the process of assimilation. [2] By the end of the 1870s, policy makers were promoting reservation boarding schools as a solution to the shortcomings of the day schools; they viewed these schools — and the resultant separation of Indian children from their families — as a superior context for changing children's attitudes, values, and habits. [3] Like the day schools, which still received support, the majority of reservation boarding schools were built in the Great Plains. As the idea of reservation boarding schools took hold, so too did the idea of federally operated schools off reservations. These schools followed the model of Richard Henry Pratt's Carlisle Indian Industrial School, founded in Pennsylvania in 1879, with an initial enrollment recruited from the Plains. The children received instruction in academic subjects (English, math, and geography) and also worked on manual labor projects. [4] The objectives were to instill a work ethic, individualism, and other tenets of American civilization and to suppress all that was Indian.",
+     "options": [
+      "The U.S. government took a role in Indian education after the withdrawal of many mission schools.",
+      "Between 1870 and 1900, the number of Indian day schools in the Great Plains increased by more than 90.",
+      "By the end of the 1870s, the U.S. government promoted reservation day schools to solve the Indian educational problems.",
+      "Federally operated boarding schools off reservations patterned themselves after Pratt's Carlisle Indian Industrial School."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ By the end of the 1870s, the U.S. government promoted reservation day schools to solve the Indian educational problems.** — 글은 1870년대 말에 추진한 것이 주간 학교가 아니라 기숙 학교(boarding schools)라고 했다. 그래서 거짓이다.",
+     "why": [
+      "① The U.S. government took a role in Indian education after the withdrawal of many mission schools. — 글 첫 문장과 맞다.",
+      "② Between 1870 and 1900, the number of Indian day schools in the Great Plains increased by more than 90. — 48개에서 147개로 늘었고, 대부분이 대평원에 있었다.",
+      "④ Federally operated boarding schools off reservations patterned themselves after Pratt's Carlisle Indian Industrial School. — 글과 맞다."
+     ],
+     "trap": "'By the end of the 1870s, policy makers were promoting reservation boarding schools' — day schools가 아니라 boarding schools이다. 단어 하나를 바꿔 놓은 함정이다.",
+     "trans": "미국 연방 정부는 많은 선교 학교가 인디언들을 위해 운영하던 학교에서 물러나면서 생긴 교육의 빈틈을 메우려고 나섰다. 1870년, 의회는 인디언 교육을 위해 해마다 10만 달러를 내기 시작했다. 1893년에는 해마다 내는 돈이 230만 달러까지 올랐다. 돈의 대부분은 인디언 마을 안이나 근처, 나중에는 보호 구역에 주간 학교를 세우는 데 쓰였다. 1870년에는 48개의 주간 학교가 운영되고 있었고, 1900년에는 147개로 늘었다. 대부분은 대평원의 보호 구역에 있었다. [1] 하지만 개혁가들은 주간 학교에 완전히 만족하지 않았다. 아이가 매일 돌아가는 보호 구역 환경은 동화 과정을 무너뜨렸다. [2] 1870년대 말에는 정책 결정자들이 주간 학교의 단점을 해결하는 방법으로 보호 구역 기숙 학교를 추진하고 있었다. 그들은 이 학교들, 그리고 그로 인해 인디언 아이들이 가족과 떨어지게 되는 것을 아이들의 태도, 가치, 습관을 바꾸는 데 더 좋은 환경으로 보았다. [3] 여전히 지원을 받던 주간 학교처럼, 보호 구역 기숙 학교의 대부분도 대평원에 세워졌다. 보호 구역 기숙 학교라는 생각이 자리 잡으면서, 보호 구역 밖에 있는 연방 운영 학교라는 생각도 함께 자리 잡았다. 이 학교들은 1879년 펜실베이니아에 세워진 리처드 헨리 프랫의 칼라일 인디언 산업 학교를 본떴는데, 처음 학생들은 대평원에서 모집했다. 아이들은 학과목(영어, 수학, 지리)을 배우고 육체 노동 프로젝트도 했다. [4] 목표는 근면함, 개인주의, 미국 문명의 다른 가르침을 심어 주고, 인디언적인 것은 모두 없애는 것이었다."
+    },
+    {
+     "no": 52,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which is the most appropriate place for the sentence below? Boys labored in the fields, in construction, and in the blacksmith's shop; girls were taught to cook, clean, and sew.",
+     "passage": "The U.S. federal government moved to fill the educational gap created by the withdrawal of many mission schools for Indians. In 1870, Congress initiated an annual appropriation of $100,000 for Indian education. By 1893, the annual appropriation had risen to $2.3 million. The bulk of the money went to establishing day schools on or near Indian villages and later on reservations. By 1870, 48 day schools were in operation, and the number had risen to 147 by 1900; the majority were on reservations in the Great Plains. [1] But reformers were not entirely satisfied with day schools. The reservation environment, to which the child returned daily, undermined the process of assimilation. [2] By the end of the 1870s, policy makers were promoting reservation boarding schools as a solution to the shortcomings of the day schools; they viewed these schools — and the resultant separation of Indian children from their families — as a superior context for changing children's attitudes, values, and habits. [3] Like the day schools, which still received support, the majority of reservation boarding schools were built in the Great Plains. As the idea of reservation boarding schools took hold, so too did the idea of federally operated schools off reservations. These schools followed the model of Richard Henry Pratt's Carlisle Indian Industrial School, founded in Pennsylvania in 1879, with an initial enrollment recruited from the Plains. The children received instruction in academic subjects (English, math, and geography) and also worked on manual labor projects. [4] The objectives were to instill a work ethic, individualism, and other tenets of American civilization and to suppress all that was Indian.",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**[4]** — '아이들이 학과목을 배우고 육체 노동 프로젝트도 했다'는 문장 뒤에, 남학생은 밭·건설·대장간 일을 하고 여학생은 요리·청소·바느질을 배웠다는 말이 이어진다.",
+     "why": [
+      "① [1] — [1] 앞은 주간 학교에 돈을 쓴 얘기라, 남녀의 노동 얘기가 올 자리가 아니다.",
+      "② [2] — [2] 앞은 동화 과정 얘기라, 노동 얘기가 올 자리가 아니다.",
+      "③ [3] — [3] 앞은 기숙 학교가 대평원에 세워졌다는 얘기라, 노동 얘기가 올 자리가 아니다."
+     ],
+     "trap": "삽입할 문장은 '아이들이 육체 노동을 했다'는 내용의 뒤에 와야 한다. 그 문장은 [4] 바로 앞에 있다.",
+     "trans": "미국 연방 정부는 많은 선교 학교가 인디언들을 위해 운영하던 학교에서 물러나면서 생긴 교육의 빈틈을 메우려고 나섰다. 1870년, 의회는 인디언 교육을 위해 해마다 10만 달러를 내기 시작했다. 1893년에는 해마다 내는 돈이 230만 달러까지 올랐다. 돈의 대부분은 인디언 마을 안이나 근처, 나중에는 보호 구역에 주간 학교를 세우는 데 쓰였다. 1870년에는 48개의 주간 학교가 운영되고 있었고, 1900년에는 147개로 늘었다. 대부분은 대평원의 보호 구역에 있었다. [1] 하지만 개혁가들은 주간 학교에 완전히 만족하지 않았다. 아이가 매일 돌아가는 보호 구역 환경은 동화 과정을 무너뜨렸다. [2] 1870년대 말에는 정책 결정자들이 주간 학교의 단점을 해결하는 방법으로 보호 구역 기숙 학교를 추진하고 있었다. 그들은 이 학교들, 그리고 그로 인해 인디언 아이들이 가족과 떨어지게 되는 것을 아이들의 태도, 가치, 습관을 바꾸는 데 더 좋은 환경으로 보았다. [3] 여전히 지원을 받던 주간 학교처럼, 보호 구역 기숙 학교의 대부분도 대평원에 세워졌다. 보호 구역 기숙 학교라는 생각이 자리 잡으면서, 보호 구역 밖에 있는 연방 운영 학교라는 생각도 함께 자리 잡았다. 이 학교들은 1879년 펜실베이니아에 세워진 리처드 헨리 프랫의 칼라일 인디언 산업 학교를 본떴는데, 처음 학생들은 대평원에서 모집했다. 아이들은 학과목(영어, 수학, 지리)을 배우고 육체 노동 프로젝트도 했다. [4] 목표는 근면함, 개인주의, 미국 문명의 다른 가르침을 심어 주고, 인디언적인 것은 모두 없애는 것이었다."
+    }
+   ],
+   "passage": "The U.S. federal government moved to fill the educational gap created by the withdrawal of many mission schools for Indians. In 1870, Congress initiated an annual appropriation of $100,000 for Indian education. By 1893, the annual appropriation had risen to $2.3 million. The bulk of the money went to establishing day schools on or near Indian villages and later on reservations. By 1870, 48 day schools were in operation, and the number had risen to 147 by 1900; the majority were on reservations in the Great Plains. [1] But reformers were not entirely satisfied with day schools. The reservation environment, to which the child returned daily, undermined the process of assimilation. [2] By the end of the 1870s, policy makers were promoting reservation boarding schools as a solution to the shortcomings of the day schools; they viewed these schools — and the resultant separation of Indian children from their families — as a superior context for changing children's attitudes, values, and habits. [3] Like the day schools, which still received support, the majority of reservation boarding schools were built in the Great Plains. As the idea of reservation boarding schools took hold, so too did the idea of federally operated schools off reservations. These schools followed the model of Richard Henry Pratt's Carlisle Indian Industrial School, founded in Pennsylvania in 1879, with an initial enrollment recruited from the Plains. The children received instruction in academic subjects (English, math, and geography) and also worked on manual labor projects. [4] The objectives were to instill a work ethic, individualism, and other tenets of American civilization and to suppress all that was Indian.",
+   "trans": "미국 연방 정부는 많은 선교 학교가 인디언들을 위해 운영하던 학교에서 물러나면서 생긴 교육의 빈틈을 메우려고 나섰다. 1870년, 의회는 인디언 교육을 위해 해마다 10만 달러를 내기 시작했다. 1893년에는 해마다 내는 돈이 230만 달러까지 올랐다. 돈의 대부분은 인디언 마을 안이나 근처, 나중에는 보호 구역에 주간 학교를 세우는 데 쓰였다. 1870년에는 48개의 주간 학교가 운영되고 있었고, 1900년에는 147개로 늘었다. 대부분은 대평원의 보호 구역에 있었다. [1] 하지만 개혁가들은 주간 학교에 완전히 만족하지 않았다. 아이가 매일 돌아가는 보호 구역 환경은 동화 과정을 무너뜨렸다. [2] 1870년대 말에는 정책 결정자들이 주간 학교의 단점을 해결하는 방법으로 보호 구역 기숙 학교를 추진하고 있었다. 그들은 이 학교들, 그리고 그로 인해 인디언 아이들이 가족과 떨어지게 되는 것을 아이들의 태도, 가치, 습관을 바꾸는 데 더 좋은 환경으로 보았다. [3] 여전히 지원을 받던 주간 학교처럼, 보호 구역 기숙 학교의 대부분도 대평원에 세워졌다. 보호 구역 기숙 학교라는 생각이 자리 잡으면서, 보호 구역 밖에 있는 연방 운영 학교라는 생각도 함께 자리 잡았다. 이 학교들은 1879년 펜실베이니아에 세워진 리처드 헨리 프랫의 칼라일 인디언 산업 학교를 본떴는데, 처음 학생들은 대평원에서 모집했다. 아이들은 학과목(영어, 수학, 지리)을 배우고 육체 노동 프로젝트도 했다. [4] 목표는 근면함, 개인주의, 미국 문명의 다른 가르침을 심어 주고, 인디언적인 것은 모두 없애는 것이었다.",
+   "wc": 270
+  },
+  {
+   "label": "Part V · 장문 독해 (53~56번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4.2,
+   "instr": "주어진 글을 읽고 물음에 가장 알맞은 답을 고르시오.",
+   "items": [
+    {
+     "no": 53,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best states the main issue of the passage?",
+     "passage": "A Ministry for Loneliness might sound like a poignant literary creation from José Saramago, Haruki Murakami or Gabriel García Márquez. But this governmental office is non-fiction — an official response to \"one of the greatest public health challenges of our time,\" as former U.K. Prime Minister Theresa May put it in 2018 when she launched \"the world's first ministerial lead\" to tackle loneliness. The move was designed to address a widespread problem. Even before the pandemic, a Kaiser Family Foundation survey found that loneliness affected about one in four U.K. adults. The global coronavirus pandemic and its lockdowns have made loneliness even worse, particularly among groups that already suffered from it. Now, countries around the world are recognizing the public health effects of loneliness, which England's national strategy defines as what happens \"when we have a mismatch between the quantity and quality of social relationships that we have and those that we want.\" Such mismatches are associated with poor physical and mental health outcomes, including higher rates of mortality, depression, and cognitive decline. Following the U.K.'s lead is Japan, which announced in February the creation of its own Ministry for Loneliness to coordinate efforts and promote policy across ministries and agencies to address loneliness and isolation. According to a statement from Japan's Office for Policy on Loneliness and Isolation, the ministry \"will act as a kind of control tower for efforts by the government as a whole to provide more appropriate assistance to those who need it.\" Still, (A) [u]quantifying[/u] progress on reducing loneliness can be difficult. One government campaign launched in 2019 called \"Let's Talk Loneliness\" aimed to challenge the stigma surrounding loneliness by encouraging the importance of talking about it. The campaign was advertised across 20 big digital screens around the country and included a toolkit for organizations that help those experiencing loneliness. But according to the Loneliness Action Group, \"little is known\" about whether this or other types of public campaigns are effective in tackling loneliness.",
+     "options": [
+      "Advertizing government campaigns is the most effective way to address the loneliness issue.",
+      "There is a need to recognize loneliness as a public health issue.",
+      "A Ministry for Loneliness should be created primarily to prevent suicide.",
+      "The global coronavirus pandemic and its lockdowns require public awareness campaigns in several countries."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② There is a need to recognize loneliness as a public health issue.** — 글 전체가 외로움을 공중 보건 문제로 봐야 한다는 얘기이다.",
+     "why": [
+      "① Advertizing government campaigns is the most effective way to address the loneliness issue. — 글은 캠페인 효과가 알려진 바가 거의 없다고 했다.",
+      "③ A Ministry for Loneliness should be created primarily to prevent suicide. — 글에 자살을 막기 위해서라는 말이 없다.",
+      "④ The global coronavirus pandemic and its lockdowns require public awareness campaigns in several countries. — 팬데믹은 외로움을 더 심하게 만든 배경일 뿐, 글의 중심이 아니다."
+     ],
+     "trap": "글 첫 문장부터 외로움을 '우리 시대의 가장 큰 공중 보건 문제 중 하나'라고 했다. 글의 중심은 외로움을 공중 보건 문제로 인정해야 한다는 것이다.",
+     "trans": "외로움부라는 것은 호세 사라마구나 무라카미 하루키, 가브리엘 가르시아 마르케스의 소설에서 나올 법한 가슴 아픈 이야기처럼 들릴 수 있다. 하지만 이 정부 기관은 허구가 아니다. 전 영국 총리 테리사 메이가 2018년에 '우리 시대의 가장 큰 공중 보건 문제 중 하나'라고 말하며 외로움에 맞서기 위해 '세계 최초의 장관급 주도' 정책을 내놓으면서 만든 공식적인 대응이다. 이 조치는 널리 퍼진 문제를 해결하려는 것이었다. 팬데믹 전에도 카이저 가족 재단 조사에서 영국 성인의 약 4명 중 1명이 외로움에 시달린다는 결과가 나왔다. 세계적인 코로나 팬데믹과 봉쇄는 외로움을 더 심하게 만들었고, 특히 이미 외로움에 시달리던 사람들에게 더 심했다. 이제 세계 여러 나라가 외로움의 공중 보건 효과를 인정하고 있다. 영국의 국가 전략은 외로움을 '우리가 가진 사회적 관계의 양과 질이 우리가 원하는 것과 맞지 않을 때 생기는 일'이라고 정의한다. 이런 차이는 사망률이 높아지고, 우울증이 생기고, 생각이 느려지는 등 몸과 마음 건강에 나쁜 결과와 관련이 있다. 영국의 뒤를 이어 일본은 2월에 외로움과 고립을 해결하기 위해 여러 부처와 기관을 아우르며 노력을 모으고 정책을 추진할 자기 나라의 외로움부를 만든다고 발표했다. 일본 외로움·고립 대책 담당관실의 발표에 따르면, 이 부처는 '도움이 필요한 사람들에게 더 알맞은 도움을 주기 위한 정부 전체의 노력을 이끄는 일종의 지휘탑 역할을 할 것'이라고 한다. 하지만 외로움을 줄이는 데 얼마나 나아졌는지 재는 일은 어려울 수 있다. 2019년에 시작한 '외로움에 대해 이야기합시다'라는 한 정부 캠페인은 외로움에 대해 이야기하는 것이 중요하다는 점을 알리며 외로움에 대한 나쁜 인식을 바꾸려고 했다. 이 캠페인은 전국 20개의 큰 디지털 화면에 광고되었고, 외로움을 겪는 사람들을 돕는 단체를 위한 안내 자료도 포함했다. 하지만 외로움 행동 단체에 따르면, 이런 캠페인이나 다른 종류의 대중 캠페인이 외로움을 해결하는 데 효과가 있는지는 '알려진 바가 거의 없다'."
+    },
+    {
+     "no": 54,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to England's national strategy, what is the cause of loneliness?",
+     "passage": "A Ministry for Loneliness might sound like a poignant literary creation from José Saramago, Haruki Murakami or Gabriel García Márquez. But this governmental office is non-fiction — an official response to \"one of the greatest public health challenges of our time,\" as former U.K. Prime Minister Theresa May put it in 2018 when she launched \"the world's first ministerial lead\" to tackle loneliness. The move was designed to address a widespread problem. Even before the pandemic, a Kaiser Family Foundation survey found that loneliness affected about one in four U.K. adults. The global coronavirus pandemic and its lockdowns have made loneliness even worse, particularly among groups that already suffered from it. Now, countries around the world are recognizing the public health effects of loneliness, which England's national strategy defines as what happens \"when we have a mismatch between the quantity and quality of social relationships that we have and those that we want.\" Such mismatches are associated with poor physical and mental health outcomes, including higher rates of mortality, depression, and cognitive decline. Following the U.K.'s lead is Japan, which announced in February the creation of its own Ministry for Loneliness to coordinate efforts and promote policy across ministries and agencies to address loneliness and isolation. According to a statement from Japan's Office for Policy on Loneliness and Isolation, the ministry \"will act as a kind of control tower for efforts by the government as a whole to provide more appropriate assistance to those who need it.\" Still, (A) [u]quantifying[/u] progress on reducing loneliness can be difficult. One government campaign launched in 2019 called \"Let's Talk Loneliness\" aimed to challenge the stigma surrounding loneliness by encouraging the importance of talking about it. The campaign was advertised across 20 big digital screens around the country and included a toolkit for organizations that help those experiencing loneliness. But according to the Loneliness Action Group, \"little is known\" about whether this or other types of public campaigns are effective in tackling loneliness.",
+     "options": [
+      "Depression resulting from mental illness in countries around the world",
+      "A complete lack of social interaction, which started even before the pandemic",
+      "Higher rates of mortality, depression, and cognitive decline of the poor",
+      "A mismatch between the quantity and quality of social relationships people have and those they want"
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ A mismatch between the quantity and quality of social relationships people have and those they want** — 영국 국가 전략의 정의 그대로이다.",
+     "why": [
+      "① Depression resulting from mental illness in countries around the world — 글에 그런 말이 없다.",
+      "② A complete lack of social interaction, which started even before the pandemic — '전혀 없음'이 아니라 '있으면 좋겠는 것과의 차이'라고 했다.",
+      "③ Higher rates of mortality, depression, and cognitive decline of the poor — 그것은 외로움이 가져오는 나쁜 결과이지, 외로움의 원인이 아니다."
+     ],
+     "trap": "'what happens when we have a mismatch between the quantity and quality of social relationships that we have and those that we want'라는 정의를 그대로 읽으면 된다.",
+     "trans": "외로움부라는 것은 호세 사라마구나 무라카미 하루키, 가브리엘 가르시아 마르케스의 소설에서 나올 법한 가슴 아픈 이야기처럼 들릴 수 있다. 하지만 이 정부 기관은 허구가 아니다. 전 영국 총리 테리사 메이가 2018년에 '우리 시대의 가장 큰 공중 보건 문제 중 하나'라고 말하며 외로움에 맞서기 위해 '세계 최초의 장관급 주도' 정책을 내놓으면서 만든 공식적인 대응이다. 이 조치는 널리 퍼진 문제를 해결하려는 것이었다. 팬데믹 전에도 카이저 가족 재단 조사에서 영국 성인의 약 4명 중 1명이 외로움에 시달린다는 결과가 나왔다. 세계적인 코로나 팬데믹과 봉쇄는 외로움을 더 심하게 만들었고, 특히 이미 외로움에 시달리던 사람들에게 더 심했다. 이제 세계 여러 나라가 외로움의 공중 보건 효과를 인정하고 있다. 영국의 국가 전략은 외로움을 '우리가 가진 사회적 관계의 양과 질이 우리가 원하는 것과 맞지 않을 때 생기는 일'이라고 정의한다. 이런 차이는 사망률이 높아지고, 우울증이 생기고, 생각이 느려지는 등 몸과 마음 건강에 나쁜 결과와 관련이 있다. 영국의 뒤를 이어 일본은 2월에 외로움과 고립을 해결하기 위해 여러 부처와 기관을 아우르며 노력을 모으고 정책을 추진할 자기 나라의 외로움부를 만든다고 발표했다. 일본 외로움·고립 대책 담당관실의 발표에 따르면, 이 부처는 '도움이 필요한 사람들에게 더 알맞은 도움을 주기 위한 정부 전체의 노력을 이끄는 일종의 지휘탑 역할을 할 것'이라고 한다. 하지만 외로움을 줄이는 데 얼마나 나아졌는지 재는 일은 어려울 수 있다. 2019년에 시작한 '외로움에 대해 이야기합시다'라는 한 정부 캠페인은 외로움에 대해 이야기하는 것이 중요하다는 점을 알리며 외로움에 대한 나쁜 인식을 바꾸려고 했다. 이 캠페인은 전국 20개의 큰 디지털 화면에 광고되었고, 외로움을 겪는 사람들을 돕는 단체를 위한 안내 자료도 포함했다. 하지만 외로움 행동 단체에 따르면, 이런 캠페인이나 다른 종류의 대중 캠페인이 외로움을 해결하는 데 효과가 있는지는 '알려진 바가 거의 없다'."
+    },
+    {
+     "no": 55,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the closest meaning of the underlined (A)?",
+     "passage": "A Ministry for Loneliness might sound like a poignant literary creation from José Saramago, Haruki Murakami or Gabriel García Márquez. But this governmental office is non-fiction — an official response to \"one of the greatest public health challenges of our time,\" as former U.K. Prime Minister Theresa May put it in 2018 when she launched \"the world's first ministerial lead\" to tackle loneliness. The move was designed to address a widespread problem. Even before the pandemic, a Kaiser Family Foundation survey found that loneliness affected about one in four U.K. adults. The global coronavirus pandemic and its lockdowns have made loneliness even worse, particularly among groups that already suffered from it. Now, countries around the world are recognizing the public health effects of loneliness, which England's national strategy defines as what happens \"when we have a mismatch between the quantity and quality of social relationships that we have and those that we want.\" Such mismatches are associated with poor physical and mental health outcomes, including higher rates of mortality, depression, and cognitive decline. Following the U.K.'s lead is Japan, which announced in February the creation of its own Ministry for Loneliness to coordinate efforts and promote policy across ministries and agencies to address loneliness and isolation. According to a statement from Japan's Office for Policy on Loneliness and Isolation, the ministry \"will act as a kind of control tower for efforts by the government as a whole to provide more appropriate assistance to those who need it.\" Still, (A) [u]quantifying[/u] progress on reducing loneliness can be difficult. One government campaign launched in 2019 called \"Let's Talk Loneliness\" aimed to challenge the stigma surrounding loneliness by encouraging the importance of talking about it. The campaign was advertised across 20 big digital screens around the country and included a toolkit for organizations that help those experiencing loneliness. But according to the Loneliness Action Group, \"little is known\" about whether this or other types of public campaigns are effective in tackling loneliness.",
+     "options": [
+      "enabling",
+      "measuring",
+      "predicting",
+      "accelerating"
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**measuring** — '재는 것, 측정하는 것'이라는 뜻이다. quantifying은 '수량으로 재다'라는 뜻이다.",
+     "why": [
+      "① enabling — '가능하게 하는'이라는 뜻이라, 나아진 정도를 재는 말과 맞지 않는다.",
+      "③ predicting — '예측하는'이라는 뜻이라, 이미 일어난 진전을 재는 말과 맞지 않는다.",
+      "④ accelerating — '빠르게 하는'이라는 뜻이라, 재는 말과 맞지 않는다."
+     ],
+     "trap": "'quantifying progress on reducing loneliness can be difficult' — 외로움을 줄이는 데 얼마나 나아졌는지 '재는 일'이 어렵다는 말이다.",
+     "trans": "외로움부라는 것은 호세 사라마구나 무라카미 하루키, 가브리엘 가르시아 마르케스의 소설에서 나올 법한 가슴 아픈 이야기처럼 들릴 수 있다. 하지만 이 정부 기관은 허구가 아니다. 전 영국 총리 테리사 메이가 2018년에 '우리 시대의 가장 큰 공중 보건 문제 중 하나'라고 말하며 외로움에 맞서기 위해 '세계 최초의 장관급 주도' 정책을 내놓으면서 만든 공식적인 대응이다. 이 조치는 널리 퍼진 문제를 해결하려는 것이었다. 팬데믹 전에도 카이저 가족 재단 조사에서 영국 성인의 약 4명 중 1명이 외로움에 시달린다는 결과가 나왔다. 세계적인 코로나 팬데믹과 봉쇄는 외로움을 더 심하게 만들었고, 특히 이미 외로움에 시달리던 사람들에게 더 심했다. 이제 세계 여러 나라가 외로움의 공중 보건 효과를 인정하고 있다. 영국의 국가 전략은 외로움을 '우리가 가진 사회적 관계의 양과 질이 우리가 원하는 것과 맞지 않을 때 생기는 일'이라고 정의한다. 이런 차이는 사망률이 높아지고, 우울증이 생기고, 생각이 느려지는 등 몸과 마음 건강에 나쁜 결과와 관련이 있다. 영국의 뒤를 이어 일본은 2월에 외로움과 고립을 해결하기 위해 여러 부처와 기관을 아우르며 노력을 모으고 정책을 추진할 자기 나라의 외로움부를 만든다고 발표했다. 일본 외로움·고립 대책 담당관실의 발표에 따르면, 이 부처는 '도움이 필요한 사람들에게 더 알맞은 도움을 주기 위한 정부 전체의 노력을 이끄는 일종의 지휘탑 역할을 할 것'이라고 한다. 하지만 외로움을 줄이는 데 얼마나 나아졌는지 재는 일은 어려울 수 있다. 2019년에 시작한 '외로움에 대해 이야기합시다'라는 한 정부 캠페인은 외로움에 대해 이야기하는 것이 중요하다는 점을 알리며 외로움에 대한 나쁜 인식을 바꾸려고 했다. 이 캠페인은 전국 20개의 큰 디지털 화면에 광고되었고, 외로움을 겪는 사람들을 돕는 단체를 위한 안내 자료도 포함했다. 하지만 외로움 행동 단체에 따르면, 이런 캠페인이나 다른 종류의 대중 캠페인이 외로움을 해결하는 데 효과가 있는지는 '알려진 바가 거의 없다'."
+    },
+    {
+     "no": 56,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, which of the following is [u]NOT[/u] true?",
+     "passage": "A Ministry for Loneliness might sound like a poignant literary creation from José Saramago, Haruki Murakami or Gabriel García Márquez. But this governmental office is non-fiction — an official response to \"one of the greatest public health challenges of our time,\" as former U.K. Prime Minister Theresa May put it in 2018 when she launched \"the world's first ministerial lead\" to tackle loneliness. The move was designed to address a widespread problem. Even before the pandemic, a Kaiser Family Foundation survey found that loneliness affected about one in four U.K. adults. The global coronavirus pandemic and its lockdowns have made loneliness even worse, particularly among groups that already suffered from it. Now, countries around the world are recognizing the public health effects of loneliness, which England's national strategy defines as what happens \"when we have a mismatch between the quantity and quality of social relationships that we have and those that we want.\" Such mismatches are associated with poor physical and mental health outcomes, including higher rates of mortality, depression, and cognitive decline. Following the U.K.'s lead is Japan, which announced in February the creation of its own Ministry for Loneliness to coordinate efforts and promote policy across ministries and agencies to address loneliness and isolation. According to a statement from Japan's Office for Policy on Loneliness and Isolation, the ministry \"will act as a kind of control tower for efforts by the government as a whole to provide more appropriate assistance to those who need it.\" Still, (A) [u]quantifying[/u] progress on reducing loneliness can be difficult. One government campaign launched in 2019 called \"Let's Talk Loneliness\" aimed to challenge the stigma surrounding loneliness by encouraging the importance of talking about it. The campaign was advertised across 20 big digital screens around the country and included a toolkit for organizations that help those experiencing loneliness. But according to the Loneliness Action Group, \"little is known\" about whether this or other types of public campaigns are effective in tackling loneliness.",
+     "options": [
+      "Loneliness is one of the greatest public health problems in modern society.",
+      "About 25% of U.K. adults were affected by loneliness even before the pandemic.",
+      "Japan was not the first country to create the Ministry of Loneliness.",
+      "Government campaigns like \"Let's Talk Loneliness\" are proved to be efficient in tackling loneliness."
+     ],
+     "answer": 4,
+     "answerGrade": "독립 풀이",
+     "key": "**④ Government campaigns like \"Let's Talk Loneliness\" are proved to be efficient in tackling loneliness.** — 글은 이런 캠페인이 효과가 있는지 '알려진 바가 거의 없다(little is known)'고 했다. 그래서 거짓이다.",
+     "why": [
+      "① Loneliness is one of the greatest public health problems in modern society. — 글 첫 부분과 맞다.",
+      "② About 25% of U.K. adults were affected by loneliness even before the pandemic. — '4명 중 1명'이라는 글 내용과 맞다.",
+      "③ Japan was not the first country to create the Ministry of Loneliness. — 영국이 먼저 만들었고 일본이 그 뒤를 따랐다."
+     ],
+     "trap": "'little is known about whether this or other types of public campaigns are effective' — 효과가 입증되었다는 말은 글과 반대이다.",
+     "trans": "외로움부라는 것은 호세 사라마구나 무라카미 하루키, 가브리엘 가르시아 마르케스의 소설에서 나올 법한 가슴 아픈 이야기처럼 들릴 수 있다. 하지만 이 정부 기관은 허구가 아니다. 전 영국 총리 테리사 메이가 2018년에 '우리 시대의 가장 큰 공중 보건 문제 중 하나'라고 말하며 외로움에 맞서기 위해 '세계 최초의 장관급 주도' 정책을 내놓으면서 만든 공식적인 대응이다. 이 조치는 널리 퍼진 문제를 해결하려는 것이었다. 팬데믹 전에도 카이저 가족 재단 조사에서 영국 성인의 약 4명 중 1명이 외로움에 시달린다는 결과가 나왔다. 세계적인 코로나 팬데믹과 봉쇄는 외로움을 더 심하게 만들었고, 특히 이미 외로움에 시달리던 사람들에게 더 심했다. 이제 세계 여러 나라가 외로움의 공중 보건 효과를 인정하고 있다. 영국의 국가 전략은 외로움을 '우리가 가진 사회적 관계의 양과 질이 우리가 원하는 것과 맞지 않을 때 생기는 일'이라고 정의한다. 이런 차이는 사망률이 높아지고, 우울증이 생기고, 생각이 느려지는 등 몸과 마음 건강에 나쁜 결과와 관련이 있다. 영국의 뒤를 이어 일본은 2월에 외로움과 고립을 해결하기 위해 여러 부처와 기관을 아우르며 노력을 모으고 정책을 추진할 자기 나라의 외로움부를 만든다고 발표했다. 일본 외로움·고립 대책 담당관실의 발표에 따르면, 이 부처는 '도움이 필요한 사람들에게 더 알맞은 도움을 주기 위한 정부 전체의 노력을 이끄는 일종의 지휘탑 역할을 할 것'이라고 한다. 하지만 외로움을 줄이는 데 얼마나 나아졌는지 재는 일은 어려울 수 있다. 2019년에 시작한 '외로움에 대해 이야기합시다'라는 한 정부 캠페인은 외로움에 대해 이야기하는 것이 중요하다는 점을 알리며 외로움에 대한 나쁜 인식을 바꾸려고 했다. 이 캠페인은 전국 20개의 큰 디지털 화면에 광고되었고, 외로움을 겪는 사람들을 돕는 단체를 위한 안내 자료도 포함했다. 하지만 외로움 행동 단체에 따르면, 이런 캠페인이나 다른 종류의 대중 캠페인이 외로움을 해결하는 데 효과가 있는지는 '알려진 바가 거의 없다'."
+    }
+   ],
+   "passage": "A Ministry for Loneliness might sound like a poignant literary creation from José Saramago, Haruki Murakami or Gabriel García Márquez. But this governmental office is non-fiction — an official response to \"one of the greatest public health challenges of our time,\" as former U.K. Prime Minister Theresa May put it in 2018 when she launched \"the world's first ministerial lead\" to tackle loneliness. The move was designed to address a widespread problem. Even before the pandemic, a Kaiser Family Foundation survey found that loneliness affected about one in four U.K. adults. The global coronavirus pandemic and its lockdowns have made loneliness even worse, particularly among groups that already suffered from it. Now, countries around the world are recognizing the public health effects of loneliness, which England's national strategy defines as what happens \"when we have a mismatch between the quantity and quality of social relationships that we have and those that we want.\" Such mismatches are associated with poor physical and mental health outcomes, including higher rates of mortality, depression, and cognitive decline. Following the U.K.'s lead is Japan, which announced in February the creation of its own Ministry for Loneliness to coordinate efforts and promote policy across ministries and agencies to address loneliness and isolation. According to a statement from Japan's Office for Policy on Loneliness and Isolation, the ministry \"will act as a kind of control tower for efforts by the government as a whole to provide more appropriate assistance to those who need it.\" Still, (A) [u]quantifying[/u] progress on reducing loneliness can be difficult. One government campaign launched in 2019 called \"Let's Talk Loneliness\" aimed to challenge the stigma surrounding loneliness by encouraging the importance of talking about it. The campaign was advertised across 20 big digital screens around the country and included a toolkit for organizations that help those experiencing loneliness. But according to the Loneliness Action Group, \"little is known\" about whether this or other types of public campaigns are effective in tackling loneliness.",
+   "trans": "외로움부라는 것은 호세 사라마구나 무라카미 하루키, 가브리엘 가르시아 마르케스의 소설에서 나올 법한 가슴 아픈 이야기처럼 들릴 수 있다. 하지만 이 정부 기관은 허구가 아니다. 전 영국 총리 테리사 메이가 2018년에 '우리 시대의 가장 큰 공중 보건 문제 중 하나'라고 말하며 외로움에 맞서기 위해 '세계 최초의 장관급 주도' 정책을 내놓으면서 만든 공식적인 대응이다. 이 조치는 널리 퍼진 문제를 해결하려는 것이었다. 팬데믹 전에도 카이저 가족 재단 조사에서 영국 성인의 약 4명 중 1명이 외로움에 시달린다는 결과가 나왔다. 세계적인 코로나 팬데믹과 봉쇄는 외로움을 더 심하게 만들었고, 특히 이미 외로움에 시달리던 사람들에게 더 심했다. 이제 세계 여러 나라가 외로움의 공중 보건 효과를 인정하고 있다. 영국의 국가 전략은 외로움을 '우리가 가진 사회적 관계의 양과 질이 우리가 원하는 것과 맞지 않을 때 생기는 일'이라고 정의한다. 이런 차이는 사망률이 높아지고, 우울증이 생기고, 생각이 느려지는 등 몸과 마음 건강에 나쁜 결과와 관련이 있다. 영국의 뒤를 이어 일본은 2월에 외로움과 고립을 해결하기 위해 여러 부처와 기관을 아우르며 노력을 모으고 정책을 추진할 자기 나라의 외로움부를 만든다고 발표했다. 일본 외로움·고립 대책 담당관실의 발표에 따르면, 이 부처는 '도움이 필요한 사람들에게 더 알맞은 도움을 주기 위한 정부 전체의 노력을 이끄는 일종의 지휘탑 역할을 할 것'이라고 한다. 하지만 외로움을 줄이는 데 얼마나 나아졌는지 재는 일은 어려울 수 있다. 2019년에 시작한 '외로움에 대해 이야기합시다'라는 한 정부 캠페인은 외로움에 대해 이야기하는 것이 중요하다는 점을 알리며 외로움에 대한 나쁜 인식을 바꾸려고 했다. 이 캠페인은 전국 20개의 큰 디지털 화면에 광고되었고, 외로움을 겪는 사람들을 돕는 단체를 위한 안내 자료도 포함했다. 하지만 외로움 행동 단체에 따르면, 이런 캠페인이나 다른 종류의 대중 캠페인이 외로움을 해결하는 데 효과가 있는지는 '알려진 바가 거의 없다'.",
+   "wc": 329
+  },
+  {
+   "label": "Part V · 장문 독해 (57~60번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4.2,
+   "instr": "주어진 글을 읽고 물음에 가장 알맞은 답을 고르시오.",
+   "items": [
+    {
+     "no": 57,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Why is it difficult to prove the intent behind A.I.-generated statements in defamation cases?",
+     "passage": "Recent court cases are raising a new legal question: who should be held responsible when artificial intelligence (A.I.) generates false and damaging information? With the widespread adoption of text and image generation technologies, individuals and firms have increasingly taken legal action against technology companies for damage to their public standing caused by erroneous A.I. content. One company experienced a sudden rise in canceled contracts after potential customers found online claims stating that it had settled a lawsuit over deceptive practices. This information appeared prominently in search results produced by artificial intelligence and was entirely false. Despite repeated efforts to correct the error, the misinformation continued to circulate, resulting in financial losses. With its public image at risk, the company filed a defamation lawsuit against the firm operating the artificial intelligence system. Such cases are becoming more common. In the past two years, multiple lawsuits have alleged that A.I. tools produced defamatory content and continued to distribute it even after the problem was reported. Unlike traditional defamation claims, these cases focus on statements not written by humans, a development that has drawn attention from legal experts. \"There's no question that these models can publish damaging assertions,\" one scholar observed. \"The question is who is responsible for that.\" Defamation law in the United States usually requires proof of intent or recklessness, but this standard is difficult to apply to automated systems whose internal processes are opaque. As a result, plaintiffs often target the companies that design and profit from the technology rather than the software itself. Courts, however, have been cautious. In one early case, a judge dismissed the lawsuit after finding that a journalist who encountered the false claim did not believe it and quickly verified it was untrue. According to the ruling, a statement cannot be defamatory if readers do not consider it factual. Some cases have been settled quietly before reaching trial, suggesting that companies may wish to avoid legal precedents. Media law experts predict that few defamation cases involving artificial intelligence will reach a jury, because a ruling that broadly holds companies responsible for such output could lead to a surge of lawsuits. Still, certain claims appear stronger than others. When plaintiffs can demonstrate measurable financial harm and show that false information influenced third parties, courts may be more receptive. As one business owner stated, \"We have our reputation, and that's it.\" For now, the legal system continues to grapple with how responsibility should be assigned when machines produce statements, but no one is quite sure who should answer for them.",
+     "options": [
+      "Courts lack sufficient experience handling lawsuits that involve journalists and emerging media technologies.",
+      "Defamation cases involving A.I. are typically resolved through international arbitration rather than courts.",
+      "The decision-making processes of A.I. systems are not transparent.",
+      "Journalists often verify claims produced by A.I. tools before treating them as factual information."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ The decision-making processes of A.I. systems are not transparent.** — 글에 '자동 시스템의 속 과정은 보이지 않는다(opaque)'고 나와 있다.",
+     "why": [
+      "① Courts lack sufficient experience handling lawsuits that involve journalists and emerging media technologies. — 글에 그런 말이 없다.",
+      "② Defamation cases involving A.I. are typically resolved through international arbitration rather than courts. — 글에 국제 중재 얘기가 없다.",
+      "④ Journalists often verify claims produced by A.I. tools before treating them as factual information. — 글은 한 기자가 확인했다는 한 사례만 들었다. 이것이 어려운 이유가 아니다."
+     ],
+     "trap": "'this standard is difficult to apply to automated systems whose internal processes are opaque' — 속이 보이지 않으니 고의를 증명하기 어렵다는 말이다.",
+     "trans": "최근 법정 사건들은 새로운 법적 질문을 던지고 있다. 인공지능(A.I.)이 거짓되고 해로운 정보를 만들 때 누구에게 책임을 물어야 하는가? 글과 그림을 만드는 기술이 널리 쓰이면서, 개인과 회사는 잘못된 AI 내용 때문에 사람들 앞에서의 평판이 손상되었다며 기술 회사를 상대로 소송을 점점 더 많이 내고 있다. 한 회사는 온라인에서 그 회사가 속임수에 대한 소송에 합의했다는 주장을 본 잠재 고객들 때문에 갑자기 계약이 취소되는 일이 늘었다. 이 정보는 인공지능이 만든 검색 결과에 크게 나왔고, 완전히 거짓이었다. 잘못을 바로잡으려고 여러 번 애썼지만, 잘못된 정보는 계속 퍼져서 돈 손해가 났다. 회사의 이미지가 위험해지자, 회사는 인공지능 시스템을 운영하는 회사를 상대로 명예훼손 소송을 냈다. 이런 사건은 점점 흔해지고 있다. 지난 2년 동안 여러 소송에서 AI 도구가 명예를 해치는 내용을 만들고, 문제가 알려졌는데도 계속 퍼뜨렸다고 주장했다. 예전의 명예훼손 소송과 달리, 이 사건들은 사람이 쓴 말이 아니라 AI가 만든 말에 초점을 맞추고 있어, 법률 전문가들의 관심을 끌었다. '이 모델들이 해로운 주장을 내놓을 수 있다는 것은 의심할 여지가 없다'고 한 학자는 말했다. '문제는 누가 책임을 져야 하는가이다.' 미국의 명예훼손법은 보통 고의나 무모함을 증명해야 하지만, 이 기준은 속이 보이지 않는 자동 시스템에는 적용하기 어렵다. 그래서 원고들은 소프트웨어 자체가 아니라 기술을 만들고 그 기술로 돈을 버는 회사를 자주 겨냥한다. 하지만 법원은 조심스러웠다. 한 초기 사건에서 판사는 거짓 주장을 본 기자가 그 말을 믿지 않았고 금방 사실이 아니라는 것을 확인했다는 이유로 소송을 기각했다. 판결에 따르면, 사람들이 그 말을 사실로 여기지 않으면 명예훼손이 될 수 없다. 어떤 사건은 재판에 가기 전에 조용히 합의되었는데, 이는 회사들이 판례가 만들어지는 것을 피하고 싶어 한다는 뜻일 수 있다. 미디어법 전문가들은 인공지능과 관련된 명예훼손 사건 중 재판까지 가는 사건은 거의 없을 것이라고 예상한다. 회사들에게 그런 내용에 대해 폭넓게 책임을 묻는 판결이 나오면 소송이 쏟아질 수 있기 때문이다. 하지만 어떤 주장은 다른 주장보다 더 강해 보인다. 원고가 돈 손해를 재서 보여 주고, 거짓 정보가 다른 사람들에게 영향을 주었다는 것을 보여 줄 수 있을 때, 법원은 더 귀를 기울일 수 있다. 한 사업주는 '우리에겐 평판이 있고, 그게 전부이다'라고 말했다. 지금으로서는 법 제도가 기계가 만든 말에 대해 책임을 어떻게 나눠야 할지 계속 고민하고 있지만, 누가 그 말에 답해야 하는지는 아무도 잘 모른다."
+    },
+    {
+     "no": 58,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What strategy do technology companies appear to prefer when facing A.I. defamation claims?",
+     "passage": "Recent court cases are raising a new legal question: who should be held responsible when artificial intelligence (A.I.) generates false and damaging information? With the widespread adoption of text and image generation technologies, individuals and firms have increasingly taken legal action against technology companies for damage to their public standing caused by erroneous A.I. content. One company experienced a sudden rise in canceled contracts after potential customers found online claims stating that it had settled a lawsuit over deceptive practices. This information appeared prominently in search results produced by artificial intelligence and was entirely false. Despite repeated efforts to correct the error, the misinformation continued to circulate, resulting in financial losses. With its public image at risk, the company filed a defamation lawsuit against the firm operating the artificial intelligence system. Such cases are becoming more common. In the past two years, multiple lawsuits have alleged that A.I. tools produced defamatory content and continued to distribute it even after the problem was reported. Unlike traditional defamation claims, these cases focus on statements not written by humans, a development that has drawn attention from legal experts. \"There's no question that these models can publish damaging assertions,\" one scholar observed. \"The question is who is responsible for that.\" Defamation law in the United States usually requires proof of intent or recklessness, but this standard is difficult to apply to automated systems whose internal processes are opaque. As a result, plaintiffs often target the companies that design and profit from the technology rather than the software itself. Courts, however, have been cautious. In one early case, a judge dismissed the lawsuit after finding that a journalist who encountered the false claim did not believe it and quickly verified it was untrue. According to the ruling, a statement cannot be defamatory if readers do not consider it factual. Some cases have been settled quietly before reaching trial, suggesting that companies may wish to avoid legal precedents. Media law experts predict that few defamation cases involving artificial intelligence will reach a jury, because a ruling that broadly holds companies responsible for such output could lead to a surge of lawsuits. Still, certain claims appear stronger than others. When plaintiffs can demonstrate measurable financial harm and show that false information influenced third parties, courts may be more receptive. As one business owner stated, \"We have our reputation, and that's it.\" For now, the legal system continues to grapple with how responsibility should be assigned when machines produce statements, but no one is quite sure who should answer for them.",
+     "options": [
+      "Quietly settling cases to avoid legal precedent",
+      "Publicly denying responsibility for A.I. output",
+      "Taking cases to trial to establish clear legal rules",
+      "Emphasizing that disputed statements are unlikely to be believed by readers"
+     ],
+     "answer": 1,
+     "answerGrade": "독립 풀이",
+     "key": "**① Quietly settling cases to avoid legal precedent** — '재판 전에 조용히 합의해서 판례를 피하려 한다'고 글에 나와 있다.",
+     "why": [
+      "② Publicly denying responsibility for A.I. output — 글에 그런 말이 없다.",
+      "③ Taking cases to trial to establish clear legal rules — 반대이다. 재판을 피하려 한다고 했다.",
+      "④ Emphasizing that disputed statements are unlikely to be believed by readers — 글에 그런 말이 없다. 한 사례에서 기자가 믿지 않았을 뿐이다."
+     ],
+     "trap": "'Some cases have been settled quietly before reaching trial, suggesting that companies may wish to avoid legal precedents'라는 문장을 그대로 읽으면 된다.",
+     "trans": "최근 법정 사건들은 새로운 법적 질문을 던지고 있다. 인공지능(A.I.)이 거짓되고 해로운 정보를 만들 때 누구에게 책임을 물어야 하는가? 글과 그림을 만드는 기술이 널리 쓰이면서, 개인과 회사는 잘못된 AI 내용 때문에 사람들 앞에서의 평판이 손상되었다며 기술 회사를 상대로 소송을 점점 더 많이 내고 있다. 한 회사는 온라인에서 그 회사가 속임수에 대한 소송에 합의했다는 주장을 본 잠재 고객들 때문에 갑자기 계약이 취소되는 일이 늘었다. 이 정보는 인공지능이 만든 검색 결과에 크게 나왔고, 완전히 거짓이었다. 잘못을 바로잡으려고 여러 번 애썼지만, 잘못된 정보는 계속 퍼져서 돈 손해가 났다. 회사의 이미지가 위험해지자, 회사는 인공지능 시스템을 운영하는 회사를 상대로 명예훼손 소송을 냈다. 이런 사건은 점점 흔해지고 있다. 지난 2년 동안 여러 소송에서 AI 도구가 명예를 해치는 내용을 만들고, 문제가 알려졌는데도 계속 퍼뜨렸다고 주장했다. 예전의 명예훼손 소송과 달리, 이 사건들은 사람이 쓴 말이 아니라 AI가 만든 말에 초점을 맞추고 있어, 법률 전문가들의 관심을 끌었다. '이 모델들이 해로운 주장을 내놓을 수 있다는 것은 의심할 여지가 없다'고 한 학자는 말했다. '문제는 누가 책임을 져야 하는가이다.' 미국의 명예훼손법은 보통 고의나 무모함을 증명해야 하지만, 이 기준은 속이 보이지 않는 자동 시스템에는 적용하기 어렵다. 그래서 원고들은 소프트웨어 자체가 아니라 기술을 만들고 그 기술로 돈을 버는 회사를 자주 겨냥한다. 하지만 법원은 조심스러웠다. 한 초기 사건에서 판사는 거짓 주장을 본 기자가 그 말을 믿지 않았고 금방 사실이 아니라는 것을 확인했다는 이유로 소송을 기각했다. 판결에 따르면, 사람들이 그 말을 사실로 여기지 않으면 명예훼손이 될 수 없다. 어떤 사건은 재판에 가기 전에 조용히 합의되었는데, 이는 회사들이 판례가 만들어지는 것을 피하고 싶어 한다는 뜻일 수 있다. 미디어법 전문가들은 인공지능과 관련된 명예훼손 사건 중 재판까지 가는 사건은 거의 없을 것이라고 예상한다. 회사들에게 그런 내용에 대해 폭넓게 책임을 묻는 판결이 나오면 소송이 쏟아질 수 있기 때문이다. 하지만 어떤 주장은 다른 주장보다 더 강해 보인다. 원고가 돈 손해를 재서 보여 주고, 거짓 정보가 다른 사람들에게 영향을 주었다는 것을 보여 줄 수 있을 때, 법원은 더 귀를 기울일 수 있다. 한 사업주는 '우리에겐 평판이 있고, 그게 전부이다'라고 말했다. 지금으로서는 법 제도가 기계가 만든 말에 대해 책임을 어떻게 나눠야 할지 계속 고민하고 있지만, 누가 그 말에 답해야 하는지는 아무도 잘 모른다."
+    },
+    {
+     "no": 59,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "Why are courts cautious about holding companies fully liable for A.I. output?",
+     "passage": "Recent court cases are raising a new legal question: who should be held responsible when artificial intelligence (A.I.) generates false and damaging information? With the widespread adoption of text and image generation technologies, individuals and firms have increasingly taken legal action against technology companies for damage to their public standing caused by erroneous A.I. content. One company experienced a sudden rise in canceled contracts after potential customers found online claims stating that it had settled a lawsuit over deceptive practices. This information appeared prominently in search results produced by artificial intelligence and was entirely false. Despite repeated efforts to correct the error, the misinformation continued to circulate, resulting in financial losses. With its public image at risk, the company filed a defamation lawsuit against the firm operating the artificial intelligence system. Such cases are becoming more common. In the past two years, multiple lawsuits have alleged that A.I. tools produced defamatory content and continued to distribute it even after the problem was reported. Unlike traditional defamation claims, these cases focus on statements not written by humans, a development that has drawn attention from legal experts. \"There's no question that these models can publish damaging assertions,\" one scholar observed. \"The question is who is responsible for that.\" Defamation law in the United States usually requires proof of intent or recklessness, but this standard is difficult to apply to automated systems whose internal processes are opaque. As a result, plaintiffs often target the companies that design and profit from the technology rather than the software itself. Courts, however, have been cautious. In one early case, a judge dismissed the lawsuit after finding that a journalist who encountered the false claim did not believe it and quickly verified it was untrue. According to the ruling, a statement cannot be defamatory if readers do not consider it factual. Some cases have been settled quietly before reaching trial, suggesting that companies may wish to avoid legal precedents. Media law experts predict that few defamation cases involving artificial intelligence will reach a jury, because a ruling that broadly holds companies responsible for such output could lead to a surge of lawsuits. Still, certain claims appear stronger than others. When plaintiffs can demonstrate measurable financial harm and show that false information influenced third parties, courts may be more receptive. As one business owner stated, \"We have our reputation, and that's it.\" For now, the legal system continues to grapple with how responsibility should be assigned when machines produce statements, but no one is quite sure who should answer for them.",
+     "options": [
+      "Most A.I. errors are minor and temporary, and therefore unlikely to cause lasting harm.",
+      "Such rulings could encourage a large number of lawsuits against companies using A.I. systems.",
+      "Defamation law no longer applies to digital content created by automated technologies.",
+      "A.I. systems cannot technically be regulated under any legal framework."
+     ],
+     "answer": 2,
+     "answerGrade": "독립 풀이",
+     "key": "**② Such rulings could encourage a large number of lawsuits against companies using A.I. systems.** — '회사에 폭넓게 책임을 묻는 판결이 나오면 소송이 쏟아질 수 있다'고 글에 나와 있다.",
+     "why": [
+      "① Most A.I. errors are minor and temporary, and therefore unlikely to cause lasting harm. — 글에 그런 말이 없다.",
+      "③ Defamation law no longer applies to digital content created by automated technologies. — 글에 그런 말이 없다.",
+      "④ A.I. systems cannot technically be regulated under any legal framework. — 글에 그런 말이 없다."
+     ],
+     "trap": "'a ruling that broadly holds companies responsible for such output could lead to a surge of lawsuits'라는 문장을 그대로 읽으면 된다.",
+     "trans": "최근 법정 사건들은 새로운 법적 질문을 던지고 있다. 인공지능(A.I.)이 거짓되고 해로운 정보를 만들 때 누구에게 책임을 물어야 하는가? 글과 그림을 만드는 기술이 널리 쓰이면서, 개인과 회사는 잘못된 AI 내용 때문에 사람들 앞에서의 평판이 손상되었다며 기술 회사를 상대로 소송을 점점 더 많이 내고 있다. 한 회사는 온라인에서 그 회사가 속임수에 대한 소송에 합의했다는 주장을 본 잠재 고객들 때문에 갑자기 계약이 취소되는 일이 늘었다. 이 정보는 인공지능이 만든 검색 결과에 크게 나왔고, 완전히 거짓이었다. 잘못을 바로잡으려고 여러 번 애썼지만, 잘못된 정보는 계속 퍼져서 돈 손해가 났다. 회사의 이미지가 위험해지자, 회사는 인공지능 시스템을 운영하는 회사를 상대로 명예훼손 소송을 냈다. 이런 사건은 점점 흔해지고 있다. 지난 2년 동안 여러 소송에서 AI 도구가 명예를 해치는 내용을 만들고, 문제가 알려졌는데도 계속 퍼뜨렸다고 주장했다. 예전의 명예훼손 소송과 달리, 이 사건들은 사람이 쓴 말이 아니라 AI가 만든 말에 초점을 맞추고 있어, 법률 전문가들의 관심을 끌었다. '이 모델들이 해로운 주장을 내놓을 수 있다는 것은 의심할 여지가 없다'고 한 학자는 말했다. '문제는 누가 책임을 져야 하는가이다.' 미국의 명예훼손법은 보통 고의나 무모함을 증명해야 하지만, 이 기준은 속이 보이지 않는 자동 시스템에는 적용하기 어렵다. 그래서 원고들은 소프트웨어 자체가 아니라 기술을 만들고 그 기술로 돈을 버는 회사를 자주 겨냥한다. 하지만 법원은 조심스러웠다. 한 초기 사건에서 판사는 거짓 주장을 본 기자가 그 말을 믿지 않았고 금방 사실이 아니라는 것을 확인했다는 이유로 소송을 기각했다. 판결에 따르면, 사람들이 그 말을 사실로 여기지 않으면 명예훼손이 될 수 없다. 어떤 사건은 재판에 가기 전에 조용히 합의되었는데, 이는 회사들이 판례가 만들어지는 것을 피하고 싶어 한다는 뜻일 수 있다. 미디어법 전문가들은 인공지능과 관련된 명예훼손 사건 중 재판까지 가는 사건은 거의 없을 것이라고 예상한다. 회사들에게 그런 내용에 대해 폭넓게 책임을 묻는 판결이 나오면 소송이 쏟아질 수 있기 때문이다. 하지만 어떤 주장은 다른 주장보다 더 강해 보인다. 원고가 돈 손해를 재서 보여 주고, 거짓 정보가 다른 사람들에게 영향을 주었다는 것을 보여 줄 수 있을 때, 법원은 더 귀를 기울일 수 있다. 한 사업주는 '우리에겐 평판이 있고, 그게 전부이다'라고 말했다. 지금으로서는 법 제도가 기계가 만든 말에 대해 책임을 어떻게 나눠야 할지 계속 고민하고 있지만, 누가 그 말에 답해야 하는지는 아무도 잘 모른다."
+    },
+    {
+     "no": 60,
+     "points": 4.2,
+     "type": "reading",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the main concern expressed in the conclusion of the passage?",
+     "passage": "Recent court cases are raising a new legal question: who should be held responsible when artificial intelligence (A.I.) generates false and damaging information? With the widespread adoption of text and image generation technologies, individuals and firms have increasingly taken legal action against technology companies for damage to their public standing caused by erroneous A.I. content. One company experienced a sudden rise in canceled contracts after potential customers found online claims stating that it had settled a lawsuit over deceptive practices. This information appeared prominently in search results produced by artificial intelligence and was entirely false. Despite repeated efforts to correct the error, the misinformation continued to circulate, resulting in financial losses. With its public image at risk, the company filed a defamation lawsuit against the firm operating the artificial intelligence system. Such cases are becoming more common. In the past two years, multiple lawsuits have alleged that A.I. tools produced defamatory content and continued to distribute it even after the problem was reported. Unlike traditional defamation claims, these cases focus on statements not written by humans, a development that has drawn attention from legal experts. \"There's no question that these models can publish damaging assertions,\" one scholar observed. \"The question is who is responsible for that.\" Defamation law in the United States usually requires proof of intent or recklessness, but this standard is difficult to apply to automated systems whose internal processes are opaque. As a result, plaintiffs often target the companies that design and profit from the technology rather than the software itself. Courts, however, have been cautious. In one early case, a judge dismissed the lawsuit after finding that a journalist who encountered the false claim did not believe it and quickly verified it was untrue. According to the ruling, a statement cannot be defamatory if readers do not consider it factual. Some cases have been settled quietly before reaching trial, suggesting that companies may wish to avoid legal precedents. Media law experts predict that few defamation cases involving artificial intelligence will reach a jury, because a ruling that broadly holds companies responsible for such output could lead to a surge of lawsuits. Still, certain claims appear stronger than others. When plaintiffs can demonstrate measurable financial harm and show that false information influenced third parties, courts may be more receptive. As one business owner stated, \"We have our reputation, and that's it.\" For now, the legal system continues to grapple with how responsibility should be assigned when machines produce statements, but no one is quite sure who should answer for them.",
+     "options": [
+      "A.I. systems will soon replace human journalists.",
+      "Courts are unwilling to adapt existing laws.",
+      "Responsibility for A.I.-generated content remains unclear.",
+      "Companies will stop developing generative A.I. tools."
+     ],
+     "answer": 3,
+     "answerGrade": "독립 풀이",
+     "key": "**③ Responsibility for A.I.-generated content remains unclear.** — 글 마지막 문장이 '누가 답해야 하는지 아무도 잘 모른다'고 했다.",
+     "why": [
+      "① A.I. systems will soon replace human journalists. — 글에 그런 말이 없다.",
+      "② Courts are unwilling to adapt existing laws. — 글은 법원이 법을 바꾸려 하지 않는다고 하지 않았다. 책임이 누구에게 있는지 불확실하다고 했다.",
+      "④ Companies will stop developing generative A.I. tools. — 글에 그런 말이 없다."
+     ],
+     "trap": "글 마지막: '법 제도가 기계가 만든 말에 대해 책임을 어떻게 나눠야 할지 계속 고민하고 있지만, 누가 그 말에 답해야 하는지는 아무도 잘 모른다.'",
+     "trans": "최근 법정 사건들은 새로운 법적 질문을 던지고 있다. 인공지능(A.I.)이 거짓되고 해로운 정보를 만들 때 누구에게 책임을 물어야 하는가? 글과 그림을 만드는 기술이 널리 쓰이면서, 개인과 회사는 잘못된 AI 내용 때문에 사람들 앞에서의 평판이 손상되었다며 기술 회사를 상대로 소송을 점점 더 많이 내고 있다. 한 회사는 온라인에서 그 회사가 속임수에 대한 소송에 합의했다는 주장을 본 잠재 고객들 때문에 갑자기 계약이 취소되는 일이 늘었다. 이 정보는 인공지능이 만든 검색 결과에 크게 나왔고, 완전히 거짓이었다. 잘못을 바로잡으려고 여러 번 애썼지만, 잘못된 정보는 계속 퍼져서 돈 손해가 났다. 회사의 이미지가 위험해지자, 회사는 인공지능 시스템을 운영하는 회사를 상대로 명예훼손 소송을 냈다. 이런 사건은 점점 흔해지고 있다. 지난 2년 동안 여러 소송에서 AI 도구가 명예를 해치는 내용을 만들고, 문제가 알려졌는데도 계속 퍼뜨렸다고 주장했다. 예전의 명예훼손 소송과 달리, 이 사건들은 사람이 쓴 말이 아니라 AI가 만든 말에 초점을 맞추고 있어, 법률 전문가들의 관심을 끌었다. '이 모델들이 해로운 주장을 내놓을 수 있다는 것은 의심할 여지가 없다'고 한 학자는 말했다. '문제는 누가 책임을 져야 하는가이다.' 미국의 명예훼손법은 보통 고의나 무모함을 증명해야 하지만, 이 기준은 속이 보이지 않는 자동 시스템에는 적용하기 어렵다. 그래서 원고들은 소프트웨어 자체가 아니라 기술을 만들고 그 기술로 돈을 버는 회사를 자주 겨냥한다. 하지만 법원은 조심스러웠다. 한 초기 사건에서 판사는 거짓 주장을 본 기자가 그 말을 믿지 않았고 금방 사실이 아니라는 것을 확인했다는 이유로 소송을 기각했다. 판결에 따르면, 사람들이 그 말을 사실로 여기지 않으면 명예훼손이 될 수 없다. 어떤 사건은 재판에 가기 전에 조용히 합의되었는데, 이는 회사들이 판례가 만들어지는 것을 피하고 싶어 한다는 뜻일 수 있다. 미디어법 전문가들은 인공지능과 관련된 명예훼손 사건 중 재판까지 가는 사건은 거의 없을 것이라고 예상한다. 회사들에게 그런 내용에 대해 폭넓게 책임을 묻는 판결이 나오면 소송이 쏟아질 수 있기 때문이다. 하지만 어떤 주장은 다른 주장보다 더 강해 보인다. 원고가 돈 손해를 재서 보여 주고, 거짓 정보가 다른 사람들에게 영향을 주었다는 것을 보여 줄 수 있을 때, 법원은 더 귀를 기울일 수 있다. 한 사업주는 '우리에겐 평판이 있고, 그게 전부이다'라고 말했다. 지금으로서는 법 제도가 기계가 만든 말에 대해 책임을 어떻게 나눠야 할지 계속 고민하고 있지만, 누가 그 말에 답해야 하는지는 아무도 잘 모른다."
+    }
+   ],
+   "passage": "Recent court cases are raising a new legal question: who should be held responsible when artificial intelligence (A.I.) generates false and damaging information? With the widespread adoption of text and image generation technologies, individuals and firms have increasingly taken legal action against technology companies for damage to their public standing caused by erroneous A.I. content. One company experienced a sudden rise in canceled contracts after potential customers found online claims stating that it had settled a lawsuit over deceptive practices. This information appeared prominently in search results produced by artificial intelligence and was entirely false. Despite repeated efforts to correct the error, the misinformation continued to circulate, resulting in financial losses. With its public image at risk, the company filed a defamation lawsuit against the firm operating the artificial intelligence system. Such cases are becoming more common. In the past two years, multiple lawsuits have alleged that A.I. tools produced defamatory content and continued to distribute it even after the problem was reported. Unlike traditional defamation claims, these cases focus on statements not written by humans, a development that has drawn attention from legal experts. \"There's no question that these models can publish damaging assertions,\" one scholar observed. \"The question is who is responsible for that.\" Defamation law in the United States usually requires proof of intent or recklessness, but this standard is difficult to apply to automated systems whose internal processes are opaque. As a result, plaintiffs often target the companies that design and profit from the technology rather than the software itself. Courts, however, have been cautious. In one early case, a judge dismissed the lawsuit after finding that a journalist who encountered the false claim did not believe it and quickly verified it was untrue. According to the ruling, a statement cannot be defamatory if readers do not consider it factual. Some cases have been settled quietly before reaching trial, suggesting that companies may wish to avoid legal precedents. Media law experts predict that few defamation cases involving artificial intelligence will reach a jury, because a ruling that broadly holds companies responsible for such output could lead to a surge of lawsuits. Still, certain claims appear stronger than others. When plaintiffs can demonstrate measurable financial harm and show that false information influenced third parties, courts may be more receptive. As one business owner stated, \"We have our reputation, and that's it.\" For now, the legal system continues to grapple with how responsibility should be assigned when machines produce statements, but no one is quite sure who should answer for them.",
+   "trans": "최근 법정 사건들은 새로운 법적 질문을 던지고 있다. 인공지능(A.I.)이 거짓되고 해로운 정보를 만들 때 누구에게 책임을 물어야 하는가? 글과 그림을 만드는 기술이 널리 쓰이면서, 개인과 회사는 잘못된 AI 내용 때문에 사람들 앞에서의 평판이 손상되었다며 기술 회사를 상대로 소송을 점점 더 많이 내고 있다. 한 회사는 온라인에서 그 회사가 속임수에 대한 소송에 합의했다는 주장을 본 잠재 고객들 때문에 갑자기 계약이 취소되는 일이 늘었다. 이 정보는 인공지능이 만든 검색 결과에 크게 나왔고, 완전히 거짓이었다. 잘못을 바로잡으려고 여러 번 애썼지만, 잘못된 정보는 계속 퍼져서 돈 손해가 났다. 회사의 이미지가 위험해지자, 회사는 인공지능 시스템을 운영하는 회사를 상대로 명예훼손 소송을 냈다. 이런 사건은 점점 흔해지고 있다. 지난 2년 동안 여러 소송에서 AI 도구가 명예를 해치는 내용을 만들고, 문제가 알려졌는데도 계속 퍼뜨렸다고 주장했다. 예전의 명예훼손 소송과 달리, 이 사건들은 사람이 쓴 말이 아니라 AI가 만든 말에 초점을 맞추고 있어, 법률 전문가들의 관심을 끌었다. '이 모델들이 해로운 주장을 내놓을 수 있다는 것은 의심할 여지가 없다'고 한 학자는 말했다. '문제는 누가 책임을 져야 하는가이다.' 미국의 명예훼손법은 보통 고의나 무모함을 증명해야 하지만, 이 기준은 속이 보이지 않는 자동 시스템에는 적용하기 어렵다. 그래서 원고들은 소프트웨어 자체가 아니라 기술을 만들고 그 기술로 돈을 버는 회사를 자주 겨냥한다. 하지만 법원은 조심스러웠다. 한 초기 사건에서 판사는 거짓 주장을 본 기자가 그 말을 믿지 않았고 금방 사실이 아니라는 것을 확인했다는 이유로 소송을 기각했다. 판결에 따르면, 사람들이 그 말을 사실로 여기지 않으면 명예훼손이 될 수 없다. 어떤 사건은 재판에 가기 전에 조용히 합의되었는데, 이는 회사들이 판례가 만들어지는 것을 피하고 싶어 한다는 뜻일 수 있다. 미디어법 전문가들은 인공지능과 관련된 명예훼손 사건 중 재판까지 가는 사건은 거의 없을 것이라고 예상한다. 회사들에게 그런 내용에 대해 폭넓게 책임을 묻는 판결이 나오면 소송이 쏟아질 수 있기 때문이다. 하지만 어떤 주장은 다른 주장보다 더 강해 보인다. 원고가 돈 손해를 재서 보여 주고, 거짓 정보가 다른 사람들에게 영향을 주었다는 것을 보여 줄 수 있을 때, 법원은 더 귀를 기울일 수 있다. 한 사업주는 '우리에겐 평판이 있고, 그게 전부이다'라고 말했다. 지금으로서는 법 제도가 기계가 만든 말에 대해 책임을 어떻게 나눠야 할지 계속 고민하고 있지만, 누가 그 말에 답해야 하는지는 아무도 잘 모른다.",
+   "wc": 423
+  }
+ ]
+}

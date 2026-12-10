@@ -34,8 +34,9 @@ var YEARS = [2023, 2024, 2025, 2026];
 /* 이 앱의 데이터 파일로 푸는 연도 (추출 작업 중) */
 var IN_APP_YEARS = {
   cau: [2023],
-  sejong: [2023],
-  dongguk: [2023, 2024],
+  sejong: [2023, 2024, 2025, 2026],
+  dongguk: [2023, 2024, 2025, 2026],
+  soongsil: [2023, 2024, 2025, 2026],
   dankook: [2023, 2024, 2025, 2026],
   sungkyunkwan: [2023, 2024, 2025],
   sogang: [2023, 2024, 2025],
@@ -53,9 +54,6 @@ var EXTERNAL = {
   konkuk: { years: [2023, 2024, 2025, 2026], url: 'https://ehd9324.github.io/kku-prep/', info: '40문항 · 60분 · 5지선다 · 100점 (2025 A/B형은 같은 문제)' },
   khu: { years: [2023, 2024, 2025, 2026], url: 'https://ehd9324.github.io/transfer-master/khu/', info: '40문항 · 90분 · 5지선다' },
   cau: { years: [2024, 2025, 2026], url: 'https://ehd9324.github.io/transfer-master/cau/', info: '40문항 · 60분 · 4지선다 · 100점' },
-  sejong: { years: [2024, 2025, 2026], url: 'https://ehd9324.github.io/transfer-master/sejong/', info: '60문항 · 100분 · 200점 · 오답감점 -1/4' },
-  soongsil: { years: [2023, 2024, 2025, 2026], url: 'https://ehd9324.github.io/ssu-prep/', info: '50문항 · 90분' },
-  dongguk: { years: [2025, 2026], url: 'https://ehd9324.github.io/transfer-master/dongguk/', info: '40문항 · 70분 · 5지선다 · 100점' },
   kookmin: { mock: true, url: 'https://ehd9324.github.io/transfer-master/kookmin/', info: '동형 모의고사 2회 · 40문항 · 60분 · 4지선다 · 100점' }
 };
 
@@ -74,14 +72,15 @@ function unavailableReason(slug, year) {
   return '구할 수 없어요.';
 }
 
-/* 연도 상태 판정: { kind: 'inapp' | 'external' | 'unavailable', url?, info? } */
+/* 연도 상태 판정: { kind: 'inapp' | 'external' | 'unavailable', url?, info? }
+   in-app을 먼저 봅니다. 앞으로 in-app이 생기면 외부 링크보다 우선합니다. */
 function yearStatus(slug, year) {
+  var list = IN_APP_YEARS[slug] || [];
+  if (list.indexOf(year) >= 0) return { kind: 'inapp' };
   var ex = EXTERNAL[slug];
   if (ex && ex.years && ex.years.indexOf(year) >= 0) {
     return { kind: 'external', url: ex.url, info: ex.info };
   }
-  var list = IN_APP_YEARS[slug] || [];
-  if (list.indexOf(year) >= 0) return { kind: 'inapp' };
   return { kind: 'unavailable', reason: unavailableReason(slug, year) };
 }
 function schoolBySlug(slug) {
