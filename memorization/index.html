@@ -572,6 +572,23 @@
     font-size: 19px; font-weight: 700; color: var(--text); line-height: 1.4;
     letter-spacing: -0.02em;
   }
+  /* 뜻 목록 — 1번(대표 뜻)부터 2·3번(다른 뜻)까지 같은 크기·같은 굵기로 나란히.
+   * 번호만 조금 작고 파랗게 두어 눈에 은은하게 걸리게 했어요. (크기는 부모 글씨를 그대로 받아요) */
+  .senses { display: flex; flex-direction: column; gap: 3px; }
+  .senses .sense { display: flex; gap: 6px; align-items: baseline; }
+  .senses .no {
+    flex: 0 0 auto; font-size: .72em; font-weight: 800; color: var(--blue);
+    letter-spacing: 0; font-variant-numeric: tabular-nums; min-width: .95em;
+  }
+  .senses .t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  /* 가운데 정렬 카드(비슷한 단어 비교)에서는 번호+뜻을 한 줄씩 가운데로 */
+  .fb-answer.center .senses .sense { justify-content: center; }
+  .fb-answer.center .senses .t { flex: 0 1 auto; }
+  /* 정답 위에 얹는 표제어 — 뜻보다 한 단계 작게 */
+  .ans-head {
+    display: block; font-family: var(--serif); font-size: .82em; font-weight: 700;
+    color: var(--text-2); letter-spacing: 0; margin-bottom: 3px;
+  }
   .info { display: flex; flex-direction: column; gap: 9px; padding: 0 3px; }
   .info .line { display: flex; gap: 10px; align-items: flex-start; }
   .info .k {
@@ -800,8 +817,8 @@
     font-size: clamp(1.35rem, 5.6vw, 1.7rem); font-weight: 800; line-height: 1.35;
     letter-spacing: -0.03em; color: var(--text);
   }
-  .pre-ms { font-size: 14px; line-height: 1.6; color: var(--text-2); }
-  .pre-ms .pre-msno { color: var(--blue); font-weight: 800; }
+  .pre-mean .senses { gap: 2px; }
+  .pre-mean .senses .no { min-width: 1em; }
   .pre-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .pre-box { background: var(--surface-2); border-radius: 14px; padding: 11px 13px 12px; }
   .pre-box b {

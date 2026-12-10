@@ -1774,11 +1774,24 @@ function senseRowHtml(no, text) {
   if (!text) return '';
   return '<div class="line othermean"><span class="k">' + no + '.</span><span class="v">' + esc(text) + '</span></div>';
 }
-/* 해설 제목 줄(정답 뜻) — 대표 뜻은 1., 두 번째 뜻 카드면 2. */
-function primarySenseHtml(entry, second) {
+/* 정답 뜻 — 1번(대표 뜻)과 2·3번(ms: 다른 뜻)을 같은 크기·같은 굵기로 이어서 보여 줘요.
+ * 뜻이 하나뿐이면 예전처럼 번호 없이 한 줄만 나와요. */
+function sensesHtml(entry) {
   if (!entry) return '';
-  var txt = second ? (((entry.ms || [])[0]) || entry.mean) : entry.mean;
-  return '<span class="senseno">' + (second ? 2 : 1) + '.</span>' + esc(txt);
+  var list = [entry.mean].concat((entry.ms || []).filter(function (m) { return !!m; }));
+  if (!list.length) return '';
+  var multi = list.length > 1;
+  var out = '<div class="senses">';
+  list.forEach(function (text, i) {
+    out += '<div class="sense">'
+      + (multi ? '<span class="no">' + (i + 1) + '.</span>' : '')
+      + '<span class="t">' + esc(text) + '</span></div>';
+  });
+  return out + '</div>';
+}
+/* 표제어를 뜻 목록 위에 함께 보여 줄 때 */
+function answerWordHtml(word, quoted) {
+  return '<span class="ans-head">' + (quoted ? '‘' : '') + esc(word) + (quoted ? '’' : '') + '</span>';
 }
 function meanRowsHtml(list, startNo) {
   var out = '', no = startNo || 2;
@@ -1989,12 +2002,12 @@ function diagReveal(w, picked, ok) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
       + josa(picked.text, '은', '는') + ' ‘' + esc(picked.word || '') + '’의 뜻이에요.</span></div></div>';
   }
-  body += detailsHtml(w);
+  body += detailsHtml(w, { otherRows: '' });
   var fb = el('fb');
   if (fb) {
     fb.innerHTML = feedbackPanel(ok,
       ok ? '맞았어요 — 아는 단어로 표시했어요' : (picked ? '틀렸어요 — 복습 목록에 넣었어요' : '괜찮아요 — 복습 목록에 넣었어요'),
-      primarySenseHtml(w), body);
+      sensesHtml(w), body);
     revealFeedback();
   }
   showActionBar(diag.idx + 1 >= diag.words.length ? '결과 보기 →' : '다음 →', diagNext);
@@ -2182,9 +2195,9 @@ function renderConfCompare(g) {
     html += '<section class="card">';
     html += '<div class="word-row" style="padding:0"><span class="comp-word">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
     html += '<p class="pos center">' + esc(e.pos) + '</p>';
-    html += '<p class="fb-answer center">' + esc(e.mean) + '</p>';
+    html += '<div class="fb-answer center">' + sensesHtml(e) + '</div>';
     html += '<div class="diffbox"><b>구별 포인트</b>' + esc(g.diff[w] || '') + '</div>';
-    html += detailsHtml(e);
+    html += detailsHtml(e, { otherRows: '' });
     html += '</section>';
   });
   /* 비교 화면은 목록이라 묶음 단어를 다 보여도 되지만, 구별 연습은 범위 안의 단어만 나와요 */
@@ -2287,10 +2300,8 @@ function answerConfDrill(i) {
       + (g.diff[w] ? ' · ' + esc(g.diff[w]) : '') + '</span></div>';
   });
   lines += '</div>';
-  var om = otherMeansHtml(correctEntry);
-  if (om) lines += '<div class="info othermean-box">' + om + '</div>';
   lines += bgDescHtml(correctEntry);
-  var answerText = '‘' + esc(correctWord) + '’ · ' + primarySenseHtml(correctEntry);
+  var answerText = answerWordHtml(correctWord, true) + sensesHtml(correctEntry);
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerText, lines);
   revealFeedback();
@@ -2680,11 +2691,10 @@ function answerPrefixQuiz(i) {
   });
   lines += '</div>';
   var pEntry = BY_WORD[String(q.target.w).toLowerCase()];
-  var om = otherMeansHtml(pEntry);
-  if (om) lines += '<div class="info othermean-box">' + om + '</div>';
   lines += bgDescHtml(pEntry);
   var fb = el('fb');
-  if (fb) fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', '‘' + esc(q.target.w) + '’ · ' + primarySenseHtml(q.target), lines);
+  if (fb) fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요',
+    answerWordHtml(q.target.w, true) + sensesHtml(q.target), lines);
   revealFeedback();
   showActionBar(prefixQuiz.idx + 1 >= prefixQuiz.queue.length ? '결과 보기 →' : '다음 →', function () {
     prefixQuiz.idx++;
@@ -3174,7 +3184,7 @@ function quizExplain(q, picked) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
       + josa(picked.text, '은', '는') + ' ' + esc(picked.mean || '다른 단어') + (/다$/.test(picked.mean || '') ? '' : '예요') + '.</span></div></div>';
   }
-  body += detailsHtml(e);
+  body += detailsHtml(e, { otherRows: '' });
   return body;
 }
 
@@ -3196,7 +3206,7 @@ function quizAnswer(i) {
     else if (bi === i) b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  var answerHtml = q.kind === 'mean' ? primarySenseHtml(q.entry) : (esc(q.entry.w) + ' · ' + primarySenseHtml(q.entry));
+  var answerHtml = q.kind === 'mean' ? sensesHtml(q.entry) : (answerWordHtml(q.entry.w) + sensesHtml(q.entry));
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요', answerHtml, quizExplain(q, picked));
   revealFeedback();
@@ -3217,7 +3227,7 @@ function quizUnknown() {
     if (q.opts[bi] && q.opts[bi].correct) b.classList.add('correct');
     else b.classList.add('dim');
   });
-  var answerHtml = q.kind === 'mean' ? primarySenseHtml(q.entry) : (esc(q.entry.w) + ' · ' + primarySenseHtml(q.entry));
+  var answerHtml = q.kind === 'mean' ? sensesHtml(q.entry) : (answerWordHtml(q.entry.w) + sensesHtml(q.entry));
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(false, '괜찮아요', answerHtml, quizExplain(q, null));
   revealFeedback();
@@ -3257,7 +3267,7 @@ function quizSubmitTyped(dontKnow) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>내가 적은 답 · ' + esc(typed) + '</span></div></div>';
   }
   body += quizExplain(q, null);
-  el('fb').innerHTML = feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), primarySenseHtml(entry), body);
+  el('fb').innerHTML = feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), sensesHtml(entry), body);
   revealFeedback();
   quizDisableControls();
   showActionBar('다음 →', quizNext);
@@ -3691,17 +3701,11 @@ function advanceCard() {
 }
 
 function showTypedFeedback(entry, key, ok, dontKnow, kind) {
-  var right = kind === 'sense2' ? entry.ms[0] : entry.mean;
   var body = '';
-  var opts = { skipMean: null };
-  if (kind === 'sense2') {
-    /* 2번 뜻 카드면 이미 물어본 ms[0] 대신 1번 뜻과 나머지 뜻을 보여 줘요 */
-    opts.otherRows = senseRowHtml(1, entry.mean) + meanRowsHtml((entry.ms || []).slice(1), 3);
-    if (!ok) body += '<p class="note">이건 두 번째 뜻이에요. 1번 뜻도 함께 봐요.</p>';
-  }
-  body += detailsHtml(entry, opts);
+  if (kind === 'sense2' && !ok) body += '<p class="note">이건 두 번째 뜻이에요. 1번 뜻도 함께 봐요.</p>';
+  body += detailsHtml(entry, { otherRows: '' });
   if (ok) body += hesitantBoxHtml();
-  return feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), primarySenseHtml(entry, kind === 'sense2'), body);
+  return feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), sensesHtml(entry), body);
 }
 
 function addWrong(key) {
@@ -3774,13 +3778,11 @@ function answerMc(i, btn) {
     else if (bi === i) b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  var body = mcSourceMapHtml(entry, opts, i, !!c.mcSense2) + detailsHtml(entry, c.mcSense2
-    ? { otherRows: senseRowHtml(1, entry.mean) + meanRowsHtml((entry.ms || []).slice(1), 3) }
-    : {});
+  var body = mcSourceMapHtml(entry, opts, i, !!c.mcSense2) + detailsHtml(entry, { otherRows: '' });
   if (ok) body += hesitantBoxHtml();
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(ok, ok ? '맞았어요' : '틀렸어요',
-    primarySenseHtml(entry, !!c.mcSense2), body) + leechBoxHtml(entry, key);
+    sensesHtml(entry), body) + leechBoxHtml(entry, key);
   revealFeedback();
   bindHesitant();
   if (ok) {
@@ -3822,10 +3824,8 @@ function answerMcUnknown() {
   });
   var fb = el('fb');
   fb.innerHTML = feedbackPanel(false, '괜찮아요',
-    primarySenseHtml(entry, !!c.mcSense2),
-    mcSourceMapHtml(entry, opts, -1, !!c.mcSense2) + detailsHtml(entry, c.mcSense2
-      ? { otherRows: senseRowHtml(1, entry.mean) + meanRowsHtml((entry.ms || []).slice(1), 3) }
-      : {})) + leechBoxHtml(entry, key);
+    sensesHtml(entry),
+    mcSourceMapHtml(entry, opts, -1, !!c.mcSense2) + detailsHtml(entry, { otherRows: '' })) + leechBoxHtml(entry, key);
   revealFeedback();
   if (c.mcSense2) recordSense2Fail(key, now);
   else recordFail(key, now);
@@ -4652,13 +4652,7 @@ function renderPreCard() {
     if (c.hint) html += '<div class="pre-hint"><b>연상</b> ' + esc(e.assoc || '') + '</div>';
     html += '<p class="pre-flip"><kbd>Space</kbd> 또는 카드를 누르면 뜻 · 연상 · 어원이 나와요</p>';
   } else {
-    html += '<div class="pre-mean">' + esc(e.mean) + '</div>';
-    var ms = (e.ms || []).filter(Boolean);
-    if (ms.length) {
-      html += '<div class="pre-ms">' + ms.map(function (m, i) {
-        return '<span class="pre-msno">' + (i + 2) + '.</span> ' + esc(m);
-      }).join('<br>') + '</div>';
-    }
+    html += '<div class="pre-mean">' + sensesHtml(e) + '</div>';
     html += '<div class="pre-two">'
       + '<div class="pre-box"><b>연상</b><p>' + esc(e.assoc || '-') + '</p></div>'
       + '<div class="pre-box"><b>어원</b><p>' + esc(e.tip || '-') + '</p></div>'
