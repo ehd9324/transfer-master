@@ -284,9 +284,9 @@ function bgCount() {
   return n;
 }
 var ORDERS = [
-  { id: 'random', label: '랜덤' },
+  { id: 'freq', label: '기출 빈출' },
   { id: 'hard-first', label: '고난도부터' },
-  { id: 'freq', label: '빈출순' }
+  { id: 'random', label: '랜덤' }
 ];
 /* 빠른 퀴즈 유형·문항 수 — 0은 '전체'(지금 범위·유형에서 낼 수 있는 만큼 끝까지)예요 */
 var QUIZ_TYPES = ['mean', 'write', 'syn', 'conf', 'mix'];
@@ -305,6 +305,16 @@ function quizCountLabel(n) { return n === QUIZ_ALL ? '전체' : n + '문제'; }
 function examCount(entry) {
   var n = 0, src = (entry && entry.src) || [];
   for (var i = 0; i < src.length; i++) { if (UNIV_SRC[src[i]]) n++; }
+  return n;
+}
+/* '기출 없는 단어 빼기': 켜면 대학 기출 태그가 없는 단어를 새 단어·퀴즈 후보에서 빼요.
+ * 이미 학습 기록(state.prog)이 있는 단어는 복습 목록에서 빼지 않아요 (진도 유지).
+ * 저장값이 없으면(예전 진도) 켜진 것으로 봐요. */
+function examOnly() { return state.examOnly !== false; }
+function hasExamTag(entry) { return examCount(entry) > 0; }
+function examWordCount() {
+  var n = 0;
+  for (var i = 0; i < WORDS.length; i++) { if (hasExamTag(WORDS[i])) n++; }
   return n;
 }
 function wordZipf(entry) {
@@ -345,6 +355,7 @@ function poolStats(diff) {
   for (var i = 0; i < WORDS.length; i++) {
     var w = WORDS[i];
     if (!tierMatch(w, diff)) continue;
+    if (examOnly() && !hasExamTag(w)) continue;   /* 기출 없는 단어 빼기 — 남은 수·전체 수도 같이 줄여요 */
     total++;
     var k = String(w.w).toLowerCase();
     if ((state.prog && state.prog[k]) || isKnown(k)) continue;
@@ -354,9 +365,18 @@ function poolStats(diff) {
 }
 
 /* ---------- 출제 순서 ---------- */
-/* 랜덤 = 섞기 / 고난도부터 = 빈도 낮은(z 작은) 단어부터 / 빈출순 = 빈도 높은(z 큰) 단어부터 */
+/* 기출 빈출(freq) = 대학 기출에 많이 나온 단어부터, 같으면 흔한(z 큰) 단어부터
+ * 고난도부터 = 빈도 낮은(z 작은) 단어부터 / 랜덤 = 섞기 */
 function orderWords(list, order) {
   var a = list.slice();
+  if (order === 'freq') {
+    return a.sort(function (x, y) {
+      var d = examCount(y) - examCount(x);          /* ① 기출에 나온 학교 수 많은 단어 먼저 */
+      if (d) return d;
+      d = wordZipf(y) - wordZipf(x);                /* ② 같으면 더 흔한 단어 먼저 */
+      return d || ((x.rank || 0) - (y.rank || 0));  /* ③ 같으면 rank 순 */
+    });
+  }
   if (order === 'hard-first') {
     return a.sort(function (x, y) {
       var d = wordZipf(x) - wordZipf(y);
@@ -393,6 +413,7 @@ function pickNewWords(words, state, today, count, groups, diff, order) {
     if (state.known && state.known[key]) continue;       /* 이미 안다고 표시한 단어 제외 */
     if (state.diag[key] === 'known') continue;          /* 진단에서 아는 단어는 나중에 확인만 */
     if (!tierMatch(w, diff)) continue;                  /* 고른 난이도 밖 단어 제외 */
+    if (examOnly() && !hasExamTag(w)) continue;          /* '기출 없는 단어 빼기' 켜짐 */
     var clash = false;
     (groups[key] || []).forEach(function (m) { if (todayIntroduced[m]) clash = true; });
     if (clash) continue;                                /* 헷갈리는 단어는 다른 날에 */
@@ -525,7 +546,8 @@ function buildMcOptions(entry, words, byWord, nearOnly, targetMean) {
 /* ---------- 상태 ---------- */
 function blankState() {
   return { v: 1, diagDone: false, diag: {}, diagCount: 20, prog: {}, known: {}, star: {}, newPerDay: 30,
-    difficulty: 'all', order: 'random', targetExam: 'auto', quizType: 'mean', quizCount: 10,
+    difficulty: 'all', order: 'freq', orderMigrated: 1, examOnly: true, targetExam: 'auto',
+    quizType: 'mean', quizCount: 10,
     studyMode: 'mix', answerMode: 'write', preCount: 20, preSeen: {}, created: dayStr(new Date()) };
 }
 function loadState() {
@@ -543,7 +565,13 @@ function loadState() {
         if ([10, 20, 30, 50].indexOf(s.preCount) === -1) s.preCount = 20;
         if (!s.newPerDay) s.newPerDay = 30;
         if (s.difficulty !== 'basic' && s.difficulty !== 'mid' && s.difficulty !== 'hard' && s.difficulty !== 'bg28') s.difficulty = 'all';
-        if (s.order !== 'hard-first' && s.order !== 'freq') s.order = 'random';
+        /* 예전 기본 순서는 '랜덤'이었어요. 한 번만 '기출 빈출'로 옮기고,
+         * 그 뒤에는 사용자가 고른 값(랜덤 포함)을 그대로 둬요. */
+        if (!s.orderMigrated) {
+          if (s.order !== 'hard-first' && s.order !== 'freq') s.order = 'freq';
+          s.orderMigrated = 1;
+        }
+        if (typeof s.examOnly !== 'boolean') s.examOnly = true;   /* 기본 켜짐 */
         if (typeof s.targetExam !== 'string' || !examByName(s.targetExam)) s.targetExam = 'auto';
         if (QUIZ_TYPES.indexOf(s.quizType) === -1) s.quizType = 'mean';
         if (QUIZ_COUNTS.indexOf(s.quizCount) === -1) s.quizCount = 10;
@@ -1450,7 +1478,17 @@ function renderHome() {
     html += '<button type="button" data-order="' + o.id + '" aria-pressed="' + (state.order === o.id ? 'true' : 'false') + '">' + o.label + '</button>';
   });
   html += '</div>';
-  html += '<p class="note">새 단어는 고른 순서대로 나와요. 아래 <b>오늘 공부</b>에서 복습과 새 단어 순서를 골라요.</p>';
+  html += '<p class="note">새 단어는 고른 순서대로 나와요. <b>기출 빈출</b>=여러 학교 기출에 겹친 단어부터, <b>고난도부터</b>=드문 어려운 단어부터.</p>';
+  html += '<div class="divider"></div>';
+  /* 기출 없는 단어 빼기 — 켜면 새 단어·퀴즈에 기출 태그가 있는 단어만 나와요 */
+  html += '<p class="card-k">기출 없는 단어 빼기</p>';
+  html += '<div class="seg dense" role="group" aria-label="기출 없는 단어 빼기">';
+  html += '<button type="button" data-examonly="1" aria-pressed="' + (examOnly() ? 'true' : 'false') + '">켜기</button>';
+  html += '<button type="button" data-examonly="0" aria-pressed="' + (examOnly() ? 'false' : 'true') + '">끄기</button>';
+  html += '</div>';
+  html += '<p class="note">' + (examOnly()
+    ? '경희·중앙·숭실·건국·세종·동국·인하 기출에 나온 <b>' + fmt(examWordCount()) + '단어</b>만 봐요.'
+    : '기출에 안 나온 단어까지 전체 <b>' + fmt(WORDS.length) + '단어</b>를 다 봐요.') + '</p>';
   html += '</section>';
 
   /* 메인 CTA */
@@ -1608,6 +1646,15 @@ function bindHome() {
     b.addEventListener('click', function () {
       state.order = b.getAttribute('data-order');
       saveState(state); renderHomeKeepScroll();
+    });
+  });
+  el('app').querySelectorAll('[data-examonly]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = b.getAttribute('data-examonly') === '1';
+      if (examOnly() === on) return;
+      state.examOnly = on;
+      saveState(state); renderHomeKeepScroll();
+      toast(on ? '기출에 나온 단어만 봐요' : '전체 단어를 다 봐요');
     });
   });
   var fileInput = el('import-file');
@@ -2646,12 +2693,13 @@ function quizKindLabel(kind) {
   return '뜻 고르기';
 }
 
-/* 퀴즈 풀에서 빼는 것: 고른 난이도 밖 단어, '완전 외움'으로 뺀 단어 */
+/* 퀴즈 풀에서 빼는 것: 고른 난이도 밖 단어, '완전 외움'으로 뺀 단어, '기출 없는 단어 빼기'가 켜졌을 때 기출 없는 단어 */
 function quizPool() {
   var pool = [];
   for (var i = 0; i < WORDS.length; i++) {
     var w = WORDS[i];
     if (!tierMatch(w, state.difficulty)) continue;
+    if (examOnly() && !hasExamTag(w)) continue;
     if (isKnown(String(w.w).toLowerCase())) continue;
     pool.push(w);
   }
@@ -2791,7 +2839,7 @@ function buildQuizQueue(type, count) {
     var confQueue = [];
     /* 난이도나 배경지식 28을 골랐으면 그 범위 안의 단어만 문제로 내요 (보기는 원래 묶음 그대로) */
     var poolSet = null;
-    if (state.difficulty && state.difficulty !== 'all') {
+    if ((state.difficulty && state.difficulty !== 'all') || examOnly()) {
       poolSet = {};
       for (var pi = 0; pi < pool.length; pi++) poolSet[String(pool[pi].w).toLowerCase()] = 1;
     }
@@ -3264,7 +3312,8 @@ function buildSessionCards(opts) {
       var confirm = [];
       Object.keys(state.diag).forEach(function (k) {
         if (state.diag[k] === 'known' && !state.prog[k] && !isKnown(k) && BY_WORD[k]
-          && tierMatch(BY_WORD[k], state.difficulty)) confirm.push(BY_WORD[k]);
+          && tierMatch(BY_WORD[k], state.difficulty)
+          && (!examOnly() || hasExamTag(BY_WORD[k]))) confirm.push(BY_WORD[k]);
       });
       shuffle(confirm).slice(0, 5).forEach(function (entry) {
         freshCards.push({ word: entry, kind: 'recall', isNew: true });
@@ -4383,6 +4432,7 @@ function prePool() {
   for (var i = 0; i < WORDS.length; i++) {
     var w = WORDS[i];
     if (!tierMatch(w, state.difficulty)) continue;
+    if (examOnly() && !hasExamTag(w)) continue;   /* 기출 없는 단어 빼기 */
     var kk = String(w.w).toLowerCase();
     if (state.prog[kk] || isKnown(kk)) continue;
     rest.push(w);
@@ -4842,7 +4892,8 @@ if (typeof module !== 'undefined' && module.exports) {
     buildExportObject: buildExportObject, pickLatestProgress: pickLatestProgress,
     mergeProgress: mergeProgress,
     meaningTokens: meaningTokens, meaningClash: meaningClash,
-    examCount: examCount, wordZipf: wordZipf, tierOf: tierOf, tierMatch: tierMatch,
+    examCount: examCount, examOnly: examOnly, hasExamTag: hasExamTag, examWordCount: examWordCount,
+    wordZipf: wordZipf, tierOf: tierOf, tierMatch: tierMatch,
     diffLabel: diffLabel, poolStats: poolStats, orderWords: orderWords,
     isKnown: isKnown, markKnown: markKnown, unmarkKnown: unmarkKnown, knownList: knownList,
     reviewBuckets: reviewBuckets, wrongList: wrongList, endOfTodayMs: endOfTodayMs,
