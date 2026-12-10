@@ -29,7 +29,7 @@
  * v24는 '먼저 외우기(연상·어원)' 칸, 접두사 32종 모아 외우기+집중 테스트, 전치사·어법 짝 팁,
  * 중앙대 대비 회화·관용표현 164개(idioms.json), 토스트를 화면 위쪽으로 옮긴 것까지 담았어요.
  */
-var CACHE = 'memapp-v24';
+var CACHE = 'memapp-v25';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
