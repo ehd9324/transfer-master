@@ -38,7 +38,7 @@
  * 단어장에 넣고, 단어장에는 있었지만 기출 태그가 없어 숨겨져 있던 248개(vehement·abstemious·chasten 등)에 실제 출제 학교 태그를 붙였어요.
  * 그에 맞춰 기출로 인정하는 학교 태그를 17개 대학으로 늘렸어요(단국·이화·가천·한양·홍익·외대·서강·숙명·성균관·서울시립 추가).
  */
-var CACHE = 'memapp-v30';
+var CACHE = 'memapp-v31';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',

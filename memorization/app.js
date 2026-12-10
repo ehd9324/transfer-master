@@ -4477,6 +4477,21 @@ function pairHtml(entry) {
   if (!rows) return '';
   return '<div class="pre-syn"><b>같이 외우기</b> ' + rows + '</div>';
 }
+/* 파생어 — 표제어에서 파생된 명사·동사·형용사형을 한 줄로 보여 줘요.
+ * 뜻이 하나만 적힌 카드에서도 동사형·명사형을 같이 외울 수 있게 뒷면에 붙여요. */
+function derBlockHtml(entry) {
+  var d = String((entry && entry.der) || '').trim();
+  if (!d) return '';
+  /* '·' 뒤에 영어 표제어가 올 때만 갈라요 — '성향·배치'처럼 뜻 안에 든 가운뎃점은 그대로 둡니다. */
+  var items = d.split(/\s*·\s*(?=[A-Za-z])/).map(function (s) { return s.trim(); }).filter(Boolean);
+  if (!items.length) return '';
+  var html = items.map(function (s) {
+    var m = String(s).match(/^([A-Za-z][A-Za-z'\- ]*\([^)]*\))\s*(.*)$/);
+    if (m) return '<span class="chipx"><b>' + esc(m[1]) + '</b>' + (m[2] ? ' ' + esc(m[2]) : '') + '</span>';
+    return '<span class="chipx">' + esc(s) + '</span>';
+  }).join('');
+  return '<div class="pre-der"><b>파생어</b> ' + html + '</div>';
+}
 function synChipsHtml(entry) {
   var syn = (entry && entry.syn) || [];
   if (!syn.length) return '';
@@ -4626,6 +4641,7 @@ function renderPreCard() {
       + '<div class="pre-box"><b>연상</b><p>' + esc(e.assoc || '-') + '</p></div>'
       + '<div class="pre-box"><b>어원</b><p>' + esc(e.tip || '-') + '</p></div>'
       + '</div>';
+    html += derBlockHtml(e);
     html += exampleBlockHtml(e);
     html += synChipsHtml(e);
     html += grammarTipHtml(e);
