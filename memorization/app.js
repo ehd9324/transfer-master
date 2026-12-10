@@ -98,6 +98,76 @@ function isMastered(p) {
 }
 function isLeech(p) { return !!p && (p.fails || 0) >= LEECH_FAILS; }
 
+/* ---------- 풀기 전 어원 힌트 ----------
+ * 암기팁(tip)은 '어원 … → 정답' 꼴이라서 그대로 보여 주면 답이 새요.
+ * 풀기 전에는 어원(접두사·어근)만 남기고, 정답이 되는 뒷부분(→ · — · =)을 자른 뒤
+ * 앞부분에 남은 정답 낱말과 그 낱말이 든 주해(괄호)도 걸러요.
+ * 남는 어원이 없으면 ''를 돌려주고, 그때는 경고 줄만 띄웁니다. */
+var ETYM_CUT = /\s*(?:→|->|—|–|⇒|=)\s*/;
+/* 풀기 전에 걸러야 할 낱말: 뜻에 흔히 붙는 군더더기 말은 빼고, 가르는 말만 남겨요 */
+var HINT_STOP = {
+  '있다': 1, '있는': 1, '없는': 1, '같은': 1, '하는': 1, '되는': 1, '위한': 1, '대한': 1,
+  '관한': 1, '매우': 1, '아주': 1, '정도': 1, '것이': 1, '것을': 1, '무언': 1, '어떤': 1
+};
+function hintLeakTokens(entry) {
+  var list = [((entry && entry.mean) || '')].concat((entry && entry.ms) || []);
+  var src = list.join(' ');
+  var raw = src.match(/[가-힣]{2,}/g) || [];
+  var t = raw.filter(function (x) { return !HINT_STOP[x]; });
+  /* 뜻이 한 글자("짐"·"황"·"숨")면 그 한 글자도 답이에요 */
+  list.forEach(function (m) {
+    var run = String(m || '').match(/[가-힣]+/g) || [];
+    if (run.length === 1 && run[0].length === 1) t.push(run[0]);
+  });
+  /* '현상들'처럼 꼬리가 붙었거나 '비관적인'처럼 어미가 붙은 말은 어간으로도 걸러요 */
+  var stems = [];
+  t.slice().forEach(function (x) {
+    var stem = x.replace(/(들|적인|적|하다|한|히|스러운|스러|이다)$/, '');
+    if (stem.length >= 2 && stem !== x && !HINT_STOP[stem]) stems.push(stem);
+    if (x.length >= 4) { var p3 = x.slice(0, 3); if (!HINT_STOP[p3]) stems.push(p3); }
+  });
+  return t.concat(stems).sort(function (a, b) { return b.length - a.length; });
+}
+function balancePair(s, open, close) {
+  var o = s.split(open).length - 1, c = s.split(close).length - 1;
+  while (o > c) { var i = s.lastIndexOf(open); s = s.slice(0, i) + s.slice(i + 1); o--; }
+  while (c > o) { var j = s.lastIndexOf(close); s = s.slice(0, j) + s.slice(j + 1); c--; }
+  return s;
+}
+function balanceQuotes(s, ch) {
+  if ((s.split(ch).length - 1) % 2 === 0) return s;
+  var i = s.lastIndexOf(ch);
+  return s.slice(0, i) + s.slice(i + 1);
+}
+function etymHintOnly(entry) {
+  var tip = String((entry && entry.tip) || '').trim();
+  if (!tip) return '';
+  var m = tip.match(ETYM_CUT);
+  var out = (m ? tip.slice(0, m.index) : tip).trim();
+  var toks = hintLeakTokens(entry);
+  /* 1) 정답 낱말이 든 주해는 괄호째로 뺐다: optimum(가장 좋은) 같은 어원 주해는 남겨요 */
+  for (var pass = 0; pass < 4; pass++) {
+    var prev = out;
+    out = out.replace(/\(([^()]*)\)/g, function (all, body) {
+      for (var i = 0; i < toks.length; i++) { if (body.indexOf(toks[i]) > -1) return ''; }
+      return all;
+    });
+    if (out === prev) break;
+  }
+  /* 2) 그래도 남은 정답 낱말은 지우고, 빈 접속 기호·깨진 괄호를 정리해요 */
+  toks.forEach(function (t) { out = out.split(t).join(''); });
+  out = out.replace(/\s+/g, ' ').replace(/\s*([+·,])\s*(?=[+·,]|$)/g, '');
+  out = balancePair(out, '(', ')');
+  out = balanceQuotes(out, "'");
+  out = out.replace(/([A-Za-z)\]])\s*(?:에서|으로|부터|의|로|에)\s*$/, '$1');
+  out = out.replace(/^[\s,;+·\-—–「」]+|[\s,;+·\-—–「」]+$/g, '');
+  /* 어원 글자(라틴·영어)가 하나도 없으면 어원 힌트로 볼 수 없어요 */
+  if (!/[A-Za-z]/.test(out) || out.length < 2) return '';
+  /* 마지막 잠금장치: 정답 낱말이 한 개라도 남았으면 어원 줄을 아예 안 띄워요 */
+  for (var k = 0; k < toks.length; k++) { if (out.indexOf(toks[k]) > -1) return ''; }
+  return out;
+}
+
 /* ---------- 답 채점 (한국어 뜻, 관대하게) ---------- */
 function normKo(s) {
   return (s || '').toLowerCase().replace(/[\s·.,!?~()\[\]"'“”…\-:;\/]/g, '');
@@ -3528,8 +3598,10 @@ function renderCard() {
     html += '<p class="prompt">1번 뜻은 <b>' + esc(entry.mean) + '</b>. 지금은 <b>두 번째 뜻</b>을 외워요.</p>';
   }
   if (isLeech(p)) {
-    /* 풀기 전 힌트라서 연상만 보여 줘요 (어원 tip은 정답을 담을 수 있어 빼요) */
-    html += '<div class="leech"><span>⚠️ 이 단어는 ' + (p.fails || 0) + '번 틀렸어요. <b>연상</b> ' + esc(entry.assoc || '') + '</span></div>';
+    /* 풀기 전 힌트: 연상은 답을 그대로 말해 버려서 빼고, 어원만(정답 잘라 내고) 보여 줘요 */
+    var etym = etymHintOnly(entry);
+    html += '<div class="leech"><span>⚠️ 이 단어는 ' + (p.fails || 0) + '번 틀렸어요.'
+      + (etym ? ' <b>어원</b> ' + esc(etym) : '') + '</span></div>';
   }
   if (isMc) {
     html += '<p class="prompt">' + (c.mcSense2

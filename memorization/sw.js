@@ -33,7 +33,7 @@
  * v27은 먼저 외우기에서 Space는 뜻 보기(뒤집기)만 하게 하고(뒤집힌 카드에서 한 번 더 눌러도 넘어가지 않음,
  * 다음은 Enter·→·2), 결과 화면과 홈 카드에 '처음부터' 시작(단어장 맨 앞부터, 이미 외운 단어 포함)을 더했어요.
  */
-var CACHE = 'memapp-v27';
+var CACHE = 'memapp-v28';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
