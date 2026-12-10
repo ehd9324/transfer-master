@@ -407,6 +407,9 @@
   /* 퀴즈 유형처럼 항목이 많은 세그먼트는 두 줄로 접어요 (390px에서도 잘리지 않게) */
   .seg.wrap { flex-wrap: wrap; }
   .seg.wrap button { flex: 0 0 calc(33.333% - 3px); }
+  /* 항목 4개짜리 세그먼트(회화 종류)는 좁은 화면에서 2×2, 넓은 화면에서 한 줄 */
+  .seg.quad button { flex: 0 0 calc(50% - 2px); }
+  @media (min-width: 700px) { .seg.quad button { flex: 1 1 0; } }
 
   /* ---------- 버튼 ---------- */
   button {

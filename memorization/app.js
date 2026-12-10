@@ -4680,7 +4680,7 @@ function renderIdiomHome(kind) {
   html += '<button class="btn-quiet" type="button" data-act="idiom-test" data-mode="blank"' + (n ? '' : ' disabled') + '>대화 빈칸 ' + Math.min(15, list.length) + '문제</button>';
   html += '</section>';
 
-  html += '<div class="seg dense wrap" role="group" aria-label="표현 종류">';
+  html += '<div class="seg dense wrap quad" role="group" aria-label="표현 종류">';
   [['all', '전체'], ['관용표현', '관용표현'], ['구동사', '구동사'], ['회화', '회화 응답']].forEach(function (o) {
     html += '<button type="button" data-ikind="' + o[0] + '" aria-pressed="' + (k === o[0] ? 'true' : 'false') + '">'
       + o[1] + ' ' + (counts[o[0]] || 0) + '</button>';
