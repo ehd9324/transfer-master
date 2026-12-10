@@ -506,7 +506,7 @@ function renderYearList(slug) {
     return fetchExam(slug, y).then(function (ex) { return { year: y, st: st, exam: ex }; });
   });
   var mockChecks = MOCK_SCHOOLS.indexOf(slug) < 0
-    ? Promise.resolve([])
+    ? []
     : MOCK_FILES.map(function (f) {
         return fetchExamFile(slug, f).then(function (ex) { return { file: f, exam: ex }; });
       });
