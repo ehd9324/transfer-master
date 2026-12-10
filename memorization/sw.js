@@ -37,8 +37,11 @@
  * v30은 past-papers/data의 실제 기출 14개 대학 어휘에서 빠져 있던 단어 152개(upshot·slipshod·upstart·amass·erudition·turpitude 등)를
  * 단어장에 넣고, 단어장에는 있었지만 기출 태그가 없어 숨겨져 있던 248개(vehement·abstemious·chasten 등)에 실제 출제 학교 태그를 붙였어요.
  * 그에 맞춰 기출로 인정하는 학교 태그를 17개 대학으로 늘렸어요(단국·이화·가천·한양·홍익·외대·서강·숙명·성균관·서울시립 추가).
+ * v31은 기출 단어의 빠진 파생어를 채우고(52개) 동의어 대표 뜻을 통일했어요.
+ * v32는 '퀴즈 · 비슷한 단어'에서 풀기 전에 나오던 한국어 해석을 감추고(해석이 곧 정답이 되니까),
+ * 채점한 뒤에는 정답·오답 보기 뜻을 모두 표로 묶어 보여 주고 문장 해석도 함께 띄워요.
  */
-var CACHE = 'memapp-v31';
+var CACHE = 'memapp-v32';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',

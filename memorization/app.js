@@ -3081,7 +3081,8 @@ function renderQuizCard() {
   if (q.kind === 'conf') {
     var sent = esc(q.sentence).replace(/_{2,}/g, '<b class="blank">______</b>');
     html += '<p class="quiz-sent">' + sent + '</p>';
-    html += '<p class="prompt">' + esc(q.ko) + '</p>';
+    /* 문장 한국어 해석(q.ko)은 풀기 전에 보여 주지 않아요 — 해석이 곧 정답이 돼요.
+     * 채점한 뒤 quizExplain에서 정답·보기 뜻과 함께 보여 줘요. */
     html += '<p class="prompt">빈칸에 알맞은 단어를 골라요.</p>';
   } else {
     html += '<div class="word-row"><span class="word">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
@@ -3144,15 +3145,36 @@ function quizExplain(q, picked) {
     if (ants.length) body += infoRow('반의어', ants.map(function (s) { return esc(s[0]) + (s[1] ? ' · ' + esc(s[1]) : ''); }).join('<br>'));
     body += '</div>';
   }
+  /* 비슷한 단어: 정답만이 아니라 보기마다 뜻을 한 표에 모아 보여 줘요 —
+   * 헷갈리는 두 단어의 차이를 그 자리에서 비교할 수 있게. 맞혔든, 틀렸든,
+   * 모르겠어요를 눌렀든 같은 표 + 문장 해석이 나와요. */
   if (q.kind === 'conf' && q.group) {
-    body += '<div class="fb-explain"><div class="r"><span class="mk2 ok">✓</span><span>' + esc(q.target) + ' — ' + esc((q.group.diff && q.group.diff[q.target]) || e.mean) + '</span></div></div>';
+    var gd = q.group.diff || {};
+    var meanFor = function (w, fallback) {
+      return gd[w] || fallback || ((BY_WORD[String(w).toLowerCase()] || {}).mean) || '';
+    };
+    var confRows = '<div class="r"><span class="mk2 ok">✓</span><span><b class="qen">' + esc(q.target)
+      + '</b> · ' + esc(meanFor(q.target, e.mean)) + '</span></div>';
+    (q.opts || []).forEach(function (o) {
+      if (String(o.text).toLowerCase() === String(q.target).toLowerCase()) return;
+      var mine = !!(picked && String(picked.text).toLowerCase() === String(o.text).toLowerCase());
+      confRows += '<div class="r' + (mine ? ' mine' : '') + '"><span class="mk2' + (mine ? ' no' : '') + '">'
+        + (mine ? '✕' : '·') + '</span><span><b class="qen">' + esc(o.text) + '</b> · '
+        + esc(meanFor(o.text, o.mean)) + '</span></div>';
+    });
+    body += '<div class="fb-explain srcmap"><p class="srcmap-k">보기별 뜻</p>' + confRows + '</div>';
+    /* 문장 해석은 채점 뒤에만 — 정답 자리를 채운 문장과 한국어 해석을 같이 보여 줘요 */
+    if (q.ko) {
+      body += '<p class="note conf-ko">'
+        + esc(q.sentence).replace(/_{2,}/g, '<b>' + esc(q.target) + '</b>')
+        + '<br>' + esc(q.ko) + '</p>';
+    }
   }
-  if (picked && !picked.correct) {
+  if (picked && !picked.correct && !(q.kind === 'conf' && q.group)) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
-      + josa(picked.text, '은', '는') + ' ' + esc(picked.mean || '다른 단어') + '예요.</span></div></div>';
+      + josa(picked.text, '은', '는') + ' ' + esc(picked.mean || '다른 단어') + (/다$/.test(picked.mean || '') ? '' : '예요') + '.</span></div></div>';
   }
   body += detailsHtml(e);
-  if (q.kind === 'conf' && q.ko && !e.exA) body += '<p class="note">' + esc(q.ko) + '</p>';
   return body;
 }
 
