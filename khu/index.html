@@ -37,16 +37,19 @@ body{
   --shadow:0 1px 2px rgba(16,26,36,.05),0 10px 28px -20px rgba(16,26,36,.35);
   /* 읽기 크기 — 기본값도 크게, 토글로 더 크게 */
   --f-body:16.5px; --f-passage:17.5px; --f-qtext:18px; --f-opt:16.5px; --f-stem:15px;
+  --f-ex:14.5px; --f-ex-sm:13.5px; --f-step:11.5px; --f-ex-en:15.5px;
   --f-word:clamp(34px,8.6vw,52px); --f-mean:23px; --f-small:13.5px; --f-tiny:12.5px; --f-stg:15px;
   --lh-passage:1.85;
 }
 html.fs-2{
   --f-body:17.5px; --f-passage:19px; --f-qtext:19.5px; --f-opt:17.5px; --f-stem:16px;
+  --f-ex:16px; --f-ex-sm:14.5px; --f-step:12.5px; --f-ex-en:17px;
   --f-word:clamp(38px,9.2vw,58px); --f-mean:25px; --f-small:14.5px; --f-tiny:13px; --f-stg:16px;
   --lh-passage:1.9;
 }
 html.fs-3{
   --f-body:19px; --f-passage:21px; --f-qtext:21.5px; --f-opt:19px; --f-stem:17.5px;
+  --f-ex:17.5px; --f-ex-sm:16px; --f-step:13.5px; --f-ex-en:18.5px;
   --f-word:clamp(42px,10.5vw,64px); --f-mean:28px; --f-small:15.5px; --f-tiny:13.5px; --f-stg:17.5px;
   --lh-passage:1.95;
 }
@@ -357,25 +360,72 @@ table.tbl td:first-child,table.tbl th:first-child{white-space:nowrap}
 
 /* ---------- review ---------- */
 .revcard{border:1px solid var(--line); border-radius:16px; background:var(--card); margin-bottom:10px; overflow:hidden}
-.revcard > summary{cursor:pointer; list-style:none; padding:12px 14px; display:flex; align-items:center; gap:9px; font-size:14px}
+.revcard > summary{cursor:pointer; list-style:none; padding:12px 14px; display:flex; align-items:center; gap:9px; font-size:var(--f-ex-sm); line-height:1.5}
 .revcard > summary::-webkit-details-marker{display:none}
 .revcard[open] > summary{border-bottom:1px solid var(--line2); background:var(--tint)}
 .revbody{padding:14px}
-.badge{font-size:11.5px; font-weight:800; border-radius:7px; padding:2px 8px; border:1px solid; white-space:nowrap}
+.badge{font-size:calc(var(--f-ex-sm) - 2px); font-weight:800; border-radius:7px; padding:2px 8px; border:1px solid; white-space:nowrap}
 .badge.ok{background:var(--okbg); border-color:var(--ok-line); color:var(--ok)}
 .badge.bad{background:var(--badbg); border-color:var(--bad-line); color:var(--bad)}
 .badge.grey{background:var(--chip-bg); border-color:var(--line); color:var(--muted)}
-.exbox{border:1px solid var(--line2); border-radius:14px; padding:13px 14px; margin-top:12px; background:var(--tint); font-size:14px; line-height:1.72}
-.exbox .lab{font-size:11.5px; font-weight:800; letter-spacing:.05em; color:var(--muted); margin-bottom:5px}
+.exbox{border:1px solid var(--line2); border-radius:14px; padding:14px 15px; margin-top:0; background:var(--tint); font-size:var(--f-ex); line-height:1.78}
+.exbox .lab{font-size:var(--f-step); font-weight:800; letter-spacing:.05em; color:var(--muted); margin-bottom:6px}
+.exbox > p:last-child{margin-bottom:0}
 .exbox.key{background:var(--ok-bg2); border-color:var(--ok-line3)}
+.exbox.words{background:var(--tint3)}
 .exbox.trap{background:var(--warm-bg); border-color:var(--warm-line)}
-.whylist{margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px}
-.whylist li{display:flex; gap:8px; font-size:13.5px; line-height:1.65}
-.whylist li .b{flex:0 0 auto; width:22px; height:22px; border-radius:6px; background:var(--seg-bg); color:var(--ink2); display:grid; place-items:center; font-size:11.5px; font-weight:800; margin-top:1px}
-.whylist li.isok .b{background:var(--ok); color:#fff}
-.myans{font-size:13px; color:var(--muted)}
-.ansline{display:flex; gap:14px; flex-wrap:wrap; font-size:13px; margin-top:6px}
+.myans{font-size:var(--f-ex-sm); color:var(--muted)}
+.ansline{display:flex; gap:14px; flex-wrap:wrap; font-size:var(--f-ex-sm); margin-top:6px}
 .ansline b{font-variant-numeric:tabular-nums}
+
+/* ---------- 오답노트 해설 — 문제 푸는 순서 STEP 1~5 ---------- */
+.exsteps{margin-top:14px}
+.step{margin-top:15px}
+.step:first-child{margin-top:0}
+.stephead{display:flex; align-items:center; gap:8px; margin:0 0 7px 1px}
+.stepn{display:inline-flex; align-items:center; height:23px; padding:0 10px; border-radius:999px; background:var(--accent); color:var(--accent-ink,#fff); font-size:var(--f-step); font-weight:900; letter-spacing:.07em; white-space:nowrap}
+.stept{font-size:calc(var(--f-ex-sm) + .5px); font-weight:800; color:var(--ink2); letter-spacing:-.01em; min-width:0}
+.okwhy{margin-top:10px; padding-top:9px; border-top:1px dashed var(--ok-line3); color:var(--ink2)}
+/* STEP 1 — 핵심 문장·단서 */
+.exbox.clue{background:var(--info-bg); border-color:var(--info-line)}
+.exbox.clue .lab{color:var(--info-ink)}
+.cluelist{margin:2px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:11px}
+.cluelist li{padding-left:12px; border-left:3px solid var(--info-line); display:flex; flex-direction:column; gap:3px}
+.cluelist .cph{font-family:var(--serif); font-size:var(--f-ex-en); line-height:1.6; color:var(--ink); font-weight:600; letter-spacing:-.01em; word-break:break-word}
+.cluelist .cph .sig{font-style:normal; font-weight:800; color:var(--warm-ink)}
+.cluelist .ck{font-size:var(--f-ex-sm); line-height:1.72; color:var(--ink2)}
+/* STEP 2 — 직독직해 + 문장별 해석 */
+.exbox.trans{background:var(--trans-bg); border-color:var(--trans-line)}
+.exbox.trans .lab{color:var(--trans-ink)}
+.subblock + .subblock{margin-top:13px; padding-top:12px; border-top:1px dashed var(--trans-line)}
+.sublab{display:inline-flex; align-items:center; gap:5px; font-size:calc(var(--f-ex-sm) - 1px); font-weight:900; color:var(--trans-ink); letter-spacing:.02em; margin:0 0 7px}
+.sentlist{margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:9px}
+.sentlist > li{display:flex; align-items:flex-start; gap:9px}
+.sentlist .sidx{flex:0 0 auto; min-width:21px; height:21px; border-radius:7px; background:var(--chip-bg); color:var(--muted); font-size:calc(var(--f-ex-sm) - 3px); font-weight:900; display:grid; place-items:center; margin-top:.22em; font-variant-numeric:tabular-nums}
+.sentlist .stxt{flex:1; min-width:0; line-height:1.8; color:var(--ink)}
+/* 직독직해 — 위: 영어 끊어읽기 / 아래: 우리말 */
+.drow .dbody{flex:1; min-width:0}
+.drow .den{font-family:var(--serif); font-size:var(--f-ex-en); line-height:1.55; color:var(--ink); letter-spacing:-.01em; word-break:break-word}
+.drow .den .sl{color:var(--faint); font-weight:400; margin:0 1px}
+.drow .dko{font-size:var(--f-ex-sm); line-height:1.7; color:var(--ink2); margin-top:3px}
+/* STEP 4 — 함정 */
+.trapline{margin-top:11px; padding:12px 13px; border-radius:12px; background:var(--warm-bg); border:1px solid var(--warm-line); font-size:var(--f-ex); line-height:1.76}
+.trapline .tlab{display:block; font-size:calc(var(--f-ex-sm) - 1px); font-weight:900; color:var(--warm-ink); letter-spacing:.02em; margin-bottom:4px}
+/* STEP 5 — 어휘 */
+.wchips{display:flex; flex-wrap:wrap; gap:7px; margin-top:2px}
+.wchip{display:inline-flex; align-items:baseline; gap:6px; max-width:100%; padding:6px 11px; border:1px solid var(--line); border-radius:999px; background:var(--card); font-size:var(--f-ex-sm); line-height:1.5}
+.wchip b{font-family:var(--serif); font-size:calc(var(--f-ex-sm) + 1.5px); font-weight:700; color:var(--ink); letter-spacing:-.01em}
+.wchip span{color:var(--muted); min-width:0; word-break:break-word}
+/* STEP 4 — 선지 소거 */
+.whylist{margin:2px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:9px}
+.whylist li{display:flex; gap:9px; font-size:var(--f-ex); line-height:1.74}
+.whylist li .b{flex:0 0 auto; width:23px; height:23px; border-radius:7px; background:var(--seg-bg); color:var(--ink2); display:grid; place-items:center; font-size:calc(var(--f-ex-sm) - 3px); font-weight:900; margin-top:2px}
+.whylist li.isok .b{background:var(--ok); color:#fff}
+/* 모두 펼치기·접기 */
+.expandbar{display:flex; gap:7px; flex-wrap:wrap; align-items:center}
+.expandbar .btn{padding:7px 12px; font-size:var(--f-ex-sm); border-radius:10px}
+/* 복습장 카드 머리 — 정답 표시 */
+.revcard > summary .ansmini{font-variant-numeric:tabular-nums; white-space:nowrap}
 
 /* ---------- vocab ---------- */
 .vwrap{display:grid; gap:14px; grid-template-columns:1fr}
@@ -772,15 +822,7 @@ html{scroll-padding-top:78px}
 /* 해설 보강 — 핵심 문장·단서 / 핵심·어려운 단어 */
 .exbox.clue{background:var(--info-bg); border-color:var(--info-line)}
 .exbox.clue .lab{color:var(--info-ink)}
-.cluelist{margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:9px}
-.cluelist li{padding-left:11px; border-left:3px solid var(--info-line); display:flex; flex-direction:column; gap:2px}
-.cluelist .cph{font-family:var(--serif); font-size:14.5px; line-height:1.55; color:var(--ink); font-weight:600; letter-spacing:-.01em; word-break:break-word}
-.cluelist .cph .sig{font-style:normal; font-weight:800; color:var(--warm-ink)}
-.cluelist .ck{font-size:13px; line-height:1.6; color:var(--ink2)}
-.wchips{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
-.wchip{display:inline-flex; align-items:baseline; gap:5px; max-width:100%; padding:5px 10px; border:1px solid var(--line); border-radius:999px; background:var(--card); font-size:12.5px; line-height:1.45}
-.wchip b{font-family:var(--serif); font-size:13.5px; font-weight:700; color:var(--ink); letter-spacing:-.01em}
-.wchip span{color:var(--muted)}
+/* (구) 고정 px 규칙 — 위 STEP 블록의 변수 규칙으로 통합 */
 </style>
 </head>
 <body>
@@ -1175,7 +1217,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var t = esc(s);
     t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
     t = t.replace(/\[([^\]\n]{1,80})\]/g, '<u class="u">$1</u>');
-    t = t.replace(/\(([A-E])\)/g, '<i class="mk">($1)</i>');
+    t = t.replace(/\{\{([^}]{1,600})\}\}/g, '<u class="u">$1</u>');
+    t = t.replace(/\(\s*([A-E])\s*\)/g, '<i class="mk">($1)</i>');
     t = t.replace(/([①②③④⑤])/g, '<i class="mk">$1</i>');
     return t;
   }
@@ -1750,10 +1793,159 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     return body;
   }
 
+  /* ---- 해석을 문장별로 나누기 ---- */
+  var SENT_END = '.!?…', SENT_CLOSE = '"\'”’)]』」】';
+  function isHangulCh(c) { var k = c ? c.charCodeAt(0) : 0; return k >= 0xAC00 && k <= 0xD7A3; }
+  function hangulBefore(p, i) {
+    var j = i - 1;
+    while (j >= 0 && SENT_CLOSE.indexOf(p.charAt(j)) >= 0) j--;
+    return j >= 0 && isHangulCh(p.charAt(j));
+  }
+  function splitSentences(p) {
+    var out = [], start = 0, n = p.length, i = 0;
+    while (i < n) {
+      if (SENT_END.indexOf(p.charAt(i)) < 0) { i++; continue; }
+      var j = i + 1;
+      while (j < n && (SENT_END.indexOf(p.charAt(j)) >= 0 || SENT_CLOSE.indexOf(p.charAt(j)) >= 0)) j++;
+      var after = j < n ? p.charAt(j) : '';
+      if (after && !/\s/.test(after)) { i++; continue; }          /* 1.5 · e.g. */
+      if (!hangulBefore(p, i)) { i++; continue; }                  /* 영어 약어 뒤 */
+      var seg = p.slice(start, j).trim();
+      if (seg) out.push(seg);
+      start = j; i = j;
+    }
+    var rest = p.slice(start).trim();
+    if (rest) out.push(rest);
+    return out;
+  }
+  function sentencesOf(t) {
+    if (!t) return [];
+    var out = [];
+    String(t).split(/\n+/).forEach(function (para) {
+      if (!para.trim()) return;
+      splitSentences(para).forEach(function (s) { if (s) out.push(s); });
+    });
+    return out;
+  }
+
+  /* ── 🔎 직독직해(direct) ─────────────────────────────
+     문항의 it.direct · 지문 단위 u.direct · window.__DIRECT__["회차:문항"] · DATA.direct["회차:문항"] 순으로 찾습니다.
+     지원 형식:
+       [{ en:'영어 끊어읽기 / 청크', ko:'우리말 직독직해 / 청크' }, …]
+       ['영어 끊어읽기 → 우리말', …]
+       [{ chunks:[{en,ko},{en,ko}] }]   ← 한 문장을 여러 끊어읽기로 쪼갠 경우
+       '줄바꿈 문자열'                    ← 줄 하나가 한 문장
+     아직 direct 가 없는 문항은 이 칸을 조용히 건너뛰고 나머지 STEP만 나옵니다. */
+  var DARROW = /(?:→|⟶|⇒|->|=>)/;
+  function directOf(it, u) {
+    if (it && it.direct) return it.direct;
+    if (u && u.direct) return u.direct;
+    var key = S.examNo + ':' + (it && it.no);
+    var maps = [window.__DIRECT__, DATA.direct];
+    for (var i = 0; i < maps.length; i++) {
+      var m = maps[i];
+      if (m && typeof m === 'object' && m[key]) { var v = m[key]; return (v && v.direct) ? v.direct : v; }
+    }
+    return null;
+  }
+  function dEntry(x) {
+    var en = '', ko = '';
+    if (x && typeof x === 'object') {
+      if (Array.isArray(x)) {
+        return { en: String(x[0] == null ? '' : x[0]).trim(), ko: String(x.slice(1).join(' ')).trim() };
+      }
+      if (x.chunks && x.chunks.length) {
+        var ens = [], kos = '';
+        x.chunks.forEach(function (c) {
+          var e2 = dEntry(c);
+          if (e2.en) ens.push(e2.en);
+          if (e2.ko) kos += (kos ? ' ' : '') + e2.ko;
+        });
+        return { en: ens.join(' / '), ko: kos };
+      }
+      en = x.en || x.eng || x.english || x.src || x.source || '';
+      ko = x.ko || x.kr || x.kor || x.korean || x.meaning || '';
+      return { en: String(en).trim(), ko: String(ko).trim() };
+    }
+    var s = String(x == null ? '' : x).trim();
+    if (!s) return { en: '', ko: '' };
+    var at = s.search(DARROW);
+    if (at >= 0) {
+      var mk = s.match(DARROW);
+      return { en: s.slice(0, at).trim(), ko: s.slice(at + mk[0].length).trim() };
+    }
+    var pp = s.split(/\s+[|｜]\s+/);
+    if (pp.length >= 2) return { en: pp[0].trim(), ko: pp.slice(1).join(' ').trim() };
+    return { en: '', ko: s };
+  }
+  /* 영어 끊어읽기 — ' / ' 청크 구분은 [ ] 선택지 안에서는 자르지 않고,
+     {{밑줄}}·[밑줄]은 밑줄로, (A)~(E)는 표식으로 바꿔서 내보냅니다.
+       \u0001 = 밑줄 열기({{)  \u0003 = 밑줄 열기([)  \u0002 = 밑줄 닫기
+       \u0004 = 청크 경계         \u0005 = (A)~(E) 표식 */
+  function enChunkHTML(en) {
+    var s = String(en == null ? '' : en), out = '', i = 0, n = s.length;
+    var sq = 0, open = 0, c, c2;
+    while (i < n) {
+      c = s.charAt(i); c2 = s.charAt(i + 1);
+      if (c === '{' && c2 === '{') { out += '\u0001'; open++; i += 2; continue; }
+      if (c === '}' && c2 === '}') { out += '\u0002'; if (open > 0) open--; i += 2; continue; }
+      if (c === '[') { out += '\u0003'; open++; sq++; i += 1; continue; }
+      if (c === ']' && sq > 0) { out += '\u0002'; open--; sq--; i += 1; continue; }
+      if (c === '(') {
+        var mm = /^\(\s*([A-E])\s*\)/.exec(s.slice(i, i + 6));
+        if (mm) { out += '\u0005' + mm[1]; i += mm[0].length; continue; }
+      }
+      if (c === '/' && sq === 0 && i > 0 && i < n - 1 &&
+          /\s/.test(s.charAt(i - 1)) && /\s/.test(s.charAt(i + 1))) {
+        out += '\u0004'; i += 1; continue;
+      }
+      out += c; i += 1;
+    }
+    var parts = esc(out).split('\u0004'), html = [], k, h;
+    for (k = 0; k < parts.length; k++) {
+      h = parts[k].replace(/[\u0001\u0003]/g, '<u class="u">')
+                  .replace(/\u0002/g, '</u>')
+                  .replace(/\u0005([A-E])/g, '<i class="mk">($1)</i>').trim();
+      if (h) html.push(h);
+    }
+    if (!html.length) return '';
+    if (open > 0) html[html.length - 1] += '</u>';
+    return html.join(' <span class="sl">/</span> ');
+  }
+  function directHTML(d) {
+    if (!d) return '';
+    var rows = [];
+    var list = (d && typeof d === 'object' && !Array.isArray(d) && d.sentences) ? d.sentences : d;
+    if (typeof list === 'string') list = list.split(/\n+/);
+    if (!Array.isArray(list)) list = [list];
+    list.forEach(function (x) {
+      var e2 = dEntry(x);
+      if (!e2.en && !e2.ko) return;
+      rows.push('<li class="drow"><span class="sidx">' + (rows.length + 1) + '</span><div class="dbody">' +
+        (e2.en ? '<div class="den">' + enChunkHTML(e2.en) + '</div>' : '') +
+        (e2.ko ? '<div class="dko">' + fmt(e2.ko) + '</div>' : '') + '</div></li>');
+    });
+    if (!rows.length) return '';
+    return '<ol class="sentlist directlist">' + rows.join('') + '</ol>';
+  }
+
+  /* STEP 2 — 직독직해가 있으면 먼저, 그 뒤에 문장별 전체 해석 */
   function transHTML(it, u) {
     var t = (it && it.trans) || (u && u.trans);
-    if (!t) return '';
-    return '<div class="exbox trans"><div class="lab">전체 해석</div>' + paras(t) + '</div>';
+    var d = directOf(it, u);
+    if (!t && !d) return '';
+    var out = '';
+    var dh = directHTML(d);
+    if (dh) out += '<div class="subblock"><div class="sublab">🔎 직독직해</div>' + dh + '</div>';
+    var ss = sentencesOf(t);
+    if (ss.length) {
+      out += '<div class="subblock"><div class="sublab">📄 문장별 해석</div>' +
+        '<ol class="sentlist">' + ss.map(function (x, k) {
+          return '<li><span class="sidx">' + (k + 1) + '</span><div class="stxt">' + fmt(x) + '</div></li>';
+        }).join('') + '</ol></div>';
+    }
+    if (!out) return '';
+    return '<div class="exbox trans">' + out + '</div>';
   }
   /* 🎯 핵심 문장·단서 — 영어 원문 구절 + 한글 포인트 ("구절" — 설명) */
   var SIGRE = /\b(not only|not merely|far from|rather than|even if|in spite of|nevertheless|conversely|however|although|though|despite|instead|but|yet|while|whereas)\b/gi;
@@ -1763,12 +1955,12 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     /* 원문 표기 정리 — [밑줄]·{{밑줄}}은 밑줄로, (A)~(E)는 표식으로 */
     t = t.replace(/\{\{([^}]{1,600})\}\}/g, '<u class="u">$1</u>')
       .replace(/\[([^\]\n]{1,80})\]/g, '<u class="u">$1</u>')
-      .replace(/\(([A-E])\)/g, '<i class="mk">($1)</i>')
+      .replace(/\(\s*([A-E])\s*\)/g, '<i class="mk">($1)</i>')
       .replace(/\(([Ⓐ-Ⓔ])\)/g, '<i class="mk">($1)</i>');
     t = t.replace(SIGRE, function (m) { return '<b class="sig">' + m + '</b>'; });
     return '“' + t + '”';
   }
-  function cluesHTML(it) {
+  function clueListHTML(it) {
     var a = it && it.clues;
     if (!a || !a.length) return '';
     var lis = a.map(function (c) {
@@ -1777,33 +1969,75 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       return '<li>' + (en ? '<span class="cph">' + clueEN(en) + '</span>' : '') +
         (kr ? '<span class="ck">' + esc(kr) + '</span>' : '') + '</li>';
     }).join('');
-    return '<div class="exbox clue"><div class="lab">🎯 핵심 문장 · 단서</div><ul class="cluelist">' + lis + '</ul></div>';
+    return '<ul class="cluelist">' + lis + '</ul>';
   }
-  function wordsHTML(it) {
+  function wordChipsHTML(it) {
     var a = it && it.hard_words;
     if (!a || !a.length) return '';
     var chips = a.map(function (h) {
       if (!h || !h.w) return '';
       return '<span class="wchip"><b>' + esc(h.w) + '</b>' + (h.m ? '<span>' + esc(h.m) + '</span>' : '') + '</span>';
     }).join('');
-    return '<div class="exbox words"><div class="lab">📚 핵심 · 어려운 단어</div><div class="wchips">' + chips + '</div></div>';
+    return chips ? '<div class="wchips">' + chips + '</div>' : '';
   }
+  function stepHTML(n, title, cls, inner) {
+    return '<section class="step">' +
+      '<div class="stephead"><span class="stepn">STEP ' + n + '</span><span class="stept">' + title + '</span></div>' +
+      '<div class="exbox' + (cls ? ' ' + cls : '') + '">' + inner + '</div>' +
+      '</section>';
+  }
+  /* 오답노트 본문 — 문제를 푸는 순서(STEP 1 → 5)대로 다시 읽게 만듭니다. */
   function reviewBody(it, mine, u) {
     var wm = whyMap(it);
+    var steps = [];
+
+    /* STEP 1 · 단서·구조 잡기 */
+    var cl = clueListHTML(it);
+    if (cl) steps.push({ t: '🎯 핵심 문장 · 단서', c: 'clue', h: cl });
+
+    /* STEP 2 · 직독직해 + 문장별 해석 */
+    var tr = transHTML(it, u);
+    if (tr) steps.push({ t: '📖 직독직해 · 문장별 해석', c: 'trans', h: tr });
+
+    /* STEP 3 · 정답 도출 */
+    var okWhy = wm[it.answer] ? '<div class="okwhy">' + fmt(wm[it.answer]) + '</div>' : '';
+    steps.push({
+      t: '✅ 정답 근거 · ' + optLabel(it, it.answer),
+      c: 'key', h: fmt(it.key) + okWhy
+    });
+
+    /* STEP 4 · 오답 소거·함정 */
     var whys = '';
     for (var i = 1; i <= it.options.length; i++) {
       if (i === it.answer) continue;
       var txt = wm[i] || '위 정답 근거와 대조해 이 선지가 어긋나는 지점을 확인하세요.';
       whys += '<li><span class="b">' + optLabel(it, i) + '</span><span>' + fmt(txt) + '</span></li>';
     }
-    var okWhy = wm[it.answer] ? '<div class="small" style="margin-top:6px">' + fmt(wm[it.answer]) + '</div>' : '';
-    return '<div class="exbox key"><div class="lab">정답 근거 · ' + optLabel(it, it.answer) + '</div>' +
-      fmt(it.key) + okWhy + '</div>' +
-      cluesHTML(it) + wordsHTML(it) +
-      '<div class="exbox"><div class="lab">선지 소거 — 왜 오답인가</div><ul class="whylist">' + whys + '</ul></div>' +
-      (it.trap ? '<div class="exbox trap"><div class="lab">함정 포인트</div>' + fmt(it.trap) + '</div>' : '') +
-      transHTML(it, u) +
-      (u && u.passage ? '<details style="margin-top:10px"><summary class="small" style="cursor:pointer;font-weight:700">지문 다시 보기</summary><div class="qtext serif" style="margin-top:8px">' + paras(u.passage) + '</div></details>' : '');
+    var w4 = '<ul class="whylist">' + whys + '</ul>';
+    if (it.trap) w4 += '<div class="trapline"><span class="tlab">⚠️ 함정 포인트</span>' + fmt(it.trap) + '</div>';
+    steps.push({ t: '❌ 선지 소거 · 함정', c: '', h: w4 });
+
+    /* STEP 5 · 핵심 어휘 */
+    var wd = wordChipsHTML(it);
+    if (wd) steps.push({ t: '📚 핵심 · 어려운 단어', c: 'words', h: wd });
+
+    var out = steps.map(function (x, k) { return stepHTML(k + 1, x.t, x.c, x.h); }).join('');
+    if (u && u.passage) {
+      out += '<details class="pagain" style="margin-top:12px"><summary class="small" style="cursor:pointer;font-weight:800">📄 지문 다시 보기</summary>' +
+        '<div class="qtext serif" style="margin-top:8px">' + paras(u.passage) + '</div></details>';
+    }
+    return '<div class="exsteps">' + out + '</div>';
+  }
+  /* 모두 펼치기 / 모두 접기 */
+  function expandBarHTML(pfx) {
+    return '<div class="expandbar">' +
+      '<button class="btn sm ghost" data-act="' + pfx + '-open">모두 펼치기</button>' +
+      '<button class="btn sm ghost" data-act="' + pfx + '-close">모두 접기</button></div>';
+  }
+  function expandAll(open) {
+    var els = $$('.revcard');
+    for (var i = 0; i < els.length; i++) els[i].open = open;
+    toast(open ? '카드를 모두 펼쳤습니다' : '카드를 모두 접었습니다', 1400);
   }
 
   function firstOpenNo(u) {
@@ -2228,6 +2462,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
           '<span class="tiny muted">' + pts(it.points) + '</span></summary>' +
           '<div class="revbody" data-ink="rev-' + S.examNo + '-' + it.no + '">' +
           '<div class="myans">내 답 <b style="color:var(--ink)">' + (mine == null ? '없음' : CIRC[mine - 1]) + '</b> · 정답 <b style="color:var(--ok)">' + CIRC[it.answer - 1] + '</b>' + (it.marker_mode ? ' (' + LET[it.answer - 1] + ')' : '') + '</div>' +
+          (it.stem && it.stem !== u.instr ? '<div class="stem" style="margin-top:8px">' + fmt(it.stem) + '</div>' : '') +
           (u.passage ? '<details style="margin-top:8px"><summary class="small" style="cursor:pointer;font-weight:700">지문 보기</summary><div class="qtext serif" style="margin-top:6px">' + paras(u.passage) + '</div></details>' : '') +
           (it.text ? '<div class="qtext serif" style="margin-top:8px">' + paras(it.text) + '</div>' : '') +
           '<div class="opts' + (it.letter_only ? ' letters' : '') + '" style="margin-top:8px">' +
@@ -2247,7 +2482,9 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       ['all', 'wrong', 'ok', 'flag'].map(function (k) {
         var lbl = { all: '전체', wrong: '틀린·미응답', ok: '맞힌 것', flag: '찜한 것' }[k];
         return '<button class="chip ' + (f === k ? 'on' : '') + '" data-filter="' + k + '">' + lbl + '</button>';
-      }).join('') + '</div>' + (list || '<div class="card pad muted small">해당하는 문항이 없습니다.</div>');
+      }).join('') +
+      '<span class="spacer"></span>' + (n ? expandBarHTML('rev') : '') + '</div>' +
+      (list || '<div class="card pad muted small">해당하는 문항이 없습니다.</div>');
   }
 
   /* ---- retry ---- */
@@ -2370,8 +2607,9 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<span class="small" style="font-weight:700;color:var(--ink2);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' +
       esc(x.ex.name) + ' · ' + esc(x.u.kind_label) + '</span>' +
       '<span class="tiny muted" style="white-space:nowrap">' + pts(it.points) + '</span></summary>' +
-      '<div class="revbody">' +
+      '<div class="revbody" data-ink="nb-' + x.ex.no + '-' + it.no + '">' +
       '<div class="myans">내 답 <b style="color:var(--ink)">' + (mine == null ? '없음' : CIRC[mine - 1]) + '</b> · 정답 <b style="color:var(--ok)">' + CIRC[it.answer - 1] + '</b>' + (it.marker_mode ? ' (' + LET[it.answer - 1] + ')' : '') + ' ' + rbadge + '</div>' +
+      (it.stem && it.stem !== x.u.instr ? '<div class="stem" style="margin-top:8px">' + fmt(it.stem) + '</div>' : '') +
       (x.u.passage ? '<details style="margin-top:8px"><summary class="small" style="cursor:pointer;font-weight:700">지문 보기</summary><div class="qtext serif" style="margin-top:6px">' + paras(x.u.passage) + '</div></details>' : '') +
       (it.text ? '<div class="qtext serif" style="margin-top:8px">' + paras(it.text) + '</div>' : '') +
       '<div class="opts' + (it.letter_only ? ' letters' : '') + '" style="margin-top:8px">' + opts + '</div>' +
@@ -2402,7 +2640,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       (list.length ? '<button class="btn primary big" style="margin-top:12px" data-act="nb-start">' + (f === 'all' ? '전체 오답 풀기' : NB_LABEL[f] + ' 오답 풀기') + ' · ' + shown.length + '문항</button>' : '') +
       (list.length ? '' : '<div class="note" style="margin-top:10px"><span class="t">먼저 채점하세요</span>모의고사나 기출을 제출하면 틀린 문항이 이곳에 자동으로 모입니다.</div>') +
       '</div>' +
-      '<div class="row wrapf" style="margin:12px 0">' + chips + '</div>' + body;
+      '<div class="row wrapf" style="margin:12px 0;gap:8px;align-items:center">' + chips +
+      '<span class="spacer"></span>' + (shown.length ? expandBarHTML('rev') : '') + '</div>' + body;
   }
 
   function nbStart(list, idx) {
@@ -2454,7 +2693,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<div class="examhead" style="position:static;margin:0 0 10px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;backdrop-filter:none">' +
       '<button class="btn sm" data-act="nb-quit">← 복습장</button><span class="small" style="font-weight:800">오답 복습</span>' +
       '<span class="spacer"></span><span class="small muted">' + (NBQ.i + 1) + ' / ' + NBQ.qs.length + ' · 정답 ' + NBQ.ok + '</span></div>' +
-      '<div class="qcard"><div class="qhead"><span class="qno">' + it.no + '</span><span class="pts">' + pts(it.points) + '</span>' +
+      '<div class="qcard" data-ink="nbq-' + q.ex.no + '-' + it.no + '"><div class="qhead"><span class="qno">' + it.no + '</span><span class="pts">' + pts(it.points) + '</span>' +
       '<span class="chip">' + esc(q.ex.name) + '</span><span class="chip">' + esc(u.kind_label) + '</span></div>' +
       (it.stem ? '<div class="stem">' + fmt(it.stem) + '</div>' : '') +
       (u.passage ? '<details style="margin:6px 0 8px"' + (NBQ.picked == null ? ' open' : '') + '><summary class="small" style="cursor:pointer;font-weight:700">지문 ' + esc(u.label) + '</summary><div class="qtext serif" style="margin-top:6px;max-height:42vh;overflow:auto">' + paras(u.passage) + '</div></details>' : '') +
@@ -3462,6 +3701,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
         break;
       }
       case 'review': if (S.exam.status !== 'done') { renderExam(); break; } S.exam.filter = 'all'; renderReview(); break;
+      case 'rev-open': expandAll(true); break;
+      case 'rev-close': expandAll(false); break;
       case 'to-result': renderResult(); break;
       case 'retry': startRetry(false); break;
       case 'retry-high': startRetry(true); break;
