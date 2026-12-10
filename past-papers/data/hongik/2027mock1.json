@@ -1,0 +1,1184 @@
+{
+ "school": "hongik",
+ "schoolKo": "홍익대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 70,
+ "maxScore": 75,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "인문계열 영어 40문항 각 1.875점, 75점 만점, 오답 감점 없음 (2026학년도 편입학 모집요강 기준 — dailyfreetoolbox 페이지 표기 및 은행 points [1, 40, 1.875] 확인).",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-hongik",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 18.75,
+   "instr": "Choose the one that is closest in meaning to the underlined word. (1-10)",
+   "items": [
+    {
+     "no": 1,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nDespite weeks of petitions from local residents, the city council remained [u]obdurate[/u], refusing even to postpone its vote on closing the riverside library that had served the neighborhood for nearly sixty years.",
+     "passage": null,
+     "options": [
+      "phosphorescent",
+      "intransigent",
+      "pliant",
+      "antediluvian"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**intransigent** — obdurate는 '고집이 세서 꿈쩍도 안 하는'이라는 뜻이다. 몇 주 동안 청원을 받고도 표결을 미루지 않았다는 말이 단서이다.",
+     "why": [
+      "① phosphorescent — '빛을 내는'이라는 뜻이다. 고집과는 관계가 없다.",
+      "② intransigent — '타협하지 않는, 고집을 꺾지 않는'이라는 뜻이다. obdurate와 뜻이 같다.",
+      "③ pliant — '유순한, 잘 굽는'이라는 뜻이다. 고집스러운 것과 반대이다.",
+      "④ antediluvian — '아주 오래된, 태곳적의'라는 뜻이다. 고집과는 관계가 없다."
+     ],
+     "trap": "청원을 받고도 표결을 미루지 않았다는 말이 '고집이 세다'는 뜻을 보여 준다. 보기 가운데 뜻이 같은 낱말을 골라야 한다.",
+     "trans": "몇 주 동안 이웃 주민들이 청원을 했는데도, 시의회는 고집을 꺾지 않고, 거의 60년 동안 동네를 위해 일해 온 강변 도서관을 닫는 표결을 미루는 것조차 거부했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nFree transit passes may [u]palliate[/u] the hardship of rising fuel costs for low-income commuters, but economists caution that such measures ease the symptoms of the problem without addressing its underlying causes.",
+     "passage": null,
+     "options": [
+      "mitigate",
+      "exacerbate",
+      "transliterate",
+      "fumigate"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**mitigate** — palliate는 '(고통이나 어려움을) 잠시 덜어 주다'라는 뜻이다. 증상만 누그러뜨리고 원인은 못 건드린다는 뒷말이 단서이다.",
+     "why": [
+      "① mitigate — '완화하다, 덜어 주다'라는 뜻이다. palliate와 뜻이 같다.",
+      "② exacerbate — '악화시키다'라는 뜻이다. 덜어 주는 것과 반대이다.",
+      "③ transliterate — '글자를 옮겨 적다'라는 뜻이다. 고통을 덜어 주는 것과 관계가 없다.",
+      "④ fumigate — '훈증 소독하다'라는 뜻이다. 고통을 덜어 주는 것과 관계가 없다."
+     ],
+     "trap": "증상만 누그러뜨리고 원인은 못 건드린다는 말이 '잠시 덜어 주다'는 뜻을 보여 준다. 반대 뜻인 보기에 속지 말아야 한다.",
+     "trans": "무료 교통카드는 가난한 통근자의 치솟는 기름값 부담을 덜어 줄 수는 있지만, 경제학자들은 그런 조치가 문제의 증상만 누그러뜨릴 뿐 그 밑에 있는 원인은 다루지 못한다고 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nThough his sculptures provoked fierce public debate, the artist himself remained [u]taciturn[/u] at press conferences, offering a nod or a brief phrase and leaving reporters to guess how he felt about the controversy.",
+     "passage": null,
+     "options": [
+      "recumbent",
+      "redolent",
+      "reticent",
+      "resilient"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**reticent** — taciturn은 '말수가 적은, 과묵한'이라는 뜻이다. 고개를 끄덕이거나 짧은 말만 했다는 내용이 단서이다.",
+     "why": [
+      "① recumbent — '누워 있는'이라는 뜻이다. 말수가 적은 것과 관계가 없다.",
+      "② redolent — '향기가 나는, 연상시키는'이라는 뜻이다. 말수가 적은 것과 관계가 없다.",
+      "③ reticent — '말을 아끼는, 과묵한'이라는 뜻이다. taciturn과 뜻이 같다.",
+      "④ resilient — '회복력이 있는'이라는 뜻이다. 말수가 적은 것과 관계가 없다."
+     ],
+     "trap": "보기가 모두 re-로 시작하지만, 뜻은 전혀 다르다. 고개를 끄덕이거나 짧은 말만 했다는 내용이 단서이다.",
+     "trans": "그의 조각이 격렬한 대중 논쟁을 일으켰지만, 예술가 본인은 기자회견에서 말수가 적었고, 고개를 끄덕이거나 짧은 말을 하고는 기자들이 그가 그 논란에 대해 어떻게 느끼는지 짐작하게 내버려 두었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nFor nearly two years the board [u]vacillated[/u] between restoring the old concert hall and replacing it with a modern building, and by the time it decided, construction costs had risen sharply.",
+     "passage": null,
+     "options": [
+      "persevered",
+      "wavered",
+      "transpired",
+      "germinated"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**wavered** — vacillate는 '(두 쪽 사이에서) 망설이다, 오락가락하다'라는 뜻이다. 2년 가까이 between A and B로 정하지 못했다는 내용이 단서이다.",
+     "why": [
+      "① persevered — '끈기 있게 버텼다'라는 뜻이다. 망설이는 것과 반대 쪽이다.",
+      "② wavered — '망설였다, 흔들렸다'라는 뜻이다. vacillated와 뜻이 같다.",
+      "③ transpired — '드러났다, 일어났다'라는 뜻이다. 망설이는 것과 관계가 없다.",
+      "④ germinated — '싹텄다'라는 뜻이다. 망설이는 것과 관계가 없다."
+     ],
+     "trap": "2년 가까이 두 가지 사이에서 정하지 못했다는 말이 '망설이다'는 뜻을 보여 준다.",
+     "trans": "거의 2년 동안 이사회는 오래된 콘서트홀을 복원할지, 현대식 건물로 바꿀지 망설였고, 결정을 내렸을 때는 건축비가 크게 올라 있었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nThe biography portrays the court painter as [u]sycophantic[/u], forever flattering his royal patrons in letters and portraits alike, though recent scholars argue that such flattery was simply expected of artists at the time.",
+     "passage": null,
+     "options": [
+      "truculent",
+      "insouciant",
+      "obsequious",
+      "laconic"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**obsequious** — sycophantic은 '아첨하는'이라는 뜻이다. 후원자에게 늘 아첨했다는 말이 단서이다.",
+     "why": [
+      "① truculent — '호전적인'이라는 뜻이다. 아첨하는 것과 관계가 없다.",
+      "② insouciant — '태평한, 무관심한'이라는 뜻이다. 아첨하는 것과 관계가 없다.",
+      "③ obsequious — '비위를 맞추는, 아첨하는'이라는 뜻이다. sycophantic과 뜻이 같다.",
+      "④ laconic — '말수가 적은'이라는 뜻이다. 아첨하는 것과 관계가 없다."
+     ],
+     "trap": "후원자에게 늘 아첨했다는 말이 단서이다. 편지와 초상화 모두에서 아첨했다는 말에 주목해야 한다.",
+     "trans": "그 전기는 궁정 화가를 아첨하는 사람으로 그렸다. 왕실 후원자에게 편지에서도 초상화에서도 늘 아첨했는데, 최근 학자들은 그런 아첨이 당시 예술가에게 그저 당연한 일이었다고 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nA [u]perspicacious[/u] curator noticed that the brushwork in one corner of the canvas differed subtly from the rest, a detail that eventually revealed the painting to be the work of two different hands.",
+     "passage": null,
+     "options": [
+      "credulous",
+      "sagacious",
+      "sedimentary",
+      "carnivorous"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**sagacious** — perspicacious는 '통찰력이 있는, 눈이 밝은'이라는 뜻이다. 붓질의 미묘한 차이를 알아챘다는 내용이 단서이다.",
+     "why": [
+      "① credulous — '잘 속는'이라는 뜻이다. 눈이 밝은 것과 반대 쪽이다.",
+      "② sagacious — '현명한, 명민한'이라는 뜻이다. perspicacious와 뜻이 가깝다.",
+      "③ sedimentary — '퇴적의'라는 뜻이다. 눈이 밝은 것과 관계가 없다.",
+      "④ carnivorous — '육식의'라는 뜻이다. 눈이 밝은 것과 관계가 없다."
+     ],
+     "trap": "붓질의 미묘한 차이를 알아챘다는 말이 '눈이 밝다'는 뜻을 보여 준다.",
+     "trans": "눈이 밝은 큐레이터는 캔버스 한쪽 구석의 붓질이 나머지 부분과 미묘하게 다르다는 것을 알아챘는데, 그 작은 차이가 마침내 그 그림이 두 사람의 손으로 그린 것임을 드러냈다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nThe lecture drew on such [u]recondite[/u] sources, including medieval treatises on optics and forgotten manuals of pigment preparation, that even the specialists in the audience struggled to follow every reference.",
+     "passage": null,
+     "options": [
+      "tawdry",
+      "perspicuous",
+      "ephemeral",
+      "abstruse"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**abstruse** — recondite는 '(잘 알려지지 않아) 난해한'이라는 뜻이다. 전문가도 따라가기 힘들었다는 결과가 단서이다.",
+     "why": [
+      "① tawdry — '싸구려 같은'이라는 뜻이다. 난해한 것과 관계가 없다.",
+      "② perspicuous — '명료한'이라는 뜻이다. 난해한 것과 반대이다.",
+      "③ ephemeral — '덧없는'이라는 뜻이다. 난해한 것과 관계가 없다.",
+      "④ abstruse — '난해한, 이해하기 어려운'이라는 뜻이다. recondite와 뜻이 같다."
+     ],
+     "trap": "전문가도 따라가기 힘들었다는 결과가 단서이다. '명료한'은 반대 뜻이라 골라서는 안 된다.",
+     "trans": "그 강의는 중세 광학 논문과 잊힌 안료 준비 지침서 같은 난해한 자료를 끌어왔는데, 청중의 전문가들조차 모든 언급을 따라가기 어려워했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nIn a lengthy review, the critic [u]excoriated[/u] the museum for removing the controversial installation without consulting the artist, calling the decision cowardly and a betrayal of the institution's stated mission.",
+     "passage": null,
+     "options": [
+      "lionized",
+      "cauterized",
+      "emulsified",
+      "castigated"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**castigated** — excoriate는 '혹평하다, 맹렬히 비난하다'라는 뜻이다. 비겁하다, 배신이라고 불렀다는 뒷말이 단서이다.",
+     "why": [
+      "① lionized — '떠받들었다'라는 뜻이다. 비난하는 것과 반대이다.",
+      "② cauterized — '지졌다'라는 뜻이다. 비난하는 것과 관계가 없다.",
+      "③ emulsified — '유화했다'라는 뜻이다. 비난하는 것과 관계가 없다.",
+      "④ castigated — '혹평했다, 심하게 비난했다'라는 뜻이다. excoriated와 뜻이 같다."
+     ],
+     "trap": "비겁하다, 배신이라고 불렀다는 뒷말이 '맹렬히 비난하다'는 뜻을 보여 준다.",
+     "trans": "긴 비평에서, 비평가는 작가의 동의 없이 논란이 된 설치 작품을 치웠다고 미술관을 혹평하면서, 그 결정을 비겁하고 미술관의 말한 사명을 배신한 일이라고 불렀다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nEven after decades of reform, an [u]inveterate[/u] suspicion of outsiders persisted in the small mountain village, where newcomers were still described as strangers long after they had bought homes there.",
+     "passage": null,
+     "options": [
+      "incipient",
+      "ingrained",
+      "arboreal",
+      "nocturnal"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**ingrained** — inveterate는 '뿌리 깊은, 고질적인'이라는 뜻이다. 수십 년 개혁 뒤에도 남아 있었다는 말이 단서이다.",
+     "why": [
+      "① incipient — '막 시작된'이라는 뜻이다. 뿌리 깊은 것과 반대 쪽이다.",
+      "② ingrained — '깊이 밴, 뿌리 깊은'이라는 뜻이다. inveterate와 뜻이 같다.",
+      "③ arboreal — '나무에 사는'이라는 뜻이다. 뿌리 깊은 것과 관계가 없다.",
+      "④ nocturnal — '야행성의'라는 뜻이다. 뿌리 깊은 것과 관계가 없다."
+     ],
+     "trap": "수십 년 개혁 뒤에도 남아 있었다는 말이 '뿌리 깊다'는 뜻을 보여 준다.",
+     "trans": "수십 년의 개혁 뒤에도, 외부인에 대한 뿌리 깊은 의심이 작은 산골 마을에 남아 있었는데, 그곳에서는 새로 온 사람을 집을 산 뒤에도 오랫동안 여전히 낯선 사람이라고 불렀다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 1.875,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Select the option nearest in meaning to the underlined word.\nEngineers argued that a new pedestrian tunnel beneath the avenue would [u]obviate[/u] the need for the crowded crosswalk, allowing traffic to flow freely while keeping schoolchildren safely away from the cars.",
+     "passage": null,
+     "options": [
+      "necessitate",
+      "triangulate",
+      "embalm",
+      "preclude"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**preclude** — obviate는 '(필요나 문제를) 미리 없애다'라는 뜻이다. 터널이 생기면 붐비는 건널목이 필요 없어진다는 흐름이 단서이다.",
+     "why": [
+      "① necessitate — '필요하게 만들다'라는 뜻이다. 필요를 없애는 것과 반대이다.",
+      "② triangulate — '삼각 측량하다'라는 뜻이다. 필요를 없애는 것과 관계가 없다.",
+      "③ embalm — '방부 처리하다'라는 뜻이다. 필요를 없애는 것과 관계가 없다.",
+      "④ preclude — '미리 막다, 없애다'라는 뜻이다. obviate와 뜻이 가깝다."
+     ],
+     "trap": "터널이 생기면 붐비는 건널목이 필요 없어진다는 흐름이 단서이다. '필요하게 만들다'는 반대 뜻이다.",
+     "trans": "기술자들은 큰길 아래 새 보행자 터널이 붐비는 횡단보도의 필요를 없애, 차들이 자유롭게 흐르게 하면서도 초등학생들을 차로부터 안전하게 지킬 수 있다고 주장했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (11~18번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 15.0,
+   "instr": "Select the underlined part that is grammatically incorrect. (11-18)",
+   "items": [
+    {
+     "no": 11,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nOf the two murals that ①[u]survived[/u] the fire, one was moved ②[u]to[/u] a museum across the river, ③[u]while[/u] ④[u]another[/u] still stands on the wall of the old cinema, where it lures photographers almost every weekend.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**④** — 둘 가운데 하나는 one, 나머지 하나는 the other이다. another는 셋 이상에서 '또 다른 하나'라는 뜻이라 맞지 않다.",
+     "why": [
+      "① survived — '살아남았다'라는 뜻으로, 두 벽화 가운데 살아남은 벽화를 받는 관계절에 맞는 말이다.",
+      "② to — '박물관으로'라는 뜻으로, moved to a museum이 맞는 말이다.",
+      "③ while — '한편'이라는 뜻으로, 두 상황을 맞세우는 말이 맞다.",
+      "④ another — 둘 가운데 나머지 하나는 the other라고 해야 한다. another는 셋 이상일 때 쓴다."
+     ],
+     "trap": "둘 가운데 하나(one)가 나왔으면, 나머지 하나는 the other이다. another는 셋 이상에서 쓰는 말이다.",
+     "trans": "불에서 살아남은 두 벽화 가운데 하나는 강 건너 박물관으로 옮겨졌고, 나머지 하나는 여전히 오래된 영화관 벽에 서서, 거의 매주 주말마다 사진가들을 끌어들인다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 12,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nCritics lauded the exhibition for ①[u]to combine[/u] archival photographs with new commissions, ②[u]inviting[/u] visitors to compare past and present, and ③[u]giving[/u] neglected local artists a rare opportunity ④[u]to be seen[/u].",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — 전치사 for 뒤에는 동명사가 와야 하고, 뒤의 inviting ... and giving과도 나란해야 하니 combining이 맞다.",
+     "why": [
+      "① to combine — for 뒤에는 동명사가 와야 한다. to combine은 틀린 말이다.",
+      "② inviting — 동명사로, 앞의 combining과 나란히 이어지는 말이 맞다.",
+      "③ giving — 동명사로, 앞의 말들과 나란히 이어지는 말이 맞다.",
+      "④ to be seen — '보일'이라는 뜻의 수동 부정사로 맞는 말이다."
+     ],
+     "trap": "for 뒤에 동명사가 와야 하고, 뒤의 inviting, giving과 나란해야 한다는 점이 단서이다.",
+     "trans": "비평가들은 그 전시를 옛 사진과 새 위촉 작품을 결합하고, 관람객이 과거와 현재를 견주어 보게 하며, 소외된 지역 예술가에게 좀처럼 없는 기회를 주어 사람들이 보게 했다고 칭찬했다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 13,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nLike many painters of her generation, the young artist bristled at ①[u]being compared[/u] to her famous teacher, was eager ②[u]to be judged[/u] on her own merits, and hoped above all ③[u]to recognize[/u] by the academy ④[u]that[/u] had once rejected her.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**③** — 아카데미에 '인정받기'를 바란 것이라 수동 부정사 to be recognized가 맞다. by the academy가 행위자라는 점이 단서이다.",
+     "why": [
+      "① being compared — '비교당하는 것'이라는 뜻의 수동 동명사로, bristle at 뒤에 맞는 말이다.",
+      "② to be judged — '판단받기를'이라는 뜻의 수동 부정사로 맞는 말이다.",
+      "③ to recognize — '인정하다'라는 능동의 뜻이 되어 틀린 말이다. '인정받다'라는 수동이 되어야 한다.",
+      "④ that — 한때 그녀를 거절했던 아카데미를 받는 말이 맞다."
+     ],
+     "trap": "by the academy가 '인정하는' 쪽이라는 점이 단서이다. 인정받는 쪽은 그녀이다.",
+     "trans": "자기 세대의 많은 화가처럼, 젊은 예술가는 유명한 스승과 비교당하는 것에 분개했고, 자신의 공으로 판단받기를 바랐으며, 무엇보다 한때 자신을 거절했던 아카데미에 인정받기를 바랐다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 14,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nThe architects commissioned to redesign the station were ①[u]surprising[/u] to discover that the original blueprints, ②[u]long assumed lost[/u], had been stored in a subterranean archive ③[u]beneath[/u] the city hall ④[u]for[/u] several decades.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — 건축가들이 '놀란' 쪽이니 감정을 느끼는 사람 주어에는 과거분사 surprised가 와야 한다. surprising은 '놀라게 하는'이라는 뜻이라 맞지 않다.",
+     "why": [
+      "① surprising — '놀라게 하는'이라는 뜻이라 틀린 말이다. 건축가는 놀란 쪽이니 surprised가 되어야 한다.",
+      "② long assumed lost — '오래 잃어버린 줄 알았던'이라는 뜻의 삽입구로, 과거분사가 앞 명사를 설명하는 맞는 말이다.",
+      "③ beneath — '아래에'라는 뜻으로 맞는 말이다.",
+      "④ for — '몇십 년 동안'이라는 뜻으로 맞는 말이다."
+     ],
+     "trap": "놀란 쪽이 건축가라는 점이 단서이다. 사람을 놀라게 하는 것은 설계도이지, 건축가가 아니다.",
+     "trans": "역을 다시 설계하도록 의뢰받은 건축가들은 원래 설계도가 시청 아래 지하 보관소에 수십 년 동안 보관되어 있었다는 것을 알고 놀랐다. 그 설계도는 오래 잃어버린 줄 알았던 것이었다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 15,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nThe restorers removed the varnish that had darkened the canvas, revealing a diminutive figure whose presence no catalog had ever mentioned and ①[u]what[/u] connoisseurs now ②[u]attribute[/u] to an apprentice ③[u]trained[/u] in ④[u]the master's[/u] workshop.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — a diminutive figure를 받는 관계절이 and로 둘 이어진 꼴이다. 선행사가 있으니 what이 아니라 which(또는 that)를 써야 한다.",
+     "why": [
+      "① what — 선행사가 있는 관계절에는 what을 쓸 수 없다. which나 that이 되어야 한다.",
+      "② attribute — 'A를 B의 것으로 보다'라는 뜻의 attribute A to B가 맞는 말이다.",
+      "③ trained — '훈련받은'이라는 뜻의 과거분사로, 명사 뒤에서 꾸미는 말이 맞다.",
+      "④ the master's — '스승의'라는 뜻으로 맞는 말이다."
+     ],
+     "trap": "and 앞에 a diminutive figure라는 선행사가 있다는 점이 단서이다. 선행사가 있으면 what은 쓸 수 없다.",
+     "trans": "복원가들은 캔버스를 어둡게 만든 바니시를 벗겨냈고, 그 아래 작은 인물이 드러났다. 그 인물은 어떤 목록에도 언급된 적이 없고, 감정가들은 지금 그 인물을 스승의 작업실에서 훈련받은 수습생의 작품으로 본다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 16,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nThe preservation board recommended that the facade ①[u]be repaired[/u] before the first frost and that the owners ②[u]are required[/u] to submit a meticulous plan for the interior ③[u]within[/u] six months of ④[u]the ruling[/u].",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**②** — recommend처럼 권고나 요구를 뜻하는 동사 뒤 that 절에는 (should) + 동사원형을 쓴다. 앞의 be repaired와 같이 be required가 되어야 한다.",
+     "why": [
+      "① be repaired — 권고 뒤 that 절에 동사원형이 온 맞는 말이다.",
+      "② are required — 권고 뒤 that 절에는 동사원형이 와야 한다. be required가 되어야 한다.",
+      "③ within — '여섯 달 안에'라는 뜻으로 맞는 말이다.",
+      "④ the ruling — '그 결정'이라는 뜻으로 맞는 말이다."
+     ],
+     "trap": "recommend 뒤 that 절에 동사원형이 온다는 규칙이 단서이다. 앞의 be repaired와 뒤의 말은 같은 꼴이어야 한다.",
+     "trans": "보존 위원회는 첫 서리가 내리기 전에 정면을 수리하고, 소유주들이 그 결정 뒤 여섯 달 안에 실내에 대한 꼼꼼한 계획을 내도록 권고했다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 17,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\n①[u]Despite of[/u] its modest dimensions, the museum attracts scholars from abroad, many of ②[u]whom[/u] come specifically to study the letters ③[u]exchanged[/u] between the sculptor and the affluent patrons ④[u]on whom[/u] she depended.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — despite는 그 자체가 전치사라 of를 붙이지 않는다. Despite its modest dimensions 또는 In spite of가 맞다.",
+     "why": [
+      "① Despite of — despite는 그 자체가 전치사라 of를 붙일 수 없다. 틀린 말이다.",
+      "② whom — many of whom은 '그 가운데 많은 사람'이라는 뜻으로 맞는 말이다.",
+      "③ exchanged — '주고받은'이라는 뜻의 과거분사로 맞는 말이다.",
+      "④ on whom — depend on이라 on whom은 맞는 말이다."
+     ],
+     "trap": "despite는 그 자체가 전치사라는 점이 단서이다. of가 필요 없다.",
+     "trans": "크기가 작음에도 불구하고, 그 미술관은 해외 학자를 끌어들이는데, 그 가운데 많은 사람은 조각가와 그녀가 의지했던 부유한 후원자 사이에서 주고받은 편지를 연구하러 온다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    },
+    {
+     "no": 18,
+     "points": 1.875,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Select the underlined part that is grammatically incorrect.\nThe list of skills that the faculty considers essential for the design program ①[u]have[/u] remained surprisingly short and ②[u]largely[/u] unchanged since the 1990s, ③[u]when[/u] the program ④[u]was founded[/u] by two retired architects.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — 주어의 중심은 단수 The list이다. of skills that ... program은 꾸밈말이라 동사는 has remained가 맞다.",
+     "why": [
+      "① have — 주어는 단수 The list라 has가 되어야 한다. have는 틀린 말이다.",
+      "② largely — '대체로'라는 뜻으로 맞는 말이다.",
+      "③ when — 1990년대를 받는 관계부사로 맞는 말이다.",
+      "④ was founded — '세워졌다'라는 뜻의 수동으로 맞는 말이다."
+     ],
+     "trap": "주어의 중심이 단수 The list라는 점이 단서이다. of 뒤에 오는 말은 주어를 바꾸지 않는다.",
+     "trans": "디자인 과정에서 교수진이 꼭 필요하다고 여기는 기술 목록은 1990년대 이후로 놀라울 만큼 짧고 대체로 그대로인데, 그 과정은 두 명의 은퇴한 건축가가 1990년대에 세웠다.",
+     "needsKimDecision": false,
+     "marker_mode": true,
+     "letter_only": true
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (19~28번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 18.75,
+   "instr": "Select the option that best fills in the blank. (19-28)",
+   "items": [
+    {
+     "no": 19,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nBecause the delicate watercolors began to fade under lighting designed for oil paintings, conservators insisted that the hours of exposure be drastically ____ for the remainder of the exhibition.",
+     "passage": null,
+     "options": [
+      "protracted",
+      "fossilized",
+      "curtailed",
+      "manumitted"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**curtailed** — 수채화가 빛 때문에 바래기 시작했다는 까닭이 앞에 있으니 빛에 드러나는 시간을 크게 '줄였다'가 맞다.",
+     "why": [
+      "① protracted — '늘렸다'라는 뜻이다. 줄이는 것과 반대이다.",
+      "② fossilized — '화석이 됐다'라는 뜻이다. 빛에 드러나는 시간과 관계가 없다.",
+      "③ curtailed — '줄였다, 줄여서 짧게 했다'라는 뜻이다. 바래는 것을 막으려면 시간을 줄여야 한다.",
+      "④ manumitted — '노예에서 풀어 줬다'라는 뜻이다. 빛에 드러나는 시간과 관계가 없다."
+     ],
+     "trap": "Because 뒤에 바래기 시작했다는 까닭이 있다는 점이 단서이다. 시간을 줄여야 바래는 것을 막을 수 있다.",
+     "trans": "섬세한 수채화가 유화용으로 만든 조명 아래서 바래기 시작했기 때문에, 보존가들은 전시 남은 기간 동안 빛에 드러나는 시간을 크게 줄여야 한다고 주장했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nMuseums rarely wish to acquire the hoards of ____ collectors who buy whatever happens to be fashionable without study, advice, or any guiding sense of taste.",
+     "passage": null,
+     "options": [
+      "punctilious",
+      "amphibious",
+      "indiscriminate",
+      "transcendental"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**indiscriminate** — 빈칸 뒤 관계절(유행이면 공부나 조언 없이 무엇이든 사는)이 빈칸 낱말의 풀이이다. 그러니 '가리지 않는' 수집가이다.",
+     "why": [
+      "① punctilious — '꼼꼼한'이라는 뜻이다. 가리지 않는 것과 반대 쪽이다.",
+      "② amphibious — '양서의'라는 뜻이다. 수집가와 관계가 없다.",
+      "③ indiscriminate — '가리지 않는'이라는 뜻이다. 무엇이든 사는 모습과 맞는다.",
+      "④ transcendental — '초월적인'이라는 뜻이다. 수집가와 관계가 없다."
+     ],
+     "trap": "빈칸 뒤 관계절이 빈칸 낱말의 풀이이다. 무엇이든 사는 모습은 '가리지 않는다'는 뜻이다.",
+     "trans": "박물관은 무엇이든 유행이면 공부도 조언도 없이, 취향에 대한 어떤 기준도 없이 사는 가리지 않는 수집가의 물건을 좀처럼 사들이고 싶어 하지 않는다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 21,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nThe novelist's ____ prose, in which a single sentence can run for an entire page by piling clause upon clause, exhausts even the most patient readers of her later books.",
+     "passage": null,
+     "options": [
+      "prophylactic",
+      "prolix",
+      "protean",
+      "propitious"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**prolix** — 한 문장이 절을 쌓아 한 쪽을 채운다는 뒤 관계절이 풀이이다. 그래서 '장황한' 문체이다.",
+     "why": [
+      "① prophylactic — '예방의'라는 뜻이다. 장황한 문체와 관계가 없다.",
+      "② prolix — '장황한'이라는 뜻이다. 절을 쌓아 한 쪽을 채우는 모습과 맞는다.",
+      "③ protean — '변화무쌍한'이라는 뜻이다. 장황한 문체와 관계가 없다.",
+      "④ propitious — '형편 좋은'이라는 뜻이다. 장황한 문체와 관계가 없다."
+     ],
+     "trap": "보기가 모두 pro-로 시작하지만 뜻은 다르다. 한 문장이 한 쪽을 채운다는 말이 단서이다.",
+     "trans": "그 소설가의 장황한 문체에서는, 절을 절 위에 쌓아 한 문장이 한 쪽 전체를 차지할 수 있어서, 그녀의 나중 책을 읽는 가장 참을성 있는 독자조차 지치게 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nResidents began to call the mayor's earlier promises ____ once she signed the demolition order for the old market that she had sworn to protect only a month before.",
+     "passage": null,
+     "options": [
+      "veracious",
+      "oleaginous",
+      "mendacious",
+      "peripatetic"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**mendacious** — 지키겠다고 맹세한 시장을 한 달 만에 철거하기로 서명했다는 뒤 내용과 약속이 어긋난다. 그래서 약속을 '거짓된' 것이라 불렀다.",
+     "why": [
+      "① veracious — '진실한'이라는 뜻이다. 거짓된 약속과 반대이다.",
+      "② oleaginous — '기름진'이라는 뜻이다. 약속과 관계가 없다.",
+      "③ mendacious — '거짓된'이라는 뜻이다. 맹세와 달리 철거를 정한 모습과 맞는다.",
+      "④ peripatetic — '떠돌아다니는'이라는 뜻이다. 약속과 관계가 없다."
+     ],
+     "trap": "지키겠다고 맹세한 시장을 한 달 만에 철거하기로 했다는 점이 단서이다. 약속과 행동이 어긋나면 그 약속은 거짓된 것이다.",
+     "trans": "주민들은 시장이 한 달 전에 지키겠다고 맹세했던 옛 시장을 철거하라는 명령에 서명하자, 시장의 예전 약속을 거짓된 것이라고 부르기 시작했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 23,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nSmall pocket parks can ____ the harshness of dense concrete streets by offering office workers a few minutes of shade, birdsong, and quiet between meetings.",
+     "passage": null,
+     "options": [
+      "aggravate",
+      "attenuate",
+      "ossify",
+      "excommunicate"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**attenuate** — by 뒤에 그늘, 새소리, 조용함을 주는 수단이 나오니 삭막함을 '누그러뜨린다'가 맞다.",
+     "why": [
+      "① aggravate — '악화시키다'라는 뜻이다. 누그러뜨리는 것과 반대이다.",
+      "② attenuate — '누그러뜨리다, 약하게 하다'라는 뜻이다. 그늘과 조용함을 주는 모습과 맞는다.",
+      "③ ossify — '굳히다'라는 뜻이다. 삭막함을 누그러뜨리는 것과 관계가 없다.",
+      "④ excommunicate — '파문하다'라는 뜻이다. 삭막함을 누그러뜨리는 것과 관계가 없다."
+     ],
+     "trap": "by 뒤에 그늘, 새소리, 조용함을 주는 수단이 나온다는 점이 단서이다. 좋은 것을 주면 삭막함은 누그러진다.",
+     "trans": "작은 주머니 공원은 사무실 직원에게 회의 사이에 몇 분의 그늘과 새소리와 조용함을 주어, 빽빽한 콘크리트 거리의 삭막함을 누그러뜨릴 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 24,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nFearing that critics would regard any use of the camera as cheating, many nineteenth-century painters kept their reliance on photographs ____, hiding the prints in drawers before visitors entered the studio.",
+     "passage": null,
+     "options": [
+      "ostentatious",
+      "ambidextrous",
+      "peremptory",
+      "clandestine"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**clandestine** — 비평가가 속임수로 볼까 두려워했고, 손님이 오기 전에 사진을 서랍에 숨겼다고 하니 '남몰래 하는'이다.",
+     "why": [
+      "① ostentatious — '과시하는'이라는 뜻이다. 남몰래 하는 것과 반대이다.",
+      "② ambidextrous — '양손잡이의'라는 뜻이다. 남몰래 하는 것과 관계가 없다.",
+      "③ peremptory — '단호한'이라는 뜻이다. 남몰래 하는 것과 관계가 없다.",
+      "④ clandestine — '남몰래 하는, 비밀스러운'이라는 뜻이다. 사진을 숨긴 모습과 맞는다."
+     ],
+     "trap": "비평가가 속임수로 볼까 두려워했다는 점과 사진을 서랍에 숨겼다는 점이 단서이다.",
+     "trans": "비평가들이 카메라를 쓰는 것을 속임수로 볼까 두려워서, 19세기의 많은 화가는 사진에 의지하는 일을 남몰래 했고, 손님이 작업실에 들어오기 전에 인화지를 서랍에 숨겼다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nVoters grew tired of the candidate's ____ speeches, full of phrases about building bridges and moving forward together and empty of any proposal they could examine.",
+     "passage": null,
+     "options": [
+      "trenchant",
+      "geothermal",
+      "sartorial",
+      "vacuous"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**vacuous** — 뒤에 '좋은 문구로 가득하고 따져 볼 공약은 텅 빈'이라는 풀이가 나란히 이어진다. 그래서 '알맹이 없는' 연설이다.",
+     "why": [
+      "① trenchant — '날카로운'이라는 뜻이다. 알맹이 없는 연설과 반대 쪽이다.",
+      "② geothermal — '지열의'라는 뜻이다. 연설과 관계가 없다.",
+      "③ sartorial — '옷차림의'라는 뜻이다. 연설과 관계가 없다.",
+      "④ vacuous — '알맹이 없는, 텅 빈'이라는 뜻이다. 따져 볼 공약이 없다는 말과 맞는다."
+     ],
+     "trap": "좋은 문구로 가득하고 따져 볼 공약은 텅 비었다는 말이 단서이다. 겉만 그럴듯하고 속이 비었다는 뜻이다.",
+     "trans": "유권자들은 그 후보의 알맹이 없는 연설에 질렸다. 다리를 놓고 함께 앞으로 나아가자는 말로 가득하고, 따져 볼 수 있는 공약은 하나도 없었기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nBecause the town's ____ budget leaves almost nothing for the upkeep of its historic bridges, volunteers have begun raising money for repairs through summer concerts and book sales.",
+     "passage": null,
+     "options": [
+      "exiguous",
+      "exorbitant",
+      "exuberant",
+      "extraneous"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**exiguous** — 다리 보수에 쓸 돈이 거의 없다고 하니 '아주 적은' 예산이다.",
+     "why": [
+      "① exiguous — '아주 적은, 빈약한'이라는 뜻이다. 보수할 돈이 거의 없다는 말과 맞는다.",
+      "② exorbitant — '터무니없이 많은'이라는 뜻이다. 아주 적은 것과 반대이다.",
+      "③ exuberant — '활기찬'이라는 뜻이다. 예산과 관계가 없다.",
+      "④ extraneous — '관계없는'이라는 뜻이다. 예산과 관계가 없다."
+     ],
+     "trap": "보기가 모두 ex-로 시작하지만 뜻은 다르다. 보수할 돈이 거의 없다는 말이 단서이다.",
+     "trans": "그 마을의 아주 적은 예산으로는 오래된 다리를 고치는 데 쓸 돈이 거의 남지 않기 때문에, 자원봉사자들이 여름 음악회와 책 판매로 수리비를 모으기 시작했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nHaving worked beside the composer for three decades, the conductor had an almost ____ sense of each new score, often anticipating revisions before the composer had even voiced them.",
+     "passage": null,
+     "options": [
+      "prescient",
+      "myopic",
+      "herbaceous",
+      "sacerdotal"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**prescient** — 작곡가가 말하기도 전에 고칠 곳을 먼저 내다봤다는 뒤 분사구가 단서라 '선견지명이 있는' 감각이다.",
+     "why": [
+      "① prescient — '선견지명이 있는, 미리 내다보는'이라는 뜻이다. 고칠 곳을 먼저 내다본 모습과 맞는다.",
+      "② myopic — '근시안적인'이라는 뜻이다. 미리 내다보는 것과 반대이다.",
+      "③ herbaceous — '풀의'라는 뜻이다. 감각과 관계가 없다.",
+      "④ sacerdotal — '사제의'라는 뜻이다. 감각과 관계가 없다."
+     ],
+     "trap": "작곡가가 말하기도 전에 고칠 곳을 먼저 내다봤다는 말이 단서이다.",
+     "trans": "작곡가 곁에서 30년을 일한 지휘자는 새 악보마다 거의 선견지명이 있는 감각을 갖고 있어서, 작곡가가 아직 말하기도 전에 고칠 곳을 내다보곤 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 1.875,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Select the option that best fills in the blank.\nThe heir's ____ habits, which included chartering private jets for weekend parties and buying racehorses he never saw run, exhausted the family fortune within a decade.",
+     "passage": null,
+     "options": [
+      "frugal",
+      "profligate",
+      "stentorian",
+      "ecclesiastical"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**profligate** — 전세기 파티와 보지도 않은 경주마 사기 같은 나열이 단서라 '헤픈, 낭비하는' 습관이다.",
+     "why": [
+      "① frugal — '검소한'이라는 뜻이다. 헤픈 것과 반대이다.",
+      "② profligate — '헤픈, 낭비하는'이라는 뜻이다. 전세기와 경주마를 사는 모습과 맞는다.",
+      "③ stentorian — '목소리가 우렁찬'이라는 뜻이다. 헤픈 습관과 관계가 없다.",
+      "④ ecclesiastical — '교회의'라는 뜻이다. 헤픈 습관과 관계가 없다."
+     ],
+     "trap": "전세기 파티와 보지도 않은 경주마를 사는 나열이 단서이다. 그런 쓰임새는 헤픈 것이다.",
+     "trans": "그 상속인의 헤픈 습관은 주말 파티를 위해 전용기를 빌리고, 달리는 것을 본 적도 없는 경주마를 사는 것을 포함했고, 10년 안에 가문의 재산을 바닥냈다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (29~31번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5.625,
+   "instr": "Read the passage and answer the questions. (29-31)",
+   "items": [
+    {
+     "no": 29,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the primary purpose of the passage?",
+     "passage": "In the late summer of 2022, the fine arts competition at the Colorado State Fair awarded first prize in its digital art category to an image that its creator had neither drawn, painted, nor photographed. The picture, a luminous tableau of robed figures gazing through a cavernous circular aperture, had been conjured with a text-to-image program called Midjourney. Its creator, a designer of tabletop games, had typed hundreds of painstaking prompts, culled one result from a welter of candidates, and burnished it with editing software before printing it on canvas. When he trumpeted his victory online, the backlash was swift and largely vitriolic. Some artists decried the win as chicanery; others lamented that years of apprenticeship could now be eclipsed by a few lines of text.\nThe judges later conceded that they had not grasped how the image had been produced, although the entry had been submitted under a name that included the program. The category had been defined capaciously, as artistic practice that used digital technology in the creative process, and nothing in its rules contemplated software that could generate a finished picture from a sentence. The imbroglio thus exposed less a lapse in one entrant's probity than a lacuna in the vocabulary of the institutions that judge art.\nThe following spring, the conundrum resurfaced in a more acute form. A German photographer won a category of a major international photography award with an eerie portrait of two women, then revealed that the image had been generated by software and declined the prize. He explained that he had entered as a test, to find out whether such competitions were prepared for machine-made work, and the answer, manifestly, was that they were not.\nLegal institutions have been grappling with a cognate question: who, if anyone, owns such an image? The United States Copyright Office has repeatedly held that copyright protects only works of human authorship. When the Colorado prizewinner sought to register his picture, the office refused, reasoning that the portions engendered by the software could not be claimed by him, however assiduously he had honed his prompts. In 2025 a federal appeals court in Washington affirmed, in a separate case, that a work produced autonomously by a machine cannot be registered at all.\nCompetitions have since begun to recalibrate. Many now oblige entrants to disclose whether and how generative tools were used, and some have created separate categories for machine-assisted work, much as photography was once cordoned off from painting. Such rules are unlikely to adjudicate the deeper dispute about whether typing a prompt is closer to commissioning a picture or to composing one. They do, however, restore something the Colorado judges lacked: the information requisite to decide what, exactly, they are rewarding.",
+     "options": [
+      "To argue that every image made with software should be permanently proscribed from all juried art competitions worldwide",
+      "To scrutinize how institutions that adjudicate and safeguard art have responded to images generated by software",
+      "To elucidate, step by step, the technical process by which text-to-image programs produce pictures",
+      "To extol the Colorado judges for recognizing a nascent artistic medium before anyone else"
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**②** — 공모전 심사, 저작권청, 법원, 공모전 규칙이 AI 이미지에 어떻게 대응해 왔는지를 차례로 살핀 글이다.",
+     "why": [
+      "① '모든 소프트웨어 이미지를 모든 공모전에서 영원히 금지해야 한다'는 주장은 글에 없다. 글은 금지를 주장하지 않는다.",
+      "② '예술을 심사하고 지키는 기관들이 소프트웨어가 만든 이미지에 어떻게 대응했는지 살피는 것'이 글의 목적이다. 공모전, 저작권청, 법원이 차례로 나온다.",
+      "③ '글자로 그림을 만드는 프로그램이 그림을 만드는 과정을 단계별로 설명하는 것'은 글의 목적이 아니다. 과정은 다루지 않는다.",
+      "④ '콜로라도 심사위원을 일찍 새 매체를 알아본 일로 칭찬하는 것'은 글의 내용과 반대이다. 심사위원은 오히려 어떻게 만들었는지 몰랐다고 했다."
+     ],
+     "trap": "글은 콜로라도 공모전, 독일 사진가, 저작권청, 법원, 바뀐 공모전 규칙을 차례로 다룬다. 어느 한 사건이 아니라 기관들의 대응이 중심이다.",
+     "trans": "2022년 늦여름, 콜로라도 주 박람회의 미술 대회는 디지털 미술 부문 1등을, 만든 사람이 직접 그리지도, 칠하지도, 찍지도 않은 그림에 주었다. 그 그림은 둥근 커다란 구멍을 통해 바라보는 옷을 입은 사람들의 빛나는 장면으로, 미드저니라는 글자로 그림을 만드는 프로그램으로 만들었다. 만든 사람은 보드 게임 디자이너로, 수백 번이나 정성껏 글을 입력하고, 많은 결과 가운데 하나를 골라, 편집 프로그램으로 다듬은 뒤 캔버스에 인쇄했다. 그가 인터넷에 승리를 자랑하자, 반발이 빠르고 거셌다. 어떤 예술가는 그 승리를 속임수라고 했고, 어떤 이는 오랜 수련이 몇 줄의 글로 밀려났다고 슬퍼했다.\n심사위원들은 나중에 그림이 어떻게 만들어졌는지 몰랐다고 인정했다. 참가작 이름에 프로그램 이름이 들어 있었는데도 그랬다. 그 부문은 디지털 기술을 쓰는 예술로 넓게 정해져 있었고, 규칙에는 문장 하나로 완성된 그림을 만드는 프로그램을 생각한 대목이 없었다. 그래서 이 소동은 참가자 한 사람의 잘못보다, 예술을 심사하는 기관의 말에 빈 곳이 있다는 것을 드러냈다.\n그 다음 봄, 비슷한 문제가 더 심한 모습으로 다시 나왔다. 독일 사진가가 큰 국제 사진상의 한 부문을 수상했는데, 그 사진이 프로그램으로 만든 이미지라는 것을 밝히고 상을 거절했다. 그는 공모전이 기계가 만든 작품을 받아들일 준비가 되었는지 시험해 보려고 냈다고 했고, 답은 분명히 '아니오'였다.\n법 기관도 비슷한 물음을 다루어 왔다. 그 이미지의 주인은 누구인가? 미국 저작권청은 저작권은 사람이 만든 작품만 지킨다고 거듭 말했다. 콜로라도 수상자가 자기 그림을 등록하려 하자, 저작권청은 거절했다. 아무리 정성껏 글을 입력했어도, 프로그램이 만든 부분은 그 사람의 것이 될 수 없다는 이유였다. 2025년 워싱턴의 연방 항소 법원은 다른 사건에서, 기계가 스스로 만든 작품은 아예 등록할 수 없다고 했다.\n그 뒤 공모전들은 규칙을 고치기 시작했다. 많은 공모전이 이제 참가자에게 생성 도구를 썼는지, 어떻게 썼는지 밝히라고 하고, 어떤 공모전은 기계가 도운 작품을 위한 부문을 따로 만들었다. 사진이 한때 회화와 따로 떼어졌던 것과 비슷하다. 이런 규칙이 글을 입력하는 것이 그림을 주문하는 일에 가까운지, 그림을 그리는 일에 가까운지를 가려 주지는 못할 것이다. 하지만 콜로라도 심사위원들이 갖지 못했던 것, 곧 무엇을 상으로 주는지 정하는 데 필요한 정보를 되돌려 주었다.\n\n[문제] 이 글의 주된 목적은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, the German photographer declined his prize because ______.",
+     "passage": "In the late summer of 2022, the fine arts competition at the Colorado State Fair awarded first prize in its digital art category to an image that its creator had neither drawn, painted, nor photographed. The picture, a luminous tableau of robed figures gazing through a cavernous circular aperture, had been conjured with a text-to-image program called Midjourney. Its creator, a designer of tabletop games, had typed hundreds of painstaking prompts, culled one result from a welter of candidates, and burnished it with editing software before printing it on canvas. When he trumpeted his victory online, the backlash was swift and largely vitriolic. Some artists decried the win as chicanery; others lamented that years of apprenticeship could now be eclipsed by a few lines of text.\nThe judges later conceded that they had not grasped how the image had been produced, although the entry had been submitted under a name that included the program. The category had been defined capaciously, as artistic practice that used digital technology in the creative process, and nothing in its rules contemplated software that could generate a finished picture from a sentence. The imbroglio thus exposed less a lapse in one entrant's probity than a lacuna in the vocabulary of the institutions that judge art.\nThe following spring, the conundrum resurfaced in a more acute form. A German photographer won a category of a major international photography award with an eerie portrait of two women, then revealed that the image had been generated by software and declined the prize. He explained that he had entered as a test, to find out whether such competitions were prepared for machine-made work, and the answer, manifestly, was that they were not.\nLegal institutions have been grappling with a cognate question: who, if anyone, owns such an image? The United States Copyright Office has repeatedly held that copyright protects only works of human authorship. When the Colorado prizewinner sought to register his picture, the office refused, reasoning that the portions engendered by the software could not be claimed by him, however assiduously he had honed his prompts. In 2025 a federal appeals court in Washington affirmed, in a separate case, that a work produced autonomously by a machine cannot be registered at all.\nCompetitions have since begun to recalibrate. Many now oblige entrants to disclose whether and how generative tools were used, and some have created separate categories for machine-assisted work, much as photography was once cordoned off from painting. Such rules are unlikely to adjudicate the deeper dispute about whether typing a prompt is closer to commissioning a picture or to composing one. They do, however, restore something the Colorado judges lacked: the information requisite to decide what, exactly, they are rewarding.",
+     "options": [
+      "the judges discovered that his portrait had been plagiarized from another artist",
+      "copyright law forbade him to accept any remuneration for an image made by software",
+      "he had entered as a test of whether such contests were ready for machine-made images",
+      "he believed photographs should be segregated from paintings in every competition"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**③** — 독일 사진가는 공모전이 기계가 만든 작품을 받아들일 준비가 됐는지 '시험해 보려고' 냈다고 밝혔다.",
+     "why": [
+      "① '심사위원이 그의 초상화가 다른 예술가의 것을 베낀 것을 알아냈다'는 말은 글에 없다.",
+      "② '저작권법이 소프트웨어로 만든 이미지에 대한 돈을 받는 것을 금했다'는 말은 글에 없다.",
+      "③ '그런 공모전이 기계가 만든 이미지를 받아들일 준비가 되었는지 시험하려고 냈다'는 말이 글에 있다.",
+      "④ '사진은 모든 공모전에서 회화와 따로 떼어야 한다고 믿었다'는 말은 글에 없다. 따로 부문을 만드는 것은 공모전들의 대응으로 나온 말이다."
+     ],
+     "trap": "그는 들어간 까닭을 직접 밝혔다. '시험해 보려고' 냈다는 말이 단서이다.",
+     "trans": "2022년 늦여름, 콜로라도 주 박람회의 미술 대회는 디지털 미술 부문 1등을, 만든 사람이 직접 그리지도, 칠하지도, 찍지도 않은 그림에 주었다. 그 그림은 둥근 커다란 구멍을 통해 바라보는 옷을 입은 사람들의 빛나는 장면으로, 미드저니라는 글자로 그림을 만드는 프로그램으로 만들었다. 만든 사람은 보드 게임 디자이너로, 수백 번이나 정성껏 글을 입력하고, 많은 결과 가운데 하나를 골라, 편집 프로그램으로 다듬은 뒤 캔버스에 인쇄했다. 그가 인터넷에 승리를 자랑하자, 반발이 빠르고 거셌다. 어떤 예술가는 그 승리를 속임수라고 했고, 어떤 이는 오랜 수련이 몇 줄의 글로 밀려났다고 슬퍼했다.\n심사위원들은 나중에 그림이 어떻게 만들어졌는지 몰랐다고 인정했다. 참가작 이름에 프로그램 이름이 들어 있었는데도 그랬다. 그 부문은 디지털 기술을 쓰는 예술로 넓게 정해져 있었고, 규칙에는 문장 하나로 완성된 그림을 만드는 프로그램을 생각한 대목이 없었다. 그래서 이 소동은 참가자 한 사람의 잘못보다, 예술을 심사하는 기관의 말에 빈 곳이 있다는 것을 드러냈다.\n그 다음 봄, 비슷한 문제가 더 심한 모습으로 다시 나왔다. 독일 사진가가 큰 국제 사진상의 한 부문을 수상했는데, 그 사진이 프로그램으로 만든 이미지라는 것을 밝히고 상을 거절했다. 그는 공모전이 기계가 만든 작품을 받아들일 준비가 되었는지 시험해 보려고 냈다고 했고, 답은 분명히 '아니오'였다.\n법 기관도 비슷한 물음을 다루어 왔다. 그 이미지의 주인은 누구인가? 미국 저작권청은 저작권은 사람이 만든 작품만 지킨다고 거듭 말했다. 콜로라도 수상자가 자기 그림을 등록하려 하자, 저작권청은 거절했다. 아무리 정성껏 글을 입력했어도, 프로그램이 만든 부분은 그 사람의 것이 될 수 없다는 이유였다. 2025년 워싱턴의 연방 항소 법원은 다른 사건에서, 기계가 스스로 만든 작품은 아예 등록할 수 없다고 했다.\n그 뒤 공모전들은 규칙을 고치기 시작했다. 많은 공모전이 이제 참가자에게 생성 도구를 썼는지, 어떻게 썼는지 밝히라고 하고, 어떤 공모전은 기계가 도운 작품을 위한 부문을 따로 만들었다. 사진이 한때 회화와 따로 떼어졌던 것과 비슷하다. 이런 규칙이 글을 입력하는 것이 그림을 주문하는 일에 가까운지, 그림을 그리는 일에 가까운지를 가려 주지는 못할 것이다. 하지만 콜로라도 심사위원들이 갖지 못했던 것, 곧 무엇을 상으로 주는지 정하는 데 필요한 정보를 되돌려 주었다.\n\n[문제] 글에 따르면, 독일 사진가는 왜 상을 거절했는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 31,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "In the late summer of 2022, the fine arts competition at the Colorado State Fair awarded first prize in its digital art category to an image that its creator had neither drawn, painted, nor photographed. The picture, a luminous tableau of robed figures gazing through a cavernous circular aperture, had been conjured with a text-to-image program called Midjourney. Its creator, a designer of tabletop games, had typed hundreds of painstaking prompts, culled one result from a welter of candidates, and burnished it with editing software before printing it on canvas. When he trumpeted his victory online, the backlash was swift and largely vitriolic. Some artists decried the win as chicanery; others lamented that years of apprenticeship could now be eclipsed by a few lines of text.\nThe judges later conceded that they had not grasped how the image had been produced, although the entry had been submitted under a name that included the program. The category had been defined capaciously, as artistic practice that used digital technology in the creative process, and nothing in its rules contemplated software that could generate a finished picture from a sentence. The imbroglio thus exposed less a lapse in one entrant's probity than a lacuna in the vocabulary of the institutions that judge art.\nThe following spring, the conundrum resurfaced in a more acute form. A German photographer won a category of a major international photography award with an eerie portrait of two women, then revealed that the image had been generated by software and declined the prize. He explained that he had entered as a test, to find out whether such competitions were prepared for machine-made work, and the answer, manifestly, was that they were not.\nLegal institutions have been grappling with a cognate question: who, if anyone, owns such an image? The United States Copyright Office has repeatedly held that copyright protects only works of human authorship. When the Colorado prizewinner sought to register his picture, the office refused, reasoning that the portions engendered by the software could not be claimed by him, however assiduously he had honed his prompts. In 2025 a federal appeals court in Washington affirmed, in a separate case, that a work produced autonomously by a machine cannot be registered at all.\nCompetitions have since begun to recalibrate. Many now oblige entrants to disclose whether and how generative tools were used, and some have created separate categories for machine-assisted work, much as photography was once cordoned off from painting. Such rules are unlikely to adjudicate the deeper dispute about whether typing a prompt is closer to commissioning a picture or to composing one. They do, however, restore something the Colorado judges lacked: the information requisite to decide what, exactly, they are rewarding.",
+     "options": [
+      "Careful prompting alone does not make someone the legal author of the imagery that software generates.",
+      "The Colorado judges would have rejected the image had they perused the competition rules more carefully beforehand.",
+      "Most art competitions have now abolished their separate categories for photography and painting.",
+      "The Copyright Office agreed to register the Colorado image after the federal appeals court ruled in 2025."
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — 저작권청은 프롬프트를 아무리 공들여 썼어도 프로그램이 만든 부분은 그 사람 것이 아니라고 했다.",
+     "why": [
+      "① '공들인 프롬프트만으로는 프로그램이 만든 그림의 법적 저자가 되지 않는다'는 말이 글에서 끌어낼 수 있다. 저작권청은 프로그램이 만든 부분은 그 사람 것이 될 수 없다고 했다.",
+      "② '콜로라도 심사위원이 규칙을 더 세심히 읽었더라면 그 이미지를 떨어뜨렸을 것이다'는 말은 끌어낼 수 없다. 규칙은 이런 경우를 예상하지 못했다고 했다.",
+      "③ '대부분의 미술 공모전이 이제 사진과 회화의 부문을 없앴다'는 말은 글에 없다. 오히려 따로 부문을 만드는 쪽이다.",
+      "④ '저작권청이 2025년 연방 항소 법원의 판결 뒤에 콜로라도 이미지를 등록했다'는 말은 글에 없다. 저작권청은 등록을 거절했다."
+     ],
+     "trap": "저작권청이 말한 '프로그램이 만든 부분은 그 사람 것이 될 수 없다'는 대목이 단서이다.",
+     "trans": "2022년 늦여름, 콜로라도 주 박람회의 미술 대회는 디지털 미술 부문 1등을, 만든 사람이 직접 그리지도, 칠하지도, 찍지도 않은 그림에 주었다. 그 그림은 둥근 커다란 구멍을 통해 바라보는 옷을 입은 사람들의 빛나는 장면으로, 미드저니라는 글자로 그림을 만드는 프로그램으로 만들었다. 만든 사람은 보드 게임 디자이너로, 수백 번이나 정성껏 글을 입력하고, 많은 결과 가운데 하나를 골라, 편집 프로그램으로 다듬은 뒤 캔버스에 인쇄했다. 그가 인터넷에 승리를 자랑하자, 반발이 빠르고 거셌다. 어떤 예술가는 그 승리를 속임수라고 했고, 어떤 이는 오랜 수련이 몇 줄의 글로 밀려났다고 슬퍼했다.\n심사위원들은 나중에 그림이 어떻게 만들어졌는지 몰랐다고 인정했다. 참가작 이름에 프로그램 이름이 들어 있었는데도 그랬다. 그 부문은 디지털 기술을 쓰는 예술로 넓게 정해져 있었고, 규칙에는 문장 하나로 완성된 그림을 만드는 프로그램을 생각한 대목이 없었다. 그래서 이 소동은 참가자 한 사람의 잘못보다, 예술을 심사하는 기관의 말에 빈 곳이 있다는 것을 드러냈다.\n그 다음 봄, 비슷한 문제가 더 심한 모습으로 다시 나왔다. 독일 사진가가 큰 국제 사진상의 한 부문을 수상했는데, 그 사진이 프로그램으로 만든 이미지라는 것을 밝히고 상을 거절했다. 그는 공모전이 기계가 만든 작품을 받아들일 준비가 되었는지 시험해 보려고 냈다고 했고, 답은 분명히 '아니오'였다.\n법 기관도 비슷한 물음을 다루어 왔다. 그 이미지의 주인은 누구인가? 미국 저작권청은 저작권은 사람이 만든 작품만 지킨다고 거듭 말했다. 콜로라도 수상자가 자기 그림을 등록하려 하자, 저작권청은 거절했다. 아무리 정성껏 글을 입력했어도, 프로그램이 만든 부분은 그 사람의 것이 될 수 없다는 이유였다. 2025년 워싱턴의 연방 항소 법원은 다른 사건에서, 기계가 스스로 만든 작품은 아예 등록할 수 없다고 했다.\n그 뒤 공모전들은 규칙을 고치기 시작했다. 많은 공모전이 이제 참가자에게 생성 도구를 썼는지, 어떻게 썼는지 밝히라고 하고, 어떤 공모전은 기계가 도운 작품을 위한 부문을 따로 만들었다. 사진이 한때 회화와 따로 떼어졌던 것과 비슷하다. 이런 규칙이 글을 입력하는 것이 그림을 주문하는 일에 가까운지, 그림을 그리는 일에 가까운지를 가려 주지는 못할 것이다. 하지만 콜로라도 심사위원들이 갖지 못했던 것, 곧 무엇을 상으로 주는지 정하는 데 필요한 정보를 되돌려 주었다.\n\n[문제] 글에서 끌어낼 수 있는 것은 무엇인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (32~34번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5.625,
+   "instr": "Read the passage and answer the questions. (32-34)",
+   "items": [
+    {
+     "no": 32,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is an example of the kind of case described in the passage?",
+     "passage": "For more than two thousand years, many philosophers tacitly accepted an answer to one of the most venerable questions in their discipline: what is knowledge? The answer, often traced to a dialogue of Plato, holds that to know something is to have a belief that is true and that is buttressed by good reasons. A fortuitous guess is not knowledge, because it lacks justification; a scrupulously reasoned conviction that happens to be false is not knowledge either, because it lacks truth. Conjoin the three ingredients, the analysis claimed, and knowledge ensues.\nIn 1963 a then-obscure American philosopher named Edmund Gettier published a paper of barely three pages that upended this consensus. Gettier did not offer a new theory. He merely adduced cases in which a person holds a belief that is both justified and true, yet which hardly anyone would call knowledge. The anatomy of such cases is easy to replicate. Imagine a woman who glances at the clock in a railway station, sees that it reads twenty past two, and concludes that it is twenty past two. She has every reason to trust the clock, which has always been unfailingly accurate, and it is in fact twenty past two. Unbeknownst to her, however, the clock stopped exactly twelve hours earlier. Her belief is true, and it is justified, but its truth has nothing to do with her reasons. She has, in effect, been the beneficiary of a fluke.\nThe force of the example lies in how it sunders two things that ordinarily travel in tandem. Usually, the reasons that justify a belief are also what make it true, or at least what tether it to the truth. In cases of this kind the tether is severed: the justification points in one direction, the truth arrives from another, and the two converge only by happenstance.\nPhilosophers responded with prodigious energy. Some proposed appending a fourth condition, requiring that the belief not be inferred from any falsehood. Others argued that the belief must be caused in the right way by the fact it concerns, or that it must issue from a reliable process. Each proposal, however, soon met a fresh counterexample, often contrived by tweaking the details of its predecessor, and the literature burgeoned into an intricate contest between definitions and the puzzles devised to confound them.\nWhatever the eventual verdict, a three-page paper managed to transmute a hoary definition into an abiding problem. Some philosophers have concluded from its history that knowledge cannot be decomposed into simpler parts at all and should instead be treated as a primitive notion in its own right. Others suspect that laypeople may not share philosophers' intuitions about such cases, and they have begun to test those intuitions with surveys conducted across languages and cultures. What those surveys have found merits closer scrutiny.",
+     "options": [
+      "A student hazards a guess at a quiz question without any grounds and turns out to be right.",
+      "An engineer concludes from cogent evidence that a bridge is safe, but the bridge is in fact unsafe.",
+      "A traveler consults a reliable timetable and correctly believes that the train departs at noon.",
+      "Mistaking a stranger for his friend, a man concludes she is in town, which by chance she is."
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**④** — 글이 말하는 사례는 '근거도 있고 참이지만, 참인 까닭이 근거와 상관없이 우연인' 경우이다.",
+     "why": [
+      "① '아무 근거 없이 찍은 답이 우연히 맞은 경우'는 정당화가 없어서 게티어 사례가 아니다.",
+      "② '믿을 만한 증거로 다리가 안전하다고 했지만 다리는 사실 안전하지 않은 경우'는 믿음이 거짓이라 게티어 사례가 아니다.",
+      "③ '믿을 만한 시간표를 보고 기차가 정오에 떠난다고 믿고, 실제로 맞는 경우'는 보통의 앎이라 게티어 사례가 아니다.",
+      "④ '낯선 사람을 친구로 잘못 보고 친구가 왔다고 믿었는데 친구가 우연히 정말 와 있던 경우'가 게티어 사례이다. 근거도 있고 참이지만, 참인 까닭이 근거와 상관없다."
+     ],
+     "trap": "게티어 사례의 뼈대는 '정당하고 참이지만, 참인 까닭이 이유와 상관없이 우연인' 믿음이다. 시계 예와 견주어 보아야 한다.",
+     "trans": "2천 년이 넘도록 많은 철학자는 그 학문의 가장 오래된 물음 가운데 하나에 대한 답을 말없이 받아들였다. 앎이란 무엇인가? 그 답은 흔히 플라톤의 대화편에서 나왔다고 하며, 무엇을 안다는 것은 참된 믿음을 갖고 있고 그 믿음을 좋은 이유로 뒷받침하는 것이라고 한다. 우연히 맞힌 찍기는 앎이 아니다. 까닭이 없기 때문이다. 세심하게 따져서 얻은 믿음이라도 거짓이면 앎이 아니다. 참이 아니기 때문이다. 이 세 가지를 합치면 앎이 된다고 그 설명은 주장했다.\n1963년, 당시에는 잘 알려지지 않았던 미국 철학자 에드먼드 게티어는 세 쪽짜리 짧은 논문을 내어 이 합의를 뒤집었다. 게티어는 새 이론을 내놓지 않았다. 그는 사람이 믿음을 갖고 있는데, 그 믿음이 정당하고 참인데도, 누구도 앎이라고 부르지 않을 사례를 보였을 뿐이다. 그런 사례의 뼈대는 쉽게 따라 만들 수 있다. 기차역 시계를 흘끗 보고 2시 20분이라고 읽고, 2시 20분이라고 믿는 여자를 생각해 보자. 그 시계는 늘 정확했으니 믿을 만한 까닭이 있고, 실제로 2시 20분이 맞다. 그런데 그녀는 모르게, 시계는 정확히 12시간 전에 멈춰 있었다. 그녀의 믿음은 참이고, 정당하다. 하지만 그 믿음이 참인 까닭은 그녀의 이유와 관계가 없다. 그녀는 사실상 우연의 덕을 본 것이다.\n이 예의 힘은 보통 함께 다니는 두 가지를 갈라놓는 데 있다. 보통은 믿음을 정당하게 만드는 이유가 그 믿음을 참되게 만들기도 하고, 적어도 믿음을 참과 이어 준다. 이런 사례에서는 그 이어짐이 끊어진다. 정당화는 한쪽을 가리키고, 참은 다른 쪽에서 오며, 둘은 우연히만 만난다.\n철학자들은 큰 힘을 들여 답했다. 어떤 이는 거짓에서 이끌어낸 믿음이 아니어야 한다는 네 번째 조건을 더하자고 했다. 어떤 이는 믿음이 그 믿음이 말하는 사실에서 바른 방식으로 생겨야 한다고 했고, 어떤 이는 믿을 만한 과정으로 나와야 한다고 했다. 그러나 각 제안은 곧 새 반례를 만났고, 그 반례는 흔히 앞 제안을 조금 고쳐서 만들었으며, 글은 정의와 그 정의를 무너뜨리려는 수수께끼 사이의 복잡한 다툼으로 커졌다.\n결말이 어떻든, 세 쪽짜리 논문은 오래된 정의를 오래 남을 문제로 바꾸었다. 어떤 철학자는 이 역사에서 앎은 더 작은 조각으로 나눌 수 없고, 그 자체로 기본 개념으로 다루어야 한다고 결론 내렸다. 어떤 이는 보통 사람들이 이런 사례에 대해 철학자와 같은 느낌을 갖지 않을 수 있다고 생각하며, 여러 언어와 문화에서 설문으로 그 느낌을 조사하기 시작했다. 그 설문에서 무엇을 찾았는지 더 자세히 볼 만하다.\n\n[문제] 글에서 말하는 종류의 사례에 해당하는 것은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 33,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following CANNOT be inferred from the passage?",
+     "passage": "For more than two thousand years, many philosophers tacitly accepted an answer to one of the most venerable questions in their discipline: what is knowledge? The answer, often traced to a dialogue of Plato, holds that to know something is to have a belief that is true and that is buttressed by good reasons. A fortuitous guess is not knowledge, because it lacks justification; a scrupulously reasoned conviction that happens to be false is not knowledge either, because it lacks truth. Conjoin the three ingredients, the analysis claimed, and knowledge ensues.\nIn 1963 a then-obscure American philosopher named Edmund Gettier published a paper of barely three pages that upended this consensus. Gettier did not offer a new theory. He merely adduced cases in which a person holds a belief that is both justified and true, yet which hardly anyone would call knowledge. The anatomy of such cases is easy to replicate. Imagine a woman who glances at the clock in a railway station, sees that it reads twenty past two, and concludes that it is twenty past two. She has every reason to trust the clock, which has always been unfailingly accurate, and it is in fact twenty past two. Unbeknownst to her, however, the clock stopped exactly twelve hours earlier. Her belief is true, and it is justified, but its truth has nothing to do with her reasons. She has, in effect, been the beneficiary of a fluke.\nThe force of the example lies in how it sunders two things that ordinarily travel in tandem. Usually, the reasons that justify a belief are also what make it true, or at least what tether it to the truth. In cases of this kind the tether is severed: the justification points in one direction, the truth arrives from another, and the two converge only by happenstance.\nPhilosophers responded with prodigious energy. Some proposed appending a fourth condition, requiring that the belief not be inferred from any falsehood. Others argued that the belief must be caused in the right way by the fact it concerns, or that it must issue from a reliable process. Each proposal, however, soon met a fresh counterexample, often contrived by tweaking the details of its predecessor, and the literature burgeoned into an intricate contest between definitions and the puzzles devised to confound them.\nWhatever the eventual verdict, a three-page paper managed to transmute a hoary definition into an abiding problem. Some philosophers have concluded from its history that knowledge cannot be decomposed into simpler parts at all and should instead be treated as a primitive notion in its own right. Others suspect that laypeople may not share philosophers' intuitions about such cases, and they have begun to test those intuitions with surveys conducted across languages and cultures. What those surveys have found merits closer scrutiny.",
+     "options": [
+      "Gettier's paper challenged a view that many philosophers had long taken for granted.",
+      "In the clock example, the woman's reasons are not what make her belief about the time true.",
+      "Gettier himself proposed a fourth condition that philosophers eventually accepted as a satisfactory solution.",
+      "Attempts to shore up the traditional definition of knowledge were repeatedly thwarted by fresh counterexamples."
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**③** — 게티어는 새 이론을 내놓지 않고 사례만 보였다. 네 번째 조건은 다른 철학자들이 낸 것이고, 그마저 새 반례에 부딪혔다.",
+     "why": [
+      "① '게티어의 논문이 많은 철학자가 오래 당연하게 여겼던 견해에 도전했다'는 말은 글에서 끌어낼 수 있다. 합의가 뒤집혔다고 했다.",
+      "② '시계 예에서, 여자의 이유가 그녀의 믿음이 참인 까닭이 아니다'는 말은 글에서 끌어낼 수 있다. 참은 다른 쪽에서 왔다고 했다.",
+      "③ '게티어 자신이 네 번째 조건을 내놓았고 철학자들이 마침내 받아들였다'는 말은 끌어낼 수 없다. 네 번째 조건은 다른 철학자들이 낸 것이고, 새 반례를 만났다.",
+      "④ '전통적인 앎의 정의를 지키려는 시도가 새 반례에 거듭 막혔다'는 말은 글에서 끌어낼 수 있다. 각 제안이 곧 새 반례를 만났다고 했다."
+     ],
+     "trap": "게티어는 '새 이론을 내놓지 않았다'고 글이 분명히 말한다. 네 번째 조건을 낸 쪽은 다른 철학자이다.",
+     "trans": "2천 년이 넘도록 많은 철학자는 그 학문의 가장 오래된 물음 가운데 하나에 대한 답을 말없이 받아들였다. 앎이란 무엇인가? 그 답은 흔히 플라톤의 대화편에서 나왔다고 하며, 무엇을 안다는 것은 참된 믿음을 갖고 있고 그 믿음을 좋은 이유로 뒷받침하는 것이라고 한다. 우연히 맞힌 찍기는 앎이 아니다. 까닭이 없기 때문이다. 세심하게 따져서 얻은 믿음이라도 거짓이면 앎이 아니다. 참이 아니기 때문이다. 이 세 가지를 합치면 앎이 된다고 그 설명은 주장했다.\n1963년, 당시에는 잘 알려지지 않았던 미국 철학자 에드먼드 게티어는 세 쪽짜리 짧은 논문을 내어 이 합의를 뒤집었다. 게티어는 새 이론을 내놓지 않았다. 그는 사람이 믿음을 갖고 있는데, 그 믿음이 정당하고 참인데도, 누구도 앎이라고 부르지 않을 사례를 보였을 뿐이다. 그런 사례의 뼈대는 쉽게 따라 만들 수 있다. 기차역 시계를 흘끗 보고 2시 20분이라고 읽고, 2시 20분이라고 믿는 여자를 생각해 보자. 그 시계는 늘 정확했으니 믿을 만한 까닭이 있고, 실제로 2시 20분이 맞다. 그런데 그녀는 모르게, 시계는 정확히 12시간 전에 멈춰 있었다. 그녀의 믿음은 참이고, 정당하다. 하지만 그 믿음이 참인 까닭은 그녀의 이유와 관계가 없다. 그녀는 사실상 우연의 덕을 본 것이다.\n이 예의 힘은 보통 함께 다니는 두 가지를 갈라놓는 데 있다. 보통은 믿음을 정당하게 만드는 이유가 그 믿음을 참되게 만들기도 하고, 적어도 믿음을 참과 이어 준다. 이런 사례에서는 그 이어짐이 끊어진다. 정당화는 한쪽을 가리키고, 참은 다른 쪽에서 오며, 둘은 우연히만 만난다.\n철학자들은 큰 힘을 들여 답했다. 어떤 이는 거짓에서 이끌어낸 믿음이 아니어야 한다는 네 번째 조건을 더하자고 했다. 어떤 이는 믿음이 그 믿음이 말하는 사실에서 바른 방식으로 생겨야 한다고 했고, 어떤 이는 믿을 만한 과정으로 나와야 한다고 했다. 그러나 각 제안은 곧 새 반례를 만났고, 그 반례는 흔히 앞 제안을 조금 고쳐서 만들었으며, 글은 정의와 그 정의를 무너뜨리려는 수수께끼 사이의 복잡한 다툼으로 커졌다.\n결말이 어떻든, 세 쪽짜리 논문은 오래된 정의를 오래 남을 문제로 바꾸었다. 어떤 철학자는 이 역사에서 앎은 더 작은 조각으로 나눌 수 없고, 그 자체로 기본 개념으로 다루어야 한다고 결론 내렸다. 어떤 이는 보통 사람들이 이런 사례에 대해 철학자와 같은 느낌을 갖지 않을 수 있다고 생각하며, 여러 언어와 문화에서 설문으로 그 느낌을 조사하기 시작했다. 그 설문에서 무엇을 찾았는지 더 자세히 볼 만하다.\n\n[문제] 글에서 끌어낼 수 없는 것은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would most likely follow the passage?",
+     "passage": "For more than two thousand years, many philosophers tacitly accepted an answer to one of the most venerable questions in their discipline: what is knowledge? The answer, often traced to a dialogue of Plato, holds that to know something is to have a belief that is true and that is buttressed by good reasons. A fortuitous guess is not knowledge, because it lacks justification; a scrupulously reasoned conviction that happens to be false is not knowledge either, because it lacks truth. Conjoin the three ingredients, the analysis claimed, and knowledge ensues.\nIn 1963 a then-obscure American philosopher named Edmund Gettier published a paper of barely three pages that upended this consensus. Gettier did not offer a new theory. He merely adduced cases in which a person holds a belief that is both justified and true, yet which hardly anyone would call knowledge. The anatomy of such cases is easy to replicate. Imagine a woman who glances at the clock in a railway station, sees that it reads twenty past two, and concludes that it is twenty past two. She has every reason to trust the clock, which has always been unfailingly accurate, and it is in fact twenty past two. Unbeknownst to her, however, the clock stopped exactly twelve hours earlier. Her belief is true, and it is justified, but its truth has nothing to do with her reasons. She has, in effect, been the beneficiary of a fluke.\nThe force of the example lies in how it sunders two things that ordinarily travel in tandem. Usually, the reasons that justify a belief are also what make it true, or at least what tether it to the truth. In cases of this kind the tether is severed: the justification points in one direction, the truth arrives from another, and the two converge only by happenstance.\nPhilosophers responded with prodigious energy. Some proposed appending a fourth condition, requiring that the belief not be inferred from any falsehood. Others argued that the belief must be caused in the right way by the fact it concerns, or that it must issue from a reliable process. Each proposal, however, soon met a fresh counterexample, often contrived by tweaking the details of its predecessor, and the literature burgeoned into an intricate contest between definitions and the puzzles devised to confound them.\nWhatever the eventual verdict, a three-page paper managed to transmute a hoary definition into an abiding problem. Some philosophers have concluded from its history that knowledge cannot be decomposed into simpler parts at all and should instead be treated as a primitive notion in its own right. Others suspect that laypeople may not share philosophers' intuitions about such cases, and they have begun to test those intuitions with surveys conducted across languages and cultures. What those surveys have found merits closer scrutiny.",
+     "options": [
+      "A discussion of what cross-cultural surveys have revealed about how ordinary people judge such cases",
+      "A biography describing Plato's early life, his travels, and his education in Athens",
+      "An argument that railway station clocks are generally too capricious to be trusted by hurried travelers",
+      "A history of how philosophers gradually stopped requiring justification as a condition for knowledge"
+     ],
+     "answer": 1,
+     "answerGrade": "사이트 제공",
+     "key": "**①** — 글은 일반인의 느낌을 여러 언어와 문화에서 조사하기 시작했다고 하고, 그 조사 결과를 '더 자세히 볼 만하다'로 끝난다.",
+     "why": [
+      "① '보통 사람들이 이런 사례를 어떻게 판단하는지 여러 문화에서 조사한 결과가 드러난 내용'이 다음에 이어질 가능성이 가장 크다. 글 마지막이 그 조사 결과를 볼 만하다고 했다.",
+      "② '플라톤의 어린 시절, 여행, 아테네에서의 교육을 다룬 전기'는 글의 흐름과 관계가 없다.",
+      "③ '기차역 시계가 대체로 믿을 수 없어 서두르는 여행자가 조심해야 한다는 주장'은 글의 흐름과 관계가 없다.",
+      "④ '철학자들이 점차 정당화를 앎의 조건으로 요구하지 않게 된 역사'는 글의 흐름과 관계가 없다."
+     ],
+     "trap": "글 마지막 문장이 '그 설문에서 무엇을 찾았는지 더 자세히 볼 만하다'이다. 다음에는 그 조사 결과가 나온다.",
+     "trans": "2천 년이 넘도록 많은 철학자는 그 학문의 가장 오래된 물음 가운데 하나에 대한 답을 말없이 받아들였다. 앎이란 무엇인가? 그 답은 흔히 플라톤의 대화편에서 나왔다고 하며, 무엇을 안다는 것은 참된 믿음을 갖고 있고 그 믿음을 좋은 이유로 뒷받침하는 것이라고 한다. 우연히 맞힌 찍기는 앎이 아니다. 까닭이 없기 때문이다. 세심하게 따져서 얻은 믿음이라도 거짓이면 앎이 아니다. 참이 아니기 때문이다. 이 세 가지를 합치면 앎이 된다고 그 설명은 주장했다.\n1963년, 당시에는 잘 알려지지 않았던 미국 철학자 에드먼드 게티어는 세 쪽짜리 짧은 논문을 내어 이 합의를 뒤집었다. 게티어는 새 이론을 내놓지 않았다. 그는 사람이 믿음을 갖고 있는데, 그 믿음이 정당하고 참인데도, 누구도 앎이라고 부르지 않을 사례를 보였을 뿐이다. 그런 사례의 뼈대는 쉽게 따라 만들 수 있다. 기차역 시계를 흘끗 보고 2시 20분이라고 읽고, 2시 20분이라고 믿는 여자를 생각해 보자. 그 시계는 늘 정확했으니 믿을 만한 까닭이 있고, 실제로 2시 20분이 맞다. 그런데 그녀는 모르게, 시계는 정확히 12시간 전에 멈춰 있었다. 그녀의 믿음은 참이고, 정당하다. 하지만 그 믿음이 참인 까닭은 그녀의 이유와 관계가 없다. 그녀는 사실상 우연의 덕을 본 것이다.\n이 예의 힘은 보통 함께 다니는 두 가지를 갈라놓는 데 있다. 보통은 믿음을 정당하게 만드는 이유가 그 믿음을 참되게 만들기도 하고, 적어도 믿음을 참과 이어 준다. 이런 사례에서는 그 이어짐이 끊어진다. 정당화는 한쪽을 가리키고, 참은 다른 쪽에서 오며, 둘은 우연히만 만난다.\n철학자들은 큰 힘을 들여 답했다. 어떤 이는 거짓에서 이끌어낸 믿음이 아니어야 한다는 네 번째 조건을 더하자고 했다. 어떤 이는 믿음이 그 믿음이 말하는 사실에서 바른 방식으로 생겨야 한다고 했고, 어떤 이는 믿을 만한 과정으로 나와야 한다고 했다. 그러나 각 제안은 곧 새 반례를 만났고, 그 반례는 흔히 앞 제안을 조금 고쳐서 만들었으며, 글은 정의와 그 정의를 무너뜨리려는 수수께끼 사이의 복잡한 다툼으로 커졌다.\n결말이 어떻든, 세 쪽짜리 논문은 오래된 정의를 오래 남을 문제로 바꾸었다. 어떤 철학자는 이 역사에서 앎은 더 작은 조각으로 나눌 수 없고, 그 자체로 기본 개념으로 다루어야 한다고 결론 내렸다. 어떤 이는 보통 사람들이 이런 사례에 대해 철학자와 같은 느낌을 갖지 않을 수 있다고 생각하며, 여러 언어와 문화에서 설문으로 그 느낌을 조사하기 시작했다. 그 설문에서 무엇을 찾았는지 더 자세히 볼 만하다.\n\n[문제] 글 뒤에 이어질 가능성이 가장 큰 것은 무엇인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (35~37번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5.625,
+   "instr": "Read the passage and answer the questions. (35-37)",
+   "items": [
+    {
+     "no": 35,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "According to the passage, the authors of the 2010 paper regarded WEIRD participants as a problem because ______.",
+     "passage": "For much of the twentieth century, psychologists wrote as though the people who walked into their laboratories could serve as proxies for humanity as a whole. Textbooks confidently expounded how people perceive, reason, and make moral judgments, but the evidence behind these descriptions came overwhelmingly from a meager sliver of the species. A survey of leading psychology journals published in 2008 found that roughly ninety-six percent of the participants in the studies it examined came from Western industrialized countries, which together contain only about twelve percent of the world's population. Many were undergraduates taking introductory psychology courses, recruited because they were convenient and inexpensive.\nIn 2010 a team of researchers led by Joseph Henrich gave this problem a pithy and memorable name. They described the typical research participant as WEIRD: Western, Educated, Industrialized, Rich, and Democratic. The acronym was more than a quip. Collating studies that had compared disparate populations, the authors argued that WEIRD people are not merely a sample of humanity but, on many measures, an unusual one, frequently lying at the outermost fringe of the human range rather than near its middle.\nSome of the most striking evidence came from visual perception, a domain long assumed to be immutably fixed by biology. In the Müller-Lyer illusion, two lines of equal length look unequal because one terminates in arrowheads splayed outward and the other in arrowheads folded inward. Studies conducted in the 1960s across more than a dozen societies found that the potency of the illusion varied enormously. American undergraduates were among the most susceptible, while some foraging groups in southern Africa were scarcely beguiled at all. One proposed explanation is that people reared among rectilinear buildings learn to read angles as cues to depth, an interpretation that remains contested but that at least shows how experience might shape even basic perception.\nAnalogous contrasts have appeared in studies of fairness, cooperation, and reasoning. In economic games where one player proposes how to apportion a sum of money and another may accept or reject the offer, what counts as an acceptable split differs considerably from one society to another. Tendencies that Western studies had treated as universal features of the mind turned out, in several cases, to be parochial habits.\nThe critique has spurred reforms, though more sluggish ones than its authors hoped. Some journals now ask researchers to describe their samples more precisely and to eschew claims about all humans when they have studied only a few. International collaborations that run the same experiment in dozens of countries have proliferated. Skeptics of the WEIRD argument note that many findings do replicate across cultures, and that diverse samples are costly to assemble. Yet the central point is difficult to impugn: a science that aims to describe human nature cannot rest on the idiosyncrasies of a small and unrepresentative group, however convenient that group may be to recruit.",
+     "options": [
+      "such participants were usually unwilling to take part in economic games",
+      "such participants were more expensive to recruit than people in other societies",
+      "such participants often fall at the extreme of human variation rather than near its center",
+      "such participants could not perceive the arrowheads in the illusion"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**③** — 2010년 논문은 WEIRD 참가자가 인류의 한 표본일 뿐만 아니라 여러 잣대에서 '극단'에 놓이는 특이한 무리라고 했다.",
+     "why": [
+      "① '그런 참가자가 경제 게임에 참여하기를 꺼렸다'는 말은 글에 없다. 오히려 편하고 값싸서 모집했다고 했다.",
+      "② '그런 참가자를 모집하는 데 다른 사회 사람보다 돈이 더 들었다'는 말은 글에 없다. 편하고 값싸다고 했다.",
+      "③ '그런 참가자가 인간 변이의 가운데가 아닌 끝에 놓이는 일이 잦다'는 말이 글에 있다. 바깥쪽에 놓인다고 했다.",
+      "④ '그런 참가자가 화살촉을 보지 못했다'는 말은 글에 없다. 착시에 잘 속한다고 했다."
+     ],
+     "trap": "'바깥쪽에 놓인다'는 말이 단서이다. 가운데가 아니라 끝에 있다는 뜻이다.",
+     "trans": "20세기 내내 심리학자들은 실험실에 들어오는 사람들이 인류 전체를 대신할 수 있는 것처럼 글을 썼다. 교과서는 사람들이 어떻게 보고, 생각하고, 옳고 그름을 판단하는지를 자신 있게 설명했지만, 그 설명 뒤의 증거는 인류 가운데 아주 작은 일부에서 나왔다. 2008년에 나온, 내로라하는 심리학 학술지를 조사한 연구를 보면, 조사한 연구의 참가자 가운데 약 96퍼센트가 서구의 산업 나라에서 왔는데, 그 나라들은 세계 인구의 약 12퍼센트만을 차지한다. 많은 참가자는 심리학 입문 과목을 듣는 대학생으로, 편하고 돈이 적게 들어서 뽑았다.\n2010년 조지프 헨리히가 이끄는 연구팀은 이 문제에 짧고 기억에 남는 이름을 붙였다. 그들은 보통의 연구 참가자를 WEIRD라고 했다. 서구의(Western), 교육을 받은(Educated), 산업화된(Industrialized), 부유한(Rich), 민주적인(Democratic)이라는 뜻이다. 이 줄임말은 농담이 아니었다. 서로 다른 집단을 견준 연구를 모은 저자들은 WEIRD 사람들이 인류의 한 표본일 뿐만 아니라, 여러 잣대에서 아주 특이한 무리로, 인간 범위의 가운데가 아니라 가장 바깥쪽에 놓이는 일이 잦다고 주장했다.\n가장 눈에 띄는 증거는 시각에서 나왔다. 시각은 오래도록 생물로 정해져 있어 변하지 않는다고 여겨 온 분야이다. 뮐러-라이어 착시에서는 길이가 같은 두 선이 다르게 보인다. 한 선은 끝이 바깥으로 벌어진 화살촉으로 끝나고, 다른 선은 끝이 안쪽으로 접힌 화살촉으로 끝나기 때문이다. 1960년대에 열 개가 넘는 사회에서 한 연구를 보면, 착시의 세기가 사회마다 크게 달랐다. 미국 대학생은 가장 잘 속하는 쪽이었고, 남아프리카의 수렵채집 무리 가운데 어떤 이는 거의 속지 않았다. 한 가지 설명은 곧은 건물이 많은 곳에서 자란 사람은 각도를 깊이의 단서로 읽는 법을 배운다는 것이다. 이 설명은 아직도 다툼이 있지만, 적어도 경험이 기본적인 지각까지도 바꿀 수 있음을 보여 준다.\n공정함, 협력, 생각에 대한 연구에서도 비슷한 차이가 나왔다. 한 사람이 돈을 어떻게 나눌지 정하고 다른 사람이 그 제안을 받거나 거절하는 경제 게임에서, 받아들일 만한 나눔은 사회마다 크게 달랐다. 서구의 연구가 마음의 보편적인 모습이라고 여겼던 경향이, 여러 경우에 그 사회만의 습관으로 드러났다.\n이 비판은 변화를 일으켰지만, 쓴 사람보다 느렸다. 어떤 학술지는 이제 연구자에게 표본을 더 정확히 적으라고 하고, 소수만 연구하고 모든 사람에 대해 말하지 말라고 한다. 같은 실험을 수십 개 나라에서 함께 하는 국제 협력이 늘어났다. WEIRD 주장에 회의적인 사람은 많은 결과가 문화마다 다시 나온다고 하고, 다양한 표본을 모으는 데 돈이 많이 든다고 말한다. 하지만 중심 뜻은 부정하기 어렵다. 인간 본성을 설명하려는 과학은, 모으기 편하다는 이유로 뽑은 작고 한쪽으로 치우친 무리의 특이한 모습에만 기댈 수 없다.\n\n[문제] 글에 따르면, 2010년 논문의 저자들은 WEIRD 참가자를 왜 문제라고 보았는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 36,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "For much of the twentieth century, psychologists wrote as though the people who walked into their laboratories could serve as proxies for humanity as a whole. Textbooks confidently expounded how people perceive, reason, and make moral judgments, but the evidence behind these descriptions came overwhelmingly from a meager sliver of the species. A survey of leading psychology journals published in 2008 found that roughly ninety-six percent of the participants in the studies it examined came from Western industrialized countries, which together contain only about twelve percent of the world's population. Many were undergraduates taking introductory psychology courses, recruited because they were convenient and inexpensive.\nIn 2010 a team of researchers led by Joseph Henrich gave this problem a pithy and memorable name. They described the typical research participant as WEIRD: Western, Educated, Industrialized, Rich, and Democratic. The acronym was more than a quip. Collating studies that had compared disparate populations, the authors argued that WEIRD people are not merely a sample of humanity but, on many measures, an unusual one, frequently lying at the outermost fringe of the human range rather than near its middle.\nSome of the most striking evidence came from visual perception, a domain long assumed to be immutably fixed by biology. In the Müller-Lyer illusion, two lines of equal length look unequal because one terminates in arrowheads splayed outward and the other in arrowheads folded inward. Studies conducted in the 1960s across more than a dozen societies found that the potency of the illusion varied enormously. American undergraduates were among the most susceptible, while some foraging groups in southern Africa were scarcely beguiled at all. One proposed explanation is that people reared among rectilinear buildings learn to read angles as cues to depth, an interpretation that remains contested but that at least shows how experience might shape even basic perception.\nAnalogous contrasts have appeared in studies of fairness, cooperation, and reasoning. In economic games where one player proposes how to apportion a sum of money and another may accept or reject the offer, what counts as an acceptable split differs considerably from one society to another. Tendencies that Western studies had treated as universal features of the mind turned out, in several cases, to be parochial habits.\nThe critique has spurred reforms, though more sluggish ones than its authors hoped. Some journals now ask researchers to describe their samples more precisely and to eschew claims about all humans when they have studied only a few. International collaborations that run the same experiment in dozens of countries have proliferated. Skeptics of the WEIRD argument note that many findings do replicate across cultures, and that diverse samples are costly to assemble. Yet the central point is difficult to impugn: a science that aims to describe human nature cannot rest on the idiosyncrasies of a small and unrepresentative group, however convenient that group may be to recruit.",
+     "options": [
+      "How Arrowheads Hoodwink the Eye into Seeing Two Equal Lines as Unequal",
+      "Why Undergraduates Make the Most Reliable and Representative Participants for Psychological Research",
+      "The Economics of Dividing a Sum of Money Fairly Among Total Strangers",
+      "A Narrow Window on Human Nature: The Problem of WEIRD Research Samples"
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**④** — 심리학 연구 참가자가 서구 대학생 같은 좁은 무리에 치우쳐 있어 인간 본성을 일반화하기 어렵다는 글이다.",
+     "why": [
+      "① '화살촉이 어떻게 눈을 속여 길이가 같은 두 선을 다르게 보이게 하는가'는 착시만을 다룬 제목이라 글 전체를 담지 못한다.",
+      "② '대학생이 심리학 연구에 가장 믿을 만하고 대표적인 참가자인 까닭'은 글의 주장과 반대이다. 대학생은 한쪽으로 치우친 표본이다.",
+      "③ '전혀 모르는 사람끼리 돈을 공정하게 나누는 경제학'은 경제 게임만을 다룬 제목이라 글 전체를 담지 못한다.",
+      "④ '인간 본성을 보는 좁은 창: WEIRD 연구 표본의 문제'가 글 전체를 가장 잘 담는다."
+     ],
+     "trap": "착시와 경제 게임은 WEIRD 표본 문제를 보여 주는 예이다. 글의 중심은 표본이 좁다는 점이다.",
+     "trans": "20세기 내내 심리학자들은 실험실에 들어오는 사람들이 인류 전체를 대신할 수 있는 것처럼 글을 썼다. 교과서는 사람들이 어떻게 보고, 생각하고, 옳고 그름을 판단하는지를 자신 있게 설명했지만, 그 설명 뒤의 증거는 인류 가운데 아주 작은 일부에서 나왔다. 2008년에 나온, 내로라하는 심리학 학술지를 조사한 연구를 보면, 조사한 연구의 참가자 가운데 약 96퍼센트가 서구의 산업 나라에서 왔는데, 그 나라들은 세계 인구의 약 12퍼센트만을 차지한다. 많은 참가자는 심리학 입문 과목을 듣는 대학생으로, 편하고 돈이 적게 들어서 뽑았다.\n2010년 조지프 헨리히가 이끄는 연구팀은 이 문제에 짧고 기억에 남는 이름을 붙였다. 그들은 보통의 연구 참가자를 WEIRD라고 했다. 서구의(Western), 교육을 받은(Educated), 산업화된(Industrialized), 부유한(Rich), 민주적인(Democratic)이라는 뜻이다. 이 줄임말은 농담이 아니었다. 서로 다른 집단을 견준 연구를 모은 저자들은 WEIRD 사람들이 인류의 한 표본일 뿐만 아니라, 여러 잣대에서 아주 특이한 무리로, 인간 범위의 가운데가 아니라 가장 바깥쪽에 놓이는 일이 잦다고 주장했다.\n가장 눈에 띄는 증거는 시각에서 나왔다. 시각은 오래도록 생물로 정해져 있어 변하지 않는다고 여겨 온 분야이다. 뮐러-라이어 착시에서는 길이가 같은 두 선이 다르게 보인다. 한 선은 끝이 바깥으로 벌어진 화살촉으로 끝나고, 다른 선은 끝이 안쪽으로 접힌 화살촉으로 끝나기 때문이다. 1960년대에 열 개가 넘는 사회에서 한 연구를 보면, 착시의 세기가 사회마다 크게 달랐다. 미국 대학생은 가장 잘 속하는 쪽이었고, 남아프리카의 수렵채집 무리 가운데 어떤 이는 거의 속지 않았다. 한 가지 설명은 곧은 건물이 많은 곳에서 자란 사람은 각도를 깊이의 단서로 읽는 법을 배운다는 것이다. 이 설명은 아직도 다툼이 있지만, 적어도 경험이 기본적인 지각까지도 바꿀 수 있음을 보여 준다.\n공정함, 협력, 생각에 대한 연구에서도 비슷한 차이가 나왔다. 한 사람이 돈을 어떻게 나눌지 정하고 다른 사람이 그 제안을 받거나 거절하는 경제 게임에서, 받아들일 만한 나눔은 사회마다 크게 달랐다. 서구의 연구가 마음의 보편적인 모습이라고 여겼던 경향이, 여러 경우에 그 사회만의 습관으로 드러났다.\n이 비판은 변화를 일으켰지만, 쓴 사람보다 느렸다. 어떤 학술지는 이제 연구자에게 표본을 더 정확히 적으라고 하고, 소수만 연구하고 모든 사람에 대해 말하지 말라고 한다. 같은 실험을 수십 개 나라에서 함께 하는 국제 협력이 늘어났다. WEIRD 주장에 회의적인 사람은 많은 결과가 문화마다 다시 나온다고 하고, 다양한 표본을 모으는 데 돈이 많이 든다고 말한다. 하지만 중심 뜻은 부정하기 어렵다. 인간 본성을 설명하려는 과학은, 모으기 편하다는 이유로 뽑은 작고 한쪽으로 치우친 무리의 특이한 모습에만 기댈 수 없다.\n\n[문제] 이 글에 가장 좋은 제목은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "For much of the twentieth century, psychologists wrote as though the people who walked into their laboratories could serve as proxies for humanity as a whole. Textbooks confidently expounded how people perceive, reason, and make moral judgments, but the evidence behind these descriptions came overwhelmingly from a meager sliver of the species. A survey of leading psychology journals published in 2008 found that roughly ninety-six percent of the participants in the studies it examined came from Western industrialized countries, which together contain only about twelve percent of the world's population. Many were undergraduates taking introductory psychology courses, recruited because they were convenient and inexpensive.\nIn 2010 a team of researchers led by Joseph Henrich gave this problem a pithy and memorable name. They described the typical research participant as WEIRD: Western, Educated, Industrialized, Rich, and Democratic. The acronym was more than a quip. Collating studies that had compared disparate populations, the authors argued that WEIRD people are not merely a sample of humanity but, on many measures, an unusual one, frequently lying at the outermost fringe of the human range rather than near its middle.\nSome of the most striking evidence came from visual perception, a domain long assumed to be immutably fixed by biology. In the Müller-Lyer illusion, two lines of equal length look unequal because one terminates in arrowheads splayed outward and the other in arrowheads folded inward. Studies conducted in the 1960s across more than a dozen societies found that the potency of the illusion varied enormously. American undergraduates were among the most susceptible, while some foraging groups in southern Africa were scarcely beguiled at all. One proposed explanation is that people reared among rectilinear buildings learn to read angles as cues to depth, an interpretation that remains contested but that at least shows how experience might shape even basic perception.\nAnalogous contrasts have appeared in studies of fairness, cooperation, and reasoning. In economic games where one player proposes how to apportion a sum of money and another may accept or reject the offer, what counts as an acceptable split differs considerably from one society to another. Tendencies that Western studies had treated as universal features of the mind turned out, in several cases, to be parochial habits.\nThe critique has spurred reforms, though more sluggish ones than its authors hoped. Some journals now ask researchers to describe their samples more precisely and to eschew claims about all humans when they have studied only a few. International collaborations that run the same experiment in dozens of countries have proliferated. Skeptics of the WEIRD argument note that many findings do replicate across cultures, and that diverse samples are costly to assemble. Yet the central point is difficult to impugn: a science that aims to describe human nature cannot rest on the idiosyncrasies of a small and unrepresentative group, however convenient that group may be to recruit.",
+     "options": [
+      "Many participants in psychology studies were students recruited for convenience.",
+      "The explanation involving people reared among rectilinear buildings has not yet been settled by researchers.",
+      "Some international collaborations now run one and the same experiment in dozens of countries.",
+      "The Müller-Lyer illusion was found to affect all societies to roughly the same degree."
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**④** — 1960년대 연구는 착시의 세기가 사회마다 '크게 달랐다'고 했다. 미국 대학생은 잘 속고 남아프리카 일부 수렵채집 무리는 거의 속지 않았다.",
+     "why": [
+      "① '심리학 연구의 많은 참가자가 편해서 뽑은 학생이었다'는 말은 글에 있다.",
+      "② '곧은 건물에서 자란 사람이 각도를 깊이의 단서로 읽는다는 설명은 아직 연구자들이 정하지 못했다'는 말은 글에 있다. '다툼이 있다'고 했다.",
+      "③ '어떤 국제 협력이 이제 같은 실험을 수십 개 나라에서 한다'는 말은 글에 있다.",
+      "④ '뮐러-라이어 착시가 모든 사회에 거의 같은 정도로 영향을 미쳤다'는 말은 글과 맞지 않는다. 세기가 크게 달랐다고 했다."
+     ],
+     "trap": "'크게 달랐다'는 말이 단서이다. '비슷했다'는 말과 반대이다.",
+     "trans": "20세기 내내 심리학자들은 실험실에 들어오는 사람들이 인류 전체를 대신할 수 있는 것처럼 글을 썼다. 교과서는 사람들이 어떻게 보고, 생각하고, 옳고 그름을 판단하는지를 자신 있게 설명했지만, 그 설명 뒤의 증거는 인류 가운데 아주 작은 일부에서 나왔다. 2008년에 나온, 내로라하는 심리학 학술지를 조사한 연구를 보면, 조사한 연구의 참가자 가운데 약 96퍼센트가 서구의 산업 나라에서 왔는데, 그 나라들은 세계 인구의 약 12퍼센트만을 차지한다. 많은 참가자는 심리학 입문 과목을 듣는 대학생으로, 편하고 돈이 적게 들어서 뽑았다.\n2010년 조지프 헨리히가 이끄는 연구팀은 이 문제에 짧고 기억에 남는 이름을 붙였다. 그들은 보통의 연구 참가자를 WEIRD라고 했다. 서구의(Western), 교육을 받은(Educated), 산업화된(Industrialized), 부유한(Rich), 민주적인(Democratic)이라는 뜻이다. 이 줄임말은 농담이 아니었다. 서로 다른 집단을 견준 연구를 모은 저자들은 WEIRD 사람들이 인류의 한 표본일 뿐만 아니라, 여러 잣대에서 아주 특이한 무리로, 인간 범위의 가운데가 아니라 가장 바깥쪽에 놓이는 일이 잦다고 주장했다.\n가장 눈에 띄는 증거는 시각에서 나왔다. 시각은 오래도록 생물로 정해져 있어 변하지 않는다고 여겨 온 분야이다. 뮐러-라이어 착시에서는 길이가 같은 두 선이 다르게 보인다. 한 선은 끝이 바깥으로 벌어진 화살촉으로 끝나고, 다른 선은 끝이 안쪽으로 접힌 화살촉으로 끝나기 때문이다. 1960년대에 열 개가 넘는 사회에서 한 연구를 보면, 착시의 세기가 사회마다 크게 달랐다. 미국 대학생은 가장 잘 속하는 쪽이었고, 남아프리카의 수렵채집 무리 가운데 어떤 이는 거의 속지 않았다. 한 가지 설명은 곧은 건물이 많은 곳에서 자란 사람은 각도를 깊이의 단서로 읽는 법을 배운다는 것이다. 이 설명은 아직도 다툼이 있지만, 적어도 경험이 기본적인 지각까지도 바꿀 수 있음을 보여 준다.\n공정함, 협력, 생각에 대한 연구에서도 비슷한 차이가 나왔다. 한 사람이 돈을 어떻게 나눌지 정하고 다른 사람이 그 제안을 받거나 거절하는 경제 게임에서, 받아들일 만한 나눔은 사회마다 크게 달랐다. 서구의 연구가 마음의 보편적인 모습이라고 여겼던 경향이, 여러 경우에 그 사회만의 습관으로 드러났다.\n이 비판은 변화를 일으켰지만, 쓴 사람보다 느렸다. 어떤 학술지는 이제 연구자에게 표본을 더 정확히 적으라고 하고, 소수만 연구하고 모든 사람에 대해 말하지 말라고 한다. 같은 실험을 수십 개 나라에서 함께 하는 국제 협력이 늘어났다. WEIRD 주장에 회의적인 사람은 많은 결과가 문화마다 다시 나온다고 하고, 다양한 표본을 모으는 데 돈이 많이 든다고 말한다. 하지만 중심 뜻은 부정하기 어렵다. 인간 본성을 설명하려는 과학은, 모으기 편하다는 이유로 뽑은 작고 한쪽으로 치우친 무리의 특이한 모습에만 기댈 수 없다.\n\n[문제] 글에 따르면 사실이 아닌 것은 무엇인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (38~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5.625,
+   "instr": "Read the passage and answer the questions. (38-40)",
+   "items": [
+    {
+     "no": 38,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Where would the following sentence best fit in the passage?\nSuch sales enrich dealers and distant buyers, while the neighborhoods that once hosted the works receive nothing at all.",
+     "passage": "For as long as I have walked city streets, graffiti has been treated as a blight to be expunged. City governments earmark large sums each year to scour walls, and in many places painting on property without permission remains a crime. Yet some of the same cities now tout mural districts to tourists, and works by celebrated street artists are sometimes excised from walls, shipped across oceans, and sold at auction. This reversal has raised a question that would once have sounded preposterous: should street art be preserved, and if so, by whom?\nThe most dramatic legal answer came from New York. For two decades, a group of old factory buildings in Long Island City known as 5Pointz served as an open-air gallery where the owner permitted aerosol artists to paint, and the site drew pilgrims from around the world. In 2013 the owner, planning to build apartments, had the walls whitewashed overnight. Artists sued under a federal law that protects certain works of recognized stature from intentional destruction, and in 2018 a judge awarded them 6.75 million dollars in damages. An appeals court upheld the decision in 2020. [A] The ruling dumbfounded many property owners, who had assumed that paint on their own walls was theirs to remove.\nPreservation, however, engenders dilemmas of its own. [B] Much street art is meant to be transient; it responds to a particular place and moment, and part of its meaning lies in its exposure to weather, to other painters, and to erasure. Removing a mural to protect it can denude it of the context that gave it significance, turning a public gesture into a private commodity. Some artists have vehemently denounced dealers who detached their works from walls without consent and offered them for sale. [C]\nThe tension resurfaced in the summer of 2024, when an anonymous British street artist revealed a series of animal images on walls and shutters across London, one new image each day. Within days, several had been stolen, defaced, or taken down for safekeeping by property owners or local authorities, so that crowds of devotees arriving to glimpse a piece sometimes found only a bare surface. [D] The episode demonstrated how fame can make a work more vulnerable rather than less, since the higher its market value, the greater the temptation to purloin it.\nCities experimenting with policies have arrived at no single panacea. Some photograph and catalog murals before buildings change hands; some designate legal walls where painting is permitted and nothing is guaranteed to last; a few negotiate agreements in which owners promise to notify artists before a wall is altered. What these approaches share is a recognition that the choice is not simply between keeping and destroying. I have come to think that documentation, consent, and a candid acquiescence in impermanence honor street art more faithfully than any attempt to embalm it in place.",
+     "options": [
+      "[A]",
+      "[B]",
+      "[C]",
+      "[D]"
+     ],
+     "answer": 3,
+     "answerGrade": "사이트 제공",
+     "key": "**③** — 주어진 문장의 Such sales(그런 판매)는 바로 앞에 '판매'가 나와야 받을 수 있다. 상인들이 벽에서 떼어 내 '팔려고 내놓았다'는 문장 바로 뒤인 [C]가 맞다.",
+     "why": [
+      "① [A] — [A] 앞은 판결 이야기라 '판매'를 받을 말이 없다.",
+      "② [B] — [B] 앞은 보존의 어려움 이야기라 '판매'를 받을 말이 없다.",
+      "③ [C] — [C] 앞은 상인이 동의 없이 벽에서 작품을 떼어 내 팔려고 내놓았다는 문장이다. Such sales가 이 판매를 받는다.",
+      "④ [D] — [D] 앞은 2024년 런던 그림 이야기라 '판매'를 받을 말이 없다."
+     ],
+     "trap": "Such sales는 앞에 나온 판매를 가리킨다. 판매가 나온 곳은 [C] 앞 문장뿐이다.",
+     "trans": "내가 도시 거리를 걸어 다닌 이래로, 낙서는 지워야 할 얼룩으로 여겨져 왔다. 시 정부는 해마다 큰 돈을 들여 벽을 닦고, 많은 곳에서 허락 없이 남의 것에 그림을 그리는 일은 여전히 범죄이다. 그런데 같은 도시 가운데 어떤 곳은 이제 관광객에게 벽화 지역을 자랑하고, 유명한 거리 예술가의 작품은 가끔 벽에서 떼어 내 바다를 건너 보내 경매에 판다. 이런 뒤집힘은 한때는 터무니없게 들렸을 물음을 일으켰다. 거리 예술을 보존해야 하는가, 그렇다면 누가 보존해야 하는가?\n가장 극적인 법의 답은 뉴욕에서 나왔다. 20년 동안 롱아일랜드시티에 있는 낡은 공장 건물 무리인 5Pointz는 주인이 스프레이 예술가에게 그림을 그리도록 허락한 야외 미술관이었고, 세계 곳곳에서 사람들이 찾아왔다. 2013년 주인은 아파트를 지으려고 하룻밤 사이에 벽을 하얗게 칠했다. 예술가들은 알아주는 작품을 고의로 부수는 일로부터 지키는 연방 법에 따라 소송을 냈고, 2018년 판사는 675만 달러의 손해배상을 주었다. 항소 법원은 2020년에 그 결정을 지켰다. [A] 그 판결은 많은 건물 주인을 놀라게 했다. 자기 벽에 있는 그림은 자기 마음대로 지울 수 있다고 생각했기 때문이다.\n그러나 보존도 그 나름의 어려움을 낳는다. [B] 거리 예술은 대개 덧없이 사라지도록 만들어진다. 특정한 장소와 순간에 답하고, 그 뜻의 일부는 날씨와 다른 화가와 지워짐에 드러나는 데 있다. 벽화를 지키려고 떼어 내면, 그 뜻을 주었던 배경을 빼앗아, 공공의 몸짓을 개인의 물건으로 바꿀 수 있다. 어떤 예술가는 동의 없이 벽에서 작품을 떼어 내 팔려고 내놓은 상인을 격렬히 비난했다. [C]\n그 긴장은 2024년 여름에 다시 나왔다. 이름 없는 영국 거리 예술가가 런던 곳곳의 벽과 셔터에 동물 그림을 하루에 한 점씩 보여 주었다. 며칠 안에 몇 점은 도둑맞거나, 훼손되거나, 건물 주인이나 지방 당국이 안전을 위해 떼어 내어, 그림을 보려고 모인 사람들은 가끔 텅 빈 벽만 보았다. [D] 이 일은 유명해지면 작품이 더 안전해지는 것이 아니라 더 위험해질 수 있음을 보여 주었다. 값이 오를수록 훔치려는 유혹이 커지기 때문이다.\n정책을 시험하는 도시는 하나의 정답에 이르지 못했다. 어떤 도시는 건물이 주인을 바꾸기 전에 벽화를 사진으로 찍어 기록하고, 어떤 도시는 그림을 그려도 되지만 오래 남는다고 보장하지 않는 합법 벽을 정하고, 몇몇 도시는 주인이 벽을 바꾸기 전에 예술가에게 알리기로 약속하는 합의를 한다. 이 방법들이 함께 갖는 것은, 고르는 일이 지키기와 부수기 가운데 하나만이 아니라는 깨달음이다. 나는 기록과 동의, 그리고 덧없음을 솔직히 받아들이는 것이 거리 예술을 제자리에 얼려 두려는 어떤 시도보다 거리 예술을 더 충실히 존중한다고 생각하게 되었다.\n\n[문제] 다음 문장이 글에서 가장 잘 들어갈 곳은 어디인가? 그런 판매는 상인과 먼 곳의 구매자를 부유하게 하고, 작품이 있던 동네는 아무것도 받지 못한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 39,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would the author most likely agree with?",
+     "passage": "For as long as I have walked city streets, graffiti has been treated as a blight to be expunged. City governments earmark large sums each year to scour walls, and in many places painting on property without permission remains a crime. Yet some of the same cities now tout mural districts to tourists, and works by celebrated street artists are sometimes excised from walls, shipped across oceans, and sold at auction. This reversal has raised a question that would once have sounded preposterous: should street art be preserved, and if so, by whom?\nThe most dramatic legal answer came from New York. For two decades, a group of old factory buildings in Long Island City known as 5Pointz served as an open-air gallery where the owner permitted aerosol artists to paint, and the site drew pilgrims from around the world. In 2013 the owner, planning to build apartments, had the walls whitewashed overnight. Artists sued under a federal law that protects certain works of recognized stature from intentional destruction, and in 2018 a judge awarded them 6.75 million dollars in damages. An appeals court upheld the decision in 2020. [A] The ruling dumbfounded many property owners, who had assumed that paint on their own walls was theirs to remove.\nPreservation, however, engenders dilemmas of its own. [B] Much street art is meant to be transient; it responds to a particular place and moment, and part of its meaning lies in its exposure to weather, to other painters, and to erasure. Removing a mural to protect it can denude it of the context that gave it significance, turning a public gesture into a private commodity. Some artists have vehemently denounced dealers who detached their works from walls without consent and offered them for sale. [C]\nThe tension resurfaced in the summer of 2024, when an anonymous British street artist revealed a series of animal images on walls and shutters across London, one new image each day. Within days, several had been stolen, defaced, or taken down for safekeeping by property owners or local authorities, so that crowds of devotees arriving to glimpse a piece sometimes found only a bare surface. [D] The episode demonstrated how fame can make a work more vulnerable rather than less, since the higher its market value, the greater the temptation to purloin it.\nCities experimenting with policies have arrived at no single panacea. Some photograph and catalog murals before buildings change hands; some designate legal walls where painting is permitted and nothing is guaranteed to last; a few negotiate agreements in which owners promise to notify artists before a wall is altered. What these approaches share is a recognition that the choice is not simply between keeping and destroying. I have come to think that documentation, consent, and a candid acquiescence in impermanence honor street art more faithfully than any attempt to embalm it in place.",
+     "options": [
+      "Street art should be protected by law in exactly the same way as museum paintings.",
+      "Recording and documenting a mural can be a more apposite response than detaching it from its wall.",
+      "Property owners should be free to remove any painting from their walls with impunity.",
+      "The 2024 London images lost all their artistic value once some of them were stolen."
+     ],
+     "answer": 2,
+     "answerGrade": "사이트 제공",
+     "key": "**②** — 글쓴이는 마지막에 기록, 동의, 덧없음의 인정이 '얼려 두려는' 보존보다 거리 예술을 더 잘 존중할 수 있다고 했다.",
+     "why": [
+      "① '거리 예술은 박물관 그림과 똑같은 방식으로 법으로 지켜야 한다'는 말은 글쓴이의 입장과 맞지 않는다. 글쓴이는 지키기와 부수기 가운데 하나가 아니라고 했다.",
+      "② '벽화를 기록하고 문서로 남기는 것이 벽에서 떼어 내는 것보다 더 알맞은 대응일 수 있다'는 말에 글쓴이가 동의할 것이다. 마지막 문장이 그렇다고 했다.",
+      "③ '건물 주인은 벽에 있는 그림을 마음대로 지워도 된다'는 말은 글쓴이의 입장과 맞지 않는다. 5Pointz 판결은 주인의 마음대로 지우기를 막았다.",
+      "④ '2024년 런던 그림은 몇 점이 도둑맞자 예술적 가치를 모두 잃었다'는 말은 글에 없다. 유명해지면 더 위험해진다고 했다."
+     ],
+     "trap": "글 마지막 문장이 단서이다. 기록과 동의와 덧없음의 인정이 거리 예술을 더 충실히 존중한다고 했다.",
+     "trans": "내가 도시 거리를 걸어 다닌 이래로, 낙서는 지워야 할 얼룩으로 여겨져 왔다. 시 정부는 해마다 큰 돈을 들여 벽을 닦고, 많은 곳에서 허락 없이 남의 것에 그림을 그리는 일은 여전히 범죄이다. 그런데 같은 도시 가운데 어떤 곳은 이제 관광객에게 벽화 지역을 자랑하고, 유명한 거리 예술가의 작품은 가끔 벽에서 떼어 내 바다를 건너 보내 경매에 판다. 이런 뒤집힘은 한때는 터무니없게 들렸을 물음을 일으켰다. 거리 예술을 보존해야 하는가, 그렇다면 누가 보존해야 하는가?\n가장 극적인 법의 답은 뉴욕에서 나왔다. 20년 동안 롱아일랜드시티에 있는 낡은 공장 건물 무리인 5Pointz는 주인이 스프레이 예술가에게 그림을 그리도록 허락한 야외 미술관이었고, 세계 곳곳에서 사람들이 찾아왔다. 2013년 주인은 아파트를 지으려고 하룻밤 사이에 벽을 하얗게 칠했다. 예술가들은 알아주는 작품을 고의로 부수는 일로부터 지키는 연방 법에 따라 소송을 냈고, 2018년 판사는 675만 달러의 손해배상을 주었다. 항소 법원은 2020년에 그 결정을 지켰다. [A] 그 판결은 많은 건물 주인을 놀라게 했다. 자기 벽에 있는 그림은 자기 마음대로 지울 수 있다고 생각했기 때문이다.\n그러나 보존도 그 나름의 어려움을 낳는다. [B] 거리 예술은 대개 덧없이 사라지도록 만들어진다. 특정한 장소와 순간에 답하고, 그 뜻의 일부는 날씨와 다른 화가와 지워짐에 드러나는 데 있다. 벽화를 지키려고 떼어 내면, 그 뜻을 주었던 배경을 빼앗아, 공공의 몸짓을 개인의 물건으로 바꿀 수 있다. 어떤 예술가는 동의 없이 벽에서 작품을 떼어 내 팔려고 내놓은 상인을 격렬히 비난했다. [C]\n그 긴장은 2024년 여름에 다시 나왔다. 이름 없는 영국 거리 예술가가 런던 곳곳의 벽과 셔터에 동물 그림을 하루에 한 점씩 보여 주었다. 며칠 안에 몇 점은 도둑맞거나, 훼손되거나, 건물 주인이나 지방 당국이 안전을 위해 떼어 내어, 그림을 보려고 모인 사람들은 가끔 텅 빈 벽만 보았다. [D] 이 일은 유명해지면 작품이 더 안전해지는 것이 아니라 더 위험해질 수 있음을 보여 주었다. 값이 오를수록 훔치려는 유혹이 커지기 때문이다.\n정책을 시험하는 도시는 하나의 정답에 이르지 못했다. 어떤 도시는 건물이 주인을 바꾸기 전에 벽화를 사진으로 찍어 기록하고, 어떤 도시는 그림을 그려도 되지만 오래 남는다고 보장하지 않는 합법 벽을 정하고, 몇몇 도시는 주인이 벽을 바꾸기 전에 예술가에게 알리기로 약속하는 합의를 한다. 이 방법들이 함께 갖는 것은, 고르는 일이 지키기와 부수기 가운데 하나만이 아니라는 깨달음이다. 나는 기록과 동의, 그리고 덧없음을 솔직히 받아들이는 것이 거리 예술을 제자리에 얼려 두려는 어떤 시도보다 거리 예술을 더 충실히 존중한다고 생각하게 되었다.\n\n[문제] 글쓴이가 가장 동의할 만한 것은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 1.875,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is consistent with the passage?",
+     "passage": "For as long as I have walked city streets, graffiti has been treated as a blight to be expunged. City governments earmark large sums each year to scour walls, and in many places painting on property without permission remains a crime. Yet some of the same cities now tout mural districts to tourists, and works by celebrated street artists are sometimes excised from walls, shipped across oceans, and sold at auction. This reversal has raised a question that would once have sounded preposterous: should street art be preserved, and if so, by whom?\nThe most dramatic legal answer came from New York. For two decades, a group of old factory buildings in Long Island City known as 5Pointz served as an open-air gallery where the owner permitted aerosol artists to paint, and the site drew pilgrims from around the world. In 2013 the owner, planning to build apartments, had the walls whitewashed overnight. Artists sued under a federal law that protects certain works of recognized stature from intentional destruction, and in 2018 a judge awarded them 6.75 million dollars in damages. An appeals court upheld the decision in 2020. [A] The ruling dumbfounded many property owners, who had assumed that paint on their own walls was theirs to remove.\nPreservation, however, engenders dilemmas of its own. [B] Much street art is meant to be transient; it responds to a particular place and moment, and part of its meaning lies in its exposure to weather, to other painters, and to erasure. Removing a mural to protect it can denude it of the context that gave it significance, turning a public gesture into a private commodity. Some artists have vehemently denounced dealers who detached their works from walls without consent and offered them for sale. [C]\nThe tension resurfaced in the summer of 2024, when an anonymous British street artist revealed a series of animal images on walls and shutters across London, one new image each day. Within days, several had been stolen, defaced, or taken down for safekeeping by property owners or local authorities, so that crowds of devotees arriving to glimpse a piece sometimes found only a bare surface. [D] The episode demonstrated how fame can make a work more vulnerable rather than less, since the higher its market value, the greater the temptation to purloin it.\nCities experimenting with policies have arrived at no single panacea. Some photograph and catalog murals before buildings change hands; some designate legal walls where painting is permitted and nothing is guaranteed to last; a few negotiate agreements in which owners promise to notify artists before a wall is altered. What these approaches share is a recognition that the choice is not simply between keeping and destroying. I have come to think that documentation, consent, and a candid acquiescence in impermanence honor street art more faithfully than any attempt to embalm it in place.",
+     "options": [
+      "All of the 2024 London images were removed and preserved for safekeeping by the local authorities.",
+      "The 5Pointz owner never once allowed any aerosol artists to paint on his old factory buildings.",
+      "Every city has adopted the same policy toward murals that appear on private walls.",
+      "The 5Pointz walls were painted over before the artists brought their lawsuit under federal law."
+     ],
+     "answer": 4,
+     "answerGrade": "사이트 제공",
+     "key": "**④** — 2013년 주인이 하룻밤에 벽을 하얗게 칠했고, 그 뒤 화가들이 소송을 냈다고 했다.",
+     "why": [
+      "① '2024년 런던 그림은 모두 지방 당국이 떼어 내 안전하게 보관했다'는 말은 글과 맞지 않는다. 몇 점은 도둑맞거나 훼손됐다고 했다.",
+      "② '5Pointz 주인은 에어졸 예술가에게 낡은 공장 건물에 그림을 그리는 것을 한 번도 허락하지 않았다'는 말은 글과 맞지 않는다. 주인은 그림을 허락했다고 했다.",
+      "③ '모든 도시는 개인 벽에 생긴 벽화에 같은 정책을 썼다'는 말은 글과 맞지 않는다. 도시마다 방식이 다르다고 했다.",
+      "④ '5Pointz 벽은 화가들이 연방 법에 따라 소송을 내기 전에 덧칠됐다'는 말이 글에 있다. 2013년에 하얗게 칠했고 그 뒤 소송을 냈다."
+     ],
+     "trap": "2013년에 벽을 하얗게 칠했고, 그 뒤 소송을 냈다는 순서가 단서이다.",
+     "trans": "내가 도시 거리를 걸어 다닌 이래로, 낙서는 지워야 할 얼룩으로 여겨져 왔다. 시 정부는 해마다 큰 돈을 들여 벽을 닦고, 많은 곳에서 허락 없이 남의 것에 그림을 그리는 일은 여전히 범죄이다. 그런데 같은 도시 가운데 어떤 곳은 이제 관광객에게 벽화 지역을 자랑하고, 유명한 거리 예술가의 작품은 가끔 벽에서 떼어 내 바다를 건너 보내 경매에 판다. 이런 뒤집힘은 한때는 터무니없게 들렸을 물음을 일으켰다. 거리 예술을 보존해야 하는가, 그렇다면 누가 보존해야 하는가?\n가장 극적인 법의 답은 뉴욕에서 나왔다. 20년 동안 롱아일랜드시티에 있는 낡은 공장 건물 무리인 5Pointz는 주인이 스프레이 예술가에게 그림을 그리도록 허락한 야외 미술관이었고, 세계 곳곳에서 사람들이 찾아왔다. 2013년 주인은 아파트를 지으려고 하룻밤 사이에 벽을 하얗게 칠했다. 예술가들은 알아주는 작품을 고의로 부수는 일로부터 지키는 연방 법에 따라 소송을 냈고, 2018년 판사는 675만 달러의 손해배상을 주었다. 항소 법원은 2020년에 그 결정을 지켰다. [A] 그 판결은 많은 건물 주인을 놀라게 했다. 자기 벽에 있는 그림은 자기 마음대로 지울 수 있다고 생각했기 때문이다.\n그러나 보존도 그 나름의 어려움을 낳는다. [B] 거리 예술은 대개 덧없이 사라지도록 만들어진다. 특정한 장소와 순간에 답하고, 그 뜻의 일부는 날씨와 다른 화가와 지워짐에 드러나는 데 있다. 벽화를 지키려고 떼어 내면, 그 뜻을 주었던 배경을 빼앗아, 공공의 몸짓을 개인의 물건으로 바꿀 수 있다. 어떤 예술가는 동의 없이 벽에서 작품을 떼어 내 팔려고 내놓은 상인을 격렬히 비난했다. [C]\n그 긴장은 2024년 여름에 다시 나왔다. 이름 없는 영국 거리 예술가가 런던 곳곳의 벽과 셔터에 동물 그림을 하루에 한 점씩 보여 주었다. 며칠 안에 몇 점은 도둑맞거나, 훼손되거나, 건물 주인이나 지방 당국이 안전을 위해 떼어 내어, 그림을 보려고 모인 사람들은 가끔 텅 빈 벽만 보았다. [D] 이 일은 유명해지면 작품이 더 안전해지는 것이 아니라 더 위험해질 수 있음을 보여 주었다. 값이 오를수록 훔치려는 유혹이 커지기 때문이다.\n정책을 시험하는 도시는 하나의 정답에 이르지 못했다. 어떤 도시는 건물이 주인을 바꾸기 전에 벽화를 사진으로 찍어 기록하고, 어떤 도시는 그림을 그려도 되지만 오래 남는다고 보장하지 않는 합법 벽을 정하고, 몇몇 도시는 주인이 벽을 바꾸기 전에 예술가에게 알리기로 약속하는 합의를 한다. 이 방법들이 함께 갖는 것은, 고르는 일이 지키기와 부수기 가운데 하나만이 아니라는 깨달음이다. 나는 기록과 동의, 그리고 덧없음을 솔직히 받아들이는 것이 거리 예술을 제자리에 얼려 두려는 어떤 시도보다 거리 예술을 더 충실히 존중한다고 생각하게 되었다.\n\n[문제] 글과 맞는 것은 무엇인가?",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1088 @@
+{
+ "school": "dankook",
+ "schoolKo": "단국대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "1~30번 각 2점(60점) + 31~40번 각 4점(40점) = 100점 · 오답 감점 없음(사이트 페이지·은행에 감점 규정 없음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-dankook",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 20,
+   "instr": "밑줄 친 낱말과 의미가 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Facing reporters after the defeat, the coach adopted a [u]truculent[/u] tone, accusing referees of bias and threatening to boycott the league's next disciplinary hearing.",
+     "passage": null,
+     "options": [
+      "punctual",
+      "persuasive",
+      "plausible",
+      "pugnacious"
+     ],
+     "answer": 4,
+     "key": "truculent는 '싸우려 드는, 공격적인'이라는 뜻이다. 심판을 편파적이라고 몰아붙이고 청문회 보이콧까지 들먹인 모습이 단서이다.",
+     "why": [
+      "① punctual '시간을 잘 지키는' — 뜻이 다르다.",
+      "② persuasive '설득력 있는' — 뜻이 다르다.",
+      "③ plausible '그럴듯한' — 뜻이 다르다.",
+      "④ pugnacious '싸우기 좋아하는, 공격적인' — truculent와 뜻이 같다."
+     ],
+     "trap": "보기 네 개가 모두 p로 시작해서 생김새가 비슷하지만, 철자가 아니라 뜻을 따져야 한다.",
+     "trans": "패배 뒤에 기자들 앞에 선 감독은 심판이 편파적이라고 몰아붙이고 리그의 다음 징계 청문회를 보이콧하겠다고 으름장을 놓으며 공격적인 말투를 썼다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The judge reminded both attorneys that only evidence [u]germane[/u] to the alleged breach of contract would be admitted, so digressions about the founders' personal feud were struck.",
+     "passage": null,
+     "options": [
+      "permanent",
+      "persistent",
+      "pernicious",
+      "pertinent"
+     ],
+     "answer": 4,
+     "key": "germane은 '논점과 밀접하게 관련된'이라는 뜻이다. 창업자들의 개인 다툼 같은 곁이야기는 지웠다는 대비가 단서이다.",
+     "why": [
+      "① permanent '영구적인' — 뜻이 다르다.",
+      "② persistent '끈질긴' — 뜻이 다르다.",
+      "③ pernicious '해로운' — 뜻이 다르다.",
+      "④ pertinent '관련된, 적절한' — germane과 뜻이 같다."
+     ],
+     "trap": "보기 네 개가 모두 per-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "판사는 두 변호사에게 계약 위반 혐의와 관련된 증거만 받아들일 것이며, 창업자들의 개인 다툼에 대한 곁이야기는 빼겠다고 상기시켰다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Behind the museum's glamorous exhibitions lies a rather [u]prosaic[/u] reality of humidity logs, insurance paperwork, and conservators patiently removing decades of grime with cotton swabs.",
+     "passage": null,
+     "options": [
+      "hectic",
+      "haughty",
+      "humdrum",
+      "hostile"
+     ],
+     "answer": 3,
+     "key": "prosaic은 '평범하고 단조로운'이라는 뜻이다. 화려한 전시 뒤에 습도 기록과 보험 서류 같은 지루한 일이 있다는 대비가 단서이다.",
+     "why": [
+      "① hectic '정신없이 바쁜' — 뜻이 다르다.",
+      "② haughty '오만한' — 뜻이 다르다.",
+      "③ humdrum '단조롭고 지루한' — prosaic과 뜻이 같다.",
+      "④ hostile '적대적인' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 h로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "박물관의 화려한 전시 뒤에는 습도 기록, 보험 서류, 보존 전문가들이 면봉으로 수십 년 된 때를 조심스레 닦아내는 일 같은 다소 평범한 현실이 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The minister's [u]reticence[/u] about the trade talks fueled speculation in the markets, since she had previously been eager to share every detail of the negotiations with journalists.",
+     "passage": null,
+     "options": [
+      "reserve",
+      "temerity",
+      "tenacity",
+      "tolerance"
+     ],
+     "answer": 1,
+     "key": "reticence는 '말을 아낌, 과묵함'이라는 뜻이다. 전에는 협상 내용을 세세하게 기자들에게 말하던 사람이 입을 닫았다는 대비가 단서이다.",
+     "why": [
+      "① reserve '말을 삼감, 자제' — reticence와 뜻이 같다.",
+      "② temerity '무모함' — 뜻이 다르다.",
+      "③ tenacity '끈기' — 뜻이 다르다.",
+      "④ tolerance '관용' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 t로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "무역 회담에 대해 장관이 말을 아낀 탓에 시장에 온갖 추측이 퍼졌는데, 그녀는 이전에는 협상 내용을 기자들에게 낱낱이 기꺼이 알려주던 사람이었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Installing sensors that detect leaks automatically would [u]obviate[/u] the need for the monthly inspections that currently require engineers to crawl through narrow and poorly ventilated tunnels.",
+     "passage": null,
+     "options": [
+      "prescribe",
+      "preserve",
+      "preclude",
+      "predict"
+     ],
+     "answer": 3,
+     "key": "obviate는 '(필요나 문제를) 미리 없애다'라는 뜻이다. 센서가 새는 곳을 자동으로 찾으면 매달 하던 점검이 필요 없어진다는 흐름이 단서이다.",
+     "why": [
+      "① prescribe '규정하다, 처방하다' — 뜻이 다르다.",
+      "② preserve '지키다, 보존하다' — 뜻이 다르다.",
+      "③ preclude '막다, 필요 없게 하다' — obviate와 뜻이 가깝다.",
+      "④ predict '예측하다' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 pre-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "새는 곳을 자동으로 감지하는 센서를 달면, 지금은 기술자들이 좁고 환기가 잘 안 되는 터널을 기어 들어가며 해야 하는 매달 점검을 할 필요가 없어질 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "어휘",
+     "stem": "For many small exporters, the sheer complexity of customs regulations has proved a greater [u]impediment[/u] to growth than tariffs themselves, consuming hours that could be spent courting new clients.",
+     "passage": null,
+     "options": [
+      "entreaty",
+      "hindrance",
+      "endowment",
+      "enactment"
+     ],
+     "answer": 2,
+     "key": "impediment는 '방해물, 장애'라는 뜻이다. 복잡한 통관 규정이 새 고객을 찾을 시간을 잡아먹는다는 뒷말이 단서이다.",
+     "why": [
+      "① entreaty '간청' — 뜻이 다르다.",
+      "② hindrance '방해, 장애물' — impediment와 뜻이 같다.",
+      "③ endowment '기부, 재능' — 뜻이 다르다.",
+      "④ enactment '법 제정' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 en-으로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "많은 작은 수출업체에게 통관 규정이 워낙 복잡한 것이 관세 자체보다 성장을 더 크게 가로막았는데, 새 고객을 찾아다닐 시간을 잡아먹기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The anthropologist kept [u]copious[/u] notes during her fieldwork, filling more than forty notebooks with observations of rituals, kinship terms, and the prices of goods at the weekly market.",
+     "passage": null,
+     "options": [
+      "proficient",
+      "profane",
+      "abundant",
+      "private"
+     ],
+     "answer": 3,
+     "key": "copious는 '아주 많은, 풍부한'이라는 뜻이다. 공책을 마흔 권 넘게 채웠다는 뒷말이 단서이다.",
+     "why": [
+      "① proficient '능숙한' — 뜻이 다르다.",
+      "② profane '불경한' — 뜻이 다르다.",
+      "③ abundant '풍부한, 많은' — copious와 뜻이 같다.",
+      "④ private '사적인' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 p로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "그 인류학자는 현장 조사 중에 빼곡한 기록을 남겼는데, 의식과 친족 용어, 주간 시장에서의 물건값에 대한 관찰로 공책 마흔 권 넘게 채웠다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Critics who [u]disparage[/u] graphic novels as mere comics for adolescents often overlook how sophisticated the interplay between image and text can be in the best examples of the form.",
+     "passage": null,
+     "options": [
+      "delineate",
+      "denigrate",
+      "deplete",
+      "dedicate"
+     ],
+     "answer": 2,
+     "key": "disparage는 '깎아내리다, 얕보다'라는 뜻이다. 그래픽노블을 '청소년용 만화일 뿐'이라고 낮춰 본다는 내용이 단서이다.",
+     "why": [
+      "① delineate '묘사하다' — 뜻이 다르다.",
+      "② denigrate '깎아내리다, 비방하다' — disparage와 뜻이 같다.",
+      "③ deplete '고갈시키다' — 뜻이 다르다.",
+      "④ dedicate '바치다' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 de-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "그래픽노블을 그저 청소년용 만화라고 깎아내리는 비평가들은 가장 좋은 작품에서 그림과 글이 어우러지는 방식이 얼마나 정교한지 흔히 놓친다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Patients recovering from the virus often remain [u]lethargic[/u] for weeks after their fever subsides, struggling to concentrate at work and sleeping far longer than they normally would.",
+     "passage": null,
+     "options": [
+      "timid",
+      "turbulent",
+      "sluggish",
+      "tender"
+     ],
+     "answer": 3,
+     "key": "lethargic은 '무기력한, 나른한'이라는 뜻이다. 집중이 어렵고 잠을 훨씬 오래 잔다는 뒷말이 단서이다.",
+     "why": [
+      "① timid '소심한' — 뜻이 다르다.",
+      "② turbulent '격동하는' — 뜻이 다르다.",
+      "③ sluggish '굼뜨고 활기 없는' — lethargic과 뜻이 가깝다.",
+      "④ tender '다정한, 아픈' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 t로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "바이러스에서 회복 중인 환자는 열이 내린 뒤에도 몇 주 동안 무기력한 상태로 남아, 일할 때 집중하기 힘들어하고 평소보다 훨씬 오래 잔다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Etiquette manuals of the Victorian era obsessed over [u]propriety[/u], prescribing exactly how long a social call should last and when a gentleman might remove his gloves.",
+     "passage": null,
+     "options": [
+      "dexterity",
+      "decadence",
+      "decorum",
+      "devotion"
+     ],
+     "answer": 3,
+     "key": "propriety는 '예의범절, 품위 있는 행동'이라는 뜻이다. 방문 시간과 장갑 벗는 때까지 정해 줬다는 예가 단서이다.",
+     "why": [
+      "① dexterity '솜씨' — 뜻이 다르다.",
+      "② decadence '퇴폐' — 뜻이 다르다.",
+      "③ decorum '예의, 품위' — propriety와 뜻이 같다.",
+      "④ devotion '헌신' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 de-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "빅토리아 시대의 예절 책들은 예의범절에 집착해서, 사교 방문이 얼마나 이어져야 하는지, 신사가 언제 장갑을 벗어도 되는지를 낱낱이 정해 주었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 빈칸 (11~15번)",
+   "kind": "blank",
+   "kind_label": "문법 빈칸",
+   "part": "문법 빈칸",
+   "points": 10,
+   "instr": "빈칸에 들어갈 말로 어법상 가장 알맞은 것을 고르시오.",
+   "items": [
+    {
+     "no": 11,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "The regional archive holds thousands of wartime letters, ____ were written by soldiers who never returned from the front and have never been published.",
+     "passage": null,
+     "options": [
+      "most of these",
+      "most of which",
+      "most of whom",
+      "which most"
+     ],
+     "answer": 2,
+     "key": "빈칸 뒤에 동사 were written이 바로 오므로, 접속사 구실까지 하는 관계사가 필요하다. 선행사가 사물인 letters이므로 most of which가 맞다.",
+     "why": [
+      "① most of these — 접속사가 없어 두 문장이 그냥 붙는다.",
+      "② most of which — 선행사 letters를 받는 관계사 구실의 which이다.",
+      "③ most of whom — whom은 사람을 받을 때 쓴다.",
+      "④ which most — 어순이 맞지 않는다."
+     ],
+     "trap": "most of these와 most of which는 뜻이 비슷해 보이지만, 접속사 구실을 하느냐가 다르다.",
+     "trans": "그 지역 기록보관소에는 수천 통의 전시 편지가 있는데, 그 대부분은 전선에서 돌아오지 못한 병사들이 쓴 것으로, 한 번도 출판된 적이 없다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 12,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Historians are still debating the precise process ____ the medieval manuscript reached the monastery library, although a donation from a local merchant seems the most plausible explanation.",
+     "passage": null,
+     "options": [
+      "which",
+      "by which",
+      "by that",
+      "of what"
+     ],
+     "answer": 2,
+     "key": "빈칸 뒤 the manuscript reached the library는 빠진 성분이 없는 완전한 문장이다. 그래서 관계대명사 which 혼자는 올 수 없고, '그 과정을 거쳐'라는 뜻의 전치사+관계대명사 by which가 맞다.",
+     "why": [
+      "① which — 뒤 문장이 완전해서 관계대명사만으로는 이을 수 없다.",
+      "② by which — '그 과정을 거쳐'라는 뜻으로 완전한 문장을 이어 준다.",
+      "③ by that — 전치사 뒤에는 관계대명사 that을 쓸 수 없다.",
+      "④ of what — what은 앞에 선행사가 올 수 없고, 뜻도 맞지 않는다."
+     ],
+     "trap": "뒤 문장이 완전한지 먼저 살펴야 한다. 완전하면 관계대명사만으로는 이을 수 없다.",
+     "trans": "역사학자들은 그 중세 필사본이 수도원 도서관에 어떻게 도달했는지 그 정확한 과정을 두고 여전히 논쟁 중인데, 지역 상인의 기증이 가장 그럴듯한 설명으로 보인다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Although the new tax form was intended to simplify filing, many accountants found it remarkably difficult ____, especially for clients with income from several countries.",
+     "passage": null,
+     "options": [
+      "interpret",
+      "to interpreting",
+      "to interpret",
+      "of interpreting"
+     ],
+     "answer": 3,
+     "key": "found it difficult to do 꼴로, it은 가목적어이고 진짜 목적어는 to부정사이다. 형용사 difficult 뒤에는 to interpret가 온다.",
+     "why": [
+      "① interpret — found it difficult 뒤에는 동사원형이 올 수 없다.",
+      "② to interpreting — 이 자리에서 to는 전치사가 아니라 부정사의 to이므로 동명사가 올 수 없다.",
+      "③ to interpret — 형용사 difficult 뒤에 오는 to부정사로 맞다.",
+      "④ of interpreting — difficult 뒤에 of를 쓸 수 없다."
+     ],
+     "trap": "to가 전치사인지 부정사의 to인지 따져야 한다. difficult 뒤의 to는 부정사의 to이다.",
+     "trans": "새 세금 신고서는 신고를 쉽게 하려고 만든 것이었지만, 여러 나라에서 소득이 있는 고객을 맡은 회계사들은 그것이 무척 해석하기 어렵다고 느꼈다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 14,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "By the time the bridge reopens next spring, its steel cables ____ entirely, a task that engineers estimate will cost nearly twice the original budget.",
+     "passage": null,
+     "options": [
+      "will have been replaced",
+      "will have replaced",
+      "have been replaced",
+      "are replacing"
+     ],
+     "answer": 1,
+     "key": "By the time + 현재시제(reopens)는 미래의 한 시점까지 끝나 있을 일을 말하므로 미래완료가 필요하다. 케이블은 '교체되는' 쪽이라 수동 will have been replaced가 맞다.",
+     "why": [
+      "① will have been replaced — 미래완료 수동으로, 다음 봄까지 교체가 끝나 있을 것을 말한다.",
+      "② will have replaced — 능동이라 케이블이 무엇을 교체한다는 뜻이 된다.",
+      "③ have been replaced — 현재완료라 By the time이 가리키는 미래 시점과 맞지 않는다.",
+      "④ are replacing — 현재진행이라 미래의 완료와 맞지 않는다."
+     ],
+     "trap": "By the time이 나오면 '그때까지 끝나 있을 일'인지 살펴야 한다. 또 주어가 하는 쪽인지 당하는 쪽인지도 따져야 한다.",
+     "trans": "다리가 다음 봄에 다시 열릴 때쯤이면, 그 다리의 강철 케이블은 완전히 교체되어 있을 것인데, 기술자들은 그 작업에 원래 예산의 거의 두 배가 들 것으로 보고 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Most of the vaccines ____ in the trial had to be kept at extremely low temperatures, which made distributing them to remote clinics a formidable logistical challenge.",
+     "passage": null,
+     "options": [
+      "administering",
+      "were administered",
+      "administered",
+      "having administered"
+     ],
+     "answer": 3,
+     "key": "문장의 동사는 had to be kept이므로, 빈칸은 앞 명사 the vaccines를 꾸미는 말이다. 백신은 '투여되는' 것이라 과거분사 administered가 맞다.",
+     "why": [
+      "① administering — 능동 분사라 백신이 무엇을 투여한다는 뜻이 된다.",
+      "② were administered — 동사가 하나 더 생겨 문장이 어긋난다.",
+      "③ administered — '투여된'이라는 뜻으로 명사 the vaccines를 꾸민다.",
+      "④ having administered — 능동 분사라 뜻이 맞지 않는다."
+     ],
+     "trap": "빈칸 자리에 동사가 하나 더 들어가면 문장의 동사가 두 개가 되므로, 꾸미는 말(분사)인지를 살펴야 한다.",
+     "trans": "시험에서 쓰인 백신의 대부분은 극도로 낮은 온도로 보관해야 했는데, 그 때문에 외딴 진료소까지 백신을 나눠 주는 일이 무척 어려운 물류 과제가 되었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (16~20번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 10,
+   "instr": "밑줄 친 ①~④ 가운데 어법상 옳지 않은 것을 고르시오.",
+   "items": [
+    {
+     "no": 16,
+     "points": 2,
+     "type": "문법",
+     "stem": "①[u]Faced with[/u] a surge in asylum applications and mounting budget pressures, several governments have revised policies ②[u]that[/u] had remained largely unchanged for decades, a decision ③[u]which[/u] has provoked fierce debate among legislators who ④[u]represents[/u] border regions.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "who의 선행사가 복수 legislators이므로 관계사절의 동사도 복수 represent여야 한다. represents는 단수형이라 틀렸다.",
+     "why": [
+      "① Faced with — 주어 governments가 '직면하게 된' 것을 나타내는 수동 분사구문으로 맞다.",
+      "② that — policies를 받는 관계대명사로 맞다.",
+      "③ which — 앞 내용을 받는 관계대명사로 맞다.",
+      "④ represents — 선행사가 복수 legislators이므로 represent여야 한다."
+     ],
+     "trap": "관계사절의 동사는 관계대명사 바로 앞의 선행사 수를 따라야 한다.",
+     "trans": "망명 신청이 급증하고 예산 압박이 커지자, 여러 정부는 수십 년 동안 크게 바뀌지 않았던 정책을 손질했는데, 이 결정은 접경 지역을 대표하는 의원들 사이에서 격렬한 논쟁을 불러일으켰다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 17,
+     "points": 2,
+     "type": "문법",
+     "stem": "Although the company insists that ①[u]it is[/u] committed to ②[u]reduce[/u] its emissions, critics note that its newest plant, ③[u]which[/u] opened last year, burns more coal than the three older facilities it was meant ④[u]to replace[/u].",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "key": "be committed to의 to는 전치사이므로 뒤에 동명사가 와야 한다. reduce가 아니라 reducing이 맞다.",
+     "why": [
+      "① it is — committed to의 주어 자리로 맞다.",
+      "② reduce — be committed to 뒤에는 동명사가 와야 하므로 reducing이 맞다.",
+      "③ which — 앞 명사를 받는 관계대명사로 맞다.",
+      "④ to replace — '대체하기로 되어 있던'이라는 뜻의 to부정사로 맞다."
+     ],
+     "trap": "to 뒤에 동사원형이 오는지 동명사가 오는지는 앞에 있는 말이 정한다. be committed to의 to는 전치사이다.",
+     "trans": "그 회사는 배출량을 줄이겠다고 다짐한다고 주장하지만, 비평가들은 지난해 문을 연 가장 새 공장이 대체하기로 되어 있던 낡은 공장 세 곳보다 석탄을 더 많이 태운다고 지적한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2,
+     "type": "문법",
+     "stem": "Volunteers who enrolled in the study were asked to weigh ①[u]themselves[/u] every morning, but many found the routine so tedious that they ②[u]stopped[/u] after a week, leaving the researchers ③[u]to rely[/u] on the handful of participants who had kept ④[u]himself[/u] motivated.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "재귀대명사는 가리키는 말과 수가 같아야 한다. who의 선행사가 복수 participants이므로 himself가 아니라 themselves가 맞다.",
+     "why": [
+      "① themselves — 복수 Volunteers를 받으므로 맞다.",
+      "② stopped — 과거의 일을 말하므로 맞다.",
+      "③ to rely — leave + 목적어 + to부정사 꼴로 맞다.",
+      "④ himself — 선행사가 복수 participants이므로 themselves여야 한다."
+     ],
+     "trap": "재귀대명사는 가리키는 말이 단수인지 복수인지 따져야 한다.",
+     "trans": "연구에 등록한 자원봉사자들은 매일 아침 몸무게를 직접 재달라는 말을 들었지만, 많은 사람이 그 일상이 너무 지루해서 일주일 만에 그만두었고, 연구진은 끝까지 동기를 유지한 몇 안 되는 참가자들에게 기댈 수밖에 없었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "문법",
+     "stem": "The noise ①[u]generated[/u] by trucks passing through the narrow streets at night ②[u]has[/u] long troubled residents, many of ③[u]whom[/u] welcomed the council's decision to ④[u]comply[/u] the new regulations on freight traffic.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "comply는 자동사이므로 '규정을 따르다'는 comply with the regulations처럼 전치사 with가 있어야 한다. with가 없는 comply the regulations는 틀렸다.",
+     "why": [
+      "① generated — '생겨난'이라는 뜻의 과거분사로 맞다.",
+      "② has — 주어 The noise가 단수이므로 맞다.",
+      "③ whom — 사람 residents를 받는 관계대명사로 맞다.",
+      "④ comply — 자동사이므로 뒤에 with가 있어야 한다."
+     ],
+     "trap": "자동사는 목적어를 바로 받을 수 없으므로, 전치사가 빠졌는지 살펴야 한다.",
+     "trans": "밤에 좁은 거리를 지나는 트럭이 내는 소음은 오래전부터 주민들을 괴롭혔고, 주민들 중 많은 사람이 화물 운송에 대한 새 규정을 따르겠다는 시의회의 결정을 반겼다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2,
+     "type": "문법",
+     "stem": "Early reviewers ①[u]dismissed[/u] the novel as tedious, and its author, ②[u]discouraged[/u] by poor sales, neither revised the manuscript ③[u]or[/u] attempted another book for nearly a decade, a silence ④[u]that[/u] puzzled even his closest friends.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "key": "neither는 nor와 짝을 이뤄 'A도 B도 아닌'을 만든다. neither revised ... nor attempted가 되어야 하므로 or는 틀렸다.",
+     "why": [
+      "① dismissed — 과거의 일을 말하므로 맞다.",
+      "② discouraged — '낙담한'이라는 뜻의 과거분사로 맞다.",
+      "③ or — neither와 짝을 이루는 말은 nor이다.",
+      "④ that — 앞 내용을 받는 관계대명사로 맞다."
+     ],
+     "trap": "neither가 나오면 뒤에 nor가 오는지 살펴야 한다.",
+     "trans": "초기의 서평가들은 그 소설을 지루하다며 내쳤고, 작가는 판매 부진에 낙담해 거의 10년 동안 원고를 고치지도, 다른 책을 쓰려고 하지도 않았는데, 그 침묵은 가장 가까운 친구들조차 어리둥절하게 했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~22번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Not long ago, remembering a friend's telephone number was an ordinary task; today many people cannot recall even their own. Psychologists call the habit of handing information to external devices cognitive offloading, and it is hardly new. Scribes kept ledgers, navigators relied on charts, and merchants trusted their account books rather than their memories. What has changed is the scale and speed of the outsourcing. In an influential series of experiments published in 2011, Betsy Sparrow and her colleagues found that participants who believed a piece of trivia would be saved on a computer were less likely to remember the fact itself, though they were often able to recall the folder in which it had been stored. ____, the mind appeared to treat the computer as an external hard drive, retaining the path to the information rather than the information itself.\n\nWhether this habit is cause for alarm remains contested. Critics warn that a memory accustomed to delegation may grow lazy, leaving people less able to connect ideas they never genuinely absorbed. Defenders counter that the practice frees scarce mental resources for reasoning and creativity, much as a calculator spares us tedious arithmetic. The more sensible conclusion may be that delegating memory is neither a virtue nor a vice in itself; its value depends on what we choose to do with the attention it frees.",
+     "options": [
+      "Nevertheless",
+      "By contrast",
+      "Otherwise",
+      "In effect"
+     ],
+     "answer": 4,
+     "key": "빈칸 앞은 실험 결과(사실은 잊고 저장 위치는 기억함)이고, 뒤는 그 결과를 '컴퓨터를 외장 하드처럼 쓴다'고 풀어 말한 것이다. 앞 내용을 한마디로 정리하므로 In effect(사실상)가 맞다.",
+     "why": [
+      "① Nevertheless '그럼에도 불구하고' — 양보의 흐름이 아니다.",
+      "② By contrast '이에 비해' — 대조의 흐름이 아니다.",
+      "③ Otherwise '그렇지 않으면' — 조건의 흐름이 아니다.",
+      "④ In effect '사실상' — 앞 내용을 정리해 다시 말하는 흐름이다."
+     ],
+     "trap": "빈칸 앞뒤가 반대인지, 같은 내용을 풀어 말하는지 살펴야 한다.",
+     "trans": "얼마 전까지만 해도 친구의 전화번호를 외우는 일은 흔한 일이었다. 오늘날에는 자기 전화번호조차 외우지 못하는 사람이 많다. 심리학자들은 정보를 바깥 기기에 맡기는 습관을 인지적 오프로딩이라고 부르는데, 이는 새삼스러운 일이 아니다. 서기는 장부를 썼고, 항해사는 해도를 믿었으며, 상인은 기억 대신 장부를 믿었다. 달라진 것은 맡기는 일의 규모와 속도이다. 2011년에 발표된 영향력 있는 일련의 실험에서 베치 스패로우와 동료들은 컴퓨터에 저장될 것이라고 믿은 잡학 지식은 기억하지 못할 가능성이 크지만, 그것이 저장된 폴더는 종종 기억해낸다는 것을 알아냈다. ____, 마음은 컴퓨터를 외장 하드 드라이브처럼 대하는 듯했고, 정보 자체가 아니라 정보로 가는 길을 기억했다.\n\n이 습관이 걱정할 일인지는 여전히 논란이다. 비평가들은 맡기기에 익숙해진 기억이 게을러져서, 제대로 받아들이지 못한 생각들을 연결하는 능력이 떨어질 수 있다고 경고한다. 옹호하는 쪽은 이 습관이 추론과 창의성을 위해 귀한 정신 자원을 아껴 준다고 맞서는데, 계산기가 지루한 셈을 덜어 주는 것과 같다고 말한다. 더 타당한 결론은 기억을 맡기는 일 자체가 좋은 것도 나쁜 것도 아니며, 그 덕분에 아낀 주의를 무엇에 쓰느냐에 달렸다는 것일지 모른다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Not long ago, remembering a friend's telephone number was an ordinary task; today many people cannot recall even their own. Psychologists call the habit of handing information to external devices cognitive offloading, and it is hardly new. Scribes kept ledgers, navigators relied on charts, and merchants trusted their account books rather than their memories. What has changed is the scale and speed of the outsourcing. In an influential series of experiments published in 2011, Betsy Sparrow and her colleagues found that participants who believed a piece of trivia would be saved on a computer were less likely to remember the fact itself, though they were often able to recall the folder in which it had been stored. ____, the mind appeared to treat the computer as an external hard drive, retaining the path to the information rather than the information itself.\n\nWhether this habit is cause for alarm remains contested. Critics warn that a memory accustomed to delegation may grow lazy, leaving people less able to connect ideas they never genuinely absorbed. Defenders counter that the practice frees scarce mental resources for reasoning and creativity, much as a calculator spares us tedious arithmetic. The more sensible conclusion may be that delegating memory is neither a virtue nor a vice in itself; its value depends on what we choose to do with the attention it frees.",
+     "options": [
+      "Cognitive offloading first emerged with the spread of personal computers.",
+      "Defenders of offloading argue that it gradually weakens people's capacity for careful reasoning.",
+      "The author concludes that offloading is inherently harmful to memory.",
+      "Participants sometimes remembered where a fact was saved even when they forgot the fact itself."
+     ],
+     "answer": 4,
+     "key": "2011년 실험에서 사실은 잘 기억하지 못해도 저장된 폴더는 떠올린 경우가 많았다고 했다.",
+     "why": [
+      "① 오프로딩은 '새롭지 않다(hardly new)'고 했다. 컴퓨터와 함께 처음 생긴 것이 아니다.",
+      "② 옹호하는 쪽은 오프로딩이 추론에 쓸 자원을 아껴 준다고 했다. 추론 능력을 약하게 한다고 하지 않았다.",
+      "③ 글쓴이는 오프로딩 그 자체로 좋지도 나쁘지도 않다고 결론 내렸다. 본질적으로 해롭다고 하지 않았다.",
+      "④ 2011년 실험에서 참가자들은 사실 자체는 잊어도 저장된 폴더는 종종 기억했다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "얼마 전까지만 해도 친구의 전화번호를 외우는 일은 흔한 일이었다. 오늘날에는 자기 전화번호조차 외우지 못하는 사람이 많다. 심리학자들은 정보를 바깥 기기에 맡기는 습관을 인지적 오프로딩이라고 부르는데, 이는 새삼스러운 일이 아니다. 서기는 장부를 썼고, 항해사는 해도를 믿었으며, 상인은 기억 대신 장부를 믿었다. 달라진 것은 맡기는 일의 규모와 속도이다. 2011년에 발표된 영향력 있는 일련의 실험에서 베치 스패로우와 동료들은 컴퓨터에 저장될 것이라고 믿은 잡학 지식은 기억하지 못할 가능성이 크지만, 그것이 저장된 폴더는 종종 기억해낸다는 것을 알아냈다. ____, 마음은 컴퓨터를 외장 하드 드라이브처럼 대하는 듯했고, 정보 자체가 아니라 정보로 가는 길을 기억했다.\n\n이 습관이 걱정할 일인지는 여전히 논란이다. 비평가들은 맡기기에 익숙해진 기억이 게을러져서, 제대로 받아들이지 못한 생각들을 연결하는 능력이 떨어질 수 있다고 경고한다. 옹호하는 쪽은 이 습관이 추론과 창의성을 위해 귀한 정신 자원을 아껴 준다고 맞서는데, 계산기가 지루한 셈을 덜어 주는 것과 같다고 말한다. 더 타당한 결론은 기억을 맡기는 일 자체가 좋은 것도 나쁜 것도 아니며, 그 덕분에 아낀 주의를 무엇에 쓰느냐에 달렸다는 것일지 모른다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (23~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is closest in meaning to the underlined word?",
+     "passage": "Shoppers have long been trained to compare advertised prices, but a subtler practice has drawn growing scrutiny: drip pricing, in which a seller advertises a low headline price and reveals additional fees only as the buyer moves through checkout. A concert ticket acquires a service charge and a processing fee; a hotel room picks up a nightly resort fee; a budget airfare swells once a seat and a bag are added. Because each charge appears separately and late, the total is easy to underestimate, and the real price climbs [u]surreptitiously[/u].\n\nSellers defend the tactic as an honest way of itemizing genuine costs, arguing that customers can still inspect every fee before they pay. Consumer advocates are less forgiving. They contend that the practice takes advantage of the limits of human attention, relying on buyers who, having invested time in a purchase, are reluctant to abandon it at the final screen.\n\nRegulators have begun to respond. A rule adopted by the US Federal Trade Commission in late 2024 requires sellers of live-event tickets and short-term lodging to display the total price, including mandatory fees, from the start, and legislators elsewhere have debated comparable measures. Economists, for their part, point out that the fees are seldom hidden outright, since they are usually listed before the buyer confirms the purchase. The difficulty, then, is less one of ____ than of timing: the information arrives, but only after the decision has largely been made.",
+     "options": [
+      "furtively",
+      "abruptly",
+      "legitimately",
+      "temporarily"
+     ],
+     "answer": 1,
+     "key": "surreptitiously는 '남몰래, 슬그머니'라는 뜻이다. 요금이 따로따로 늦게 붙어 총액을 얕잡아 보기 쉽다는 앞말이 단서이다.",
+     "why": [
+      "① furtively '남몰래' — surreptitiously와 뜻이 같다.",
+      "② abruptly '갑자기' — '눈에 띄지 않게'라는 뜻이 없다.",
+      "③ legitimately '정당하게' — 뜻이 다르다.",
+      "④ temporarily '잠시' — 뜻이 다르다."
+     ],
+     "trap": "'갑자기'와 '남몰래'는 다르다. 총액이 눈에 띄지 않게 오른다는 말에 주목해야 한다.",
+     "trans": "오랫동안 쇼핑객들은 광고 가격을 견주는 법을 배워 왔지만, 더 교묘한 관행이 점점 주목을 받고 있다. 바로 드립 가격인데, 판매자가 낮은 첫 가격을 내세우고 결제가 진행되면서 추가 요금을 하나씩 드러내는 방식이다. 콘서트 표에는 서비스 요금과 처리 수수료가 붙고, 호텔 방에는 밤마다 리조트 요금이 붙으며, 저가 항공권은 좌석과 가방을 더하면 부풀어 오른다. 각 요금이 따로따로 늦게 나타나기 때문에 총액은 얕잡아 보기 쉽고, 실제 가격은 남몰래 올라간다.\n\n판매자들은 이 방식을 진짜 비용을 낱낱이 보여 주는 정직한 방법이라고 내세우며, 고객이 돈을 내기 전에 모든 요금을 확인할 수 있다고 말한다. 소비자 옹호자들은 덜 너그럽다. 그들은 이 관행이 사람의 주의력 한계를 이용한다고 주장하는데, 구매에 시간을 들인 사람은 마지막 화면에서 그만두기를 꺼린다는 것이다.\n\n규제 당국은 대응하기 시작했다. 2024년 말 미국 연방거래위원회가 채택한 규칙은 공연 표와 단기 숙박 판매자가 의무 수수료를 포함한 총액을 처음부터 보여 주도록 했고, 다른 나라 의원들도 비슷한 조치를 논의해 왔다. 경제학자들은 수수료가 아예 숨겨지는 일은 드물다고 지적하는데, 보통은 구매자가 결제를 확정하기 전에 다 적혀 있기 때문이다. 그러니 어려움은 ____의 문제라기보다는 시기의 문제이다. 정보는 오지만, 결정이 거의 끝난 뒤에야 온다.\n\n[문제] 밑줄 친 낱말과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is most appropriate for the blank?",
+     "passage": "Shoppers have long been trained to compare advertised prices, but a subtler practice has drawn growing scrutiny: drip pricing, in which a seller advertises a low headline price and reveals additional fees only as the buyer moves through checkout. A concert ticket acquires a service charge and a processing fee; a hotel room picks up a nightly resort fee; a budget airfare swells once a seat and a bag are added. Because each charge appears separately and late, the total is easy to underestimate, and the real price climbs [u]surreptitiously[/u].\n\nSellers defend the tactic as an honest way of itemizing genuine costs, arguing that customers can still inspect every fee before they pay. Consumer advocates are less forgiving. They contend that the practice takes advantage of the limits of human attention, relying on buyers who, having invested time in a purchase, are reluctant to abandon it at the final screen.\n\nRegulators have begun to respond. A rule adopted by the US Federal Trade Commission in late 2024 requires sellers of live-event tickets and short-term lodging to display the total price, including mandatory fees, from the start, and legislators elsewhere have debated comparable measures. Economists, for their part, point out that the fees are seldom hidden outright, since they are usually listed before the buyer confirms the purchase. The difficulty, then, is less one of ____ than of timing: the information arrives, but only after the decision has largely been made.",
+     "options": [
+      "morality",
+      "technology",
+      "competition",
+      "disclosure"
+     ],
+     "answer": 4,
+     "key": "경제학자들은 수수료가 아예 숨겨지는 일은 드물고 결제 확정 전에 보통 다 적혀 있다고 했다. 그러니 문제는 '공개(disclosure)' 여부인지가 아니라 '언제 보여 주느냐(timing)'라는 대비이다.",
+     "why": [
+      "① morality '도덕' — 글은 요금 공개 시기를 말하고 있지, 도덕을 말하지 않는다.",
+      "② technology '기술' — 기술이 문제라고 하지 않았다.",
+      "③ competition '경쟁' — 경쟁 이야기가 아니다.",
+      "④ disclosure '공개' — '정보가 오는지'가 아니라 '언제 오는지'가 문제라는 대비가 된다."
+     ],
+     "trap": "less A than B 꼴에서는 A와 B가 대비를 이뤄야 한다. B가 '시기'이므로 A는 '공개'이다.",
+     "trans": "오랫동안 쇼핑객들은 광고 가격을 견주는 법을 배워 왔지만, 더 교묘한 관행이 점점 주목을 받고 있다. 바로 드립 가격인데, 판매자가 낮은 첫 가격을 내세우고 결제가 진행되면서 추가 요금을 하나씩 드러내는 방식이다. 콘서트 표에는 서비스 요금과 처리 수수료가 붙고, 호텔 방에는 밤마다 리조트 요금이 붙으며, 저가 항공권은 좌석과 가방을 더하면 부풀어 오른다. 각 요금이 따로따로 늦게 나타나기 때문에 총액은 얕잡아 보기 쉽고, 실제 가격은 남몰래 올라간다.\n\n판매자들은 이 방식을 진짜 비용을 낱낱이 보여 주는 정직한 방법이라고 내세우며, 고객이 돈을 내기 전에 모든 요금을 확인할 수 있다고 말한다. 소비자 옹호자들은 덜 너그럽다. 그들은 이 관행이 사람의 주의력 한계를 이용한다고 주장하는데, 구매에 시간을 들인 사람은 마지막 화면에서 그만두기를 꺼린다는 것이다.\n\n규제 당국은 대응하기 시작했다. 2024년 말 미국 연방거래위원회가 채택한 규칙은 공연 표와 단기 숙박 판매자가 의무 수수료를 포함한 총액을 처음부터 보여 주도록 했고, 다른 나라 의원들도 비슷한 조치를 논의해 왔다. 경제학자들은 수수료가 아예 숨겨지는 일은 드물다고 지적하는데, 보통은 구매자가 결제를 확정하기 전에 다 적혀 있기 때문이다. 그러니 어려움은 ____의 문제라기보다는 시기의 문제이다. 정보는 오지만, 결정이 거의 끝난 뒤에야 온다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Shoppers have long been trained to compare advertised prices, but a subtler practice has drawn growing scrutiny: drip pricing, in which a seller advertises a low headline price and reveals additional fees only as the buyer moves through checkout. A concert ticket acquires a service charge and a processing fee; a hotel room picks up a nightly resort fee; a budget airfare swells once a seat and a bag are added. Because each charge appears separately and late, the total is easy to underestimate, and the real price climbs [u]surreptitiously[/u].\n\nSellers defend the tactic as an honest way of itemizing genuine costs, arguing that customers can still inspect every fee before they pay. Consumer advocates are less forgiving. They contend that the practice takes advantage of the limits of human attention, relying on buyers who, having invested time in a purchase, are reluctant to abandon it at the final screen.\n\nRegulators have begun to respond. A rule adopted by the US Federal Trade Commission in late 2024 requires sellers of live-event tickets and short-term lodging to display the total price, including mandatory fees, from the start, and legislators elsewhere have debated comparable measures. Economists, for their part, point out that the fees are seldom hidden outright, since they are usually listed before the buyer confirms the purchase. The difficulty, then, is less one of ____ than of timing: the information arrives, but only after the decision has largely been made.",
+     "options": [
+      "The FTC banned all additional fees on concert tickets in late 2024.",
+      "Some sellers claim that listing fees separately is an honest way to show costs.",
+      "Drip pricing can make the total cost higher than the advertised price suggests.",
+      "The fees in drip pricing are usually shown before a purchase is confirmed."
+     ],
+     "answer": 1,
+     "key": "미국 연방거래위원회는 수수료를 금지한 것이 아니라, 공연 표와 단기 숙박 판매자가 의무 수수료를 넣은 총액을 처음부터 보여 주게 했다.",
+     "why": [
+      "① 연방거래위원회가 2024년 말에 콘서트 표의 모든 추가 요금을 금지했다고 했는데, 글은 총액을 처음부터 보여 주게 했다고 했다.",
+      "② 판매자 중 일부는 요금을 따로 적는 것이 비용을 보여 주는 정직한 방법이라고 주장한다.",
+      "③ 드립 가격은 총액이 광고 가격보다 커 보이게 만들 수 있다.",
+      "④ 드립 가격의 수수료는 보통 구매가 확정되기 전에 보여진다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "오랫동안 쇼핑객들은 광고 가격을 견주는 법을 배워 왔지만, 더 교묘한 관행이 점점 주목을 받고 있다. 바로 드립 가격인데, 판매자가 낮은 첫 가격을 내세우고 결제가 진행되면서 추가 요금을 하나씩 드러내는 방식이다. 콘서트 표에는 서비스 요금과 처리 수수료가 붙고, 호텔 방에는 밤마다 리조트 요금이 붙으며, 저가 항공권은 좌석과 가방을 더하면 부풀어 오른다. 각 요금이 따로따로 늦게 나타나기 때문에 총액은 얕잡아 보기 쉽고, 실제 가격은 남몰래 올라간다.\n\n판매자들은 이 방식을 진짜 비용을 낱낱이 보여 주는 정직한 방법이라고 내세우며, 고객이 돈을 내기 전에 모든 요금을 확인할 수 있다고 말한다. 소비자 옹호자들은 덜 너그럽다. 그들은 이 관행이 사람의 주의력 한계를 이용한다고 주장하는데, 구매에 시간을 들인 사람은 마지막 화면에서 그만두기를 꺼린다는 것이다.\n\n규제 당국은 대응하기 시작했다. 2024년 말 미국 연방거래위원회가 채택한 규칙은 공연 표와 단기 숙박 판매자가 의무 수수료를 포함한 총액을 처음부터 보여 주도록 했고, 다른 나라 의원들도 비슷한 조치를 논의해 왔다. 경제학자들은 수수료가 아예 숨겨지는 일은 드물다고 지적하는데, 보통은 구매자가 결제를 확정하기 전에 다 적혀 있기 때문이다. 그러니 어려움은 ____의 문제라기보다는 시기의 문제이다. 정보는 오지만, 결정이 거의 끝난 뒤에야 온다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (26~27번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is the most appropriate order of paragraphs (A), (B), and (C)?",
+     "passage": "Long before public museums opened their doors, wealthy collectors across Renaissance Europe assembled what German speakers called the Wunderkammer, or cabinet of curiosities.\n\n(A) Yet the clutter was not without logic. Collectors sought to assemble a small model of the world within a single space, placing the products of nature side by side with the products of human ingenuity in order to reveal hidden correspondences between them. Marvels that did not fit any single category were especially prized, precisely because they blurred the lines between categories.\n\n(B) That very ambition, however, became a weakness once natural philosophers began to favor systematic classification over wonder. Collections were gradually broken up and redistributed by discipline, and some formed the core of the first public museums, such as the Ashmolean in Oxford, which opened in 1683. The modern museum, with its orderly departments, is in this sense both the descendant and the rejection of the cabinet.\n\n(C) These rooms, and sometimes merely cabinets, packed together objects that would later be divided among separate institutions: narwhal tusks passed off as unicorn horns, branches of coral, Roman coins, mechanical toys, and portraits of distant monarchs. To a modern visitor the effect might seem chaotic, even random.",
+     "options": [
+      "(A) – (C) – (B)",
+      "(C) – (A) – (B)",
+      "(B) – (A) – (C)",
+      "(C) – (B) – (A)"
+     ],
+     "answer": 2,
+     "key": "첫 문장 뒤에는 그 방에 무엇이 있었는지 보여 주는 (C)가 온다. (C)의 '뒤죽박죽처럼 보인다'를 (A)가 Yet the clutter(그래도 그 어수선함에도 논리가 있었다)로 받고, (A)의 '세상을 한곳에 모으려는 야심'을 (B)가 That very ambition으로 받는다.",
+     "why": [
+      "① (A) – (C) – (B) — (A)는 (C)의 '어수선함'을 받는 말이므로 (C) 뒤에 와야 한다.",
+      "② (C) – (A) – (B) — (C)의 물건 나열, (A)의 논리 설명, (B)의 해체 순서로 이어진다.",
+      "③ (B) – (A) – (C) — (B)는 (A)의 '야심'을 받으므로 (A) 뒤에 와야 한다.",
+      "④ (C) – (B) – (A) — (B)는 (A) 뒤에 와야 하므로 이 순서는 맞지 않는다."
+     ],
+     "trap": "Yet, That very ambition 같은 연결 말이 무엇을 받는지 살펴야 한다.",
+     "trans": "공립 박물관이 문을 열기 훨씬 전부터, 르네상스 유럽의 부유한 수집가들은 독일어로 분더카머, 즉 호기심의 방이라고 부르는 것을 모았다.\n\n(A) 그러나 그 어수선함에도 논리가 없지는 않았다. 수집가들은 세상 전체를 작은 모형으로 한 공간에 모으려고 했고, 자연의 산물과 사람의 솜씨로 만든 것을 나란히 두어 그 사이의 숨은 짝을 드러내려 했다. 어느 한 범주에도 들어맞지 않는 신기한 물건은 범주 사이의 선을 흐리게 했기 때문에 특히 귀하게 여겨졌다.\n\n(B) 그러나 그 야심 자체가 약점이 되었다. 자연 철학자들이 경이로움보다 체계적인 분류를 더 좋아하기 시작하면서부터이다. 수집품은 차츰 학문 분야별로 쪼개져 나뉘었고, 일부는 1683년에 문을 연 옥스퍼드의 애슈몰린 박물관 같은 첫 공립 박물관들의 바탕이 되었다. 질서 정연한 부서들로 이루어진 근대 박물관은 그런 점에서 호기심의 방의 자손이자, 그것을 거부한 것이기도 하다.\n\n(C) 이런 방들, 때로는 그저 장롱에 불과한 곳에는 나중에 따로따로 기관에 나뉘게 될 물건들이 함께 들어 있었다. 일각고래 엄니를 유니콘 뿔이라고 속여 파는 것, 산호 가지, 로마 동전, 기계 장난감, 먼 나라 왕들의 초상화가 있었다. 지금의 방문자에게는 그 모습이 어수선하고, 심지어 무작위처럼 보일 수도 있다.\n\n[문제] 글의 순서로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the topic of the passage?",
+     "passage": "Long before public museums opened their doors, wealthy collectors across Renaissance Europe assembled what German speakers called the Wunderkammer, or cabinet of curiosities.\n\n(A) Yet the clutter was not without logic. Collectors sought to assemble a small model of the world within a single space, placing the products of nature side by side with the products of human ingenuity in order to reveal hidden correspondences between them. Marvels that did not fit any single category were especially prized, precisely because they blurred the lines between categories.\n\n(B) That very ambition, however, became a weakness once natural philosophers began to favor systematic classification over wonder. Collections were gradually broken up and redistributed by discipline, and some formed the core of the first public museums, such as the Ashmolean in Oxford, which opened in 1683. The modern museum, with its orderly departments, is in this sense both the descendant and the rejection of the cabinet.\n\n(C) These rooms, and sometimes merely cabinets, packed together objects that would later be divided among separate institutions: narwhal tusks passed off as unicorn horns, branches of coral, Roman coins, mechanical toys, and portraits of distant monarchs. To a modern visitor the effect might seem chaotic, even random.",
+     "options": [
+      "the origins and legacy of the cabinet of curiosities",
+      "the trade in narwhal tusks sold as unicorn horns",
+      "the founding of the Ashmolean Museum in Oxford in 1683",
+      "the techniques Renaissance painters used for royal portraits"
+     ],
+     "answer": 1,
+     "key": "호기심의 방에 무엇이 있었고, 어떤 생각으로 모았으며, 어떻게 흩어져 근대 박물관의 바탕이 되었는지를 차례로 다룬다.",
+     "why": [
+      "① 호기심의 방의 기원과 남긴 것 — 글 전체가 이 이야기를 다룬다.",
+      "② 일각고래 엄니를 유니콘 뿔로 판 무역 — 한 부분에 나오는 예일 뿐이다.",
+      "③ 1683년 옥스퍼드 애슈몰린 박물관의 설립 — 한 부분에 나오는 예일 뿐이다.",
+      "④ 르네상스 화가들이 왕의 초상화를 그린 기법 — 글에 없는 내용이다."
+     ],
+     "trap": "주제 문제는 글 전체를 아우르는 보기를 골라야 한다. 한 부분의 예만 담은 보기는 답이 아니다.",
+     "trans": "공립 박물관이 문을 열기 훨씬 전부터, 르네상스 유럽의 부유한 수집가들은 독일어로 분더카머, 즉 호기심의 방이라고 부르는 것을 모았다.\n\n(A) 그러나 그 어수선함에도 논리가 없지는 않았다. 수집가들은 세상 전체를 작은 모형으로 한 공간에 모으려고 했고, 자연의 산물과 사람의 솜씨로 만든 것을 나란히 두어 그 사이의 숨은 짝을 드러내려 했다. 어느 한 범주에도 들어맞지 않는 신기한 물건은 범주 사이의 선을 흐리게 했기 때문에 특히 귀하게 여겨졌다.\n\n(B) 그러나 그 야심 자체가 약점이 되었다. 자연 철학자들이 경이로움보다 체계적인 분류를 더 좋아하기 시작하면서부터이다. 수집품은 차츰 학문 분야별로 쪼개져 나뉘었고, 일부는 1683년에 문을 연 옥스퍼드의 애슈몰린 박물관 같은 첫 공립 박물관들의 바탕이 되었다. 질서 정연한 부서들로 이루어진 근대 박물관은 그런 점에서 호기심의 방의 자손이자, 그것을 거부한 것이기도 하다.\n\n(C) 이런 방들, 때로는 그저 장롱에 불과한 곳에는 나중에 따로따로 기관에 나뉘게 될 물건들이 함께 들어 있었다. 일각고래 엄니를 유니콘 뿔이라고 속여 파는 것, 산호 가지, 로마 동전, 기계 장난감, 먼 나라 왕들의 초상화가 있었다. 지금의 방문자에게는 그 모습이 어수선하고, 심지어 무작위처럼 보일 수도 있다.\n\n[문제] 이 글의 주제는?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (28~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in blanks (A) and (B)?",
+     "passage": "The placebo effect is familiar to most readers: it is the phenomenon whereby a chemically inactive tablet produces real relief simply because the patient anticipates it. Far less familiar is its darker twin, the nocebo effect: negative expectations that produce real symptoms. In clinical trials, participants who receive sugar pills frequently report the very side effects listed on the consent form, such as headaches, nausea, and fatigue. (A) ____, people warned that a procedure will hurt tend to rate it as more painful than those given neutral information.\n\nThis creates an uncomfortable problem for doctors. Ethical guidelines oblige them to disclose possible adverse effects, yet the act of disclosure may itself trigger some of those effects. A striking illustration came from research on statins, drugs that lower cholesterol. In a 2020 British study, patients who had abandoned these drugs because of muscle aches were given a rotation of the real drug, identical-looking dummy pills, and months with no tablets at all. They reported nearly as much discomfort in the dummy-pill months as in the months on the real drug.\n\nNone of this means that such symptoms are imaginary or that patients should be kept in the dark. (B) ____, researchers are exploring ways of framing information that are both truthful and less alarming, for instance by stressing that the great majority of patients experience no trouble with a medication instead of focusing on the few who do.",
+     "options": [
+      "(A) In contrast — (B) Instead",
+      "(A) Similarly — (B) Instead",
+      "(A) Similarly — (B) Otherwise",
+      "(A) Nevertheless — (B) For example"
+     ],
+     "answer": 2,
+     "key": "(A) 가짜 약으로 부작용을 느끼는 예에 '아플 거라는 말을 들으면 더 아프다'는 같은 쪽 예를 더하므로 Similarly이다. (B) '숨기자는 말이 아니다'를 받아 '그 대신' 덜 겁주는 설명법을 찾는다는 흐름이므로 Instead가 맞다.",
+     "why": [
+      "① (A) In contrast — (B) Instead — (A)는 반대가 아니라 같은 쪽 예를 더한다.",
+      "② (A) Similarly — (B) Instead — (A)는 같은 쪽 예를 더하고, (B)는 다른 방법을 내놓는 흐름이다.",
+      "③ (A) Similarly — (B) Otherwise — (B)는 조건이 아니라 다른 방법을 내놓는 흐름이다.",
+      "④ (A) Nevertheless — (B) For example — (A)는 양보의 흐름이 아니고, (B)는 예를 드는 흐름이 아니다."
+     ],
+     "trap": "빈칸이 두 개이면 앞뒤 흐름을 하나씩 따져야 한다.",
+     "trans": "플라세보 효과는 대부분 잘 안다. 화학적으로 아무 작용도 없는 알약이 환자가 기대한다는 이유만으로 실제로 통증을 덜어 주는 현상이다. 훨씬 덜 알려진 것은 그 어두운 짝인 노시보 효과이다. 부정적인 기대가 실제 증상을 만들어 낸다는 것이다. 임상 시험에서는 설탕 알약을 받은 참가자들이 동의서에 적힌 부작용, 이를테면 두통, 메스꺼움, 피로를 그대로 호소하는 일이 잦다. (A) ____, 시술이 아플 것이라는 말을 들은 사람들은 중립적인 안내를 받은 사람들보다 그 시술을 더 아프다고 평하는 경향이 있다.\n\n이 때문에 의사들은 곤란한 문제에 부닥친다. 윤리 지침은 의사에게 생길 수 있는 나쁜 영향을 알리도록 하지만, 그 알리는 일 자체가 그런 영향 중 일부를 일으킬 수 있다. 눈에 띄는 예는 콜레스테롤을 낮추는 약인 스타틴에 대한 연구에서 나왔다. 2020년 영국 연구에서 근육통 때문에 이 약을 끊었던 환자들이 진짜 약과 똑같이 생긴 가짜 알약, 그리고 알약을 전혀 먹지 않는 달을 돌아가며 받았다. 그들은 가짜 알약을 먹은 달에도 진짜 약을 먹은 달과 거의 비슷하게 불편함을 느꼈다고 했다.\n\n이것이 그런 증상이 상상 속의 것이라는 뜻도, 환자에게 숨겨야 한다는 뜻도 아니다. (B) ____, 연구자들은 사실대로 알리면서도 덜 겁주는 식으로 정보를 전하는 방법을 찾고 있는데, 이를테면 약을 먹는 사람 중 몇몇에게만 문제가 생긴다는 데 초점을 맞추기보다, 대다수는 아무런 문제가 없다는 점을 강조하는 식이다.\n\n[문제] 빈칸 (A)와 (B)에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the main idea of the passage?",
+     "passage": "The placebo effect is familiar to most readers: it is the phenomenon whereby a chemically inactive tablet produces real relief simply because the patient anticipates it. Far less familiar is its darker twin, the nocebo effect: negative expectations that produce real symptoms. In clinical trials, participants who receive sugar pills frequently report the very side effects listed on the consent form, such as headaches, nausea, and fatigue. (A) ____, people warned that a procedure will hurt tend to rate it as more painful than those given neutral information.\n\nThis creates an uncomfortable problem for doctors. Ethical guidelines oblige them to disclose possible adverse effects, yet the act of disclosure may itself trigger some of those effects. A striking illustration came from research on statins, drugs that lower cholesterol. In a 2020 British study, patients who had abandoned these drugs because of muscle aches were given a rotation of the real drug, identical-looking dummy pills, and months with no tablets at all. They reported nearly as much discomfort in the dummy-pill months as in the months on the real drug.\n\nNone of this means that such symptoms are imaginary or that patients should be kept in the dark. (B) ____, researchers are exploring ways of framing information that are both truthful and less alarming, for instance by stressing that the great majority of patients experience no trouble with a medication instead of focusing on the few who do.",
+     "options": [
+      "Negative expectations can cause real symptoms, which complicates how doctors communicate risks.",
+      "Patients in clinical trials often report the side effects that are listed on their consent forms.",
+      "Patients who are warned that a procedure will hurt tend to rate it as more painful.",
+      "Doctors should stop informing patients about possible side effects."
+     ],
+     "answer": 1,
+     "key": "부정적 기대가 실제 증상을 낳는 노시보 효과와, 그 때문에 의사가 위험을 알리는 방식이 어려워진다는 것이 중심이다.",
+     "why": [
+      "① 부정적 기대가 실제 증상을 일으키고, 그 때문에 의사가 위험을 전하는 일이 어려워진다.",
+      "② 동의서에 적힌 부작용을 호소하는 참가자 이야기 — 한 부분의 예일 뿐이다.",
+      "③ 아프다는 말을 들은 환자가 더 아프다고 느끼는 이야기 — 한 부분의 예일 뿐이다.",
+      "④ 의사가 부작용을 알리는 일을 그만두어야 한다 — 글은 환자에게 숨기자는 것이 아니라고 분명히 말했다."
+     ],
+     "trap": "중심 내용 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "플라세보 효과는 대부분 잘 안다. 화학적으로 아무 작용도 없는 알약이 환자가 기대한다는 이유만으로 실제로 통증을 덜어 주는 현상이다. 훨씬 덜 알려진 것은 그 어두운 짝인 노시보 효과이다. 부정적인 기대가 실제 증상을 만들어 낸다는 것이다. 임상 시험에서는 설탕 알약을 받은 참가자들이 동의서에 적힌 부작용, 이를테면 두통, 메스꺼움, 피로를 그대로 호소하는 일이 잦다. (A) ____, 시술이 아플 것이라는 말을 들은 사람들은 중립적인 안내를 받은 사람들보다 그 시술을 더 아프다고 평하는 경향이 있다.\n\n이 때문에 의사들은 곤란한 문제에 부닥친다. 윤리 지침은 의사에게 생길 수 있는 나쁜 영향을 알리도록 하지만, 그 알리는 일 자체가 그런 영향 중 일부를 일으킬 수 있다. 눈에 띄는 예는 콜레스테롤을 낮추는 약인 스타틴에 대한 연구에서 나왔다. 2020년 영국 연구에서 근육통 때문에 이 약을 끊었던 환자들이 진짜 약과 똑같이 생긴 가짜 알약, 그리고 알약을 전혀 먹지 않는 달을 돌아가며 받았다. 그들은 가짜 알약을 먹은 달에도 진짜 약을 먹은 달과 거의 비슷하게 불편함을 느꼈다고 했다.\n\n이것이 그런 증상이 상상 속의 것이라는 뜻도, 환자에게 숨겨야 한다는 뜻도 아니다. (B) ____, 연구자들은 사실대로 알리면서도 덜 겁주는 식으로 정보를 전하는 방법을 찾고 있는데, 이를테면 약을 먹는 사람 중 몇몇에게만 문제가 생긴다는 데 초점을 맞추기보다, 대다수는 아무런 문제가 없다는 점을 강조하는 식이다.\n\n[문제] 이 글의 중심 내용은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "The placebo effect is familiar to most readers: it is the phenomenon whereby a chemically inactive tablet produces real relief simply because the patient anticipates it. Far less familiar is its darker twin, the nocebo effect: negative expectations that produce real symptoms. In clinical trials, participants who receive sugar pills frequently report the very side effects listed on the consent form, such as headaches, nausea, and fatigue. (A) ____, people warned that a procedure will hurt tend to rate it as more painful than those given neutral information.\n\nThis creates an uncomfortable problem for doctors. Ethical guidelines oblige them to disclose possible adverse effects, yet the act of disclosure may itself trigger some of those effects. A striking illustration came from research on statins, drugs that lower cholesterol. In a 2020 British study, patients who had abandoned these drugs because of muscle aches were given a rotation of the real drug, identical-looking dummy pills, and months with no tablets at all. They reported nearly as much discomfort in the dummy-pill months as in the months on the real drug.\n\nNone of this means that such symptoms are imaginary or that patients should be kept in the dark. (B) ____, researchers are exploring ways of framing information that are both truthful and less alarming, for instance by stressing that the great majority of patients experience no trouble with a medication instead of focusing on the few who do.",
+     "options": [
+      "Patients taking placebos sometimes report side effects described on consent forms.",
+      "The nocebo effect is more widely known than the placebo effect.",
+      "In the 2020 study, participants felt far less discomfort with dummy pills than with the real drug.",
+      "The author recommends withholding information about risks from patients."
+     ],
+     "answer": 1,
+     "key": "가짜 약을 먹은 참가자가 동의서에 적힌 부작용을 그대로 호소한다고 했다.",
+     "why": [
+      "① 가짜 약을 먹은 참가자가 동의서에 적힌 부작용을 호소하기도 한다.",
+      "② 노시보는 플라세보보다 '훨씬 덜' 알려졌다고 했다. 더 많이 알려졌다고 하지 않았다.",
+      "③ 2020년 연구에서는 가짜 약을 먹은 달에도 '거의 비슷하게' 불편함을 느꼈다. 훨씬 덜 아팠다고 하지 않았다.",
+      "④ 글쓴이는 환자에게 위험 정보를 숨기라고 권하지 않았다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "플라세보 효과는 대부분 잘 안다. 화학적으로 아무 작용도 없는 알약이 환자가 기대한다는 이유만으로 실제로 통증을 덜어 주는 현상이다. 훨씬 덜 알려진 것은 그 어두운 짝인 노시보 효과이다. 부정적인 기대가 실제 증상을 만들어 낸다는 것이다. 임상 시험에서는 설탕 알약을 받은 참가자들이 동의서에 적힌 부작용, 이를테면 두통, 메스꺼움, 피로를 그대로 호소하는 일이 잦다. (A) ____, 시술이 아플 것이라는 말을 들은 사람들은 중립적인 안내를 받은 사람들보다 그 시술을 더 아프다고 평하는 경향이 있다.\n\n이 때문에 의사들은 곤란한 문제에 부닥친다. 윤리 지침은 의사에게 생길 수 있는 나쁜 영향을 알리도록 하지만, 그 알리는 일 자체가 그런 영향 중 일부를 일으킬 수 있다. 눈에 띄는 예는 콜레스테롤을 낮추는 약인 스타틴에 대한 연구에서 나왔다. 2020년 영국 연구에서 근육통 때문에 이 약을 끊었던 환자들이 진짜 약과 똑같이 생긴 가짜 알약, 그리고 알약을 전혀 먹지 않는 달을 돌아가며 받았다. 그들은 가짜 알약을 먹은 달에도 진짜 약을 먹은 달과 거의 비슷하게 불편함을 느꼈다고 했다.\n\n이것이 그런 증상이 상상 속의 것이라는 뜻도, 환자에게 숨겨야 한다는 뜻도 아니다. (B) ____, 연구자들은 사실대로 알리면서도 덜 겁주는 식으로 정보를 전하는 방법을 찾고 있는데, 이를테면 약을 먹는 사람 중 몇몇에게만 문제가 생긴다는 데 초점을 맞추기보다, 대다수는 아무런 문제가 없다는 점을 강조하는 식이다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (31~32번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is most appropriate for the blank?",
+     "passage": "With twelve distinct classes of color receptor, compared with the mere three that underpin human color vision, the mantis shrimp was long assumed to perceive a rainbow of colors beyond human imagining. The assumption seemed natural: more receptors ought to mean finer discrimination. When researchers in Australia put the idea to a rigorous test in 2014, however, the results were humbling for the crustacean. Trained to choose between pairs of colors, the shrimp struggled to distinguish wavelengths that differed by less than roughly twelve to twenty-five nanometers, whereas humans can often tell apart colors separated by just a few.\n\nThe researchers proposed an interesting explanation. Rather than comparing signals from different receptors, as human brains slowly do, the shrimp may simply register which receptor is most strongly stimulated, recognizing colors almost instantly instead of analyzing them. Such a system would sacrifice subtlety for speed, a sensible ____ for a predator that strikes with one of the fastest punches in the animal kingdom and has little time to deliberate.",
+     "options": [
+      "coincidence",
+      "handicap",
+      "trade-off",
+      "extravagance"
+     ],
+     "answer": 3,
+     "key": "섬세함을 포기하고 속도를 얻는다는 앞말은 하나를 내주고 다른 하나를 얻는 '맞바꿈(trade-off)'이다.",
+     "why": [
+      "① coincidence '우연' — '섬세함 대신 속도'라는 뜻이 아니다.",
+      "② handicap '불리한 조건' — sensible(현명한)과 어울리지 않는다.",
+      "③ trade-off '맞바꿈' — 하나를 내주고 다른 하나를 얻는다는 뜻이다.",
+      "④ extravagance '낭비' — sensible과 어울리지 않는다."
+     ],
+     "trap": "sensible(현명한)과 어울리는 말인지도 살펴야 한다.",
+     "trans": "사람의 색각을 받치는 색 수용체가 고작 세 종류인 데 비해, 갯가재는 열두 종류의 색 수용체를 갖고 있어서 오랫동안 사람의 상상을 뛰어넘는 무지갯빛 색을 본다고 여겨졌다. 그 가정은 당연해 보였다. 수용체가 많을수록 구별을 더 잘할 것이기 때문이다. 그런데 2014년 호주 연구진이 이 생각을 엄격하게 시험해 보자, 그 결과는 갯가재에게 겸손해지는 것이었다. 색 한 쌍 가운데 고르도록 훈련받은 갯가재는 파장이 12~25나노미터 정도만 다른 색을 구별하는 데 애를 먹었는데, 사람은 고작 몇 나노미터만 다른 색도 종종 구별해낸다.\n\n연구진은 흥미로운 설명을 내놓았다. 사람의 뇌가 천천히 여러 수용체의 신호를 견주는 대신, 갯가재는 어느 수용체가 가장 세게 자극을 받았는지만 알아채고, 색을 분석하지 않고 거의 곧바로 알아본다는 것이다. 이런 방식은 섬세함을 내주고 속도를 얻는 것인데, 동물계에서 가장 빠른 주먹 가운데 하나를 휘두르고 곰곰이 생각할 시간이 없는 포식자에게는 현명한 ____이다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "With twelve distinct classes of color receptor, compared with the mere three that underpin human color vision, the mantis shrimp was long assumed to perceive a rainbow of colors beyond human imagining. The assumption seemed natural: more receptors ought to mean finer discrimination. When researchers in Australia put the idea to a rigorous test in 2014, however, the results were humbling for the crustacean. Trained to choose between pairs of colors, the shrimp struggled to distinguish wavelengths that differed by less than roughly twelve to twenty-five nanometers, whereas humans can often tell apart colors separated by just a few.\n\nThe researchers proposed an interesting explanation. Rather than comparing signals from different receptors, as human brains slowly do, the shrimp may simply register which receptor is most strongly stimulated, recognizing colors almost instantly instead of analyzing them. Such a system would sacrifice subtlety for speed, a sensible ____ for a predator that strikes with one of the fastest punches in the animal kingdom and has little time to deliberate.",
+     "options": [
+      "The 2014 experiments confirmed that mantis shrimp detect far subtler color differences than humans.",
+      "Human color vision relies on three types of color receptor.",
+      "The shrimp's visual system may favor rapid recognition over precise comparison.",
+      "The researchers trained the shrimp to choose between pairs of colors."
+     ],
+     "answer": 1,
+     "key": "2014년 실험은 오히려 갯가재가 사람보다 가까운 색을 덜 구별한다는 것을 보여 주었다. 그래서 '사람보다 훨씬 미세한 차이를 본다'는 말이 글과 맞지 않는다.",
+     "why": [
+      "① 2014년 실험이 갯가재가 사람보다 훨씬 미세한 색 차이를 본다고 확인했다고 했는데, 글은 그 반대이다.",
+      "② 사람의 색각은 세 종류의 색 수용체에 의지한다.",
+      "③ 갯가재의 시각은 정밀한 견주보다 빠른 알아차림을 앞세울 수 있다.",
+      "④ 연구진은 갯가재가 색 한 쌍 가운데 고르도록 훈련시켰다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "사람의 색각을 받치는 색 수용체가 고작 세 종류인 데 비해, 갯가재는 열두 종류의 색 수용체를 갖고 있어서 오랫동안 사람의 상상을 뛰어넘는 무지갯빛 색을 본다고 여겨졌다. 그 가정은 당연해 보였다. 수용체가 많을수록 구별을 더 잘할 것이기 때문이다. 그런데 2014년 호주 연구진이 이 생각을 엄격하게 시험해 보자, 그 결과는 갯가재에게 겸손해지는 것이었다. 색 한 쌍 가운데 고르도록 훈련받은 갯가재는 파장이 12~25나노미터 정도만 다른 색을 구별하는 데 애를 먹었는데, 사람은 고작 몇 나노미터만 다른 색도 종종 구별해낸다.\n\n연구진은 흥미로운 설명을 내놓았다. 사람의 뇌가 천천히 여러 수용체의 신호를 견주는 대신, 갯가재는 어느 수용체가 가장 세게 자극을 받았는지만 알아채고, 색을 분석하지 않고 거의 곧바로 알아본다는 것이다. 이런 방식은 섬세함을 내주고 속도를 얻는 것인데, 동물계에서 가장 빠른 주먹 가운데 하나를 휘두르고 곰곰이 생각할 시간이 없는 포식자에게는 현명한 ____이다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (33~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 33,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is closest in meaning to the underlined word?",
+     "passage": "Boredom has a poor reputation. Parents rush to rescue children from it, and adults reach for their phones at the first hint of an idle moment. The dislike runs deep. In a much-discussed 2014 study led by the psychologist Timothy Wilson, participants were asked to sit alone in a bare room with nothing to do but think for up to fifteen minutes. Many found the experience so [u]irksome[/u] that they chose to give themselves a mild electric shock, a shock that many of them had earlier said they would pay to avoid. Overall, roughly two-thirds of the men and a quarter of the women pressed the button at least once.\n\nYet some researchers contend that boredom serves a purpose. Like hunger or pain, it may function as a signal, alerting us that our current activity has ceased to be rewarding and prompting us to seek something more meaningful. There is also tentative evidence that it can nourish creativity. In one British experiment, participants who first spent a quarter of an hour copying numbers from a telephone directory later thought of more inventive uses for a pair of plastic cups than those who had been spared the tedious task, perhaps because a restless mind begins to wander.\n\nThe implication is not that boredom should be cultivated for its own sake, but that constantly ending it with digital distraction may deprive us of the very discomfort that pushes us toward new pursuits.",
+     "options": [
+      "soothing",
+      "instructive",
+      "mysterious",
+      "vexing"
+     ],
+     "answer": 4,
+     "key": "irksome은 '짜증스러운, 성가신'이라는 뜻이다. 차라리 전기 충격을 택할 만큼 혼자 생각만 하는 시간이 괴로웠다는 뒷말이 단서이다.",
+     "why": [
+      "① soothing '마음을 달래는' — 반대 뜻이다.",
+      "② instructive '가르침을 주는' — 뜻이 다르다.",
+      "③ mysterious '신비로운' — 뜻이 다르다.",
+      "④ vexing '짜증스러운' — irksome과 뜻이 같다."
+     ],
+     "trap": "반대 뜻인 보기가 있으면 먼저 지워야 한다.",
+     "trans": "지루함은 평판이 좋지 않다. 부모들은 아이를 지루함에서 얼른 구해 주려 하고, 어른들은 한가한 기미만 보여도 휴대전화를 집어 든다. 싫어하는 마음은 깊다. 심리학자 티머시 윌슨이 이끈 2014년의 많이 거론된 연구에서는 참가자들이 텅 빈 방에 혼자 앉아 최대 15분 동안 생각만 하며 지내야 했다. 많은 사람이 그 경험을 너무나 성가시게 느껴서 약한 전기 충격을 스스로에게 주기로 했는데, 그 충격은 그들이 아까 돈을 내고서라도 피하겠다고 말했던 것이었다. 전체적으로 남자의 약 3분의 2, 여자의 약 4분의 1이 버튼을 한 번 이상 눌렀다.\n\n그러나 일부 연구자들은 지루함이 쓸모가 있다고 말한다. 배고픔이나 아픔처럼, 지루함은 지금 하는 일이 더 이상 보람이 없어졌다고 알려 주고, 더 뜻있는 일을 찾도록 이끄는 신호일 수 있다. 또 지루함이 창의성을 키울 수 있다는 잠정적인 근거도 있다. 한 영국 실험에서는 전화번호부에서 숫자를 15분 동안 베껴 쓴 참가자들이 그 지루한 일을 하지 않은 사람들보다 플라스틱 컵 한 쌍의 쓰임새를 더 기발하게 떠올렸는데, 아마도 안절부절못하는 마음이 헤매기 시작했기 때문일 것이다.\n\n그렇다고 지루함을 그 자체로 길러야 한다는 뜻은 아니지만, 지루함을 디지털 산만함으로 늘 끝내면 우리를 새로운 일로 이끄는 그 불편함을 잃을 수도 있다.\n\n[문제] 밑줄 친 낱말과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "Boredom has a poor reputation. Parents rush to rescue children from it, and adults reach for their phones at the first hint of an idle moment. The dislike runs deep. In a much-discussed 2014 study led by the psychologist Timothy Wilson, participants were asked to sit alone in a bare room with nothing to do but think for up to fifteen minutes. Many found the experience so [u]irksome[/u] that they chose to give themselves a mild electric shock, a shock that many of them had earlier said they would pay to avoid. Overall, roughly two-thirds of the men and a quarter of the women pressed the button at least once.\n\nYet some researchers contend that boredom serves a purpose. Like hunger or pain, it may function as a signal, alerting us that our current activity has ceased to be rewarding and prompting us to seek something more meaningful. There is also tentative evidence that it can nourish creativity. In one British experiment, participants who first spent a quarter of an hour copying numbers from a telephone directory later thought of more inventive uses for a pair of plastic cups than those who had been spared the tedious task, perhaps because a restless mind begins to wander.\n\nThe implication is not that boredom should be cultivated for its own sake, but that constantly ending it with digital distraction may deprive us of the very discomfort that pushes us toward new pursuits.",
+     "options": [
+      "Why People Shock Themselves When Alone",
+      "The Unexpected Uses of Boredom",
+      "Smartphones and the Fear of Idle Moments",
+      "Why Children Should Never Be Bored"
+     ],
+     "answer": 2,
+     "key": "사람들이 지루함을 몹시 싫어하지만, 지루함이 '다른 것을 찾으라'는 신호가 되고 창의성을 키울 수도 있다는 글이라 'The Unexpected Uses of Boredom'이 맞다.",
+     "why": [
+      "① 사람들이 혼자 있을 때 왜 스스로에게 충격을 주는가 — 전기 충격 실험은 한 부분의 예일 뿐이다.",
+      "② 지루함의 뜻밖의 쓰임 — 글 전체가 지루함의 쓸모를 다룬다.",
+      "③ 스마트폰과 한가한 시간에 대한 두려움 — 스마트폰은 한 부분의 예일 뿐이다.",
+      "④ 아이들은 왜 절대 지루해해서는 안 되는가 — 그런 주장은 글에 없다."
+     ],
+     "trap": "제목 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "지루함은 평판이 좋지 않다. 부모들은 아이를 지루함에서 얼른 구해 주려 하고, 어른들은 한가한 기미만 보여도 휴대전화를 집어 든다. 싫어하는 마음은 깊다. 심리학자 티머시 윌슨이 이끈 2014년의 많이 거론된 연구에서는 참가자들이 텅 빈 방에 혼자 앉아 최대 15분 동안 생각만 하며 지내야 했다. 많은 사람이 그 경험을 너무나 성가시게 느껴서 약한 전기 충격을 스스로에게 주기로 했는데, 그 충격은 그들이 아까 돈을 내고서라도 피하겠다고 말했던 것이었다. 전체적으로 남자의 약 3분의 2, 여자의 약 4분의 1이 버튼을 한 번 이상 눌렀다.\n\n그러나 일부 연구자들은 지루함이 쓸모가 있다고 말한다. 배고픔이나 아픔처럼, 지루함은 지금 하는 일이 더 이상 보람이 없어졌다고 알려 주고, 더 뜻있는 일을 찾도록 이끄는 신호일 수 있다. 또 지루함이 창의성을 키울 수 있다는 잠정적인 근거도 있다. 한 영국 실험에서는 전화번호부에서 숫자를 15분 동안 베껴 쓴 참가자들이 그 지루한 일을 하지 않은 사람들보다 플라스틱 컵 한 쌍의 쓰임새를 더 기발하게 떠올렸는데, 아마도 안절부절못하는 마음이 헤매기 시작했기 때문일 것이다.\n\n그렇다고 지루함을 그 자체로 길러야 한다는 뜻은 아니지만, 지루함을 디지털 산만함으로 늘 끝내면 우리를 새로운 일로 이끄는 그 불편함을 잃을 수도 있다.\n\n[문제] 이 글의 제목으로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Boredom has a poor reputation. Parents rush to rescue children from it, and adults reach for their phones at the first hint of an idle moment. The dislike runs deep. In a much-discussed 2014 study led by the psychologist Timothy Wilson, participants were asked to sit alone in a bare room with nothing to do but think for up to fifteen minutes. Many found the experience so [u]irksome[/u] that they chose to give themselves a mild electric shock, a shock that many of them had earlier said they would pay to avoid. Overall, roughly two-thirds of the men and a quarter of the women pressed the button at least once.\n\nYet some researchers contend that boredom serves a purpose. Like hunger or pain, it may function as a signal, alerting us that our current activity has ceased to be rewarding and prompting us to seek something more meaningful. There is also tentative evidence that it can nourish creativity. In one British experiment, participants who first spent a quarter of an hour copying numbers from a telephone directory later thought of more inventive uses for a pair of plastic cups than those who had been spared the tedious task, perhaps because a restless mind begins to wander.\n\nThe implication is not that boredom should be cultivated for its own sake, but that constantly ending it with digital distraction may deprive us of the very discomfort that pushes us toward new pursuits.",
+     "options": [
+      "Women in the 2014 study shocked themselves more often than the men taking part did.",
+      "In one study, people who first did a dull task later gave more creative answers.",
+      "The author recommends making oneself bored as often as possible.",
+      "Researchers have proven that boredom always leads to creativity."
+     ],
+     "answer": 2,
+     "key": "전화번호부를 베끼는 지루한 일을 먼저 한 사람들이 플라스틱 컵 쓰임새를 더 기발하게 떠올렸다고 했다.",
+     "why": [
+      "① 2014년 연구에서 여자보다 남자가 버튼을 더 많이 눌렀다. 여자가 더 많이 눌렀다고 하지 않았다.",
+      "② 한 연구에서 먼저 지루한 일을 한 사람들이 나중에 더 창의적인 답을 냈다.",
+      "③ 글쓴이는 일부러 지루해지라고 권하지 않았다. 지루함을 그 자체로 길러야 한다는 뜻이 아니라고 했다.",
+      "④ 지루함이 늘 창의성으로 이어진다고 증명되었다고 하지 않았다. 근거는 '잠정적'이라고 했다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "지루함은 평판이 좋지 않다. 부모들은 아이를 지루함에서 얼른 구해 주려 하고, 어른들은 한가한 기미만 보여도 휴대전화를 집어 든다. 싫어하는 마음은 깊다. 심리학자 티머시 윌슨이 이끈 2014년의 많이 거론된 연구에서는 참가자들이 텅 빈 방에 혼자 앉아 최대 15분 동안 생각만 하며 지내야 했다. 많은 사람이 그 경험을 너무나 성가시게 느껴서 약한 전기 충격을 스스로에게 주기로 했는데, 그 충격은 그들이 아까 돈을 내고서라도 피하겠다고 말했던 것이었다. 전체적으로 남자의 약 3분의 2, 여자의 약 4분의 1이 버튼을 한 번 이상 눌렀다.\n\n그러나 일부 연구자들은 지루함이 쓸모가 있다고 말한다. 배고픔이나 아픔처럼, 지루함은 지금 하는 일이 더 이상 보람이 없어졌다고 알려 주고, 더 뜻있는 일을 찾도록 이끄는 신호일 수 있다. 또 지루함이 창의성을 키울 수 있다는 잠정적인 근거도 있다. 한 영국 실험에서는 전화번호부에서 숫자를 15분 동안 베껴 쓴 참가자들이 그 지루한 일을 하지 않은 사람들보다 플라스틱 컵 한 쌍의 쓰임새를 더 기발하게 떠올렸는데, 아마도 안절부절못하는 마음이 헤매기 시작했기 때문일 것이다.\n\n그렇다고 지루함을 그 자체로 길러야 한다는 뜻은 아니지만, 지루함을 디지털 산만함으로 늘 끝내면 우리를 새로운 일로 이끄는 그 불편함을 잃을 수도 있다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (36~37번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 36,
+     "points": 4,
+     "type": "독해",
+     "stem": "According to the passage, what concern do some Tuvaluans have about the visa pathway?",
+     "passage": "For decades, discussions of climate-driven migration were framed in distant terms, with forecasts of millions displaced by rising seas at some uncertain point in the future. For the inhabitants of Tuvalu, a Pacific nation of roughly eleven thousand people scattered across low-lying atolls, the issue has never felt abstract. Most of its land lies only a few meters above sea level, and seawater already contaminates the groundwater on which crops depend.\n\nIn 2023 Tuvalu and Australia signed the Falepili Union, a treaty that, among other provisions, created a special visa pathway allowing up to 280 Tuvaluan citizens a year to settle in Australia with the right to live, work, and study there. When the first ballot for places opened in 2025, registrations vastly exceeded the number of available spots.\n\nThe agreement has been hailed as a pioneering model for nations confronting deadly environmental threats, yet it has also provoked unease. Some Tuvaluans worry that a steady departure of young people could hollow out their communities and erode a culture rooted in particular islands. The government, for its part, insists that migration is meant to be a choice rather than a mass departure, and it continues to pursue land reclamation while campaigning for its statehood and maritime boundaries to remain recognized even if its territory is eventually submerged.",
+     "options": [
+      "It admits too few applicants with professional qualifications.",
+      "It requires migrants to renounce their Tuvaluan citizenship before they settle in Australia.",
+      "It forces residents to leave the islands by a fixed date.",
+      "It might drain the islands of young people and weaken their culture."
+     ],
+     "answer": 4,
+     "key": "젊은이들이 꾸준히 떠나면 공동체가 비고 섬에 뿌리내린 문화가 약해질 수 있다고 걱정한다고 했다.",
+     "why": [
+      "① 전문 자격을 갖춘 지원자를 너무 적게 받는다는 걱정 — 글에 없는 내용이다.",
+      "② 호주에 정착하기 전에 투발루 국적을 포기해야 한다는 걱정 — 글에 없는 내용이다.",
+      "③ 정해진 날짜까지 섬을 떠나야 한다는 걱정 — 글에 없는 내용이다.",
+      "④ 젊은이들이 빠져나가 섬의 문화가 약해질 수 있다는 걱정 — 글에 나오는 걱정이다."
+     ],
+     "trap": "'글에 없는 내용'인 보기는 답이 될 수 없다.",
+     "trans": "수십 년 동안 기후로 인한 이주는 먼 이야기로 다뤄졌고, 해수면 상승으로 언젠가 수백만 명이 삶의 터전을 잃을 것이라는 예측이 불확실한 미래의 일로 여겨졌다. 태평양의 나라 투발루 사람들에게는 그 문제가 추상적으로 느껴진 적이 없다. 투발루는 해발이 낮은 환초에 흩어져 사는 약 1만 1천 명의 나라이다. 땅 대부분은 해발 고작 몇 미터에 불과하고, 바닷물은 이미 작물이 의지하는 지하수를 오염시키고 있다.\n\n2023년 투발루와 호주는 팔레필리 연합을 맺었는데, 이 조약은 다른 내용과 함께 해마다 최대 280명의 투발루 국민이 호주에 정착해 살고 일하고 공부할 권리를 얻는 특별한 비자 길을 만들었다. 2025년에 첫 추첨 신청이 열리자 신청이 자리 수를 크게 넘었다.\n\n이 합의는 치명적인 환경 위협에 맞서는 나라들의 선구적인 본보기로 칭송받았지만, 불안도 불러일으켰다. 일부 투발루 사람들은 젊은이들이 꾸준히 떠나면 공동체가 비고 특정한 섬에 뿌리내린 문화가 약해질 수 있다고 걱정한다. 정부는 이주를 한꺼번에 떠나는 것이 아니라 선택의 문제로 보아야 한다고 주장하며, 땅을 메우는 일을 계속하고, 국토가 결국 물에 잠기더라도 국가 지위와 바다 경계가 계속 인정되도록 힘쓰고 있다.\n\n[문제] 글에 따르면, 투발루 사람들이 비자 길에 대해 걱정하는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "For decades, discussions of climate-driven migration were framed in distant terms, with forecasts of millions displaced by rising seas at some uncertain point in the future. For the inhabitants of Tuvalu, a Pacific nation of roughly eleven thousand people scattered across low-lying atolls, the issue has never felt abstract. Most of its land lies only a few meters above sea level, and seawater already contaminates the groundwater on which crops depend.\n\nIn 2023 Tuvalu and Australia signed the Falepili Union, a treaty that, among other provisions, created a special visa pathway allowing up to 280 Tuvaluan citizens a year to settle in Australia with the right to live, work, and study there. When the first ballot for places opened in 2025, registrations vastly exceeded the number of available spots.\n\nThe agreement has been hailed as a pioneering model for nations confronting deadly environmental threats, yet it has also provoked unease. Some Tuvaluans worry that a steady departure of young people could hollow out their communities and erode a culture rooted in particular islands. The government, for its part, insists that migration is meant to be a choice rather than a mass departure, and it continues to pursue land reclamation while campaigning for its statehood and maritime boundaries to remain recognized even if its territory is eventually submerged.",
+     "options": [
+      "The treaty allows a limited number of Tuvaluans to move to Australia each year.",
+      "Seawater has already affected the groundwater used for crops.",
+      "Few Tuvaluans applied when the first ballot opened.",
+      "Tuvalu's government seeks continued recognition of its statehood even if its land disappears."
+     ],
+     "answer": 3,
+     "key": "첫 추첨 때 신청이 자리 수를 '크게 넘었다(vastly exceeded)'고 했으니, 신청한 사람이 적었다는 말은 글과 맞지 않는다.",
+     "why": [
+      "① 조약은 해마다 정해진 수의 투발루인이 호주로 이주할 수 있게 한다.",
+      "② 바닷물이 이미 작물에 쓰는 지하수에 영향을 주었다.",
+      "③ 첫 추첨이 열렸을 때 신청한 투발루인이 적었다 — 신청이 자리 수를 크게 넘었다고 했다.",
+      "④ 투발루 정부는 땅이 사라지더라도 국가 지위가 계속 인정되기를 바란다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "수십 년 동안 기후로 인한 이주는 먼 이야기로 다뤄졌고, 해수면 상승으로 언젠가 수백만 명이 삶의 터전을 잃을 것이라는 예측이 불확실한 미래의 일로 여겨졌다. 태평양의 나라 투발루 사람들에게는 그 문제가 추상적으로 느껴진 적이 없다. 투발루는 해발이 낮은 환초에 흩어져 사는 약 1만 1천 명의 나라이다. 땅 대부분은 해발 고작 몇 미터에 불과하고, 바닷물은 이미 작물이 의지하는 지하수를 오염시키고 있다.\n\n2023년 투발루와 호주는 팔레필리 연합을 맺었는데, 이 조약은 다른 내용과 함께 해마다 최대 280명의 투발루 국민이 호주에 정착해 살고 일하고 공부할 권리를 얻는 특별한 비자 길을 만들었다. 2025년에 첫 추첨 신청이 열리자 신청이 자리 수를 크게 넘었다.\n\n이 합의는 치명적인 환경 위협에 맞서는 나라들의 선구적인 본보기로 칭송받았지만, 불안도 불러일으켰다. 일부 투발루 사람들은 젊은이들이 꾸준히 떠나면 공동체가 비고 특정한 섬에 뿌리내린 문화가 약해질 수 있다고 걱정한다. 정부는 이주를 한꺼번에 떠나는 것이 아니라 선택의 문제로 보아야 한다고 주장하며, 땅을 메우는 일을 계속하고, 국토가 결국 물에 잠기더라도 국가 지위와 바다 경계가 계속 인정되도록 힘쓰고 있다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (38~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 38,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Aristotle's ethics is often summarized by the phrase golden mean, but the slogan invites misunderstanding. It suggests a dull counsel of moderation, as though the virtuous person were someone who never feels anything too intensely. Aristotle meant something considerably more demanding. Each virtue, in his account, lies between two vices, one of excess and one of deficiency. Courage, for example, sits between rashness, which rushes carelessly into danger, and cowardice, which flees from it at the first sign of threat. Generosity lies between prodigality and stinginess.\n\nCrucially, the mean is not an arithmetical midpoint fixed in advance. It is relative to us, shaped by circumstances, roles, and the particular situation. Fury may be precisely the right response to a grave injustice, whereas mild irritation would be a failure of feeling. ____, a soldier defending a city and a traveler stopped by a stranger on a dark road may experience similar fear yet be called upon to act very differently.\n\nHow, then, is anyone to identify the mean? Aristotle offers no formula. Instead, he points to practical wisdom, or phronesis, a capacity cultivated through experience and habit rather than learned from rules. We become just by performing just acts, he argues, much as we become builders by building. Virtue, on this view, is less a matter of knowing what is right in the abstract than of having trained one's perceptions and desires so that the right action comes to seem natural.",
+     "options": [
+      "Likewise",
+      "Nonetheless",
+      "In contrast",
+      "Even so"
+     ],
+     "answer": 1,
+     "key": "앞 문장은 '상황에 따라 알맞은 감정이 다르다'는 예이고, 빈칸 뒤 병사와 나그네도 같은 두려움에 달리 행동해야 한다는 또 하나의 예이다. 같은 쪽 예를 더하므로 Likewise가 맞다.",
+     "why": [
+      "① Likewise '마찬가지로' — 같은 쪽의 예를 더하는 흐름이다.",
+      "② Nonetheless '그럼에도 불구하고' — 양보의 흐름이 아니다.",
+      "③ In contrast '이에 비해' — 대조의 흐름이 아니다.",
+      "④ Even so '그렇다 해도' — 양보의 흐름이 아니다."
+     ],
+     "trap": "빈칸 뒤가 앞의 또 다른 예인지, 반대인지 살펴야 한다.",
+     "trans": "아리스토텔레스의 윤리는 흔히 황금 중용이라는 말로 요약되지만, 그 말은 오해를 부른다. 그 말은 덕 있는 사람이 강한 감정을 결코 느끼지 않는 사람인 듯한, 밋밋한 중용의 충고처럼 들린다. 아리스토텔레스가 말한 것은 훨씬 더 까다로운 것이었다. 그의 설명에서 각 덕은 두 가지 악덕 사이에 있는데, 하나는 지나침이고 하나는 모자람이다. 이를테면 용기는 무모함과 비겁함 사이에 있다. 무모함은 위험에 함부로 뛰어들고, 비겁함은 위협의 기미만 보여도 달아난다. 너그러움은 낭비와 인색 사이에 있다.\n\n중요한 점은 중용이 미리 정해진 산술적인 가운데가 아니라는 것이다. 중용은 우리에게 상대적이며, 상황과 역할, 그때그때의 형편에 따라 달라진다. 심한 불의에 대한 분노는 꼭 알맞은 반응일 수 있는 반면, 가벼운 짜증은 감정의 실패일 수 있다. ____, 도시를 지키는 병사와 어두운 길에서 낯선 사람에게 멈춰 선 나그네는 비슷한 두려움을 느낄 수 있지만, 아주 다르게 행동해야 할 수 있다.\n\n그렇다면 중용을 어떻게 알아볼 수 있는가? 아리스토텔레스는 공식을 내놓지 않는다. 대신 그는 실천적 지혜, 즉 프로네시스를 가리킨다. 이는 규칙으로 배우는 것이 아니라 경험과 습관을 통해 기르는 능력이다. 우리는 정의로운 행동을 함으로써 정의로워진다고 그는 말한다. 집을 지음으로써 집짓는 사람이 되는 것과 같다. 이런 관점에서 덕은 옳은 것이 무엇인지 추상적으로 아는 문제라기보다는, 옳은 행동이 자연스럽게 느껴지도록 지각과 욕망을 단련해 온 문제에 가깝다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 39,
+     "points": 4,
+     "type": "독해",
+     "stem": "What is the main idea of the passage?",
+     "passage": "Aristotle's ethics is often summarized by the phrase golden mean, but the slogan invites misunderstanding. It suggests a dull counsel of moderation, as though the virtuous person were someone who never feels anything too intensely. Aristotle meant something considerably more demanding. Each virtue, in his account, lies between two vices, one of excess and one of deficiency. Courage, for example, sits between rashness, which rushes carelessly into danger, and cowardice, which flees from it at the first sign of threat. Generosity lies between prodigality and stinginess.\n\nCrucially, the mean is not an arithmetical midpoint fixed in advance. It is relative to us, shaped by circumstances, roles, and the particular situation. Fury may be precisely the right response to a grave injustice, whereas mild irritation would be a failure of feeling. ____, a soldier defending a city and a traveler stopped by a stranger on a dark road may experience similar fear yet be called upon to act very differently.\n\nHow, then, is anyone to identify the mean? Aristotle offers no formula. Instead, he points to practical wisdom, or phronesis, a capacity cultivated through experience and habit rather than learned from rules. We become just by performing just acts, he argues, much as we become builders by building. Virtue, on this view, is less a matter of knowing what is right in the abstract than of having trained one's perceptions and desires so that the right action comes to seem natural.",
+     "options": [
+      "Courage, for Aristotle, lies between the vices of rashness and cowardice.",
+      "For Aristotle, virtue is a context-dependent mean found through practical wisdom.",
+      "Aristotle believed that people become just mainly by performing just acts repeatedly.",
+      "Aristotle argued that the virtuous person should avoid feeling any emotion too intensely."
+     ],
+     "answer": 2,
+     "key": "중용은 미리 정해진 산술적 가운데가 아니라 상황에 따라 달라지고, 경험으로 기른 실천적 지혜로 알아본다는 것이 요지이다.",
+     "why": [
+      "① 아리스토텔레스에게 용기는 무모함과 비겁함 사이의 악덕 사이에 있다 — 용기의 예는 한 부분의 내용일 뿐이다.",
+      "② 아리스토텔레스에게 덕은 상황에 따라 달라지는 중용이며, 실천적 지혜로 찾아낸다.",
+      "③ 아리스토텔레스는 정의로운 행동을 되풀이함으로써 사람이 주로 정의로워진다고 믿었다 — 한 부분의 내용일 뿐이다.",
+      "④ 아리스토텔레스는 덕 있는 사람이 어떤 감정도 지나치게 느끼지 않아야 한다고 주장했다 — 글은 그것을 '오해'라고 했다."
+     ],
+     "trap": "중심 내용 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "아리스토텔레스의 윤리는 흔히 황금 중용이라는 말로 요약되지만, 그 말은 오해를 부른다. 그 말은 덕 있는 사람이 강한 감정을 결코 느끼지 않는 사람인 듯한, 밋밋한 중용의 충고처럼 들린다. 아리스토텔레스가 말한 것은 훨씬 더 까다로운 것이었다. 그의 설명에서 각 덕은 두 가지 악덕 사이에 있는데, 하나는 지나침이고 하나는 모자람이다. 이를테면 용기는 무모함과 비겁함 사이에 있다. 무모함은 위험에 함부로 뛰어들고, 비겁함은 위협의 기미만 보여도 달아난다. 너그러움은 낭비와 인색 사이에 있다.\n\n중요한 점은 중용이 미리 정해진 산술적인 가운데가 아니라는 것이다. 중용은 우리에게 상대적이며, 상황과 역할, 그때그때의 형편에 따라 달라진다. 심한 불의에 대한 분노는 꼭 알맞은 반응일 수 있는 반면, 가벼운 짜증은 감정의 실패일 수 있다. ____, 도시를 지키는 병사와 어두운 길에서 낯선 사람에게 멈춰 선 나그네는 비슷한 두려움을 느낄 수 있지만, 아주 다르게 행동해야 할 수 있다.\n\n그렇다면 중용을 어떻게 알아볼 수 있는가? 아리스토텔레스는 공식을 내놓지 않는다. 대신 그는 실천적 지혜, 즉 프로네시스를 가리킨다. 이는 규칙으로 배우는 것이 아니라 경험과 습관을 통해 기르는 능력이다. 우리는 정의로운 행동을 함으로써 정의로워진다고 그는 말한다. 집을 지음으로써 집짓는 사람이 되는 것과 같다. 이런 관점에서 덕은 옳은 것이 무엇인지 추상적으로 아는 문제라기보다는, 옳은 행동이 자연스럽게 느껴지도록 지각과 욕망을 단련해 온 문제에 가깝다.\n\n[문제] 이 글의 중심 내용은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Aristotle's ethics is often summarized by the phrase golden mean, but the slogan invites misunderstanding. It suggests a dull counsel of moderation, as though the virtuous person were someone who never feels anything too intensely. Aristotle meant something considerably more demanding. Each virtue, in his account, lies between two vices, one of excess and one of deficiency. Courage, for example, sits between rashness, which rushes carelessly into danger, and cowardice, which flees from it at the first sign of threat. Generosity lies between prodigality and stinginess.\n\nCrucially, the mean is not an arithmetical midpoint fixed in advance. It is relative to us, shaped by circumstances, roles, and the particular situation. Fury may be precisely the right response to a grave injustice, whereas mild irritation would be a failure of feeling. ____, a soldier defending a city and a traveler stopped by a stranger on a dark road may experience similar fear yet be called upon to act very differently.\n\nHow, then, is anyone to identify the mean? Aristotle offers no formula. Instead, he points to practical wisdom, or phronesis, a capacity cultivated through experience and habit rather than learned from rules. We become just by performing just acts, he argues, much as we become builders by building. Virtue, on this view, is less a matter of knowing what is right in the abstract than of having trained one's perceptions and desires so that the right action comes to seem natural.",
+     "options": [
+      "Aristotle held that virtues are developed through repeated practice.",
+      "Aristotle defined the mean as an exact midpoint between two extremes.",
+      "For Aristotle, generosity is itself a form of excess.",
+      "Aristotle believed that phronesis could be learned entirely from written rules."
+     ],
+     "answer": 1,
+     "key": "정의로운 행동을 해서 정의로워진다, 집을 지어 목수가 되듯이라고 했으니 덕은 되풀이한 실천으로 길러진다.",
+     "why": [
+      "① 아리스토텔레스는 덕이 되풀이한 실천으로 길러진다고 보았다.",
+      "② 아리스토텔레스는 중용을 두 극단 사이의 정확한 가운데로 정했다고 했는데, 글은 중용이 정확한 가운데가 아니라고 했다.",
+      "③ 아리스토텔레스에게 너그러움은 그 자체로 지나침의 한 형태라고 했는데, 글은 너그러움이 낭비와 인색 사이의 덕이라고 했다.",
+      "④ 아리스토텔레스는 프로네시스를 글로 된 규칙만으로 온전히 배울 수 있다고 믿었다고 했는데, 글은 규칙으로 배우는 것이 아니라고 했다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "아리스토텔레스의 윤리는 흔히 황금 중용이라는 말로 요약되지만, 그 말은 오해를 부른다. 그 말은 덕 있는 사람이 강한 감정을 결코 느끼지 않는 사람인 듯한, 밋밋한 중용의 충고처럼 들린다. 아리스토텔레스가 말한 것은 훨씬 더 까다로운 것이었다. 그의 설명에서 각 덕은 두 가지 악덕 사이에 있는데, 하나는 지나침이고 하나는 모자람이다. 이를테면 용기는 무모함과 비겁함 사이에 있다. 무모함은 위험에 함부로 뛰어들고, 비겁함은 위협의 기미만 보여도 달아난다. 너그러움은 낭비와 인색 사이에 있다.\n\n중요한 점은 중용이 미리 정해진 산술적인 가운데가 아니라는 것이다. 중용은 우리에게 상대적이며, 상황과 역할, 그때그때의 형편에 따라 달라진다. 심한 불의에 대한 분노는 꼭 알맞은 반응일 수 있는 반면, 가벼운 짜증은 감정의 실패일 수 있다. ____, 도시를 지키는 병사와 어두운 길에서 낯선 사람에게 멈춰 선 나그네는 비슷한 두려움을 느낄 수 있지만, 아주 다르게 행동해야 할 수 있다.\n\n그렇다면 중용을 어떻게 알아볼 수 있는가? 아리스토텔레스는 공식을 내놓지 않는다. 대신 그는 실천적 지혜, 즉 프로네시스를 가리킨다. 이는 규칙으로 배우는 것이 아니라 경험과 습관을 통해 기르는 능력이다. 우리는 정의로운 행동을 함으로써 정의로워진다고 그는 말한다. 집을 지음으로써 집짓는 사람이 되는 것과 같다. 이런 관점에서 덕은 옳은 것이 무엇인지 추상적으로 아는 문제라기보다는, 옳은 행동이 자연스럽게 느껴지도록 지각과 욕망을 단련해 온 문제에 가깝다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

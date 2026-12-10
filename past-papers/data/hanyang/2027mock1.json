@@ -1,0 +1,1288 @@
+{
+ "school": "hanyang",
+ "schoolKo": "한양대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 70,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "[1-8] 2점 / [9-17] 3점 / [18-40] 짝수 2점, 홀수 3점 (2점 20문항, 3점 20문항, 합계 100점) · 오답 감점 없음 (은행 penalty 0, 사이트 페이지: 2026학년도 문제지에 오답 감점 없음이 명시돼 있음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-hanyang",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~4번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 8,
+   "instr": "[1-4] 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Many of the dance crazes that sweep across social media prove [u]ephemeral[/u]; a routine copied by millions of teenagers in March is often forgotten entirely by the start of the summer holidays.",
+     "passage": null,
+     "options": [
+      "fleeting",
+      "perennial",
+      "contagious",
+      "ostentatious",
+      "intractable"
+     ],
+     "answer": 1,
+     "key": "ephemeral은 '아주 짧게 가고 마는, 덧없는'이라는 뜻이다. 3월에 수백만 명이 따라 한 춤이 여름 방학 전에 완전히 잊힌다는 말이 단서이다.",
+     "why": [
+      "① fleeting — '잠깐 스치는, 금방 지나가는'이라는 뜻이다. ephemeral과 뜻이 같다.",
+      "② perennial — '오래 이어지는, 여러 해 계속되는'이라는 뜻이다. 짧게 가고 만다는 뜻과 반대이다.",
+      "③ contagious — '옮는, 전염되는'이라는 뜻이다. 짧다는 뜻이 아니다.",
+      "④ ostentatious — '과시하는, 뽐내는'이라는 뜻이다. 짧다는 뜻이 아니다.",
+      "⑤ intractable — '다루기 힘든, 고집 센'이라는 뜻이다. 짧다는 뜻이 아니다."
+     ],
+     "trap": "3월에 유행한 춤이 여름 전에 잊힌다는 말이 '오래가지 않는다'는 뜻임을 알려 준다. '유행한다'는 말에 끌려 contagious를 고르면 안 된다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n소셜 미디어를 휩쓰는 춤 유행은 대개 아주 짧게 가고 만다. 3월에 수백만 명의 십 대가 따라 한 춤은 여름 방학이 시작되기 전에 완전히 잊히는 일이 흔하다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The professor's lectures on medieval church law were so [u]recondite[/u] that even her doctoral students admitted they followed barely half of the references, most of which came from manuscripts that had never been translated.",
+     "passage": null,
+     "options": [
+      "pellucid",
+      "rudimentary",
+      "esoteric",
+      "transparent",
+      "trite"
+     ],
+     "answer": 3,
+     "key": "recondite는 '아주 깊고 난해해서 소수만 아는'이라는 뜻이다. 박사 과정 학생조차 인용된 말의 절반밖에 따라가지 못했다는 말이 단서이다.",
+     "why": [
+      "① pellucid — '맑고 명쾌한'이라는 뜻이다. 난해하다는 뜻과 반대이다.",
+      "② rudimentary — '기초적인, 초보 수준의'라는 뜻이다. 난해하다는 뜻과 반대이다.",
+      "③ esoteric — '소수만 아는, 난해한'이라는 뜻이다. recondite와 뜻이 같다.",
+      "④ transparent — '투명한, 알기 쉬운'이라는 뜻이다. 난해하다는 뜻과 반대이다.",
+      "⑤ trite — '진부한, 식상한'이라는 뜻이다. 난해하다는 뜻이 아니다."
+     ],
+     "trap": "박사 과정 학생도 절반밖에 못 따라갔다는 말은 강의가 쉽다는 뜻이 아니라 어렵다는 뜻이다. '기초적인' 쪽 보기들은 뜻의 방향이 반대이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n중세 교회법에 대한 교수의 강의는 너무 난해해서, 박사 과정 학생들조차 인용된 말의 절반밖에 따라가지 못한다고 인정했다. 그 인용은 대부분 번역된 적이 없는 필사본에서 가져온 것이었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The new director was exasperated by the [u]obsequious[/u] manner of several staff members, who laughed loudly at all of his jokes and praised each of his decisions before they had even heard the details.",
+     "passage": null,
+     "options": [
+      "truculent",
+      "aloof",
+      "sycophantic",
+      "punctilious",
+      "diffident"
+     ],
+     "answer": 3,
+     "key": "obsequious는 '지나치게 비위를 맞추며 아첨하는'이라는 뜻이다. 농담마다 크게 웃고 내용도 듣기 전에 결정을 칭찬했다는 모습이 단서이다.",
+     "why": [
+      "① truculent — '공격적인, 싸움을 거는'이라는 뜻이다. 아첨한다는 뜻과 반대 방향이다.",
+      "② aloof — '쌀쌀맞은, 거리를 두는'이라는 뜻이다. 비위를 맞춘다는 뜻과 반대이다.",
+      "③ sycophantic — '아첨하는, 비위를 맞추는'이라는 뜻이다. obsequious와 뜻이 같다.",
+      "④ punctilious — '예법에 깐깐한, 세세한 것까지 따지는'이라는 뜻이다. 아첨한다는 뜻이 아니다.",
+      "⑤ diffident — '자신 없는, 수줍은'이라는 뜻이다. 아첨한다는 뜻이 아니다."
+     ],
+     "trap": "농담에 크게 웃고 결정을 미리 칭찬하는 모습은 아첨하는 태도이다. '예의 바른' 쪽으로 읽으면 punctilious를 고르기 쉽지만, 뜻이 다르다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n새로 온 국장은 몇몇 직원의 지나치게 비위를 맞추는 태도에 짜증이 났다. 그들은 국장의 농담마다 크게 웃었고, 내용을 듣기도 전에 그의 결정을 하나하나 칭찬했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The new biography exposes the senator's [u]mendacity[/u] in excruciating detail, placing his public speeches side by side with private letters in which he admitted the very facts he had repeatedly denied.",
+     "passage": null,
+     "options": [
+      "dishonesty",
+      "probity",
+      "candor",
+      "magnanimity",
+      "arrogance"
+     ],
+     "answer": 1,
+     "key": "mendacity는 '거짓말을 일삼는 버릇, 거짓됨'이라는 뜻이다. 공개 연설에서 부인한 사실을 사적인 편지에서는 인정했다는 대비가 단서이다.",
+     "why": [
+      "① dishonesty — '부정직함, 거짓됨'이라는 뜻이다. mendacity와 뜻이 같다.",
+      "② probity — '정직함, 청렴함'이라는 뜻이다. 거짓됨과 반대이다.",
+      "③ candor — '솔직함'이라는 뜻이다. 거짓됨과 반대이다.",
+      "④ magnanimity — '관대함, 아량이 넓음'이라는 뜻이다. 거짓됨과 관계없다.",
+      "⑤ arrogance — '거만함'이라는 뜻이다. 거짓됨과 관계없다."
+     ],
+     "trap": "공개 연설과 사적 편지의 말이 서로 다르다는 대비가 핵심이다. 거짓말을 했다는 뜻이어야 하지, 거만하다는 뜻이 아니다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n새로 나온 전기는 그 상원 의원의 거짓됨을 아주 자세히 드러낸다. 공개 연설과 사적인 편지를 나란히 놓고, 그가 거듭 부인했던 바로 그 사실을 편지에서는 인정했음을 보여 준다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (5~7번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 6,
+   "instr": "[5-7] 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+   "items": [
+    {
+     "no": 5,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Her reply to the reporter was deliberately ____: she neither confirmed nor denied the rumor, leaving both her supporters and her critics free to read whatever they wished into her words.",
+     "passage": null,
+     "options": [
+      "categorical",
+      "unequivocal",
+      "evasive",
+      "truculent",
+      "ostentatious"
+     ],
+     "answer": 3,
+     "key": "콜론 뒤에서 확인도 부인도 하지 않았다고 풀어 준다. 확인도 부인도 하지 않는 답은 '얼버무리는'이다.",
+     "why": [
+      "① categorical — '딱 잘라 말하는, 단호한'이라는 뜻이다. 확인도 부인도 하지 않는 태도와 반대이다.",
+      "② unequivocal — '모호하지 않고 분명한'이라는 뜻이다. 확인도 부인도 하지 않는 태도와 반대이다.",
+      "③ evasive — '얼버무리는, 직접 답을 피하는'이라는 뜻이다. 확인도 부인도 하지 않았다는 말과 맞는다.",
+      "④ truculent — '공격적인'이라는 뜻이다. 얼버무린다는 뜻이 아니다.",
+      "⑤ ostentatious — '과시하는'이라는 뜻이다. 얼버무린다는 뜻이 아니다."
+     ],
+     "trap": "'deliberately(일부러)'라는 말이 답의 방향을 알려 준다. 일부러 분명하게 말하지 않았다는 뜻이므로, '분명한' 쪽 보기는 반대이다.",
+     "trans": "빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n기자를 향한 그녀의 답은 일부러 얼버무리는 것이었다. 그녀는 소문을 확인하지도 부인하지도 않았고, 지지자도 비판자도 자기 말에서 원하는 대로 읽어내도록 내버려 두었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "After decades of drought, the once ____ valley now supports little more than thorny shrubs, and the orchards that fed three villages survive only in old photographs.",
+     "passage": null,
+     "options": [
+      "fecund",
+      "barren",
+      "arid",
+      "frigid",
+      "diffident"
+     ],
+     "answer": 1,
+     "key": "once(한때)라는 말이 지금과 반대인 예전 모습을 가리킨다. 지금은 가시덤불만 남았으니, 예전에는 비옥한 골짜기였다.",
+     "why": [
+      "① fecund — '비옥한, 열매가 잘 열리는'이라는 뜻이다. 한때는 그랬으나 지금은 아니라는 말과 맞는다.",
+      "② barren — '메마른, 열매가 안 열리는'이라는 뜻이다. 지금 모습이지 한때 모습이 아니다.",
+      "③ arid — '메마른, 건조한'이라는 뜻이다. 지금 모습이지 한때 모습이 아니다.",
+      "④ frigid — '매우 차가운'이라는 뜻이다. 골짜기의 지금 모습과도 맞지 않는다.",
+      "⑤ diffident — '자신 없는'이라는 뜻이다. 땅을 꾸미는 말이 아니다."
+     ],
+     "trap": "once가 핵심 단서이다. once가 붙은 말은 '지금과 반대인 예전 모습'이어야 한다. 지금 모습인 '메마른' 쪽 보기를 고르면 안 된다.",
+     "trans": "빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n수십 년의 가뭄 끝에, 한때 비옥했던 골짜기는 이제 가시덤불 조금밖에 지탱하지 못하고, 세 마을을 먹여 살리던 과수원은 오래된 사진 속에서만 남아 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Visitors to a hillside in central Utah see what appears to be a forest of roughly forty-seven thousand aspen trees. Genetic tests, however, have shown that the trunks are not discrete individuals at all. They rise from a single vast root system and share identical DNA, so the grove, known as Pando, is better described as one enormous organism. Ecologists now worry that it can no longer ____ itself: deer and cattle eat the young shoots before they can replace the aging trunks.",
+     "passage": null,
+     "options": [
+      "irrigate",
+      "obfuscate",
+      "exacerbate",
+      "disseminate",
+      "regenerate"
+     ],
+     "answer": 5,
+     "key": "콜론 뒤에서 어린 싹을 사슴과 소가 먹어 늙은 줄기를 대신하지 못한다고 한다. 숲이 스스로 되살아나지 못한다는 걱정이다.",
+     "why": [
+      "① irrigate — '물을 대다'라는 뜻이다. 숲이 스스로 물을 댄다는 말이 되지 않는다.",
+      "② obfuscate — '흐리게 하다, 알기 어렵게 하다'라는 뜻이다. 숲이 스스로 되살아난다는 뜻이 아니다.",
+      "③ exacerbate — '악화시키다'라는 뜻이다. 숲이 스스로를 악화시킨다는 말이 되지 않는다.",
+      "④ disseminate — '퍼뜨리다, 널리 알리다'라는 뜻이다. 숲이 스스로 되살아난다는 뜻이 아니다.",
+      "⑤ regenerate — '다시 자라나다, 되살아나다'라는 뜻이다. 어린 싹이 자라 늙은 줄기를 대신한다는 말과 맞는다."
+     ],
+     "trap": "itself가 핵심이다. 빈칸의 말은 숲이 '스스로' 하는 일이어야 한다. '되살아나다'는 스스로 하는 일이고, 나머지는 숲이 스스로에게 하는 말로 어울리지 않는다.",
+     "trans": "빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n미국 유타주 중부의 언덕을 찾은 사람들은 약 4만 7천 그루의 사시나무 숲처럼 보이는 것을 본다. 그런데 유전자 검사 결과, 줄기들은 따로 떨어진 낱낱의 나무가 전혀 아니었다. 줄기들은 하나의 거대한 뿌리에서 자라나 똑같은 DNA를 나누므로, 판도라고 알려진 이 숲은 하나의 거대한 생명체로 보는 편이 낫다. 생태학자들은 이제 숲이 스스로 되살아나지 못하게 될까 걱정한다. 사슴과 소가 어린 싹을 먹어 버려서 늙은 줄기를 대신할 수 없기 때문이다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (8번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 2,
+   "instr": "[8] 다음 글의 밑줄 친 ①~⑤ 가운데 어법상 옳지 않은 것을 고르시오.",
+   "items": [
+    {
+     "no": 8,
+     "points": 2,
+     "type": "문법",
+     "stem": "Chess historians agree ①[u]that the game reached Europe[/u] through the Islamic world, but they still argue about ②[u]where it was first played[/u]. One theory holds that an Indian game called chaturanga, ③[u]whose pieces represented[/u] the four divisions of an ancient army, was its direct ancestor. What remains puzzling is ④[u]what the earliest written rules describe[/u] a game already quite different, a fact ⑤[u]that some scholars explain[/u] by centuries of lost development.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+     ],
+     "answer": 4,
+     "key": "'What remains puzzling is' 뒤에는 보어가 되는 명사절이 온다. 'the earliest written rules describe a game'은 주어, 동사, 목적어가 다 갖춰진 완전한 절이므로, 의문사 what이 아니라 접속사 that이 와야 한다.",
+     "why": [
+      "① that the game reached Europe — '체스가 유럽에 전해졌다'는 뜻의 명사절로, agree의 목적어로 맞다.",
+      "② where it was first played — '어디에서 처음 두어졌는지'라는 뜻의 의문사절로, about의 목적어로 맞다.",
+      "③ whose pieces represented — '그 말들이 나타냈다'는 뜻의 소유격 관계사로, chaturanga를 꾸미는 말이 맞다.",
+      "④ what the earliest written rules describe — 'the earliest written rules describe a game'은 주어, 동사, 목적어가 다 갖춰진 완전한 절이라 what이 들어갈 자리가 없다. that이 와야 한다.",
+      "⑤ that some scholars explain — '일부 학자들이 설명하는'이라는 뜻의 관계절로, a fact를 꾸미는 말이 맞다."
+     ],
+     "trap": "what이 이끄는 절은 안에 빈자리가 있어야 한다. ④번 절은 주어, 동사, 목적어가 이미 다 있어서 what이 들어갈 자리가 없으므로, that을 써야 한다.",
+     "trans": "다음 글의 밑줄 친 ①~⑤ 가운데 어법상 옳지 않은 것을 고르시오.\n체스 역사가들은 체스가 이슬람 세계를 거쳐 유럽에 전해졌다는 데에는 동의하지만, 어디에서 처음 두어졌는지에 대해서는 여전히 논쟁한다. 한 가지 이론은 차투랑가라는 인도의 게임이 고대 군대의 네 부대를 나타내는 말을 가졌으며, 체스의 직접적인 조상이었다고 본다. 아직 수수께끼로 남은 것은 가장 오래된 기록 규칙이 이미 꽤 달라진 게임을 묘사한다는 점인데, 일부 학자들은 이를 수 세기에 걸친 잃어버린 발전으로 설명한다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (9번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 3,
+   "instr": "[9] 빈칸 (A), (B)에 들어갈 말을 가장 알맞게 짝지은 것을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 3,
+     "type": "빈칸",
+     "stem": "In 1848 an iron rod more than a meter long shot through the skull of Phineas Gage, a railway foreman in Vermont, when an explosive charge detonated prematurely. Astonishingly, he survived and within weeks could walk and talk. According to his physician, however, the once dependable foreman became (A) ____, quick to anger, profane, and unable to keep to his plans. His case became early evidence that particular regions of the brain shape personality. Later historians note that the most lurid accounts of his decline were written long after his death, and that he spent his final years driving coaches in Chile, which suggests that he may have (B) ____ more than the legend admits.",
+     "passage": null,
+     "options": [
+      "(A) choleric — (B) regressed",
+      "(A) placid — (B) recuperated",
+      "(A) equable — (B) regressed",
+      "(A) complacent — (B) dissembled",
+      "(A) choleric — (B) recuperated"
+     ],
+     "answer": 5,
+     "key": "(A) 바로 뒤에 '쉽게 화를 내고, 욕을 하며, 계획을 지키지 못한다'는 말이 나란히 놓였다. (B) 말년에 칠레에서 마차를 몰며 살았다는 말은 전설보다 더 회복했다는 추측과 이어진다.",
+     "why": [
+      "① (A) choleric — (B) regressed — (A) '성마른'은 뒤의 말과 맞지만, (B) '퇴보했다'는 말년에 마차를 몰며 살았다는 말과 어울리지 않는다.",
+      "② (A) placid — (B) recuperated — (A) '차분한'은 쉽게 화를 낸다는 말과 반대이다.",
+      "③ (A) equable — (B) regressed — (A) '차분한'은 쉽게 화를 낸다는 말과 반대이다.",
+      "④ (A) complacent — (B) dissembled — (A) '자만하는'은 쉽게 화를 낸다는 말이 아니고, (B) '속였다'는 말년에 마차를 몰았다는 말과 이어지지 않는다.",
+      "⑤ (A) choleric — (B) recuperated — (A) '성마른'은 쉽게 화를 낸다는 말과 맞고, (B) '회복했다'는 말년에 마차를 몰며 살았다는 말과 맞는다."
+     ],
+     "trap": "(A)는 바로 뒤의 말이, (B)는 말년의 삶이 각각 단서이다. 두 칸을 따로 보면 답이 보인다.",
+     "trans": "빈칸 (A), (B)에 들어갈 말을 가장 알맞게 짝지은 것을 고르시오.\n1848년, 1미터가 넘는 쇠막대가 버몬트주의 철도 작업반장 피니어스 게이지의 머리를 관통했다. 폭약이 너무 일찍 터진 탓이었다. 놀랍게도 그는 살아남았고, 몇 주 만에 걷고 말할 수 있었다. 그러나 담당 의사에 따르면, 한때 믿음직했던 작업반장은 성마르게 변했고, 쉽게 화를 내고, 욕을 하며, 계획을 지키지 못했다. 그의 사례는 뇌의 특정 부위가 성격을 만든다는 초기 증거가 되었다. 뒷날의 역사가들은 그의 쇠퇴에 대한 가장 자극적인 이야기들이 그가 죽은 지 오래 뒤에 쓰였다고 말하며, 그가 말년에 칠레에서 마차를 몰며 살았다는 점은 전설이 말하는 것보다 그가 더 회복했을 수 있음을 보여 준다고 말한다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (10번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[10] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 10,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "In 1566 a twenty-year-old Danish nobleman named Tycho Brahe lost part of his nose in a sword duel, reportedly after an altercation over mathematics, and wore a metal prosthesis for the rest of his life. He is remembered for far more than that disfigurement. In 1576 the Danish king bestowed on him the island of Hven, where he built Uraniborg, an observatory furnished with colossal instruments for gauging the positions of stars and planets. Tycho worked before the advent of the telescope, yet his naked-eye measurements surpassed in precision any made before. He also spurned the Sun-centered system advanced by Copernicus, preferring a hybrid scheme in which the planets circled the Sun while the Sun orbited a stationary Earth. Ironically, after his death in 1601 his assistant Johannes Kepler used Tycho's own records to show that the planets trace ellipses around the Sun, a result that bolstered the very theory Tycho had repudiated.",
+     "options": [
+      "Tycho built his observatory after the telescope had been invented.",
+      "Tycho accepted Copernicus's view that the Earth moves around the Sun.",
+      "The Danish king took the island of Hven away from Tycho in 1576.",
+      "Tycho's measurements were always less precise than those made by earlier astronomers.",
+      "Kepler used Tycho's records to support a theory that Tycho himself had opposed."
+     ],
+     "answer": 5,
+     "key": "티코가 죽은 뒤 조수 케플러가 티코의 관측 기록으로 행성이 태양 주위를 타원 궤도로 돈다는 것을 보여, 티코가 거부한 태양 중심설을 오히려 굳혔다.",
+     "why": [
+      "① Tycho built his observatory after the telescope had been invented. — 망원경이 나오기 전에 관측했다고 했으므로 글과 다르다.",
+      "② Tycho accepted Copernicus's view that the Earth moves around the Sun. — 코페르니쿠스의 태양 중심 체계를 거부했다고 했으므로 글과 다르다.",
+      "③ The Danish king took the island of Hven away from Tycho in 1576. — 1576년에 왕이 섬을 '주었다'고 했으므로 글과 다르다.",
+      "④ Tycho's measurements were always less precise than those made by earlier astronomers. — 그 전 누구보다 정밀했다고 했으므로 글과 다르다.",
+      "⑤ Kepler used Tycho's records to support a theory that Tycho himself had opposed. — 케플러가 티코의 기록으로 티코가 거부한 이론을 굳혔다고 했으므로 글과 같다."
+     ],
+     "trap": "글의 마지막 문장이 정답의 단서이다. 'Ironically(아이러니하게도)'라는 말이 티코가 거부한 이론을 자기 기록이 굳혔다는 뜻을 알려 준다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n1566년, 스무 살의 덴마크 귀족 티코 브라헤는 수학을 둘러싼 다툼 끝에 칼싸움을 벌이다 코의 일부를 잃었고, 평생 금속으로 된 코를 달고 살았다고 전해진다. 그러나 그는 그 흉터보다 훨씬 더 큰 일로 기억된다. 1576년 덴마크 왕은 그에게 흐벤섬을 주었고, 그곳에 그는 별과 행성의 위치를 재는 거대한 기구를 갖춘 천문대 우라니보르그를 지었다. 티코는 망원경이 나오기 전에 일했지만, 맨눈 관측은 그 전 누구보다 정밀했다. 그는 코페르니쿠스가 내세운 태양 중심 체계를 거부하고, 행성은 태양 주위를 돌지만 태양은 멈춰 있는 지구 주위를 돈다는 혼합 체계를 더 좋아했다. 아이러니하게도, 1601년 그가 죽은 뒤 조수 요하네스 케플러는 티코의 기록을 이용해 행성이 태양 주위를 타원 궤도로 돈다는 것을 보여, 티코가 거부했던 바로 그 이론을 오히려 굳혔다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (11번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[11] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 11,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "The naked mole-rat, a nearly hairless rodent from the dry grasslands of East Africa, looks like something assembled from spare parts, yet biologists regard it as one of the most singular mammals alive. It lives out its existence entirely underground in colonies of dozens or even hundreds of animals, and, as in colonies of bees and ants, each colony has a single breeding female, the queen, while the others excavate tunnels, forage for roots, and defend the nest. It is also astonishingly long-lived. A mouse of comparable size seldom survives more than a few years, but naked mole-rats in captivity have lived beyond thirty, and they are strikingly resistant to cancer. In a 2017 experiment they survived eighteen minutes with no oxygen at all, apparently by switching to a metabolic pathway more characteristic of plants. Researchers hope that deciphering such capacities might one day help safeguard human tissue after heart attacks and strokes.",
+     "options": [
+      "Naked mole-rats usually live for only about as long as mice do.",
+      "Naked mole-rats spend much of their time in the open grassland.",
+      "Cancer is a common cause of death among naked mole-rats.",
+      "A colony normally has a single female that produces young.",
+      "The animals died within minutes when deprived of oxygen."
+     ],
+     "answer": 4,
+     "key": "한 군락에 새끼를 낳는 암컷은 여왕 하나뿐이라고 했다. 나머지는 굴을 파고 뿌리를 찾고 둥지를 지킨다.",
+     "why": [
+      "① Naked mole-rats usually live for only about as long as mice do. — 쥐보다 훨씬 오래 살고 30년이 넘게 산다고 했으므로 글과 다르다.",
+      "② Naked mole-rats spend much of their time in the open grassland. — 평생 땅속에서 지낸다고 했으므로 글과 다르다.",
+      "③ Cancer is a common cause of death among naked mole-rats. — 암에 아주 강하다고 했으므로 글과 다르다.",
+      "④ A colony normally has a single female that produces young. — 새끼를 낳는 암컷은 여왕 하나뿐이라고 했으므로 글과 같다.",
+      "⑤ The animals died within minutes when deprived of oxygen. — 산소 없이 18분을 버텼다고 했으므로 글과 다르다."
+     ],
+     "trap": "'as in colonies of bees and ants(벌과 개미 군락에서처럼)'라는 말이 여왕 하나뿐인 구조를 알려 준다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n동아프리카의 마른 초원에서 사는 털이 거의 없는 설치류인 벌거숭이두더지쥐는 자투리 부품을 모아 만든 것처럼 보이지만, 생물학자들은 이를 살아 있는 포유류 가운데 가장 특이한 동물 가운데 하나로 여긴다. 이 동물은 수십 마리, 심지어 수백 마리가 모인 군락을 이뤄 평생 땅속에서 산다. 벌과 개미 군락에서처럼, 한 군락에는 새끼를 낳는 암컷이 여왕 하나뿐이고, 나머지는 굴을 파고 뿌리를 찾고 둥지를 지킨다. 또 놀라울 정도로 오래 산다. 비슷한 크기의 쥐는 몇 년을 넘겨 사는 일이 드물지만, 벌거숭이두더지쥐는 사육 상태에서 30년이 넘게 살았고 암에 놀랍도록 강하다. 2017년 실험에서는 산소가 전혀 없는 상태로 18분을 버텼는데, 식물의 대사에 더 가까운 방식으로 바꾼 덕분으로 보인다. 연구자들은 이러한 능력을 알아내면 언젠가 심장마비나 뇌졸중 뒤에 사람의 조직을 지키는 데 도움이 되기를 바란다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (12번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[12] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 12,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "For more than a century, the painted caves of Europe, with their bison, horses, and lions, were hailed as the birthplace of figurative art. Discoveries on the Indonesian island of Sulawesi have progressively eroded that assumption. In 2024 researchers reported that a faded red painting in a limestone cave there, depicting three human-like figures apparently interacting with a wild pig, was at least 51,200 years old. That means it predates any known cave art in Europe by many thousands of years. The team dated the image not from the pigment itself but from thin mineral crusts that had accreted over it, using a refined laser technique that measures the slow decay of uranium in such deposits. Because the crusts grew on top of the paint, the painting must be older still — and the scene is significant for another reason. It appears to tell a story, suggesting that the human propensity for narrating events in pictures is far more ancient than once believed.",
+     "options": [
+      "The age of the painting was estimated from mineral layers that formed over it.",
+      "The Sulawesi painting is younger than the oldest cave art in Europe.",
+      "The painting shows a herd of bison and horses.",
+      "Researchers dated the painting only by analyzing the chemistry of its red pigment directly.",
+      "The scene contains no suggestion of a story."
+     ],
+     "answer": 1,
+     "key": "그림의 나이는 물감 자체가 아니라 그 위에 생긴 얇은 광물 껍질에 들어 있는 우라늄의 느린 붕괴를 재어 매겼다.",
+     "why": [
+      "① The age of the painting was estimated from mineral layers that formed over it. — 물감 위에 생긴 광물 껍질의 우라늄 붕괴를 재었다고 했으므로 글과 같다.",
+      "② The Sulawesi painting is younger than the oldest cave art in Europe. — 유럽 동굴 벽화보다 수천 년 더 오래됐다고 했으므로 글과 다르다.",
+      "③ The painting shows a herd of bison and horses. — 사람 모습 셋과 멧돼지를 그렸다고 했으므로 글과 다르다.",
+      "④ Researchers dated the painting only by analyzing the chemistry of its red pigment directly. — 물감이 아니라 광물 껍질을 재었다고 했으므로 글과 다르다.",
+      "⑤ The scene contains no suggestion of a story. — 이야기를 담은 듯하다고 했으므로 글과 다르다."
+     ],
+     "trap": "'not from the pigment itself but from thin mineral crusts(물감 자체가 아니라 그 위에 생긴 얇은 광물 껍질)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n100년이 넘도록, 들소와 말과 사자를 그린 유럽의 채색 동굴은 형상 미술의 탄생지로 여겨졌다. 인도네시아 술라웨시섬에서 나온 발견들은 그 생각을 조금씩 흔들고 있다. 2024년 연구자들은 그곳의 석회암 동굴에 있는 희미한 붉은 그림이 최소 5만 1천2백 년은 됐다고 밝혔다. 그림에는 사람처럼 보이는 형상 셋이 멧돼지와 어울리는 모습이 그려져 있다. 이는 유럽에서 알려진 어떤 동굴 벽화보다도 수천 년 더 오래됐다는 뜻이다. 연구팀은 그림의 나이를 물감 자체가 아니라 그 위에 쌓인 얇은 광물 껍질에서 매겼는데, 그런 퇴적물 속 우라늄의 느린 붕괴를 재는 정교한 레이저 기법을 썼다. 껍질이 물감 위에 자랐으므로 그림은 그보다 더 오래됐음에 틀림없다. 이 장면이 중요한 또 다른 까닭은, 이야기를 들려주는 듯 보인다는 점이다. 그림으로 사건을 이야기하려는 사람의 성향이 한때 믿었던 것보다 훨씬 더 오래됐다는 뜻이다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (13번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[13] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 13,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "Hearing an assertion more than once makes it seem more plausible, even when it is false; psychologists first documented this illusory truth effect in 1977, when volunteers assessed the truth of trivia statements over several sessions. Statements they had seen before were deemed more likely to be true than new ones, irrespective of whether they were accurate. The explanation lies in what researchers call processing fluency. A familiar claim is easier for the mind to process, and that ease is misconstrued as a sign of truth. More disquieting, a later study found that repetition could amplify belief even in claims that contradicted facts the participants already knew. The effect has far-reaching implications for advertising and political messaging, and it complicates efforts to rectify misinformation. A correction that repeats a myth in order to refute it may inadvertently make the myth more familiar. For that reason, some experts advocate stating the accurate information first and alluding to the falsehood only briefly.",
+     "options": [
+      "Only accurate statements became more believable when repeated.",
+      "Repetition can raise belief even in claims that conflict with what people know.",
+      "Familiar claims are harder for the mind to process than new ones.",
+      "Experts always recommend repeating a myth several times before finally correcting it.",
+      "The effect was first described in a study of political advertising."
+     ],
+     "answer": 2,
+     "key": "뒷날 연구에서 이미 아는 사실과 어긋나는 주장도 되풀이하면 더 믿게 됐다고 했다.",
+     "why": [
+      "① Only accurate statements became more believable when repeated. — 정확성과 상관없이 효과가 있었다고 했으므로 글과 다르다.",
+      "② Repetition can raise belief even in claims that conflict with what people know. — 이미 아는 사실과 어긋나는 주장도 되풀이하면 더 믿게 됐다고 했으므로 글과 같다.",
+      "③ Familiar claims are harder for the mind to process than new ones. — 익숙한 주장이 처리하기 더 쉽다고 했으므로 글과 다르다.",
+      "④ Experts always recommend repeating a myth several times before finally correcting it. — 거짓은 짧게만 말하라고 했으므로 글과 다르다.",
+      "⑤ The effect was first described in a study of political advertising. — 첫 연구는 상식 문장을 두고 한 실험이었다고 했으므로 글과 다르다."
+     ],
+     "trap": "'even in claims that contradicted facts the participants already knew(참가자들이 이미 아는 사실과 어긋나는 주장에서도)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n주장을 두 번 이상 들으면 거짓말이어도 더 그럴듯하게 들린다. 심리학자들은 1977년에 이 '환상적 진실 효과'를 처음 기록했다. 당시 지원자들은 여러 번에 걸쳐 상식 문장의 진위를 판단했는데, 전에 본 문장은 정확성과 상관없이 새로운 문장보다 더 참일 가능성이 높다고 여겨졌다. 까닭은 연구자들이 '처리 유창성'이라 부르는 것에 있다. 익숙한 주장은 마음이 처리하기 더 쉽고, 그 쉬움이 진실의 표시로 잘못 읽힌다. 더 걱정스러운 것은, 뒷날 연구에서 이미 아는 사실과 어긋나는 주장도 되풀이하면 믿음이 커질 수 있다는 점이 밝혀졌다는 것이다. 이 효과는 광고와 정치 메시지에도 큰 영향을 미치고, 잘못된 정보를 바로잡는 일을 어렵게 만든다. 반박하려고 신화를 되풀이하는 바로잡기는 그 신화를 더 익숙하게 만들어 버릴 수 있다. 그래서 일부 전문가들은 정확한 정보를 먼저 말하고 거짓말은 아주 짧게만 언급하라고 권한다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (14번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[14] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 14,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+     "passage": "When European ships began visiting Rapa Nui, the Pacific island also called Easter Island, in the eighteenth century, visitors described its colossal stone statues but made no mention of writing. Only in the 1860s did a missionary report wooden tablets inscribed with rows of small carved signs: birds, fish, human figures, and geometric shapes. The script, known as rongorongo, survives on about two dozen objects now dispersed among museums around the world, and no one has deciphered it. By the mid-1860s slave raids and epidemics had ravaged the population, killing, it is thought, those who could read the signs. Some scholars have contended that rongorongo was invented only after the islanders watched Spanish officials sign a decree annexing the island in 1770. A 2024 study complicated that hypothesis: radiocarbon dating showed that the wood of one tablet came from a tree cut down well before European contact, although the signs themselves could have been carved later.",
+     "options": [
+      "Rongorongo has been deciphered with the help of islanders who could read it.",
+      "Early European visitors did not mention writing on the island.",
+      "The surviving rongorongo objects are kept in different museums.",
+      "Many people who might have read the signs died in the nineteenth century.",
+      "The dating of one tablet challenged the idea that the script came after 1770."
+     ],
+     "answer": 1,
+     "key": "롱고롱고는 아무도 해독하지 못했고, 읽을 줄 알던 사람들은 노예 사냥과 전염병으로 죽었다고 했다. 해독됐다는 말은 글과 어긋난다.",
+     "why": [
+      "① Rongorongo has been deciphered with the help of islanders who could read it. — 아무도 해독하지 못했고 읽을 줄 알던 사람들은 죽었다고 했으므로 글과 다르다.",
+      "② Early European visitors did not mention writing on the island. — 처음 방문자들은 거대한 석상을 말했지만 글자는 말하지 않았다고 했으므로 글과 같다.",
+      "③ The surviving rongorongo objects are kept in different museums. — 세계 곳곳의 박물관에 흩어져 있다고 했으므로 글과 같다.",
+      "④ Many people who might have read the signs died in the nineteenth century. — 1860년대 중반 노예 사냥과 전염병으로 읽을 줄 알던 사람들이 죽었다고 했으므로 글과 같다.",
+      "⑤ The dating of one tablet challenged the idea that the script came after 1770. — 2024년 연구가 그 가설을 복잡하게 만들었다고 했으므로 글과 같다."
+     ],
+     "trap": "'no one has deciphered it(아무도 해독하지 못했다)'이라는 말이 정답의 단서이다. 읽을 줄 알던 사람들이 죽었다는 말도 같은 뜻을 뒷받침한다.",
+     "trans": "글의 내용과 들어맞지 않는 것을 고르시오.\n18세기에 유럽 배들이 라파누이, 곧 이스터섬을 찾아오기 시작했을 때, 방문자들은 거대한 석상을 말했지만 글자에 대해서는 아무 말도 하지 않았다. 1860년대에 이르러서야 한 선교사가 새와 물고기, 사람 모습, 기하학적 모양 같은 작게 새긴 표시들이 줄지어 있는 나무 판자를 보고했다. 롱고롱고로 알려진 이 문자는 지금 세계 곳곳의 박물관에 흩어진 스무 개 남짓한 물건에 남아 있고, 아무도 해독하지 못했다. 1860년대 중반에는 노예 사냥과 전염병이 주민들을 휩쓸어, 표시를 읽을 줄 알던 사람들을 죽인 것으로 여겨진다. 일부 학자들은 롱고롱고가 섬 주민들이 1770년에 스페인 관리들이 섬을 병합하는 칙령에 서명하는 모습을 본 뒤에야 만들어졌다고 주장해 왔다. 2024년 연구는 그 가설을 복잡하게 만들었다. 방사성탄소 연대 측정에 따르면 한 판자의 나무는 유럽과 접촉하기 훨씬 전에 베어진 나무에서 나온 것으로 나타났는데, 표시 자체는 더 늦게 새겨졌을 수도 있다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (15번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[15] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 15,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+     "passage": "Jakarta, home to more than ten million people, is among the fastest-sinking large cities on Earth. Decades of pumping groundwater have caused the soft ground beneath parts of the city to subside by several centimeters a year, and in places by far more, while the sea along its coast is rising. Floods are chronic and traffic is notoriously bad. In 2019 Indonesia's president announced that the country would build an entirely new capital, later named Nusantara, on the island of Borneo. The government touted it as a green, smart city surrounded by forest, and in August 2024 Independence Day was commemorated there for the first time. The project has nevertheless faced persistent skepticism. Private investment has arrived more slowly than hoped, construction has lagged, and conservation groups worry about deforestation and the rights of local communities. Relocating government offices, critics add, will do little to alleviate the plight of the millions who remain in Jakarta.",
+     "options": [
+      "Pumping groundwater has contributed to the sinking of Jakarta.",
+      "The new capital is being built on the same island as Jakarta.",
+      "An Independence Day ceremony was held in Nusantara in 2024.",
+      "Private investment in the project has fallen short of expectations.",
+      "Critics doubt that the move will help people who stay in Jakarta."
+     ],
+     "answer": 2,
+     "key": "새 수도 누산타라는 보르네오섬에 짓는다고 했다. 자카르타는 자바섬에 있으므로, 같은 섬이라는 말은 글과 어긋난다.",
+     "why": [
+      "① Pumping groundwater has contributed to the sinking of Jakarta. — 수십 년간 지하수를 퍼 올린 탓에 땅이 가라앉았다고 했으므로 글과 같다.",
+      "② The new capital is being built on the same island as Jakarta. — 새 수도는 보르네오섬에 짓는다고 했으므로 글과 다르다. 자카르타가 있는 자바섬이 아니다.",
+      "③ An Independence Day ceremony was held in Nusantara in 2024. — 2024년 8월에 그곳에서 처음으로 독립기념일을 기념했다고 했으므로 글과 같다.",
+      "④ Private investment in the project has fallen short of expectations. — 민간 투자가 기대보다 더디게 들어왔다고 했으므로 글과 같다.",
+      "⑤ Critics doubt that the move will help people who stay in Jakarta. — 자카르타에 남는 수백만 명의 고통을 덜어 주는 데 도움이 거의 안 될 것이라고 비판자들이 말했다고 했으므로 글과 같다."
+     ],
+     "trap": "'on the island of Borneo(보르네오섬에)'라는 말이 정답의 단서이다. 자카르타는 자바섬에 있다.",
+     "trans": "글의 내용과 들어맞지 않는 것을 고르시오.\n1천만 명이 넘는 사람이 사는 자카르타는 지구에서 가장 빨리 가라앉는 큰 도시 가운데 하나이다. 수십 년간 지하수를 퍼 올린 탓에 도시 일부 아래의 부드러운 땅이 해마다 몇 센티미터씩 가라앉고, 어떤 곳은 훨씬 더 가라앉으며, 해안에서는 바다가 차오르고 있다. 홍수는 늘 있고 교통은 악명이 높다. 2019년 인도네시아 대통령은 나라의 완전히 새로운 수도를 보르네오섬에 짓겠다고 발표했고, 뒤에 누산타라라는 이름이 붙었다. 정부는 이를 숲으로 둘러싸인 녹색 스마트 도시라고 내세웠고, 2024년 8월에는 그곳에서 처음으로 독립기념일을 기념했다. 그러나 이 사업은 계속해서 의심을 받아 왔다. 민간 투자는 기대보다 더디게 들어왔고, 공사는 늦어졌으며, 환경 단체들은 삼림 벌채와 지역 주민의 권리를 걱정한다. 정부 기관을 옮기는 일은 자카르타에 남는 수백만 명의 고통을 덜어 주는 데 도움이 거의 안 될 것이라고 비판자들은 덧붙인다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 3,
+   "instr": "[16] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 16,
+     "points": 3,
+     "type": "독해",
+     "stem": "밑줄 친 부분이 뜻하는 바로 가장 알맞은 것을 고르시오.",
+     "passage": "In 1929 the Belgian painter René Magritte exhibited a meticulously painted picture of a tobacco pipe, smooth and brown against a plain background, as lifelike as an illustration in a shop catalogue. Beneath it, in neat handwriting, he added a sentence in French that translates as This is not a pipe. Viewers were perplexed and some were indignant: of course it was a pipe, they protested. Magritte's point was simple once grasped. The object on the canvas was not a pipe but a picture of one, a few ounces of pigment daubed on a flat surface; no one could fill it with tobacco. The title he gave the work, The Treachery of Images, suggests how readily we conflate the two. Decades later the philosopher Michel Foucault wrote a short book about the painting, and it remains a canonical example in discussions of how words and images refer to the world. Magritte had painted, in effect, [u]a pipe that no one will ever smoke[/u].",
+     "options": [
+      "A real pipe that Magritte refused to lend to the exhibition.",
+      "A tobacco product that was banned in Belgium in 1929.",
+      "An image that represents an object but can never be the object itself.",
+      "A painting that most viewers found far too unrealistic to recognize as a pipe.",
+      "A pipe that Magritte later gave to Michel Foucault."
+     ],
+     "answer": 3,
+     "key": "캔버스 위의 파이프는 물감으로 그린 '그림'이라 담배를 채울 수 없다고 했다. 밑줄은 대상을 나타낼 뿐 대상 자체는 결코 될 수 없는 이미지를 뜻한다.",
+     "why": [
+      "① A real pipe that Magritte refused to lend to the exhibition. — 그림 속 파이프는 진짜 파이프가 아니라고 했으므로 글과 다르다.",
+      "② A tobacco product that was banned in Belgium in 1929. — 금지됐다는 말이 글에 없으므로 글과 다르다.",
+      "③ An image that represents an object but can never be the object itself. — 그림은 파이프의 그림일 뿐 파이프가 아니라고 했으므로 글과 같다.",
+      "④ A painting that most viewers found far too unrealistic to recognize as a pipe. — 그림은 상점 목록의 그림처럼 실물과 같았다고 했으므로 글과 다르다.",
+      "⑤ A pipe that Magritte later gave to Michel Foucault. — 푸코에게 주었다는 말이 글에 없으므로 글과 다르다."
+     ],
+     "trap": "'The object on the canvas was not a pipe but a picture of one(캔버스 위의 물건은 파이프가 아니라 파이프의 그림이었다)'이라는 말이 정답의 단서이다.",
+     "trans": "밑줄 친 부분이 뜻하는 바로 가장 알맞은 것을 고르시오.\n1929년 벨기에 화가 르네 마그리트는 담배 파이프를 정교하게 그린 그림을 전시했다. 밋밋한 배경에 놓인 매끈하고 갈색인 파이프는 상점 목록의 그림처럼 실물과 같았다. 그 아래에 그는 깔끔한 필체로 프랑스어로 '이것은 파이프가 아니다'라는 문장을 적었다. 보는 사람들은 어리둥절했고 일부는 화를 냈다. 물론 파이프가 맞다고 그들은 항의했다. 마그리트의 뜻은 알고 나면 단순했다. 캔버스 위의 물건은 파이프가 아니라 파이프의 그림, 평평한 표면에 칠한 몇 온스의 물감일 뿐이었다. 아무도 거기에 담배를 채울 수 없었다. 그가 작품에 붙인 제목 '이미지의 배반'은 우리가 그 둘을 얼마나 쉽게 뒤섞는지를 보여 준다. 수십 년 뒤 철학자 미셸 푸코는 이 그림에 대한 짧은 책을 썼고, 이 작품은 말과 그림이 세상을 가리키는 방식을 논할 때 모범 사례로 남아 있다. 마그리트는 사실상 아무도 피울 수 없는 파이프를 그렸던 셈이다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (17~18번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[17-18] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 17,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "For decades, the story of nuclear power in many Western countries was one of retrenchment — projects ran years behind schedule, costs ballooned, and accidents such as Fukushima in 2011 hardened public opposition. Recently, however, the technology has enjoyed a resurgence of interest, driven by anxieties about climate change and energy security, and much of the enthusiasm has coalesced around small modular reactors, or SMRs. Instead of building a gigantic plant on site as a one-off engineering project, the idea is to manufacture smaller reactor units in factories and ship them for assembly, much as aircraft are fabricated on production lines. Proponents contend that standardized designs would allow costs to fall as builders gain experience, and that small units could be situated near factories or on the sites of decommissioned coal plants. The economics, however, remain unproven and the obstacles substantial. In 2023 one of the most advanced American projects, backed by a group of utilities in Utah, was cancelled after its projected price of electricity soared and too few buyers signed up. Critics note that the savings anticipated from factory production hinge on building many units of the same design, yet no one wants to place the first orders until those savings have been demonstrated. Until that ____ is broken, small reactors may look more attractive on paper than on the grid.",
+     "options": [
+      "The Fukushima accident increased public support for nuclear power.",
+      "SMRs are meant to be built entirely on site as unique projects.",
+      "The project backed by Utah utilities was cancelled mainly because of public protests.",
+      "SMRs have already proved cheaper than large nuclear plants.",
+      "Supporters expect costs to fall as the same reactor design is built repeatedly."
+     ],
+     "answer": 5,
+     "key": "지지자들은 같은 설계를 되풀이해 지으면 경험이 쌓여 값이 내려간다고 본다고 했다.",
+     "why": [
+      "① The Fukushima accident increased public support for nuclear power. — 후쿠시마 사고는 대중의 반대를 굳혔다고 했으므로 글과 다르다.",
+      "② SMRs are meant to be built entirely on site as unique projects. — 공장에서 만들어 옮겨 조립하는 방식이라고 했으므로 글과 다르다.",
+      "③ The project backed by Utah utilities was cancelled mainly because of public protests. — 전기값 상승과 구매자 부족으로 취소됐다고 했으므로 글과 다르다.",
+      "④ SMRs have already proved cheaper than large nuclear plants. — 경제성은 아직 증명되지 않았다고 했으므로 글과 다르다.",
+      "⑤ Supporters expect costs to fall as the same reactor design is built repeatedly. — 표준화된 설계를 되풀이해 지으면 경험이 쌓여 값이 내려간다고 했다고 했으므로 글과 같다."
+     ],
+     "trap": "'standardized designs would allow costs to fall as builders gain experience(표준화된 설계는 만드는 사람들이 경험을 쌓으면서 값이 내려가게 할 것이다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n수십 년 동안, 많은 서방 국가에서 원자력의 이야기는 뒷걸음질치는 이야기였다. 사업은 예정보다 몇 년씩 늦어졌고, 비용은 부풀었으며, 2011년 후쿠시마 같은 사고는 대중의 반대를 굳혔다. 그러나 최근에는 기후 변화와 에너지 안보에 대한 걱정 속에 이 기술에 대한 관심이 다시 살아났고, 그 열기의 상당 부분은 소형 모듈 원자로, 곧 SMR 주위에 모였다. 그 생각은 거대한 발전소를 현장에서 한 번뿐인 공사로 짓는 대신, 더 작은 원자로를 공장에서 만들고 조립을 위해 옮기는 것이다. 마치 항공기를 생산 라인에서 만드는 것과 같다. 지지자들은 표준화된 설계 덕분에 만드는 사람들이 경험을 쌓으면서 값이 내려갈 것이며, 작은 원자로를 공장 근처나 문 닫은 석탄 발전소 부지에 둘 수 있다고 말한다. 그러나 경제성은 아직 증명되지 않았고 어려움도 크다. 2023년에는 유타주의 전력 회사들이 뒷받침한 가장 앞선 미국의 사업 가운데 하나가 전기값 예상치가 치솟고 구매자가 너무 적게 모이자 취소됐다. 비판자들은 공장에서 만드는 데서 기대하는 절약이 같은 설계의 원자로를 많이 짓는 데 달려 있는데, 그 절약이 증명되기 전에는 아무도 먼저 주문하고 싶어 하지 않는다고 말한다. 그 교착 상태가 깨지기 전까지는, 소형 원자로가 실제 전력망에서보다 종이 위에서 더 좋아 보일 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2,
+     "type": "독해",
+     "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+     "passage": "For decades, the story of nuclear power in many Western countries was one of retrenchment — projects ran years behind schedule, costs ballooned, and accidents such as Fukushima in 2011 hardened public opposition. Recently, however, the technology has enjoyed a resurgence of interest, driven by anxieties about climate change and energy security, and much of the enthusiasm has coalesced around small modular reactors, or SMRs. Instead of building a gigantic plant on site as a one-off engineering project, the idea is to manufacture smaller reactor units in factories and ship them for assembly, much as aircraft are fabricated on production lines. Proponents contend that standardized designs would allow costs to fall as builders gain experience, and that small units could be situated near factories or on the sites of decommissioned coal plants. The economics, however, remain unproven and the obstacles substantial. In 2023 one of the most advanced American projects, backed by a group of utilities in Utah, was cancelled after its projected price of electricity soared and too few buyers signed up. Critics note that the savings anticipated from factory production hinge on building many units of the same design, yet no one wants to place the first orders until those savings have been demonstrated. Until that ____ is broken, small reactors may look more attractive on paper than on the grid.",
+     "options": [
+      "stalemate",
+      "consensus",
+      "hegemony",
+      "renaissance",
+      "anomaly"
+     ],
+     "answer": 1,
+     "key": "많이 지어야 싸지는데, 싸진 것이 증명되기 전에는 아무도 먼저 주문하지 않는다는 서로 물린 상황이다. 이런 '교착 상태'가 깨져야 한다는 말이다.",
+     "why": [
+      "① stalemate — '교착 상태, 어느 쪽도 움직이지 못하는 상태'라는 뜻이다. 서로 물린 상황과 맞는다.",
+      "② consensus — '합의, 의견 일치'라는 뜻이다. 깨져야 할 대상이 아니다.",
+      "③ hegemony — '패권, 지배'라는 뜻이다. 서로 물린 상황과 맞지 않는다.",
+      "④ renaissance — '부흥, 다시 일어남'이라는 뜻이다. 깨져야 할 대상이 아니다.",
+      "⑤ anomaly — '예외, 비정상'이라는 뜻이다. 서로 물린 상황과 맞지 않는다."
+     ],
+     "trap": "'yet no one wants to place the first orders until those savings have been demonstrated(그러나 그 절약이 증명되기 전에는 아무도 먼저 주문하고 싶어 하지 않는다)'라는 말이 서로 물린 상황을 알려 준다.",
+     "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n수십 년 동안, 많은 서방 국가에서 원자력의 이야기는 뒷걸음질치는 이야기였다. 사업은 예정보다 몇 년씩 늦어졌고, 비용은 부풀었으며, 2011년 후쿠시마 같은 사고는 대중의 반대를 굳혔다. 그러나 최근에는 기후 변화와 에너지 안보에 대한 걱정 속에 이 기술에 대한 관심이 다시 살아났고, 그 열기의 상당 부분은 소형 모듈 원자로, 곧 SMR 주위에 모였다. 그 생각은 거대한 발전소를 현장에서 한 번뿐인 공사로 짓는 대신, 더 작은 원자로를 공장에서 만들고 조립을 위해 옮기는 것이다. 마치 항공기를 생산 라인에서 만드는 것과 같다. 지지자들은 표준화된 설계 덕분에 만드는 사람들이 경험을 쌓으면서 값이 내려갈 것이며, 작은 원자로를 공장 근처나 문 닫은 석탄 발전소 부지에 둘 수 있다고 말한다. 그러나 경제성은 아직 증명되지 않았고 어려움도 크다. 2023년에는 유타주의 전력 회사들이 뒷받침한 가장 앞선 미국의 사업 가운데 하나가 전기값 예상치가 치솟고 구매자가 너무 적게 모이자 취소됐다. 비판자들은 공장에서 만드는 데서 기대하는 절약이 같은 설계의 원자로를 많이 짓는 데 달려 있는데, 그 절약이 증명되기 전에는 아무도 먼저 주문하고 싶어 하지 않는다고 말한다. 그 교착 상태가 깨지기 전까지는, 소형 원자로가 실제 전력망에서보다 종이 위에서 더 좋아 보일 수 있다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (19~20번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[19-20] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 19,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "When Franz Kafka died of tuberculosis in 1924, he left his closest friend, the writer Max Brod, an unequivocal instruction: everything he had not published, including diaries, letters, and manuscripts, was to be burned unread. Brod refused. In subsequent years he edited and published the unfinished novels The Trial, The Castle, and Amerika, which transformed an obscure Prague insurance official into one of the most influential writers of the twentieth century. Was Brod's disobedience a betrayal or an act of loyalty? Brod himself offered a rationale. He said he had told Kafka years earlier that he would never carry out such a request, and that Kafka, knowing this, would have chosen a different executor had he truly wanted the papers destroyed. On this view, Kafka's [u]putative[/u] wish to destroy his work was less a command than a gesture of self-doubt. Some critics remain ambivalent; a writer's wishes about his own work, they argue, should count for something, even if the world profits by disregarding them. The story has a curious sequel: when Brod fled the Nazis in 1939, he carried a suitcase of Kafka's papers to Palestine, and decades of litigation followed before most of them reached the National Library of Israel.",
+     "options": [
+      "Kafka published The Trial shortly before his death.",
+      "Brod burned Kafka's diaries but kept his novels.",
+      "All critics now agree that Brod made the right decision.",
+      "Brod claimed that Kafka knew he would not destroy the papers.",
+      "Kafka's papers passed to a library after Brod's death without any dispute."
+     ],
+     "answer": 4,
+     "key": "브로트는 몇 해 전 그런 부탁은 들어주지 않겠다고 카프카에게 말했고, 카프카도 그걸 알았다고 변론했다.",
+     "why": [
+      "① Kafka published The Trial shortly before his death. — 『소송』은 브로트가 사후에 낸 것이라고 했으므로 글과 다르다.",
+      "② Brod burned Kafka's diaries but kept his novels. — 브로트는 아무것도 태우지 않고 거부했다고 했으므로 글과 다르다.",
+      "③ All critics now agree that Brod made the right decision. — 일부 비평가는 여전히 불편해한다고 했으므로 글과 다르다.",
+      "④ Brod claimed that Kafka knew he would not destroy the papers. — 카프카에게 몇 해 전 그런 부탁은 들어주지 않겠다고 말했고, 카프카도 그걸 알았다고 했다고 했으므로 글과 같다.",
+      "⑤ Kafka's papers passed to a library after Brod's death without any dispute. — 도서관에 가기까지 수십 년의 소송이 있었다고 했으므로 글과 다르다."
+     ],
+     "trap": "'He said he had told Kafka years earlier that he would never carry out such a request, and that Kafka, knowing this, would have chosen a different executor(그는 몇 해 전에 카프카에게 그런 부탁은 절대 들어주지 않겠다고 말했고, 카프카는 이를 알았으므로 진짜로 서류를 없애고 싶었다면 다른 집행자를 골랐을 것이라고 말했다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n1924년 프란츠 카프카가 결핵으로 죽었을 때, 그는 가장 가까운 친구인 작가 막스 브로트에게 분명한 지시를 남겼다. 일기와 편지, 원고를 비롯해 출판하지 않은 모든 것은 읽지 않고 불태우라는 것이었다. 브로트는 거부했다. 그 뒤 몇 년 동안 그는 미완성 소설 『소송』, 『성』, 『아메리카』를 다듬어 출판했고, 이 책들은 이름 없는 프라하의 보험 회사 직원을 20세기 가장 영향력 있는 작가 가운데 한 사람으로 바꾸어 놓았다. 브로트의 불복종은 배신이었을까, 충성이었을까? 브로트 자신은 이유를 댔다. 그는 몇 해 전에 카프카에게 그런 부탁은 절대 들어주지 않겠다고 말했고, 카프카는 이를 알았으므로 진짜로 서류를 없애고 싶었다면 다른 집행자를 골랐을 것이라고 말했다. 이런 관점에서 보면, 카프카가 작품을 없애고 싶어 했다는 겉으로 보이는 소원은 명령이라기보다 자기 회의의 몸짓에 가까웠다. 일부 비평가는 여전히 불편해한다. 작가의 자기 작품에 대한 소원은 세상이 이를 무시함으로써 이득을 얻는다 해도 어느 정도 존중받아야 한다는 것이다. 이 이야기에는 흥미로운 뒷이야기가 있다. 1939년 브로트가 나치를 피해 도망칠 때 카프카의 서류가 든 여행 가방을 팔레스타인으로 가져갔고, 대부분이 이스라엘 국립도서관에 가기까지 수십 년의 소송이 이어졌다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2,
+     "type": "독해",
+     "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+     "passage": "When Franz Kafka died of tuberculosis in 1924, he left his closest friend, the writer Max Brod, an unequivocal instruction: everything he had not published, including diaries, letters, and manuscripts, was to be burned unread. Brod refused. In subsequent years he edited and published the unfinished novels The Trial, The Castle, and Amerika, which transformed an obscure Prague insurance official into one of the most influential writers of the twentieth century. Was Brod's disobedience a betrayal or an act of loyalty? Brod himself offered a rationale. He said he had told Kafka years earlier that he would never carry out such a request, and that Kafka, knowing this, would have chosen a different executor had he truly wanted the papers destroyed. On this view, Kafka's [u]putative[/u] wish to destroy his work was less a command than a gesture of self-doubt. Some critics remain ambivalent; a writer's wishes about his own work, they argue, should count for something, even if the world profits by disregarding them. The story has a curious sequel: when Brod fled the Nazis in 1939, he carried a suitcase of Kafka's papers to Palestine, and decades of litigation followed before most of them reached the National Library of Israel.",
+     "options": [
+      "ineluctable",
+      "apparent",
+      "clandestine",
+      "irrevocable",
+      "actual"
+     ],
+     "answer": 2,
+     "key": "putative는 '그렇다고 여겨지는, 추정상의'라는 뜻이다. 브로트는 그 '소원'이 진짜 명령이 아니라 자기 회의의 몸짓이었다고 보니, 겉으로만 그렇게 보였다는 뜻이다.",
+     "why": [
+      "① ineluctable — '피할 수 없는'이라는 뜻이다. '그렇다고 여겨지는'이라는 뜻이 아니다.",
+      "② apparent — '겉으로 그렇게 보이는, 그렇게 여겨지는'이라는 뜻이다. putative와 뜻이 가깝다.",
+      "③ clandestine — '비밀의, 몰래 하는'이라는 뜻이다. '그렇다고 여겨지는'이라는 뜻이 아니다.",
+      "④ irrevocable — '돌이킬 수 없는'이라는 뜻이다. '그렇다고 여겨지는'이라는 뜻이 아니다.",
+      "⑤ actual — '실제의, 진짜의'라는 뜻이다. '겉으로만 그렇게 여겨지는'이라는 뜻과 반대이다."
+     ],
+     "trap": "'less a command than a gesture of self-doubt(명령이라기보다 자기 회의의 몸짓)'라는 말이 그 소원이 진짜 명령이 아니었음을 알려 준다. 겉으로만 그렇게 보였다는 뜻이다.",
+     "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n1924년 프란츠 카프카가 결핵으로 죽었을 때, 그는 가장 가까운 친구인 작가 막스 브로트에게 분명한 지시를 남겼다. 일기와 편지, 원고를 비롯해 출판하지 않은 모든 것은 읽지 않고 불태우라는 것이었다. 브로트는 거부했다. 그 뒤 몇 년 동안 그는 미완성 소설 『소송』, 『성』, 『아메리카』를 다듬어 출판했고, 이 책들은 이름 없는 프라하의 보험 회사 직원을 20세기 가장 영향력 있는 작가 가운데 한 사람으로 바꾸어 놓았다. 브로트의 불복종은 배신이었을까, 충성이었을까? 브로트 자신은 이유를 댔다. 그는 몇 해 전에 카프카에게 그런 부탁은 들어주지 않겠다고 말했고, 카프카는 이를 알았으므로 진짜로 서류를 없애고 싶었다면 다른 집행자를 골랐을 것이라고 말했다. 이런 관점에서 보면, 카프카가 작품을 없애고 싶어 했다는 겉으로 보이는 소원은 명령이라기보다 자기 회의의 몸짓에 가까웠다. 일부 비평가는 여전히 불편해한다. 작가의 자기 작품에 대한 소원은 세상이 이를 무시함으로써 이득을 얻는다 해도 어느 정도 존중받아야 한다는 것이다. 이 이야기에는 흥미로운 뒷이야기가 있다. 1939년 브로트가 나치를 피해 도망칠 때 카프카의 서류가 든 여행 가방을 팔레스타인으로 가져갔고, 대부분이 이스라엘 국립도서관에 가기까지 수십 년의 소송이 이어졌다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~22번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[21-22] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+     "passage": "Almost all the data that crosses the oceans, from video calls to bank transfers, travels not through satellites but through fiber-optic cables lying on the seabed. Several hundred such cables connect the continents, and in deep water many are no thicker than a garden hose — and surprisingly vulnerable. Every year a considerable number are damaged, mostly by accident, when fishing trawlers drag their nets or ships drop anchor in the wrong place. Repair ships can usually restore service within days or weeks, and because traffic is rerouted through other lines, ordinary users rarely notice. Recent incidents have nevertheless turned cables into a strategic concern. In late 2024 several cables and a power line under the Baltic Sea were damaged within a few weeks, each time near the route of a merchant ship that had apparently dragged its anchor along the seabed. Finnish authorities boarded one tanker suspected of causing the damage. Proof of deliberate sabotage, however, is notoriously elusive: an anchor dragged by a negligent crew leaves much the same trace as one dragged on purpose. Governments have responded by intensifying naval patrols, mapping vulnerable routes, and encouraging companies to lay redundant lines. The episode exposes a basic ____: infrastructure built to be cheap and efficient was never designed to be defended.",
+     "options": [
+      "Satellites carry only a small share of data that crosses the oceans.",
+      "Users often do not notice cable breaks because traffic is rerouted.",
+      "Most cable damage is caused by deliberate attacks.",
+      "It is hard to tell whether damage from an anchor was intentional.",
+      "Governments have increased naval patrols to protect the cables."
+     ],
+     "answer": 3,
+     "key": "케이블 손상은 대부분 고기잡이 그물이 끌리거나 배가 닻을 잘못 내려서 '사고로' 생긴다고 했다. 대부분 고의 공격이라는 말은 글과 어긋난다.",
+     "why": [
+      "① Satellites carry only a small share of data that crosses the oceans. — 거의 모든 자료가 위성이 아니라 해저 케이블로 간다고 했으므로 글과 같다.",
+      "② Users often do not notice cable breaks because traffic is rerouted. — 다른 선으로 우회하므로 일반 사용자는 잘 모른다고 했으므로 글과 같다.",
+      "③ Most cable damage is caused by deliberate attacks. — 대부분 사고로 생긴다고 했으므로 글과 다르다.",
+      "④ It is hard to tell whether damage from an anchor was intentional. — 고의로 닻을 끈 것인지 알기가 어렵다고 했으므로 글과 같다.",
+      "⑤ Governments have increased naval patrols to protect the cables. — 해군 순찰을 강화했다고 했으므로 글과 같다."
+     ],
+     "trap": "'mostly by accident(대부분 사고로)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 들어맞지 않는 것을 고르시오.\n바다를 건너는 거의 모든 자료는 영상 통화에서 은행 송금까지, 위성이 아니라 바닷속에 놓인 광섬유 케이블로 간다. 수백 개의 케이블이 대륙들을 잇고, 깊은 물에서는 그 가운데 많은 것이 정원 호스보다 두껍지 않으며 놀랍도록 약하다. 해마다 꽤 많은 케이블이 손상되는데, 대부분은 고기잡이 배가 그물을 끌거나 배가 잘못된 곳에 닻을 내리는 사고 때문이다. 수리선은 대개 며칠이나 몇 주 안에 서비스를 되돌릴 수 있고, 통신이 다른 선으로 우회하므로 일반 사용자는 거의 눈치채지 못한다. 그럼에도 최근 사건들 때문에 케이블은 전략적 관심사가 되었다. 2024년 말, 발트해 아래의 케이블 몇 개와 전력선이 몇 주 사이에 손상됐는데, 그때마다 바닷속에서 닻을 끈 것으로 보이는 상선의 항로 근처였다. 핀란드 당국은 손상을 일으킨 것으로 의심되는 유조선 한 척에 올랐다. 그러나 고의적인 파괴 행위를 증명하기는 악명 높을 정도로 어렵다. 부주의한 선원이 끈 닻은 일부러 끈 닻과 거의 같은 흔적을 남기기 때문이다. 각국 정부는 해군 순찰을 강화하고, 약한 경로를 지도로 그리고, 회사들이 예비 선로를 깔도록 독려하는 식으로 대응했다. 이 사건은 기본적인 역설을 드러낸다. 싸고 효율적으로 지어진 시설은 애초에 지키도록 설계된 적이 없었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "독해",
+     "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+     "passage": "Almost all the data that crosses the oceans, from video calls to bank transfers, travels not through satellites but through fiber-optic cables lying on the seabed. Several hundred such cables connect the continents, and in deep water many are no thicker than a garden hose — and surprisingly vulnerable. Every year a considerable number are damaged, mostly by accident, when fishing trawlers drag their nets or ships drop anchor in the wrong place. Repair ships can usually restore service within days or weeks, and because traffic is rerouted through other lines, ordinary users rarely notice. Recent incidents have nevertheless turned cables into a strategic concern. In late 2024 several cables and a power line under the Baltic Sea were damaged within a few weeks, each time near the route of a merchant ship that had apparently dragged its anchor along the seabed. Finnish authorities boarded one tanker suspected of causing the damage. Proof of deliberate sabotage, however, is notoriously elusive: an anchor dragged by a negligent crew leaves much the same trace as one dragged on purpose. Governments have responded by intensifying naval patrols, mapping vulnerable routes, and encouraging companies to lay redundant lines. The episode exposes a basic ____: infrastructure built to be cheap and efficient was never designed to be defended.",
+     "options": [
+      "paradox",
+      "panacea",
+      "renaissance",
+      "concord",
+      "hegemony"
+     ],
+     "answer": 1,
+     "key": "콜론 뒤에서 '싸고 효율적으로 지은 시설을 이제 지켜야 한다'는 어긋남을 설명한다. 만든 목적과 지금의 요구가 맞지 않으니 '역설'이다.",
+     "why": [
+      "① paradox — '역설, 서로 맞지 않는 듯한 사실'이라는 뜻이다. 싸고 효율적으로 지은 시설을 지켜야 한다는 어긋남과 맞는다.",
+      "② panacea — '만병통치약'이라는 뜻이다. 어긋남을 설명하는 말이 아니다.",
+      "③ renaissance — '부흥, 다시 일어남'이라는 뜻이다. 어긋남을 설명하는 말이 아니다.",
+      "④ concord — '일치, 조화'라는 뜻이다. 어긋남과 반대이다.",
+      "⑤ hegemony — '패권, 지배'라는 뜻이다. 어긋남을 설명하는 말이 아니다."
+     ],
+     "trap": "'infrastructure built to be cheap and efficient was never designed to be defended(싸고 효율적으로 지어지도록 만든 시설은 지켜지도록 설계된 적이 없었다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n바다를 건너는 거의 모든 자료는 영상 통화에서 은행 송금까지, 위성이 아니라 바닷속에 놓인 광섬유 케이블로 간다. 수백 개의 케이블이 대륙들을 잇고, 깊은 물에서는 그 가운데 많은 것이 정원 호스보다 두껍지 않으며 놀랍도록 약하다. 해마다 꽤 많은 케이블이 손상되는데, 대부분은 고기잡이 배가 그물을 끌거나 배가 잘못된 곳에 닻을 내리는 사고 때문이다. 수리선은 대개 며칠이나 몇 주 안에 서비스를 되돌릴 수 있고, 통신이 다른 선으로 우회하므로 일반 사용자는 거의 눈치채지 못한다. 그럼에도 최근 사건들 때문에 케이블은 전략적 관심사가 되었다. 2024년 말, 발트해 아래의 케이블 몇 개와 전력선이 몇 주 사이에 손상됐는데, 그때마다 바닷속에서 닻을 끈 것으로 보이는 상선의 항로 근처였다. 핀란드 당국은 손상을 일으킨 것으로 의심되는 유조선 한 척에 올랐다. 그러나 고의적인 파괴 행위를 증명하기는 악명 높을 정도로 어렵다. 부주의한 선원이 끈 닻은 일부러 끈 닻과 거의 같은 흔적을 남기기 때문이다. 각국 정부는 해군 순찰을 강화하고, 약한 경로를 지도로 그리고, 회사들이 예비 선로를 깔도록 독려하는 식으로 대응했다. 이 사건은 기본적인 역설을 드러낸다. 싸고 효율적으로 지어진 시설은 애초에 지키도록 설계된 적이 없었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (23~24번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[23-24] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+     "passage": "In 1688 the Irish scientist William Molyneux, whose wife had lost her sight, sent the philosopher John Locke a question: suppose a man born blind has learned to distinguish a cube from a sphere by touch. If he were abruptly granted sight, could he tell which was which merely by looking, before touching them? Locke discussed the puzzle in his Essay Concerning Human Understanding, and he agreed with Molyneux that the answer was no. Knowledge of shape, both men thought, derives from experience, and a newly sighted person would not yet know how the look of an object corresponds to its feel. For three centuries the question remained a hypothetical exercise, debated by philosophers who had no means of testing it — until, in 2011, researchers working in India with children who had been born with treatable cataracts reported a direct test. Shortly after surgery gave them sight, the children could match shapes perfectly well by touch alone or by sight alone, but they matched a seen shape to a touched one only slightly better than chance. The connection between the two senses was at first [u]tenuous[/u]. Within days, however, their performance improved markedly, suggesting that the brain learns to link touch and sight remarkably quickly once it has the chance.",
+     "options": [
+      "Molyneux's question concerned a person who had been blind from birth.",
+      "Locke believed that the newly sighted man would recognize the shapes at once.",
+      "For centuries the question could not be tested by experiment.",
+      "The children in the study had cataracts that could be treated.",
+      "The children's ability to match touch and sight improved within days."
+     ],
+     "answer": 2,
+     "key": "로크는 몰리뉴와 같이 '아니다', 곧 보자마자 알아보지 못한다고 했다. 곧바로 알아볼 거라 믿었다는 말은 글과 어긋난다.",
+     "why": [
+      "① Molyneux's question concerned a person who had been blind from birth. — 태어날 때부터 눈먼 사람에 대한 질문이라고 했으므로 글과 같다.",
+      "② Locke believed that the newly sighted man would recognize the shapes at once. — 로크는 답이 '아니다'라는 데 동의했다고 했으므로 글과 다르다.",
+      "③ For centuries the question could not be tested by experiment. — 300년 동안 시험할 방법이 없었다고 했으므로 글과 같다.",
+      "④ The children in the study had cataracts that could be treated. — 치료할 수 있는 백내장을 가진 아이들이라고 했으므로 글과 같다.",
+      "⑤ The children's ability to match touch and sight improved within days. — 며칠 만에 실력이 눈에 띄게 나아졌다고 했으므로 글과 같다."
+     ],
+     "trap": "'he agreed with Molyneux that the answer was no(그는 답이 아니라는 데 몰리뉴와 동의했다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 들어맞지 않는 것을 고르시오.\n1688년, 아내가 시력을 잃은 아일랜드 과학자 윌리엄 몰리뉴는 철학자 존 로크에게 질문을 보냈다. 태어날 때부터 눈먼 사람이 만지는 감각으로 정육면체와 공을 구별하는 법을 배웠다고 하자. 갑자기 시력을 얻게 된다면, 만져 보기도 전에 보기만으로 어느 것이 어느 것인지 알 수 있을까? 로크는 『인간 지성론』에서 이 수수께끼를 논했고, 답은 아니라는 데 몰리뉴와 동의했다. 모양에 대한 지식은 경험에서 나온다고 두 사람은 생각했고, 새로 보게 된 사람은 물건의 모습이 느낌과 어떻게 이어지는지 아직 알지 못할 것이라고 봤다. 300년 동안 이 질문은 가설 속 연습 문제로 남아 철학자들이 논쟁했지만 시험할 방법이 없었다. 그러다 2011년, 인도에서 치료할 수 있는 백내장을 안고 태어난 아이들과 함께 일한 연구자들이 직접 시험한 결과를 보고했다. 수술로 시력을 얻은 직후, 아이들은 만지는 감각만으로나 보는 감각만으로나 모양을 아주 잘 맞혔지만, 본 모양과 만진 모양을 맞히는 것은 우연보다 조금 나은 정도였다. 두 감각 사이의 연결은 처음에는 약했다. 그러나 며칠 만에 실력이 눈에 띄게 나아졌고, 이는 뇌가 기회가 생기자마자 만지는 감각과 보는 감각을 연결하는 법을 놀랍도록 빨리 배운다는 뜻으로 보인다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+     "passage": "In 1688 the Irish scientist William Molyneux, whose wife had lost her sight, sent the philosopher John Locke a question: suppose a man born blind has learned to distinguish a cube from a sphere by touch. If he were abruptly granted sight, could he tell which was which merely by looking, before touching them? Locke discussed the puzzle in his Essay Concerning Human Understanding, and he agreed with Molyneux that the answer was no. Knowledge of shape, both men thought, derives from experience, and a newly sighted person would not yet know how the look of an object corresponds to its feel. For three centuries the question remained a hypothetical exercise, debated by philosophers who had no means of testing it — until, in 2011, researchers working in India with children who had been born with treatable cataracts reported a direct test. Shortly after surgery gave them sight, the children could match shapes perfectly well by touch alone or by sight alone, but they matched a seen shape to a touched one only slightly better than chance. The connection between the two senses was at first [u]tenuous[/u]. Within days, however, their performance improved markedly, suggesting that the brain learns to link touch and sight remarkably quickly once it has the chance.",
+     "options": [
+      "indomitable",
+      "ostentatious",
+      "insidious",
+      "flimsy",
+      "venerable"
+     ],
+     "answer": 4,
+     "key": "tenuous는 '빈약한, 약한'이라는 뜻이다. 본 모양과 만진 모양을 맞히는 것이 우연보다 조금 나은 정도였다는 앞 내용이 단서이다.",
+     "why": [
+      "① indomitable — '굴하지 않는, 꺾이지 않는'이라는 뜻이다. '약한'이라는 뜻과 반대이다.",
+      "② ostentatious — '과시하는'이라는 뜻이다. '약한'이라는 뜻이 아니다.",
+      "③ insidious — '교묘하게 해로운, 은근히 퍼지는'이라는 뜻이다. '약한'이라는 뜻이 아니다.",
+      "④ flimsy — '얄팍한, 허술한, 약한'이라는 뜻이다. tenuous와 뜻이 가깝다.",
+      "⑤ venerable — '존경받는, 오래되어 위엄 있는'이라는 뜻이다. '약한'이라는 뜻이 아니다."
+     ],
+     "trap": "'only slightly better than chance(우연보다 조금 나은 정도)'라는 말이 연결이 약했다는 뜻을 알려 준다.",
+     "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n1688년, 아내가 시력을 잃은 아일랜드 과학자 윌리엄 몰리뉴는 철학자 존 로크에게 질문을 보냈다. 태어날 때부터 눈먼 사람이 만지는 감각으로 정육면체와 공을 구별하는 법을 배웠다고 하자. 갑자기 시력을 얻게 된다면, 만져 보기도 전에 보기만으로 어느 것이 어느 것인지 알 수 있을까? 로크는 『인간 지성론』에서 이 수수께끼를 논했고, 답은 아니라는 데 몰리뉴와 동의했다. 모양에 대한 지식은 경험에서 나온다고 두 사람은 생각했고, 새로 보게 된 사람은 물건의 모습이 느낌과 어떻게 이어지는지 아직 알지 못할 것이라고 봤다. 300년 동안 이 질문은 가설 속 연습 문제로 남아 철학자들이 논쟁했지만 시험할 방법이 없었다. 그러다 2011년, 인도에서 치료할 수 있는 백내장을 안고 태어난 아이들과 함께 일한 연구자들이 직접 시험한 결과를 보고했다. 수술로 시력을 얻은 직후, 아이들은 만지는 감각만으로나 보는 감각만으로나 모양을 아주 잘 맞혔지만, 본 모양과 만진 모양을 맞히는 것은 우연보다 조금 나은 정도였다. 두 감각 사이의 연결은 처음에는 약했다. 그러나 며칠 만에 실력이 눈에 띄게 나아졌고, 이는 뇌가 기회가 생기자마자 만지는 감각과 보는 감각을 연결하는 법을 놀랍도록 빨리 배운다는 뜻으로 보인다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (25~26번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[25-26] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 25,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "In October 2024 the Norwegian Nobel Committee awarded the Peace Prize to Nihon Hidankyo, a Japanese organization of survivors of the atomic bombings of Hiroshima and Nagasaki. The survivors, known in Japanese as hibakusha, founded the group in 1956, more than a decade after the bombings, partly in response to radioactive fallout from American nuclear tests in the Pacific that had sickened Japanese fishermen. For nearly seventy years its members have traveled the world recounting their stories: of the flash and the heat, of relatives who vanished, of ailments that emerged years later, and of the discrimination many endured in marriage and work. The committee commended the group for helping to establish what is sometimes called the nuclear taboo, the potent norm that nuclear weapons must never be used again. It also noted, with some urgency, that this norm is under pressure, as several states modernize their arsenals and leaders issue overt threats. Time poses another difficulty: the average age of the surviving hibakusha is now well over eighty, and within a generation no one will be left who can say, I was there. Many fear that once their voices fall silent, the memory of nuclear war will become ____, a matter of textbooks and statistics rather than of human faces.",
+     "options": [
+      "The committee declared that the nuclear taboo is now completely secure everywhere.",
+      "Nihon Hidankyo was founded more than ten years after the atomic bombings.",
+      "The group was created by American survivors of nuclear tests.",
+      "Most surviving hibakusha are now in their fifties.",
+      "Survivors rarely faced discrimination in Japanese society."
+     ],
+     "answer": 2,
+     "key": "피폭자들은 원폭 투하 10여 년 뒤인 1956년에 단체를 만들었다고 했다.",
+     "why": [
+      "① The committee declared that the nuclear taboo is now completely secure everywhere. — 핵 금기가 압박받고 있다고 했으므로 글과 다르다.",
+      "② Nihon Hidankyo was founded more than ten years after the atomic bombings. — 1956년에 세워졌고 원폭 투하는 그보다 10여 년 전이라고 했으므로 글과 같다.",
+      "③ The group was created by American survivors of nuclear tests. — 일본 피폭자들이 만든 단체라고 했으므로 글과 다르다.",
+      "④ Most surviving hibakusha are now in their fifties. — 평균 나이가 여든이 훨씬 넘는다고 했으므로 글과 다르다.",
+      "⑤ Survivors rarely faced discrimination in Japanese society. — 결혼과 일에서 차별을 겪었다고 했으므로 글과 다르다."
+     ],
+     "trap": "'founded the group in 1956, more than a decade after the bombings(1956년에 단체를 만들었는데, 이는 폭격으로부터 10년이 넘은 뒤였다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n2024년 10월, 노르웨이 노벨위원회는 히로시마와 나가사키 원폭 생존자들의 일본 단체인 일본원수폭피해자단체협의회(니혼 히단쿄)에 평화상을 줬다. 일본어로 히바쿠샤라 불리는 생존자들은 폭격으로부터 10년이 넘은 뒤인 1956년에 단체를 만들었는데, 이는 부분적으로 태평양에서 일본 어부들을 아프게 한 미국의 핵실험에서 나온 방사성 낙진에 대한 대응이었다. 거의 70년 동안 회원들은 세계를 다니며 자기 이야기를 들려줬다. 섬광과 열, 사라진 친척, 몇 년 뒤에 나타난 병, 결혼과 일에서 많은 이가 겪은 차별에 대한 이야기였다. 위원회는 이 단체가 핵무기를 다시는 써서는 안 된다는 강력한 규범, 이른바 '핵 금기'를 세우는 데 도움을 줬다고 칭찬했다. 또 몇몇 나라가 무기고를 현대화하고 지도자들이 노골적인 위협을 내놓으면서 이 규범이 압박받고 있다는 점도 다소 급하게 지적했다. 시간도 또 다른 어려움이다. 살아남은 히바쿠샤의 평균 나이는 이제 여든이 훨씬 넘었고, 한 세대 안에 '나는 그 자리에 있었다'고 말할 수 있는 사람이 아무도 남지 않게 될 것이다. 많은 이들은 그들의 목소리가 조용해지면, 핵전쟁의 기억이 사람의 얼굴이 아니라 교과서와 통계의 일인 추상적인 것이 될까 두렵다고 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+     "passage": "In October 2024 the Norwegian Nobel Committee awarded the Peace Prize to Nihon Hidankyo, a Japanese organization of survivors of the atomic bombings of Hiroshima and Nagasaki. The survivors, known in Japanese as hibakusha, founded the group in 1956, more than a decade after the bombings, partly in response to radioactive fallout from American nuclear tests in the Pacific that had sickened Japanese fishermen. For nearly seventy years its members have traveled the world recounting their stories: of the flash and the heat, of relatives who vanished, of ailments that emerged years later, and of the discrimination many endured in marriage and work. The committee commended the group for helping to establish what is sometimes called the nuclear taboo, the potent norm that nuclear weapons must never be used again. It also noted, with some urgency, that this norm is under pressure, as several states modernize their arsenals and leaders issue overt threats. Time poses another difficulty: the average age of the surviving hibakusha is now well over eighty, and within a generation no one will be left who can say, I was there. Many fear that once their voices fall silent, the memory of nuclear war will become ____, a matter of textbooks and statistics rather than of human faces.",
+     "options": [
+      "ornamental",
+      "onerous",
+      "labyrinthine",
+      "abstract",
+      "poignant"
+     ],
+     "answer": 4,
+     "key": "콜론 뒤 '사람의 얼굴이 아니라 교과서와 통계의 일'이라는 풀이와 맞는 것은 '추상적인' 기억이다.",
+     "why": [
+      "① ornamental — '장식용의'라는 뜻이다. 교과서와 통계의 일이라는 풀이와 맞지 않는다.",
+      "② onerous — '부담스러운, 무거운'이라는 뜻이다. 교과서와 통계의 일이라는 풀이와 맞지 않는다.",
+      "③ labyrinthine — '미로 같은, 아주 복잡한'이라는 뜻이다. 교과서와 통계의 일이라는 풀이와 맞지 않는다.",
+      "④ abstract — '추상적인, 눈에 보이는 얼굴이 없는'이라는 뜻이다. 사람의 얼굴이 아니라 교과서와 통계의 일이라는 풀이와 맞는다.",
+      "⑤ poignant — '가슴 아픈, 절절한'이라는 뜻이다. 사람의 얼굴이 아니라 교과서와 통계의 일이라는 풀이와 반대이다."
+     ],
+     "trap": "'a matter of textbooks and statistics rather than of human faces(사람의 얼굴이 아니라 교과서와 통계의 일)'라는 말이 정답의 단서이다.",
+     "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n2024년 10월, 노르웨이 노벨위원회는 히로시마와 나가사키 원폭 생존자들의 일본 단체인 일본원수폭피해자단체협의회(니혼 히단쿄)에 평화상을 줬다. 일본어로 히바쿠샤라 불리는 생존자들은 폭격으로부터 10년이 넘은 뒤인 1956년에 단체를 만들었는데, 이는 부분적으로 태평양에서 일본 어부들을 아프게 한 미국의 핵실험에서 나온 방사성 낙진에 대한 대응이었다. 거의 70년 동안 회원들은 세계를 다니며 자기 이야기를 들려줬다. 섬광과 열, 사라진 친척, 몇 년 뒤에 나타난 병, 결혼과 일에서 많은 이가 겪은 차별에 대한 이야기였다. 위원회는 이 단체가 핵무기를 다시는 써서는 안 된다는 강력한 규범, 이른바 '핵 금기'를 세우는 데 도움을 줬다고 칭찬했다. 또 몇몇 나라가 무기고를 현대화하고 지도자들이 노골적인 위협을 내놓으면서 이 규범이 압박받고 있다는 점도 다소 급하게 지적했다. 시간도 또 다른 어려움이다. 살아남은 히바쿠샤의 평균 나이는 이제 여든이 훨씬 넘었고, 한 세대 안에 '나는 그 자리에 있었다'고 말할 수 있는 사람이 아무도 남지 않게 될 것이다. 많은 이들은 그들의 목소리가 조용해지면, 핵전쟁의 기억이 사람의 얼굴이 아니라 교과서와 통계의 일인 추상적인 것이 될까 두렵다고 말한다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (27~28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[27-28] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 27,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "In 1969 the French writer Georges Perec published La Disparition, a novel of some three hundred pages in which the letter e, the most common letter in French, never appears. Such a text is termed a lipogram, and writing one at that length is fiendishly difficult: Perec had to [u]eschew[/u] countless ordinary words, including the French words for he, she, and the. The plot itself is a sly joke about the constraint. It follows a group of characters searching for a missing friend, and members of the group begin to disappear whenever they come close to naming what is absent. Perec belonged to Oulipo, a circle of writers and mathematicians founded in Paris in 1960 who believed that stringent rules, far from stifling creativity, could provoke it. Yet many readers have discerned something more than a game in his novel. Perec's father was killed in the Second World War, and his mother was deported to Auschwitz when he was a small child; he grew up surrounded by an absence he could not name. Read in this light, a book organized around a vanished letter becomes a meditation on loss. The English writer Gilbert Adair later translated it, also without a single e, under the title A Void.",
+     "options": [
+      "Oulipo writers believed that strict rules always destroy creativity.",
+      "La Disparition is a short story of about thirty pages.",
+      "Perec's parents survived the Second World War.",
+      "The letter e is one of the rarest letters in French.",
+      "The English translation of the novel also avoids the letter e."
+     ],
+     "answer": 5,
+     "key": "길버트 어데어의 영어 번역 『A Void』도 e를 하나도 쓰지 않았다고 했다.",
+     "why": [
+      "① Oulipo writers believed that strict rules always destroy creativity. — 엄격한 규칙이 창작을 자극할 수 있다고 믿었다고 했으므로 글과 다르다.",
+      "② La Disparition is a short story of about thirty pages. — 300쪽쯤 되는 소설이라고 했으므로 글과 다르다.",
+      "③ Perec's parents survived the Second World War. — 아버지는 전쟁에서 죽었고 어머니는 아우슈비츠로 끌려갔다고 했으므로 글과 다르다.",
+      "④ The letter e is one of the rarest letters in French. — 프랑스어에서 가장 흔한 글자라고 했으므로 글과 다르다.",
+      "⑤ The English translation of the novel also avoids the letter e. — 영어 번역도 e를 하나도 쓰지 않았다고 했으므로 글과 같다."
+     ],
+     "trap": "'also without a single e(역시 e 하나 없이)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n1969년, 프랑스 작가 조르주 페렉은 약 300쪽에 이르는 소설 『실종』을 냈다. 프랑스어에서 가장 흔한 글자인 e가 한 번도 나오지 않는다. 이런 글은 리포그램이라 불리며, 그 길이로 쓰는 것은 몹시 어렵다. 페렉은 '그'와 '그녀', '그것'을 뜻하는 프랑스어를 포함해 수많은 흔한 낱말을 일부러 피해야 했다. 줄거리 자체도 이 제약에 대한 재치 있는 농담이다. 사라진 친구를 찾는 사람들의 무리를 따라가는데, 그 가운데 사람들이 무엇이 없는지를 말하려 할 때마다 사라지기 시작한다. 페렉은 1960년 파리에서 생긴 작가와 수학자들의 모임인 울리포에 속했는데, 이들은 엄격한 규칙이 창작을 막기는커녕 자극할 수 있다고 믿었다. 그러나 많은 독자는 이 소설에서 단순한 놀이 이상의 것을 읽어 냈다. 페렉의 아버지는 제2차 세계대전에서 죽었고, 어머니는 그가 어릴 때 아우슈비츠로 끌려갔다. 그는 이름을 붙일 수 없는 부재에 둘러싸여 자랐다. 이런 관점에서 보면, 사라진 글자 하나를 중심으로 짜인 책은 상실에 대한 묵상이 된다. 영국 작가 길버트 어데어는 나중에 이를 역시 e 하나 없이 『A Void』라는 제목으로 번역했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+     "passage": "In 1969 the French writer Georges Perec published La Disparition, a novel of some three hundred pages in which the letter e, the most common letter in French, never appears. Such a text is termed a lipogram, and writing one at that length is fiendishly difficult: Perec had to [u]eschew[/u] countless ordinary words, including the French words for he, she, and the. The plot itself is a sly joke about the constraint. It follows a group of characters searching for a missing friend, and members of the group begin to disappear whenever they come close to naming what is absent. Perec belonged to Oulipo, a circle of writers and mathematicians founded in Paris in 1960 who believed that stringent rules, far from stifling creativity, could provoke it. Yet many readers have discerned something more than a game in his novel. Perec's father was killed in the Second World War, and his mother was deported to Auschwitz when he was a small child; he grew up surrounded by an absence he could not name. Read in this light, a book organized around a vanished letter becomes a meditation on loss. The English writer Gilbert Adair later translated it, also without a single e, under the title A Void.",
+     "options": [
+      "embrace",
+      "emulate",
+      "forgo",
+      "expound",
+      "exacerbate"
+     ],
+     "answer": 3,
+     "key": "eschew는 '일부러 피하다, 삼가다'라는 뜻이다. e가 든 수많은 흔한 낱말을 쓰지 않아야 했다는 문맥이다.",
+     "why": [
+      "① embrace — '받아들이다, 끌어안다'라는 뜻이다. 일부러 피한다는 뜻과 반대이다.",
+      "② emulate — '본뜨다, 따라 하다'라는 뜻이다. 일부러 피한다는 뜻이 아니다.",
+      "③ forgo — '하지 않고 넘어가다, 포기하다'라는 뜻이다. eschew와 뜻이 가깝다.",
+      "④ expound — '자세히 설명하다'라는 뜻이다. 일부러 피한다는 뜻이 아니다.",
+      "⑤ exacerbate — '악화시키다'라는 뜻이다. 일부러 피한다는 뜻이 아니다."
+     ],
+     "trap": "'Perec had to eschew countless ordinary words(페렉은 수많은 흔한 낱말을 일부러 피해야 했다)'라는 말이 정답의 단서이다. e가 든 낱말을 쓸 수 없었기 때문이다.",
+     "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n1969년, 프랑스 작가 조르주 페렉은 약 300쪽에 이르는 소설 『실종』을 냈다. 프랑스어에서 가장 흔한 글자인 e가 한 번도 나오지 않는다. 이런 글은 리포그램이라 불리며, 그 길이로 쓰는 것은 몹시 어렵다. 페렉은 '그'와 '그녀', '그것'을 뜻하는 프랑스어를 포함해 수많은 흔한 낱말을 일부러 피해야 했다. 줄거리 자체도 이 제약에 대한 재치 있는 농담이다. 사라진 친구를 찾는 사람들의 무리를 따라가는데, 그 가운데 사람들이 무엇이 없는지를 말하려 할 때마다 사라지기 시작한다. 페렉은 1960년 파리에서 생긴 작가와 수학자들의 모임인 울리포에 속했는데, 이들은 엄격한 규칙이 창작을 막기는커녕 자극할 수 있다고 믿었다. 그러나 많은 독자는 이 소설에서 단순한 놀이 이상의 것을 읽어 냈다. 페렉의 아버지는 제2차 세계대전에서 죽었고, 어머니는 그가 어릴 때 아우슈비츠로 끌려갔다. 그는 이름을 붙일 수 없는 부재에 둘러싸여 자랐다. 이런 관점에서 보면, 사라진 글자 하나를 중심으로 짜인 책은 상실에 대한 묵상이 된다. 영국 작가 길버트 어데어는 나중에 이를 역시 e 하나 없이 『A Void』라는 제목으로 번역했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (29~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[29-30] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 29,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+     "passage": "In 1954 a small group in the American Midwest became convinced, through messages its leader said she received from another planet, that a great flood would destroy much of the world before dawn on December 21. Its members believed that they alone would be evacuated by a flying saucer, and some quit their jobs and disposed of their possessions. The psychologist Leon Festinger and two colleagues, intrigued by how believers would respond when the prophecy failed, infiltrated the group without revealing their purpose and observed it. Midnight passed, and no saucer materialized. After hours of anguish, the leader announced a new message: the little group had spread so much light that God had spared the world. What happened next fascinated Festinger: members who had previously shunned publicity began phoning newspapers and seeking converts. Rather than abandoning their faith, many of the most devout clung to it more fervently. Festinger explained this with his theory of cognitive dissonance: when beliefs clash with clear evidence, the discomfort impels people to reduce the conflict, and those who have sacrificed the most often find it easier to [u]reinterpret the evidence than to admit the loss[/u]. Later researchers have questioned the rigor of the study's methods, since the observers' presence may itself have influenced the group.",
+     "options": [
+      "Some members gave up their jobs before the predicted date.",
+      "Festinger's team told the group about their research before joining it.",
+      "The group began seeking publicity after the prophecy failed.",
+      "The leader claimed that the world had been spared because of the light the group had spread.",
+      "Later researchers have criticized some of the study's methods."
+     ],
+     "answer": 2,
+     "key": "페스팅거 팀은 '목적을 밝히지 않고' 들어갔다고 했다. 미리 알렸다는 말은 글과 어긋난다.",
+     "why": [
+      "① Some members gave up their jobs before the predicted date. — 일부는 직장을 그만두고 재산을 처분했다고 했으므로 글과 같다.",
+      "② Festinger's team told the group about their research before joining it. — 목적을 밝히지 않고 들어갔다고 했으므로 글과 다르다.",
+      "③ The group began seeking publicity after the prophecy failed. — 예언이 빗나간 뒤 신문에 전화하고 개종자를 찾기 시작했다고 했으므로 글과 같다.",
+      "④ The leader claimed that the world had been spared because of the light the group had spread. — 작은 무리가 빛을 많이 퍼뜨려 신이 세상을 살렸다고 했다고 했으므로 글과 같다.",
+      "⑤ Later researchers have criticized some of the study's methods. — 뒷날 연구자들이 연구 방법의 엄밀함을 문제 삼았다고 했으므로 글과 같다."
+     ],
+     "trap": "'infiltrated the group without revealing their purpose(목적을 밝히지 않고 그 집단에 스며들었다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 들어맞지 않는 것을 고르시오.\n1954년, 미국 중서부의 작은 무리는 지도자가 다른 행성에서 받았다고 한 메시지를 통해 12월 21일 새벽 전에 큰 홍수가 세상의 대부분을 파괴할 것이라고 굳게 믿게 되었다. 회원들은 자기들만 접시 모양 비행체에 실려 대피할 것이라고 믿었고, 일부는 직장을 그만두고 재산을 처분했다. 심리학자 레온 페스팅거와 동료 두 사람은 예언이 빗나갔을 때 믿는 사람들이 어떻게 반응할지 궁금해, 목적을 밝히지 않고 그 집단에 스며들어 관찰했다. 자정이 지났고, 접시는 나타나지 않았다. 몇 시간의 괴로움 끝에 지도자는 새 메시지를 발표했다. 작은 무리가 빛을 너무 많이 퍼뜨려 신이 세상을 살렸다는 것이었다. 그 뒤에 일어난 일이 페스팅거를 매료시켰다. 전에 언론을 피하던 회원들이 신문에 전화를 걸고 개종자를 찾기 시작했다. 믿음을 버리기는커녕, 가장 독실한 많은 이들은 믿음에 더 열심히 매달렸다. 페스팅거는 이를 인지 부조화 이론으로 설명했다. 믿음이 분명한 증거와 부딪히면, 그 불편함이 사람들로 하여금 갈등을 줄이게 만들고, 가장 많이 희생한 사람들은 손실을 인정하기보다 증거를 다르게 해석하는 편이 더 쉽다는 것이다. 뒷날 연구자들은 관찰자의 존재 자체가 집단에 영향을 미쳤을 수 있다며 연구 방법의 엄밀함을 문제 삼았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "밑줄 친 부분이 뜻하는 바로 가장 알맞은 것을 고르시오.",
+     "passage": "In 1954 a small group in the American Midwest became convinced, through messages its leader said she received from another planet, that a great flood would destroy much of the world before dawn on December 21. Its members believed that they alone would be evacuated by a flying saucer, and some quit their jobs and disposed of their possessions. The psychologist Leon Festinger and two colleagues, intrigued by how believers would respond when the prophecy failed, infiltrated the group without revealing their purpose and observed it. Midnight passed, and no saucer materialized. After hours of anguish, the leader announced a new message: the little group had spread so much light that God had spared the world. What happened next fascinated Festinger: members who had previously shunned publicity began phoning newspapers and seeking converts. Rather than abandoning their faith, many of the most devout clung to it more fervently. Festinger explained this with his theory of cognitive dissonance: when beliefs clash with clear evidence, the discomfort impels people to reduce the conflict, and those who have sacrificed the most often find it easier to [u]reinterpret the evidence than to admit the loss[/u]. Later researchers have questioned the rigor of the study's methods, since the observers' presence may itself have influenced the group.",
+     "options": [
+      "They study the evidence more carefully and give up their belief.",
+      "They admit their loss but deny having sacrificed anything.",
+      "They ask outside experts to interpret the evidence for them.",
+      "They forget the prediction and return to their ordinary lives.",
+      "They change how they read the facts rather than admit they were wrong."
+     ],
+     "answer": 5,
+     "key": "밑줄은 '손실을 인정하기보다 증거를 다르게 해석하는 편이 쉽다'는 뜻이다. 실제로 지도자는 '우리 덕에 세상이 살았다'고 풀이했고 믿음은 더 굳어졌다.",
+     "why": [
+      "① They study the evidence more carefully and give up their belief. — 믿음을 버리기는커녕 더 매달렸다고 했으므로 글과 반대이다.",
+      "② They admit their loss but deny having sacrificed anything. — 손실을 인정하기보다 증거를 다르게 해석한다고 했으므로 글과 다르다.",
+      "③ They ask outside experts to interpret the evidence for them. — 밖의 전문가에게 부탁한다는 말이 글에 없으므로 글과 다르다.",
+      "④ They forget the prediction and return to their ordinary lives. — 믿음에 더 열심히 매달렸다고 했으므로 글과 다르다.",
+      "⑤ They change how they read the facts rather than admit they were wrong. — 손실을 인정하기보다 증거를 다르게 해석한다는 말과 같으므로 글과 같다."
+     ],
+     "trap": "지도자가 내놓은 새 메시지('우리가 빛을 퍼뜨려 신이 세상을 살렸다')가 바로 증거를 다르게 해석한 예이다.",
+     "trans": "밑줄 친 부분이 뜻하는 바로 가장 알맞은 것을 고르시오.\n1954년, 미국 중서부의 작은 무리는 지도자가 다른 행성에서 받았다고 한 메시지를 통해 12월 21일 새벽 전에 큰 홍수가 세상의 대부분을 파괴할 것이라고 굳게 믿게 되었다. 회원들은 자기들만 접시 모양 비행체에 실려 대피할 것이라고 믿었고, 일부는 직장을 그만두고 재산을 처분했다. 심리학자 레온 페스팅거와 동료 두 사람은 예언이 빗나갔을 때 믿는 사람들이 어떻게 반응할지 궁금해, 목적을 밝히지 않고 그 집단에 스며들어 관찰했다. 자정이 지났고, 접시는 나타나지 않았다. 몇 시간의 괴로움 끝에 지도자는 새 메시지를 발표했다. 작은 무리가 빛을 많이 퍼뜨려 신이 세상을 살렸다는 것이었다. 그 뒤에 일어난 일이 페스팅거를 매료시켰다. 전에 언론을 피하던 회원들이 신문에 전화를 걸고 개종자를 찾기 시작했다. 믿음을 버리기는커녕, 가장 독실한 많은 이들은 믿음에 더 열심히 매달렸다. 페스팅거는 이를 인지 부조화 이론으로 설명했다. 믿음이 분명한 증거와 부딪히면, 그 불편함이 사람들로 하여금 갈등을 줄이게 만들고, 가장 많이 희생한 사람들은 손실을 인정하기보다 증거를 다르게 해석하는 편이 더 쉽다는 것이다. 뒷날 연구자들은 관찰자의 존재 자체가 집단에 영향을 미쳤을 수 있다며 연구 방법의 엄밀함을 문제 삼았다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (31~32번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[31-32] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "Conventional computers store information in bits that are either 0 or 1. Quantum computers use qubits, which can exist in combinations of both states at once and become linked to one another in ways that have no everyday equivalent. In principle this allows certain calculations, such as simulating molecules, to be performed far faster than any conventional machine could manage; in practice, however, qubits are maddeningly delicate. Heat, vibration, or stray electromagnetic signals can disrupt them within a tiny fraction of a second, introducing errors that proliferate as more qubits are added. For decades physicists have hoped to solve this with error correction, combining many physical qubits into a single, more reliable logical qubit. The catch is that every added qubit is another chance for error. In December 2024 Google reported that its new chip, Willow, had crossed a pivotal threshold: as the groups of qubits grew larger, the error rate went down rather than up. The company also said the chip had finished a benchmark calculation in under five minutes that would take a leading supercomputer an unimaginably long time. Independent experts lauded the error-correction result but noted that the benchmark had no practical use. Useful quantum computers, they cautioned, are still ____: promising, but far from ready for everyday work.",
+     "options": [
+      "Qubits easily resist heat, vibration, and stray signals.",
+      "Experts agreed that the benchmark calculation had great practical value.",
+      "Willow's error rate fell as larger groups of qubits were used.",
+      "Adding qubits has always reduced errors in quantum computers.",
+      "A logical qubit is made by splitting one physical qubit into many."
+     ],
+     "answer": 3,
+     "key": "윌로는 큐비트 묶음이 커질수록 오류율이 '내려갔다'고 했다.",
+     "why": [
+      "① Qubits easily resist heat, vibration, and stray signals. — 큐비트는 열과 진동에 매우 약하다고 했으므로 글과 다르다.",
+      "② Experts agreed that the benchmark calculation had great practical value. — 벤치마크는 실용성이 없다고 했다고 했으므로 글과 다르다.",
+      "③ Willow's error rate fell as larger groups of qubits were used. — 큐비트 묶음이 커질수록 오류율이 내려갔다고 했으므로 글과 같다.",
+      "④ Adding qubits has always reduced errors in quantum computers. — 원래는 큐비트를 늘릴수록 오류가 늘었다고 했으므로 글과 다르다.",
+      "⑤ A logical qubit is made by splitting one physical qubit into many. — 여러 물리 큐비트를 합쳐 하나의 논리 큐비트를 만든다고 했으므로 글과 다르다."
+     ],
+     "trap": "'as the groups of qubits grew larger, the error rate went down rather than up(큐비트 묶음이 커질수록 오류율은 오르기보다 내려갔다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n일반 컴퓨터는 0 아니면 1인 비트에 정보를 저장한다. 양자 컴퓨터는 큐비트를 쓰는데, 큐비트는 두 상태를 한꺼번에 섞은 상태로 있을 수 있고, 일상에서는 견줄 데가 없는 방식으로 서로 연결될 수 있다. 원리적으로는 분자를 흉내 내는 계산 같은 특정 계산을 어떤 일반 기계보다 훨씬 빨리 할 수 있다. 그러나 실제로 큐비트는 몹시도 약하다. 열이나 진동, 떠도는 전자기 신호가 아주 짧은 시간 안에 큐비트를 망가뜨릴 수 있고, 큐비트가 늘어날수록 오류가 퍼진다. 수십 년 동안 물리학자들은 오류 수정을 통해 이를 해결하기를 바랐다. 여러 물리 큐비트를 합쳐 더 믿을 만한 하나의 논리 큐비트를 만드는 것이다. 문제는 큐비트를 하나 더할 때마다 오류가 생길 기회가 하나 더 늘어난다는 점이다. 2024년 12월, 구글은 새 칩 윌로가 중요한 기준을 넘었다고 밝혔다. 큐비트 묶음이 커질수록 오류율은 오르기보다 내려갔다는 것이다. 회사는 또 이 칩이 최고의 슈퍼컴퓨터라면 상상할 수 없을 만큼 오래 걸릴 벤치마크 계산을 5분도 안 돼 마쳤다고 말했다. 독립된 전문가들은 오류 수정 결과를 칭찬했지만, 그 벤치마크는 실용성이 없다고 지적했다. 쓸모 있는 양자 컴퓨터는 아직 이제 막 생겨난 단계라고 그들은 경고했다. 유망하지만 일상에 쓰기에는 아직 멀었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "독해",
+     "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+     "passage": "Conventional computers store information in bits that are either 0 or 1. Quantum computers use qubits, which can exist in combinations of both states at once and become linked to one another in ways that have no everyday equivalent. In principle this allows certain calculations, such as simulating molecules, to be performed far faster than any conventional machine could manage; in practice, however, qubits are maddeningly delicate. Heat, vibration, or stray electromagnetic signals can disrupt them within a tiny fraction of a second, introducing errors that proliferate as more qubits are added. For decades physicists have hoped to solve this with error correction, combining many physical qubits into a single, more reliable logical qubit. The catch is that every added qubit is another chance for error. In December 2024 Google reported that its new chip, Willow, had crossed a pivotal threshold: as the groups of qubits grew larger, the error rate went down rather than up. The company also said the chip had finished a benchmark calculation in under five minutes that would take a leading supercomputer an unimaginably long time. Independent experts lauded the error-correction result but noted that the benchmark had no practical use. Useful quantum computers, they cautioned, are still ____: promising, but far from ready for everyday work.",
+     "options": [
+      "obsolete",
+      "innocuous",
+      "imminent",
+      "redundant",
+      "nascent"
+     ],
+     "answer": 5,
+     "key": "콜론 뒤 '유망하지만 일상에 쓰기엔 아직 멀었다'는 풀이와 맞는 것은 '이제 막 생겨난, 초기의'이다.",
+     "why": [
+      "① obsolete — '낡은, 쓸모없어진'이라는 뜻이다. 유망하다는 말과 맞지 않는다.",
+      "② innocuous — '해롭지 않은'이라는 뜻이다. 아직 멀었다는 풀이와 맞지 않는다.",
+      "③ imminent — '곧 닥칠, 임박한'이라는 뜻이다. 일상에 쓰기엔 아직 멀었다는 말과 어긋난다.",
+      "④ redundant — '군더더기의, 불필요한'이라는 뜻이다. 유망하다는 말과 맞지 않는다.",
+      "⑤ nascent — '이제 막 생겨난, 초기의'라는 뜻이다. 유망하지만 아직 멀었다는 풀이와 맞는다."
+     ],
+     "trap": "'promising, but far from ready for everyday work(유망하지만 일상에 쓰기에는 아직 멀었다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n일반 컴퓨터는 0 아니면 1인 비트에 정보를 저장한다. 양자 컴퓨터는 큐비트를 쓰는데, 큐비트는 두 상태를 한꺼번에 섞은 상태로 있을 수 있고, 일상에서는 견줄 데가 없는 방식으로 서로 연결될 수 있다. 원리적으로는 분자를 흉내 내는 계산 같은 특정 계산을 어떤 일반 기계보다 훨씬 빨리 할 수 있다. 그러나 실제로 큐비트는 몹시도 약하다. 열이나 진동, 떠도는 전자기 신호가 아주 짧은 시간 안에 큐비트를 망가뜨릴 수 있고, 큐비트가 늘어날수록 오류가 퍼진다. 수십 년 동안 물리학자들은 오류 수정을 통해 이를 해결하기를 바랐다. 여러 물리 큐비트를 합쳐 더 믿을 만한 하나의 논리 큐비트를 만드는 것이다. 문제는 큐비트를 하나 더할 때마다 오류가 생길 기회가 하나 더 늘어난다는 점이다. 2024년 12월, 구글은 새 칩 윌로가 중요한 기준을 넘었다고 밝혔다. 큐비트 묶음이 커질수록 오류율은 오르기보다 내려갔다는 것이다. 회사는 또 이 칩이 최고의 슈퍼컴퓨터라면 상상할 수 없을 만큼 오래 걸릴 벤치마크 계산을 5분도 안 돼 마쳤다고 말했다. 독립된 전문가들은 오류 수정 결과를 칭찬했지만, 그 벤치마크는 실용성이 없다고 지적했다. 쓸모 있는 양자 컴퓨터는 아직 이제 막 생겨난 단계라고 그들은 경고했다. 유망하지만 일상에 쓰기에는 아직 멀었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (33~34번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[33-34] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 33,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 제목으로 가장 알맞은 것을 고르시오.",
+     "passage": "\"Don't open the back until the film is rewound,\" the man at the camera shop said, sliding my grandfather's old camera across the counter. It had lain in a drawer for twenty years, and I had brought it in only because the shutter still clicked. He sold me a single roll of film, thirty-six frames, and wished me luck in a tone that implied I would need it. I was accustomed to a phone that let me take two hundred pictures of a sunset and delete one hundred and ninety-nine. Now every press of the button cost something, and there was no screen to tell me whether I had failed. It took me a month to finish the roll: my grandmother in her garden, the fish market at dawn, my sister asleep on a train. Each time I dithered so long that the moment almost passed. A community center nearby ran a darkroom class on Thursday evenings. Winding the film onto the developing reel in total darkness, I fumbled so badly and my nervousness was so [u]palpable[/u] that the instructor, an elderly woman, began to hum quietly beside me. When the negatives finally hung up to dry, a third of them were blurred — but the portrait of my grandmother was sharp, and I have never deleted it, because there was never any way to.",
+     "options": [
+      "How Digital Cameras Changed Modern Photography",
+      "Thirty-Six Chances: Learning to Wait with an Old Camera",
+      "A Shopkeeper's Guide to Repairing Old Cameras",
+      "Why Film Photographs Are Always Sharper",
+      "The Fish Market at Dawn"
+     ],
+     "answer": 2,
+     "key": "버튼 한 번이 아까운 필름 서른여섯 장으로 한 달을 찍고, 현상까지 기다리며 망설임과 긴장을 겪는 이야기라 'Thirty-Six Chances(서른여섯 번의 기회)'가 맞다.",
+     "why": [
+      "① How Digital Cameras Changed Modern Photography — 디지털 카메라가 바꾼 사진에 대한 글이 아니므로 글과 다르다.",
+      "② Thirty-Six Chances: Learning to Wait with an Old Camera — 필름 서른여섯 장으로 한 달을 찍으며 기다리는 법을 배우는 이야기이므로 글과 같다.",
+      "③ A Shopkeeper's Guide to Repairing Old Cameras — 카메라 수리에 대한 글이 아니므로 글과 다르다.",
+      "④ Why Film Photographs Are Always Sharper — 사진의 3분의 1은 흐렸다고 했으므로 글과 다르다.",
+      "⑤ The Fish Market at Dawn — 새벽 어시장은 찍은 장면 하나일 뿐, 글 전체의 제목이 될 수 없다."
+     ],
+     "trap": "'It took me a month to finish the roll(한 롤을 다 쓰는 데 한 달이 걸렸다)'이라는 말이 기다림을 배우는 이야기임을 알려 준다.",
+     "trans": "글의 제목으로 가장 알맞은 것을 고르시오.\n'필름을 되감기 전에는 뒷면을 열지 마세요.' 카메라 가게 남자가 할아버지의 오래된 카메라를 카운터 너머로 밀어 주며 말했다. 카메라는 20년 동안 서랍에 놓여 있었고, 셔터가 아직 딸깍거렸기 때문에 내가 가져온 것뿐이었다. 그는 필름 한 롤, 36장을 팔았고, 행운을 빌어 줬는데, 그 말투는 행운이 필요할 것 같다는 뜻이었다. 나는 노을 사진을 200장 찍고 199장을 지울 수 있는 전화기에 익숙했다. 이제 버튼을 한 번 누를 때마다 돈이 들었고, 실패했는지 알려 주는 화면도 없었다. 한 롤을 다 쓰는 데 한 달이 걸렸다. 정원에 있는 할머니, 새벽의 어시장, 기차에서 잠든 여동생. 그때마다 너무 오래 망설여서 그 순간이 거의 지나가 버렸다. 근처 주민센터에서는 목요일 저녁마다 암실 수업이 열렸다. 완전한 어둠 속에서 현상 릴에 필름을 감으면서, 나는 너무 서툴렀고 긴장이 너무 눈에 띄어서 나이 든 여자 강사가 내 곁에서 조용히 콧노래를 부르기 시작했다. 마침내 네거티브가 걸려 마를 때, 3분의 1은 흐릿했다. 그러나 할머니 초상화는 선명했고, 나는 그 사진을 지운 적이 없다. 지울 방법이 전혀 없었기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "독해",
+     "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+     "passage": "\"Don't open the back until the film is rewound,\" the man at the camera shop said, sliding my grandfather's old camera across the counter. It had lain in a drawer for twenty years, and I had brought it in only because the shutter still clicked. He sold me a single roll of film, thirty-six frames, and wished me luck in a tone that implied I would need it. I was accustomed to a phone that let me take two hundred pictures of a sunset and delete one hundred and ninety-nine. Now every press of the button cost something, and there was no screen to tell me whether I had failed. It took me a month to finish the roll: my grandmother in her garden, the fish market at dawn, my sister asleep on a train. Each time I dithered so long that the moment almost passed. A community center nearby ran a darkroom class on Thursday evenings. Winding the film onto the developing reel in total darkness, I fumbled so badly and my nervousness was so [u]palpable[/u] that the instructor, an elderly woman, began to hum quietly beside me. When the negatives finally hung up to dry, a third of them were blurred — but the portrait of my grandmother was sharp, and I have never deleted it, because there was never any way to.",
+     "options": [
+      "dissembled",
+      "transient",
+      "innocuous",
+      "conspicuous",
+      "ambivalent"
+     ],
+     "answer": 4,
+     "key": "palpable은 '손에 잡힐 듯 뚜렷한'이라는 뜻이다. 강사가 곁에서 콧노래를 불러 줄 만큼 긴장이 겉으로 드러났다는 문맥이다.",
+     "why": [
+      "① dissembled — '감춘, 숨긴'이라는 뜻이다. 긴장이 겉으로 드러났다는 말과 반대이다.",
+      "② transient — '잠깐 가는, 덧없는'이라는 뜻이다. 뚜렷하다는 뜻이 아니다.",
+      "③ innocuous — '해롭지 않은'이라는 뜻이다. 뚜렷하다는 뜻이 아니다.",
+      "④ conspicuous — '눈에 확 띄는, 뚜렷한'이라는 뜻이다. palpable과 뜻이 가깝다.",
+      "⑤ ambivalent — '양쪽 마음이 드는, 갈팡질팡하는'이라는 뜻이다. 뚜렷하다는 뜻이 아니다."
+     ],
+     "trap": "'the instructor began to hum quietly beside me(강사가 내 곁에서 조용히 콧노래를 부르기 시작했다)'라는 말이 긴장이 눈에 띄게 드러났음을 알려 준다.",
+     "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n'필름을 되감기 전에는 뒷면을 열지 마세요.' 카메라 가게 남자가 할아버지의 오래된 카메라를 카운터 너머로 밀어 주며 말했다. 카메라는 20년 동안 서랍에 놓여 있었고, 셔터가 아직 딸깍거렸기 때문에 내가 가져온 것뿐이었다. 그는 필름 한 롤, 36장을 팔았고, 행운을 빌어 줬는데, 그 말투는 행운이 필요할 것 같다는 뜻이었다. 나는 노을 사진을 200장 찍고 199장을 지울 수 있는 전화기에 익숙했다. 이제 버튼을 한 번 누를 때마다 돈이 들었고, 실패했는지 알려 주는 화면도 없었다. 한 롤을 다 쓰는 데 한 달이 걸렸다. 정원에 있는 할머니, 새벽의 어시장, 기차에서 잠든 여동생. 그때마다 너무 오래 망설여서 그 순간이 거의 지나가 버렸다. 근처 주민센터에서는 목요일 저녁마다 암실 수업이 열렸다. 완전한 어둠 속에서 현상 릴에 필름을 감으면서, 나는 너무 서툴렀고 긴장이 너무 눈에 띄어서 나이 든 여자 강사가 내 곁에서 조용히 콧노래를 부르기 시작했다. 마침내 네거티브가 걸려 마를 때, 3분의 1은 흐릿했다. 그러나 할머니 초상화는 선명했고, 나는 그 사진을 지운 적이 없다. 지울 방법이 전혀 없었기 때문이다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (35~36번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[35-36] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 35,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "In English a speaker can say It rained last night without revealing how she knows: perhaps she heard the rain, perhaps she saw the wet streets in the morning, or perhaps a neighbor told her. Many languages do not tolerate such vagueness; in grammatical systems known as evidentials, speakers must mark the source of their information. Turkish, for example, uses one past-tense ending for events the speaker witnessed and another for events learned from others or inferred from traces. Some Amazonian languages go much further, with separate endings for what was seen, heard, inferred, assumed, or reported. Linguists have long speculated whether such grammar shapes how speakers think. Some studies suggest that children learning evidential languages begin using the markers early but grasp the ideas behind them only later, around the age when they also understand that other people can hold false beliefs. Speakers of these languages sometimes say that English sounds oddly careless, since a sentence without an evidential seems to conceal whether the speaker is a witness or merely passing on gossip. English speakers can of course make the same distinctions when they wish, by adding words such as apparently or I saw. For speakers of evidential languages, however, the distinction is ____, built into the verb itself.",
+     "options": [
+      "English grammar requires speakers to mark the source of their information.",
+      "Amazonian languages generally have fewer evidential endings than Turkish.",
+      "Children fully understand evidential ideas as soon as they use the markers.",
+      "Turkish uses different past-tense endings depending on how the speaker knows of an event.",
+      "Speakers of evidential languages consider English especially precise."
+     ],
+     "answer": 4,
+     "key": "튀르키예어는 직접 본 일과 남에게 듣거나 짐작한 일에 서로 다른 과거 어미를 쓴다고 했다.",
+     "why": [
+      "① English grammar requires speakers to mark the source of their information. — 영어는 출처 표시가 필수가 아니라고 했으므로 글과 다르다.",
+      "② Amazonian languages generally have fewer evidential endings than Turkish. — 아마존 언어는 훨씬 더 많이 나눈다고 했으므로 글과 다르다.",
+      "③ Children fully understand evidential ideas as soon as they use the markers. — 아이들은 뜻을 나중에야 이해한다고 했으므로 글과 다르다.",
+      "④ Turkish uses different past-tense endings depending on how the speaker knows of an event. — 직접 본 일과 남에게 듣거나 짐작한 일에 서로 다른 과거 어미를 쓴다고 했으므로 글과 같다.",
+      "⑤ Speakers of evidential languages consider English especially precise. — 그 화자들은 영어가 오히려 엉성하게 들린다고 했으므로 글과 다르다."
+     ],
+     "trap": "'uses one past-tense ending for events the speaker witnessed and another for events learned from others or inferred from traces(화자가 목격한 일에는 한 가지 과거 어미를, 남에게 듣거나 흔적에서 짐작한 일에는 다른 과거 어미를 쓴다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n영어에서는 화자가 '어젯밤 비가 왔다'고 말하면서도 어떻게 알았는지 드러내지 않을 수 있다. 비 소리를 들었을 수도 있고, 아침에 젖은 거리를 봤을 수도 있고, 이웃이 말해 줬을 수도 있다. 많은 언어는 이런 모호함을 참지 않는다. '증거성'으로 알려진 문법 체계에서는 화자가 정보의 출처를 표시해야 한다. 이를테면 튀르키예어는 화자가 목격한 일에는 한 가지 과거 어미를 쓰고, 남에게 듣거나 흔적에서 짐작한 일에는 다른 과거 어미를 쓴다. 일부 아마존 언어는 훨씬 더 나아가서, 본 것과 들은 것, 짐작한 것, 가정한 것, 전해 들은 것에 각각 다른 어미를 쓴다. 언어학자들은 오래전부터 그런 문법이 화자의 생각을 만드는지 궁금해해 왔다. 일부 연구에 따르면, 증거성 언어를 배우는 아이들은 표시를 일찍 쓰기 시작하지만 그 뒤의 생각은 나중에야, 다른 사람도 거짓 믿음을 가질 수 있다는 것을 이해하게 되는 나이쯤에야 깨닫는다고 한다. 이런 언어의 화자들은 영어가 이상하게 엉성하게 들린다고 말하기도 한다. 증거 표시가 없는 문장은 화자가 목격자인지 그저 소문을 전하는 사람인지 숨기는 듯 보이기 때문이다. 영어 화자도 물론 원하면 apparently나 I saw 같은 낱말을 덧붙여 같은 구별을 할 수 있다. 그러나 증거성 언어의 화자들에게는 그 구별이 반드시 해야 하는 것으로, 동사 자체에 들어 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 36,
+     "points": 2,
+     "type": "독해",
+     "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+     "passage": "In English a speaker can say It rained last night without revealing how she knows: perhaps she heard the rain, perhaps she saw the wet streets in the morning, or perhaps a neighbor told her. Many languages do not tolerate such vagueness; in grammatical systems known as evidentials, speakers must mark the source of their information. Turkish, for example, uses one past-tense ending for events the speaker witnessed and another for events learned from others or inferred from traces. Some Amazonian languages go much further, with separate endings for what was seen, heard, inferred, assumed, or reported. Linguists have long speculated whether such grammar shapes how speakers think. Some studies suggest that children learning evidential languages begin using the markers early but grasp the ideas behind them only later, around the age when they also understand that other people can hold false beliefs. Speakers of these languages sometimes say that English sounds oddly careless, since a sentence without an evidential seems to conceal whether the speaker is a witness or merely passing on gossip. English speakers can of course make the same distinctions when they wish, by adding words such as apparently or I saw. For speakers of evidential languages, however, the distinction is ____, built into the verb itself.",
+     "options": [
+      "ornamental",
+      "superfluous",
+      "labyrinthine",
+      "arduous",
+      "obligatory"
+     ],
+     "answer": 5,
+     "key": "영어 화자는 원할 때만(when they wish) 낱말을 덧붙이지만, 증거성 언어에서는 구별이 동사 자체에 들어 있으니 '반드시 해야 하는' 구별이다.",
+     "why": [
+      "① ornamental — '장식용의'라는 뜻이다. 동사 자체에 들어 있다는 말과 맞지 않는다.",
+      "② superfluous — '군더더기의, 불필요한'이라는 뜻이다. 반드시 해야 한다는 말과 반대이다.",
+      "③ labyrinthine — '미로 같은, 아주 복잡한'이라는 뜻이다. 반드시 해야 한다는 뜻이 아니다.",
+      "④ arduous — '힘든, 고된'이라는 뜻이다. 반드시 해야 한다는 뜻이 아니다.",
+      "⑤ obligatory — '반드시 해야 하는, 의무적인'이라는 뜻이다. 동사 자체에 들어 있어 빼놓을 수 없다는 말과 맞는다."
+     ],
+     "trap": "'speakers must mark the source of their information(화자는 정보의 출처를 표시해야 한다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.\n영어에서는 화자가 '어젯밤 비가 왔다'고 말하면서도 어떻게 알았는지 드러내지 않을 수 있다. 비 소리를 들었을 수도 있고, 아침에 젖은 거리를 봤을 수도 있고, 이웃이 말해 줬을 수도 있다. 많은 언어는 이런 모호함을 참지 않는다. '증거성'으로 알려진 문법 체계에서는 화자가 정보의 출처를 표시해야 한다. 이를테면 튀르키예어는 화자가 목격한 일에는 한 가지 과거 어미를 쓰고, 남에게 듣거나 흔적에서 짐작한 일에는 다른 과거 어미를 쓴다. 일부 아마존 언어는 훨씬 더 나아가서, 본 것과 들은 것, 짐작한 것, 가정한 것, 전해 들은 것에 각각 다른 어미를 쓴다. 언어학자들은 오래전부터 그런 문법이 화자의 생각을 만드는지 궁금해해 왔다. 일부 연구에 따르면, 증거성 언어를 배우는 아이들은 표시를 일찍 쓰기 시작하지만 그 뒤의 생각은 나중에야, 다른 사람도 거짓 믿음을 가질 수 있다는 것을 이해하게 되는 나이쯤에야 깨닫는다고 한다. 이런 언어의 화자들은 영어가 이상하게 엉성하게 들린다고 말하기도 한다. 증거 표시가 없는 문장은 화자가 목격자인지 그저 소문을 전하는 사람인지 숨기는 듯 보이기 때문이다. 영어 화자도 물론 원하면 apparently나 I saw 같은 낱말을 덧붙여 같은 구별을 할 수 있다. 그러나 증거성 언어의 화자들에게는 그 구별이 반드시 해야 하는 것으로, 동사 자체에 들어 있다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (37~38번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[37-38] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 37,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 제목으로 가장 알맞은 것을 고르시오.",
+     "passage": "Common sense says that adding a road to a congested network should alleviate congestion, and removing one should make it worse. In 1968 the German mathematician Dietrich Braess showed that this is not always true: in certain networks, opening a new shortcut can make every driver's journey slower. The reason is that each driver, choosing the route that is quickest for himself, converges on the new link, and the resulting equilibrium can be worse for everyone than the one before. No driver has any incentive to change course, yet all would be better off if the shortcut did not exist — a finding now known as Braess's paradox. Real cities have furnished some striking illustrations. In Seoul, an elevated highway that carried large volumes of traffic over the Cheonggyecheon stream was demolished in 2003, and the buried stream was restored as a public park and walkway, opening in 2005. Critics had prophesied gridlock. Instead, traffic in the area did not worsen as feared, partly because drivers altered their routes, timing, or modes of travel, and partly because some trips simply disappeared. Engineers caution that the paradox holds only under particular conditions, and that removing roads is not a universal cure. But the episode helped persuade planners that road capacity and traffic speed are not linked as simply as once assumed.",
+     "options": [
+      "How Seoul Built Its Largest Highway",
+      "Why Drivers Always Choose the Slowest Route",
+      "Why Fewer Roads Need Not Mean More Congestion",
+      "The Mathematics of Building Public Parks",
+      "Removing Roads: A Cure for Every City"
+     ],
+     "answer": 3,
+     "key": "새 길이 오히려 모두를 느리게 만들 수 있다는 브라에스의 역설과, 고가도로를 헐어도 교통이 나빠지지 않은 서울 사례를 다룬 글이다.",
+     "why": [
+      "① How Seoul Built Its Largest Highway — 서울이 가장 큰 고속도로를 지은 이야기가 아니라 헐어낸 이야기이므로 글과 다르다.",
+      "② Why Drivers Always Choose the Slowest Route — 운전자들은 자기에게 가장 빠른 길을 고른다고 했으므로 글과 다르다.",
+      "③ Why Fewer Roads Need Not Mean More Congestion — 길이 적어져도 교통이 더 막히지 않을 수 있다는 이야기이므로 글과 같다.",
+      "④ The Mathematics of Building Public Parks — 공원을 짓는 수학에 대한 글이 아니므로 글과 다르다.",
+      "⑤ Removing Roads: A Cure for Every City — 모든 도시의 해법은 아니라고 분명히 했으므로 글과 다르다."
+     ],
+     "trap": "'removing roads is not a universal cure(길을 없애는 것이 모든 곳에 통하는 해법은 아니다)'라는 말이 ⑤번 제목을 배제하는 단서이다.",
+     "trans": "글의 제목으로 가장 알맞은 것을 고르시오.\n상식적으로는 막히는 도로망에 길을 하나 더하면 교통이 덜 막히고, 길을 없애면 더 막혀야 한다. 1968년 독일 수학자 디트리히 브라에스는 이것이 늘 그렇지는 않다는 것을 보였다. 어떤 도로망에서는 새 지름길을 내면 모든 운전자의 이동이 더 느려질 수 있다. 까닭은 각 운전자가 자기에게 가장 빠른 길을 고르면서 새 길로 몰리고, 그 결과 생기는 균형이 전보다 모두에게 더 나쁠 수 있기 때문이다. 어느 운전자도 길을 바꿀 이유가 없지만, 그 지름길이 없었다면 모두가 더 나았을 것이다. 이 결과는 이제 '브라에스의 역설'로 알려져 있다. 실제 도시들은 이를 보여 주는 눈에 띄는 예를 내놓았다. 서울에서는 청계천 위로 많은 차량을 실어 나르던 고가도로가 2003년에 헐렸고, 묻혀 있던 하천은 2005년에 문을 연 공공 공원과 산책로로 되살아났다. 비판자들은 극심한 정체를 예언했다. 그러나 그 지역 교통은 우려했던 만큼 나빠지지 않았다. 부분적으로는 운전자들이 길과 시간, 이동 수단을 바꿨기 때문이고, 부분적으로는 일부 이동 자체가 사라졌기 때문이다. 기술자들은 이 역설이 특정 조건에서만 성립하며, 길을 없애는 것이 모든 곳에 통하는 해법은 아니라고 경고한다. 그러나 이 사례는 도로 용량과 교통 속도가 한때 생각했던 것처럼 단순하게 이어져 있지 않다는 것을 계획자들이 깨닫는 데 도움이 되었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 2,
+     "type": "독해",
+     "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+     "passage": "Common sense says that adding a road to a congested network should alleviate congestion, and removing one should make it worse. In 1968 the German mathematician Dietrich Braess showed that this is not always true: in certain networks, opening a new shortcut can make every driver's journey slower. The reason is that each driver, choosing the route that is quickest for himself, converges on the new link, and the resulting equilibrium can be worse for everyone than the one before. No driver has any incentive to change course, yet all would be better off if the shortcut did not exist — a finding now known as Braess's paradox. Real cities have furnished some striking illustrations. In Seoul, an elevated highway that carried large volumes of traffic over the Cheonggyecheon stream was demolished in 2003, and the buried stream was restored as a public park and walkway, opening in 2005. Critics had prophesied gridlock. Instead, traffic in the area did not worsen as feared, partly because drivers altered their routes, timing, or modes of travel, and partly because some trips simply disappeared. Engineers caution that the paradox holds only under particular conditions, and that removing roads is not a universal cure. But the episode helped persuade planners that road capacity and traffic speed are not linked as simply as once assumed.",
+     "options": [
+      "Traffic around the Cheonggyecheon area became gridlocked after the demolition.",
+      "Braess showed that a new road can slow down every driver.",
+      "Each driver choosing the fastest personal route can make everyone worse off.",
+      "Some drivers changed the time or the way they traveled.",
+      "Engineers say the paradox holds only under certain conditions."
+     ],
+     "answer": 1,
+     "key": "비판자들은 극심한 정체를 예상했지만, 실제로는 우려만큼 나빠지지 않았다고 했다. 정체에 빠졌다는 말은 글과 어긋난다.",
+     "why": [
+      "① Traffic around the Cheonggyecheon area became gridlocked after the demolition. — 우려했던 만큼 나빠지지 않았다고 했으므로 글과 다르다.",
+      "② Braess showed that a new road can slow down every driver. — 새 지름길이 모든 운전자를 느리게 할 수 있다고 했으므로 글과 같다.",
+      "③ Each driver choosing the fastest personal route can make everyone worse off. — 각자 가장 빠른 길을 고른 결과가 모두에게 더 나쁠 수 있다고 했으므로 글과 같다.",
+      "④ Some drivers changed the time or the way they traveled. — 운전자들이 길과 시간, 이동 수단을 바꿨다고 했으므로 글과 같다.",
+      "⑤ Engineers say the paradox holds only under certain conditions. — 특정 조건에서만 성립한다고 했으므로 글과 같다."
+     ],
+     "trap": "'traffic in the area did not worsen as feared(그 지역 교통은 우려했던 만큼 나빠지지 않았다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 들어맞지 않는 것을 고르시오.\n상식적으로는 막히는 도로망에 길을 하나 더하면 교통이 덜 막히고, 길을 없애면 더 막혀야 한다. 1968년 독일 수학자 디트리히 브라에스는 이것이 늘 그렇지는 않다는 것을 보였다. 어떤 도로망에서는 새 지름길을 내면 모든 운전자의 이동이 더 느려질 수 있다. 까닭은 각 운전자가 자기에게 가장 빠른 길을 고르면서 새 길로 몰리고, 그 결과 생기는 균형이 전보다 모두에게 더 나쁠 수 있기 때문이다. 어느 운전자도 길을 바꿀 이유가 없지만, 그 지름길이 없었다면 모두가 더 나았을 것이다. 이 결과는 이제 '브라에스의 역설'로 알려져 있다. 실제 도시들은 이를 보여 주는 눈에 띄는 예를 내놓았다. 서울에서는 청계천 위로 많은 차량을 실어 나르던 고가도로가 2003년에 헐렸고, 묻혀 있던 하천은 2005년에 문을 연 공공 공원과 산책로로 되살아났다. 비판자들은 극심한 정체를 예언했다. 그러나 그 지역 교통은 우려했던 만큼 나빠지지 않았다. 부분적으로는 운전자들이 길과 시간, 이동 수단을 바꿨기 때문이고, 부분적으로는 일부 이동 자체가 사라졌기 때문이다. 기술자들은 이 역설이 특정 조건에서만 성립하며, 길을 없애는 것이 모든 곳에 통하는 해법은 아니라고 경고한다. 그러나 이 사례는 도로 용량과 교통 속도가 한때 생각했던 것처럼 단순하게 이어져 있지 않다는 것을 계획자들이 깨닫는 데 도움이 되었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (39~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 5,
+   "instr": "[39-40] 다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 39,
+     "points": 3,
+     "type": "독해",
+     "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+     "passage": "A piano tuned today is, strictly speaking, slightly out of tune, and the reason lies in an awkward quirk of acoustics. Intervals that sound perfectly pure, such as the octave and the fifth, rest on simple ratios between frequencies, but stacking twelve pure fifths does not quite bring you back to the starting note seven octaves higher; a small gap is left over. Tuning systems are different ways of concealing that gap. For centuries many keyboard instruments were tuned so that the most common keys sounded beautifully pure, while remote keys sounded so harsh that composers simply shunned them. Equal temperament solves the problem by spreading the gap evenly across all twelve notes, so that every key sounds equally tolerable, if never perfectly pure. Johann Sebastian Bach's collection The Well-Tempered Clavier, with preludes and fugues in all twenty-four major and minor keys, is often cited as an early celebration of the latitude such tunings permitted, although historians contend that Bach in all likelihood used an unequal temperament in which each key kept a slightly different color. Some performers of early music prefer those older systems. To their ears equal temperament, for all its convenience, can sound a little [u]insipid[/u], as if every key had been painted the same shade of gray.",
+     "options": [
+      "Twelve pure fifths return exactly to the starting note seven octaves up.",
+      "Bach may not have used equal temperament in his own performances.",
+      "Older tunings made every key sound equally pure.",
+      "The Well-Tempered Clavier contains pieces in only twelve keys.",
+      "Performers of early music generally prefer equal temperament."
+     ],
+     "answer": 2,
+     "key": "역사가들은 바흐가 조마다 색이 조금씩 다른 '고르지 않은' 조율을 썼을 거라고 본다고 했다.",
+     "why": [
+      "① Twelve pure fifths return exactly to the starting note seven octaves up. — 순정 5도를 열두 번 쌓아도 처음 음으로 딱 돌아오지 않는다고 했으므로 글과 다르다.",
+      "② Bach may not have used equal temperament in his own performances. — 바흐가 고르지 않은 조율을 썼을 거라고 역사가들이 본다고 했으므로 글과 같다.",
+      "③ Older tunings made every key sound equally pure. — 옛 조율은 먼 조가 거칠었다고 했으므로 글과 다르다.",
+      "④ The Well-Tempered Clavier contains pieces in only twelve keys. — 스물네 개 조의 곡이 들어 있다고 했으므로 글과 다르다.",
+      "⑤ Performers of early music generally prefer equal temperament. — 고음악 연주자 일부는 옛 방식을 좋아한다고 했으므로 글과 다르다."
+     ],
+     "trap": "'historians contend that Bach in all likelihood used an unequal temperament(역사가들은 바흐가 아마도 고르지 않은 조율을 썼다고 주장한다)'라는 말이 정답의 단서이다.",
+     "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오.\n오늘 조율된 피아노는 엄밀히 말하면 조금은 맞지 않게 조율된 것이며, 그 까닭은 음향의 어색한 특성 때문이다. 옥타브나 5도처럼 완벽하게 순수하게 들리는 음정은 주파수 사이의 단순한 비율에 기댄다. 그러나 순정 5도를 열두 번 쌓아도 7옥타브 위의 처음 음으로 딱 돌아오지는 않는다. 작은 틈이 남는다. 조율 체계는 그 틈을 감추는 여러 가지 방법이다. 수 세기 동안 많은 건반 악기는 가장 흔한 조가 아름답게 순수하게 들리도록 조율됐고, 먼 조는 너무 거칠게 들려서 작곡가들이 그냥 피했다. 평균율은 그 틈을 열두 음에 고르게 나눠, 모든 조가 똑같이 참을 만하게 들리게 한다. 완벽하게 순수하게 들리지는 않지만 말이다. 요한 제바스티안 바흐의 곡집 『평균율 클라비어곡집』은 스물네 개 장조와 단조 조의 전주곡과 푸가를 담고 있는데, 이런 조율이 허락한 자유를 일찍이 기린 것으로 자주 인용된다. 하지만 역사가들은 바흐가 아마도 조마다 색이 조금씩 다른 고르지 않은 조율을 썼다고 주장한다. 고음악 연주자 일부는 그 옛 방식을 더 좋아한다. 그들에게는 평균율이 아무리 편해도, 모든 조를 같은 회색으로 칠한 것처럼 조금 밋밋하게 들릴 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 2,
+     "type": "독해",
+     "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+     "passage": "A piano tuned today is, strictly speaking, slightly out of tune, and the reason lies in an awkward quirk of acoustics. Intervals that sound perfectly pure, such as the octave and the fifth, rest on simple ratios between frequencies, but stacking twelve pure fifths does not quite bring you back to the starting note seven octaves higher; a small gap is left over. Tuning systems are different ways of concealing that gap. For centuries many keyboard instruments were tuned so that the most common keys sounded beautifully pure, while remote keys sounded so harsh that composers simply shunned them. Equal temperament solves the problem by spreading the gap evenly across all twelve notes, so that every key sounds equally tolerable, if never perfectly pure. Johann Sebastian Bach's collection The Well-Tempered Clavier, with preludes and fugues in all twenty-four major and minor keys, is often cited as an early celebration of the latitude such tunings permitted, although historians contend that Bach in all likelihood used an unequal temperament in which each key kept a slightly different color. Some performers of early music prefer those older systems. To their ears equal temperament, for all its convenience, can sound a little [u]insipid[/u], as if every key had been painted the same shade of gray.",
+     "options": [
+      "flamboyant",
+      "strident",
+      "hostile",
+      "bland",
+      "harmonious"
+     ],
+     "answer": 4,
+     "key": "insipid는 '밋밋한, 맛없는'이라는 뜻이다. 모든 조를 같은 회색으로 칠한 것 같다는 비유가 단서이다.",
+     "why": [
+      "① flamboyant — '화려한, 요란한'이라는 뜻이다. 밋밋하다는 뜻과 반대이다.",
+      "② strident — '귀에 거슬리는, 날카로운'이라는 뜻이다. 밋밋하다는 뜻과 다르다.",
+      "③ hostile — '적대적인'이라는 뜻이다. 밋밋하다는 뜻이 아니다.",
+      "④ bland — '밋밋한, 무미건조한'이라는 뜻이다. insipid와 뜻이 가깝다.",
+      "⑤ harmonious — '조화로운'이라는 뜻이다. 밋밋하다는 뜻이 아니다."
+     ],
+     "trap": "'as if every key had been painted the same shade of gray(마치 모든 조를 같은 회색으로 칠한 것처럼)'이라는 비유가 밋밋하다는 뜻을 알려 준다.",
+     "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n오늘 조율된 피아노는 엄밀히 말하면 조금은 맞지 않게 조율된 것이며, 그 까닭은 음향의 어색한 특성 때문이다. 옥타브나 5도처럼 완벽하게 순수하게 들리는 음정은 주파수 사이의 단순한 비율에 기댄다. 그러나 순정 5도를 열두 번 쌓아도 7옥타브 위의 처음 음으로 딱 돌아오지는 않는다. 작은 틈이 남는다. 조율 체계는 그 틈을 감추는 여러 가지 방법이다. 수 세기 동안 많은 건반 악기는 가장 흔한 조가 아름답게 순수하게 들리도록 조율됐고, 먼 조는 너무 거칠게 들려서 작곡가들이 그냥 피했다. 평균율은 그 틈을 열두 음에 고르게 나눠, 모든 조가 똑같이 참을 만하게 들리게 한다. 완벽하게 순수하게 들리지는 않지만 말이다. 요한 제바스티안 바흐의 곡집 『평균율 클라비어곡집』은 스물네 개 장조와 단조 조의 전주곡과 푸가를 담고 있는데, 이런 조율이 허락한 자유를 일찍이 기린 것으로 자주 인용된다. 하지만 역사가들은 바흐가 아마도 조마다 색이 조금씩 다른 고르지 않은 조율을 썼다고 주장한다. 고음악 연주자 일부는 그 옛 방식을 더 좋아한다. 그들에게는 평균율이 아무리 편해도, 모든 조를 같은 회색으로 칠한 것처럼 조금 밋밋하게 들릴 수 있다.",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

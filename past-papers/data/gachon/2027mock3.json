@@ -1,0 +1,1138 @@
+{
+ "school": "gachon",
+ "schoolKo": "가천대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "은행 points 기준: 1~8번 각 1.2점, 9~13번 각 2.1점, 14~21번 각 2.4점, 22~31번 각 3.1점, 32~40번 각 3.3점. 합계 9.6+10.5+19.2+31+29.7=100점. 페이지 표기(1~8번 1.2점, 9~13번 2.1점, 14~21번 2.4점, 22~31번 3.1점, 32~40번 3.3점)와 일치. 오답 감점 없음 (2026학년도 모집요강 기준, 페이지 FAQ 확인).",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-gachon",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~8번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 9.6,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "After weeks of grueling rehearsals, the dancers moved through the final dress rehearsal in a [u]languid[/u] manner, husbanding their energy for opening night and vexing the choreographer, who longed to see the piece performed at full intensity.",
+     "options": [
+      "svelte",
+      "lethargic",
+      "desultory",
+      "vehement"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② lethargic** — languid는 '나른한, 힘없는'이라는 뜻이다. 개막 공연을 위해 힘을 아끼느라(husbanding their energy) 전력을 다하지 않았다는 내용이 단서이다.",
+     "why": [
+      "① svelte — '날씬한'이라는 뜻이다. 무용수의 외모이지 움직임이 아니다.",
+      "② lethargic — '기운 없는'이라는 뜻이다. languid와 뜻이 같다.",
+      "③ desultory — '되는대로 하는, 성의 없는'이라는 뜻이다. '계획 없이 이리저리'라는 뜻이라 '나른한'과 다르다.",
+      "④ vehement — '격렬한'이라는 뜻이다. 나른함과 반대이다."
+     ],
+     "trap": "desultory는 안무가가 짜증을 냈다는 대목과 어울려 그럴듯하다. 하지만 desultory는 '계획 없이 이리저리'라는 뜻이라 '힘없이 나른한'과 다르다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 몇 주간의 고된 연습 뒤에, 무용수들은 마지막 리허설을 나른하게 움직이며 개막 공연을 위해 힘을 아끼고 있었고, 작품이 온 힘을 다해 공연되기를 바랐던 안무가는 짜증이 났다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "The new ambassador's [u]haughty[/u] manner affronted her hosts almost instantaneously; she interrupted ministers, declined to sample local delicacies at official banquets, and made scant effort to conceal her conviction that she had been consigned to a peripheral post.",
+     "options": [
+      "brusque",
+      "bureaucratic",
+      "arrogant",
+      "pensive"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ arrogant** — haughty는 '거만한, 오만한'이라는 뜻이다. 장관들 말을 끊고, 변두리 자리로 밀려났다는 속내를 숨기지 않았다는 행동이 단서이다.",
+     "why": [
+      "① brusque — '무뚝뚝하고 퉁명스러운'이라는 뜻이다. 말투가 짧고 거친 것이지 남을 깔보는 태도는 아니다.",
+      "② bureaucratic — '관료적인'이라는 뜻이다. 같은 화제 낱말이지만 뜻이 다르다.",
+      "③ arrogant — '거만한'이라는 뜻이다. haughty와 뜻이 같다.",
+      "④ pensive — '생각에 잠긴'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "brusque는 말을 끊었다는 대목과 맞아 그럴듯하다. 하지만 brusque는 말투가 짧고 거친 것이지 남을 깔보는 태도 자체가 아니다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 새 대사의 거만한 태도는 주인을 거의 즉시 불쾌하게 했다. 그녀는 장관들의 말을 끊고, 공식 연회에서 현지 별미를 맛보는 것을 거절했으며, 자신이 변두리 자리로 보내졌다는 생각을 숨기려 거의 애쓰지 않았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "The editor returned the manuscript with a single instruction: excise every [u]superfluous[/u] word, since readers would swiftly grow impatient with sentences that repeated what the preceding paragraph had already elucidated.",
+     "options": [
+      "archaic",
+      "verbose",
+      "redundant",
+      "amorphous"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ redundant** — superfluous는 '불필요한, 남아도는'이라는 뜻이다. 앞 문단이 이미 설명한 것을 되풀이하는 문장이라는 설명이 단서이다.",
+     "why": [
+      "① archaic — '낡은'이라는 뜻이다. 낱말을 평가하는 낱말이지만 뜻이 다르다.",
+      "② verbose — '장황한'이라는 뜻이다. 글이나 사람이 말이 많다는 뜻이라 낱말 하나를 꾸미기에 맞지 않는다.",
+      "③ redundant — '불필요한, 되풀이되는'이라는 뜻이다. superfluous와 뜻이 같다.",
+      "④ amorphous — '형태 없는'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "verbose는 편집 지시와 어울려 그럴듯하다. 하지만 verbose는 글이나 사람이 말이 많다는 뜻이라 낱말 하나를 꾸미기에 맞지 않는다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 편집자는 원고에 한 가지 지시만 달아 돌려보냈다. 불필요한 낱말을 모두 빼라는 것이다. 독자는 앞 문단이 이미 설명한 것을 되풀이하는 문장에 금방 지루해할 것이기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Regulators grew apprehensive at the billionaire's [u]covetous[/u] interest in his rivals' enterprises, surmising that he intended to acquire every competitor until no one was left to contest his prices.",
+     "options": [
+      "impecunious",
+      "predatory",
+      "abstemious",
+      "avaricious"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ avaricious** — covetous는 '(남의 것을) 탐내는'이라는 뜻이다. 경쟁사를 하나도 남기지 않고 사들이려 한다는 뒤 내용이 단서이다.",
+     "why": [
+      "① impecunious — '돈 없는'이라는 뜻이다. 같은 화제 낱말이지만 뜻이 다르다.",
+      "② predatory — '약탈적인'이라는 뜻이다. 남을 해쳐 이득을 취하는 행동 방식이지 탐내는 마음이 아니다.",
+      "③ abstemious — '절제하는'이라는 뜻이다. 반대 쪽이다.",
+      "④ avaricious — '탐욕스러운'이라는 뜻이다. covetous와 뜻이 같다."
+     ],
+     "trap": "predatory는 시장을 집어삼킨다는 문맥과 맞아 그럴듯하다. 하지만 predatory는 남을 해쳐 이득을 취하는 '행동 방식'이라 '탐내는 마음'과 한 끗 다르다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 규제 당국은 억만장자가 경쟁사의 기업에 탐내는 관심을 보이는 것을 걱정스러워했는데, 그가 경쟁사를 하나도 남기지 않고 모두 사들여 자기 가격에 맞설 사람이 없게 하려는 것으로 짐작했기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "The minister hoped that disclosing the full contract would [u]dispel[/u] rumors that the government had clandestinely agreed to pay the construction firm far more than the sanctioned budget permitted.",
+     "options": [
+      "promulgate",
+      "placate",
+      "foment",
+      "quash"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ quash** — dispel은 '(소문·의심을) 떨쳐 없애다'라는 뜻이다. 계약서 전문을 공개해 소문을 없애려 했다는 흐름이다.",
+     "why": [
+      "① promulgate — '공표하다'라는 뜻이다. 정부 발표에 쓰는 낱말이지만 소문을 없앤다는 뜻이 아니다.",
+      "② placate — '달래다'라는 뜻이다. 화난 사람을 달래는 말이지 소문을 없애는 말이 아니다.",
+      "③ foment — '부추기다'라는 뜻이다. 반대 방향이다.",
+      "④ quash — '잠재우다, 억누르다'라는 뜻이다. dispel과 뜻이 같다."
+     ],
+     "trap": "placate는 그럴듯하다. 하지만 placate는 화난 '사람'을 달래는 말이라 소문을 목적어로 받지 못한다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 장관은 계약서 전문을 공개하면 정부가 승인된 예산이 허용한 것보다 건설사에 훨씬 더 많은 돈을 몰래 주기로 했다는 소문을 잠재울 수 있기를 바랐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Years after the final whistle, the referee's decision to disallow a late goal continued to [u]rankle[/u] the club's supporters, who still allude to it bitterly whenever the two teams clash in the league.",
+     "options": [
+      "absolve",
+      "gall",
+      "chasten",
+      "beguile"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② gall** — rankle은 '두고두고 분하게 하다'라는 뜻이다. 동사 gall(속을 긁다, 화나게 하다)과 가깝다.",
+     "why": [
+      "① absolve — '면해 주다'라는 뜻이다. 판정에 쓰는 낱말이지만 뜻이 다르다.",
+      "② gall — '속을 긁다, 화나게 하다'라는 뜻이다. rankle과 뜻이 같다.",
+      "③ chasten — '벌로 길들이다, 자숙하게 하다'라는 뜻이다. 계속 분해한다는 내용과 반대이다.",
+      "④ beguile — '홀리다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "chasten은 패배한 팬을 떠올리게 해 그럴듯하다. 하지만 chasten은 '얌전해지게 하다'라 계속 분해한다는 내용과 반대이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 마지막 휘슬이 울린 지 수년이 지났는데도, 심판이 늦은 골을 인정하지 않기로 한 결정은 클럽 지지자들의 속을 계속 긁었고, 지지자들은 두 팀이 리그에서 맞붙을 때마다 그 일을 여전히 씁쓸하게 언급한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Inspectors discovered that the supplier had been [u]adulterating[/u] its olive oil with cheaper seed oils, a practice that defrauded consumers and could imperil shoppers with allergies who relied on the label.",
+     "options": [
+      "garnishing",
+      "counterfeiting",
+      "relinquishing",
+      "vitiating"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ vitiating** — adulterate는 '(싼 것을 섞어) 질을 떨어뜨리다'라는 뜻이다. 값싼 씨앗 기름을 섞었다는 말이 단서이다.",
+     "why": [
+      "① garnishing — '고명을 얹다'라는 뜻이다. 같은 음식 화제 낱말이지만 뜻이 다르다.",
+      "② counterfeiting — '위조하다'라는 뜻이다. 가짜를 통째로 만드는 것이지 섞어서 질을 낮추는 게 아니다.",
+      "③ relinquishing — '내주다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ vitiating — '품질을 손상시키다'라는 뜻이다. adulterating과 뜻이 같다."
+     ],
+     "trap": "counterfeiting은 소비자를 속였다는 대목과 맞아 그럴듯하다. 하지만 counterfeit은 가짜를 통째로 만드는 것이지 섞어서 질을 낮추는 게 아니다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 검사관은 그 공급업체가 올리브유에 더 싼 씨앗 기름을 섞어 질을 떨어뜨리고 있었음을 발견했다. 그 행위는 소비자를 속였고, 표시를 믿는 알레르기 환자를 위험에 빠뜨릴 수 있었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Long after the festival crowds had dispersed, a single [u]disconsolate[/u] figure remained on the deserted shore, combing the sand by torchlight for the wedding ring she had mislaid during the evening's fireworks.",
+     "options": [
+      "gaunt",
+      "desolate",
+      "solitary",
+      "inquisitive"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② desolate** — disconsolate는 '낙담해 쓸쓸한, 위로할 길 없는'이라는 뜻이다. 모두 떠난 빈 해변에서 홀로 잃어버린 결혼반지를 찾는 모습이 단서이다.",
+     "why": [
+      "① gaunt — '수척한'이라는 뜻이다. 생김새이지 슬픔이 아니다.",
+      "② desolate — '비참하고 쓸쓸한'이라는 뜻이다. disconsolate와 뜻이 같다.",
+      "③ solitary — '혼자인'이라는 뜻이다. '혼자'라는 사실일 뿐 슬픔이 없다.",
+      "④ inquisitive — '캐묻기 좋아하는'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "solitary는 a single figure와 맞아 그럴듯하다. 하지만 solitary는 '혼자'라는 사실일 뿐 '슬픔'이 없다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 축제 인파가 흩어진 지 한참 뒤, 한 쓸쓸한 인물이 텅 빈 해변에 남아 손전등 불빛으로 모래를 뒤지며 저녁 불꽃놀이 때 잃어버린 결혼반지를 찾고 있었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (9~11번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 6.3,
+   "instr": "문법적으로 틀린 것을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Which of the underlined parts is grammatically incorrect?",
+     "passage": "The new subway line was projected to alleviate traffic in the congested city center, and in its first year it did reduce congestion considerably. Ridership, however, grew so ①[u]quickly[/u] that by the third year the trains were as ②[u]crammed[/u] as the roads they had been built to relieve. Commuters began clamoring for yet another line, but the city, ③[u]having spent[/u] heavily on the first, had ④[u]few[/u] money left for a second.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ few** — money는 셀 수 없는 명사라 '거의 없는'은 little로 써야 한다(had little money left).",
+     "why": [
+      "① quickly — grew so quickly that에서 동사를 꾸미는 부사로 맞다.",
+      "② crammed — as crammed as에서 be 동사 뒤 보어로 형용사(과거분사)가 맞다.",
+      "③ having spent — 주절보다 앞선 일을 나타내는 완료 분사구문으로 맞다.",
+      "④ few — money는 셀 수 없는 명사라 little이 되어야 한다. 틀린 부분이다."
+     ],
+     "trap": "few money는 '돈이 거의 없다'는 말이 자연스러워 보인다. 하지만 money는 셀 수 없는 명사라 few가 아니라 little을 쓴다.",
+     "trans": "밑줄 친 부분 가운데 문법적으로 틀린 것을 고르시오. 새 지하철 노선은 혼잡한 도심의 교통을 덜어 줄 것으로 기대됐고, 첫 해에는 실제로 혼잡을 상당히 줄였다. 그런데 이용객이 너무 빨리 늘어서 3년째에는 기차가 덜어 주려고 만든 도로만큼이나 꽉 차게 됐다. 통근자들은 또 다른 노선을 요구하기 시작했지만, 첫 노선에 이미 돈을 많이 쓴 시는 두 번째 노선을 위한 돈이 거의 남아 있지 않았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Which of the underlined parts is grammatically incorrect?",
+     "passage": "Good teachers, the report contended, learn as much ①[u]from[/u] their students as from their colleagues. The proportion of teachers who regularly ②[u]solicit[/u] feedback from their classes ③[u]have[/u] risen sharply in recent years, and students in such classrooms ④[u]show[/u] stronger gains in both attendance and test scores over a school year.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ have** — 문장의 주어는 단수 The proportion이다. of teachers who ... classes는 꾸밈말이라 동사는 has risen이 되어야 한다.",
+     "why": [
+      "① from — as much from ~ as from ~의 from으로 짝이 맞다.",
+      "② solicit — 선행사 teachers와 맞춰 복수라 맞다.",
+      "③ have — 주어는 단수 The proportion이므로 has가 되어야 한다. 틀린 부분이다.",
+      "④ show — 주어가 복수 students이므로 show가 맞다."
+     ],
+     "trap": "teachers가 복수라 have가 맞아 보인다. 하지만 주어의 중심은 The proportion이다.",
+     "trans": "밑줄 친 부분 가운데 문법적으로 틀린 것을 고르시오. 보고서는 좋은 교사는 동료에게서만큼 학생에게서도 많이 배운다고 주장했다. 수업에서 정기적으로 피드백을 구하는 교사의 비율은 최근 몇 년 동안 크게 올랐고, 그런 교실의 학생들은 한 학년 동안 출석과 시험 점수에서 더 큰 향상을 보인다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 11,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Which of the underlined parts is grammatically incorrect?",
+     "passage": "The village ①[u]in which[/u] the composer spent his twilight years has preserved his house almost exactly as he left it. Visitors can see the piano ②[u]at which[/u] he wrote his last sonatas and a portrait of the housekeeper ③[u]of whom[/u] he depended in his old age, along with a trove of letters, ④[u]most of which[/u] were never sent.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ of whom** — depend는 depend on으로 쓰니 관계사 앞 전치사도 on이어야 한다(on whom he depended).",
+     "why": [
+      "① in which — '그 마을에서'라는 뜻으로 맞는 전치사 + 관계대명사이다.",
+      "② at which — '그 피아노 앞에서'라는 뜻으로 맞는 전치사 + 관계대명사이다.",
+      "③ of whom — depend는 depend on으로 쓰므로 on whom이 되어야 한다. 틀린 부분이다.",
+      "④ most of which — '그 가운데 대부분'이라는 뜻으로 맞는 계속적 용법이다."
+     ],
+     "trap": "of whom은 '그 가정부의'처럼 자연스러워 보인다. 하지만 depend는 on과 함께 쓴다.",
+     "trans": "밑줄 친 부분 가운데 문법적으로 틀린 것을 고르시오. 작곡가가 말년을 보낸 마을은 그의 집을 그가 떠난 모습 그대로 거의 그대로 보존해 왔다. 방문객은 그가 마지막 소나타를 쓴 피아노와, 노년에 그가 의지했던 가정부의 초상화를 볼 수 있고, 보내지 않은 편지 대부분을 비롯해 많은 편지도 볼 수 있다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (12~22번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 26.5,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 12,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "____ the work of volunteers who enumerate birds every winter, scientists would know far less about how a warming climate is displacing the ranges of common species. Their tallies, amassed over more than a century in some places, constitute one of the longest wildlife records anywhere in the world.",
+     "options": [
+      "If it is not for",
+      "Had it not been",
+      "Were it not",
+      "Were it not for"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ Were it not for** — 주절이 would know이니 지금 사실과 반대로 가정하는 '~이 없다면'이 와야 한다. If it were not for에서 if를 빼고 도치한 Were it not for가 맞다.",
+     "why": [
+      "① If it is not for — 현재 시제라 주절 would know와 맞지 않는다.",
+      "② Had it not been — for가 빠져 뒤의 명사구 the work를 받을 수 없고, 과거 가정이라 지금 사실과도 맞지 않는다.",
+      "③ Were it not — for가 빠져 뒤의 명사구 the work를 받을 수 없다.",
+      "④ Were it not for — '~이 없었다면'이라는 뜻의 올바른 도치이다."
+     ],
+     "trap": "Were it not도 '~이 아니었다면'처럼 보인다. 하지만 뒤에 명사구 the work가 오려면 for가 필요하다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 매 겨울 새를 세는 자원봉사자의 노력이 없었다면, 과학자들은 따뜻해지는 기후가 흔한 종의 서식지를 어떻게 옮기고 있는지 훨씬 덜 알았을 것이다. 어떤 곳에서는 100년이 넘게 쌓인 그들의 기록은 세상 어디에서도 가장 긴 야생 기록 가운데 하나이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "____ their reputation as a greener alternative to short car trips, electric scooters have delivered smaller environmental gains than many cities had anticipated. Studies in several cities found that most scooter rides supplanted walking or public transport rather than driving, so the journeys they replaced had produced few emissions to begin with.",
+     "options": [
+      "Despite",
+      "Even though",
+      "Notwithstanding that",
+      "In spite"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① Despite** — 네 보기 모두 '~에도 불구하고'라는 뜻이다. 빈칸 뒤가 절이 아니라 명사구(their reputation as ...)이니 전치사 Despite가 맞다.",
+     "why": [
+      "① Despite — '~에도 불구하고'라는 뜻의 전치사로, 뒤에 명사구가 온다.",
+      "② Even though — '~에도 불구하고'라는 뜻이지만, 뒤에 주어와 동사가 있는 절이 와야 한다.",
+      "③ Notwithstanding that — 뒤에 절이 와야 한다.",
+      "④ In spite — of가 있어야(In spite of) 명사구를 받는다."
+     ],
+     "trap": "Even though도 '~에도 불구하고'라는 뜻이라 끌린다. 하지만 Even though 뒤에는 주어와 동사가 있는 절이 와야 한다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 짧은 자동차 여행보다 친환경적인 대안이라는 명성에도 불구하고, 전동 스쿠터는 많은 도시가 예상했던 것보다 환경에 더 작은 이득을 가져왔다. 여러 도시의 연구에 따르면 대부분의 스쿠터 이용은 운전이 아니라 걷기나 대중교통을 대신했으므로, 스쿠터가 대신한 이동은 처음부터 배출이 거의 없었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 14,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Moving to a four-day working week does not always mean that employees work fewer hours. In some companies, staff simply compress the same forty hours into four longer days. ____, other firms pare total hours to around thirty-two while keeping salaries intact, wagering that rested workers will accomplish just as much in less time.",
+     "options": [
+      "As a result",
+      "Similarly",
+      "In other words",
+      "By contrast"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ By contrast** — 같은 40시간을 나흘에 몰아넣는 회사와, 시간 자체를 줄이는 회사를 맞대 놓았다. 다른 방식을 대비하는 By contrast가 맞다.",
+     "why": [
+      "① As a result — '그 결과'라는 뜻으로, 원인-결과일 때 쓴다.",
+      "② Similarly — '마찬가지로'라는 뜻이다. 두 회사의 방식은 서로 반대이다.",
+      "③ In other words — '다시 말해'라는 뜻으로, 같은 내용을 바꿔 말할 때 쓴다.",
+      "④ By contrast — '이와 달리'라는 뜻이다. 다른 두 방식을 대비할 때 쓴다."
+     ],
+     "trap": "Similarly는 둘 다 주4일제 방식이라 끌린다. 하지만 한쪽은 시간이 그대로이고 다른 쪽은 줄어 내용이 반대이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 주4일제로 옮긴다고 해서 언제나 직원이 일하는 시간이 줄어드는 것은 아니다. 어떤 회사에서는 직원이 같은 40시간을 나흘로 늘어난 날에 몰아넣을 뿐이다. 이와 달리, 다른 회사는 임금은 그대로 두면서 전체 시간을 32시간 안팎으로 줄이는데, 푹 쉰 직원이 더 적은 시간에 똑같이 해낼 거라고 내다본다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "The museum's new director has promised to ____ the collection, auctioning off duplicate prints and mediocre paintings that have sat unseen in storage for decades. The money raised, she says, will finance a few truly consequential acquisitions that visitors will flock to see.",
+     "options": [
+      "prune",
+      "aggrandize",
+      "liquidate",
+      "safeguard"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① prune** — 중복 판화와 그저 그런 그림만 팔아 정리한다고 했으니 소장품을 '쳐 내다, 줄여 다듬다(prune)'가 맞다.",
+     "why": [
+      "① prune — '쳐 내다, 줄여 다듬다'라는 뜻이다. 일부만 팔아 정리한다는 말과 맞는다.",
+      "② aggrandize — '키우다'라는 뜻이다. 판다는 내용과 반대이다.",
+      "③ liquidate — '처분해 현금으로 바꾸다'라는 뜻이다. 소장품 전체를 없앤다는 뜻이라 일부만 파는 계획과 맞지 않는다.",
+      "④ safeguard — '지키다'라는 뜻이다. 판다는 내용과 반대이다."
+     ],
+     "trap": "liquidate는 경매로 판다는 대목과 맞아 그럴듯하다. 하지만 liquidate는 소장품 전체를 처분해 없앤다는 뜻이라, 일부만 팔아 더 좋은 작품을 사겠다는 계획과 맞지 않는다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 박물관의 새 관장은 소장품을 정리하겠다고 약속했는데, 수십 년 동안 창고에서 보이지 않게 놓여 있던 중복 판화와 평범한 그림을 경매로 팔겠다는 것이다. 모은 돈은 사람들이 몰려와 볼 만한 진정으로 중요한 작품 몇 점을 사는 데 쓸 것이라고 그녀는 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 16,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Early maps of the world often populated unexplored regions with sea monsters and mythical kingdoms. Rather than concede ignorance, mapmakers preferred to ____ the blank spaces, perhaps because a map full of empty expanses would have been harder to sell to moneyed patrons.",
+     "options": [
+      "embellish",
+      "delineate",
+      "fragment",
+      "expunge"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① embellish** — 모른다고 인정하는 대신 빈 곳을 바다 괴물과 상상의 왕국으로 채웠으니 '꾸며 장식하다(embellish)'가 맞다.",
+     "why": [
+      "① embellish — '꾸며 장식하다'라는 뜻이다. 빈 곳을 괴물과 왕국으로 채웠다는 말과 맞는다.",
+      "② delineate — '윤곽을 정확히 그리다'라는 뜻이다. 알지 못하는 곳을 정확히 그릴 수는 없다.",
+      "③ fragment — '쪼개다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ expunge — '지우다'라는 뜻이다. 채웠다는 내용과 반대이다."
+     ],
+     "trap": "delineate는 지도 만들기에 쓰는 낱말이라 끌린다. 하지만 알지 못하는 곳을 정확히 그릴 수는 없다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 초기의 세계 지도는 흔히 탐험하지 않은 지역을 바다 괴물과 신화 속 왕국으로 채웠다. 무지를 인정하는 대신 지도 제작자는 빈 공간을 꾸미는 쪽을 택했는데, 아마도 빈 곳이 가득한 지도는 돈 많은 후원자에게 팔기 어려웠을 것이기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 17,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Neurologists warn that the early symptoms of a stroke can be remarkably ____: slight numbness in one hand, a moment of blurred vision, or a few slurred words. Because such signs are easy to dismiss, many patients procrastinate far too long before they seek treatment.",
+     "options": [
+      "unobtrusive",
+      "excruciating",
+      "benign",
+      "contagious"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① unobtrusive** — 한 손이 조금 저리거나 잠깐 흐려 보이는 정도라 '무시하기 쉽다'고 했으니 증상이 '눈에 띄지 않는다(unobtrusive)'는 말이다.",
+     "why": [
+      "① unobtrusive — '눈에 띄지 않는'이라는 뜻이다. 무시하기 쉽다는 말과 맞는다.",
+      "② excruciating — '극심한'이라는 뜻이다. 극심하면 오래 기다릴 까닭이 없다.",
+      "③ benign — '해가 없는, 양성의'라는 뜻이다. 뇌졸중 증상이 실제로 해가 없다는 뜻이 되어 경고와 어긋난다.",
+      "④ contagious — '전염되는'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "benign은 증상이 가벼워 보인다는 점에서 그럴듯하다. 하지만 benign은 뇌졸중 증상이 실제로 해가 없다는 뜻이 되어 경고하는 글과 어긋난다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 신경과 의사들은 뇌졸중의 초기 증상이 눈에 띄지 않을 수 있다고 경고한다. 한 손의 약간의 저림, 잠깐의 흐릿한 시야, 몇 마디 어눌한 말 같은 것이다. 그런 신호는 무시하기 쉬우므로 많은 환자가 치료를 받기 전에 너무 오래 미룬다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "In the decades after the war, the once-thriving port town slowly ____. Shipping companies relocated their operations to deeper harbors, warehouses stood derelict, and young people decamped in search of employment, until only a handful of elderly fishermen still remained to mend their nets.",
+     "options": [
+      "flourished",
+      "atrophied",
+      "gentrified",
+      "congealed"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② atrophied** — 해운사가 떠나고 창고가 비고 젊은이가 떠났다는 설명이니 도시가 서서히 '쇠퇴했다(atrophied)'이다. once-thriving(한때 번성한)이 대비 단서이다.",
+     "why": [
+      "① flourished — '번성했다'라는 뜻이다. 해운사가 떠나고 젊은이가 떠났다는 말과 반대이다.",
+      "② atrophied — '쇠퇴했다'라는 뜻이다. 한때 번성했던 도시가 시들었다는 말과 맞는다.",
+      "③ gentrified — '고급화됐다'라는 뜻이다. 사람이 떠나는 흐름과 반대이다.",
+      "④ congealed — '굳어졌다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "gentrified는 버려진 창고와 항구 도시라는 화제에 끌리게 한 보기이다. 하지만 사람이 떠나는 흐름과 반대이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 전쟁 뒤 수십 년 동안 한때 번성했던 항구 도시는 서서히 쇠퇴했다. 해운 회사는 더 깊은 항구로 옮겼고, 창고는 버려진 채로 섰으며, 젊은이는 일자리를 찾아 떠났고, 마침내 그물을 손질하는 노인 어부 몇 명만 남았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 19,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "For much of the twentieth century, many scientists ____ the idea that animals experience emotions, cautioning that such claims projected human sentiments onto creatures whose inner lives could not be observed. Today, research on play, grief, and fear in mammals has rendered that position increasingly untenable.",
+     "options": [
+      "embraced",
+      "repudiated",
+      "anthropomorphized",
+      "celebrated"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② repudiated** — 인간의 감정을 동물에 덧씌운다고 경고했으니 그 생각을 '부인했다(repudiated)'이다.",
+     "why": [
+      "① embraced — '받아들였다'라는 뜻이다. 부인했다는 말과 반대이다.",
+      "② repudiated — '부인했다'라는 뜻이다. 덧씌운다고 경고했다는 말과 맞는다.",
+      "③ anthropomorphized — '의인화했다'라는 뜻이다. 과학자들이 경계한 잘못이지 과학자들이 한 일이 아니다.",
+      "④ celebrated — '기렸다'라는 뜻이다. 반대 방향이다."
+     ],
+     "trap": "anthropomorphized는 '인간의 감정을 덧씌웠다'는 말과 같은 화제라 그럴듯하다. 하지만 그것은 과학자들이 한 일이 아니라 그들이 경계한 잘못이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 20세기의 대부분 동안 많은 과학자는 동물이 감정을 느낀다는 생각을 부인하며, 그런 주장은 관찰할 수 없는 동물의 내면에 인간의 감정을 덧씌운다고 경고했다. 오늘날 포유류의 놀이와 슬픔, 공포에 대한 연구는 그 입장을 점점 더 지킬 수 없게 만들었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "A good translator must sometimes ____ the literal meaning of a sentence so as to preserve its essence. A quip translated word for word may forfeit its humor entirely, while a freer version that substitutes a local pun can make readers chuckle just as the author intended.",
+     "options": [
+      "duplicate",
+      "transcribe",
+      "forgo",
+      "embellish"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ forgo** — 낱말 그대로 옮기면 웃음이 사라지고, 현지 말장난으로 바꿔야 산다는 예이니 뜻을 살리려 글자 그대로의 의미를 '포기한다(forgo)'가 맞다.",
+     "why": [
+      "① duplicate — '그대로 베끼다'라는 뜻이다. 글자 그대로 옮기면 웃음이 사라진다는 말과 반대이다.",
+      "② transcribe — '그대로 옮기다'라는 뜻이다. 반대이다.",
+      "③ forgo — '포기하다'라는 뜻이다. 글자 그대로의 의미를 버리고 본질을 살린다는 말과 맞는다.",
+      "④ embellish — '꾸미다'라는 뜻이다. 목적어가 '글자 그대로의 의미'라 맞지 않는다."
+     ],
+     "trap": "embellish는 현지 말장난을 넣는다는 대목에 기댄 함정이다. 하지만 목적어는 '글자 그대로의 의미'라 꾸민다는 말이 맞지 않는다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 좋은 번역가는 그 본질을 살리려고 때로는 문장의 글자 그대로의 의미를 포기해야 한다. 재치 있는 말을 낱말 그대로 옮기면 웃음이 완전히 사라질 수 있는 반면, 현지 말장난으로 바꾼 더 자유로운 번역은 작가가 의도한 대로 독자를 웃게 할 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 21,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Because honey contains very little moisture and is slightly acidic, it is remarkably ____ to spoilage. Archaeologists have reportedly unearthed jars of honey in ancient Egyptian tombs that were still edible after thousands of years, though few people would care to verify the claim themselves.",
+     "options": [
+      "resistant",
+      "susceptible",
+      "indifferent",
+      "conducive"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① resistant** — 수천 년 뒤에도 먹을 수 있었다는 예이니 꿀은 상하는 것에 '잘 견딘다(resistant to)'는 말이다.",
+     "why": [
+      "① resistant — '잘 견디는'이라는 뜻이다. 수천 년 뒤에도 먹을 수 있었다는 예와 맞는다.",
+      "② susceptible — '~에 걸리기 쉬운'이라는 뜻이다. 반대이다.",
+      "③ indifferent — '~에 무관심한'이라는 뜻이다. 사람의 태도에 쓰는 말이다.",
+      "④ conducive — '~에 도움이 되는'이라는 뜻이다. 반대이다."
+     ],
+     "trap": "indifferent to는 꼴이 맞아 보인다. 하지만 indifferent는 사람의 태도에 쓰는 말이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 꿀은 수분이 거의 없고 약간 산성이므로 상하는 것에 놀랍도록 잘 견딘다. 고고학자들은 고대 이집트 무덤에서 수천 년이 지난 뒤에도 먹을 수 있었던 꿀 항아리를 발굴했다고 전해지지만, 그 주장을 직접 확인하고 싶어 하는 사람은 거의 없다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 3.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Some online creators deliberately post content calculated to ____ viewers, knowing that irate comments and furious shares will propel their videos to the top of recommendation feeds. The strategy has become so pervasive that critics now have a name for it: rage bait.",
+     "options": [
+      "placate",
+      "polarize",
+      "flatter",
+      "exasperate"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ exasperate** — 화난(irate) 댓글과 분노한(furious) 공유를 노린 '분노 미끼(rage bait)'이니 보는 사람을 '몹시 화나게 하다(exasperate)'가 맞다.",
+     "why": [
+      "① placate — '달래다'라는 뜻이다. 화나게 한다는 말과 반대이다.",
+      "② polarize — '편을 갈라놓다'라는 뜻이다. 찬반으로 나뉜다는 뜻이라 '분노'와 초점이 다르다.",
+      "③ flatter — '비위를 맞추다'라는 뜻이다. 반대이다.",
+      "④ exasperate — '몹시 화나게 하다'라는 뜻이다. 화난 댓글을 노린다는 말과 맞는다."
+     ],
+     "trap": "polarize는 그럴듯하다. 하지만 polarize는 찬반으로 나뉜다는 뜻이라, 글이 거듭 말하는 '분노'와 초점이 다르다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 어떤 온라인 창작자는 일부러 보는 사람을 몹시 화나게 하는 콘텐츠를 올리는데, 화난 댓글과 격분한 공유가 자신의 영상을 추천 목록 맨 위로 끌어올릴 것을 알기 때문이다. 그 전략은 너무 널리 퍼져서 비평가들은 이제 그것을 분노 미끼라고 부른다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (23~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 57.6,
+   "instr": "다음 글을 읽고 질문에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Long before commercial yeast was marketed in packets, bakers leavened their bread with a sourdough starter, a rudimentary mixture of flour and water left to ferment. Bakers have long boasted that their starters carry the character of a particular place, and skeptics have long suspected the boast of being mostly romance. A recent study comparing starters from bakers on several continents gave both sides something. It suggested that a starter captures wild yeasts and bacteria from the flour, the air, and even the baker's own hands. The yeasts produce carbon dioxide, which makes the dough rise, while lactic acid bacteria generate the acids that impart to the bread its tangy flavor. Geography, however, explained surprisingly little of the variation; the habits and hands of individual bakers seemed to matter more. Because these microbial communities differ markedly from bakery to bakery, a starter nurtured for decades in one bakery can produce bread with a taste that is ____.",
+     "options": [
+      "characteristic of its region",
+      "entirely devoid of microbes",
+      "dependent on packets of commercial yeast",
+      "difficult to reproduce elsewhere"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ difficult to reproduce elsewhere** — 미생물 무리가 빵집마다 크게 다르다고 했으니 한 빵집의 오래된 발효종 맛은 '다른 곳에서 똑같이 내기 어렵다'는 결론이다.",
+     "why": [
+      "① characteristic of its region — '그 지역 특유의'라는 뜻이다. 연구는 지역이 차이를 거의 설명하지 못한다고 했다.",
+      "② entirely devoid of microbes — '미생물이 전혀 없는'이라는 뜻이다. 발효종은 미생물을 담는다고 했다.",
+      "③ dependent on packets of commercial yeast — '상업용 이스트 봉지에 의존하는'이라는 뜻이다. 글은 사워도우 발효종을 말한다.",
+      "④ difficult to reproduce elsewhere — '다른 곳에서 똑같이 내기 어려운'이라는 뜻이다. 빵집마다 미생물 무리가 다르다는 말과 맞는다."
+     ],
+     "trap": "①번은 '빵집이 장소의 성격을 담는다'는 자랑에 기댄 함정이다. 하지만 연구는 지역이 차이를 거의 설명하지 못하고 빵집마다의 손과 습관이 더 중요하다고 했다.",
+     "trans": "다음 중 빈칸에 가장 잘 들어가는 것은 무엇인가? 상업용 이스트가 봉지에 담겨 팔리기 한참 전, 제빵사는 밀가루와 물을 섞어 발효시킨 사워도우 발효종으로 빵을 부풀렸다. 제빵사는 오래전부터 자기 발효종이 특정 장소의 성격을 담고 있다고 자랑했고, 회의론자는 그 자랑이 대체로 낭만이라고 오래 의심했다. 여러 대륙의 제빵사 발효종을 비교한 최근 연구는 양쪽 모두에게 할 말을 주었다. 그 연구는 발효종이 밀가루와 공기, 심지어 제빵사 자신의 손에서 온 야생 이스트와 세균을 담는다고 말했다. 이스트는 이산화탄소를 만들어 반죽을 부풀리고, 유산균은 빵에 새콤한 맛을 주는 산을 만든다. 그런데 지리는 차이의 놀랄 만큼 작은 부분만 설명했다. 제빵사 개인의 습관과 손이 더 중요해 보였다. 이 미생물 무리는 빵집마다 크게 다르므로, 한 빵집에서 수십 년 동안 키운 발효종은 다른 곳에서 똑같이 내기 어려운 맛의 빵을 만들 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 24,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which pair of words best fills in blanks (A) and (B)?",
+     "passage": "In his autobiography, Benjamin Franklin recounts how he won over a rival legislator who had obstructed him. Instead of flattering the man, Franklin asked to (A) ____ a rare book from his library. The rival agreed, Franklin returned it with a note of thanks, and the two became steadfast friends. Psychologists have since proffered an explanation for this paradoxical result. Having done Franklin a favor, the rival felt compelled to justify his own conduct, and the most expedient way to do so was to deduce that Franklin must be worthy of assistance. In other words, we tend to (B) ____ the people we have helped, not only help the people we like.",
+     "options": [
+      "(A) borrow — (B) resent",
+      "(A) borrow — (B) like",
+      "(A) lend — (B) like",
+      "(A) buy — (B) avoid"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② (A) borrow — (B) like** — (A) 상대의 서재(his library)에 있는 책을 '빌려 달라(borrow)'고 했고 나중에 돌려주었다. lend는 빌려주는 쪽이라 방향이 거꾸로이다. (B) 도와준 일을 정당화하려고 상대를 좋게 보게 되니 '도와준 사람을 좋아하게 된다(like)'이다.",
+     "why": [
+      "① (A) borrow — (B) resent — (A)는 맞지만, (B)는 '원망하다'는 뜻이라 도와준 뒤 좋아하게 됐다는 말과 반대이다.",
+      "② (A) borrow — (B) like — 책을 빌려 달라고 했고, 도와준 사람을 좋아하게 된다. 정답이다.",
+      "③ (A) lend — (B) like — (B)는 맞지만, (A)는 '빌려주다'는 뜻이라 방향이 거꾸로이다.",
+      "④ (A) buy — (B) avoid — 책을 '샀다'는 말도, 상대를 '피한다'는 말도 글과 맞지 않는다."
+     ],
+     "trap": "③번은 (B) like가 맞아 보인다. 하지만 (A) lend는 '빌려주다'는 뜻이라, 책을 빌려 달라고 한 프랭클린 쪽이 아니라 빌려주는 경쟁자 쪽의 말이다.",
+     "trans": "다음 중 빈칸 (A)와 (B)에 가장 잘 들어가는 낱말 짝은 무엇인가? 자서전에서 벤저민 프랭클린은 자신을 가로막던 경쟁 의원을 어떻게 설득했는지 이야기한다. 그 사람을 추켜세우는 대신 프랭클린은 그의 서재에 있는 희귀한 책을 빌려 달라고 부탁했다. 경쟁자는 승낙했고, 프랭클린은 감사 편지와 함께 책을 돌려주었으며 두 사람은 굳건한 친구가 됐다. 심리학자들은 그 뒤에 이 모순된 결과에 대한 설명을 내놓았다. 프랭클린을 도와준 뒤 경쟁자는 자신의 행동을 정당화해야 했고, 가장 쉬운 방법은 프랭클린이 도움을 받을 만한 사람이라고 결론 내리는 것이었다. 다시 말해, 우리는 좋아하는 사람을 돕는 것뿐만 아니라, 도와준 사람을 좋아하게 되는 경향이 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the underlined words is NOT appropriate in the context?",
+     "passage": "In the 1790s, long before the electric telegraph, the French engineer Claude Chappe erected a network of towers that could relay messages across the country in a matter of hours. Each tower carried a set of movable wooden arms whose positions signified letters, numbers, or whole phrases. An operator peering at the next tower through a telescope would Ⓐ[u]copy[/u] each signal and transmit it down the line. The system was remarkably expeditious, but it had conspicuous Ⓑ[u]limitations[/u]: it could not work at night or in fog, and it demanded a large cadre of trained staff. The French government used it predominantly for military and official messages, keeping its codes Ⓒ[u]public[/u]. By the 1850s, however, the electric telegraph rendered the towers Ⓓ[u]obsolete[/u].",
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ Ⓒ public** — 군사·공문 전달에 쓴 통신망이라면 신호 부호는 '비밀(secret)'로 지켰어야 흐름이 맞다. public(공개된)은 어색하다.",
+     "why": [
+      "① Ⓐ copy — '베끼다'라는 뜻으로, 다음 탑의 신호를 그대로 전한다는 말과 맞다.",
+      "② Ⓑ limitations — '한계'라는 뜻으로, 밤과 안개에 쓸 수 없다는 말과 맞다.",
+      "③ Ⓒ public — '공개된'이라는 뜻이다. 군사·공문 전달에 쓴 통신망의 부호는 비밀로 지켜야 한다. 틀린 부분이다.",
+      "④ Ⓓ obsolete — '쓸모없어진'이라는 뜻으로, 전신이 나오며 탑이 쓰이지 않게 됐다는 말과 맞다."
+     ],
+     "trap": "public은 부호를 '공개했다'는 말이 자연스러워 보인다. 하지만 군사 통신망의 부호를 공개했다는 것은 흐름과 맞지 않는다.",
+     "trans": "다음 중 문맥에 맞지 않는 밑줄 친 낱말은 무엇인가? 1790년대, 전기 전신이 나오기 한참 전에 프랑스 기술자 클로드 샤프는 몇 시간 안에 전국에 메시지를 전할 수 있는 탑의 망을 세웠다. 각 탑에는 글자나 숫자, 온 문구를 뜻하는 위치를 가진 움직이는 나무 팔이 달려 있었다. 망원경으로 다음 탑을 들여다보는 통신원은 각 신호를 베껴서 줄을 따라 전했다. 그 체계는 놀랍도록 빨랐지만, 뚜렷한 한계가 있었다. 밤이나 안개 속에서는 쓸 수 없었고, 훈련받은 직원이 많이 필요했다. 프랑스 정부는 그것을 주로 군사 및 공문 전달에 썼고, 부호를 공개된 채로 두었다. 그런데 1850년대에는 전기 전신이 그 탑을 쓸모없게 만들었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "The haiku is a short Japanese poem traditionally arranged in three phrases of five, seven and five sound units. It may seem too [u]terse[/u] to say anything of consequence; its potency, however, lies precisely in what it omits. The seventeenth-century master Matsuo Bashō often presented a solitary concrete image such as a frog leaping into an old pond, and he trusted readers to supply the feeling it evoked. A good haiku does not explain; it suggests, beckoning the reader to complete the poem in imagination.",
+     "options": [
+      "laconic",
+      "lyrical",
+      "cryptic",
+      "nocturnal"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① laconic** — terse는 '(말이) 짧고 간결한'이라는 뜻이다. 5·7·5 소리 마디의 짧은 시라 의미 있는 말을 하기엔 너무 짧아 보인다는 문맥이다.",
+     "why": [
+      "① laconic — '말수가 적은, 간결한'이라는 뜻이다. terse와 뜻이 같다.",
+      "② lyrical — '서정적인'이라는 뜻이다. 같은 화제 낱말이지만 '짧다'는 뜻이 아니다.",
+      "③ cryptic — '수수께끼 같은'이라는 뜻이다. 암시한다는 대목에 기댄 함정이지, terse는 길이가 짧다는 뜻이다.",
+      "④ nocturnal — '밤의'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "cryptic은 '설명하지 않고 암시한다'는 뒤 대목에 기댄 함정이다. 하지만 terse는 길이가 짧다는 뜻이지 뜻이 숨겨져 있다는 뜻이 아니다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 하이쿠는 전통적으로 5·7·5 소리 마디의 세 구로 이루어진 짧은 일본 시이다. 무엇인가 중요한 것을 말하기에는 너무 간결해 보일 수 있다. 그러나 그 힘은 정확히 생략한 것에 있다. 17세기 거장 마쓰오 바쇼는 오래된 연못으로 개구리가 뛰어드는 장면 같은 홀로 선 구체적인 이미지를 자주 내놓았고, 독자가 그 이미지가 불러일으키는 감정을 채워 넣으리라고 믿었다. 좋은 하이쿠는 설명하지 않는다. 암시하며, 독자가 상상 속에서 시를 완성하도록 이끈다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "As regulators debate how far to trust the benchmark scores that AI companies publish for their models, an old warning from economics is back in vogue. In 1975 the British economist Charles Goodhart observed that statistical indicators tend to lose their validity once authorities endeavor to control them, an insight that has since been extended far beyond economics. When hospitals are assessed by waiting times, some may contrive ways to keep patients off the official list; when schools are ranked by test scores, teachers may spend more time drilling for exams than instructing. Defenders of measurement reply, with some justice, that abandoning numbers would leave institutions answerable to nothing but anecdote and favoritism. The lesson, then, is not that targets are useless but that any single target invites gaming. In each case above, a number that once offered a serviceable gauge of reality becomes ____ as soon as people are rewarded for changing it, unless it is checked against other measures.",
+     "options": [
+      "more accurate",
+      "harder to compute",
+      "distorted",
+      "entirely worthless"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ distorted** — 대기 명단에서 환자를 빼거나 시험 대비만 하는 예처럼, 숫자를 바꾸면 보상받게 되는 순간 그 숫자는 현실을 '비틀어(distorted)' 보여 준다는 말이다.",
+     "why": [
+      "① more accurate — '더 정확한'이라는 뜻이다. 숫자를 바꾸면 보상을 받는다는 말과 반대이다.",
+      "② harder to compute — '계산하기 더 어려운'이라는 뜻이다. 글은 계산이 아니라 타당성을 말한다.",
+      "③ distorted — '비틀어진'이라는 뜻이다. 숫자가 현실을 비틀어 보여 준다는 말과 맞는다.",
+      "④ entirely worthless — '완전히 쓸모없는'이라는 뜻이다. 글쓴이는 목표가 쓸모없다는 게 아니라고 했다."
+     ],
+     "trap": "④번은 그럴듯하다. 하지만 글쓴이는 목표가 쓸모없다는 게 아니라고 했고 다른 지표로 견주면 쓸 수 있다고 덧붙였다.",
+     "trans": "다음 중 빈칸에 가장 잘 들어가는 것은 무엇인가? 규제 당국이 인공지능 회사가 내놓는 기준 점수를 어디까지 믿어야 하는지 논쟁하는 가운데, 경제학의 오래된 경고가 다시 유행하고 있다. 1975년에 영국 경제학자 찰스 굿하트는 당국이 통제하려고 애쓰면 통계 지표가 타당성을 잃는 경향이 있다고 보았고, 그 통찰은 그 뒤 경제학을 훨씬 넘어 확장됐다. 대기 시간으로 병원을 평가하면 어떤 병원은 환자를 공식 명단에서 빼는 방법을 궁리할 수 있고, 시험 점수로 학교를 줄 세우면 교사는 가르치는 것보다 시험 대비에 더 많은 시간을 쓸 수 있다. 측정을 옹호하는 사람들은 어느 정도 옳게도, 숫자를 버리면 기관은 일화와 편애 말고는 책임질 것이 없게 된다고 답한다. 그러니 교훈은 목표가 쓸모없다는 것이 아니라, 어떤 하나의 목표든 속임수를 부른다는 것이다. 위의 각 경우에, 한때 현실을 가늠하는 쓸 만한 잣대였던 숫자는 사람들이 그것을 바꾸면 보상을 받는 순간, 다른 척도와 견주지 않는 한 비틀어 보여 지게 된다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Bullying once ceased, at least for a while, when a child left the schoolyard. Smartphones have upended that. Insults and humiliating images can now follow young people home and circulate among hundreds of classmates within minutes, and the anonymity of some platforms can [u]embolden[/u] attackers. Legislators have scrambled to keep pace: many countries have amended their laws so that schools must intervene in online harassment, and some have made intimidating or abusive messages a criminal offense. In late 2024 Australia went further, enacting a law that requires major social media platforms to bar children under sixteen from holding accounts, with the rules taking effect in December 2025. Proponents laud the ban as long-overdue protection. Critics contend that it may inadvertently shunt teenagers toward murkier corners of the internet, where harassment is even harder to monitor. Whether the ban protects children, then, may depend less on the law itself than on whether platforms can verify ages without gathering intrusive personal data.",
+     "options": [
+      "encourage",
+      "prosecute",
+      "disguise",
+      "outnumber"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① encourage** — embolden은 '대담하게 만들다, 부추기다'라는 뜻이다. 이름을 숨길 수 있으면 공격하는 쪽이 더 거리낌 없어진다는 문맥이다.",
+     "why": [
+      "① encourage — '부추기다, 용기를 주다'라는 뜻이다. embolden과 뜻이 같다.",
+      "② prosecute — '기소하다'라는 뜻이다. 같은 화제 낱말이지만 뜻이 다르다.",
+      "③ disguise — '위장하다'라는 뜻이다. 익명성이 공격자를 숨겨 준다는 말이 아니라 대담하게 만든다는 말이다.",
+      "④ outnumber — '수로 앞서다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "disguise는 익명성에 기댄 함정이다. 하지만 익명성이 공격자를 '숨겨 주는' 것이 아니라 '대담하게' 만든다는 게 이 문장의 말이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 괴롭힘은 한때 아이가 운동장을 떠나면 적어도 잠시 멈췄다. 스마트폰이 그것을 뒤집었다. 모욕과 창피한 이미지는 이제 젊은이를 집까지 따라가고 몇 분 안에 수백 명의 급우 사이로 퍼질 수 있으며, 일부 플랫폼의 익명성은 공격자를 대담하게 만들 수 있다. 입법자들은 그 속도를 따라가려고 애썼다. 많은 나라가 학교가 온라인 괴롭힘에 개입해야 하도록 법을 고쳤고, 어떤 나라는 위협적이거나 학대적인 메시지를 범죄로 만들었다. 2024년 말에 호주는 더 나아가 큰 소셜 미디어 플랫폼이 16세 미만 아동의 계정을 금지하도록 하는 법을 만들었고, 그 규칙은 2025년 12월부터 시행된다. 지지자들은 그 금지를 오래전부터 필요했던 보호라고 칭찬한다. 비판자들은 그것이 십대를 감시하기 더 어려운 인터넷의 더 어두운 구석으로 우연히 밀어낼 수 있다고 말한다. 그렇다면 그 금지가 아동을 보호하는지는 법 자체보다는 플랫폼이 거슬리는 개인 정보를 모으지 않고 나이를 확인할 수 있는지에 달려 있을지 모른다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 29,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following CANNOT be inferred from the passage?",
+     "passage": "Bullying once ceased, at least for a while, when a child left the schoolyard. Smartphones have upended that. Insults and humiliating images can now follow young people home and circulate among hundreds of classmates within minutes, and the anonymity of some platforms can [u]embolden[/u] attackers. Legislators have scrambled to keep pace: many countries have amended their laws so that schools must intervene in online harassment, and some have made intimidating or abusive messages a criminal offense. In late 2024 Australia went further, enacting a law that requires major social media platforms to bar children under sixteen from holding accounts, with the rules taking effect in December 2025. Proponents laud the ban as long-overdue protection. Critics contend that it may inadvertently shunt teenagers toward murkier corners of the internet, where harassment is even harder to monitor. Whether the ban protects children, then, may depend less on the law itself than on whether platforms can verify ages without gathering intrusive personal data.",
+     "options": [
+      "Australia's age limit was welcomed by every major social media company.",
+      "Some critics worry that an age ban could make harassment harder to detect.",
+      "Online harassment can continue after children leave school grounds.",
+      "How well the ban works may depend on how ages are checked."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① Australia's age limit was welcomed by every major social media company.** — 글은 법을 반기는 쪽(Proponents)과 비판하는 쪽을 소개할 뿐, 소셜 미디어 회사들이 모두 환영했다는 말은 없다. 그래서 이것은 끌어낼 수 없다.",
+     "why": [
+      "① Australia's age limit was welcomed by every major social media company. — '호주의 나이 제한은 모든 큰 소셜 미디어 회사가 환영했다'는 뜻이다. 글은 법을 반기는 쪽과 비판하는 쪽을 소개할 뿐 회사들이 모두 환영했다는 말이 없다. 끌어낼 수 없는 것이다.",
+      "② Some critics worry that an age ban could make harassment harder to detect. — '어떤 비판자는 나이 금지가 괴롭힘을 알아채기 더 어렵게 만들 수 있다고 걱정한다'는 뜻이다. 더 어두운 구석으로 밀려난다는 말과 맞는다.",
+      "③ Online harassment can continue after children leave school grounds. — '온라인 괴롭힘은 아이가 학교를 떠난 뒤에도 계속될 수 있다'는 뜻이다. 집까지 따라간다는 말과 맞는다.",
+      "④ How well the ban works may depend on how ages are checked. — '금지가 얼마나 잘 먹히는지는 나이를 어떻게 확인하느냐에 달려 있을 수 있다'는 뜻이다. 마지막 문장과 맞는다."
+     ],
+     "trap": "'지지자들이 환영한다'는 말과 '회사가 환영한다'는 말은 다르다. 글은 지지자가 누구인지 말하지 않는다.",
+     "trans": "다음 중 글에서 추론할 수 없는 것은 무엇인가? 괴롭힘은 한때 아이가 운동장을 떠나면 적어도 잠시 멈췄다. 스마트폰이 그것을 뒤집었다. 모욕과 창피한 이미지는 이제 젊은이를 집까지 따라가고 몇 분 안에 수백 명의 급우 사이로 퍼질 수 있으며, 일부 플랫폼의 익명성은 공격자를 대담하게 만들 수 있다. 입법자들은 그 속도를 따라가려고 애썼다. 많은 나라가 학교가 온라인 괴롭힘에 개입해야 하도록 법을 고쳤고, 어떤 나라는 위협적이거나 학대적인 메시지를 범죄로 만들었다. 2024년 말에 호주는 더 나아가 큰 소셜 미디어 플랫폼이 16세 미만 아동의 계정을 금지하도록 하는 법을 만들었고, 그 규칙은 2025년 12월부터 시행된다. 지지자들은 그 금지를 오래전부터 필요했던 보호라고 칭찬한다. 비판자들은 그것이 십대를 감시하기 더 어려운 인터넷의 더 어두운 구석으로 우연히 밀어낼 수 있다고 말한다. 그렇다면 그 금지가 아동을 보호하는지는 법 자체보다는 플랫폼이 거슬리는 개인 정보를 모으지 않고 나이를 확인할 수 있는지에 달려 있을지 모른다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is NOT consistent with the passage?",
+     "passage": "Every autumn, millions of songbirds migrate thousands of kilometers to wintering grounds they may never have seen, often journeying by night. How they navigate has long puzzled biologists. Birds are known to exploit the position of the sun and the constellations, yet those cues vanish under heavy cloud, and many birds still find their way. One prominent hypothesis posits that proteins called cryptochromes in birds' eyes react to the Earth's magnetic field, conceivably allowing the animals to perceive it as a faint pattern superimposed on their vision. Experiments with European robins have [u]lent weight to[/u] this idea: in the laboratory, feeble radio-frequency noise appears to disrupt their orientation. Skeptics note that no one has yet shown exactly how such a signal would travel from eye to brain, and that some results have proved hard to replicate. If the hypothesis is confirmed, birds can, in a sense, see a force that is invisible to us; if not, the compass may lie somewhere else in their bodies.",
+     "options": [
+      "Birds can find their way even when the sky is overcast.",
+      "Disruption of robins' orientation by radio noise has been observed mainly in the wild.",
+      "Scientists have not fully explained how a magnetic signal might reach the brain.",
+      "Some experimental findings on magnetic sensing have been difficult to repeat."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② Disruption of robins' orientation by radio noise has been observed mainly in the wild.** — 약한 무선 잡음이 울새의 방향 감각을 흐트러뜨린 것은 '실험실에서(in the laboratory)'라고 했다. 그러니 '주로 야생에서 관찰됐다'는 글과 맞지 않다.",
+     "why": [
+      "① Birds can find their way even when the sky is overcast. — '새는 하늘이 잔뜩 흐려도 길을 찾을 수 있다'는 뜻이다. 짙은 구름 아래에서도 길을 찾는다고 했다.",
+      "② Disruption of robins' orientation by radio noise has been observed mainly in the wild. — '무선 잡음이 울새의 방향 감각을 흐트러뜨리는 일은 주로 야생에서 관찰됐다'는 뜻이다. 글은 실험실이라고 했다. 글과 맞지 않는 것이다.",
+      "③ Scientists have not fully explained how a magnetic signal might reach the brain. — '과학자는 자기 신호가 뇌에 어떻게 닿는지 완전히 설명하지 못했다'는 뜻이다. 글에 그렇게 나와 있다.",
+      "④ Some experimental findings on magnetic sensing have been difficult to repeat. — '자기 감지에 대한 어떤 실험 결과는 되풀이하기 어려웠다'는 뜻이다. 글에 그렇게 나와 있다."
+     ],
+     "trap": "'주로 야생에서'라는 말이 문제이다. 글은 실험이 '실험실에서' 이뤄졌다고 분명히 말한다.",
+     "trans": "다음 중 글과 맞지 않는 것은 무엇인가? 매년 가을, 수백만 마리의 노래새는 한 번도 본 적 없는 월동지로 수천 킬로미터를 이동하며, 흔히 밤에 이동한다. 새가 어떻게 길을 찾는지는 오랫동안 생물학자를 궁금하게 했다. 새는 태양과 별자리의 위치를 이용하는 것으로 알려져 있지만, 그 단서는 짙은 구름 아래에서는 사라지고 많은 새는 그래도 길을 찾는다. 한 유명한 가설은 새의 눈 속에 있는 크립토크롬이라는 단백질이 지구 자기장에 반응해, 동물이 자기장을 시야에 겹쳐진 희미한 무늬로 느낄 수 있게 한다고 말한다. 유럽 울새를 이용한 실험은 이 생각에 힘을 실어 주었다. 실험실에서 약한 무선 주파수 잡음은 울새의 방향 감각을 흐트러뜨리는 듯했다. 회의론자는 그런 신호가 눈에서 뇌로 어떻게 가는지 아직 아무도 밝히지 못했고, 어떤 결과는 재현하기 어려웠다고 말한다. 그 가설이 확인되면 새는 우리에게 보이지 않는 힘을 어느 정도 볼 수 있다는 뜻이고, 그렇지 않다면 나침반은 몸의 다른 어딘가에 있을지 모른다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 31,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Every autumn, millions of songbirds migrate thousands of kilometers to wintering grounds they may never have seen, often journeying by night. How they navigate has long puzzled biologists. Birds are known to exploit the position of the sun and the constellations, yet those cues vanish under heavy cloud, and many birds still find their way. One prominent hypothesis posits that proteins called cryptochromes in birds' eyes react to the Earth's magnetic field, conceivably allowing the animals to perceive it as a faint pattern superimposed on their vision. Experiments with European robins have [u]lent weight to[/u] this idea: in the laboratory, feeble radio-frequency noise appears to disrupt their orientation. Skeptics note that no one has yet shown exactly how such a signal would travel from eye to brain, and that some results have proved hard to replicate. If the hypothesis is confirmed, birds can, in a sense, see a force that is invisible to us; if not, the compass may lie somewhere else in their bodies.",
+     "options": [
+      "supported",
+      "undermined",
+      "replicated",
+      "clarified"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① supported** — lend weight to는 '(주장에) 힘을 실어 주다'라는 뜻이다. 실험 결과가 가설과 맞아떨어졌다는 콜론 뒤 내용이 단서이다.",
+     "why": [
+      "① supported — '뒷받침했다'라는 뜻이다. lend weight to와 뜻이 같다.",
+      "② undermined — '약화시켰다'라는 뜻이다. 뒷받침한다는 말과 반대이다.",
+      "③ replicated — '재현했다'라는 뜻이다. 실험을 재현한다는 말이지 '생각'을 재현한다는 말이 되지 않는다.",
+      "④ clarified — '분명히 밝혔다'라는 뜻이다. 신호가 뇌로 가는 길은 아직 모른다고 했으니 가설을 밝혀 준 게 아니다."
+     ],
+     "trap": "clarified는 그럴듯하다. 하지만 글은 신호가 뇌로 가는 길은 아직 모른다고 해서 가설을 밝혀 준 게 아니라 뒷받침했을 뿐이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 매년 가을, 수백만 마리의 노래새는 한 번도 본 적 없는 월동지로 수천 킬로미터를 이동하며, 흔히 밤에 이동한다. 새가 어떻게 길을 찾는지는 오랫동안 생물학자를 궁금하게 했다. 새는 태양과 별자리의 위치를 이용하는 것으로 알려져 있지만, 그 단서는 짙은 구름 아래에서는 사라지고 많은 새는 그래도 길을 찾는다. 한 유명한 가설은 새의 눈 속에 있는 크립토크롬이라는 단백질이 지구 자기장에 반응해, 동물이 자기장을 시야에 겹쳐진 희미한 무늬로 느낄 수 있게 한다고 말한다. 유럽 울새를 이용한 실험은 이 생각에 힘을 실어 주었다. 실험실에서 약한 무선 주파수 잡음은 울새의 방향 감각을 흐트러뜨리는 듯했다. 회의론자는 그런 신호가 눈에서 뇌로 어떻게 가는지 아직 아무도 밝히지 못했고, 어떤 결과는 재현하기 어려웠다고 말한다. 그 가설이 확인되면 새는 우리에게 보이지 않는 힘을 어느 정도 볼 수 있다는 뜻이고, 그렇지 않다면 나침반은 몸의 다른 어딘가에 있을지 모른다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Dear Mina,\nYou asked in your last letter whether I rue leaving the city to keep the lighthouse on this island. The candid answer is that I did, for the whole of the first winter. The wind was relentless, the supply boat called only twice a month, and the silence at night was so absolute that I could hear my own heartbeat. But in spring, something in me thawed. I began to discern the birds that roosted on the precipitous cliffs, then the capricious moods of the sea, then the faint creaks the old tower makes as it cools after sunset. I no longer tally the days until the boat arrives. I think I have learned, at last, to be ____ without being lonely. Write soon, and tell me everything about your new apartment.\nYour brother, Joon",
+     "options": [
+      "preoccupied",
+      "alone",
+      "content",
+      "unhappy"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② alone** — 혼자 섬에서 지내는 일에 익숙해졌다는 편지이다. '혼자이면서도(alone) 외롭지 않게' 되었다는 말이 맞다. alone(혼자인)과 lonely(외로운)의 차이를 묻는 빈칸이다.",
+     "why": [
+      "① preoccupied — '골똘한'이라는 뜻이다. 혼자라는 처지와 맞지 않는다.",
+      "② alone — '혼자인'이라는 뜻이다. 혼자이면서도 외롭지 않다는 대비와 맞는다.",
+      "③ content — '만족한'이라는 뜻이다. 밝아진 분위기와 맞아 보이지만 '외롭지 않게'와 대비가 되지 않는다.",
+      "④ unhappy — '불행한'이라는 뜻이다. 봄에 마음이 풀렸다는 말과 반대이다."
+     ],
+     "trap": "content는 편지의 밝아진 분위기와 맞아 그럴듯하다. 하지만 '만족하면서도 외롭지 않게'는 대비가 되지 않는다. without being lonely와 맞서는 것은 처지(혼자)여야 한다.",
+     "trans": "다음 중 빈칸에 가장 잘 들어가는 것은 무엇인가? 친애하는 미나에게,\n지난 편지에서 네가 도시를 떠나 이 섬의 등대를 지키게 된 것을 후회하느냐고 물었지. 솔직한 답은 그렇다, 첫 겨울 내내 그랬다. 바람은 끊이지 않았고, 보급선은 한 달에 두 번만 왔으며, 밤의 고요는 너무 완전해서 내 심장 소리가 들릴 정도였다. 그런데 봄이 되자 내 안에서 무언가가 녹았다. 가파른 절벽에 깃든 새를 알아보기 시작했고, 그다음에는 변덕스러운 바다의 기분을, 그다음에는 해가 진 뒤 식으며 내는 오래된 탑의 희미한 삐걱거림을 알아보기 시작했다. 이제 나는 배가 오는 날을 세지 않는다. 마침내 혼자이면서도 외롭지 않게 되는 법을 배운 것 같다. 곧 편지 써, 새 아파트에 대한 모든 이야기를 들려줘.\n네 오빠 준이",
+     "needsKimDecision": false
+    },
+    {
+     "no": 33,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is consistent with the passage?",
+     "passage": "Dear Mina,\nYou asked in your last letter whether I rue leaving the city to keep the lighthouse on this island. The candid answer is that I did, for the whole of the first winter. The wind was relentless, the supply boat called only twice a month, and the silence at night was so absolute that I could hear my own heartbeat. But in spring, something in me thawed. I began to discern the birds that roosted on the precipitous cliffs, then the capricious moods of the sea, then the faint creaks the old tower makes as it cools after sunset. I no longer tally the days until the boat arrives. I think I have learned, at last, to be ____ without being lonely. Write soon, and tell me everything about your new apartment.\nYour brother, Joon",
+     "options": [
+      "The writer regretted the move throughout the first year.",
+      "The writer plans to return to the city in spring.",
+      "The writer found the first winter on the island arduous.",
+      "Mina has recently moved to the island."
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ The writer found the first winter on the island arduous.** — 첫 겨울 내내 섬에 온 것을 후회했다고 했으니, 첫 겨울이 힘들었다는 말과 맞다.",
+     "why": [
+      "① The writer regretted the move throughout the first year. — '글쓴이는 첫 해 내내 그 이주를 후회했다'는 뜻이다. 글은 '첫 겨울'이라고 했다.",
+      "② The writer plans to return to the city in spring. — '글쓴이는 봄에 도시로 돌아갈 계획이다'는 뜻이다. 봄에 도시로 돌아간다는 계획은 글에 없다.",
+      "③ The writer found the first winter on the island arduous. — '글쓴이는 섬에서의 첫 겨울이 힘들었다고 느꼈다'는 뜻이다. 첫 겨울 내내 후회했다는 말과 맞는다.",
+      "④ Mina has recently moved to the island. — '미나는 최근에 그 섬으로 이사했다'는 뜻이다. 새 아파트로 옮긴 사람은 미나이지 섬으로 왔다는 말이 아니다."
+     ],
+     "trap": "①번은 '첫 겨울'을 '첫 해 전체'로 넓힌 보기이다. 글은 '첫 겨울 내내'라고 했다.",
+     "trans": "다음 중 글과 맞는 것은 무엇인가? 친애하는 미나에게,\n지난 편지에서 네가 도시를 떠나 이 섬의 등대를 지키게 된 것을 후회하느냐고 물었지. 솔직한 답은 그렇다, 첫 겨울 내내 그랬다. 바람은 끊이지 않았고, 보급선은 한 달에 두 번만 왔으며, 밤의 고요는 너무 완전해서 내 심장 소리가 들릴 정도였다. 그런데 봄이 되자 내 안에서 무언가가 녹았다. 가파른 절벽에 깃든 새를 알아보기 시작했고, 그다음에는 변덕스러운 바다의 기분을, 그다음에는 해가 진 뒤 식으며 내는 오래된 탑의 희미한 삐걱거림을 알아보기 시작했다. 이제 나는 배가 오는 날을 세지 않는다. 마침내 혼자이면서도 외롭지 않게 되는 법을 배운 것 같다. 곧 편지 써, 새 아파트에 대한 모든 이야기를 들려줘.\n네 오빠 준이",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which pair of words best fills in blanks (A) and (B)?",
+     "passage": "Zero seems so self-evident to us that it is hard to conceive of arithmetic without it. Yet many sophisticated ancient civilizations dispensed with a true zero. The Babylonians eventually employed a placeholder symbol to denote a vacant position in a number, but they did not treat zero as a number in its own right. That (A) ____ came in India. In 628 the mathematician Brahmagupta formulated rules for computing with zero, asserting for example that a number minus itself equals zero. Indian numerals, including zero, later percolated through the Islamic world to Europe, where the Italian mathematician Fibonacci championed them in a treatise published in 1202. Even then, acceptance was sluggish; some merchants and officials were wary of the new numerals, fearing that they were easier to (B) ____ than Roman ones.",
+     "options": [
+      "(A) breakthrough — (B) read",
+      "(A) setback — (B) forge",
+      "(A) breakthrough — (B) falsify",
+      "(A) refinement — (B) memorize"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ (A) breakthrough — (B) falsify** — (A) 0을 자리 표시가 아니라 수로 다룬 것은 인도에서 온 '돌파구(breakthrough)'이다. (B) 상인과 관리가 '경계하며 두려워했다(wary, fearing)'고 했으니 새 숫자가 '위조하기(falsify)' 쉽다는 걱정이다.",
+     "why": [
+      "① (A) breakthrough — (B) read — (A)는 맞지만, (B)는 '읽기' 쉽다는 뜻이라 두려워했다는 말과 맞지 않는다.",
+      "② (A) setback — (B) forge — (A)는 '후퇴'라는 뜻이라 0을 수로 다룬 진전과 맞지 않는다.",
+      "③ (A) breakthrough — (B) falsify — 0을 수로 다룬 돌파구이고, 새 숫자가 위조하기 쉽다는 걱정이다. 정답이다.",
+      "④ (A) refinement — (B) memorize — '다듬음'도, '외우기' 쉽다는 말도 글과 맞지 않는다."
+     ],
+     "trap": "①번은 (A) breakthrough가 맞아 보인다. 하지만 (B) read를 넣으면 '읽기 쉽다'는 말이 되어, 상인과 관리가 두려워했다는 말과 맞지 않는다.",
+     "trans": "다음 중 빈칸 (A)와 (B)에 가장 잘 들어가는 낱말 짝은 무엇인가? 0은 우리에게 너무 당연해서 0 없이 셈하기를 상상하기 어렵다. 그런데 많은 발달한 고대 문명은 진정한 0 없이 지냈다. 바빌로니아인은 결국 수의 빈 자리를 나타내는 자리 표시 기호를 썼지만, 0을 그 자체로 수로 다루지는 않았다. 그 돌파구는 인도에서 왔다. 628년에 수학자 브라마굽타는 0으로 계산하는 규칙을 세웠는데, 예를 들어 어떤 수에서 그 수 자체를 빼면 0이 된다고 주장했다. 0을 포함한 인도 숫자는 나중에 이슬람 세계를 거쳐 유럽으로 퍼졌고, 그곳에서 이탈리아 수학자 피보나치는 1202년에 나온 책에서 그 숫자를 널리 알렸다. 그래도 받아들여지는 것은 더뎠다. 어떤 상인과 관리는 새 숫자가 로마 숫자보다 위조하기 더 쉽다고 두려워하며 새 숫자를 경계했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the main point of the passage?",
+     "passage": "Zero seems so self-evident to us that it is hard to conceive of arithmetic without it. Yet many sophisticated ancient civilizations dispensed with a true zero. The Babylonians eventually employed a placeholder symbol to denote a vacant position in a number, but they did not treat zero as a number in its own right. That (A) ____ came in India. In 628 the mathematician Brahmagupta formulated rules for computing with zero, asserting for example that a number minus itself equals zero. Indian numerals, including zero, later percolated through the Islamic world to Europe, where the Italian mathematician Fibonacci championed them in a treatise published in 1202. Even then, acceptance was sluggish; some merchants and officials were wary of the new numerals, fearing that they were easier to (B) ____ than Roman ones.",
+     "options": [
+      "Brahmagupta set out rules for calculating with zero in 628.",
+      "Zero became a true number only incrementally, through a long history across several cultures.",
+      "Fibonacci's treatise was the decisive step that made zero a true number.",
+      "The Babylonians were the first to treat zero as a number in its own right."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② Zero became a true number only incrementally, through a long history across several cultures.** — 바빌로니아의 자리 표시, 인도의 계산 규칙, 이슬람 세계를 거쳐 유럽에 늦게 받아들여진 과정을 차례로 보여 주는 글이다.",
+     "why": [
+      "① Brahmagupta set out rules for calculating with zero in 628. — '브라마굽타는 628년에 0으로 계산하는 규칙을 세웠다'는 뜻이다. 사실이지만 한 대목일 뿐이다.",
+      "② Zero became a true number only incrementally, through a long history across several cultures. — '0은 여러 문화를 거친 긴 역사를 통해 조금씩 진정한 수가 됐다'는 뜻이다. 글의 요지와 맞는다.",
+      "③ Fibonacci's treatise was the decisive step that made zero a true number. — '피보나치의 책은 0을 진정한 수로 만든 결정적인 한 걸음이었다'는 뜻이다. 피보나치는 이미 있던 숫자를 유럽에 널리 알렸을 뿐이다.",
+      "④ The Babylonians were the first to treat zero as a number in its own right. — '바빌로니아인은 0을 그 자체로 수로 다룬 첫 사람들이다'는 뜻이다. 바빌로니아는 0을 수로 다루지 않았다고 했다."
+     ],
+     "trap": "①번은 사실이지만 글의 한 대목일 뿐이다. 요지는 0이 여러 문화를 거쳐 천천히 수가 됐다는 점이다.",
+     "trans": "다음 중 글의 요지는 무엇인가? 0은 우리에게 너무 당연해서 0 없이 셈하기를 상상하기 어렵다. 그런데 많은 발달한 고대 문명은 진정한 0 없이 지냈다. 바빌로니아인은 결국 수의 빈 자리를 나타내는 자리 표시 기호를 썼지만, 0을 그 자체로 수로 다루지는 않았다. 그 돌파구는 인도에서 왔다. 628년에 수학자 브라마굽타는 0으로 계산하는 규칙을 세웠는데, 예를 들어 어떤 수에서 그 수 자체를 빼면 0이 된다고 주장했다. 0을 포함한 인도 숫자는 나중에 이슬람 세계를 거쳐 유럽으로 퍼졌고, 그곳에서 이탈리아 수학자 피보나치는 1202년에 나온 책에서 그 숫자를 널리 알렸다. 그래도 받아들여지는 것은 더뎠다. 어떤 상인과 관리는 새 숫자가 로마 숫자보다 위조하기 더 쉽다고 두려워하며 새 숫자를 경계했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 36,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Buying secondhand was once associated with thrift or even penury. Today, resale apps make it effortless to sell an unwanted jacket or a used phone within hours, and the market for secondhand goods has expanded briskly, notably among younger shoppers. Advocates hail this as a step toward a circular economy, in which products remain in circulation for as long as feasible rather than being discarded. Governments have begun to [u]nudge[/u] consumers in the same direction: in 2024 the European Union adopted a directive bolstering consumers' right to have goods repaired, and it agreed to prohibit large companies from destroying unsold apparel and footwear. Skeptics caution, however, that easy resale can also fuel overconsumption. If shoppers know they can readily resell what they buy, they may simply buy more, and a jacket that changes hands five times still had to be manufactured once. The environmental benefit, in other words, depends on whether a secondhand purchase replaces a new one or merely adds to it.",
+     "options": [
+      "compel",
+      "baffle",
+      "outrun",
+      "coax"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ coax** — nudge는 '(팔꿈치로 쿡 찌르듯) 슬며시 이끌다'라는 뜻이다. 수리받을 권리를 넓히고 재고 폐기를 막아 소비자를 같은 방향으로 이끈다는 문맥이다.",
+     "why": [
+      "① compel — '강제하다'라는 뜻이다. 정부가 규칙을 만든다는 대목과 어울려 보이지만, nudge는 억지로가 아니라 부드럽게 미는 것이다.",
+      "② baffle — '당황하게 하다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "③ outrun — '앞지르다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ coax — '살살 달래어 ~하게 하다'라는 뜻이다. nudge와 뜻이 같다."
+     ],
+     "trap": "compel은 정부가 규칙을 만든다는 대목과 어울려 그럴듯하다. 하지만 nudge는 억지로가 아니라 부드럽게 미는 것이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 중고로 사는 일은 한때 절약, 심지어 가난과 관련이 있었다. 오늘날 중고 거래 앱은 원하지 않는 재킷이나 쓴 휴대전화를 몇 시간 안에 팔기 쉽게 만들고, 중고품 시장은 빠르게 커졌는데, 특히 젊은 구매자 사이에서 그렇다. 옹호자들은 이것을 순환 경제로 가는 한 걸음이라고 칭찬한다. 순환 경제에서는 물건이 버려지기보다 가능한 한 오래 쓰인다. 정부는 소비자를 같은 방향으로 슬며시 이끌기 시작했다. 2024년에 유럽연합은 소비자가 물건을 수리받을 권리를 강화하는 지침을 채택했고, 큰 회사가 팔리지 않은 옷과 신발을 없애는 것을 금지하기로 했다. 그러나 회의론자는 쉬운 중고 거래가 과소비를 부추길 수도 있다고 경고한다. 구매자가 산 것을 쉽게 다시 팔 수 있다는 것을 알면 그냥 더 많이 살 수 있고, 다섯 번 주인이 바뀐 재킷도 한 번은 만들어져야 했다. 다시 말해 환경에 좋은지는 중고 구매가 새 물건을 대신하느냐, 아니면 그저 더해지느냐에 달려 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the author's attitude toward the claim that resale benefits the environment?",
+     "passage": "Buying secondhand was once associated with thrift or even penury. Today, resale apps make it effortless to sell an unwanted jacket or a used phone within hours, and the market for secondhand goods has expanded briskly, notably among younger shoppers. Advocates hail this as a step toward a circular economy, in which products remain in circulation for as long as feasible rather than being discarded. Governments have begun to [u]nudge[/u] consumers in the same direction: in 2024 the European Union adopted a directive bolstering consumers' right to have goods repaired, and it agreed to prohibit large companies from destroying unsold apparel and footwear. Skeptics caution, however, that easy resale can also fuel overconsumption. If shoppers know they can readily resell what they buy, they may simply buy more, and a jacket that changes hands five times still had to be manufactured once. The environmental benefit, in other words, depends on whether a secondhand purchase replaces a new one or merely adds to it.",
+     "options": [
+      "wholehearted endorsement",
+      "conditional acceptance",
+      "outright rejection",
+      "complete indifference"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② conditional acceptance** — 글쓴이는 순환 경제라는 주장과 과소비 경고를 함께 소개한 뒤, 환경 이득은 중고 구매가 새 물건을 '대신하느냐 더해지느냐에 달렸다(depends on)'고 맺는다. 조건을 달아 받아들이는 태도이다.",
+     "why": [
+      "① wholehearted endorsement — '전적으로 지지한다'는 뜻이다. 앞부분의 옹호 쪽 주장만 본 보기이다.",
+      "② conditional acceptance — '조건을 달아 받아들인다'는 뜻이다. 환경 이득은 새 물건을 대신하느냐에 달렸다는 결론과 맞는다.",
+      "③ outright rejection — '완전히 거부한다'는 뜻이다. 회의론자의 경고를 글쓴이 결론으로 착각하게 만든 보기이다.",
+      "④ complete indifference — '완전히 무관심하다'는 뜻이다. 글쓴이는 증거를 따져 보자고 말한다."
+     ],
+     "trap": "①번은 앞부분의 옹호 쪽 주장만 본 보기이다. 글쓴이는 회의론자의 경고도 소개하고 '달려 있다'고 맺는다.",
+     "trans": "다음 중 중고 거래가 환경에 좋다는 주장에 대한 글쓴이의 태도는 무엇인가? 중고로 사는 일은 한때 절약, 심지어 가난과 관련이 있었다. 오늘날 중고 거래 앱은 원하지 않는 재킷이나 쓴 휴대전화를 몇 시간 안에 팔기 쉽게 만들고, 중고품 시장은 빠르게 커졌는데, 특히 젊은 구매자 사이에서 그렇다. 옹호자들은 이것을 순환 경제로 가는 한 걸음이라고 칭찬한다. 순환 경제에서는 물건이 버려지기보다 가능한 한 오래 쓰인다. 정부는 소비자를 같은 방향으로 슬며시 이끌기 시작했다. 2024년에 유럽연합은 소비자가 물건을 수리받을 권리를 강화하는 지침을 채택했고, 큰 회사가 팔리지 않은 옷과 신발을 없애는 것을 금지하기로 했다. 그러나 회의론자는 쉬운 중고 거래가 과소비를 부추길 수도 있다고 경고한다. 구매자가 산 것을 쉽게 다시 팔 수 있다는 것을 알면 그냥 더 많이 살 수 있고, 다섯 번 주인이 바뀐 재킷도 한 번은 만들어져야 했다. 다시 말해 환경에 좋은지는 중고 구매가 새 물건을 대신하느냐, 아니면 그저 더해지느냐에 달려 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which pair of words best fills in blanks (A) and (B)?",
+     "passage": "Between the 1880s and the 1910s, the Scottish-American industrialist Andrew Carnegie bankrolled the construction of more than 2,500 public libraries around the world, most of them in the United States. Carnegie, who had grown up impoverished and schooled himself by borrowing books from a local man's private collection, fervently believed that libraries offered ordinary people a ladder of self-improvement. His gifts, however, came with stipulations. A town that wanted a Carnegie library had to furnish the land and promise to pay for the building's upkeep with public money every year. Carnegie reasoned that a community which paid for its own library would esteem it, whereas an outright gift might be (A) ____. The program was not without detractors. Some workers resented accepting largesse from a man whose steel mills paid meager wages and had been the scene of a violent strike. A few towns spurned his money altogether.\nYet the buildings outlived the controversy; many still stand, some repurposed as museums or community centers, and several generations of readers have [u]made use of[/u] them, often oblivious to the bargain that put them there or to the arguments it once provoked. Whatever one's verdict on the man, his libraries helped make free public reading an (B) ____ part of civic life.",
+     "options": [
+      "(A) neglected — (B) marginal",
+      "(A) resented — (B) integral",
+      "(A) treasured — (B) obsolete",
+      "(A) neglected — (B) integral"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ (A) neglected — (B) integral** — (A) whereas로 '제 돈을 낸 마을은 아낀다(esteem)'와 대비되니 공짜 선물은 '방치될(neglected)' 수 있다는 말이다. (B) 건물이 지금도 서 있고 여러 세대가 썼으니 공공 독서를 시민 생활의 '없어서는 안 될(integral)' 부분으로 만들었다는 결론이다.",
+     "why": [
+      "① (A) neglected — (B) marginal — (A)는 맞지만, (B)는 '주변적인'이라는 뜻이라 도서관이 시민 생활의 일부가 됐다는 결론과 반대이다.",
+      "② (A) resented — (B) integral — (B)는 맞지만, (A)는 '원망받는'이라는 뜻이라 아끼느냐 내버려 두느냐의 대비와 맞지 않는다.",
+      "③ (A) treasured — (B) obsolete — 공짜 선물을 '소중히 여긴다'는 말도, 도서관이 '쓸모없어졌다'는 말도 글과 맞지 않는다.",
+      "④ (A) neglected — (B) integral — 공짜 선물은 방치될 수 있고, 무료 공공 독서는 시민 생활의 없어서는 안 될 부분이 됐다. 정답이다."
+     ],
+     "trap": "②번은 (B) integral이 맞아 보인다. 하지만 (A) resented는 일부 노동자가 카네기의 선심을 못마땅해했다는 뒤 대목에 기댄 함정이다. 카네기의 추론은 아끼느냐 내버려 두느냐의 대비이다.",
+     "trans": "다음 중 빈칸 (A)와 (B)에 가장 잘 들어가는 낱말 짝은 무엇인가? 1880년대부터 1910년대까지 스코틀랜드계 미국인 산업가 앤드루 카네기는 전 세계에 2,500곳이 넘는 공공 도서관을 짓는 데 돈을 댔는데, 대부분 미국에 있었다. 가난하게 자라 동네 사람의 개인 서재에서 책을 빌려 스스로 공부했던 카네기는 도서관이 평범한 사람에게 스스로 나아지는 사다리를 준다고 열렬히 믿었다. 그러나 그의 선물에는 조건이 붙었다. 카네기 도서관을 원하는 마을은 땅을 내놓고 매년 공공 돈으로 건물 유지비를 내겠다고 약속해야 했다. 카네기는 제 돈을 낸 마을은 도서관을 아낄 것이고, 공짜 선물은 방치될 수 있다고 생각했다. 그 사업에 반대하는 사람도 없지 않았다. 어떤 노동자는 임금이 적고 폭력적인 파업이 있었던 제철소를 운영한 사람의 후한 선물을 받는 것을 못마땅해했다. 몇몇 마을은 그의 돈을 아예 거절했다.\n그런데 건물은 논란보다 오래 남았다. 많은 건물이 지금도 서 있고, 어떤 건물은 박물관이나 주민센터로 다시 쓰이며, 여러 세대의 독자가 그 도서관을 이용해 왔는데, 흔히 그곳에 도서관을 세운 거래나 한때 일으킨 논쟁을 모른 채 말이다. 그 사람에 대한 판단이 어떻든, 그의 도서관은 무료 공공 독서를 시민 생활의 없어서는 안 될 부분으로 만드는 데 도움이 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 39,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Between the 1880s and the 1910s, the Scottish-American industrialist Andrew Carnegie bankrolled the construction of more than 2,500 public libraries around the world, most of them in the United States. Carnegie, who had grown up impoverished and schooled himself by borrowing books from a local man's private collection, fervently believed that libraries offered ordinary people a ladder of self-improvement. His gifts, however, came with stipulations. A town that wanted a Carnegie library had to furnish the land and promise to pay for the building's upkeep with public money every year. Carnegie reasoned that a community which paid for its own library would esteem it, whereas an outright gift might be (A) ____. The program was not without detractors. Some workers resented accepting largesse from a man whose steel mills paid meager wages and had been the scene of a violent strike. A few towns spurned his money altogether.\nYet the buildings outlived the controversy; many still stand, some repurposed as museums or community centers, and several generations of readers have [u]made use of[/u] them, often oblivious to the bargain that put them there or to the arguments it once provoked. Whatever one's verdict on the man, his libraries helped make free public reading an (B) ____ part of civic life.",
+     "options": [
+      "financed",
+      "renovated",
+      "deciphered",
+      "utilized"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ utilized** — make use of는 '이용하다'라는 뜻이다. 여러 세대의 독자가 도서관을 써 왔다는 문맥이다.",
+     "why": [
+      "① financed — '돈을 댔다'라는 뜻이다. 카네기 쪽 일이지 독자가 한 일이 아니다.",
+      "② renovated — '보수했다'라는 뜻이다. 건물을 고쳐 쓴다는 대목에 기댄 함정이지 독자가 한 일이 아니다.",
+      "③ deciphered — '해독했다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ utilized — '이용했다'라는 뜻이다. make use of와 뜻이 같다."
+     ],
+     "trap": "renovated는 박물관·주민센터로 고쳐 쓴다는 앞 대목에 기댄 함정이다. 하지만 그것은 독자가 한 일이 아니다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 1880년대부터 1910년대까지 스코틀랜드계 미국인 산업가 앤드루 카네기는 전 세계에 2,500곳이 넘는 공공 도서관을 짓는 데 돈을 댔는데, 대부분 미국에 있었다. 가난하게 자라 동네 사람의 개인 서재에서 책을 빌려 스스로 공부했던 카네기는 도서관이 평범한 사람에게 스스로 나아지는 사다리를 준다고 열렬히 믿었다. 그러나 그의 선물에는 조건이 붙었다. 카네기 도서관을 원하는 마을은 땅을 내놓고 매년 공공 돈으로 건물 유지비를 내겠다고 약속해야 했다. 카네기는 제 돈을 낸 마을은 도서관을 아낄 것이고, 공짜 선물은 방치될 수 있다고 생각했다. 그 사업에 반대하는 사람도 없지 않았다. 어떤 노동자는 임금이 적고 폭력적인 파업이 있었던 제철소를 운영한 사람의 후한 선물을 받는 것을 못마땅해했다. 몇몇 마을은 그의 돈을 아예 거절했다.\n그런데 건물은 논란보다 오래 남았다. 많은 건물이 지금도 서 있고, 어떤 건물은 박물관이나 주민센터로 다시 쓰이며, 여러 세대의 독자가 그 도서관을 이용해 왔는데, 흔히 그곳에 도서관을 세운 거래나 한때 일으킨 논쟁을 모른 채 말이다. 그 사람에 대한 판단이 어떻든, 그의 도서관은 무료 공공 독서를 시민 생활의 없어서는 안 될 부분으로 만드는 데 도움이 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would be the most suitable title for the passage?",
+     "passage": "Between the 1880s and the 1910s, the Scottish-American industrialist Andrew Carnegie bankrolled the construction of more than 2,500 public libraries around the world, most of them in the United States. Carnegie, who had grown up impoverished and schooled himself by borrowing books from a local man's private collection, fervently believed that libraries offered ordinary people a ladder of self-improvement. His gifts, however, came with stipulations. A town that wanted a Carnegie library had to furnish the land and promise to pay for the building's upkeep with public money every year. Carnegie reasoned that a community which paid for its own library would esteem it, whereas an outright gift might be (A) ____. The program was not without detractors. Some workers resented accepting largesse from a man whose steel mills paid meager wages and had been the scene of a violent strike. A few towns spurned his money altogether.\nYet the buildings outlived the controversy; many still stand, some repurposed as museums or community centers, and several generations of readers have [u]made use of[/u] them, often oblivious to the bargain that put them there or to the arguments it once provoked. Whatever one's verdict on the man, his libraries helped make free public reading an (B) ____ part of civic life.",
+     "options": [
+      "A Childhood Spent Borrowing Books",
+      "Why Some Towns Refused Carnegie's Money",
+      "Carnegie's Libraries: Generosity with Strings Attached",
+      "The Rise of the American Steel Industry"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ Carnegie's Libraries: Generosity with Strings Attached** — 카네기가 도서관을 지어 주되 땅과 유지비를 조건으로 걸었고, 반발도 있었지만 도서관이 시민 생활의 일부가 됐다는 글이다.",
+     "why": [
+      "① A Childhood Spent Borrowing Books — '책을 빌리며 보낸 어린 시절'이라는 뜻이다. 어린 시절 한 대목일 뿐이다.",
+      "② Why Some Towns Refused Carnegie's Money — '왜 어떤 마을은 카네기의 돈을 거절했는가'라는 뜻이다. 몇몇 마을의 이야기일 뿐이다.",
+      "③ Carnegie's Libraries: Generosity with Strings Attached — '카네기의 도서관: 조건이 붙은 후함'이라는 뜻이다. 조건을 건 선물과 그 결과를 다룬 글의 중심과 맞는다.",
+      "④ The Rise of the American Steel Industry — '미국 제철 산업의 부상'이라는 뜻이다. 제철 산업은 비판의 배경일 뿐이다."
+     ],
+     "trap": "②번은 반발 대목에 기댄 보기이다. 하지만 몇몇 마을의 거절은 글 전체가 아니라 한 대목이다.",
+     "trans": "다음 중 글에 가장 잘 맞는 제목은 무엇인가? 1880년대부터 1910년대까지 스코틀랜드계 미국인 산업가 앤드루 카네기는 전 세계에 2,500곳이 넘는 공공 도서관을 짓는 데 돈을 댔는데, 대부분 미국에 있었다. 가난하게 자라 동네 사람의 개인 서재에서 책을 빌려 스스로 공부했던 카네기는 도서관이 평범한 사람에게 스스로 나아지는 사다리를 준다고 열렬히 믿었다. 그러나 그의 선물에는 조건이 붙었다. 카네기 도서관을 원하는 마을은 땅을 내놓고 매년 공공 돈으로 건물 유지비를 내겠다고 약속해야 했다. 카네기는 제 돈을 낸 마을은 도서관을 아낄 것이고, 공짜 선물은 방치될 수 있다고 생각했다. 그 사업에 반대하는 사람도 없지 않았다. 어떤 노동자는 임금이 적고 폭력적인 파업이 있었던 제철소를 운영한 사람의 후한 선물을 받는 것을 못마땅해했다. 몇몇 마을은 그의 돈을 아예 거절했다.\n그런데 건물은 논란보다 오래 남았다. 많은 건물이 지금도 서 있고, 어떤 건물은 박물관이나 주민센터로 다시 쓰이며, 여러 세대의 독자가 그 도서관을 이용해 왔는데, 흔히 그곳에 도서관을 세운 거래나 한때 일으킨 논쟁을 모른 채 말이다. 그 사람에 대한 판단이 어떻든, 그의 도서관은 무료 공공 독서를 시민 생활의 없어서는 안 될 부분으로 만드는 데 도움이 됐다.",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

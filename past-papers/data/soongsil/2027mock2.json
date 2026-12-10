@@ -1,0 +1,1398 @@
+{
+ "school": "soongsil",
+ "schoolKo": "숭실대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 50,
+ "minutes": 90,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "[1-10] 1점 / [11-20] 1.5점 / [21-35] 2점 / [36-45] 2.5점 / [46-50] 4점 (합계 100점) · 오답 감점 없음 (사이트 페이지와 2026학년도 모집요강 요약에 감점 규정 없음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-ssu",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "문법 (1~2번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 1,
+   "instr": "[1-2] Choose the one that is grammatically INCORRECT.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\nThe revised curriculum requires undergraduates to read primary sources, ①[u]to evaluate[/u] competing interpretations, and ②[u]presenting[/u] their conclusions in a seminar ③[u]attended[/u] by faculty members ④[u]who[/u] did not teach the course.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "key": "requires 뒤에 to read, to evaluate가 나란히 이어지니 세 번째도 (to) present여야 병렬이 맞다. presenting만 꼴이 다르다.",
+     "why": [
+      "① to evaluate — to read와 나란히 오는 to부정사로 맞다.",
+      "② presenting — to read, to evaluate와 나란해야 하므로 (to) present여야 한다. presenting은 틀렸다.",
+      "③ attended — '교수들이 참석하는' 세미나라 수동 과거분사로 맞다.",
+      "④ who — faculty members를 받는 관계대명사로 맞다."
+     ],
+     "trap": "나란히 오는 말은 같은 꼴이어야 한다. to read, to evaluate 뒤에는 to present가 와야 한다.",
+     "trans": "문법적으로 틀린 것을 고르시오.\n개정된 교육과정은 학부생에게 1차 자료를 읽고, 서로 다른 해석을 평가하고, 그 과목을 가르치지 않은 교수가 참석한 세미나에서 결론을 발표하도록 요구한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 1,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\n①[u]Restoring[/u] the wetlands that ②[u]once[/u] fringed the estuary ③[u]have proved[/u] far more expensive than the planners ④[u]anticipated[/u], largely because the soil had been contaminated by decades of industrial runoff.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "key": "주어는 동명사구 Restoring the wetlands ...라 단수로 받아야 한다. 바로 앞 wetlands에 끌려 복수로 쓰면 안 되고 has proved가 맞다.",
+     "why": [
+      "① Restoring — 동명사가 문장의 주어가 되는 것으로 맞다.",
+      "② once — '한때'라는 부사로 맞다.",
+      "③ have proved — 주어는 동명사구라 단수이므로 has proved가 맞다. have proved는 틀렸다.",
+      "④ anticipated — 과거 시제로 맞다."
+     ],
+     "trap": "주어가 무엇인지 확인한다. 주어는 wetlands(복수)가 아니라 동명사구 Restoring the wetlands ...이다.",
+     "trans": "문법적으로 틀린 것을 고르시오.\n한때 하구 가장자리에 있던 습지를 복원하는 일은 계획자가 예상한 것보다 훨씬 비싸다는 것이 드러났는데, 이는 수십 년간의 산업 폐수로 흙이 오염됐기 때문이다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (3~6번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 1,
+   "instr": "[3-6] Choose the one that best fills in the blank.",
+   "items": [
+    {
+     "no": 3,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nThe beleaguered airline hoped to ____ its pandemic losses by raising fares on its busiest international routes.",
+     "passage": null,
+     "options": [
+      "squander",
+      "forfeit",
+      "disburse",
+      "recoup"
+     ],
+     "answer": 4,
+     "key": "운임을 올려 팬데믹 때 본 손실을 '만회하려' 했다는 흐름이다. recoup이 맞다.",
+     "why": [
+      "① squander — '낭비하다'라는 뜻으로, 손실을 메우는 행동이 아니다.",
+      "② forfeit — '잃다'라는 뜻으로, 손실을 메우는 행동이 아니다.",
+      "③ disburse — '지출하다'라는 뜻으로, 손실을 메우는 행동이 아니다.",
+      "④ recoup — '만회하다, 되찾다'라는 뜻으로, 운임을 올려 손실을 메우려 했다는 흐름에 맞다."
+     ],
+     "trap": "뒤 행동(운임을 올렸다)이 앞 동사의 뜻을 말해 준다. 손실을 메우려는 행동이다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n궁지에 몰린 항공사는 가장 붐비는 국제 노선의 운임을 올려 팬데믹 손실을 ____ 하려 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nThe hastily drafted treaty failed to ____ the frontier clearly, leaving both nations to claim the same fertile valley.",
+     "passage": null,
+     "options": [
+      "delineate",
+      "obfuscate",
+      "alienate",
+      "eradicate"
+     ],
+     "answer": 1,
+     "key": "두 나라가 같은 골짜기를 서로 제 땅이라 하게 된 까닭은 국경을 분명히 '획정하지' 못했기 때문이다. delineate가 맞다.",
+     "why": [
+      "① delineate — '획정하다, 분명히 정하다'라는 뜻으로, 국경을 분명히 정하지 못해 두 나라가 같은 골짜기를 주장했다는 흐름에 맞다.",
+      "② obfuscate — '흐리게 하다'라는 뜻으로, clearly와 부딪힌다.",
+      "③ alienate — '멀어지게 하다'라는 뜻으로, 국경을 분명히 한다는 뜻이 아니다.",
+      "④ eradicate — '뿌리 뽑다'라는 뜻으로, 국경을 분명히 한다는 뜻이 아니다."
+     ],
+     "trap": "뒤 결과(두 나라가 같은 골짜기를 주장한다)가 앞 빈칸의 뜻을 정한다. 국경이 분명하지 않았다는 것이다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n서둘러 만든 조약은 국경을 분명히 ____ 하지 못해 두 나라가 같은 비옥한 골짜기를 주장하게 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nA sense of foreboding seemed to ____ the entire village in the weeks before the new dam was scheduled to open.",
+     "passage": null,
+     "options": [
+      "pervade",
+      "elude",
+      "exonerate",
+      "embellish"
+     ],
+     "answer": 1,
+     "key": "불길한 예감이 마을 전체에 '퍼져 있었다'는 뜻이 와야 한다. pervade가 맞다.",
+     "why": [
+      "① pervade — '(곳곳에) 퍼지다'라는 뜻으로, 불길한 예감이 마을 전체에 퍼졌다는 흐름에 맞다.",
+      "② elude — '교묘히 피하다'라는 뜻으로, 마을 전체를 덮는 분위기와 어울리지 않는다.",
+      "③ exonerate — '무죄로 하다'라는 뜻으로, 예감이 퍼진다는 뜻이 아니다.",
+      "④ embellish — '꾸미다'라는 뜻으로, 예감이 퍼진다는 뜻이 아니다."
+     ],
+     "trap": "주어(불길한 예감)와 목적어(마을 전체)를 함께 본다. 분위기가 마을을 덮는다는 말이 와야 한다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n새 댐이 열리기로 한 몇 주 전부터 불길한 예감이 마을 전체에 ____ 있는 듯했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nAlthough the herbal remedy is widely marketed, rigorous clinical trials have found it no more ____ than a sugar pill.",
+     "passage": null,
+     "options": [
+      "venomous",
+      "efficacious",
+      "ostentatious",
+      "contagious"
+     ],
+     "answer": 2,
+     "key": "임상시험이 따지는 것은 약효이다. 설탕 알약(위약)보다 더 '효과가 있지' 않다는 뜻이 와야 한다. efficacious가 맞다.",
+     "why": [
+      "① venomous — '독이 있는'이라는 뜻으로, 약의 효능 비교와 이어지지 않는다.",
+      "② efficacious — '효과가 있는'이라는 뜻으로, 위약보다 더 효과가 있지 않다는 흐름에 맞다.",
+      "③ ostentatious — '과시하는'이라는 뜻으로, 약의 효능 비교와 이어지지 않는다.",
+      "④ contagious — '전염되는'이라는 뜻으로, 약의 효능 비교와 이어지지 않는다."
+     ],
+     "trap": "무엇을 비교하는지 본다. 임상시험은 약효를 비교한다. 효능을 뜻하는 말이 와야 한다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n그 약초 치료제는 널리 팔리지만, 엄격한 임상시험을 보면 설탕 알약보다 더 ____ 하지 않다는 것이 밝혀졌다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "어휘 (7~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 1,
+   "instr": "[7-10] Choose the one that is closest in meaning to the underlined word.",
+   "items": [
+    {
+     "no": 7,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nThe inspector cast only a [u]perfunctory[/u] glance at the machinery before signing the safety certificate.",
+     "passage": null,
+     "options": [
+      "cursory",
+      "meticulous",
+      "hostile",
+      "nostalgic"
+     ],
+     "answer": 1,
+     "key": "perfunctory는 '형식적인, 건성인'이라는 뜻으로 cursory와 가깝다. 기계를 흘끗 보고 바로 서명했다는 문맥이 단서이다.",
+     "why": [
+      "① cursory — '대충 하는, 겉핥기식의'라는 뜻으로, 흘끗 보고 바로 서명했다는 문맥에 맞다.",
+      "② meticulous — '꼼꼼한'이라는 뜻으로, 대충 본 것과 반대이다.",
+      "③ hostile — '적대적인'이라는 뜻으로, 대충 본 것과 맞지 않는다.",
+      "④ nostalgic — '그리워하는'이라는 뜻으로, 대충 본 것과 맞지 않는다."
+     ],
+     "trap": "밑줄 친 말 뒤의 행동(흘끗 보고 바로 서명했다)이 뜻을 말해 준다. 대충 했다는 것이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n검사관은 안전 증명서에 서명하기 전에 기계를 [u]perfunctory[/u]하게 흘끗 봤을 뿐이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nThe professor drew a simple diagram to [u]elucidate[/u] a theory that had baffled her students for weeks.",
+     "passage": null,
+     "options": [
+      "obscure",
+      "clarify",
+      "fabricate",
+      "endorse"
+     ],
+     "answer": 2,
+     "key": "elucidate는 '알기 쉽게 설명하다, 밝히다'라는 뜻으로 clarify와 같다. 학생들을 헷갈리게 한 이론을 간단한 그림으로 풀었다는 문맥이다.",
+     "why": [
+      "① obscure — '흐리게 하다'라는 뜻으로, 알기 쉽게 설명한다는 뜻과 반대이다.",
+      "② clarify — '분명히 하다, 알기 쉽게 설명하다'라는 뜻으로, 헷갈리게 한 이론을 그림으로 풀었다는 문맥에 맞다.",
+      "③ fabricate — '지어내다'라는 뜻으로, 설명한다는 뜻이 아니다.",
+      "④ endorse — '지지하다'라는 뜻으로, 설명한다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말의 목적(헷갈리게 한 이론)을 본다. 헷갈리는 것을 풀어 주는 말이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n교수는 몇 주 동안 학생들을 헷갈리게 한 이론을 [u]elucidate[/u]하려고 간단한 그림을 그렸다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nFurious supporters blamed the team's [u]lackadaisical[/u] defending for the humiliating defeat in the final.",
+     "passage": null,
+     "options": [
+      "aggressive",
+      "ingenious",
+      "impeccable",
+      "listless"
+     ],
+     "answer": 4,
+     "key": "lackadaisical은 '열의 없는, 느슨한'이라는 뜻으로 listless와 가깝다. 굴욕적인 패배의 탓으로 돌렸다는 말이 단서이다.",
+     "why": [
+      "① aggressive — '공격적인'이라는 뜻으로, 열의 없다는 뜻과 반대이다.",
+      "② ingenious — '기발한'이라는 뜻으로, 열의 없다는 뜻과 맞지 않는다.",
+      "③ impeccable — '흠잡을 데 없는'이라는 뜻으로, 패배의 탓이라는 말과 반대이다.",
+      "④ listless — '무기력한, 열의 없는'이라는 뜻으로, 굴욕적인 패배의 탓으로 돌렸다는 문맥에 맞다."
+     ],
+     "trap": "밑줄 친 말이 무엇의 탓이 됐는지 본다. 패배의 탓이라면 좋지 않은 모습이어야 한다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n격분한 응원단은 결승에서의 굴욕적인 패배를 두고 팀의 [u]lackadaisical[/u]한 수비를 탓했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nAnalysts feared that the chairman's abrupt resignation might [u]precipitate[/u] a crisis of confidence in the bank.",
+     "passage": null,
+     "options": [
+      "avert",
+      "diagnose",
+      "trigger",
+      "conceal"
+     ],
+     "answer": 3,
+     "key": "precipitate는 동사로 '(나쁜 일을) 갑자기 일으키다, 촉발하다'라는 뜻으로 trigger와 같다. 갑작스러운 사임을 걱정했다는 문맥이다.",
+     "why": [
+      "① avert — '막다'라는 뜻으로, 위기를 일으킨다는 뜻과 반대이다.",
+      "② diagnose — '진단하다'라는 뜻으로, 위기를 일으킨다는 뜻이 아니다.",
+      "③ trigger — '(나쁜 일을) 촉발하다'라는 뜻으로, 갑작스러운 사임이 신뢰 위기를 일으킬까 걱정했다는 문맥에 맞다.",
+      "④ conceal — '숨기다'라는 뜻으로, 위기를 일으킨다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 말(a crisis of confidence)이 뜻을 정한다. 위기를 일으킨다는 것이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n분석가는 회장의 갑작스러운 사임이 은행에 대한 신뢰 위기를 [u]precipitate[/u]할까 봐 걱정했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (11~13번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[11-13] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 11,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "The underlined word \"intimate\" is closest in meaning to:",
+     "passage": "English speakers who say they, them, and their every few seconds rarely pause to consider that these humble pronouns are not native to their language. They were borrowed from Old Norse, the tongue of the Scandinavian settlers who began raiding the coasts of Britain in the late eighth century. These settlers later occupied a broad swath of northern and eastern England — a region known as the Danelaw. Borrowing pronouns is exceedingly rare. Languages typically import words for novel objects or institutions, not the basic grammatical machinery of everyday speech. That English did so testifies to an unusually [u]intimate[/u] coexistence between two peoples.\nOld English and Old Norse were closely related Germanic languages, and their speakers could probably understand each other in a rudimentary way. In mixed communities, where Anglo-Saxon and Scandinavian families intermarried and traded, speakers seem to have simplified their speech to make it mutually intelligible. Some scholars argue that this contact accelerated the erosion of the elaborate inflectional endings that distinguished Old English from the far simpler grammar of modern English, though the extent of Norse responsibility remains disputed.\nThe vocabulary bequeathed by the settlers is strikingly ordinary. Sky, egg, knife, window, skin, and husband all derive from Norse (as do the verbs take, get, and call). In some cases a Norse word ousted its English counterpart; in others both survived with diverging meanings, so that English now possesses shirt and skirt, originally the same word in its Old English and Norse guises. Place names tell a similar story — hundreds of towns in northern England end in -by, the Norse word for a farmstead or village, as in Derby and Whitby.\nThe Normans who conquered England in 1066 contributed a larger and more prestigious vocabulary of law, cuisine, and government. Yet it is the Scandinavians, whose legacy is woven into the most commonplace words, who arguably left the deeper imprint on the structure of the language.",
+     "options": [
+      "close",
+      "hostile",
+      "brief",
+      "formal"
+     ],
+     "answer": 1,
+     "key": "intimate은 '친밀한, 가까운'이라는 뜻이다. 서로 결혼하고 장사하며 섞여 살았다는 뒤 내용이 단서이다.",
+     "why": [
+      "① close — '가까운, 친밀한'이라는 뜻으로, 서로 결혼하고 장사하며 섞여 살았다는 뒤 내용에 맞다.",
+      "② hostile — '적대적인'이라는 뜻으로, 함께 살았다는 내용과 맞지 않는다. 약탈 이야기에 끌린 오답이다.",
+      "③ brief — '짧은'이라는 뜻으로, 함께 살았다는 뜻이 아니다.",
+      "④ formal — '격식 있는'이라는 뜻으로, 함께 살았다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 설명(결혼하고 장사하며 섞여 살았다)이 뜻을 정한다. 가까운 사이라는 것이다.",
+     "trans": "they, them, their를 몇 초마다 쓰는 영어 화자는 이 소박한 대명사가 자기 언어에서 나지 않았다는 것을 좀처럼 멈춰 생각하지 않습니다. 대명사는 고대 노르드어에서 빌려왔습니다. 8세기 말 영국 해안을 약탈하기 시작한 스칸디나비아 정착민의 말입니다. 이 정착민은 나중에 잉글랜드 북부와 동부의 넓은 지역(데인로라 불리는 지역)을 차지했습니다. 대명사를 빌리는 일은 아주 드뭅니다. 언어는 대개 새로운 물건이나 제도를 가리키는 말을 들여오지, 일상 말의 기본 문법 장치를 들여오지 않습니다. 영어가 그렇게 했다는 것은 두 민족이 유난히 [u]intimate[/u]하게 함께 살았다는 것을 보여 줍니다.\n고대 영어와 고대 노르드어는 가까운 게르만어였고, 그 말을 하는 사람들은 아마 기본적인 수준에서 서로 알아들을 수 있었습니다. 앵글로색슨과 스칸디나비아 가정이 결혼하고 장사하던 섞인 마을에서는 사람들이 서로 알아듣기 쉽게 말을 단순하게 한 듯합니다. 어떤 학자는 이런 접촉이 고대 영어를 현대 영어의 훨씬 단순한 문법과 구분하던 정교한 굴절 어미의 닳아 없어짐을 앞당겼다고 주장하지만, 노르드어의 책임이 얼마나 되는지는 아직 논쟁 중입니다.\n정착민이 남긴 낱말은 눈에 띄게 평범합니다. sky, egg, knife, window, skin, husband는 모두 노르드어에서 왔습니다(take, get, call 같은 동사도 그렇습니다). 어떤 경우에는 노르드 말이 영어 짝을 밀어냈고, 다른 경우에는 둘 다 살아남아 뜻이 갈렸습니다. 그래서 영어에는 이제 shirt와 skirt가 있는데, 원래 고대 영어와 노르드어에서 같은 말이었습니다. 지명도 비슷한 이야기를 들려줍니다. 잉글랜드 북부의 수백 개 마을 이름이 -by로 끝나는데, 이는 농장이나 마을을 뜻하는 노르드 말로, Derby와 Whitby가 그 예입니다.\n1066년에 잉글랜드를 정복한 노르만인은 법, 음식, 정부의 더 크고 격 높은 낱말을 가져왔습니다. 하지만 가장 평범한 말에 유산이 스며 있는 것은 스칸디나비아 사람이고, 이들이 언어 구조에 더 깊은 자국을 남겼다고 할 수 있습니다.\n밑줄 친 말 \"intimate\"과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 12,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "According to the passage, why is the borrowing of English pronouns from Norse remarkable?",
+     "passage": "English speakers who say they, them, and their every few seconds rarely pause to consider that these humble pronouns are not native to their language. They were borrowed from Old Norse, the tongue of the Scandinavian settlers who began raiding the coasts of Britain in the late eighth century. These settlers later occupied a broad swath of northern and eastern England — a region known as the Danelaw. Borrowing pronouns is exceedingly rare. Languages typically import words for novel objects or institutions, not the basic grammatical machinery of everyday speech. That English did so testifies to an unusually [u]intimate[/u] coexistence between two peoples.\nOld English and Old Norse were closely related Germanic languages, and their speakers could probably understand each other in a rudimentary way. In mixed communities, where Anglo-Saxon and Scandinavian families intermarried and traded, speakers seem to have simplified their speech to make it mutually intelligible. Some scholars argue that this contact accelerated the erosion of the elaborate inflectional endings that distinguished Old English from the far simpler grammar of modern English, though the extent of Norse responsibility remains disputed.\nThe vocabulary bequeathed by the settlers is strikingly ordinary. Sky, egg, knife, window, skin, and husband all derive from Norse (as do the verbs take, get, and call). In some cases a Norse word ousted its English counterpart; in others both survived with diverging meanings, so that English now possesses shirt and skirt, originally the same word in its Old English and Norse guises. Place names tell a similar story — hundreds of towns in northern England end in -by, the Norse word for a farmstead or village, as in Derby and Whitby.\nThe Normans who conquered England in 1066 contributed a larger and more prestigious vocabulary of law, cuisine, and government. Yet it is the Scandinavians, whose legacy is woven into the most commonplace words, who arguably left the deeper imprint on the structure of the language.",
+     "options": [
+      "Old Norse had no pronouns of its own.",
+      "The Normans later replaced most of them.",
+      "Languages seldom borrow basic grammatical words.",
+      "Pronouns usually come from the language of conquerors."
+     ],
+     "answer": 3,
+     "key": "첫 문단에 대명사를 빌리는 일은 아주 드물고, 언어는 보통 새 물건·제도를 가리키는 말을 들여오지 일상 문법의 뼈대는 빌리지 않는다고 나와 있다.",
+     "why": [
+      "① Old Norse had no pronouns of its own. — 고대 노르드어에 대명사가 없었다는 말은 글에 없다.",
+      "② The Normans later replaced most of them. — 노르만이 대명사를 바꿨다는 말은 글에 없다.",
+      "③ Languages seldom borrow basic grammatical words. — 언어는 기본 문법 말을 좀처럼 빌리지 않는다고 첫 문단에 나와 있다. 그래서 대명사를 빌린 것이 놀랍다.",
+      "④ Pronouns usually come from the language of conquerors. — 대명사가 보통 정복자의 언어에서 온다는 말은 글에 없다."
+     ],
+     "trap": "왜 놀라운지를 묻는 문제이다. 글에 나온 까닭(대명사를 빌리는 일은 아주 드물다)을 그대로 찾는다.",
+     "trans": "they, them, their를 몇 초마다 쓰는 영어 화자는 이 소박한 대명사가 자기 언어에서 나지 않았다는 것을 좀처럼 멈춰 생각하지 않습니다. 대명사는 고대 노르드어에서 빌려왔습니다. 8세기 말 영국 해안을 약탈하기 시작한 스칸디나비아 정착민의 말입니다. 이 정착민은 나중에 잉글랜드 북부와 동부의 넓은 지역(데인로라 불리는 지역)을 차지했습니다. 대명사를 빌리는 일은 아주 드뭅니다. 언어는 대개 새로운 물건이나 제도를 가리키는 말을 들여오지, 일상 말의 기본 문법 장치를 들여오지 않습니다. 영어가 그렇게 했다는 것은 두 민족이 유난히 [u]intimate[/u]하게 함께 살았다는 것을 보여 줍니다.\n고대 영어와 고대 노르드어는 가까운 게르만어였고, 그 말을 하는 사람들은 아마 기본적인 수준에서 서로 알아들을 수 있었습니다. 앵글로색슨과 스칸디나비아 가정이 결혼하고 장사하던 섞인 마을에서는 사람들이 서로 알아듣기 쉽게 말을 단순하게 한 듯합니다. 어떤 학자는 이런 접촉이 고대 영어를 현대 영어의 훨씬 단순한 문법과 구분하던 정교한 굴절 어미의 닳아 없어짐을 앞당겼다고 주장하지만, 노르드어의 책임이 얼마나 되는지는 아직 논쟁 중입니다.\n정착민이 남긴 낱말은 눈에 띄게 평범합니다. sky, egg, knife, window, skin, husband는 모두 노르드어에서 왔습니다(take, get, call 같은 동사도 그렇습니다). 어떤 경우에는 노르드 말이 영어 짝을 밀어냈고, 다른 경우에는 둘 다 살아남아 뜻이 갈렸습니다. 그래서 영어에는 이제 shirt와 skirt가 있는데, 원래 고대 영어와 노르드어에서 같은 말이었습니다. 지명도 비슷한 이야기를 들려줍니다. 잉글랜드 북부의 수백 개 마을 이름이 -by로 끝나는데, 이는 농장이나 마을을 뜻하는 노르드 말로, Derby와 Whitby가 그 예입니다.\n1066년에 잉글랜드를 정복한 노르만인은 법, 음식, 정부의 더 크고 격 높은 낱말을 가져왔습니다. 하지만 가장 평범한 말에 유산이 스며 있는 것은 스칸디나비아 사람이고, 이들이 언어 구조에 더 깊은 자국을 남겼다고 할 수 있습니다.\n글에 따르면, 영어 대명사가 노르드어에서 온 것이 왜 놀라운가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "English speakers who say they, them, and their every few seconds rarely pause to consider that these humble pronouns are not native to their language. They were borrowed from Old Norse, the tongue of the Scandinavian settlers who began raiding the coasts of Britain in the late eighth century. These settlers later occupied a broad swath of northern and eastern England — a region known as the Danelaw. Borrowing pronouns is exceedingly rare. Languages typically import words for novel objects or institutions, not the basic grammatical machinery of everyday speech. That English did so testifies to an unusually [u]intimate[/u] coexistence between two peoples.\nOld English and Old Norse were closely related Germanic languages, and their speakers could probably understand each other in a rudimentary way. In mixed communities, where Anglo-Saxon and Scandinavian families intermarried and traded, speakers seem to have simplified their speech to make it mutually intelligible. Some scholars argue that this contact accelerated the erosion of the elaborate inflectional endings that distinguished Old English from the far simpler grammar of modern English, though the extent of Norse responsibility remains disputed.\nThe vocabulary bequeathed by the settlers is strikingly ordinary. Sky, egg, knife, window, skin, and husband all derive from Norse (as do the verbs take, get, and call). In some cases a Norse word ousted its English counterpart; in others both survived with diverging meanings, so that English now possesses shirt and skirt, originally the same word in its Old English and Norse guises. Place names tell a similar story — hundreds of towns in northern England end in -by, the Norse word for a farmstead or village, as in Derby and Whitby.\nThe Normans who conquered England in 1066 contributed a larger and more prestigious vocabulary of law, cuisine, and government. Yet it is the Scandinavians, whose legacy is woven into the most commonplace words, who arguably left the deeper imprint on the structure of the language.",
+     "options": [
+      "The Norman Transformation of English Law",
+      "The Disappearance of Old Norse in Scandinavia",
+      "The Viking Imprint on Everyday English",
+      "The Growing Complexity of English Grammar"
+     ],
+     "answer": 3,
+     "key": "they, sky, egg 같은 아주 흔한 낱말과 -by 지명까지, 스칸디나비아 정착민이 영어에 남긴 깊은 흔적을 다룬 글이다.",
+     "why": [
+      "① The Norman Transformation of English Law — 노르만인은 마지막 문단에 잠깐 나올 뿐이고, 법의 변화가 글의 중심이 아니다.",
+      "② The Disappearance of Old Norse in Scandinavia — 고대 노르드어가 스칸디나비아에서 사라졌다는 글이 아니다.",
+      "③ The Viking Imprint on Everyday English — 흔한 낱말과 지명까지 스칸디나비아 정착민이 영어에 남긴 흔적을 다룬 글이다.",
+      "④ The Growing Complexity of English Grammar — 영어 문법은 오히려 단순해졌다고 했다. 복잡해졌다는 제목은 거꾸로이다."
+     ],
+     "trap": "제목은 글 전체를 담아야 한다. 마지막 문단의 노르만인 이야기는 글의 중심이 아니다.",
+     "trans": "they, them, their를 몇 초마다 쓰는 영어 화자는 이 소박한 대명사가 자기 언어에서 나지 않았다는 것을 좀처럼 멈춰 생각하지 않습니다. 대명사는 고대 노르드어에서 빌려왔습니다. 8세기 말 영국 해안을 약탈하기 시작한 스칸디나비아 정착민의 말입니다. 이 정착민은 나중에 잉글랜드 북부와 동부의 넓은 지역(데인로라 불리는 지역)을 차지했습니다. 대명사를 빌리는 일은 아주 드뭅니다. 언어는 대개 새로운 물건이나 제도를 가리키는 말을 들여오지, 일상 말의 기본 문법 장치를 들여오지 않습니다. 영어가 그렇게 했다는 것은 두 민족이 유난히 [u]intimate[/u]하게 함께 살았다는 것을 보여 줍니다.\n고대 영어와 고대 노르드어는 가까운 게르만어였고, 그 말을 하는 사람들은 아마 기본적인 수준에서 서로 알아들을 수 있었습니다. 앵글로색슨과 스칸디나비아 가정이 결혼하고 장사하던 섞인 마을에서는 사람들이 서로 알아듣기 쉽게 말을 단순하게 한 듯합니다. 어떤 학자는 이런 접촉이 고대 영어를 현대 영어의 훨씬 단순한 문법과 구분하던 정교한 굴절 어미의 닳아 없어짐을 앞당겼다고 주장하지만, 노르드어의 책임이 얼마나 되는지는 아직 논쟁 중입니다.\n정착민이 남긴 낱말은 눈에 띄게 평범합니다. sky, egg, knife, window, skin, husband는 모두 노르드어에서 왔습니다(take, get, call 같은 동사도 그렇습니다). 어떤 경우에는 노르드 말이 영어 짝을 밀어냈고, 다른 경우에는 둘 다 살아남아 뜻이 갈렸습니다. 그래서 영어에는 이제 shirt와 skirt가 있는데, 원래 고대 영어와 노르드어에서 같은 말이었습니다. 지명도 비슷한 이야기를 들려줍니다. 잉글랜드 북부의 수백 개 마을 이름이 -by로 끝나는데, 이는 농장이나 마을을 뜻하는 노르드 말로, Derby와 Whitby가 그 예입니다.\n1066년에 잉글랜드를 정복한 노르만인은 법, 음식, 정부의 더 크고 격 높은 낱말을 가져왔습니다. 하지만 가장 평범한 말에 유산이 스며 있는 것은 스칸디나비아 사람이고, 이들이 언어 구조에 더 깊은 자국을 남겼다고 할 수 있습니다.\n이 글에 가장 알맞은 제목은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (14~16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[14-16] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 14,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "According to the passage, what share of the e-waste generated in 2022 was documented as properly recycled?",
+     "passage": "Every year the world discards a staggering quantity of electrical and electronic equipment — smartphones replaced after two or three years, laptops that no longer receive software updates, refrigerators, toasters, cables, toys with flashing lights, and disposable vapes thrown away after a few days of use. According to the Global E-waste Monitor published by United Nations agencies in 2024, humanity generated about sixty-two million tonnes of such waste in 2022 (an increase of more than eighty percent since 2010). The report projected that the figure could reach eighty-two million tonnes by 2030.\nOnly a fraction of this refuse is handled responsibly. The same report found that less than a quarter of the e-waste generated in 2022 was documented as properly collected and recycled. The remainder was hoarded in drawers and attics, buried in landfills, incinerated, or shipped, sometimes illicitly, to countries where informal workers dismantle devices by hand. In such settings, cables are often burned in the open air to recover copper, releasing toxic fumes, and circuit boards are soaked in acid baths, exposing workers, many of them children, to lead, mercury, and other hazardous substances.\nThe waste also represents economic profligacy on a grand scale. Discarded electronics contain gold, silver, copper, and scarce metals indispensable to the energy transition. The report valued the metals in the 2022 e-waste at tens of billions of dollars. Recovering them, however, is technically ____: devices are designed to be compact and sealed rather than readily disassembled, and the precious materials are present in minute quantities dispersed across dozens of components.\nPolicymakers have begun to respond. The European Union now mandates a common charging port for many portable devices, a measure intended to reduce the number of superfluous chargers that end up in drawers and bins, and several jurisdictions oblige manufacturers to make spare parts and repair manuals available. Advocates contend that the most effective remedy lies upstream, in products engineered to last longer and to be mended rather than replaced.",
+     "options": [
+      "less than one quarter",
+      "roughly one half of it",
+      "more than eighty percent",
+      "nearly all of the total"
+     ],
+     "answer": 1,
+     "key": "둘째 문단 첫머리에 2022년 전자 폐기물 가운데 제대로 수거·재활용됐다고 기록된 것은 4분의 1이 안 된다고 나와 있다.",
+     "why": [
+      "① less than one quarter — 제대로 수거·재활용됐다고 기록된 것은 4분의 1이 안 된다고 나와 있다.",
+      "② roughly one half of it — 절반쯤이라는 말은 글에 없다.",
+      "③ more than eighty percent — 80% 넘게는 2010년 이후 증가율 숫자이다. 재활용 비율이 아니다.",
+      "④ nearly all of the total — 거의 전부라는 말은 글과 반대이다."
+     ],
+     "trap": "숫자를 섞지 않는다. 80%는 증가율이고, 재활용 비율은 4분의 1 미만이다.",
+     "trans": "매년 세상은 엄청난 양의 전기·전자 기기를 버립니다. 2~3년 뒤에 바꾸는 스마트폰, 소프트웨어 업데이트를 더는 받지 않는 노트북, 냉장고, 토스터, 케이블, 불빛이 깜빡이는 장난감, 며칠 쓰고 버리는 일회용 전자담배입니다. 유엔 기구가 2024년에 낸 Global E-waste Monitor에 따르면, 인류는 2022년에 그런 폐기물을 약 6천2백만 톤 만들었습니다(2010년 이후 80% 넘게 늘었습니다). 보고서는 그 수치가 2030년까지 8천2백만 톤에 이를 수 있다고 내다보았습니다.\n이 쓰레기 가운데 책임 있게 처리되는 것은 일부뿐입니다. 같은 보고서는 2022년에 생긴 전자 폐기물 가운데 제대로 수거되고 재활용됐다고 기록된 것이 4분의 1이 안 된다고 했습니다. 나머지는 서랍과 다락에 쌓이거나 매립지에 묻히거나 태워지거나, 때로는 불법으로, 손으로 기기를 해체하는 비공식 노동자가 있는 나라로 보내졌습니다. 그런 곳에서는 구리를 얻으려고 전선을 흔히 노천에서 태워 독한 연기를 내고, 회로 기판은 산 용액에 담가, 그 가운데 많은 아이인 노동자를 납, 수은과 그 밖의 위험한 물질에 노출시킵니다.\n그 폐기물은 또 엄청난 규모의 경제적 낭비를 보여 줍니다. 버려진 전자 기기에는 금, 은, 구리, 에너지 전환에 없어서는 안 될 희귀 금속이 들어 있습니다. 보고서는 2022년 전자 폐기물 속 금속의 값을 수백억 달러로 봤습니다. 하지만 이를 회수하는 일은 기술적으로 ____합니다. 기기는 쉽게 분해하기보다 작고 봉해진 모습으로 설계됐고, 귀한 재료는 수십 개 부품에 아주 조금씩 흩어져 있기 때문입니다.\n정책을 만드는 사람이 대응하기 시작했습니다. 유럽연합은 이제 많은 휴대 기기에 공통 충전 단자를 의무로 정했는데, 서랍과 쓰레기통에 들어가는 불필요한 충전기를 줄이려는 조치이고, 몇몇 지역은 제조사가 예비 부품과 수리 설명서를 내놓게 합니다. 지지자는 가장 잘 통하는 치료법은 위쪽에 있다고 주장합니다. 더 오래 가고 고쳐 쓸 수 있게 만든 제품입니다.\n글에 따르면, 2022년에 생긴 전자 폐기물 가운데 제대로 재활용됐다고 기록된 것은 얼마나 되는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following is NOT mentioned as a hazard of informal recycling?",
+     "passage": "Every year the world discards a staggering quantity of electrical and electronic equipment — smartphones replaced after two or three years, laptops that no longer receive software updates, refrigerators, toasters, cables, toys with flashing lights, and disposable vapes thrown away after a few days of use. According to the Global E-waste Monitor published by United Nations agencies in 2024, humanity generated about sixty-two million tonnes of such waste in 2022 (an increase of more than eighty percent since 2010). The report projected that the figure could reach eighty-two million tonnes by 2030.\nOnly a fraction of this refuse is handled responsibly. The same report found that less than a quarter of the e-waste generated in 2022 was documented as properly collected and recycled. The remainder was hoarded in drawers and attics, buried in landfills, incinerated, or shipped, sometimes illicitly, to countries where informal workers dismantle devices by hand. In such settings, cables are often burned in the open air to recover copper, releasing toxic fumes, and circuit boards are soaked in acid baths, exposing workers, many of them children, to lead, mercury, and other hazardous substances.\nThe waste also represents economic profligacy on a grand scale. Discarded electronics contain gold, silver, copper, and scarce metals indispensable to the energy transition. The report valued the metals in the 2022 e-waste at tens of billions of dollars. Recovering them, however, is technically ____: devices are designed to be compact and sealed rather than readily disassembled, and the precious materials are present in minute quantities dispersed across dozens of components.\nPolicymakers have begun to respond. The European Union now mandates a common charging port for many portable devices, a measure intended to reduce the number of superfluous chargers that end up in drawers and bins, and several jurisdictions oblige manufacturers to make spare parts and repair manuals available. Advocates contend that the most effective remedy lies upstream, in products engineered to last longer and to be mended rather than replaced.",
+     "options": [
+      "toxic fumes from burning cables",
+      "radiation leaking from discarded screens",
+      "exposure to lead and mercury",
+      "acid baths used on circuit boards"
+     ],
+     "answer": 2,
+     "key": "둘째 문단에 전선을 태울 때 나오는 독한 연기, 회로 기판을 담그는 산 용액, 납·수은 노출이 나온다. 버린 화면에서 나오는 방사선은 글에 없다.",
+     "why": [
+      "① toxic fumes from burning cables — 전선을 태울 때 독한 연기가 나온다고 나와 있다. 글에 있다.",
+      "② radiation leaking from discarded screens — 버린 화면에서 나오는 방사선은 글에 없다.",
+      "③ exposure to lead and mercury — 납과 수은에 노출된다고 나와 있다. 글에 있다.",
+      "④ acid baths used on circuit boards — 회로 기판을 산 용액에 담근다고 나와 있다. 글에 있다."
+     ],
+     "trap": "NOT mentioned 문제는 글에 없는 것을 찾는다. 둘째 문단에 나온 세 가지 위험을 확인한다.",
+     "trans": "매년 세상은 엄청난 양의 전기·전자 기기를 버립니다. 2~3년 뒤에 바꾸는 스마트폰, 소프트웨어 업데이트를 더는 받지 않는 노트북, 냉장고, 토스터, 케이블, 불빛이 깜빡이는 장난감, 며칠 쓰고 버리는 일회용 전자담배입니다. 유엔 기구가 2024년에 낸 Global E-waste Monitor에 따르면, 인류는 2022년에 그런 폐기물을 약 6천2백만 톤 만들었습니다(2010년 이후 80% 넘게 늘었습니다). 보고서는 그 수치가 2030년까지 8천2백만 톤에 이를 수 있다고 내다보았습니다.\n이 쓰레기 가운데 책임 있게 처리되는 것은 일부뿐입니다. 같은 보고서는 2022년에 생긴 전자 폐기물 가운데 제대로 수거되고 재활용됐다고 기록된 것이 4분의 1이 안 된다고 했습니다. 나머지는 서랍과 다락에 쌓이거나 매립지에 묻히거나 태워지거나, 때로는 불법으로, 손으로 기기를 해체하는 비공식 노동자가 있는 나라로 보내졌습니다. 그런 곳에서는 구리를 얻으려고 전선을 흔히 노천에서 태워 독한 연기를 내고, 회로 기판은 산 용액에 담가, 그 가운데 많은 아이인 노동자를 납, 수은과 그 밖의 위험한 물질에 노출시킵니다.\n그 폐기물은 또 엄청난 규모의 경제적 낭비를 보여 줍니다. 버려진 전자 기기에는 금, 은, 구리, 에너지 전환에 없어서는 안 될 희귀 금속이 들어 있습니다. 보고서는 2022년 전자 폐기물 속 금속의 값을 수백억 달러로 봤습니다. 하지만 이를 회수하는 일은 기술적으로 ____합니다. 기기는 쉽게 분해하기보다 작고 봉해진 모습으로 설계됐고, 귀한 재료는 수십 개 부품에 아주 조금씩 흩어져 있기 때문입니다.\n정책을 만드는 사람이 대응하기 시작했습니다. 유럽연합은 이제 많은 휴대 기기에 공통 충전 단자를 의무로 정했는데, 서랍과 쓰레기통에 들어가는 불필요한 충전기를 줄이려는 조치이고, 몇몇 지역은 제조사가 예비 부품과 수리 설명서를 내놓게 합니다. 지지자는 가장 잘 통하는 치료법은 위쪽에 있다고 주장합니다. 더 오래 가고 고쳐 쓸 수 있게 만든 제품입니다.\n다음 가운데 비공식 재활용의 위험으로 글에 나오지 않은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 16,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Every year the world discards a staggering quantity of electrical and electronic equipment — smartphones replaced after two or three years, laptops that no longer receive software updates, refrigerators, toasters, cables, toys with flashing lights, and disposable vapes thrown away after a few days of use. According to the Global E-waste Monitor published by United Nations agencies in 2024, humanity generated about sixty-two million tonnes of such waste in 2022 (an increase of more than eighty percent since 2010). The report projected that the figure could reach eighty-two million tonnes by 2030.\nOnly a fraction of this refuse is handled responsibly. The same report found that less than a quarter of the e-waste generated in 2022 was documented as properly collected and recycled. The remainder was hoarded in drawers and attics, buried in landfills, incinerated, or shipped, sometimes illicitly, to countries where informal workers dismantle devices by hand. In such settings, cables are often burned in the open air to recover copper, releasing toxic fumes, and circuit boards are soaked in acid baths, exposing workers, many of them children, to lead, mercury, and other hazardous substances.\nThe waste also represents economic profligacy on a grand scale. Discarded electronics contain gold, silver, copper, and scarce metals indispensable to the energy transition. The report valued the metals in the 2022 e-waste at tens of billions of dollars. Recovering them, however, is technically ____: devices are designed to be compact and sealed rather than readily disassembled, and the precious materials are present in minute quantities dispersed across dozens of components.\nPolicymakers have begun to respond. The European Union now mandates a common charging port for many portable devices, a measure intended to reduce the number of superfluous chargers that end up in drawers and bins, and several jurisdictions oblige manufacturers to make spare parts and repair manuals available. Advocates contend that the most effective remedy lies upstream, in products engineered to last longer and to be mended rather than replaced.",
+     "options": [
+      "trivial",
+      "arduous",
+      "obsolete",
+      "unnecessary"
+     ],
+     "answer": 2,
+     "key": "대시 뒤에 기기가 분해하기 어렵게 봉해져 있고 귀한 금속은 수십 개 부품에 아주 조금씩 흩어져 있다는 이유가 나온다. 회수가 '힘들다'는 뜻이다.",
+     "why": [
+      "① trivial — '사소한'이라는 뜻으로, 회수가 어렵다는 이유와 정반대이다.",
+      "② arduous — '힘든'이라는 뜻으로, 기기가 봉해져 있고 금속이 흩어져 있다는 이유에 맞다.",
+      "③ obsolete — '낡은'이라는 뜻으로, 회수가 어렵다는 뜻이 아니다.",
+      "④ unnecessary — '불필요한'이라는 뜻으로, 회수가 어렵다는 뜻이 아니다."
+     ],
+     "trap": "빈칸 뒤의 이유(분해하기 어렵고 금속이 흩어져 있다)가 답을 정한다. 힘들다는 말이 와야 한다.",
+     "trans": "매년 세상은 엄청난 양의 전기·전자 기기를 버립니다. 2~3년 뒤에 바꾸는 스마트폰, 소프트웨어 업데이트를 더는 받지 않는 노트북, 냉장고, 토스터, 케이블, 불빛이 깜빡이는 장난감, 며칠 쓰고 버리는 일회용 전자담배입니다. 유엔 기구가 2024년에 낸 Global E-waste Monitor에 따르면, 인류는 2022년에 그런 폐기물을 약 6천2백만 톤 만들었습니다(2010년 이후 80% 넘게 늘었습니다). 보고서는 그 수치가 2030년까지 8천2백만 톤에 이를 수 있다고 내다보았습니다.\n이 쓰레기 가운데 책임 있게 처리되는 것은 일부뿐입니다. 같은 보고서는 2022년에 생긴 전자 폐기물 가운데 제대로 수거되고 재활용됐다고 기록된 것이 4분의 1이 안 된다고 했습니다. 나머지는 서랍과 다락에 쌓이거나 매립지에 묻히거나 태워지거나, 때로는 불법으로, 손으로 기기를 해체하는 비공식 노동자가 있는 나라로 보내졌습니다. 그런 곳에서는 구리를 얻으려고 전선을 흔히 노천에서 태워 독한 연기를 내고, 회로 기판은 산 용액에 담가, 그 가운데 많은 아이인 노동자를 납, 수은과 그 밖의 위험한 물질에 노출시킵니다.\n그 폐기물은 또 엄청난 규모의 경제적 낭비를 보여 줍니다. 버려진 전자 기기에는 금, 은, 구리, 에너지 전환에 없어서는 안 될 희귀 금속이 들어 있습니다. 보고서는 2022년 전자 폐기물 속 금속의 값을 수백억 달러로 봤습니다. 하지만 이를 회수하는 일은 기술적으로 ____합니다. 기기는 쉽게 분해하기보다 작고 봉해진 모습으로 설계됐고, 귀한 재료는 수십 개 부품에 아주 조금씩 흩어져 있기 때문입니다.\n정책을 만드는 사람이 대응하기 시작했습니다. 유럽연합은 이제 많은 휴대 기기에 공통 충전 단자를 의무로 정했는데, 서랍과 쓰레기통에 들어가는 불필요한 충전기를 줄이려는 조치이고, 몇몇 지역은 제조사가 예비 부품과 수리 설명서를 내놓게 합니다. 지지자는 가장 잘 통하는 치료법은 위쪽에 있다고 주장합니다. 더 오래 가고 고쳐 쓸 수 있게 만든 제품입니다.\n빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (17~18번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[17-18] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 17,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following can be inferred about the narrator?",
+     "passage": "The fountain pen arrived in a shoebox wrapped in brown paper, three weeks after my grandfather's funeral, with no letter enclosed, only a card bearing my name in his angular, slanting hand. It was black, scratched along the barrel, and so heavy that I first mistook it for a tool. My mother said he had bought it in 1962, the year he passed the examination that allowed him to leave the village and train as a schoolteacher, and that he had used it every day for half a century.\nI had no idea what to make of it. I typed my essays, sent messages with my thumbs, and could not remember the last time I had written more than a shopping list by hand. The first time I filled it, ink flooded my fingers and blotted the page. The nib, worn to the angle of his grip after fifty years, felt [u]recalcitrant[/u] in mine; my letters lurched and skidded across the paper as if the pen were resisting a stranger.\nYet I persisted, perhaps out of guilt. Every evening I copied a few paragraphs from whatever book I was reading, slowly, because the pen punished haste. After a month the ink stopped pooling. After two, I noticed that I had begun to compose sentences in my head before committing them to paper, weighing words with a deliberation I had never practiced at a keyboard, where every error could be deleted without a trace.\nI still use the pen, though not for everything. It has never become entirely mine; the nib still tugs slightly toward an angle that is not quite my own. I have come to think of that small resistance as a kind of conversation, the only one with him that I am still able to have.",
+     "options": [
+      "The narrator had often written long letters by hand before.",
+      "The narrator eventually had the worn nib replaced.",
+      "The narrator came to value the pen as a link to the grandfather.",
+      "The narrator's grandfather had enclosed instructions with the pen."
+     ],
+     "answer": 3,
+     "key": "마지막 문단에서 펜촉이 아직 할아버지 쪽 각도로 끌리는 것을 '그와 아직 나눌 수 있는 유일한 대화'라고 했다. 펜을 할아버지와 이어 주는 끈으로 여기게 된 것이다.",
+     "why": [
+      "① The narrator had often written long letters by hand before. — 화자는 쇼핑 목록보다 긴 글을 손으로 쓴 것이 언제였는지 기억나지 않는다고 했다.",
+      "② The narrator eventually had the worn nib replaced. — 펜촉은 여전히 할아버지 각도라고 했다. 바꾸지 않았다.",
+      "③ The narrator came to value the pen as a link to the grandfather. — 펜촉의 작은 저항을 할아버지와 아직 나눌 수 있는 유일한 대화라고 했다. 펜을 할아버지와 이어 주는 끈으로 여기게 됐다.",
+      "④ The narrator's grandfather had enclosed instructions with the pen. — 편지 없이 카드 한 장만 왔다고 했다."
+     ],
+     "trap": "글에서 읽어내는 문제는 마지막 문단의 말('유일한 대화')에서 읽는다. 펜이 할아버지와의 연결이라는 것이다.",
+     "trans": "만년필은 할아버지 장례식 3주 뒤에 갈색 종이에 싼 구두 상자에 도착했는데, 편지는 없고 각지고 기울어진 할아버지 글씨로 제 이름이 적힌 카드 한 장만 있었습니다. 검은색이었고, 몸통에 긁힌 자국이 있었으며, 너무 무거워서 처음에는 도구로 착각했습니다. 어머니는 할아버지가 1962년에 샀다고 했습니다. 마을을 떠나 교사로 훈련받을 수 있게 해 준 시험에 합격한 해였고, 할아버지는 그것을 50년 동안 매일 썼다고 했습니다.\n나는 그것을 어떻게 해야 할지 몰랐습니다. 에세이는 타이핑으로 쓰고, 엄지손가락으로 메시지를 보냈고, 쇼핑 목록보다 긴 글을 손으로 쓴 것이 언제였는지 기억나지 않았습니다. 처음 잉크를 채웠을 때 잉크가 손가락에 넘치고 종이에 번졌습니다. 50년 동안 할아버지의 손잡는 각도에 맞게 닳은 펜촉은 내 손에서는 [u]recalcitrant[/u]하게 느껴졌습니다. 내 글씨는 종이 위에서 비틀거리고 미끄러졌는데, 마치 펜이 낯선 사람을 거부하는 것 같았습니다.\n그래도 나는 계속했습니다. 아마 죄책감 때문이었을 것입니다. 매일 저녁 읽고 있던 책에서 몇 문단을 베껴 썼는데, 천천히 썼습니다. 펜이 서두름을 벌줬기 때문입니다. 한 달 뒤 잉크가 고이지 않게 됐습니다. 두 달 뒤에는 종이에 적기 전에 머릿속에서 문장을 먼저 짓고 있다는 것을 알아챘습니다. 키보드에서는 생각해 본 적 없는 신중함으로 낱말을 저울질했는데, 키보드에서는 모든 실수를 흔적 없이 지울 수 있었습니다.\n나는 지금도 그 펜을 쓰지만, 모든 일에 쓰는 것은 아닙니다. 펜이 완전히 내 것이 된 적은 없습니다. 펜촉은 여전히 내 것이 아닌 각도 쪽으로 조금 당깁니다. 나는 그 작은 저항을 일종의 대화라고 생각하게 됐습니다. 그와 아직 나눌 수 있는 유일한 대화입니다.\n화자에 대해 알 수 있는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "The underlined word \"recalcitrant\" is closest in meaning to:",
+     "passage": "The fountain pen arrived in a shoebox wrapped in brown paper, three weeks after my grandfather's funeral, with no letter enclosed, only a card bearing my name in his angular, slanting hand. It was black, scratched along the barrel, and so heavy that I first mistook it for a tool. My mother said he had bought it in 1962, the year he passed the examination that allowed him to leave the village and train as a schoolteacher, and that he had used it every day for half a century.\nI had no idea what to make of it. I typed my essays, sent messages with my thumbs, and could not remember the last time I had written more than a shopping list by hand. The first time I filled it, ink flooded my fingers and blotted the page. The nib, worn to the angle of his grip after fifty years, felt [u]recalcitrant[/u] in mine; my letters lurched and skidded across the paper as if the pen were resisting a stranger.\nYet I persisted, perhaps out of guilt. Every evening I copied a few paragraphs from whatever book I was reading, slowly, because the pen punished haste. After a month the ink stopped pooling. After two, I noticed that I had begun to compose sentences in my head before committing them to paper, weighing words with a deliberation I had never practiced at a keyboard, where every error could be deleted without a trace.\nI still use the pen, though not for everything. It has never become entirely mine; the nib still tugs slightly toward an angle that is not quite my own. I have come to think of that small resistance as a kind of conversation, the only one with him that I am still able to have.",
+     "options": [
+      "fragile",
+      "luxurious",
+      "familiar",
+      "uncooperative"
+     ],
+     "answer": 4,
+     "key": "recalcitrant는 '말을 듣지 않는, 다루기 힘든'이라는 뜻이다. 글씨가 비틀거리고 펜이 낯선 사람을 거부하는 것 같았다는 뒤 내용이 단서이다.",
+     "why": [
+      "① fragile — '깨지기 쉬운'이라는 뜻으로, 다루기 힘들다는 뜻이 아니다.",
+      "② luxurious — '사치스러운'이라는 뜻으로, 다루기 힘들다는 뜻이 아니다.",
+      "③ familiar — '익숙한'이라는 뜻으로, 낯선 사람을 거부한다는 내용과 반대이다.",
+      "④ uncooperative — '협조하지 않는, 말을 듣지 않는'이라는 뜻으로, 펜이 낯선 사람을 거부하는 것 같았다는 내용에 맞다."
+     ],
+     "trap": "밑줄 친 말 뒤의 비유(펜이 낯선 사람을 거부하는 것 같다)가 뜻을 말해 준다.",
+     "trans": "만년필은 할아버지 장례식 3주 뒤에 갈색 종이에 싼 구두 상자에 도착했는데, 편지는 없고 각지고 기울어진 할아버지 글씨로 제 이름이 적힌 카드 한 장만 있었습니다. 검은색이었고, 몸통에 긁힌 자국이 있었으며, 너무 무거워서 처음에는 도구로 착각했습니다. 어머니는 할아버지가 1962년에 샀다고 했습니다. 마을을 떠나 교사로 훈련받을 수 있게 해 준 시험에 합격한 해였고, 할아버지는 그것을 50년 동안 매일 썼다고 했습니다.\n나는 그것을 어떻게 해야 할지 몰랐습니다. 에세이는 타이핑으로 쓰고, 엄지손가락으로 메시지를 보냈고, 쇼핑 목록보다 긴 글을 손으로 쓴 것이 언제였는지 기억나지 않았습니다. 처음 잉크를 채웠을 때 잉크가 손가락에 넘치고 종이에 번졌습니다. 50년 동안 할아버지의 손잡는 각도에 맞게 닳은 펜촉은 내 손에서는 [u]recalcitrant[/u]하게 느껴졌습니다. 내 글씨는 종이 위에서 비틀거리고 미끄러졌는데, 마치 펜이 낯선 사람을 거부하는 것 같았습니다.\n그래도 나는 계속했습니다. 아마 죄책감 때문이었을 것입니다. 매일 저녁 읽고 있던 책에서 몇 문단을 베껴 썼는데, 천천히 썼습니다. 펜이 서두름을 벌줬기 때문입니다. 한 달 뒤 잉크가 고이지 않게 됐습니다. 두 달 뒤에는 종이에 적기 전에 머릿속에서 문장을 먼저 짓고 있다는 것을 알아챘습니다. 키보드에서는 생각해 본 적 없는 신중함으로 낱말을 저울질했는데, 키보드에서는 모든 실수를 흔적 없이 지울 수 있었습니다.\n나는 지금도 그 펜을 쓰지만, 모든 일에 쓰는 것은 아닙니다. 펜이 완전히 내 것이 된 적은 없습니다. 펜촉은 여전히 내 것이 아닌 각도 쪽으로 조금 당깁니다. 나는 그 작은 저항을 일종의 대화라고 생각하게 됐습니다. 그와 아직 나눌 수 있는 유일한 대화입니다.\n밑줄 친 말 \"recalcitrant\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (19~20번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[19-20] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 19,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "In 1984 the biologist Katy Payne was observing elephants at a zoo in Portland, Oregon, when she noticed a faint throbbing in the air — a sensation she compared to the deepest notes of a pipe organ. She suspected that the animals were producing sounds too low for human ears to detect. Recordings made with specialized equipment confirmed her hunch — elephants communicate extensively through infrasound, vibrations below about twenty hertz (the lower threshold of human hearing).\nLow-frequency sound has a remarkable property. Because its long waves are absorbed and scattered far less than high-pitched sounds by vegetation and terrain, it can travel great distances. Researchers in Africa have estimated that under favorable conditions, particularly in the cool, still air of evening, elephant rumbles may be audible to other elephants several kilometers away. This capacity helps explain observations that had long puzzled field biologists — scattered family groups that seemed to coordinate their movements without any visible signal, and males that appeared to converge on receptive females from far beyond the range of sight or smell.\nSubsequent research has revealed that elephants may also ____ these vibrations through the ground. Rumbles propagate through the soil as seismic waves, and elephants have been observed freezing in place, leaning forward, and pressing their trunks to the earth or lifting a foot when such signals arrive, as if listening with their entire bodies. Sensitive receptors in the feet and trunk are thought to register the vibrations, and the dense bones of the skull may conduct them to the inner ear. I once stood beside an enclosure while a keeper played back one of these recordings, and I felt it in my chest before I could say whether I had heard anything.\nThe discoveries have practical ramifications. Conservationists now deploy acoustic monitors in forests where elephants are difficult to observe directly, estimating their numbers and tracking their movements by their calls. Because the same devices also record gunshots, researchers have explored whether they can help rangers locate poachers before more animals are slaughtered.",
+     "options": [
+      "suppress",
+      "perceive",
+      "imitate",
+      "ignore"
+     ],
+     "answer": 2,
+     "key": "뒤 문장에 땅을 타고 오는 진동이 오면 코끼리가 멈춰 서서 코를 대고 발을 드는 모습, 발과 코의 감각기가 진동을 느낀다는 설명이 나온다. 땅으로 진동을 '감지한다'는 뜻이다.",
+     "why": [
+      "① suppress — '억누르다'라는 뜻으로, 진동을 느낀다는 설명과 맞지 않는다.",
+      "② perceive — '감지하다, 알아차리다'라는 뜻으로, 발과 코의 감각기가 진동을 느낀다는 설명에 맞다.",
+      "③ imitate — '흉내 내다'라는 뜻으로, 진동을 느낀다는 뜻이 아니다.",
+      "④ ignore — '무시하다'라는 뜻으로, 진동에 반응한다는 설명과 반대이다."
+     ],
+     "trap": "빈칸 뒤의 문장(코끼리가 멈춰 서서 코를 대고 발을 든다)이 답을 정한다. 진동을 감지한다는 것이다.",
+     "trans": "1984년 생물학자 케이티 페인은 오리건주 포틀랜드의 동물원에서 코끼리를 관찰하다가 공기 속에서 희미한 고동 소리를 알아챘습니다. 파이프 오르간의 가장 낮은 음에 비유한 감각이었습니다. 그녀는 그 동물이 사람 귀로 듣기에는 너무 낮은 소리를 내고 있는 것이 아닌가 의심했습니다. 특수 장비로 만든 녹음은 그녀의 짐작을 확인했습니다. 코끼리는 초저주파, 즉 사람 청력의 아래 한계인 약 20헤르츠보다 낮은 진동으로 많이 소통합니다.\n낮은 소리에는 놀라운 성질이 있습니다. 파장이 길기 때문에 풀숲과 지형에 높은 소리보다 훨씬 덜 흡수되고 덜 흩어져서 먼 거리를 갈 수 있습니다. 아프리카 연구자는 좋은 조건, 특히 서늘하고 바람 없는 저녁 공기에서는 코끼리의 울음소리가 다른 코끼리에게 수 킬로미터 떨어진 곳에서도 들릴 수 있다고 봤습니다. 이 능력은 오랫동안 현장 생물학자를 어리둥절하게 한 관찰을 설명하는 데 도움이 됩니다. 눈에 보이는 신호 없이 움직임을 맞추는 듯한 흩어진 가족 무리와, 보거나 냄새 맡을 수 있는 범위를 훨씬 넘어 발정기에 든 암컷에게 모여드는 듯한 수컷입니다.\n뒤이은 연구를 보면 코끼리는 땅을 통해 이런 진동을 ____할 수도 있습니다. 울음소리는 흙을 지진파처럼 타고 가고, 코끼리는 그런 신호가 오면 제자리에 얼어붙어 앞으로 몸을 기울이고 코를 땅에 대거나 발을 드는 모습이 관찰됐는데, 마치 온몸으로 듣는 것 같습니다. 발과 코의 민감한 감각기가 진동을 느낀다고 생각되고, 두개골의 빽빽한 뼈가 진동을 내이로 전할 수 있습니다. 나는 한 번 울타리 옆에 서서 사육사가 이런 녹음 중 하나를 틀어 주는 것을 들었는데, 들었다고 말할 수 있기 전에 가슴에서 느꼈습니다.\n그 발견은 실제로도 의미가 있습니다. 보존론자는 이제 코끼리를 직접 보기 어려운 숲에 소리 감지기를 설치해 울음소리로 수를 세고 움직임을 추적합니다. 같은 기기가 총성도 기록하기 때문에, 연구자는 그 기기가 더 많은 동물이 죽기 전에 밀렵꾼의 위치를 찾는 데 도움이 될 수 있는지 살펴봤습니다.\n빈칸에 들어갈 말로 가장 알맞은 것은?\n뒤이은 연구를 보면 코끼리는 땅을 통해 이런 진동을 ____할 수도 있습니다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "According to the passage, why can elephant rumbles travel long distances?",
+     "passage": "In 1984 the biologist Katy Payne was observing elephants at a zoo in Portland, Oregon, when she noticed a faint throbbing in the air — a sensation she compared to the deepest notes of a pipe organ. She suspected that the animals were producing sounds too low for human ears to detect. Recordings made with specialized equipment confirmed her hunch — elephants communicate extensively through infrasound, vibrations below about twenty hertz (the lower threshold of human hearing).\nLow-frequency sound has a remarkable property. Because its long waves are absorbed and scattered far less than high-pitched sounds by vegetation and terrain, it can travel great distances. Researchers in Africa have estimated that under favorable conditions, particularly in the cool, still air of evening, elephant rumbles may be audible to other elephants several kilometers away. This capacity helps explain observations that had long puzzled field biologists — scattered family groups that seemed to coordinate their movements without any visible signal, and males that appeared to converge on receptive females from far beyond the range of sight or smell.\nSubsequent research has revealed that elephants may also ____ these vibrations through the ground. Rumbles propagate through the soil as seismic waves, and elephants have been observed freezing in place, leaning forward, and pressing their trunks to the earth or lifting a foot when such signals arrive, as if listening with their entire bodies. Sensitive receptors in the feet and trunk are thought to register the vibrations, and the dense bones of the skull may conduct them to the inner ear. I once stood beside an enclosure while a keeper played back one of these recordings, and I felt it in my chest before I could say whether I had heard anything.\nThe discoveries have practical ramifications. Conservationists now deploy acoustic monitors in forests where elephants are difficult to observe directly, estimating their numbers and tracking their movements by their calls. Because the same devices also record gunshots, researchers have explored whether they can help rangers locate poachers before more animals are slaughtered.",
+     "options": [
+      "The low-frequency waves are absorbed less by vegetation and terrain.",
+      "The elephants call only during hot and windy afternoons.",
+      "The rumbles are louder than any other sound in the forest.",
+      "The forests amplify high-pitched sounds over great distances."
+     ],
+     "answer": 1,
+     "key": "둘째 문단에 낮은 소리의 긴 파장은 높은 소리보다 풀숲·지형에 덜 흡수되고 덜 흩어져 멀리 간다고 나와 있다.",
+     "why": [
+      "① The low-frequency waves are absorbed less by vegetation and terrain. — 낮은 소리의 긴 파장은 풀숲·지형에 덜 흡수되고 덜 흩어져 멀리 간다고 나와 있다.",
+      "② The elephants call only during hot and windy afternoons. — 오히려 서늘하고 바람 없는 저녁이 좋은 조건이라고 했다.",
+      "③ The rumbles are louder than any other sound in the forest. — 울음소리가 숲에서 가장 크다는 말은 글에 없다.",
+      "④ The forests amplify high-pitched sounds over great distances. — 숲이 높은 소리를 키운다는 말은 글에 없다. 낮은 소리가 멀리 간다고 했다."
+     ],
+     "trap": "글에 나온 까닭(덜 흡수되고 덜 흩어진다)을 그대로 찾는다. 좋은 조건은 서늘하고 바람 없는 저녁이다.",
+     "trans": "1984년 생물학자 케이티 페인은 오리건주 포틀랜드의 동물원에서 코끼리를 관찰하다가 공기 속에서 희미한 고동 소리를 알아챘습니다. 파이프 오르간의 가장 낮은 음에 비유한 감각이었습니다. 그녀는 그 동물이 사람 귀로 듣기에는 너무 낮은 소리를 내고 있는 것이 아닌가 의심했습니다. 특수 장비로 만든 녹음은 그녀의 짐작을 확인했습니다. 코끼리는 초저주파, 즉 사람 청력의 아래 한계인 약 20헤르츠보다 낮은 진동으로 많이 소통합니다.\n낮은 소리에는 놀라운 성질이 있습니다. 파장이 길기 때문에 풀숲과 지형에 높은 소리보다 훨씬 덜 흡수되고 덜 흩어져서 먼 거리를 갈 수 있습니다. 아프리카 연구자는 좋은 조건, 특히 서늘하고 바람 없는 저녁 공기에서는 코끼리의 울음소리가 다른 코끼리에게 수 킬로미터 떨어진 곳에서도 들릴 수 있다고 봤습니다. 이 능력은 오랫동안 현장 생물학자를 어리둥절하게 한 관찰을 설명하는 데 도움이 됩니다. 눈에 보이는 신호 없이 움직임을 맞추는 듯한 흩어진 가족 무리와, 보거나 냄새 맡을 수 있는 범위를 훨씬 넘어 발정기에 든 암컷에게 모여드는 듯한 수컷입니다.\n뒤이은 연구를 보면 코끼리는 땅을 통해 이런 진동을 ____할 수도 있습니다. 울음소리는 흙을 지진파처럼 타고 가고, 코끼리는 그런 신호가 오면 제자리에 얼어붙어 앞으로 몸을 기울이고 코를 땅에 대거나 발을 드는 모습이 관찰됐는데, 마치 온몸으로 듣는 것 같습니다. 발과 코의 민감한 감각기가 진동을 느낀다고 생각되고, 두개골의 빽빽한 뼈가 진동을 내이로 전할 수 있습니다. 나는 한 번 울타리 옆에 서서 사육사가 이런 녹음 중 하나를 틀어 주는 것을 들었는데, 들었다고 말할 수 있기 전에 가슴에서 느꼈습니다.\n그 발견은 실제로도 의미가 있습니다. 보존론자는 이제 코끼리를 직접 보기 어려운 숲에 소리 감지기를 설치해 울음소리로 수를 세고 움직임을 추적합니다. 같은 기기가 총성도 기록하기 때문에, 연구자는 그 기기가 더 많은 동물이 죽기 전에 밀렵꾼의 위치를 찾는 데 도움이 될 수 있는지 살펴봤습니다.\n글에 따르면, 코끼리의 울음소리는 왜 먼 거리를 갈 수 있는가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[21-23] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in blanks (A) and (B)?",
+     "passage": "In 1720 Britain experienced one of the most spectacular financial manias in its history. The South Sea Company (founded in 1711) had been granted a monopoly on British trade with Spanish America, a privilege of little real value given that Britain and Spain were frequently at war and Spain jealously restricted foreign commerce. The company's true business was finance. In 1720 it persuaded Parliament to approve a scheme under which it would assume a large part of the national debt, offering holders of government bonds the chance to exchange them for South Sea shares.\nThe scheme depended on a rising share price, and the directors did everything in their power to ensure one. They circulated rumors of fabulous profits from trade, lent money to investors so that they could buy still more shares, and offered shares to politicians on favorable terms to secure their support. The price climbed from about one hundred and thirty pounds early in the year to roughly one thousand pounds by the summer. The frenzy spilled over into dozens of other ventures, some of them patently dubious, prompting Parliament to pass an act requiring new joint-stock companies to obtain a royal charter, a measure the South Sea Company itself had supported in order to (A) ____ competition for investors' money.\nWhen confidence faltered in the late summer, the price collapsed, falling below two hundred pounds by the end of the year. Thousands of investors were ruined. A parliamentary inquiry uncovered bribery and fraud, several directors had their estates confiscated, and the Chancellor of the Exchequer was expelled from the House of Commons and imprisoned. Robert Walpole, who managed the aftermath and restored a measure of stability, rose to become the dominant political figure of the following two decades.\nHistorians continue to debate how irrational the episode was. Some emphasize mass delusion; others note that many investors bought shares expecting to sell them to others at even higher prices, a strategy that is perfectly rational for each individual so long as the price keeps rising but (B) ____ for the market as a whole.",
+     "options": [
+      "(A) curb — (B) beneficial",
+      "(A) encourage — (B) ruinous",
+      "(A) encourage — (B) harmless",
+      "(A) curb — (B) ruinous"
+     ],
+     "answer": 4,
+     "key": "(A) 회사가 새 회사 설립을 어렵게 하는 법을 지지한 까닭은 투자금을 두고 벌이는 경쟁을 '억누르려'는 것이다. (B) 개인에게는 합리적이지만 시장 전체로는 '파멸적'이라는 대비이다.",
+     "why": [
+      "① (A) curb — (B) beneficial — (A)는 맞지만 (B)는 틀렸다. 시장 전체로는 이로운 것이 아니라 파멸적이다.",
+      "② (A) encourage — (B) ruinous — (A)가 틀렸다. 경쟁을 부추기려는 것이 아니라 억누르려는 것이다.",
+      "③ (A) encourage — (B) harmless — (A)와 (B)가 모두 틀렸다.",
+      "④ (A) curb — (B) ruinous — (A) 경쟁을 억누르려 법을 지지했고, (B) 개인에게는 합리적이지만 시장 전체로는 파멸적이다."
+     ],
+     "trap": "두 빈칸을 함께 본다. (A)는 법을 지지한 까닭, (B)는 개인과 시장 전체의 대비이다.",
+     "trans": "1720년 영국은 역사상 가장 눈부신 금융 광풍 중 하나를 겪었습니다. 남해 회사(1711년 설립)는 스페인령 아메리카와의 영국 무역 독점권을 받았는데, 영국과 스페인이 자주 전쟁 중이었고 스페인이 외국 상업을 시기심으로 제한했기 때문에 실제 가치는 거의 없는 특권이었습니다. 그 회사의 진짜 사업은 금융이었습니다. 1720년 회사는 의회가 국채의 큰 부분을 회사가 떠안는 계획을 승인하게 했는데, 국채 보유자에게 국채를 남해 주식으로 바꿀 기회를 줬습니다.\n그 계획은 주가가 오르는 데 달려 있었고, 이사는 주가를 올리기 위해 할 수 있는 모든 것을 했습니다. 무역에서 엄청난 이익이 난다는 소문을 퍼뜨리고, 투자자가 주식을 더 살 수 있게 돈을 빌려줬으며, 정치인에게 유리한 조건으로 주식을 줘서 지지를 얻었습니다. 주가는 그해 초 약 130파운드에서 여름에는 대략 1,000파운드까지 올랐습니다. 열기는 수십 개의 다른 사업으로 번졌는데, 그 가운데 어떤 것은 분명히 의심스러웠습니다. 그래서 의회는 새 주식회사가 왕실 특허장을 받아야 한다는 법을 통과시켰는데, 남해 회사 자체가 투자자 돈을 두고 벌이는 (A) ____을 위해 그 조치를 지지했습니다.\n늦여름에 신뢰가 흔들리자 주가는 무너져 그해 말에는 200파운드 아래로 떨어졌습니다. 수천 명의 투자자가 망했습니다. 의회 조사는 뇌물과 사기를 밝혀냈고, 이사 몇 명은 재산을 몰수당했으며, 재무장관은 하원에서 쫓겨나 감옥에 갇혔습니다. 뒷수습을 하고 안정을 어느 정도 되찾은 로버트 월폴은 그 뒤 20년 동안 가장 큰 정치 인물이 됐습니다.\n역사가는 그 일이 얼마나 비이성적이었는지 계속 논쟁합니다. 어떤 이는 대중의 망상을 강조하고, 다른 이는 많은 투자자가 더 높은 값에 남에게 팔 생각으로 주식을 샀다고 말합니다. 이는 값이 계속 오르는 한 각 개인에게는 완전히 합리적인 방법이지만 시장 전체로는 (B) ____합니다.\n빈칸 (A)와 (B)에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, why did the company's directors lend money to investors?",
+     "passage": "In 1720 Britain experienced one of the most spectacular financial manias in its history. The South Sea Company (founded in 1711) had been granted a monopoly on British trade with Spanish America, a privilege of little real value given that Britain and Spain were frequently at war and Spain jealously restricted foreign commerce. The company's true business was finance. In 1720 it persuaded Parliament to approve a scheme under which it would assume a large part of the national debt, offering holders of government bonds the chance to exchange them for South Sea shares.\nThe scheme depended on a rising share price, and the directors did everything in their power to ensure one. They circulated rumors of fabulous profits from trade, lent money to investors so that they could buy still more shares, and offered shares to politicians on favorable terms to secure their support. The price climbed from about one hundred and thirty pounds early in the year to roughly one thousand pounds by the summer. The frenzy spilled over into dozens of other ventures, some of them patently dubious, prompting Parliament to pass an act requiring new joint-stock companies to obtain a royal charter, a measure the South Sea Company itself had supported in order to (A) ____ competition for investors' money.\nWhen confidence faltered in the late summer, the price collapsed, falling below two hundred pounds by the end of the year. Thousands of investors were ruined. A parliamentary inquiry uncovered bribery and fraud, several directors had their estates confiscated, and the Chancellor of the Exchequer was expelled from the House of Commons and imprisoned. Robert Walpole, who managed the aftermath and restored a measure of stability, rose to become the dominant political figure of the following two decades.\nHistorians continue to debate how irrational the episode was. Some emphasize mass delusion; others note that many investors bought shares expecting to sell them to others at even higher prices, a strategy that is perfectly rational for each individual so long as the price keeps rising but (B) ____ for the market as a whole.",
+     "options": [
+      "to compensate them for losses in the Spanish trade",
+      "to enable them to buy more shares and push up the price",
+      "to help them repay their share of the national debt",
+      "to persuade them to sell their government bonds abroad"
+     ],
+     "answer": 2,
+     "key": "둘째 문단에 계획이 주가 상승에 달려 있어서 이사들이 투자자에게 돈을 빌려줘 주식을 더 사게 했다고 나와 있다.",
+     "why": [
+      "① to compensate them for losses in the Spanish trade — 스페인 무역의 손실을 메워 주려던 것이 아니다.",
+      "② to enable them to buy more shares and push up the price — 돈을 빌려줘 주식을 더 사게 했다고 나와 있다. 계획이 주가 상승에 달려 있었기 때문이다.",
+      "③ to help them repay their share of the national debt — 국채를 갚게 하려는 것이 아니다.",
+      "④ to persuade them to sell their government bonds abroad — 국채를 해외에 팔게 하려는 것이 아니다. 국채를 주식으로 바꾸게 한 것이다."
+     ],
+     "trap": "글에 나온 까닭(계획이 주가 상승에 달려 있었다)을 그대로 찾는다.",
+     "trans": "1720년 영국은 역사상 가장 눈부신 금융 광풍 중 하나를 겪었습니다. 남해 회사(1711년 설립)는 스페인령 아메리카와의 영국 무역 독점권을 받았는데, 영국과 스페인이 자주 전쟁 중이었고 스페인이 외국 상업을 시기심으로 제한했기 때문에 실제 가치는 거의 없는 특권이었습니다. 그 회사의 진짜 사업은 금융이었습니다. 1720년 회사는 의회가 국채의 큰 부분을 회사가 떠안는 계획을 승인하게 했는데, 국채 보유자에게 국채를 남해 주식으로 바꿀 기회를 줬습니다.\n그 계획은 주가가 오르는 데 달려 있었고, 이사는 주가를 올리기 위해 할 수 있는 모든 것을 했습니다. 무역에서 엄청난 이익이 난다는 소문을 퍼뜨리고, 투자자가 주식을 더 살 수 있게 돈을 빌려줬으며, 정치인에게 유리한 조건으로 주식을 줘서 지지를 얻었습니다. 주가는 그해 초 약 130파운드에서 여름에는 대략 1,000파운드까지 올랐습니다. 열기는 수십 개의 다른 사업으로 번졌는데, 그 가운데 어떤 것은 분명히 의심스러웠습니다. 그래서 의회는 새 주식회사가 왕실 특허장을 받아야 한다는 법을 통과시켰는데, 남해 회사 자체가 투자자 돈을 두고 벌이는 (A) ____을 위해 그 조치를 지지했습니다.\n늦여름에 신뢰가 흔들리자 주가는 무너져 그해 말에는 200파운드 아래로 떨어졌습니다. 수천 명의 투자자가 망했습니다. 의회 조사는 뇌물과 사기를 밝혀냈고, 이사 몇 명은 재산을 몰수당했으며, 재무장관은 하원에서 쫓겨나 감옥에 갇혔습니다. 뒷수습을 하고 안정을 어느 정도 되찾은 로버트 월폴은 그 뒤 20년 동안 가장 큰 정치 인물이 됐습니다.\n역사가는 그 일이 얼마나 비이성적이었는지 계속 논쟁합니다. 어떤 이는 대중의 망상을 강조하고, 다른 이는 많은 투자자가 더 높은 값에 남에게 팔 생각으로 주식을 샀다고 말합니다. 이는 값이 계속 오르는 한 각 개인에게는 완전히 합리적인 방법이지만 시장 전체로는 (B) ____합니다.\n글에 따르면, 회사의 이사는 왜 투자자에게 돈을 빌려줬는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "In 1720 Britain experienced one of the most spectacular financial manias in its history. The South Sea Company (founded in 1711) had been granted a monopoly on British trade with Spanish America, a privilege of little real value given that Britain and Spain were frequently at war and Spain jealously restricted foreign commerce. The company's true business was finance. In 1720 it persuaded Parliament to approve a scheme under which it would assume a large part of the national debt, offering holders of government bonds the chance to exchange them for South Sea shares.\nThe scheme depended on a rising share price, and the directors did everything in their power to ensure one. They circulated rumors of fabulous profits from trade, lent money to investors so that they could buy still more shares, and offered shares to politicians on favorable terms to secure their support. The price climbed from about one hundred and thirty pounds early in the year to roughly one thousand pounds by the summer. The frenzy spilled over into dozens of other ventures, some of them patently dubious, prompting Parliament to pass an act requiring new joint-stock companies to obtain a royal charter, a measure the South Sea Company itself had supported in order to (A) ____ competition for investors' money.\nWhen confidence faltered in the late summer, the price collapsed, falling below two hundred pounds by the end of the year. Thousands of investors were ruined. A parliamentary inquiry uncovered bribery and fraud, several directors had their estates confiscated, and the Chancellor of the Exchequer was expelled from the House of Commons and imprisoned. Robert Walpole, who managed the aftermath and restored a measure of stability, rose to become the dominant political figure of the following two decades.\nHistorians continue to debate how irrational the episode was. Some emphasize mass delusion; others note that many investors bought shares expecting to sell them to others at even higher prices, a strategy that is perfectly rational for each individual so long as the price keeps rising but (B) ____ for the market as a whole.",
+     "options": [
+      "The company's trade monopoly was not the real source of its share value.",
+      "Walpole was among the directors who were punished.",
+      "The South Sea Company opposed the act requiring royal charters.",
+      "The share price stayed above one thousand pounds until the end of the year."
+     ],
+     "answer": 1,
+     "key": "첫 문단에 남미 무역 독점은 실제 가치가 거의 없었고 회사의 진짜 사업은 금융이었다고 했다. 그러니 주가는 무역에서 나온 것이 아니라고 알 수 있다.",
+     "why": [
+      "① The company's trade monopoly was not the real source of its share value. — 무역 독점은 실제 가치가 거의 없었고 진짜 사업은 금융이었다고 했다. 주가는 무역에서 나온 것이 아니다.",
+      "② Walpole was among the directors who were punished. — 월폴은 뒷수습을 한 사람이다. 처벌받은 이사가 아니다.",
+      "③ The South Sea Company opposed the act requiring royal charters. — 회사는 그 법을 지지했다고 했다. 반대가 아니다.",
+      "④ The share price stayed above one thousand pounds until the end of the year. — 주가는 그해 말에 200파운드 아래로 떨어졌다고 했다."
+     ],
+     "trap": "글에서 읽어내는 문제는 글에 나온 사실에서 한 걸음 더 나아간다. 무역 독점에 가치가 없었다면 주가도 무역에서 나온 것이 아니다.",
+     "trans": "1720년 영국은 역사상 가장 눈부신 금융 광풍 중 하나를 겪었습니다. 남해 회사(1711년 설립)는 스페인령 아메리카와의 영국 무역 독점권을 받았는데, 영국과 스페인이 자주 전쟁 중이었고 스페인이 외국 상업을 시기심으로 제한했기 때문에 실제 가치는 거의 없는 특권이었습니다. 그 회사의 진짜 사업은 금융이었습니다. 1720년 회사는 의회가 국채의 큰 부분을 회사가 떠안는 계획을 승인하게 했는데, 국채 보유자에게 국채를 남해 주식으로 바꿀 기회를 줬습니다.\n그 계획은 주가가 오르는 데 달려 있었고, 이사는 주가를 올리기 위해 할 수 있는 모든 것을 했습니다. 무역에서 엄청난 이익이 난다는 소문을 퍼뜨리고, 투자자가 주식을 더 살 수 있게 돈을 빌려줬으며, 정치인에게 유리한 조건으로 주식을 줘서 지지를 얻었습니다. 주가는 그해 초 약 130파운드에서 여름에는 대략 1,000파운드까지 올랐습니다. 열기는 수십 개의 다른 사업으로 번졌는데, 그 가운데 어떤 것은 분명히 의심스러웠습니다. 그래서 의회는 새 주식회사가 왕실 특허장을 받아야 한다는 법을 통과시켰는데, 남해 회사 자체가 투자자 돈을 두고 벌이는 (A) ____을 위해 그 조치를 지지했습니다.\n늦여름에 신뢰가 흔들리자 주가는 무너져 그해 말에는 200파운드 아래로 떨어졌습니다. 수천 명의 투자자가 망했습니다. 의회 조사는 뇌물과 사기를 밝혀냈고, 이사 몇 명은 재산을 몰수당했으며, 재무장관은 하원에서 쫓겨나 감옥에 갇혔습니다. 뒷수습을 하고 안정을 어느 정도 되찾은 로버트 월폴은 그 뒤 20년 동안 가장 큰 정치 인물이 됐습니다.\n역사가는 그 일이 얼마나 비이성적이었는지 계속 논쟁합니다. 어떤 이는 대중의 망상을 강조하고, 다른 이는 많은 투자자가 더 높은 값에 남에게 팔 생각으로 주식을 샀다고 말합니다. 이는 값이 계속 오르는 한 각 개인에게는 완전히 합리적인 방법이지만 시장 전체로는 (B) ____합니다.\n글에서 알 수 있는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (24~26번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[24-26] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, why did responders often reject low offers?",
+     "passage": "Imagine that a stranger is handed a hundred dollars and told to offer you some portion of it. If you accept the offer, the money is divided as proposed; if you reject it, neither of you receives anything. Standard economic theory, which assumes that people seek to maximize their own gain, makes a stark prediction — the proposer should offer the smallest possible amount, and you should accept it, since a single dollar is better than nothing. This scenario — known as the ultimatum game — was first studied experimentally by German economists in 1982, and the results flatly contradicted the theory.\nIn experiments conducted mainly with university students in industrialized countries, proposers typically offered between forty and fifty percent of the sum, and responders frequently rejected offers below about twenty percent, forfeiting real money in order to punish what they perceived as unfairness. The pattern proved remarkably robust, persisting even when the stakes were raised substantially. Many researchers concluded that a sense of fairness, and a willingness to pay a price to enforce it, is a deep-seated feature of human psychology.\nA team of anthropologists and economists then put that conclusion to a more demanding test by taking the game to fifteen small-scale societies around the world. The results (published in 2001) were strikingly [u]heterogeneous[/u]. Among the Machiguenga (horticulturalists of the Peruvian Amazon who rarely cooperate beyond the family), offers averaged about a quarter of the stake and were almost never rejected. Among the whale hunters of Lamalera in Indonesia, whose livelihood depends on large cooperative crews, average offers exceeded half. In two groups in Papua New Guinea, where accepting a gift can create an onerous obligation to reciprocate, some generous offers were actually refused.\nThe researchers found that offers tended to be higher in societies more integrated into markets and more dependent on cooperation with non-kin. Fairness, it seems, is not a fixed quantity but a norm calibrated by the economic and social life of a community. The findings also served as a caution against treating students in a handful of wealthy countries as representative of humanity at large.",
+     "options": [
+      "to show that they had misunderstood the rules of the game",
+      "to signal that the stakes were too small to matter",
+      "to earn more money in later rounds of play",
+      "to punish what they regarded as unfair treatment"
+     ],
+     "answer": 4,
+     "key": "둘째 문단에 응답자는 불공정하다고 느낀 제안을 벌주려고 실제 돈을 포기하면서까지 낮은 제안을 거절했다고 나와 있다.",
+     "why": [
+      "① to show that they had misunderstood the rules of the game — 규칙을 잘못 이해했다는 말이 아니다.",
+      "② to signal that the stakes were too small to matter — 판돈을 크게 올려도 같은 양상이 이어졌다고 했다. 판돈이 작아서가 아니다.",
+      "③ to earn more money in later rounds of play — 나중에 더 벌려고 거절했다는 말이 아니다.",
+      "④ to punish what they regarded as unfair treatment — 불공정하다고 느낀 제안을 벌주려고 실제 돈을 포기하면서까지 거절했다고 나와 있다."
+     ],
+     "trap": "글에 나온 까닭(불공정하다고 느낀 것을 벌주려고)을 그대로 찾는다.",
+     "trans": "낯선 사람에게 100달러를 주고 그 가운데 일부를 당신에게 주라고 한다고 상상해 보세요. 제안을 받아들이면 돈은 제안대로 나뉩니다. 거절하면 어느 쪽도 아무것도 받지 못합니다. 사람이 자기 이득을 크게 하려 한다고 보는 표준 경제 이론은 분명한 예측을 내놓습니다. 제안자는 가장 작은 액수를 내놓아야 하고, 당신은 받아들여야 합니다. 1달러도 없는 것보다 낫기 때문입니다. 이 장면은 최후통첩 게임으로 알려져 있는데, 1982년에 독일 경제학자가 처음 실험으로 연구했고, 결과는 이론과 정면으로 어긋났습니다.\n주로 산업화된 나라의 대학생을 대상으로 한 실험에서는 제안자가 대개 전체의 40~50%를 내놓았고, 응답자는 약 20%보다 낮은 제안을 자주 거절했는데, 불공정하다고 느낀 것을 벌주려고 실제 돈을 포기했습니다. 그 모습은 놀랍게도 굳건해서 판돈을 크게 올려도 이어졌습니다. 많은 연구자는 공정하다는 느낌과 그것을 지키려고 대가를 치르려는 마음이 사람 마음의 깊은 모습이라고 결론 내렸습니다.\n인류학자와 경제학자로 이뤄진 한 팀은 그 결론을 더 까다롭게 시험하려고 그 게임을 세계 곳곳의 작은 사회 15곳으로 가져갔습니다. 결과(2001년 발표)는 눈에 띄게 [u]heterogeneous[/u]했습니다. 페루 아마존의 원예 농사꾼인 마치구엥가(가족을 넘어서는 협력은 거의 하지 않음)에서는 제안이 평균 판돈의 4분의 1쯤이었고 거절은 거의 없었습니다. 큰 협력 선원단에 생계를 기대는 인도네시아 라말레라의 고래 사냥꾼 가운데서는 평균 제안이 절반을 넘었습니다. 파푸아뉴기니의 두 집단에서는 선물을 받으면 갚아야 할 무거운 의무가 생길 수 있어 후한 제안이 실제로 거절되기도 했습니다.\n연구자는 제안이 시장과 더 깊이 이어지고 친족이 아닌 사람과의 협력에 더 기대는 사회에서 더 높은 경향이 있다는 것을 찾았습니다. 공정함은 고정된 양이 아니라 사회의 경제·사회 생활에 맞춰 조정되는 규범인 듯합니다. 그 결과는 또 몇몇 부유한 나라의 학생을 인류 전체의 대표로 여기는 것에 대한 경고가 됐습니다.\n글에 따르면, 응답자는 왜 낮은 제안을 자주 거절했는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "독해",
+     "stem": "The underlined word \"heterogeneous\" is closest in meaning to:",
+     "passage": "Imagine that a stranger is handed a hundred dollars and told to offer you some portion of it. If you accept the offer, the money is divided as proposed; if you reject it, neither of you receives anything. Standard economic theory, which assumes that people seek to maximize their own gain, makes a stark prediction — the proposer should offer the smallest possible amount, and you should accept it, since a single dollar is better than nothing. This scenario — known as the ultimatum game — was first studied experimentally by German economists in 1982, and the results flatly contradicted the theory.\nIn experiments conducted mainly with university students in industrialized countries, proposers typically offered between forty and fifty percent of the sum, and responders frequently rejected offers below about twenty percent, forfeiting real money in order to punish what they perceived as unfairness. The pattern proved remarkably robust, persisting even when the stakes were raised substantially. Many researchers concluded that a sense of fairness, and a willingness to pay a price to enforce it, is a deep-seated feature of human psychology.\nA team of anthropologists and economists then put that conclusion to a more demanding test by taking the game to fifteen small-scale societies around the world. The results (published in 2001) were strikingly [u]heterogeneous[/u]. Among the Machiguenga (horticulturalists of the Peruvian Amazon who rarely cooperate beyond the family), offers averaged about a quarter of the stake and were almost never rejected. Among the whale hunters of Lamalera in Indonesia, whose livelihood depends on large cooperative crews, average offers exceeded half. In two groups in Papua New Guinea, where accepting a gift can create an onerous obligation to reciprocate, some generous offers were actually refused.\nThe researchers found that offers tended to be higher in societies more integrated into markets and more dependent on cooperation with non-kin. Fairness, it seems, is not a fixed quantity but a norm calibrated by the economic and social life of a community. The findings also served as a caution against treating students in a handful of wealthy countries as representative of humanity at large.",
+     "options": [
+      "uniform",
+      "predictable",
+      "insignificant",
+      "varied"
+     ],
+     "answer": 4,
+     "key": "heterogeneous는 '제각각인, 이질적인'이라는 뜻이다. 4분의 1을 내놓은 집단, 절반 넘게 내놓은 집단, 후한 제안을 거절한 집단까지 결과가 크게 갈렸다.",
+     "why": [
+      "① uniform — '한결같은'이라는 뜻으로, 결과가 갈렸다는 내용과 반대이다.",
+      "② predictable — '예측할 수 있는'이라는 뜻으로, 결과가 갈렸다는 뜻이 아니다.",
+      "③ insignificant — '하찮은'이라는 뜻으로, 결과가 갈렸다는 뜻이 아니다.",
+      "④ varied — '다양한, 제각각인'이라는 뜻으로, 집단마다 결과가 크게 갈렸다는 내용에 맞다."
+     ],
+     "trap": "밑줄 친 말 뒤에 오는 예(집단마다 다른 결과)가 뜻을 말해 준다. 결과가 제각각이라는 것이다.",
+     "trans": "낯선 사람에게 100달러를 주고 그 가운데 일부를 당신에게 주라고 한다고 상상해 보세요. 제안을 받아들이면 돈은 제안대로 나뉩니다. 거절하면 어느 쪽도 아무것도 받지 못합니다. 사람이 자기 이득을 크게 하려 한다고 보는 표준 경제 이론은 분명한 예측을 내놓습니다. 제안자는 가장 작은 액수를 내놓아야 하고, 당신은 받아들여야 합니다. 1달러도 없는 것보다 낫기 때문입니다. 이 장면은 최후통첩 게임으로 알려져 있는데, 1982년에 독일 경제학자가 처음 실험으로 연구했고, 결과는 이론과 정면으로 어긋났습니다.\n주로 산업화된 나라의 대학생을 대상으로 한 실험에서는 제안자가 대개 전체의 40~50%를 내놓았고, 응답자는 약 20%보다 낮은 제안을 자주 거절했는데, 불공정하다고 느낀 것을 벌주려고 실제 돈을 포기했습니다. 그 모습은 놀랍게도 굳건해서 판돈을 크게 올려도 이어졌습니다. 많은 연구자는 공정하다는 느낌과 그것을 지키려고 대가를 치르려는 마음이 사람 마음의 깊은 모습이라고 결론 내렸습니다.\n인류학자와 경제학자로 이뤄진 한 팀은 그 결론을 더 까다롭게 시험하려고 그 게임을 세계 곳곳의 작은 사회 15곳으로 가져갔습니다. 결과(2001년 발표)는 눈에 띄게 [u]heterogeneous[/u]했습니다. 페루 아마존의 원예 농사꾼인 마치구엥가(가족을 넘어서는 협력은 거의 하지 않음)에서는 제안이 평균 판돈의 4분의 1쯤이었고 거절은 거의 없었습니다. 큰 협력 선원단에 생계를 기대는 인도네시아 라말레라의 고래 사냥꾼 가운데서는 평균 제안이 절반을 넘었습니다. 파푸아뉴기니의 두 집단에서는 선물을 받으면 갚아야 할 무거운 의무가 생길 수 있어 후한 제안이 실제로 거절되기도 했습니다.\n연구자는 제안이 시장과 더 깊이 이어지고 친족이 아닌 사람과의 협력에 더 기대는 사회에서 더 높은 경향이 있다는 것을 찾았습니다. 공정함은 고정된 양이 아니라 사회의 경제·사회 생활에 맞춰 조정되는 규범인 듯합니다. 그 결과는 또 몇몇 부유한 나라의 학생을 인류 전체의 대표로 여기는 것에 대한 경고가 됐습니다.\n밑줄 친 말 \"heterogeneous\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "The main purpose of the passage is to:",
+     "passage": "Imagine that a stranger is handed a hundred dollars and told to offer you some portion of it. If you accept the offer, the money is divided as proposed; if you reject it, neither of you receives anything. Standard economic theory, which assumes that people seek to maximize their own gain, makes a stark prediction — the proposer should offer the smallest possible amount, and you should accept it, since a single dollar is better than nothing. This scenario — known as the ultimatum game — was first studied experimentally by German economists in 1982, and the results flatly contradicted the theory.\nIn experiments conducted mainly with university students in industrialized countries, proposers typically offered between forty and fifty percent of the sum, and responders frequently rejected offers below about twenty percent, forfeiting real money in order to punish what they perceived as unfairness. The pattern proved remarkably robust, persisting even when the stakes were raised substantially. Many researchers concluded that a sense of fairness, and a willingness to pay a price to enforce it, is a deep-seated feature of human psychology.\nA team of anthropologists and economists then put that conclusion to a more demanding test by taking the game to fifteen small-scale societies around the world. The results (published in 2001) were strikingly [u]heterogeneous[/u]. Among the Machiguenga (horticulturalists of the Peruvian Amazon who rarely cooperate beyond the family), offers averaged about a quarter of the stake and were almost never rejected. Among the whale hunters of Lamalera in Indonesia, whose livelihood depends on large cooperative crews, average offers exceeded half. In two groups in Papua New Guinea, where accepting a gift can create an onerous obligation to reciprocate, some generous offers were actually refused.\nThe researchers found that offers tended to be higher in societies more integrated into markets and more dependent on cooperation with non-kin. Fairness, it seems, is not a fixed quantity but a norm calibrated by the economic and social life of a community. The findings also served as a caution against treating students in a handful of wealthy countries as representative of humanity at large.",
+     "options": [
+      "prove that standard economic theory predicts how people share money",
+      "show how cross-cultural evidence complicated a claim about fairness",
+      "describe the whaling methods of a village in eastern Indonesia",
+      "advise readers on how to bargain successfully with strangers"
+     ],
+     "answer": 2,
+     "key": "최후통첩 게임 결과로 '공정성은 인간 공통의 깊은 본성'이라는 결론이 나왔다가, 여러 사회에서 결과가 갈리며 그 결론이 복잡해진 과정을 보여 주는 글이다.",
+     "why": [
+      "① prove that standard economic theory predicts how people share money — 표준 경제 이론은 오히려 결과와 어긋났다고 했다.",
+      "② show how cross-cultural evidence complicated a claim about fairness — 여러 사회의 결과가 갈리며 공정성에 대한 결론이 복잡해졌다는 것이 글의 중심이다.",
+      "③ describe the whaling methods of a village in eastern Indonesia — 라말레라 고래 사냥꾼은 한 집단의 예로만 나온다.",
+      "④ advise readers on how to bargain successfully with strangers — 낯선 사람과 흥정하는 법을 알려주는 글이 아니다."
+     ],
+     "trap": "글의 목적은 전체 흐름에서 찾는다. 결론이 나왔다가 여러 사회의 증거로 복잡해졌다는 흐름이다.",
+     "trans": "낯선 사람에게 100달러를 주고 그 가운데 일부를 당신에게 주라고 한다고 상상해 보세요. 제안을 받아들이면 돈은 제안대로 나뉩니다. 거절하면 어느 쪽도 아무것도 받지 못합니다. 사람이 자기 이득을 크게 하려 한다고 보는 표준 경제 이론은 분명한 예측을 내놓습니다. 제안자는 가장 작은 액수를 내놓아야 하고, 당신은 받아들여야 합니다. 1달러도 없는 것보다 낫기 때문입니다. 이 장면은 최후통첩 게임으로 알려져 있는데, 1982년에 독일 경제학자가 처음 실험으로 연구했고, 결과는 이론과 정면으로 어긋났습니다.\n주로 산업화된 나라의 대학생을 대상으로 한 실험에서는 제안자가 대개 전체의 40~50%를 내놓았고, 응답자는 약 20%보다 낮은 제안을 자주 거절했는데, 불공정하다고 느낀 것을 벌주려고 실제 돈을 포기했습니다. 그 모습은 놀랍게도 굳건해서 판돈을 크게 올려도 이어졌습니다. 많은 연구자는 공정하다는 느낌과 그것을 지키려고 대가를 치르려는 마음이 사람 마음의 깊은 모습이라고 결론 내렸습니다.\n인류학자와 경제학자로 이뤄진 한 팀은 그 결론을 더 까다롭게 시험하려고 그 게임을 세계 곳곳의 작은 사회 15곳으로 가져갔습니다. 결과(2001년 발표)는 눈에 띄게 [u]heterogeneous[/u]했습니다. 페루 아마존의 원예 농사꾼인 마치구엥가(가족을 넘어서는 협력은 거의 하지 않음)에서는 제안이 평균 판돈의 4분의 1쯤이었고 거절은 거의 없었습니다. 큰 협력 선원단에 생계를 기대는 인도네시아 라말레라의 고래 사냥꾼 가운데서는 평균 제안이 절반을 넘었습니다. 파푸아뉴기니의 두 집단에서는 선물을 받으면 갚아야 할 무거운 의무가 생길 수 있어 후한 제안이 실제로 거절되기도 했습니다.\n연구자는 제안이 시장과 더 깊이 이어지고 친족이 아닌 사람과의 협력에 더 기대는 사회에서 더 높은 경향이 있다는 것을 찾았습니다. 공정함은 고정된 양이 아니라 사회의 경제·사회 생활에 맞춰 조정되는 규범인 듯합니다. 그 결과는 또 몇몇 부유한 나라의 학생을 인류 전체의 대표로 여기는 것에 대한 경고가 됐습니다.\n이 글의 주된 목적은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (27~29번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[27-29] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 27,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the purpose of the African Vaccine Manufacturing Accelerator?",
+     "passage": "The COVID-19 pandemic exposed a stark imbalance in the global production of vaccines. By the end of 2021, wealthy countries had vaccinated a large majority of their adult populations, while in many low-income countries only a small percentage of people had received even a single dose. COVAX — an international initiative created to ensure equitable access — delivered well over a billion doses before it was wound down at the end of 2023. It repeatedly found itself at the back of the queue, however, as rich governments that had signed advance contracts with manufacturers received their supplies first.\nFor Africa the episode underscored a longstanding vulnerability. The continent produces only a tiny fraction of the vaccines it uses (roughly one percent by commonly cited estimates) and depends overwhelmingly on imports. When export restrictions and soaring demand constricted supply in 2021, African health systems had little recourse. The African Union subsequently set a goal of manufacturing sixty percent of the continent's vaccines locally by 2040, and in 2024 the vaccine alliance Gavi launched the African Vaccine Manufacturing Accelerator — a financing mechanism offering up to 1.2 billion dollars over ten years to support fledgling producers.\nBuilding a vaccine industry from scratch is a formidable undertaking. Plants are costly, regulatory agencies must be strengthened to approve their products, and manufacturers need reliable buyers to remain viable between emergencies, when demand evaporates. A World Health Organization project established in South Africa in 2021 sought to share messenger RNA technology with manufacturers in lower-income countries, enabling them to develop their own products rather than waiting for licenses.\nGovernments have also attempted to codify lessons at the international level. In May 2025 the World Health Assembly adopted a Pandemic Agreement intended to improve prevention, preparedness, and the equitable distribution of medical products in future emergencies, though several crucial details — including rules for sharing pathogens and the benefits derived from them — were deferred to further negotiation. Whether these commitments will withstand the pressures of the next crisis remains to be seen.",
+     "options": [
+      "to buy vaccines from wealthy countries at a discount",
+      "to provide funding for new vaccine producers in Africa",
+      "to train African regulators at agencies in Europe",
+      "to replace COVAX as a vaccine distributor"
+     ],
+     "answer": 2,
+     "key": "둘째 문단에 Gavi가 2024년 아프리카의 새 백신 생산자를 돕도록 10년간 최대 12억 달러를 대는 자금 장치로 만들었다고 나와 있다.",
+     "why": [
+      "① to buy vaccines from wealthy countries at a discount — 부자 나라에서 백신을 싸게 사려는 것이 아니다.",
+      "② to provide funding for new vaccine producers in Africa — 새 생산자를 돕도록 10년간 최대 12억 달러를 대는 자금 장치라고 나와 있다.",
+      "③ to train African regulators at agencies in Europe — 유럽 기관에서 규제 담당자를 훈련한다는 말은 글에 없다.",
+      "④ to replace COVAX as a vaccine distributor — COVAX를 대신해 백신을 나눠 준다는 말은 글에 없다."
+     ],
+     "trap": "기금의 목적은 둘째 문단에 직접 나와 있다. 새 생산자를 돕는 자금 장치이다.",
+     "trans": "코로나19 대유행은 백신 생산의 세계적인 불균형을 적나라하게 드러냈습니다. 2021년 말이 되면 부유한 나라는 성인 대부분에게 백신을 맞혔고, 많은 저소득 나라에서는 한 번이라도 맞은 사람이 아주 적었습니다. 공평한 접근을 보장하려고 만든 국제 사업인 COVAX는 2023년 말에 문을 닫기 전에 10억 회분을 훌쩍 넘는 백신을 보냈습니다. 하지만 COVAX는 번번이 줄 맨 뒤에 섰습니다. 제조사와 미리 계약한 부자 나라 정부가 먼저 공급을 받았기 때문입니다.\n아프리카에게는 그 일이 오래된 약점을 보여 줬습니다. 아프리카 대륙은 쓰는 백신의 아주 작은 몫(약 1%라는 흔한 추정치)만 만들고 수입에 크게 기댑니다. 2021년에 수출 제한과 치솟는 수요가 공급을 조이자 아프리카 보건 체계는 마땅한 방법이 없었습니다. 아프리카연합은 그 뒤 2040년까지 대륙 백신의 60%를 현지에서 만들겠다는 목표를 세웠고, 2024년에는 백신 연합 Gavi가 아프리카 백신 제조 촉진 기금(African Vaccine Manufacturing Accelerator)을 시작했습니다. 이는 새 생산자를 돕도록 10년간 최대 12억 달러를 대는 자금 장치입니다.\n처음부터 백신 산업을 세우는 일은 만만찮은 일입니다. 공장은 비싸고, 제품을 승인하려면 규제 기관을 튼튼하게 해야 하며, 제조사는 수요가 사라지는 비상 사태 사이에도 살아남으려면 믿을 만한 사는 사람이 필요합니다. 2021년에 남아프리카에 세워진 세계보건기구 사업은 메신저 RNA 기술을 저소득 나라의 제조사와 나누어, 허가를 기다리기보다 자기 제품을 만들 수 있게 했습니다.\n정부는 또 국제 차원에서 교훈을 글로 남기려 했습니다. 2025년 5월 세계보건총회는 앞으로의 비상 사태에서 예방, 대비, 의료 제품의 공평한 나눔을 개선하려는 팬데믹 협정을 채택했는데, 병원체와 거기서 얻은 이익을 나누는 규칙을 비롯한 몇 가지 중요한 세부 사항은 나중 협상으로 미뤘습니다. 이런 약속이 다음 위기의 압력을 견딜지는 지켜봐야 합니다.\n아프리카 백신 제조 촉진 기금의 목적은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "The COVID-19 pandemic exposed a stark imbalance in the global production of vaccines. By the end of 2021, wealthy countries had vaccinated a large majority of their adult populations, while in many low-income countries only a small percentage of people had received even a single dose. COVAX — an international initiative created to ensure equitable access — delivered well over a billion doses before it was wound down at the end of 2023. It repeatedly found itself at the back of the queue, however, as rich governments that had signed advance contracts with manufacturers received their supplies first.\nFor Africa the episode underscored a longstanding vulnerability. The continent produces only a tiny fraction of the vaccines it uses (roughly one percent by commonly cited estimates) and depends overwhelmingly on imports. When export restrictions and soaring demand constricted supply in 2021, African health systems had little recourse. The African Union subsequently set a goal of manufacturing sixty percent of the continent's vaccines locally by 2040, and in 2024 the vaccine alliance Gavi launched the African Vaccine Manufacturing Accelerator — a financing mechanism offering up to 1.2 billion dollars over ten years to support fledgling producers.\nBuilding a vaccine industry from scratch is a formidable undertaking. Plants are costly, regulatory agencies must be strengthened to approve their products, and manufacturers need reliable buyers to remain viable between emergencies, when demand evaporates. A World Health Organization project established in South Africa in 2021 sought to share messenger RNA technology with manufacturers in lower-income countries, enabling them to develop their own products rather than waiting for licenses.\nGovernments have also attempted to codify lessons at the international level. In May 2025 the World Health Assembly adopted a Pandemic Agreement intended to improve prevention, preparedness, and the equitable distribution of medical products in future emergencies, though several crucial details — including rules for sharing pathogens and the benefits derived from them — were deferred to further negotiation. Whether these commitments will withstand the pressures of the next crisis remains to be seen.",
+     "options": [
+      "Africa imports the great majority of the vaccines it uses.",
+      "Some details of the Pandemic Agreement were left for later talks.",
+      "COVAX received its vaccine supplies before wealthy governments did.",
+      "Vaccine makers need steady buyers between emergencies."
+     ],
+     "answer": 3,
+     "key": "첫 문단에 COVAX는 제조사와 미리 계약한 부자 나라 정부들 뒤로 밀려 '줄 맨 뒤'에 섰다고 했다. COVAX가 먼저 받았다는 보기는 글과 맞지 않는다.",
+     "why": [
+      "① Africa imports the great majority of the vaccines it uses. — 아프리카는 쓰는 백신의 대부분을 수입에 기댄다고 나와 있다. 글과 같다.",
+      "② Some details of the Pandemic Agreement were left for later talks. — 팬데믹 협정의 몇 가지 세부 사항은 나중 협상으로 미뤘다고 나와 있다. 글과 같다.",
+      "③ COVAX received its vaccine supplies before wealthy governments did. — COVAX는 부자 나라 정부들 뒤로 밀려 줄 맨 뒤에 섰다고 했다. 먼저 받았다는 보기는 글과 맞지 않는다.",
+      "④ Vaccine makers need steady buyers between emergencies. — 제조사는 비상 사태 사이에도 믿을 만한 사는 사람이 필요하다고 나와 있다. 글과 같다."
+     ],
+     "trap": "NOT true 문제는 글과 다른 보기를 찾는다. '줄 맨 뒤에 섰다'가 단서이다.",
+     "trans": "코로나19 대유행은 백신 생산의 세계적인 불균형을 적나라하게 드러냈습니다. 2021년 말이 되면 부유한 나라는 성인 대부분에게 백신을 맞혔고, 많은 저소득 나라에서는 한 번이라도 맞은 사람이 아주 적었습니다. 공평한 접근을 보장하려고 만든 국제 사업인 COVAX는 2023년 말에 문을 닫기 전에 10억 회분을 훌쩍 넘는 백신을 보냈습니다. 하지만 COVAX는 번번이 줄 맨 뒤에 섰습니다. 제조사와 미리 계약한 부자 나라 정부가 먼저 공급을 받았기 때문입니다.\n아프리카에게는 그 일이 오래된 약점을 보여 줬습니다. 아프리카 대륙은 쓰는 백신의 아주 작은 몫(약 1%라는 흔한 추정치)만 만들고 수입에 크게 기댑니다. 2021년에 수출 제한과 치솟는 수요가 공급을 조이자 아프리카 보건 체계는 마땅한 방법이 없었습니다. 아프리카연합은 그 뒤 2040년까지 대륙 백신의 60%를 현지에서 만들겠다는 목표를 세웠고, 2024년에는 백신 연합 Gavi가 아프리카 백신 제조 촉진 기금(African Vaccine Manufacturing Accelerator)을 시작했습니다. 이는 새 생산자를 돕도록 10년간 최대 12억 달러를 대는 자금 장치입니다.\n처음부터 백신 산업을 세우는 일은 만만찮은 일입니다. 공장은 비싸고, 제품을 승인하려면 규제 기관을 튼튼하게 해야 하며, 제조사는 수요가 사라지는 비상 사태 사이에도 살아남으려면 믿을 만한 사는 사람이 필요합니다. 2021년에 남아프리카에 세워진 세계보건기구 사업은 메신저 RNA 기술을 저소득 나라의 제조사와 나누어, 허가를 기다리기보다 자기 제품을 만들 수 있게 했습니다.\n정부는 또 국제 차원에서 교훈을 글로 남기려 했습니다. 2025년 5월 세계보건총회는 앞으로의 비상 사태에서 예방, 대비, 의료 제품의 공평한 나눔을 개선하려는 팬데믹 협정을 채택했는데, 병원체와 거기서 얻은 이익을 나누는 규칙을 비롯한 몇 가지 중요한 세부 사항은 나중 협상으로 미뤘습니다. 이런 약속이 다음 위기의 압력을 견딜지는 지켜봐야 합니다.\n다음 가운데 글에 따르면 사실이 아닌 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the passage mainly about?",
+     "passage": "The COVID-19 pandemic exposed a stark imbalance in the global production of vaccines. By the end of 2021, wealthy countries had vaccinated a large majority of their adult populations, while in many low-income countries only a small percentage of people had received even a single dose. COVAX — an international initiative created to ensure equitable access — delivered well over a billion doses before it was wound down at the end of 2023. It repeatedly found itself at the back of the queue, however, as rich governments that had signed advance contracts with manufacturers received their supplies first.\nFor Africa the episode underscored a longstanding vulnerability. The continent produces only a tiny fraction of the vaccines it uses (roughly one percent by commonly cited estimates) and depends overwhelmingly on imports. When export restrictions and soaring demand constricted supply in 2021, African health systems had little recourse. The African Union subsequently set a goal of manufacturing sixty percent of the continent's vaccines locally by 2040, and in 2024 the vaccine alliance Gavi launched the African Vaccine Manufacturing Accelerator — a financing mechanism offering up to 1.2 billion dollars over ten years to support fledgling producers.\nBuilding a vaccine industry from scratch is a formidable undertaking. Plants are costly, regulatory agencies must be strengthened to approve their products, and manufacturers need reliable buyers to remain viable between emergencies, when demand evaporates. A World Health Organization project established in South Africa in 2021 sought to share messenger RNA technology with manufacturers in lower-income countries, enabling them to develop their own products rather than waiting for licenses.\nGovernments have also attempted to codify lessons at the international level. In May 2025 the World Health Assembly adopted a Pandemic Agreement intended to improve prevention, preparedness, and the equitable distribution of medical products in future emergencies, though several crucial details — including rules for sharing pathogens and the benefits derived from them — were deferred to further negotiation. Whether these commitments will withstand the pressures of the next crisis remains to be seen.",
+     "options": [
+      "the scientific development of messenger RNA vaccines",
+      "the history of the World Health Organization",
+      "the efforts to correct the unequal global supply of vaccines",
+      "the economic cost of the COVID-19 pandemic"
+     ],
+     "answer": 3,
+     "key": "코로나 때 드러난 백신 공급 불균형과, 아프리카 현지 생산·기술 공유·팬데믹 협정 같은 바로잡기 노력을 다룬 글이다.",
+     "why": [
+      "① the scientific development of messenger RNA vaccines — mRNA 기술은 그 노력의 한 예로만 나온다.",
+      "② the history of the World Health Organization — 세계보건기구의 역사가 글의 중심이 아니다.",
+      "③ the efforts to correct the unequal global supply of vaccines — 백신 공급 불균형과 이를 바로잡으려는 노력을 다룬 글이다.",
+      "④ the economic cost of the COVID-19 pandemic — 코로나의 경제적 비용이 글의 중심이 아니다."
+     ],
+     "trap": "글의 중심은 무엇에 대한 글인가이다. 한두 문단의 예가 아니라 전체 흐름을 본다.",
+     "trans": "코로나19 대유행은 백신 생산의 세계적인 불균형을 적나라하게 드러냈습니다. 2021년 말이 되면 부유한 나라는 성인 대부분에게 백신을 맞혔고, 많은 저소득 나라에서는 한 번이라도 맞은 사람이 아주 적었습니다. 공평한 접근을 보장하려고 만든 국제 사업인 COVAX는 2023년 말에 문을 닫기 전에 10억 회분을 훌쩍 넘는 백신을 보냈습니다. 하지만 COVAX는 번번이 줄 맨 뒤에 섰습니다. 제조사와 미리 계약한 부자 나라 정부가 먼저 공급을 받았기 때문입니다.\n아프리카에게는 그 일이 오래된 약점을 보여 줬습니다. 아프리카 대륙은 쓰는 백신의 아주 작은 몫(약 1%라는 흔한 추정치)만 만들고 수입에 크게 기댑니다. 2021년에 수출 제한과 치솟는 수요가 공급을 조이자 아프리카 보건 체계는 마땅한 방법이 없었습니다. 아프리카연합은 그 뒤 2040년까지 대륙 백신의 60%를 현지에서 만들겠다는 목표를 세웠고, 2024년에는 백신 연합 Gavi가 아프리카 백신 제조 촉진 기금(African Vaccine Manufacturing Accelerator)을 시작했습니다. 이는 새 생산자를 돕도록 10년간 최대 12억 달러를 대는 자금 장치입니다.\n처음부터 백신 산업을 세우는 일은 만만찮은 일입니다. 공장은 비싸고, 제품을 승인하려면 규제 기관을 튼튼하게 해야 하며, 제조사는 수요가 사라지는 비상 사태 사이에도 살아남으려면 믿을 만한 사는 사람이 필요합니다. 2021년에 남아프리카에 세워진 세계보건기구 사업은 메신저 RNA 기술을 저소득 나라의 제조사와 나누어, 허가를 기다리기보다 자기 제품을 만들 수 있게 했습니다.\n정부는 또 국제 차원에서 교훈을 글로 남기려 했습니다. 2025년 5월 세계보건총회는 앞으로의 비상 사태에서 예방, 대비, 의료 제품의 공평한 나눔을 개선하려는 팬데믹 협정을 채택했는데, 병원체와 거기서 얻은 이익을 나누는 규칙을 비롯한 몇 가지 중요한 세부 사항은 나중 협상으로 미뤘습니다. 이런 약속이 다음 위기의 압력을 견딜지는 지켜봐야 합니다.\n이 글은 주로 무엇에 대한 글인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (30~32번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[30-32] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the underlined parts Ⓐ~Ⓓ is grammatically INCORRECT?",
+     "passage": "The sonnet — a poem of fourteen lines — was perfected in thirteenth- and fourteenth-century Italy, and its most influential practitioner was Francesco Petrarch, Ⓐ[u]whose[/u] poems to an idealized beloved named Laura set the pattern for European love poetry for two centuries. The Petrarchan sonnet divides into an octave of eight lines and a sestet of six. The octave typically poses a problem or describes a predicament, and at the ninth line comes a turn, the volta, in which the poem changes direction, Ⓑ[u]offering[/u] a resolution, a reversal, or a deepening of the opening thought.\nThe form arrived in England in the early sixteenth century through the translations of Sir Thomas Wyatt — a diplomat who encountered Petrarch's work during missions to Italy. English, however, is comparatively poor in rhyming words, and the Italian rhyme scheme (which requires the octave to repeat only two rhymes) proved [u]onerous[/u] to sustain. Wyatt's younger contemporary Henry Howard, Earl of Surrey, devised an alternative Ⓒ[u]that[/u] was better suited to the language — three quatrains of four lines, each with its own pair of rhymes, followed by a concluding couplet.\nThis English form is now associated above all with Shakespeare, whose 154 sonnets, Ⓓ[u]publishing[/u] in 1609, exploit its structure brilliantly. The final couplet can deliver an epigrammatic summary, a witty twist, or an ironic undercutting of everything that precedes it. Some critics complain that the couplet encourages glib conclusions; others admire the tension between the meditative quatrains and the abrupt finality of the last two lines. Like many students, I first met the form as a set of rules to be memorized.\nOver the following centuries poets continually reinvented the form. Milton turned it toward politics and religion, the Romantics revived it after a period of neglect, and modern writers have stretched it almost beyond recognition, discarding rhyme or meter while retaining the compressed argument of fourteen lines. Its longevity suggests that constraint, far from stifling invention, can provoke it.",
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ"
+     ],
+     "answer": 4,
+     "key": "셰익스피어의 소네트는 1609년에 '출판된' 것이라 수동의 과거분사 published가 맞다. publishing은 소네트가 무엇을 출판한다는 능동이 된다.",
+     "why": [
+      "① Ⓐ — whose는 페트라르카의 시를 받는 소유격 관계대명사로 맞다.",
+      "② Ⓑ — offering은 앞 절의 주어 the poem이 '내놓는' 능동 분사구문이라 맞다.",
+      "③ Ⓒ — that은 서리가 고안한 다른 꼴을 받는 관계대명사로 맞다.",
+      "④ Ⓓ — 소네트는 1609년에 '출판된' 것이므로 published가 맞다. publishing은 틀렸다."
+     ],
+     "trap": "분사가 능동인지 수동인지 본다. 소네트는 출판하는 사람이 아니라 출판되는 대상이다.",
+     "trans": "소네트(14행의 시)는 13~14세기 이탈리아에서 완성됐고, 가장 영향력 있는 시인은 프란체스코 페트라르카였습니다. 그의 시는 로라라는 이상적인 사랑을 노래한 것으로, 200년 동안 유럽 연애 시의 본보기가 됐습니다. 페트라르카 소네트는 8행의 옥타브와 6행의 섹스테트로 나뉩니다. 옥타브는 대개 문제를 내거나 곤경을 말하고, 9행에서 방향이 바뀌는 전환, 즉 볼타가 오는데, 시는 거기서 해결이나 반전, 처음 생각을 깊게 하는 쪽으로 나아갑니다.\n그 형식은 16세기 초 토머스 와이어트 경의 번역을 통해 영국에 도착했습니다. 와이어트는 이탈리아로 간 사절 임무에서 페트라르카의 작품을 만난 외교관이었습니다. 하지만 영어는 운이 맞는 낱말이 비교적 적어서, 옥타브가 단 두 개의 운만 되풀이해야 하는 이탈리아 운 배치는 이어 나가기 [u]onerous[/u]했습니다. 와이어트보다 젊은 동시대인 헨리 하워드(서리 백작)는 언어에 더 맞는 다른 꼴을 고안했습니다. 4행씩 세 연(각각 자기 운의 쌍을 가짐)에 마무리 2행이 따르는 것입니다.\n이 영국식 형식은 이제 무엇보다 셰익스피어와 이어집니다. 그의 소네트 154편은 1609년에 Ⓓ[u]publishing[/u]됐는데, 그 구조를 눈부시게 활용합니다. 마지막 2행은 격언 같은 요약이나 재치 있는 반전, 앞에 나온 모든 것을 아이러니하게 뒤집는 말을 할 수 있습니다. 어떤 비평가는 그 2행이 가벼운 결론을 부추긴다고 불평하고, 다른 이는 명상적인 4행 연과 마지막 두 행의 갑작스러운 끝맺음 사이의 긴장을 칭찬합니다. 많은 학생처럼, 나도 처음에는 그 형식을 외워야 하는 규칙으로 만났습니다.\n그 뒤 수세기 동안 시인은 그 형식을 계속 다시 만들었습니다. 밀턴은 정치와 종교 쪽으로 돌렸고, 낭만주의자는 한동안 잊힌 뒤에 되살렸으며, 현대 작가는 운이나 운율을 버리면서도 14행의 압축된 논증을 남긴 채 거의 알아볼 수 없을 만큼 늘렸습니다. 그 긴 생명은 제약이 발명을 억누르는 것이 아니라 오히려 부추길 수 있다는 것을 보여 줍니다.\n밑줄 친 Ⓐ~Ⓓ 가운데 문법적으로 틀린 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 31,
+     "points": 2,
+     "type": "독해",
+     "stem": "The underlined word \"onerous\" is closest in meaning to:",
+     "passage": "The sonnet — a poem of fourteen lines — was perfected in thirteenth- and fourteenth-century Italy, and its most influential practitioner was Francesco Petrarch, Ⓐ[u]whose[/u] poems to an idealized beloved named Laura set the pattern for European love poetry for two centuries. The Petrarchan sonnet divides into an octave of eight lines and a sestet of six. The octave typically poses a problem or describes a predicament, and at the ninth line comes a turn, the volta, in which the poem changes direction, Ⓑ[u]offering[/u] a resolution, a reversal, or a deepening of the opening thought.\nThe form arrived in England in the early sixteenth century through the translations of Sir Thomas Wyatt — a diplomat who encountered Petrarch's work during missions to Italy. English, however, is comparatively poor in rhyming words, and the Italian rhyme scheme (which requires the octave to repeat only two rhymes) proved [u]onerous[/u] to sustain. Wyatt's younger contemporary Henry Howard, Earl of Surrey, devised an alternative Ⓒ[u]that[/u] was better suited to the language — three quatrains of four lines, each with its own pair of rhymes, followed by a concluding couplet.\nThis English form is now associated above all with Shakespeare, whose 154 sonnets, Ⓓ[u]publishing[/u] in 1609, exploit its structure brilliantly. The final couplet can deliver an epigrammatic summary, a witty twist, or an ironic undercutting of everything that precedes it. Some critics complain that the couplet encourages glib conclusions; others admire the tension between the meditative quatrains and the abrupt finality of the last two lines. Like many students, I first met the form as a set of rules to be memorized.\nOver the following centuries poets continually reinvented the form. Milton turned it toward politics and religion, the Romantics revived it after a period of neglect, and modern writers have stretched it almost beyond recognition, discarding rhyme or meter while retaining the compressed argument of fourteen lines. Its longevity suggests that constraint, far from stifling invention, can provoke it.",
+     "options": [
+      "effortless",
+      "burdensome",
+      "fashionable",
+      "ambiguous"
+     ],
+     "answer": 2,
+     "key": "onerous는 '부담스러운, 힘든'이라는 뜻이다. 영어는 운이 맞는 낱말이 적어서 같은 운 둘만으로 여덟 줄을 끌고 가기 어려웠다는 문맥이다.",
+     "why": [
+      "① effortless — '손쉬운'이라는 뜻으로, 운 배치가 버거웠다는 내용과 반대이다.",
+      "② burdensome — '부담스러운'이라는 뜻으로, 영어는 운 맞는 낱말이 적어 이탈리아식 운 배치가 버거웠다는 문맥에 맞다.",
+      "③ fashionable — '유행하는'이라는 뜻으로, 운 배치가 버겁다는 뜻이 아니다.",
+      "④ ambiguous — '애매한'이라는 뜻으로, 운 배치가 버겁다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 설명(영어는 운이 맞는 낱말이 적다)이 뜻을 정한다. 버겁다는 것이다.",
+     "trans": "소네트(14행의 시)는 13~14세기 이탈리아에서 완성됐고, 가장 영향력 있는 시인은 프란체스코 페트라르카였습니다. 그의 시는 로라라는 이상적인 사랑을 노래한 것으로, 200년 동안 유럽 연애 시의 본보기가 됐습니다. 페트라르카 소네트는 8행의 옥타브와 6행의 섹스테트로 나뉩니다. 옥타브는 대개 문제를 내거나 곤경을 말하고, 9행에서 방향이 바뀌는 전환, 즉 볼타가 오는데, 시는 거기서 해결이나 반전, 처음 생각을 깊게 하는 쪽으로 나아갑니다.\n그 형식은 16세기 초 토머스 와이어트 경의 번역을 통해 영국에 도착했습니다. 와이어트는 이탈리아로 간 사절 임무에서 페트라르카의 작품을 만난 외교관이었습니다. 하지만 영어는 운이 맞는 낱말이 비교적 적어서, 옥타브가 단 두 개의 운만 되풀이해야 하는 이탈리아 운 배치는 이어 나가기 [u]onerous[/u]했습니다. 와이어트보다 젊은 동시대인 헨리 하워드(서리 백작)는 언어에 더 맞는 다른 꼴을 고안했습니다. 4행씩 세 연(각각 자기 운의 쌍을 가짐)에 마무리 2행이 따르는 것입니다.\n이 영국식 형식은 이제 무엇보다 셰익스피어와 이어집니다. 그의 소네트 154편은 1609년에 Ⓓ[u]publishing[/u]됐는데, 그 구조를 눈부시게 활용합니다. 마지막 2행은 격언 같은 요약이나 재치 있는 반전, 앞에 나온 모든 것을 아이러니하게 뒤집는 말을 할 수 있습니다. 어떤 비평가는 그 2행이 가벼운 결론을 부추긴다고 불평하고, 다른 이는 명상적인 4행 연과 마지막 두 행의 갑작스러운 끝맺음 사이의 긴장을 칭찬합니다. 많은 학생처럼, 나도 처음에는 그 형식을 외워야 하는 규칙으로 만났습니다.\n그 뒤 수세기 동안 시인은 그 형식을 계속 다시 만들었습니다. 밀턴은 정치와 종교 쪽으로 돌렸고, 낭만주의자는 한동안 잊힌 뒤에 되살렸으며, 현대 작가는 운이나 운율을 버리면서도 14행의 압축된 논증을 남긴 채 거의 알아볼 수 없을 만큼 늘렸습니다. 그 긴 생명은 제약이 발명을 억누르는 것이 아니라 오히려 부추길 수 있다는 것을 보여 줍니다.\n밑줄 친 말 \"onerous\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, why did Surrey devise a new form of the sonnet?",
+     "passage": "The sonnet — a poem of fourteen lines — was perfected in thirteenth- and fourteenth-century Italy, and its most influential practitioner was Francesco Petrarch, Ⓐ[u]whose[/u] poems to an idealized beloved named Laura set the pattern for European love poetry for two centuries. The Petrarchan sonnet divides into an octave of eight lines and a sestet of six. The octave typically poses a problem or describes a predicament, and at the ninth line comes a turn, the volta, in which the poem changes direction, Ⓑ[u]offering[/u] a resolution, a reversal, or a deepening of the opening thought.\nThe form arrived in England in the early sixteenth century through the translations of Sir Thomas Wyatt — a diplomat who encountered Petrarch's work during missions to Italy. English, however, is comparatively poor in rhyming words, and the Italian rhyme scheme (which requires the octave to repeat only two rhymes) proved [u]onerous[/u] to sustain. Wyatt's younger contemporary Henry Howard, Earl of Surrey, devised an alternative Ⓒ[u]that[/u] was better suited to the language — three quatrains of four lines, each with its own pair of rhymes, followed by a concluding couplet.\nThis English form is now associated above all with Shakespeare, whose 154 sonnets, Ⓓ[u]publishing[/u] in 1609, exploit its structure brilliantly. The final couplet can deliver an epigrammatic summary, a witty twist, or an ironic undercutting of everything that precedes it. Some critics complain that the couplet encourages glib conclusions; others admire the tension between the meditative quatrains and the abrupt finality of the last two lines. Like many students, I first met the form as a set of rules to be memorized.\nOver the following centuries poets continually reinvented the form. Milton turned it toward politics and religion, the Romantics revived it after a period of neglect, and modern writers have stretched it almost beyond recognition, discarding rhyme or meter while retaining the compressed argument of fourteen lines. Its longevity suggests that constraint, far from stifling invention, can provoke it.",
+     "options": [
+      "He wished to imitate Shakespeare's couplets.",
+      "Petrarch's poems had been banned in England.",
+      "Wyatt's translations were too long to publish.",
+      "English has relatively few rhyming words."
+     ],
+     "answer": 4,
+     "key": "둘째 문단에 영어는 운 맞는 낱말이 비교적 적어 이탈리아식 운 배치가 버거웠고, 그래서 서리가 언어에 더 맞는 다른 꼴을 만들었다고 나와 있다.",
+     "why": [
+      "① He wished to imitate Shakespeare's couplets. — 셰익스피어는 그 뒤 사람이라 흉내 냈다는 보기는 순서가 틀렸다.",
+      "② Petrarch's poems had been banned in England. — 페트라르카의 시가 영국에서 금지됐다는 말은 글에 없다.",
+      "③ Wyatt's translations were too long to publish. — 와이어트의 번역이 너무 길었다는 말은 글에 없다.",
+      "④ English has relatively few rhyming words. — 영어는 운이 맞는 낱말이 비교적 적어 이탈리아식 운 배치가 버거웠다고 나와 있다."
+     ],
+     "trap": "글에 나온 까닭(영어는 운 맞는 낱말이 적다)을 그대로 찾는다. 셰익스피어는 서리보다 뒤의 사람이다.",
+     "trans": "소네트(14행의 시)는 13~14세기 이탈리아에서 완성됐고, 가장 영향력 있는 시인은 프란체스코 페트라르카였습니다. 그의 시는 로라라는 이상적인 사랑을 노래한 것으로, 200년 동안 유럽 연애 시의 본보기가 됐습니다. 페트라르카 소네트는 8행의 옥타브와 6행의 섹스테트로 나뉩니다. 옥타브는 대개 문제를 내거나 곤경을 말하고, 9행에서 방향이 바뀌는 전환, 즉 볼타가 오는데, 시는 거기서 해결이나 반전, 처음 생각을 깊게 하는 쪽으로 나아갑니다.\n그 형식은 16세기 초 토머스 와이어트 경의 번역을 통해 영국에 도착했습니다. 와이어트는 이탈리아로 간 사절 임무에서 페트라르카의 작품을 만난 외교관이었습니다. 하지만 영어는 운이 맞는 낱말이 비교적 적어서, 옥타브가 단 두 개의 운만 되풀이해야 하는 이탈리아 운 배치는 이어 나가기 [u]onerous[/u]했습니다. 와이어트보다 젊은 동시대인 헨리 하워드(서리 백작)는 언어에 더 맞는 다른 꼴을 고안했습니다. 4행씩 세 연(각각 자기 운의 쌍을 가짐)에 마무리 2행이 따르는 것입니다.\n이 영국식 형식은 이제 무엇보다 셰익스피어와 이어집니다. 그의 소네트 154편은 1609년에 Ⓓ[u]publishing[/u]됐는데, 그 구조를 눈부시게 활용합니다. 마지막 2행은 격언 같은 요약이나 재치 있는 반전, 앞에 나온 모든 것을 아이러니하게 뒤집는 말을 할 수 있습니다. 어떤 비평가는 그 2행이 가벼운 결론을 부추긴다고 불평하고, 다른 이는 명상적인 4행 연과 마지막 두 행의 갑작스러운 끝맺음 사이의 긴장을 칭찬합니다. 많은 학생처럼, 나도 처음에는 그 형식을 외워야 하는 규칙으로 만났습니다.\n그 뒤 수세기 동안 시인은 그 형식을 계속 다시 만들었습니다. 밀턴은 정치와 종교 쪽으로 돌렸고, 낭만주의자는 한동안 잊힌 뒤에 되살렸으며, 현대 작가는 운이나 운율을 버리면서도 14행의 압축된 논증을 남긴 채 거의 알아볼 수 없을 만큼 늘렸습니다. 그 긴 생명은 제약이 발명을 억누르는 것이 아니라 오히려 부추길 수 있다는 것을 보여 줍니다.\n글에 따르면, 서리는 왜 소네트의 새로운 꼴을 고안했는가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (33~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[33-35] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 33,
+     "points": 2,
+     "type": "독해",
+     "stem": "Where would the following sentence best fit in the passage?\nWard soon realized that such an enclosure might shield plants from the hazards of a long sea voyage.",
+     "passage": "In the early nineteenth century, transporting living plants across oceans was a frustrating enterprise. Seedlings carried on the decks of sailing ships were battered by salt spray, scorched by tropical sun, and starved of fresh water, and most perished long before they reached their destination. [A] Botanists lamented that only a tiny fraction of the specimens dispatched from distant colonies survived the journey.\nThe solution was discovered by accident. Around 1829 Nathaniel Bagshaw Ward — a London physician with a passion for natural history — buried the chrysalis of a moth in moist soil inside a sealed glass bottle. Some weeks later he noticed that a fern and a grass had sprouted in the soil and were flourishing, although he had never watered them. Inside the closed container, moisture evaporated from the soil and leaves, condensed on the glass, and trickled back down, creating a self-sustaining miniature climate. [B]\nWard commissioned larger glazed cases and, in 1833, sent two of them filled with plants on a voyage to Australia. They arrived months later in excellent condition, and the cases, restocked with Australian plants, made the return voyage just as successfully. [C] The Wardian case (as it came to be called) soon became standard equipment for botanical gardens and commercial nurseries, and a fashionable ornament in Victorian parlors.\nIts consequences were far-reaching. In 1848 the Scottish botanist Robert Fortune was employed by the East India Company to obtain tea plants and seeds from China, where their export was jealously guarded, and he shipped thousands of them to India in Wardian cases, helping to establish the tea industry of the Himalayan foothills. [D] Historians have therefore described the humble glass box as an instrument of empire, one that enabled colonial powers to ____ lucrative crops from their native regions to territories under their own control, often to the detriment of the countries from which they were taken.",
+     "options": [
+      "[A]",
+      "[B]",
+      "[C]",
+      "[D]"
+     ],
+     "answer": 2,
+     "key": "such an enclosure는 물이 안에서 돌고 도는 '닫힌 유리병'을 가리킨다. 병 속 작은 기후 설명이 끝난 [B]에 들어가야 바로 뒤 '더 큰 상자를 주문해 호주로 보냈다'로 이어진다.",
+     "why": [
+      "① [A] — [A] 앞에는 유리병이 아직 나오지 않았다. 문장이 가리키는 것이 없어 어울리지 않는다.",
+      "② [B] — 닫힌 병 안에서 물이 돌고 도는 작은 기후 설명이 끝난 자리이다. 뒤에 더 큰 상자를 주문해 호주로 보냈다는 말이 자연스럽게 이어진다.",
+      "③ [C] — [C] 뒤에는 워디언 케이스가 표준 장비가 됐다는 이야기가 이어지는데, 유리병을 깨달았다는 문장이 들어갈 자리가 아니다.",
+      "④ [D] — [D] 뒤에는 차 산업과 제국의 도구 이야기가 이어지는데, 유리병을 깨달았다는 문장이 들어갈 자리가 아니다."
+     ],
+     "trap": "삽입 문장은 앞 문장과의 연결을 본다. such an enclosure가 가리키는 유리병 설명이 나온 뒤에 와야 한다.",
+     "trans": "19세기 초, 살아 있는 식물을 바다 건너 옮기는 일은 답답한 일이었습니다. 범선의 갑판에 실은 묘목은 바닷물에 맞고, 열대 태양에 타고, 맑은 물을 얻지 못해 대부분 목적지에 닿기 전에 오래전에 죽었습니다. [A] 식물학자는 먼 식민지에서 보낸 표본 가운데 아주 작은 몫만 살아서 도착했다고 한탄했습니다.\n그 답은 우연히 발견됐습니다. 1829년 무렵 런던의 의사이자 자연사에 열정을 가진 내서니얼 백쇼 워드는 나방의 번데기를 밀봉한 유리병 안의 축축한 흙에 묻었습니다. 몇 주 뒤 그는 흙에서 고사리와 풀이 돋아나 무성한 것을 보았는데, 물을 준 적이 없었습니다. 닫힌 용기 안에서는 흙과 잎의 물기가 증발해 유리에 맺혔다가 다시 흘러내려 스스로 유지되는 작은 기후가 생겼습니다. [B]\n워드는 더 큰 유리 상자를 주문했고, 1833년에 그 가운데 두 개를 식물로 채워 오스트레일리아로 보냈습니다. 몇 달 뒤 아주 좋은 상태로 도착했고, 상자는 오스트레일리아 식물로 다시 채워져 돌아오는 길도 똑같이 잘 해냈습니다. [C] 워디언 케이스(그렇게 불리게 된 상자)는 곧 식물원과 상업 묘목상의 기본 장비가 됐고, 빅토리아 시대 거실의 유행 장식품이 됐습니다.\n그 결과는 멀리 미쳤습니다. 1848년 스코틀랜드 식물학자 로버트 포천은 동인도 회사의 일을 받아 중국에서 차나무와 씨를 얻어 왔는데, 그 수출은 엄격히 지켜지고 있었습니다. 그는 수천 그루를 워디언 케이스에 실어 인도로 보내 히말라야 산기슭의 차 산업을 세우는 데 이바지했습니다. [D] 그래서 역사가는 그 소박한 유리 상자를 제국의 도구라고 했습니다. 식민 강국이 값진 작물을 원래 지역에서 자기 지배 아래의 땅으로 ____할 수 있게 해 준 도구인데, 흔히 작물을 가져온 나라에는 해가 됐습니다.\n다음 문장은 글의 어디에 들어가는 것이 가장 알맞은가?\n워드는 곧 그런 닫힌 용기가 긴 항해의 위험에서 식물을 지킬 수 있다는 것을 깨달았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, why did the plants in Ward's bottle thrive without watering?",
+     "passage": "In the early nineteenth century, transporting living plants across oceans was a frustrating enterprise. Seedlings carried on the decks of sailing ships were battered by salt spray, scorched by tropical sun, and starved of fresh water, and most perished long before they reached their destination. [A] Botanists lamented that only a tiny fraction of the specimens dispatched from distant colonies survived the journey.\nThe solution was discovered by accident. Around 1829 Nathaniel Bagshaw Ward — a London physician with a passion for natural history — buried the chrysalis of a moth in moist soil inside a sealed glass bottle. Some weeks later he noticed that a fern and a grass had sprouted in the soil and were flourishing, although he had never watered them. Inside the closed container, moisture evaporated from the soil and leaves, condensed on the glass, and trickled back down, creating a self-sustaining miniature climate. [B]\nWard commissioned larger glazed cases and, in 1833, sent two of them filled with plants on a voyage to Australia. They arrived months later in excellent condition, and the cases, restocked with Australian plants, made the return voyage just as successfully. [C] The Wardian case (as it came to be called) soon became standard equipment for botanical gardens and commercial nurseries, and a fashionable ornament in Victorian parlors.\nIts consequences were far-reaching. In 1848 the Scottish botanist Robert Fortune was employed by the East India Company to obtain tea plants and seeds from China, where their export was jealously guarded, and he shipped thousands of them to India in Wardian cases, helping to establish the tea industry of the Himalayan foothills. [D] Historians have therefore described the humble glass box as an instrument of empire, one that enabled colonial powers to ____ lucrative crops from their native regions to territories under their own control, often to the detriment of the countries from which they were taken.",
+     "options": [
+      "The moth's chrysalis supplied them with water and nutrients.",
+      "Ward kept the bottle outdoors where rain could reach it.",
+      "Moisture recirculated inside the sealed container.",
+      "Ferns and grasses need no water at all in order to grow."
+     ],
+     "answer": 3,
+     "key": "둘째 문단에 닫힌 병 안에서 흙과 잎의 물기가 증발해 유리에 맺혔다가 다시 흘러내려 스스로 유지되는 작은 기후가 생겼다고 나와 있다.",
+     "why": [
+      "① The moth's chrysalis supplied them with water and nutrients. — 나방 번데기가 물과 양분을 줬다는 말은 글에 없다.",
+      "② Ward kept the bottle outdoors where rain could reach it. — 병을 밖에 두어 비를 맞게 했다는 말은 글에 없다. 병은 밀봉됐다.",
+      "③ Moisture recirculated inside the sealed container. — 닫힌 병 안에서 물기가 증발해 유리에 맺혔다가 다시 흘러내렸다고 나와 있다.",
+      "④ Ferns and grasses need no water at all in order to grow. — 고사리와 풀이 물을 전혀 필요로 하지 않는다는 말은 글에 없다."
+     ],
+     "trap": "글에 나온 까닭(물기가 안에서 돌고 돈다)을 그대로 찾는다. 병은 밀봉됐으므로 밖에서 물이 들어올 수 없다.",
+     "trans": "19세기 초, 살아 있는 식물을 바다 건너 옮기는 일은 답답한 일이었습니다. 범선의 갑판에 실은 묘목은 바닷물에 맞고, 열대 태양에 타고, 맑은 물을 얻지 못해 대부분 목적지에 닿기 전에 오래전에 죽었습니다. [A] 식물학자는 먼 식민지에서 보낸 표본 가운데 아주 작은 몫만 살아서 도착했다고 한탄했습니다.\n그 답은 우연히 발견됐습니다. 1829년 무렵 런던의 의사이자 자연사에 열정을 가진 내서니얼 백쇼 워드는 나방의 번데기를 밀봉한 유리병 안의 축축한 흙에 묻었습니다. 몇 주 뒤 그는 흙에서 고사리와 풀이 돋아나 무성한 것을 보았는데, 물을 준 적이 없었습니다. 닫힌 용기 안에서는 흙과 잎의 물기가 증발해 유리에 맺혔다가 다시 흘러내려 스스로 유지되는 작은 기후가 생겼습니다. [B]\n워드는 더 큰 유리 상자를 주문했고, 1833년에 그 가운데 두 개를 식물로 채워 오스트레일리아로 보냈습니다. 몇 달 뒤 아주 좋은 상태로 도착했고, 상자는 오스트레일리아 식물로 다시 채워져 돌아오는 길도 똑같이 잘 해냈습니다. [C] 워디언 케이스(그렇게 불리게 된 상자)는 곧 식물원과 상업 묘목상의 기본 장비가 됐고, 빅토리아 시대 거실의 유행 장식품이 됐습니다.\n그 결과는 멀리 미쳤습니다. 1848년 스코틀랜드 식물학자 로버트 포천은 동인도 회사의 일을 받아 중국에서 차나무와 씨를 얻어 왔는데, 그 수출은 엄격히 지켜지고 있었습니다. 그는 수천 그루를 워디언 케이스에 실어 인도로 보내 히말라야 산기슭의 차 산업을 세우는 데 이바지했습니다. [D] 그래서 역사가는 그 소박한 유리 상자를 제국의 도구라고 했습니다. 식민 강국이 값진 작물을 원래 지역에서 자기 지배 아래의 땅으로 ____할 수 있게 해 준 도구인데, 흔히 작물을 가져온 나라에는 해가 됐습니다.\n글에 따르면, 병 속 식물이 물을 주지 않아도 잘 자란 까닭은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "In the early nineteenth century, transporting living plants across oceans was a frustrating enterprise. Seedlings carried on the decks of sailing ships were battered by salt spray, scorched by tropical sun, and starved of fresh water, and most perished long before they reached their destination. [A] Botanists lamented that only a tiny fraction of the specimens dispatched from distant colonies survived the journey.\nThe solution was discovered by accident. Around 1829 Nathaniel Bagshaw Ward — a London physician with a passion for natural history — buried the chrysalis of a moth in moist soil inside a sealed glass bottle. Some weeks later he noticed that a fern and a grass had sprouted in the soil and were flourishing, although he had never watered them. Inside the closed container, moisture evaporated from the soil and leaves, condensed on the glass, and trickled back down, creating a self-sustaining miniature climate. [B]\nWard commissioned larger glazed cases and, in 1833, sent two of them filled with plants on a voyage to Australia. They arrived months later in excellent condition, and the cases, restocked with Australian plants, made the return voyage just as successfully. [C] The Wardian case (as it came to be called) soon became standard equipment for botanical gardens and commercial nurseries, and a fashionable ornament in Victorian parlors.\nIts consequences were far-reaching. In 1848 the Scottish botanist Robert Fortune was employed by the East India Company to obtain tea plants and seeds from China, where their export was jealously guarded, and he shipped thousands of them to India in Wardian cases, helping to establish the tea industry of the Himalayan foothills. [D] Historians have therefore described the humble glass box as an instrument of empire, one that enabled colonial powers to ____ lucrative crops from their native regions to territories under their own control, often to the detriment of the countries from which they were taken.",
+     "options": [
+      "eradicate",
+      "transfer",
+      "conceal",
+      "purify"
+     ],
+     "answer": 2,
+     "key": "포춘이 중국의 차나무를 인도로 실어 날라 차 산업을 세운 예가 바로 앞에 있다. 값진 작물을 원산지에서 자기 식민지로 '옮기게' 해 줬다는 뜻이다.",
+     "why": [
+      "① eradicate — '뿌리 뽑다'라는 뜻으로, 작물을 옮겨 키운 결과와 맞지 않는다.",
+      "② transfer — '옮기다'라는 뜻으로, 차나무를 중국에서 인도로 실어 날랐다는 예에 맞다.",
+      "③ conceal — '숨기다'라는 뜻으로, 작물을 옮겼다는 뜻이 아니다.",
+      "④ purify — '깨끗하게 하다'라는 뜻으로, 작물을 옮겼다는 뜻이 아니다."
+     ],
+     "trap": "빈칸 앞의 예(포춘이 차나무를 인도로 실어 날렸다)가 답을 정한다. 옮겼다는 말이 와야 한다.",
+     "trans": "19세기 초, 살아 있는 식물을 바다 건너 옮기는 일은 답답한 일이었습니다. 범선의 갑판에 실은 묘목은 바닷물에 맞고, 열대 태양에 타고, 맑은 물을 얻지 못해 대부분 목적지에 닿기 전에 오래전에 죽었습니다. [A] 식물학자는 먼 식민지에서 보낸 표본 가운데 아주 작은 몫만 살아서 도착했다고 한탄했습니다.\n그 답은 우연히 발견됐습니다. 1829년 무렵 런던의 의사이자 자연사에 열정을 가진 내서니얼 백쇼 워드는 나방의 번데기를 밀봉한 유리병 안의 축축한 흙에 묻었습니다. 몇 주 뒤 그는 흙에서 고사리와 풀이 돋아나 무성한 것을 보았는데, 물을 준 적이 없었습니다. 닫힌 용기 안에서는 흙과 잎의 물기가 증발해 유리에 맺혔다가 다시 흘러내려 스스로 유지되는 작은 기후가 생겼습니다. [B]\n워드는 더 큰 유리 상자를 주문했고, 1833년에 그 가운데 두 개를 식물로 채워 오스트레일리아로 보냈습니다. 몇 달 뒤 아주 좋은 상태로 도착했고, 상자는 오스트레일리아 식물로 다시 채워져 돌아오는 길도 똑같이 잘 해냈습니다. [C] 워디언 케이스(그렇게 불리게 된 상자)는 곧 식물원과 상업 묘목상의 기본 장비가 됐고, 빅토리아 시대 거실의 유행 장식품이 됐습니다.\n그 결과는 멀리 미쳤습니다. 1848년 스코틀랜드 식물학자 로버트 포천은 동인도 회사의 일을 받아 중국에서 차나무와 씨를 얻어 왔는데, 그 수출은 엄격히 지켜지고 있었습니다. 그는 수천 그루를 워디언 케이스에 실어 인도로 보내 히말라야 산기슭의 차 산업을 세우는 데 이바지했습니다. [D] 그래서 역사가는 그 소박한 유리 상자를 제국의 도구라고 했습니다. 식민 강국이 값진 작물을 원래 지역에서 자기 지배 아래의 땅으로 ____할 수 있게 해 준 도구인데, 흔히 작물을 가져온 나라에는 해가 됐습니다.\n빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (36~38번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[36-38] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 36,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to Miller and Sanjurjo, what was wrong with the original analysis?",
+     "passage": "Basketball players and fans have long believed in the hot hand — the notion that a player who has made several shots in a row is more likely than usual to make the next one. In 1985 the psychologists Thomas Gilovich, Robert Vallone, and Amos Tversky set out to test this belief. Analyzing shooting records from a professional team and conducting controlled experiments with college players, they found no evidence that success followed success more often than chance would predict. Streaks occurred, but no more frequently than they would in a random sequence of hits and misses — much as a fair coin occasionally produces several heads in a row.\nThe study became a celebrated example of a cognitive illusion. People, the authors argued, expect random sequences to alternate more than they actually do, and so they perceive meaningful patterns in streaks that are merely the product of chance. Coaches and players remained unconvinced, but among psychologists and economists the hot hand fallacy became a textbook illustration of human irrationality.\nThree decades later the conclusion was challenged from an unexpected quarter. In a paper first circulated in 2015, the economists Joshua Miller and Adam Sanjurjo demonstrated that the method used in the original analysis contained a subtle statistical bias. When one examines a finite sequence of coin flips and calculates the proportion of heads that immediately follow a run of heads, the expected result is actually below fifty percent rather than equal to it. A player whose accuracy after streaks merely matched his overall average was therefore performing better than a truly random shooter would. Correcting for the bias, Miller and Sanjurjo found evidence of a modest hot hand in the original experimental data.\nThe reversal has been widely discussed as a lesson in humility. Researchers who had exposed a supposed flaw in ordinary intuition had themselves relied on an intuition about probability that proved mistaken. Whether the hot hand in real games is large enough to matter remains contested, but the episode suggests that claims of irrationality deserve as much scrutiny as the beliefs they disparage.",
+     "options": [
+      "It relied on records from too few professional players.",
+      "It ignored the opinions of experienced coaches and players.",
+      "It contained a statistical bias that concealed streak shooting.",
+      "It used coin flips instead of real basketball shots."
+     ],
+     "answer": 3,
+     "key": "셋째 문단에 원래 분석 방법에 미묘한 통계적 편향이 있어서, 평균과 같은 성적이 사실은 무작위보다 나은 것이었다고 나와 있다. 편향을 바로잡자 '뜨거운 손'이 조금 드러났다.",
+     "why": [
+      "① It relied on records from too few professional players. — 선수가 너무 적었다는 말이 아니다. 통계 방법의 편향이 문제였다.",
+      "② It ignored the opinions of experienced coaches and players. — 코치와 선수의 의견을 무시했다는 것이 문제가 아니다.",
+      "③ It contained a statistical bias that concealed streak shooting. — 원래 분석 방법에 통계적 편향이 있어 연속 성공을 가렸다고 나와 있다.",
+      "④ It used coin flips instead of real basketball shots. — 동전 던지기는 편향을 설명하는 비유이다. 실제 슛 대신 동전을 썼다는 말이 아니다."
+     ],
+     "trap": "무엇이 잘못됐는지를 묻는 문제이다. 통계 방법의 편향이 답이다.",
+     "trans": "농구 선수와 팬은 오래전부터 뜨거운 손을 믿어 왔습니다. 몇 번 연속으로 슛을 넣은 선수는 다음 슛도 평소보다 더 잘 넣을 것이라는 생각입니다. 1985년 심리학자 토머스 길로비치, 로버트 밸론, 에이모스 트버스키는 이 믿음을 시험하려 했습니다. 프로팀의 슛 기록을 분석하고 대학생 선수와 통제된 실험을 하면서, 성공이 우연이 예측하는 것보다 더 자주 성공을 따랐다는 증거를 찾지 못했습니다. 연속 성공은 있었지만, 맞고 틀림이 무작위로 이어지는 것보다 더 자주 일어나지 않았습니다. 공정한 동전이 이따금 앞면을 여러 번 연속으로 내는 것과 같습니다.\n그 연구는 인지 착각의 유명한 예가 됐습니다. 저자의 주장은 이렇습니다. 사람은 무작위 순서가 실제로보다 더 자주 번갈아 나타날 것이라고 생각하고, 그래서 우연의 산물에 불과한 연속 성공에서 의미 있는 모습을 봅니다. 코치와 선수는 납득하지 않았지만, 심리학자와 경제학자 가운데서는 뜨거운 손 오류가 사람 비합리성의 교과서 같은 예가 됐습니다.\n30년 뒤 그 결론은 뜻밖의 곳에서 도전을 받았습니다. 2015년에 처음 나온 논문에서 경제학자 조슈아 밀러와 애덤 샌저호는 원래 분석에 쓰인 방법에 미묘한 통계적 편향이 있음을 보여 줬습니다. 유한한 동전 던지기 순서에서 앞면이 연속된 뒤에 바로 오는 앞면의 비율을 계산하면, 기대값은 실제로 50%와 같은 것이 아니라 50%보다 낮습니다. 연속 성공 뒤의 정확도가 전체 평균과 같았던 선수는 그러므로 진짜 무작위 슛을 하는 사람보다 더 잘하고 있었던 것입니다. 편향을 바로잡자 밀러와 샌저호는 원래 실험 자료에서 조금의 뜨거운 손에 대한 증거를 찾았습니다.\n그 반전은 겸손에 대한 교훈으로 널리 논의됐습니다. 보통 직관의 결함을 드러냈다고 여긴 연구자는 정작 확률에 대한 직관에 기댔는데, 그 직관이 틀렸다는 것이 드러났습니다. 실제 경기에서 뜨거운 손이 중요할 만큼 큰지는 아직 논쟁 중이지만, 이 일은 비합리성이라는 주장이 그 주장이 깎아내리는 믿음만큼이나 꼼꼼한 검증을 받아야 한다는 것을 보여 줍니다.\n밀러와 샌저호에 따르면, 원래 분석에는 무엇이 잘못됐는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Basketball players and fans have long believed in the hot hand — the notion that a player who has made several shots in a row is more likely than usual to make the next one. In 1985 the psychologists Thomas Gilovich, Robert Vallone, and Amos Tversky set out to test this belief. Analyzing shooting records from a professional team and conducting controlled experiments with college players, they found no evidence that success followed success more often than chance would predict. Streaks occurred, but no more frequently than they would in a random sequence of hits and misses — much as a fair coin occasionally produces several heads in a row.\nThe study became a celebrated example of a cognitive illusion. People, the authors argued, expect random sequences to alternate more than they actually do, and so they perceive meaningful patterns in streaks that are merely the product of chance. Coaches and players remained unconvinced, but among psychologists and economists the hot hand fallacy became a textbook illustration of human irrationality.\nThree decades later the conclusion was challenged from an unexpected quarter. In a paper first circulated in 2015, the economists Joshua Miller and Adam Sanjurjo demonstrated that the method used in the original analysis contained a subtle statistical bias. When one examines a finite sequence of coin flips and calculates the proportion of heads that immediately follow a run of heads, the expected result is actually below fifty percent rather than equal to it. A player whose accuracy after streaks merely matched his overall average was therefore performing better than a truly random shooter would. Correcting for the bias, Miller and Sanjurjo found evidence of a modest hot hand in the original experimental data.\nThe reversal has been widely discussed as a lesson in humility. Researchers who had exposed a supposed flaw in ordinary intuition had themselves relied on an intuition about probability that proved mistaken. Whether the hot hand in real games is large enough to matter remains contested, but the episode suggests that claims of irrationality deserve as much scrutiny as the beliefs they disparage.",
+     "options": [
+      "The 1985 study included experiments with college players.",
+      "Coaches and players were not persuaded by the 1985 study.",
+      "People tend to expect random sequences to alternate often.",
+      "Miller and Sanjurjo found no hot hand in the original data."
+     ],
+     "answer": 4,
+     "key": "셋째 문단 끝에 밀러와 샌저호는 편향을 바로잡은 뒤 원래 실험 자료에서 '조금의 뜨거운 손'을 찾았다고 했다. 찾지 못했다는 보기는 글과 맞지 않는다.",
+     "why": [
+      "① The 1985 study included experiments with college players. — 1985년 연구는 대학생 선수와 통제된 실험을 했다고 나와 있다. 글과 같다.",
+      "② Coaches and players were not persuaded by the 1985 study. — 코치와 선수는 납득하지 않았다고 나와 있다. 글과 같다.",
+      "③ People tend to expect random sequences to alternate often. — 사람은 무작위 순서가 실제로보다 더 자주 번갈아 나타날 것이라고 생각한다고 나와 있다. 글과 같다.",
+      "④ Miller and Sanjurjo found no hot hand in the original data. — 밀러와 샌저호는 편향을 바로잡은 뒤 원래 자료에서 조금의 뜨거운 손을 찾았다고 했다. 찾지 못했다는 보기는 글과 맞지 않는다."
+     ],
+     "trap": "NOT true 문제는 글과 다른 보기를 찾는다. '조금의 뜨거운 손을 찾았다'가 단서이다.",
+     "trans": "농구 선수와 팬은 오래전부터 뜨거운 손을 믿어 왔습니다. 몇 번 연속으로 슛을 넣은 선수는 다음 슛도 평소보다 더 잘 넣을 것이라는 생각입니다. 1985년 심리학자 토머스 길로비치, 로버트 밸론, 에이모스 트버스키는 이 믿음을 시험하려 했습니다. 프로팀의 슛 기록을 분석하고 대학생 선수와 통제된 실험을 하면서, 성공이 우연이 예측하는 것보다 더 자주 성공을 따랐다는 증거를 찾지 못했습니다. 연속 성공은 있었지만, 맞고 틀림이 무작위로 이어지는 것보다 더 자주 일어나지 않았습니다. 공정한 동전이 이따금 앞면을 여러 번 연속으로 내는 것과 같습니다.\n그 연구는 인지 착각의 유명한 예가 됐습니다. 저자의 주장은 이렇습니다. 사람은 무작위 순서가 실제로보다 더 자주 번갈아 나타날 것이라고 생각하고, 그래서 우연의 산물에 불과한 연속 성공에서 의미 있는 모습을 봅니다. 코치와 선수는 납득하지 않았지만, 심리학자와 경제학자 가운데서는 뜨거운 손 오류가 사람 비합리성의 교과서 같은 예가 됐습니다.\n30년 뒤 그 결론은 뜻밖의 곳에서 도전을 받았습니다. 2015년에 처음 나온 논문에서 경제학자 조슈아 밀러와 애덤 샌저호는 원래 분석에 쓰인 방법에 미묘한 통계적 편향이 있음을 보여 줬습니다. 유한한 동전 던지기 순서에서 앞면이 연속된 뒤에 바로 오는 앞면의 비율을 계산하면, 기대값은 실제로 50%와 같은 것이 아니라 50%보다 낮습니다. 연속 성공 뒤의 정확도가 전체 평균과 같았던 선수는 그러므로 진짜 무작위 슛을 하는 사람보다 더 잘하고 있었던 것입니다. 편향을 바로잡자 밀러와 샌저호는 원래 실험 자료에서 조금의 뜨거운 손에 대한 증거를 찾았습니다.\n그 반전은 겸손에 대한 교훈으로 널리 논의됐습니다. 보통 직관의 결함을 드러냈다고 여긴 연구자는 정작 확률에 대한 직관에 기댔는데, 그 직관이 틀렸다는 것이 드러났습니다. 실제 경기에서 뜨거운 손이 중요할 만큼 큰지는 아직 논쟁 중이지만, 이 일은 비합리성이라는 주장이 그 주장이 깎아내리는 믿음만큼이나 꼼꼼한 검증을 받아야 한다는 것을 보여 줍니다.\n다음 가운데 글에 따르면 사실이 아닌 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "Basketball players and fans have long believed in the hot hand — the notion that a player who has made several shots in a row is more likely than usual to make the next one. In 1985 the psychologists Thomas Gilovich, Robert Vallone, and Amos Tversky set out to test this belief. Analyzing shooting records from a professional team and conducting controlled experiments with college players, they found no evidence that success followed success more often than chance would predict. Streaks occurred, but no more frequently than they would in a random sequence of hits and misses — much as a fair coin occasionally produces several heads in a row.\nThe study became a celebrated example of a cognitive illusion. People, the authors argued, expect random sequences to alternate more than they actually do, and so they perceive meaningful patterns in streaks that are merely the product of chance. Coaches and players remained unconvinced, but among psychologists and economists the hot hand fallacy became a textbook illustration of human irrationality.\nThree decades later the conclusion was challenged from an unexpected quarter. In a paper first circulated in 2015, the economists Joshua Miller and Adam Sanjurjo demonstrated that the method used in the original analysis contained a subtle statistical bias. When one examines a finite sequence of coin flips and calculates the proportion of heads that immediately follow a run of heads, the expected result is actually below fifty percent rather than equal to it. A player whose accuracy after streaks merely matched his overall average was therefore performing better than a truly random shooter would. Correcting for the bias, Miller and Sanjurjo found evidence of a modest hot hand in the original experimental data.\nThe reversal has been widely discussed as a lesson in humility. Researchers who had exposed a supposed flaw in ordinary intuition had themselves relied on an intuition about probability that proved mistaken. Whether the hot hand in real games is large enough to matter remains contested, but the episode suggests that claims of irrationality deserve as much scrutiny as the beliefs they disparage.",
+     "options": [
+      "The Art of Shooting a Basketball Accurately",
+      "The Myth That Coin Flips Are Random",
+      "The Rise of Statistics in Professional Sports",
+      "The Hot Hand: A Fallacy About a Fallacy?"
+     ],
+     "answer": 4,
+     "key": "'뜨거운 손은 착각'이라는 연구가 정작 확률에 대한 착각에 기대고 있었다는 반전을 다룬 글이다.",
+     "why": [
+      "① The Art of Shooting a Basketball Accurately — 슛을 정확히 하는 기술에 대한 글이 아니다.",
+      "② The Myth That Coin Flips Are Random — 동전 던지기가 무작위가 아니라는 말은 글에 없다. 동전은 비유로만 나온다.",
+      "③ The Rise of Statistics in Professional Sports — 프로 스포츠에서 통계가 떠올랐다는 글이 아니다.",
+      "④ The Hot Hand: A Fallacy About a Fallacy? — '뜨거운 손은 착각'이라는 연구 자체가 확률에 대한 착각에 기대고 있었다는 반전을 다룬 글이다."
+     ],
+     "trap": "제목은 글의 반전을 담아야 한다. 착각에 대한 착각이라는 뜻이다.",
+     "trans": "농구 선수와 팬은 오래전부터 뜨거운 손을 믿어 왔습니다. 몇 번 연속으로 슛을 넣은 선수는 다음 슛도 평소보다 더 잘 넣을 것이라는 생각입니다. 1985년 심리학자 토머스 길로비치, 로버트 밸론, 에이모스 트버스키는 이 믿음을 시험하려 했습니다. 프로팀의 슛 기록을 분석하고 대학생 선수와 통제된 실험을 하면서, 성공이 우연이 예측하는 것보다 더 자주 성공을 따랐다는 증거를 찾지 못했습니다. 연속 성공은 있었지만, 맞고 틀림이 무작위로 이어지는 것보다 더 자주 일어나지 않았습니다. 공정한 동전이 이따금 앞면을 여러 번 연속으로 내는 것과 같습니다.\n그 연구는 인지 착각의 유명한 예가 됐습니다. 저자의 주장은 이렇습니다. 사람은 무작위 순서가 실제로보다 더 자주 번갈아 나타날 것이라고 생각하고, 그래서 우연의 산물에 불과한 연속 성공에서 의미 있는 모습을 봅니다. 코치와 선수는 납득하지 않았지만, 심리학자와 경제학자 가운데서는 뜨거운 손 오류가 사람 비합리성의 교과서 같은 예가 됐습니다.\n30년 뒤 그 결론은 뜻밖의 곳에서 도전을 받았습니다. 2015년에 처음 나온 논문에서 경제학자 조슈아 밀러와 애덤 샌저호는 원래 분석에 쓰인 방법에 미묘한 통계적 편향이 있음을 보여 줬습니다. 유한한 동전 던지기 순서에서 앞면이 연속된 뒤에 바로 오는 앞면의 비율을 계산하면, 기대값은 실제로 50%와 같은 것이 아니라 50%보다 낮습니다. 연속 성공 뒤의 정확도가 전체 평균과 같았던 선수는 그러므로 진짜 무작위 슛을 하는 사람보다 더 잘하고 있었던 것입니다. 편향을 바로잡자 밀러와 샌저호는 원래 실험 자료에서 조금의 뜨거운 손에 대한 증거를 찾았습니다.\n그 반전은 겸손에 대한 교훈으로 널리 논의됐습니다. 보통 직관의 결함을 드러냈다고 여긴 연구자는 정작 확률에 대한 직관에 기댔는데, 그 직관이 틀렸다는 것이 드러났습니다. 실제 경기에서 뜨거운 손이 중요할 만큼 큰지는 아직 논쟁 중이지만, 이 일은 비합리성이라는 주장이 그 주장이 깎아내리는 믿음만큼이나 꼼꼼한 검증을 받아야 한다는 것을 보여 줍니다.\n이 글에 가장 알맞은 제목은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (39~41번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[39-41] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the passage, why did some consumers distrust the barcode at first?",
+     "passage": "At 8:01 on the morning of June 26, 1974, a cashier at a supermarket in Troy, Ohio, passed a ten-pack of chewing gum over a scanner, and a computer registered its price. The purchase (it cost sixty-seven cents) is commonly cited as the first commercial scan of a product bearing a Universal Product Code, the pattern of black bars and white spaces that now adorns almost every packaged item on earth.\nThe notion of encoding information in printed lines had been patented more than two decades earlier, but it languished for want of affordable technology to read the codes. Two developments made it practicable — inexpensive lasers and increasingly powerful computers. Equally important was an agreement among American grocery manufacturers and retailers, reached in 1973 after protracted negotiations, to adopt a single standard. Without such consensus, a code printed by a cereal company would be useless to a store whose scanner could not interpret it.\nAdoption was initially [u]sluggish[/u]. Stores were reluctant to invest in costly scanners before many products carried codes, while manufacturers hesitated to print codes until enough stores could read them — a classic chicken-and-egg dilemma. Some consumers also distrusted the change, fearing that the removal of price stickers from individual items would make it easier for stores to overcharge. I still remember my mother peeling price stickers off jars at the kitchen table. By the early 1980s, however, the benefits had become ____: checkout lines moved faster, errors declined, and retailers gained an unprecedented, item-by-item record of what sold, when, and where.\nThat last advantage proved the most consequential. Detailed sales data allowed retailers to manage inventory with precision, to negotiate with suppliers from a position of strength, and to identify which products deserved prime shelf space. Some historians argue that the barcode helped shift power in the consumer economy from manufacturers to large retail chains — a shift whose effects are still palpable. The modest pack of gum that inaugurated this transformation now resides in a museum collection in Washington.",
+     "options": [
+      "They feared stores would overcharge once price stickers disappeared.",
+      "They believed the lasers in checkout scanners were dangerous.",
+      "They thought chewing gum would become more costly.",
+      "They objected to the slower checkout lines the scanners would create."
+     ],
+     "answer": 1,
+     "key": "셋째 문단에 물건마다 붙던 가격표가 사라지면 가게가 값을 더 받기 쉬워질까 걱정했다고 나와 있다.",
+     "why": [
+      "① They feared stores would overcharge once price stickers disappeared. — 가격표가 사라지면 가게가 값을 더 받기 쉬워질까 걱정했다고 나와 있다.",
+      "② They believed the lasers in checkout scanners were dangerous. — 레이저가 위험하다는 말은 글에 없다.",
+      "③ They thought chewing gum would become more costly. — 껌이 비싸질 것이라는 말은 글에 없다.",
+      "④ They objected to the slower checkout lines the scanners would create. — 계산 줄은 오히려 빨라졌다고 했다."
+     ],
+     "trap": "글에 나온 걱정(값을 더 받기 쉬워진다)을 그대로 찾는다. 계산 줄은 빨라졌다고 했다.",
+     "trans": "1974년 6월 26일 오전 8시 1분, 오하이오주 트로이의 슈퍼마켓 계산원이 껌 10개 들이 한 갑을 스캐너 위로 지나가게 했고, 컴퓨터가 그 값을 기록했습니다. 그 구매(67센트였습니다)는 범용 상품 코드(Universal Product Code), 즉 이제 지구상의 거의 모든 포장 상품에 붙은 검은 줄과 흰 빈칸의 무늬를 단 제품의 첫 상업 스캔으로 흔히 인용됩니다.\n정보를 인쇄된 줄로 새긴다는 생각은 20여 년 전에 특허를 받았지만, 코드를 읽을 만한 값싼 기술이 없어서 쓰이지 못했습니다. 두 가지 발전이 이를 가능하게 했습니다. 값싼 레이저와 점점 더 강력해지는 컴퓨터입니다. 똑같이 중요한 것은 1973년 오랜 협상 끝에 미국 식료품 제조사와 소매상이 하나의 기준을 쓰기로 합의한 것입니다. 그런 합의가 없으면 시리얼 회사가 인쇄한 코드는 그 코드를 읽을 수 없는 가게의 스캐너에는 쓸모가 없습니다.\n처음에는 도입이 [u]sluggish[/u]했습니다. 가게는 많은 상품에 코드가 붙기 전에 비싼 스캐너에 투자하기를 꺼렸고, 제조사는 스캐너를 갖춘 가게가 충분해지기 전에는 코드를 인쇄하기를 주저했습니다. 전형적인 닭이 먼저냐 달걀이 먼저냐의 딜레마입니다. 어떤 소비자는 물건마다 붙던 가격표가 사라지면 가게가 값을 더 받기 쉬워질까 봐 그 변화를 믿지 못했습니다. 나는 어머니가 부엌 식탁에서 항아리에 붙은 가격표를 떼던 것을 아직 기억합니다. 하지만 1980년대 초가 되면 그 이점은 ____해졌습니다. 계산 줄은 빨라졌고, 오류는 줄었으며, 소매상은 무엇이 언제 어디서 팔렸는지를 하나하나 기록한 전례 없는 자료를 얻었습니다.\n마지막 이점이 가장 큰 결과를 낳았습니다. 자세한 판매 자료 덕분에 소매상은 재고를 정확하게 관리하고, 공급자와 협상할 때 유리한 자리에서 협상하고, 어느 상품이 좋은 진열 자리를 차지해야 하는지 알 수 있었습니다. 어떤 역사가는 바코드가 소비자 경제의 힘을 제조사에서 대형 소매 체인으로 옮기는 데 이바지했다고 주장합니다. 그 변화의 효과는 지금도 느껴집니다. 이 변화를 시작한 소박한 껌 한 갑은 이제 워싱턴의 박물관 소장품으로 있습니다.\n글에 따르면, 왜 어떤 소비자는 처음에 바코드를 믿지 못했는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "The underlined word \"sluggish\" is closest in meaning to:",
+     "passage": "At 8:01 on the morning of June 26, 1974, a cashier at a supermarket in Troy, Ohio, passed a ten-pack of chewing gum over a scanner, and a computer registered its price. The purchase (it cost sixty-seven cents) is commonly cited as the first commercial scan of a product bearing a Universal Product Code, the pattern of black bars and white spaces that now adorns almost every packaged item on earth.\nThe notion of encoding information in printed lines had been patented more than two decades earlier, but it languished for want of affordable technology to read the codes. Two developments made it practicable — inexpensive lasers and increasingly powerful computers. Equally important was an agreement among American grocery manufacturers and retailers, reached in 1973 after protracted negotiations, to adopt a single standard. Without such consensus, a code printed by a cereal company would be useless to a store whose scanner could not interpret it.\nAdoption was initially [u]sluggish[/u]. Stores were reluctant to invest in costly scanners before many products carried codes, while manufacturers hesitated to print codes until enough stores could read them — a classic chicken-and-egg dilemma. Some consumers also distrusted the change, fearing that the removal of price stickers from individual items would make it easier for stores to overcharge. I still remember my mother peeling price stickers off jars at the kitchen table. By the early 1980s, however, the benefits had become ____: checkout lines moved faster, errors declined, and retailers gained an unprecedented, item-by-item record of what sold, when, and where.\nThat last advantage proved the most consequential. Detailed sales data allowed retailers to manage inventory with precision, to negotiate with suppliers from a position of strength, and to identify which products deserved prime shelf space. Some historians argue that the barcode helped shift power in the consumer economy from manufacturers to large retail chains — a shift whose effects are still palpable. The modest pack of gum that inaugurated this transformation now resides in a museum collection in Washington.",
+     "options": [
+      "widespread",
+      "reckless",
+      "slow",
+      "profitable"
+     ],
+     "answer": 3,
+     "key": "sluggish는 '느릿한, 부진한'이라는 뜻이다. 가게와 제조사가 서로 상대가 먼저 하기를 기다린 닭이 먼저냐 달걀이 먼저냐 상황이 단서이다.",
+     "why": [
+      "① widespread — '널리 퍼진'이라는 뜻으로, 도입이 부진했다는 내용과 반대이다.",
+      "② reckless — '무모한'이라는 뜻으로, 도입이 부진했다는 뜻이 아니다.",
+      "③ slow — '느린, 부진한'이라는 뜻으로, 가게와 제조사가 서로 기다렸다는 상황에 맞다.",
+      "④ profitable — '돈이 되는'이라는 뜻으로, 도입이 부진했다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 설명(가게와 제조사가 서로 기다렸다)이 뜻을 정한다. 더디다는 것이다.",
+     "trans": "1974년 6월 26일 오전 8시 1분, 오하이오주 트로이의 슈퍼마켓 계산원이 껌 10개 들이 한 갑을 스캐너 위로 지나가게 했고, 컴퓨터가 그 값을 기록했습니다. 그 구매(67센트였습니다)는 범용 상품 코드(Universal Product Code), 즉 이제 지구상의 거의 모든 포장 상품에 붙은 검은 줄과 흰 빈칸의 무늬를 단 제품의 첫 상업 스캔으로 흔히 인용됩니다.\n정보를 인쇄된 줄로 새긴다는 생각은 20여 년 전에 특허를 받았지만, 코드를 읽을 만한 값싼 기술이 없어서 쓰이지 못했습니다. 두 가지 발전이 이를 가능하게 했습니다. 값싼 레이저와 점점 더 강력해지는 컴퓨터입니다. 똑같이 중요한 것은 1973년 오랜 협상 끝에 미국 식료품 제조사와 소매상이 하나의 기준을 쓰기로 합의한 것입니다. 그런 합의가 없으면 시리얼 회사가 인쇄한 코드는 그 코드를 읽을 수 없는 가게의 스캐너에는 쓸모가 없습니다.\n처음에는 도입이 [u]sluggish[/u]했습니다. 가게는 많은 상품에 코드가 붙기 전에 비싼 스캐너에 투자하기를 꺼렸고, 제조사는 스캐너를 갖춘 가게가 충분해지기 전에는 코드를 인쇄하기를 주저했습니다. 전형적인 닭이 먼저냐 달걀이 먼저냐의 딜레마입니다. 어떤 소비자는 물건마다 붙던 가격표가 사라지면 가게가 값을 더 받기 쉬워질까 봐 그 변화를 믿지 못했습니다. 나는 어머니가 부엌 식탁에서 항아리에 붙은 가격표를 떼던 것을 아직 기억합니다. 하지만 1980년대 초가 되면 그 이점은 ____해졌습니다. 계산 줄은 빨라졌고, 오류는 줄었으며, 소매상은 무엇이 언제 어디서 팔렸는지를 하나하나 기록한 전례 없는 자료를 얻었습니다.\n마지막 이점이 가장 큰 결과를 낳았습니다. 자세한 판매 자료 덕분에 소매상은 재고를 정확하게 관리하고, 공급자와 협상할 때 유리한 자리에서 협상하고, 어느 상품이 좋은 진열 자리를 차지해야 하는지 알 수 있었습니다. 어떤 역사가는 바코드가 소비자 경제의 힘을 제조사에서 대형 소매 체인으로 옮기는 데 이바지했다고 주장합니다. 그 변화의 효과는 지금도 느껴집니다. 이 변화를 시작한 소박한 껌 한 갑은 이제 워싱턴의 박물관 소장품으로 있습니다.\n밑줄 친 말 \"sluggish\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 41,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "At 8:01 on the morning of June 26, 1974, a cashier at a supermarket in Troy, Ohio, passed a ten-pack of chewing gum over a scanner, and a computer registered its price. The purchase (it cost sixty-seven cents) is commonly cited as the first commercial scan of a product bearing a Universal Product Code, the pattern of black bars and white spaces that now adorns almost every packaged item on earth.\nThe notion of encoding information in printed lines had been patented more than two decades earlier, but it languished for want of affordable technology to read the codes. Two developments made it practicable — inexpensive lasers and increasingly powerful computers. Equally important was an agreement among American grocery manufacturers and retailers, reached in 1973 after protracted negotiations, to adopt a single standard. Without such consensus, a code printed by a cereal company would be useless to a store whose scanner could not interpret it.\nAdoption was initially [u]sluggish[/u]. Stores were reluctant to invest in costly scanners before many products carried codes, while manufacturers hesitated to print codes until enough stores could read them — a classic chicken-and-egg dilemma. Some consumers also distrusted the change, fearing that the removal of price stickers from individual items would make it easier for stores to overcharge. I still remember my mother peeling price stickers off jars at the kitchen table. By the early 1980s, however, the benefits had become ____: checkout lines moved faster, errors declined, and retailers gained an unprecedented, item-by-item record of what sold, when, and where.\nThat last advantage proved the most consequential. Detailed sales data allowed retailers to manage inventory with precision, to negotiate with suppliers from a position of strength, and to identify which products deserved prime shelf space. Some historians argue that the barcode helped shift power in the consumer economy from manufacturers to large retail chains — a shift whose effects are still palpable. The modest pack of gum that inaugurated this transformation now resides in a museum collection in Washington.",
+     "options": [
+      "evident",
+      "negligible",
+      "illusory",
+      "controversial"
+     ],
+     "answer": 1,
+     "key": "however로 처음의 부진과 대비되고, 대시 뒤에 줄이 빨라지고 오류가 줄고 판매 기록이 생겼다는 이점이 줄줄이 나온다. 이점이 '분명해졌다'는 뜻이다.",
+     "why": [
+      "① evident — '분명한'이라는 뜻으로, 줄이 빨라지고 오류가 줄고 판매 기록이 생겼다는 이점이 뒤에 나오는 흐름에 맞다.",
+      "② negligible — '하찮은'이라는 뜻으로, 뒤에 나오는 이점과 정반대이다.",
+      "③ illusory — '환상적인'이라는 뜻으로, 뒤에 나오는 이점과 맞지 않는다.",
+      "④ controversial — '논란이 되는'이라는 뜻으로, 뒤에 나오는 이점과 맞지 않는다."
+     ],
+     "trap": "however의 대비를 본다. 처음에는 부진했지만 나중에는 이점이 분명해졌다는 흐름이다.",
+     "trans": "1974년 6월 26일 오전 8시 1분, 오하이오주 트로이의 슈퍼마켓 계산원이 껌 10개 들이 한 갑을 스캐너 위로 지나가게 했고, 컴퓨터가 그 값을 기록했습니다. 그 구매(67센트였습니다)는 범용 상품 코드(Universal Product Code), 즉 이제 지구상의 거의 모든 포장 상품에 붙은 검은 줄과 흰 빈칸의 무늬를 단 제품의 첫 상업 스캔으로 흔히 인용됩니다.\n정보를 인쇄된 줄로 새긴다는 생각은 20여 년 전에 특허를 받았지만, 코드를 읽을 만한 값싼 기술이 없어서 쓰이지 못했습니다. 두 가지 발전이 이를 가능하게 했습니다. 값싼 레이저와 점점 더 강력해지는 컴퓨터입니다. 똑같이 중요한 것은 1973년 오랜 협상 끝에 미국 식료품 제조사와 소매상이 하나의 기준을 쓰기로 합의한 것입니다. 그런 합의가 없으면 시리얼 회사가 인쇄한 코드는 그 코드를 읽을 수 없는 가게의 스캐너에는 쓸모가 없습니다.\n처음에는 도입이 [u]sluggish[/u]했습니다. 가게는 많은 상품에 코드가 붙기 전에 비싼 스캐너에 투자하기를 꺼렸고, 제조사는 스캐너를 갖춘 가게가 충분해지기 전에는 코드를 인쇄하기를 주저했습니다. 전형적인 닭이 먼저냐 달걀이 먼저냐의 딜레마입니다. 어떤 소비자는 물건마다 붙던 가격표가 사라지면 가게가 값을 더 받기 쉬워질까 봐 그 변화를 믿지 못했습니다. 나는 어머니가 부엌 식탁에서 항아리에 붙은 가격표를 떼던 것을 아직 기억합니다. 하지만 1980년대 초가 되면 그 이점은 ____해졌습니다. 계산 줄은 빨라졌고, 오류는 줄었으며, 소매상은 무엇이 언제 어디서 팔렸는지를 하나하나 기록한 전례 없는 자료를 얻었습니다.\n마지막 이점이 가장 큰 결과를 낳았습니다. 자세한 판매 자료 덕분에 소매상은 재고를 정확하게 관리하고, 공급자와 협상할 때 유리한 자리에서 협상하고, 어느 상품이 좋은 진열 자리를 차지해야 하는지 알 수 있었습니다. 어떤 역사가는 바코드가 소비자 경제의 힘을 제조사에서 대형 소매 체인으로 옮기는 데 이바지했다고 주장합니다. 그 변화의 효과는 지금도 느껴집니다. 이 변화를 시작한 소박한 껌 한 갑은 이제 워싱턴의 박물관 소장품으로 있습니다.\n빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (42~43번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[42-43] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 42,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the underlined Ⓐ~Ⓓ refers to something different from the others?",
+     "passage": "Between 1980 and 1994, conservators working for the Vatican cleaned the frescoes that Michelangelo painted on the ceiling and altar wall of the Sistine Chapel. The artist had completed the ceiling in 1512, and Ⓐ[u]he[/u] returned more than two decades later to paint the Last Judgment on the wall behind the altar. Over the centuries the paintings had been dimmed by candle smoke, dust, and layers of animal glue and varnish applied by earlier restorers Ⓑ[u]who[/u] had hoped to brighten them. As the grime was removed, colors emerged that startled many viewers — vivid pinks, acid greens, and luminous oranges where generations of scholars had admired somber, sculptural browns.\nThe project provoked a bitter controversy. A number of artists and critics argued that the restorers were removing not only dirt but also a final layer of shading that Michelangelo Ⓒ[u]himself[/u] had added in glue-based paint after the plaster dried — a technique known as a secco. Without it, they contended, the figures had lost their depth and modeling, and the ceiling had been reduced to a garish cartoon. Some petitioned the Vatican to halt the work.\nThe restorers and their supporters rejected these charges. They maintained that close examination revealed no systematic retouching of that kind on the ceiling, and that the dark layers removed were the residue of later interventions and centuries of pollution. The brilliant palette, they argued, was consistent with the practice of Florentine painters of the period and with Ⓓ[u]his[/u] own training. Photographs were taken at every stage so that the work could be scrutinized by others.\nThe dispute has never been entirely resolved, partly because what was removed cannot be examined again. Yet it altered the way many scholars understand the artist. Michelangelo had long been regarded as a sculptor who painted almost reluctantly, favoring form over color; the cleaned frescoes suggested a bold colorist as well. The debate also prompted conservators elsewhere to document their methods more meticulously — an outcome that both camps could applaud.",
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ"
+     ],
+     "answer": 2,
+     "key": "he(천장을 마치고 돌아와 최후의 심판을 그린 사람)·himself(마른 회반죽 위에 덧칠했다는 사람)·his(피렌체에서 받은 수련)는 모두 미켈란젤로이다. who는 그림을 밝히려고 아교와 니스를 바른 '예전 복원가들'이다.",
+     "why": [
+      "① Ⓐ — he는 천장을 마치고 돌아와 최후의 심판을 그린 미켈란젤로이다.",
+      "② Ⓑ — who는 그림을 밝히려던 예전 복원가들이다. 다른 셋과 가리키는 사람이 다르다.",
+      "③ Ⓒ — himself는 마른 회반죽 위에 덧칠했다는 미켈란젤로이다.",
+      "④ Ⓓ — his는 피렌체에서 받은 수련을 말하는 미켈란젤로이다."
+     ],
+     "trap": "지시하는 말은 앞 문장에서 가리키는 사람을 확인한다. who만 복원가들을 가리킨다.",
+     "trans": "1980년부터 1994년까지 바티칸에서 일하는 복원가는 미켈란젤로가 시스티나 성당 천장과 제단 벽에 그린 프레스코화를 닦았습니다. 그 화가는 1512년에 천장을 마쳤고, Ⓐ[u]he[/u]는 20여 년 뒤에 돌아와 제단 뒤 벽에 최후의 심판을 그렸습니다. 수세기 동안 그림은 촛불 연기, 먼지, 그림을 밝히려던 예전 복원가가 바른 동물성 접착제와 니스 층 때문에 어두워졌습니다. 더러움이 벗겨지자 많은 사람을 놀라게 한 색이 나타났습니다. 수세대 학자가 음울하고 조각 같은 갈색을 칭찬하던 자리에 선명한 분홍, 신 녹색, 빛나는 주황이 있었습니다.\n그 작업은 격렬한 논쟁을 일으켰습니다. 많은 화가와 비평가는 복원가가 더러움뿐 아니라 미켈란젤로 Ⓒ[u]himself[/u]가 회반죽이 마른 뒤에 접착제 바탕 물감으로 더한 마지막 음영 층(아 세코라 불리는 기법)까지 벗기고 있다고 주장했습니다. 그 층이 없으면 인물은 깊이와 입체감을 잃었고 천장은 요란한 만화로 줄었다고 그들은 주장했습니다. 어떤 이는 바티칸에 작업을 멈춰 달라고 청원했습니다.\n복원가와 그 지지자는 이런 비난을 물리쳤습니다. 자세히 살펴보면 천장에는 그런 종류의 체계적인 덧칠이 없었고, 벗겨낸 어두운 층은 뒤이은 개입과 수세기의 오염이 남긴 것이라고 그들은 주장했습니다. 빛나는 색은 그 시대 피렌체 화가의 관습과 Ⓓ[u]his[/u] 자신의 수련과도 맞다고 그들은 주장했습니다. 모든 단계에서 사진을 찍어 다른 사람이 살펴볼 수 있게 했습니다.\n그 논쟁은 완전히 풀린 적이 없습니다. 무엇보다 벗겨낸 것을 다시 살펴볼 수 없기 때문입니다. 하지만 그 논쟁은 많은 학자가 그 화가를 이해하는 방식을 바꿨습니다. 미켈란젤로는 오랫동안 색보다 형태를 중시하며 마지못해 그리는 조각가로 여겨졌습니다. 닦은 프레스코화는 대담한 색채가이기도 했다는 것을 보여 줬습니다. 그 논쟁은 또 다른 곳의 복원가에게 자기 방법을 더 꼼꼼히 기록하게 했습니다. 양쪽 모두 반길 수 있는 결과입니다.\n밑줄 친 Ⓐ~Ⓓ 가운데 다른 셋과 가리키는 것이 다른 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 43,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following best describes the author's attitude toward the restoration controversy?",
+     "passage": "Between 1980 and 1994, conservators working for the Vatican cleaned the frescoes that Michelangelo painted on the ceiling and altar wall of the Sistine Chapel. The artist had completed the ceiling in 1512, and Ⓐ[u]he[/u] returned more than two decades later to paint the Last Judgment on the wall behind the altar. Over the centuries the paintings had been dimmed by candle smoke, dust, and layers of animal glue and varnish applied by earlier restorers Ⓑ[u]who[/u] had hoped to brighten them. As the grime was removed, colors emerged that startled many viewers — vivid pinks, acid greens, and luminous oranges where generations of scholars had admired somber, sculptural browns.\nThe project provoked a bitter controversy. A number of artists and critics argued that the restorers were removing not only dirt but also a final layer of shading that Michelangelo Ⓒ[u]himself[/u] had added in glue-based paint after the plaster dried — a technique known as a secco. Without it, they contended, the figures had lost their depth and modeling, and the ceiling had been reduced to a garish cartoon. Some petitioned the Vatican to halt the work.\nThe restorers and their supporters rejected these charges. They maintained that close examination revealed no systematic retouching of that kind on the ceiling, and that the dark layers removed were the residue of later interventions and centuries of pollution. The brilliant palette, they argued, was consistent with the practice of Florentine painters of the period and with Ⓓ[u]his[/u] own training. Photographs were taken at every stage so that the work could be scrutinized by others.\nThe dispute has never been entirely resolved, partly because what was removed cannot be examined again. Yet it altered the way many scholars understand the artist. Michelangelo had long been regarded as a sculptor who painted almost reluctantly, favoring form over color; the cleaned frescoes suggested a bold colorist as well. The debate also prompted conservators elsewhere to document their methods more meticulously — an outcome that both camps could applaud.",
+     "options": [
+      "balanced and even-handed",
+      "firmly opposed to the restoration",
+      "contemptuous of the critics",
+      "indifferent to its outcome"
+     ],
+     "answer": 1,
+     "key": "글쓴이는 비판 쪽 주장과 복원 쪽 반론을 차례로 소개하고, 논쟁이 완전히 풀리지 않았지만 양쪽 모두 반길 결과도 있었다고 맺는다. 어느 한쪽을 깎아내리지 않는 '균형 잡힌' 태도이다.",
+     "why": [
+      "① balanced and even-handed — '균형 잡힌' 태도로, 비판 쪽과 복원 쪽 주장을 차례로 소개하고 양쪽 모두 반길 결과를 맺는다.",
+      "② firmly opposed to the restoration — 복원에 단단히 반대하는 태도가 아니다. 복원 쪽 반론도 소개한다.",
+      "③ contemptuous of the critics — 비평가를 깔보는 태도가 아니다. 비판 쪽 주장도 길게 소개한다.",
+      "④ indifferent to its outcome — 결과에 무관심한 태도가 아니다. 논쟁의 의미를 길게 다룬다."
+     ],
+     "trap": "글쓴이의 태도는 글 전체의 말투에서 읽는다. 양쪽 주장을 차례로 소개하고 맺는 말이 균형 잡혔다.",
+     "trans": "1980년부터 1994년까지 바티칸에서 일하는 복원가는 미켈란젤로가 시스티나 성당 천장과 제단 벽에 그린 프레스코화를 닦았습니다. 그 화가는 1512년에 천장을 마쳤고, Ⓐ[u]he[/u]는 20여 년 뒤에 돌아와 제단 뒤 벽에 최후의 심판을 그렸습니다. 수세기 동안 그림은 촛불 연기, 먼지, 그림을 밝히려던 예전 복원가가 바른 동물성 접착제와 니스 층 때문에 어두워졌습니다. 더러움이 벗겨지자 많은 사람을 놀라게 한 색이 나타났습니다. 수세대 학자가 음울하고 조각 같은 갈색을 칭찬하던 자리에 선명한 분홍, 신 녹색, 빛나는 주황이 있었습니다.\n그 작업은 격렬한 논쟁을 일으켰습니다. 많은 화가와 비평가는 복원가가 더러움뿐 아니라 미켈란젤로 Ⓒ[u]himself[/u]가 회반죽이 마른 뒤에 접착제 바탕 물감으로 더한 마지막 음영 층(아 세코라 불리는 기법)까지 벗기고 있다고 주장했습니다. 그 층이 없으면 인물은 깊이와 입체감을 잃었고 천장은 요란한 만화로 줄었다고 그들은 주장했습니다. 어떤 이는 바티칸에 작업을 멈춰 달라고 청원했습니다.\n복원가와 그 지지자는 이런 비난을 물리쳤습니다. 자세히 살펴보면 천장에는 그런 종류의 체계적인 덧칠이 없었고, 벗겨낸 어두운 층은 뒤이은 개입과 수세기의 오염이 남긴 것이라고 그들은 주장했습니다. 빛나는 색은 그 시대 피렌체 화가의 관습과 Ⓓ[u]his[/u] 자신의 수련과도 맞다고 그들은 주장했습니다. 모든 단계에서 사진을 찍어 다른 사람이 살펴볼 수 있게 했습니다.\n그 논쟁은 완전히 풀린 적이 없습니다. 무엇보다 벗겨낸 것을 다시 살펴볼 수 없기 때문입니다. 하지만 그 논쟁은 많은 학자가 그 화가를 이해하는 방식을 바꿨습니다. 미켈란젤로는 오랫동안 색보다 형태를 중시하며 마지못해 그리는 조각가로 여겨졌습니다. 닦은 프레스코화는 대담한 색채가이기도 했다는 것을 보여 줬습니다. 그 논쟁은 또 다른 곳의 복원가에게 자기 방법을 더 꼼꼼히 기록하게 했습니다. 양쪽 모두 반길 수 있는 결과입니다.\n글쓴이가 복원 논쟁을 보는 태도를 가장 잘 말한 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (44~45번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[44-45] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 44,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the passage, why did Tudor use sawdust?",
+     "passage": "In 1806 a young Boston merchant named Frederic Tudor dispatched a ship loaded with ice cut from a New England pond to the Caribbean island of Martinique. Acquaintances regarded the venture as preposterous, and their skepticism seemed vindicated — much of the cargo melted, local buyers had no means of storing what remained, and Tudor lost a considerable sum. Over the following years his debts mounted so precipitously that he was more than once confined in a debtors' prison.\nTudor persisted, and he gradually solved the problems that had doomed his first voyage. He built insulated icehouses at his destinations so that ice could be stored and sold over weeks rather than hours. He discovered that sawdust — a worthless by-product of New England's lumber mills — made an excellent and cheap insulator for cargo in ships' holds. Collaborators developed a horse-drawn cutter that scored the frozen surface of a pond into uniform blocks, which packed tightly and melted more slowly than irregular chunks. Equally important, Tudor cultivated demand, offering free cold drinks to bartenders and teaching customers in hot climates to regard chilled beverages as a necessity rather than a luxury.\nBy the 1830s the trade had become lucrative. In 1833 a ship carrying ice from Massachusetts reached Calcutta after a voyage of some four months, with a substantial part of its cargo intact, and ice from New England was soon sold in ports across the tropics. By mid-century the harvesting of natural ice employed thousands of workers, and Tudor (once derided) was celebrated as the Ice King.\nThe business did not endure. In the late nineteenth century mechanical refrigeration matured, and manufactured ice, which could be produced anywhere and was free of the contamination that increasingly afflicted ponds near growing cities, steadily displaced the harvested kind. Yet the ice trade left a lasting legacy — it habituated consumers to cold food and drink and created the expectation on which the refrigeration industry would later build.",
+     "options": [
+      "It made the ice taste better to customers in the tropics.",
+      "It was required by the lumber mills nearby.",
+      "It was a cheap and effective insulator for ice in ships.",
+      "It helped workers cut the ice into uniform blocks."
+     ],
+     "answer": 3,
+     "key": "둘째 문단에 제재소의 쓸모없던 부산물인 톱밥이 배 짐칸 얼음을 싸게 단열하는 데 아주 좋았다고 나와 있다.",
+     "why": [
+      "① It made the ice taste better to customers in the tropics. — 얼음 맛을 좋게 했다는 말은 글에 없다.",
+      "② It was required by the lumber mills nearby. — 제재소가 요구했다는 말은 글에 없다. 톱밥은 제재소의 부산물이다.",
+      "③ It was a cheap and effective insulator for ice in ships. — 배 짐칸의 얼음을 싸고도 아주 잘 단열했다고 나와 있다.",
+      "④ It helped workers cut the ice into uniform blocks. — 얼음을 고르게 자른 것은 말이 끄는 절단기이다."
+     ],
+     "trap": "글에 나온 까닭(싸고 잘 단열한다)을 그대로 찾는다. 절단기는 다른 도구이다.",
+     "trans": "1806년 보스턴의 젊은 상인 프레더릭 튜더는 뉴잉글랜드 연못에서 자른 얼음을 실은 배를 카리브해의 마르티니크 섬으로 보냈습니다. 아는 사람은 그 사업을 터무니없다고 여겼고, 그 의심은 옳은 듯 보였습니다. 화물의 상당 부분이 녹았고, 현지 사는 사람은 남은 것을 보관할 방법이 없었으며, 튜더는 적지 않은 돈을 잃었습니다. 그 뒤 몇 년 동안 빚이 너무 빨리 불어나 그는 한 번이 아니라 여러 번 채무자 감옥에 갇혔습니다.\n튜더는 버텼고, 첫 항해를 망친 문제를 차츰 풀었습니다. 목적지에 단열 얼음집을 지어 얼음을 몇 시간이 아니라 몇 주 동안 보관하고 팔 수 있게 했습니다. 뉴잉글랜드 제재소의 쓸모없는 부산물인 톱밥이 배 짐칸의 화물을 싸고도 아주 잘 단열한다는 것을 알았습니다. 동료는 말이 끄는 절단기를 만들어 얼어붙은 연못 표면에 선을 그어 고른 덩어리로 잘랐는데, 그 덩어리는 빽빽하게 쌓이고 고르지 않은 조각보다 천천히 녹았습니다. 똑같이 중요한 것은 튜더가 수요를 키웠다는 것입니다. 술집 주인에게 공짜 찬 음료를 주고, 더운 지방의 손님에게 차가운 음료를 사치가 아니라 필수품으로 여기게 가르쳤습니다.\n1830년대가 되면 그 무역은 돈이 됐습니다. 1833년 매사추세츠에서 얼음을 실은 배가 약 4개월의 항해 끝에 캘커타에 닿았는데, 화물의 상당 부분이 온전했고, 뉴잉글랜드 얼음은 곧 열대의 항구 곳곳에서 팔렸습니다. 세기 중반이 되면 자연 얼음을 거두는 일에 수천 명의 노동자가 일했고, 한때 비웃음받던 튜더는 얼음 왕으로 칭송받았습니다.\n그 사업은 오래가지 못했습니다. 19세기 말 기계 냉장이 무르익었고, 어디서든 만들 수 있고 커지는 도시 근처 연못을 점점 더럽히는 오염이 없는 제조 얼음이 거둔 얼음을 꾸준히 밀어냈습니다. 하지만 얼음 무역은 오래 남는 유산을 남겼습니다. 소비자가 차가운 음식과 음료에 익숙해지게 했고, 냉장 산업이 나중에 토대를 삼을 기대를 만들었습니다.\n글에 따르면, 튜더는 왜 톱밥을 썼는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 45,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "In 1806 a young Boston merchant named Frederic Tudor dispatched a ship loaded with ice cut from a New England pond to the Caribbean island of Martinique. Acquaintances regarded the venture as preposterous, and their skepticism seemed vindicated — much of the cargo melted, local buyers had no means of storing what remained, and Tudor lost a considerable sum. Over the following years his debts mounted so precipitously that he was more than once confined in a debtors' prison.\nTudor persisted, and he gradually solved the problems that had doomed his first voyage. He built insulated icehouses at his destinations so that ice could be stored and sold over weeks rather than hours. He discovered that sawdust — a worthless by-product of New England's lumber mills — made an excellent and cheap insulator for cargo in ships' holds. Collaborators developed a horse-drawn cutter that scored the frozen surface of a pond into uniform blocks, which packed tightly and melted more slowly than irregular chunks. Equally important, Tudor cultivated demand, offering free cold drinks to bartenders and teaching customers in hot climates to regard chilled beverages as a necessity rather than a luxury.\nBy the 1830s the trade had become lucrative. In 1833 a ship carrying ice from Massachusetts reached Calcutta after a voyage of some four months, with a substantial part of its cargo intact, and ice from New England was soon sold in ports across the tropics. By mid-century the harvesting of natural ice employed thousands of workers, and Tudor (once derided) was celebrated as the Ice King.\nThe business did not endure. In the late nineteenth century mechanical refrigeration matured, and manufactured ice, which could be produced anywhere and was free of the contamination that increasingly afflicted ponds near growing cities, steadily displaced the harvested kind. Yet the ice trade left a lasting legacy — it habituated consumers to cold food and drink and created the expectation on which the refrigeration industry would later build.",
+     "options": [
+      "Tudor's commercial success depended partly on changing customers' habits.",
+      "Tudor abandoned the ice trade soon after his first voyage failed.",
+      "Natural ice from ponds remained cleaner than manufactured ice.",
+      "Ice could not be shipped as far as India without melting away."
+     ],
+     "answer": 1,
+     "key": "공짜 찬 음료를 주며 더운 지방 사람들이 찬 음료를 '필수품'으로 여기게 가르쳤다고 했다. 성공은 손님의 습관을 바꾼 데에도 기댔다고 알 수 있다.",
+     "why": [
+      "① Tudor's commercial success depended partly on changing customers' habits. — 공짜 찬 음료를 주며 찬 음료를 필수품으로 여기게 가르쳤다고 했다. 손님의 습관을 바꾼 것이 성공에 이바지했다.",
+      "② Tudor abandoned the ice trade soon after his first voyage failed. — 튜더는 버텨서 문제를 풀었다고 했다. 포기하지 않았다.",
+      "③ Natural ice from ponds remained cleaner than manufactured ice. — 도시 근처 연못 얼음은 오히려 오염됐다고 했다. 제조 얼음이 깨끗했다.",
+      "④ Ice could not be shipped as far as India without melting away. — 얼음은 캘커타까지 갔고 화물의 상당 부분이 온전했다고 했다."
+     ],
+     "trap": "글에서 읽어내는 문제는 글에 나온 사실에서 한 걸음 더 나아간다. 손님에게 찬 음료를 필수품으로 여기게 가르친 것이 습관을 바꾼 것이다.",
+     "trans": "1806년 보스턴의 젊은 상인 프레더릭 튜더는 뉴잉글랜드 연못에서 자른 얼음을 실은 배를 카리브해의 마르티니크 섬으로 보냈습니다. 아는 사람은 그 사업을 터무니없다고 여겼고, 그 의심은 옳은 듯 보였습니다. 화물의 상당 부분이 녹았고, 현지 사는 사람은 남은 것을 보관할 방법이 없었으며, 튜더는 적지 않은 돈을 잃었습니다. 그 뒤 몇 년 동안 빚이 너무 빨리 불어나 그는 한 번이 아니라 여러 번 채무자 감옥에 갇혔습니다.\n튜더는 버텼고, 첫 항해를 망친 문제를 차츰 풀었습니다. 목적지에 단열 얼음집을 지어 얼음을 몇 시간이 아니라 몇 주 동안 보관하고 팔 수 있게 했습니다. 뉴잉글랜드 제재소의 쓸모없는 부산물인 톱밥이 배 짐칸의 화물을 싸고도 아주 잘 단열한다는 것을 알았습니다. 동료는 말이 끄는 절단기를 만들어 얼어붙은 연못 표면에 선을 그어 고른 덩어리로 잘랐는데, 그 덩어리는 빽빽하게 쌓이고 고르지 않은 조각보다 천천히 녹았습니다. 똑같이 중요한 것은 튜더가 수요를 키웠다는 것입니다. 술집 주인에게 공짜 찬 음료를 주고, 더운 지방의 손님에게 차가운 음료를 사치가 아니라 필수품으로 여기게 가르쳤습니다.\n1830년대가 되면 그 무역은 돈이 됐습니다. 1833년 매사추세츠에서 얼음을 실은 배가 약 4개월의 항해 끝에 캘커타에 닿았는데, 화물의 상당 부분이 온전했고, 뉴잉글랜드 얼음은 곧 열대의 항구 곳곳에서 팔렸습니다. 세기 중반이 되면 자연 얼음을 거두는 일에 수천 명의 노동자가 일했고, 한때 비웃음받던 튜더는 얼음 왕으로 칭송받았습니다.\n그 사업은 오래가지 못했습니다. 19세기 말 기계 냉장이 무르익었고, 어디서든 만들 수 있고 커지는 도시 근처 연못을 점점 더럽히는 오염이 없는 제조 얼음이 거둔 얼음을 꾸준히 밀어냈습니다. 하지만 얼음 무역은 오래 남는 유산을 남겼습니다. 소비자가 차가운 음식과 음료에 익숙해지게 했고, 냉장 산업이 나중에 토대를 삼을 기대를 만들었습니다.\n글에서 알 수 있는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (46~48번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[46-48] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 46,
+     "points": 4,
+     "type": "독해",
+     "stem": "The underlined word \"amendment\" is closest in meaning to:",
+     "passage": "Few moral philosophies have been stated more crisply than utilitarianism. Its founder, the English reformer Jeremy Bentham, proposed in 1789 that the rightness of an action, or of a law, should be judged solely by its consequences for human happiness, understood as the balance of pleasure over pain. He even sketched a felicific calculus for measuring pleasures according to their intensity, duration, certainty, and other dimensions. Pushpin — a simple children's game — was in his view as valuable as poetry if it yielded as much pleasure.\nBentham's doctrine had a radical edge. Because every person's happiness counted equally, it furnished an argument against laws that served the privileged few at the expense of the many. Bentham applied it to prisons, the treatment of animals, and the reform of Parliament. Detractors, however, derided it as a philosophy fit for swine, since it seemed to place the crudest physical gratifications on a level with the noblest pursuits of the mind.\nJohn Stuart Mill (who had been raised by his father as a disciple of Bentham) attempted to rebut this charge in his essay Utilitarianism, first published in 1861. Pleasures, he argued, differ in quality as well as quantity; anyone acquainted with both intellectual and sensual pleasures will prefer the former, even at the cost of some discontent. Hence his famous declaration that it is better to be a human being dissatisfied than a pig satisfied.\nMill's [u]amendment[/u] has been admired and criticized in equal measure. Admirers regard it as a humane refinement that rescues utilitarianism from vulgarity. Critics object that once qualities of pleasure are introduced, the theory no longer rests on a single measurable standard, since judging that one pleasure is higher than another appears to require some value other than pleasure itself. The debate continues to reverberate in contemporary ethics, from cost-benefit analysis in public policy to arguments about effective charitable giving.",
+     "options": [
+      "rejection",
+      "summary",
+      "modification",
+      "prediction"
+     ],
+     "answer": 3,
+     "key": "amendment는 '수정, 고침'이라는 뜻이다. 밀은 공리주의를 버린 것이 아니라 쾌락에 '질'의 차이를 넣어 고쳤다.",
+     "why": [
+      "① rejection — '거부'라는 뜻으로, 밀은 공리주의를 버리지 않고 고쳤으므로 반대이다.",
+      "② summary — '요약'이라는 뜻으로, 고쳤다는 뜻이 아니다.",
+      "③ modification — '수정'이라는 뜻으로, 쾌락에 질의 차이를 넣어 공리주의를 고쳤다는 내용에 맞다.",
+      "④ prediction — '예측'이라는 뜻으로, 고쳤다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 앞의 내용(쾌락에 질의 차이를 넣어 고쳤다)이 뜻을 정한다. 버린 것이 아니라 고친 것이다.",
+     "trans": "공리주의만큼 간결하게 말해진 도덕 철학은 드뭅니다. 창시자인 영국 개혁가 제러미 벤담은 1789년에 행동이나 법의 옳고 그름은 사람의 행복에 미치는 결과, 즉 고통보다 쾌락이 얼마나 많은지로만 판단해야 한다고 내세웠습니다. 그는 쾌락을 강도, 지속 시간, 확실성, 그 밖의 면으로 재는 행복 계산법까지 그렸습니다. 단순한 어린이 놀이인 푸시핀도 그만큼의 쾌락을 주면 시와 똑같이 값지다고 그는 봤습니다.\n벤담의 가르침은 급진적인 날이 있었습니다. 모든 사람의 행복이 똑같이 셈해졌기 때문에, 소수의 특권층을 위해 다수를 희생시키는 법에 반대하는 논거가 됐습니다. 벤담은 이를 감옥, 동물 대우, 의회 개혁에 적용했습니다. 하지만 비난하는 사람은 이를 돼지에게 맞는 철학이라고 비웃었습니다. 가장 거친 육체적 만족을 마음의 가장 고상한 추구와 같은 자리에 두는 듯했기 때문입니다.\n존 스튜어트 밀(아버지에게서 벤담의 제자로 자랐습니다)은 1861년에 처음 나온 에세이 Utilitarianism에서 이 비난에 반박하려 했습니다. 쾌락은 양뿐 아니라 질에서도 다르다고 그는 주장했습니다. 지적 쾌락과 감각적 쾌락을 둘 다 아는 사람은 다소 불만이 있더라도 전자를 더 좋아할 것입니다. 그래서 '만족한 돼지보다 불만족한 인간이 낫다'는 그의 유명한 말이 나왔습니다.\n밀의 [u]amendment[/u]는 똑같이 칭찬받고 비판받았습니다. 칭찬하는 사람은 이를 공리주의를 저속함에서 구하는 인간적인 다듬음이라 봅니다. 비판하는 사람은 쾌락의 질을 들이면 이론이 더는 하나의 잴 수 있는 기준에 기대지 않게 된다고 반대합니다. 한 쾌락이 다른 쾌락보다 높다고 판단하려면 쾌락 자체 말고 다른 가치가 필요한 듯하기 때문입니다. 그 논쟁은 공공 정책의 비용·편익 분석에서 효과적인 자선 기부에 대한 논쟁까지 지금의 윤리학에서 계속 울리고 있습니다.\n밑줄 친 말 \"amendment\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 47,
+     "points": 4,
+     "type": "독해",
+     "stem": "According to Mill, how do pleasures differ from one another?",
+     "passage": "Few moral philosophies have been stated more crisply than utilitarianism. Its founder, the English reformer Jeremy Bentham, proposed in 1789 that the rightness of an action, or of a law, should be judged solely by its consequences for human happiness, understood as the balance of pleasure over pain. He even sketched a felicific calculus for measuring pleasures according to their intensity, duration, certainty, and other dimensions. Pushpin — a simple children's game — was in his view as valuable as poetry if it yielded as much pleasure.\nBentham's doctrine had a radical edge. Because every person's happiness counted equally, it furnished an argument against laws that served the privileged few at the expense of the many. Bentham applied it to prisons, the treatment of animals, and the reform of Parliament. Detractors, however, derided it as a philosophy fit for swine, since it seemed to place the crudest physical gratifications on a level with the noblest pursuits of the mind.\nJohn Stuart Mill (who had been raised by his father as a disciple of Bentham) attempted to rebut this charge in his essay Utilitarianism, first published in 1861. Pleasures, he argued, differ in quality as well as quantity; anyone acquainted with both intellectual and sensual pleasures will prefer the former, even at the cost of some discontent. Hence his famous declaration that it is better to be a human being dissatisfied than a pig satisfied.\nMill's [u]amendment[/u] has been admired and criticized in equal measure. Admirers regard it as a humane refinement that rescues utilitarianism from vulgarity. Critics object that once qualities of pleasure are introduced, the theory no longer rests on a single measurable standard, since judging that one pleasure is higher than another appears to require some value other than pleasure itself. The debate continues to reverberate in contemporary ethics, from cost-benefit analysis in public policy to arguments about effective charitable giving.",
+     "options": [
+      "in quality as well as in quantity",
+      "only in their intensity and duration",
+      "only in how many people share them",
+      "in their cost rather than their value"
+     ],
+     "answer": 1,
+     "key": "셋째 문단에 밀은 쾌락이 양뿐 아니라 질에서도 다르다고 주장했다고 나와 있다. 강도·지속 시간으로만 재는 것은 벤담의 계산법 쪽이다.",
+     "why": [
+      "① in quality as well as in quantity — 쾌락이 양뿐 아니라 질에서도 다르다고 밀은 주장했다고 나와 있다.",
+      "② only in their intensity and duration — 강도와 지속 시간으로만 재는 것은 벤담의 행복 계산법이다.",
+      "③ only in how many people share them — 몇 명이 나누는지가 쾌락의 차이라는 말은 글에 없다.",
+      "④ in their cost rather than their value — 비용이 쾌락의 차이라는 말은 글에 없다."
+     ],
+     "trap": "벤담과 밀을 구분한다. 양으로만 재는 것은 벤담이고, 질의 차이까지 말한 것은 밀이다.",
+     "trans": "공리주의만큼 간결하게 말해진 도덕 철학은 드뭅니다. 창시자인 영국 개혁가 제러미 벤담은 1789년에 행동이나 법의 옳고 그름은 사람의 행복에 미치는 결과, 즉 고통보다 쾌락이 얼마나 많은지로만 판단해야 한다고 내세웠습니다. 그는 쾌락을 강도, 지속 시간, 확실성, 그 밖의 면으로 재는 행복 계산법까지 그렸습니다. 단순한 어린이 놀이인 푸시핀도 그만큼의 쾌락을 주면 시와 똑같이 값지다고 그는 봤습니다.\n벤담의 가르침은 급진적인 날이 있었습니다. 모든 사람의 행복이 똑같이 셈해졌기 때문에, 소수의 특권층을 위해 다수를 희생시키는 법에 반대하는 논거가 됐습니다. 벤담은 이를 감옥, 동물 대우, 의회 개혁에 적용했습니다. 하지만 비난하는 사람은 이를 돼지에게 맞는 철학이라고 비웃었습니다. 가장 거친 육체적 만족을 마음의 가장 고상한 추구와 같은 자리에 두는 듯했기 때문입니다.\n존 스튜어트 밀(아버지에게서 벤담의 제자로 자랐습니다)은 1861년에 처음 나온 에세이 Utilitarianism에서 이 비난에 반박하려 했습니다. 쾌락은 양뿐 아니라 질에서도 다르다고 그는 주장했습니다. 지적 쾌락과 감각적 쾌락을 둘 다 아는 사람은 다소 불만이 있더라도 전자를 더 좋아할 것입니다. 그래서 '만족한 돼지보다 불만족한 인간이 낫다'는 그의 유명한 말이 나왔습니다.\n밀의 [u]amendment[/u]는 똑같이 칭찬받고 비판받았습니다. 칭찬하는 사람은 이를 공리주의를 저속함에서 구하는 인간적인 다듬음이라 봅니다. 비판하는 사람은 쾌락의 질을 들이면 이론이 더는 하나의 잴 수 있는 기준에 기대지 않게 된다고 반대합니다. 한 쾌락이 다른 쾌락보다 높다고 판단하려면 쾌락 자체 말고 다른 가치가 필요한 듯하기 때문입니다. 그 논쟁은 공공 정책의 비용·편익 분석에서 효과적인 자선 기부에 대한 논쟁까지 지금의 윤리학에서 계속 울리고 있습니다.\n밀에 따르면, 쾌락은 서로 어떻게 다른가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 48,
+     "points": 4,
+     "type": "독해",
+     "stem": "What is the passage mainly about?",
+     "passage": "Few moral philosophies have been stated more crisply than utilitarianism. Its founder, the English reformer Jeremy Bentham, proposed in 1789 that the rightness of an action, or of a law, should be judged solely by its consequences for human happiness, understood as the balance of pleasure over pain. He even sketched a felicific calculus for measuring pleasures according to their intensity, duration, certainty, and other dimensions. Pushpin — a simple children's game — was in his view as valuable as poetry if it yielded as much pleasure.\nBentham's doctrine had a radical edge. Because every person's happiness counted equally, it furnished an argument against laws that served the privileged few at the expense of the many. Bentham applied it to prisons, the treatment of animals, and the reform of Parliament. Detractors, however, derided it as a philosophy fit for swine, since it seemed to place the crudest physical gratifications on a level with the noblest pursuits of the mind.\nJohn Stuart Mill (who had been raised by his father as a disciple of Bentham) attempted to rebut this charge in his essay Utilitarianism, first published in 1861. Pleasures, he argued, differ in quality as well as quantity; anyone acquainted with both intellectual and sensual pleasures will prefer the former, even at the cost of some discontent. Hence his famous declaration that it is better to be a human being dissatisfied than a pig satisfied.\nMill's [u]amendment[/u] has been admired and criticized in equal measure. Admirers regard it as a humane refinement that rescues utilitarianism from vulgarity. Critics object that once qualities of pleasure are introduced, the theory no longer rests on a single measurable standard, since judging that one pleasure is higher than another appears to require some value other than pleasure itself. The debate continues to reverberate in contemporary ethics, from cost-benefit analysis in public policy to arguments about effective charitable giving.",
+     "options": [
+      "the history and rules of the children's game pushpin",
+      "the criticism Mill made of the way his father had educated him",
+      "the utilitarianism of Bentham and Mill's attempt to refine it",
+      "the reform of British prisons under Bentham"
+     ],
+     "answer": 3,
+     "key": "벤담의 공리주의, 그에 대한 '돼지 철학' 비판, 쾌락의 질로 이를 고치려 한 밀과 그 평가를 차례로 다룬 글이다.",
+     "why": [
+      "① the history and rules of the children's game pushpin — 푸시핀은 벤담의 예를 보여 주는 말로만 나온다.",
+      "② the criticism Mill made of the way his father had educated him — 밀이 아버지의 교육 방식을 비판했다는 글이 아니다. 아버지가 벤담의 제자로 키웠다는 말만 나온다.",
+      "③ the utilitarianism of Bentham and Mill's attempt to refine it — 벤담의 공리주의와 밀이 이를 고치려 한 시도, 그 평가를 다룬 글이다.",
+      "④ the reform of British prisons under Bentham — 감옥 개혁은 벤담이 공리주의를 적용한 예로만 나온다."
+     ],
+     "trap": "글의 중심은 무엇에 대한 글인가이다. 푸시핀과 감옥 개혁은 예로만 나온다.",
+     "trans": "공리주의만큼 간결하게 말해진 도덕 철학은 드뭅니다. 창시자인 영국 개혁가 제러미 벤담은 1789년에 행동이나 법의 옳고 그름은 사람의 행복에 미치는 결과, 즉 고통보다 쾌락이 얼마나 많은지로만 판단해야 한다고 내세웠습니다. 그는 쾌락을 강도, 지속 시간, 확실성, 그 밖의 면으로 재는 행복 계산법까지 그렸습니다. 단순한 어린이 놀이인 푸시핀도 그만큼의 쾌락을 주면 시와 똑같이 값지다고 그는 봤습니다.\n벤담의 가르침은 급진적인 날이 있었습니다. 모든 사람의 행복이 똑같이 셈해졌기 때문에, 소수의 특권층을 위해 다수를 희생시키는 법에 반대하는 논거가 됐습니다. 벤담은 이를 감옥, 동물 대우, 의회 개혁에 적용했습니다. 하지만 비난하는 사람은 이를 돼지에게 맞는 철학이라고 비웃었습니다. 가장 거친 육체적 만족을 마음의 가장 고상한 추구와 같은 자리에 두는 듯했기 때문입니다.\n존 스튜어트 밀(아버지에게서 벤담의 제자로 자랐습니다)은 1861년에 처음 나온 에세이 Utilitarianism에서 이 비난에 반박하려 했습니다. 쾌락은 양뿐 아니라 질에서도 다르다고 그는 주장했습니다. 지적 쾌락과 감각적 쾌락을 둘 다 아는 사람은 다소 불만이 있더라도 전자를 더 좋아할 것입니다. 그래서 '만족한 돼지보다 불만족한 인간이 낫다'는 그의 유명한 말이 나왔습니다.\n밀의 [u]amendment[/u]는 똑같이 칭찬받고 비판받았습니다. 칭찬하는 사람은 이를 공리주의를 저속함에서 구하는 인간적인 다듬음이라 봅니다. 비판하는 사람은 쾌락의 질을 들이면 이론이 더는 하나의 잴 수 있는 기준에 기대지 않게 된다고 반대합니다. 한 쾌락이 다른 쾌락보다 높다고 판단하려면 쾌락 자체 말고 다른 가치가 필요한 듯하기 때문입니다. 그 논쟁은 공공 정책의 비용·편익 분석에서 효과적인 자선 기부에 대한 논쟁까지 지금의 윤리학에서 계속 울리고 있습니다.\n이 글은 주로 무엇에 대한 글인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (49~50번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[49-50] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 49,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "In 1961 Jane Jacobs — a journalist without formal training in planning — published The Death and Life of Great American Cities, a book that challenged the reigning orthodoxy of urban renewal. At the time, planners in the United States were demolishing entire neighborhoods they regarded as slums and replacing them with expressways and towers set in open lawns. Their premise was that light, air, and the segregation of functions would cure social ills. Jacobs, who lived in the dense, mixed neighborhood of Greenwich Village in New York, argued that these planners had fundamentally misunderstood what makes cities work.\nHer central insight concerned safety. Streets are safe, she contended, not because of police patrols or empty spaces but because of what she called eyes on the street — the continuous, informal surveillance provided by shopkeepers, residents looking out of windows, and passersby. Such vigilance requires a mixture of uses (shops, homes, bars, and workplaces) so that people are present at all hours. The sterile plazas of the housing projects, deserted for much of the day, offered no such protection and often became more perilous than the crowded blocks they replaced. Walking through such a neighborhood today, I find her argument almost self-evident.\nJacobs also extolled short blocks, buildings of varied age, and a density that planners deplored as congestion. Old buildings, she observed, provided cheap space for fledgling businesses that could not afford new construction. Diversity, in her account, was not a nuisance to be eradicated but the very engine of urban vitality.\nHer ideas were initially dismissed by many professionals, but she proved a formidable activist, helping to defeat a plan to drive an expressway through lower Manhattan. Today her principles are so widely accepted that critics worry about an ironic consequence — the lively, walkable neighborhoods she championed have become so coveted that soaring rents are displacing the very residents and small businesses that made them vibrant.",
+     "options": [
+      "The Triumph of the Urban Expressway in New York City",
+      "Why Planners Preferred Open Lawns to Busy Shops",
+      "Police Patrols and the Fall in Crime",
+      "Eyes on the Street: Jane Jacobs and the Living City"
+     ],
+     "answer": 4,
+     "key": "도시 재개발의 정설에 맞서 '거리의 눈', 용도 섞기, 오래된 건물과 밀도를 옹호한 제이컵스의 생각을 다룬 글이다.",
+     "why": [
+      "① The Triumph of the Urban Expressway in New York City — 고속도로는 그녀가 막아 낸 계획이다. 승리했다는 제목은 거꾸로이다.",
+      "② Why Planners Preferred Open Lawns to Busy Shops — 계획가가 넓은 잔디를 좋아한 까닭이 글의 중심이 아니다.",
+      "③ Police Patrols and the Fall in Crime — 거리는 경찰 순찰이 아니라 '거리의 눈' 때문에 안전하다고 했다.",
+      "④ Eyes on the Street: Jane Jacobs and the Living City — '거리의 눈'을 비롯해 제이컵스의 생각을 다룬 글이다."
+     ],
+     "trap": "제목은 글의 중심(제이컵스의 생각)을 담아야 한다. 고속도로는 그녀가 막아 낸 것이다.",
+     "trans": "1961년 제인 제이컵스(도시 계획에 대한 정식 훈련이 없는 기자)는 미국의 대도시의 죽음과 삶(The Death and Life of Great American Cities)을 내어 도시 재개발의 당시 정설에 도전했습니다. 그때 미국 도시 계획가는 빈민가라고 여긴 동네 전체를 헐고 고속도로와 넓은 잔디에 세운 탑으로 바꾸고 있었습니다. 그들의 생각은 빛, 공기, 기능을 나누는 것이 사회의 병을 고칠 것이라는 것이었습니다. 뉴욕 그리니치빌리지의 빽빽하고 섞인 동네에 살던 제이컵스는 이런 계획가가 도시를 움직이게 하는 것을 근본적으로 잘못 이해했다고 주장했습니다.\n그녀의 중심 생각은 안전에 관한 것이었습니다. 거리는 경찰 순찰이나 빈 공간 때문에 안전한 것이 아니라, 그녀가 '거리의 눈'이라 부른 것, 즉 가게 주인, 창문 밖을 보는 주민, 지나가는 사람이 끊임없이 비공식으로 지켜보는 것 때문에 안전하다고 그녀는 주장했습니다. 그런 경계는 용도가 섞여야(가게, 집, 술집, 일터) 하루 종일 사람이 있게 됩니다. 주택 단지의 메마른 광장은 하루 대부분 비어 있어서 그런 보호를 주지 못했고, 흔히 그 광장은 그 자리에 있던 붐비는 블록보다 더 위험해졌습니다. 오늘 그런 동네를 걸으면서 나는 그녀의 주장이 거의 당연해 보인다고 느낍니다.\n제이컵스는 또 짧은 블록, 나이대가 다른 건물, 계획가가 혼잡이라 싫어하던 밀도를 칭찬했습니다. 오래된 건물은 새 건물을 살 수 없는 새 사업에 싼 공간을 줬다고 그녀는 봤습니다. 다양성은 그녀의 설명에서 없애야 할 골칫거리가 아니라 도시 활력의 바로 그 원동력이었습니다.\n그녀의 생각은 처음에는 많은 전문가에게 무시당했지만, 그녀는 만만찮은 운동가임이 드러났고, 로어맨해튼을 가로지르는 고속도로 계획을 막는 데 이바지했습니다. 오늘 그녀의 원칙은 너무 널리 받아들여져서 비평가는 아이러니한 결과를 걱정합니다. 그녀가 내세운 생기 있고 걸을 수 있는 동네가 너무 탐나게 돼서 치솟는 임대료가 그곳을 활기차게 만든 주민과 작은 가게를 밀어내고 있습니다.\n이 글에 가장 알맞은 제목은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 50,
+     "points": 4,
+     "type": "독해",
+     "stem": "According to Jacobs, what makes a city street safe?",
+     "passage": "In 1961 Jane Jacobs — a journalist without formal training in planning — published The Death and Life of Great American Cities, a book that challenged the reigning orthodoxy of urban renewal. At the time, planners in the United States were demolishing entire neighborhoods they regarded as slums and replacing them with expressways and towers set in open lawns. Their premise was that light, air, and the segregation of functions would cure social ills. Jacobs, who lived in the dense, mixed neighborhood of Greenwich Village in New York, argued that these planners had fundamentally misunderstood what makes cities work.\nHer central insight concerned safety. Streets are safe, she contended, not because of police patrols or empty spaces but because of what she called eyes on the street — the continuous, informal surveillance provided by shopkeepers, residents looking out of windows, and passersby. Such vigilance requires a mixture of uses (shops, homes, bars, and workplaces) so that people are present at all hours. The sterile plazas of the housing projects, deserted for much of the day, offered no such protection and often became more perilous than the crowded blocks they replaced. Walking through such a neighborhood today, I find her argument almost self-evident.\nJacobs also extolled short blocks, buildings of varied age, and a density that planners deplored as congestion. Old buildings, she observed, provided cheap space for fledgling businesses that could not afford new construction. Diversity, in her account, was not a nuisance to be eradicated but the very engine of urban vitality.\nHer ideas were initially dismissed by many professionals, but she proved a formidable activist, helping to defeat a plan to drive an expressway through lower Manhattan. Today her principles are so widely accepted that critics worry about an ironic consequence — the lively, walkable neighborhoods she championed have become so coveted that soaring rents are displacing the very residents and small businesses that made them vibrant.",
+     "options": [
+      "frequent and highly visible patrols by the police",
+      "wide open spaces between tall buildings",
+      "the strict separation of homes from shops",
+      "the constant presence of people who watch it"
+     ],
+     "answer": 4,
+     "key": "둘째 문단에 거리를 안전하게 하는 것은 경찰 순찰이나 빈 공간이 아니라 가게 주인·주민·행인이 늘 지켜보는 '거리의 눈'이라고 나와 있다.",
+     "why": [
+      "① frequent and highly visible patrols by the police — 거리는 경찰 순찰 때문에 안전한 것이 아니라고 했다.",
+      "② wide open spaces between tall buildings — 빈 공간 때문에 안전한 것이 아니라고 했다. 오히려 빈 광장은 더 위험해졌다.",
+      "③ the strict separation of homes from shops — 용도 분리는 오히려 그녀가 비판한 계획가들의 생각이다.",
+      "④ the constant presence of people who watch it — 가게 주인·주민·행인이 늘 지켜보는 '거리의 눈' 때문에 안전하다고 나와 있다."
+     ],
+     "trap": "글에 나온 까닭('거리의 눈')을 그대로 찾는다. 경찰 순찰과 빈 공간, 용도 분리는 글쓴이가 부정한 것이다.",
+     "trans": "1961년 제인 제이컵스(도시 계획에 대한 정식 훈련이 없는 기자)는 미국의 대도시의 죽음과 삶(The Death and Life of Great American Cities)을 내어 도시 재개발의 당시 정설에 도전했습니다. 그때 미국 도시 계획가는 빈민가라고 여긴 동네 전체를 헐고 고속도로와 넓은 잔디에 세운 탑으로 바꾸고 있었습니다. 그들의 생각은 빛, 공기, 기능을 나누는 것이 사회의 병을 고칠 것이라는 것이었습니다. 뉴욕 그리니치빌리지의 빽빽하고 섞인 동네에 살던 제이컵스는 이런 계획가가 도시를 움직이게 하는 것을 근본적으로 잘못 이해했다고 주장했습니다.\n그녀의 중심 생각은 안전에 관한 것이었습니다. 거리는 경찰 순찰이나 빈 공간 때문에 안전한 것이 아니라, 그녀가 '거리의 눈'이라 부른 것, 즉 가게 주인, 창문 밖을 보는 주민, 지나가는 사람이 끊임없이 비공식으로 지켜보는 것 때문에 안전하다고 그녀는 주장했습니다. 그런 경계는 용도가 섞여야(가게, 집, 술집, 일터) 하루 종일 사람이 있게 됩니다. 주택 단지의 메마른 광장은 하루 대부분 비어 있어서 그런 보호를 주지 못했고, 흔히 그 광장은 그 자리에 있던 붐비는 블록보다 더 위험해졌습니다. 오늘 그런 동네를 걸으면서 나는 그녀의 주장이 거의 당연해 보인다고 느낍니다.\n제이컵스는 또 짧은 블록, 나이대가 다른 건물, 계획가가 혼잡이라 싫어하던 밀도를 칭찬했습니다. 오래된 건물은 새 건물을 살 수 없는 새 사업에 싼 공간을 줬다고 그녀는 봤습니다. 다양성은 그녀의 설명에서 없애야 할 골칫거리가 아니라 도시 활력의 바로 그 원동력이었습니다.\n그녀의 생각은 처음에는 많은 전문가에게 무시당했지만, 그녀는 만만찮은 운동가임이 드러났고, 로어맨해튼을 가로지르는 고속도로 계획을 막는 데 이바지했습니다. 오늘 그녀의 원칙은 너무 널리 받아들여져서 비평가는 아이러니한 결과를 걱정합니다. 그녀가 내세운 생기 있고 걸을 수 있는 동네가 너무 탐나게 돼서 치솟는 임대료가 그곳을 활기차게 만든 주민과 작은 가게를 밀어내고 있습니다.\n제이컵스에 따르면, 도시 거리를 안전하게 하는 것은 무엇인가?",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

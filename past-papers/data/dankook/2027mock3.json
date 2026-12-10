@@ -1,0 +1,1088 @@
+{
+ "school": "dankook",
+ "schoolKo": "단국대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "1~30번 각 2점(60점) + 31~40번 각 4점(40점) = 100점 · 오답 감점 없음(사이트 페이지·은행에 감점 규정 없음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-dankook",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 20,
+   "instr": "밑줄 친 낱말과 의미가 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The billionaire's [u]cryptic[/u] post, consisting of a single emoji and a date, sent the company's shares soaring as investors speculated about an imminent announcement.",
+     "passage": null,
+     "options": [
+      "emphatic",
+      "enigmatic",
+      "everlasting",
+      "energetic"
+     ],
+     "answer": 2,
+     "key": "cryptic은 '수수께끼 같은, 알쏭달쏭한'이라는 뜻이다. 이모지 하나와 날짜뿐이라 투자자들이 뜻을 짐작하느라 바빴다는 내용이 단서이다.",
+     "why": [
+      "① emphatic '단호한' — 뜻이 다르다.",
+      "② enigmatic '수수께끼 같은' — cryptic과 뜻이 같다.",
+      "③ everlasting '영원한' — 뜻이 다르다.",
+      "④ energetic '활기찬' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 e로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "이모지 하나와 날짜로 이루어진 억만장자의 알쏭달쏭한 게시물은 투자자들이 곧 발표가 있을 것이라고 짐작하며 회사의 주가를 치솟게 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Judges in several states have begun fining plaintiffs who file [u]frivolous[/u] lawsuits, arguing that such claims clog the courts and delay justice for people with legitimate grievances.",
+     "passage": null,
+     "options": [
+      "groundless",
+      "graceful",
+      "grammatical",
+      "gradual"
+     ],
+     "answer": 1,
+     "key": "frivolous lawsuit은 '근거 없는(장난 같은) 소송'이라는 뜻이다. 정당한 불만을 가진 사람들(legitimate grievances)과 대비된다는 점이 단서이다.",
+     "why": [
+      "① groundless '근거 없는' — frivolous와 뜻이 가깝다.",
+      "② graceful '우아한' — 뜻이 다르다.",
+      "③ grammatical '문법의' — 뜻이 다르다.",
+      "④ gradual '점진적인' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 gr-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "여러 주의 판사들은 근거 없는 소송을 내는 원고에게 벌금을 물리기 시작했는데, 그런 주장은 법원을 막히게 하고 정당한 불만이 있는 사람들의 정의를 늦춘다고 보기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Unlicensed food-delivery apps have [u]proliferated[/u] in the city since the pandemic, making it nearly impossible for inspectors to track which kitchens meet basic hygiene standards.",
+     "passage": null,
+     "options": [
+      "bungled",
+      "burnished",
+      "burgeoned",
+      "bartered"
+     ],
+     "answer": 3,
+     "key": "proliferate는 '급증하다, 우후죽순처럼 늘다'라는 뜻이다. 너무 많아져 단속반이 따라갈 수 없다는 뒷말이 단서이다.",
+     "why": [
+      "① bungled '망친' — 뜻이 다르다.",
+      "② burnished '광을 낸' — 뜻이 다르다.",
+      "③ burgeoned '급성장한' — proliferated와 뜻이 가깝다.",
+      "④ bartered '물물교환한' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 b로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "팬데믹 이후 무허가 음식 배달 앱이 도시에서 급증해서, 검사관들은 어느 주방이 기본 위생 기준을 지키는지 따라가기가 거의 불가능해졌다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Board members insisted that the chief executive's [u]remuneration[/u], which exceeded that of any rival in the industry, was justified by the company's record profits.",
+     "passage": null,
+     "options": [
+      "embargo",
+      "emblem",
+      "embryo",
+      "emolument"
+     ],
+     "answer": 4,
+     "key": "remuneration은 '보수, 급여'라는 뜻이다. 경쟁사보다 많았지만 기록적 이익으로 정당하다는 말이 단서이다.",
+     "why": [
+      "① embargo '수출입 금지' — 뜻이 다르다.",
+      "② emblem '상징' — 뜻이 다르다.",
+      "③ embryo '배아' — 뜻이 다르다.",
+      "④ emolument '봉급, 보수' — remuneration과 뜻이 같다."
+     ],
+     "trap": "보기 네 개가 모두 em-으로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "이사회는 최고경영자의 보수가 업계의 어떤 경쟁자보다 많았지만, 회사의 기록적인 이익으로 정당하다고 주장했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The court's ruling was [u]unequivocal[/u]: the agency had acted unlawfully, and the deported asylum seekers must be allowed to return while their cases were reconsidered.",
+     "passage": null,
+     "options": [
+      "categorical",
+      "catastrophic",
+      "cautious",
+      "casual"
+     ],
+     "answer": 1,
+     "key": "unequivocal은 '애매하지 않은, 명백한'이라는 뜻이다. 콜론 뒤에 위법이라는 판단과 해야 할 일을 딱 잘라 말한 내용이 단서이다.",
+     "why": [
+      "① categorical '단정적인, 무조건적인' — unequivocal과 뜻이 가깝다.",
+      "② catastrophic '파국적인' — 뜻이 다르다.",
+      "③ cautious '신중한' — 뜻이 다르다.",
+      "④ casual '무심한' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 ca-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "법원의 판결은 명백했다. 그 기관은 위법하게 행동했고, 추방된 망명 신청자들은 사건을 다시 살펴보는 동안 돌아올 수 있게 해야 한다는 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The central bank cut interest rates in an effort to [u]bolster[/u] consumer confidence, which had fallen to its lowest level since the financial crisis of 2008.",
+     "passage": null,
+     "options": [
+      "berate",
+      "buttress",
+      "betray",
+      "bankrupt"
+     ],
+     "answer": 2,
+     "key": "bolster는 '북돋우다, 떠받치다'라는 뜻이다. 바닥까지 떨어진 소비자 신뢰를 금리 인하로 끌어올리려 했다는 흐름이 단서이다.",
+     "why": [
+      "① berate '꾸짖다' — 뜻이 다르다.",
+      "② buttress '떠받치다, 북돋우다' — bolster와 뜻이 같다.",
+      "③ betray '배신하다' — 뜻이 다르다.",
+      "④ bankrupt '파산시키다' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 b로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "중앙은행은 2008년 금융 위기 이후 가장 낮은 수준으로 떨어진 소비자 신뢰를 북돋우려고 금리를 인하했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The novel's villain is an [u]avaricious[/u] landlord who raises rents every winter, knowing that his impoverished tenants have nowhere else to go once the snow begins.",
+     "passage": null,
+     "options": [
+      "rapacious",
+      "rapid",
+      "radiant",
+      "rational"
+     ],
+     "answer": 1,
+     "key": "avaricious는 '탐욕스러운'이라는 뜻이다. 갈 곳 없는 가난한 세입자의 처지를 노려 해마다 겨울에 세를 올린다는 내용이 단서이다.",
+     "why": [
+      "① rapacious '탐욕스러운' — avaricious와 뜻이 같다.",
+      "② rapid '빠른' — 뜻이 다르다.",
+      "③ radiant '빛나는' — 뜻이 다르다.",
+      "④ rational '이성적인' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 ra-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "그 소설의 악당은 탐욕스러운 집주인으로, 눈이 내리기 시작하면 갈 곳이 없는 가난한 세입자들이라는 것을 알면서도 해마다 겨울에 임대료를 올린다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Moderators of the televised debate pleaded for [u]civility[/u] after the candidates repeatedly interrupted one another and traded personal insults about each other's families.",
+     "passage": null,
+     "options": [
+      "custody",
+      "competition",
+      "courtesy",
+      "clemency"
+     ],
+     "answer": 3,
+     "key": "civility는 '정중함, 예의'라는 뜻이다. 말을 끊고 가족까지 들먹이며 모욕을 주고받자 진행자가 요청한 것이라는 앞뒤가 단서이다.",
+     "why": [
+      "① custody '양육권, 구금' — 뜻이 다르다.",
+      "② competition '경쟁' — 뜻이 다르다.",
+      "③ courtesy '예의, 정중함' — civility와 뜻이 같다.",
+      "④ clemency '관용, 감형' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 c로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "텔레비전 토론의 진행자들은 후보들이 서로 말을 자꾸 끊고 상대방 가족을 들먹이며 개인적인 모욕을 주고받은 뒤에 예의를 지켜 달라고 간청했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Critics alleged that the party leadership had deliberately chosen a [u]pliable[/u] candidate for the chairmanship, someone unlikely to challenge decisions made behind closed doors.",
+     "passage": null,
+     "options": [
+      "tangible",
+      "traditional",
+      "tentative",
+      "tractable"
+     ],
+     "answer": 4,
+     "key": "pliable은 사람에게 쓰면 '고분고분한, 남의 뜻대로 움직이는'이라는 뜻이다. 밀실 결정에 맞서지 않을 사람이라는 뒷말이 단서이다.",
+     "why": [
+      "① tangible '실체가 있는' — 뜻이 다르다.",
+      "② traditional '전통적인' — 뜻이 다르다.",
+      "③ tentative '잠정적인' — 뜻이 다르다.",
+      "④ tractable '고분고분한, 다루기 쉬운' — pliable과 뜻이 가깝다."
+     ],
+     "trap": "보기 네 개가 모두 t로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "비평가들은 당 지도부가 회장직 후보로 일부러 고분고분한 사람을 골랐다고 주장했는데, 밀실에서 내린 결정에 맞서지 않을 사람이라는 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 2,
+     "type": "어휘",
+     "stem": "In many villages along the river, residents still [u]venerate[/u] an ancient banyan tree, leaving offerings of rice and flowers at its roots before every harvest festival.",
+     "passage": null,
+     "options": [
+      "revere",
+      "repair",
+      "replace",
+      "reprove"
+     ],
+     "answer": 1,
+     "key": "venerate는 '숭배하다, 공경하다'라는 뜻이다. 수확 축제 때마다 뿌리에 쌀과 꽃을 바친다는 내용이 단서이다.",
+     "why": [
+      "① revere '공경하다, 숭배하다' — venerate와 뜻이 같다.",
+      "② repair '고치다' — 생김새만 비슷하고 뜻이 다르다.",
+      "③ replace '바꾸다' — 생김새만 비슷하고 뜻이 다르다.",
+      "④ reprove '나무라다' — 생김새만 비슷하고 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 re-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "강을 따라 있는 많은 마을에서는 주민들이 지금도 오래된 반얀나무를 공경하는데, 해마다 수확 축제 전에 나무 뿌리에 쌀과 꽃을 바친다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 빈칸 (11~15번)",
+   "kind": "blank",
+   "kind_label": "문법 빈칸",
+   "part": "문법 빈칸",
+   "points": 10,
+   "instr": "빈칸에 들어갈 말로 어법상 가장 알맞은 것을 고르시오.",
+   "items": [
+    {
+     "no": 11,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "The documentary depicts a remote mountain village ____ electricity arrived only in 2015, transforming daily routines that had remained largely unchanged for centuries.",
+     "passage": null,
+     "options": [
+      "in which",
+      "which",
+      "whom",
+      "that"
+     ],
+     "answer": 1,
+     "key": "빈칸 뒤 electricity arrived는 빠진 성분이 없는 완전한 문장이므로 관계대명사 which나 that만으로는 이을 수 없다. '그 마을에'라는 뜻의 전치사+관계대명사 in which가 맞다.",
+     "why": [
+      "① in which — '그 마을에'라는 뜻으로 완전한 문장을 이어 준다.",
+      "② which — 뒤 문장이 완전해서 관계대명사만으로는 이을 수 없다.",
+      "③ whom — whom은 사람을 받는 목적격이라 맞지 않는다.",
+      "④ that — 뒤 문장이 완전해서 관계대명사만으로는 이을 수 없다."
+     ],
+     "trap": "뒤 문장이 완전한지 먼저 살펴야 한다. 완전하면 관계대명사만으로는 이을 수 없다.",
+     "trans": "그 다큐멘터리는 외딴 산골 마을을 보여 주는데, 그 마을에는 2015년에야 전기가 들어왔고, 그 전기는 수세기 동안 크게 바뀌지 않았던 일상을 바꾸어 놓았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 12,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Not only ____ the new pension policy, but she also refused to meet the union leaders who had traveled from the provinces to see her.",
+     "passage": null,
+     "options": [
+      "the minister rejected",
+      "the minister did reject",
+      "did the minister reject",
+      "rejected the minister"
+     ],
+     "answer": 3,
+     "key": "Not only가 문장 맨 앞에 오면 주어와 조동사 자리가 바뀌어 Not only did + 주어 + 동사원형 꼴이 된다. 그래서 did the minister reject가 맞다.",
+     "why": [
+      "① the minister rejected — Not only가 앞에 오면 주어와 조동사 자리가 바뀌어야 한다.",
+      "② the minister did reject — 강조의 did는 이 자리에 올 수 없다.",
+      "③ did the minister reject — Not only 뒤에 오는 도치 꼴로 맞다.",
+      "④ rejected the minister — 주어가 없어 문장이 성립하지 않는다."
+     ],
+     "trap": "Not only가 문장 맨 앞에 오면 도치가 일어난다는 규칙을 떠올려야 한다.",
+     "trans": "장관은 새 연금 정책을 거부했을 뿐만 아니라, 지방에서 찾아온 노조 지도자들을 만나는 것도 거부했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "____ in haste during the war, the bridge required extensive repairs within a decade and was eventually replaced by a sturdier structure downstream.",
+     "passage": null,
+     "options": [
+      "Built",
+      "Building",
+      "Having built",
+      "To build"
+     ],
+     "answer": 1,
+     "key": "다리는 '지어진' 것이므로 수동의 분사구문 Built가 맞다. Building이나 Having built는 다리가 무엇을 지었다는 능동이 되고, To build는 '짓기 위해'라 뜻이 맞지 않는다.",
+     "why": [
+      "① Built — '지어진'이라는 뜻의 수동 분사로 맞다.",
+      "② Building — 능동 분사라 다리가 무엇을 짓는다는 뜻이 된다.",
+      "③ Having built — 능동 분사라 다리가 무엇을 지었다는 뜻이 된다.",
+      "④ To build — '짓기 위해'라 뜻이 맞지 않는다."
+     ],
+     "trap": "분사구문의 주어가 하는 쪽인지 당하는 쪽인지 따져야 한다.",
+     "trans": "전쟁 중에 서둘러 지어진 그 다리는 10년 안에 큰 수리가 필요했고, 결국 하류의 더 튼튼한 다리로 바뀌었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 14,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "The retrospective is well worth ____, if only for the rarely displayed sketches the painter made during her final years in the mountains.",
+     "passage": null,
+     "options": [
+      "visiting",
+      "to visit",
+      "visited",
+      "being visited"
+     ],
+     "answer": 1,
+     "key": "worth는 뒤에 동명사를 받아 '~할 가치가 있다'는 뜻이 된다. 주어 the retrospective를 목적어로 보는 꼴이라 수동처럼 보여도 능동 visiting을 쓴다.",
+     "why": [
+      "① visiting — worth 뒤에 오는 동명사로 맞다.",
+      "② to visit — worth 뒤에 to부정사는 올 수 없다.",
+      "③ visited — worth 뒤에 과거분사는 올 수 없다.",
+      "④ being visited — worth 뒤에 수동 동명사는 이 자리에서 쓰지 않는다."
+     ],
+     "trap": "worth 뒤에는 동명사가 온다는 규칙을 떠올려야 한다.",
+     "trans": "그 회고전은 볼 만한 가치가 충분한데, 화가가 산속에서 보낸 마지막 몇 해 동안 그린 좀처럼 보지 못하는 스케치만 보더라도 그렇다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "The scholar ____ the selection committee believed was best qualified withdrew her application at the last minute, citing unexpected family obligations.",
+     "passage": null,
+     "options": [
+      "whom",
+      "who",
+      "which",
+      "whose"
+     ],
+     "answer": 2,
+     "key": "the committee believed는 끼어든 말이고, 관계사절의 뼈대는 '(그 학자가) was best qualified'이다. 빈칸이 was의 주어 자리이므로 주격 who가 맞다.",
+     "why": [
+      "① whom — believed의 목적어로 착각하기 쉬우나, 빈칸은 was의 주어 자리이다.",
+      "② who — was best qualified의 주어 자리인 주격 관계대명사이다.",
+      "③ which — which는 사람을 받을 수 없다.",
+      "④ whose — 소유격이라 주어 자리에 올 수 없다."
+     ],
+     "trap": "끼어든 말을 빼고 관계사절의 뼈대를 살펴야 한다.",
+     "trans": "선정 위원회가 가장 자격이 있다고 여긴 그 학자는 예상치 못한 가족 일정을 이유로 마지막 순간에 지원을 철회했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (16~20번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 10,
+   "instr": "밑줄 친 ①~④ 가운데 어법상 옳지 않은 것을 고르시오.",
+   "items": [
+    {
+     "no": 16,
+     "points": 2,
+     "type": "문법",
+     "stem": "A growing number of commuters ①[u]have[/u] abandoned their cars in favor of bicycles, a shift ②[u]that[/u] city planners attribute to new protected lanes and to fuel prices, which ③[u]has risen[/u] ④[u]sharply[/u] since the spring.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "key": "which가 받는 말은 복수 fuel prices이므로 관계사절의 동사도 have risen이어야 한다. has risen은 단수형이라 틀렸다.",
+     "why": [
+      "① have — a number of + 복수 명사는 복수 취급이므로 맞다.",
+      "② that — 앞 명사를 받는 관계대명사로 맞다.",
+      "③ has risen — 선행사가 복수 fuel prices이므로 have risen이어야 한다.",
+      "④ sharply — '급격히'라는 뜻의 부사로 맞다."
+     ],
+     "trap": "관계사절의 동사는 관계대명사 바로 앞의 선행사 수를 따라야 한다.",
+     "trans": "점점 더 많은 통근자가 자동차를 버리고 자전거를 택했는데, 도시 계획가들은 그 변화를 새로 만든 보호 차선과 봄 이후 급격히 오른 연료 가격 때문이라고 본다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 17,
+     "points": 2,
+     "type": "문법",
+     "stem": "After the museum ①[u]offered[/u] a reward for the stolen painting, it was ②[u]flooded[/u] with tips, but none of them ③[u]proved[/u] useful, and the police still lack reliable ④[u]informations[/u] about where the canvas is hidden.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "information은 셀 수 없는 명사이므로 복수형 informations를 쓰지 않는다.",
+     "why": [
+      "① offered — 과거의 일을 말하므로 맞다.",
+      "② flooded — 박물관이 제보에 '파묻힌' 것이라는 뜻의 수동으로 맞다.",
+      "③ proved — '드러났다'는 뜻의 동사로 맞다.",
+      "④ informations — information은 셀 수 없는 명사라 복수형이 없다."
+     ],
+     "trap": "셀 수 없는 명사는 복수형을 만들지 않는다는 것을 떠올려야 한다.",
+     "trans": "박물관이 도난당한 그림에 대한 현상금을 내건 뒤, 제보가 쏟아졌지만 그 가운데 쓸 만한 것은 하나도 없었고, 경찰은 아직 그 그림이 어디에 숨겨져 있는지에 대한 믿을 만한 정보를 갖고 있지 않다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2,
+     "type": "문법",
+     "stem": "The advisory committee, ①[u]made up of[/u] nine members ②[u]elected[/u] for staggered terms, ③[u]meets[/u] twice a year to review the foundation's investments, which ④[u]consist with[/u] bonds, property, and a small portfolio of shares.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "'~로 이루어지다'는 consist of이다. consist with는 '~와 일치하다'라 뜻이 달라서 이 자리에서는 틀렸다.",
+     "why": [
+      "① made up of — '~로 구성된'이라는 뜻의 분사구로 맞다.",
+      "② elected — '선출된'이라는 뜻의 과거분사로 맞다.",
+      "③ meets — 단수 committee에 맞춘 동사로 맞다.",
+      "④ consist with — '~로 이루어지다'는 consist of이다."
+     ],
+     "trap": "전치사 짝이 정해진 표현은 외워 두어야 한다.",
+     "trans": "임기가 엇갈리게 선출된 9명의 위원으로 이루어진 자문 위원회는 재단의 투자를 검토하기 위해 1년에 두 번 모이는데, 그 투자는 채권과 부동산, 소량의 주식으로 이루어져 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "문법",
+     "stem": "Farmers in the valley, who ①[u]are used to[/u] ②[u]cope[/u] with drought, ③[u]were[/u] nonetheless unprepared for the floods that ④[u]swept[/u] away their irrigation channels last autumn.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "key": "be used to의 to는 전치사이므로 뒤에 동명사가 와야 한다. cope가 아니라 coping이 맞다.",
+     "why": [
+      "① are used to — '익숙하다'는 뜻의 be used to로 맞다.",
+      "② cope — be used to의 to는 전치사이므로 동명사 coping이 와야 한다.",
+      "③ were — 주어 Farmers에 맞춘 동사로 맞다.",
+      "④ swept — 지난가을의 일이라 과거형으로 맞다."
+     ],
+     "trap": "to 뒤에 동사원형이 오는지 동명사가 오는지는 앞에 있는 말이 정한다. be used to의 to는 전치사이다.",
+     "trans": "계곡의 농부들은 가뭄을 견디는 데 익숙했지만, 지난가을 관개 수로를 쓸어 가 버린 홍수에는 그래도 준비가 되어 있지 않았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2,
+     "type": "문법",
+     "stem": "The new reactor is ①[u]far more[/u] efficient ②[u]than[/u] its predecessor, producing twice as much electricity ③[u]while[/u] consuming ④[u]few[/u] fuel and generating a fraction of the waste once considered unavoidable.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "fuel은 셀 수 없는 명사이므로 few가 아니라 less(또는 little)로 꾸며야 한다.",
+     "why": [
+      "① far more — 비교급을 강조하는 far로 맞다.",
+      "② than — 비교의 than으로 맞다.",
+      "③ while — '그러는 동안'이라는 뜻으로 맞다.",
+      "④ few — fuel은 셀 수 없는 명사이므로 less로 꾸며야 한다."
+     ],
+     "trap": "셀 수 있는 명사에는 few, 셀 수 없는 명사에는 less를 쓴다.",
+     "trans": "새 원자로는 이전 것보다 훨씬 효율적이어서, 전기를 두 배나 더 생산하면서도 연료를 더 적게 쓰고 한때 피할 수 없다고 여겼던 폐기물의 일부만 만들어 낸다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Asked how they feel, many people reach for a handful of blunt words: good, bad, stressed, fine. The psychologist Lisa Feldman Barrett has argued that the care with which we label our emotions, a capacity she calls emotional granularity, matters more than we might suppose. A person with high granularity does not merely feel bad; she tells apart being disappointed, resentful, anxious, or homesick, much as a trained wine taster detects flavors that a casual drinker groups together as simply red wine.\n\nThis is not a mere matter of taste. Studies in this line of research have reported that people who draw finer distinctions among their negative feelings tend to cope with distress more flexibly; they are, for example, less likely to drink heavily or lash out aggressively when upset. ____, people with low granularity may treat every unpleasant state as the same general distress, leaving them with a single, often blunt, remedy. Why should naming help? One possibility is that a precise label suggests a fitting response: someone who recognizes that she is lonely rather than merely miserable knows to call a friend.\n\nGranularity, moreover, appears to be learnable. Because emotion words are acquired through culture and conversation, enlarging one's vocabulary of feeling, whether by reading fiction, borrowing terms from other languages, or simply pausing to ask what exactly one is experiencing, may sharpen the distinctions themselves.",
+     "options": [
+      "Likewise",
+      "By contrast",
+      "As a result",
+      "For this reason"
+     ],
+     "answer": 2,
+     "key": "빈칸 앞은 감정을 잘게 구별하는 사람들 이야기이고, 뒤는 구별을 잘 못하는(low granularity) 사람들 이야기이다. 서로 반대 무리를 견주므로 By contrast가 맞다.",
+     "why": [
+      "① Likewise '마찬가지로' — 같은 쪽 예를 더하는 흐름이 아니다.",
+      "② By contrast '이에 비해' — 반대 무리를 견주는 흐름이다.",
+      "③ As a result '그 결과' — 앞 문장의 결과가 아니다.",
+      "④ For this reason '이런 이유로' — 앞 문장의 결과가 아니다."
+     ],
+     "trap": "빈칸 앞뒤가 같은 무리인지 반대 무리인지 살펴야 한다.",
+     "trans": "기분이 어떤지 물으면 많은 사람이 굵직한 몇 마디 말을 꺼낸다. 좋다, 나쁘다, 스트레스 받는다, 괜찮다. 심리학자 리사 펠드먼 배럿은 감정에 이름을 붙이는 조심스러움, 그녀가 감정 입자도라고 부르는 능력이 생각보다 더 중요하다고 주장했다. 입자도가 높은 사람은 그저 기분이 나쁜 것이 아니라 실망했는지, 원망스러운지, 불안한지, 향수에 젖었는지 구별하는데, 훈련받은 와인 시음가가 얼뜰한 술꾼이 그저 레드 와인이라고 뭉뚱그리는 맛을 구별해 내는 것과 같다.\n\n이는 그저 취향의 문제가 아니다. 이 분야의 연구에서는 부정적인 감정을 잘게 구별하는 사람들이 괴로움에 더 유연하게 대처하는 경향이 있다고 보고했다. 이를테면 속상할 때 술을 많이 마시거나 공격적으로 화를 낼 가능성이 작다. ____, 입자도가 낮은 사람들은 모든 불쾌한 상태를 같은 일반적인 괴로움으로 여기고, 하나의 대개는 무딘 해결책만을 갖게 될 수 있다. 이름을 붙이는 것이 왜 도움이 될까? 한 가지 가능성은 정확한 이름이 알맞은 대응을 떠올리게 한다는 것이다. 그저 비참한 것이 아니라 외롭다고 알아차린 사람은 친구에게 전화해야 한다는 것을 안다.\n\n게다가 입자도는 배울 수 있는 것으로 보인다. 감정 낱말은 문화와 대화를 통해 배우는 것이므로, 소설을 읽거나 다른 언어의 말을 빌리거나, 지금 무엇을 느끼고 있는지 잠시 멈추어 묻는 식으로 감정의 어휘를 넓히면 그 구별 자체가 더 날카로워질 수 있다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the topic of the passage?",
+     "passage": "Asked how they feel, many people reach for a handful of blunt words: good, bad, stressed, fine. The psychologist Lisa Feldman Barrett has argued that the care with which we label our emotions, a capacity she calls emotional granularity, matters more than we might suppose. A person with high granularity does not merely feel bad; she tells apart being disappointed, resentful, anxious, or homesick, much as a trained wine taster detects flavors that a casual drinker groups together as simply red wine.\n\nThis is not a mere matter of taste. Studies in this line of research have reported that people who draw finer distinctions among their negative feelings tend to cope with distress more flexibly; they are, for example, less likely to drink heavily or lash out aggressively when upset. ____, people with low granularity may treat every unpleasant state as the same general distress, leaving them with a single, often blunt, remedy. Why should naming help? One possibility is that a precise label suggests a fitting response: someone who recognizes that she is lonely rather than merely miserable knows to call a friend.\n\nGranularity, moreover, appears to be learnable. Because emotion words are acquired through culture and conversation, enlarging one's vocabulary of feeling, whether by reading fiction, borrowing terms from other languages, or simply pausing to ask what exactly one is experiencing, may sharpen the distinctions themselves.",
+     "options": [
+      "the origins of emotion words in foreign languages",
+      "the benefits of describing one's feelings precisely",
+      "the dangers of drinking alcohol when upset",
+      "the history of emotion research in German universities"
+     ],
+     "answer": 2,
+     "key": "감정을 정확히 이름 붙이는 능력(감정 입자도)이 고통에 대처하는 데 어떻게 도움이 되는지, 그리고 기를 수 있는지를 다룬다.",
+     "why": [
+      "① 외국어 감정 낱말의 기원 — 한 부분의 예일 뿐이다.",
+      "② 자신의 감정을 정확히 말하는 것이 주는 이득 — 글 전체가 이 이야기를 다룬다.",
+      "③ 속상할 때 술을 마시는 것의 위험 — 한 부분의 예일 뿐이다.",
+      "④ 독일 대학의 감정 연구 역사 — 글에 없는 내용이다."
+     ],
+     "trap": "주제 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "기분이 어떤지 물으면 많은 사람이 굵직한 몇 마디 말을 꺼낸다. 좋다, 나쁘다, 스트레스 받는다, 괜찮다. 심리학자 리사 펠드먼 배럿은 감정에 이름을 붙이는 조심스러움, 그녀가 감정 입자도라고 부르는 능력이 생각보다 더 중요하다고 주장했다. 입자도가 높은 사람은 그저 기분이 나쁜 것이 아니라 실망했는지, 원망스러운지, 불안한지, 향수에 젖었는지 구별하는데, 훈련받은 와인 시음가가 얼뜰한 술꾼이 그저 레드 와인이라고 뭉뚱그리는 맛을 구별해 내는 것과 같다.\n\n이는 그저 취향의 문제가 아니다. 이 분야의 연구에서는 부정적인 감정을 잘게 구별하는 사람들이 괴로움에 더 유연하게 대처하는 경향이 있다고 보고했다. 이를테면 속상할 때 술을 많이 마시거나 공격적으로 화를 낼 가능성이 작다. ____, 입자도가 낮은 사람들은 모든 불쾌한 상태를 같은 일반적인 괴로움으로 여기고, 하나의 대개는 무딘 해결책만을 갖게 될 수 있다. 이름을 붙이는 것이 왜 도움이 될까? 한 가지 가능성은 정확한 이름이 알맞은 대응을 떠올리게 한다는 것이다. 그저 비참한 것이 아니라 외롭다고 알아차린 사람은 친구에게 전화해야 한다는 것을 안다.\n\n게다가 입자도는 배울 수 있는 것으로 보인다. 감정 낱말은 문화와 대화를 통해 배우는 것이므로, 소설을 읽거나 다른 언어의 말을 빌리거나, 지금 무엇을 느끼고 있는지 잠시 멈추어 묻는 식으로 감정의 어휘를 넓히면 그 구별 자체가 더 날카로워질 수 있다.\n\n[문제] 이 글의 주제는?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, how might a person improve emotional granularity?",
+     "passage": "Asked how they feel, many people reach for a handful of blunt words: good, bad, stressed, fine. The psychologist Lisa Feldman Barrett has argued that the care with which we label our emotions, a capacity she calls emotional granularity, matters more than we might suppose. A person with high granularity does not merely feel bad; she tells apart being disappointed, resentful, anxious, or homesick, much as a trained wine taster detects flavors that a casual drinker groups together as simply red wine.\n\nThis is not a mere matter of taste. Studies in this line of research have reported that people who draw finer distinctions among their negative feelings tend to cope with distress more flexibly; they are, for example, less likely to drink heavily or lash out aggressively when upset. ____, people with low granularity may treat every unpleasant state as the same general distress, leaving them with a single, often blunt, remedy. Why should naming help? One possibility is that a precise label suggests a fitting response: someone who recognizes that she is lonely rather than merely miserable knows to call a friend.\n\nGranularity, moreover, appears to be learnable. Because emotion words are acquired through culture and conversation, enlarging one's vocabulary of feeling, whether by reading fiction, borrowing terms from other languages, or simply pausing to ask what exactly one is experiencing, may sharpen the distinctions themselves.",
+     "options": [
+      "By enlarging the vocabulary he or she uses for feelings",
+      "By suppressing negative emotions as soon as they appear",
+      "By avoiding conversations with friends about emotional topics",
+      "By tasting wine with a trained expert"
+     ],
+     "answer": 1,
+     "key": "감정 낱말은 문화와 대화로 배우는 것이므로, 소설을 읽거나 다른 언어의 말을 빌리는 등 감정 어휘를 늘리면 구별이 날카로워질 수 있다고 했다.",
+     "why": [
+      "① 감정에 쓰는 어휘를 넓혀서 — 소설을 읽거나 다른 언어의 말을 빌리는 식으로 어휘를 넓히면 된다고 했다.",
+      "② 부정적인 감정이 나타나자마자 누르면 — 감정을 누르라는 말은 글에 없다.",
+      "③ 감정적인 주제로 친구와 대화하는 일을 피하면 — 대화를 피하라는 말은 글에 없다.",
+      "④ 훈련받은 전문가와 함께 와인을 맛보면 — 와인 시음은 비유일 뿐이다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "기분이 어떤지 물으면 많은 사람이 굵직한 몇 마디 말을 꺼낸다. 좋다, 나쁘다, 스트레스 받는다, 괜찮다. 심리학자 리사 펠드먼 배럿은 감정에 이름을 붙이는 조심스러움, 그녀가 감정 입자도라고 부르는 능력이 생각보다 더 중요하다고 주장했다. 입자도가 높은 사람은 그저 기분이 나쁜 것이 아니라 실망했는지, 원망스러운지, 불안한지, 향수에 젖었는지 구별하는데, 훈련받은 와인 시음가가 얼뜰한 술꾼이 그저 레드 와인이라고 뭉뚱그리는 맛을 구별해 내는 것과 같다.\n\n이는 그저 취향의 문제가 아니다. 이 분야의 연구에서는 부정적인 감정을 잘게 구별하는 사람들이 괴로움에 더 유연하게 대처하는 경향이 있다고 보고했다. 이를테면 속상할 때 술을 많이 마시거나 공격적으로 화를 낼 가능성이 작다. ____, 입자도가 낮은 사람들은 모든 불쾌한 상태를 같은 일반적인 괴로움으로 여기고, 하나의 대개는 무딘 해결책만을 갖게 될 수 있다. 이름을 붙이는 것이 왜 도움이 될까? 한 가지 가능성은 정확한 이름이 알맞은 대응을 떠올리게 한다는 것이다. 그저 비참한 것이 아니라 외롭다고 알아차린 사람은 친구에게 전화해야 한다는 것을 안다.\n\n게다가 입자도는 배울 수 있는 것으로 보인다. 감정 낱말은 문화와 대화를 통해 배우는 것이므로, 소설을 읽거나 다른 언어의 말을 빌리거나, 지금 무엇을 느끼고 있는지 잠시 멈추어 묻는 식으로 감정의 어휘를 넓히면 그 구별 자체가 더 날카로워질 수 있다.\n\n[문제] 글에 따르면, 감정 입자도를 어떻게 기를 수 있는가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is the farthest in meaning from the underlined word?",
+     "passage": "Some seven thousand languages are in use around the world, and linguists estimate that around forty percent of them are endangered, many with only a few elderly speakers. Because of the crisis, the United Nations declared 2022 to 2032 the International Decade of Indigenous Languages. Increasingly, the response is digital. Communities are recording elders' stories, building online dictionaries, and adapting smartphone keyboards to unfamiliar alphabets, so that young people can send messages in their grandparents' tongue.\n\nArtificial intelligence has added both promise and new problems. Speech-recognition and translation tools could make [u]dwindling[/u] languages usable in everyday technology, but such systems require huge amounts of recorded speech, which technology companies have sometimes sought to gather on their own terms. In New Zealand, the Māori broadcaster Te Hiku Media built its own speech-recognition tools for te reo Māori and has insisted that the recordings its community contributed remain under Māori control rather than being absorbed into commercial datasets.\n\nLinguists caution that technology cannot replace speakers. An archive can preserve the sound of a language, but only families and schools that use it daily can keep it alive. Digital tools are best understood as aids to passing a language on between generations, not as a museum in which a language is stored after its last speaker has gone.",
+     "options": [
+      "declining",
+      "waning",
+      "diminishing",
+      "flourishing"
+     ],
+     "answer": 4,
+     "key": "dwindling은 '점점 줄어드는'이라는 뜻이라 declining, waning, diminishing과 뜻이 같다. 가장 거리가 먼 것은 '번성하는'이라는 flourishing이다.",
+     "why": [
+      "① declining '줄어드는' — dwindling과 뜻이 같다.",
+      "② waning '줄어드는' — dwindling과 뜻이 같다.",
+      "③ diminishing '줄어드는' — dwindling과 뜻이 같다.",
+      "④ flourishing '번성하는' — dwindling과 뜻이 가장 멀다."
+     ],
+     "trap": "farthest 문제는 같은 뜻인 보기 세 개를 먼저 지워야 한다.",
+     "trans": "전 세계에서 약 7천 개 언어가 쓰이고 있고, 언어학자들은 그 가운데 약 40%가 위기에 처해 있으며, 그 중 많은 언어는 노인 몇 명만이 쓴다고 추정한다. 이 위기 때문에 유엔은 2022년부터 2032년까지를 토착 언어 국제 10년으로 선포했다. 대응은 점점 디지털로 이루어지고 있다. 공동체들은 노인들의 이야기를 녹음하고, 온라인 사전을 만들고, 낯선 알파벳에 맞게 스마트폰 자판을 바꾸어 젊은이들이 조부모의 말로 메시지를 보낼 수 있게 하고 있다.\n\n인공지능은 희망과 새로운 문제를 함께 더했다. 음성 인식과 번역 도구는 줄어드는 언어를 일상 기술에서 쓸 수 있게 해 줄 수 있지만, 그런 시스템은 막대한 양의 녹음된 말이 필요하고, 기술 회사들은 때로 제멋대로 그것을 모으려 했다. 뉴질랜드에서는 마오리 방송사 테히쿠 미디어가 마오리어인 테 레오 마오리를 위한 자체 음성 인식 도구를 만들고, 공동체가 낸 녹음이 상업용 자료에 흡수되지 않고 마오리의 관리 아래 남아야 한다고 주장했다.\n\n언어학자들은 기술이 화자를 대신할 수 없다고 경고한다. 기록 보관소는 언어의 소리를 보존할 수 있지만, 매일 그 언어를 쓰는 가족과 학교만이 언어를 살려 둘 수 있다. 디지털 도구는 언어를 세대 사이에 물려주는 데 도움을 주는 것으로 이해하는 것이 가장 좋지, 마지막 화자가 떠난 뒤 언어를 보관하는 박물관으로 이해해서는 안 된다.\n\n[문제] 밑줄 친 낱말과 뜻이 가장 먼 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Some seven thousand languages are in use around the world, and linguists estimate that around forty percent of them are endangered, many with only a few elderly speakers. Because of the crisis, the United Nations declared 2022 to 2032 the International Decade of Indigenous Languages. Increasingly, the response is digital. Communities are recording elders' stories, building online dictionaries, and adapting smartphone keyboards to unfamiliar alphabets, so that young people can send messages in their grandparents' tongue.\n\nArtificial intelligence has added both promise and new problems. Speech-recognition and translation tools could make [u]dwindling[/u] languages usable in everyday technology, but such systems require huge amounts of recorded speech, which technology companies have sometimes sought to gather on their own terms. In New Zealand, the Māori broadcaster Te Hiku Media built its own speech-recognition tools for te reo Māori and has insisted that the recordings its community contributed remain under Māori control rather than being absorbed into commercial datasets.\n\nLinguists caution that technology cannot replace speakers. An archive can preserve the sound of a language, but only families and schools that use it daily can keep it alive. Digital tools are best understood as aids to passing a language on between generations, not as a museum in which a language is stored after its last speaker has gone.",
+     "options": [
+      "Most of the world's languages are now considered endangered.",
+      "Te Hiku Media has sought to keep its community's recordings under Māori control.",
+      "Linguists believe that digital archives alone can keep a language alive.",
+      "The UN decade for Indigenous languages ended in 2022."
+     ],
+     "answer": 2,
+     "key": "테히쿠 미디어는 공동체가 낸 녹음이 상업용 데이터에 흡수되지 않고 마오리 쪽 관리 아래 남아야 한다고 했다.",
+     "why": [
+      "① 세계 언어의 대부분이 지금 위기에 처한 것으로 여겨진다 — 위기 언어는 약 40%로 '대부분'은 아니다.",
+      "② 테히쿠 미디어는 공동체의 녹음을 마오리의 관리 아래 두려고 했다.",
+      "③ 언어학자들은 디지털 기록 보관소만으로 언어를 살릴 수 있다고 믿는다 — 기록만으로는 언어를 살릴 수 없다고 했다.",
+      "④ 토착 언어를 위한 유엔의 10년은 2022년에 끝났다 — 그 10년은 2022년에 '시작'되었다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "전 세계에서 약 7천 개 언어가 쓰이고 있고, 언어학자들은 그 가운데 약 40%가 위기에 처해 있으며, 그 중 많은 언어는 노인 몇 명만이 쓴다고 추정한다. 이 위기 때문에 유엔은 2022년부터 2032년까지를 토착 언어 국제 10년으로 선포했다. 대응은 점점 디지털로 이루어지고 있다. 공동체들은 노인들의 이야기를 녹음하고, 온라인 사전을 만들고, 낯선 알파벳에 맞게 스마트폰 자판을 바꾸어 젊은이들이 조부모의 말로 메시지를 보낼 수 있게 하고 있다.\n\n인공지능은 희망과 새로운 문제를 함께 더했다. 음성 인식과 번역 도구는 줄어드는 언어를 일상 기술에서 쓸 수 있게 해 줄 수 있지만, 그런 시스템은 막대한 양의 녹음된 말이 필요하고, 기술 회사들은 때로 제멋대로 그것을 모으려 했다. 뉴질랜드에서는 마오리 방송사 테히쿠 미디어가 마오리어인 테 레오 마오리를 위한 자체 음성 인식 도구를 만들고, 공동체가 낸 녹음이 상업용 자료에 흡수되지 않고 마오리의 관리 아래 남아야 한다고 주장했다.\n\n언어학자들은 기술이 화자를 대신할 수 없다고 경고한다. 기록 보관소는 언어의 소리를 보존할 수 있지만, 매일 그 언어를 쓰는 가족과 학교만이 언어를 살려 둘 수 있다. 디지털 도구는 언어를 세대 사이에 물려주는 데 도움을 주는 것으로 이해하는 것이 가장 좋지, 마지막 화자가 떠난 뒤 언어를 보관하는 박물관으로 이해해서는 안 된다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (26~28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is the most appropriate order of paragraphs (A), (B), and (C)?",
+     "passage": "For decades, the standard advice about stress was simple: reduce it. Stress hormones were cast as enemies, and a pounding heart before an examination was treated as a symptom to be calmed.\n\n(A) None of this means that chronic stress is harmless. Prolonged pressure, such as caring for a sick relative for years or enduring persistent poverty, is linked to genuine harm to health, and no change of mindset can eliminate the conditions that produce it. Reappraisal is a tool for acute challenges, not a substitute for addressing their causes.\n\n(B) In a series of experiments, the psychologist Jeremy Jamieson and his colleagues told some participants, before a stressful task such as a mock job interview or a standardized test, that a racing pulse is a sign of the body getting ready to meet a challenge. Compared with those who received no such message, these participants often showed healthier patterns of heart activity and, in some studies, performed better.\n\n(C) Researchers have since begun to question whether the bodily response itself is the problem. The rush of adrenaline that comes with a challenge sharpens attention and delivers oxygen-rich blood to muscles and brain, preparing the body to perform. What seems to matter is how that arousal is interpreted.",
+     "options": [
+      "(B) – (C) – (A)",
+      "(C) – (A) – (B)",
+      "(A) – (B) – (C)",
+      "(C) – (B) – (A)"
+     ],
+     "answer": 4,
+     "key": "'줄여라'는 옛 조언 뒤에 그 생각을 의심하기 시작했다는 (C)가 온다. (C)의 '어떻게 해석하느냐가 중요하다'를 (B)의 실험이 뒷받침하고, (A)가 None of this means로 '만성 스트레스까지 괜찮다는 뜻은 아니다'라며 한계를 그어 마무리한다.",
+     "why": [
+      "① (B) – (C) – (A) — (B)는 (C)의 '해석이 중요하다'를 뒷받침하는 실험이므로 (C) 뒤에 와야 한다.",
+      "② (C) – (A) – (B) — (A)는 마무리이므로 (B) 뒤에 와야 한다.",
+      "③ (A) – (B) – (C) — (A)는 마무리이므로 맨 앞에 올 수 없다.",
+      "④ (C) – (B) – (A) — 옛 조언에 대한 의문, 실험의 뒷받침, 한계 짓기 순서로 이어진다."
+     ],
+     "trap": "None of this means 같은 연결 말이 마무리라는 것을 살펴야 한다.",
+     "trans": "수십 년 동안 스트레스에 대한 표준 조언은 단순했다. 스트레스를 줄이라는 것이었다. 스트레스 호르몬은 적으로 여겨졌고, 시험 전에 심장이 쿵쾅거리는 것은 가라앉혀야 할 증상으로 여겨졌다.\n\n(A) 이 말이 만성 스트레스가 해롭지 않다는 뜻은 아니다. 아픈 친척을 수년 동안 돌보거나 계속되는 가난을 견디는 것 같은 오래가는 압박은 건강에 진짜 해를 끼치는 일과 연결되어 있고, 마음가짐을 바꾼다고 해서 그 압박을 낳는 조건을 없앨 수는 없다. 다시 해석하는 일은 갑작스러운 도전에 쓰는 도구이지, 그 원인을 다루는 일을 대신할 수 없다.\n\n(B) 일련의 실험에서 심리학자 제러미 제이미슨과 동료들은 모의 면접이나 표준화 시험 같은 스트레스를 주는 일에 앞서 일부 참가자에게 심장이 빨리 뛰는 것이 몸이 도전에 맞설 준비를 하고 있다는 신호라고 말했다. 그런 말을 듣지 않은 사람들과 견주면, 이 참가자들은 흔히 더 건강한 심장 활동 양상을 보였고, 일부 연구에서는 성적도 더 좋았다.\n\n(C) 연구자들은 그 뒤 몸의 반응 자체가 문제인지 의심하기 시작했다. 도전에 따른 아드레날린의 분출은 주의를 날카롭게 하고 산소가 풍부한 피를 근육과 뇌에 보내 몸이 제 실력을 발휘하도록 준비시킨다. 중요한 것은 그 흥분을 어떻게 받아들이는지인 듯하다.\n\n[문제] 글의 순서로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best summarizes the passage?",
+     "passage": "For decades, the standard advice about stress was simple: reduce it. Stress hormones were cast as enemies, and a pounding heart before an examination was treated as a symptom to be calmed.\n\n(A) None of this means that chronic stress is harmless. Prolonged pressure, such as caring for a sick relative for years or enduring persistent poverty, is linked to genuine harm to health, and no change of mindset can eliminate the conditions that produce it. Reappraisal is a tool for acute challenges, not a substitute for addressing their causes.\n\n(B) In a series of experiments, the psychologist Jeremy Jamieson and his colleagues told some participants, before a stressful task such as a mock job interview or a standardized test, that a racing pulse is a sign of the body getting ready to meet a challenge. Compared with those who received no such message, these participants often showed healthier patterns of heart activity and, in some studies, performed better.\n\n(C) Researchers have since begun to question whether the bodily response itself is the problem. The rush of adrenaline that comes with a challenge sharpens attention and delivers oxygen-rich blood to muscles and brain, preparing the body to perform. What seems to matter is how that arousal is interpreted.",
+     "options": [
+      "Adrenaline sharpens attention and sends oxygen-rich blood to the muscles and brain.",
+      "Seeing stress arousal as helpful can aid acute performance but cannot cure chronic stress.",
+      "Prolonged pressures such as persistent poverty are linked to genuine harm to people's health.",
+      "Mock job interviews are the most effective way to reduce anxiety."
+     ],
+     "answer": 2,
+     "key": "두근거림을 '준비 신호'로 받아들이면 짧은 도전에서 몸의 반응과 성적이 나아질 수 있지만, 오래가는 스트레스의 원인까지 없애 주지는 않는다는 것이 글 전체이다.",
+     "why": [
+      "① 아드레날린은 주의를 날카롭게 하고 산소가 풍부한 피를 근육과 뇌에 보낸다 — 한 부분의 내용일 뿐이다.",
+      "② 스트레스 흥분을 도움이 된다고 보면 갑작스러운 수행에 도움이 되지만 만성 스트레스를 고칠 수는 없다.",
+      "③ 계속되는 가난 같은 오래가는 압박은 사람의 건강에 진짜 해를 끼친다 — 한 부분의 내용일 뿐이다.",
+      "④ 모의 면접은 불안을 줄이는 가장 좋은 방법이다 — 그런 말은 글에 없다."
+     ],
+     "trap": "요약 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "수십 년 동안 스트레스에 대한 표준 조언은 단순했다. 스트레스를 줄이라는 것이었다. 스트레스 호르몬은 적으로 여겨졌고, 시험 전에 심장이 쿵쾅거리는 것은 가라앉혀야 할 증상으로 여겨졌다.\n\n(A) 이 말이 만성 스트레스가 해롭지 않다는 뜻은 아니다. 아픈 친척을 수년 동안 돌보거나 계속되는 가난을 견디는 것 같은 오래가는 압박은 건강에 진짜 해를 끼치는 일과 연결되어 있고, 마음가짐을 바꾼다고 해서 그 압박을 낳는 조건을 없앨 수는 없다. 다시 해석하는 일은 갑작스러운 도전에 쓰는 도구이지, 그 원인을 다루는 일을 대신할 수 없다.\n\n(B) 일련의 실험에서 심리학자 제러미 제이미슨과 동료들은 모의 면접이나 표준화 시험 같은 스트레스를 주는 일에 앞서 일부 참가자에게 심장이 빨리 뛰는 것이 몸이 도전에 맞설 준비를 하고 있다는 신호라고 말했다. 그런 말을 듣지 않은 사람들과 견주면, 이 참가자들은 흔히 더 건강한 심장 활동 양상을 보였고, 일부 연구에서는 성적도 더 좋았다.\n\n(C) 연구자들은 그 뒤 몸의 반응 자체가 문제인지 의심하기 시작했다. 도전에 따른 아드레날린의 분출은 주의를 날카롭게 하고 산소가 풍부한 피를 근육과 뇌에 보내 몸이 제 실력을 발휘하도록 준비시킨다. 중요한 것은 그 흥분을 어떻게 받아들이는지인 듯하다.\n\n[문제] 이 글을 가장 잘 요약한 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "For decades, the standard advice about stress was simple: reduce it. Stress hormones were cast as enemies, and a pounding heart before an examination was treated as a symptom to be calmed.\n\n(A) None of this means that chronic stress is harmless. Prolonged pressure, such as caring for a sick relative for years or enduring persistent poverty, is linked to genuine harm to health, and no change of mindset can eliminate the conditions that produce it. Reappraisal is a tool for acute challenges, not a substitute for addressing their causes.\n\n(B) In a series of experiments, the psychologist Jeremy Jamieson and his colleagues told some participants, before a stressful task such as a mock job interview or a standardized test, that a racing pulse is a sign of the body getting ready to meet a challenge. Compared with those who received no such message, these participants often showed healthier patterns of heart activity and, in some studies, performed better.\n\n(C) Researchers have since begun to question whether the bodily response itself is the problem. The rush of adrenaline that comes with a challenge sharpens attention and delivers oxygen-rich blood to muscles and brain, preparing the body to perform. What seems to matter is how that arousal is interpreted.",
+     "options": [
+      "Adrenaline can help prepare the body to perform.",
+      "The author claims that reappraisal can eliminate the harms of long-term poverty.",
+      "Some participants were told that a racing pulse signals the body's readiness to perform.",
+      "Earlier advice treated stress chiefly as something to be reduced."
+     ],
+     "answer": 2,
+     "key": "글쓴이는 마음가짐을 바꿔도 만성 스트레스를 낳는 조건은 없앨 수 없다고 했다. 그러니 '오랜 가난의 해까지 없앤다'는 말은 글과 맞지 않는다.",
+     "why": [
+      "① 아드레날린은 몸이 제 실력을 발휘하도록 준비시키는 데 도움이 될 수 있다.",
+      "② 글쓴이는 다시 해석하는 일이 오랜 가난의 해를 없앨 수 있다고 주장한다 — 마음가짐을 바꿔도 그 조건은 없앨 수 없다고 했다.",
+      "③ 일부 참가자는 심장이 빨리 뛰는 것이 몸이 제 실력을 발휘할 준비가 되었다는 신호라고 들었다.",
+      "④ 옛 조언은 스트레스를 주로 줄여야 할 것으로 여겼다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "수십 년 동안 스트레스에 대한 표준 조언은 단순했다. 스트레스를 줄이라는 것이었다. 스트레스 호르몬은 적으로 여겨졌고, 시험 전에 심장이 쿵쾅거리는 것은 가라앉혀야 할 증상으로 여겨졌다.\n\n(A) 이 말이 만성 스트레스가 해롭지 않다는 뜻은 아니다. 아픈 친척을 수년 동안 돌보거나 계속되는 가난을 견디는 것 같은 오래가는 압박은 건강에 진짜 해를 끼치는 일과 연결되어 있고, 마음가짐을 바꾼다고 해서 그 압박을 낳는 조건을 없앨 수는 없다. 다시 해석하는 일은 갑작스러운 도전에 쓰는 도구이지, 그 원인을 다루는 일을 대신할 수 없다.\n\n(B) 일련의 실험에서 심리학자 제러미 제이미슨과 동료들은 모의 면접이나 표준화 시험 같은 스트레스를 주는 일에 앞서 일부 참가자에게 심장이 빨리 뛰는 것이 몸이 도전에 맞설 준비를 하고 있다는 신호라고 말했다. 그런 말을 듣지 않은 사람들과 견주면, 이 참가자들은 흔히 더 건강한 심장 활동 양상을 보였고, 일부 연구에서는 성적도 더 좋았다.\n\n(C) 연구자들은 그 뒤 몸의 반응 자체가 문제인지 의심하기 시작했다. 도전에 따른 아드레날린의 분출은 주의를 날카롭게 하고 산소가 풍부한 피를 근육과 뇌에 보내 몸이 제 실력을 발휘하도록 준비시킨다. 중요한 것은 그 흥분을 어떻게 받아들이는지인 듯하다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (29~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 29,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is most appropriate for the blank?",
+     "passage": "Go down a few hundred meters into the ocean and sunlight fades to nothing, yet the darkness is far from absolute. A large share of the creatures that live in the deep produce their own light. In one survey of animals filmed by remotely operated vehicles off the coast of California, roughly three-quarters of those observed in the water column were capable of bioluminescence. The glow usually arises from a chemical reaction in which a compound called luciferin is oxidized with the help of an enzyme, releasing energy as light rather than heat.\n\nLight serves very different purposes in this dark world. The anglerfish hangs a glowing lure in front of its head to draw prey toward its jaws. Hatchetfish and some squid emit a faint glow from their bellies that matches the dim light coming from above, hiding the outline a predator below would otherwise see, a tactic known as counter-illumination. Certain tiny plankton flash when disturbed, which may act as a burglar alarm, calling in larger predators that prey on whatever is attacking them.\n\nBecause most of this light is blue or green, the colors that travel farthest through seawater, many deep-sea animals have eyes tuned to those wavelengths. A few predators, however, produce red light that most of their prey cannot ____, allowing them to illuminate a target without giving away their own position.",
+     "options": [
+      "resist",
+      "digest",
+      "detect",
+      "imitate"
+     ],
+     "answer": 3,
+     "key": "심해 동물의 눈은 대부분 파랑과 초록에 맞춰져 있다고 했다. 그래서 빨간 빛은 먹잇감이 '알아채지(detect)' 못하고, 포식자는 들키지 않고 먹잇감을 비출 수 있다는 흐름이다.",
+     "why": [
+      "① resist '견디다' — 빛을 '견디지 못한다'는 뜻이 맞지 않는다.",
+      "② digest '소화하다' — 빛을 소화한다는 뜻이 맞지 않는다.",
+      "③ detect '알아채다' — 먹잇감이 빨간 빛을 알아채지 못한다는 뜻이다.",
+      "④ imitate '흉내 내다' — 빛을 흉내 낸다는 뜻이 맞지 않는다."
+     ],
+     "trap": "빈칸 뒤 '자신의 위치를 들키지 않고'라는 말이 단서이다.",
+     "trans": "바다 속으로 몇 백 미터만 내려가면 햇빛은 완전히 사라지지만, 그 어둠이 완전한 것은 아니다. 깊은 바다에 사는 생물의 상당수는 스스로 빛을 낸다. 캘리포니아 해안에서 원격 조종 잠수정이 찍은 동물을 조사한 한 연구에서는 물속에서 관찰된 동물의 약 4분의 3이 생물 발광을 할 수 있었다. 그 빛은 대개 루시페린이라는 화합물이 효소의 도움을 받아 산화되는 화학 반응에서 나오는데, 열이 아니라 빛으로 에너지를 내보낸다.\n\n이 어두운 세상에서 빛은 아주 다른 일을 한다. 아귀는 먹이를 턱 쪽으로 끌어들이려고 머리 앞에 빛나는 미끼를 매단다. 도끼고기나 일부 오징어는 배에서 희미한 빛을 내는데, 그 빛은 위에서 오는 희미한 빛과 맞아서 아래에 있는 포식자가 보았을 빛의 윤곽을 감추는데, 이를 역조명이라고 한다. 어떤 작은 플랑크톤은 건드리면 번쩍이는데, 이는 도둑 경보처럼 작용해, 자신을 공격하는 것을 잡아먹는 더 큰 포식자를 불러들일 수 있다.\n\n이 빛의 대부분이 파랑이나 초록이라서 바닷물을 가장 멀리 가는 색이므로, 많은 심해 동물은 그 파장에 맞춘 눈을 갖고 있다. 그러나 몇몇 포식자는 대부분의 먹잇감이 ____ 수 없는 빨간 빛을 내어, 자신의 위치를 들키지 않고 먹잇감을 비출 수 있다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Go down a few hundred meters into the ocean and sunlight fades to nothing, yet the darkness is far from absolute. A large share of the creatures that live in the deep produce their own light. In one survey of animals filmed by remotely operated vehicles off the coast of California, roughly three-quarters of those observed in the water column were capable of bioluminescence. The glow usually arises from a chemical reaction in which a compound called luciferin is oxidized with the help of an enzyme, releasing energy as light rather than heat.\n\nLight serves very different purposes in this dark world. The anglerfish hangs a glowing lure in front of its head to draw prey toward its jaws. Hatchetfish and some squid emit a faint glow from their bellies that matches the dim light coming from above, hiding the outline a predator below would otherwise see, a tactic known as counter-illumination. Certain tiny plankton flash when disturbed, which may act as a burglar alarm, calling in larger predators that prey on whatever is attacking them.\n\nBecause most of this light is blue or green, the colors that travel farthest through seawater, many deep-sea animals have eyes tuned to those wavelengths. A few predators, however, produce red light that most of their prey cannot ____, allowing them to illuminate a target without giving away their own position.",
+     "options": [
+      "Bioluminescence typically produces more heat than light.",
+      "Counter-illumination helps an animal hide its outline from predators below.",
+      "Blue and green light travel farther through seawater than other colors.",
+      "The anglerfish uses light to attract its prey."
+     ],
+     "answer": 1,
+     "key": "생물 발광은 에너지를 열이 아니라 빛으로 내보낸다고 했으니, 빛보다 열을 더 낸다는 말은 글과 맞지 않는다.",
+     "why": [
+      "① 생물 발광은 대개 빛보다 열을 더 많이 낸다 — 열이 아니라 빛으로 에너지를 낸다고 했다.",
+      "② 역조명은 동물이 아래에 있는 포식자에게서 자신의 윤곽을 감추는 데 도움이 된다.",
+      "③ 파랑과 초록 빛은 바닷물을 다른 색보다 더 멀리 간다.",
+      "④ 아귀는 빛을 이용해 먹이를 끌어들인다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "바다 속으로 몇 백 미터만 내려가면 햇빛은 완전히 사라지지만, 그 어둠이 완전한 것은 아니다. 깊은 바다에 사는 생물의 상당수는 스스로 빛을 낸다. 캘리포니아 해안에서 원격 조종 잠수정이 찍은 동물을 조사한 한 연구에서는 물속에서 관찰된 동물의 약 4분의 3이 생물 발광을 할 수 있었다. 그 빛은 대개 루시페린이라는 화합물이 효소의 도움을 받아 산화되는 화학 반응에서 나오는데, 열이 아니라 빛으로 에너지를 내보낸다.\n\n이 어두운 세상에서 빛은 아주 다른 일을 한다. 아귀는 먹이를 턱 쪽으로 끌어들이려고 머리 앞에 빛나는 미끼를 매단다. 도끼고기나 일부 오징어는 배에서 희미한 빛을 내는데, 그 빛은 위에서 오는 희미한 빛과 맞아서 아래에 있는 포식자가 보았을 빛의 윤곽을 감추는데, 이를 역조명이라고 한다. 어떤 작은 플랑크톤은 건드리면 번쩍이는데, 이는 도둑 경보처럼 작용해, 자신을 공격하는 것을 잡아먹는 더 큰 포식자를 불러들일 수 있다.\n\n이 빛의 대부분이 파랑이나 초록이라서 바닷물을 가장 멀리 가는 색이므로, 많은 심해 동물은 그 파장에 맞춘 눈을 갖고 있다. 그러나 몇몇 포식자는 대부분의 먹잇감이 ____ 수 없는 빨간 빛을 내어, 자신의 위치를 들키지 않고 먹잇감을 비출 수 있다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (31~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following best fills in blanks (A) and (B)?",
+     "passage": "The promise of the smart city is attractive: sensors that time traffic lights to actual traffic, bins that report when they are full, streetlights that dim when no one is near. Each of these conveniences, however, depends on collecting data about how residents move and behave, and the question of who owns that data has proved far more contentious than the technology itself.\n\nToronto learned this lesson early. In 2017 the city's waterfront agency selected Sidewalk Labs, a sister company of Google, to develop a high-tech neighborhood on its eastern shoreline. The project soon became caught up in a dispute over surveillance and data governance, and in 2020 the company withdrew, citing economic uncertainty during the pandemic. (A) ____, the episode became a warning for planners elsewhere.\n\nRegulators have since moved to draw firmer lines. The European Union's Artificial Intelligence Act, adopted in 2024, largely bans police from using real-time facial recognition in publicly accessible spaces, allowing it only in a few clearly defined cases, such as searching for kidnapping victims. Some cities now publish registers of the algorithms they use and require that data be stripped of names before it is shared with private companies.\n\nSupporters of smart technology warn that too much caution could deprive cities of genuine benefits, such as fewer traffic jams and lower energy use. (B) ____, they argue, the goal should be to govern data wisely rather than to avoid collecting it altogether.",
+     "options": [
+      "(A) For instance — (B) Therefore",
+      "(A) Nevertheless — (B) For example",
+      "(A) Nevertheless — (B) Therefore",
+      "(A) Consequently — (B) Otherwise"
+     ],
+     "answer": 3,
+     "key": "(A) 회사는 공식적으로 '경제 불확실성'을 이유로 댔지만, '그럼에도' 이 일은 데이터 문제를 경계하는 교훈이 되었다는 흐름이므로 Nevertheless이다. (B) 지나친 조심이 이익을 빼앗는다는 앞말에서 '그러므로' 데이터를 잘 다스리자는 결론을 끌어내므로 Therefore가 맞다.",
+     "why": [
+      "① (A) For instance — (B) Therefore — (A)는 예를 드는 흐름이 아니다.",
+      "② (A) Nevertheless — (B) For example — (B)는 결론을 끌어내는 흐름이지 예를 드는 흐름이 아니다.",
+      "③ (A) Nevertheless — (B) Therefore — (A)는 '그럼에도'라는 흐름이고, (B)는 결론을 끌어내는 흐름이다.",
+      "④ (A) Consequently — (B) Otherwise — (A)는 앞 문장의 결과가 아니고, (B)는 조건의 흐름이 아니다."
+     ],
+     "trap": "빈칸이 두 개이면 앞뒤 흐름을 하나씩 따져야 한다.",
+     "trans": "스마트 도시의 약속은 매력적이다. 실제 교통량에 맞춰 신호등 시간을 맞추는 센서, 가득 차면 알려 주는 쓰레기통, 사람이 근처에 없을 때 어두워지는 가로등이 있다. 그러나 이런 편리함 하나하나는 주민이 어떻게 움직이고 행동하는지에 대한 데이터를 모으는 일에 달려 있고, 그 데이터가 누구 것인지에 대한 물음은 기술 자체보다 훨씬 더 논쟁이 되어 왔다.\n\n토론토는 이 교훈을 일찍 배웠다. 2017년 그 도시의 해안 기관은 구글의 자매 회사인 사이드워크 랩스를 골라 동쪽 해안에 첨단 동네를 만들게 했다. 그 사업은 곧 감시와 데이터 관리에 대한 논쟁에 휘말렸고, 2020년에 그 회사는 팬데믹 기간의 경제적 불확실성을 이유로 물러났다. (A) ____, 그 일은 다른 곳의 계획가들에게 경고가 되었다.\n\n규제 당국은 그 뒤 더 단단한 선을 그으려고 움직였다. 2024년에 채택된 유럽연합의 인공지능법은 경찰이 사람들이 드나드는 곳에서 실시간 얼굴 인식을 쓰는 일을 대체로 금지하는데, 납치 피해자를 찾는 일 같은 몇몇 분명히 정해진 경우에만 허용한다. 일부 도시는 이제 쓰는 알고리즘을 공개하고, 민간 기업과 나누기 전에 데이터에서 이름을 빼도록 하고 있다.\n\n스마트 기술을 지지하는 쪽은 지나친 조심이 교통 체증을 줄이고 에너지 사용을 낮추는 일 같은 진짜 이익을 도시에서 빼앗을 수 있다고 경고한다. (B) ____, 그들은 목표가 데이터를 아예 모으지 않는 것이 아니라 데이터를 현명하게 관리하는 것이어야 한다고 주장한다.\n\n[문제] 빈칸 (A)와 (B)에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 4,
+     "type": "독해",
+     "stem": "What is the main idea of the passage?",
+     "passage": "The promise of the smart city is attractive: sensors that time traffic lights to actual traffic, bins that report when they are full, streetlights that dim when no one is near. Each of these conveniences, however, depends on collecting data about how residents move and behave, and the question of who owns that data has proved far more contentious than the technology itself.\n\nToronto learned this lesson early. In 2017 the city's waterfront agency selected Sidewalk Labs, a sister company of Google, to develop a high-tech neighborhood on its eastern shoreline. The project soon became caught up in a dispute over surveillance and data governance, and in 2020 the company withdrew, citing economic uncertainty during the pandemic. (A) ____, the episode became a warning for planners elsewhere.\n\nRegulators have since moved to draw firmer lines. The European Union's Artificial Intelligence Act, adopted in 2024, largely bans police from using real-time facial recognition in publicly accessible spaces, allowing it only in a few clearly defined cases, such as searching for kidnapping victims. Some cities now publish registers of the algorithms they use and require that data be stripped of names before it is shared with private companies.\n\nSupporters of smart technology warn that too much caution could deprive cities of genuine benefits, such as fewer traffic jams and lower energy use. (B) ____, they argue, the goal should be to govern data wisely rather than to avoid collecting it altogether.",
+     "options": [
+      "Toronto's high-tech waterfront project collapsed amid a controversy over surveillance and data governance.",
+      "The EU AI Act largely bars police from using real-time facial recognition in public.",
+      "The value of smart-city technology depends on how the data it gathers is governed.",
+      "Cities should stop collecting data about their residents altogether."
+     ],
+     "answer": 3,
+     "key": "스마트 도시의 편리함은 데이터 수집에 달려 있고, 진짜 쟁점은 그 데이터를 누가 어떻게 관리하느냐라는 것이 요지이다.",
+     "why": [
+      "① 토론토의 첨단 해안 사업은 감시와 데이터 관리에 대한 논쟁 속에서 무너졌다 — 한 부분의 사례일 뿐이다.",
+      "② 유럽연합 인공지능법은 경찰이 공공장소에서 실시간 얼굴 인식을 쓰는 일을 대체로 막는다 — 한 부분의 사례일 뿐이다.",
+      "③ 스마트 도시 기술의 가치는 모은 데이터를 어떻게 관리하느냐에 달려 있다.",
+      "④ 도시는 주민에 대한 데이터 수집을 아예 그만두어야 한다 — 수집을 아예 그만두자는 주장은 글에 없다."
+     ],
+     "trap": "중심 내용 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "스마트 도시의 약속은 매력적이다. 실제 교통량에 맞춰 신호등 시간을 맞추는 센서, 가득 차면 알려 주는 쓰레기통, 사람이 근처에 없을 때 어두워지는 가로등이 있다. 그러나 이런 편리함 하나하나는 주민이 어떻게 움직이고 행동하는지에 대한 데이터를 모으는 일에 달려 있고, 그 데이터가 누구 것인지에 대한 물음은 기술 자체보다 훨씬 더 논쟁이 되어 왔다.\n\n토론토는 이 교훈을 일찍 배웠다. 2017년 그 도시의 해안 기관은 구글의 자매 회사인 사이드워크 랩스를 골라 동쪽 해안에 첨단 동네를 만들게 했다. 그 사업은 곧 감시와 데이터 관리에 대한 논쟁에 휘말렸고, 2020년에 그 회사는 팬데믹 기간의 경제적 불확실성을 이유로 물러났다. (A) ____, 그 일은 다른 곳의 계획가들에게 경고가 되었다.\n\n규제 당국은 그 뒤 더 단단한 선을 그으려고 움직였다. 2024년에 채택된 유럽연합의 인공지능법은 경찰이 사람들이 드나드는 곳에서 실시간 얼굴 인식을 쓰는 일을 대체로 금지하는데, 납치 피해자를 찾는 일 같은 몇몇 분명히 정해진 경우에만 허용한다. 일부 도시는 이제 쓰는 알고리즘을 공개하고, 민간 기업과 나누기 전에 데이터에서 이름을 빼도록 하고 있다.\n\n스마트 기술을 지지하는 쪽은 지나친 조심이 교통 체증을 줄이고 에너지 사용을 낮추는 일 같은 진짜 이익을 도시에서 빼앗을 수 있다고 경고한다. (B) ____, 그들은 목표가 데이터를 아예 모으지 않는 것이 아니라 데이터를 현명하게 관리하는 것이어야 한다고 주장한다.\n\n[문제] 이 글의 중심 내용은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 33,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "The promise of the smart city is attractive: sensors that time traffic lights to actual traffic, bins that report when they are full, streetlights that dim when no one is near. Each of these conveniences, however, depends on collecting data about how residents move and behave, and the question of who owns that data has proved far more contentious than the technology itself.\n\nToronto learned this lesson early. In 2017 the city's waterfront agency selected Sidewalk Labs, a sister company of Google, to develop a high-tech neighborhood on its eastern shoreline. The project soon became caught up in a dispute over surveillance and data governance, and in 2020 the company withdrew, citing economic uncertainty during the pandemic. (A) ____, the episode became a warning for planners elsewhere.\n\nRegulators have since moved to draw firmer lines. The European Union's Artificial Intelligence Act, adopted in 2024, largely bans police from using real-time facial recognition in publicly accessible spaces, allowing it only in a few clearly defined cases, such as searching for kidnapping victims. Some cities now publish registers of the algorithms they use and require that data be stripped of names before it is shared with private companies.\n\nSupporters of smart technology warn that too much caution could deprive cities of genuine benefits, such as fewer traffic jams and lower energy use. (B) ____, they argue, the goal should be to govern data wisely rather than to avoid collecting it altogether.",
+     "options": [
+      "The EU AI Act lets police use real-time facial recognition without restriction.",
+      "Toronto selected Sidewalk Labs to build its neighborhood in 2020.",
+      "Supporters of smart technology want cities to collect less data.",
+      "Sidewalk Labs withdrew from the Toronto project in 2020."
+     ],
+     "answer": 4,
+     "key": "사이드워크 랩스는 2020년에 토론토 사업에서 물러났다고 했다.",
+     "why": [
+      "① 유럽연합 인공지능법은 경찰이 실시간 얼굴 인식을 제한 없이 쓰게 한다 — 좁은 경우에만 허용한다고 했다.",
+      "② 토론토가 사이드워크 랩스를 골라 동네를 짓게 한 것은 2020년이다 — 고른 것은 2017년이다.",
+      "③ 스마트 기술 지지자들은 도시가 데이터를 덜 모으기를 바란다 — 수집을 피하지 말고 잘 관리하자고 했다.",
+      "④ 사이드워크 랩스는 2020년에 토론토 사업에서 물러났다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "스마트 도시의 약속은 매력적이다. 실제 교통량에 맞춰 신호등 시간을 맞추는 센서, 가득 차면 알려 주는 쓰레기통, 사람이 근처에 없을 때 어두워지는 가로등이 있다. 그러나 이런 편리함 하나하나는 주민이 어떻게 움직이고 행동하는지에 대한 데이터를 모으는 일에 달려 있고, 그 데이터가 누구 것인지에 대한 물음은 기술 자체보다 훨씬 더 논쟁이 되어 왔다.\n\n토론토는 이 교훈을 일찍 배웠다. 2017년 그 도시의 해안 기관은 구글의 자매 회사인 사이드워크 랩스를 골라 동쪽 해안에 첨단 동네를 만들게 했다. 그 사업은 곧 감시와 데이터 관리에 대한 논쟁에 휘말렸고, 2020년에 그 회사는 팬데믹 기간의 경제적 불확실성을 이유로 물러났다. (A) ____, 그 일은 다른 곳의 계획가들에게 경고가 되었다.\n\n규제 당국은 그 뒤 더 단단한 선을 그으려고 움직였다. 2024년에 채택된 유럽연합의 인공지능법은 경찰이 사람들이 드나드는 곳에서 실시간 얼굴 인식을 쓰는 일을 대체로 금지하는데, 납치 피해자를 찾는 일 같은 몇몇 분명히 정해진 경우에만 허용한다. 일부 도시는 이제 쓰는 알고리즘을 공개하고, 민간 기업과 나누기 전에 데이터에서 이름을 빼도록 하고 있다.\n\n스마트 기술을 지지하는 쪽은 지나친 조심이 교통 체증을 줄이고 에너지 사용을 낮추는 일 같은 진짜 이익을 도시에서 빼앗을 수 있다고 경고한다. (B) ____, 그들은 목표가 데이터를 아예 모으지 않는 것이 아니라 데이터를 현명하게 관리하는 것이어야 한다고 주장한다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (34~36번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 34,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is closest in meaning to the underlined word?",
+     "passage": "When Emily Dickinson died in 1886, she left behind nearly 1,800 poems, fewer than a dozen of which had been published in her lifetime, and those largely without her consent. Her sister discovered the manuscripts in a locked box, many of them sewn into small hand-bound booklets. The first editions, which appeared in the 1890s, were a considerable success, but they presented a curiously [u]domesticated[/u] Dickinson. Her editors regularized her punctuation, replaced her abundant dashes with commas and periods, smoothed some of her slant rhymes into conventional ones, and added titles for poems she had left untitled.\n\nThey meant no harm. They believed that readers would reject verse so unconventional and that minor corrections were the price of recognition. Yet the alterations hid exactly what made the poems distinctive. Dickinson's dashes create pauses and ambiguities that commas cannot reproduce; a line interrupted by a dash may be read in two directions at once.\n\nOnly in 1955, with an edition by the scholar Thomas H. Johnson that followed the manuscripts closely, did most readers encounter the poems in something approaching their original form. Even now, editors disagree about how to print marks that look sometimes like dashes and sometimes like slanted lines. The case illustrates a larger truth: an editor's choices, however well intentioned, shape the text we believe we are reading.",
+     "options": [
+      "celebrated",
+      "neglected",
+      "tamed",
+      "exaggerated"
+     ],
+     "answer": 3,
+     "key": "domesticated는 원래 '길들인'이라는 뜻인데, 여기서는 디킨슨의 낯선 구두점과 운율을 다듬어 평범하게 만든, 즉 '길들인(tamed)' 모습이라는 뜻이다. 뒤 문장의 구두점 정리와 줄표 바꾸기가 단서이다.",
+     "why": [
+      "① celebrated '칭송받는' — 뜻이 다르다.",
+      "② neglected '소홀히 여겨진' — 뜻이 다르다.",
+      "③ tamed '길들인' — domesticated와 뜻이 같다.",
+      "④ exaggerated '과장된' — 뜻이 다르다."
+     ],
+     "trap": "밑줄 친 말이 있는 문장 뒤에 오는 편집 내용을 살펴야 한다.",
+     "trans": "에밀리 디킨슨이 1886년에 세상을 떠났을 때, 그녀는 거의 1,800편의 시를 남겼는데, 그 가운데 생전에 출판된 것은 열 편도 안 되었고, 그마저도 대부분 그녀의 동의 없이 출판된 것이었다. 그녀의 여동생은 자물쇠가 채워진 상자에서 원고들을 발견했는데, 그 가운데 많은 것이 작은 손으로 꿰맨 책자로 묶여 있었다. 1890년대에 나온 초판은 꽤 성공했지만, 기묘하게 길들여진 디킨슨을 보여 주었다. 편집자들은 그녀의 구두점을 가지런히 하고, 풍부한 줄표를 쉼표와 마침표로 바꾸고, 비스듬한 운율 일부를 관습적인 운율로 다듬고, 그녀가 제목을 붙이지 않은 시에 제목을 붙였다.\n\n그들은 악의가 없었다. 그들은 독자가 그렇게 낯선 시를 받아들이지 않을 것이고, 작은 손질이 인정받기 위한 대가라고 믿었다. 그러나 그 손질은 시를 특별하게 만든 것을 정확히 가렸다. 디킨슨의 줄표는 쉼표가 흉내 낼 수 없는 머뭄과 모호함을 만들어 낸다. 줄표로 끊긴 행은 두 방향으로 한꺼번에 읽힐 수 있다.\n\n학자 토머스 H. 존슨이 원고를 가까이 따른 판본을 낸 1955년에 이르러서야 대부분의 독자가 그 시들을 원래 모습에 가까운 형태로 접했다. 지금도 편집자들은 줄표처럼 보이기도 하고 빗금처럼 보이기도 하는 표시를 어떻게 인쇄해야 하는지 두고 의견이 갈린다. 이 일은 더 큰 진실을 보여 준다. 편집자의 선택은 아무리 선의라도 우리가 읽고 있다고 믿는 글을 만든다는 것이다.\n\n[문제] 밑줄 친 낱말과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 4,
+     "type": "독해",
+     "stem": "What is the main idea of the passage?",
+     "passage": "When Emily Dickinson died in 1886, she left behind nearly 1,800 poems, fewer than a dozen of which had been published in her lifetime, and those largely without her consent. Her sister discovered the manuscripts in a locked box, many of them sewn into small hand-bound booklets. The first editions, which appeared in the 1890s, were a considerable success, but they presented a curiously [u]domesticated[/u] Dickinson. Her editors regularized her punctuation, replaced her abundant dashes with commas and periods, smoothed some of her slant rhymes into conventional ones, and added titles for poems she had left untitled.\n\nThey meant no harm. They believed that readers would reject verse so unconventional and that minor corrections were the price of recognition. Yet the alterations hid exactly what made the poems distinctive. Dickinson's dashes create pauses and ambiguities that commas cannot reproduce; a line interrupted by a dash may be read in two directions at once.\n\nOnly in 1955, with an edition by the scholar Thomas H. Johnson that followed the manuscripts closely, did most readers encounter the poems in something approaching their original form. Even now, editors disagree about how to print marks that look sometimes like dashes and sometimes like slanted lines. The case illustrates a larger truth: an editor's choices, however well intentioned, shape the text we believe we are reading.",
+     "options": [
+      "Well-meant editing altered Dickinson's poems, showing how editors shape the texts we read.",
+      "Dickinson's dashes create pauses and ambiguities that ordinary commas simply cannot reproduce.",
+      "The first editions of Dickinson's poems in the 1890s were a considerable commercial success.",
+      "Nineteenth-century editors set out to damage Dickinson's reputation."
+     ],
+     "answer": 1,
+     "key": "선의로 한 편집이 디킨슨 시의 특징(줄표 등)을 가렸고, 이 일은 편집자의 선택이 우리가 읽는 글을 만든다는 점을 보여 준다는 것이 요지이다.",
+     "why": [
+      "① 선의의 편집이 디킨슨의 시를 바꾸었고, 이는 편집자가 우리가 읽는 글을 어떻게 만드는지 보여 준다.",
+      "② 디킨슨의 줄표는 보통 쉼표가 흉내 낼 수 없는 머뭄과 모호함을 만든다 — 한 부분의 내용일 뿐이다.",
+      "③ 1890년대 디킨슨 시 초판은 상업적으로 꽤 성공했다 — 한 부분의 내용일 뿐이다.",
+      "④ 19세기 편집자들은 디킨슨의 평판을 해치려고 작정했다 — 편집자들은 악의가 없었다고 했다."
+     ],
+     "trap": "중심 내용 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "에밀리 디킨슨이 1886년에 세상을 떠났을 때, 그녀는 거의 1,800편의 시를 남겼는데, 그 가운데 생전에 출판된 것은 열 편도 안 되었고, 그마저도 대부분 그녀의 동의 없이 출판된 것이었다. 그녀의 여동생은 자물쇠가 채워진 상자에서 원고들을 발견했는데, 그 가운데 많은 것이 작은 손으로 꿰맨 책자로 묶여 있었다. 1890년대에 나온 초판은 꽤 성공했지만, 기묘하게 길들여진 디킨슨을 보여 주었다. 편집자들은 그녀의 구두점을 가지런히 하고, 풍부한 줄표를 쉼표와 마침표로 바꾸고, 비스듬한 운율 일부를 관습적인 운율로 다듬고, 그녀가 제목을 붙이지 않은 시에 제목을 붙였다.\n\n그들은 악의가 없었다. 그들은 독자가 그렇게 낯선 시를 받아들이지 않을 것이고, 작은 손질이 인정받기 위한 대가라고 믿었다. 그러나 그 손질은 시를 특별하게 만든 것을 정확히 가렸다. 디킨슨의 줄표는 쉼표가 흉내 낼 수 없는 머뭄과 모호함을 만들어 낸다. 줄표로 끊긴 행은 두 방향으로 한꺼번에 읽힐 수 있다.\n\n학자 토머스 H. 존슨이 원고를 가까이 따른 판본을 낸 1955년에 이르러서야 대부분의 독자가 그 시들을 원래 모습에 가까운 형태로 접했다. 지금도 편집자들은 줄표처럼 보이기도 하고 빗금처럼 보이기도 하는 표시를 어떻게 인쇄해야 하는지 두고 의견이 갈린다. 이 일은 더 큰 진실을 보여 준다. 편집자의 선택은 아무리 선의라도 우리가 읽고 있다고 믿는 글을 만든다는 것이다.\n\n[문제] 이 글의 중심 내용은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 36,
+     "points": 4,
+     "type": "독해",
+     "stem": "According to the passage, why did Dickinson's early editors change her poems?",
+     "passage": "When Emily Dickinson died in 1886, she left behind nearly 1,800 poems, fewer than a dozen of which had been published in her lifetime, and those largely without her consent. Her sister discovered the manuscripts in a locked box, many of them sewn into small hand-bound booklets. The first editions, which appeared in the 1890s, were a considerable success, but they presented a curiously [u]domesticated[/u] Dickinson. Her editors regularized her punctuation, replaced her abundant dashes with commas and periods, smoothed some of her slant rhymes into conventional ones, and added titles for poems she had left untitled.\n\nThey meant no harm. They believed that readers would reject verse so unconventional and that minor corrections were the price of recognition. Yet the alterations hid exactly what made the poems distinctive. Dickinson's dashes create pauses and ambiguities that commas cannot reproduce; a line interrupted by a dash may be read in two directions at once.\n\nOnly in 1955, with an edition by the scholar Thomas H. Johnson that followed the manuscripts closely, did most readers encounter the poems in something approaching their original form. Even now, editors disagree about how to print marks that look sometimes like dashes and sometimes like slanted lines. The case illustrates a larger truth: an editor's choices, however well intentioned, shape the text we believe we are reading.",
+     "options": [
+      "They wanted to hide her identity as the author.",
+      "They had been instructed to do so by Dickinson herself before she died.",
+      "They were unable to read her handwriting.",
+      "They feared readers would reject such unconventional verse."
+     ],
+     "answer": 4,
+     "key": "편집자들은 독자가 그렇게 낯선 시를 받아들이지 않을 것이라고 여겨, 작은 손질을 인정받기 위한 대가로 보았다고 했다.",
+     "why": [
+      "① 그들은 작가로서 그녀의 정체를 숨기려고 했다 — 글에 없는 내용이다.",
+      "② 디킨슨이 죽기 전에 그들에게 그렇게 하라고 지시했다 — 글에 없는 내용이다.",
+      "③ 그들은 그녀의 필체를 읽을 수 없었다 — 글에 없는 내용이다.",
+      "④ 그들은 독자가 그렇게 낯선 시를 받아들이지 않을까 봐 두려워했다."
+     ],
+     "trap": "'글에 없는 내용'인 보기는 답이 될 수 없다.",
+     "trans": "에밀리 디킨슨이 1886년에 세상을 떠났을 때, 그녀는 거의 1,800편의 시를 남겼는데, 그 가운데 생전에 출판된 것은 열 편도 안 되었고, 그마저도 대부분 그녀의 동의 없이 출판된 것이었다. 그녀의 여동생은 자물쇠가 채워진 상자에서 원고들을 발견했는데, 그 가운데 많은 것이 작은 손으로 꿰맨 책자로 묶여 있었다. 1890년대에 나온 초판은 꽤 성공했지만, 기묘하게 길들여진 디킨슨을 보여 주었다. 편집자들은 그녀의 구두점을 가지런히 하고, 풍부한 줄표를 쉼표와 마침표로 바꾸고, 비스듬한 운율 일부를 관습적인 운율로 다듬고, 그녀가 제목을 붙이지 않은 시에 제목을 붙였다.\n\n그들은 악의가 없었다. 그들은 독자가 그렇게 낯선 시를 받아들이지 않을 것이고, 작은 손질이 인정받기 위한 대가라고 믿었다. 그러나 그 손질은 시를 특별하게 만든 것을 정확히 가렸다. 디킨슨의 줄표는 쉼표가 흉내 낼 수 없는 머뭄과 모호함을 만들어 낸다. 줄표로 끊긴 행은 두 방향으로 한꺼번에 읽힐 수 있다.\n\n학자 토머스 H. 존슨이 원고를 가까이 따른 판본을 낸 1955년에 이르러서야 대부분의 독자가 그 시들을 원래 모습에 가까운 형태로 접했다. 지금도 편집자들은 줄표처럼 보이기도 하고 빗금처럼 보이기도 하는 표시를 어떻게 인쇄해야 하는지 두고 의견이 갈린다. 이 일은 더 큰 진실을 보여 준다. 편집자의 선택은 아무리 선의라도 우리가 읽고 있다고 믿는 글을 만든다는 것이다.\n\n[문제] 글에 따르면, 디킨슨의 초기 편집자들은 왜 그녀의 시를 고쳤는가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (37~38번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 37,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Every sports fan has witnessed it: an experienced professional, perfect in practice, misses an easy putt or a routine free throw when the championship is on the line. Psychologists call this choking under pressure, and research by Sian Beilock and others suggests that it often stems not from too little concentration but from too much of the wrong kind.\n\nHighly practiced skills are largely automatic; an expert golfer does not consciously watch over each movement of the wrists. Under pressure, however, performers may begin monitoring and controlling actions that ordinarily run on their own, and this conscious meddling breaks up the smooth movement that skill depends on. ____, novices, whose skills are not yet automatic, are less vulnerable to this particular disruption, since they must attend to each step anyway.\n\nPressure can also hurt performance in a different way, by crowding working memory with worries, which is especially damaging on tasks such as mental arithmetic that require holding information in mind. Several fixes have been suggested. Some studies suggest that writing about one's anxieties shortly before an examination can free up mental resources, while athletes are sometimes taught to fix their attention on a single external target, or to occupy the mind with counting or humming, so that they do not overthink movements best left alone.",
+     "options": [
+      "Likewise",
+      "In other words",
+      "Conversely",
+      "For example"
+     ],
+     "answer": 3,
+     "key": "앞은 숙련자가 압박 속에 자기 동작을 의식해 무너진다는 이야기이고, 빈칸 뒤는 반대로 초보자는 이런 방해를 덜 받는다는 이야기이다. 반대쪽 경우를 드므로 Conversely가 맞다.",
+     "why": [
+      "① Likewise '마찬가지로' — 같은 쪽 예를 더하는 흐름이 아니다.",
+      "② In other words '다시 말하면' — 같은 내용을 풀어 말하는 흐름이 아니다.",
+      "③ Conversely '반대로' — 반대쪽 경우를 드는 흐름이다.",
+      "④ For example '예를 들면' — 새 예를 드는 흐름이 아니다."
+     ],
+     "trap": "빈칸 앞뒤가 같은 쪽인지 반대쪽인지 살펴야 한다.",
+     "trans": "모든 스포츠 팬이 본 적이 있다. 연습에서는 완벽한 노련한 선수가 우승이 걸린 순간에 쉬운 퍼트나 평범한 자유투를 놓치는 모습을 말이다. 심리학자들은 이를 압박 속에서의 실수라고 부르고, 시안 베일록 등의 연구는 그 까닭이 집중이 모자라서가 아니라 엉뚱한 집중이 지나쳐서인 경우가 많다고 말한다.\n\n오래 익힌 기술은 대체로 저절로 된다. 노련한 골퍼는 손목의 움직임 하나하나를 의식적으로 지켜보지 않는다. 그러나 압박을 받으면 선수는 평소 저절로 되던 동작을 지켜보고 통제하기 시작하고, 이 의식적인 간섭이 기술이 의지하는 매끄러운 움직임을 깨뜨린다. ____, 초보자는 기술이 아직 저절로 되지 않으므로 이런 방해를 덜 받는데, 어차피 한 단계씩 신경 써야 하기 때문이다.\n\n압박은 또 다른 방식으로도 수행을 해칠 수 있는데, 걱정이 작업 기억을 가득 채워서, 머릿속에 정보를 붙들고 있어야 하는 암산 같은 일에 특히 해롭다. 몇 가지 해결책이 제시되었다. 일부 연구에서는 시험 직전에 걱정을 글로 적으면 정신 자원이 비워질 수 있다고 하고, 선수들은 때로 한 가지 바깥 목표에만 주의를 고정하거나, 세거나 흥얼거려 마음을 붙잡아 두어 저절로 두어야 할 동작을 지나치게 생각하지 않도록 가르침을 받는다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Every sports fan has witnessed it: an experienced professional, perfect in practice, misses an easy putt or a routine free throw when the championship is on the line. Psychologists call this choking under pressure, and research by Sian Beilock and others suggests that it often stems not from too little concentration but from too much of the wrong kind.\n\nHighly practiced skills are largely automatic; an expert golfer does not consciously watch over each movement of the wrists. Under pressure, however, performers may begin monitoring and controlling actions that ordinarily run on their own, and this conscious meddling breaks up the smooth movement that skill depends on. ____, novices, whose skills are not yet automatic, are less vulnerable to this particular disruption, since they must attend to each step anyway.\n\nPressure can also hurt performance in a different way, by crowding working memory with worries, which is especially damaging on tasks such as mental arithmetic that require holding information in mind. Several fixes have been suggested. Some studies suggest that writing about one's anxieties shortly before an examination can free up mental resources, while athletes are sometimes taught to fix their attention on a single external target, or to occupy the mind with counting or humming, so that they do not overthink movements best left alone.",
+     "options": [
+      "Choking is usually caused by a lack of concentration.",
+      "Novices are more prone than experts to disruption from self-monitoring.",
+      "Writing about anxieties before a test tends to worsen performance.",
+      "Experts may perform worse when they consciously control automatic movements."
+     ],
+     "answer": 4,
+     "key": "압박을 받으면 숙련자가 평소 저절로 되던 동작을 의식해 통제하고, 그 때문에 매끄러운 수행이 깨진다고 했다.",
+     "why": [
+      "① 실수는 대개 집중이 모자라서 생긴다 — 집중이 모자라서가 아니라 엉뚱한 집중이 지나쳐서라고 했다.",
+      "② 초보자는 자기 동작을 지켜보는 방해에 숙련자보다 더 흔들린다 — 초보자는 덜 흔들린다고 했다.",
+      "③ 시험 전에 걱정을 글로 적으면 성적이 나빠지는 경향이 있다 — 걱정을 적으면 도움이 될 수 있다고 했다.",
+      "④ 숙련자는 저절로 되던 움직임을 의식적으로 통제하면 수행이 나빠질 수 있다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "모든 스포츠 팬이 본 적이 있다. 연습에서는 완벽한 노련한 선수가 우승이 걸린 순간에 쉬운 퍼트나 평범한 자유투를 놓치는 모습을 말이다. 심리학자들은 이를 압박 속에서의 실수라고 부르고, 시안 베일록 등의 연구는 그 까닭이 집중이 모자라서가 아니라 엉뚱한 집중이 지나쳐서인 경우가 많다고 말한다.\n\n오래 익힌 기술은 대체로 저절로 된다. 노련한 골퍼는 손목의 움직임 하나하나를 의식적으로 지켜보지 않는다. 그러나 압박을 받으면 선수는 평소 저절로 되던 동작을 지켜보고 통제하기 시작하고, 이 의식적인 간섭이 기술이 의지하는 매끄러운 움직임을 깨뜨린다. ____, 초보자는 기술이 아직 저절로 되지 않으므로 이런 방해를 덜 받는데, 어차피 한 단계씩 신경 써야 하기 때문이다.\n\n압박은 또 다른 방식으로도 수행을 해칠 수 있는데, 걱정이 작업 기억을 가득 채워서, 머릿속에 정보를 붙들고 있어야 하는 암산 같은 일에 특히 해롭다. 몇 가지 해결책이 제시되었다. 일부 연구에서는 시험 직전에 걱정을 글로 적으면 정신 자원이 비워질 수 있다고 하고, 선수들은 때로 한 가지 바깥 목표에만 주의를 고정하거나, 세거나 흥얼거려 마음을 붙잡아 두어 저절로 두어야 할 동작을 지나치게 생각하지 않도록 가르침을 받는다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (39~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 39,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Myopia, or nearsightedness, has become very common. In parts of East Asia, surveys have found that a large majority of young adults are nearsighted, a proportion far higher than a few generations ago. Because the change has been too rapid to be explained by genetics alone, researchers have looked to the environment, and the habit that first attracted suspicion was close work such as reading and, more recently, staring at screens.\n\nThe evidence, however, increasingly points to a different cause: too little time outdoors. Children who spend more hours outside tend to be less likely to develop myopia, apparently regardless of how much they read. One leading explanation is that bright daylight, often far more intense than the illumination inside buildings, prompts the retina to release dopamine, a chemical messenger that appears to slow the lengthening of the eyeball that makes distant objects appear blurred.\n\nSuch findings have prompted policy experiments. In Taiwan, schools were encouraged to send children outdoors for two hours a day, and the share of schoolchildren with myopia, which had been climbing for decades, then began to fall. Researchers caution, however, that outdoor time chiefly helps prevent the onset of myopia rather than reversing it once established, which is why attention has turned to treatments that might slow its progression in children who are already nearsighted.",
+     "options": [
+      "The rapid rise of myopia suggests that environmental factors are involved.",
+      "Outdoor light is generally far brighter than indoor lighting.",
+      "Outdoor time has been shown to reverse established myopia in most children.",
+      "Myopia rates among Taiwanese schoolchildren fell after the policy on outdoor time began."
+     ],
+     "answer": 3,
+     "key": "바깥 활동은 근시가 '생기는 것'을 주로 막을 뿐, 이미 생긴 근시를 되돌리지는 못한다고 했다. 그러니 '되돌린다'는 말은 글과 맞지 않는다.",
+     "why": [
+      "① 근시의 빠른 증가는 환경 요인이 관련되어 있음을 시사한다.",
+      "② 바깥 빛은 대개 실내 조명보다 훨씬 밝다.",
+      "③ 바깥 활동은 대부분의 아이에게서 이미 생긴 근시를 되돌리는 것으로 밝혀졌다 — 되돌리지 못한다고 했다.",
+      "④ 바깥 활동 정책이 시작된 뒤 대만 초등학생의 근시 비율이 떨어졌다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "근시, 즉 근시(가까운 것이 잘 보이는 눈)는 아주 흔해졌다. 동아시아 일부 지역에서는 조사 결과 젊은 어른의 대다수가 근시인 것으로 나타났는데, 이는 몇 세대 전보다 훨씬 높은 비율이다. 그 변화가 너무 빨라 유전만으로는 설명할 수 없으므로 연구자들은 환경을 살펴보았고, 처음에 의심받은 습관은 책 읽기와 같은 가까운 작업, 그리고 최근에는 화면을 응시하는 일이었다.\n\n그러나 근거는 점점 다른 까닭을 가리킨다. 바깥에서 보내는 시간이 너무 적다는 것이다. 바깥에서 더 많은 시간을 보내는 아이는 책을 얼마나 읽든 근시가 생길 가능성이 작은 경향이 있다. 내세우는 설명 가운데 하나는 밝은 햇빛이 대개 건물 안의 빛보다 훨씬 강해서 망막이 도파민을 내보내게 하는데, 도파민은 먼 물체가 흐릿하게 보이는 까닭인 안구의 길어짐을 늦추는 것으로 보인다는 것이다.\n\n이런 결과는 정책 실험을 불러왔다. 대만에서는 학교가 아이들을 하루에 두 시간씩 바깥으로 내보내도록 했고, 수십 년 동안 오르던 초등학생 근시 비율이 그 뒤 떨어지기 시작했다. 그러나 연구자들은 바깥 활동이 근시가 생긴 뒤에 그것을 되돌리기보다는 주로 근시가 생기는 것을 막는 데 도움이 된다고 경고하는데, 그래서 이미 근시인 아이들의 근시 진행을 늦출 수 있는 치료로 관심이 옮겨 갔다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 4,
+     "type": "독해",
+     "stem": "What would most likely follow the passage?",
+     "passage": "Myopia, or nearsightedness, has become very common. In parts of East Asia, surveys have found that a large majority of young adults are nearsighted, a proportion far higher than a few generations ago. Because the change has been too rapid to be explained by genetics alone, researchers have looked to the environment, and the habit that first attracted suspicion was close work such as reading and, more recently, staring at screens.\n\nThe evidence, however, increasingly points to a different cause: too little time outdoors. Children who spend more hours outside tend to be less likely to develop myopia, apparently regardless of how much they read. One leading explanation is that bright daylight, often far more intense than the illumination inside buildings, prompts the retina to release dopamine, a chemical messenger that appears to slow the lengthening of the eyeball that makes distant objects appear blurred.\n\nSuch findings have prompted policy experiments. In Taiwan, schools were encouraged to send children outdoors for two hours a day, and the share of schoolchildren with myopia, which had been climbing for decades, then began to fall. Researchers caution, however, that outdoor time chiefly helps prevent the onset of myopia rather than reversing it once established, which is why attention has turned to treatments that might slow its progression in children who are already nearsighted.",
+     "options": [
+      "A history of eyeglass manufacturing in Europe",
+      "A discussion of treatments that slow myopia in children who already have it",
+      "An argument that genetics alone fully explains the recent rise of myopia in Asia",
+      "A description of how screens permanently damage the retina"
+     ],
+     "answer": 2,
+     "key": "글 끝에서 이미 근시가 된 아이들의 진행을 늦추는 치료로 관심이 옮겨 갔다고 했으니, 다음에는 그 치료 이야기가 이어질 것이다.",
+     "why": [
+      "① 유럽의 안경 제조 역사 — 글의 흐름과 이어지지 않는다.",
+      "② 이미 근시가 있는 아이들의 근시를 늦추는 치료에 대한 논의 — 글 끝에서 관심이 옮겨 갔다고 했다.",
+      "③ 유전만으로 아시아의 최근 근시 증가를 온전히 설명할 수 있다는 주장 — 유전만으로는 설명이 안 된다고 했다.",
+      "④ 화면이 망막을 영구적으로 해친다는 설명 — 글에 없는 내용이다."
+     ],
+     "trap": "글의 마지막 문장이 다음 내용을 예고하는지 살펴야 한다.",
+     "trans": "근시, 즉 근시(가까운 것이 잘 보이는 눈)는 아주 흔해졌다. 동아시아 일부 지역에서는 조사 결과 젊은 어른의 대다수가 근시인 것으로 나타났는데, 이는 몇 세대 전보다 훨씬 높은 비율이다. 그 변화가 너무 빨라 유전만으로는 설명할 수 없으므로 연구자들은 환경을 살펴보았고, 처음에 의심받은 습관은 책 읽기와 같은 가까운 작업, 그리고 최근에는 화면을 응시하는 일이었다.\n\n그러나 근거는 점점 다른 까닭을 가리킨다. 바깥에서 보내는 시간이 너무 적다는 것이다. 바깥에서 더 많은 시간을 보내는 아이는 책을 얼마나 읽든 근시가 생길 가능성이 작은 경향이 있다. 내세우는 설명 가운데 하나는 밝은 햇빛이 대개 건물 안의 빛보다 훨씬 강해서 망막이 도파민을 내보내게 하는데, 도파민은 먼 물체가 흐릿하게 보이는 까닭인 안구의 길어짐을 늦추는 것으로 보인다는 것이다.\n\n이런 결과는 정책 실험을 불러왔다. 대만에서는 학교가 아이들을 하루에 두 시간씩 바깥으로 내보내도록 했고, 수십 년 동안 오르던 초등학생 근시 비율이 그 뒤 떨어지기 시작했다. 그러나 연구자들은 바깥 활동이 근시가 생긴 뒤에 그것을 되돌리기보다는 주로 근시가 생기는 것을 막는 데 도움이 된다고 경고하는데, 그래서 이미 근시인 아이들의 근시 진행을 늦출 수 있는 치료로 관심이 옮겨 갔다.\n\n[문제] 이 글 뒤에 이어질 내용으로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

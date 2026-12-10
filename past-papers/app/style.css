@@ -156,6 +156,8 @@ h3 { font-size: 15px; margin: 0 0 8px; }
   white-space: nowrap;
 }
 .chip.gold { background: var(--warn-bg); color: var(--gold); border: 1px solid var(--warn-line); }
+.chip.purple { background: #f3e8ff; color: #7e22ce; border: 1px solid #e3ccf7; }
+html[data-theme="dark"] .chip.purple { background: #2d1b4d; color: #d8b4fe; border-color: #4c2a7a; }
 .chip.green { background: var(--okbg); color: var(--ok); border: 1px solid var(--ok-line); }
 .chip.red { background: var(--badbg); color: var(--bad); border: 1px solid var(--bad-line); }
 .chip.blue { background: var(--note-bg); color: var(--accent); border: 1px solid var(--note-line); }

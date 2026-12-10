@@ -1,0 +1,918 @@
+{
+  "school": "sogang",
+  "schoolKo": "서강대",
+  "year": 2027,
+  "kind": "mock",
+  "total": 30,
+  "minutes": 60,
+  "maxScore": 100,
+  "penalty": 0,
+  "choices": 5,
+  "pointNote": "1~4번 2점, 5~16번 3점, 17~30번 4점 = 100점 (은행 points [[1, 4, 2], [5, 16, 3], [17, 30, 4]] 기준; 페이지 표기 \"배점은 2점 4문항·3점 12문항·4점 14문항으로 합계 100점\"과 일치). 오답 감점 없음 — 은행과 페이지 모두 감점 규정이 없음 (2026 모집요강 기준 100점 만점, 30점 미만이면 과락).",
+  "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+  "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-sogang",
+  "answerGrade": "사이트 제공",
+  "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+  "blocks": [
+    {
+      "label": "빈칸 (1번)",
+      "kind": "cloze",
+      "kind_label": "빈칸",
+      "part": "빈칸",
+      "points": 14,
+      "instr": "Choose the one that best completes the sentence.",
+      "items": [
+        {
+          "no": 1,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nDetermined to ____ the museum's reputation for dusty, lifeless exhibitions, the new director filled its galleries with interactive displays and invited musicians to perform there late at night.",
+          "passage": null,
+          "options": [
+            "foment",
+            "relegate",
+            "dispel",
+            "venerate",
+            "stipulate"
+          ],
+          "answer": 3,
+          "key": "“먼지 쌓인 지루한 전시”라는 나쁜 평판을 없애려고 체험 전시와 밤 공연을 들였으니 “떨쳐 내다” dispel이 맞다.",
+          "why": [
+            "① foment — “부추기다, 일으키다”라는 뜻이다. 나쁜 평판을 없앤다는 뜻이 아니다.",
+            "② relegate — “좌천시키다, 밀어내다”라는 뜻이다. 평판을 없앤다는 뜻이 아니다.",
+            "③ dispel — “떨쳐 내다, 없애다”라는 뜻이다. 나쁜 평판을 없애려는 일과 맞는다.",
+            "④ venerate — “숭배하다, 받들다”라는 뜻이다. 나쁜 평판을 없앤다는 뜻과 반대이다.",
+            "⑤ stipulate — “정하다, 규정하다”라는 뜻이다. 평판과 상관이 없다."
+          ],
+          "trap": "새 관장이 한 일(체험 전시, 밤 공연)은 평판을 “없애려는” 일이다. 평판을 부추기거나 받드는 말이 아니라 없애는 말을 골라야 한다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n먼지 쌓인 생기 없는 전시라는 박물관의 평판을 ____하기로 마음먹은 새 관장은 전시실을 체험 전시로 채우고, 밤늦게 음악가들을 초대해 그곳에서 공연하게 했다.\n[보기] ① foment 부추기다 ② relegate 좌천시키다 ③ dispel 떨쳐 내다 ④ venerate 숭배하다 ⑤ stipulate 정하다",
+          "needsKimDecision": false
+        },
+        {
+          "no": 2,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nThe ambassador was so ____ at press conferences that reporters joked about the price of each word, yet colleagues who dined with him described a witty and endlessly talkative companion.",
+          "passage": null,
+          "options": [
+            "petulant",
+            "ostentatious",
+            "belligerent",
+            "fallacious",
+            "laconic"
+          ],
+          "answer": 5,
+          "key": "기자들이 “한 마디에 값이 얼마냐”고 농담할 만큼 말을 아꼈다니 “말수가 적은” laconic이 맞다. yet 뒤에 사석에서는 말이 많았다는 대비가 이어진다.",
+          "why": [
+            "① petulant — “성마른”이라는 뜻이다. 말의 양과 상관이 없다.",
+            "② ostentatious — “과시하는”이라는 뜻이다. 말의 양과 상관이 없다.",
+            "③ belligerent — “호전적인”이라는 뜻이다. 말의 양과 상관이 없다.",
+            "④ fallacious — “잘못된, 그릇된”이라는 뜻이다. 말의 양과 상관이 없다.",
+            "⑤ laconic — “말수가 적은”이라는 뜻이다. 한 마디에 값을 매긴다는 농담과 맞는다."
+          ],
+          "trap": "yet 뒤의 대비가 단서이다. 공식 자리에서는 말을 아꼈지만 사석에서는 말이 많았다. 앞부분에 들어갈 말은 “말을 아끼는”이다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n그 대사는 기자회견에서 너무 ____해서 기자들이 한 마디의 값에 대해 농담을 했지만, 함께 저녁을 먹은 동료들은 그를 재치 있고 끝없이 말이 많은 벗이라고 했다.\n[보기] ① petulant 성마른 ② ostentatious 과시하는 ③ belligerent 호전적인 ④ fallacious 잘못된 ⑤ laconic 말수가 적은",
+          "needsKimDecision": false
+        },
+        {
+          "no": 3,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nThe judge warned that allowing the company to break its contracts with ____ would encourage other firms to believe that the law simply did not apply to them.",
+          "passage": null,
+          "options": [
+            "impunity",
+            "probity",
+            "anonymity",
+            "alacrity",
+            "temerity"
+          ],
+          "answer": 1,
+          "key": "계약을 어겨도 벌을 받지 않으면 다른 회사도 법이 자기에게는 적용되지 않는다고 여길 것이라는 경고라 “처벌받지 않고” with impunity가 맞다.",
+          "why": [
+            "① impunity — “처벌받지 않음”이라는 뜻이다. 계약을 어겨도 벌을 받지 않는다는 경고와 맞는다.",
+            "② probity — “정직함”이라는 뜻이다. 계약을 어기는 일과 반대되는 말이다.",
+            "③ anonymity — “익명”이라는 뜻이다. 법이 적용되지 않는다는 결과와 이어지지 않는다.",
+            "④ alacrity — “선뜻 응하는 마음”이라는 뜻이다. 법이 적용되지 않는다는 결과와 이어지지 않는다.",
+            "⑤ temerity — “무모함”이라는 뜻이다. 법이 적용되지 않는다는 결과와 이어지지 않는다."
+          ],
+          "trap": "“with ____” 뒤에 오는 말이 “법이 자기에게는 적용되지 않는다고 여기게 한다”는 결과와 이어져야 한다. 벌을 받지 않는다는 말이 그 결과의 까닭이다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n판사는 그 회사가 ____ 계약을 어기도록 내버려 두면, 다른 회사들도 법이 자기들에게는 적용되지 않는다고 믿게 될 것이라고 경고했다.\n[보기] ① impunity 처벌받지 않음 ② probity 정직함 ③ anonymity 익명 ④ alacrity 선뜻 응하는 마음 ⑤ temerity 무모함",
+          "needsKimDecision": false
+        },
+        {
+          "no": 4,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nEarly critics found the composer's harmonies so ____ that some walked out of the premiere, yet within a generation the same sounds had become the familiar background of film scores.",
+          "passage": null,
+          "options": [
+            "ethereal",
+            "placid",
+            "anachronistic",
+            "jarring",
+            "sumptuous"
+          ],
+          "answer": 4,
+          "key": "공연 중에 나가 버릴 만큼 귀에 “거슬렸다” jarring는 말이다. yet 뒤에 나중에는 익숙한 영화 음악이 됐다는 대비가 온다.",
+          "why": [
+            "① ethereal — “천상의, 아득한”이라는 뜻이다. 관객이 나갈 이유가 되지 않는다.",
+            "② placid — “잔잔한”이라는 뜻이다. 관객이 나갈 이유가 되지 않는다.",
+            "③ anachronistic — “시대착오적인”이라는 뜻이다. 화음이 귀에 거슬렸다는 말과는 다르다.",
+            "④ jarring — “귀에 거슬리는, 불협화음의”라는 뜻이다. 공연 중에 나가 버릴 만큼 거슬렸다는 말과 맞는다.",
+            "⑤ sumptuous — “호화로운”이라는 뜻이다. 관객이 나갈 이유가 되지 않는다."
+          ],
+          "trap": "“walked out of the premiere(초연 도중에 나가 버렸다)”가 단서이다. 화음이 얼마나 거슬렸는지를 보여 준다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n초기 비평가들은 그 작곡가의 화음이 너무 ____해서 일부는 초연 도중에 나가 버렸지만, 한 세대 안에 같은 소리는 영화 음악의 익숙한 배경이 되었다.\n[보기] ① ethereal 천상의 ② placid 잔잔한 ③ anachronistic 시대착오적인 ④ jarring 귀에 거슬리는 ⑤ sumptuous 호화로운",
+          "needsKimDecision": false
+        },
+        {
+          "no": 5,
+          "points": 3,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the passage.\nIn the early days of photography, sitters had to remain perfectly still for long exposures, sometimes for well over a minute, and studios used concealed metal stands to brace their heads and backs. This helps explain why so many early portraits look stiff and solemn: holding a smile for that long was nearly impossible, and a blurred face ruined the picture. The somber expressions, in other words, were often a technical ____ rather than a reflection of the sitters' moods.",
+          "passage": null,
+          "options": [
+            "accomplishment",
+            "constraint",
+            "embellishment",
+            "collusion",
+            "prerogative"
+          ],
+          "answer": 2,
+          "key": "오래 가만히 있어야 해서 웃음을 버틸 수 없었다는 설명이니 굳은 표정은 기술이 준 “제약” constraint이었다는 말이다.",
+          "why": [
+            "① accomplishment — “성취”라는 뜻이다. 기술의 한계와 반대 방향이다.",
+            "② constraint — “제약, 한계”라는 뜻이다. 오래 가만히 있어야 했다는 기술의 한계와 맞는다.",
+            "③ embellishment — “꾸밈”이라는 뜻이다. 기술의 한계와 반대 방향이다.",
+            "④ collusion — “공모, 짜고 치는 일”이라는 뜻이다. 기술의 한계와 상관이 없다.",
+            "⑤ prerogative — “특권”이라는 뜻이다. 기술의 한계와 상관이 없다."
+          ],
+          "trap": "“in other words(다시 말해)” 뒤에는 앞의 설명을 한 낱말로 정리하는 말이 온다. 웃음을 버틸 수 없었다는 것이 기술의 “제약”이다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n사진 초기에 앉은 사람은 긴 노출 시간 동안, 때로는 1분이 훨씬 넘도록, 꼼짝 않고 있어야 했고, 사진관은 머리와 등을 받치려고 숨겨진 금속 받침을 썼다. 그래서 초기의 초상화 가운데 많은 것이 왜 뻣뻣하고 엄숙해 보이는지 알 수 있다. 그렇게 오래 웃음을 버티는 일은 거의 불가능했고, 흐릿한 얼굴은 사진을 망쳤다. 다시 말해, 그 어두운 표정은 앉은 사람의 기분을 보여 주는 것이 아니라 흔히 기술적인 ____였다.\n[보기] ① accomplishment 성취 ② constraint 제약 ③ embellishment 꾸밈 ④ collusion 공모 ⑤ prerogative 특권",
+          "needsKimDecision": false
+        },
+        {
+          "no": 6,
+          "points": 3,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the passage.\nWhen the Oxford English Dictionary was being compiled in the nineteenth century, its editors appealed to the public for help. Volunteers across the English-speaking world read books and mailed in slips of paper showing how particular words had been used. One of the most valuable contributors turned out to be an American former army surgeon confined to an asylum in England. His slips, numbering in the thousands, were so ____ that the editors came to depend on them.",
+          "passage": null,
+          "options": [
+            "capricious",
+            "scrupulous",
+            "frivolous",
+            "sporadic",
+            "ostentatious"
+          ],
+          "answer": 2,
+          "key": "편집자들이 기댈 만큼 “가장 값진” 기여자였다면 그의 쪽지는 “꼼꼼하고 정확했다” scrupulous는 말이다.",
+          "why": [
+            "① capricious — “변덕스러운”이라는 뜻이다. 편집자들이 의지할 이유가 되지 않는다.",
+            "② scrupulous — “꼼꼼한, 세심한”이라는 뜻이다. 편집자들이 기댈 만큼 값진 쪽지와 맞는다.",
+            "③ frivolous — “가벼운, 하찮은”이라는 뜻이다. 편집자들이 의지할 이유가 되지 않는다.",
+            "④ sporadic — “드문드문한”이라는 뜻이다. 수천 장을 보내고 편집자들이 기댔다는 말과 맞지 않는다.",
+            "⑤ ostentatious — “과시하는”이라는 뜻이다. 쪽지의 질과 상관이 없다."
+          ],
+          "trap": "“so ~ that(너무 ~해서)” 뒤에 오는 “편집자들이 기댔다”가 단서이다. 기댈 만한 쪽지는 꼼꼼하고 정확해야 한다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n19세기에 옥스퍼드 영어 사전이 만들어질 때, 편집자들은 대중에게 도움을 청했다. 영어권 곳곳의 자원봉사자들이 책을 읽고 특정 낱말이 어떻게 쓰였는지 보여 주는 종이 조각을 우편으로 보냈다. 가장 값진 기여자 가운데 한 명은 영국의 정신병원에 갇힌 미국의 전직 군의관이었다. 수천 장에 이르는 그의 쪽지는 너무 ____해서 편집자들이 그 쪽지에 기대게 되었다.\n[보기] ① capricious 변덕스러운 ② scrupulous 꼼꼼한 ③ frivolous 가벼운 ④ sporadic 드문드문한 ⑤ ostentatious 과시하는",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "대화 (7번)",
+      "kind": "reading",
+      "kind_label": "대화",
+      "part": "독해",
+      "points": 6,
+      "instr": "Which line of the conversation is inappropriate or awkward?",
+      "items": [
+        {
+          "no": 7,
+          "points": 3,
+          "type": "대화",
+          "stem": "Which line of the conversation is inappropriate or awkward?\nA: Did you manage to get tickets for Saturday's concert?\nⒶ B: Only just — they sold out within an hour of going on sale.\nⒷ A: Lucky you. Where are the seats?\nⒸ B: Near the back, I'm afraid, but at least we'll be able to see the stage.\nⒹ A: Great, front-row seats are the best!\nⒺ B: Well, beggars can't be choosers, can they?",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 4,
+          "key": "B가 “뒤쪽 자리”라고 했는데 A가 “좋다, 맨 앞줄이 최고”라고 하면 앞말과 어긋난다. 뒷자리를 아쉬워하는 말에 맞는 대답이 와야 한다.",
+          "why": [
+            "① Ⓐ B: Only just — “겨우 구했어. 판매 시작 한 시간 만에 다 팔렸어”라는 말이다. 표를 구했느냐는 물음에 맞는 대답이다.",
+            "② Ⓑ A: Lucky you. Where are the seats? — “운이 좋네. 자리는 어디야?”라는 말이다. 표를 구했다는 말에 이어지는 자연스러운 물음이다.",
+            "③ Ⓒ B: Near the back, I'm afraid — “뒤쪽이야, 아쉽지만 그래도 무대는 볼 수 있을 거야”라는 말이다. 자리 물음에 맞는 대답이다.",
+            "④ Ⓓ A: Great, front-row seats are the best! — “좋아, 맨 앞줄 자리가 최고야!”라는 말이다. 뒤쪽 자리라고 했는데 맨 앞줄을 말하니 앞말과 어긋난다.",
+            "⑤ Ⓔ B: Well, beggars can't be choosers — “뭐, 얻어먹는 처지에 가릴 수 없지”라는 말이다. 뒤쪽 자리를 받아들이는 말이라 자연스럽다."
+          ],
+          "trap": "Ⓔ의 속담은 어색해 보일 수 있지만, 뒤쪽 자리를 받아들이는 말이라 자연스럽다. 어색한 줄은 앞말과 어긋나는 Ⓓ이다.",
+          "trans": "[문항] 대화에서 어색하거나 맞지 않는 줄은 어느 것인가?\nA: 토요일 공연 표를 구했어?\nⒶ B: 겨우 구했어. 판매 시작 한 시간 만에 다 팔렸어.\nⒷ A: 운이 좋네. 자리는 어디야?\nⒸ B: 뒤쪽이야, 아쉽지만 그래도 무대는 볼 수 있을 거야.\nⒹ A: 좋아, 맨 앞줄 자리가 최고야!\nⒺ B: 뭐, 얻어먹는 처지에 가릴 수 없지.\n[보기] ① Ⓐ ② Ⓑ ③ Ⓒ ④ Ⓓ ⑤ Ⓔ",
+          "needsKimDecision": false
+        },
+        {
+          "no": 8,
+          "points": 3,
+          "type": "대화",
+          "stem": "Which line of the conversation is inappropriate or awkward?\nA: Excuse me, could you tell me whether this train stops at Riverside?\nⒶ B: It does, but only on weekdays; on weekends, I'm afraid, it runs express.\nⒷ A: Today's Sunday, isn't it?\nⒸ B: Yes, unfortunately, so you'll need to change at Central for the local service.\nⒹ A: How often do the local trains run?\nⒺ B: It takes about twenty minutes to get there from Central.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 5,
+          "key": "완행열차가 “얼마나 자주” 다니는지 물었는데 “가는 데 20분 걸린다”고 걸리는 시간을 답했다. 배차 간격으로 답해야 해서 “20분 걸린다”는 줄이 어색하다.",
+          "why": [
+            "① Ⓐ B: It does, but only on weekdays — “서긴 서. 다만 평일에만. 주말에는 아쉽지만 급행으로 달려”라는 말이다. 리버사이드에 서느냐는 물음에 맞는 대답이다.",
+            "② Ⓑ A: Today's Sunday, isn't it? — “오늘은 일요일이지?”라는 말이다. 주말에는 급행이라는 말에 이어지는 자연스러운 물음이다.",
+            "③ Ⓒ B: Yes, unfortunately — “그래, 아쉽지만 그래서 중앙역에서 완행으로 갈아타야 해”라는 말이다. 일요일이라는 말에 맞는 대답이다.",
+            "④ Ⓓ A: How often do the local trains run? — “완행열차는 얼마나 자주 다녀?”라는 말이다. 갈아타야 한다는 말에 이어지는 자연스러운 물음이다.",
+            "⑤ Ⓔ B: It takes about twenty minutes — “중앙역에서 거기까지 가는 데 20분쯤 걸려”라는 말이다. “얼마나 자주” 다니는지 물었는데 걸리는 시간을 답했으니 어색하다."
+          ],
+          "trap": "How often(얼마나 자주)은 횟수를 묻는 말이고, It takes(걸린다)는 시간을 말하는 말이다. 물음과 대답의 짝이 맞지 않는다.",
+          "trans": "[문항] 대화에서 어색하거나 맞지 않는 줄은 어느 것인가?\nA: 실례합니다, 이 기차가 리버사이드에 서는지 알 수 있을까요?\nⒶ B: 서긴 서. 다만 평일에만. 주말에는 아쉽지만 급행으로 달려.\nⒷ A: 오늘은 일요일이지?\nⒸ B: 그래, 아쉽지만 그래서 중앙역에서 완행으로 갈아타야 해.\nⒹ A: 완행열차는 얼마나 자주 다녀?\nⒺ B: 중앙역에서 거기까지 가는 데 20분쯤 걸려.\n[보기] ① Ⓐ ② Ⓑ ③ Ⓒ ④ Ⓓ ⑤ Ⓔ",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 이븐 바투타 (9번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 6,
+      "instr": "Which of the following is closest in meaning to the underlined word?",
+      "items": [
+        {
+          "no": 9,
+          "points": 3,
+          "type": "독해",
+          "stem": "Which of the following is closest in meaning to the underlined word?",
+          "passage": "In 1325, a twenty-one-year-old legal scholar named Ibn Battuta left his home in Tangier to make the pilgrimage to Mecca. He anticipated an absence of perhaps a year and a half, yet he did not return, as it turned out, for nearly a quarter of a century. Following a [u]wayward[/u] itinerary that took him across North Africa, through the Middle East, down the coast of East Africa, across Central Asia to India, and possibly as far as China, he traversed, by some reckonings, more than one hundred thousand kilometers — far more than Marco Polo.\nHis travels were facilitated by the immense network of Muslim societies that sprawled across much of the known world. As a trained judge, he could procure employment and hospitality almost anywhere Islamic law prevailed; in Delhi the sultan appointed him a judge, and he later held the same post in the Maldives.\nAfter he at last resettled in Morocco, its sovereign commissioned him to record his journeys, whereupon Ibn Battuta dictated his memories to a court scholar, Ibn Juzayy, who wrought them into a book conventionally known as the Rihla, or Travels. Because the account was composed from memory years after the events, historians regard some of its details with circumspection, and a few passages appear to have been borrowed from earlier writers; its panorama of the fourteenth-century world, however, is unrivaled.",
+          "options": [
+            "parsimonious",
+            "venerable",
+            "opulent",
+            "erratic",
+            "solemn"
+          ],
+          "answer": 4,
+          "key": "wayward는 “정해진 길을 벗어나 제멋대로인”이라 erratic(종잡을 수 없는)과 가깝다. 메카만 다녀오려다 아프리카·아시아를 돌며 24년을 떠돈 길이라는 내용이 단서이다.",
+          "why": [
+            "① parsimonious — “인색한”이라는 뜻이다. 길의 모습과 상관이 없다.",
+            "② venerable — “존경받는”이라는 뜻이다. 길의 모습과 상관이 없다.",
+            "③ opulent — “호화로운”이라는 뜻이다. 길의 모습과 상관이 없다.",
+            "④ erratic — “종잡을 수 없는, 제멋대로인”이라는 뜻이다. 정해진 길을 벗어나 이리저리 돈 여행과 맞는다.",
+            "⑤ solemn — “엄숙한”이라는 뜻이다. 길의 모습과 상관이 없다."
+          ],
+          "trap": "밑줄 친 낱말은 지문에 그대로 나오지만, 그 뜻은 여행의 모습에서 읽어야 한다. 1년 반 계획이 24년이 된 이리저리 돈 길이 단서이다.",
+          "trans": "[지문] 1325년, 스물한 살의 법학자 이븐 바투타는 메카로 순례를 가려고 탕헤르의 집을 떠났다. 1년 반쯤 자리를 비울 것으로 짐작했지만, 알고 보니 거의 25년 만에 돌아왔다. [u]제멋대로인[/u] 길로 북아프리카를 가로지르고, 중동을 지나고, 동아프리카 해안을 따라 내려가고, 중앙아시아를 건너 인도까지 가고, 어쩌면 중국까지 갔을지도 모른다. 어떤 셈으로는 10만 킬로미터가 넘게 다녔다. 마르코 폴로보다 훨씬 멀리 갔다. 그의 여행은 알려진 세계의 많은 곳에 퍼진 거대한 무슬림 사회의 그물이 도왔다. 훈련받은 판관으로서 그는 이슬람법이 통하는 곳이면 거의 어디서든 일과 대접을 구할 수 있었다. 델리에서는 술탄이 그를 판관으로 임명했고, 나중에 몰디브에서도 같은 자리를 맡았다. 마침내 모로코에 다시 자리를 잡은 뒤, 그 나라의 왕이 그에게 여행을 기록하라고 시켰다. 그러자 이븐 바투타는 궁정 학자 이븐 주자이에게 기억을 말로 들려주었고, 주자이는 이를 흔히 리흘라, 곧 여행기라 부르는 책으로 다듬었다. 그 기록은 일이 있고 여러 해가 지난 뒤 기억에 기대어 쓴 것이므로, 역사가들은 일부 내용을 조심스럽게 보고, 몇 대목은 앞선 글쓴이에게서 빌려온 듯하다. 그러나 14세기 세계의 넓은 모습은 비할 데가 없다.\n\n[문항] 밑줄 친 낱말(wayward)과 뜻이 가장 가까운 것은 무엇인가?\n[보기] ① parsimonious 인색한 ② venerable 존경받는 ③ opulent 호화로운 ④ erratic 종잡을 수 없는 ⑤ solemn 엄숙한",
+          "needsKimDecision": false
+        },
+        {
+          "no": 10,
+          "points": 3,
+          "type": "독해",
+          "stem": "Which of the following is true according to the passage?",
+          "passage": "In 1325, a twenty-one-year-old legal scholar named Ibn Battuta left his home in Tangier to make the pilgrimage to Mecca. He anticipated an absence of perhaps a year and a half, yet he did not return, as it turned out, for nearly a quarter of a century. Following a [u]wayward[/u] itinerary that took him across North Africa, through the Middle East, down the coast of East Africa, across Central Asia to India, and possibly as far as China, he traversed, by some reckonings, more than one hundred thousand kilometers — far more than Marco Polo.\nHis travels were facilitated by the immense network of Muslim societies that sprawled across much of the known world. As a trained judge, he could procure employment and hospitality almost anywhere Islamic law prevailed; in Delhi the sultan appointed him a judge, and he later held the same post in the Maldives.\nAfter he at last resettled in Morocco, its sovereign commissioned him to record his journeys, whereupon Ibn Battuta dictated his memories to a court scholar, Ibn Juzayy, who wrought them into a book conventionally known as the Rihla, or Travels. Because the account was composed from memory years after the events, historians regard some of its details with circumspection, and a few passages appear to have been borrowed from earlier writers; its panorama of the fourteenth-century world, however, is unrivaled.",
+          "options": [
+            "He returned home after about eighteen months.",
+            "The sultan of Delhi refused to give him any post.",
+            "Ibn Battuta's legal training helped him find work abroad.",
+            "He planned to travel for twenty-five years.",
+            "Historians trust every detail of the Rihla."
+          ],
+          "answer": 3,
+          "key": "법관 교육을 받아서 이슬람법이 쓰이는 곳이면 어디서든 일자리를 얻었고 델리·몰디브에서 법관을 지냈다고 했다. 1년 반 만에 돌아왔다거나 델리 술탄이 일을 주지 않았다는 말은 글(25년 가까이 여행, 델리에서 법관 임명)과 다르다. 처음엔 1년 반쯤 예정이었고, 역사가들은 일부 내용을 조심스럽게 본다고 했다.",
+          "why": [
+            "① He returned home after about eighteen months. — “그는 1년 반쯤 만에 집으로 돌아왔다”는 말이다. 1년 반은 처음 짐작이었을 뿐, 실제로는 거의 25년 만에 돌아왔다.",
+            "② The sultan of Delhi refused to give him any post. — “델리 술탄은 그에게 어떤 자리도 주지 않았다”는 말이다. 술탄은 그를 판관으로 임명했다.",
+            "③ Ibn Battuta's legal training helped him find work abroad. — “이븐 바투타의 법 교육은 그가 외국에서 일을 구하는 데 도움이 되었다”는 말이다. 훈련받은 판관이라 어디서든 일을 구할 수 있었다고 했다.",
+            "④ He planned to travel for twenty-five years. — “그는 25년 동안 여행할 계획이었다”는 말이다. 25년은 결과이지 계획이 아니다. 처음 계획은 1년 반쯤이었다.",
+            "⑤ Historians trust every detail of the Rihla. — “역사가들은 리흘라의 모든 내용을 믿는다”는 말이다. 일부 내용을 조심스럽게 본다고 했다."
+          ],
+          "trap": "①과 ④는 1년 반과 25년을 뒤바꾼 말이다. “처음 짐작”과 “실제 결과”를 가려야 한다.",
+          "trans": "[지문] 1325년, 스물한 살의 법학자 이븐 바투타는 메카로 순례를 가려고 탕헤르의 집을 떠났다. 1년 반쯤 자리를 비울 것으로 짐작했지만, 알고 보니 거의 25년 만에 돌아왔다. [u]제멋대로인[/u] 길로 북아프리카를 가로지르고, 중동을 지나고, 동아프리카 해안을 따라 내려가고, 중앙아시아를 건너 인도까지 가고, 어쩌면 중국까지 갔을지도 모른다. 어떤 셈으로는 10만 킬로미터가 넘게 다녔다. 마르코 폴로보다 훨씬 멀리 갔다. 그의 여행은 알려진 세계의 많은 곳에 퍼진 거대한 무슬림 사회의 그물이 도왔다. 훈련받은 판관으로서 그는 이슬람법이 통하는 곳이면 거의 어디서든 일과 대접을 구할 수 있었다. 델리에서는 술탄이 그를 판관으로 임명했고, 나중에 몰디브에서도 같은 자리를 맡았다. 마침내 모로코에 다시 자리를 잡은 뒤, 그 나라의 왕이 그에게 여행을 기록하라고 시켰다. 그러자 이븐 바투타는 궁정 학자 이븐 주자이에게 기억을 말로 들려주었고, 주자이는 이를 흔히 리흘라, 곧 여행기라 부르는 책으로 다듬었다. 그 기록은 일이 있고 여러 해가 지난 뒤 기억에 기대어 쓴 것이므로, 역사가들은 일부 내용을 조심스럽게 보고, 몇 대목은 앞선 글쓴이에게서 빌려온 듯하다. 그러나 14세기 세계의 넓은 모습은 비할 데가 없다.\n\n[문항] 글에 따르면 사실인 것은 무엇인가?\n[보기] ① 그는 1년 반쯤 만에 집으로 돌아왔다. ② 델리 술탄은 그에게 어떤 자리도 주지 않았다. ③ 이븐 바투타의 법 교육은 그가 외국에서 일을 구하는 데 도움이 되었다. ④ 그는 25년 동안 여행할 계획이었다. ⑤ 역사가들은 리흘라의 모든 내용을 믿는다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "문법 (11번)",
+      "kind": "grammar",
+      "kind_label": "문법",
+      "part": "문법",
+      "points": 6,
+      "instr": "Which of the underlined parts is grammatically NOT acceptable?",
+      "items": [
+        {
+          "no": 11,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nWhen the first public libraries opened in Victorian Britain, critics warned that they would fill the heads of workers with idle fiction. Supporters Ⓐ[u]replied[/u] that a reading room offered a working man a warmer and Ⓑ[u]more sober[/u] evening than the public house. Librarians, Ⓒ[u]anxious[/u] to prove their value, kept meticulous records of what was borrowed and Ⓓ[u]explained the committees[/u] that novels drew in readers who later moved on to history and science. Ⓔ[u]Whether[/u] that was really true is still debated.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 4,
+          "key": "explain은 사람을 바로 목적어로 받지 못한다. explain + 내용 + to 사람 꼴이라 explained to the committees that ~ 이 맞다.",
+          "why": [
+            "① replied — “대답했다”는 과거형으로, 지지자들이 한 말을 말하니 맞다.",
+            "② more sober — “더 점잖은”이라는 비교급으로, 따뜻한 저녁과 견주는 말이니 맞다.",
+            "③ anxious — “~하고 싶어 하는”이라는 형용사로, 사서들을 꾸미는 말이니 맞다.",
+            "④ explained the committees — explain은 사람을 바로 목적어로 받지 못한다. explained to the committees that ~ 이 맞다.",
+            "⑤ Whether — “~인지 아닌지”라는 말로, 주어절을 이끄는 말이니 맞다."
+          ],
+          "trap": "explain the committees는 말할 때 자연스럽게 들릴 수 있지만, explain은 “설명하다”라서 사람에게 직접 설명할 때는 to를 써야 한다. tell과 explain을 뒤섞지 말아야 한다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n빅토리아 시대 영국에서 처음 공공도서관이 문을 열었을 때, 비평가들은 그곳이 노동자의 머리를 한가한 소설로 채울 것이라고 경고했다. 지지자들은 독서실이 일하는 사람에게 술집보다 더 따뜻하고 Ⓑ더 점잖은 저녁을 준다고 Ⓐ대답했다. 자기 가치를 증명하고 싶어 Ⓒ애쓰는 사서들은 빌린 것이 무엇인지 꼼꼼한 기록을 남겼고, 소설이 나중에 역사와 과학으로 넘어간 독자를 끌어들인다고 Ⓓ위원회에 설명했다. Ⓔ그것이 정말 사실이었는지는 지금도 논쟁거리이다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 12,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nAccording to the best-known account, in 1947 a Bedouin shepherd Ⓐ[u]searched[/u] for a lost goat threw a stone into a cave near the Dead Sea and heard something shatter. Inside were clay jars Ⓑ[u]containing[/u] ancient scrolls, some of Ⓒ[u]which[/u] were more than two thousand years old. Over the next decade, researchers recovered fragments of hundreds of manuscripts from caves in the area, Ⓓ[u]including[/u] the oldest known copies of many books of the Hebrew Bible. Scholars still argue about the community Ⓔ[u]that[/u] produced and hid them.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 1,
+          "key": "문장의 본동사는 threw이다. 앞의 searched는 동사가 하나 더 생겨 틀리고, 양치기를 꾸미는 능동 분사 searching(염소를 찾던)이 되어야 한다.",
+          "why": [
+            "① searched — 문장의 본동사는 threw이다. searched는 동사가 하나 더 생겨 틀리고, searching이 되어야 한다.",
+            "② containing — “담고 있는”이라는 능동 분사로, 항아리를 꾸미는 말이니 맞다.",
+            "③ which — some of which는 scrolls를 받는 관계대명사이니 맞다.",
+            "④ including — “~을 포함해”라는 분사로, 앞 내용을 덧붙이는 말이니 맞다.",
+            "⑤ that — “~한”이라는 관계절로, 공동체를 꾸미는 말이니 맞다."
+          ],
+          "trap": "searched for a lost goat threw a stone에서 동사가 두 개이다. 하나는 분사로 바꾸어야 문장이 된다. 문장의 뼈대를 찾아야 한다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n가장 잘 알려진 이야기에 따르면, 1947년에 베두인 목동 한 명이 잃은 염소를 Ⓐ찾다가 사해 근처의 동굴에 돌을 던졌고 무언가 깨지는 소리를 들었다. 안에는 고대 두루마리를 Ⓑ담고 있는 진흙 항아리가 있었는데, 그 가운데 일부는 2천 년이 넘은 것이었다. 그 뒤 10년 동안 연구자들은 그 지역 동굴에서 수백 권의 필사본 조각을 찾아냈는데, 히브리 성경의 많은 책 가운데 가장 오래된 사본도 Ⓓ포함되어 있었다. 학자들은 지금도 그 두루마리를 만들고 숨긴 Ⓔ공동체가 누구인지 다투고 있다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 일본 빈집 (13번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 6,
+      "instr": "Which of the following is the most appropriate title for the passage?",
+      "items": [
+        {
+          "no": 13,
+          "points": 3,
+          "type": "독해",
+          "stem": "Which of the following is the most appropriate title for the passage?",
+          "passage": "Japan has a housing problem that many countries would envy — too many homes. A government survey released in 2024 counted about nine million vacant houses, known as akiya, a record that constitutes nearly one in seven dwellings in the country. The figure Ⓐ[u]reflects[/u] a dwindling and aging population, as well as a long-standing preference for new construction over old houses, which in Japan often lose most of their value within a few decades.\nEmpty houses are not merely a waste. Left unattended, they decay, become infested with pests, and can Ⓑ[u]collapse[/u] in earthquakes or typhoons, endangering their neighbors. Because owners have long paid lower property taxes on land with a house standing on it than on vacant land, many have had little incentive to Ⓒ[u]preserve[/u] derelict buildings, even when they have no intention of ever inhabiting them. Inheritance aggravates matters: houses pass to heirs who reside in distant cities and remain undecided about what to do with them.\nLocal governments have responded in diverse ways: some run online listings, known as akiya banks, that offer vacant houses for sale, sometimes for almost nothing, and furnish subsidies to young families inclined to relocate to the countryside and Ⓓ[u]renovate[/u] them. Foreign buyers, drawn by stories of homes sold for the price of a used car, have added to the interest. Yet many akiya stand in remote villages with few jobs and waning services, and a house acquired for a pittance cannot by itself Ⓔ[u]reverse[/u] the decline of the community around it.",
+          "options": [
+            "How Japan Ended Its Housing Shortage",
+            "Why Japanese Houses Gain Value With Age",
+            "Building Homes That Survive Earthquakes",
+            "The Rapid Growth of Rural Japan",
+            "Too Many Homes: Japan's Empty Houses"
+          ],
+          "answer": 5,
+          "key": "일본에 빈집이 900만 채에 이르게 된 까닭, 빈집이 낳는 문제, 지자체의 대응과 한계를 다룬 글이라 “집이 너무 많다”는 제목이 맞다. 일본 집은 몇십 년이면 값어치를 거의 잃는다고 했다.",
+          "why": [
+            "① How Japan Ended Its Housing Shortage — “일본이 집 부족을 어떻게 끝냈는가”라는 제목이다. 일본의 문제는 집이 모자라는 것이 아니라 너무 많은 것이다.",
+            "② Why Japanese Houses Gain Value With Age — “일본 집이 왜 나이가 들수록 값이 오르는가”라는 제목이다. 일본 집은 몇십 년 안에 값의 대부분을 잃는다고 했다.",
+            "③ Building Homes That Survive Earthquakes — “지진을 견디는 집을 짓는 일”이라는 제목이다. 지진은 빈집의 위험으로만 나온다.",
+            "④ The Rapid Growth of Rural Japan — “일본 시골의 빠른 성장”이라는 제목이다. 시골은 쇠락하고 있다고 했다.",
+            "⑤ Too Many Homes: Japan's Empty Houses — “집이 너무 많다: 일본의 빈집”이라는 제목이다. 빈집 900만 채와 그 문제, 대응을 다룬 글과 맞는다."
+          ],
+          "trap": "①과 ②는 글의 내용을 뒤집은 말이다. 집이 모자라는 것이 아니라 너무 많고, 집값이 오르는 것이 아니라 떨어진다.",
+          "trans": "[지문] 일본에는 많은 나라가 부러워할 만한 집 문제가 있다. 집이 너무 많다는 것이다. 2024년에 나온 정부 조사에서는 빈집이 약 900만 채로 세어졌다. 나라 전체 집의 거의 7분의 1에 이르는 기록이다. 그 수는 인구가 줄고 늙어 가는 것을 [u]Ⓐ보여 주고[/u], 오래된 집보다 새 집을 좋아하는 오랜 취향도 보여 준다. 일본의 집은 흔히 몇십 년 안에 값의 대부분을 잃는다. 빈집은 그저 낭비가 아니다. 돌보지 않으면 썩고, 해충이 들끓고, 지진이나 태풍 때 [u]Ⓑ무너져[/u] 이웃을 위험하게 할 수 있다. 주인은 오랫동안 빈 땅보다 집이 서 있는 땅에 대해 더 낮은 재산세를 내 왔으므로, 많은 주인은 그 집에 살 생각이 전혀 없어도 낡은 건물을 [u]Ⓒ보존할[/u] 까닭이 거의 없었다. 상속은 일을 더 어렵게 한다. 집은 먼 도시에 사는 상속인에게 넘어가고, 상속인은 그 집을 어떻게 할지 정하지 못한 채 남겨 둔다. 지방 정부는 여러 가지로 대응했다. 어떤 곳은 빈집을 파는 온라인 목록, 곧 아키야 은행을 운영한다. 가끔은 거의 공짜로 팔기도 하고, 시골로 이사하려는 젊은 가족에게 돈을 보태 그 집을 [u]Ⓓ고치게[/u] 한다. 중고차 값에 집을 판다는 이야기를 듣고 온 외국 구매자들도 관심을 더했다. 그러나 많은 아키야는 일자리가 적고 서비스가 줄어드는 먼 마을에 서 있고, 거저 얻은 집 하나만으로는 그 둘레 마을의 쇠락을 [u]Ⓔ되돌릴[/u] 수 없다.\n\n[문항] 이 글의 제목으로 가장 알맞은 것은 무엇인가?\n[보기] ① 일본이 집 부족을 어떻게 끝냈는가 ② 일본 집이 왜 나이가 들수록 값이 오르는가 ③ 지진을 견디는 집을 짓는 일 ④ 일본 시골의 빠른 성장 ⑤ 집이 너무 많다: 일본의 빈집",
+          "needsKimDecision": false
+        },
+        {
+          "no": 14,
+          "points": 3,
+          "type": "독해",
+          "stem": "Which of the underlined words is NOT appropriate in the context?",
+          "passage": "Japan has a housing problem that many countries would envy — too many homes. A government survey released in 2024 counted about nine million vacant houses, known as akiya, a record that constitutes nearly one in seven dwellings in the country. The figure Ⓐ[u]reflects[/u] a dwindling and aging population, as well as a long-standing preference for new construction over old houses, which in Japan often lose most of their value within a few decades.\nEmpty houses are not merely a waste. Left unattended, they decay, become infested with pests, and can Ⓑ[u]collapse[/u] in earthquakes or typhoons, endangering their neighbors. Because owners have long paid lower property taxes on land with a house standing on it than on vacant land, many have had little incentive to Ⓒ[u]preserve[/u] derelict buildings, even when they have no intention of ever inhabiting them. Inheritance aggravates matters: houses pass to heirs who reside in distant cities and remain undecided about what to do with them.\nLocal governments have responded in diverse ways: some run online listings, known as akiya banks, that offer vacant houses for sale, sometimes for almost nothing, and furnish subsidies to young families inclined to relocate to the countryside and Ⓓ[u]renovate[/u] them. Foreign buyers, drawn by stories of homes sold for the price of a used car, have added to the interest. Yet many akiya stand in remote villages with few jobs and waning services, and a house acquired for a pittance cannot by itself Ⓔ[u]reverse[/u] the decline of the community around it.",
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 3,
+          "key": "집이 서 있는 땅의 세금이 빈 땅보다 낮으면 주인은 낡은 집을 그냥 두려 한다. 그러니 “허물” demolish 까닭이 거의 없다고 해야 맞다. preserve(보존하다)는 흐름과 반대이다.",
+          "why": [
+            "① Ⓐ reflects — “보여 준다”라는 뜻이다. 빈집 수가 인구 감소와 새 집 선호를 보여 준다는 말과 맞다.",
+            "② Ⓑ collapse — “무너진다”라는 뜻이다. 돌보지 않은 빈집이 지진이나 태풍 때 무너진다는 말과 맞다.",
+            "③ Ⓒ preserve — “보존하다”라는 뜻이다. 세금이 낮아 집을 그냥 두려는 것이지, 보존할 까닭이 없는 것이 아니다. “허물다”가 되어야 맞다.",
+            "④ Ⓓ renovate — “고치다”라는 뜻이다. 젊은 가족이 빈집을 고쳐 살게 한다는 말과 맞다.",
+            "⑤ Ⓔ reverse — “되돌리다”라는 뜻이다. 집 하나만으로는 마을의 쇠락을 되돌릴 수 없다는 말과 맞다."
+          ],
+          "trap": "“little incentive to ~” 뒤에는 “~할 까닭이 거의 없다”는 말이 온다. 세금이 낮으면 주인은 집을 “허물” 까닭이 없지, “보존할” 까닭이 없는 것이 아니다.",
+          "trans": "[지문] 일본에는 많은 나라가 부러워할 만한 집 문제가 있다. 집이 너무 많다는 것이다. 2024년에 나온 정부 조사에서는 빈집이 약 900만 채로 세어졌다. 나라 전체 집의 거의 7분의 1에 이르는 기록이다. 그 수는 인구가 줄고 늙어 가는 것을 [u]Ⓐ보여 주고[/u], 오래된 집보다 새 집을 좋아하는 오랜 취향도 보여 준다. 일본의 집은 흔히 몇십 년 안에 값의 대부분을 잃는다. 빈집은 그저 낭비가 아니다. 돌보지 않으면 썩고, 해충이 들끓고, 지진이나 태풍 때 [u]Ⓑ무너져[/u] 이웃을 위험하게 할 수 있다. 주인은 오랫동안 빈 땅보다 집이 서 있는 땅에 대해 더 낮은 재산세를 내 왔으므로, 많은 주인은 그 집에 살 생각이 전혀 없어도 낡은 건물을 [u]Ⓒ보존할[/u] 까닭이 거의 없었다. 상속은 일을 더 어렵게 한다. 집은 먼 도시에 사는 상속인에게 넘어가고, 상속인은 그 집을 어떻게 할지 정하지 못한 채 남겨 둔다. 지방 정부는 여러 가지로 대응했다. 어떤 곳은 빈집을 파는 온라인 목록, 곧 아키야 은행을 운영한다. 가끔은 거의 공짜로 팔기도 하고, 시골로 이사하려는 젊은 가족에게 돈을 보태 그 집을 [u]Ⓓ고치게[/u] 한다. 중고차 값에 집을 판다는 이야기를 듣고 온 외국 구매자들도 관심을 더했다. 그러나 많은 아키야는 일자리가 적고 서비스가 줄어드는 먼 마을에 서 있고, 거저 얻은 집 하나만으로는 그 둘레 마을의 쇠락을 [u]Ⓔ되돌릴[/u] 수 없다.\n\n[문항] 밑줄 친 낱말 가운데 문맥에 맞지 않는 것은 어느 것인가?\n[보기] ① Ⓐ ② Ⓑ ③ Ⓒ ④ Ⓓ ⑤ Ⓔ",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 졸라 (15번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 6,
+      "instr": "Which of the following is closest in meaning to the underlined word?",
+      "items": [
+        {
+          "no": 15,
+          "points": 3,
+          "type": "독해",
+          "stem": "Which of the following is closest in meaning to the underlined word?",
+          "passage": "On 13 January 1898, the Paris newspaper L'Aurore devoted its front page to an open letter from the novelist Emile Zola to the President of France. Its headline — J'accuse — became one of the most renowned in the history of journalism. Zola [u]excoriated[/u] the army officers and officials who had condemned Alfred Dreyfus, a Jewish captain convicted of passing military secrets to Germany, and who had then shielded the officer whom the evidence implicated as the real culprit.\nZola knew full well what he was jeopardizing, since by naming individuals and accusing them of deliberate injustice, he invited a prosecution for libel, and he was in fact convicted and fled to England to avoid prison. Yet the letter accomplished its objective, turning a closed military case into a national debate that polarized France for years, pitting those who placed the honor of the army above the rights of one man against those who insisted that justice could not be sacrificed to institutional pride. Dreyfus was exonerated in 1906.\nThe affair is often said to have given birth to the modern figure of the intellectual: a writer or scholar who draws on a reputation acquired in one domain to intervene in political questions. Whether that role is admirable or presumptuous has been disputed ever since.",
+          "options": [
+            "vindicated",
+            "lauded",
+            "appeased",
+            "flattered",
+            "decried"
+          ],
+          "answer": 5,
+          "key": "excoriate는 “맹렬히 비난하다”라 decried(공공연히 규탄했다)와 가깝다. 고의로 불의를 저질렀다고 실명으로 고발해 명예훼손으로 기소됐다는 뒤 내용이 단서이다.",
+          "why": [
+            "① vindicated — “무죄를 입증했다”라는 뜻이다. 비난과는 반대이다.",
+            "② lauded — “칭찬했다”라는 뜻이다. 비난과는 반대이다.",
+            "③ appeased — “달랬다”라는 뜻이다. 비난과는 다르다.",
+            "④ flattered — “아첨했다”라는 뜻이다. 비난과는 반대이다.",
+            "⑤ decried — “공공연히 규탄했다”라는 뜻이다. 고의로 불의를 저질렀다고 고발한 내용과 맞는다."
+          ],
+          "trap": "밑줄 친 낱말의 뜻은 뒤에 오는 “고의로 불의를 저질렀다고 고발했다”에서 읽을 수 있다. 고발은 비난이다.",
+          "trans": "[지문] 1898년 1월 13일, 파리의 신문 로로르는 1면을 소설가 에밀 졸라가 프랑스 대통령에게 보낸 공개 편지에 썼다. 그 표제인 “나는 고발한다”는 언론 역사에서 가장 유명한 표제 가운데 하나가 되었다. 졸라는 독일에 군사 비밀을 넘긴 죄로 유죄 판결을 받은 유대인 대위 알프레드 드레퓌스를 단죄한 육군 장교와 관리들을 [u]맹렬히 비난했다[/u]. 그들은 또 증거가 진짜 범인으로 지목한 장교를 감싸 주었다. 졸라는 자기가 무엇을 걸고 있는지 잘 알았다. 이름을 밝혀 고의로 불의를 저질렀다고 고발함으로써 명예훼손으로 기소될 일을 자초했기 때문이다. 그는 실제로 유죄 판결을 받고 감옥을 피하려고 영국으로 도망갔다. 그러나 그 편지는 목적을 이뤘다. 닫힌 군사 사건을 프랑스를 여러 해 동안 둘로 나눈 전국적 논쟁으로 만들었다. 한 사람의 권리보다 육군의 명예를 앞세우는 사람들과, 제도의 자존심을 위해 정의를 버릴 수는 없다고 주장하는 사람들이 맞섰다. 드레퓌스는 1906년에 무죄를 받았다. 이 일은 흔히 현대의 지식인이라는 모습을 낳았다고 말한다. 한 분야에서 얻은 이름을 바탕으로 정치 문제에 끼어드는 작가나 학자이다. 그 역할이 칭찬할 만한지 건방진지는 그 뒤로 계속 다투어 왔다.\n\n[문항] 밑줄 친 낱말(excoriate)과 뜻이 가장 가까운 것은 무엇인가?\n[보기] ① vindicated 무죄를 입증했다 ② lauded 칭찬했다 ③ appeased 달랬다 ④ flattered 아첨했다 ⑤ decried 공공연히 규탄했다",
+          "needsKimDecision": false
+        },
+        {
+          "no": 16,
+          "points": 3,
+          "type": "독해",
+          "stem": "Which of the following best expresses the main idea of the passage?",
+          "passage": "On 13 January 1898, the Paris newspaper L'Aurore devoted its front page to an open letter from the novelist Emile Zola to the President of France. Its headline — J'accuse — became one of the most renowned in the history of journalism. Zola [u]excoriated[/u] the army officers and officials who had condemned Alfred Dreyfus, a Jewish captain convicted of passing military secrets to Germany, and who had then shielded the officer whom the evidence implicated as the real culprit.\nZola knew full well what he was jeopardizing, since by naming individuals and accusing them of deliberate injustice, he invited a prosecution for libel, and he was in fact convicted and fled to England to avoid prison. Yet the letter accomplished its objective, turning a closed military case into a national debate that polarized France for years, pitting those who placed the honor of the army above the rights of one man against those who insisted that justice could not be sacrificed to institutional pride. Dreyfus was exonerated in 1906.\nThe affair is often said to have given birth to the modern figure of the intellectual: a writer or scholar who draws on a reputation acquired in one domain to intervene in political questions. Whether that role is admirable or presumptuous has been disputed ever since.",
+          "options": [
+            "Zola's letter failed because he was convicted of libel.",
+            "Zola's risky letter sparked a national debate and the modern intellectual.",
+            "The army eventually proved Dreyfus guilty.",
+            "Newspapers in 1898 rarely printed letters from novelists.",
+            "Intellectuals should stay out of politics."
+          ],
+          "answer": 2,
+          "key": "졸라는 처벌을 무릅쓰고 편지를 냈고, 그 편지가 사건을 전국적 논쟁으로 만들었으며, 이 일로 “지식인”이라는 모습이 생겼다는 것이 글의 요지이다. 졸라는 유죄를 받았지만 편지는 목적을 이뤘다고 했다.",
+          "why": [
+            "① Zola's letter failed because he was convicted of libel. — “졸라의 편지는 그가 명예훼손으로 유죄를 받았기 때문에 실패했다”는 말이다. 편지는 목적을 이뤘다고 했다.",
+            "② Zola's risky letter sparked a national debate and the modern intellectual. — “졸라의 위험을 무릅쓴 편지는 전국적 논쟁을 일으켰고 현대의 지식인을 낳았다”는 말이다. 글의 요지와 맞는다.",
+            "③ The army eventually proved Dreyfus guilty. — “육군은 끝내 드레퓌스가 유죄임을 증명했다”는 말이다. 드레퓌스는 1906년에 무죄를 받았다.",
+            "④ Newspapers in 1898 rarely printed letters from novelists. — “1898년의 신문은 소설가의 편지를 좀처럼 싣지 않았다”는 말이다. 글에 없는 내용이다.",
+            "⑤ Intellectuals should stay out of politics. — “지식인은 정치에 끼어들지 말아야 한다”는 말이다. 글은 그 역할이 칭찬할 만한지 다투어 왔다고 했을 뿐이다."
+          ],
+          "trap": "①은 “유죄를 받았다”와 “편지가 실패했다”를 잘못 이은 말이다. 졸라는 유죄를 받았지만 편지는 목적을 이뤘다.",
+          "trans": "[지문] 1898년 1월 13일, 파리의 신문 로로르는 1면을 소설가 에밀 졸라가 프랑스 대통령에게 보낸 공개 편지에 썼다. 그 표제인 “나는 고발한다”는 언론 역사에서 가장 유명한 표제 가운데 하나가 되었다. 졸라는 독일에 군사 비밀을 넘긴 죄로 유죄 판결을 받은 유대인 대위 알프레드 드레퓌스를 단죄한 육군 장교와 관리들을 [u]맹렬히 비난했다[/u]. 그들은 또 증거가 진짜 범인으로 지목한 장교를 감싸 주었다. 졸라는 자기가 무엇을 걸고 있는지 잘 알았다. 이름을 밝혀 고의로 불의를 저질렀다고 고발함으로써 명예훼손으로 기소될 일을 자초했기 때문이다. 그는 실제로 유죄 판결을 받고 감옥을 피하려고 영국으로 도망갔다. 그러나 그 편지는 목적을 이뤘다. 닫힌 군사 사건을 프랑스를 여러 해 동안 둘로 나눈 전국적 논쟁으로 만들었다. 한 사람의 권리보다 육군의 명예를 앞세우는 사람들과, 제도의 자존심을 위해 정의를 버릴 수는 없다고 주장하는 사람들이 맞섰다. 드레퓌스는 1906년에 무죄를 받았다. 이 일은 흔히 현대의 지식인이라는 모습을 낳았다고 말한다. 한 분야에서 얻은 이름을 바탕으로 정치 문제에 끼어드는 작가나 학자이다. 그 역할이 칭찬할 만한지 건방진지는 그 뒤로 계속 다투어 왔다.\n\n[문항] 이 글의 중심 생각을 가장 잘 말한 것은 무엇인가?\n[보기] ① 졸라의 편지는 그가 명예훼손으로 유죄를 받았기 때문에 실패했다. ② 졸라의 위험을 무릅쓴 편지는 전국적 논쟁을 일으켰고 현대의 지식인을 낳았다. ③ 육군은 끝내 드레퓌스가 유죄임을 증명했다. ④ 1898년의 신문은 소설가의 편지를 좀처럼 싣지 않았다. ⑤ 지식인은 정치에 끼어들지 말아야 한다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 유학 지도 (17번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 12,
+      "instr": "Which of the following is the most appropriate title for the passage?",
+      "items": [
+        {
+          "no": 17,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following is the most appropriate title for the passage?",
+          "passage": "For decades, the map of international education had a familiar shape: students from Asia, Africa, and Latin America gravitated toward four English-speaking destinations — the United States, the United Kingdom, Canada, and Australia — which together hosted a large share of the world's internationally mobile students. Universities in those countries came to depend on the fees these students paid, which were often far higher than those charged to domestic students.\nThat map, however, is now being redrawn, for since 2024 Canada, the United Kingdom, and Australia have all moved to restrict numbers. Canada announced a cap on new study permits early that year, citing the strain on housing. The United Kingdom stopped most taught master's students from bringing family members with them, and Australia raised its student visa fee and sought to limit enrollments. Governments portrayed these measures as responses to housing shortages and public anxiety about migration, but universities warned that lost fees would compel them to curtail courses and staff.\nMeanwhile, other destinations have stepped forward: several countries in continental Europe now offer degree programs taught entirely in English, often at little or no tuition cost. In Asia, governments have set ambitious targets; South Korea, for instance, has proclaimed the objective of attracting three hundred thousand international students by 2027. For students, the result is a more expansive array of choices; for the traditional destinations, it is a competition that they, having dominated the field for so long, once assumed they could not lose.",
+          "options": [
+            "Why Students No Longer Wish to Study Abroad at All",
+            "Caps and Competition Redraw the Student Map",
+            "Canada's Booming Housing Market",
+            "Rising Tuition for Domestic Students",
+            "English as Higher Education's Only Language"
+          ],
+          "answer": 2,
+          "key": "전통적인 네 나라가 유학생 수를 막기 시작하고 유럽·아시아가 새로 나서면서 유학 지도가 바뀐다는 글이다. 제한과 경쟁으로 “유학 지도가 다시 그려진다”는 제목이 맞다. 유학 자체가 사라진다는 말은 없다.",
+          "why": [
+            "① Why Students No Longer Wish to Study Abroad at All — “학생들이 왜 유학을 아예 원하지 않게 되었는가”라는 제목이다. 유학을 원하지 않게 되었다는 말이 아니라 지도가 바뀐다는 글이다.",
+            "② Caps and Competition Redraw the Student Map — “상한과 경쟁이 학생 지도를 다시 그린다”는 제목이다. 수를 제한하는 나라와 새로 나서는 나라가 지도를 바꾼다는 글과 맞는다.",
+            "③ Canada's Booming Housing Market — “캐나다의 호황인 집 시장”이라는 제목이다. 집 부족은 제한의 까닭으로만 나온다.",
+            "④ Rising Tuition for Domestic Students — “자국 학생의 등록금 상승”이라는 제목이다. 자국 학생 등록금 이야기가 아니다.",
+            "⑤ English as Higher Education's Only Language — “고등교육의 유일한 언어로서의 영어”라는 제목이다. 영어로 가르치는 과정이 나오지만 글의 중심이 아니다."
+          ],
+          "trap": "①은 “지도가 바뀐다”를 “유학이 사라진다”로 넓힌 말이다. 학생들에게는 오히려 선택의 폭이 넓어졌다고 했다.",
+          "trans": "[지문] 수십 년 동안 국제 교육의 지도는 익숙한 모습이었다. 아시아와 아프리카, 라틴아메리카의 학생들은 미국과 영국, 캐나다, 호주라는 네 영어권 나라로 모였다. 그 나라들은 함께 세계에서 나라를 옮겨 다니는 학생의 큰 몫을 받았다. 그 나라 대학들은 이 학생들이 내는 등록금에 기대게 되었는데, 그 등록금은 흔히 자국 학생에게 받는 것보다 훨씬 비쌌다. 그러나 그 지도는 지금 다시 그려지고 있다. 2024년부터 캐나다와 영국, 호주가 모두 수를 제한하는 쪽으로 움직였기 때문이다. 캐나다는 그해 초 새 학업 허가에 상한을 두겠다고 발표했다. 집이 부족하다는 것을 까닭으로 들었다. 영국은 가르치는 석사 과정 학생 대부분이 가족을 데려오는 것을 막았고, 호주는 학생 비자 값을 올리고 등록을 제한하려 했다. 정부들은 이런 조치를 집 부족과 이주민에 대한 대중의 불안에 대한 대응이라고 말했지만, 대학들은 줄어든 등록금 때문에 강좌와 인력을 줄여야 한다고 경고했다. 한편 다른 나라들이 나섰다. 유럽 대륙의 여러 나라는 이제 영어로만 가르치는 학위 과정을 내놓는다. 흔히 등록금이 거의 들지 않거나 아예 들지 않는다. 아시아에서는 정부들이 큰 목표를 세웠다. 한국은 이를테면 2027년까지 외국인 학생 30만 명을 끌어들이겠다는 목표를 내걸었다. 학생들에게 그 결과는 더 넓은 선택의 폭이다. 전통적인 나라들에게는 오랫동안 앞자리를 지켜 온 경쟁을 한때는 질 수 없다고 여겼던 경쟁이다.\n\n[문항] 이 글의 제목으로 가장 알맞은 것은 무엇인가?\n[보기] ① 학생들이 왜 유학을 아예 원하지 않게 되었는가 ② 상한과 경쟁이 학생 지도를 다시 그린다 ③ 캐나다의 호황인 집 시장 ④ 자국 학생의 등록금 상승 ⑤ 고등교육의 유일한 언어로서의 영어",
+          "needsKimDecision": false
+        },
+        {
+          "no": 18,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following is NOT true according to the passage?",
+          "passage": "For decades, the map of international education had a familiar shape: students from Asia, Africa, and Latin America gravitated toward four English-speaking destinations — the United States, the United Kingdom, Canada, and Australia — which together hosted a large share of the world's internationally mobile students. Universities in those countries came to depend on the fees these students paid, which were often far higher than those charged to domestic students.\nThat map, however, is now being redrawn, for since 2024 Canada, the United Kingdom, and Australia have all moved to restrict numbers. Canada announced a cap on new study permits early that year, citing the strain on housing. The United Kingdom stopped most taught master's students from bringing family members with them, and Australia raised its student visa fee and sought to limit enrollments. Governments portrayed these measures as responses to housing shortages and public anxiety about migration, but universities warned that lost fees would compel them to curtail courses and staff.\nMeanwhile, other destinations have stepped forward: several countries in continental Europe now offer degree programs taught entirely in English, often at little or no tuition cost. In Asia, governments have set ambitious targets; South Korea, for instance, has proclaimed the objective of attracting three hundred thousand international students by 2027. For students, the result is a more expansive array of choices; for the traditional destinations, it is a competition that they, having dominated the field for so long, once assumed they could not lose.",
+          "options": [
+            "The United States capped new study permits in 2024.",
+            "Traditional host universities relied on foreign students' fees.",
+            "Britain limited some students' ability to bring family.",
+            "Some European programs are taught cheaply in English.",
+            "South Korea has set a target for foreign students."
+          ],
+          "answer": 1,
+          "key": "2024년 초 학업 허가 상한을 발표한 나라는 캐나다라고 했다. 제한에 나선 나라로 캐나다·영국·호주만 들었고 미국은 없다. 나머지는 글에 그대로 있다.",
+          "why": [
+            "① The United States capped new study permits in 2024. — “미국이 2024년에 새 학업 허가에 상한을 두었다”는 말이다. 상한을 발표한 나라는 캐나다이다.",
+            "② Traditional host universities relied on foreign students' fees. — “전통적인 나라의 대학들은 유학생 등록금에 기대 왔다”는 말이다. 글에 그대로 있다.",
+            "③ Britain limited some students' ability to bring family. — “영국은 일부 학생이 가족을 데려오는 것을 제한했다”는 말이다. 글에 그대로 있다.",
+            "④ Some European programs are taught cheaply in English. — “일부 유럽 과정은 영어로 싸게 가르친다”는 말이다. 등록금이 거의 들지 않거나 아예 들지 않는다고 했다.",
+            "⑤ South Korea has set a target for foreign students. — “한국은 외국인 학생 목표를 세웠다”는 말이다. 2027년까지 30만 명 목표가 글에 있다."
+          ],
+          "trap": "①은 나라를 바꾼 말이다. 상한을 발표한 나라는 캐나다이지 미국이 아니다. 나라 이름을 확인해야 한다.",
+          "trans": "[지문] 수십 년 동안 국제 교육의 지도는 익숙한 모습이었다. 아시아와 아프리카, 라틴아메리카의 학생들은 미국과 영국, 캐나다, 호주라는 네 영어권 나라로 모였다. 그 나라들은 함께 세계에서 나라를 옮겨 다니는 학생의 큰 몫을 받았다. 그 나라 대학들은 이 학생들이 내는 등록금에 기대게 되었는데, 그 등록금은 흔히 자국 학생에게 받는 것보다 훨씬 비쌌다. 그러나 그 지도는 지금 다시 그려지고 있다. 2024년부터 캐나다와 영국, 호주가 모두 수를 제한하는 쪽으로 움직였기 때문이다. 캐나다는 그해 초 새 학업 허가에 상한을 두겠다고 발표했다. 집이 부족하다는 것을 까닭으로 들었다. 영국은 가르치는 석사 과정 학생 대부분이 가족을 데려오는 것을 막았고, 호주는 학생 비자 값을 올리고 등록을 제한하려 했다. 정부들은 이런 조치를 집 부족과 이주민에 대한 대중의 불안에 대한 대응이라고 말했지만, 대학들은 줄어든 등록금 때문에 강좌와 인력을 줄여야 한다고 경고했다. 한편 다른 나라들이 나섰다. 유럽 대륙의 여러 나라는 이제 영어로만 가르치는 학위 과정을 내놓는다. 흔히 등록금이 거의 들지 않거나 아예 들지 않는다. 아시아에서는 정부들이 큰 목표를 세웠다. 한국은 이를테면 2027년까지 외국인 학생 30만 명을 끌어들이겠다는 목표를 내걸었다. 학생들에게 그 결과는 더 넓은 선택의 폭이다. 전통적인 나라들에게는 오랫동안 앞자리를 지켜 온 경쟁을 한때는 질 수 없다고 여겼던 경쟁이다.\n\n[문항] 글에 따르면 사실이 아닌 것은 무엇인가?\n[보기] ① 미국이 2024년에 새 학업 허가에 상한을 두었다. ② 전통적인 나라의 대학들은 유학생 등록금에 기대 왔다. ③ 영국은 일부 학생이 가족을 데려오는 것을 제한했다. ④ 일부 유럽 과정은 영어로 싸게 가르친다. ⑤ 한국은 외국인 학생 목표를 세웠다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 19,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following can be inferred from the passage?",
+          "passage": "For decades, the map of international education had a familiar shape: students from Asia, Africa, and Latin America gravitated toward four English-speaking destinations — the United States, the United Kingdom, Canada, and Australia — which together hosted a large share of the world's internationally mobile students. Universities in those countries came to depend on the fees these students paid, which were often far higher than those charged to domestic students.\nThat map, however, is now being redrawn, for since 2024 Canada, the United Kingdom, and Australia have all moved to restrict numbers. Canada announced a cap on new study permits early that year, citing the strain on housing. The United Kingdom stopped most taught master's students from bringing family members with them, and Australia raised its student visa fee and sought to limit enrollments. Governments portrayed these measures as responses to housing shortages and public anxiety about migration, but universities warned that lost fees would compel them to curtail courses and staff.\nMeanwhile, other destinations have stepped forward: several countries in continental Europe now offer degree programs taught entirely in English, often at little or no tuition cost. In Asia, governments have set ambitious targets; South Korea, for instance, has proclaimed the objective of attracting three hundred thousand international students by 2027. For students, the result is a more expansive array of choices; for the traditional destinations, it is a competition that they, having dominated the field for so long, once assumed they could not lose.",
+          "options": [
+            "Foreign students alone caused the housing shortages.",
+            "South Korea has already reached its student target.",
+            "The new limits may strain the finances of host universities.",
+            "European universities charge more than Australian ones.",
+            "The traditional destinations have admitted more foreign students since 2024."
+          ],
+          "answer": 3,
+          "key": "대학들은 유학생 등록금에 기대 왔고, 줄어든 등록금 때문에 강좌와 인력을 줄여야 한다고 경고했다. 새 제한이 대학 재정을 압박할 수 있다는 추론이 맞다. 주택난이 “전부” 유학생 탓은 지나친 말이고, 한국의 목표 달성은 글에 없으며, 유럽은 오히려 싸고 전통 나라들은 수를 줄였으니 반대이다.",
+          "why": [
+            "① Foreign students alone caused the housing shortages. — “유학생 혼자서 집 부족을 일으켰다”는 말이다. “혼자서”는 지나친 말이다.",
+            "② South Korea has already reached its student target. — “한국은 이미 학생 목표에 도달했다”는 말이다. 목표를 내걸었다고 했을 뿐, 도달했다는 말은 없다.",
+            "③ The new limits may strain the finances of host universities. — “새 제한이 받아들이는 대학의 재정을 압박할 수 있다”는 말이다. 등록금에 기대 왔고 강좌와 인력을 줄여야 한다고 했다.",
+            "④ European universities charge more than Australian ones. — “유럽 대학은 호주 대학보다 더 많은 돈을 받는다”는 말이다. 유럽은 오히려 등록금이 거의 들지 않는다고 했다.",
+            "⑤ The traditional destinations have admitted more foreign students since 2024. — “전통적인 나라들은 2024년부터 외국인 학생을 더 많이 받았다”는 말이다. 수를 제한하는 쪽으로 움직였다고 했다."
+          ],
+          "trap": "①의 “alone(혼자서)”에 주의해야 한다. 집 부족은 제한의 까닭으로 들었지만, 유학생 혼자서 일으켰다는 말은 글에 없다.",
+          "trans": "[지문] 수십 년 동안 국제 교육의 지도는 익숙한 모습이었다. 아시아와 아프리카, 라틴아메리카의 학생들은 미국과 영국, 캐나다, 호주라는 네 영어권 나라로 모였다. 그 나라들은 함께 세계에서 나라를 옮겨 다니는 학생의 큰 몫을 받았다. 그 나라 대학들은 이 학생들이 내는 등록금에 기대게 되었는데, 그 등록금은 흔히 자국 학생에게 받는 것보다 훨씬 비쌌다. 그러나 그 지도는 지금 다시 그려지고 있다. 2024년부터 캐나다와 영국, 호주가 모두 수를 제한하는 쪽으로 움직였기 때문이다. 캐나다는 그해 초 새 학업 허가에 상한을 두겠다고 발표했다. 집이 부족하다는 것을 까닭으로 들었다. 영국은 가르치는 석사 과정 학생 대부분이 가족을 데려오는 것을 막았고, 호주는 학생 비자 값을 올리고 등록을 제한하려 했다. 정부들은 이런 조치를 집 부족과 이주민에 대한 대중의 불안에 대한 대응이라고 말했지만, 대학들은 줄어든 등록금 때문에 강좌와 인력을 줄여야 한다고 경고했다. 한편 다른 나라들이 나섰다. 유럽 대륙의 여러 나라는 이제 영어로만 가르치는 학위 과정을 내놓는다. 흔히 등록금이 거의 들지 않거나 아예 들지 않는다. 아시아에서는 정부들이 큰 목표를 세웠다. 한국은 이를테면 2027년까지 외국인 학생 30만 명을 끌어들이겠다는 목표를 내걸었다. 학생들에게 그 결과는 더 넓은 선택의 폭이다. 전통적인 나라들에게는 오랫동안 앞자리를 지켜 온 경쟁을 한때는 질 수 없다고 여겼던 경쟁이다.\n\n[문항] 글에서 끌어낼 수 있는 것은 무엇인가?\n[보기] ① 유학생 혼자서 집 부족을 일으켰다. ② 한국은 이미 학생 목표에 도달했다. ③ 새 제한이 받아들이는 대학의 재정을 압박할 수 있다. ④ 유럽 대학은 호주 대학보다 더 많은 돈을 받는다. ⑤ 전통적인 나라들은 2024년부터 외국인 학생을 더 많이 받았다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 멜로스 (20번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "Which of the following best expresses the main idea of the passage?",
+      "items": [
+        {
+          "no": 20,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following best expresses the main idea of the passage?",
+          "passage": "In 416 BCE, during the long war between Athens and Sparta, an Athenian fleet arrived at the small island of Melos, which had tried to remain neutral, and before launching an assault, the Athenian envoys conferred with the island's magistrates. The historian Thucydides, who reconstructed the exchange, presents it as a debate between two conceptions of how states ought to comport themselves.\nThe Melians appealed to justice: they had done Athens no wrong, and the gods, they hoped, would favor the side that was in the right. The Athenians, however, refused to argue on those terms, declaring that questions of justice arise only between equals in power; otherwise [u]the strong do what they can and the weak suffer what they must[/u]. Submission, they added, would spare Melos from destruction, while resistance would gain it nothing.\nThe Melians, unwilling to buy their safety at such a price, refused to surrender; after a siege the city fell, and the Athenians killed the men and enslaved the women and children. Thucydides offers no comment, but he places the episode just before his account of the Athenian expedition to Sicily, the overreaching campaign that ended in catastrophe and helped bring about the city's eventual defeat. Many readers have taken the arrangement as a tacit verdict — a power that recognizes no limit but its own strength may in the end be undone by it.",
+          "options": [
+            "The Melians beat Athens by appealing to divine justice.",
+            "Thucydides openly condemned the Athenians in a long commentary.",
+            "Thucydides pits justice against power at Melos and may silently pass judgment on power.",
+            "Ancient rules of war protected neutral states.",
+            "The Sicilian expedition was Athens' greatest victory."
+          ],
+          "answer": 3,
+          "key": "정의에 호소한 멜로스와 힘의 논리를 내세운 아테네를 맞세우고, 그 뒤에 시칠리아 원정의 참패를 놓아 말없이 심판했다는 것이 요지이다. 투키디데스는 “논평하지 않았다”고 했고, 시칠리아 원정은 재앙이었다.",
+          "why": [
+            "① The Melians beat Athens by appealing to divine justice. — “멜로스 사람들은 신의 정의에 호소해 아테네를 이겼다”는 말이다. 멜로스는 떨어졌고 남자는 죽고 여자와 아이들은 노예가 되었다.",
+            "② Thucydides openly condemned the Athenians in a long commentary. — “투키디데스는 긴 논평에서 아테네를 노골적으로 비난했다”는 말이다. 그는 아무 말도 덧붙이지 않았다.",
+            "③ Thucydides pits justice against power at Melos and may silently pass judgment on power. — “투키디데스는 멜로스에서 정의와 힘을 맞세우고, 말없이 힘에 심판을 내렸을지도 모른다”는 말이다. 글의 요지와 맞는다.",
+            "④ Ancient rules of war protected neutral states. — “고대의 전쟁 규칙은 중립국을 지켰다”는 말이다. 멜로스는 중립을 지키려 했지만 떨어졌다.",
+            "⑤ The Sicilian expedition was Athens' greatest victory. — “시칠리아 원정은 아테네의 가장 큰 승리였다”는 말이다. 그 원정은 재앙으로 끝났다."
+          ],
+          "trap": "②는 “offers no comment(아무 말도 덧붙이지 않았다)”를 뒤집은 말이다. 심판은 말로 한 것이 아니라 배열로 한 것이다.",
+          "trans": "[지문] 기원전 416년, 아테네와 스파르타 사이의 긴 전쟁 중에 아테네 함대가 작은 섬 멜로스에 닿았다. 멜로스는 중립을 지키려 했던 섬이다. 공격을 시작하기 전에 아테네 사절들은 그 섬의 관리들과 이야기를 나누었다. 그 대화를 다시 쓴 역사가 투키디데스는 이를 나라가 어떻게 처신해야 하는지에 대한 두 가지 생각을 다투는 것으로 보여 준다. 멜로스 사람들은 정의에 호소했다. 그들은 아테네에 잘못한 것이 없었고, 신들이 옳은 편을 들어 주기를 바랐다. 그러나 아테네 사람들은 그런 조건으로는 논쟁하려 하지 않았다. 정의의 문제는 힘이 같은 사이에서만 생긴다고 선언하면서 말이다. 그렇지 않으면 [u]강한 자는 할 수 있는 일을 하고 약한 자는 당해야 할 일을 당한다[/u]. 굴복하면 멜로스를 멸망에서 건질 수 있고, 저항하면 아무것도 얻을 수 없다고 그들은 덧붙였다. 멜로스 사람들은 그런 값으로 안전을 사기를 꺼려 항복을 거부했다. 포위 끝에 도시가 떨어졌고, 아테네 사람들은 남자를 죽이고 여자와 아이들을 노예로 삼았다. 투키디데스는 아무 말도 덧붙이지 않지만, 이 일을 시칠리아 원정에 대한 이야기 바로 앞에 놓는다. 힘을 너무 믿고 벌인 그 원정은 재앙으로 끝나 아테네가 끝내 지는 데 한몫했다. 많은 독자는 그 배열을 말없는 심판으로 받아들였다. 자기 힘 외에는 한계를 알지 못하는 권력은 끝내 그 힘 때문에 망할 수 있다는 심판이다.\n\n[문항] 이 글의 중심 생각을 가장 잘 말한 것은 무엇인가?\n[보기] ① 멜로스 사람들은 신의 정의에 호소해 아테네를 이겼다. ② 투키디데스는 긴 논평에서 아테네를 노골적으로 비난했다. ③ 투키디데스는 멜로스에서 정의와 힘을 맞세우고, 말없이 힘에 심판을 내렸을지도 모른다. ④ 고대의 전쟁 규칙은 중립국을 지켰다. ⑤ 시칠리아 원정은 아테네의 가장 큰 승리였다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 21,
+          "points": 4,
+          "type": "독해",
+          "stem": "What does the underlined sentence mean?",
+          "passage": "In 416 BCE, during the long war between Athens and Sparta, an Athenian fleet arrived at the small island of Melos, which had tried to remain neutral, and before launching an assault, the Athenian envoys conferred with the island's magistrates. The historian Thucydides, who reconstructed the exchange, presents it as a debate between two conceptions of how states ought to comport themselves.\nThe Melians appealed to justice: they had done Athens no wrong, and the gods, they hoped, would favor the side that was in the right. The Athenians, however, refused to argue on those terms, declaring that questions of justice arise only between equals in power; otherwise [u]the strong do what they can and the weak suffer what they must[/u]. Submission, they added, would spare Melos from destruction, while resistance would gain it nothing.\nThe Melians, unwilling to buy their safety at such a price, refused to surrender; after a siege the city fell, and the Athenians killed the men and enslaved the women and children. Thucydides offers no comment, but he places the episode just before his account of the Athenian expedition to Sicily, the overreaching campaign that ended in catastrophe and helped bring about the city's eventual defeat. Many readers have taken the arrangement as a tacit verdict — a power that recognizes no limit but its own strength may in the end be undone by it.",
+          "options": [
+            "With unequal power, might, not right, decides.",
+            "Strong states must protect weaker ones.",
+            "Weak states win if they endure long enough.",
+            "The gods reward those who suffer patiently.",
+            "Strong and weak states suffer equally in any war."
+          ],
+          "answer": 1,
+          "key": "아테네 사절은 정의는 힘이 같은 사이에서만 따진다며 이 말을 했다. 힘이 다르면 옳고 그름이 아니라 힘이 결과를 정한다는 뜻이다. 강자의 보호 의무나 신의 보상은 아테네가 물리친 생각이다.",
+          "why": [
+            "① With unequal power, might, not right, decides. — “힘이 다르면 옳고 그름이 아니라 힘이 정한다”는 말이다. 정의는 힘이 같은 사이에서만 따진다는 아테네의 말과 같다.",
+            "② Strong states must protect weaker ones. — “강한 나라는 약한 나라를 지켜야 한다”는 말이다. 아테네가 물리친 생각이다.",
+            "③ Weak states win if they endure long enough. — “약한 나라는 오래 버티면 이긴다”는 말이다. 멜로스는 저항했다가 떨어졌다.",
+            "④ The gods reward those who suffer patiently. — “신들은 참고 견디는 사람에게 상을 준다”는 말이다. 멜로스가 바랐지만 아테네가 물리친 생각이다.",
+            "⑤ Strong and weak states suffer equally in any war. — “강한 나라와 약한 나라는 어떤 전쟁에서도 똑같이 고통받는다”는 말이다. 글에 없는 내용이다."
+          ],
+          "trap": "밑줄 친 문장은 아테네 사절의 말이다. 멜로스의 희망(②, ④)과 아테네의 주장을 가려야 한다.",
+          "trans": "[지문] 기원전 416년, 아테네와 스파르타 사이의 긴 전쟁 중에 아테네 함대가 작은 섬 멜로스에 닿았다. 멜로스는 중립을 지키려 했던 섬이다. 공격을 시작하기 전에 아테네 사절들은 그 섬의 관리들과 이야기를 나누었다. 그 대화를 다시 쓴 역사가 투키디데스는 이를 나라가 어떻게 처신해야 하는지에 대한 두 가지 생각을 다투는 것으로 보여 준다. 멜로스 사람들은 정의에 호소했다. 그들은 아테네에 잘못한 것이 없었고, 신들이 옳은 편을 들어 주기를 바랐다. 그러나 아테네 사람들은 그런 조건으로는 논쟁하려 하지 않았다. 정의의 문제는 힘이 같은 사이에서만 생긴다고 선언하면서 말이다. 그렇지 않으면 [u]강한 자는 할 수 있는 일을 하고 약한 자는 당해야 할 일을 당한다[/u]. 굴복하면 멜로스를 멸망에서 건질 수 있고, 저항하면 아무것도 얻을 수 없다고 그들은 덧붙였다. 멜로스 사람들은 그런 값으로 안전을 사기를 꺼려 항복을 거부했다. 포위 끝에 도시가 떨어졌고, 아테네 사람들은 남자를 죽이고 여자와 아이들을 노예로 삼았다. 투키디데스는 아무 말도 덧붙이지 않지만, 이 일을 시칠리아 원정에 대한 이야기 바로 앞에 놓는다. 힘을 너무 믿고 벌인 그 원정은 재앙으로 끝나 아테네가 끝내 지는 데 한몫했다. 많은 독자는 그 배열을 말없는 심판으로 받아들였다. 자기 힘 외에는 한계를 알지 못하는 권력은 끝내 그 힘 때문에 망할 수 있다는 심판이다.\n\n[문항] 밑줄 친 문장(the strong do what they can and the weak suffer what they must)은 무슨 뜻인가?\n[보기] ① 힘이 다르면 옳고 그름이 아니라 힘이 정한다. ② 강한 나라는 약한 나라를 지켜야 한다. ③ 약한 나라는 오래 버티면 이긴다. ④ 신들은 참고 견디는 사람에게 상을 준다. ⑤ 강한 나라와 약한 나라는 어떤 전쟁에서도 똑같이 고통받는다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 돈키호테 (22번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 12,
+      "instr": "Which of the following is the most appropriate title for the passage?",
+      "items": [
+        {
+          "no": 22,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following is the most appropriate title for the passage?",
+          "passage": "In 1605 Miguel de Cervantes published the first part of Don Quixote, the story of an aging gentleman who devours so many tales of chivalry that he sets out to become a knight himself. The book was an immediate success, and readers awaited its continuation avidly; before Cervantes could complete it, however, a rival forestalled him. In 1614 a sequel appeared under the name Alonso Fernandez de Avellaneda, a pseudonym whose owner has never been identified with certainty. Its preface mocked Cervantes for his age and — more cruelly — for the hand he had lost the use of in battle.\nCervantes took his revenge inside the fiction itself: in his own second part, published in 1615, the characters learn that a false history of their adventures is circulating. Don Quixote, leafing through a copy, finds it rife with errors, and because the impostor's Quixote had traveled to the jousts at Zaragoza, the real one changes his plans and goes to Barcelona instead, determined to expose the other book as a fabrication. Later he even meets a character from the rival novel and persuades him to make a formal declaration that the Quixote and Sancho he had known were frauds.\nIn this episode Cervantes does something remarkably modern, for rather than simply [u]upbraiding[/u] the forger in a preface, he folds the dispute into the story, letting his characters become cognizant that they have a public life in print. The theft, in a sense, provoked one of the earliest and most whimsical experiments in fiction that reflects on its own making.",
+          "options": [
+            "How Avellaneda Became Spain's Most Celebrated Novelist",
+            "The Origins of Chivalric Romance in Spain",
+            "Seventeenth-Century Jousts at Zaragoza",
+            "Why Literary Sequels Always Disappoint Readers",
+            "A Sequel Turned Against Its Thief"
+          ],
+          "answer": 5,
+          "key": "남이 먼저 낸 가짜 속편을 세르반테스가 자기 2부 이야기 안으로 끌어들여 되갚았다는 글이라 “도둑에게 되돌려 준 속편”이 제목으로 맞다. 사라고사는 가짜 속편의 행선지로만 나온다.",
+          "why": [
+            "① How Avellaneda Became Spain's Most Celebrated Novelist — “아베야네다가 어떻게 스페인에서 가장 칭송받는 소설가가 되었는가”라는 제목이다. 아베야네다는 가짜 속편을 낸 사람이다.",
+            "② The Origins of Chivalric Romance in Spain — “스페인 기사 이야기의 기원”이라는 제목이다. 기사 이야기의 기원이 글의 중심이 아니다.",
+            "③ Seventeenth-Century Jousts at Zaragoza — “17세기 사라고사의 마상 시합”이라는 제목이다. 사라고사는 가짜 속편의 행선지로만 나온다.",
+            "④ Why Literary Sequels Always Disappoint Readers — “문학 속편이 왜 늘 독자를 실망시키는가”라는 제목이다. 속편이 실망시킨다는 글이 아니다.",
+            "⑤ A Sequel Turned Against Its Thief — “도둑에게 되돌려 준 속편”이라는 제목이다. 가짜 속편을 이야기 안으로 끌어들여 되갚았다는 글과 맞는다."
+          ],
+          "trap": "③은 사라고사라는 지명만 보고 고르기 쉬운 함정이다. 사라고사는 진짜 돈키호테가 가지 않은 곳일 뿐이다.",
+          "trans": "[지문] 1605년 미겔 데 세르반테스는 『돈키호테』 1부를 냈다. 기사 이야기를 너무 많이 읽어 스스로 기사가 되려고 나선 늙은 신사에 대한 이야기이다. 그 책은 곧바로 성공했고, 독자들은 그 뒤를 간절히 기다렸다. 그러나 세르반테스가 그 뒤를 다 쓰기도 전에 경쟁자가 그를 앞질렀다. 1614년에 속편이 나왔다. 알론소 페르난데스 데 아베야네다라는 이름 아래 나온 것이다. 가짜 이름의 주인이 누구인지 지금도 확실하게 밝혀지지 않았다. 그 서문은 세르반테스를 나이로 조롱했고, 더 심하게는 전투에서 한쪽 손을 쓰지 못하게 된 일을 조롱했다. 세르반테스는 이야기 안에서 되갚았다. 1615년에 나온 그 자신의 2부에서 등장인물들은 자기 모험에 대한 가짜 역사가 돌아다닌다는 것을 알게 된다. 돈키호테는 그 책을 넘겨보며 틀린 것이 가득하다는 것을 알고, 가짜 돈키호테가 사라고사의 마상 시합에 갔으므로 진짜 돈키호테는 계획을 바꾸어 바르셀로나로 간다. 다른 책이 지어낸 이야기임을 드러내겠다는 뜻이다. 나중에는 경쟁 소설에 나온 인물을 만나 그 인물로 하여금 자기가 알던 돈키호테와 산초가 가짜였다고 공식적으로 말하게 한다. 이 대목에서 세르반테스는 놀라울 만큼 지금과 닮은 일을 한다. 서문에서 위조자를 그저 [u]호되게 나무라는[/u] 대신, 그 다툼을 이야기 속으로 접어 넣기 때문이다. 등장인물들이 인쇄된 글로 대중 앞에 선 삶을 가진다는 것을 알게 하면서 말이다. 그 도둑질은, 어떤 뜻에서는, 스스로를 되돌아보는 이야기 쓰기에서 가장 이르고 가장 재치 있는 실험 가운데 하나를 불러일으켰다.\n\n[문항] 이 글의 제목으로 가장 알맞은 것은 무엇인가?\n[보기] ① 아베야네다가 어떻게 스페인에서 가장 칭송받는 소설가가 되었는가 ② 스페인 기사 이야기의 기원 ③ 17세기 사라고사의 마상 시합 ④ 문학 속편이 왜 늘 독자를 실망시키는가 ⑤ 도둑에게 되돌려 준 속편",
+          "needsKimDecision": false
+        },
+        {
+          "no": 23,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following is closest in meaning to the underlined word?",
+          "passage": "In 1605 Miguel de Cervantes published the first part of Don Quixote, the story of an aging gentleman who devours so many tales of chivalry that he sets out to become a knight himself. The book was an immediate success, and readers awaited its continuation avidly; before Cervantes could complete it, however, a rival forestalled him. In 1614 a sequel appeared under the name Alonso Fernandez de Avellaneda, a pseudonym whose owner has never been identified with certainty. Its preface mocked Cervantes for his age and — more cruelly — for the hand he had lost the use of in battle.\nCervantes took his revenge inside the fiction itself: in his own second part, published in 1615, the characters learn that a false history of their adventures is circulating. Don Quixote, leafing through a copy, finds it rife with errors, and because the impostor's Quixote had traveled to the jousts at Zaragoza, the real one changes his plans and goes to Barcelona instead, determined to expose the other book as a fabrication. Later he even meets a character from the rival novel and persuades him to make a formal declaration that the Quixote and Sancho he had known were frauds.\nIn this episode Cervantes does something remarkably modern, for rather than simply [u]upbraiding[/u] the forger in a preface, he folds the dispute into the story, letting his characters become cognizant that they have a public life in print. The theft, in a sense, provoked one of the earliest and most whimsical experiments in fiction that reflects on its own making.",
+          "options": [
+            "emulating",
+            "placating",
+            "coaxing",
+            "venerating",
+            "berating"
+          ],
+          "answer": 5,
+          "key": "upbraid는 “호되게 나무라다”라 berating과 가깝다. 가짜 속편이 세르반테스를 조롱했으니 서문에서 “꾸짖는” 대신 이야기 안에서 갚았다는 흐름이다.",
+          "why": [
+            "① emulating — “본받는”이라는 뜻이다. 나무라는 것과 다르다.",
+            "② placating — “달래는”이라는 뜻이다. 나무라는 것과 반대이다.",
+            "③ coaxing — “꾀어 내는”이라는 뜻이다. 나무라는 것과 다르다.",
+            "④ venerating — “받드는”이라는 뜻이다. 나무라는 것과 반대이다.",
+            "⑤ berating — “호되게 나무라는”이라는 뜻이다. upbraid와 같은 뜻이다."
+          ],
+          "trap": "글은 “서문에서 꾸짖는 대신 이야기 안에서 갚았다”고 했다. 밑줄 친 낱말이 “꾸짖는” 쪽이라는 것을 문장에서 읽어야 한다.",
+          "trans": "[지문] 1605년 미겔 데 세르반테스는 『돈키호테』 1부를 냈다. 기사 이야기를 너무 많이 읽어 스스로 기사가 되려고 나선 늙은 신사에 대한 이야기이다. 그 책은 곧바로 성공했고, 독자들은 그 뒤를 간절히 기다렸다. 그러나 세르반테스가 그 뒤를 다 쓰기도 전에 경쟁자가 그를 앞질렀다. 1614년에 속편이 나왔다. 알론소 페르난데스 데 아베야네다라는 이름 아래 나온 것이다. 가짜 이름의 주인이 누구인지 지금도 확실하게 밝혀지지 않았다. 그 서문은 세르반테스를 나이로 조롱했고, 더 심하게는 전투에서 한쪽 손을 쓰지 못하게 된 일을 조롱했다. 세르반테스는 이야기 안에서 되갚았다. 1615년에 나온 그 자신의 2부에서 등장인물들은 자기 모험에 대한 가짜 역사가 돌아다닌다는 것을 알게 된다. 돈키호테는 그 책을 넘겨보며 틀린 것이 가득하다는 것을 알고, 가짜 돈키호테가 사라고사의 마상 시합에 갔으므로 진짜 돈키호테는 계획을 바꾸어 바르셀로나로 간다. 다른 책이 지어낸 이야기임을 드러내겠다는 뜻이다. 나중에는 경쟁 소설에 나온 인물을 만나 그 인물로 하여금 자기가 알던 돈키호테와 산초가 가짜였다고 공식적으로 말하게 한다. 이 대목에서 세르반테스는 놀라울 만큼 지금과 닮은 일을 한다. 서문에서 위조자를 그저 [u]호되게 나무라는[/u] 대신, 그 다툼을 이야기 속으로 접어 넣기 때문이다. 등장인물들이 인쇄된 글로 대중 앞에 선 삶을 가진다는 것을 알게 하면서 말이다. 그 도둑질은, 어떤 뜻에서는, 스스로를 되돌아보는 이야기 쓰기에서 가장 이르고 가장 재치 있는 실험 가운데 하나를 불러일으켰다.\n\n[문항] 밑줄 친 낱말(upbraiding)과 뜻이 가장 가까운 것은 무엇인가?\n[보기] ① emulating 본받는 ② placating 달래는 ③ coaxing 꾀어 내는 ④ venerating 받드는 ⑤ berating 호되게 나무라는",
+          "needsKimDecision": false
+        },
+        {
+          "no": 24,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following can be inferred from the passage?",
+          "passage": "In 1605 Miguel de Cervantes published the first part of Don Quixote, the story of an aging gentleman who devours so many tales of chivalry that he sets out to become a knight himself. The book was an immediate success, and readers awaited its continuation avidly; before Cervantes could complete it, however, a rival forestalled him. In 1614 a sequel appeared under the name Alonso Fernandez de Avellaneda, a pseudonym whose owner has never been identified with certainty. Its preface mocked Cervantes for his age and — more cruelly — for the hand he had lost the use of in battle.\nCervantes took his revenge inside the fiction itself: in his own second part, published in 1615, the characters learn that a false history of their adventures is circulating. Don Quixote, leafing through a copy, finds it rife with errors, and because the impostor's Quixote had traveled to the jousts at Zaragoza, the real one changes his plans and goes to Barcelona instead, determined to expose the other book as a fabrication. Later he even meets a character from the rival novel and persuades him to make a formal declaration that the Quixote and Sancho he had known were frauds.\nIn this episode Cervantes does something remarkably modern, for rather than simply [u]upbraiding[/u] the forger in a preface, he folds the dispute into the story, letting his characters become cognizant that they have a public life in print. The theft, in a sense, provoked one of the earliest and most whimsical experiments in fiction that reflects on its own making.",
+          "options": [
+            "Cervantes changed his plot partly because of the rival book.",
+            "Cervantes revealed Avellaneda's true identity in his second part.",
+            "Readers received the first part of Don Quixote poorly.",
+            "Cervantes and Avellaneda later met and settled their quarrel.",
+            "A character from Cervantes's novel wrote the false sequel."
+          ],
+          "answer": 1,
+          "key": "가짜 돈키호테가 사라고사에 갔기 때문에 진짜는 계획을 바꿔 바르셀로나로 간다고 했다. 경쟁 책에 맞서 줄거리를 바꿨다는 추론이 맞다. 아베야네다의 정체는 지금도 확실하지 않고 1부는 곧바로 성공했으니 반대이며, 둘이 화해했다는 말은 없고, 가짜 속편의 등장인물을 만난 일을 “등장인물이 썼다”로 비튼 문장도 틀리다.",
+          "why": [
+            "① Cervantes changed his plot partly because of the rival book. — “세르반테스는 경쟁 책 때문에 줄거리를 부분적으로 바꿨다”는 말이다. 가짜 돈키호테가 사라고사에 갔으므로 진짜는 바르셀로나로 간다고 했다.",
+            "② Cervantes revealed Avellaneda's true identity in his second part. — “세르반테스는 2부에서 아베야네다의 진짜 정체를 밝혔다”는 말이다. 그 정체는 지금도 확실하지 않다고 했다.",
+            "③ Readers received the first part of Don Quixote poorly. — “독자들은 돈키호테 1부를 차갑게 받았다”는 말이다. 1부는 곧바로 성공했다고 했다.",
+            "④ Cervantes and Avellaneda later met and settled their quarrel. — “세르반테스와 아베야네다는 나중에 만나 다툼을 풀었다”는 말이다. 글에 없는 내용이다.",
+            "⑤ A character from Cervantes's novel wrote the false sequel. — “세르반테스 소설의 등장인물이 가짜 속편을 썼다”는 말이다. 진짜 돈키호테가 가짜 소설의 등장인물을 만났을 뿐이다."
+          ],
+          "trap": "⑤는 “등장인물을 만났다”를 “등장인물이 썼다”로 바꾼 말이다. 누가 누구를 만났는지를 확인해야 한다.",
+          "trans": "[지문] 1605년 미겔 데 세르반테스는 『돈키호테』 1부를 냈다. 기사 이야기를 너무 많이 읽어 스스로 기사가 되려고 나선 늙은 신사에 대한 이야기이다. 그 책은 곧바로 성공했고, 독자들은 그 뒤를 간절히 기다렸다. 그러나 세르반테스가 그 뒤를 다 쓰기도 전에 경쟁자가 그를 앞질렀다. 1614년에 속편이 나왔다. 알론소 페르난데스 데 아베야네다라는 이름 아래 나온 것이다. 가짜 이름의 주인이 누구인지 지금도 확실하게 밝혀지지 않았다. 그 서문은 세르반테스를 나이로 조롱했고, 더 심하게는 전투에서 한쪽 손을 쓰지 못하게 된 일을 조롱했다. 세르반테스는 이야기 안에서 되갚았다. 1615년에 나온 그 자신의 2부에서 등장인물들은 자기 모험에 대한 가짜 역사가 돌아다닌다는 것을 알게 된다. 돈키호테는 그 책을 넘겨보며 틀린 것이 가득하다는 것을 알고, 가짜 돈키호테가 사라고사의 마상 시합에 갔으므로 진짜 돈키호테는 계획을 바꾸어 바르셀로나로 간다. 다른 책이 지어낸 이야기임을 드러내겠다는 뜻이다. 나중에는 경쟁 소설에 나온 인물을 만나 그 인물로 하여금 자기가 알던 돈키호테와 산초가 가짜였다고 공식적으로 말하게 한다. 이 대목에서 세르반테스는 놀라울 만큼 지금과 닮은 일을 한다. 서문에서 위조자를 그저 [u]호되게 나무라는[/u] 대신, 그 다툼을 이야기 속으로 접어 넣기 때문이다. 등장인물들이 인쇄된 글로 대중 앞에 선 삶을 가진다는 것을 알게 하면서 말이다. 그 도둑질은, 어떤 뜻에서는, 스스로를 되돌아보는 이야기 쓰기에서 가장 이르고 가장 재치 있는 실험 가운데 하나를 불러일으켰다.\n\n[문항] 글에서 끌어낼 수 있는 것은 무엇인가?\n[보기] ① 세르반테스는 경쟁 책 때문에 줄거리를 부분적으로 바꿨다. ② 세르반테스는 2부에서 아베야네다의 진짜 정체를 밝혔다. ③ 독자들은 돈키호테 1부를 차갑게 받았다. ④ 세르반테스와 아베야네다는 나중에 만나 다툼을 풀었다. ⑤ 세르반테스 소설의 등장인물이 가짜 속편을 썼다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 크라우드스트라이크 (25번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "Which of the underlined words is NOT appropriate in the context?",
+      "items": [
+        {
+          "no": 25,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the underlined words is NOT appropriate in the context?",
+          "passage": "On 19 July 2024, millions of computers around the world abruptly crashed and displayed the blue error screen that Windows users dread. Airlines Ⓐ[u]grounded[/u] flights, hospitals postponed operations, and banks and broadcasters strove to keep running. The cause was not a cyberattack but a faulty software update from CrowdStrike — a cybersecurity company whose program runs deep inside the Windows operating system on many corporate machines. Microsoft later estimated that about 8.5 million devices had been Ⓑ[u]affected[/u].\nThe update itself was small, and the company withdrew it within about an hour and a half. Repairing the damage took far longer. Because the affected machines could not start normally, technicians often had to fix them one by one, sometimes in person, and some organizations needed days to recover fully.\nThe episode exposed a Ⓒ[u]paradox[/u] of modern computing: security software is given deep access to a system precisely so that it can protect it, but that same access means a single error can propagate with alarming velocity. And because a few firms supply such software to a large share of the world's businesses, the global economy has become Ⓓ[u]resilient[/u] to the mistakes of a handful of companies. Some specialists now urge organizations to test updates on a few machines before installing them everywhere and to keep backup systems that do not share the same Ⓔ[u]weaknesses[/u].",
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 4,
+          "key": "소수 회사의 보안 프로그램을 세계 기업 상당수가 쓰니, 그 몇 곳의 실수에 경제 전체가 “취약해졌다” vulnerable고 해야 흐름이 맞다. resilient(잘 견디는)는 반대이다.",
+          "why": [
+            "① Ⓐ grounded — “멈춰 세웠다”라는 뜻이다. 항공사가 비행기를 멈춰 세웠다는 말과 맞다.",
+            "② Ⓑ affected — “영향을 받았다”라는 뜻이다. 약 850만 대의 기기가 영향을 받았다는 말과 맞다.",
+            "③ Ⓒ paradox — “역설”이라는 뜻이다. 지키려고 깊이 들어간 것이 오히려 위험이 된다는 말과 맞다.",
+            "④ Ⓓ resilient — “잘 견디는”이라는 뜻이다. 몇 곳의 실수에 경제 전체가 휘청인다는 흐름과 반대이다. “취약한”이 되어야 맞다.",
+            "⑤ Ⓔ weaknesses — “약점”이라는 뜻이다. 같은 약점을 나누지 않는 백업 장치를 두라는 말과 맞다."
+          ],
+          "trap": "“has become ~ to the mistakes(실수에 ~해졌다)” 뒤에는 실수에 약해진다는 말이 와야 한다. 잘 견딘다는 말은 글의 흐름과 반대이다.",
+          "trans": "[지문] 2024년 7월 19일, 세계 곳곳에서 수백만 대의 컴퓨터가 갑자기 멈추고 윈도우 사용자가 두려워하는 파란 오류 화면을 보여 주었다. 항공사는 비행기를 [u]Ⓐ멈춰 세웠고[/u], 병원은 수술을 미뤘고, 은행과 방송사는 계속 돌아가려고 애썼다. 원인은 사이버 공격이 아니라 크라우드스트라이크라는 보안 회사의 잘못된 업데이트였다. 그 회사의 프로그램은 많은 회사 컴퓨터의 윈도우 운영체제 깊숙이 들어와 있다. 마이크로소프트는 나중에 약 850만 대의 기기가 [u]Ⓑ영향을 받았다[/u]고 밝혔다. 업데이트 자체는 작았고, 회사는 한 시간 반쯤 만에 그것을 거둬들였다. 피해를 고치는 데에는 훨씬 더 오래 걸렸다. 영향을 받은 기계는 정상적으로 시작할 수 없었으므로, 기술자들은 흔히 한 대씩, 때로는 직접 가서 고쳐야 했고, 일부 기관은 완전히 회복하는 데 며칠이 걸렸다. 이 일은 오늘날 컴퓨터의 [u]Ⓒ역설[/u]을 드러냈다. 보안 프로그램은 지키려고 시스템 깊숙이 들어갈 수 있게 되는데, 바로 그 깊은 접근 때문에 하나의 실수가 놀라울 만큼 빠르게 퍼질 수 있다. 또 몇몇 회사가 세계 기업의 큰 몫에 그런 프로그램을 공급하므로, 세계 경제는 몇몇 회사의 실수에 [u]Ⓓ잘 견디게[/u] 되었다. 이제는 일부 전문가가 기관에 업데이트를 모든 곳에 깔기 전에 몇 대의 기계에서 먼저 시험해 보라고 권하고, 같은 [u]Ⓔ약점[/u]을 나누지 않는 백업 장치를 두라고 권한다.\n\n[문항] 밑줄 친 낱말 가운데 문맥에 맞지 않는 것은 어느 것인가?\n[보기] ① Ⓐ ② Ⓑ ③ Ⓒ ④ Ⓓ ⑤ Ⓔ",
+          "needsKimDecision": false
+        },
+        {
+          "no": 26,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following is true according to the passage?",
+          "passage": "On 19 July 2024, millions of computers around the world abruptly crashed and displayed the blue error screen that Windows users dread. Airlines Ⓐ[u]grounded[/u] flights, hospitals postponed operations, and banks and broadcasters strove to keep running. The cause was not a cyberattack but a faulty software update from CrowdStrike — a cybersecurity company whose program runs deep inside the Windows operating system on many corporate machines. Microsoft later estimated that about 8.5 million devices had been Ⓑ[u]affected[/u].\nThe update itself was small, and the company withdrew it within about an hour and a half. Repairing the damage took far longer. Because the affected machines could not start normally, technicians often had to fix them one by one, sometimes in person, and some organizations needed days to recover fully.\nThe episode exposed a Ⓒ[u]paradox[/u] of modern computing: security software is given deep access to a system precisely so that it can protect it, but that same access means a single error can propagate with alarming velocity. And because a few firms supply such software to a large share of the world's businesses, the global economy has become Ⓓ[u]resilient[/u] to the mistakes of a handful of companies. Some specialists now urge organizations to test updates on a few machines before installing them everywhere and to keep backup systems that do not share the same Ⓔ[u]weaknesses[/u].",
+          "options": [
+            "A faulty update, not hackers, caused the crashes.",
+            "Hospitals were unaffected by the outage.",
+            "Most machines were repaired remotely within minutes.",
+            "The update was withdrawn only after weeks.",
+            "Only a few hundred computers were affected."
+          ],
+          "answer": 1,
+          "key": "원인은 사이버 공격이 아니라 보안 회사(크라우드스트라이크)의 잘못된 업데이트였다고 했다. 병원은 수술을 미뤘고, 기계는 하나씩, 때로 직접 가서 고쳐야 했으니 두 문장은 글과 다르다. 업데이트는 한 시간 반쯤 만에 거둬들였고, 약 850만 대가 피해를 입었다.",
+          "why": [
+            "① A faulty update, not hackers, caused the crashes. — “잘못된 업데이트가 해커가 아니라 멈춤의 까닭이었다”는 말이다. 글에 그대로 있다.",
+            "② Hospitals were unaffected by the outage. — “병원은 멈춤의 영향을 받지 않았다”는 말이다. 병원은 수술을 미뤘다고 했다.",
+            "③ Most machines were repaired remotely within minutes. — “대부분의 기계는 몇 분 안에 멀리서 고쳐졌다”는 말이다. 한 대씩, 때로는 직접 가서 고쳐야 했다.",
+            "④ The update was withdrawn only after weeks. — “업데이트는 몇 주가 지나서야 거둬들여졌다”는 말이다. 한 시간 반쯤 만에 거둬들였다고 했다.",
+            "⑤ Only a few hundred computers were affected. — “수백 대의 컴퓨터만 영향을 받았다”는 말이다. 약 850만 대가 피해를 입었다고 했다."
+          ],
+          "trap": "④와 ⑤는 숫자를 바꾼 말이다. “한 시간 반”과 “몇 주”, “850만 대”와 “수백 대”를 확인해야 한다.",
+          "trans": "[지문] 2024년 7월 19일, 세계 곳곳에서 수백만 대의 컴퓨터가 갑자기 멈추고 윈도우 사용자가 두려워하는 파란 오류 화면을 보여 주었다. 항공사는 비행기를 [u]Ⓐ멈춰 세웠고[/u], 병원은 수술을 미뤘고, 은행과 방송사는 계속 돌아가려고 애썼다. 원인은 사이버 공격이 아니라 크라우드스트라이크라는 보안 회사의 잘못된 업데이트였다. 그 회사의 프로그램은 많은 회사 컴퓨터의 윈도우 운영체제 깊숙이 들어와 있다. 마이크로소프트는 나중에 약 850만 대의 기기가 [u]Ⓑ영향을 받았다[/u]고 밝혔다. 업데이트 자체는 작았고, 회사는 한 시간 반쯤 만에 그것을 거둬들였다. 피해를 고치는 데에는 훨씬 더 오래 걸렸다. 영향을 받은 기계는 정상적으로 시작할 수 없었으므로, 기술자들은 흔히 한 대씩, 때로는 직접 가서 고쳐야 했고, 일부 기관은 완전히 회복하는 데 며칠이 걸렸다. 이 일은 오늘날 컴퓨터의 [u]Ⓒ역설[/u]을 드러냈다. 보안 프로그램은 지키려고 시스템 깊숙이 들어갈 수 있게 되는데, 바로 그 깊은 접근 때문에 하나의 실수가 놀라울 만큼 빠르게 퍼질 수 있다. 또 몇몇 회사가 세계 기업의 큰 몫에 그런 프로그램을 공급하므로, 세계 경제는 몇몇 회사의 실수에 [u]Ⓓ잘 견디게[/u] 되었다. 이제는 일부 전문가가 기관에 업데이트를 모든 곳에 깔기 전에 몇 대의 기계에서 먼저 시험해 보라고 권하고, 같은 [u]Ⓔ약점[/u]을 나누지 않는 백업 장치를 두라고 권한다.\n\n[문항] 글에 따르면 사실인 것은 무엇인가?\n[보기] ① 잘못된 업데이트가 해커가 아니라 멈춤의 까닭이었다. ② 병원은 멈춤의 영향을 받지 않았다. ③ 대부분의 기계는 몇 분 안에 멀리서 고쳐졌다. ④ 업데이트는 몇 주가 지나서야 거둬들여졌다. ⑤ 수백 대의 컴퓨터만 영향을 받았다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 천일야화 (27번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 12,
+      "instr": "What is the passage mainly about?",
+      "items": [
+        {
+          "no": 27,
+          "points": 4,
+          "type": "독해",
+          "stem": "What is the passage mainly about?",
+          "passage": "Ask a reader to name a tale from The Thousand and One Nights, and the answer is likely to be Aladdin or Ali Baba. It is one of the ironies of literary history that neither story appears in any of the surviving medieval Arabic manuscripts of the collection.\nThe Nights reached Europe through the French scholar Antoine Galland, whose translation began to appear in 1704 and became a sensation almost overnight. Galland's main source was a Syrian manuscript copied centuries earlier, but it broke off long before the promised thousand and one nights were complete, and readers and publishers demanded more. In 1709 Galland met Hanna Diyab, a young Maronite Christian from Aleppo who was visiting Paris and who told him a number of stories from memory, which Galland noted down in his diary. Several, including the tales we now know as Aladdin and Ali Baba, appeared in later volumes of the translation, retold in Galland's elegant French.\nFor nearly three centuries, Diyab's part was almost forgotten, while scholars searched in vain for the Arabic originals of these orphan tales, and some manuscripts that purported to contain them turned out to be translations back into Arabic from Galland's French. Only in recent decades, through the study of the travel memoir Diyab himself wrote, has the young storyteller begun to garner credit.\nThe history of the Nights is thus a history of collaboration across languages — one in which the line between translating and creating is difficult to delineate. The most famous Arabian tales in the world may owe their shape as much to a Syrian traveler and a French scholar as to any medieval source.",
+          "options": [
+            "the structure of medieval Arabic poetry",
+            "the life and adventures of Scheherazade in Baghdad",
+            "how Aladdin and Ali Baba entered the Nights",
+            "the economics of publishing in eighteenth-century Paris",
+            "Aleppo's history as a trading city"
+          ],
+          "answer": 3,
+          "key": "알라딘과 알리바바가 아랍어 필사본에는 없고, 디야브가 들려준 이야기를 갈랑이 프랑스어로 옮기면서 천일야화에 들어갔다는 과정을 다룬 글이다. 셰에라자드나 알레포 역사는 나오지 않는다.",
+          "why": [
+            "① the structure of medieval Arabic poetry — “중세 아랍 시의 짜임”이라는 뜻이다. 시의 짜임이 글의 중심이 아니다.",
+            "② the life and adventures of Scheherazade in Baghdad — “바그다드에서 셰에라자드의 삶과 모험”이라는 뜻이다. 셰에라자드는 글에 나오지 않는다.",
+            "③ how Aladdin and Ali Baba entered the Nights — “알라딘과 알리바바가 어떻게 천일야화에 들어갔는가”라는 뜻이다. 디야브가 들려주고 갈랑이 옮긴 과정이 글의 중심이다.",
+            "④ the economics of publishing in eighteenth-century Paris — “18세기 파리 출판의 경제”라는 뜻이다. 출판의 돈 이야기가 아니다.",
+            "⑤ Aleppo's history as a trading city — “무역 도시로서의 알레포의 역사”라는 뜻이다. 알레포는 디야브의 고향으로만 나온다."
+          ],
+          "trap": "첫 문장이 “독자에게 물으면 알라딘이나 알리바바라고 답한다”로 시작한다. 글이 묻는 것은 그 이야기들이 어떻게 들어갔는가이다.",
+          "trans": "[지문] 독자에게 『천일야화』에서 이야기 하나를 대 보라고 하면, 그 답은 알라딘이나 알리바바일 가능성이 크다. 문학사에서 아이러니한 것은 그 두 이야기가 남아 있는 중세 아랍어 필사본에는 어느 것에도 나오지 않는다는 것이다. 『천일야화』는 프랑스 학자 앙투안 갈랑을 통해 유럽에 닿았다. 그의 번역은 1704년부터 나오기 시작했고, 하룻밤 사이에 큰 인기를 끌었다. 갈랑의 주된 원본은 몇 세기 전에 베낀 시리아 필사본이었지만, 약속한 천일야가 다 채워지기도 전에 중간에 끊겼고, 독자와 출판사는 더 많은 이야기를 요구했다. 1709년 갈랑은 파리를 찾은 알레포 출신의 젊은 마론파 그리스도교인 한나 디야브를 만났다. 디야브는 기억에 기대어 여러 이야기를 들려주었고, 갈랑은 이를 일기에 적었다. 그 가운데 지금 알라딘과 알리바바로 아는 이야기를 비롯한 몇몇 이야기는 나중에 나온 번역의 권에 실렸고, 갈랑의 우아한 프랑스어로 다시 쓰였다. 거의 3세기 동안 디야브의 몫은 거의 잊혔다. 학자들은 이 고아 같은 이야기들의 아랍어 원본을 헛되이 찾았고, 그것을 담은 듯한 일부 필사본은 갈랑의 프랑스어를 다시 아랍어로 옮긴 것으로 밝혀졌다. 최근 수십 년이 되어서야, 디야브 자신이 쓴 여행 회고록을 연구하면서 젊은 이야기꾼이 비로소 인정을 받기 시작했다. 『천일야화』의 역사는 이렇게 여러 언어를 가로지르는 함께 일한 역사이다. 옮기는 일과 새로 만드는 일 사이의 선을 가리기 어려운 역사이다. 세계에서 가장 유명한 아라비아 이야기는 중세의 어느 원본 못지않게 시리아 여행자와 프랑스 학자에게 그 모습을 빚졌을지도 모른다.\n\n[문항] 이 글은 주로 무엇에 대한 것인가?\n[보기] ① 중세 아랍 시의 짜임 ② 바그다드에서 셰에라자드의 삶과 모험 ③ 알라딘과 알리바바가 어떻게 천일야화에 들어갔는가 ④ 18세기 파리 출판의 경제 ⑤ 무역 도시로서의 알레포의 역사",
+          "needsKimDecision": false
+        },
+        {
+          "no": 28,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following is true according to the passage?",
+          "passage": "Ask a reader to name a tale from The Thousand and One Nights, and the answer is likely to be Aladdin or Ali Baba. It is one of the ironies of literary history that neither story appears in any of the surviving medieval Arabic manuscripts of the collection.\nThe Nights reached Europe through the French scholar Antoine Galland, whose translation began to appear in 1704 and became a sensation almost overnight. Galland's main source was a Syrian manuscript copied centuries earlier, but it broke off long before the promised thousand and one nights were complete, and readers and publishers demanded more. In 1709 Galland met Hanna Diyab, a young Maronite Christian from Aleppo who was visiting Paris and who told him a number of stories from memory, which Galland noted down in his diary. Several, including the tales we now know as Aladdin and Ali Baba, appeared in later volumes of the translation, retold in Galland's elegant French.\nFor nearly three centuries, Diyab's part was almost forgotten, while scholars searched in vain for the Arabic originals of these orphan tales, and some manuscripts that purported to contain them turned out to be translations back into Arabic from Galland's French. Only in recent decades, through the study of the travel memoir Diyab himself wrote, has the young storyteller begun to garner credit.\nThe history of the Nights is thus a history of collaboration across languages — one in which the line between translating and creating is difficult to delineate. The most famous Arabian tales in the world may owe their shape as much to a Syrian traveler and a French scholar as to any medieval source.",
+          "options": [
+            "Galland's main source was a complete Egyptian manuscript.",
+            "Galland met Hanna Diyab in Paris in 1709.",
+            "Diyab's role was widely celebrated soon after 1709.",
+            "French readers paid little attention to Galland's translation.",
+            "Diyab was a Muslim scholar who lived in Cairo."
+          ],
+          "answer": 2,
+          "key": "갈랑은 1709년 파리에 와 있던 알레포 출신 디야브를 만났다고 했다. 갈랑의 주 원본은 중간에 끊긴 시리아 사본이었고, 디야브의 몫은 거의 3세기 동안 잊혔다고 했다. 번역은 곧바로 큰 인기를 끌었고, 디야브는 마론파 그리스도교인이다.",
+          "why": [
+            "① Galland's main source was a complete Egyptian manuscript. — “갈랑의 주 원본은 온전한 이집트 필사본이었다”는 말이다. 주 원본은 중간에 끊긴 시리아 사본이다.",
+            "② Galland met Hanna Diyab in Paris in 1709. — “갈랑은 1709년 파리에서 한나 디야브를 만났다”는 말이다. 글에 그대로 있다.",
+            "③ Diyab's role was widely celebrated soon after 1709. — “디야브의 몫은 1709년 직후 널리 칭송받았다”는 말이다. 거의 3세기 동안 잊혔다고 했다.",
+            "④ French readers paid little attention to Galland's translation. — “프랑스 독자들은 갈랑의 번역에 별 관심을 두지 않았다”는 말이다. 번역은 하룻밤 사이에 큰 인기를 끌었다고 했다.",
+            "⑤ Diyab was a Muslim scholar who lived in Cairo. — “디야브는 카이로에 살던 무슬림 학자였다”는 말이다. 디야브는 알레포 출신의 마론파 그리스도교인이다."
+          ],
+          "trap": "①은 원본을 두 군데서 바꾼 말이다. “온전한”이 아니라 “중간에 끊긴”, “이집트”가 아니라 “시리아” 사본이다.",
+          "trans": "[지문] 독자에게 『천일야화』에서 이야기 하나를 대 보라고 하면, 그 답은 알라딘이나 알리바바일 가능성이 크다. 문학사에서 아이러니한 것은 그 두 이야기가 남아 있는 중세 아랍어 필사본에는 어느 것에도 나오지 않는다는 것이다. 『천일야화』는 프랑스 학자 앙투안 갈랑을 통해 유럽에 닿았다. 그의 번역은 1704년부터 나오기 시작했고, 하룻밤 사이에 큰 인기를 끌었다. 갈랑의 주된 원본은 몇 세기 전에 베낀 시리아 필사본이었지만, 약속한 천일야가 다 채워지기도 전에 중간에 끊겼고, 독자와 출판사는 더 많은 이야기를 요구했다. 1709년 갈랑은 파리를 찾은 알레포 출신의 젊은 마론파 그리스도교인 한나 디야브를 만났다. 디야브는 기억에 기대어 여러 이야기를 들려주었고, 갈랑은 이를 일기에 적었다. 그 가운데 지금 알라딘과 알리바바로 아는 이야기를 비롯한 몇몇 이야기는 나중에 나온 번역의 권에 실렸고, 갈랑의 우아한 프랑스어로 다시 쓰였다. 거의 3세기 동안 디야브의 몫은 거의 잊혔다. 학자들은 이 고아 같은 이야기들의 아랍어 원본을 헛되이 찾았고, 그것을 담은 듯한 일부 필사본은 갈랑의 프랑스어를 다시 아랍어로 옮긴 것으로 밝혀졌다. 최근 수십 년이 되어서야, 디야브 자신이 쓴 여행 회고록을 연구하면서 젊은 이야기꾼이 비로소 인정을 받기 시작했다. 『천일야화』의 역사는 이렇게 여러 언어를 가로지르는 함께 일한 역사이다. 옮기는 일과 새로 만드는 일 사이의 선을 가리기 어려운 역사이다. 세계에서 가장 유명한 아라비아 이야기는 중세의 어느 원본 못지않게 시리아 여행자와 프랑스 학자에게 그 모습을 빚졌을지도 모른다.\n\n[문항] 글에 따르면 사실인 것은 무엇인가?\n[보기] ① 갈랑의 주 원본은 온전한 이집트 필사본이었다. ② 갈랑은 1709년 파리에서 한나 디야브를 만났다. ③ 디야브의 몫은 1709년 직후 널리 칭송받았다. ④ 프랑스 독자들은 갈랑의 번역에 별 관심을 두지 않았다. ⑤ 디야브는 카이로에 살던 무슬림 학자였다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 29,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following can be inferred from the passage?",
+          "passage": "Ask a reader to name a tale from The Thousand and One Nights, and the answer is likely to be Aladdin or Ali Baba. It is one of the ironies of literary history that neither story appears in any of the surviving medieval Arabic manuscripts of the collection.\nThe Nights reached Europe through the French scholar Antoine Galland, whose translation began to appear in 1704 and became a sensation almost overnight. Galland's main source was a Syrian manuscript copied centuries earlier, but it broke off long before the promised thousand and one nights were complete, and readers and publishers demanded more. In 1709 Galland met Hanna Diyab, a young Maronite Christian from Aleppo who was visiting Paris and who told him a number of stories from memory, which Galland noted down in his diary. Several, including the tales we now know as Aladdin and Ali Baba, appeared in later volumes of the translation, retold in Galland's elegant French.\nFor nearly three centuries, Diyab's part was almost forgotten, while scholars searched in vain for the Arabic originals of these orphan tales, and some manuscripts that purported to contain them turned out to be translations back into Arabic from Galland's French. Only in recent decades, through the study of the travel memoir Diyab himself wrote, has the young storyteller begun to garner credit.\nThe history of the Nights is thus a history of collaboration across languages — one in which the line between translating and creating is difficult to delineate. The most famous Arabian tales in the world may owe their shape as much to a Syrian traveler and a French scholar as to any medieval source.",
+          "options": [
+            "Galland invented Aladdin entirely on his own.",
+            "Some Arabic versions of Aladdin came from Galland's French.",
+            "Diyab wrote the tales in Arabic before meeting Galland.",
+            "Diyab himself translated Galland's French back into Arabic.",
+            "Scholars have always credited Diyab with every tale."
+          ],
+          "answer": 2,
+          "key": "알라딘이 담긴 듯한 필사본 일부가 갈랑의 프랑스어를 다시 아랍어로 옮긴 것이었다고 했다. 뒤의 아랍어판 일부가 갈랑의 글에 기댔다는 추론이 맞다. 갈랑은 디야브에게서 들었고 디야브는 기억으로 들려줬으니 반대이고, 디야브가 직접 다시 옮겼다는 말은 없으며, “늘·모든”은 오랫동안 잊혔다는 글과 맞지 않는 지나친 말이다.",
+          "why": [
+            "① Galland invented Aladdin entirely on his own. — “갈랑은 알라딘을 혼자서 완전히 지어냈다”는 말이다. 갈랑은 디야브에게서 들었다.",
+            "② Some Arabic versions of Aladdin came from Galland's French. — “알라딘의 일부 아랍어판은 갈랑의 프랑스어에서 왔다”는 말이다. 일부 필사본이 갈랑의 프랑스어를 다시 아랍어로 옮긴 것이라고 했다.",
+            "③ Diyab wrote the tales in Arabic before meeting Galland. — “디야브는 갈랑을 만나기 전에 그 이야기를 아랍어로 썼다”는 말이다. 디야브는 기억에 기대어 들려주었다.",
+            "④ Diyab himself translated Galland's French back into Arabic. — “디야브 자신이 갈랑의 프랑스어를 다시 아랍어로 옮겼다”는 말이다. 누가 다시 옮겼는지는 글에 없다.",
+            "⑤ Scholars have always credited Diyab with every tale. — “학자들은 늘 디야브에게 모든 이야기의 공을 돌렸다”는 말이다. 디야브의 몫은 거의 3세기 동안 잊혔다."
+          ],
+          "trap": "④는 “다시 아랍어로 옮긴 필사본이 있었다”를 “디야브가 옮겼다”로 바꾼 말이다. 누가 옮겼는지는 글에 나오지 않는다.",
+          "trans": "[지문] 독자에게 『천일야화』에서 이야기 하나를 대 보라고 하면, 그 답은 알라딘이나 알리바바일 가능성이 크다. 문학사에서 아이러니한 것은 그 두 이야기가 남아 있는 중세 아랍어 필사본에는 어느 것에도 나오지 않는다는 것이다. 『천일야화』는 프랑스 학자 앙투안 갈랑을 통해 유럽에 닿았다. 그의 번역은 1704년부터 나오기 시작했고, 하룻밤 사이에 큰 인기를 끌었다. 갈랑의 주된 원본은 몇 세기 전에 베낀 시리아 필사본이었지만, 약속한 천일야가 다 채워지기도 전에 중간에 끊겼고, 독자와 출판사는 더 많은 이야기를 요구했다. 1709년 갈랑은 파리를 찾은 알레포 출신의 젊은 마론파 그리스도교인 한나 디야브를 만났다. 디야브는 기억에 기대어 여러 이야기를 들려주었고, 갈랑은 이를 일기에 적었다. 그 가운데 지금 알라딘과 알리바바로 아는 이야기를 비롯한 몇몇 이야기는 나중에 나온 번역의 권에 실렸고, 갈랑의 우아한 프랑스어로 다시 쓰였다. 거의 3세기 동안 디야브의 몫은 거의 잊혔다. 학자들은 이 고아 같은 이야기들의 아랍어 원본을 헛되이 찾았고, 그것을 담은 듯한 일부 필사본은 갈랑의 프랑스어를 다시 아랍어로 옮긴 것으로 밝혀졌다. 최근 수십 년이 되어서야, 디야브 자신이 쓴 여행 회고록을 연구하면서 젊은 이야기꾼이 비로소 인정을 받기 시작했다. 『천일야화』의 역사는 이렇게 여러 언어를 가로지르는 함께 일한 역사이다. 옮기는 일과 새로 만드는 일 사이의 선을 가리기 어려운 역사이다. 세계에서 가장 유명한 아라비아 이야기는 중세의 어느 원본 못지않게 시리아 여행자와 프랑스 학자에게 그 모습을 빚졌을지도 모른다.\n\n[문항] 글에서 끌어낼 수 있는 것은 무엇인가?\n[보기] ① 갈랑은 알라딘을 혼자서 완전히 지어냈다. ② 알라딘의 일부 아랍어판은 갈랑의 프랑스어에서 왔다. ③ 디야브는 갈랑을 만나기 전에 그 이야기를 아랍어로 썼다. ④ 디야브 자신이 갈랑의 프랑스어를 다시 아랍어로 옮겼다. ⑤ 학자들은 늘 디야브에게 모든 이야기의 공을 돌렸다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "순서 배열 (30번)",
+      "kind": "logic",
+      "kind_label": "순서 배열",
+      "part": "논리",
+      "points": 4,
+      "instr": "Choose the most logical order of the sentences Ⓐ through Ⓔ.",
+      "items": [
+        {
+          "no": 30,
+          "points": 4,
+          "type": "순서 배열",
+          "stem": "Choose the most logical order of the sentences Ⓐ through Ⓔ.\nⒶ Their instinct proved sound, since the patina actually protects the metal beneath it from further corrosion.\nⒷ Over the following decades this process covered the statue in the pale green coating, or patina, that visitors know today.\nⒸ When the Statue of Liberty was dedicated in New York Harbor in 1886, its thin copper skin shone a reddish brown, like a new coin.\nⒹ When officials proposed painting the statue early in the twentieth century, many people objected to hiding its new color.\nⒺ Exposed to wind, rain, and salt air, however, the copper slowly reacted with the atmosphere.",
+          "passage": null,
+          "options": [
+            "Ⓒ - Ⓑ - Ⓔ - Ⓓ - Ⓐ",
+            "Ⓒ - Ⓔ - Ⓓ - Ⓑ - Ⓐ",
+            "Ⓔ - Ⓒ - Ⓑ - Ⓓ - Ⓐ",
+            "Ⓒ - Ⓔ - Ⓑ - Ⓓ - Ⓐ",
+            "Ⓒ - Ⓔ - Ⓑ - Ⓐ - Ⓓ"
+          ],
+          "answer": 4,
+          "key": "1886년 갓 세운 동상이 붉은 갈색이었다는 문장이 먼저, “그러나” 구리가 공기와 반응했다는 문장이 다음이다. 이 과정이 초록 녹을 입혔고, 칠하자는 제안에 사람들이 반대했으며, 그 직감(Their instinct)이 옳았다는 문장이 끝이다.",
+          "why": [
+            "① Ⓒ - Ⓑ - Ⓔ - Ⓓ - Ⓐ — Ⓑ의 “this process(이 과정)”는 Ⓔ의 반응을 받아야 하므로, Ⓔ보다 앞에 올 수 없다.",
+            "② Ⓒ - Ⓔ - Ⓓ - Ⓑ - Ⓐ — Ⓓ의 칠하자는 제안은 녹이 슨 뒤의 일인데, Ⓑ(녹이 슨 일)보다 앞에 오면 순서가 뒤집힌다.",
+            "③ Ⓔ - Ⓒ - Ⓑ - Ⓓ - Ⓐ — Ⓔ의 “however(그러나)”는 앞의 Ⓒ와 대비되는 말이므로, Ⓒ보다 앞에 올 수 없다.",
+            "④ Ⓒ - Ⓔ - Ⓑ - Ⓓ - Ⓐ — 갓 세운 동상의 붉은 갈색, 그러나 구리가 공기와 반응했다는 말, 그 과정이 초록 녹을 입힌 일, 칠하자는 제안에 반대한 일, 그 직감이 옳았다는 말로 자연스럽게 이어진다.",
+            "⑤ Ⓒ - Ⓔ - Ⓑ - Ⓐ - Ⓓ — Ⓐ의 “Their instinct(그들의 직감)”는 Ⓓ의 반대를 가리키므로, Ⓓ보다 앞에 올 수 없다."
+          ],
+          "trap": "“this process(이 과정)”와 “Their instinct(그들의 직감)” 같은 지시어가 무엇을 받는지가 순서의 열쇠이다. 지시어는 앞에 나온 말을 받아야 한다.",
+          "trans": "[문항] Ⓐ부터 Ⓔ까지의 문장을 가장 논리적인 순서로 배열한 것을 고르시오.\nⒶ 그들의 직감은 옳은 것으로 밝혀졌다. 녹이 사실은 그 아래 금속을 더 부식되는 것으로부터 지키고 있었기 때문이다.\nⒷ 그 뒤 수십 년 동안 이 과정은 동상을 오늘날 방문객이 아는 옅은 초록색 겉층, 곧 녹으로 덮었다.\nⒸ 1886년 뉴욕 항구에 자유의 여신상이 세워졌을 때, 그 얇은 구리 겉은 새 동전처럼 붉은 갈색으로 빛났다.\nⒹ 20세기 초에 관리들이 동상을 칠하자고 제안했을 때, 많은 사람이 그 새로운 색을 감추는 것에 반대했다.\nⒺ 그러나 바람과 비, 바닷바람에 닿아 구리는 천천히 대기와 반응했다.\n[보기] ① Ⓒ - Ⓑ - Ⓔ - Ⓓ - Ⓐ ② Ⓒ - Ⓔ - Ⓓ - Ⓑ - Ⓐ ③ Ⓔ - Ⓒ - Ⓑ - Ⓓ - Ⓐ ④ Ⓒ - Ⓔ - Ⓑ - Ⓓ - Ⓐ ⑤ Ⓒ - Ⓔ - Ⓑ - Ⓐ - Ⓓ",
+          "needsKimDecision": false
+        }
+      ]
+    }
+  ]
+}

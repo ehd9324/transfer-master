@@ -1,0 +1,1369 @@
+{
+ "school": "sungkyunkwan",
+ "schoolKo": "성균관대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 50,
+ "minutes": 90,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 5,
+ "pointNote": "문항당 2점 × 50문항 = 100점 · 오답 감점 없음 (사이트 FAQ: 맞은 문항 수를 100점으로 환산한 값. 실제 시험 배점은 모집요강에 없음. 사이트에 감점 규정 없음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-skku",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~5번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 10,
+   "instr": "[1-5] Choose the one that is closest in meaning to the underlined expression.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined expression.\nThe results of the long-awaited clinical trial were [u]equivocal[/u], lending modest support to both camps and settling none of the questions doctors cared about.",
+     "passage": null,
+     "options": [
+      "ambiguous",
+      "evasive",
+      "tentative",
+      "inconsequential",
+      "spurious"
+     ],
+     "answer": 1,
+     "key": "equivocal은 '어느 쪽으로도 해석될 수 있는, 확실하지 않은'이라는 뜻이다. 시험 결과가 두 진영을 조금씩만 뒷받침하고 아무 문제도 해결하지 못했다고 했으니 '모호한'이 맞는다.",
+     "why": [
+      "① ambiguous '모호한, 확실하지 않은' — 정답이다. equivocal과 뜻이 같다.",
+      "② evasive '얼버무리는, 피하는' — 사람이 일부러 답을 피할 때 쓰는 말이다. 주어가 시험 결과라 맞지 않는다.",
+      "③ tentative '잠정적인, 조심스러운' — 아직 확정되지 않았다는 뜻이지, 두 가지로 해석된다는 뜻이 아니다.",
+      "④ inconsequential '하찮은, 중요하지 않은' — 결과가 중요하지 않다는 뜻이 아니라, 뜻이 불확실하다는 말이다.",
+      "⑤ spurious '가짜의' — 진위가 의심스럽다는 뜻이지, 해석이 여러 가지라는 뜻이 아니다."
+     ],
+     "trap": "evasive는 '확실하지 않다'는 느낌이 비슷해 끌리지만, 사람이 일부러 피하는 뜻이라 시험 결과에는 맞지 않는다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오. 오래 기다린 임상 시험 결과는 모호해서, 양쪽 진영을 조금씩만 뒷받침했을 뿐 의사들이 중요하게 여긴 어떤 문제도 해결하지 못했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined expression.\nYears of [u]parsimonious[/u] budgeting left the city with well-paved roads but chronically understaffed libraries, clinics, and public schools.",
+     "passage": null,
+     "options": [
+      "prudent",
+      "tight-fisted",
+      "spartan",
+      "conservative",
+      "economical"
+     ],
+     "answer": 2,
+     "key": "parsimonious는 '돈을 지나치게 아끼는, 인색한'이라는 뜻이다. 길은 잘 닦였지만 도서관·진료소·학교 인력이 늘 부족했다는 나쁜 결과가 이어지니, 좋은 뜻의 '절약하는'이 아니라 '인색한'이 맞는다.",
+     "why": [
+      "① prudent '신중한, 현명한' — 돈을 조심스럽게 쓴다는 좋은 뜻이라, 인력이 늘 부족했다는 나쁜 결과와 맞지 않는다.",
+      "② tight-fisted '인색한, 돈을 꽉 쥐는' — 정답이다. parsimonious와 뜻이 같다.",
+      "③ spartan '검소한, 소박한' — 생활이 소박하다는 뜻이지, 돈을 안 써서 공공 시설이 부족해졌다는 뜻이 아니다.",
+      "④ conservative '보수적인, 조심스러운' — 돈을 아낀다는 뜻이 아니라 변화를 꺼린다는 뜻에 가깝다.",
+      "⑤ economical '경제적인, 아끼는' — 낭비하지 않는다는 좋은 뜻이라, 인력이 부족해졌다는 나쁜 결과와 맞지 않는다."
+     ],
+     "trap": "economical·prudent는 '아낀다'는 뜻이 같아 보이지만 좋은 뜻이라, 나쁜 결과가 나온 이 문장에는 맞지 않는다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오. 몇 년 동안 돈을 인색하게 쓴 탓에, 그 도시는 길은 잘 닦였지만 도서관과 진료소, 공립학교에는 늘 직원이 부족했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined expression.\nNegotiators hoped the ceasefire would [u]assuage[/u] public anger, but the protests only grew larger after the agreement was announced.",
+     "passage": null,
+     "options": [
+      "forestall",
+      "channel",
+      "allay",
+      "gauge",
+      "vent"
+     ],
+     "answer": 3,
+     "key": "assuage는 '(분노나 불안을) 누그러뜨리다'라는 뜻이다. 휴전이 대중의 분노를 달래기를 바랐다는 말이니 allay가 맞는다.",
+     "why": [
+      "① forestall '미리 막다' — 아직 일어나지 않은 일을 막는다는 뜻이지, 이미 있는 분노를 달래는 뜻이 아니다.",
+      "② channel '돌리다, 방향을 바꾸다' — 분노를 다른 곳으로 돌린다는 뜻이지, 누그러뜨린다는 뜻이 아니다.",
+      "③ allay '누그러뜨리다, 가라앉히다' — 정답이다. assuage와 뜻이 같다.",
+      "④ gauge '재다, 가늠하다' — 크기를 잰다는 뜻이지, 감정을 달래는 뜻이 아니다.",
+      "⑤ vent '터뜨리다, 토해내다' — 분노를 밖으로 드러낸다는 뜻으로, 달래는 뜻과 반대이다."
+     ],
+     "trap": "vent·channel은 분노와 함께 자주 쓰여 끌리지만, 뜻이 '달래다'가 아니라 '터뜨리다·돌리다'라 맞지 않는다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오. 협상가들은 휴전이 대중의 분노를 누그러뜨리기를 바랐지만, 합의가 발표된 뒤 시위는 오히려 더 커졌다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined expression.\nRather than confront the problem directly, the board chose to [u]gloss over[/u] the losses in its annual report to shareholders.",
+     "passage": null,
+     "options": [
+      "play down",
+      "write off",
+      "make up for",
+      "account for",
+      "spell out"
+     ],
+     "answer": 1,
+     "key": "gloss over는 '문제를 얼버무려 대충 넘기다'라는 뜻이다. 손실을 직접 마주하지 않고 연례 보고서에서 대충 넘겼다는 말이니 play down이 맞는다.",
+     "why": [
+      "① play down '축소해 말하다, 가볍게 다루다' — 정답이다. gloss over와 뜻이 가깝다.",
+      "② write off '손실로 처리하다, 포기하다' — losses와 잘 어울리지만, 장부에서 지운다는 뜻이지 얼버무린다는 뜻이 아니다.",
+      "③ make up for '보충하다, 메우다' — 손실을 메운다는 뜻으로, 문제를 숨겼다는 말과 반대이다.",
+      "④ account for '설명하다, 차지하다' — 손실을 설명한다는 뜻이지, 대충 넘긴다는 뜻이 아니다.",
+      "⑤ spell out '자세히 밝히다' — 낱낱이 밝힌다는 뜻으로, 얼버무린다는 뜻과 반대이다."
+     ],
+     "trap": "write off는 losses와 자주 함께 쓰여 끌리지만, 뜻은 '손실 처리'이지 '얼버무리기'가 아니다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오. 문제를 직접 마주하기보다, 이사회는 주주들에게 보내는 연례 보고서에서 손실을 얼버무려 넘기기로 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined expression.\nThe spokesperson's [u]terse[/u] reply to reporters, barely a sentence long, only fueled speculation that the merger had collapsed.",
+     "passage": null,
+     "options": [
+      "guarded",
+      "curt",
+      "succinct",
+      "noncommittal",
+      "perfunctory"
+     ],
+     "answer": 2,
+     "key": "terse는 '말이 짧고 퉁명스러운'이라는 뜻이다. 대변인의 답이 고작 한 문장이라 추측만 더 부추겼다는 나쁜 흐름이 이어지니, 좋은 뜻의 '간결한'이 아니라 '퉁명스러운'이 맞는다.",
+     "why": [
+      "① guarded '조심스러운, 말을 아끼는' — 말을 아낀다는 뜻이 있지만, '짧다'는 핵심 뜻이 없다.",
+      "② curt '짧고 퉁명스러운' — 정답이다. terse와 뜻이 가깝다.",
+      "③ succinct '간결한, 짧고 분명한' — 짧다는 뜻은 같지만 좋은 뜻이라, 추측만 부추겼다는 나쁜 결과와 맞지 않는다.",
+      "④ noncommittal '입장을 밝히지 않는' — 태도를 안 밝힌다는 뜻이지, 말이 짧다는 뜻이 아니다.",
+      "⑤ perfunctory '형식적인, 대충 하는' — 대충 한다는 뜻이지, 말이 짧고 퉁명스럽다는 뜻이 아니다."
+     ],
+     "trap": "succinct는 '짧다'는 뜻이 같아 끌리지만 좋은 뜻이라, 나쁜 결과가 이어지는 이 문장에는 맞지 않는다. 다만 curt와 succinct의 구분이 미묘하다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오. 대변인이 기자들에게 고작 한 문장짜리로 퉁명스럽게 답하자, 합병이 무산됐다는 추측만 더 커졌다.",
+     "needsKimDecision": true,
+     "kimNote": "정답을 'curt(짧고 퉁명스러운)'로 뒀는데, 'succinct(간결한)'도 '짧다'는 뜻이 같아 고를 수 있어요. 사이트 해설은 '추측만 부추겼다'는 나쁜 흐름 때문에 좋은 뜻인 succinct은 안 맞고 curt이 맞다고 해요. 김이 둘 중 어느 쪽이 더 맞는지 봐 주세요."
+    }
+   ]
+  },
+  {
+   "label": "문법 (6~10번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 10,
+   "instr": "[6-10] Choose the one that is grammatically INCORRECT.",
+   "items": [
+    {
+     "no": 6,
+     "points": 2,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\nNeither the senators who drafted the bill nor the agency that will enforce it ①[u]has explained[/u] how small firms, ②[u]which[/u] ③[u]struggle[/u] with paperwork, ④[u]is expected[/u] to comply with ⑤[u]its[/u] requirements.",
+     "passage": null,
+     "options": [
+      "has explained",
+      "which",
+      "struggle",
+      "is expected",
+      "its"
+     ],
+     "answer": 4,
+     "key": "how절의 주어는 복수 small firms라 동사도 복수 are expected가 맞다. 틀린 곳은 ④이다.",
+     "why": [
+      "① has explained — 옳다. neither A nor B에서는 가까운 B(the agency)에 맞춰 단수 동사를 쓴다.",
+      "② which — 옳다. firms를 받는 관계대명사이다.",
+      "③ struggle — 옳다. firms(복수)를 받으므로 복수 동사가 맞다.",
+      "④ is expected — 틀리다. 주어가 복수 small firms이므로 are expected가 돼야 한다.",
+      "⑤ its — 옳다. the agency(단수)를 받는 소유격이다."
+     ],
+     "trap": "neither A nor B 뒤 단수 동사 has explained가 눈에 띄어 틀렸다고 보기 쉽지만, 그것이 아니라 how절 안의 수 일치가 틀린 곳이다.",
+     "trans": "문법적으로 틀린 곳 하나를 고르시오. 법안을 만든 상원의원도, 법을 집행할 기관도, 서류 작업에 어려움을 겪는 작은 기업들이 그 요구를 어떻게 지킬 것으로 예상되는지 설명하지 않았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\n①[u]Having been damaged[/u] in the flood, officials ②[u]reopened[/u] the city archive only after ③[u]restoring[/u] the records ④[u]that[/u] historians ⑤[u]most needed[/u].",
+     "passage": null,
+     "options": [
+      "Having been damaged",
+      "reopened",
+      "restoring",
+      "that",
+      "most needed"
+     ],
+     "answer": 1,
+     "key": "분사구문의 의미상 주어는 주절의 주어 officials인데, 홍수에 망가진 것은 관리들이 아니라 기록 보관소이다. 주어가 맞지 않는 현수 분사라 틀렸다.",
+     "why": [
+      "① Having been damaged — 틀리다. 망가진 것은 officials이 아니라 archive라, 주어가 맞지 않는다.",
+      "② reopened — 옳다. 주절의 정동사이다.",
+      "③ restoring — 옳다. after는 전치사라 뒤에 동명사가 온다.",
+      "④ that — 옳다. records를 받는 관계대명사이다.",
+      "⑤ most needed — 옳다. 역사학자들이 가장 필요로 했다는 뜻으로 자연스럽다."
+     ],
+     "trap": "분사구문이 문장 앞에 있으면 주절 주어와 맞는지 꼭 확인해야 한다. '홍수에 망가진 것'이 무엇인지가 단서이다.",
+     "trans": "문법적으로 틀린 곳 하나를 고르시오. 홍수로 망가진 뒤, 관리들은 역사학자들이 가장 필요로 하는 기록들을 복원한 뒤에야 시 기록 보관소를 다시 열었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\nSince the new tariffs ①[u]took effect[/u], the prices of ②[u]imported[/u] appliances ③[u]that[/u] households rely on ④[u]having risen[/u], ⑤[u]leaving[/u] retailers uncertain about how much they can pass on.",
+     "passage": null,
+     "options": [
+      "took effect",
+      "imported",
+      "that",
+      "having risen",
+      "leaving"
+     ],
+     "answer": 4,
+     "key": "주절의 주어 the prices에 정동사가 없다. having risen을 정동사 have risen으로 써야 한다.",
+     "why": [
+      "① took effect — 옳다. since 뒤 과거 시제로 자연스럽다.",
+      "② imported — 옳다. appliances를 꾸미는 과거분사이다.",
+      "③ that — 옳다. appliances를 받는 관계대명사로, rely on의 목적어이다.",
+      "④ having risen — 틀리다. 분사라 정동사가 될 수 없다. have risen이 돼야 한다.",
+      "⑤ leaving — 옳다. 앞 절 전체를 받는 분사구문이다."
+     ],
+     "trap": "having risen과 leaving이 둘 다 분사라 비슷해 보이지만, 주절에는 정동사가 하나 꼭 필요하다.",
+     "trans": "문법적으로 틀린 곳 하나를 고르시오. 새 관세가 시행된 뒤로, 가계가 의존하는 수입 가전제품의 가격이 올라, 소매업자들은 얼마나 가격을 올릴 수 있을지 확신하지 못하게 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\n①[u]Although merged[/u] last year, the two firms ②[u]keep[/u] separate pay scales, and staff at the smaller one ③[u]insist[/u] their conditions ④[u]are[/u] worse than ⑤[u]that[/u] of colleagues at the larger.",
+     "passage": null,
+     "options": [
+      "Although merged",
+      "keep",
+      "insist",
+      "are",
+      "that"
+     ],
+     "answer": 5,
+     "key": "비교하는 대상이 복수 conditions라 대명사도 복수 those로 받아야 한다. that이 아니라 those of colleagues가 맞다.",
+     "why": [
+      "① Although merged — 옳다. Although they were merged에서 주어와 be동사가 빠진 꼴이다.",
+      "② keep — 옳다. 주어 the two firms(복수)에 맞는 동사이다.",
+      "③ insist — 옳다. 주어 staff(복수)에 맞는 동사이다.",
+      "④ are — 옳다. insist 뒤에 오는 '사실 주장'은 직설법으로 쓴다.",
+      "⑤ that — 틀리다. conditions(복수)와 비교하므로 복수 대명사 those가 돼야 한다."
+     ],
+     "trap": "than 뒤에 오는 대명사가 단수인지 복수인지, 비교하는 대상이 무엇인지 확인해야 한다.",
+     "trans": "문법적으로 틀린 곳 하나를 고르시오. 작년에 합병했지만 두 회사는 급여 체계를 따로 유지하고 있고, 작은 회사의 직원들은 자기들의 조건이 큰 회사의 동료들보다 나쁘다고 주장한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 2,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\nThe finance minister, ①[u]along with[/u] several outside advisers, ②[u]were[/u] reportedly opposed to ③[u]extending[/u] the subsidy, ④[u]given[/u] that the funds ⑤[u]allocated[/u] for it had nearly run out.",
+     "passage": null,
+     "options": [
+      "along with",
+      "were",
+      "extending",
+      "given",
+      "allocated"
+     ],
+     "answer": 2,
+     "key": "along with로 덧붙인 말은 주어의 수에 영향을 주지 않는다. 단수 주어 The finance minister에 맞춰 was를 써야 한다.",
+     "why": [
+      "① along with — 옳다. 주어의 수를 바꾸지 않는 덧붙임 표현이다.",
+      "② were — 틀리다. 주어가 단수 The finance minister이므로 was가 돼야 한다.",
+      "③ extending — 옳다. opposed to의 to는 전치사라 뒤에 동명사가 온다.",
+      "④ given — 옳다. '~라는 점을 고려하면'이라는 뜻의 분사구문이다.",
+      "⑤ allocated — 옳다. funds를 꾸미는 과거분사이다."
+     ],
+     "trap": "along with 뒤에 복수 advisers가 있어 were가 맞는 것처럼 보이지만, 주어는 장관 한 사람이다.",
+     "trans": "문법적으로 틀린 곳 하나를 고르시오. 재무 장관은 몇몇 외부 자문관들과 함께, 그 보조금을 위해 배정된 자금이 거의 바닥났다는 점을 고려해 보조금을 늘리는 것에 반대했다고 전해진다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (11~20번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 20,
+   "instr": "[11-20] Choose the one that best fills in the blank.",
+   "items": [
+    {
+     "no": 11,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nMany people assume that procrastination is simply a failure of time management, a weakness to be cured with better calendars and more rigid schedules. But psychologists increasingly describe it as a problem of emotion regulation. When a task makes us feel anxious, bored, or inadequate, postponing it furnishes immediate relief from those feelings. Such relief is regrettably ____: the task remains, and the unpleasant emotions return in magnified form as the deadline draws nearer. This is why ingenious productivity tips alone so rarely break the cycle of delay.",
+     "passage": null,
+     "options": [
+      "cumulative",
+      "therapeutic",
+      "fleeting",
+      "deliberate",
+      "mutual"
+     ],
+     "answer": 3,
+     "key": "콜론 뒤에서 일은 그대로 남고 불쾌한 감정이 더 커져 돌아온다고 했으니, 안도감은 '잠깐뿐인 것'이다.",
+     "why": [
+      "① cumulative '쌓이는, 누적되는' — 더 커져 돌아오는 것은 감정이지 안도감이 아니다. 안도감에는 맞지 않는다.",
+      "② therapeutic '치유하는' — 미루기가 마음을 낫게 한다는 뜻인데, 감정이 더 커져 돌아온다고 했으니 맞지 않는다.",
+      "③ fleeting '잠깐뿐인, 스쳐 지나가는' — 정답이다. 안도감은 잠깐뿐이고 일과 감정은 그대로 남는다.",
+      "④ deliberate '의도적인' — 일부러 미룬다는 뜻이지, 안도감이 얼마나 가는지와는 관계가 없다.",
+      "⑤ mutual '서로의' — 두 쪽이 함께 나눈다는 뜻으로, 이 문장과 관계가 없다."
+     ],
+     "trap": "cumulative는 '커져 돌아오는' 감정 쪽 말을 빌린 함정이다. 빈칸의 주어는 안도감이지 감정이 아니다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 많은 사람은 미루는 것을 그저 시간 관리 실패로 여기지만, 심리학자들은 이를 감정 조절의 문제로 본다. 어떤 일이 우리를 불안하거나 지루하거나 부족하게 느끼게 하면, 미루기는 그 감정에서 바로 벗어나게 해 준다. 그런 안도감은 안타깝게도 ____이다. 일은 그대로 남고, 불쾌한 감정은 마감일이 다가올수록 더 커진 채로 돌아오기 때문이다. 그래서 기발한 생산성 팁만으로는 미루는 습관을 좀처럼 끊을 수 없다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 12,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nCities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. Asphalt and concrete absorb sunlight during the day and radiate it slowly after dark, while the scarcity of trees means there is little shade or evaporation to cool the air. During heat waves the difference can prove fatal for elderly residents. For this reason planners who want to ____ the effect often begin with incremental measures, such as planting shade trees along streets and replacing dark rooftops with reflective materials.",
+     "passage": null,
+     "options": [
+      "harness",
+      "gauge",
+      "publicize",
+      "mitigate",
+      "intensify"
+     ],
+     "answer": 4,
+     "key": "나무를 심고 반사 지붕으로 바꾸는 것은 열섬 효과를 '완화하는' 조치이다. 노인에게 치명적일 수 있다는 앞 내용과 For this reason이 이어진다.",
+     "why": [
+      "① harness '이용하다' — 열을 이용한다는 뜻인데, 노인에게 치명적일 수 있다는 걱정과는 이어지지 않는다.",
+      "② gauge '재다, 가늠하다' — 효과를 잰다는 뜻이지, 효과를 줄인다는 뜻이 아니다.",
+      "③ publicize '널리 알리다' — 효과를 알린다는 뜻이지, 효과를 줄인다는 뜻이 아니다.",
+      "④ mitigate '완화하다, 줄이다' — 정답이다. 나무 심기와 반사 지붕은 열섬 효과를 줄이는 조치이다.",
+      "⑤ intensify '더 심하게 하다' — 효과를 키운다는 뜻으로, 완화 조치와 반대이다."
+     ],
+     "trap": "harness는 열을 '이용한다'는 뜻으로 그럴듯하지만, 노인에게 치명적이라는 앞 문장과 이어지지 않는다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 도시는 주변 시골보다 몇 도 더 따뜻할 때가 많은데, 이를 도시 열섬 현상이라고 한다. 아스팔트와 콘크리트는 낮에 햇빛을 흡수해 밤에도 천천히 열을 내뿜고, 나무가 적어 그늘이나 증발로 공기를 식힐 길이 거의 없다. 폭염 때 그 차이는 노인에게 치명적일 수 있다. 그래서 이 효과를 ____하려는 계획가들은 흔히 가로수 심기나 어두운 지붕을 반사 재료로 바꾸는 것처럼 작은 조치부터 시작한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nLinguists point out that a language rarely dies abruptly. Instead it withers as its speakers gradually abandon it in favor of a more widely used tongue. Parents stop passing it on, convinced that a dominant language offers better schooling and economic prospects, and their children grow up understanding their grandparents' speech without being able to reply. Within two or three generations the last fluent speakers are elderly people with no one left to talk to, and the language survives, if at all, only as a ____ preserved in recordings and word lists rather than as a living means of conversation.",
+     "passage": null,
+     "options": [
+      "relic",
+      "dialect",
+      "pidgin",
+      "heritage",
+      "revival"
+     ],
+     "answer": 1,
+     "key": "대화할 사람이 없어지고 녹음과 단어 목록에만 남는다는 것은, 살아 있는 언어가 아니라 '유물'이 됐다는 뜻이다.",
+     "why": [
+      "① relic '유물, 남은 흔적' — 정답이다. 살아 있는 대화 수단이 아니라 기록에만 남은 흔적이라는 뜻이다.",
+      "② dialect '방언' — 한 언어의 갈래라는 뜻이지, 죽어 가는 언어의 흔적이라는 뜻이 아니다.",
+      "③ pidgin '피진어' — 여러 언어가 섞여 생긴 간이 언어라는 뜻으로, 이 문장과 관계가 없다.",
+      "④ heritage '유산' — 물려받은 것이라는 뜻은 있지만, '살아 있는 수단이 아니다'라는 대조와는 맞지 않는다.",
+      "⑤ revival '부활' — 다시 살아난다는 뜻으로, 대화할 사람이 없어졌다는 내용과 반대이다."
+     ],
+     "trap": "heritage는 '보존된다'는 말과 어울려 끌리지만, rather than a living means와 맞서는 '죽은 흔적'이라는 뜻이 약하다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 언어학자들은 언어가 갑자기 죽는 일은 드물다고 지적한다. 대신 말하는 사람들이 점점 더 널리 쓰이는 언어를 택하면서 언어가 시들어 간다. 부모들은 더 좋은 교육과 경제적 기회를 준다고 믿어 지배적인 언어를 아이에게 물려주지 않고, 아이들은 조부모의 말을 알아듣되 대답하지 못하며 자란다. 두세 세대 안에 유창한 말하기는 대화 상대가 없는 노인들만 남게 되고, 언어는 살아 있는 대화 수단이 아니라 녹음과 단어 목록에 보존된 ____로만 남는다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 14,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nIn one well-known experiment, participants wrote down the last two digits of their social security numbers before bidding on items such as wine and computer accessories. Those whose digits were high offered to pay substantially more than those whose digits were low, even though everyone knew the numbers were meaningless. Psychologists call this tendency anchoring, and it shows how an ____ figure lodged in the mind can subtly sway judgments that ought to have nothing whatsoever to do with it, from salary negotiations to courtroom sentences.",
+     "passage": null,
+     "options": [
+      "inflated",
+      "arbitrary",
+      "authoritative",
+      "familiar",
+      "rounded"
+     ],
+     "answer": 2,
+     "key": "모두가 의미 없는 숫자임을 알았는데도 값이 끌려갔으니, 머릿속에 박힌 숫자는 '임의의' 숫자이다.",
+     "why": [
+      "① inflated '부풀려진' — 값이 커졌다는 뜻이지, 숫자가 의미 없다는 뜻이 아니다.",
+      "② arbitrary '임의의, 아무 뜻 없는' — 정답이다. 주민등록번호 끝자리는 판단과 무관한 숫자이다.",
+      "③ authoritative '권위 있는' — 믿을 만하다는 뜻인데, 의미 없는 숫자라는 내용과 반대이다.",
+      "④ familiar '익숙한' — 자기 번호라 익숙하다는 뜻은 있지만, 요점은 익숙해서가 아니라 판단과 무관한데도 영향을 준다는 데 있다.",
+      "⑤ rounded '반올림한' — 숫자를 둥글게 다듬었다는 뜻으로, 이 문장과 관계가 없다."
+     ],
+     "trap": "familiar는 자기 번호라 그럴듯하지만, 요점은 숫자가 익숙해서가 아니라 판단과 무관한데도 영향을 준다는 데 있다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 한 유명한 실험에서 참가자들은 와인이나 컴퓨터 용품에 입찰하기 전에 주민등록번호 끝 두 자리를 적었다. 끝자리가 큰 사람은 작은 사람보다 훨씬 더 많은 값을 불렀는데, 모두가 그 숫자가 의미 없다는 것을 알고 있었다. 심리학자들은 이를 닻 내리기 효과라고 부르며, 머릿속에 박힌 ____ 숫자가 급여 협상부터 법정 선고까지, 전혀 관계없어야 할 판단을 은근히 흔들 수 있음을 보여 준다고 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nAntibiotics were once hailed as miracle drugs, but their indiscriminate use has created a formidable problem. Each time bacteria are exposed to a drug that fails to kill all of them, the survivors pass on the traits that allowed them to endure. Prescribing antibiotics for viral infections, which they cannot treat, and administering them routinely to livestock only hasten the process. Over time entire populations of bacteria become ____ to treatments that once eliminated them with ease, turning once minor, easily treated infections into potentially lethal ones.",
+     "passage": null,
+     "options": [
+      "susceptible",
+      "accustomed",
+      "sensitized",
+      "attracted",
+      "resistant"
+     ],
+     "answer": 5,
+     "key": "살아남은 세균이 견딘 성질을 물려주니, 세균은 약이 듣지 않는 '내성이 있는' 상태가 된다.",
+     "why": [
+      "① susceptible '영향을 받기 쉬운' — 약에 잘 걸린다는 뜻으로, 약이 듣지 않게 됐다는 내용과 반대이다.",
+      "② accustomed '익숙해진' — 노출돼 익숙해졌다는 뜻이지, 물려받은 성질로 약을 이겨 낸다는 뜻이 아니다.",
+      "③ sensitized '민감해진' — 약에 더 민감해졌다는 뜻으로, 내성이 생겼다는 내용과 반대이다.",
+      "④ attracted '끌리는' — 약에 끌린다는 뜻으로, 이 문장과 관계가 없다.",
+      "⑤ resistant '내성이 있는, 저항하는' — 정답이다. 약이 듣지 않게 됐다는 뜻이다."
+     ],
+     "trap": "accustomed는 '노출'에서 떠올리기 쉬운 함정이다. 익숙해졌다는 말로는 물려받은 성질로 약을 이겨 낸다는 뜻이 나오지 않는다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 항생제는 한때 기적의 약으로 불렸지만, 마구 쓰면서 큰 문제가 생겼다. 세균이 모두 죽지 않는 약에 노출될 때마다, 살아남은 세균은 견딜 수 있게 한 성질을 물려준다. 치료할 수 없는 바이러스 감염에 항생제를 처방하고 가축에게 늘 먹이는 것은 이 과정을 재촉할 뿐이다. 시간이 지나면 세균 전체가 한때 쉽게 없애던 치료에 ____하게 되어, 한때 가볍고 쉽게 치료되던 감염이 생명을 위협하는 병으로 바뀐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 16,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nSupporters of the gig economy extol the flexibility it offers: drivers and couriers can decide when, where, and how much to work with nothing more than a smartphone. Critics counter that this flexibility comes at a steep price. Classified as independent contractors rather than employees, gig workers are generally ____ the protections that salaried staff take for granted, such as paid leave and health insurance. Several courts and legislatures in different countries have recently begun to scrutinize the fairness of this classification.",
+     "passage": null,
+     "options": [
+      "exempt from",
+      "entitled to",
+      "denied",
+      "wary of",
+      "indifferent to"
+     ],
+     "answer": 3,
+     "key": "유연성에 비싼 대가가 따른다는 비판이니, 정규직이 당연히 누리는 보호를 '받지 못한다'는 말이다.",
+     "why": [
+      "① exempt from '(의무를) 면제받는' — 의무를 면제받는다는 뜻이지, 보호를 받지 못한다는 뜻이 아니다.",
+      "② entitled to '~할 자격이 있는' — 보호를 받을 자격이 있다는 뜻으로, 비판의 흐름과 반대이다.",
+      "③ denied '받지 못하는, 거부당하는' — 정답이다. 유급 휴가나 건강 보험 같은 보호를 받지 못한다는 뜻이다.",
+      "④ wary of '~을 경계하는' — 조심한다는 뜻으로, 이 문장과 관계가 없다.",
+      "⑤ indifferent to '~에 무관심한' — 관심이 없다는 뜻으로, 보호를 받지 못한다는 뜻이 아니다."
+     ],
+     "trap": "exempt from은 '(의무를) 면제받다'라 의무가 아닌 '보호'에는 맞지 않는다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 긱 경제 지지자들은 그 유연성을 칭찬한다. 운전사와 배달원은 스마트폰만 있으면 언제, 어디서, 얼마나 일할지 정할 수 있다. 비판자들은 이 유연성이 비싼 대가를 치른다고 반박한다. 직원 대신 독립 계약자로 분류된 긱 노동자는 정규직이 당연히 누리는 보호, 이를테면 유급 휴가와 건강 보험을 대체로 ____ 있다. 여러 나라의 법원과 입법 기관이 최근 이 분류가 공정한지 살펴보기 시작했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 17,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nIn Plato's Phaedrus, Socrates warns that the invention of writing will erode human memory. People relying on written words will appear knowledgeable without genuinely understanding anything, he argues, for a text cannot answer the questions its readers put to it. Modern commentators have voiced strikingly similar fears about search engines and, more recently, about chatbots. Yet by one of history's ironies, Socrates's warning has reached us only through the very ____ he distrusted, for his ardent student Plato took the trouble to write it down for posterity.",
+     "passage": null,
+     "options": [
+      "memory",
+      "conversation",
+      "student",
+      "technology",
+      "philosophy"
+     ],
+     "answer": 4,
+     "key": "소크라테스가 믿지 못한 것은 글쓰기라는 '기술'이고, 그 경고가 바로 플라톤의 글로 전해졌다는 것이 아이러니이다.",
+     "why": [
+      "① memory '기억' — 소크라테스는 기억이 약해질까 걱정했지, 기억을 불신하지 않았다.",
+      "② conversation '대화' — 플라톤이 경고를 전한 수단은 글이지 대화가 아니다.",
+      "③ student '제자' — 플라톤이 제자이기는 하지만, 경고를 전한 것은 제자가 아니라 글이다.",
+      "④ technology '기술' — 정답이다. 글쓰기라는 기술이 바로 소크라테스가 믿지 못한 것이다.",
+      "⑤ philosophy '철학' — 소크라테스가 믿지 못한 것은 철학이 아니라 글쓰기이다."
+     ],
+     "trap": "memory는 앞 문장의 낱말을 빌린 함정이다. 소크라테스는 기억이 약해질까 걱정했지 기억을 불신하지 않았다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 플라톤의 『파이드로스』에서 소크라테스는 글쓰기의 발명이 인간의 기억을 약하게 할 것이라고 경고한다. 사람들은 글로 쓴 말에 기대어 아무것도 제대로 이해하지 못한 채 아는 척하게 될 것이라고 그는 말한다. 글이란 독자가 던지는 질문에 답할 수 없기 때문이다. 현대 평론가들은 검색 엔진과, 더 최근에는 챗봇에 대해 놀라울 만큼 비슷한 걱정을 했다. 그런데 역사의 아이러니로, 소크라테스의 경고는 그가 믿지 못한 바로 그 ____를 통해서만 우리에게 전해졌는데, 이는 열정적인 제자 플라톤이 그것을 후세를 위해 글로 적었기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nSleep is not merely a passive period of rest for the tired brain, as many people suppose. During deep sleep the brain replays the experiences of the day and transfers important information from short-term to long-term storage while also purging accumulated waste. Students who stay up all night before an examination may therefore be ____ their own efforts: the material they cram may never be properly consolidated, and their exhausted minds may struggle to retrieve even what they learned weeks earlier.",
+     "passage": null,
+     "options": [
+      "undermining",
+      "redoubling",
+      "consolidating",
+      "rewarding",
+      "documenting"
+     ],
+     "answer": 1,
+     "key": "밤샘으로 외운 것이 굳어지지 않고 떠올리기도 어려우니, 스스로 노력을 '깎아 먹는' 셈이다.",
+     "why": [
+      "① undermining '깎아 먹는, 약하게 하는' — 정답이다. 밤샘은 외운 것을 굳히지 못하게 해 노력을 해친다.",
+      "② redoubling '두 배로 하는' — 더 애쓴다는 뜻인데, therefore 뒤의 나쁜 결과와 이어지지 않는다.",
+      "③ consolidating '굳히는, 정리하는' — 잠이 기억을 굳힌다는 앞 내용과 이어지지만, 밤샘은 그 반대이다.",
+      "④ rewarding '보상하는' — 노력에 보상을 준다는 뜻으로, 나쁜 결과와 반대이다.",
+      "⑤ documenting '기록하는' — 내용을 적는다는 뜻으로, 이 문장과 관계가 없다."
+     ],
+     "trap": "redoubling은 '밤을 새워 더 애쓴다'는 겉모습에 맞춘 함정이다. therefore와 콜론 뒤의 나쁜 결과와 이어지지 않는다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 잠은 지친 뇌가 그저 쉬는 시간이 아니다. 깊은 잠 동안 뇌는 하루의 경험을 되풀이하고 중요한 정보를 단기 기억에서 장기 기억으로 옮기면서 쌓인 노폐물을 치우기도 한다. 시험 전날 밤을 새우는 학생은 그래서 자기 노력을 ____ 수 있다. 외운 내용이 제대로 굳지 않을 수 있고, 지친 마음은 몇 주 전에 배운 것조차 떠올리기 어려울 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nFor more than a century, major Western museums displayed artifacts that had been removed from other countries during periods of colonial rule, often presenting them as part of a shared human heritage. In recent years, however, a growing number of institutions have begun to return such objects to their countries of origin. In doing so, they acknowledge an uncomfortable truth: the fact that an acquisition was lawful at the time does not settle its ____. Many of these treasures were acquired through outright looting, coercion, or grossly unequal bargains, and such acquisitions were unjust whatever the laws of the time permitted.",
+     "passage": null,
+     "options": [
+      "provenance",
+      "legitimacy",
+      "value",
+      "legality",
+      "authenticity"
+     ],
+     "answer": 2,
+     "key": "마지막 문장이 '당시 법이 허용했더라도 부당했다'고 하니, 합법이었다는 사실이 정당성까지 보장하지는 않는다는 말이다.",
+     "why": [
+      "① provenance '출처, 유래' — 물건의 출처라는 뜻이지, 합법성으로 판가름할 대상이 아니다.",
+      "② legitimacy '정당성' — 정답이다. 합법이었다는 사실이 정당하다는 뜻은 아니다.",
+      "③ value '가치' — 물건의 값이라는 뜻이지, 취득이 옳았는지를 가르는 말이 아니다.",
+      "④ legality '합법성' — '합법이었다'는 앞말과 같은 뜻이라 문장이 모순이 된다.",
+      "⑤ authenticity '진품 여부' — 진짜인지 가짜인지라는 뜻으로, 이 문장과 관계가 없다."
+     ],
+     "trap": "legality는 '합법이었다'는 앞말과 같은 뜻이라 문장이 모순이 되고, provenance는 약탈 이야기와 어울려 보이지만 합법성으로 판가름할 대상이 아니다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 백 년 넘게 서양의 큰 박물관들은 식민 통치 시기에 다른 나라에서 가져온 유물을 전시하며, 그것을 인류 공동의 유산처럼 소개했다. 그러나 최근 들어 점점 더 많은 기관이 그런 물건을 원산국으로 돌려보내기 시작했다. 그렇게 하면서 그들은 불편한 진실을 인정한다. 취득이 당시에는 합법이었다는 사실이 그 취득의 ____를 정해주지는 않는다는 것이다. 이 보물들 중 많은 것은 노골적인 약탈이나 강요, 크게 불공정한 거래로 얻어졌고, 그런 취득은 당시 법이 허용한 것과 상관없이 부당했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nEarly studies of remote work, many of them conducted during the pandemic, reported dramatic gains in productivity. Later research suggested that those figures were partly an artifact of ____. Many of the early studies asked employees to rate their own output, and workers who valued the new arrangement had every reason to rate themselves generously. When researchers instead measured completed tasks directly, the gains shrank and in some roles disappeared, although the time saved by not commuting remained a genuine benefit.",
+     "passage": null,
+     "options": [
+      "longer working hours",
+      "employer surveillance",
+      "self-reporting",
+      "pandemic anxiety",
+      "reduced commuting"
+     ],
+     "answer": 3,
+     "key": "초기 연구가 직원 스스로 성과를 매기게 했고, 직접 측정하자 이득이 줄었다고 했으니, 수치는 '자기 보고'가 만든 착시였다.",
+     "why": [
+      "① longer working hours '더 긴 근무 시간' — 지문에 나오지 않는 원인이다.",
+      "② employer surveillance '고용주의 감시' — 지문에 나오지 않는 원인이다.",
+      "③ self-reporting '자기 보고' — 정답이다. 직원 스스로 성과를 매긴 것이 착시의 원인이다.",
+      "④ pandemic anxiety '팬데믹 불안' — 지문에 나오지 않는 원인이다.",
+      "⑤ reduced commuting '줄어든 통근' — 지문에 나오지만 '진짜 이점'으로 남았다고 했으니 착시의 원인이 아니다."
+     ],
+     "trap": "reduced commuting은 지문에 나오지만 '진짜 이점'으로 남았다고 했으니 착시의 원인이 아니다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 재택근무에 대한 초기 연구들, 그중 많은 것이 팬데믹 중에 이뤄진 연구들은 생산성이 크게 올랐다고 전했다. 나중 연구에 따르면 그 수치는 부분적으로 ____의 결과였다. 초기 연구 중 많은 것이 직원에게 자기 성과를 스스로 매기게 했고, 새로운 방식을 좋아하는 직원들은 자신을 후하게 매길 이유가 충분했다. 연구자들이 대신 완료된 일을 직접 측정하자 이득은 줄었고, 일부 직무에서는 사라졌다. 다만 통근을 안 해서 아낀 시간은 진짜 이점으로 남았다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문맥 (21~23번)",
+   "kind": "reading",
+   "kind_label": "문맥",
+   "part": "문맥",
+   "points": 6,
+   "instr": "지문 속 밑줄 친 낱말 중 문맥에 맞지 않는 것을 고르시오. (Which of the underlined words is NOT appropriate in the context of the passage?)",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "문맥",
+     "stem": "Which of the underlined words is NOT appropriate in the context of the passage?",
+     "passage": "Honeybees convey the location of food through a remarkably Ⓐ[u]economical[/u] behavior known as the waggle dance. A forager returning to the hive performs a series of movements whose direction Ⓑ[u]encodes[/u] the angle between the food source and the sun, and the duration of each waggle run conveys distance: the longer the run, the Ⓒ[u]farther[/u] away the flowers. Other bees press their antennae against her body to pick up the scent of the blossoms she has visited, and as she circles they follow her closely. The system is so precise that recruits can pinpoint a patch of flowers several kilometers from the colony. Even more strikingly, the dance remains Ⓓ[u]intelligible[/u] inside the pitch-dark hive, where bees rely on touch and vibration rather than Ⓔ[u]scent[/u], an elegant solution to a problem that might baffle many engineers.",
+     "options": [
+      "Ⓐ economical",
+      "Ⓑ encodes",
+      "Ⓒ farther",
+      "Ⓓ intelligible",
+      "Ⓔ scent"
+     ],
+     "answer": 5,
+     "key": "앞에서 벌들이 더듬이로 꽃 냄새를 맡는다고 했고 벌집 안은 캄캄하다고 했으니, 벌들이 기대지 않는 것은 냄새가 아니라 '시각'이다. Ⓔ scent가 문맥에 맞지 않는다.",
+     "why": [
+      "① Ⓐ economical '효율적인' — 옳다. 몇 가지 움직임으로 방향과 거리를 함께 전하는 효율적인 방식이다.",
+      "② Ⓑ encodes '암호로 담는다' — 옳다. 움직임의 방향이 각도를 담는다는 뜻이다.",
+      "③ Ⓒ farther '더 멀리' — 옳다. 흔드는 시간이 길수록 꽃이 더 멀리 있다는 뜻이다.",
+      "④ Ⓓ intelligible '알아들을 수 있는' — 옳다. 캄캄한 벌집 안에서도 춤이 통한다는 뜻이다.",
+      "⑤ Ⓔ scent '냄새' — 틀리다. 벌들은 냄새가 아니라 시각에 기대지 않는다. 냄새는 더듬이로 맡는다고 했다."
+     ],
+     "trap": "economical은 낯설어 보이지만 몇 가지 움직임으로 방향과 거리를 함께 전하는 '효율적인' 방식이라 맞다. 낯선 말이라고 틀린 것은 아니다.",
+     "trans": "지문 속 밑줄 친 낱말 중 문맥에 맞지 않는 것을 고르시오. 꿀벌은 흔들춤이라는 놀라울 정도로 Ⓐ효율적인 행동으로 먹이의 위치를 전한다. 벌집으로 돌아온 일벌은 일련의 움직임을 보이는데, 그 방향이 먹이와 태양 사이의 각도를 Ⓑ담고, 흔드는 시간은 거리를 전한다. 흔드는 시간이 길수록 꽃은 Ⓒ더 멀리 있다. 다른 벌들은 그녀의 몸에 더듬이를 대고 그녀가 다녀온 꽃의 냄새를 맡고, 그녀가 원을 그리며 돌 때 바짝 따라간다. 이 체계는 워낙 정확해서 일벌들이 벌집에서 몇 킬로미터 떨어진 꽃밭을 정확히 찾아갈 수 있다. 더욱 놀라운 것은, 이 춤이 깜깜한 벌집 안에서도 Ⓓ알아들을 수 있다는 점이다. 그곳에서 벌들은 Ⓔ냄새가 아니라 촉각과 진동에 의지하는데, 이는 많은 기술자를 당황하게 할 문제를 우아하게 푼 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "문맥",
+     "stem": "Which of the underlined words is NOT appropriate in the context of the passage?",
+     "passage": "When prices rise steadily, money lying Ⓐ[u]idle[/u] in a bank account gradually loses its purchasing power. A savings account paying 2 percent interest during a year of 5 percent inflation leaves the saver Ⓑ[u]poorer[/u] in real terms, even though the balance on the statement has grown. For this reason financial advisers often exhort households to move their savings into assets that tend to Ⓒ[u]lag behind[/u] prices. But inflation does not afflict everyone equally: borrowers with fixed-rate loans may actually benefit by repaying their debts with money worth less than at the time of borrowing. Lenders, by contrast, watch the real value of their repayments Ⓓ[u]erode[/u]. This Ⓔ[u]lopsided[/u] distribution of gains and losses explains why inflation is as much a political issue as an economic one, pitting debtors against creditors.",
+     "options": [
+      "Ⓐ idle",
+      "Ⓑ poorer",
+      "Ⓒ lag behind",
+      "Ⓓ erode",
+      "Ⓔ lopsided"
+     ],
+     "answer": 3,
+     "key": "물가 상승에 맞서려면 물가를 '따라가는' 자산으로 옮겨야 하므로, 물가에 '뒤처지는' 자산은 흐름과 반대이다. Ⓒ lag behind가 문맥에 맞지 않는다.",
+     "why": [
+      "① Ⓐ idle '놀고 있는' — 옳다. 은행 계좌에 가만히 있는 돈이라는 뜻이다.",
+      "② Ⓑ poorer '더 가난한' — 옳다. 잔액이 늘었다는 말과 부딪쳐 보이지만, 실질 가치로는 가난해졌다는 뜻이다.",
+      "③ Ⓒ lag behind '뒤처지다' — 틀리다. 물가를 따라가지 못하는 자산이 아니라, 물가를 따라가는 자산으로 옮겨야 한다.",
+      "④ Ⓓ erode '깎아 먹다' — 옳다. 대출 기관이 받는 돈의 실질 가치가 깎인다는 뜻이다.",
+      "⑤ Ⓔ lopsided '한쪽으로 치우친' — 옳다. 이득과 손실이 한쪽으로 치우쳐 나눠진다는 뜻이다."
+     ],
+     "trap": "poorer는 잔액이 늘었다는 말과 부딪쳐 보이지만, 실질 가치로는 가난해진다는 뜻이라 맞다. 겉으로 모순돼 보여도 틀린 것은 아니다.",
+     "trans": "지문 속 밑줄 친 낱말 중 문맥에 맞지 않는 것을 고르시오. 물가가 꾸준히 오르면, 은행 계좌에 Ⓐ놀고 있는 돈은 점점 구매력을 잃는다. 물가 상승률이 5퍼센트인 해에 이자 2퍼센트를 주는 저축 계좌는, 명세서 잔액은 늘었어도 저축자를 실질적으로 Ⓑ더 가난하게 만든다. 그래서 재무 상담가들은 가계가 저축을 물가 상승에 Ⓒ뒤처지는 경향이 있는 자산으로 옮기라고 자주 권한다. 하지만 물가 상승이 모두에게 똑같이 피해를 주는 것은 아니다. 고정 금리 대출을 받은 차입자는 가치가 떨어진 돈으로 빚을 갚아 오히려 이득을 볼 수 있다. 반대로 대출 기관은 받는 돈의 실질 가치가 Ⓓ깎이는 것을 지켜본다. 이득과 손실이 Ⓔ한쪽으로 치우친 분배 때문에 물가 상승은 경제 문제만큼이나 정치 문제이기도 하며, 채무자와 채권자를 맞서게 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "문맥",
+     "stem": "Which of the underlined words is NOT appropriate in the context of the passage?",
+     "passage": "Physicians have long recognized that a patient's beliefs can shape the course of an illness, and the placebo effect offers the most Ⓐ[u]striking[/u] evidence of this power of expectation. In clinical trials, patients given sugar pills Ⓑ[u]routinely[/u] improve, sometimes almost as much as those who receive the real drug. Many report substantial relief from pain, Ⓒ[u]provided[/u] they believe the pills are genuine medicine. Researchers suspect that the ritual of treatment itself Ⓓ[u]elicits[/u] the body's own healing responses. Yet the effect has clear limits: placebos can alleviate subjective symptoms such as pain and nausea, but they cannot shrink tumors or cure infections. Physicians therefore regard the placebo effect as a Ⓔ[u]substitute for[/u] real treatment rather than a complement to it, a reminder that how care is delivered matters as well as what is delivered.",
+     "options": [
+      "Ⓐ striking",
+      "Ⓑ routinely",
+      "Ⓒ provided",
+      "Ⓓ elicits",
+      "Ⓔ substitute for"
+     ],
+     "answer": 5,
+     "key": "위약은 주관적 증상만 덜고 종양이나 감염은 못 고친다는 한계 뒤에 therefore가 오므로, 진짜 치료의 '보완'이지 '대체'가 아니다. Ⓔ substitute for가 문맥에 맞지 않는다.",
+     "why": [
+      "① Ⓐ striking '눈에 띄는' — 옳다. 위약 효과가 기대의 힘을 가장 뚜렷하게 보여 준다는 뜻이다.",
+      "② Ⓑ routinely '늘, 일상적으로' — 옳다. 설탕 알약을 먹은 환자들이 늘 좋아진다는 뜻이다.",
+      "③ Ⓒ provided '~라면' — 옳다. 진짜 약이라고 믿어야 효과가 난다는 조건이다.",
+      "④ Ⓓ elicits '끌어낸다' — 옳다. 치료 의식이 몸의 치유 반응을 끌어낸다는 뜻이다.",
+      "⑤ Ⓔ substitute for '~의 대체' — 틀리다. 위약은 진짜 치료를 대신하는 것이 아니라 보완하는 것이다."
+     ],
+     "trap": "provided는 '~라면'이라는 조건으로, 진짜 약이라고 믿어야 효과가 난다는 뜻이라 맞다.",
+     "trans": "지문 속 밑줄 친 낱말 중 문맥에 맞지 않는 것을 고르시오. 의사들은 오래전부터 환자의 믿음이 병의 진행을 바꿀 수 있음을 알아왔고, 위약 효과는 그 기대의 힘을 가장 Ⓐ눈에 띄게 보여 주는 증거이다. 임상 시험에서 설탕 알약을 먹은 환자들은 Ⓑ늘 좋아지는데, 때로는 진짜 약을 받은 사람만큼 좋아지기도 한다. 많은 환자는 알약이 진짜 약이라고 Ⓒ믿는다면 통증이 크게 덜해졌다고 말한다. 연구자들은 치료 의식 자체가 몸의 치유 반응을 Ⓓ끌어낸다고 본다. 하지만 이 효과에는 분명한 한계가 있다. 위약은 통증이나 메스꺼움 같은 주관적 증상은 덜 수 있지만, 종양을 줄이거나 감염을 치료할 수는 없다. 그래서 의사들은 위약 효과를 진짜 치료의 Ⓔ대체가 아니라 보완으로 여기는데, 이는 돌봄을 어떻게 제공하는지가 무엇을 제공하는지만큼 중요하다는 것을 일깨워 준다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (24~50번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 54,
+   "instr": "지문을 읽고 물음에 답하시오. (Read the passage and answer the questions.)",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best states the main idea of the passage?",
+     "passage": "Discussions of fashion's environmental footprint tend to fasten on production: the water consumed to grow cotton, the dyes released into rivers, the microscopic plastic fibers that synthetic fabrics shed in every wash. These costs are real, and they remain largely invisible to the shopper at the till. Yet a growing body of life-cycle research suggests that the single most consequential variable is not how a garment is made but how long it is worn. Extending the active life of clothing by a few months, by some estimates, does more to shrink its footprint than any improvement in fibers or factories now on the horizon.\nFrom this it is tempting to conclude that the burden lies squarely with consumers, who need only buy less and mend more. Critics of this view have a point. Exhorting individuals to show restraint, they argue, conveniently relieves retailers of responsibility for a business model built on releasing new designs every few weeks; and the advice to buy fewer, better-made pieces presumes a budget that many households do not have. A coat that lasts a decade is a bargain only for those who can afford its price today. On this account, the problem is structural, and appeals to personal virtue are at best a distraction.\nStill, the structural critique proves less than it seems to. That a habit is encouraged by an industry does not make it immune to change, and durability is not solely a matter of price: much discarded clothing is thrown away not because it has worn out but because it no longer pleases its owner. Regulating production and changing how we regard what we already own are therefore not rival remedies. The first may determine how much harm each garment carries into the world; only the second determines how many garments we need.",
+     "options": [
+      "The environmental harm of clothing stems mainly from the way it is produced.",
+      "Responsibility for fashion's footprint lies with consumers rather than with retailers.",
+      "Appeals to personal restraint distract from the structural causes of overconsumption.",
+      "Reforming production and keeping clothes longer are complementary, and neither can replace the other.",
+      "Only households that can afford durable clothing are able to reduce fashion's footprint."
+     ],
+     "answer": 4,
+     "key": "글쓴이는 구조적 비판을 일부 받아들이면서도 '생산 규제와 가진 옷을 대하는 태도 변화는 서로 맞서는 해법이 아니다'라고 맺는다. 두 해법이 서로 보완한다는 것이 글의 요지이다.",
+     "why": [
+      "① '옷의 환경 피해는 주로 생산 방식에서 온다' — 글은 생산보다 옷을 입는 기간이 더 중요하다고 했으니 틀리다.",
+      "② '책임은 소매업자가 아니라 소비자에게 있다' — '소비자 책임이라고 결론 내리고 싶어진다'는 문장을 글쓴이 주장으로 잘못 읽은 것이다.",
+      "③ '개인 절제 호소는 구조적 원인을 가린다' — 비판자들의 견해이지, 글쓴이는 그것이 '보기보다 증명하는 게 적다'고 했다.",
+      "④ '생산 개혁과 옷을 오래 입는 것은 서로 보완하고, 어느 하나가 다른 하나를 대신할 수 없다' — 정답이다. 마지막 단락의 결론과 같다.",
+      "⑤ '비싼 옷을 살 수 있는 집만 발자국을 줄일 수 있다' — 글은 내구성이 가격만의 문제가 아니라고 했으니 틀리다."
+     ],
+     "trap": "2번은 '소비자 책임이라고 결론 내리고 싶어진다(tempting)'는 문장을 글쓴이 주장으로 잘못 읽은 함정이고, 3번은 글쓴이가 '보기보다 증명하는 게 적다'고 한 비판자들의 견해이다.",
+     "trans": "다음 중 글의 중심 생각을 가장 잘 나타낸 것은 무엇인가? 패션의 환경 발자국 이야기는 흔히 생산에 초점을 맞춘다. 면을 기르는 데 쓰는 물, 강에 버려지는 염료, 합성 섬유가 세탁 때마다 떨어뜨리는 미세 플라스틱 섬유 같은 것이다. 이런 비용은 실제이고, 계산대 앞의 소비자에게는 대체로 보이지 않는다. 하지만 수명 주기 연구가 쌓이면서 가장 중요한 변수는 옷이 어떻게 만들어졌는지가 아니라 얼마나 오래 입는지가 됐다. 옷의 활동 수명을 몇 달만 늘려도, 지금 당장 가능한 어떤 섬유나 공장 개선보다 발자국을 더 줄일 수 있다는 것이다. 그래서 부담이 전적으로 소비자에게 있다고 결론 내리고 싶어진다. 덜 사고 더 고치면 된다는 것이다. 이 견해의 비판자들은 일리가 있다. 개인에게 절제를 촉구하는 것은 몇 주마다 새 디자인을 내놓는 사업 모델에 대한 소매업자의 책임을 편하게 덜어 주며, 적게 사되 잘 만든 옷을 사라는 조언은 많은 가정이 갖지 못한 예산을 전제로 한다. 10년을 가는 외투는 오늘 그 값을 낼 수 있는 사람에게만 싸다. 이런 관점에서 문제는 구조적이며, 개인의 미덕에 호소하는 것은 기껏해야 주의를 돌리는 일이다. 그래도 구조적 비판은 겉보기보다 증명하는 게 적다. 어떤 습관이 업계에 의해 장려된다고 해서 바꿀 수 없는 것은 아니고, 내구성이 가격만의 문제는 아니다. 버려지는 옷 중 많은 것은 닳아서가 아니라 더 이상 마음에 들지 않아서 버려진다. 그래서 생산을 규제하는 것과 이미 가진 옷을 대하는 태도를 바꾸는 것은 서로 맞서는 해법이 아니다. 첫 번째는 옷 한 벌이 세상에 가져오는 해로움의 양을 정할 수 있지만, 두 번째만이 우리가 몇 벌의 옷이 필요한지를 정한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "Imagine being offered a bet on a coin toss: heads, you win $110; tails, you lose $100. Although the wager favors you on average, most people decline it. For several decades behavioral economists have treated such refusals as evidence of loss aversion, the tendency to feel a loss roughly twice as keenly as an equivalent gain. The idea has proved remarkably fertile. It has been invoked to explain why investors cling to falling stocks, why shoppers resent a surcharge more than they welcome an equal discount, and why marketers so often tell customers what they stand to lose rather than what they might gain.\nA number of researchers now contend that the principle has been stretched too far. When the sums at stake are small, they point out, many people show little or no asymmetry, and some experiments that seemed to reveal loss aversion can be explained by other factors, such as distrust of the person offering the bet or a reluctance to depart from the status quo. If losses truly loomed larger in every case, the critics ask, why does the effect fade so readily when the same choice is described differently?\nThese objections deserve a hearing, but they do not amount to a refutation. That an effect depends on context is not evidence that it is illusory; few findings in psychology hold regardless of circumstance. What the critiques do undermine is the habit of treating loss aversion as a fixed constant of human nature, a universal ratio that can be plugged into any model. The more defensible claim is narrower: when people perceive an outcome as a loss relative to what they expected or already possess, and when the stakes matter to them, losses tend to weigh more heavily than gains. That claim is less dramatic, but it is also more likely to survive the next round of experiments.",
+     "options": [
+      "Loss Aversion: Real, but Not a Law of Nature",
+      "Why Losses Always Loom Larger Than Gains",
+      "The Collapse of a Behavioral Economics Myth",
+      "How Context Shapes Human Judgment",
+      "Small Stakes and the Limits of Laboratory Bets"
+     ],
+     "answer": 1,
+     "key": "비판을 받아들여 '고정된 인간 본성의 상수'라는 생각은 버리되, 손실 회피 자체는 조건을 좁혀 인정한다. '진짜이지만 자연 법칙은 아니다'라는 제목이 글과 맞는다.",
+     "why": [
+      "① '손실 회피: 진짜이지만, 자연의 법칙은 아니다' — 정답이다. 비판을 받아들여 주장을 좁히되 손실 회피 자체는 인정한다는 글의 흐름과 같다.",
+      "② '손실이 왜 항상 이득보다 크게 보이는가' — always는 글이 버린 주장이다.",
+      "③ '행동 경제학 신화의 붕괴' — '반박이 되지 못한다'는 글쓴이 말과 어긋나 지나치게 강하다.",
+      "④ '맥락이 인간의 판단을 어떻게 만드는가' — 너무 넓다. 글의 중심은 손실 회피이다.",
+      "⑤ '작은 판돈과 실험실 내기의 한계' — 비판의 근거 하나만 다뤄 좁다."
+     ],
+     "trap": "3번은 '반박이 되지 못한다'는 글쓴이 말과 어긋나 지나치게 강하고, 2번의 always는 글이 버린 주장이다.",
+     "trans": "다음 중 글의 가장 좋은 제목은 무엇인가? 동전 던지기 내기를 상상해 보자. 앞면이면 110달러를 얻고, 뒷면이면 100달러를 잃는다. 평균적으로 유리한 내기인데도 대부분의 사람은 이를 거절한다. 수십 년 동안 행동 경제학자들은 이런 거절을 손실 회피의 증거로 여겼다. 손실이 같은 크기의 이득보다 두 배쯤 더 크게 느껴진다는 것이다. 이 생각은 무척 유용했다. 투자자가 떨어지는 주식을 붙잡는 이유, 소비자가 같은 크기의 할인보다 할증을 더 싫어하는 이유, 마케팅이 얻을 것보다 잃을 것을 말하는 이유를 설명하는 데 쓰였다. 그런데 이제 많은 연구자가 이 원리가 너무 넓게 쓰였다고 말한다. 판돈이 작으면 많은 사람이 대칭을 거의 보이지 않고, 손실 회피로 보였던 실험 중 일부는 내기를 건 사람에 대한 불신이나 현 상태를 벗어나기 싫어하는 마음 같은 다른 요인으로 설명할 수 있다. 손실이 모든 경우에 더 크게 보였다면, 같은 선택을 다르게 설명했을 때 효과가 쉽게 사라지는 이유는 무엇인가? 이런 반론은 들을 만하지만, 반박이 되지는 않는다. 효과가 맥락에 달렸다는 것이 효과가 환상이라는 증거는 아니다. 심리학의 발견 중 상황에 상관없이 들어맞는 것은 거의 없다. 비판이 무너뜨리는 것은 손실 회피를 인간 본성의 고정된 상수, 어떤 모형에도 넣을 수 있는 보편적 비율로 여기는 습관이다. 더 옹호할 만한 주장은 좁다. 사람들이 결과를 기대나 이미 가진 것에 대한 손실로 느끼고, 판돈이 그들에게 중요할 때, 손실은 이득보다 더 무겁게 느껴지는 경향이 있다. 그 주장은 덜 극적이지만, 다음 실험에서도 살아남을 가능성이 더 크다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Octopuses are among the most intelligent invertebrates. In laboratories they solve puzzles, unscrew the lids of jars, and occasionally escape from their tanks at night with no keeper watching. Unlike humans, they carry most of their neurons in their arms rather than in a central brain, so each arm can touch, taste, and react with a surprising degree of autonomy. Octopuses can also alter the color and texture of their skin in a fraction of a second to blend into their surroundings, yet most species are paradoxically thought to be color-blind; how they match hues they apparently cannot see remains an enigma. Their abilities are all the more striking given their brief lives: most species live only one or two years.",
+     "options": [
+      "Octopuses have been known to leave their tanks when no one is watching.",
+      "Researchers have worked out how octopuses match colors they apparently cannot see.",
+      "Most octopus species are believed to lack color vision.",
+      "An octopus arm can react to its surroundings with considerable independence.",
+      "The brevity of octopus lives makes their abilities more impressive."
+     ],
+     "answer": 2,
+     "key": "보지 못하는 색을 어떻게 맞추는지는 '아직 수수께끼(enigma)'라고 했다. 그래서 2번이 글과 맞지 않는다.",
+     "why": [
+      "① '문어는 아무도 보지 않을 때 수조를 빠져나간 적이 있다' — 지문에 그대로 있다. 밤에 수조에서 탈출한다고 했다.",
+      "② '연구자들은 문어가 보지 못하는 색을 어떻게 맞추는지 밝혀냈다' — 틀리다. 글은 그것을 '아직 수수께끼'라고 했다.",
+      "③ '대부분의 문어는 색을 볼 수 없는 것으로 여겨진다' — 지문에 그대로 있다. '역설적으로' 색맹으로 여겨진다고 했다.",
+      "④ '문어의 팔은 상당한 독립성을 갖고 주변에 반응할 수 있다' — 지문에 그대로 있다. 팔이 만지고 맛보고 반응한다고 했다.",
+      "⑤ '문어의 짧은 삶은 그 능력을 더 인상적으로 만든다' — 지문에 그대로 있다. 수명이 짧은데도 능력이 뛰어나다고 했다."
+     ],
+     "trap": "3번은 색을 맞춘다는 사실과 부딪쳐 보이지만, 글이 '역설적으로' 색맹으로 여겨진다고 직접 말했다.",
+     "trans": "다음 중 글에 따르면 사실이 아닌 것은 무엇인가? 문어는 가장 똑똑한 무척추동물 중 하나이다. 실험실에서 퍼즐을 풀고, 병 뚜껑을 돌려 열고, 가끔은 밤에 아무도 보지 않을 때 수조에서 탈출하기도 한다. 사람과 달리 뉴런 대부분을 중추 뇌가 아니라 팔에 갖고 있어, 각 팔이 만지고 맛보고 놀랄 만큼 스스로 반응할 수 있다. 문어는 또 1초도 안 되는 시간에 피부 색과 질감을 바꿔 주변에 숨을 수 있는데, 대부분 종은 역설적으로 색맹인 것으로 여겨진다. 보지 못하는 색을 어떻게 맞추는지는 여전히 수수께끼이다. 그 능력은 짧은 수명 때문에 더 놀랍다. 대부분 종은 1~2년밖에 살지 못한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best describes the author's attitude toward the view that reputation serves as a proxy for reliability?",
+     "passage": "The sociologist Robert Merton observed that eminent scientists tend to receive disproportionate credit for work comparable to that of lesser-known colleagues. When two researchers independently publish similar findings, the more famous is cited more often; when a paper has several authors, readers remember the most prominent name. Merton called this pattern the Matthew effect, after the verse in the Gospel of Matthew about how those who have shall receive still more. Because recognition brings funding, students, and attention, each of which makes further recognition more likely, the advantage compounds over a career.\nIt would be easy to read this as a simple story of injustice, and some commentators do. Yet Merton himself saw a functional side to the pattern. Faced with far more papers than anyone could read, scientists need some way of deciding where to direct their attention, and a track record is not a foolish guide: a researcher who has been right before is, other things being equal, somewhat more likely to be right again. On this view, the extra credit flowing to famous names is less a reward for status than a rough proxy for reliability.\nThe argument is sound as far as it goes, but it goes less far than its defenders suppose. A shortcut that is reasonable for each individual reader can still produce a distorted result when everyone takes it at once. If every reader favors the familiar name, the unknown researcher's identical finding is not merely discounted but may never be read at all, and the track record that might have earned her a hearing is never allowed to form. The efficiency of the shortcut, in other words, is purchased partly at the expense of those whom it renders invisible, and that cost falls hardest on the young.",
+     "options": [
+      "acceptance, since the shortcut benefits young researchers in the long run",
+      "rejection, since a researcher's record says nothing about future reliability",
+      "acceptance, with reservations only about whether famous scientists deserve more funding",
+      "rejection, on the ground that Merton misunderstood his own finding",
+      "acceptance of its logic for individual readers, combined with doubt about its collective effects"
+     ],
+     "answer": 5,
+     "key": "'그 논리는 그 범위에서는 옳지만' 모두가 같은 지름길을 쓰면 무명 연구자의 성과가 아예 읽히지 않는다고 했다. 개인에게는 합리적이지만 모두 함께 쓰면 문제가 된다는 것이 글쓴이의 태도이다.",
+     "why": [
+      "① '지름길이 장기적으로 젊은 연구자에게 이롭기 때문에 받아들인다' — 글쓴이는 젊은 연구자가 가장 큰 피해를 본다고 했다.",
+      "② '연구자의 기록이 앞으로의 신뢰도를 말해 주지 않으므로 거부한다' — 글쓴이는 '이전에 옳았던 연구자가 다시 옳을 가능성이 조금 더 높다'고 인정했다.",
+      "③ '유명한 과학자가 연구비를 더 받아야 하는지를 두고만 유보한다' — 유보의 대상은 연구비가 아니라 모두 함께 쓸 때의 효과이다.",
+      "④ '머튼이 자기 발견을 잘못 이해했으므로 거부한다' — 글쓴이는 머튼을 비판하지 않았다.",
+      "⑤ '개인 독자에게는 논리를 받아들이되, 모두 함께 쓸 때의 효과는 의심한다' — 정답이다. 글의 마지막 단락과 같다."
+     ],
+     "trap": "2번은 글쓴이가 '이전에 옳았던 연구자가 다시 옳을 가능성이 조금 더 높다'고 인정한 것과 어긋나고, 3번은 유보의 대상을 '연구비'로 잘못 잡았다.",
+     "trans": "다음 중 명성이 신뢰도의 대용물이 된다는 견해에 대한 글쓴이의 태도를 가장 잘 설명한 것은 무엇인가? 사회학자 로버트 머튼은 유명한 과학자들이 덜 알려진 동료와 비슷한 일을 해도 불균형하게 많은 인정을 받는 경향이 있다고 관찰했다. 두 연구자가 비슷한 발견을 따로 발표하면 더 유명한 쪽이 더 자주 인용되고, 논문에 저자가 여럿이면 독자는 가장 유명한 이름을 기억한다. 머튼은 이를 마태 효과라고 불렀다. 인정을 받으면 자금과 학생, 관심을 얻고, 그 각각이 다시 인정을 받을 가능성을 높이므로 이득은 경력 내내 커진다. 이를 단순한 불공정 이야기로 읽기 쉽고, 어떤 평론가는 그렇게 한다. 하지만 머튼 자신은 이 패턴에 기능적인 면을 보았다. 아무도 다 읽을 수 없을 만큼 많은 논문 앞에서 과학자들은 관심을 어디에 쏟을지 정할 방법이 필요하고, 실적은 어리석은 기준이 아니다. 전에 옳았던 연구자는 다른 조건이 같다면 다시 옳을 가능성이 조금 더 높다. 이런 관점에서 유명인에게 흐르는 추가 인정은 지위에 대한 보상이 아니라 신뢰도에 대한 대략적인 대용물이다. 이 논리는 그 범위에서는 옳지만, 옹호자들이 생각하는 것만큼 멀리 가지는 못한다. 각 독자에게 합리적인 지름길도 모두가 한꺼번에 쓰면 왜곡된 결과를 낼 수 있다. 모든 독자가 익숙한 이름을 선호하면, 무명 연구자의 똑같은 발견은 할인되는 정도가 아니라 아예 읽히지 않을 수 있고, 그에게 기회를 줬을 실적은 형성될 기회조차 얻지 못한다. 다시 말해 지름길의 효율은 그것이 보이지 않게 만드는 사람들의 희생으로 부분적으로 사는 것이고, 그 대가는 젊은 사람들에게 가장 크게 떨어진다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "For most of the digital age, lawmakers treated software as something to be regulated only after it had caused harm. The rapid proliferation of generative artificial intelligence has unsettled that habit. In 2024 the European Union adopted a sweeping law that sorts AI systems according to the risk they pose. Applications judged to carry an unacceptable risk, such as government \"social scoring\" of citizens, are prohibited outright; those used in sensitive areas such as hiring, credit, and policing must meet stringent standards of transparency and human oversight; and the vast majority, from spam filters to video-game characters, face few obligations at all.\nSupporters regard this graduated approach as a judicious compromise. Rather than smothering an entire technology, it concentrates scrutiny where the stakes for individuals are highest, much as societies already regulate medicines more strictly than breakfast cereals. Critics on one side contend that the rules are too lax, leaving powerful general-purpose models largely to police themselves. Critics on the other side warn that the cost of compliance will fall hardest on small start-ups without legions of lawyers and may ____ the very innovation that Europe hopes to foster.\nOther governments have watched closely, and some have preferred voluntary guidelines, fearing that binding rules would drive investment elsewhere; others have begun drafting laws of their own. As AI products cross borders effortlessly, a company that wishes to sell in Europe may find it simpler to adopt European standards everywhere than to maintain separate versions for each market. Then the law could [u]punch above its weight[/u], shaping the technology far beyond the continent where it was written.",
+     "options": [
+      "regulate",
+      "legitimize",
+      "stifle",
+      "showcase",
+      "standardize"
+     ],
+     "answer": 3,
+     "key": "the very innovation(바로 그 혁신)은 '키우려던 것을 오히려 해친다'는 아이러니를 담아야 한다. 준수 비용이 작은 스타트업에 부담이 돼 혁신을 '억누른다'는 말이다.",
+     "why": [
+      "① regulate '규제하다' — 규제 이야기라 그럴듯하지만, 스타트업이 비용을 못 견딘다는 우려의 결과를 나타내지 못한다.",
+      "② legitimize '정당화하다' — 혁신을 옳다고 인정한다는 뜻으로, 이 문장과 맞지 않는다.",
+      "③ stifle '억누르다, 질식시키다' — 정답이다. 준수 비용이 혁신을 키우기는커녕 억누른다는 뜻이다.",
+      "④ showcase '보여 주다, 뽐내다' — 혁신을 드러낸다는 뜻으로, 이 문장과 맞지 않는다.",
+      "⑤ standardize '표준화하다' — 기준을 하나로 만든다는 뜻으로, 이 문장과 맞지 않는다."
+     ],
+     "trap": "regulate는 규제 이야기라 그럴듯하지만, 스타트업이 비용을 못 견딘다는 우려의 결과를 나타내지 못한다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 디지털 시대 대부분 동안 입법자들은 소프트웨어를 해를 끼친 뒤에야 규제하는 대상으로 다뤘다. 생성형 인공지능의 빠른 확산이 그 습관을 흔들었다. 2024년 유럽연합은 인공지능 시스템을 위험에 따라 나누는 폭넓은 법을 채택했다. 정부가 시민을 '사회 평점'으로 매기는 것처럼 받아들일 수 없는 위험이 있는 쓰임은 아예 금지되고, 채용·신용·치안 같은 민감한 분야에 쓰이는 것은 투명성과 인간 감독에 대한 엄격한 기준을 충족해야 하며, 스팸 필터부터 비디오 게임 캐릭터까지 대다수는 의무가 거의 없다. 지지자들은 이 단계적 방식을 현명한 타협으로 본다. 기술 전체를 옥죄기보다 개인에게 미치는 영향이 가장 큰 곳에 감시를 집중하는데, 이는 사회가 이미 아침 시리얼보다 약을 더 엄격히 규제하는 것과 비슷하다. 한쪽 비판자들은 규칙이 너무 느슨해 강력한 범용 모델이 대체로 스스로를 단속하게 둔다고 말한다. 다른 쪽 비판자들은 준수 비용이 변호사 군단을 둘 수 없는 작은 스타트업에 가장 크게 떨어져 유럽이 키우려던 바로 그 혁신을 ____ 수 있다고 경고한다. 다른 정부들은 이를 유심히 지켜봤고, 어떤 정부는 구속력 있는 규칙이 투자를 다른 곳으로 몰아낼까 두려워 자발적 지침을 택했으며, 어떤 정부는 자기 법을 만들기 시작했다. 인공지능 제품이 국경을 쉽게 넘나드니, 유럽에서 팔고 싶은 기업은 각 시장마다 다른 버전을 유지하기보다 유럽 기준을 모든 곳에 적용하는 편이 쉽다고 여길 수 있다. 그러면 그 법은 유럽 대륙을 훨씬 넘어 기술을 형성하며 제 몸집보다 큰 힘을 낼 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "독해",
+     "stem": "What does the underlined expression mean in the passage?",
+     "passage": "For most of the digital age, lawmakers treated software as something to be regulated only after it had caused harm. The rapid proliferation of generative artificial intelligence has unsettled that habit. In 2024 the European Union adopted a sweeping law that sorts AI systems according to the risk they pose. Applications judged to carry an unacceptable risk, such as government \"social scoring\" of citizens, are prohibited outright; those used in sensitive areas such as hiring, credit, and policing must meet stringent standards of transparency and human oversight; and the vast majority, from spam filters to video-game characters, face few obligations at all.\nSupporters regard this graduated approach as a judicious compromise. Rather than smothering an entire technology, it concentrates scrutiny where the stakes for individuals are highest, much as societies already regulate medicines more strictly than breakfast cereals. Critics on one side contend that the rules are too lax, leaving powerful general-purpose models largely to police themselves. Critics on the other side warn that the cost of compliance will fall hardest on small start-ups without legions of lawyers and may ____ the very innovation that Europe hopes to foster.\nOther governments have watched closely, and some have preferred voluntary guidelines, fearing that binding rules would drive investment elsewhere; others have begun drafting laws of their own. As AI products cross borders effortlessly, a company that wishes to sell in Europe may find it simpler to adopt European standards everywhere than to maintain separate versions for each market. Then the law could [u]punch above its weight[/u], shaping the technology far beyond the continent where it was written.",
+     "options": [
+      "shape practices far outside Europe through companies' decision to adopt one standard",
+      "serve as a template that other governments copy into their own laws",
+      "have a greater effect than its relatively light obligations would suggest",
+      "attract AI investment that would otherwise go elsewhere",
+      "prevail over stricter rules adopted in other regions"
+     ],
+     "answer": 1,
+     "key": "바로 앞 문장에서 기업이 유럽 기준을 모든 곳에 쓰는 편이 쉽다고 했다. 기업의 선택을 통해 유럽 밖까지 영향이 미친다는 뜻이다.",
+     "why": [
+      "① '기업이 하나의 기준을 쓰기로 하면서 유럽 밖의 관행을 크게 바꾼다' — 정답이다. 앞 문장의 내용과 같다.",
+      "② '다른 정부가 자기 법에 베끼는 본보기가 된다' — 글은 다른 정부가 자체 법을 만든다고 했지, 유럽 법을 '베낀다'고 하지 않았다.",
+      "③ '상대적으로 가벼운 의무보다 더 큰 효과를 낸다' — '가벼운 의무'를 weight로 잘못 읽은 것이다.",
+      "④ '다른 곳으로 갈 투자를 끌어들인다' — 투자 이야기는 다른 정부 문단에 나오지, 이 문장과 관계가 없다.",
+      "⑤ '다른 지역에서 채택한 더 엄격한 규칙을 이긴다' — 다른 지역의 더 엄격한 규칙 이야기는 글에 없다."
+     ],
+     "trap": "2번은 다른 정부가 자체 법을 만든다는 내용과 섞여 그럴듯하지만, 글은 그들이 유럽 법을 '베낀다'고 하지 않았다. 3번은 '가벼운 의무'를 weight로 잘못 읽은 함정이다.",
+     "trans": "밑줄 친 표현이 글에서 뜻하는 것은 무엇인가? 디지털 시대 대부분 동안 입법자들은 소프트웨어를 해를 끼친 뒤에야 규제하는 대상으로 다뤘다. 생성형 인공지능의 빠른 확산이 그 습관을 흔들었다. 2024년 유럽연합은 인공지능 시스템을 위험에 따라 나누는 폭넓은 법을 채택했다. 정부가 시민을 '사회 평점'으로 매기는 것처럼 받아들일 수 없는 위험이 있는 쓰임은 아예 금지되고, 채용·신용·치안 같은 민감한 분야에 쓰이는 것은 투명성과 인간 감독에 대한 엄격한 기준을 충족해야 하며, 스팸 필터부터 비디오 게임 캐릭터까지 대다수는 의무가 거의 없다. 지지자들은 이 단계적 방식을 현명한 타협으로 본다. 기술 전체를 옥죄기보다 개인에게 미치는 영향이 가장 큰 곳에 감시를 집중하는데, 이는 사회가 이미 아침 시리얼보다 약을 더 엄격히 규제하는 것과 비슷하다. 한쪽 비판자들은 규칙이 너무 느슨해 강력한 범용 모델이 대체로 스스로를 단속하게 둔다고 말한다. 다른 쪽 비판자들은 준수 비용이 변호사 군단을 둘 수 없는 작은 스타트업에 가장 크게 떨어져 유럽이 키우려던 바로 그 혁신을 억누를 수 있다고 경고한다. 다른 정부들은 이를 유심히 지켜봤고, 어떤 정부는 구속력 있는 규칙이 투자를 다른 곳으로 몰아낼까 두려워 자발적 지침을 택했으며, 어떤 정부는 자기 법을 만들기 시작했다. 인공지능 제품이 국경을 쉽게 넘나드니, 유럽에서 팔고 싶은 기업은 각 시장마다 다른 버전을 유지하기보다 유럽 기준을 모든 곳에 적용하는 편이 쉽다고 여길 수 있다. 그러면 그 법은 유럽 대륙을 훨씬 넘어 기술을 형성하며 제 몸집보다 큰 힘을 낼 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "For most of the digital age, lawmakers treated software as something to be regulated only after it had caused harm. The rapid proliferation of generative artificial intelligence has unsettled that habit. In 2024 the European Union adopted a sweeping law that sorts AI systems according to the risk they pose. Applications judged to carry an unacceptable risk, such as government \"social scoring\" of citizens, are prohibited outright; those used in sensitive areas such as hiring, credit, and policing must meet stringent standards of transparency and human oversight; and the vast majority, from spam filters to video-game characters, face few obligations at all.\nSupporters regard this graduated approach as a judicious compromise. Rather than smothering an entire technology, it concentrates scrutiny where the stakes for individuals are highest, much as societies already regulate medicines more strictly than breakfast cereals. Critics on one side contend that the rules are too lax, leaving powerful general-purpose models largely to police themselves. Critics on the other side warn that the cost of compliance will fall hardest on small start-ups without legions of lawyers and may ____ the very innovation that Europe hopes to foster.\nOther governments have watched closely, and some have preferred voluntary guidelines, fearing that binding rules would drive investment elsewhere; others have begun drafting laws of their own. As AI products cross borders effortlessly, a company that wishes to sell in Europe may find it simpler to adopt European standards everywhere than to maintain separate versions for each market. Then the law could [u]punch above its weight[/u], shaping the technology far beyond the continent where it was written.",
+     "options": [
+      "Certain government uses of AI are banned outright.",
+      "Most AI systems must meet stringent standards of transparency under the law.",
+      "Supporters see the law as focusing scrutiny rather than restraining AI as a whole.",
+      "Critics disagree among themselves about whether the law goes too far.",
+      "Fear of losing investment has kept some governments from adopting binding rules."
+     ],
+     "answer": 2,
+     "key": "엄격한 투명성 기준은 채용·신용·치안 같은 민감한 분야에만 적용되고 '대다수'는 의무가 거의 없다고 했다. 그래서 2번이 틀리다.",
+     "why": [
+      "① '정부의 어떤 인공지능 쓰임은 아예 금지된다' — 지문에 그대로 있다. 사회 평점 같은 쓰임이 금지된다고 했다.",
+      "② '대부분의 인공지능 시스템은 이 법에 따라 엄격한 투명성 기준을 충족해야 한다' — 틀리다. 엄격한 기준은 민감한 분야에만 적용되고 대다수는 의무가 거의 없다.",
+      "③ '지지자들은 이 법이 인공지능 전체를 옥죄기보다 감시를 집중한다고 본다' — 지문에 그대로 있다.",
+      "④ '비판자들은 법이 너무 나가는지 두고 서로 의견이 갈린다' — '너무 느슨하다'와 '스타트업에 부담'으로 비판이 갈린다는 내용을 바꿔 쓴 것이라 맞다.",
+      "⑤ '투자를 잃을까 두려워 구속력 있는 규칙을 채택하지 않은 정부가 있다' — 지문에 그대로 있다."
+     ],
+     "trap": "4번은 지문에 그대로 없지만 '너무 느슨하다'와 '스타트업에 부담'으로 비판이 갈린다는 내용을 바꿔 쓴 것이라 맞다.",
+     "trans": "다음 중 글에 따르면 사실이 아닌 것은 무엇인가? 디지털 시대 대부분 동안 입법자들은 소프트웨어를 해를 끼친 뒤에야 규제하는 대상으로 다뤘다. 생성형 인공지능의 빠른 확산이 그 습관을 흔들었다. 2024년 유럽연합은 인공지능 시스템을 위험에 따라 나누는 폭넓은 법을 채택했다. 정부가 시민을 '사회 평점'으로 매기는 것처럼 받아들일 수 없는 위험이 있는 쓰임은 아예 금지되고, 채용·신용·치안 같은 민감한 분야에 쓰이는 것은 투명성과 인간 감독에 대한 엄격한 기준을 충족해야 하며, 스팸 필터부터 비디오 게임 캐릭터까지 대다수는 의무가 거의 없다. 지지자들은 이 단계적 방식을 현명한 타협으로 본다. 기술 전체를 옥죄기보다 개인에게 미치는 영향이 가장 큰 곳에 감시를 집중하는데, 이는 사회가 이미 아침 시리얼보다 약을 더 엄격히 규제하는 것과 비슷하다. 한쪽 비판자들은 규칙이 너무 느슨해 강력한 범용 모델이 대체로 스스로를 단속하게 둔다고 말한다. 다른 쪽 비판자들은 준수 비용이 변호사 군단을 둘 수 없는 작은 스타트업에 가장 크게 떨어져 유럽이 키우려던 바로 그 혁신을 억누를 수 있다고 경고한다. 다른 정부들은 이를 유심히 지켜봤고, 어떤 정부는 구속력 있는 규칙이 투자를 다른 곳으로 몰아낼까 두려워 자발적 지침을 택했으며, 어떤 정부는 자기 법을 만들기 시작했다. 인공지능 제품이 국경을 쉽게 넘나드니, 유럽에서 팔고 싶은 기업은 각 시장마다 다른 버전을 유지하기보다 유럽 기준을 모든 곳에 적용하는 편이 쉽다고 여길 수 있다. 그러면 그 법은 유럽 대륙을 훨씬 넘어 기술을 형성하며 제 몸집보다 큰 힘을 낼 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 31,
+     "points": 2,
+     "type": "독해",
+     "stem": "What does the underlined phrase refer to?",
+     "passage": "In 2025 the United States raised import duties on a scale not seen in nearly a century, and trading partners from Canada to China retaliated swiftly with measures of their own. Proponents advanced several arguments for the new tariffs. The tariffs would revive domestic manufacturing, curtail dependence on rival powers for critical goods, and give negotiators leverage to extract concessions from other countries.\nMost economists remain skeptical. The reason lies in a question that sounds deceptively simple: who actually pays? A tariff is collected from the domestic company that imports the goods, not from the foreign exporter. That company can absorb the cost, eroding its own profits; it can pressure suppliers abroad to cut their prices; or it can simply pass the cost on to its customers. Studies of earlier rounds of tariffs found that [u]the third option[/u] largely prevailed, leaving the burden mainly on domestic importers and the households that buy from them. In this sense a tariff functions much like a sales tax, but one rarely shown as a separate line on a receipt.\nHistory offers a further caution: the Smoot-Hawley Tariff of 1930 was meant to insulate American farmers and factories but provoked retaliation abroad and coincided with a collapse in world trade that exacerbated the Great Depression. Few economists blame the tariff alone for the slump, but the episode is routinely cited as a lesson in how protection can invite reprisal.\nDefenders reply that comparisons with the 1930s are overdrawn, and that some loss of efficiency is a price worth paying for secure supply chains. The dispute, in short, is less about arithmetic than about what a nation chooses to value.",
+     "options": [
+      "absorbing the cost by accepting lower profits",
+      "pressing foreign suppliers to lower their prices",
+      "collecting the duty from the foreign exporter",
+      "raising prices for the importer's own customers",
+      "treating the tariff as a separate line on receipts"
+     ],
+     "answer": 4,
+     "key": "수입 기업의 세 선택지 가운데 세 번째는 비용을 고객에게 넘기는 것이다. 'the third option'은 바로 그것이다.",
+     "why": [
+      "① '이윤을 줄여 비용을 떠안는 것' — 첫 번째 선택지이다.",
+      "② '외국 공급자에게 값을 낮추라고 압박하는 것' — 두 번째 선택지이다.",
+      "③ '외국 수출업자에게서 관세를 거두는 것' — 관세는 외국 수출업자가 아니라 국내 수입 기업이 낸다고 했다.",
+      "④ '수입업자 자신의 고객에게 가격을 올리는 것' — 정답이다. 세 번째 선택지이다.",
+      "⑤ '관세를 영수증에 따로 적는 것' — 글은 관세가 영수증에 따로 적히지 않는다고 했다."
+     ],
+     "trap": "2번은 두 번째 선택지이고, 3번은 관세를 외국 수출업자가 아니라 국내 수입 기업이 낸다는 글과 반대이다.",
+     "trans": "밑줄 친 구절이 가리키는 것은 무엇인가? 2025년 미국은 거의 100년 만에 볼 수 없는 규모로 수입 관세를 올렸고, 캐나다부터 중국까지 교역 상대국들은 재빨리 자기 조치로 맞섰다. 새 관세를 옹호하는 사람들은 몇 가지 주장을 내세웠다. 관세가 국내 제조업을 되살리고, 핵심 물자를 경쟁국에 의존하는 것을 줄이며, 협상가들에게 다른 나라에서 양보를 얻어낼 지렛대를 준다는 것이다. 대부분 경제학자는 여전히 회의적이다. 이유는 겉보기에는 단순한 질문에 있다. 실제로 누가 내는가? 관세는 외국 수출업자가 아니라 물건을 수입하는 국내 기업에게서 거둔다. 그 기업은 비용을 떠안아 자기 이윤을 깎을 수도 있고, 외국 공급자에게 값을 낮추라고 압박할 수도 있으며, 그냥 비용을 고객에게 넘길 수도 있다. 이전 관세에 대한 연구에 따르면 세 번째 선택지가 대체로 우세했고, 부담은 주로 국내 수입업자와 그들에게서 사는 가계에 떨어졌다. 이런 점에서 관세는 판매세와 비슷하지만, 영수증에 따로 적히는 경우는 드물다. 역사는 또 다른 경고를 준다. 1930년의 스무트-홀리 관세는 미국 농민과 공장을 보호하려 했지만 해외의 보복을 불렀고, 대공황을 악화시킨 세계 무역 붕괴와 겹쳤다. 그 불황을 관세 탓만 하는 경제학자는 거의 없지만, 이 사례는 보호가 보복을 부를 수 있다는 교훈으로 늘 인용된다. 옹호자들은 1930년대와 비교하는 것은 지나치다고 답하고, 공급망 안정을 위해 어느 정도 효율을 잃는 것은 치를 만한 대가라고 말한다. 결국 이 다툼은 계산보다 한 나라가 무엇을 소중히 여기는가에 대한 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, the Smoot-Hawley Tariff ____.",
+     "passage": "In 2025 the United States raised import duties on a scale not seen in nearly a century, and trading partners from Canada to China retaliated swiftly with measures of their own. Proponents advanced several arguments for the new tariffs. The tariffs would revive domestic manufacturing, curtail dependence on rival powers for critical goods, and give negotiators leverage to extract concessions from other countries.\nMost economists remain skeptical. The reason lies in a question that sounds deceptively simple: who actually pays? A tariff is collected from the domestic company that imports the goods, not from the foreign exporter. That company can absorb the cost, eroding its own profits; it can pressure suppliers abroad to cut their prices; or it can simply pass the cost on to its customers. Studies of earlier rounds of tariffs found that [u]the third option[/u] largely prevailed, leaving the burden mainly on domestic importers and the households that buy from them. In this sense a tariff functions much like a sales tax, but one rarely shown as a separate line on a receipt.\nHistory offers a further caution: the Smoot-Hawley Tariff of 1930 was meant to insulate American farmers and factories but provoked retaliation abroad and coincided with a collapse in world trade that exacerbated the Great Depression. Few economists blame the tariff alone for the slump, but the episode is routinely cited as a lesson in how protection can invite reprisal.\nDefenders reply that comparisons with the 1930s are overdrawn, and that some loss of efficiency is a price worth paying for secure supply chains. The dispute, in short, is less about arithmetic than about what a nation chooses to value.",
+     "options": [
+      "is seen by most economists as the sole cause of the Great Depression",
+      "succeeded in shielding American farmers from foreign competition",
+      "is commonly invoked to show that protection can provoke retaliation",
+      "was itself a response to tariffs imposed by other countries",
+      "is cited by defenders of the new tariffs as proof that tariffs work"
+     ],
+     "answer": 3,
+     "key": "관세만 탓하는 경제학자는 드물지만 '보호가 보복을 부른다'는 교훈으로 늘 인용된다고 했다. 그래서 3번이다.",
+     "why": [
+      "① '대부분 경제학자가 대공황의 유일한 원인으로 본다' — '관세만 탓하는 경제학자는 드물다'고 했다.",
+      "② '미국 농민을 외국 경쟁에서 보호하는 데 성공했다' — 관세는 해외 보복을 불렀고 무역 붕괴와 겹쳤다고 했다.",
+      "③ '보호가 보복을 부를 수 있음을 보여 주는 사례로 흔히 인용된다' — 정답이다. 글에 그대로 있다.",
+      "④ '다른 나라가 부과한 관세에 대한 대응이었다' — 인과를 뒤집은 것이다. 해외 보복은 이 관세가 '불러온' 결과였다.",
+      "⑤ '새 관세 옹호자들이 관세가 효과가 있다는 증거로 든다' — 옹호자들은 1930년대와 비교가 지나치다고 했다."
+     ],
+     "trap": "4번은 인과를 뒤집은 함정이다. 해외 보복은 이 관세가 '불러온' 결과였다.",
+     "trans": "글에 따르면, 스무트-홀리 관세는 ____. 2025년 미국은 거의 100년 만에 볼 수 없는 규모로 수입 관세를 올렸고, 캐나다부터 중국까지 교역 상대국들은 재빨리 자기 조치로 맞섰다. 새 관세를 옹호하는 사람들은 몇 가지 주장을 내세웠다. 관세가 국내 제조업을 되살리고, 핵심 물자를 경쟁국에 의존하는 것을 줄이며, 협상가들에게 다른 나라에서 양보를 얻어낼 지렛대를 준다는 것이다. 대부분 경제학자는 여전히 회의적이다. 이유는 겉보기에는 단순한 질문에 있다. 실제로 누가 내는가? 관세는 외국 수출업자가 아니라 물건을 수입하는 국내 기업에게서 거둔다. 그 기업은 비용을 떠안아 자기 이윤을 깎을 수도 있고, 외국 공급자에게 값을 낮추라고 압박할 수도 있으며, 그냥 비용을 고객에게 넘길 수도 있다. 이전 관세에 대한 연구에 따르면 세 번째 선택지가 대체로 우세했고, 부담은 주로 국내 수입업자와 그들에게서 사는 가계에 떨어졌다. 이런 점에서 관세는 판매세와 비슷하지만, 영수증에 따로 적히는 경우는 드물다. 역사는 또 다른 경고를 준다. 1930년의 스무트-홀리 관세는 미국 농민과 공장을 보호하려 했지만 해외의 보복을 불렀고, 대공황을 악화시킨 세계 무역 붕괴와 겹쳤다. 그 불황을 관세 탓만 하는 경제학자는 거의 없지만, 이 사례는 보호가 보복을 부를 수 있다는 교훈으로 늘 인용된다. 옹호자들은 1930년대와 비교하는 것은 지나치다고 답하고, 공급망 안정을 위해 어느 정도 효율을 잃는 것은 치를 만한 대가라고 말한다. 결국 이 다툼은 계산보다 한 나라가 무엇을 소중히 여기는가에 대한 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 33,
+     "points": 2,
+     "type": "독해",
+     "stem": "The following are remarks about the issue discussed in the passage. Which one differs in view from the others?",
+     "passage": "In 2025 the United States raised import duties on a scale not seen in nearly a century, and trading partners from Canada to China retaliated swiftly with measures of their own. Proponents advanced several arguments for the new tariffs. The tariffs would revive domestic manufacturing, curtail dependence on rival powers for critical goods, and give negotiators leverage to extract concessions from other countries.\nMost economists remain skeptical. The reason lies in a question that sounds deceptively simple: who actually pays? A tariff is collected from the domestic company that imports the goods, not from the foreign exporter. That company can absorb the cost, eroding its own profits; it can pressure suppliers abroad to cut their prices; or it can simply pass the cost on to its customers. Studies of earlier rounds of tariffs found that [u]the third option[/u] largely prevailed, leaving the burden mainly on domestic importers and the households that buy from them. In this sense a tariff functions much like a sales tax, but one rarely shown as a separate line on a receipt.\nHistory offers a further caution: the Smoot-Hawley Tariff of 1930 was meant to insulate American farmers and factories but provoked retaliation abroad and coincided with a collapse in world trade that exacerbated the Great Depression. Few economists blame the tariff alone for the slump, but the episode is routinely cited as a lesson in how protection can invite reprisal.\nDefenders reply that comparisons with the 1930s are overdrawn, and that some loss of efficiency is a price worth paying for secure supply chains. The dispute, in short, is less about arithmetic than about what a nation chooses to value.",
+     "options": [
+      "Whoever fills in the customs form, it is the shopper who ends up paying.",
+      "A tariff is a tax that hides in the price tag rather than on the receipt.",
+      "Foreign exporters rarely absorb much of the duty, whatever politicians claim.",
+      "Protection can backfire when trading partners strike back.",
+      "Somewhat higher prices are worth paying for secure supplies of critical goods."
+     ],
+     "answer": 5,
+     "key": "1~4번은 관세 부담이 국내로 돌아오거나 보복을 부른다는 회의적 시각이고, 5번만 효율 손실을 감수해도 공급망 안정이 낫다는 옹호론자 시각이다.",
+     "why": [
+      "① '세관 서류를 누가 채우든, 결국 값을 내는 것은 쇼핑하는 사람이다' — 관세 부담이 국내 소비자에게 돌아간다는 회의론이다.",
+      "② '관세는 영수증이 아니라 가격표에 숨은 세금이다' — 부담이 국내에 돌아간다는 회의론이다.",
+      "③ '정치인이 뭐라 해도 외국 수출업자는 관세를 거의 떠안지 않는다' — 관세는 국내 기업이 낸다는 회의론이다.",
+      "④ '보호는 교역 상대가 반격하면 되돌아올 수 있다' — 말투가 달라 보이지만 스무트-홀리 사례가 주는 경고라 회의론 쪽이다.",
+      "⑤ '핵심 물자의 안정적인 공급을 위해 다소 높은 값을 내는 것은 그만한 가치가 있다' — 정답이다. 옹호론자만 다른 시각이다."
+     ],
+     "trap": "4번은 말투가 달라 보이지만 스무트-홀리 사례가 주는 경고라 회의론 쪽이다.",
+     "trans": "다음은 글에서 다룬 문제에 대한 발언들이다. 다른 것들과 견해가 다른 것은 무엇인가? 2025년 미국은 거의 100년 만에 볼 수 없는 규모로 수입 관세를 올렸고, 캐나다부터 중국까지 교역 상대국들은 재빨리 자기 조치로 맞섰다. 새 관세를 옹호하는 사람들은 몇 가지 주장을 내세웠다. 관세가 국내 제조업을 되살리고, 핵심 물자를 경쟁국에 의존하는 것을 줄이며, 협상가들에게 다른 나라에서 양보를 얻어낼 지렛대를 준다는 것이다. 대부분 경제학자는 여전히 회의적이다. 이유는 겉보기에는 단순한 질문에 있다. 실제로 누가 내는가? 관세는 외국 수출업자가 아니라 물건을 수입하는 국내 기업에게서 거둔다. 그 기업은 비용을 떠안아 자기 이윤을 깎을 수도 있고, 외국 공급자에게 값을 낮추라고 압박할 수도 있으며, 그냥 비용을 고객에게 넘길 수도 있다. 이전 관세에 대한 연구에 따르면 세 번째 선택지가 대체로 우세했고, 부담은 주로 국내 수입업자와 그들에게서 사는 가계에 떨어졌다. 이런 점에서 관세는 판매세와 비슷하지만, 영수증에 따로 적히는 경우는 드물다. 역사는 또 다른 경고를 준다. 1930년의 스무트-홀리 관세는 미국 농민과 공장을 보호하려 했지만 해외의 보복을 불렀고, 대공황을 악화시킨 세계 무역 붕괴와 겹쳤다. 그 불황을 관세 탓만 하는 경제학자는 거의 없지만, 이 사례는 보호가 보복을 부를 수 있다는 교훈으로 늘 인용된다. 옹호자들은 1930년대와 비교하는 것은 지나치다고 답하고, 공급망 안정을 위해 어느 정도 효율을 잃는 것은 치를 만한 대가라고 말한다. 결국 이 다툼은 계산보다 한 나라가 무엇을 소중히 여기는가에 대한 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "Does the language we speak shape the way we think? The strongest form of this idea is often associated with the linguist Benjamin Lee Whorf. It holds that language determines thought and that speakers of different languages inhabit different mental worlds, a view that few researchers today would countenance. If language truly imprisoned thought, translating between languages or grasping a concept without a word in one's own language would be impossible, yet people do both easily all the time.\nA weaker version of the idea, however, has garnered considerable support. Speakers of languages that use compass directions for locations, placing a cup north of a plate rather than to its left, turn out to be remarkably adept at keeping track of their orientation even inside unfamiliar buildings. Speakers of languages with separate basic words for light blue and dark blue discern those shades slightly faster than other speakers. In such cases, language does not create an ability out of nothing, but it seems to ____ certain habits of attention, much as a daily route through a city makes some streets more familiar than others.\nEven these modest findings have proved contentious. Some celebrated claims have proved difficult for other laboratories to replicate, such as the suggestion that the grammatical gender of a noun colors how speakers describe objects like bridges or keys. Skeptics also caution that cultural practices rather than language itself may account for many of the observed differences. The emerging consensus is a cautious one: language is one influence on thought among many, not its master.",
+     "options": [
+      "cultivate",
+      "dictate",
+      "reveal",
+      "mask",
+      "invent"
+     ],
+     "answer": 1,
+     "key": "언어가 없던 능력을 만들지는 않지만, 매일 다니는 길이 익숙해지듯 주의 습관을 '길러 준다'는 흐름이다.",
+     "why": [
+      "① cultivate '기르다, 가꾸다' — 정답이다. 언어는 주의 습관을 길러 준다는 뜻이다.",
+      "② dictate '좌우하다, 지시하다' — '좌우한다'라 강한 주장 쪽이어서, 언어는 생각의 주인이 아니라는 결론과 부딪친다.",
+      "③ reveal '드러내다' — 이미 있는 것을 보여 준다는 뜻이지, 습관을 기른다는 뜻이 아니다.",
+      "④ mask '가리다' — 숨긴다는 뜻으로, 이 문장과 반대이다.",
+      "⑤ invent '만들어 내다' — 언어가 없던 능력을 만들지는 않는다고 했다."
+     ],
+     "trap": "dictate는 '좌우한다'라 강한 주장 쪽이어서, 언어는 생각의 주인이 아니라는 결론과 부딪친다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 우리가 말하는 언어가 생각하는 방식을 만들까? 이 생각의 가장 강한 형태는 흔히 언어학자 벤저민 리 워프와 연결된다. 언어는 생각을 결정하고, 다른 언어를 말하는 사람들은 다른 정신 세계에 산다는 것이다. 오늘날 이 견해를 받아들이는 연구자는 거의 없다. 언어가 정말 생각을 가뒀다면, 언어 사이를 번역하거나 자기 언어에 단어가 없는 개념을 파악하는 일은 불가능할 텐데, 사람들은 두 가지 모두를 늘 쉽게 해낸다. 그런데 이 생각의 약한 형태는 상당한 지지를 얻었다. 장소를 말할 때 왼쪽이 아니라 나침반 방향을 쓰는 언어의 화자들은 낯선 건물 안에서도 자기 방향을 잘 파악한다. 밝은 파랑과 어두운 파랑을 가리키는 기본 단어가 따로 있는 언어의 화자들은 그 색을 조금 더 빨리 구분한다. 이런 경우 언어는 없던 능력을 새로 만들지 않지만, 매일 다니는 길이 어떤 거리를 더 익숙하게 만들듯, 특정 주의 습관을 ____ 것으로 보인다. 이런 소박한 발견마저도 논란이 됐다. 명사 성이 다리나 열쇠 같은 사물을 말하는 방식에 색을 입힌다는 유명한 주장 중 일부는 다른 연구실에서 재현하기 어려웠다. 회의론자들은 또한 관찰된 차이의 많은 부분이 언어 자체가 아니라 문화적 관행 때문일 수 있다고 경고한다. 새롭게 모이는 결론은 조심스럽다. 언어는 생각을 좌우하는 많은 영향 중 하나이지, 그 주인이 아니다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best describes the author's attitude toward the weaker version of the idea?",
+     "passage": "Does the language we speak shape the way we think? The strongest form of this idea is often associated with the linguist Benjamin Lee Whorf. It holds that language determines thought and that speakers of different languages inhabit different mental worlds, a view that few researchers today would countenance. If language truly imprisoned thought, translating between languages or grasping a concept without a word in one's own language would be impossible, yet people do both easily all the time.\nA weaker version of the idea, however, has garnered considerable support. Speakers of languages that use compass directions for locations, placing a cup north of a plate rather than to its left, turn out to be remarkably adept at keeping track of their orientation even inside unfamiliar buildings. Speakers of languages with separate basic words for light blue and dark blue discern those shades slightly faster than other speakers. In such cases, language does not create an ability out of nothing, but it seems to ____ certain habits of attention, much as a daily route through a city makes some streets more familiar than others.\nEven these modest findings have proved contentious. Some celebrated claims have proved difficult for other laboratories to replicate, such as the suggestion that the grammatical gender of a noun colors how speakers describe objects like bridges or keys. Skeptics also caution that cultural practices rather than language itself may account for many of the observed differences. The emerging consensus is a cautious one: language is one influence on thought among many, not its master.",
+     "options": [
+      "wholehearted endorsement",
+      "qualified acceptance",
+      "cautious skepticism",
+      "reluctant concession",
+      "measured indifference"
+     ],
+     "answer": 2,
+     "key": "약한 주장을 뒷받침하는 연구를 소개하면서도 재현 문제와 문화 요인을 짚고 '언어는 여러 영향 중 하나'라고 결론 내린다. '단서를 단 수용'이다.",
+     "why": [
+      "① wholehearted endorsement '전적인 지지' — 글쓴이는 재현 문제와 문화 요인을 짚으며 유보했다.",
+      "② qualified acceptance '단서를 단 수용' — 정답이다. 약한 주장을 받아들이되 한계를 단다.",
+      "③ cautious skepticism '조심스러운 회의' — 셋째 단락의 유보만 본 것이다. 글쓴이는 언어의 영향 자체는 받아들인다.",
+      "④ reluctant concession '마지못한 양보' — 원래 반대하던 입장이 전제라 맞지 않는다.",
+      "⑤ measured indifference '차분한 무관심' — 글쓴이는 분명한 입장을 갖고 있다."
+     ],
+     "trap": "cautious skepticism은 셋째 단락의 유보만 본 함정이다. 글쓴이는 언어의 영향 자체는 받아들인다. reluctant concession은 원래 반대하던 입장이 전제라 맞지 않는다.",
+     "trans": "다음 중 약한 형태의 생각에 대한 글쓴이의 태도를 가장 잘 설명한 것은 무엇인가? 우리가 말하는 언어가 생각하는 방식을 만들까? 이 생각의 가장 강한 형태는 흔히 언어학자 벤저민 리 워프와 연결된다. 언어는 생각을 결정하고, 다른 언어를 말하는 사람들은 다른 정신 세계에 산다는 것이다. 오늘날 이 견해를 받아들이는 연구자는 거의 없다. 언어가 정말 생각을 가뒀다면, 언어 사이를 번역하거나 자기 언어에 단어가 없는 개념을 파악하는 일은 불가능할 텐데, 사람들은 두 가지 모두를 늘 쉽게 해낸다. 그런데 이 생각의 약한 형태는 상당한 지지를 얻었다. 장소를 말할 때 왼쪽이 아니라 나침반 방향을 쓰는 언어의 화자들은 낯선 건물 안에서도 자기 방향을 잘 파악한다. 밝은 파랑과 어두운 파랑을 가리키는 기본 단어가 따로 있는 언어의 화자들은 그 색을 조금 더 빨리 구분한다. 이런 경우 언어는 없던 능력을 새로 만들지 않지만, 매일 다니는 길이 어떤 거리를 더 익숙하게 만들듯, 특정 주의 습관을 기르는 것으로 보인다. 이런 소박한 발견마저도 논란이 됐다. 명사 성이 다리나 열쇠 같은 사물을 말하는 방식에 색을 입힌다는 유명한 주장 중 일부는 다른 연구실에서 재현하기 어려웠다. 회의론자들은 또한 관찰된 차이의 많은 부분이 언어 자체가 아니라 문화적 관행 때문일 수 있다고 경고한다. 새롭게 모이는 결론은 조심스럽다. 언어는 생각을 좌우하는 많은 영향 중 하나이지, 그 주인이 아니다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 36,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best describes the change in the narrator's state of mind as he examined the stopped watch?",
+     "passage": "My grandfather repaired watches for fifty years in a shop so narrow that two customers could not stand side by side. When I was twelve, I spent a summer there, mostly sweeping the floor and sorting minuscule screws into labeled tins. I was bored. I made sure he knew it, sighing loudly whenever he asked me to fetch something. One sweltering afternoon he handed me a pocket watch that had stopped and told me, without further instruction, to find out why. I opened the case and stared at a tangle of gears, springs, and jewels so small that my breath seemed to stir them. For an hour I found nothing, and my exasperation slowly gave way to obstinacy. Then, just as I was about to give up, I noticed a single hair caught between two wheels. I removed it with a pair of tweezers while my hands quivered slightly, and when I closed the case, the watch began to tick again.\nI expected praise, perhaps even a small reward. Instead my grandfather simply nodded, as if nothing remarkable had happened, and handed me another watch from the drawer. Only years later did I understand what he had given me that afternoon. It was not a lesson about watches, which I never learned to repair, but about attention: the patience to keep looking after the obvious explanations have been exhausted. When I became a doctor, I found myself returning to that narrow shop in my mind whenever a patient's symptoms refused to make sense. Somewhere, I would tell myself, [u]there is a hair caught between the wheels[/u].",
+     "options": [
+      "boredom → curiosity",
+      "confidence → frustration",
+      "exasperation → stubborn persistence",
+      "frustration → resignation",
+      "anxiety → relief"
+     ],
+     "answer": 3,
+     "key": "한 시간 동안 아무것도 못 찾자 짜증(exasperation)이 차츰 고집(obstinacy)으로 바뀌었다고 했다. 그래서 3번이다.",
+     "why": [
+      "① '지루함 → 호기심' — 지루함은 여름 내내 느낀 것이고, 시계를 볼 때는 이미 짜증이 나와 있다.",
+      "② '자신감 → 좌절' — 화자는 처음부터 자신감이 있었던 것이 아니다.",
+      "③ '짜증 → 고집스러운 끈기' — 정답이다. 글에 그대로 있다.",
+      "④ '좌절 → 체념' — '막 포기하려던 순간'을 보고 고른 함정이다. 그는 포기하지 않고 머리카락을 찾아냈다.",
+      "⑤ '불안 → 안도' — 시계를 볼 때의 마음 변화가 아니다."
+     ],
+     "trap": "4번은 '막 포기하려던 순간'을 보고 고른 함정이다. 그는 포기하지 않고 머리카락을 찾아냈다.",
+     "trans": "다음 중 멈춘 시계를 살펴보는 동안 화자의 마음이 바뀐 모습을 가장 잘 설명한 것은 무엇인가? 할아버지는 50년 동안 시계를 고쳤다. 가게는 두 손님이 나란히 설 수 없을 만큼 좁았다. 열두 살 때 나는 그곳에서 여름을 보내며, 주로 바닥을 쓸고 아주 작은 나사를 표시된 깡통에 나눠 담았다. 나는 지루했다. 할아버지가 뭔가를 가져오라고 할 때마다 나는 크게 한숨을 쉬며 지루하다는 것을 확실히 알렸다. 어느 무더운 오후 할아버지는 멈춘 회중시계를 내게 건네며, 더 이상의 설명 없이 왜 멈췄는지 알아보라고 했다. 나는 뚜껑을 열고 톱니바퀴와 태엽, 보석이 얽힌 것을 바라봤는데, 그것들은 너무 작아 내 숨결에도 흔들리는 듯했다. 한 시간 동안 나는 아무것도 찾지 못했고, 내 짜증은 서서히 고집으로 바뀌었다. 그러다 포기하려던 바로 그 순간, 두 바퀴 사이에 낀 머리카락 한 올을 발견했다. 나는 손이 살짝 떨리는 가운데 핀셋으로 그것을 빼냈고, 뚜껑을 닫자 시계가 다시 똑딱거리기 시작했다. 나는 칭찬, 어쩌면 작은 보상을 기대했다. 대신 할아버지는 그저 고개를 끄덕였을 뿐, 별일 아니라는 듯 서랍에서 다른 시계를 하나 더 건넸다. 몇 년이 지나서야 나는 그날 오후 할아버지가 내게 준 것이 무엇인지 알았다. 그것은 시계에 대한 교훈이 아니었다. 나는 시계 고치는 법을 배우지 못했다. 그것은 주의에 대한 교훈이었다. 뻔한 설명이 다 떨어진 뒤에도 계속 살펴보는 인내심 말이다. 의사가 된 뒤 나는 환자의 증상이 도무지 이해되지 않을 때마다 마음속으로 그 좁은 가게로 돌아갔다. 어딘가에 바퀴 사이에 낀 머리카락이 있을 거라고 스스로에게 말하면서 말이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 2,
+     "type": "독해",
+     "stem": "What does the underlined sentence mean in the passage?",
+     "passage": "My grandfather repaired watches for fifty years in a shop so narrow that two customers could not stand side by side. When I was twelve, I spent a summer there, mostly sweeping the floor and sorting minuscule screws into labeled tins. I was bored. I made sure he knew it, sighing loudly whenever he asked me to fetch something. One sweltering afternoon he handed me a pocket watch that had stopped and told me, without further instruction, to find out why. I opened the case and stared at a tangle of gears, springs, and jewels so small that my breath seemed to stir them. For an hour I found nothing, and my exasperation slowly gave way to obstinacy. Then, just as I was about to give up, I noticed a single hair caught between two wheels. I removed it with a pair of tweezers while my hands quivered slightly, and when I closed the case, the watch began to tick again.\nI expected praise, perhaps even a small reward. Instead my grandfather simply nodded, as if nothing remarkable had happened, and handed me another watch from the drawer. Only years later did I understand what he had given me that afternoon. It was not a lesson about watches, which I never learned to repair, but about attention: the patience to keep looking after the obvious explanations have been exhausted. When I became a doctor, I found myself returning to that narrow shop in my mind whenever a patient's symptoms refused to make sense. Somewhere, I would tell myself, [u]there is a hair caught between the wheels[/u].",
+     "options": [
+      "The most obvious explanation usually turns out to be correct.",
+      "Every unexplained illness has a single, tiny cause.",
+      "Medicine, like watch repair, depends chiefly on steady hands.",
+      "Some small, easily overlooked detail probably accounts for the puzzle.",
+      "Patients' puzzling symptoms are often imaginary."
+     ],
+     "answer": 4,
+     "key": "증상이 설명되지 않을 때 스스로 되뇐 말로, 시계 속 머리카락처럼 놓치기 쉬운 작은 원인이 어딘가 있다는 뜻이다.",
+     "why": [
+      "① '가장 뻔한 설명이 보통 맞는 것으로 드러난다' — 글은 뻔한 설명이 다 떨어진 뒤에도 살펴보라고 했다.",
+      "② '설명되지 않는 모든 병에는 단 하나의 작은 원인이 있다' — 그 생각을 '모든 병'의 '단 하나의' 원인으로 지나치게 넓혔다.",
+      "③ '의학은 시계 수리처럼 주로 손이 안정적인 데 달려 있다' — 손의 안정이 아니라 주의와 인내가 교훈이다.",
+      "④ '작고 쉽게 놓치는 어떤 세부 사항이 수수께끼를 설명할 것이다' — 정답이다. 머리카락 비유와 같다.",
+      "⑤ '환자의 수수께끼 같은 증상은 흔히 상상에서 비롯된다' — 글은 증상이 상상이라고 하지 않았다."
+     ],
+     "trap": "2번은 그 생각을 '모든 병'의 '단 하나의' 원인으로 지나치게 넓힌 함정이다.",
+     "trans": "밑줄 친 문장이 글에서 뜻하는 것은 무엇인가? 할아버지는 50년 동안 시계를 고쳤다. 가게는 두 손님이 나란히 설 수 없을 만큼 좁았다. 열두 살 때 나는 그곳에서 여름을 보내며, 주로 바닥을 쓸고 아주 작은 나사를 표시된 깡통에 나눠 담았다. 나는 지루했다. 할아버지가 뭔가를 가져오라고 할 때마다 나는 크게 한숨을 쉬며 지루하다는 것을 확실히 알렸다. 어느 무더운 오후 할아버지는 멈춘 회중시계를 내게 건네며, 더 이상의 설명 없이 왜 멈췄는지 알아보라고 했다. 나는 뚜껑을 열고 톱니바퀴와 태엽, 보석이 얽힌 것을 바라봤는데, 그것들은 너무 작아 내 숨결에도 흔들리는 듯했다. 한 시간 동안 나는 아무것도 찾지 못했고, 내 짜증은 서서히 고집으로 바뀌었다. 그러다 포기하려던 바로 그 순간, 두 바퀴 사이에 낀 머리카락 한 올을 발견했다. 나는 손이 살짝 떨리는 가운데 핀셋으로 그것을 빼냈고, 뚜껑을 닫자 시계가 다시 똑딱거리기 시작했다. 나는 칭찬, 어쩌면 작은 보상을 기대했다. 대신 할아버지는 그저 고개를 끄덕였을 뿐, 별일 아니라는 듯 서랍에서 다른 시계를 하나 더 건넸다. 몇 년이 지나서야 나는 그날 오후 할아버지가 내게 준 것이 무엇인지 알았다. 그것은 시계에 대한 교훈이 아니었다. 나는 시계 고치는 법을 배우지 못했다. 그것은 주의에 대한 교훈이었다. 뻔한 설명이 다 떨어진 뒤에도 계속 살펴보는 인내심 말이다. 의사가 된 뒤 나는 환자의 증상이 도무지 이해되지 않을 때마다 마음속으로 그 좁은 가게로 돌아갔다. 어딘가에 바퀴 사이에 낀 머리카락이 있을 거라고 스스로에게 말하면서 말이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 2,
+     "type": "독해",
+     "stem": "The narrator's present attitude toward his grandfather's response that afternoon is best described as ____.",
+     "passage": "My grandfather repaired watches for fifty years in a shop so narrow that two customers could not stand side by side. When I was twelve, I spent a summer there, mostly sweeping the floor and sorting minuscule screws into labeled tins. I was bored. I made sure he knew it, sighing loudly whenever he asked me to fetch something. One sweltering afternoon he handed me a pocket watch that had stopped and told me, without further instruction, to find out why. I opened the case and stared at a tangle of gears, springs, and jewels so small that my breath seemed to stir them. For an hour I found nothing, and my exasperation slowly gave way to obstinacy. Then, just as I was about to give up, I noticed a single hair caught between two wheels. I removed it with a pair of tweezers while my hands quivered slightly, and when I closed the case, the watch began to tick again.\nI expected praise, perhaps even a small reward. Instead my grandfather simply nodded, as if nothing remarkable had happened, and handed me another watch from the drawer. Only years later did I understand what he had given me that afternoon. It was not a lesson about watches, which I never learned to repair, but about attention: the patience to keep looking after the obvious explanations have been exhausted. When I became a doctor, I found myself returning to that narrow shop in my mind whenever a patient's symptoms refused to make sense. Somewhere, I would tell myself, [u]there is a hair caught between the wheels[/u].",
+     "options": [
+      "nostalgic longing",
+      "belated appreciation",
+      "lingering disappointment",
+      "detached curiosity",
+      "quiet remorse"
+     ],
+     "answer": 2,
+     "key": "'몇 년이 지나서야 그날 할아버지가 준 것을 알았다'고 했다. 뒤늦은 고마움이다.",
+     "why": [
+      "① '그리운 향수' — 의사가 되어 그 가게를 떠올렸다는 말에서 나온 함정이다. 그는 그리워서가 아니라 그 교훈을 쓰려고 떠올렸다.",
+      "② '뒤늦은 고마움' — 정답이다. 몇 년 뒤에야 깨달았다고 했다.",
+      "③ '남아 있는 실망' — 그날의 기대일 뿐 지금의 태도가 아니다.",
+      "④ '떨어져 있는 호기심' — 글쓴이는 분명한 태도를 갖고 있다.",
+      "⑤ '조용한 후회' — 글쓴이는 후회한다고 하지 않았다."
+     ],
+     "trap": "1번은 의사가 되어 그 가게를 떠올렸다는 말에서 나온 함정이다. 그는 그리워서가 아니라 그 교훈을 쓰려고 떠올렸다. 3번은 그날의 기대일 뿐 지금의 태도가 아니다.",
+     "trans": "그날 오후 할아버지의 반응에 대한 화자의 지금 태도를 가장 잘 설명한 것은 무엇인가? 할아버지는 50년 동안 시계를 고쳤다. 가게는 두 손님이 나란히 설 수 없을 만큼 좁았다. 열두 살 때 나는 그곳에서 여름을 보내며, 주로 바닥을 쓸고 아주 작은 나사를 표시된 깡통에 나눠 담았다. 나는 지루했다. 할아버지가 뭔가를 가져오라고 할 때마다 나는 크게 한숨을 쉬며 지루하다는 것을 확실히 알렸다. 어느 무더운 오후 할아버지는 멈춘 회중시계를 내게 건네며, 더 이상의 설명 없이 왜 멈췄는지 알아보라고 했다. 나는 뚜껑을 열고 톱니바퀴와 태엽, 보석이 얽힌 것을 바라봤는데, 그것들은 너무 작아 내 숨결에도 흔들리는 듯했다. 한 시간 동안 나는 아무것도 찾지 못했고, 내 짜증은 서서히 고집으로 바뀌었다. 그러다 포기하려던 바로 그 순간, 두 바퀴 사이에 낀 머리카락 한 올을 발견했다. 나는 손이 살짝 떨리는 가운데 핀셋으로 그것을 빼냈고, 뚜껑을 닫자 시계가 다시 똑딱거리기 시작했다. 나는 칭찬, 어쩌면 작은 보상을 기대했다. 대신 할아버지는 그저 고개를 끄덕였을 뿐, 별일 아니라는 듯 서랍에서 다른 시계를 하나 더 건넸다. 몇 년이 지나서야 나는 그날 오후 할아버지가 내게 준 것이 무엇인지 알았다. 그것은 시계에 대한 교훈이 아니었다. 나는 시계 고치는 법을 배우지 못했다. 그것은 주의에 대한 교훈이었다. 뻔한 설명이 다 떨어진 뒤에도 계속 살펴보는 인내심 말이다. 의사가 된 뒤 나는 환자의 증상이 도무지 이해되지 않을 때마다 마음속으로 그 좁은 가게로 돌아갔다. 어딘가에 바퀴 사이에 낀 머리카락이 있을 거라고 스스로에게 말하면서 말이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 39,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "For years as a primary-school teacher, I praised my pupils for being smart, believing that such praise built confidence. Research on motivation eventually persuaded me that this well-meant habit could backfire. In a widely cited series of experiments, children praised for their intelligence after solving puzzles were more likely to choose easy tasks afterward, apparently to protect their image as clever, whereas children praised for their effort tended to seek out harder problems and persist longer. The explanation offered was that praise teaches children what ability is: praise for intelligence implies a fixed trait, so failure becomes a verdict; praise for effort implies that ability can grow, so failure becomes information.\nThe idea spread with remarkable speed, and schools around the world adopted programs to instill this \"growth mindset.\" It would be convenient to report that the programs delivered what the experiments seemed to promise. They did not, at least not uniformly. Large trials have found average effects that are real but small, concentrated among struggling students and nearly absent among those already doing well. Some researchers have gone further, suggesting that the original findings were inflated by the enthusiasm of those who produced them. And teachers who praised effort indiscriminately, applauding a child's hard work even when nothing had been learned, found that the praise soon rang hollow.\nNone of this, I think, returns us to where I began. A modest effect is not the same as no effect, and the critics' strongest point concerns not the insight itself but the hope that a few lessons on mindset could transform achievement on their own. What the research left me with is something more ____ than a technique: an awareness that whatever adults choose to praise sends a quiet but persistent message about what they value, and that children hear the message long after the praise itself is forgotten.",
+     "options": [
+      "fundamental",
+      "measurable",
+      "dramatic",
+      "fashionable",
+      "provisional"
+     ],
+     "answer": 1,
+     "key": "효과가 작다는 비판을 받아들인 뒤, 남은 것은 몇 번의 수업으로 성적을 바꾸는 '기법'이 아니라 칭찬이 가치를 전한다는 '더 근본적인' 깨달음이라는 대비이다.",
+     "why": [
+      "① fundamental '근본적인' — 정답이다. 기법이 아니라 더 근본적인 깨달음이 남았다는 대비이다.",
+      "② measurable '측정할 수 있는' — 연구 이야기와 어울려 보이지만, 측정 가능한 효과가 작았다는 앞 단락과 오히려 부딪친다.",
+      "③ dramatic '극적인' — 효과는 작다고 했으니 극적이라는 말과 맞지 않는다.",
+      "④ fashionable '유행하는' — 마인드셋 프로그램이 유행했다는 앞 내용과 섞인 함정이다. 빈칸은 남은 깨달음을 말한다.",
+      "⑤ provisional '잠정적인' — 아직 확정되지 않았다는 뜻으로, 이 문장과 맞지 않는다."
+     ],
+     "trap": "measurable은 연구 이야기와 어울려 보이지만, 측정 가능한 효과가 작았다는 앞 단락과 오히려 부딪친다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 나는 초등학교 교사로 여러 해 동안 아이들에게 똑똑하다고 칭찬했는데, 그런 칭찬이 자신감을 키워 준다고 믿었다. 동기에 대한 연구는 결국 이 선의의 습관이 오히려 역효과를 낼 수 있다고 나를 설득했다. 널리 인용되는 일련의 실험에서, 퍼즐을 푼 뒤 지능을 칭찬받은 아이들은 그 뒤 쉬운 과제를 고를 가능성이 더 컸는데, 이는 똑똑하다는 이미지를 지키려는 듯했다. 반면 노력을 칭찬받은 아이들은 더 어려운 문제를 찾고 더 오래 버티는 경향이 있었다. 제시된 설명은 칭찬이 아이들에게 능력이 무엇인지 가르친다는 것이다. 지능에 대한 칭찬은 고정된 특질을 뜻하므로 실패는 판결이 되고, 노력에 대한 칭찬은 능력이 자랄 수 있음을 뜻하므로 실패는 정보가 된다. 이 생각은 놀라울 만큼 빠르게 퍼졌고, 전 세계 학교들이 이 '성장 마인드셋'을 심어 주는 프로그램을 도입했다. 실험이 약속한 것을 프로그램이 해냈다고 말하면 편할 것이다. 그렇지 않았다. 적어도 고르게는 아니었다. 큰 규모의 시험에서는 평균 효과가 실제로 있지만 작았고, 어려움을 겪는 학생들에게 집중됐으며, 이미 잘하는 학생들에게는 거의 없었다. 어떤 연구자들은 한 걸음 더 나아가 원래 결과가 그것을 만든 사람들의 열정으로 부풀려졌다고 주장했다. 그리고 배운 것이 없는데도 아이의 노력을 마구 칭찬한 교사들은 그 칭찬이 곧 공허하게 울린다는 것을 알았다. 이 중 어느 것도 내가 처음 있던 곳으로 되돌리지 않는다. 작은 효과는 효과가 없는 것과 같지 않고, 비판자들의 가장 강한 지적은 통찰 자체가 아니라 몇 번의 마인드셋 수업이 저절로 성취를 바꿀 수 있다는 희망에 관한 것이다. 연구가 내게 남긴 것은 기법보다 더 ____ 것이다. 어른이 칭찬하기로 한 것이 무엇을 소중히 여기는지에 대해 조용하지만 끈질긴 메시지를 전하고, 아이들은 칭찬 자체가 잊힌 뒤에도 오래 그 메시지를 듣는다는 자각 말이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following can be inferred about the author's present view?",
+     "passage": "For years as a primary-school teacher, I praised my pupils for being smart, believing that such praise built confidence. Research on motivation eventually persuaded me that this well-meant habit could backfire. In a widely cited series of experiments, children praised for their intelligence after solving puzzles were more likely to choose easy tasks afterward, apparently to protect their image as clever, whereas children praised for their effort tended to seek out harder problems and persist longer. The explanation offered was that praise teaches children what ability is: praise for intelligence implies a fixed trait, so failure becomes a verdict; praise for effort implies that ability can grow, so failure becomes information.\nThe idea spread with remarkable speed, and schools around the world adopted programs to instill this \"growth mindset.\" It would be convenient to report that the programs delivered what the experiments seemed to promise. They did not, at least not uniformly. Large trials have found average effects that are real but small, concentrated among struggling students and nearly absent among those already doing well. Some researchers have gone further, suggesting that the original findings were inflated by the enthusiasm of those who produced them. And teachers who praised effort indiscriminately, applauding a child's hard work even when nothing had been learned, found that the praise soon rang hollow.\nNone of this, I think, returns us to where I began. A modest effect is not the same as no effect, and the critics' strongest point concerns not the insight itself but the hope that a few lessons on mindset could transform achievement on their own. What the research left me with is something more ____ than a technique: an awareness that whatever adults choose to praise sends a quiet but persistent message about what they value, and that children hear the message long after the praise itself is forgotten.",
+     "options": [
+      "The author now regards praise for intelligence as harmless, given the small effects found.",
+      "The author agrees that the original findings were inflated by researchers' enthusiasm.",
+      "The author believes mindset programs transform achievement for most students.",
+      "The author thinks praising effort is beneficial whether or not anything has been learned.",
+      "The author still avoids praising pupils merely for being smart, while doubting that mindset lessons alone raise achievement."
+     ],
+     "answer": 5,
+     "key": "'이 중 어느 것도 내가 처음 있던 곳으로 되돌리지 않는다'는 말은 다시 '똑똑하다'고 칭찬하지 않는다는 뜻이고, 동시에 마인드셋 수업만으로 성취가 바뀐다는 기대는 접었다는 뜻이다.",
+     "why": [
+      "① '작은 효과가 나왔으니 지능 칭찬은 해롭지 않다고 본다' — 효과가 작다는 사실을 거꾸로 읽은 것이다. 글쓴이는 다시 지능 칭찬으로 돌아가지 않는다고 했다.",
+      "② '원래 결과가 연구자들의 열정으로 부풀려졌다는 데 동의한다' — '일부 연구자'의 주장일 뿐 글쓴이가 동의한다는 말은 없다.",
+      "③ '마인드셋 프로그램이 대부분 학생의 성취를 바꾼다고 믿는다' — 효과는 작고 일부 학생에게만 있다고 했다.",
+      "④ '무엇을 배웠든 노력 칭찬은 이롭다고 생각한다' — 배운 것이 없는데 노력을 칭찬하면 칭찬이 공허해진다고 했다.",
+      "⑤ '여전히 아이를 그저 똑똑하다고 칭찬하지 않으면서, 마인드셋 수업만으로 성취가 오를지는 의심한다' — 정답이다. 마지막 단락과 같다."
+     ],
+     "trap": "2번은 '일부 연구자'의 주장일 뿐 글쓴이가 동의한다는 말은 없고, 1번은 효과가 작다는 사실을 거꾸로 읽은 함정이다.",
+     "trans": "다음 중 글쓴이의 지금 견해에 대해 추론할 수 있는 것은 무엇인가? 나는 초등학교 교사로 여러 해 동안 아이들에게 똑똑하다고 칭찬했는데, 그런 칭찬이 자신감을 키워 준다고 믿었다. 동기에 대한 연구는 결국 이 선의의 습관이 오히려 역효과를 낼 수 있다고 나를 설득했다. 널리 인용되는 일련의 실험에서, 퍼즐을 푼 뒤 지능을 칭찬받은 아이들은 그 뒤 쉬운 과제를 고를 가능성이 더 컸는데, 이는 똑똑하다는 이미지를 지키려는 듯했다. 반면 노력을 칭찬받은 아이들은 더 어려운 문제를 찾고 더 오래 버티는 경향이 있었다. 제시된 설명은 칭찬이 아이들에게 능력이 무엇인지 가르친다는 것이다. 지능에 대한 칭찬은 고정된 특질을 뜻하므로 실패는 판결이 되고, 노력에 대한 칭찬은 능력이 자랄 수 있음을 뜻하므로 실패는 정보가 된다. 이 생각은 놀라울 만큼 빠르게 퍼졌고, 전 세계 학교들이 이 '성장 마인드셋'을 심어 주는 프로그램을 도입했다. 실험이 약속한 것을 프로그램이 해냈다고 말하면 편할 것이다. 그렇지 않았다. 적어도 고르게는 아니었다. 큰 규모의 시험에서는 평균 효과가 실제로 있지만 작았고, 어려움을 겪는 학생들에게 집중됐으며, 이미 잘하는 학생들에게는 거의 없었다. 어떤 연구자들은 한 걸음 더 나아가 원래 결과가 그것을 만든 사람들의 열정으로 부풀려졌다고 주장했다. 그리고 배운 것이 없는데도 아이의 노력을 마구 칭찬한 교사들은 그 칭찬이 곧 공허하게 울린다는 것을 알았다. 이 중 어느 것도 내가 처음 있던 곳으로 되돌리지 않는다. 작은 효과는 효과가 없는 것과 같지 않고, 비판자들의 가장 강한 지적은 통찰 자체가 아니라 몇 번의 마인드셋 수업이 저절로 성취를 바꿀 수 있다는 희망에 관한 것이다. 연구가 내게 남긴 것은 기법보다 더 근본적인 것이다. 어른이 칭찬하기로 한 것이 무엇을 소중히 여기는지에 대해 조용하지만 끈질긴 메시지를 전하고, 아이들은 칭찬 자체가 잊힌 뒤에도 오래 그 메시지를 듣는다는 자각 말이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 41,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "In 2014 the Court of Justice of the European Union ruled that individuals could ask search engines to remove links to information about them that was inadequate, irrelevant, or no longer relevant. The case had been brought by a Spanish man. A search for his name still produced a newspaper notice from years earlier about the forced sale of his property to pay long-settled debts. The ruling established what has come to be called the right to be forgotten.\nSupporters welcomed the decision because it answered a genuinely new problem: before the internet, old newspaper stories receded from public view as they were filed away in archives; today, a single search can bring a person's worst moment back to the surface decades later. Without some way to limit this, they argue, people could never truly move on from their mistakes.\nCritics, particularly in the United States, saw the ruling as a threat to free expression. In their view it forced private companies to decide case by case what the public has a right to know, a role belonging to courts and editors, not search engines. They also warned that the powerful could exploit the right to bury information that is embarrassing but genuinely ____ to the public, such as a politician's past business dealings.\nNotably the ruling did not require the original newspaper to delete anything. The article remained available, although it became harder to find through a search for the man's name. The court thus sought to curb how easily information could be found, not its existence.",
+     "options": [
+      "irrelevant",
+      "detrimental",
+      "pertinent",
+      "accessible",
+      "offensive"
+     ],
+     "answer": 3,
+     "key": "'부끄럽지만(embarrassing) 그래도 대중에게 정말 ~한'이라는 but 대비와 정치인의 사업 거래라는 예로 보아 '관련 있고 중요한'이 맞다.",
+     "why": [
+      "① irrelevant '관련 없는' — 판결 문구의 낱말을 빌린 함정이다. 그런 정보라면 묻어도 비판할 까닭이 없다.",
+      "② detrimental '해로운' — 대중에게 해롭다는 뜻이지, 묻으면 안 되는 이유가 아니다.",
+      "③ pertinent '관련 있고 중요한' — 정답이다. 정치인의 과거 사업 거래처럼 대중이 알아야 할 정보라는 뜻이다.",
+      "④ accessible '접근할 수 있는' — 정보를 찾을 수 있다는 뜻이지, 대중에게 중요한지가 아니다.",
+      "⑤ offensive '불쾌한' — 부끄럽다는 말과 비슷해 보이지만, 묻으면 안 되는 까닭은 불쾌해서가 아니라 중요해서이다."
+     ],
+     "trap": "irrelevant는 판결 문구의 낱말을 빌린 함정이다. 그런 정보라면 묻어도 비판할 까닭이 없다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 2014년 유럽연합 사법재판소는 개인이 검색 엔진에 자기와 관련된 정보가 부적절하거나 관련이 없거나 더 이상 관련이 없을 때 그 링크를 지워 달라고 요청할 수 있다고 판결했다. 이 사건은 한 스페인 남자가 제기했다. 그의 이름을 검색하면 오래전에 이미 해결된 빚을 갚기 위해 재산을 강제 매각했다는 수년 전의 신문 공지가 여전히 나왔다. 이 판결은 이른바 잊힐 권리를 세웠다. 지지자들은 이 판결이 진짜 새로운 문제에 답했다고 환영했다. 인터넷이 있기 전에는 오래된 신문 기사가 보관소에 들어가면서 대중의 눈에서 멀어졌지만, 오늘날 한 번의 검색으로 수십 년 뒤에도 사람의 최악의 순간이 다시 떠오를 수 있다. 이를 제한할 방법이 없다면 사람들은 실수에서 결코 벗어날 수 없을 것이라고 그들은 말한다. 특히 미국의 비판자들은 이 판결을 표현의 자유에 대한 위협으로 봤다. 그들의 견해로는 이 판결이 민간 기업에게 대중이 알 권리가 있는 것을 사례마다 정하게 강요하는데, 이는 검색 엔진이 아니라 법원과 편집자의 역할이다. 그들은 또한 힘 있는 사람들이 부끄럽지만 대중에게 정말로 ____ 정보, 이를테면 정치인의 과거 사업 거래 같은 것을 묻어 버리는 데 이 권리를 악용할 수 있다고 경고했다. 주목할 점은 판결이 원래 신문에 아무것도 삭제하라고 요구하지 않았다는 것이다. 기사는 그대로 남아 있었지만, 그 남자의 이름으로 검색하면 찾기 어려워졌다. 법원은 정보의 존재가 아니라 정보를 얼마나 쉽게 찾을 수 있는지를 억제하려 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 42,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following can NOT be inferred from the passage?",
+     "passage": "In 2014 the Court of Justice of the European Union ruled that individuals could ask search engines to remove links to information about them that was inadequate, irrelevant, or no longer relevant. The case had been brought by a Spanish man. A search for his name still produced a newspaper notice from years earlier about the forced sale of his property to pay long-settled debts. The ruling established what has come to be called the right to be forgotten.\nSupporters welcomed the decision because it answered a genuinely new problem: before the internet, old newspaper stories receded from public view as they were filed away in archives; today, a single search can bring a person's worst moment back to the surface decades later. Without some way to limit this, they argue, people could never truly move on from their mistakes.\nCritics, particularly in the United States, saw the ruling as a threat to free expression. In their view it forced private companies to decide case by case what the public has a right to know, a role belonging to courts and editors, not search engines. They also warned that the powerful could exploit the right to bury information that is embarrassing but genuinely ____ to the public, such as a politician's past business dealings.\nNotably the ruling did not require the original newspaper to delete anything. The article remained available, although it became harder to find through a search for the man's name. The court thus sought to curb how easily information could be found, not its existence.",
+     "options": [
+      "A search using terms other than the man's name might still have turned up the notice.",
+      "The Spanish man's debts had been settled long before the case.",
+      "Critics believed that deciding what the public should know belongs to courts and editors.",
+      "Search engines were obliged to remove any link to which a person objected.",
+      "The court targeted how easily information could be found, not its existence."
+     ],
+     "answer": 4,
+     "key": "판결은 부적절하거나 더는 관련 없는 정보의 링크만 대상으로 했고, 비판자들은 회사가 '사례마다' 판단해야 한다고 했다. '반대하는 링크는 모두' 지운다는 4번은 추론할 수 없다.",
+     "why": [
+      "① '그 남자의 이름이 아닌 다른 말로 검색하면 공지가 나왔을 수 있다' — '그 사람 이름으로 검색하면' 찾기 어려워졌다는 말에서 추론된다.",
+      "② '스페인 남자의 빚은 사건보다 한참 전에 해결됐다' — 지문에 그대로 있다. '이미 해결된 빚'이라고 했다.",
+      "③ '비판자들은 대중이 알아야 할 것을 정하는 일이 법원과 편집자의 몫이라고 믿었다' — 지문에 그대로 있다.",
+      "④ '검색 엔진은 어떤 사람이 반대하는 링크는 무엇이든 지워야 했다' — 정답이다. 추론할 수 없다. 판결은 부적절하거나 관련 없는 정보만 대상으로 했다.",
+      "⑤ '법원은 정보의 존재가 아니라 정보를 얼마나 쉽게 찾을 수 있는지를 겨냥했다' — 지문에 그대로 있다."
+     ],
+     "trap": "1번은 '그 사람 이름으로 검색하면' 찾기 어려워졌다는 말에서 다른 검색어로는 찾을 수 있다고 추론된다.",
+     "trans": "다음 중 글에서 추론할 수 없는 것은 무엇인가? 2014년 유럽연합 사법재판소는 개인이 검색 엔진에 자기와 관련된 정보가 부적절하거나 관련이 없거나 더 이상 관련이 없을 때 그 링크를 지워 달라고 요청할 수 있다고 판결했다. 이 사건은 한 스페인 남자가 제기했다. 그의 이름을 검색하면 오래전에 이미 해결된 빚을 갚기 위해 재산을 강제 매각했다는 수년 전의 신문 공지가 여전히 나왔다. 이 판결은 이른바 잊힐 권리를 세웠다. 지지자들은 이 판결이 진짜 새로운 문제에 답했다고 환영했다. 인터넷이 있기 전에는 오래된 신문 기사가 보관소에 들어가면서 대중의 눈에서 멀어졌지만, 오늘날 한 번의 검색으로 수십 년 뒤에도 사람의 최악의 순간이 다시 떠오를 수 있다. 이를 제한할 방법이 없다면 사람들은 실수에서 결코 벗어날 수 없을 것이라고 그들은 말한다. 특히 미국의 비판자들은 이 판결을 표현의 자유에 대한 위협으로 봤다. 그들의 견해로는 이 판결이 민간 기업에게 대중이 알 권리가 있는 것을 사례마다 정하게 강요하는데, 이는 검색 엔진이 아니라 법원과 편집자의 역할이다. 그들은 또한 힘 있는 사람들이 부끄럽지만 대중에게 정말로 관련 있고 중요한 정보, 이를테면 정치인의 과거 사업 거래 같은 것을 묻어 버리는 데 이 권리를 악용할 수 있다고 경고했다. 주목할 점은 판결이 원래 신문에 아무것도 삭제하라고 요구하지 않았다는 것이다. 기사는 그대로 남아 있었지만, 그 남자의 이름으로 검색하면 찾기 어려워졌다. 법원은 정보의 존재가 아니라 정보를 얼마나 쉽게 찾을 수 있는지를 억제하려 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 43,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "In 2014 the Court of Justice of the European Union ruled that individuals could ask search engines to remove links to information about them that was inadequate, irrelevant, or no longer relevant. The case had been brought by a Spanish man. A search for his name still produced a newspaper notice from years earlier about the forced sale of his property to pay long-settled debts. The ruling established what has come to be called the right to be forgotten.\nSupporters welcomed the decision because it answered a genuinely new problem: before the internet, old newspaper stories receded from public view as they were filed away in archives; today, a single search can bring a person's worst moment back to the surface decades later. Without some way to limit this, they argue, people could never truly move on from their mistakes.\nCritics, particularly in the United States, saw the ruling as a threat to free expression. In their view it forced private companies to decide case by case what the public has a right to know, a role belonging to courts and editors, not search engines. They also warned that the powerful could exploit the right to bury information that is embarrassing but genuinely ____ to the public, such as a politician's past business dealings.\nNotably the ruling did not require the original newspaper to delete anything. The article remained available, although it became harder to find through a search for the man's name. The court thus sought to curb how easily information could be found, not its existence.",
+     "options": [
+      "A Ruling That Let Europeans Erase Their Past",
+      "The Right to Be Forgotten: Remedy or Threat?",
+      "Free Expression in the Age of Search Engines",
+      "Privacy Versus Free Speech in Europe and America",
+      "How Critics Misread the Right to Be Forgotten"
+     ],
+     "answer": 2,
+     "key": "잊힐 권리 판결과, 이를 새 문제의 해법으로 보는 쪽과 표현의 자유 위협으로 보는 쪽을 함께 다루니 2번이 제목이다.",
+     "why": [
+      "① '유럽인이 과거를 지울 수 있게 한 판결' — 기사가 그대로 남았다는 마지막 단락과 어긋난다.",
+      "② '잊힐 권리: 해법인가, 위협인가?' — 정답이다. 판결 찬반 양쪽을 함께 다룬 글의 제목이다.",
+      "③ '검색 엔진 시대의 표현의 자유' — 판결이라는 중심 소재가 빠져 너무 넓다.",
+      "④ '유럽과 미국의 사생활 대 표현의 자유' — 비슷해 보이지만 판결이라는 중심 소재가 빠진 넓은 제목이다.",
+      "⑤ '비판자들이 잊힐 권리를 어떻게 잘못 읽었는가' — 글은 비판자를 틀렸다고 하지 않았다."
+     ],
+     "trap": "4번은 비슷해 보이지만 판결이라는 중심 소재가 빠진 넓은 제목이고, 1번은 기사가 그대로 남았다는 마지막 단락과 어긋난다.",
+     "trans": "다음 중 글의 가장 좋은 제목은 무엇인가? 2014년 유럽연합 사법재판소는 개인이 검색 엔진에 자기와 관련된 정보가 부적절하거나 관련이 없거나 더 이상 관련이 없을 때 그 링크를 지워 달라고 요청할 수 있다고 판결했다. 이 사건은 한 스페인 남자가 제기했다. 그의 이름을 검색하면 오래전에 이미 해결된 빚을 갚기 위해 재산을 강제 매각했다는 수년 전의 신문 공지가 여전히 나왔다. 이 판결은 이른바 잊힐 권리를 세웠다. 지지자들은 이 판결이 진짜 새로운 문제에 답했다고 환영했다. 인터넷이 있기 전에는 오래된 신문 기사가 보관소에 들어가면서 대중의 눈에서 멀어졌지만, 오늘날 한 번의 검색으로 수십 년 뒤에도 사람의 최악의 순간이 다시 떠오를 수 있다. 이를 제한할 방법이 없다면 사람들은 실수에서 결코 벗어날 수 없을 것이라고 그들은 말한다. 특히 미국의 비판자들은 이 판결을 표현의 자유에 대한 위협으로 봤다. 그들의 견해로는 이 판결이 민간 기업에게 대중이 알 권리가 있는 것을 사례마다 정하게 강요하는데, 이는 검색 엔진이 아니라 법원과 편집자의 역할이다. 그들은 또한 힘 있는 사람들이 부끄럽지만 대중에게 정말로 관련 있고 중요한 정보, 이를테면 정치인의 과거 사업 거래 같은 것을 묻어 버리는 데 이 권리를 악용할 수 있다고 경고했다. 주목할 점은 판결이 원래 신문에 아무것도 삭제하라고 요구하지 않았다는 것이다. 기사는 그대로 남아 있었지만, 그 남자의 이름으로 검색하면 찾기 어려워졌다. 법원은 정보의 존재가 아니라 정보를 얼마나 쉽게 찾을 수 있는지를 억제하려 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 44,
+     "points": 2,
+     "type": "독해",
+     "stem": "What does the underlined expression mean as the economists use it?",
+     "passage": "For generations home insurance has functioned as a quiet form of solidarity: many households pay modest premiums so that the few struck by fire or flood can rebuild. The arrangement depends on disasters being rare and roughly predictable, and a warming climate is eroding both conditions. Several large insurers have stopped writing new homeowners' policies in parts of California, citing wildfire risk and spiraling construction costs, while a number of smaller companies in Florida have collapsed or withdrawn after costly hurricane seasons.\nWhere private insurers retreat, state-backed programs typically step in as insurers of last resort, offering more limited coverage at premiums held below what the risk would warrant. Economists are, for the most part, unenthusiastic. Such programs, they argue, merely [u]paper over the cracks[/u]: a premium that reflects risk tells homeowners, builders, and local governments where it is imprudent to build, and rewards those who invest in fire-resistant roofs or flood defenses. Suppress that price, and people will go on building in places that are growing more dangerous every year.\nThe argument is compelling in the abstract, and it is hard to fault as a guide to where new homes should go. It is less persuasive as an account of what is owed to those already there. The households facing the steepest increases are frequently those least able to move: retirees on fixed incomes, families whose wealth is tied up in a house that may soon be unsellable. To let the price signal fall on them at full strength is to ask the people who made the least consequential decisions to bear the largest share of the adjustment.\nNone of this vindicates open-ended subsidies, which would merely postpone the reckoning while enlarging it. It suggests rather that help should be aimed at existing residents and tied to measures that reduce risk, while new construction faces the full price. Adapting to a hotter world will require deciding not only how to share the costs of disaster but who should ultimately bear them.",
+     "options": [
+      "conceal a worsening problem by muting the signal that would prompt a response",
+      "give existing residents help that the author believes they do not deserve",
+      "repair damaged homes cheaply instead of rebuilding them properly",
+      "expose the financial weaknesses of private insurers",
+      "spread the costs of disaster fairly across many households"
+     ],
+     "answer": 1,
+     "key": "경제학자들은 위험을 반영한 보험료가 어디에 짓지 말아야 하는지 알려 주는데, 그 가격을 눌러 문제를 겉으로만 덮는다고 본다. 그래서 1번이다.",
+     "why": [
+      "① '대응을 촉구할 신호를 약하게 해 악화되는 문제를 감춘다' — 정답이다. 위험을 반영한 보험료가 주는 신호를 없앤다는 뜻이다.",
+      "② '글쓴이가 마땅치 않다고 보는 도움을 기존 주민에게 준다' — 경제학자의 비판을 글쓴이 견해로 섞은 것이다. 글쓴이는 오히려 기존 주민에게 도움이 필요하다고 했다.",
+      "③ '망가진 집을 제대로 다시 짓지 않고 싸게 고친다' — paper over the cracks는 말 그대로 종이로 금을 덮는다는 뜻이 아니다.",
+      "④ '민간 보험사의 재정적 약점을 드러낸다' — 경제학자들은 보험사의 약점을 말한 것이 아니라 가격 신호를 말했다.",
+      "⑤ '재난 비용을 많은 가구에 공정하게 나눈다' — 첫 단락의 '연대'를 빌린 것이다. 이 표현은 가격 신호를 없앤다는 비판이다."
+     ],
+     "trap": "2번은 경제학자의 비판을 글쓴이 견해로 섞은 함정이다. 글쓴이는 오히려 기존 주민에게 도움이 필요하다고 했다. 5번은 첫 단락의 '연대'를 빌린 것이다.",
+     "trans": "밑줄 친 표현이 경제학자들이 쓰는 뜻으로 무엇인가? 수 세대에 걸쳐 주택 보험은 조용한 연대처럼 움직였다. 많은 가구가 적은 보험료를 내서 화재나 홍수를 당한 소수가 다시 지을 수 있게 했다. 이 제도는 재난이 드물고 대략 예측 가능해야 돌아간다. 따뜻해지는 기후는 두 조건을 모두 갉아먹고 있다. 몇몇 대형 보험사는 산불 위험과 치솟는 건축비를 이유로 캘리포니아 일부 지역에서 새 주택 보험을 끊었고, 플로리다의 작은 회사 몇 곳은 비용이 큰 허리케인 시즌 뒤에 무너지거나 철수했다. 민간 보험사가 물러나는 곳에서는 주 정부가 지원하는 제도가 최후의 보험자로 나서는데, 위험이 정당화하는 수준보다 낮게 묶인 보험료로 더 제한된 보장을 준다. 경제학자들은 대체로 반갑지 않게 본다. 그런 제도는 그저 금을 종이로 덮는 셈이라고 그들은 말한다. 위험을 반영한 보험료는 주택 소유자, 건축업자, 지방 정부에게 어디에 짓는 것이 현명하지 않은지 알려 주고, 불에 강한 지붕이나 홍수 방어에 투자한 사람에게 보상을 준다. 그 가격을 누르면 사람들은 해마다 더 위험해지는 곳에 계속 집을 지을 것이다. 이 주장은 추상적으로는 설득력이 있고, 새 집이 어디에 가야 하는지를 가리키는 기준으로는 흠잡기 어렵다. 이미 그곳에 있는 사람들에게 무엇을 빚졌는지를 설명하는 것으로는 설득력이 떨어진다. 가장 가파른 인상에 직면한 가구들은 흔히 이사할 능력이 가장 없는 사람들이다. 고정 수입으로 사는 은퇴자, 곧 팔리지 않을 집에 재산이 묶인 가족들이다. 가격 신호를 온 힘을 다해 그들에게 떨어뜨리는 것은 가장 덜 중대한 결정을 한 사람들에게 조정의 가장 큰 몫을 지우는 것이다. 이 중 어느 것도 끝없는 보조금을 정당화하지 않는데, 그것은 계산을 미루면서 키울 뿐이다. 오히려 도움은 기존 주민을 향하고 위험을 줄이는 조치와 묶여야 하며, 새 건축은 온전한 가격을 내야 한다는 것이다. 더 뜨거운 세상에 적응하려면 재난 비용을 어떻게 나눌지뿐 아니라 궁극적으로 누가 그것을 질지를 정해야 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 45,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT consistent with the author's view?",
+     "passage": "For generations home insurance has functioned as a quiet form of solidarity: many households pay modest premiums so that the few struck by fire or flood can rebuild. The arrangement depends on disasters being rare and roughly predictable, and a warming climate is eroding both conditions. Several large insurers have stopped writing new homeowners' policies in parts of California, citing wildfire risk and spiraling construction costs, while a number of smaller companies in Florida have collapsed or withdrawn after costly hurricane seasons.\nWhere private insurers retreat, state-backed programs typically step in as insurers of last resort, offering more limited coverage at premiums held below what the risk would warrant. Economists are, for the most part, unenthusiastic. Such programs, they argue, merely [u]paper over the cracks[/u]: a premium that reflects risk tells homeowners, builders, and local governments where it is imprudent to build, and rewards those who invest in fire-resistant roofs or flood defenses. Suppress that price, and people will go on building in places that are growing more dangerous every year.\nThe argument is compelling in the abstract, and it is hard to fault as a guide to where new homes should go. It is less persuasive as an account of what is owed to those already there. The households facing the steepest increases are frequently those least able to move: retirees on fixed incomes, families whose wealth is tied up in a house that may soon be unsellable. To let the price signal fall on them at full strength is to ask the people who made the least consequential decisions to bear the largest share of the adjustment.\nNone of this vindicates open-ended subsidies, which would merely postpone the reckoning while enlarging it. It suggests rather that help should be aimed at existing residents and tied to measures that reduce risk, while new construction faces the full price. Adapting to a hotter world will require deciding not only how to share the costs of disaster but who should ultimately bear them.",
+     "options": [
+      "Risk-based prices are a sound guide to where new homes should be built.",
+      "Assistance to current homeowners should be tied to efforts that lower risk.",
+      "Long-time residents bear relatively little responsibility for the risk they now face.",
+      "Open-ended subsidies would ultimately make the problem larger.",
+      "Premiums for existing homes and new construction alike should be kept below the level of risk."
+     ],
+     "answer": 5,
+     "key": "글쓴이는 도움을 기존 주민에게만 주고 새 건축은 '온전한 가격'을 내야 한다고 했다. 둘 다 위험보다 낮게 하자는 5번은 맞지 않는다.",
+     "why": [
+      "① '위험에 맞는 가격은 새 집이 어디에 지어져야 하는지를 가리는 좋은 기준이다' — 글쓴이 견해와 같다.",
+      "② '지금 집주인에 대한 도움은 위험을 낮추는 노력과 묶여야 한다' — 글쓴이 견해와 같다.",
+      "③ '오래 산 주민은 지금 마주한 위험에 비교적 책임이 적다' — '가장 덜 중대한 결정을 한 사람들'이라는 표현에서 나오는 글쓴이 생각이다.",
+      "④ '끝없는 보조금은 결국 문제를 더 키울 것이다' — '부담을 미루면서 키운다'를 바꿔 쓴 것이다.",
+      "⑤ '기존 주택과 새 건축의 보험료를 모두 위험 수준보다 낮게 유지해야 한다' — 정답이다. 글쓴이 견해와 맞지 않는다. 새 건축은 온전한 가격을 내야 한다."
+     ],
+     "trap": "3번은 지문에 그대로 없지만 '가장 덜 중대한 결정을 한 사람들'이라는 표현에서 나오는 글쓴이 생각이고, 4번은 '부담을 미루면서 키운다'를 바꿔 쓴 것이다.",
+     "trans": "다음 중 글쓴이의 견해와 맞지 않는 것은 무엇인가? 수 세대에 걸쳐 주택 보험은 조용한 연대처럼 움직였다. 많은 가구가 적은 보험료를 내서 화재나 홍수를 당한 소수가 다시 지을 수 있게 했다. 이 제도는 재난이 드물고 대략 예측 가능해야 돌아간다. 따뜻해지는 기후는 두 조건을 모두 갉아먹고 있다. 몇몇 대형 보험사는 산불 위험과 치솟는 건축비를 이유로 캘리포니아 일부 지역에서 새 주택 보험을 끊었고, 플로리다의 작은 회사 몇 곳은 비용이 큰 허리케인 시즌 뒤에 무너지거나 철수했다. 민간 보험사가 물러나는 곳에서는 주 정부가 지원하는 제도가 최후의 보험자로 나서는데, 위험이 정당화하는 수준보다 낮게 묶인 보험료로 더 제한된 보장을 준다. 경제학자들은 대체로 반갑지 않게 본다. 그런 제도는 그저 금을 종이로 덮는 셈이라고 그들은 말한다. 위험을 반영한 보험료는 주택 소유자, 건축업자, 지방 정부에게 어디에 짓는 것이 현명하지 않은지 알려 주고, 불에 강한 지붕이나 홍수 방어에 투자한 사람에게 보상을 준다. 그 가격을 누르면 사람들은 해마다 더 위험해지는 곳에 계속 집을 지을 것이다. 이 주장은 추상적으로는 설득력이 있고, 새 집이 어디에 가야 하는지를 가리키는 기준으로는 흠잡기 어렵다. 이미 그곳에 있는 사람들에게 무엇을 빚졌는지를 설명하는 것으로는 설득력이 떨어진다. 가장 가파른 인상에 직면한 가구들은 흔히 이사할 능력이 가장 없는 사람들이다. 고정 수입으로 사는 은퇴자, 곧 팔리지 않을 집에 재산이 묶인 가족들이다. 가격 신호를 온 힘을 다해 그들에게 떨어뜨리는 것은 가장 덜 중대한 결정을 한 사람들에게 조정의 가장 큰 몫을 지우는 것이다. 이 중 어느 것도 끝없는 보조금을 정당화하지 않는데, 그것은 계산을 미루면서 키울 뿐이다. 오히려 도움은 기존 주민을 향하고 위험을 줄이는 조치와 묶여야 하며, 새 건축은 온전한 가격을 내야 한다는 것이다. 더 뜨거운 세상에 적응하려면 재난 비용을 어떻게 나눌지뿐 아니라 궁극적으로 누가 그것을 질지를 정해야 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 46,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "When photography was introduced in 1839, some painters predicted the end of their art, since a machine could now record a face or a landscape with a precision no brush could rival. For miniature portraitists the fear proved justified: cheap photographic portraits took over their market within a few decades. Yet the more familiar story holds that photography, far from killing painting, liberated it. Relieved of the duty to record appearances, painters turned to what a camera could not capture, such as the play of light at a given moment, the emotional charge of color, and the inner experience of seeing, and Impressionism was the result.\nThe story is attractive, and it has the further merit of consoling anyone who fears that a new technology will render an old art obsolete. Historians of art have nonetheless grown wary of it. Painters had been experimenting with loose brushwork and fleeting effects of light well before 1839, and academic realism did not wither when the camera arrived; it flourished in the salons for another half-century. If photography freed painting from the burden of exact reproduction, it is curious how many painters declined to be freed. Some even borrowed from the camera, adopting the unorthodox cropping and frozen motion of snapshots, which suggests that the new medium served as a source of ideas as much as a rival.\nThese objections complicate the liberation story without quite overturning it. Photography did not invent the impulses that produced Impressionism, but it altered the conditions under which they were judged. Once exact likeness had become ____, a painter who pursued it competed with a machine, while one who pursued something else no longer seemed merely unskilled. The camera, in other words, did less to change what painters wanted to do than to change what their choices meant. The pattern may be general: a new technology seldom dictates the direction an older art will take, but it can redraw the map on which that direction is read.",
+     "options": [
+      "impossible",
+      "admired",
+      "commonplace",
+      "the sole aim of art",
+      "unfashionable"
+     ],
+     "answer": 3,
+     "key": "사진 덕분에 정확한 재현이 '흔한 일'이 되자, 그것을 좇는 화가는 기계와 경쟁하게 됐다는 흐름이다.",
+     "why": [
+      "① impossible '불가능한' — 정확한 재현이 불가능해진 것이 아니라 사진으로 쉬워졌다.",
+      "② admired '존경받는' — 재현이 존경받는다는 뜻이지, 흔해졌다는 뜻이 아니다.",
+      "③ commonplace '흔한 일' — 정답이다. 사진으로 정확한 재현이 흔해졌다는 뜻이다.",
+      "④ the sole aim of art '예술의 유일한 목표' — 재현이 예술의 유일한 목표였다는 말은 글에 없다.",
+      "⑤ unfashionable '유행에 뒤처진' — 해방 이야기에 맞춰 보이지만, 사실주의가 반세기 더 살롱에서 번성했다는 둘째 단락과 어긋난다."
+     ],
+     "trap": "unfashionable은 해방 이야기에 맞춰 보이지만, 사실주의가 반세기 더 살롱에서 번성했다는 둘째 단락과 어긋난다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 1839년 사진이 나오자 어떤 화가들은 자기 예술의 끝을 예언했다. 기계가 이제 붓이 따라갈 수 없는 정확도로 얼굴이나 풍경을 기록할 수 있었기 때문이다. 초상 미니어처 화가들에게 그 두려움은 현실이 됐다. 값싼 사진 초상이 수십 년 안에 그들의 시장을 가져갔다. 하지만 더 익숙한 이야기는 사진이 회화를 죽인 것이 아니라 해방했다고 말한다. 외양을 기록해야 할 의무에서 벗어난 화가들은 카메라가 담을 수 없는 것, 이를테면 어느 순간의 빛의 움직임, 색의 감정적 힘, 보는 것의 내적 경험으로 눈을 돌렸고, 그 결과가 인상주의였다. 이 이야기는 매력적이고, 새 기술이 오래된 예술을 쓸모없게 만들까 두려워하는 사람을 달래는 장점도 있다. 그럼에도 미술사학자들은 이를 경계하게 됐다. 화가들은 1839년 훨씬 전부터 이미 느슨한 붓질과 덧없는 빛의 효과를 실험하고 있었고, 아카데미 사실주의는 카메라가 와도 시들지 않고 살롱에서 반세기 더 번성했다. 사진이 회화를 정확한 재현의 짐에서 해방했다면, 해방되기를 거부한 화가가 왜 그리 많았는지 궁금하다. 어떤 화가는 카메라에서 빌려 오기까지 했는데, 스냅사진의 파격적인 자르기와 얼어붙은 움직임을 받아들였다. 이는 새 매체가 경쟁자만큼이나 생각의 원천이 됐음을 보여 준다. 이런 반론은 해방 이야기를 뒤집지는 못하지만 복잡하게 만든다. 사진이 인상주의를 낳은 충동을 발명한 것은 아니지만, 그 충동이 판단되는 조건을 바꿨다. 정확한 닮음이 ____이 되자, 그것을 좇는 화가는 기계와 경쟁하게 됐고, 다른 것을 좇는 화가는 더 이상 그저 서툴러 보이지 않았다. 다시 말해 카메라는 화가들이 하고 싶은 것을 바꾼 것보다 그 선택이 갖는 의미를 바꾼 쪽에 가까웠다. 이 패턴은 일반적일 수 있다. 새 기술은 오래된 예술이 나아갈 방향을 좀처럼 정해주지 않지만, 그 방향이 읽히는 지도를 다시 그릴 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 47,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best states the main idea of the passage?",
+     "passage": "When photography was introduced in 1839, some painters predicted the end of their art, since a machine could now record a face or a landscape with a precision no brush could rival. For miniature portraitists the fear proved justified: cheap photographic portraits took over their market within a few decades. Yet the more familiar story holds that photography, far from killing painting, liberated it. Relieved of the duty to record appearances, painters turned to what a camera could not capture, such as the play of light at a given moment, the emotional charge of color, and the inner experience of seeing, and Impressionism was the result.\nThe story is attractive, and it has the further merit of consoling anyone who fears that a new technology will render an old art obsolete. Historians of art have nonetheless grown wary of it. Painters had been experimenting with loose brushwork and fleeting effects of light well before 1839, and academic realism did not wither when the camera arrived; it flourished in the salons for another half-century. If photography freed painting from the burden of exact reproduction, it is curious how many painters declined to be freed. Some even borrowed from the camera, adopting the unorthodox cropping and frozen motion of snapshots, which suggests that the new medium served as a source of ideas as much as a rival.\nThese objections complicate the liberation story without quite overturning it. Photography did not invent the impulses that produced Impressionism, but it altered the conditions under which they were judged. Once exact likeness had become ____, a painter who pursued it competed with a machine, while one who pursued something else no longer seemed merely unskilled. The camera, in other words, did less to change what painters wanted to do than to change what their choices meant. The pattern may be general: a new technology seldom dictates the direction an older art will take, but it can redraw the map on which that direction is read.",
+     "options": [
+      "Photography freed painting from exact representation and thereby gave rise to Impressionism.",
+      "Photography had little real effect on the development of painting.",
+      "Art historians have shown that the story of photography liberating painting is false.",
+      "Photography mattered less by redirecting painters than by changing what their choices meant.",
+      "New technologies tend to leave older arts essentially unchanged."
+     ],
+     "answer": 4,
+     "key": "카메라는 화가들이 하고 싶은 것을 바꾸기보다 그 선택이 갖는 의미를 바꿨다고 결론짓는다. 그래서 4번이다.",
+     "why": [
+      "① '사진이 회화를 정확한 재현에서 해방해 인상주의를 낳았다' — 글쓴이가 '익숙한 이야기'로 소개하고 의심한 견해이다.",
+      "② '사진은 회화 발전에 별다른 실제 효과가 없었다' — 반대쪽으로 지나친 것이다. 카메라는 선택의 의미를 바꿨다고 했다.",
+      "③ '미술사학자들이 사진이 회화를 해방했다는 이야기가 거짓임을 보였다' — '뒤집지는 못한다'는 말과 어긋나 지나치게 강하다.",
+      "④ '사진은 화가들을 다른 방향으로 돌리기보다 그들의 선택이 갖는 의미를 바꾸는 쪽이 더 중요했다' — 정답이다. 글의 결론과 같다.",
+      "⑤ '새 기술은 오래된 예술을 대체로 바꾸지 않는 경향이 있다' — 글은 새 기술이 지도를 다시 그린다고 했다."
+     ],
+     "trap": "1번은 글쓴이가 '익숙한 이야기'로 소개하고 의심한 견해이고, 3번은 '뒤집지는 못한다'는 말과 어긋나 지나치게 강하다.",
+     "trans": "다음 중 글의 중심 생각을 가장 잘 나타낸 것은 무엇인가? 1839년 사진이 나오자 어떤 화가들은 자기 예술의 끝을 예언했다. 기계가 이제 붓이 따라갈 수 없는 정확도로 얼굴이나 풍경을 기록할 수 있었기 때문이다. 초상 미니어처 화가들에게 그 두려움은 현실이 됐다. 값싼 사진 초상이 수십 년 안에 그들의 시장을 가져갔다. 하지만 더 익숙한 이야기는 사진이 회화를 죽인 것이 아니라 해방했다고 말한다. 외양을 기록해야 할 의무에서 벗어난 화가들은 카메라가 담을 수 없는 것, 이를테면 어느 순간의 빛의 움직임, 색의 감정적 힘, 보는 것의 내적 경험으로 눈을 돌렸고, 그 결과가 인상주의였다. 이 이야기는 매력적이고, 새 기술이 오래된 예술을 쓸모없게 만들까 두려워하는 사람을 달래는 장점도 있다. 그럼에도 미술사학자들은 이를 경계하게 됐다. 화가들은 1839년 훨씬 전부터 이미 느슨한 붓질과 덧없는 빛의 효과를 실험하고 있었고, 아카데미 사실주의는 카메라가 와도 시들지 않고 살롱에서 반세기 더 번성했다. 사진이 회화를 정확한 재현의 짐에서 해방했다면, 해방되기를 거부한 화가가 왜 그리 많았는지 궁금하다. 어떤 화가는 카메라에서 빌려 오기까지 했는데, 스냅사진의 파격적인 자르기와 얼어붙은 움직임을 받아들였다. 이는 새 매체가 경쟁자만큼이나 생각의 원천이 됐음을 보여 준다. 이런 반론은 해방 이야기를 뒤집지는 못하지만 복잡하게 만든다. 사진이 인상주의를 낳은 충동을 발명한 것은 아니지만, 그 충동이 판단되는 조건을 바꿨다. 정확한 닮음이 흔한 일이 되자, 그것을 좇는 화가는 기계와 경쟁하게 됐고, 다른 것을 좇는 화가는 더 이상 그저 서툴러 보이지 않았다. 다시 말해 카메라는 화가들이 하고 싶은 것을 바꾼 것보다 그 선택이 갖는 의미를 바꾼 쪽에 가까웠다. 이 패턴은 일반적일 수 있다. 새 기술은 오래된 예술이 나아갈 방향을 좀처럼 정해주지 않지만, 그 방향이 읽히는 지도를 다시 그릴 수 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 48,
+     "points": 2,
+     "type": "독해",
+     "stem": "What does the underlined expression mean in the passage?",
+     "passage": "South Korea has become the starkest example of a demographic shift now spreading across wealthy nations. The total fertility rate is the average number of children a woman is expected to have over her lifetime. South Korea's rate fell to 0.72 in 2023, roughly a third of the 2.1 needed to keep a population stable without immigration. A slight rebound to 0.75 the following year was greeted with relief, but few demographers regard it as the start of a durable reversal.\nSuccessive governments have spent lavishly on the problem, offering cash payments at birth, monthly child allowances, and subsidized childcare. Measured against the scale of the decline, the results have been [u]a drop in the bucket[/u]. Surveys suggest why: young adults cite the cost of housing, cutthroat competition over education, and long working hours far more often than a shortage of public money as reasons for delaying or forgoing children. Women in particular describe a harsh ____ between career and motherhood. Taking leave can stall a promotion for years, and household duties remain unevenly shared.\nThe consequences extend well beyond the maternity ward, since a shrinking workforce must support a burgeoning population of retirees, straining pension funds and health systems. Rural schools are closing for lack of pupils. The armed forces face a dwindling pool of conscripts.\nFew societies have managed to raise birth rates substantially. Some analysts therefore argue that the goal should shift to adapting to a smaller population through automation, later retirement, and immigration. Others insist on tackling the underlying impediments, from housing to workplace culture, for their own sake.",
+     "options": [
+      "a complete waste of public money",
+      "a temporary setback in an otherwise successful policy",
+      "the main reason for the slight rebound in 2024",
+      "insufficient only because the funds were mismanaged",
+      "too small to matter much given the scale of the decline"
+     ],
+     "answer": 5,
+     "key": "출산율 하락 규모에 '견주어' 효과가 미미했다는 뜻이다. 그래서 5번이다.",
+     "why": [
+      "① '공공 자금의 완전한 낭비' — 지나치게 강한 표현이다. 글은 돈이 낭비됐다고 하지 않고 효과가 규모에 못 미쳤다고만 했다.",
+      "② '그렇지 않으면 성공적인 정책의 일시적 차질' — 정책이 성공적이라는 말은 글에 없다.",
+      "③ '2024년의 작은 반등의 주된 이유' — 반등은 정책 효과 때문이라고 하지 않았다.",
+      "④ '자금이 잘못 관리됐기 때문에만 부족했다' — 자금 관리 문제라는 말은 글에 없다.",
+      "⑤ '하락 규모에 비춰 볼 때 너무 작아 별로 중요하지 않다' — 정답이다. a drop in the bucket의 뜻이다."
+     ],
+     "trap": "1번은 지나치게 강한 표현이다. 글은 돈이 낭비됐다고 하지 않고 효과가 규모에 못 미쳤다고만 했다.",
+     "trans": "밑줄 친 표현이 글에서 뜻하는 것은 무엇인가? 한국은 이제 부유한 나라들에 퍼지고 있는 인구 변화의 가장 뚜렷한 사례가 됐다. 합계출산율은 한 여성이 평생 낳을 것으로 예상되는 평균 자녀 수이다. 한국의 출산율은 2023년에 0.72로 떨어졌는데, 이는 이민 없이 인구를 안정적으로 유지하는 데 필요한 2.1의 3분의 1 수준이다. 이듬해 0.75로 살짝 반등한 것을 안도하며 맞이했지만, 인구학자 중 이를 오래가는 반전의 시작으로 보는 사람은 거의 없다. 잇따른 정부는 이 문제에 돈을 아낌없이 썼다. 출생 시 현금 지급, 매달 아동 수당, 보조받는 보육을 내놨다. 하락 규모에 견주어 보면 그 결과는 바닷물 한 방울에 불과했다. 설문조사를 보면 그 이유를 알 수 있다. 젊은 성인들은 아이를 미루거나 포기하는 이유로 공공 자금 부족보다 집값, 교육 경쟁, 긴 노동 시간을 훨씬 자주 꼽는다. 특히 여성들은 직업과 모성 사이의 가혹한 맞바꿈을 말한다. 휴직을 하면 승진이 몇 년씩 멈출 수 있고, 집안일은 여전히 고르게 나눠지지 않는다. 그 여파는 산부인과를 훨씬 넘어선다. 줄어드는 노동 인구가 늘어나는 은퇴 인구를 부양해야 하므로 연금과 건강보험 제도가 압박을 받는다. 시골 학교는 학생이 없어 문을 닫고 있다. 군은 징집할 사람이 줄어드는 데 직면했다. 출산율을 크게 올린 사회는 거의 없다. 그래서 어떤 분석가들은 자동화, 정년 연장, 이민을 통해 더 작은 인구에 적응하는 쪽으로 목표를 바꿔야 한다고 말한다. 다른 이들은 집값부터 직장 문화까지 근본적인 장애물을 그 자체의 이유로 다뤄야 한다고 주장한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 49,
+     "points": 2,
+     "type": "독해",
+     "stem": "It can be inferred from the passage that government spending has done little to raise the birth rate mainly because ____.",
+     "passage": "South Korea has become the starkest example of a demographic shift now spreading across wealthy nations. The total fertility rate is the average number of children a woman is expected to have over her lifetime. South Korea's rate fell to 0.72 in 2023, roughly a third of the 2.1 needed to keep a population stable without immigration. A slight rebound to 0.75 the following year was greeted with relief, but few demographers regard it as the start of a durable reversal.\nSuccessive governments have spent lavishly on the problem, offering cash payments at birth, monthly child allowances, and subsidized childcare. Measured against the scale of the decline, the results have been [u]a drop in the bucket[/u]. Surveys suggest why: young adults cite the cost of housing, cutthroat competition over education, and long working hours far more often than a shortage of public money as reasons for delaying or forgoing children. Women in particular describe a harsh ____ between career and motherhood. Taking leave can stall a promotion for years, and household duties remain unevenly shared.\nThe consequences extend well beyond the maternity ward, since a shrinking workforce must support a burgeoning population of retirees, straining pension funds and health systems. Rural schools are closing for lack of pupils. The armed forces face a dwindling pool of conscripts.\nFew societies have managed to raise birth rates substantially. Some analysts therefore argue that the goal should shift to adapting to a smaller population through automation, later retirement, and immigration. Others insist on tackling the underlying impediments, from housing to workplace culture, for their own sake.",
+     "options": [
+      "the payments were too small to cover the full cost of raising a child",
+      "much of the money was diverted to support a growing retiree population",
+      "the 2024 rebound made further spending seem unnecessary",
+      "it addressed a shortage of public money that young adults rarely cite as their main obstacle",
+      "women were not permitted to take leave under the programs"
+     ],
+     "answer": 4,
+     "key": "정부는 현금·수당·보육비로 돈을 풀었지만, 젊은 층은 공공 자금 부족보다 집값·교육 경쟁·노동 시간을 훨씬 자주 꼽았다. 정책이 핵심 원인을 비껴갔다는 4번이다.",
+     "why": [
+      "① '지원금이 아이를 키우는 데 드는 비용을 모두 충당하기에 너무 적었다' — 지원액이 양육비에 못 미친다는 말은 글에 없다.",
+      "② '돈의 상당 부분이 늘어나는 은퇴 인구를 지원하는 데 쓰였다' — 글에 없는 내용이다.",
+      "③ '2024년의 반등 때문에 추가 지출이 불필요해 보였다' — 반등이 지출을 멈추게 했다는 말은 글에 없다.",
+      "④ '젊은 성인이 주된 장애물로 거의 꼽지 않는 공공 자금 부족을 다뤘기 때문이다' — 정답이다. 설문조사 내용과 같다.",
+      "⑤ '여성들이 그 프로그램으로 휴직을 할 수 없었기 때문이다' — 휴직이 안 된다는 말은 글에 없다."
+     ],
+     "trap": "1번은 그럴듯하지만 지원액이 양육비에 못 미친다는 말은 글에 없다.",
+     "trans": "글에서 추론할 수 있는 것은, 정부 지출이 출산율을 올리는 데 별 도움이 되지 않은 주된 이유는 ____이다. 한국은 이제 부유한 나라들에 퍼지고 있는 인구 변화의 가장 뚜렷한 사례가 됐다. 합계출산율은 한 여성이 평생 낳을 것으로 예상되는 평균 자녀 수이다. 한국의 출산율은 2023년에 0.72로 떨어졌는데, 이는 이민 없이 인구를 안정적으로 유지하는 데 필요한 2.1의 3분의 1 수준이다. 이듬해 0.75로 살짝 반등한 것을 안도하며 맞이했지만, 인구학자 중 이를 오래가는 반전의 시작으로 보는 사람은 거의 없다. 잇따른 정부는 이 문제에 돈을 아낌없이 썼다. 출생 시 현금 지급, 매달 아동 수당, 보조받는 보육을 내놨다. 하락 규모에 견주어 보면 그 결과는 바닷물 한 방울에 불과했다. 설문조사를 보면 그 이유를 알 수 있다. 젊은 성인들은 아이를 미루거나 포기하는 이유로 공공 자금 부족보다 집값, 교육 경쟁, 긴 노동 시간을 훨씬 자주 꼽는다. 특히 여성들은 직업과 모성 사이의 가혹한 맞바꿈을 말한다. 휴직을 하면 승진이 몇 년씩 멈출 수 있고, 집안일은 여전히 고르게 나눠지지 않는다. 그 여파는 산부인과를 훨씬 넘어선다. 줄어드는 노동 인구가 늘어나는 은퇴 인구를 부양해야 하므로 연금과 건강보험 제도가 압박을 받는다. 시골 학교는 학생이 없어 문을 닫고 있다. 군은 징집할 사람이 줄어드는 데 직면했다. 출산율을 크게 올린 사회는 거의 없다. 그래서 어떤 분석가들은 자동화, 정년 연장, 이민을 통해 더 작은 인구에 적응하는 쪽으로 목표를 바꿔야 한다고 말한다. 다른 이들은 집값부터 직장 문화까지 근본적인 장애물을 그 자체의 이유로 다뤄야 한다고 주장한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 50,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "South Korea has become the starkest example of a demographic shift now spreading across wealthy nations. The total fertility rate is the average number of children a woman is expected to have over her lifetime. South Korea's rate fell to 0.72 in 2023, roughly a third of the 2.1 needed to keep a population stable without immigration. A slight rebound to 0.75 the following year was greeted with relief, but few demographers regard it as the start of a durable reversal.\nSuccessive governments have spent lavishly on the problem, offering cash payments at birth, monthly child allowances, and subsidized childcare. Measured against the scale of the decline, the results have been [u]a drop in the bucket[/u]. Surveys suggest why: young adults cite the cost of housing, cutthroat competition over education, and long working hours far more often than a shortage of public money as reasons for delaying or forgoing children. Women in particular describe a harsh ____ between career and motherhood. Taking leave can stall a promotion for years, and household duties remain unevenly shared.\nThe consequences extend well beyond the maternity ward, since a shrinking workforce must support a burgeoning population of retirees, straining pension funds and health systems. Rural schools are closing for lack of pupils. The armed forces face a dwindling pool of conscripts.\nFew societies have managed to raise birth rates substantially. Some analysts therefore argue that the goal should shift to adapting to a smaller population through automation, later retirement, and immigration. Others insist on tackling the underlying impediments, from housing to workplace culture, for their own sake.",
+     "options": [
+      "harmony",
+      "overlap",
+      "synergy",
+      "distinction",
+      "trade-off"
+     ],
+     "answer": 5,
+     "key": "휴직하면 승진이 몇 년씩 멈춘다는 뒤 설명으로 보아, 하나를 얻으면 다른 하나를 잃는 '맞바꿈'이다.",
+     "why": [
+      "① harmony '조화' — 직업과 모성이 잘 어울린다는 뜻으로, harsh와 맞지 않는다.",
+      "② overlap '겹침' — 두 가지가 겹친다는 뜻이지, 하나를 얻으면 다른 하나를 잃는다는 뜻이 아니다.",
+      "③ synergy '상승 효과' — 함께하면 더 좋아진다는 뜻으로, 가혹하다는 말과 반대이다.",
+      "④ distinction '구별' — between A and B와 잘 어울리지만 harsh와 '승진 정체'가 가리키는 희생의 뜻이 없다.",
+      "⑤ trade-off '맞바꿈, 주고받음' — 정답이다. 하나를 얻으면 다른 하나를 잃는다는 뜻이다."
+     ],
+     "trap": "distinction은 between A and B와 잘 어울리지만 harsh와 '승진 정체'가 가리키는 희생의 뜻이 없다.",
+     "trans": "빈칸에 가장 잘 들어갈 말을 고르시오. 한국은 이제 부유한 나라들에 퍼지고 있는 인구 변화의 가장 뚜렷한 사례가 됐다. 합계출산율은 한 여성이 평생 낳을 것으로 예상되는 평균 자녀 수이다. 한국의 출산율은 2023년에 0.72로 떨어졌는데, 이는 이민 없이 인구를 안정적으로 유지하는 데 필요한 2.1의 3분의 1 수준이다. 이듬해 0.75로 살짝 반등한 것을 안도하며 맞이했지만, 인구학자 중 이를 오래가는 반전의 시작으로 보는 사람은 거의 없다. 잇따른 정부는 이 문제에 돈을 아낌없이 썼다. 출생 시 현금 지급, 매달 아동 수당, 보조받는 보육을 내놨다. 하락 규모에 견주어 보면 그 결과는 바닷물 한 방울에 불과했다. 설문조사를 보면 그 이유를 알 수 있다. 젊은 성인들은 아이를 미루거나 포기하는 이유로 공공 자금 부족보다 집값, 교육 경쟁, 긴 노동 시간을 훨씬 자주 꼽는다. 특히 여성들은 직업과 모성 사이의 가혹한 ____을 말한다. 휴직을 하면 승진이 몇 년씩 멈출 수 있고, 집안일은 여전히 고르게 나눠지지 않는다. 그 여파는 산부인과를 훨씬 넘어선다. 줄어드는 노동 인구가 늘어나는 은퇴 인구를 부양해야 하므로 연금과 건강보험 제도가 압박을 받는다. 시골 학교는 학생이 없어 문을 닫고 있다. 군은 징집할 사람이 줄어드는 데 직면했다. 출산율을 크게 올린 사회는 거의 없다. 그래서 어떤 분석가들은 자동화, 정년 연장, 이민을 통해 더 작은 인구에 적응하는 쪽으로 목표를 바꿔야 한다고 말한다. 다른 이들은 집값부터 직장 문화까지 근본적인 장애물을 그 자체의 이유로 다뤄야 한다고 주장한다.",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

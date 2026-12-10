@@ -57,6 +57,12 @@ var EXTERNAL = {
   kookmin: { mock: true, url: 'https://ehd9324.github.io/transfer-master/kookmin/', info: '동형 모의고사 2회 · 40문항 · 60분 · 4지선다 · 100점' }
 };
 
+/* 2027 예상 모의고사 — dailyfreetoolbox 은행 기반 연습문제 (실제 기출 아님).
+   파일: data/<슬러그>/2027mock1~3.json. 기출 연도 목록과는 따로 보여줌. */
+var MOCK_SCHOOLS = ['sungkyunkwan', 'sogang', 'hanyang', 'dongguk', 'hongik', 'soongsil', 'dankook', 'gachon'];
+var MOCK_FILES = ['2027mock1', '2027mock2', '2027mock3'];
+var MOCK_NOTE = '기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 \'적중 예상\' 상품도 아닙니다.';
+
 /* 없음 — 이유를 함께 표시 */
 var UNAVAILABLE_REASON = {
   kookmin: '실전 기출이 어느 곳에도 없어요. 공식 자료도, 학원 자료도 2021년 이후 것이 없어요.',
@@ -89,8 +95,8 @@ function schoolBySlug(slug) {
 }
 
 /* 정답 등급 표시 */
-var GRADE_LABEL = { '공식': '공식 정답', '비공식': '비공식 정답', '독립 풀이': '독립 풀이 정답' };
-var GRADE_CHIP = { '공식': 'green', '비공식': 'gold', '독립 풀이': 'blue' };
+var GRADE_LABEL = { '공식': '공식 정답', '비공식': '비공식 정답', '독립 풀이': '독립 풀이 정답', '사이트 제공': '사이트 제공 정답' };
+var GRADE_CHIP = { '공식': 'green', '비공식': 'gold', '독립 풀이': 'blue', '사이트 제공': 'purple' };
 function gradeChip(g) {
   if (!g) return '';
   var cls = GRADE_CHIP[g] || 'grey';
@@ -100,6 +106,7 @@ function gradeNote(g) {
   if (g === '공식') return '이 시험의 정답은 학교가 공개한 공식 정답입니다.';
   if (g === '비공식') return '이 시험의 정답은 학원·커뮤니티에서 나온 정답표입니다. 공식 정답이 아닙니다.';
   if (g === '독립 풀이') return '이 시험의 정답은 공식 정답이 없어서 직접 풀어서 정한 것입니다.';
+  if (g === '사이트 제공') return '이 시험의 정답은 문제를 만든 사이트(dailyfreetoolbox)가 제공한 정답입니다. 공식 정답이 아닙니다.';
   return '';
 }
 
@@ -219,26 +226,40 @@ function loadManifest() {
 }
 function dataUrl(slug, year) { return DATA_BASE + slug + '/' + year + '.json'; }
 
-function fetchExam(slug, year) {
-  var k = examKey(slug, year);
-  if (dataChecked[k]) return Promise.resolve(dataCache[k]);
+/* 시험 파일 하나를 읽는 공통 경로.
+   기출은 연도 파일(2026.json), 모의고사는 명시적 파일(2027mock1.json)로 부름.
+   모의고사 파일명은 연도가 아니라서, 연도 기반 경로(dataUrl)로는 못 찾음. */
+function loadExamFile(slug, file, cacheKey, validYear, inManifest) {
+  if (dataChecked[cacheKey]) return Promise.resolve(dataCache[cacheKey]);
   return loadManifest().then(function (man) {
-    if (dataChecked[k]) return dataCache[k];
-    if (man && (!man[slug] || man[slug].indexOf(year) < 0)) {
-      /* manifest에 없는 연도 — 파일이 없다는 뜻이라 fetch를 안 해요 */
-      dataCache[k] = null; dataChecked[k] = true; return null;
+    if (dataChecked[cacheKey]) return dataCache[cacheKey];
+    if (man && !inManifest(man)) {
+      /* manifest에 없는 시험 — 파일이 없다는 뜻이라 fetch를 안 해요 */
+      dataCache[cacheKey] = null; dataChecked[cacheKey] = true; return null;
     }
-    return fetch(dataUrl(slug, year), { cache: 'no-store' }).then(function (r) {
-      if (!r.ok) { dataCache[k] = null; dataChecked[k] = true; return null; }
+    return fetch(DATA_BASE + slug + '/' + file, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) { dataCache[cacheKey] = null; dataChecked[cacheKey] = true; return null; }
       return r.json().then(function (j) {
-        var errs = validateExam(j, slug, year);
-        if (errs.length) { dataCache[k] = { __error: errs }; dataChecked[k] = true; return dataCache[k]; }
-        dataCache[k] = j; dataChecked[k] = true; return j;
+        var errs = validateExam(j, slug, validYear);
+        if (errs.length) { dataCache[cacheKey] = { __error: errs }; dataChecked[cacheKey] = true; return dataCache[cacheKey]; }
+        dataCache[cacheKey] = j; dataChecked[cacheKey] = true; return j;
       }, function () {
-        dataCache[k] = { __error: ['JSON 형식이 잘못되었습니다. 파일을 열어보세요.'] };
-        dataChecked[k] = true; return dataCache[k];
+        dataCache[cacheKey] = { __error: ['JSON 형식이 잘못되었습니다. 파일을 열어보세요.'] };
+        dataChecked[cacheKey] = true; return dataCache[cacheKey];
       });
-    }).catch(function () { dataCache[k] = null; dataChecked[k] = true; return null; });
+    }).catch(function () { dataCache[cacheKey] = null; dataChecked[cacheKey] = true; return null; });
+  });
+}
+
+function fetchExam(slug, year) {
+  return loadExamFile(slug, year + '.json', examKey(slug, year), year, function (man) {
+    return man[slug] && man[slug].indexOf(year) >= 0;
+  });
+}
+/* 모의고사는 manifest의 mocks 목록으로 확인하고, 파일명으로 직접 불러옴 */
+function fetchExamFile(slug, file) {
+  return loadExamFile(slug, file + '.json', examKey(slug, file), 2027, function (man) {
+    return man.mocks && man.mocks[slug] && man.mocks[slug].indexOf(file) >= 0;
   });
 }
 
@@ -252,8 +273,8 @@ function validateExam(j, slug, year) {
   if (!j.total) errs.push('total(문항 수)이 없습니다.');
   if (!j.minutes) errs.push('minutes(시험 시간, 분)가 없습니다.');
   if (!j.choices || (j.choices !== 4 && j.choices !== 5)) errs.push('choices는 4 또는 5여야 합니다.');
-  if (j.answerGrade && ['공식', '비공식', '독립 풀이'].indexOf(j.answerGrade) < 0)
-    errs.push('answerGrade는 "공식" / "비공식" / "독립 풀이" 중 하나여야 합니다: ' + j.answerGrade);
+  if (j.answerGrade && ['공식', '비공식', '독립 풀이', '사이트 제공'].indexOf(j.answerGrade) < 0)
+    errs.push('answerGrade는 "공식" / "비공식" / "독립 풀이" / "사이트 제공" 중 하나여야 합니다: ' + j.answerGrade);
   var n = 0;
   (j.blocks || []).forEach(function (b, bi) {
     if (!Array.isArray(b.items)) { errs.push('blocks[' + bi + ']에 items가 없습니다.'); return; }
@@ -311,6 +332,14 @@ function renderHome() {
       (done ? '<p class="done">푼 시험 ' + done + '개</p>' : '') +
       '</button>';
   }).join('');
+  var mockCards = MOCK_SCHOOLS.map(function (slug) {
+    var sc = schoolBySlug(slug);
+    return '<button type="button" class="card school-card" data-act="open-school" data-school="' + slug + '">' +
+      '<span class="chip purple">' + sc.ko + '</span>' +
+      '<h3>' + esc(sc.ko) + ' 예상 모의고사</h3>' +
+      '<p>2027년 · 3회분 · dailyfreetoolbox</p>' +
+      '</button>';
+  }).join('');
   host.innerHTML =
     '<div class="card pad">' +
     '<div class="row"><span class="chip gold">17개교</span><span class="chip">2023~2026년 기출</span></div>' +
@@ -320,6 +349,12 @@ function renderHome() {
     '학교가 공개한 공식 정답이 있는 시험은 단국대뿐이에요. 다른 시험은 학원·커뮤니티 정답표(비공식)이거나, 공식 정답이 없어서 직접 풀어서 정한 것(독립 풀이)이에요. 각 시험 화면에 정답 종류를 꼭 표시해요.</div>' +
     '</div>' +
     '<div class="school-grid">' + cards + '</div>' +
+    '<div class="card pad" style="margin-top:14px">' +
+    '<div class="row"><span class="chip purple">2027 예상 모의고사</span><span class="chip">dailyfreetoolbox</span></div>' +
+    '<h2>2027 예상 모의고사</h2>' +
+    '<p class="muted" style="font-size:13.5px">' + esc(MOCK_NOTE) + ' 정답은 사이트가 제공한 정답이고, 공식 정답이 아니에요. 학교를 고르면 아래 기출 연도 목록 밑에서 모의고사 3회를 풀 수 있어요.</p>' +
+    '</div>' +
+    '<div class="school-grid">' + mockCards + '</div>' +
     '<p class="tiny muted" style="margin-top:14px">인하대는 이 앱 범위 밖이라 여기에 없어요. 국민대 실전 기출은 어느 곳에도 없어서, 동형 모의고사만 기존 앱으로 연결해요.</p>';
   showView('home');
 }
@@ -402,6 +437,54 @@ function yearCardHTML(sc, year, st, examOrNull, savedState) {
     '</div>';
 }
 
+/* 2027 예상 모의고사 카드 — 기출 연도 카드와 따로 보여줌 */
+function mockRound(file) {
+  var m = String(file).match(/mock(\d+)/);
+  return m ? +m[1] : '';
+}
+function mockCardHTML(sc, file, examOrNull, savedState) {
+  var round = mockRound(file);
+  var title = '2027 예상 모의고사 ' + round + '회';
+  var badge = '', body = '', btns = '';
+  if (examOrNull && !examOrNull.__error) {
+    badge = '<span class="chip purple">예상 모의고사</span>' + gradeChip(examOrNull.answerGrade);
+    body = '<p>' + examOrNull.total + '문항 · ' + examOrNull.minutes + '분 · ' + examOrNull.choices + '지선다 · ' +
+      (examOrNull.maxScore != null ? examOrNull.maxScore + '점 만점' : '만점 미표기') +
+      (examOrNull.penalty ? ' · 오답감점 -1/4' : '') + '</p>' +
+      '<p>출처: dailyfreetoolbox</p>' +
+      '<p>' + esc(MOCK_NOTE) + '</p>' +
+      (gradeNote(examOrNull.answerGrade) ? '<p>' + esc(gradeNote(examOrNull.answerGrade)) + '</p>' : '');
+    var last = null;
+    var all = readResults();
+    if (all[examKey(sc.slug, file)] && all[examKey(sc.slug, file)].length) last = all[examKey(sc.slug, file)][0];
+    if (savedState && savedState.status !== 'done' && savedState.status !== 'idle' &&
+        Object.keys(savedState.answers || {}).length > 0) {
+      btns = '<button class="btn primary" type="button" data-act="resume-exam" data-school="' + sc.slug + '" data-file="' + file + '">이어서 풀기 · ' + answeredN(savedState) + '문항 응답됨</button>' +
+        '<button class="btn ghost" type="button" data-act="start-exam" data-school="' + sc.slug + '" data-file="' + file + '">처음부터 다시 시작</button>';
+    } else if (savedState && savedState.status === 'done' && savedState.result) {
+      btns = '<button class="btn primary" type="button" data-act="start-exam" data-school="' + sc.slug + '" data-file="' + file + '">다시 풀기</button>' +
+        '<button class="btn" type="button" data-act="view-result" data-school="' + sc.slug + '" data-file="' + file + '">지난 결과 보기 · ' + savedState.result.score + '점</button>';
+    } else {
+      btns = '<button class="btn primary" type="button" data-act="start-exam" data-school="' + sc.slug + '" data-file="' + file + '">시험 시작</button>';
+    }
+    if (last) body += '<p>최근 결과: ' + last.score + '점 · ' + last.correct + '/' + last.total + '문항 정답 (' + last.date + ')</p>';
+  } else if (examOrNull && examOrNull.__error) {
+    badge = '<span class="chip red">데이터 오류</span>';
+    body = '<p>데이터 파일에 문제가 있어서 아직 열 수 없어요. 추출 담당자가 고치는 중이에요.</p>' +
+      '<div class="errbox"><b>파일 문제</b><ul>' + examOrNull.__error.map(function (e) { return '<li>' + esc(e) + '</li>'; }).join('') + '</ul></div>';
+    btns = '<button class="btn" type="button" disabled>열 수 없어요</button>';
+  } else {
+    badge = '<span class="chip grey">준비 중</span>';
+    body = '<p>아직 추출 중이에요. 추출이 끝나면 이 자리에서 풀 수 있어요.</p>';
+    btns = '<button class="btn" type="button" disabled>준비 중이에요</button>';
+  }
+  return '<div class="card year-card">' +
+    '<div class="row">' + badge + '</div>' +
+    '<h3>' + title + '</h3>' + body +
+    '<div class="actions">' + btns + '</div>' +
+    '</div>';
+}
+
 function renderYearList(slug) {
   var sc = schoolBySlug(slug);
   var body = $('#schoolBody');
@@ -422,13 +505,32 @@ function renderYearList(slug) {
     if (st.kind !== 'inapp') return Promise.resolve({ year: y, st: st, exam: null });
     return fetchExam(slug, y).then(function (ex) { return { year: y, st: st, exam: ex }; });
   });
+  var mockChecks = MOCK_SCHOOLS.indexOf(slug) < 0
+    ? Promise.resolve([])
+    : MOCK_FILES.map(function (f) {
+        return fetchExamFile(slug, f).then(function (ex) { return { file: f, exam: ex }; });
+      });
   Promise.all(checks).then(function (rows) {
-    if (curSchool !== slug || schoolTab !== 'years') return;
-    var html = rows.map(function (r) {
-      var saved = r.st.kind === 'inapp' ? readExamState(slug, r.year) : null;
-      return yearCardHTML(sc, r.year, r.st, r.exam, saved);
-    }).join('');
-    body.innerHTML = '<div class="year-list">' + extra + html + '</div>';
+    return Promise.all(mockChecks).then(function (mocks) {
+      if (curSchool !== slug || schoolTab !== 'years') return;
+      var html = rows.map(function (r) {
+        var saved = r.st.kind === 'inapp' ? readExamState(slug, r.year) : null;
+        return yearCardHTML(sc, r.year, r.st, r.exam, saved);
+      }).join('');
+      var mockHtml = '';
+      if (mocks.length) {
+        mockHtml = '<div class="card pad" style="margin-top:14px">' +
+          '<div class="row"><span class="chip purple">2027 예상 모의고사</span><span class="chip">dailyfreetoolbox</span></div>' +
+          '<h2>2027 예상 모의고사</h2>' +
+          '<p class="muted" style="font-size:13.5px">' + esc(MOCK_NOTE) + ' 정답은 사이트가 제공한 정답이고, 공식 정답이 아니에요.</p>' +
+          '</div>' +
+          '<div class="year-list">' + mocks.map(function (m) {
+            var saved = readExamState(slug, m.file);
+            return mockCardHTML(sc, m.file, m.exam, saved);
+          }).join('') + '</div>';
+      }
+      body.innerHTML = '<div class="year-list">' + extra + html + '</div>' + mockHtml;
+    });
   }).catch(function () {
     body.innerHTML = '<div class="errbox"><b>연도 목록을 불러오지 못했어요.</b><br>인터넷 연결을 확인하고 다시 열어주세요.</div>';
   });
@@ -585,9 +687,23 @@ function allItems() {
 }
 function itemByNo(no) { return QMAP[no]; }
 
+/* 시험 이름 표시 — 기출은 "2026년"(기출), 모의고사는 "2027 예상 모의고사 1회" */
+function isMockExam() { return !!(exam && exam.kind === 'mock'); }
+function examShort() {
+  if (isMockExam()) return '2027 예상 모의고사 ' + mockRound(examYear) + '회';
+  return examYear + '년';
+}
+function examFull() {
+  if (isMockExam()) return examShort();
+  return examYear + '년 기출';
+}
+
 /* ---------------- 시험 열기 ---------------- */
-function openExam(slug, year, fresh) {
-  fetchExam(slug, year).then(function (j) {
+function openExam(slug, year, fresh) { openExamAny(slug, year, fresh, false); }
+function openMockExam(slug, file, fresh) { openExamAny(slug, file, fresh, true); }
+function openExamAny(slug, id, fresh, isMock) {
+  var p = isMock ? fetchExamFile(slug, id) : fetchExam(slug, id);
+  p.then(function (j) {
     if (!j) { toast('시험 파일을 찾을 수 없어요. 아직 준비 중이에요.'); return; }
     if (j.__error) {
       var host = $('#schoolRoot');
@@ -595,11 +711,11 @@ function openExam(slug, year, fresh) {
       renderSchool(slug, 'years');
       return;
     }
-    exam = j; examSlug = slug; examYear = year;
+    exam = j; examSlug = slug; examYear = id;
     UNITS = buildUnits(j);
     QMAP = {};
     allItems().forEach(function (it) { QMAP[it.no] = it; });
-    var saved = readExamState(slug, year);
+    var saved = readExamState(slug, id);
     if (fresh || !saved) {
       S = defaultState(j.minutes);
     } else {
@@ -623,8 +739,8 @@ function renderExamIntro() {
   host.innerHTML =
     '<button class="btn ghost sm" type="button" data-act="back-school">← ' + esc(sc.ko) + ' 연도 목록으로</button>' +
     '<div class="card pad" style="margin-top:10px">' +
-    '<div class="row"><span class="chip blue">' + esc(sc.ko) + ' · ' + examYear + '년</span>' + gradeChip(exam.answerGrade) + '<span class="chip">실전 기출</span></div>' +
-    '<h2>' + esc(sc.ko) + ' ' + examYear + '년 기출</h2>' +
+    '<div class="row"><span class="chip blue">' + esc(sc.ko) + ' · ' + examShort() + '</span>' + gradeChip(exam.answerGrade) + (isMockExam() ? '<span class="chip purple">예상 모의고사</span>' : '<span class="chip">실전 기출</span>') + '</div>' +
+    '<h2>' + esc(sc.ko) + ' ' + examFull() + '</h2>' +
     '<p class="muted" style="font-size:13.5px">' + esc(exam.source || '') + '</p>' +
     '<div class="stat3"><div><b>' + exam.total + '</b><span>문항</span></div>' +
     '<div><b>' + exam.minutes + '분</b><span>시험 시간</span></div>' +
@@ -635,6 +751,7 @@ function renderExamIntro() {
     (exam.pointNote ? '<div class="note"><span class="t">배점 안내</span>' + esc(exam.pointNote) + '</div>' : '') +
     (exam.penalty ? '<div class="note warn"><span class="t">오답감점 -1/4</span>틀린 문항은 그 문항 배점의 1/4만큼 깎여요. 모르는 문항은 비워 두는 게 나을 수 있어요.</div>' : '') +
     (gradeNote(exam.answerGrade) ? '<div class="note"><span class="t">정답 종류</span>' + esc(gradeNote(exam.answerGrade)) + '</div>' : '') +
+    (isMockExam() ? '<div class="note"><span class="t">출처 · dailyfreetoolbox</span>' + esc(exam.sourceDetail || MOCK_NOTE) + '</div>' : '') +
     '<div class="note"><span class="t">시작 전에</span>시작하면 타이머가 흐릅니다. 오른쪽 위의 일시정지 버튼을 누르면 타이머가 멈추고, 계속 풀기로 남은 시간부터 이어서 풀 수 있습니다. 답을 고를 때마다 자동 저장되므로 앱을 닫아도 이어서 풀 수 있습니다. 제출하면 배점대로 즉시 채점되고, 전 문항 해설이 열립니다.</div>' +
     '<div style="margin-top:12px"><button class="btn primary big" type="button" data-act="start-run">시험 시작</button></div>' +
     '</div>';
@@ -836,7 +953,7 @@ function renderExam() {
     host.innerHTML =
       '<div class="card pad" style="max-width:540px;margin:24px auto;text-align:center">' +
       '<div style="font-size:40px">⏸</div>' +
-      '<h2 style="font-size:20px;margin:6px 0">일시정지 · ' + esc(schoolBySlug(examSlug).ko) + ' ' + examYear + '년</h2>' +
+      '<h2 style="font-size:20px;margin:6px 0">일시정지 · ' + esc(schoolBySlug(examSlug).ko) + ' ' + examShort() + '</h2>' +
       '<p class="muted" style="font-size:13.5px">남은 시간 <b style="color:var(--ink)">' + mmss(S.remaining) + '</b> · 응답 ' + answeredN() + '/' + exam.total + '문항<br>다시 풀면 남은 시간부터 이어서 풀 수 있어요.</p>' +
       '<button class="btn primary big" type="button" data-act="resume">계속 풀기</button>' +
       '<button class="btn ghost" type="button" style="width:100%;margin-top:8px" data-act="back-school">연도 목록으로 (답안 유지)</button>' +
@@ -865,7 +982,7 @@ function renderRun() {
   host.innerHTML =
     '<div class="examhead">' +
     '<div class="clock" id="clock"><b id="clockT">' + mmss(S.remaining) + '</b><span class="meta" id="clockM">남음</span></div>' +
-    '<span class="chip">' + esc(sc.ko) + ' ' + examYear + '년</span>' + gradeChip(exam.answerGrade) +
+    '<span class="chip">' + esc(sc.ko) + ' ' + examShort() + '</span>' + gradeChip(exam.answerGrade) +
     '<span class="chip"><span>응답 </span><b id="ansN" style="font-variant-numeric:tabular-nums">' + answeredN() + '</b>/' + exam.total + '</span>' +
     '<span class="spacer"></span>' +
     '<button class="btn sm" type="button" id="inkToggleBtn" data-act="ink-toggle" aria-pressed="false">✏️ 필기</button>' +
@@ -938,7 +1055,7 @@ function renderResult() {
   });
   host.innerHTML =
     '<div class="scorehero">' +
-    '<div class="lbl">' + esc(sc.ko) + ' ' + examYear + '년 기출 · 결과 ' + gradeChip(exam.answerGrade) + '</div>' +
+    '<div class="lbl">' + esc(sc.ko) + ' ' + examFull() + ' · 결과 ' + gradeChip(exam.answerGrade) + '</div>' +
     '<div class="big"><b>' + r.score + '</b><span>/ ' + (exam.maxScore != null ? exam.maxScore : exam.total) + '점</span></div>' +
     '<div class="rowstat"><span>정답 <b>' + r.correct + '</b>/' + exam.total + '문항</span><span>소요 <b>' + mins + '분</b></span><span>미응답 <b>' + (exam.total - answeredN()) + '</b>문항</span></div>' +
     (exam.penalty ? '<div style="font-size:12.5px;opacity:.85;margin-top:6px">오답감점 -1/4이 적용됐어요 (틀린 문항 배점의 1/4 차감)</div>' : '') +
@@ -1271,15 +1388,27 @@ function handleAct(act, el) {
   if (act === 'school-tab') { renderSchool(curSchool, el.dataset.tab); return; }
   if (act === 'back-school') { stopTick(); if (curSchool) renderSchool(curSchool, 'years'); else renderHome(); return; }
   if (act === 'start-exam') {
-    var slug = el.dataset.school, year = +el.dataset.year;
+    var slug = el.dataset.school, file = el.dataset.file;
+    if (file) {
+      if (S && examSlug === slug && examYear === file && (S.status === 'running' || S.status === 'paused')) {
+        if (!confirm('지금까지의 답안이 지워집니다. 처음부터 다시 시작할까요?')) return;
+      }
+      openMockExam(slug, file, true);
+      return;
+    }
+    var year = +el.dataset.year;
     if (S && examSlug === slug && examYear === year && (S.status === 'running' || S.status === 'paused')) {
       if (!confirm('지금까지의 답안이 지워집니다. 처음부터 다시 시작할까요?')) return;
     }
     openExam(slug, year, true);
     return;
   }
-  if (act === 'resume-exam') { openExam(el.dataset.school, +el.dataset.year, false); return; }
+  if (act === 'resume-exam') {
+    if (el.dataset.file) { openMockExam(el.dataset.school, el.dataset.file, false); return; }
+    openExam(el.dataset.school, +el.dataset.year, false); return;
+  }
   if (act === 'view-result') {
+    if (el.dataset.file) { openMockExam(el.dataset.school, el.dataset.file, false); return; }
     openExam(el.dataset.school, +el.dataset.year, false);
     return;
   }

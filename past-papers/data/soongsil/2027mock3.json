@@ -1,0 +1,1388 @@
+{
+ "school": "soongsil",
+ "schoolKo": "숭실대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 50,
+ "minutes": 90,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "[1-10] 1점 / [11-20] 1.5점 / [21-35] 2점 / [36-45] 2.5점 / [46-50] 4점 (합계 100점) · 오답 감점 없음 (사이트 페이지와 2026학년도 모집요강 요약에 감점 규정 없음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-ssu",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "문법 (1~2번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 1,
+   "instr": "[1-2] Choose the one that is grammatically INCORRECT.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\nThe expedition recruited forty local guides, most of ①[u]them[/u] had never ②[u]traveled[/u] beyond the remote valley ③[u]in which[/u] they ④[u]had been born[/u].",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "key": "쉼표 뒤에 또 하나의 절이 접속사 없이 붙어 있다. 두 절을 이으려면 관계대명사를 써서 most of whom이 되어야 한다.",
+     "why": [
+      "① them — most of them 뒤에 절이 이어지는데, 접속사 없이 두 절이 붙어 있어 틀렸다. most of whom이 되어야 한다.",
+      "② traveled — 과거 시제로 맞다.",
+      "③ in which — the remote valley를 받는 '전치사+관계대명사'로 맞다.",
+      "④ had been born — 태어난 일이 여행보다 앞선 일이므로 과거완료로 맞다."
+     ],
+     "trap": "쉼표 뒤에 주어+동사가 또 나오면 두 절이 접속사 없이 붙은 것이다. 관계대명사로 이어야 한다.",
+     "trans": "문법적으로 틀린 것을 고르시오.\n탐험대는 현지 안내원 40명을 뽑았는데, 그 가운데 대부분은 태어난 외진 골짜기 너머로 여행해 본 적이 없었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 1,
+     "type": "문법",
+     "stem": "Choose the one that is grammatically INCORRECT.\nBy the time the committee ①[u]released[/u] its report, several of the firms ②[u]under investigation[/u] had already ③[u]began[/u] destroying documents ④[u]that[/u] might have incriminated them.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "key": "had 뒤에는 과거분사가 와서 과거완료가 되어야 한다. began이 아니라 begun이 맞다.",
+     "why": [
+      "① released — by the time 절의 과거 시제로 맞다.",
+      "② under investigation — firms를 꾸미는 전치사구로 맞다.",
+      "③ began — had 뒤에는 과거분사 begun이 와야 한다. began은 틀렸다.",
+      "④ that — documents를 받는 관계대명사로 맞다."
+     ],
+     "trap": "had + 과거분사를 확인한다. began은 과거형이고 begun이 과거분사이다.",
+     "trans": "문법적으로 틀린 것을 고르시오.\n위원회가 보고서를 내놓을 무렵에는 조사받던 회사 몇 곳이 이미 자신을 해칠 수 있는 문서를 없애기 시작하고 있었다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (3~6번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 1,
+   "instr": "[3-6] Choose the one that best fills in the blank.",
+   "items": [
+    {
+     "no": 3,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nResidents were urged to remain indoors until the floodwaters began to ____, which officials expected within two days.",
+     "passage": null,
+     "options": [
+      "surge",
+      "subside",
+      "stagnate",
+      "coalesce"
+     ],
+     "answer": 2,
+     "key": "집 안에 머물다 나올 때는 물이 '빠지기' 시작할 때이다. subside가 맞다.",
+     "why": [
+      "① surge — '밀려들다'라는 뜻으로, 물이 빠진다는 흐름과 반대이다.",
+      "② subside — '가라앉다, 빠지다'라는 뜻으로, 홍수 물이 빠지기 시작하면 밖에 나갈 수 있다는 흐름에 맞다.",
+      "③ stagnate — '고이다'라는 뜻으로, 물이 빠졌다는 신호가 아니다.",
+      "④ coalesce — '합쳐지다'라는 뜻으로, 물이 빠졌다는 신호가 아니다."
+     ],
+     "trap": "언제 집 안에 머물다 나오는지 본다. 물이 빠지기 시작할 때이다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n주민은 홍수 물이 ____ 시작할 때까지 집 안에 머물라는 말을 들었는데, 당국은 이틀 안에 그럴 것이라 내다봤다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nThe inquiry did not ____ the minister of all blame, but it concluded that her aides had concealed the report from her.",
+     "passage": null,
+     "options": [
+      "absolve",
+      "indict",
+      "apprise",
+      "implore"
+     ],
+     "answer": 1,
+     "key": "not ... but 구조이다. 책임을 모두 '면해 주지는' 않았지만 보좌진이 보고서를 숨겼다고 결론 냈다는 흐름이다. absolve가 맞다.",
+     "why": [
+      "① absolve — '(책임을) 면해 주다'라는 뜻으로, 장관의 모든 책임을 면해 주지는 않았다는 흐름에 맞다. absolve A of B 꼴도 맞다.",
+      "② indict — '기소하다'라는 뜻으로, of all blame과 어울리지 않는다.",
+      "③ apprise — '알리다'라는 뜻으로, 책임을 면해 준다는 뜻이 아니다.",
+      "④ implore — '간청하다'라는 뜻으로, 책임을 면해 준다는 뜻이 아니다."
+     ],
+     "trap": "not ... but 구조를 본다. 앞에서는 면해 주지 않았다고 하고 뒤에서는 보좌진의 잘못을 말한다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n조사는 장관의 모든 책임을 ____ 하지는 않았지만, 보좌진이 보고서를 장관에게 숨겼다고 결론 내렸다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nBefore each experiment, technicians must carefully ____ the sensors so that their readings match a known standard.",
+     "passage": null,
+     "options": [
+      "insulate",
+      "calibrate",
+      "fabricate",
+      "lubricate"
+     ],
+     "answer": 2,
+     "key": "측정값을 알려진 기준에 맞추는 일은 '보정하다'라는 뜻이다. calibrate가 맞다.",
+     "why": [
+      "① insulate — '단열하다'라는 뜻으로, 기준값 맞추기와 상관없다.",
+      "② calibrate — '보정하다'라는 뜻으로, 측정값을 알려진 기준에 맞추는 일에 맞다.",
+      "③ fabricate — '만들어 내다'라는 뜻으로, 기준값 맞추기와 상관없다.",
+      "④ lubricate — '기름칠하다'라는 뜻으로, 기준값 맞추기와 상관없다."
+     ],
+     "trap": "무엇을 위해 하는지 본다. 측정값을 알려진 기준에 맞추는 일은 보정이다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n각 실험 전에 기술자는 측정값이 알려진 기준과 맞도록 센서를 조심스럽게 ____ 해야 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 1,
+     "type": "빈칸",
+     "stem": "Choose the one that best fills in the blank.\nPatients are instructed to ____ from eating or drinking for eight hours before the blood test.",
+     "passage": null,
+     "options": [
+      "benefit",
+      "emerge",
+      "abstain",
+      "recover"
+     ],
+     "answer": 3,
+     "key": "검사 전 여덟 시간 동안 먹고 마시는 것을 '삼가라'는 지시이다. abstain from이 맞다.",
+     "why": [
+      "① benefit — benefit from은 '득을 보다'라는 뜻으로, 먹고 마시는 것을 삼가라는 뜻이 아니다.",
+      "② emerge — '나오다'라는 뜻으로, 먹고 마시는 것을 삼가라는 뜻이 아니다.",
+      "③ abstain — '삼가다'라는 뜻으로, 검사 전 여덟 시간 동안 먹고 마시는 것을 삼가라는 지시에 맞다.",
+      "④ recover — recover from은 '회복하다'라는 뜻으로, 먹고 마시는 것을 삼가라는 뜻이 아니다."
+     ],
+     "trap": "from과 함께 쓰이는 동사를 본다. abstain from이 '…을 삼가다'라는 뜻이다.",
+     "trans": "빈칸에 들어갈 말로 가장 알맞은 것을 고르시오.\n환자는 혈액 검사 전 여덟 시간 동안 먹고 마시는 것을 ____ 하라는 지시를 받는다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "어휘 (7~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 1,
+   "instr": "[7-10] Choose the one that is closest in meaning to the underlined word.",
+   "items": [
+    {
+     "no": 7,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nThe auditor was renowned for her [u]scrupulous[/u] attention to detail, checking every receipt at least twice.",
+     "passage": null,
+     "options": [
+      "careless",
+      "generous",
+      "meticulous",
+      "sporadic"
+     ],
+     "answer": 3,
+     "key": "scrupulous는 '꼼꼼한, 세심한'이라는 뜻으로 meticulous와 같다. 영수증마다 두 번 이상 확인했다는 뒤 내용이 단서이다.",
+     "why": [
+      "① careless — '부주의한'이라는 뜻으로, 꼼꼼하다는 뜻과 반대이다.",
+      "② generous — '너그러운'이라는 뜻으로, 꼼꼼하다는 뜻과 맞지 않는다.",
+      "③ meticulous — '꼼꼼한, 세심한'이라는 뜻으로, 영수증마다 두 번 이상 확인했다는 뒤 내용에 맞다.",
+      "④ sporadic — '드문드문 일어나는'이라는 뜻으로, 꼼꼼하다는 뜻과 맞지 않는다."
+     ],
+     "trap": "밑줄 친 말 뒤의 행동(영수증마다 두 번 이상 확인했다)이 뜻을 말해 준다. 꼼꼼하다는 것이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n그 감사관은 세부 사항에 [u]scrupulous[/u]한 주의를 기울이는 것으로 유명했는데, 영수증을 하나마다 적어도 두 번 확인했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nThe two former partners became embroiled in an [u]acrimonious[/u] dispute over the patent for their invention.",
+     "passage": null,
+     "options": [
+      "amicable",
+      "brief",
+      "technical",
+      "bitter"
+     ],
+     "answer": 4,
+     "key": "acrimonious는 '험악한, 신랄한'이라는 뜻으로 bitter와 가깝다. embroiled(휘말린) 다툼이라는 말이 단서이다.",
+     "why": [
+      "① amicable — '우호적인'이라는 뜻으로, 험악한 다툼과 반대이다.",
+      "② brief — '짧은'이라는 뜻으로, 험악하다는 뜻이 아니다.",
+      "③ technical — '기술적인'이라는 뜻으로, 험악하다는 뜻이 아니다.",
+      "④ bitter — '험악한, 쓰라린'이라는 뜻으로, 휘말린 다툼이라는 문맥에 맞다."
+     ],
+     "trap": "밑줄 친 말 앞의 말(embroiled in a dispute)이 뜻을 정한다. 다툼이 험악하다는 것이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n두 전 동업자는 발명에 대한 특허를 두고 [u]acrimonious[/u]한 다툼에 휘말리게 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nEngineers had to [u]surmount[/u] formidable obstacles to lay a railway across the mountain range.",
+     "passage": null,
+     "options": [
+      "create",
+      "overcome",
+      "survey",
+      "ignore"
+     ],
+     "answer": 2,
+     "key": "surmount는 '(어려움을) 극복하다'라는 뜻으로 overcome과 같다. 만만찮은 장애물을 넘어 철도를 놓았다는 문맥이다.",
+     "why": [
+      "① create — '만들다'라는 뜻으로, 장애물을 극복한다는 뜻이 아니다.",
+      "② overcome — '극복하다'라는 뜻으로, 만만찮은 장애물을 넘어 철도를 놓았다는 문맥에 맞다.",
+      "③ survey — '조사하다'라는 뜻으로, 장애물을 극복한다는 뜻이 아니다.",
+      "④ ignore — '무시하다'라는 뜻으로, 장애물을 극복한다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 말(formidable obstacles)이 뜻을 정한다. 장애물을 극복한다는 것이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n기술자는 산맥을 가로질러 철도를 놓으려고 만만찮은 장애물을 [u]surmount[/u]해야 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 1,
+     "type": "어휘",
+     "stem": "Choose the one that is closest in meaning to the underlined word.\nMany consumers remain [u]leery[/u] of apps that demand access to their contacts and location.",
+     "passage": null,
+     "options": [
+      "fond",
+      "ignorant",
+      "proud",
+      "wary"
+     ],
+     "answer": 4,
+     "key": "leery는 '경계하는, 미심쩍어하는'이라는 뜻으로 wary와 같다. 연락처·위치 접근을 요구하는 앱이라는 대상이 단서이다.",
+     "why": [
+      "① fond — '좋아하는'이라는 뜻으로, 경계한다는 뜻과 반대이다.",
+      "② ignorant — '모르는'이라는 뜻으로, 경계한다는 뜻이 아니다.",
+      "③ proud — '자랑스러운'이라는 뜻으로, 경계한다는 뜻이 아니다.",
+      "④ wary — '경계하는'이라는 뜻으로, 연락처·위치 접근을 요구하는 앱을 경계한다는 문맥에 맞다."
+     ],
+     "trap": "밑줄 친 말의 대상(연락처·위치 접근을 요구하는 앱)을 본다. 그런 앱을 경계한다는 것이다.",
+     "trans": "밑줄 친 말과 뜻이 가장 가까운 것을 고르시오.\n많은 소비자는 연락처와 위치에 접근하려는 앱을 여전히 [u]leery[/u]하게 여긴다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (11~13번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[11-13] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 11,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "According to the second paragraph, what are senescent cells?",
+     "passage": "For most of history, aging was deemed an inexorable fact of life rather than a process that medicine might alter. That assumption is now being challenged by a burgeoning field known as geroscience (the study of how aging drives disease). Its central proposition is that many of the ailments that afflict the elderly, including heart disease, dementia, and several cancers, share common biological roots in the insidious deterioration of cells and tissues, and that slowing this deterioration might postpone all of them at once.\nLaboratory findings have kindled considerable optimism. Researchers have extended the lifespans of worms, flies, and mice by altering single genes, by restricting their calories, and by administering drugs such as rapamycin. Other experiments have targeted senescent cells — damaged cells that stop dividing but linger in tissues, secreting substances that promote inflammation; eliminating them has improved several measures of health in elderly mice. Investors have been quick to take notice. In recent years wealthy technology entrepreneurs have poured billions of dollars into companies devoted to understanding and reversing aging, and one such firm was launched in 2022 with three billion dollars in funding.\nSkeptics counsel caution. Results in short-lived laboratory animals seldom translate neatly to human beings, and trials that measured lifespan directly in people would be prohibitively protracted. Some researchers have therefore espoused a more modest goal — extending healthspan, the years lived in good health, rather than lifespan itself. A proposed trial of metformin — an inexpensive diabetes drug — was designed in part to persuade regulators that aging, or at least a cluster of age-related diseases, could serve as a legitimate target for treatment.\nCritics also voice ethical qualms. If costly therapies became available, they might widen already [u]conspicuous[/u] gaps in life expectancy between rich and poor, and populations that lived much longer would impose fresh burdens on pensions and health systems. Proponents retort that even partial success could alleviate immense suffering, since a treatment that delayed the onset of several diseases at once would benefit far more people than a cure for any single one.",
+     "options": [
+      "impaired cells that cease dividing but persist in tissues",
+      "healthy cells that proliferate unusually rapidly in old age",
+      "cells that are created by the drug rapamycin",
+      "cells that shield tissues from inflammation"
+     ],
+     "answer": 1,
+     "key": "둘째 문단에 노화 세포는 분열을 멈췄지만 조직에 남아 염증을 부르는 물질을 내는 손상된 세포라고 나와 있다.",
+     "why": [
+      "① impaired cells that cease dividing but persist in tissues — 분열을 멈췄지만 조직에 남아 있는 손상된 세포라고 나와 있다.",
+      "② healthy cells that proliferate unusually rapidly in old age — 늙어서 유난히 빨리 늘어나는 건강한 세포라는 말은 글에 없다.",
+      "③ cells that are created by the drug rapamycin — 라파마이신이 만드는 세포라는 말은 글에 없다. 라파마이신은 수명을 늘리는 약이다.",
+      "④ cells that shield tissues from inflammation — 염증에서 조직을 지킨다는 말이 아니다. 오히려 염증을 부추긴다고 했다."
+     ],
+     "trap": "글에 나온 정의를 그대로 찾는다. 손상됐고, 분열을 멈췄고, 조직에 남아 있고, 염증을 부추긴다.",
+     "trans": "역사 대부분 동안 노화는 의학이 바꿀 수 있는 과정이 아니라 피할 수 없는 삶의 사실로 여겨졌습니다. 그 생각은 이제 노화 과학(geroscience, 노화가 질병을 이끄는 방식을 연구하는 분야)이라 불리는 자라나는 분야에 도전받고 있습니다. 그 중심 주장은 노인에게 생기는 많은 병, 이를테면 심장병, 치매, 몇 가지 암이 세포와 조직이 조용히 나빠지는 데 공통된 생물학적 뿌리를 두고 있고, 그 나빠짐을 늦추면 그 병들을 한 번에 모두 미룰 수 있다는 것입니다.\n실험실 결과는 적지 않은 낙관을 불렀습니다. 연구자는 벌레, 파리, 쥐의 수명을 하나의 유전자를 바꾸거나, 열량을 제한하거나, 라파마이신 같은 약을 써서 늘렸습니다. 다른 실험은 노화 세포를 겨냥했습니다. 노화 세포는 분열을 멈췄지만 조직에 남아 염증을 부추기는 물질을 내는 손상된 세포입니다. 그 세포를 없애자 늙은 쥐의 건강을 재는 몇 가지 수치가 좋아졌습니다. 투자자는 재빨리 주목했습니다. 최근 몇 년 동안 부유한 기술 기업가가 노화를 이해하고 되돌리는 데 바친 회사에 수십억 달러를 쏟아부었고, 그런 회사 하나는 2022년에 30억 달러의 자금으로 시작했습니다.\n회의론자는 조심하라고 합니다. 짧게 사는 실험실 동물의 결과는 사람에게 그대로 옮겨지지 않는 경우가 많고, 수명을 직접 재는 사람 대상 시험은 터무니없이 오래 걸릴 것입니다. 그래서 어떤 연구자는 더 소박한 목표를 내세웠습니다. 수명 자체가 아니라 건강하게 사는 해, 즉 건강 수명을 늘리는 것입니다. 메트포르민(값싼 당뇨병 약)에 대한 시험 하나는 노화, 또는 적어도 노화와 관련된 질병의 묶음이 치료의 정당한 대상이 될 수 있다는 것을 규제 당국에 설득하려는 뜻도 있었습니다.\n비판하는 사람은 윤리적인 걱정도 말합니다. 비싼 치료법이 나오면 부자와 가난한 사람의 기대수명 사이의 이미 [u]conspicuous[/u]한 차이를 더 벌릴 수 있고, 훨씬 오래 사는 인구는 연금과 보건 체계에 새로운 부담을 줄 것입니다. 찬성하는 사람은 일부만 성공해도 엄청난 고통을 덜 수 있다고 답합니다. 여러 질병의 시작을 한 번에 늦추는 치료법은 하나의 병에 대한 치료법보다 훨씬 많은 사람에게 이롭기 때문입니다.\n둘째 문단에 따르면, 노화 세포란 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 12,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "The underlined word \"conspicuous\" is closest in meaning to:",
+     "passage": "For most of history, aging was deemed an inexorable fact of life rather than a process that medicine might alter. That assumption is now being challenged by a burgeoning field known as geroscience (the study of how aging drives disease). Its central proposition is that many of the ailments that afflict the elderly, including heart disease, dementia, and several cancers, share common biological roots in the insidious deterioration of cells and tissues, and that slowing this deterioration might postpone all of them at once.\nLaboratory findings have kindled considerable optimism. Researchers have extended the lifespans of worms, flies, and mice by altering single genes, by restricting their calories, and by administering drugs such as rapamycin. Other experiments have targeted senescent cells — damaged cells that stop dividing but linger in tissues, secreting substances that promote inflammation; eliminating them has improved several measures of health in elderly mice. Investors have been quick to take notice. In recent years wealthy technology entrepreneurs have poured billions of dollars into companies devoted to understanding and reversing aging, and one such firm was launched in 2022 with three billion dollars in funding.\nSkeptics counsel caution. Results in short-lived laboratory animals seldom translate neatly to human beings, and trials that measured lifespan directly in people would be prohibitively protracted. Some researchers have therefore espoused a more modest goal — extending healthspan, the years lived in good health, rather than lifespan itself. A proposed trial of metformin — an inexpensive diabetes drug — was designed in part to persuade regulators that aging, or at least a cluster of age-related diseases, could serve as a legitimate target for treatment.\nCritics also voice ethical qualms. If costly therapies became available, they might widen already [u]conspicuous[/u] gaps in life expectancy between rich and poor, and populations that lived much longer would impose fresh burdens on pensions and health systems. Proponents retort that even partial success could alleviate immense suffering, since a treatment that delayed the onset of several diseases at once would benefit far more people than a cure for any single one.",
+     "options": [
+      "invisible",
+      "noticeable",
+      "temporary",
+      "deliberate"
+     ],
+     "answer": 2,
+     "key": "conspicuous는 '눈에 띄는, 뚜렷한'이라는 뜻이다. 부자와 가난한 사람의 기대수명 차이가 '이미 뚜렷한데' 더 벌어질 수 있다는 문맥이다.",
+     "why": [
+      "① invisible — '보이지 않는'이라는 뜻으로, 눈에 띈다는 뜻과 반대이다.",
+      "② noticeable — '눈에 띄는'이라는 뜻으로, 부자와 가난한 사람의 기대수명 차이가 이미 뚜렷하다는 문맥에 맞다.",
+      "③ temporary — '일시적인'이라는 뜻으로, 눈에 띈다는 뜻이 아니다.",
+      "④ deliberate — '일부러 한'이라는 뜻으로, 눈에 띈다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 앞의 말(already)이 뜻을 정한다. 차이가 이미 뚜렷하다는 것이다.",
+     "trans": "역사 대부분 동안 노화는 의학이 바꿀 수 있는 과정이 아니라 피할 수 없는 삶의 사실로 여겨졌습니다. 그 생각은 이제 노화 과학(geroscience, 노화가 질병을 이끄는 방식을 연구하는 분야)이라 불리는 자라나는 분야에 도전받고 있습니다. 그 중심 주장은 노인에게 생기는 많은 병, 이를테면 심장병, 치매, 몇 가지 암이 세포와 조직이 조용히 나빠지는 데 공통된 생물학적 뿌리를 두고 있고, 그 나빠짐을 늦추면 그 병들을 한 번에 모두 미룰 수 있다는 것입니다.\n실험실 결과는 적지 않은 낙관을 불렀습니다. 연구자는 벌레, 파리, 쥐의 수명을 하나의 유전자를 바꾸거나, 열량을 제한하거나, 라파마이신 같은 약을 써서 늘렸습니다. 다른 실험은 노화 세포를 겨냥했습니다. 노화 세포는 분열을 멈췄지만 조직에 남아 염증을 부추기는 물질을 내는 손상된 세포입니다. 그 세포를 없애자 늙은 쥐의 건강을 재는 몇 가지 수치가 좋아졌습니다. 투자자는 재빨리 주목했습니다. 최근 몇 년 동안 부유한 기술 기업가가 노화를 이해하고 되돌리는 데 바친 회사에 수십억 달러를 쏟아부었고, 그런 회사 하나는 2022년에 30억 달러의 자금으로 시작했습니다.\n회의론자는 조심하라고 합니다. 짧게 사는 실험실 동물의 결과는 사람에게 그대로 옮겨지지 않는 경우가 많고, 수명을 직접 재는 사람 대상 시험은 터무니없이 오래 걸릴 것입니다. 그래서 어떤 연구자는 더 소박한 목표를 내세웠습니다. 수명 자체가 아니라 건강하게 사는 해, 즉 건강 수명을 늘리는 것입니다. 메트포르민(값싼 당뇨병 약)에 대한 시험 하나는 노화, 또는 적어도 노화와 관련된 질병의 묶음이 치료의 정당한 대상이 될 수 있다는 것을 규제 당국에 설득하려는 뜻도 있었습니다.\n비판하는 사람은 윤리적인 걱정도 말합니다. 비싼 치료법이 나오면 부자와 가난한 사람의 기대수명 사이의 이미 [u]conspicuous[/u]한 차이를 더 벌릴 수 있고, 훨씬 오래 사는 인구는 연금과 보건 체계에 새로운 부담을 줄 것입니다. 찬성하는 사람은 일부만 성공해도 엄청난 고통을 덜 수 있다고 답합니다. 여러 질병의 시작을 한 번에 늦추는 치료법은 하나의 병에 대한 치료법보다 훨씬 많은 사람에게 이롭기 때문입니다.\n밑줄 친 말 \"conspicuous\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "For most of history, aging was deemed an inexorable fact of life rather than a process that medicine might alter. That assumption is now being challenged by a burgeoning field known as geroscience (the study of how aging drives disease). Its central proposition is that many of the ailments that afflict the elderly, including heart disease, dementia, and several cancers, share common biological roots in the insidious deterioration of cells and tissues, and that slowing this deterioration might postpone all of them at once.\nLaboratory findings have kindled considerable optimism. Researchers have extended the lifespans of worms, flies, and mice by altering single genes, by restricting their calories, and by administering drugs such as rapamycin. Other experiments have targeted senescent cells — damaged cells that stop dividing but linger in tissues, secreting substances that promote inflammation; eliminating them has improved several measures of health in elderly mice. Investors have been quick to take notice. In recent years wealthy technology entrepreneurs have poured billions of dollars into companies devoted to understanding and reversing aging, and one such firm was launched in 2022 with three billion dollars in funding.\nSkeptics counsel caution. Results in short-lived laboratory animals seldom translate neatly to human beings, and trials that measured lifespan directly in people would be prohibitively protracted. Some researchers have therefore espoused a more modest goal — extending healthspan, the years lived in good health, rather than lifespan itself. A proposed trial of metformin — an inexpensive diabetes drug — was designed in part to persuade regulators that aging, or at least a cluster of age-related diseases, could serve as a legitimate target for treatment.\nCritics also voice ethical qualms. If costly therapies became available, they might widen already [u]conspicuous[/u] gaps in life expectancy between rich and poor, and populations that lived much longer would impose fresh burdens on pensions and health systems. Proponents retort that even partial success could alleviate immense suffering, since a treatment that delayed the onset of several diseases at once would benefit far more people than a cure for any single one.",
+     "options": [
+      "Why Mice Live Longer Than Humans",
+      "The Hidden Risks of Diabetes Drugs",
+      "Can Aging Itself Become a Target of Medicine?",
+      "How Tech Moguls Squander Their Fortunes"
+     ],
+     "answer": 3,
+     "key": "노화 자체를 치료 대상으로 보는 노화 과학의 기대, 회의론, 윤리 문제를 다룬 글이다.",
+     "why": [
+      "① Why Mice Live Longer Than Humans — 쥐가 사람보다 오래 사는 까닭이 글의 중심이 아니다. 쥐는 실험 예로만 나온다.",
+      "② The Hidden Risks of Diabetes Drugs — 당뇨병 약의 숨은 위험이 글의 중심이 아니다. 메트포르민은 시험 예로만 나온다.",
+      "③ Can Aging Itself Become a Target of Medicine? — 노화 자체를 치료 대상으로 보는 노화 과학의 기대와 회의, 윤리 문제를 다룬 글이다.",
+      "④ How Tech Moguls Squander Their Fortunes — 기술 거물이 재산을 낭비한다는 글이 아니다. 투자는 낙관의 예로만 나온다."
+     ],
+     "trap": "글의 중심은 무엇에 대한 글인가이다. 쥐와 메트포르민은 예로만 나온다.",
+     "trans": "역사 대부분 동안 노화는 의학이 바꿀 수 있는 과정이 아니라 피할 수 없는 삶의 사실로 여겨졌습니다. 그 생각은 이제 노화 과학(geroscience, 노화가 질병을 이끄는 방식을 연구하는 분야)이라 불리는 자라나는 분야에 도전받고 있습니다. 그 중심 주장은 노인에게 생기는 많은 병, 이를테면 심장병, 치매, 몇 가지 암이 세포와 조직이 조용히 나빠지는 데 공통된 생물학적 뿌리를 두고 있고, 그 나빠짐을 늦추면 그 병들을 한 번에 모두 미룰 수 있다는 것입니다.\n실험실 결과는 적지 않은 낙관을 불렀습니다. 연구자는 벌레, 파리, 쥐의 수명을 하나의 유전자를 바꾸거나, 열량을 제한하거나, 라파마이신 같은 약을 써서 늘렸습니다. 다른 실험은 노화 세포를 겨냥했습니다. 노화 세포는 분열을 멈췄지만 조직에 남아 염증을 부추기는 물질을 내는 손상된 세포입니다. 그 세포를 없애자 늙은 쥐의 건강을 재는 몇 가지 수치가 좋아졌습니다. 투자자는 재빨리 주목했습니다. 최근 몇 년 동안 부유한 기술 기업가가 노화를 이해하고 되돌리는 데 바친 회사에 수십억 달러를 쏟아부었고, 그런 회사 하나는 2022년에 30억 달러의 자금으로 시작했습니다.\n회의론자는 조심하라고 합니다. 짧게 사는 실험실 동물의 결과는 사람에게 그대로 옮겨지지 않는 경우가 많고, 수명을 직접 재는 사람 대상 시험은 터무니없이 오래 걸릴 것입니다. 그래서 어떤 연구자는 더 소박한 목표를 내세웠습니다. 수명 자체가 아니라 건강하게 사는 해, 즉 건강 수명을 늘리는 것입니다. 메트포르민(값싼 당뇨병 약)에 대한 시험 하나는 노화, 또는 적어도 노화와 관련된 질병의 묶음이 치료의 정당한 대상이 될 수 있다는 것을 규제 당국에 설득하려는 뜻도 있었습니다.\n비판하는 사람은 윤리적인 걱정도 말합니다. 비싼 치료법이 나오면 부자와 가난한 사람의 기대수명 사이의 이미 [u]conspicuous[/u]한 차이를 더 벌릴 수 있고, 훨씬 오래 사는 인구는 연금과 보건 체계에 새로운 부담을 줄 것입니다. 찬성하는 사람은 일부만 성공해도 엄청난 고통을 덜 수 있다고 답합니다. 여러 질병의 시작을 한 번에 늦추는 치료법은 하나의 병에 대한 치료법보다 훨씬 많은 사람에게 이롭기 때문입니다.\n이 글에 가장 알맞은 제목은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (14~16번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[14-16] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 14,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "According to the passage, compared with its learned counterpart, the member of a doublet that passed through Old French is usually:",
+     "passage": "English is unusually replete with pairs of words that descend from the same ancestor but entered the language by different routes. Linguists call them doublets. Frail and fragile both come from the Latin fragilis; the first arrived through Old French in the Middle Ages, abraded by centuries of colloquial speech, while the second was borrowed directly from Latin by later scholars, preserving a form much closer to the original. Royal and regal, loyal and legal, and sure and secure (all from Latin) form similar pairs. In each case the word that passed through French is shorter and more eroded, whereas the learned borrowing retains more of its Latin shape.\nDoublets also arise when the same word is borrowed more than once. Chief and chef both derive from the Latin word for head — the first entered English from Old French in the Middle Ages, the second from modern French in the nineteenth century, when English diners adopted French culinary vocabulary. Guard and ward share a Germanic origin; ward is native English, while guard reached English through French, whose speakers turned the initial w sound into gu. A similar difference between Norman and central French dialects produced warranty and guarantee.\nWhat makes doublets linguistically intriguing is that the members of a pair seldom remain synonyms. Languages tend to resist exact redundancy, and speakers gradually assign a different meaning or register to each form. Frail usually describes the body, fragile objects and situations. Regal connotes grandeur, royal mere membership in a royal family. Hospital and hostel (both derived from a Latin word related to hospes, 'guest') now denote entirely different institutions, and hotel, borrowed later from modern French, adds a third.\nFor historians of the language, doublets function as a kind of stratigraphy. Just as layers of rock record successive geological epochs, parallel forms reveal successive waves of contact and borrowing. A single Latin root, encountered at disparate moments, can leave several discrete deposits in the vocabulary.",
+     "options": [
+      "longer and closer to the Latin original",
+      "shorter and more worn down in form",
+      "more formal in tone and register",
+      "borrowed more recently from Latin"
+     ],
+     "answer": 2,
+     "key": "첫 문단 끝에 프랑스어를 거친 낱말은 더 짧고 닳은 꼴이고, 학자가 라틴어에서 바로 빌린 낱말이 라틴어 꼴을 더 지닌다고 나와 있다.",
+     "why": [
+      "① longer and closer to the Latin original — 더 길고 라틴어 원본에 가깝다는 것은 학자가 빌린 낱말 쪽이다. 프랑스어를 거친 쪽이 아니다.",
+      "② shorter and more worn down in form — 프랑스어를 거친 낱말은 더 짧고 닳은 꼴이라고 나와 있다.",
+      "③ more formal in tone and register — 더 격식 있다는 말은 글에 없다. 뜻과 말씨가 갈린다고 했을 뿐이다.",
+      "④ borrowed more recently from Latin — 프랑스어를 거친 쪽이 먼저(중세) 들어왔고, 학자가 빌린 쪽이 나중에 들어왔다."
+     ],
+     "trap": "두 낱말을 대비한다. 프랑스어를 거친 쪽은 짧고 닳았고, 학자가 빌린 쪽은 라틴어 꼴을 지닌다.",
+     "trans": "영어에는 같은 조상에서 내려왔지만 다른 길로 들어온 낱말 쌍이 유난히 많습니다. 언어학자는 이를 더블릿이라 부릅니다. frail과 fragile은 둘 다 라틴어 fragilis에서 왔습니다. 앞말은 중세에 고대 프랑스어를 거쳐 들어왔는데, 수세기의 일상 말에 닳았고, 뒷말은 뒤이은 학자가 라틴어에서 직접 빌려 원래 모습에 훨씬 가깝게 남겼습니다. royal과 regal, loyal과 legal, sure와 secure(모두 라틴어에서 옴)도 비슷한 쌍을 이룹니다. 어느 경우든 프랑스어를 거친 낱말은 더 짧고 더 닳았고, 학자가 빌린 낱말은 라틴어 모양을 더 지니고 있습니다.\n더블릿은 같은 낱말이 두 번 이상 빌려질 때도 생깁니다. chief와 chef는 둘 다 머리를 뜻하는 라틴 말에서 왔습니다. 앞말은 중세에 고대 프랑스어에서 영어로 들어왔고, 뒷말은 19세기에 현대 프랑스어에서 들어왔는데, 그때 영국 식사하는 사람이 프랑스 요리 낱말을 받아들였습니다. guard와 ward는 게르만어 뿌리를 나눕니다. ward는 토박이 영어이고, guard는 프랑스어를 거쳐 영어로 왔는데, 프랑스어를 쓰는 사람이 첫소리 w를 gu로 바꿨습니다. 노르만 방언과 중부 프랑스 방언의 비슷한 차이가 warranty와 guarantee를 만들었습니다.\n더블릿이 언어학적으로 흥미로운 까닭은 쌍의 낱말이 좀처럼 동의어로 남지 않는다는 것입니다. 언어는 똑같은 말이 둘 있는 것을 꺼리는 경향이 있고, 말하는 사람은 점차 각 꼴에 다른 뜻이나 말씨를 줍니다. frail은 대개 몸을, fragile은 물건과 상황을 말합니다. regal은 장엄함을 느끼게 하고, royal은 왕실의 일원이라는 뜻만 합니다. hospital과 hostel(둘 다 hospes, '손님'과 관련된 라틴 말에서 옴)은 이제 완전히 다른 기관을 가리키고, 뒤에 현대 프랑스어에서 빌린 hotel이 세 번째를 더합니다.\n언어의 역사가에게 더블릿은 지층과 같은 역할을 합니다. 바위 층이 이어지는 지질 시대를 기록하듯, 나란한 꼴은 이어지는 접촉과 차용의 물결을 보여 줍니다. 하나의 라틴어 뿌리는 다른 때에 만나 여러 개의 따로 떨어진 흔적을 낱말에 남길 수 있습니다.\n글에 따르면, 학자가 빌린 짝과 비교할 때 고대 프랑스어를 거친 더블릿 낱말은 대개 어떤가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Why do the members of a doublet rarely remain synonyms?",
+     "passage": "English is unusually replete with pairs of words that descend from the same ancestor but entered the language by different routes. Linguists call them doublets. Frail and fragile both come from the Latin fragilis; the first arrived through Old French in the Middle Ages, abraded by centuries of colloquial speech, while the second was borrowed directly from Latin by later scholars, preserving a form much closer to the original. Royal and regal, loyal and legal, and sure and secure (all from Latin) form similar pairs. In each case the word that passed through French is shorter and more eroded, whereas the learned borrowing retains more of its Latin shape.\nDoublets also arise when the same word is borrowed more than once. Chief and chef both derive from the Latin word for head — the first entered English from Old French in the Middle Ages, the second from modern French in the nineteenth century, when English diners adopted French culinary vocabulary. Guard and ward share a Germanic origin; ward is native English, while guard reached English through French, whose speakers turned the initial w sound into gu. A similar difference between Norman and central French dialects produced warranty and guarantee.\nWhat makes doublets linguistically intriguing is that the members of a pair seldom remain synonyms. Languages tend to resist exact redundancy, and speakers gradually assign a different meaning or register to each form. Frail usually describes the body, fragile objects and situations. Regal connotes grandeur, royal mere membership in a royal family. Hospital and hostel (both derived from a Latin word related to hospes, 'guest') now denote entirely different institutions, and hotel, borrowed later from modern French, adds a third.\nFor historians of the language, doublets function as a kind of stratigraphy. Just as layers of rock record successive geological epochs, parallel forms reveal successive waves of contact and borrowing. A single Latin root, encountered at disparate moments, can leave several discrete deposits in the vocabulary.",
+     "options": [
+      "Dictionaries prohibit two words with exactly the same meaning.",
+      "Speakers tend to give each form its own meaning or register.",
+      "One member of each pair always disappears from use.",
+      "French and Latin words cannot be articulated alike."
+     ],
+     "answer": 2,
+     "key": "셋째 문단에 언어는 똑같은 말이 둘 있는 것을 꺼려서 사람들이 점차 각 꼴에 다른 뜻이나 말씨를 준다고 나와 있다.",
+     "why": [
+      "① Dictionaries prohibit two words with exactly the same meaning. — 사전이 똑같은 뜻의 낱말 둘을 금지한다는 말은 글에 없다.",
+      "② Speakers tend to give each form its own meaning or register. — 사람들이 점차 각 꼴에 다른 뜻이나 말씨를 준다고 나와 있다.",
+      "③ One member of each pair always disappears from use. — 한쪽이 늘 사라진다는 말은 글에 없다. 오히려 둘 다 남아 뜻이 갈린다.",
+      "④ French and Latin words cannot be articulated alike. — 프랑스 말과 라틴 말이 똑같이 발음될 수 없다는 말은 글에 없다."
+     ],
+     "trap": "글에 나온 까닭(사람들이 각 꼴에 다른 뜻이나 말씨를 준다)을 그대로 찾는다.",
+     "trans": "영어에는 같은 조상에서 내려왔지만 다른 길로 들어온 낱말 쌍이 유난히 많습니다. 언어학자는 이를 더블릿이라 부릅니다. frail과 fragile은 둘 다 라틴어 fragilis에서 왔습니다. 앞말은 중세에 고대 프랑스어를 거쳐 들어왔는데, 수세기의 일상 말에 닳았고, 뒷말은 뒤이은 학자가 라틴어에서 직접 빌려 원래 모습에 훨씬 가깝게 남겼습니다. royal과 regal, loyal과 legal, sure와 secure(모두 라틴어에서 옴)도 비슷한 쌍을 이룹니다. 어느 경우든 프랑스어를 거친 낱말은 더 짧고 더 닳았고, 학자가 빌린 낱말은 라틴어 모양을 더 지니고 있습니다.\n더블릿은 같은 낱말이 두 번 이상 빌려질 때도 생깁니다. chief와 chef는 둘 다 머리를 뜻하는 라틴 말에서 왔습니다. 앞말은 중세에 고대 프랑스어에서 영어로 들어왔고, 뒷말은 19세기에 현대 프랑스어에서 들어왔는데, 그때 영국 식사하는 사람이 프랑스 요리 낱말을 받아들였습니다. guard와 ward는 게르만어 뿌리를 나눕니다. ward는 토박이 영어이고, guard는 프랑스어를 거쳐 영어로 왔는데, 프랑스어를 쓰는 사람이 첫소리 w를 gu로 바꿨습니다. 노르만 방언과 중부 프랑스 방언의 비슷한 차이가 warranty와 guarantee를 만들었습니다.\n더블릿이 언어학적으로 흥미로운 까닭은 쌍의 낱말이 좀처럼 동의어로 남지 않는다는 것입니다. 언어는 똑같은 말이 둘 있는 것을 꺼리는 경향이 있고, 말하는 사람은 점차 각 꼴에 다른 뜻이나 말씨를 줍니다. frail은 대개 몸을, fragile은 물건과 상황을 말합니다. regal은 장엄함을 느끼게 하고, royal은 왕실의 일원이라는 뜻만 합니다. hospital과 hostel(둘 다 hospes, '손님'과 관련된 라틴 말에서 옴)은 이제 완전히 다른 기관을 가리키고, 뒤에 현대 프랑스어에서 빌린 hotel이 세 번째를 더합니다.\n언어의 역사가에게 더블릿은 지층과 같은 역할을 합니다. 바위 층이 이어지는 지질 시대를 기록하듯, 나란한 꼴은 이어지는 접촉과 차용의 물결을 보여 줍니다. 하나의 라틴어 뿌리는 다른 때에 만나 여러 개의 따로 떨어진 흔적을 낱말에 남길 수 있습니다.\n더블릿의 낱말이 좀처럼 동의어로 남지 않는 까닭은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 16,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following is NOT presented as a doublet in the passage?",
+     "passage": "English is unusually replete with pairs of words that descend from the same ancestor but entered the language by different routes. Linguists call them doublets. Frail and fragile both come from the Latin fragilis; the first arrived through Old French in the Middle Ages, abraded by centuries of colloquial speech, while the second was borrowed directly from Latin by later scholars, preserving a form much closer to the original. Royal and regal, loyal and legal, and sure and secure (all from Latin) form similar pairs. In each case the word that passed through French is shorter and more eroded, whereas the learned borrowing retains more of its Latin shape.\nDoublets also arise when the same word is borrowed more than once. Chief and chef both derive from the Latin word for head — the first entered English from Old French in the Middle Ages, the second from modern French in the nineteenth century, when English diners adopted French culinary vocabulary. Guard and ward share a Germanic origin; ward is native English, while guard reached English through French, whose speakers turned the initial w sound into gu. A similar difference between Norman and central French dialects produced warranty and guarantee.\nWhat makes doublets linguistically intriguing is that the members of a pair seldom remain synonyms. Languages tend to resist exact redundancy, and speakers gradually assign a different meaning or register to each form. Frail usually describes the body, fragile objects and situations. Regal connotes grandeur, royal mere membership in a royal family. Hospital and hostel (both derived from a Latin word related to hospes, 'guest') now denote entirely different institutions, and hotel, borrowed later from modern French, adds a third.\nFor historians of the language, doublets function as a kind of stratigraphy. Just as layers of rock record successive geological epochs, parallel forms reveal successive waves of contact and borrowing. A single Latin root, encountered at disparate moments, can leave several discrete deposits in the vocabulary.",
+     "options": [
+      "frail and fragile",
+      "chief and chef",
+      "guard and ward",
+      "hospital and patient"
+     ],
+     "answer": 4,
+     "key": "frail·fragile, chief·chef, guard·ward는 모두 같은 뿌리의 짝으로 나온다. hospital은 hostel·hotel과 짝으로 나오고 patient는 글에 없다.",
+     "why": [
+      "① frail and fragile — 첫 문단에 같은 뿌리의 짝으로 나온다.",
+      "② chief and chef — 둘째 문단에 같은 뿌리의 짝으로 나온다.",
+      "③ guard and ward — 둘째 문단에 같은 뿌리의 짝으로 나온다.",
+      "④ hospital and patient — hospital은 hostel·hotel과 짝으로 나오고, patient는 글에 없다."
+     ],
+     "trap": "NOT presented 문제는 글에 나오지 않은 짝을 찾는다. hospital의 짝은 hostel과 hotel이다.",
+     "trans": "영어에는 같은 조상에서 내려왔지만 다른 길로 들어온 낱말 쌍이 유난히 많습니다. 언어학자는 이를 더블릿이라 부릅니다. frail과 fragile은 둘 다 라틴어 fragilis에서 왔습니다. 앞말은 중세에 고대 프랑스어를 거쳐 들어왔는데, 수세기의 일상 말에 닳았고, 뒷말은 뒤이은 학자가 라틴어에서 직접 빌려 원래 모습에 훨씬 가깝게 남겼습니다. royal과 regal, loyal과 legal, sure와 secure(모두 라틴어에서 옴)도 비슷한 쌍을 이룹니다. 어느 경우든 프랑스어를 거친 낱말은 더 짧고 더 닳았고, 학자가 빌린 낱말은 라틴어 모양을 더 지니고 있습니다.\n더블릿은 같은 낱말이 두 번 이상 빌려질 때도 생깁니다. chief와 chef는 둘 다 머리를 뜻하는 라틴 말에서 왔습니다. 앞말은 중세에 고대 프랑스어에서 영어로 들어왔고, 뒷말은 19세기에 현대 프랑스어에서 들어왔는데, 그때 영국 식사하는 사람이 프랑스 요리 낱말을 받아들였습니다. guard와 ward는 게르만어 뿌리를 나눕니다. ward는 토박이 영어이고, guard는 프랑스어를 거쳐 영어로 왔는데, 프랑스어를 쓰는 사람이 첫소리 w를 gu로 바꿨습니다. 노르만 방언과 중부 프랑스 방언의 비슷한 차이가 warranty와 guarantee를 만들었습니다.\n더블릿이 언어학적으로 흥미로운 까닭은 쌍의 낱말이 좀처럼 동의어로 남지 않는다는 것입니다. 언어는 똑같은 말이 둘 있는 것을 꺼리는 경향이 있고, 말하는 사람은 점차 각 꼴에 다른 뜻이나 말씨를 줍니다. frail은 대개 몸을, fragile은 물건과 상황을 말합니다. regal은 장엄함을 느끼게 하고, royal은 왕실의 일원이라는 뜻만 합니다. hospital과 hostel(둘 다 hospes, '손님'과 관련된 라틴 말에서 옴)은 이제 완전히 다른 기관을 가리키고, 뒤에 현대 프랑스어에서 빌린 hotel이 세 번째를 더합니다.\n언어의 역사가에게 더블릿은 지층과 같은 역할을 합니다. 바위 층이 이어지는 지질 시대를 기록하듯, 나란한 꼴은 이어지는 접촉과 차용의 물결을 보여 줍니다. 하나의 라틴어 뿌리는 다른 때에 만나 여러 개의 따로 떨어진 흔적을 낱말에 남길 수 있습니다.\n다음 가운데 글에서 더블릿으로 나오지 않은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (17~18번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[17-18] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 17,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following can be inferred about the writer?",
+     "passage": "Dear Seo-yeon,\nYour mother tells me you have chosen your dormitory and bought a desk lamp that folds flat, and that you are nervous. Good. Nervousness means you understand that something important is about to happen. I was nervous every morning for the first year I ran the shop, and I ran it for thirty-eight.\nYou will not remember the shop well; you were six when I closed it. It was a narrow room above a pharmacy, with two sewing machines, a long cutting table, and a mirror that made everyone look slightly taller (which I never repaired, for obvious commercial reasons). People brought me suits to alter for weddings and funerals, school uniforms to lengthen every spring, coats they could not afford to replace. I learned more about the town from hems and seams than any newspaper could have divulged. A jacket let out twice in one year meant prosperity or poor health; a dress taken in meant grief, or love.\nWhat I want to tell you is this. The most valuable thing I possessed was not my skill, which was ordinary, but my habit of measuring twice. Young tailors always want to cut. The cloth is right there, the scissors are sharp, the customer is waiting. But a cut cannot be undone, and an hour of forbearance at the table spares a week of remorse. You are about to be surrounded by clever people who will urge you to decide quickly what you believe and who you are. Measure twice. Ask the question again. There is no shame in being slow if what you make fits.\nI have enclosed a small pair of scissors. They were my first. They will not help you with chemistry, but they will remind you of an old woman who is very proud of you.\nWith love,\nGrandmother",
+     "options": [
+      "She laments having closed her shop prematurely.",
+      "She wants Seo-yeon to become a tailor.",
+      "She values careful deliberation more than speed.",
+      "She regards nervousness as a symptom of frailty."
+     ],
+     "answer": 3,
+     "key": "'두 번 재라', '느려도 맞기만 하면 부끄럽지 않다'는 말에서 서두름보다 신중함을 중히 여긴다는 것을 읽을 수 있다.",
+     "why": [
+      "① She laments having closed her shop prematurely. — 가게를 너무 일찍 닫은 것을 안타까워한다는 말은 글에 없다.",
+      "② She wants Seo-yeon to become a tailor. — 서연에게 재단사가 되라는 말은 글에 없다. 가위는 추억의 물건이다.",
+      "③ She values careful deliberation more than speed. — 두 번 재고, 느려도 맞기만 하면 부끄럽지 않다는 말에서 신중함을 서두름보다 중히 여긴다는 것을 읽을 수 있다.",
+      "④ She regards nervousness as a symptom of frailty. — 긴장은 오히려 '좋다'고 했다. 약함의 징조가 아니다."
+     ],
+     "trap": "글에서 읽어내는 문제는 편지의 중심 조언('두 번 재라')에서 읽는다. 신중함이 중심이다.",
+     "trans": "서연에게,\n어머니 말씀으로는 네가 기숙사를 정하고 접히는 책상 스탠드를 샀고, 긴장하고 있다니. 좋다. 긴장은 중요한 일이 곧 일어날 것을 안다는 뜻이야. 나는 가게를 연 첫 해에는 매일 아침 긴장했고, 가게를 38년이나 했단다.\n너는 가게를 잘 기억하지 못할 거야. 내가 가게를 닫았을 때 네 나이가 여섯이었으니까. 약국 위의 좁은 방이었는데, 재봉틀이 두 대, 긴 재단대, 그리고 사람을 조금 더 키 커 보이게 하는 거울이 있었어(그 거울을 고치지 않은 것은, 물론 장사 때문이었지). 사람들은 결혼식과 장례식에 입을 양복을 고치러, 봄마다 길게 늘릴 교복을, 새로 살 수 없는 외투를 가져왔어. 나는 신문보다 단과 솔기에서 마을에 대해 더 많이 배웠어. 1년에 두 번 늘린 재킷은 번영이나 건강이 나쁘다는 뜻이었고, 줄인 드레스는 슬픔이나 사랑을 뜻했어.\n내가 말하고 싶은 것은 이거야. 내가 가진 가장 값진 것은 평범했던 내 솜씨가 아니라 두 번 재는 습관이었어. 젊은 재단사는 늘 자르고 싶어 해. 천은 바로 거기에 있고, 가위는 날카롭고, 손님은 기다리고 있어. 하지만 자른 것은 되돌릴 수 없고, 재단대에서 한 시간 참는 것이 일주일의 후회를 덜어 줘. 너는 곧 네가 무엇을 믿고 누구인지 빨리 정하라고 부추기는 똑똑한 사람들에게 둘러싸이게 될 거야. 두 번 재렴. 질문을 다시 물어보렴. 만든 것이 잘 맞기만 하면 느린 것은 부끄럽지 않아.\n작은 가위를 동봉했어. 내 첫 가위였어. 화학에는 도움이 안 되겠지만, 너를 무척 자랑스러워하는 늙은 여자를 떠올리게 해 줄 거야.\n사랑을 담아,\n할머니\n글쓴이에 대해 알 수 있는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "The tone of the letter is best described as:",
+     "passage": "Dear Seo-yeon,\nYour mother tells me you have chosen your dormitory and bought a desk lamp that folds flat, and that you are nervous. Good. Nervousness means you understand that something important is about to happen. I was nervous every morning for the first year I ran the shop, and I ran it for thirty-eight.\nYou will not remember the shop well; you were six when I closed it. It was a narrow room above a pharmacy, with two sewing machines, a long cutting table, and a mirror that made everyone look slightly taller (which I never repaired, for obvious commercial reasons). People brought me suits to alter for weddings and funerals, school uniforms to lengthen every spring, coats they could not afford to replace. I learned more about the town from hems and seams than any newspaper could have divulged. A jacket let out twice in one year meant prosperity or poor health; a dress taken in meant grief, or love.\nWhat I want to tell you is this. The most valuable thing I possessed was not my skill, which was ordinary, but my habit of measuring twice. Young tailors always want to cut. The cloth is right there, the scissors are sharp, the customer is waiting. But a cut cannot be undone, and an hour of forbearance at the table spares a week of remorse. You are about to be surrounded by clever people who will urge you to decide quickly what you believe and who you are. Measure twice. Ask the question again. There is no shame in being slow if what you make fits.\nI have enclosed a small pair of scissors. They were my first. They will not help you with chemistry, but they will remind you of an old woman who is very proud of you.\nWith love,\nGrandmother",
+     "options": [
+      "affectionate and earnest",
+      "embittered and resentful",
+      "aloof and coldly formal",
+      "anxious and despondent"
+     ],
+     "answer": 1,
+     "key": "손녀의 긴장을 다독이고 가게 이야기에 농담(키를 크게 보이게 하는 거울)을 섞으며 진지한 조언을 건넨 뒤 자랑스럽다고 맺는다. 다정하면서도 진지한 말투이다.",
+     "why": [
+      "① affectionate and earnest — '다정하고 진지한' 말투로, 긴장을 다독이고 진지한 조언을 건네며 자랑스럽다고 맺는다.",
+      "② embittered and resentful — '쓰라리고 원망하는' 말투가 아니다. 할머니는 자랑스럽다고 말한다.",
+      "③ aloof and coldly formal — '차가운 격식' 말투가 아니다. 따뜻한 개인 편지이다.",
+      "④ anxious and despondent — '불안하고 낙담한' 말투가 아니다. 손녀의 긴장을 다독이고 있다."
+     ],
+     "trap": "편지의 말투는 전체에서 읽는다. 다독이고, 농담하고, 진지하게 조언하고, 자랑스럽다고 맺는다.",
+     "trans": "서연에게,\n어머니 말씀으로는 네가 기숙사를 정하고 접히는 책상 스탠드를 샀고, 긴장하고 있다니. 좋다. 긴장은 중요한 일이 곧 일어날 것을 안다는 뜻이야. 나는 가게를 연 첫 해에는 매일 아침 긴장했고, 가게를 38년이나 했단다.\n너는 가게를 잘 기억하지 못할 거야. 내가 가게를 닫았을 때 네 나이가 여섯이었으니까. 약국 위의 좁은 방이었는데, 재봉틀이 두 대, 긴 재단대, 그리고 사람을 조금 더 키 커 보이게 하는 거울이 있었어(그 거울을 고치지 않은 것은, 물론 장사 때문이었지). 사람들은 결혼식과 장례식에 입을 양복을 고치러, 봄마다 길게 늘릴 교복을, 새로 살 수 없는 외투를 가져왔어. 나는 신문보다 단과 솔기에서 마을에 대해 더 많이 배웠어. 1년에 두 번 늘린 재킷은 번영이나 건강이 나쁘다는 뜻이었고, 줄인 드레스는 슬픔이나 사랑을 뜻했어.\n내가 말하고 싶은 것은 이거야. 내가 가진 가장 값진 것은 평범했던 내 솜씨가 아니라 두 번 재는 습관이었어. 젊은 재단사는 늘 자르고 싶어 해. 천은 바로 거기에 있고, 가위는 날카롭고, 손님은 기다리고 있어. 하지만 자른 것은 되돌릴 수 없고, 재단대에서 한 시간 참는 것이 일주일의 후회를 덜어 줘. 너는 곧 네가 무엇을 믿고 누구인지 빨리 정하라고 부추기는 똑똑한 사람들에게 둘러싸이게 될 거야. 두 번 재렴. 질문을 다시 물어보렴. 만든 것이 잘 맞기만 하면 느린 것은 부끄럽지 않아.\n작은 가위를 동봉했어. 내 첫 가위였어. 화학에는 도움이 안 되겠지만, 너를 무척 자랑스러워하는 늙은 여자를 떠올리게 해 줄 거야.\n사랑을 담아,\n할머니\n이 편지의 말투를 가장 잘 말한 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (19~20번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 1.5,
+   "instr": "[19-20] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 19,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "According to the second paragraph, why does the sky not appear violet?",
+     "passage": "The blueness of the sky seems too obvious to require explanation, yet the question preoccupied some of the finest scientific minds of the nineteenth century. Sunlight appears white because it contains a mixture of all the colors of the visible spectrum, from long-wavelength red to short-wavelength violet. As this light passes through the atmosphere, it encounters molecules of nitrogen and oxygen vastly smaller than the wavelengths of light themselves. In 1871 the British physicist John William Strutt (Lord Rayleigh) showed mathematically that such minute particles scatter light with an intensity that rises steeply as wavelength decreases (in proportion to the inverse fourth power of the wavelength). Blue light, with its shorter wavelength, is therefore scattered several times more strongly than red, and it reaches our eyes from every direction of the sky.\nAn obvious objection ensues. If shorter wavelengths scatter more, the sky ought to look violet rather than blue. Several factors explain why it does not. Sunlight contains less violet than blue to begin with, a little violet is absorbed high in the atmosphere, and the human eye is considerably less sensitive to violet than to blue. The perceived color is thus a joint product of physics and physiology.\nThe same principle accounts for the reds and oranges of sunrise and sunset. When the sun is low, its light must traverse a far longer path through the atmosphere before reaching an observer. Along the way, most of the blue is scattered out of the direct beam, leaving the longer wavelengths to ____. Dust, smoke, and volcanic ash can accentuate the effect, which is why sunsets following major eruptions are often unusually lurid.\nClouds, by contrast, are white because their water droplets are much larger than the wavelengths of visible light. Such droplets scatter all colors more or less indiscriminately — a regime described by a different theory — so the light they send toward us retains the mixture of the original sunlight. On the Moon, which has no atmosphere to scatter sunlight, the daytime sky is black.",
+     "options": [
+      "Violet light has a longer wavelength than blue light and scatters less.",
+      "Nitrogen molecules in the lower atmosphere absorb all of the violet light.",
+      "Sunlight contains relatively little violet, and the eye is less sensitive to it.",
+      "Clouds high in the atmosphere deflect violet light back into space."
+     ],
+     "answer": 3,
+     "key": "둘째 문단에 햇빛에 보라가 파랑보다 적고, 일부는 높은 대기에서 흡수되며, 사람 눈이 보라에 덜 민감하다고 나와 있다.",
+     "why": [
+      "① Violet light has a longer wavelength than blue light and scatters less. — 보라는 파랑보다 파장이 더 짧다. 거꾸로이다.",
+      "② Nitrogen molecules in the lower atmosphere absorb all of the violet light. — 낮은 대기의 질소가 보라를 모두 흡수한다는 말이 아니다. 일부가 높은 대기에서 흡수된다고 했다.",
+      "③ Sunlight contains relatively little violet, and the eye is less sensitive to it. — 햇빛에 보라가 파랑보다 적고 사람 눈이 보라에 덜 민감하다고 나와 있다.",
+      "④ Clouds high in the atmosphere deflect violet light back into space. — 높은 구름이 보라를 우주로 되돌린다는 말은 글에 없다."
+     ],
+     "trap": "둘째 문단에 나온 세 가지 까닭을 확인한다. 보라가 적고, 일부가 흡수되고, 눈이 덜 민감하다.",
+     "trans": "하늘의 파랑은 너무 당연해 보여서 설명이 필요 없어 보이지만, 그 질문은 19세기 가장 뛰어난 과학자 몇 사람을 사로잡았습니다. 햇빛은 파장이 긴 빨강부터 파장이 짧은 보라까지, 눈에 보이는 모든 색이 섞여 있어 하얗게 보입니다. 이 빛이 대기를 지날 때 빛의 파장보다 훨씬 작은 질소와 산소 분자를 만납니다. 1871년 영국 물리학자 존 윌리엄 스트럿(레일리 경)은 그런 작은 입자가 파장이 짧아질수록 빛을 훨씬 강하게 흩뜨린다는 것을 수학으로 보여 줬습니다(파장의 4제곱에 반비례합니다). 그래서 파장이 더 짧은 파란 빛은 빨강보다 몇 배 더 강하게 흩어지고, 하늘 모든 방향에서 우리 눈에 닿습니다.\n당연한 반론이 이어집니다. 파장이 짧을수록 더 흩어진다면 하늘은 파랑이 아니라 보라로 보여야 합니다. 몇 가지 까닭이 왜 그렇지 않은지 설명합니다. 햇빛에는 애초에 보라보다 파랑이 적고, 보라의 일부는 높은 대기에서 흡수되며, 사람 눈은 보라보다 파랑에 훨씬 덜 민감합니다. 그래서 우리가 느끼는 색은 물리와 생리의 함께 만든 결과입니다.\n같은 원리가 일출과 일몰의 빨강과 주황을 설명합니다. 해가 낮으면 그 빛은 관찰자에게 닿기 전에 대기를 훨씬 더 긴 길로 지나야 합니다. 가는 길에 파랑의 대부분은 직진하는 빛에서 흩어져 빠지고, 긴 파장이 ____ 남습니다. 먼지, 연기, 화산재는 그 효과를 더 키울 수 있는데, 그래서 큰 분화 뒤의 노을은 흔히 유난히 선명합니다.\n반대로 구름이 하얀 까닭은 물방울이 눈에 보이는 빛의 파장보다 훨씬 크기 때문입니다. 그런 물방울은 모든 색을 대충 가리지 않고 흩뜨립니다. 다른 이론으로 설명되는 모습입니다. 그래서 구름이 우리에게 보내는 빛은 원래 햇빛의 섞인 모습을 그대로 지닙니다. 대기가 없어 햇빛을 흩뜨리지 못하는 달에서는 낮 하늘도 검습니다.\n둘째 문단에 따르면, 왜 하늘은 보라로 보이지 않는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 1.5,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "The blueness of the sky seems too obvious to require explanation, yet the question preoccupied some of the finest scientific minds of the nineteenth century. Sunlight appears white because it contains a mixture of all the colors of the visible spectrum, from long-wavelength red to short-wavelength violet. As this light passes through the atmosphere, it encounters molecules of nitrogen and oxygen vastly smaller than the wavelengths of light themselves. In 1871 the British physicist John William Strutt (Lord Rayleigh) showed mathematically that such minute particles scatter light with an intensity that rises steeply as wavelength decreases (in proportion to the inverse fourth power of the wavelength). Blue light, with its shorter wavelength, is therefore scattered several times more strongly than red, and it reaches our eyes from every direction of the sky.\nAn obvious objection ensues. If shorter wavelengths scatter more, the sky ought to look violet rather than blue. Several factors explain why it does not. Sunlight contains less violet than blue to begin with, a little violet is absorbed high in the atmosphere, and the human eye is considerably less sensitive to violet than to blue. The perceived color is thus a joint product of physics and physiology.\nThe same principle accounts for the reds and oranges of sunrise and sunset. When the sun is low, its light must traverse a far longer path through the atmosphere before reaching an observer. Along the way, most of the blue is scattered out of the direct beam, leaving the longer wavelengths to ____. Dust, smoke, and volcanic ash can accentuate the effect, which is why sunsets following major eruptions are often unusually lurid.\nClouds, by contrast, are white because their water droplets are much larger than the wavelengths of visible light. Such droplets scatter all colors more or less indiscriminately — a regime described by a different theory — so the light they send toward us retains the mixture of the original sunlight. On the Moon, which has no atmosphere to scatter sunlight, the daytime sky is black.",
+     "options": [
+      "dominate",
+      "vanish",
+      "scatter",
+      "multiply"
+     ],
+     "answer": 1,
+     "key": "해가 낮으면 빛이 대기를 길게 지나며 파랑이 거의 흩어져 빠지니, 남은 긴 파장(빨강·주황)이 '주를 이룬다'는 뜻이다. 그래서 노을이 붉다.",
+     "why": [
+      "① dominate — '주를 이루다'라는 뜻으로, 파랑이 빠진 뒤 남은 긴 파장이 주를 이룬다는 흐름에 맞다.",
+      "② vanish — '사라지다'라는 뜻으로, 긴 파장이 남는다는 흐름과 정반대이다.",
+      "③ scatter — '흩어지다'라는 뜻으로, 파랑이 흩어져 빠진다고 했다. 남은 긴 파장이 흩어진다는 말이 아니다.",
+      "④ multiply — '늘어나다'라는 뜻으로, 긴 파장이 남는다는 뜻이 아니다."
+     ],
+     "trap": "빈칸 앞의 말(파랑의 대부분이 흩어져 빠진다)이 답을 정한다. 남은 긴 파장이 주를 이룬다는 것이다.",
+     "trans": "하늘의 파랑은 너무 당연해 보여서 설명이 필요 없어 보이지만, 그 질문은 19세기 가장 뛰어난 과학자 몇 사람을 사로잡았습니다. 햇빛은 파장이 긴 빨강부터 파장이 짧은 보라까지, 눈에 보이는 모든 색이 섞여 있어 하얗게 보입니다. 이 빛이 대기를 지날 때 빛의 파장보다 훨씬 작은 질소와 산소 분자를 만납니다. 1871년 영국 물리학자 존 윌리엄 스트럿(레일리 경)은 그런 작은 입자가 파장이 짧아질수록 빛을 훨씬 강하게 흩뜨린다는 것을 수학으로 보여 줬습니다(파장의 4제곱에 반비례합니다). 그래서 파장이 더 짧은 파란 빛은 빨강보다 몇 배 더 강하게 흩어지고, 하늘 모든 방향에서 우리 눈에 닿습니다.\n당연한 반론이 이어집니다. 파장이 짧을수록 더 흩어진다면 하늘은 파랑이 아니라 보라로 보여야 합니다. 몇 가지 까닭이 왜 그렇지 않은지 설명합니다. 햇빛에는 애초에 보라보다 파랑이 적고, 보라의 일부는 높은 대기에서 흡수되며, 사람 눈은 보라보다 파랑에 훨씬 덜 민감합니다. 그래서 우리가 느끼는 색은 물리와 생리의 함께 만든 결과입니다.\n같은 원리가 일출과 일몰의 빨강과 주황을 설명합니다. 해가 낮으면 그 빛은 관찰자에게 닿기 전에 대기를 훨씬 더 긴 길로 지나야 합니다. 가는 길에 파랑의 대부분은 직진하는 빛에서 흩어져 빠지고, 긴 파장이 ____ 남습니다. 먼지, 연기, 화산재는 그 효과를 더 키울 수 있는데, 그래서 큰 분화 뒤의 노을은 흔히 유난히 선명합니다.\n반대로 구름이 하얀 까닭은 물방울이 눈에 보이는 빛의 파장보다 훨씬 크기 때문입니다. 그런 물방울은 모든 색을 대충 가리지 않고 흩뜨립니다. 다른 이론으로 설명되는 모습입니다. 그래서 구름이 우리에게 보내는 빛은 원래 햇빛의 섞인 모습을 그대로 지닙니다. 대기가 없어 햇빛을 흩뜨리지 못하는 달에서는 낮 하늘도 검습니다.\n빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[21-23] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the second paragraph, what did the Seoul city government announce after the 2022 floods?",
+     "passage": "Cities have always been prone to inundation, but the peril is mutating in character. As the climate warms, the atmosphere can hold more moisture (roughly seven percent more for each degree Celsius of warming), and intense downpours are becoming more frequent in many regions. At the same time, the spread of pavement and buildings has sealed the ground that once absorbed rainfall, so that water races across streets toward drainage systems designed for the climate of decades past.\nUnderground spaces have proved especially perilous. In August 2022 record rainfall in Seoul flooded semi-basement apartments (known in Korean as banjiha) and several residents who could not escape drowned in their homes. The tragedy prompted the city government to announce that it would phase out such dwellings as residences. Comparable disasters have struck elsewhere — in September 2021 the remnants of Hurricane Ida killed eleven people in basement apartments in New York City, and in October 2024 flash floods around Valencia, in eastern Spain, killed more than two hundred people, some of whom were trapped in underground garages after going to move their cars.\nThe danger in such spaces [u]escalates[/u] with startling speed. Water inundating a basement can rise to the ceiling within minutes, and the pressure of water against a door can render it impossible to open from within. Electricity may fail, and occupants may remain oblivious to the threat until escape is foreclosed. Subway systems face analogous risks, and several cities have installed floodgates at station entrances.\nEngineers increasingly contend that the remedy cannot rely on ever larger pipes alone. Instead, many cities are pursuing what is sometimes called the sponge approach — rehabilitating wetlands, building parks and plazas designed to flood harmlessly, installing permeable pavement, and constructing underground reservoirs that store stormwater temporarily. The vast drainage tunnels and holding tanks of the Tokyo area (completed in 2006) are often invoked as a paradigm. Yet the poorest residents, who are most likely to live in basements and low-lying districts, are often the last to benefit from such investments, a pattern that transmutes a natural hazard into a question of social justice.",
+     "options": [
+      "It would construct subterranean garages for residents.",
+      "It would install floodgates in every apartment.",
+      "It would phase out semi-basement dwellings as homes.",
+      "It would redesign its drainage tunnels on Tokyo's model."
+     ],
+     "answer": 3,
+     "key": "둘째 문단에 서울시가 반지하를 주거용으로 점차 없애겠다고 발표했다고 나와 있다. 도쿄 배수 터널은 넷째 문단의 다른 예이다.",
+     "why": [
+      "① It would construct subterranean garages for residents. — 지하 주차장을 짓겠다는 말이 아니다.",
+      "② It would install floodgates in every apartment. — 모든 아파트에 홍수 차단문을 달겠다는 말은 글에 없다.",
+      "③ It would phase out semi-basement dwellings as homes. — 반지하를 주거용으로 점차 없애겠다고 발표했다고 나와 있다.",
+      "④ It would redesign its drainage tunnels on Tokyo's model. — 도쿄 배수 터널은 넷째 문단의 다른 예이다."
+     ],
+     "trap": "서울시 발표와 다른 예(도쿄)를 구분한다. 반지하를 없애겠다는 것이 서울시 발표이다.",
+     "trans": "도시는 언제나 물에 잠기기 쉬웠지만, 그 위험은 모습이 바뀌고 있습니다. 기후가 따뜻해지면 대기는 더 많은 물기를 머금을 수 있는데(섭씨 1도 오를 때마다 대략 7% 더 머금습니다), 강한 소나기는 많은 지역에서 더 잦아지고 있습니다. 동시에 아스팔트와 건물이 퍼져 한때 비를 흡수하던 땅을 막았으므로, 물은 수십 년 전 기후에 맞춰 만든 배수 시설을 향해 길 위를 내달립니다.\n지하 공간은 특히 위험하다는 것이 드러났습니다. 2022년 8월 서울에 기록적인 비가 내려 반지하 집이 물에 잠겼고, 빠져나오지 못한 주민 몇 명이 집에서 익사했습니다. 그 비극 뒤에 서울시는 그런 집을 주거용으로 점차 없애겠다고 발표했습니다. 비슷한 재앙이 다른 곳에서도 일어났습니다. 2021년 9월 허리케인 아이다의 잔재로 뉴욕시의 지하 아파트에서 11명이 죽었고, 2024년 10월 스페인 동부 발렌시아 주변의 갑작스러운 홍수로 200명이 넘는 사람이 죽었는데, 그 가운데 어떤 사람은 차를 옮기러 갔다가 지하 주차장에 갇혔습니다.\n그런 곳의 위험은 놀라울 만큼 빨리 [u]escalates[/u]합니다. 지하실을 덮치는 물은 몇 분 안에 천장까지 차오를 수 있고, 문에 가해지는 물의 압력은 안에서 문을 열 수 없게 만들 수 있습니다. 전기가 끊길 수 있고, 사는 사람은 빠져나갈 수 없게 되기 전까지 위험을 모를 수 있습니다. 지하철도 비슷한 위험에 있고, 몇몇 도시는 역 입구에 홍수 차단문을 설치했습니다.\n기술자는 점점 더 치료법이 더 큰 관에만 기댈 수 없다고 주장합니다. 대신 많은 도시는 이른바 스펀지 방식이라 불리는 것을 좇고 있습니다. 습지를 되살리고, 해 없이 물에 잠기게 설계한 공원과 광장을 만들고, 물이 스며드는 아스팔트를 깔고, 빗물을 잠시 저장하는 지하 저수지를 짓는 것입니다. 도쿄 지역의 거대한 배수 터널과 저장 탱크(2006년 완공)는 흔히 본보기로 인용됩니다. 하지만 지하실과 낮은 지역에 살 가능성이 가장 큰 가장 가난한 주민은 그런 투자에서 혜택을 받는 것이 흔히 가장 늦습니다. 자연의 위험을 사회 정의의 문제로 바꾸는 모습입니다.\n둘째 문단에 따르면, 서울시는 2022년 홍수 뒤에 무엇을 발표했는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "독해",
+     "stem": "It can be inferred from the passage that:",
+     "passage": "Cities have always been prone to inundation, but the peril is mutating in character. As the climate warms, the atmosphere can hold more moisture (roughly seven percent more for each degree Celsius of warming), and intense downpours are becoming more frequent in many regions. At the same time, the spread of pavement and buildings has sealed the ground that once absorbed rainfall, so that water races across streets toward drainage systems designed for the climate of decades past.\nUnderground spaces have proved especially perilous. In August 2022 record rainfall in Seoul flooded semi-basement apartments (known in Korean as banjiha) and several residents who could not escape drowned in their homes. The tragedy prompted the city government to announce that it would phase out such dwellings as residences. Comparable disasters have struck elsewhere — in September 2021 the remnants of Hurricane Ida killed eleven people in basement apartments in New York City, and in October 2024 flash floods around Valencia, in eastern Spain, killed more than two hundred people, some of whom were trapped in underground garages after going to move their cars.\nThe danger in such spaces [u]escalates[/u] with startling speed. Water inundating a basement can rise to the ceiling within minutes, and the pressure of water against a door can render it impossible to open from within. Electricity may fail, and occupants may remain oblivious to the threat until escape is foreclosed. Subway systems face analogous risks, and several cities have installed floodgates at station entrances.\nEngineers increasingly contend that the remedy cannot rely on ever larger pipes alone. Instead, many cities are pursuing what is sometimes called the sponge approach — rehabilitating wetlands, building parks and plazas designed to flood harmlessly, installing permeable pavement, and constructing underground reservoirs that store stormwater temporarily. The vast drainage tunnels and holding tanks of the Tokyo area (completed in 2006) are often invoked as a paradigm. Yet the poorest residents, who are most likely to live in basements and low-lying districts, are often the last to benefit from such investments, a pattern that transmutes a natural hazard into a question of social justice.",
+     "options": [
+      "larger drainage pipes alone can fully solve the problem of urban flooding",
+      "the risks of urban flooding fall unequally on different social groups",
+      "warmer air holds less moisture than cooler air does",
+      "subterranean spaces are safer than streets during torrential rain"
+     ],
+     "answer": 2,
+     "key": "마지막 문장에 가장 가난한 사람이 반지하·저지대에 살 가능성이 크고 대책의 혜택은 늦게 받는다고 했다. 홍수 위험이 계층마다 다르게 돌아간다고 알 수 있다.",
+     "why": [
+      "① larger drainage pipes alone can fully solve the problem of urban flooding — 큰 관만으로는 안 된다고 했다.",
+      "② the risks of urban flooding fall unequally on different social groups — 가장 가난한 사람이 반지하·저지대에 살 가능성이 크고 혜택은 늦게 받는다고 했다. 위험이 계층마다 다르게 돌아간다고 알 수 있다.",
+      "③ warmer air holds less moisture than cooler air does — 따뜻한 공기는 물기를 '더' 머금는다고 했다. 거꾸로이다.",
+      "④ subterranean spaces are safer than streets during torrential rain — 지하 공간이 특히 위험하다고 했다. 거꾸로이다."
+     ],
+     "trap": "글에서 읽어내는 문제는 마지막 문단에서 읽는다. 가난한 사람이 위험에 더 노출되고 혜택은 늦게 받는다.",
+     "trans": "도시는 언제나 물에 잠기기 쉬웠지만, 그 위험은 모습이 바뀌고 있습니다. 기후가 따뜻해지면 대기는 더 많은 물기를 머금을 수 있는데(섭씨 1도 오를 때마다 대략 7% 더 머금습니다), 강한 소나기는 많은 지역에서 더 잦아지고 있습니다. 동시에 아스팔트와 건물이 퍼져 한때 비를 흡수하던 땅을 막았으므로, 물은 수십 년 전 기후에 맞춰 만든 배수 시설을 향해 길 위를 내달립니다.\n지하 공간은 특히 위험하다는 것이 드러났습니다. 2022년 8월 서울에 기록적인 비가 내려 반지하 집이 물에 잠겼고, 빠져나오지 못한 주민 몇 명이 집에서 익사했습니다. 그 비극 뒤에 서울시는 그런 집을 주거용으로 점차 없애겠다고 발표했습니다. 비슷한 재앙이 다른 곳에서도 일어났습니다. 2021년 9월 허리케인 아이다의 잔재로 뉴욕시의 지하 아파트에서 11명이 죽었고, 2024년 10월 스페인 동부 발렌시아 주변의 갑작스러운 홍수로 200명이 넘는 사람이 죽었는데, 그 가운데 어떤 사람은 차를 옮기러 갔다가 지하 주차장에 갇혔습니다.\n그런 곳의 위험은 놀라울 만큼 빨리 [u]escalates[/u]합니다. 지하실을 덮치는 물은 몇 분 안에 천장까지 차오를 수 있고, 문에 가해지는 물의 압력은 안에서 문을 열 수 없게 만들 수 있습니다. 전기가 끊길 수 있고, 사는 사람은 빠져나갈 수 없게 되기 전까지 위험을 모를 수 있습니다. 지하철도 비슷한 위험에 있고, 몇몇 도시는 역 입구에 홍수 차단문을 설치했습니다.\n기술자는 점점 더 치료법이 더 큰 관에만 기댈 수 없다고 주장합니다. 대신 많은 도시는 이른바 스펀지 방식이라 불리는 것을 좇고 있습니다. 습지를 되살리고, 해 없이 물에 잠기게 설계한 공원과 광장을 만들고, 물이 스며드는 아스팔트를 깔고, 빗물을 잠시 저장하는 지하 저수지를 짓는 것입니다. 도쿄 지역의 거대한 배수 터널과 저장 탱크(2006년 완공)는 흔히 본보기로 인용됩니다. 하지만 지하실과 낮은 지역에 살 가능성이 가장 큰 가장 가난한 주민은 그런 투자에서 혜택을 받는 것이 흔히 가장 늦습니다. 자연의 위험을 사회 정의의 문제로 바꾸는 모습입니다.\n글에서 알 수 있는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "독해",
+     "stem": "The underlined word \"escalates\" is closest in meaning to:",
+     "passage": "Cities have always been prone to inundation, but the peril is mutating in character. As the climate warms, the atmosphere can hold more moisture (roughly seven percent more for each degree Celsius of warming), and intense downpours are becoming more frequent in many regions. At the same time, the spread of pavement and buildings has sealed the ground that once absorbed rainfall, so that water races across streets toward drainage systems designed for the climate of decades past.\nUnderground spaces have proved especially perilous. In August 2022 record rainfall in Seoul flooded semi-basement apartments (known in Korean as banjiha) and several residents who could not escape drowned in their homes. The tragedy prompted the city government to announce that it would phase out such dwellings as residences. Comparable disasters have struck elsewhere — in September 2021 the remnants of Hurricane Ida killed eleven people in basement apartments in New York City, and in October 2024 flash floods around Valencia, in eastern Spain, killed more than two hundred people, some of whom were trapped in underground garages after going to move their cars.\nThe danger in such spaces [u]escalates[/u] with startling speed. Water inundating a basement can rise to the ceiling within minutes, and the pressure of water against a door can render it impossible to open from within. Electricity may fail, and occupants may remain oblivious to the threat until escape is foreclosed. Subway systems face analogous risks, and several cities have installed floodgates at station entrances.\nEngineers increasingly contend that the remedy cannot rely on ever larger pipes alone. Instead, many cities are pursuing what is sometimes called the sponge approach — rehabilitating wetlands, building parks and plazas designed to flood harmlessly, installing permeable pavement, and constructing underground reservoirs that store stormwater temporarily. The vast drainage tunnels and holding tanks of the Tokyo area (completed in 2006) are often invoked as a paradigm. Yet the poorest residents, who are most likely to live in basements and low-lying districts, are often the last to benefit from such investments, a pattern that transmutes a natural hazard into a question of social justice.",
+     "options": [
+      "subsides",
+      "disappears",
+      "intensifies",
+      "stabilizes"
+     ],
+     "answer": 3,
+     "key": "escalate는 '(위험·사태가) 급격히 커지다'라는 뜻이다. 몇 분 만에 물이 천장까지 차고 문이 안 열린다는 뒤 내용이 단서이다.",
+     "why": [
+      "① subsides — '가라앉다'라는 뜻으로, 위험이 커진다는 뜻과 반대이다.",
+      "② disappears — '사라지다'라는 뜻으로, 위험이 커진다는 뜻과 반대이다.",
+      "③ intensifies — '커지다, 심해지다'라는 뜻으로, 몇 분 만에 물이 천장까지 차는 내용에 맞다.",
+      "④ stabilizes — '안정되다'라는 뜻으로, 위험이 커진다는 뜻과 맞지 않는다."
+     ],
+     "trap": "밑줄 친 말 뒤의 설명(몇 분 만에 물이 천장까지 찬다)이 뜻을 정한다. 위험이 급격히 커진다는 것이다.",
+     "trans": "도시는 언제나 물에 잠기기 쉬웠지만, 그 위험은 모습이 바뀌고 있습니다. 기후가 따뜻해지면 대기는 더 많은 물기를 머금을 수 있는데(섭씨 1도 오를 때마다 대략 7% 더 머금습니다), 강한 소나기는 많은 지역에서 더 잦아지고 있습니다. 동시에 아스팔트와 건물이 퍼져 한때 비를 흡수하던 땅을 막았으므로, 물은 수십 년 전 기후에 맞춰 만든 배수 시설을 향해 길 위를 내달립니다.\n지하 공간은 특히 위험하다는 것이 드러났습니다. 2022년 8월 서울에 기록적인 비가 내려 반지하 집이 물에 잠겼고, 빠져나오지 못한 주민 몇 명이 집에서 익사했습니다. 그 비극 뒤에 서울시는 그런 집을 주거용으로 점차 없애겠다고 발표했습니다. 비슷한 재앙이 다른 곳에서도 일어났습니다. 2021년 9월 허리케인 아이다의 잔재로 뉴욕시의 지하 아파트에서 11명이 죽었고, 2024년 10월 스페인 동부 발렌시아 주변의 갑작스러운 홍수로 200명이 넘는 사람이 죽었는데, 그 가운데 어떤 사람은 차를 옮기러 갔다가 지하 주차장에 갇혔습니다.\n그런 곳의 위험은 놀라울 만큼 빨리 [u]escalates[/u]합니다. 지하실을 덮치는 물은 몇 분 안에 천장까지 차오를 수 있고, 문에 가해지는 물의 압력은 안에서 문을 열 수 없게 만들 수 있습니다. 전기가 끊길 수 있고, 사는 사람은 빠져나갈 수 없게 되기 전까지 위험을 모를 수 있습니다. 지하철도 비슷한 위험에 있고, 몇몇 도시는 역 입구에 홍수 차단문을 설치했습니다.\n기술자는 점점 더 치료법이 더 큰 관에만 기댈 수 없다고 주장합니다. 대신 많은 도시는 이른바 스펀지 방식이라 불리는 것을 좇고 있습니다. 습지를 되살리고, 해 없이 물에 잠기게 설계한 공원과 광장을 만들고, 물이 스며드는 아스팔트를 깔고, 빗물을 잠시 저장하는 지하 저수지를 짓는 것입니다. 도쿄 지역의 거대한 배수 터널과 저장 탱크(2006년 완공)는 흔히 본보기로 인용됩니다. 하지만 지하실과 낮은 지역에 살 가능성이 가장 큰 가장 가난한 주민은 그런 투자에서 혜택을 받는 것이 흔히 가장 늦습니다. 자연의 위험을 사회 정의의 문제로 바꾸는 모습입니다.\n밑줄 친 말 \"escalates\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (24~26번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[24-26] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, a pneumatique was:",
+     "passage": "Long before email, the great cities of the nineteenth century experimented with a strikingly physical way of sending messages quickly — blowing them through tubes. In 1853 a telegraph company in London installed a short pneumatic line to carry written telegrams between its central office and the stock exchange, sparing the couriers who had previously scurried through the congested streets. The principle was rudimentary. A message was rolled into a cylindrical container and inserted into a tube, and air pressure or a vacuum propelled it to its destination at speeds that could exceed those of any horse-drawn carriage.\nParis developed the most extensive and enduring system. Beginning in 1866, engineers laid tubes beneath the city's streets (often through the sewers), and by the early twentieth century the network extended for hundreds of kilometers, linking post offices throughout the capital. Parisians could send a pneumatique, a small card or letter that would typically arrive across the city within a couple of hours. The service became interwoven with the city's social fabric, carrying business messages, invitations, and declarations of love, and it appears in the novels and films of the period as an emblem of urgency.\nThe networks were exorbitantly expensive to maintain, however. Tubes ruptured, canisters jammed, and the pumps devoured prodigious amounts of energy. As the telephone spread through middle-class homes in the twentieth century, demand gradually waned, and fax machines later offered a faster alternative for documents. Paris finally [u]discontinued[/u] its pneumatic post in 1984, after more than a century of service. Similar systems in Berlin, Vienna, and Prague met the same fate, although part of the Prague network survived until it was damaged by flooding in 2002.\nPneumatic tubes have not become entirely obsolete. Many hospitals use them to dispatch blood samples and medications between departments, and some banks still rely on them at drive-through windows. Historians of technology note that the tubes presaged a distinctly modern preoccupation — the desire to move information across a city faster than people themselves can travel.",
+     "options": [
+      "a telephone line installed in many middle-class Parisian homes",
+      "a short written message delivered across Paris through tubes",
+      "a horse-drawn carriage used by messengers in the city",
+      "a pump that drove air through the sewers of Paris"
+     ],
+     "answer": 2,
+     "key": "둘째 문단에 파리 사람이 보낼 수 있던 작은 카드나 편지로, 관을 타고 보통 두어 시간 안에 시내 반대편에 닿았다고 나와 있다.",
+     "why": [
+      "① a telephone line installed in many middle-class Parisian homes — 전화선이라는 말이 아니다. 전화는 쇠퇴의 까닭으로만 나온다.",
+      "② a short written message delivered across Paris through tubes — 관을 타고 두어 시간 안에 시내 반대편에 닿는 작은 카드나 편지라고 나와 있다.",
+      "③ a horse-drawn carriage used by messengers in the city — 말이 끄는 마차는 첫 문단의 옛날 심부름꾼 이야기이다.",
+      "④ a pump that drove air through the sewers of Paris — 펌프는 관을 움직이는 장치이지 프뇌마티크가 아니다."
+     ],
+     "trap": "글에 나온 정의를 그대로 찾는다. 작은 카드나 편지가 관을 타고 간다.",
+     "trans": "이메일이 나오기 한참 전, 19세기의 큰 도시는 메시지를 빠르게 보내는 눈에 띄게 물리적인 방법을 시도했습니다. 관을 통해 메시지를 불어 보내는 것입니다. 1853년 런던의 전신 회사는 본사와 증권거래소 사이에 짧은 공기압 선을 설치해, 그전에는 붐비는 거리를 서둘러 다니던 심부름꾼을 대신해 전보를 실어 날랐습니다. 원리는 단순했습니다. 메시지를 원통 용기에 말아 관에 넣으면 공기 압력이나 진공이 목적지까지 밀어냈는데, 그 속도는 말이 끄는 마차보다 빠를 수 있었습니다.\n파리는 가장 넓고 오래가는 체계를 만들었습니다. 1866년부터 기술자는 도시 거리 아래(흔히 하수도를 통해) 관을 깔았고, 20세기 초가 되면 그 망은 수백 킬로미터로 뻗어 수도 전역의 우체국을 이었습니다. 파리 사람은 프뇌마티크(pneumatique), 즉 작은 카드나 편지를 보낼 수 있었는데, 대개 두어 시간 안에 도시 반대편에 닿았습니다. 그 일은 사업 메시지, 초대장, 사랑 고백을 실어 나르며 도시의 사회 구조와 얽혔고, 그 시대 소설과 영화에 다급함의 상징으로 나옵니다.\n하지만 그 망을 유지하는 데는 엄청나게 많은 돈이 들었습니다. 관이 터지고, 용기가 끼고, 펌프는 엄청난 에너지를 먹었습니다. 20세기에 전화가 중산층 가정에 퍼지자 수요는 차츰 줄었고, 팩스는 나중에 문서에 더 빠른 대안이 됐습니다. 파리는 마침내 100년이 넘는 운영 끝에 1984년에 공기압 우편을 [u]discontinued[/u]했습니다. 베를린, 빈, 프라하의 비슷한 체계도 같은 운명을 맞았지만, 프라하 망의 일부는 2002년 홍수로 손상될 때까지 남았습니다.\n공기압 관이 완전히 쓸모없어진 것은 아닙니다. 많은 병원이 부서 사이에서 혈액 샘플과 약을 보내는 데 쓰고, 어떤 은행은 아직도 드라이브스루 창구에서 씁니다. 기술의 역사가는 그 관이 분명히 현대적인 관심, 즉 정보를 사람보다 빠르게 도시를 가로질러 움직이려는 바람을 미리 보여 줬다고 말합니다.\n글에 따르면, 프뇌마티크란 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "독해",
+     "stem": "The underlined word \"discontinued\" is closest in meaning to:",
+     "passage": "Long before email, the great cities of the nineteenth century experimented with a strikingly physical way of sending messages quickly — blowing them through tubes. In 1853 a telegraph company in London installed a short pneumatic line to carry written telegrams between its central office and the stock exchange, sparing the couriers who had previously scurried through the congested streets. The principle was rudimentary. A message was rolled into a cylindrical container and inserted into a tube, and air pressure or a vacuum propelled it to its destination at speeds that could exceed those of any horse-drawn carriage.\nParis developed the most extensive and enduring system. Beginning in 1866, engineers laid tubes beneath the city's streets (often through the sewers), and by the early twentieth century the network extended for hundreds of kilometers, linking post offices throughout the capital. Parisians could send a pneumatique, a small card or letter that would typically arrive across the city within a couple of hours. The service became interwoven with the city's social fabric, carrying business messages, invitations, and declarations of love, and it appears in the novels and films of the period as an emblem of urgency.\nThe networks were exorbitantly expensive to maintain, however. Tubes ruptured, canisters jammed, and the pumps devoured prodigious amounts of energy. As the telephone spread through middle-class homes in the twentieth century, demand gradually waned, and fax machines later offered a faster alternative for documents. Paris finally [u]discontinued[/u] its pneumatic post in 1984, after more than a century of service. Similar systems in Berlin, Vienna, and Prague met the same fate, although part of the Prague network survived until it was damaged by flooding in 2002.\nPneumatic tubes have not become entirely obsolete. Many hospitals use them to dispatch blood samples and medications between departments, and some banks still rely on them at drive-through windows. Historians of technology note that the tubes presaged a distinctly modern preoccupation — the desire to move information across a city faster than people themselves can travel.",
+     "options": [
+      "ended",
+      "expanded",
+      "modernized",
+      "privatized"
+     ],
+     "answer": 1,
+     "key": "discontinue는 '중단하다, 끝내다'라는 뜻이다. 전화·팩스에 밀려 수요가 줄었고 한 세기 넘는 운영 '끝에' 1984년에 그만뒀다는 흐름이다.",
+     "why": [
+      "① ended — '끝냈다'라는 뜻으로, 한 세기 넘는 운영 끝에 1984년에 그만뒀다는 흐름에 맞다.",
+      "② expanded — '넓혔다'라는 뜻으로, 그만뒀다는 뜻과 반대이다.",
+      "③ modernized — '현대화했다'라는 뜻으로, 그만뒀다는 뜻이 아니다.",
+      "④ privatized — '민영화했다'라는 뜻으로, 그만뒀다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 흐름(전화·팩스에 밀려 수요가 줄었다)이 뜻을 정한다. 그만뒀다는 것이다.",
+     "trans": "이메일이 나오기 한참 전, 19세기의 큰 도시는 메시지를 빠르게 보내는 눈에 띄게 물리적인 방법을 시도했습니다. 관을 통해 메시지를 불어 보내는 것입니다. 1853년 런던의 전신 회사는 본사와 증권거래소 사이에 짧은 공기압 선을 설치해, 그전에는 붐비는 거리를 서둘러 다니던 심부름꾼을 대신해 전보를 실어 날랐습니다. 원리는 단순했습니다. 메시지를 원통 용기에 말아 관에 넣으면 공기 압력이나 진공이 목적지까지 밀어냈는데, 그 속도는 말이 끄는 마차보다 빠를 수 있었습니다.\n파리는 가장 넓고 오래가는 체계를 만들었습니다. 1866년부터 기술자는 도시 거리 아래(흔히 하수도를 통해) 관을 깔았고, 20세기 초가 되면 그 망은 수백 킬로미터로 뻗어 수도 전역의 우체국을 이었습니다. 파리 사람은 프뇌마티크(pneumatique), 즉 작은 카드나 편지를 보낼 수 있었는데, 대개 두어 시간 안에 도시 반대편에 닿았습니다. 그 일은 사업 메시지, 초대장, 사랑 고백을 실어 나르며 도시의 사회 구조와 얽혔고, 그 시대 소설과 영화에 다급함의 상징으로 나옵니다.\n하지만 그 망을 유지하는 데는 엄청나게 많은 돈이 들었습니다. 관이 터지고, 용기가 끼고, 펌프는 엄청난 에너지를 먹었습니다. 20세기에 전화가 중산층 가정에 퍼지자 수요는 차츰 줄었고, 팩스는 나중에 문서에 더 빠른 대안이 됐습니다. 파리는 마침내 100년이 넘는 운영 끝에 1984년에 공기압 우편을 [u]discontinued[/u]했습니다. 베를린, 빈, 프라하의 비슷한 체계도 같은 운명을 맞았지만, 프라하 망의 일부는 2002년 홍수로 손상될 때까지 남았습니다.\n공기압 관이 완전히 쓸모없어진 것은 아닙니다. 많은 병원이 부서 사이에서 혈액 샘플과 약을 보내는 데 쓰고, 어떤 은행은 아직도 드라이브스루 창구에서 씁니다. 기술의 역사가는 그 관이 분명히 현대적인 관심, 즉 정보를 사람보다 빠르게 도시를 가로질러 움직이려는 바람을 미리 보여 줬다고 말합니다.\n밑줄 친 말 \"discontinued\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "The main purpose of the passage is to:",
+     "passage": "Long before email, the great cities of the nineteenth century experimented with a strikingly physical way of sending messages quickly — blowing them through tubes. In 1853 a telegraph company in London installed a short pneumatic line to carry written telegrams between its central office and the stock exchange, sparing the couriers who had previously scurried through the congested streets. The principle was rudimentary. A message was rolled into a cylindrical container and inserted into a tube, and air pressure or a vacuum propelled it to its destination at speeds that could exceed those of any horse-drawn carriage.\nParis developed the most extensive and enduring system. Beginning in 1866, engineers laid tubes beneath the city's streets (often through the sewers), and by the early twentieth century the network extended for hundreds of kilometers, linking post offices throughout the capital. Parisians could send a pneumatique, a small card or letter that would typically arrive across the city within a couple of hours. The service became interwoven with the city's social fabric, carrying business messages, invitations, and declarations of love, and it appears in the novels and films of the period as an emblem of urgency.\nThe networks were exorbitantly expensive to maintain, however. Tubes ruptured, canisters jammed, and the pumps devoured prodigious amounts of energy. As the telephone spread through middle-class homes in the twentieth century, demand gradually waned, and fax machines later offered a faster alternative for documents. Paris finally [u]discontinued[/u] its pneumatic post in 1984, after more than a century of service. Similar systems in Berlin, Vienna, and Prague met the same fate, although part of the Prague network survived until it was damaged by flooding in 2002.\nPneumatic tubes have not become entirely obsolete. Many hospitals use them to dispatch blood samples and medications between departments, and some banks still rely on them at drive-through windows. Historians of technology note that the tubes presaged a distinctly modern preoccupation — the desire to move information across a city faster than people themselves can travel.",
+     "options": [
+      "argue that hospitals should replace their tubes with electronic systems",
+      "explain how the telephone was first introduced in Paris",
+      "describe how the sewers of Paris were constructed",
+      "trace the history of a once-popular message service"
+     ],
+     "answer": 4,
+     "key": "1853년 런던에서 시작해 파리에서 꽃피고 1984년에 문을 닫기까지 관 우편의 흐름을 따라간 글이다.",
+     "why": [
+      "① argue that hospitals should replace their tubes with electronic systems — 병원 관을 바꾸자는 주장은 글에 없다. 병원은 지금도 관을 쓴다고 했다.",
+      "② explain how the telephone was first introduced in Paris — 전화가 파리에 처음 들어온 글이 아니다. 전화는 쇠퇴 이유로만 나온다.",
+      "③ describe how the sewers of Paris were constructed — 파리 하수도를 어떻게 지었는지가 글의 중심이 아니다.",
+      "④ trace the history of a once-popular message service — 한때 인기 있던 메시지 서비스(관 우편)의 역사를 따라간 글이다."
+     ],
+     "trap": "글의 목적은 전체 흐름에서 찾는다. 시작, 번성, 쇠퇴를 따라간다.",
+     "trans": "이메일이 나오기 한참 전, 19세기의 큰 도시는 메시지를 빠르게 보내는 눈에 띄게 물리적인 방법을 시도했습니다. 관을 통해 메시지를 불어 보내는 것입니다. 1853년 런던의 전신 회사는 본사와 증권거래소 사이에 짧은 공기압 선을 설치해, 그전에는 붐비는 거리를 서둘러 다니던 심부름꾼을 대신해 전보를 실어 날랐습니다. 원리는 단순했습니다. 메시지를 원통 용기에 말아 관에 넣으면 공기 압력이나 진공이 목적지까지 밀어냈는데, 그 속도는 말이 끄는 마차보다 빠를 수 있었습니다.\n파리는 가장 넓고 오래가는 체계를 만들었습니다. 1866년부터 기술자는 도시 거리 아래(흔히 하수도를 통해) 관을 깔았고, 20세기 초가 되면 그 망은 수백 킬로미터로 뻗어 수도 전역의 우체국을 이었습니다. 파리 사람은 프뇌마티크(pneumatique), 즉 작은 카드나 편지를 보낼 수 있었는데, 대개 두어 시간 안에 도시 반대편에 닿았습니다. 그 일은 사업 메시지, 초대장, 사랑 고백을 실어 나르며 도시의 사회 구조와 얽혔고, 그 시대 소설과 영화에 다급함의 상징으로 나옵니다.\n하지만 그 망을 유지하는 데는 엄청나게 많은 돈이 들었습니다. 관이 터지고, 용기가 끼고, 펌프는 엄청난 에너지를 먹었습니다. 20세기에 전화가 중산층 가정에 퍼지자 수요는 차츰 줄었고, 팩스는 나중에 문서에 더 빠른 대안이 됐습니다. 파리는 마침내 100년이 넘는 운영 끝에 1984년에 공기압 우편을 [u]discontinued[/u]했습니다. 베를린, 빈, 프라하의 비슷한 체계도 같은 운명을 맞았지만, 프라하 망의 일부는 2002년 홍수로 손상될 때까지 남았습니다.\n공기압 관이 완전히 쓸모없어진 것은 아닙니다. 많은 병원이 부서 사이에서 혈액 샘플과 약을 보내는 데 쓰고, 어떤 은행은 아직도 드라이브스루 창구에서 씁니다. 기술의 역사가는 그 관이 분명히 현대적인 관심, 즉 정보를 사람보다 빠르게 도시를 가로질러 움직이려는 바람을 미리 보여 줬다고 말합니다.\n이 글의 주된 목적은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (27~29번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[27-29] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 27,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the first paragraph, what happened after Dickens introduced Sam Weller?",
+     "passage": "Many of the most illustrious novels of Victorian England were not first published as books at all. Charles Dickens's career was launched in 1836 with The Pickwick Papers, which appeared in monthly installments of thirty-two pages (each costing a shilling and bound in green paper covers). Sales of the early numbers were lackluster, but after Dickens introduced the comic servant Sam Weller in the fourth installment, demand soared, and by the end of the run the publisher was printing some forty thousand copies of each part. Serial publication would remain the backbone of Dickens's career, and contemporaries such as William Makepeace Thackeray and Elizabeth Gaskell published in much the same way.\nThe format conferred economic advantages. Readers who could not afford a complete novel in three volumes (which typically cost a guinea and a half) could buy it piece by piece, and publishers could recoup their costs gradually. Advertisements bound into each installment furnished additional revenue.\nSerialization also shaped the novels themselves. Because each part had to entice readers to return, authors learned to end installments with suspense or an unresolved question, and to sustain sprawling casts of idiosyncratic minor characters who could be revisited from month to month. Writing only a few installments ahead of publication, Dickens could respond to readers' reactions, and he occasionally altered his plans in response to letters or flagging sales. Critics have argued that the loose, episodic structure of many Victorian novels, sometimes disparaged as a defect, was a rational [u]adaptation[/u] to the conditions under which they were written and read.\nWhen I teach these novels, students are often astonished that the first readers waited a month for each new chapter. The experience of reading was also communal in a manner that is now scarce. A new installment could be discussed by families, read aloud to those who could not read, and debated in the press before the next appeared. Some commentators have likened it to following a television series week by week, and the comparison is apt — in both cases, the rhythm of release becomes part of the work's meaning.",
+     "options": [
+      "The publisher reduced the price to a shilling.",
+      "Dickens stopped publishing in monthly parts.",
+      "Readers protested and sales plummeted.",
+      "Sales of the installments rose dramatically."
+     ],
+     "answer": 4,
+     "key": "첫 문단에 4회차에 하인 샘 웰러가 나오자 수요가 치솟아 연재 끝 무렵에는 회마다 4만 부쯤 찍었다고 나와 있다.",
+     "why": [
+      "① The publisher reduced the price to a shilling. — 1실링은 처음부터의 값이다. 가격을 내렸다는 말이 아니다.",
+      "② Dickens stopped publishing in monthly parts. — 월간 연재를 그만뒀다는 말이 아니다. 연재는 경력의 뼈대로 남았다.",
+      "③ Readers protested and sales plummeted. — 독자가 항의하고 판매가 떨어졌다는 말이 아니다. 수요가 치솟았다고 했다.",
+      "④ Sales of the installments rose dramatically. — 샘 웰러가 나오자 수요가 치솟아 회마다 4만 부쯤 찍었다고 나와 있다."
+     ],
+     "trap": "무엇이 일어난 순서인지 본다. 샘 웰러가 나온 뒤 수요가 치솟았다.",
+     "trans": "빅토리아 시대 영국의 가장 유명한 소설 가운데 많은 것은 처음에는 책으로 출간되지 않았습니다. 찰스 디킨스의 경력은 1836년에 픽윅 페이퍼스(The Pickwick Papers)로 시작됐는데, 이는 32쪽짜리 월간 연재물(각 1실링, 초록 종이 표지로 묶음)로 나왔습니다. 초기 호의 판매는 부진했지만, 디킨스가 4회차에 우스운 하인 샘 웰러를 등장시킨 뒤 수요가 치솟았고, 연재가 끝날 무렵 출판사는 회마다 약 4만 부를 찍고 있었습니다. 연재 출간은 디킨스 경력의 뼈대로 남았고, 윌리엄 메이크피스 새커리와 엘리자베스 개스켈 같은 동시대 작가도 대개 같은 방식으로 출간했습니다.\n그 형식은 경제적인 이점을 줬습니다. 3권짜리 완결 소설(대개 1기니 반)을 살 수 없던 독자는 조금씩 살 수 있었고, 출판사는 비용을 차츰 되찾을 수 있었습니다. 각 회차에 묶인 광고는 추가 수입을 줬습니다.\n연재는 소설 자체의 모습도 바꿨습니다. 각 회차마다 독자가 돌아오게 해야 했으므로 작가는 회차를 긴장감이나 풀리지 않은 질문으로 끝내는 법을 배웠고, 달마다 다시 만날 수 있는 개성 있는 조연을 많이 유지했습니다. 출간보다 몇 회차만 앞서 쓰면서 디킨스는 독자의 반응에 답할 수 있었고, 편지나 부진한 판매에 따라 계획을 바꾸기도 했습니다. 비평가는 많은 빅토리아 소설의 느슨하고 일화적인 구조가 때로는 흠으로 깎아내려졌지만, 소설이 쓰이고 읽힌 조건에 대한 합리적인 [u]adaptation[/u]이었다고 주장했습니다.\n내가 이 소설을 가르칠 때 학생은 첫 독자가 새 장을 한 달씩 기다렸다는 것에 흔히 놀랍니다. 읽는 경험은 또 이제는 드문 방식으로 함께 나누는 것이었습니다. 새 회차는 가족이 함께 이야기하고, 글을 읽지 못하는 사람에게 소리 내어 읽어 주고, 다음 회차가 나오기 전에 언론에서 논쟁할 수 있었습니다. 어떤 평론가는 이를 텔레비전 연속극을 매주 따라가는 것에 비유했고, 그 비교는 적절합니다. 두 경우 모두 내는 리듬이 작품 뜻의 일부가 됩니다.\n첫 문단에 따르면, 디킨스가 샘 웰러를 등장시킨 뒤 무슨 일이 일어났는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "The underlined word \"adaptation\" is closest in meaning to:",
+     "passage": "Many of the most illustrious novels of Victorian England were not first published as books at all. Charles Dickens's career was launched in 1836 with The Pickwick Papers, which appeared in monthly installments of thirty-two pages (each costing a shilling and bound in green paper covers). Sales of the early numbers were lackluster, but after Dickens introduced the comic servant Sam Weller in the fourth installment, demand soared, and by the end of the run the publisher was printing some forty thousand copies of each part. Serial publication would remain the backbone of Dickens's career, and contemporaries such as William Makepeace Thackeray and Elizabeth Gaskell published in much the same way.\nThe format conferred economic advantages. Readers who could not afford a complete novel in three volumes (which typically cost a guinea and a half) could buy it piece by piece, and publishers could recoup their costs gradually. Advertisements bound into each installment furnished additional revenue.\nSerialization also shaped the novels themselves. Because each part had to entice readers to return, authors learned to end installments with suspense or an unresolved question, and to sustain sprawling casts of idiosyncratic minor characters who could be revisited from month to month. Writing only a few installments ahead of publication, Dickens could respond to readers' reactions, and he occasionally altered his plans in response to letters or flagging sales. Critics have argued that the loose, episodic structure of many Victorian novels, sometimes disparaged as a defect, was a rational [u]adaptation[/u] to the conditions under which they were written and read.\nWhen I teach these novels, students are often astonished that the first readers waited a month for each new chapter. The experience of reading was also communal in a manner that is now scarce. A new installment could be discussed by families, read aloud to those who could not read, and debated in the press before the next appeared. Some commentators have likened it to following a television series week by week, and the comparison is apt — in both cases, the rhythm of release becomes part of the work's meaning.",
+     "options": [
+      "adjustment",
+      "imitation",
+      "translation",
+      "accident"
+     ],
+     "answer": 1,
+     "key": "adaptation은 '(조건에) 맞춰 바꿈, 적응'이라는 뜻이다. 느슨한 구조가 흠이 아니라 연재라는 조건에 '맞춘' 합리적 결과라는 뜻이다.",
+     "why": [
+      "① adjustment — '맞춤, 조정'이라는 뜻으로, 느슨한 구조가 연재 조건에 맞춘 합리적 결과라는 내용에 맞다.",
+      "② imitation — '흉내'라는 뜻으로, 조건에 맞췄다는 뜻이 아니다.",
+      "③ translation — '번역'이라는 뜻으로, 조건에 맞췄다는 뜻이 아니다.",
+      "④ accident — '우연'이라는 뜻으로, rational(합리적인)과 맞지 않는다."
+     ],
+     "trap": "밑줄 친 말 앞의 말(rational)이 뜻을 정한다. 우연이 아니라 조건에 맞춘 합리적 결과이다.",
+     "trans": "빅토리아 시대 영국의 가장 유명한 소설 가운데 많은 것은 처음에는 책으로 출간되지 않았습니다. 찰스 디킨스의 경력은 1836년에 픽윅 페이퍼스(The Pickwick Papers)로 시작됐는데, 이는 32쪽짜리 월간 연재물(각 1실링, 초록 종이 표지로 묶음)로 나왔습니다. 초기 호의 판매는 부진했지만, 디킨스가 4회차에 우스운 하인 샘 웰러를 등장시킨 뒤 수요가 치솟았고, 연재가 끝날 무렵 출판사는 회마다 약 4만 부를 찍고 있었습니다. 연재 출간은 디킨스 경력의 뼈대로 남았고, 윌리엄 메이크피스 새커리와 엘리자베스 개스켈 같은 동시대 작가도 대개 같은 방식으로 출간했습니다.\n그 형식은 경제적인 이점을 줬습니다. 3권짜리 완결 소설(대개 1기니 반)을 살 수 없던 독자는 조금씩 살 수 있었고, 출판사는 비용을 차츰 되찾을 수 있었습니다. 각 회차에 묶인 광고는 추가 수입을 줬습니다.\n연재는 소설 자체의 모습도 바꿨습니다. 각 회차마다 독자가 돌아오게 해야 했으므로 작가는 회차를 긴장감이나 풀리지 않은 질문으로 끝내는 법을 배웠고, 달마다 다시 만날 수 있는 개성 있는 조연을 많이 유지했습니다. 출간보다 몇 회차만 앞서 쓰면서 디킨스는 독자의 반응에 답할 수 있었고, 편지나 부진한 판매에 따라 계획을 바꾸기도 했습니다. 비평가는 많은 빅토리아 소설의 느슨하고 일화적인 구조가 때로는 흠으로 깎아내려졌지만, 소설이 쓰이고 읽힌 조건에 대한 합리적인 [u]adaptation[/u]이었다고 주장했습니다.\n내가 이 소설을 가르칠 때 학생은 첫 독자가 새 장을 한 달씩 기다렸다는 것에 흔히 놀랍니다. 읽는 경험은 또 이제는 드문 방식으로 함께 나누는 것이었습니다. 새 회차는 가족이 함께 이야기하고, 글을 읽지 못하는 사람에게 소리 내어 읽어 주고, 다음 회차가 나오기 전에 언론에서 논쟁할 수 있었습니다. 어떤 평론가는 이를 텔레비전 연속극을 매주 따라가는 것에 비유했고, 그 비교는 적절합니다. 두 경우 모두 내는 리듬이 작품 뜻의 일부가 됩니다.\n밑줄 친 말 \"adaptation\"과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 29,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the passage mainly about?",
+     "passage": "Many of the most illustrious novels of Victorian England were not first published as books at all. Charles Dickens's career was launched in 1836 with The Pickwick Papers, which appeared in monthly installments of thirty-two pages (each costing a shilling and bound in green paper covers). Sales of the early numbers were lackluster, but after Dickens introduced the comic servant Sam Weller in the fourth installment, demand soared, and by the end of the run the publisher was printing some forty thousand copies of each part. Serial publication would remain the backbone of Dickens's career, and contemporaries such as William Makepeace Thackeray and Elizabeth Gaskell published in much the same way.\nThe format conferred economic advantages. Readers who could not afford a complete novel in three volumes (which typically cost a guinea and a half) could buy it piece by piece, and publishers could recoup their costs gradually. Advertisements bound into each installment furnished additional revenue.\nSerialization also shaped the novels themselves. Because each part had to entice readers to return, authors learned to end installments with suspense or an unresolved question, and to sustain sprawling casts of idiosyncratic minor characters who could be revisited from month to month. Writing only a few installments ahead of publication, Dickens could respond to readers' reactions, and he occasionally altered his plans in response to letters or flagging sales. Critics have argued that the loose, episodic structure of many Victorian novels, sometimes disparaged as a defect, was a rational [u]adaptation[/u] to the conditions under which they were written and read.\nWhen I teach these novels, students are often astonished that the first readers waited a month for each new chapter. The experience of reading was also communal in a manner that is now scarce. A new installment could be discussed by families, read aloud to those who could not read, and debated in the press before the next appeared. Some commentators have likened it to following a television series week by week, and the comparison is apt — in both cases, the rhythm of release becomes part of the work's meaning.",
+     "options": [
+      "the childhood ordeals that inspired Dickens's characters",
+      "the way the high price of three-volume novels limited their readership in Victorian England",
+      "the way modern television borrowed the structure of Victorian novels",
+      "the way serial publication shaped Victorian novels and how they were read"
+     ],
+     "answer": 4,
+     "key": "월간 연재가 가격·수익(경제), 결말과 인물 구성(작품), 함께 읽는 경험(독서)까지 바꾼 것을 다룬 글이다.",
+     "why": [
+      "① the childhood ordeals that inspired Dickens's characters — 디킨스 인물의 영감이 된 어린 시절 고난이 글의 중심이 아니다.",
+      "② the way the high price of three-volume novels limited their readership in Victorian England — 3권짜리 소설의 높은 값이 독자를 제한했다는 것만 다룬 글이 아니다. 연재의 경제·작품·독서까지 다룬다.",
+      "③ the way modern television borrowed the structure of Victorian novels — 텔레비전과의 비교는 마지막에 한 번 나오는 비유이다.",
+      "④ the way serial publication shaped Victorian novels and how they were read — 연재 출간이 빅토리아 소설과 읽는 방식을 어떻게 바꿨는지 다룬 글이다."
+     ],
+     "trap": "글의 중심은 무엇에 대한 글인가이다. 텔레비전 비교는 마지막 비유일 뿐이다.",
+     "trans": "빅토리아 시대 영국의 가장 유명한 소설 가운데 많은 것은 처음에는 책으로 출간되지 않았습니다. 찰스 디킨스의 경력은 1836년에 픽윅 페이퍼스(The Pickwick Papers)로 시작됐는데, 이는 32쪽짜리 월간 연재물(각 1실링, 초록 종이 표지로 묶음)로 나왔습니다. 초기 호의 판매는 부진했지만, 디킨스가 4회차에 우스운 하인 샘 웰러를 등장시킨 뒤 수요가 치솟았고, 연재가 끝날 무렵 출판사는 회마다 약 4만 부를 찍고 있었습니다. 연재 출간은 디킨스 경력의 뼈대로 남았고, 윌리엄 메이크피스 새커리와 엘리자베스 개스켈 같은 동시대 작가도 대개 같은 방식으로 출간했습니다.\n그 형식은 경제적인 이점을 줬습니다. 3권짜리 완결 소설(대개 1기니 반)을 살 수 없던 독자는 조금씩 살 수 있었고, 출판사는 비용을 차츰 되찾을 수 있었습니다. 각 회차에 묶인 광고는 추가 수입을 줬습니다.\n연재는 소설 자체의 모습도 바꿨습니다. 각 회차마다 독자가 돌아오게 해야 했으므로 작가는 회차를 긴장감이나 풀리지 않은 질문으로 끝내는 법을 배웠고, 달마다 다시 만날 수 있는 개성 있는 조연을 많이 유지했습니다. 출간보다 몇 회차만 앞서 쓰면서 디킨스는 독자의 반응에 답할 수 있었고, 편지나 부진한 판매에 따라 계획을 바꾸기도 했습니다. 비평가는 많은 빅토리아 소설의 느슨하고 일화적인 구조가 때로는 흠으로 깎아내려졌지만, 소설이 쓰이고 읽힌 조건에 대한 합리적인 [u]adaptation[/u]이었다고 주장했습니다.\n내가 이 소설을 가르칠 때 학생은 첫 독자가 새 장을 한 달씩 기다렸다는 것에 흔히 놀랍니다. 읽는 경험은 또 이제는 드문 방식으로 함께 나누는 것이었습니다. 새 회차는 가족이 함께 이야기하고, 글을 읽지 못하는 사람에게 소리 내어 읽어 주고, 다음 회차가 나오기 전에 언론에서 논쟁할 수 있었습니다. 어떤 평론가는 이를 텔레비전 연속극을 매주 따라가는 것에 비유했고, 그 비교는 적절합니다. 두 경우 모두 내는 리듬이 작품 뜻의 일부가 됩니다.\n이 글은 주로 무엇에 대한 글인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (30~32번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[30-32] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the underlined parts Ⓐ~Ⓓ is grammatically INCORRECT?",
+     "passage": "Popular self-help literature often avers that imagining success vividly will help bring it about. The psychologist Gabriele Oettingen has spent decades scrutinizing that claim, and her findings suggest that it is, at best, partial. In a series of studies, people who indulged in especially positive fantasies about the future, Ⓐ[u]whether[/u] about finding a job, recovering from surgery, or winning the affection of someone they admired, tended to fare worse than those whose expectations were more circumspect. Graduates who fantasized most glowingly about landing their ideal job (to take one example) submitted fewer applications and received fewer offers two years later.\nOettingen's explanation is that pleasant fantasies allow the mind to savor a goal as if it Ⓑ[u]had[/u] already been achieved. In experiments measuring blood pressure, participants who wallowed in positive fantasies showed diminished signs of physiological energization, Ⓒ[u]suggesting[/u] that the imagined success had partly sapped the motivation needed to pursue the real thing.\nShe does not conclude that people should abandon their dreams. Instead, she advocates a technique she calls mental contrasting. People first imagine the desired outcome and then deliberately identify the principal obstacle within themselves that stands in the way, such as a tendency to procrastinate or a fear of rejection. Juxtaposing the two images appears to fortify commitment to goals that are feasible and to help people disengage from goals that are not. Combined with specific plans for overcoming the obstacle, the method has been tested in studies Ⓓ[u]involved[/u] students, patients, and employees, with encouraging results.\nI have tried the technique myself before difficult deadlines, and the obstacle I identify is nearly always the same — my own procrastination. The research confounds a cultural message that equates optimism with success. Expectations, in Oettingen's account, are not the problem; people who judge their chances realistically and still expect to succeed tend to work hard. What erodes effort is fantasy that floats untethered from the reality it must eventually confront.",
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ"
+     ],
+     "answer": 4,
+     "key": "연구는 학생·환자·직원을 '포함하는' 것이라 능동의 현재분사 involving이 studies를 꾸며야 한다. involved라면 연구가 무엇에 휘말렸다는 수동이 되어 뒤 목적어와 맞지 않는다.",
+     "why": [
+      "① Ⓐ — whether about A, B, or C 꼴로 맞다.",
+      "② Ⓑ — as if 뒤에는 had (been achieved) 꼴의 가정법 과거완료가 와서 맞다.",
+      "③ Ⓒ — suggesting은 앞 절의 내용을 받는 분사구문으로 맞다.",
+      "④ Ⓓ — studies는 학생·환자·직원을 '포함하는' 것이므로 involving이 맞다. involved는 틀렸다."
+     ],
+     "trap": "분사가 능동인지 수동인지 본다. 연구는 사람을 포함하는 쪽이다.",
+     "trans": "대중 자기계발서는 성공을 생생하게 그리는 것이 성공을 가져오는 데 도움이 될 것이라고 흔히 말합니다. 심리학자 가브리엘레 외팅겐은 그 주장을 수십 년 동안 샅샅이 살펴봤고, 그 결과를 보면 그 주장은 기껏해야 일부만 옳습니다. 일련의 연구에서 미래에 대해 특히 좋은 상상을 한 사람은 Ⓐ[u]whether[/u] 직장을 찾는 것, 수술에서 회복하는 것, 존경하는 사람의 호감을 얻는 것, 그 무엇에 관한 것이든 간에, 기대가 더 조심스러웠던 사람보다 결과가 더 나쁜 경향이 있었습니다. 이상적인 직장을 얻는 것을 가장 환하게 상상한 졸업생은(한 예를 들면) 2년 뒤에 지원서를 덜 내고 제안을 덜 받았습니다.\n외팅겐의 설명은 이렇습니다. 즐거운 상상은 마음이 목표를 이미 이룬 것처럼 Ⓑ[u]had[/u] 맛보게 합니다. 혈압을 재는 실험에서 좋은 상상에 빠진 참가자는 생리적 에너지가 줄었다는 징후를 보였는데, 이는 상상한 성공이 진짜 목표를 좇는 데 필요한 동기를 일부 빼앗았다는 것을 Ⓒ[u]suggesting[/u]합니다.\n그녀는 사람들이 꿈을 버려야 한다고 결론 내리지 않습니다. 대신 그녀는 정신적 대조라 부르는 기법을 내세웁니다. 사람들은 먼저 바라는 결과를 상상한 뒤, 미루는 버릇이나 거절당하는 것에 대한 두려움처럼 길을 막는 자기 안의 주된 장애물을 일부러 찾습니다. 두 이미지를 나란히 두는 것은 이룰 수 있는 목표에 대한 약속을 굳게 하고, 이룰 수 없는 목표에서는 손을 떼게 하는 듯합니다. 장애물을 넘는 구체적인 계획과 함께 그 방법은 학생, 환자, 직원을 Ⓓ[u]involved[/u] 연구에서 시험됐고, 고무적인 결과가 나왔습니다.\n나는 어려운 마감 전에 그 기법을 직접 써 본 적이 있는데, 내가 찾는 장애물은 거의 늘 같습니다. 바로 내 미루는 버릇입니다. 그 연구는 낙관을 성공과 같은 것으로 보는 문화적 메시지를 뒤집습니다. 외팅겐의 설명에서 기대는 문제가 아닙니다. 자기 가능성을 현실적으로 판단하면서도 성공하리라 기대하는 사람은 열심히 일하는 경향이 있습니다. 노력을 갉아먹는 것은 결국 마주해야 할 현실에서 떨어져 떠다니는 상상입니다.\n밑줄 친 Ⓐ~Ⓓ 가운데 문법적으로 틀린 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 31,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, what does mental contrasting involve?",
+     "passage": "Popular self-help literature often avers that imagining success vividly will help bring it about. The psychologist Gabriele Oettingen has spent decades scrutinizing that claim, and her findings suggest that it is, at best, partial. In a series of studies, people who indulged in especially positive fantasies about the future, Ⓐ[u]whether[/u] about finding a job, recovering from surgery, or winning the affection of someone they admired, tended to fare worse than those whose expectations were more circumspect. Graduates who fantasized most glowingly about landing their ideal job (to take one example) submitted fewer applications and received fewer offers two years later.\nOettingen's explanation is that pleasant fantasies allow the mind to savor a goal as if it Ⓑ[u]had[/u] already been achieved. In experiments measuring blood pressure, participants who wallowed in positive fantasies showed diminished signs of physiological energization, Ⓒ[u]suggesting[/u] that the imagined success had partly sapped the motivation needed to pursue the real thing.\nShe does not conclude that people should abandon their dreams. Instead, she advocates a technique she calls mental contrasting. People first imagine the desired outcome and then deliberately identify the principal obstacle within themselves that stands in the way, such as a tendency to procrastinate or a fear of rejection. Juxtaposing the two images appears to fortify commitment to goals that are feasible and to help people disengage from goals that are not. Combined with specific plans for overcoming the obstacle, the method has been tested in studies Ⓓ[u]involved[/u] students, patients, and employees, with encouraging results.\nI have tried the technique myself before difficult deadlines, and the obstacle I identify is nearly always the same — my own procrastination. The research confounds a cultural message that equates optimism with success. Expectations, in Oettingen's account, are not the problem; people who judge their chances realistically and still expect to succeed tend to work hard. What erodes effort is fantasy that floats untethered from the reality it must eventually confront.",
+     "options": [
+      "supplanting positive fantasies with pessimistic forecasts",
+      "imagining a desired outcome and then identifying an inner obstacle",
+      "measuring one's blood pressure before setting a goal",
+      "relinquishing any goal that seems arduous to attain"
+     ],
+     "answer": 2,
+     "key": "셋째 문단에 먼저 바라는 결과를 떠올린 뒤 그 길을 막는 자기 안의 장애물을 일부러 찾는 기법이라고 나와 있다.",
+     "why": [
+      "① supplanting positive fantasies with pessimistic forecasts — 좋은 상상을 비관적인 예측으로 바꾼다는 말이 아니다.",
+      "② imagining a desired outcome and then identifying an inner obstacle — 바라는 결과를 떠올린 뒤 자기 안의 장애물을 찾는다고 나와 있다.",
+      "③ measuring one's blood pressure before setting a goal — 목표를 세우기 전에 혈압을 잰다는 말이 아니다. 혈압은 상상 연구의 측정이다.",
+      "④ relinquishing any goal that seems arduous to attain — 이루기 어려워 보이는 목표를 버린다는 말이 아니다. 꿈을 버리라는 것이 아니라고 분명히 했다."
+     ],
+     "trap": "글에 나온 정의를 그대로 찾는다. 결과를 떠올리고 장애물을 찾는 것이다.",
+     "trans": "대중 자기계발서는 성공을 생생하게 그리는 것이 성공을 가져오는 데 도움이 될 것이라고 흔히 말합니다. 심리학자 가브리엘레 외팅겐은 그 주장을 수십 년 동안 샅샅이 살펴봤고, 그 결과를 보면 그 주장은 기껏해야 일부만 옳습니다. 일련의 연구에서 미래에 대해 특히 좋은 상상을 한 사람은 Ⓐ[u]whether[/u] 직장을 찾는 것, 수술에서 회복하는 것, 존경하는 사람의 호감을 얻는 것, 그 무엇에 관한 것이든 간에, 기대가 더 조심스러웠던 사람보다 결과가 더 나쁜 경향이 있었습니다. 이상적인 직장을 얻는 것을 가장 환하게 상상한 졸업생은(한 예를 들면) 2년 뒤에 지원서를 덜 내고 제안을 덜 받았습니다.\n외팅겐의 설명은 이렇습니다. 즐거운 상상은 마음이 목표를 이미 이룬 것처럼 Ⓑ[u]had[/u] 맛보게 합니다. 혈압을 재는 실험에서 좋은 상상에 빠진 참가자는 생리적 에너지가 줄었다는 징후를 보였는데, 이는 상상한 성공이 진짜 목표를 좇는 데 필요한 동기를 일부 빼앗았다는 것을 Ⓒ[u]suggesting[/u]합니다.\n그녀는 사람들이 꿈을 버려야 한다고 결론 내리지 않습니다. 대신 그녀는 정신적 대조라 부르는 기법을 내세웁니다. 사람들은 먼저 바라는 결과를 상상한 뒤, 미루는 버릇이나 거절당하는 것에 대한 두려움처럼 길을 막는 자기 안의 주된 장애물을 일부러 찾습니다. 두 이미지를 나란히 두는 것은 이룰 수 있는 목표에 대한 약속을 굳게 하고, 이룰 수 없는 목표에서는 손을 떼게 하는 듯합니다. 장애물을 넘는 구체적인 계획과 함께 그 방법은 학생, 환자, 직원을 Ⓓ[u]involved[/u] 연구에서 시험됐고, 고무적인 결과가 나왔습니다.\n나는 어려운 마감 전에 그 기법을 직접 써 본 적이 있는데, 내가 찾는 장애물은 거의 늘 같습니다. 바로 내 미루는 버릇입니다. 그 연구는 낙관을 성공과 같은 것으로 보는 문화적 메시지를 뒤집습니다. 외팅겐의 설명에서 기대는 문제가 아닙니다. 자기 가능성을 현실적으로 판단하면서도 성공하리라 기대하는 사람은 열심히 일하는 경향이 있습니다. 노력을 갉아먹는 것은 결국 마주해야 할 현실에서 떨어져 떠다니는 상상입니다.\n글에 따르면, 정신적 대조란 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "Popular self-help literature often avers that imagining success vividly will help bring it about. The psychologist Gabriele Oettingen has spent decades scrutinizing that claim, and her findings suggest that it is, at best, partial. In a series of studies, people who indulged in especially positive fantasies about the future, Ⓐ[u]whether[/u] about finding a job, recovering from surgery, or winning the affection of someone they admired, tended to fare worse than those whose expectations were more circumspect. Graduates who fantasized most glowingly about landing their ideal job (to take one example) submitted fewer applications and received fewer offers two years later.\nOettingen's explanation is that pleasant fantasies allow the mind to savor a goal as if it Ⓑ[u]had[/u] already been achieved. In experiments measuring blood pressure, participants who wallowed in positive fantasies showed diminished signs of physiological energization, Ⓒ[u]suggesting[/u] that the imagined success had partly sapped the motivation needed to pursue the real thing.\nShe does not conclude that people should abandon their dreams. Instead, she advocates a technique she calls mental contrasting. People first imagine the desired outcome and then deliberately identify the principal obstacle within themselves that stands in the way, such as a tendency to procrastinate or a fear of rejection. Juxtaposing the two images appears to fortify commitment to goals that are feasible and to help people disengage from goals that are not. Combined with specific plans for overcoming the obstacle, the method has been tested in studies Ⓓ[u]involved[/u] students, patients, and employees, with encouraging results.\nI have tried the technique myself before difficult deadlines, and the obstacle I identify is nearly always the same — my own procrastination. The research confounds a cultural message that equates optimism with success. Expectations, in Oettingen's account, are not the problem; people who judge their chances realistically and still expect to succeed tend to work hard. What erodes effort is fantasy that floats untethered from the reality it must eventually confront.",
+     "options": [
+      "People with low expectations of success usually work the hardest.",
+      "Oettingen believes that optimism of any kind invariably culminates in failure.",
+      "Positive fantasies increase physiological energy before a difficult task.",
+      "Merely visualizing success is unlikely to be enough to reach a difficult goal."
+     ],
+     "answer": 4,
+     "key": "성공을 생생하게 그리기만 한 사람은 지원서를 덜 내고 에너지도 줄었다고 했다. 그리기만으로는 어려운 목표에 닿기 어렵다고 알 수 있다.",
+     "why": [
+      "① People with low expectations of success usually work the hardest. — 기대가 낮은 사람이 가장 열심히 일한다는 말은 글에 없다. 현실적이면서 기대가 높은 사람이 열심히 한다고 했다.",
+      "② Oettingen believes that optimism of any kind invariably culminates in failure. — 낙관이 늘 실패로 간다는 보기는 지나치다. 외팅겐은 꿈을 버리라고 하지 않았다.",
+      "③ Positive fantasies increase physiological energy before a difficult task. — 좋은 상상은 오히려 생리적 에너지를 줄였다고 했다. 거꾸로이다.",
+      "④ Merely visualizing success is unlikely to be enough to reach a difficult goal. — 성공을 그리기만 한 사람은 지원서를 덜 내고 에너지도 줄었다고 했다. 그리기만으로는 어려운 목표에 닿기 어렵다고 알 수 있다."
+     ],
+     "trap": "글에서 읽어내는 문제는 연구 결과에서 읽는다. 그리기만 한 사람은 덜 움직였다.",
+     "trans": "대중 자기계발서는 성공을 생생하게 그리는 것이 성공을 가져오는 데 도움이 될 것이라고 흔히 말합니다. 심리학자 가브리엘레 외팅겐은 그 주장을 수십 년 동안 샅샅이 살펴봤고, 그 결과를 보면 그 주장은 기껏해야 일부만 옳습니다. 일련의 연구에서 미래에 대해 특히 좋은 상상을 한 사람은 Ⓐ[u]whether[/u] 직장을 찾는 것, 수술에서 회복하는 것, 존경하는 사람의 호감을 얻는 것, 그 무엇에 관한 것이든 간에, 기대가 더 조심스러웠던 사람보다 결과가 더 나쁜 경향이 있었습니다. 이상적인 직장을 얻는 것을 가장 환하게 상상한 졸업생은(한 예를 들면) 2년 뒤에 지원서를 덜 내고 제안을 덜 받았습니다.\n외팅겐의 설명은 이렇습니다. 즐거운 상상은 마음이 목표를 이미 이룬 것처럼 Ⓑ[u]had[/u] 맛보게 합니다. 혈압을 재는 실험에서 좋은 상상에 빠진 참가자는 생리적 에너지가 줄었다는 징후를 보였는데, 이는 상상한 성공이 진짜 목표를 좇는 데 필요한 동기를 일부 빼앗았다는 것을 Ⓒ[u]suggesting[/u]합니다.\n그녀는 사람들이 꿈을 버려야 한다고 결론 내리지 않습니다. 대신 그녀는 정신적 대조라 부르는 기법을 내세웁니다. 사람들은 먼저 바라는 결과를 상상한 뒤, 미루는 버릇이나 거절당하는 것에 대한 두려움처럼 길을 막는 자기 안의 주된 장애물을 일부러 찾습니다. 두 이미지를 나란히 두는 것은 이룰 수 있는 목표에 대한 약속을 굳게 하고, 이룰 수 없는 목표에서는 손을 떼게 하는 듯합니다. 장애물을 넘는 구체적인 계획과 함께 그 방법은 학생, 환자, 직원을 Ⓓ[u]involved[/u] 연구에서 시험됐고, 고무적인 결과가 나왔습니다.\n나는 어려운 마감 전에 그 기법을 직접 써 본 적이 있는데, 내가 찾는 장애물은 거의 늘 같습니다. 바로 내 미루는 버릇입니다. 그 연구는 낙관을 성공과 같은 것으로 보는 문화적 메시지를 뒤집습니다. 외팅겐의 설명에서 기대는 문제가 아닙니다. 자기 가능성을 현실적으로 판단하면서도 성공하리라 기대하는 사람은 열심히 일하는 경향이 있습니다. 노력을 갉아먹는 것은 결국 마주해야 할 현실에서 떨어져 떠다니는 상상입니다.\n글에서 알 수 있는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (33~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2,
+   "instr": "[33-35] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 33,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the second paragraph, how did the Japanese participants perform in the recognition test?",
+     "passage": "People from disparate cultures may, in some respects, literally perceive the world differently. A well-known experiment published in 2001 by the psychologists Takahiko Masuda and Richard Nisbett points in that direction. Japanese and American university students watched short animated scenes of an underwater environment featuring a few large, fast-moving fish together with smaller creatures, plants, rocks, and bubbles. Afterward, they were asked to describe what they had seen.\nThe American participants tended to commence with the most salient objects, typically by mentioning the big fish. The Japanese participants were more likely to begin with the setting, describing the water, the color of the background, or the plants, and they made more statements about relationships between the fish and their surroundings. In a subsequent recognition test, the Japanese participants were less accurate at identifying a previously seen fish when it appeared against an unfamiliar background, whereas the Americans' recognition was relatively unaffected by the change of context.\nNisbett and his colleagues interpret such findings as evidence of two broad cognitive styles. Analytic thinking (which they associate with Western societies) focuses on objects and their attributes, detaching them from their context. Holistic thinking (which they associate with East Asian societies) attends to the field as a whole and to the relations among its elements. They trace the difference partly to [u]divergent[/u] social traditions, contrasting cultures that emphasize individual independence with those that emphasize interdependence.\nThe thesis has drawn trenchant criticism. Some researchers argue that the differences, although statistically reliable, are modest, that variation within each culture is substantial, and that labels such as Western and East Asian obscure immense heterogeneity. Others note that cognitive styles can shift with circumstance — people primed to think about relationships become more holistic, regardless of where they grew up. Even so, the studies have helped persuade psychologists that findings drawn from Western university students cannot automatically be assumed to describe human beings in general.",
+     "options": [
+      "They recognized the fish more accurately than the Americans in every case.",
+      "They ignored the background in their descriptions.",
+      "They were less accurate when a fish appeared on an unfamiliar background.",
+      "They were unaffected when the background behind a fish changed."
+     ],
+     "answer": 3,
+     "key": "둘째 문단에 일본 참가자는 전에 본 물고기가 낯선 배경에 나오면 덜 정확했고, 미국 참가자는 배경이 바뀌어도 별로 영향을 받지 않았다고 나와 있다.",
+     "why": [
+      "① They recognized the fish more accurately than the Americans in every case. — 모든 경우에 미국 참가자보다 더 정확했다는 말은 글에 없다.",
+      "② They ignored the background in their descriptions. — 일본 참가자는 오히려 배경부터 말했다고 했다.",
+      "③ They were less accurate when a fish appeared on an unfamiliar background. — 전에 본 물고기가 낯선 배경에 나오면 덜 정확했다고 나와 있다.",
+      "④ They were unaffected when the background behind a fish changed. — 배경이 바뀌어도 영향을 받지 않았다는 것은 미국 참가자 쪽 설명이다."
+     ],
+     "trap": "일본 참가자와 미국 참가자를 구분한다. 배경이 바뀌면 덜 정확해진 쪽은 일본 참가자이다.",
+     "trans": "문화가 다른 사람들은 어떤 면에서는 말 그대로 세상을 다르게 느낄 수 있습니다. 2001년에 심리학자 다카히코 마스다와 리처드 니스벳이 발표한 잘 알려진 실험이 그 방향을 가리킵니다. 일본과 미국의 대학생은 큰 물고기 몇 마리가 빠르게 움직이고 작은 생물, 식물, 바위, 거품이 있는 수중 환경의 짧은 애니메이션 장면을 봤습니다. 그 뒤에 본 것을 말해 달라는 요청을 받았습니다.\n미국 참가자는 가장 눈에 띄는 물건, 대개 큰 물고기부터 말하는 경향이 있었습니다. 일본 참가자는 배경부터 말할 가능성이 더 컸는데, 물, 배경 색, 식물을 말하고, 물고기와 주변 사이의 관계에 대해 더 많은 말을 했습니다. 뒤이은 알아보기 시험에서 일본 참가자는 전에 본 물고기가 낯선 배경에 나오면 덜 정확했고, 미국 참가자는 배경이 바뀌어도 알아보는 데 별로 영향을 받지 않았습니다.\n니스벳과 동료는 이런 결과를 두 가지 넓은 생각 방식의 증거로 봅니다. 분석적 사고(서양 사회와 이어지는 것)는 물건과 그 속성에 초점을 맞추고 배경에서 떼어 냅니다. 전체적 사고(동아시아 사회와 이어지는 것)는 전체 장면과 그 요소 사이의 관계에 주목합니다. 그들은 그 차이를 일부는 [u]divergent[/u]한 사회 전통에서 찾는데, 개인의 독립을 강조하는 문화와 상호 의존을 강조하는 문화를 대비합니다.\n그 주장은 날카로운 비판을 받았습니다. 어떤 연구자는 차이가 통계적으로 믿을 만하지만 작고, 각 문화 안의 차이가 크며, 서양과 동아시아 같은 이름이 엄청난 다양성을 가린다고 주장합니다. 다른 이는 생각 방식이 상황에 따라 바뀔 수 있다고 말합니다. 관계에 대해 생각하게 된 사람은 자란 곳과 상관없이 더 전체적으로 생각하게 됩니다. 그럼에도 그 연구는 서양 대학생에게서 얻은 결과가 인류 전체를 말한다고 자동으로 여길 수 없다는 것을 심리학자가 믿게 하는 데 이바지했습니다.\n둘째 문단에 따르면, 일본 참가자는 알아보기 시험에서 어떻게 했는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 2,
+     "type": "독해",
+     "stem": "The underlined word \"divergent\" is closest in meaning to:",
+     "passage": "People from disparate cultures may, in some respects, literally perceive the world differently. A well-known experiment published in 2001 by the psychologists Takahiko Masuda and Richard Nisbett points in that direction. Japanese and American university students watched short animated scenes of an underwater environment featuring a few large, fast-moving fish together with smaller creatures, plants, rocks, and bubbles. Afterward, they were asked to describe what they had seen.\nThe American participants tended to commence with the most salient objects, typically by mentioning the big fish. The Japanese participants were more likely to begin with the setting, describing the water, the color of the background, or the plants, and they made more statements about relationships between the fish and their surroundings. In a subsequent recognition test, the Japanese participants were less accurate at identifying a previously seen fish when it appeared against an unfamiliar background, whereas the Americans' recognition was relatively unaffected by the change of context.\nNisbett and his colleagues interpret such findings as evidence of two broad cognitive styles. Analytic thinking (which they associate with Western societies) focuses on objects and their attributes, detaching them from their context. Holistic thinking (which they associate with East Asian societies) attends to the field as a whole and to the relations among its elements. They trace the difference partly to [u]divergent[/u] social traditions, contrasting cultures that emphasize individual independence with those that emphasize interdependence.\nThe thesis has drawn trenchant criticism. Some researchers argue that the differences, although statistically reliable, are modest, that variation within each culture is substantial, and that labels such as Western and East Asian obscure immense heterogeneity. Others note that cognitive styles can shift with circumstance — people primed to think about relationships become more holistic, regardless of where they grew up. Even so, the studies have helped persuade psychologists that findings drawn from Western university students cannot automatically be assumed to describe human beings in general.",
+     "options": [
+      "differing",
+      "ancient",
+      "identical",
+      "harmonious"
+     ],
+     "answer": 1,
+     "key": "divergent는 '서로 갈라지는, 다른'이라는 뜻이다. 개인의 독립을 중시하는 문화와 상호 의존을 중시하는 문화를 대비했다.",
+     "why": [
+      "① differing — '다른'이라는 뜻으로, 독립을 중시하는 문화와 상호 의존을 중시하는 문화를 대비한 내용에 맞다.",
+      "② ancient — '오래된'이라는 뜻으로, 다르다는 뜻이 아니다.",
+      "③ identical — '같은'이라는 뜻으로, 다르다는 뜻과 반대이다.",
+      "④ harmonious — '조화로운'이라는 뜻으로, 다르다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 뒤의 대비(독립을 중시하는 문화와 상호 의존을 중시하는 문화)가 뜻을 정한다. 다르다는 것이다.",
+     "trans": "문화가 다른 사람들은 어떤 면에서는 말 그대로 세상을 다르게 느낄 수 있습니다. 2001년에 심리학자 다카히코 마스다와 리처드 니스벳이 발표한 잘 알려진 실험이 그 방향을 가리킵니다. 일본과 미국의 대학생은 큰 물고기 몇 마리가 빠르게 움직이고 작은 생물, 식물, 바위, 거품이 있는 수중 환경의 짧은 애니메이션 장면을 봤습니다. 그 뒤에 본 것을 말해 달라는 요청을 받았습니다.\n미국 참가자는 가장 눈에 띄는 물건, 대개 큰 물고기부터 말하는 경향이 있었습니다. 일본 참가자는 배경부터 말할 가능성이 더 컸는데, 물, 배경 색, 식물을 말하고, 물고기와 주변 사이의 관계에 대해 더 많은 말을 했습니다. 뒤이은 알아보기 시험에서 일본 참가자는 전에 본 물고기가 낯선 배경에 나오면 덜 정확했고, 미국 참가자는 배경이 바뀌어도 알아보는 데 별로 영향을 받지 않았습니다.\n니스벳과 동료는 이런 결과를 두 가지 넓은 생각 방식의 증거로 봅니다. 분석적 사고(서양 사회와 이어지는 것)는 물건과 그 속성에 초점을 맞추고 배경에서 떼어 냅니다. 전체적 사고(동아시아 사회와 이어지는 것)는 전체 장면과 그 요소 사이의 관계에 주목합니다. 그들은 그 차이를 일부는 [u]divergent[/u]한 사회 전통에서 찾는데, 개인의 독립을 강조하는 문화와 상호 의존을 강조하는 문화를 대비합니다.\n그 주장은 날카로운 비판을 받았습니다. 어떤 연구자는 차이가 통계적으로 믿을 만하지만 작고, 각 문화 안의 차이가 크며, 서양과 동아시아 같은 이름이 엄청난 다양성을 가린다고 주장합니다. 다른 이는 생각 방식이 상황에 따라 바뀔 수 있다고 말합니다. 관계에 대해 생각하게 된 사람은 자란 곳과 상관없이 더 전체적으로 생각하게 됩니다. 그럼에도 그 연구는 서양 대학생에게서 얻은 결과가 인류 전체를 말한다고 자동으로 여길 수 없다는 것을 심리학자가 믿게 하는 데 이바지했습니다.\n밑줄 친 말 \"divergent\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT mentioned as a criticism of the thesis?",
+     "passage": "People from disparate cultures may, in some respects, literally perceive the world differently. A well-known experiment published in 2001 by the psychologists Takahiko Masuda and Richard Nisbett points in that direction. Japanese and American university students watched short animated scenes of an underwater environment featuring a few large, fast-moving fish together with smaller creatures, plants, rocks, and bubbles. Afterward, they were asked to describe what they had seen.\nThe American participants tended to commence with the most salient objects, typically by mentioning the big fish. The Japanese participants were more likely to begin with the setting, describing the water, the color of the background, or the plants, and they made more statements about relationships between the fish and their surroundings. In a subsequent recognition test, the Japanese participants were less accurate at identifying a previously seen fish when it appeared against an unfamiliar background, whereas the Americans' recognition was relatively unaffected by the change of context.\nNisbett and his colleagues interpret such findings as evidence of two broad cognitive styles. Analytic thinking (which they associate with Western societies) focuses on objects and their attributes, detaching them from their context. Holistic thinking (which they associate with East Asian societies) attends to the field as a whole and to the relations among its elements. They trace the difference partly to [u]divergent[/u] social traditions, contrasting cultures that emphasize individual independence with those that emphasize interdependence.\nThe thesis has drawn trenchant criticism. Some researchers argue that the differences, although statistically reliable, are modest, that variation within each culture is substantial, and that labels such as Western and East Asian obscure immense heterogeneity. Others note that cognitive styles can shift with circumstance — people primed to think about relationships become more holistic, regardless of where they grew up. Even so, the studies have helped persuade psychologists that findings drawn from Western university students cannot automatically be assumed to describe human beings in general.",
+     "options": [
+      "The differences between cultures are only modest.",
+      "The variation within each culture is substantial.",
+      "The experiment used too few participants.",
+      "The cognitive styles of individuals can change with circumstances."
+     ],
+     "answer": 3,
+     "key": "넷째 문단의 비판은 차이가 작다, 문화 안의 차이가 크다, 상황에 따라 바뀐다는 것이다. 참가자 수가 적었다는 비판은 글에 없다.",
+     "why": [
+      "① The differences between cultures are only modest. — 차이가 작다는 비판이 넷째 문단에 나와 있다.",
+      "② The variation within each culture is substantial. — 문화 안의 차이가 크다는 비판이 넷째 문단에 나와 있다.",
+      "③ The experiment used too few participants. — 참가자 수가 적었다는 비판은 글에 없다.",
+      "④ The cognitive styles of individuals can change with circumstances. — 상황에 따라 바뀔 수 있다는 비판이 넷째 문단에 나와 있다."
+     ],
+     "trap": "NOT mentioned 문제는 글에 없는 것을 찾는다. 넷째 문단의 세 가지 비판을 확인한다.",
+     "trans": "문화가 다른 사람들은 어떤 면에서는 말 그대로 세상을 다르게 느낄 수 있습니다. 2001년에 심리학자 다카히코 마스다와 리처드 니스벳이 발표한 잘 알려진 실험이 그 방향을 가리킵니다. 일본과 미국의 대학생은 큰 물고기 몇 마리가 빠르게 움직이고 작은 생물, 식물, 바위, 거품이 있는 수중 환경의 짧은 애니메이션 장면을 봤습니다. 그 뒤에 본 것을 말해 달라는 요청을 받았습니다.\n미국 참가자는 가장 눈에 띄는 물건, 대개 큰 물고기부터 말하는 경향이 있었습니다. 일본 참가자는 배경부터 말할 가능성이 더 컸는데, 물, 배경 색, 식물을 말하고, 물고기와 주변 사이의 관계에 대해 더 많은 말을 했습니다. 뒤이은 알아보기 시험에서 일본 참가자는 전에 본 물고기가 낯선 배경에 나오면 덜 정확했고, 미국 참가자는 배경이 바뀌어도 알아보는 데 별로 영향을 받지 않았습니다.\n니스벳과 동료는 이런 결과를 두 가지 넓은 생각 방식의 증거로 봅니다. 분석적 사고(서양 사회와 이어지는 것)는 물건과 그 속성에 초점을 맞추고 배경에서 떼어 냅니다. 전체적 사고(동아시아 사회와 이어지는 것)는 전체 장면과 그 요소 사이의 관계에 주목합니다. 그들은 그 차이를 일부는 [u]divergent[/u]한 사회 전통에서 찾는데, 개인의 독립을 강조하는 문화와 상호 의존을 강조하는 문화를 대비합니다.\n그 주장은 날카로운 비판을 받았습니다. 어떤 연구자는 차이가 통계적으로 믿을 만하지만 작고, 각 문화 안의 차이가 크며, 서양과 동아시아 같은 이름이 엄청난 다양성을 가린다고 주장합니다. 다른 이는 생각 방식이 상황에 따라 바뀔 수 있다고 말합니다. 관계에 대해 생각하게 된 사람은 자란 곳과 상관없이 더 전체적으로 생각하게 됩니다. 그럼에도 그 연구는 서양 대학생에게서 얻은 결과가 인류 전체를 말한다고 자동으로 여길 수 없다는 것을 심리학자가 믿게 하는 데 이바지했습니다.\n다음 가운데 그 주장에 대한 비판으로 글에 나오지 않은 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (36~39번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[36-39] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 36,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the first paragraph, what did Ruskin argue about mass production?",
+     "passage": "By the middle of the nineteenth century, Britain's factories were turning out furniture, textiles, and ornaments in unprecedented quantities, and many critics found the results deplorable. Machine-made goods, they complained, were shoddy in construction and smothered in imitative decoration, while the workers who produced them performed monotonous tasks that afforded no scope for skill or pleasure. The writer John Ruskin (1819–1900) argued that the degradation of the object and the degradation of the worker were inseparable, and his ideas made a profound impression on a young Oxford graduate named William Morris.\nWhen Morris married in 1859, he and the architect Philip Webb designed a house for the couple, and finding nothing in the shops that satisfied him, Morris and his friends decorated it themselves. The experience led him in 1861 to found a firm that produced wallpapers, textiles, stained glass, and furniture by traditional methods. Morris immersed himself in obsolete techniques, reviving vegetable dyes and hand-block printing, and his flowing designs of intertwined leaves and birds remain familiar today. He insisted that people should keep nothing in their homes that they did not know to be useful or believe to be beautiful.\nMorris's enterprise harbored a painful contradiction. Goods made slowly by skilled hands were expensive, and his customers were largely the affluent, whereas the ordinary workers he hoped to emancipate could not afford them. Morris was acutely conscious of this [u]predicament[/u], which helped draw him toward socialism in the 1880s; he came to believe that the conditions of labor could not be reformed without transforming society itself. In his final years he founded the Kelmscott Press (1891), producing exquisitely printed books.\nThe movement his example inspired took its name from the Arts and Crafts Exhibition Society (founded in 1887), and it spread through Britain, Europe, and the United States. Its practitioners championed honest construction, respect for materials, and the dignity of handwork. Ironically, many of its ideals were eventually realized not by rejecting machines but by applying its principles of simplicity and integrity to industrial design — an outcome Morris himself might have regarded with ambivalence.",
+     "options": [
+      "Factories degraded both the goods they produced and the workers who made them.",
+      "Factories should emulate traditional ornament more faithfully.",
+      "Factories would eventually liberate workers from toil.",
+      "Factories made handmade goods too costly to be worthwhile."
+     ],
+     "answer": 1,
+     "key": "첫 문단에 러스킨은 물건의 질이 떨어지는 것과 노동자가 망가지는 것은 떼어 놓을 수 없다고 주장했다고 나와 있다.",
+     "why": [
+      "① Factories degraded both the goods they produced and the workers who made them. — 물건의 질이 떨어지는 것과 노동자가 망가지는 것은 떼어 놓을 수 없다고 러스킨은 주장했다고 나와 있다.",
+      "② Factories should emulate traditional ornament more faithfully. — 공장이 전통 장식을 더 충실히 흉내 내야 한다는 말은 글에 없다.",
+      "③ Factories would eventually liberate workers from toil. — 공장이 노동자를 해방할 것이라는 말은 글에 없다. 오히려 노동자를 망가뜨린다고 했다.",
+      "④ Factories made handmade goods too costly to be worthwhile. — 손으로 만든 물건이 비싸다는 문제는 모리스 쪽 고민이다. 러스킨의 주장이 아니다."
+     ],
+     "trap": "러스킨의 주장과 모리스의 고민을 구분한다. 물건과 노동자가 함께 망가진다는 것은 러스킨의 주장이다.",
+     "trans": "19세기 중반이 되면 영국 공장은 가구, 직물, 장신구를 전에 없던 양으로 만들고 있었고, 많은 비평가는 그 결과가 한심하다고 봤습니다. 기계로 만든 물건은 만들기가 엉성하고 흉내 낸 장식으로 뒤덮였으며, 그것을 만든 노동자는 기술이나 즐거움을 쓸 여지가 없는 단조로운 일을 했다고 그들은 불평했습니다. 작가 존 러스킨(1819~1900)은 물건의 질이 떨어지는 것과 노동자가 망가지는 것은 떼어 놓을 수 없다고 주장했고, 그의 생각은 윌리엄 모리스라는 젊은 옥스퍼드 졸업생에게 깊은 인상을 남겼습니다.\n모리스가 1859년에 결혼했을 때 그와 건축가 필립 웹은 부부를 위한 집을 설계했고, 가게에서 만족스러운 것을 찾지 못하자 모리스와 친구들은 직접 집을 꾸몄습니다. 그 경험은 1861년에 모리스가 전통 방식으로 벽지, 직물, 스테인드글라스, 가구를 만드는 회사를 세우게 했습니다. 모리스는 낡은 기술에 빠져 식물 염료와 손으로 찍는 날염을 되살렸고, 잎과 새가 얽힌 그의 흐르는 디자인은 오늘도 익숙합니다. 그는 사람은 쓸모가 있다고 알거나 아름답다고 믿는 것이 아니면 집에 아무것도 두지 말아야 한다고 고집했습니다.\n모리스의 사업은 쓰라린 모순을 품고 있었습니다. 숙련된 손으로 천천히 만든 물건은 비쌌고, 그의 손님은 주로 부자였으며, 그가 해방하고 싶던 평범한 노동자는 그것을 살 수 없었습니다. 모리스는 이 [u]predicament[/u]를 예리하게 알고 있었고, 그래서 1880년대에 사회주의 쪽으로 끌렸습니다. 사회 자체를 바꾸지 않고는 노동 조건을 고칠 수 없다고 믿게 됐습니다. 말년에는 켈름스콧 출판사(1891년)를 세워 아름답게 인쇄한 책을 만들었습니다.\n그의 본보기가 일으킨 운동은 미술공예전시협회(1887년 설립)에서 이름을 얻었고, 영국, 유럽, 미국으로 퍼졌습니다. 그 실천자는 솔직한 만들기, 재료에 대한 존중, 손일의 품위를 내세웠습니다. 아이러니하게도 그 이상 가운데 많은 것은 기계를 거부해서가 아니라 단순함과 정직함의 원칙을 산업 디자인에 적용함으로써 마침내 이뤄졌습니다. 모리스 자신은 그 결과를 양면적으로 봤을 수 있는 일입니다.\n첫 문단에 따르면, 러스킨은 대량 생산에 대해 무엇을 주장했는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "The underlined word \"predicament\" is closest in meaning to:",
+     "passage": "By the middle of the nineteenth century, Britain's factories were turning out furniture, textiles, and ornaments in unprecedented quantities, and many critics found the results deplorable. Machine-made goods, they complained, were shoddy in construction and smothered in imitative decoration, while the workers who produced them performed monotonous tasks that afforded no scope for skill or pleasure. The writer John Ruskin (1819–1900) argued that the degradation of the object and the degradation of the worker were inseparable, and his ideas made a profound impression on a young Oxford graduate named William Morris.\nWhen Morris married in 1859, he and the architect Philip Webb designed a house for the couple, and finding nothing in the shops that satisfied him, Morris and his friends decorated it themselves. The experience led him in 1861 to found a firm that produced wallpapers, textiles, stained glass, and furniture by traditional methods. Morris immersed himself in obsolete techniques, reviving vegetable dyes and hand-block printing, and his flowing designs of intertwined leaves and birds remain familiar today. He insisted that people should keep nothing in their homes that they did not know to be useful or believe to be beautiful.\nMorris's enterprise harbored a painful contradiction. Goods made slowly by skilled hands were expensive, and his customers were largely the affluent, whereas the ordinary workers he hoped to emancipate could not afford them. Morris was acutely conscious of this [u]predicament[/u], which helped draw him toward socialism in the 1880s; he came to believe that the conditions of labor could not be reformed without transforming society itself. In his final years he founded the Kelmscott Press (1891), producing exquisitely printed books.\nThe movement his example inspired took its name from the Arts and Crafts Exhibition Society (founded in 1887), and it spread through Britain, Europe, and the United States. Its practitioners championed honest construction, respect for materials, and the dignity of handwork. Ironically, many of its ideals were eventually realized not by rejecting machines but by applying its principles of simplicity and integrity to industrial design — an outcome Morris himself might have regarded with ambivalence.",
+     "options": [
+      "triumph",
+      "routine",
+      "rumor",
+      "dilemma"
+     ],
+     "answer": 4,
+     "key": "predicament는 '곤경, 딜레마'라는 뜻이다. 손으로 만든 물건은 비싸서 부자만 사고, 정작 돕고 싶던 노동자는 살 수 없다는 모순을 가리킨다.",
+     "why": [
+      "① triumph — '승리'라는 뜻으로, 곤경이라는 뜻과 반대이다.",
+      "② routine — '일상'이라는 뜻으로, 곤경이라는 뜻이 아니다.",
+      "③ rumor — '소문'이라는 뜻으로, 곤경이라는 뜻이 아니다.",
+      "④ dilemma — '딜레마, 곤경'이라는 뜻으로, 비싼 물건을 부자만 사고 노동자는 살 수 없다는 모순에 맞다."
+     ],
+     "trap": "밑줄 친 말이 가리키는 내용(손으로 만든 물건은 비싸서 노동자는 살 수 없다는 모순)을 본다. 딜레마이다.",
+     "trans": "19세기 중반이 되면 영국 공장은 가구, 직물, 장신구를 전에 없던 양으로 만들고 있었고, 많은 비평가는 그 결과가 한심하다고 봤습니다. 기계로 만든 물건은 만들기가 엉성하고 흉내 낸 장식으로 뒤덮였으며, 그것을 만든 노동자는 기술이나 즐거움을 쓸 여지가 없는 단조로운 일을 했다고 그들은 불평했습니다. 작가 존 러스킨(1819~1900)은 물건의 질이 떨어지는 것과 노동자가 망가지는 것은 떼어 놓을 수 없다고 주장했고, 그의 생각은 윌리엄 모리스라는 젊은 옥스퍼드 졸업생에게 깊은 인상을 남겼습니다.\n모리스가 1859년에 결혼했을 때 그와 건축가 필립 웹은 부부를 위한 집을 설계했고, 가게에서 만족스러운 것을 찾지 못하자 모리스와 친구들은 직접 집을 꾸몄습니다. 그 경험은 1861년에 모리스가 전통 방식으로 벽지, 직물, 스테인드글라스, 가구를 만드는 회사를 세우게 했습니다. 모리스는 낡은 기술에 빠져 식물 염료와 손으로 찍는 날염을 되살렸고, 잎과 새가 얽힌 그의 흐르는 디자인은 오늘도 익숙합니다. 그는 사람은 쓸모가 있다고 알거나 아름답다고 믿는 것이 아니면 집에 아무것도 두지 말아야 한다고 고집했습니다.\n모리스의 사업은 쓰라린 모순을 품고 있었습니다. 숙련된 손으로 천천히 만든 물건은 비쌌고, 그의 손님은 주로 부자였으며, 그가 해방하고 싶던 평범한 노동자는 그것을 살 수 없었습니다. 모리스는 이 [u]predicament[/u]를 예리하게 알고 있었고, 그래서 1880년대에 사회주의 쪽으로 끌렸습니다. 사회 자체를 바꾸지 않고는 노동 조건을 고칠 수 없다고 믿게 됐습니다. 말년에는 켈름스콧 출판사(1891년)를 세워 아름답게 인쇄한 책을 만들었습니다.\n그의 본보기가 일으킨 운동은 미술공예전시협회(1887년 설립)에서 이름을 얻었고, 영국, 유럽, 미국으로 퍼졌습니다. 그 실천자는 솔직한 만들기, 재료에 대한 존중, 손일의 품위를 내세웠습니다. 아이러니하게도 그 이상 가운데 많은 것은 기계를 거부해서가 아니라 단순함과 정직함의 원칙을 산업 디자인에 적용함으로써 마침내 이뤄졌습니다. 모리스 자신은 그 결과를 양면적으로 봤을 수 있는 일입니다.\n밑줄 친 말 \"predicament\"와 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "By the middle of the nineteenth century, Britain's factories were turning out furniture, textiles, and ornaments in unprecedented quantities, and many critics found the results deplorable. Machine-made goods, they complained, were shoddy in construction and smothered in imitative decoration, while the workers who produced them performed monotonous tasks that afforded no scope for skill or pleasure. The writer John Ruskin (1819–1900) argued that the degradation of the object and the degradation of the worker were inseparable, and his ideas made a profound impression on a young Oxford graduate named William Morris.\nWhen Morris married in 1859, he and the architect Philip Webb designed a house for the couple, and finding nothing in the shops that satisfied him, Morris and his friends decorated it themselves. The experience led him in 1861 to found a firm that produced wallpapers, textiles, stained glass, and furniture by traditional methods. Morris immersed himself in obsolete techniques, reviving vegetable dyes and hand-block printing, and his flowing designs of intertwined leaves and birds remain familiar today. He insisted that people should keep nothing in their homes that they did not know to be useful or believe to be beautiful.\nMorris's enterprise harbored a painful contradiction. Goods made slowly by skilled hands were expensive, and his customers were largely the affluent, whereas the ordinary workers he hoped to emancipate could not afford them. Morris was acutely conscious of this [u]predicament[/u], which helped draw him toward socialism in the 1880s; he came to believe that the conditions of labor could not be reformed without transforming society itself. In his final years he founded the Kelmscott Press (1891), producing exquisitely printed books.\nThe movement his example inspired took its name from the Arts and Crafts Exhibition Society (founded in 1887), and it spread through Britain, Europe, and the United States. Its practitioners championed honest construction, respect for materials, and the dignity of handwork. Ironically, many of its ideals were eventually realized not by rejecting machines but by applying its principles of simplicity and integrity to industrial design — an outcome Morris himself might have regarded with ambivalence.",
+     "options": [
+      "Morris refused to sell his goods to wealthy customers.",
+      "Morris invented the techniques of hand-block printing.",
+      "Morris came to see the problem of labor as a political one.",
+      "Morris believed machines would solve the problems of craftsmen."
+     ],
+     "answer": 3,
+     "key": "셋째 문단에 이 모순이 그를 사회주의로 이끌었고, 사회 자체를 바꾸지 않고는 노동 조건을 고칠 수 없다고 믿게 됐다고 했다. 노동 문제를 정치 문제로 보게 됐다고 알 수 있다.",
+     "why": [
+      "① Morris refused to sell his goods to wealthy customers. — 손님은 주로 부자였다고 했다. 파는 것을 거부했다는 말이 아니다.",
+      "② Morris invented the techniques of hand-block printing. — 날염은 '되살린' 옛 기술이다. 발명했다는 말이 아니다.",
+      "③ Morris came to see the problem of labor as a political one. — 사회 자체를 바꾸지 않고는 노동 조건을 고칠 수 없다고 믿게 됐다고 했다. 노동 문제를 정치 문제로 보게 됐다고 알 수 있다.",
+      "④ Morris believed machines would solve the problems of craftsmen. — 기계가 문제를 풀 것이라고 믿었다는 말이 아니다. 오히려 기계에 반발했다."
+     ],
+     "trap": "글에서 읽어내는 문제는 셋째 문단에서 읽는다. 사회를 바꿔야 한다는 믿음은 노동 문제를 정치 문제로 본 것이다.",
+     "trans": "19세기 중반이 되면 영국 공장은 가구, 직물, 장신구를 전에 없던 양으로 만들고 있었고, 많은 비평가는 그 결과가 한심하다고 봤습니다. 기계로 만든 물건은 만들기가 엉성하고 흉내 낸 장식으로 뒤덮였으며, 그것을 만든 노동자는 기술이나 즐거움을 쓸 여지가 없는 단조로운 일을 했다고 그들은 불평했습니다. 작가 존 러스킨(1819~1900)은 물건의 질이 떨어지는 것과 노동자가 망가지는 것은 떼어 놓을 수 없다고 주장했고, 그의 생각은 윌리엄 모리스라는 젊은 옥스퍼드 졸업생에게 깊은 인상을 남겼습니다.\n모리스가 1859년에 결혼했을 때 그와 건축가 필립 웹은 부부를 위한 집을 설계했고, 가게에서 만족스러운 것을 찾지 못하자 모리스와 친구들은 직접 집을 꾸몄습니다. 그 경험은 1861년에 모리스가 전통 방식으로 벽지, 직물, 스테인드글라스, 가구를 만드는 회사를 세우게 했습니다. 모리스는 낡은 기술에 빠져 식물 염료와 손으로 찍는 날염을 되살렸고, 잎과 새가 얽힌 그의 흐르는 디자인은 오늘도 익숙합니다. 그는 사람은 쓸모가 있다고 알거나 아름답다고 믿는 것이 아니면 집에 아무것도 두지 말아야 한다고 고집했습니다.\n모리스의 사업은 쓰라린 모순을 품고 있었습니다. 숙련된 손으로 천천히 만든 물건은 비쌌고, 그의 손님은 주로 부자였으며, 그가 해방하고 싶던 평범한 노동자는 그것을 살 수 없었습니다. 모리스는 이 [u]predicament[/u]를 예리하게 알고 있었고, 그래서 1880년대에 사회주의 쪽으로 끌렸습니다. 사회 자체를 바꾸지 않고는 노동 조건을 고칠 수 없다고 믿게 됐습니다. 말년에는 켈름스콧 출판사(1891년)를 세워 아름답게 인쇄한 책을 만들었습니다.\n그의 본보기가 일으킨 운동은 미술공예전시협회(1887년 설립)에서 이름을 얻었고, 영국, 유럽, 미국으로 퍼졌습니다. 그 실천자는 솔직한 만들기, 재료에 대한 존중, 손일의 품위를 내세웠습니다. 아이러니하게도 그 이상 가운데 많은 것은 기계를 거부해서가 아니라 단순함과 정직함의 원칙을 산업 디자인에 적용함으로써 마침내 이뤄졌습니다. 모리스 자신은 그 결과를 양면적으로 봤을 수 있는 일입니다.\n글에서 알 수 있는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 39,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "By the middle of the nineteenth century, Britain's factories were turning out furniture, textiles, and ornaments in unprecedented quantities, and many critics found the results deplorable. Machine-made goods, they complained, were shoddy in construction and smothered in imitative decoration, while the workers who produced them performed monotonous tasks that afforded no scope for skill or pleasure. The writer John Ruskin (1819–1900) argued that the degradation of the object and the degradation of the worker were inseparable, and his ideas made a profound impression on a young Oxford graduate named William Morris.\nWhen Morris married in 1859, he and the architect Philip Webb designed a house for the couple, and finding nothing in the shops that satisfied him, Morris and his friends decorated it themselves. The experience led him in 1861 to found a firm that produced wallpapers, textiles, stained glass, and furniture by traditional methods. Morris immersed himself in obsolete techniques, reviving vegetable dyes and hand-block printing, and his flowing designs of intertwined leaves and birds remain familiar today. He insisted that people should keep nothing in their homes that they did not know to be useful or believe to be beautiful.\nMorris's enterprise harbored a painful contradiction. Goods made slowly by skilled hands were expensive, and his customers were largely the affluent, whereas the ordinary workers he hoped to emancipate could not afford them. Morris was acutely conscious of this [u]predicament[/u], which helped draw him toward socialism in the 1880s; he came to believe that the conditions of labor could not be reformed without transforming society itself. In his final years he founded the Kelmscott Press (1891), producing exquisitely printed books.\nThe movement his example inspired took its name from the Arts and Crafts Exhibition Society (founded in 1887), and it spread through Britain, Europe, and the United States. Its practitioners championed honest construction, respect for materials, and the dignity of handwork. Ironically, many of its ideals were eventually realized not by rejecting machines but by applying its principles of simplicity and integrity to industrial design — an outcome Morris himself might have regarded with ambivalence.",
+     "options": [
+      "How Factories Ameliorated British Furniture and Textiles",
+      "The Life and Teachings of John Ruskin at Oxford",
+      "Printing Techniques of the Kelmscott Press",
+      "William Morris and the Revolt Against the Machine Age"
+     ],
+     "answer": 4,
+     "key": "공장 물건과 노동에 반발한 모리스의 공방, 그 모순, 그가 낳은 미술공예운동을 다룬 글이다.",
+     "why": [
+      "① How Factories Ameliorated British Furniture and Textiles — 공장이 가구와 직물을 좋게 했다는 글이 아니다. 오히려 그 반대이다.",
+      "② The Life and Teachings of John Ruskin at Oxford — 러스킨은 첫 문단에 잠깐 나올 뿐이고, 옥스퍼드에서의 삶이 글의 중심이 아니다.",
+      "③ Printing Techniques of the Kelmscott Press — 켈름스콧 출판사는 말년 이야기로만 나온다.",
+      "④ William Morris and the Revolt Against the Machine Age — 공장 물건과 노동에 반발한 모리스와 그가 낳은 운동을 다룬 글이다."
+     ],
+     "trap": "제목은 글 전체를 담아야 한다. 러스킨과 켈름스콧은 일부로만 나온다.",
+     "trans": "19세기 중반이 되면 영국 공장은 가구, 직물, 장신구를 전에 없던 양으로 만들고 있었고, 많은 비평가는 그 결과가 한심하다고 봤습니다. 기계로 만든 물건은 만들기가 엉성하고 흉내 낸 장식으로 뒤덮였으며, 그것을 만든 노동자는 기술이나 즐거움을 쓸 여지가 없는 단조로운 일을 했다고 그들은 불평했습니다. 작가 존 러스킨(1819~1900)은 물건의 질이 떨어지는 것과 노동자가 망가지는 것은 떼어 놓을 수 없다고 주장했고, 그의 생각은 윌리엄 모리스라는 젊은 옥스퍼드 졸업생에게 깊은 인상을 남겼습니다.\n모리스가 1859년에 결혼했을 때 그와 건축가 필립 웹은 부부를 위한 집을 설계했고, 가게에서 만족스러운 것을 찾지 못하자 모리스와 친구들은 직접 집을 꾸몄습니다. 그 경험은 1861년에 모리스가 전통 방식으로 벽지, 직물, 스테인드글라스, 가구를 만드는 회사를 세우게 했습니다. 모리스는 낡은 기술에 빠져 식물 염료와 손으로 찍는 날염을 되살렸고, 잎과 새가 얽힌 그의 흐르는 디자인은 오늘도 익숙합니다. 그는 사람은 쓸모가 있다고 알거나 아름답다고 믿는 것이 아니면 집에 아무것도 두지 말아야 한다고 고집했습니다.\n모리스의 사업은 쓰라린 모순을 품고 있었습니다. 숙련된 손으로 천천히 만든 물건은 비쌌고, 그의 손님은 주로 부자였으며, 그가 해방하고 싶던 평범한 노동자는 그것을 살 수 없었습니다. 모리스는 이 [u]predicament[/u]를 예리하게 알고 있었고, 그래서 1880년대에 사회주의 쪽으로 끌렸습니다. 사회 자체를 바꾸지 않고는 노동 조건을 고칠 수 없다고 믿게 됐습니다. 말년에는 켈름스콧 출판사(1891년)를 세워 아름답게 인쇄한 책을 만들었습니다.\n그의 본보기가 일으킨 운동은 미술공예전시협회(1887년 설립)에서 이름을 얻었고, 영국, 유럽, 미국으로 퍼졌습니다. 그 실천자는 솔직한 만들기, 재료에 대한 존중, 손일의 품위를 내세웠습니다. 아이러니하게도 그 이상 가운데 많은 것은 기계를 거부해서가 아니라 단순함과 정직함의 원칙을 산업 디자인에 적용함으로써 마침내 이뤄졌습니다. 모리스 자신은 그 결과를 양면적으로 봤을 수 있는 일입니다.\n이 글에 가장 알맞은 제목은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (40~42번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[40-42] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 40,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the passage, what is the spoiler effect?",
+     "passage": "In most elections in the United States and Britain, voters mark a single candidate, and whoever receives the most votes wins, even without a majority. Critics maintain that this system (often called first past the post) yields skewed outcomes when more than two candidates compete. Voters who prefer a minor candidate may fear that supporting their favorite will merely help the candidate they like least — a dilemma known as the spoiler effect — and so they cast a tactical vote instead of a sincere one.\nRanked-choice voting (also called instant-runoff voting) is designed to address this problem. Voters rank the candidates in order of preference. If no candidate receives a majority of first choices, the candidate with the fewest is eliminated, and the ballots of that candidate's supporters are transferred to their next preference. The process repeats until one candidate holds a majority of the remaining ballots. Australia has used a version of the system for elections to its House of Representatives for more than a century, and in recent years it has been adopted in the American state of Maine, for New York City's party primaries, and in Alaska.\nAdvocates claim that the method enables voters to express their genuine preferences without fear of wasting their votes, and that it encourages candidates to court the second-choice support of their rivals' voters, tempering campaign rhetoric. Detractors raise several objections. The ballots are more complicated, and some studies have found that a larger share of them are filled out incorrectly or exhausted, meaning that every candidate they rank has been eliminated before the final round. Counting can take longer, and results can be harder for the public to verify.\nPolitical scientists also point out that ranked-choice voting is not immune to paradoxes. In rare cases, a candidate can lose by gaining support, or a candidate whom a majority prefers to every rival can be eliminated early. Such anomalies are by no means peculiar to this system; the economist Kenneth Arrow showed in 1951 that no ranked voting method can satisfy every reasonable criterion of fairness at once. The choice of an electoral system, in other words, is a choice among ____ rather than a quest for perfection.",
+     "options": [
+      "the risk that voting for a minor candidate helps the least preferred one",
+      "the elimination of the weakest candidate in each round",
+      "the transfer of eliminated ballots to voters' next preferences",
+      "the tendency of complicated ballots to be filled out incorrectly by voters"
+     ],
+     "answer": 1,
+     "key": "첫 문단에 군소 후보를 찍으면 가장 싫어하는 후보를 도울까 두려워하는 딜레마를 스포일러 효과라 부른다고 나와 있다.",
+     "why": [
+      "① the risk that voting for a minor candidate helps the least preferred one — 군소 후보를 찍으면 가장 싫어하는 후보를 도울까 두려워하는 딜레마라고 나와 있다.",
+      "② the elimination of the weakest candidate in each round — 꼴찌 탈락은 순위 선택 투표의 개표 방식이다.",
+      "③ the transfer of eliminated ballots to voters' next preferences — 표 이전은 순위 선택 투표의 개표 방식이다.",
+      "④ the tendency of complicated ballots to be filled out incorrectly by voters — 복잡한 표를 잘못 적는 것은 순위 선택 투표의 단점으로 나온 말이다."
+     ],
+     "trap": "스포일러 효과와 순위 선택 투표의 방식을 구분한다. 스포일러 효과는 군소 후보를 찍을 때의 두려움이다.",
+     "trans": "미국과 영국의 대부분의 선거에서 유권자는 한 후보에게 표를 하고, 가장 많은 표를 받은 사람이 과반이 없어도 이깁니다. 비평가는 이런 제도(흔히 다수대표제라 부름)가 두 명보다 많은 후보가 나설 때 비뚤어진 결과를 낸다고 주장합니다. 군소 후보를 좋아하는 유권자는 가장 좋아하는 후보를 지지하면 가장 싫어하는 후보를 돕게 될까 두려워합니다. 이른바 스포일러 효과라는 딜레마입니다. 그래서 진심이 아니라 전술적인 표를 던집니다.\n순위 선택 투표(즉석 결선 투표라고도 함)는 이 문제를 다루려고 만든 것입니다. 유권자는 후보를 좋아하는 순서대로 순위를 매깁니다. 아무도 첫 선택에서 과반을 얻지 못하면 가장 적은 표를 받은 후보가 탈락하고, 그 후보를 지지한 사람의 표는 다음 순위로 옮겨집니다. 한 후보가 남은 표의 과반을 차지할 때까지 되풀이됩니다. 오스트레일리아는 100년 넘게 하원 선거에 이 제도의 한 모습을 써 왔고, 최근 몇 년 동안 미국 메인주, 뉴욕시 정당 경선, 알래스카에서 채택됐습니다.\n찬성하는 사람은 이 방법이 유권자가 표를 낭비할까 두려워하지 않고 진짜 선호를 말하게 하고, 후보가 경쟁자 유권자의 2순위 지지를 얻으려 애쓰게 해서 선거 말씨를 누그러뜨린다고 주장합니다. 반대하는 사람은 몇 가지 반론을 냅니다. 투표용지가 더 복잡하고, 어떤 연구를 보면 그 가운데 더 많은 표가 잘못 적히거나 소진된다고 합니다. 소진된다는 것은 그 표에 적은 후보가 모두 결선 전에 탈락했다는 뜻입니다. 개표에 더 오래 걸릴 수 있고, 결과를 대중이 확인하기 어려울 수 있습니다.\n정치학자는 또 순위 선택 투표가 이상한 결과에서 자유롭지 않다고 말합니다. 드물게 후보가 지지를 얻어서 지거나, 과반이 모든 경쟁자보다 좋아하는 후보가 일찍 탈락할 수 있습니다. 그런 이상한 일은 이 제도만의 것이 아닙니다. 경제학자 케네스 애로는 1951년에 순위를 매기는 어떤 투표 방법도 공정의 모든 합리적인 기준을 한꺼번에 채울 수 없다고 보였습니다. 다시 말해 선거 제도를 고르는 것은 완벽을 찾는 것이 아니라 ____ 사이에서 고르는 것입니다.\n글에 따르면, 스포일러 효과란 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 41,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "In most elections in the United States and Britain, voters mark a single candidate, and whoever receives the most votes wins, even without a majority. Critics maintain that this system (often called first past the post) yields skewed outcomes when more than two candidates compete. Voters who prefer a minor candidate may fear that supporting their favorite will merely help the candidate they like least — a dilemma known as the spoiler effect — and so they cast a tactical vote instead of a sincere one.\nRanked-choice voting (also called instant-runoff voting) is designed to address this problem. Voters rank the candidates in order of preference. If no candidate receives a majority of first choices, the candidate with the fewest is eliminated, and the ballots of that candidate's supporters are transferred to their next preference. The process repeats until one candidate holds a majority of the remaining ballots. Australia has used a version of the system for elections to its House of Representatives for more than a century, and in recent years it has been adopted in the American state of Maine, for New York City's party primaries, and in Alaska.\nAdvocates claim that the method enables voters to express their genuine preferences without fear of wasting their votes, and that it encourages candidates to court the second-choice support of their rivals' voters, tempering campaign rhetoric. Detractors raise several objections. The ballots are more complicated, and some studies have found that a larger share of them are filled out incorrectly or exhausted, meaning that every candidate they rank has been eliminated before the final round. Counting can take longer, and results can be harder for the public to verify.\nPolitical scientists also point out that ranked-choice voting is not immune to paradoxes. In rare cases, a candidate can lose by gaining support, or a candidate whom a majority prefers to every rival can be eliminated early. Such anomalies are by no means peculiar to this system; the economist Kenneth Arrow showed in 1951 that no ranked voting method can satisfy every reasonable criterion of fairness at once. The choice of an electoral system, in other words, is a choice among ____ rather than a quest for perfection.",
+     "options": [
+      "trade-offs",
+      "certainties",
+      "traditions",
+      "majorities"
+     ],
+     "answer": 1,
+     "key": "애로가 모든 공정성 기준을 한꺼번에 채우는 방식은 없다고 보였으니, 선거 제도 고르기는 완벽을 찾는 것이 아니라 장단점을 맞바꾸는 '절충' 사이의 선택이라는 결론이다.",
+     "why": [
+      "① trade-offs — '절충, 맞바꿈'이라는 뜻으로, 어떤 방법도 모든 공정성 기준을 채울 수 없으니 장단점을 맞바꿔 고른다는 결론에 맞다.",
+      "② certainties — '확실한 것들'이라는 뜻으로, 완벽이 없다는 결론과 정반대이다.",
+      "③ traditions — '전통'이라는 뜻으로, 장단점을 맞바꾼다는 뜻이 아니다.",
+      "④ majorities — '과반'이라는 뜻으로, 장단점을 맞바꾼다는 뜻이 아니다."
+     ],
+     "trap": "마지막 문장의 대비(rather than a quest for perfection)를 본다. 완벽이 아니라 절충이다.",
+     "trans": "미국과 영국의 대부분의 선거에서 유권자는 한 후보에게 표를 하고, 가장 많은 표를 받은 사람이 과반이 없어도 이깁니다. 비평가는 이런 제도(흔히 다수대표제라 부름)가 두 명보다 많은 후보가 나설 때 비뚤어진 결과를 낸다고 주장합니다. 군소 후보를 좋아하는 유권자는 가장 좋아하는 후보를 지지하면 가장 싫어하는 후보를 돕게 될까 두려워합니다. 이른바 스포일러 효과라는 딜레마입니다. 그래서 진심이 아니라 전술적인 표를 던집니다.\n순위 선택 투표(즉석 결선 투표라고도 함)는 이 문제를 다루려고 만든 것입니다. 유권자는 후보를 좋아하는 순서대로 순위를 매깁니다. 아무도 첫 선택에서 과반을 얻지 못하면 가장 적은 표를 받은 후보가 탈락하고, 그 후보를 지지한 사람의 표는 다음 순위로 옮겨집니다. 한 후보가 남은 표의 과반을 차지할 때까지 되풀이됩니다. 오스트레일리아는 100년 넘게 하원 선거에 이 제도의 한 모습을 써 왔고, 최근 몇 년 동안 미국 메인주, 뉴욕시 정당 경선, 알래스카에서 채택됐습니다.\n찬성하는 사람은 이 방법이 유권자가 표를 낭비할까 두려워하지 않고 진짜 선호를 말하게 하고, 후보가 경쟁자 유권자의 2순위 지지를 얻으려 애쓰게 해서 선거 말씨를 누그러뜨린다고 주장합니다. 반대하는 사람은 몇 가지 반론을 냅니다. 투표용지가 더 복잡하고, 어떤 연구를 보면 그 가운데 더 많은 표가 잘못 적히거나 소진된다고 합니다. 소진된다는 것은 그 표에 적은 후보가 모두 결선 전에 탈락했다는 뜻입니다. 개표에 더 오래 걸릴 수 있고, 결과를 대중이 확인하기 어려울 수 있습니다.\n정치학자는 또 순위 선택 투표가 이상한 결과에서 자유롭지 않다고 말합니다. 드물게 후보가 지지를 얻어서 지거나, 과반이 모든 경쟁자보다 좋아하는 후보가 일찍 탈락할 수 있습니다. 그런 이상한 일은 이 제도만의 것이 아닙니다. 경제학자 케네스 애로는 1951년에 순위를 매기는 어떤 투표 방법도 공정의 모든 합리적인 기준을 한꺼번에 채울 수 없다고 보였습니다. 다시 말해 선거 제도를 고르는 것은 완벽을 찾는 것이 아니라 ____ 사이에서 고르는 것입니다.\n빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 42,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the passage, what does it mean for a ballot to be exhausted?",
+     "passage": "In most elections in the United States and Britain, voters mark a single candidate, and whoever receives the most votes wins, even without a majority. Critics maintain that this system (often called first past the post) yields skewed outcomes when more than two candidates compete. Voters who prefer a minor candidate may fear that supporting their favorite will merely help the candidate they like least — a dilemma known as the spoiler effect — and so they cast a tactical vote instead of a sincere one.\nRanked-choice voting (also called instant-runoff voting) is designed to address this problem. Voters rank the candidates in order of preference. If no candidate receives a majority of first choices, the candidate with the fewest is eliminated, and the ballots of that candidate's supporters are transferred to their next preference. The process repeats until one candidate holds a majority of the remaining ballots. Australia has used a version of the system for elections to its House of Representatives for more than a century, and in recent years it has been adopted in the American state of Maine, for New York City's party primaries, and in Alaska.\nAdvocates claim that the method enables voters to express their genuine preferences without fear of wasting their votes, and that it encourages candidates to court the second-choice support of their rivals' voters, tempering campaign rhetoric. Detractors raise several objections. The ballots are more complicated, and some studies have found that a larger share of them are filled out incorrectly or exhausted, meaning that every candidate they rank has been eliminated before the final round. Counting can take longer, and results can be harder for the public to verify.\nPolitical scientists also point out that ranked-choice voting is not immune to paradoxes. In rare cases, a candidate can lose by gaining support, or a candidate whom a majority prefers to every rival can be eliminated early. Such anomalies are by no means peculiar to this system; the economist Kenneth Arrow showed in 1951 that no ranked voting method can satisfy every reasonable criterion of fairness at once. The choice of an electoral system, in other words, is a choice among ____ rather than a quest for perfection.",
+     "options": [
+      "It has been tallied more than once by mistake during counting.",
+      "The candidates it ranks have been eliminated before the final round.",
+      "It ranks every candidate on the list in order of preference.",
+      "It was cast for the candidate who eventually won a majority."
+     ],
+     "answer": 2,
+     "key": "셋째 문단에 '소진된' 표는 그 표에 적힌 후보가 결선 전에 모두 탈락한 표라고 풀이돼 있다.",
+     "why": [
+      "① It has been tallied more than once by mistake during counting. — 개표 때 실수로 두 번 셈했다는 말은 글에 없다.",
+      "② The candidates it ranks have been eliminated before the final round. — 그 표에 적힌 후보가 결선 전에 모두 탈락한 표라고 풀이돼 있다.",
+      "③ It ranks every candidate on the list in order of preference. — 모든 후보를 순서대로 적었다는 말이 아니다.",
+      "④ It was cast for the candidate who eventually won a majority. — 과반을 얻어 이긴 후보에게 던진 표라는 말이 아니다."
+     ],
+     "trap": "글에 나온 풀이(meaning that 이하)를 그대로 찾는다. 적힌 후보가 모두 탈락한 표이다.",
+     "trans": "미국과 영국의 대부분의 선거에서 유권자는 한 후보에게 표를 하고, 가장 많은 표를 받은 사람이 과반이 없어도 이깁니다. 비평가는 이런 제도(흔히 다수대표제라 부름)가 두 명보다 많은 후보가 나설 때 비뚤어진 결과를 낸다고 주장합니다. 군소 후보를 좋아하는 유권자는 가장 좋아하는 후보를 지지하면 가장 싫어하는 후보를 돕게 될까 두려워합니다. 이른바 스포일러 효과라는 딜레마입니다. 그래서 진심이 아니라 전술적인 표를 던집니다.\n순위 선택 투표(즉석 결선 투표라고도 함)는 이 문제를 다루려고 만든 것입니다. 유권자는 후보를 좋아하는 순서대로 순위를 매깁니다. 아무도 첫 선택에서 과반을 얻지 못하면 가장 적은 표를 받은 후보가 탈락하고, 그 후보를 지지한 사람의 표는 다음 순위로 옮겨집니다. 한 후보가 남은 표의 과반을 차지할 때까지 되풀이됩니다. 오스트레일리아는 100년 넘게 하원 선거에 이 제도의 한 모습을 써 왔고, 최근 몇 년 동안 미국 메인주, 뉴욕시 정당 경선, 알래스카에서 채택됐습니다.\n찬성하는 사람은 이 방법이 유권자가 표를 낭비할까 두려워하지 않고 진짜 선호를 말하게 하고, 후보가 경쟁자 유권자의 2순위 지지를 얻으려 애쓰게 해서 선거 말씨를 누그러뜨린다고 주장합니다. 반대하는 사람은 몇 가지 반론을 냅니다. 투표용지가 더 복잡하고, 어떤 연구를 보면 그 가운데 더 많은 표가 잘못 적히거나 소진된다고 합니다. 소진된다는 것은 그 표에 적은 후보가 모두 결선 전에 탈락했다는 뜻입니다. 개표에 더 오래 걸릴 수 있고, 결과를 대중이 확인하기 어려울 수 있습니다.\n정치학자는 또 순위 선택 투표가 이상한 결과에서 자유롭지 않다고 말합니다. 드물게 후보가 지지를 얻어서 지거나, 과반이 모든 경쟁자보다 좋아하는 후보가 일찍 탈락할 수 있습니다. 그런 이상한 일은 이 제도만의 것이 아닙니다. 경제학자 케네스 애로는 1951년에 순위를 매기는 어떤 투표 방법도 공정의 모든 합리적인 기준을 한꺼번에 채울 수 없다고 보였습니다. 다시 말해 선거 제도를 고르는 것은 완벽을 찾는 것이 아니라 ____ 사이에서 고르는 것입니다.\n글에 따르면, 표가 소진됐다는 것은 무슨 뜻인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (43~45번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 2.5,
+   "instr": "[43-45] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 43,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the passage, what did Cooper's reviews find about elementary school children?",
+     "passage": "Few aspects of schooling foment as much domestic strife as homework. Parents complain that it consumes family evenings; teachers worry that without it students will not practice enough; and students, for their part, rarely need persuading that there is too much of it. Surprisingly, the research evidence on its benefits is more equivocal than either its champions or its detractors tend to concede. As a parent, I have seen many evenings consumed this way at our own kitchen table.\nThe most influential reviews of the subject, conducted by the American psychologist Harris Cooper and his colleagues, found that the relationship between homework and achievement depends heavily on age. Among secondary school students, those who did more homework generally performed better on tests and in their grades, although the benefit appeared to level off beyond a certain amount. Among elementary school children, by contrast, the association was weak or negligible. Cooper has suggested a rough guideline of about ten minutes per night for each grade level (so that a child in the third grade would do about half an hour).\nInterpreting such correlations is notoriously fraught. Students who do more homework may differ from their peers in motivation, parental support, or prior achievement, and struggling students may spend longer on assignments precisely because they find them hard. The quality of assignments matters too — tasks that ask students to practice skills already taught, or to apply them in unfamiliar contexts, appear more useful than busywork assigned out of habit.\nAdvocates of homework for young children argue that its value lies less in immediate academic gains than in cultivating habits such as time management and self-discipline, and in giving parents a window into what their children are learning. Skeptics retort that these benefits are largely unsubstantiated and that excessive assignments can breed rancor toward learning itself. The emerging consensus favors moderation — shorter, purposeful assignments in the early grades and more substantial work as students mature.",
+     "options": [
+      "They benefited from homework more than older students did.",
+      "They needed two hours of homework nightly.",
+      "They performed worse whenever they were given homework.",
+      "Their homework bore little relation to their achievement."
+     ],
+     "answer": 4,
+     "key": "둘째 문단에 초등학생은 숙제와 성취의 관련이 약하거나 거의 없었다고 나와 있다. 효과가 뚜렷한 쪽은 중고등학생이다.",
+     "why": [
+      "① They benefited from homework more than older students did. — 효과가 뚜렷한 쪽은 중고등학생이다. 초등학생이 더 이득을 봤다는 말은 반대이다.",
+      "② They needed two hours of homework nightly. — 밤에 2시간이 필요하다는 말은 글에 없다. 기준은 학년마다 10분이다.",
+      "③ They performed worse whenever they were given homework. — 숙제를 받으면 성적이 나빠졌다는 말은 글에 없다. 관련이 약하거나 거의 없었다고 했다.",
+      "④ Their homework bore little relation to their achievement. — 초등학생은 숙제와 성취의 관련이 약하거나 거의 없었다고 나와 있다."
+     ],
+     "trap": "초등학생과 중고등학생을 구분한다. 관련이 약하다는 쪽은 초등학생이다.",
+     "trans": "학교생활 가운데 숙제만큼 집안 다툼을 일으키는 것은 드뭅니다. 부모는 숙제가 가족의 저녁을 잡아먹는다고 불평하고, 교사는 숙제가 없으면 학생이 충분히 연습하지 못할까 걱정하며, 학생은 숙제가 너무 많다는 것을 굳이 설득할 필요가 없습니다. 놀랍게도 그 이점에 대한 연구 증거는 찬성하는 사람이나 반대하는 사람이 내세우는 것보다 더 불분명합니다. 부모로서 나는 우리 집 부엌 식탁에서 많은 저녁이 이렇게 지나가는 것을 봤습니다.\n그 주제에 대한 가장 영향력 있는 검토는 미국 심리학자 해리스 쿠퍼와 동료가 했는데, 숙제와 성취 사이의 관계는 나이에 크게 달려 있다는 것을 찾았습니다. 중고등학생 가운데서는 숙제를 더 많이 한 학생이 시험과 성적에서 대개 더 잘했는데, 그 이점은 어느 양을 넘어서면 더 커지지 않는 듯했습니다. 반대로 초등학생 가운데서는 그 관련이 약하거나 거의 없었습니다. 쿠퍼는 학년마다 밤에 약 10분씩이라는 대략적인 기준을 내세웠습니다(3학년 아이는 약 30분이라는 뜻입니다).\n그런 상관을 해석하는 일은 악명 높게 어렵습니다. 숙제를 더 많이 하는 학생은 동기, 부모의 지원, 이전 성취에서 또래와 다를 수 있고, 어려워하는 학생은 어렵기 때문에 과제에 더 오래 매달릴 수 있습니다. 과제의 질도 중요합니다. 이미 배운 기술을 연습하거나 낯선 상황에서 적용하게 하는 과제는 습관으로 낸 바쁜 일보다 더 쓸모 있는 듯합니다.\n어린 아이에게 숙제를 내자는 사람은 그 가치가 당장의 학업 성과보다 시간 관리와 자기 절제 같은 습관을 기르고 부모가 아이가 무엇을 배우는지 들여다보게 하는 데 더 있다고 주장합니다. 회의론자는 이런 이점이 대부분 입증되지 않았고, 지나친 과제가 배우는 것 자체에 대한 반감을 키울 수 있다고 답합니다. 새로 나오는 공통 의견은 적당함을 좋아합니다. 이른 학년에는 짧고 목적이 분명한 과제를, 학생이 자라면 더 많은 일을 내는 것입니다.\n글에 따르면, 쿠퍼의 검토는 초등학생에 대해 무엇을 찾았는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 44,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "According to the third paragraph, why is it difficult to interpret correlations between homework and achievement?",
+     "passage": "Few aspects of schooling foment as much domestic strife as homework. Parents complain that it consumes family evenings; teachers worry that without it students will not practice enough; and students, for their part, rarely need persuading that there is too much of it. Surprisingly, the research evidence on its benefits is more equivocal than either its champions or its detractors tend to concede. As a parent, I have seen many evenings consumed this way at our own kitchen table.\nThe most influential reviews of the subject, conducted by the American psychologist Harris Cooper and his colleagues, found that the relationship between homework and achievement depends heavily on age. Among secondary school students, those who did more homework generally performed better on tests and in their grades, although the benefit appeared to level off beyond a certain amount. Among elementary school children, by contrast, the association was weak or negligible. Cooper has suggested a rough guideline of about ten minutes per night for each grade level (so that a child in the third grade would do about half an hour).\nInterpreting such correlations is notoriously fraught. Students who do more homework may differ from their peers in motivation, parental support, or prior achievement, and struggling students may spend longer on assignments precisely because they find them hard. The quality of assignments matters too — tasks that ask students to practice skills already taught, or to apply them in unfamiliar contexts, appear more useful than busywork assigned out of habit.\nAdvocates of homework for young children argue that its value lies less in immediate academic gains than in cultivating habits such as time management and self-discipline, and in giving parents a window into what their children are learning. Skeptics retort that these benefits are largely unsubstantiated and that excessive assignments can breed rancor toward learning itself. The emerging consensus favors moderation — shorter, purposeful assignments in the early grades and more substantial work as students mature.",
+     "options": [
+      "Teachers decline to disclose how much homework they assign to students in each grade.",
+      "Students who do more homework may differ from their peers in other important ways.",
+      "The time spent on homework cannot be measured reliably in minutes.",
+      "Parents habitually complete much of their children's homework for them."
+     ],
+     "answer": 2,
+     "key": "셋째 문단에 숙제를 많이 하는 학생은 동기·부모 지원·이전 성적이 다를 수 있고, 어려워하는 학생이 더 오래 붙잡고 있을 수도 있다고 나와 있다.",
+     "why": [
+      "① Teachers decline to disclose how much homework they assign to students in each grade. — 교사가 숙제량을 밝히지 않는다는 말은 글에 없다.",
+      "② Students who do more homework may differ from their peers in other important ways. — 숙제를 많이 하는 학생은 동기·부모 지원·이전 성적이 다를 수 있다고 나와 있다.",
+      "③ The time spent on homework cannot be measured reliably in minutes. — 숙제 시간을 분 단위로 잴 수 없다는 말은 글에 없다.",
+      "④ Parents habitually complete much of their children's homework for them. — 부모가 아이 숙제를 대신한다는 말은 글에 없다."
+     ],
+     "trap": "상관을 해석하기 어려운 까닭은 셋째 문단에 있다. 숙제를 많이 하는 학생이 다른 면에서도 다를 수 있기 때문이다.",
+     "trans": "학교생활 가운데 숙제만큼 집안 다툼을 일으키는 것은 드뭅니다. 부모는 숙제가 가족의 저녁을 잡아먹는다고 불평하고, 교사는 숙제가 없으면 학생이 충분히 연습하지 못할까 걱정하며, 학생은 숙제가 너무 많다는 것을 굳이 설득할 필요가 없습니다. 놀랍게도 그 이점에 대한 연구 증거는 찬성하는 사람이나 반대하는 사람이 내세우는 것보다 더 불분명합니다. 부모로서 나는 우리 집 부엌 식탁에서 많은 저녁이 이렇게 지나가는 것을 봤습니다.\n그 주제에 대한 가장 영향력 있는 검토는 미국 심리학자 해리스 쿠퍼와 동료가 했는데, 숙제와 성취 사이의 관계는 나이에 크게 달려 있다는 것을 찾았습니다. 중고등학생 가운데서는 숙제를 더 많이 한 학생이 시험과 성적에서 대개 더 잘했는데, 그 이점은 어느 양을 넘어서면 더 커지지 않는 듯했습니다. 반대로 초등학생 가운데서는 그 관련이 약하거나 거의 없었습니다. 쿠퍼는 학년마다 밤에 약 10분씩이라는 대략적인 기준을 내세웠습니다(3학년 아이는 약 30분이라는 뜻입니다).\n그런 상관을 해석하는 일은 악명 높게 어렵습니다. 숙제를 더 많이 하는 학생은 동기, 부모의 지원, 이전 성취에서 또래와 다를 수 있고, 어려워하는 학생은 어렵기 때문에 과제에 더 오래 매달릴 수 있습니다. 과제의 질도 중요합니다. 이미 배운 기술을 연습하거나 낯선 상황에서 적용하게 하는 과제는 습관으로 낸 바쁜 일보다 더 쓸모 있는 듯합니다.\n어린 아이에게 숙제를 내자는 사람은 그 가치가 당장의 학업 성과보다 시간 관리와 자기 절제 같은 습관을 기르고 부모가 아이가 무엇을 배우는지 들여다보게 하는 데 더 있다고 주장합니다. 회의론자는 이런 이점이 대부분 입증되지 않았고, 지나친 과제가 배우는 것 자체에 대한 반감을 키울 수 있다고 답합니다. 새로 나오는 공통 의견은 적당함을 좋아합니다. 이른 학년에는 짧고 목적이 분명한 과제를, 학생이 자라면 더 많은 일을 내는 것입니다.\n셋째 문단에 따르면, 숙제와 성취 사이의 상관을 해석하기 어려운 까닭은 무엇인가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 45,
+     "points": 2.5,
+     "type": "독해",
+     "stem": "What is the passage mainly about?",
+     "passage": "Few aspects of schooling foment as much domestic strife as homework. Parents complain that it consumes family evenings; teachers worry that without it students will not practice enough; and students, for their part, rarely need persuading that there is too much of it. Surprisingly, the research evidence on its benefits is more equivocal than either its champions or its detractors tend to concede. As a parent, I have seen many evenings consumed this way at our own kitchen table.\nThe most influential reviews of the subject, conducted by the American psychologist Harris Cooper and his colleagues, found that the relationship between homework and achievement depends heavily on age. Among secondary school students, those who did more homework generally performed better on tests and in their grades, although the benefit appeared to level off beyond a certain amount. Among elementary school children, by contrast, the association was weak or negligible. Cooper has suggested a rough guideline of about ten minutes per night for each grade level (so that a child in the third grade would do about half an hour).\nInterpreting such correlations is notoriously fraught. Students who do more homework may differ from their peers in motivation, parental support, or prior achievement, and struggling students may spend longer on assignments precisely because they find them hard. The quality of assignments matters too — tasks that ask students to practice skills already taught, or to apply them in unfamiliar contexts, appear more useful than busywork assigned out of habit.\nAdvocates of homework for young children argue that its value lies less in immediate academic gains than in cultivating habits such as time management and self-discipline, and in giving parents a window into what their children are learning. Skeptics retort that these benefits are largely unsubstantiated and that excessive assignments can breed rancor toward learning itself. The emerging consensus favors moderation — shorter, purposeful assignments in the early grades and more substantial work as students mature.",
+     "options": [
+      "the history of homework in American schools",
+      "the methods parents use to help children with homework",
+      "the deleterious effects of homework on family life",
+      "the uncertain and age-dependent benefits of homework"
+     ],
+     "answer": 4,
+     "key": "숙제의 효과가 나이에 따라 다르고 해석도 어렵다는 연구, 찬반 양쪽 주장, '적당히'라는 결론을 다룬 글이다.",
+     "why": [
+      "① the history of homework in American schools — 미국 학교 숙제의 역사가 글의 중심이 아니다.",
+      "② the methods parents use to help children with homework — 부모가 아이 숙제를 돕는 방법이 글의 중심이 아니다.",
+      "③ the deleterious effects of homework on family life — 숙제가 가족 생활에 해롭다는 것만 다룬 글이 아니다. 가족 갈등은 첫머리 도입으로만 나온다.",
+      "④ the uncertain and age-dependent benefits of homework — 숙제의 효과가 불분명하고 나이에 따라 다르다는 것을 다룬 글이다."
+     ],
+     "trap": "글의 중심은 무엇에 대한 글인가이다. 가족 갈등은 첫머리 도입일 뿐이다.",
+     "trans": "학교생활 가운데 숙제만큼 집안 다툼을 일으키는 것은 드뭅니다. 부모는 숙제가 가족의 저녁을 잡아먹는다고 불평하고, 교사는 숙제가 없으면 학생이 충분히 연습하지 못할까 걱정하며, 학생은 숙제가 너무 많다는 것을 굳이 설득할 필요가 없습니다. 놀랍게도 그 이점에 대한 연구 증거는 찬성하는 사람이나 반대하는 사람이 내세우는 것보다 더 불분명합니다. 부모로서 나는 우리 집 부엌 식탁에서 많은 저녁이 이렇게 지나가는 것을 봤습니다.\n그 주제에 대한 가장 영향력 있는 검토는 미국 심리학자 해리스 쿠퍼와 동료가 했는데, 숙제와 성취 사이의 관계는 나이에 크게 달려 있다는 것을 찾았습니다. 중고등학생 가운데서는 숙제를 더 많이 한 학생이 시험과 성적에서 대개 더 잘했는데, 그 이점은 어느 양을 넘어서면 더 커지지 않는 듯했습니다. 반대로 초등학생 가운데서는 그 관련이 약하거나 거의 없었습니다. 쿠퍼는 학년마다 밤에 약 10분씩이라는 대략적인 기준을 내세웠습니다(3학년 아이는 약 30분이라는 뜻입니다).\n그런 상관을 해석하는 일은 악명 높게 어렵습니다. 숙제를 더 많이 하는 학생은 동기, 부모의 지원, 이전 성취에서 또래와 다를 수 있고, 어려워하는 학생은 어렵기 때문에 과제에 더 오래 매달릴 수 있습니다. 과제의 질도 중요합니다. 이미 배운 기술을 연습하거나 낯선 상황에서 적용하게 하는 과제는 습관으로 낸 바쁜 일보다 더 쓸모 있는 듯합니다.\n어린 아이에게 숙제를 내자는 사람은 그 가치가 당장의 학업 성과보다 시간 관리와 자기 절제 같은 습관을 기르고 부모가 아이가 무엇을 배우는지 들여다보게 하는 데 더 있다고 주장합니다. 회의론자는 이런 이점이 대부분 입증되지 않았고, 지나친 과제가 배우는 것 자체에 대한 반감을 키울 수 있다고 답합니다. 새로 나오는 공통 의견은 적당함을 좋아합니다. 이른 학년에는 짧고 목적이 분명한 과제를, 학생이 자라면 더 많은 일을 내는 것입니다.\n이 글은 주로 무엇에 대한 글인가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (46~48번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[46-48] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 46,
+     "points": 4,
+     "type": "독해",
+     "stem": "According to the passage, young white-crowned sparrows acquire their dialect:",
+     "passage": "Like human languages, the songs of many birds vary from place to place. The phenomenon has been studied most closely in the white-crowned sparrow — a small songbird of North America. In the 1960s researchers in California discerned that males living only a few kilometers apart sang recognizably different versions of the species' song, with distinctive trills and phrases that marked each local population much as an accent marks a human speaker. On early walks I have noticed this myself — the sparrows in one park do not sound quite like those a few kilometers away.\nExperiments illuminated how these dialects are acquired. Young males learn their songs by listening to adult males during a sensitive period early in life, then practicing, at first producing rambling, rudimentary sequences reminiscent of a human infant's babbling, before settling on a crystallized adult song. Birds raised in isolation sang abnormal songs, and birds exposed during the sensitive period to recordings of a particular dialect sang that dialect, even if it was not the one sung by their own parents. The song, in other words, is not fully encoded in the genes but must be learned from tutors.\nBecause the songs are learned, they are mutable. Researchers who compared recordings made decades apart in the San Francisco area found that some dialects had shifted over time, possibly in response to traffic noise (which masks lower frequencies and may favor songs pitched higher). A study of a related species, the white-throated sparrow in Canada, documented a new song variant that originated in the western part of its range and spread eastward across the continent within roughly two decades, [u]supplanting[/u] the older version in many areas.\nThese findings make songbirds a valuable model for studying vocal learning — a capacity shared by relatively few animals, among them humans, parrots, hummingbirds, whales, and bats. The striking parallels with human speech, from the babbling stage to the importance of early exposure, have encouraged neuroscientists to investigate whether similar brain mechanisms underlie both.",
+     "options": [
+      "by inheriting genes that fully encode the adult song",
+      "by mimicking the songs of other species nearby",
+      "by listening to adult males during an early sensitive period",
+      "by practicing alone after leaving the region where they hatched"
+     ],
+     "answer": 3,
+     "key": "둘째 문단에 어린 수컷은 생애 초기 민감기에 어른 수컷의 노래를 듣고 연습해 익힌다고 나와 있다.",
+     "why": [
+      "① by inheriting genes that fully encode the adult song — 노래가 유전자에 다 들어 있지 않고 배워야 한다고 했다.",
+      "② by mimicking the songs of other species nearby — 다른 종의 노래를 흉내 낸다는 말이 아니다. 자기 종의 어른 수컷에게서 배운다.",
+      "③ by listening to adult males during an early sensitive period — 생애 초기 민감기에 어른 수컷의 노래를 듣고 연습해 익힌다고 나와 있다.",
+      "④ by practicing alone after leaving the region where they hatched — 태어난 곳을 떠나 혼자 연습한다는 말이 아니다. 홀로 자란 새는 비정상적인 노래를 불렀다."
+     ],
+     "trap": "글에 나온 방법을 그대로 찾는다. 민감기에 어른 수컷의 노래를 듣고 연습한다.",
+     "trans": "사람의 언어처럼 많은 새의 노래도 장소마다 다릅니다. 그 현상은 북미의 작은 노래새인 흰관참새에서 가장 자세히 연구됐습니다. 1960년대 캘리포니아 연구자는 몇 킬로미터 떨어져 사는 수컷이 그 종의 노래를 알아볼 수 있게 다른 모습으로 부른다는 것을 알아챘습니다. 각 지역 인구를 표시하는 독특한 떨림과 구절이 있었는데, 억양이 사람의 말을 표시하는 것과 같았습니다. 이른 산책에서 나도 직접 봤습니다. 한 공원의 참새는 몇 킬로미터 떨어진 공원의 참새와 소리가 꽤 다릅니다.\n실험을 보면 이런 방언이 어떻게 익혀지는지 알 수 있습니다. 어린 수컷은 생애 초기의 민감기에 어른 수컷의 노래를 듣고 배우며, 그다음 연습하는데, 처음에는 사람의 아기가 옹알이하는 것을 떠올리게 하는 두서없고 초보적인 소리를 내다가 굳어진 어른 노래로 자리를 잡습니다. 홀로 자란 새는 비정상적인 노래를 불렀고, 민감기에 특정 방언의 녹음을 들은 새는 자기 부모가 부른 방언이 아니어도 그 방언을 불렀습니다. 다시 말해 노래는 유전자에 완전히 들어 있는 것이 아니라 스승에게서 배워야 합니다.\n노래는 배우는 것이므로 바뀔 수 있습니다. 수십 년 간격으로 샌프란시스코 지역에서 만든 녹음을 비교한 연구자는 어떤 방언이 시간이 지나며 바뀌었다는 것을 찾았는데, 아마 교통 소음 때문일 수 있습니다(교통 소음은 낮은 소리를 덮고 더 높은 노래를 좋아하게 할 수 있습니다). 캐나다의 흰목참새라는 가까운 종에 대한 연구는 새로운 노래 모습이 서쪽에서 시작해 약 20년 안에 대륙을 가로질러 동쪽으로 퍼지며 많은 지역에서 옛 노래를 [u]supplanting[/u]했다는 것을 기록했습니다.\n이런 결과는 노래새를 음성 학습을 연구하는 값진 본보기로 만듭니다. 음성 학습은 사람, 앵무새, 벌새, 고래, 박쥐를 비롯해 비교적 적은 동물만 가진 능력입니다. 옹알이 단계에서 이른 노출의 중요성까지 사람 말과 눈에 띄게 닮은 점은 신경과학자가 비슷한 뇌의 움직임이 둘 다의 바탕인지 살펴보게 했습니다.\n글에 따르면, 어린 흰관참새는 방언을 어떻게 익히는가?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 47,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "Like human languages, the songs of many birds vary from place to place. The phenomenon has been studied most closely in the white-crowned sparrow — a small songbird of North America. In the 1960s researchers in California discerned that males living only a few kilometers apart sang recognizably different versions of the species' song, with distinctive trills and phrases that marked each local population much as an accent marks a human speaker. On early walks I have noticed this myself — the sparrows in one park do not sound quite like those a few kilometers away.\nExperiments illuminated how these dialects are acquired. Young males learn their songs by listening to adult males during a sensitive period early in life, then practicing, at first producing rambling, rudimentary sequences reminiscent of a human infant's babbling, before settling on a crystallized adult song. Birds raised in isolation sang abnormal songs, and birds exposed during the sensitive period to recordings of a particular dialect sang that dialect, even if it was not the one sung by their own parents. The song, in other words, is not fully encoded in the genes but must be learned from tutors.\nBecause the songs are learned, they are mutable. Researchers who compared recordings made decades apart in the San Francisco area found that some dialects had shifted over time, possibly in response to traffic noise (which masks lower frequencies and may favor songs pitched higher). A study of a related species, the white-throated sparrow in Canada, documented a new song variant that originated in the western part of its range and spread eastward across the continent within roughly two decades, [u]supplanting[/u] the older version in many areas.\nThese findings make songbirds a valuable model for studying vocal learning — a capacity shared by relatively few animals, among them humans, parrots, hummingbirds, whales, and bats. The striking parallels with human speech, from the babbling stage to the importance of early exposure, have encouraged neuroscientists to investigate whether similar brain mechanisms underlie both.",
+     "options": [
+      "Changes in the urban environment can influence how bird songs develop.",
+      "White-crowned sparrows sing the same song throughout North America.",
+      "All animals with complex songs are capable of vocal learning.",
+      "Birds raised in isolation still sing their parents' dialect."
+     ],
+     "answer": 1,
+     "key": "샌프란시스코에서 노래가 바뀐 까닭으로 낮은 소리를 덮는 교통 소음이 거론됐으니, 도시 환경이 새 노래 변화에 영향을 줄 수 있다고 알 수 있다.",
+     "why": [
+      "① Changes in the urban environment can influence how bird songs develop. — 교통 소음이 노래를 바꾼 까닭일 수 있다고 했다. 도시 환경이 새 노래에 영향을 줄 수 있다고 알 수 있다.",
+      "② White-crowned sparrows sing the same song throughout North America. — 노래는 장소마다 다르다고 첫 문단에 나와 있다.",
+      "③ All animals with complex songs are capable of vocal learning. — 음성 학습은 '비교적 적은' 동물만 한다고 했다. 모든 동물이 아니다.",
+      "④ Birds raised in isolation still sing their parents' dialect. — 홀로 자란 새는 비정상적인 노래를 불렀다고 했다."
+     ],
+     "trap": "글에서 읽어내는 문제는 셋째 문단에서 읽는다. 교통 소음이 노래를 바꾼 까닭일 수 있다.",
+     "trans": "사람의 언어처럼 많은 새의 노래도 장소마다 다릅니다. 그 현상은 북미의 작은 노래새인 흰관참새에서 가장 자세히 연구됐습니다. 1960년대 캘리포니아 연구자는 몇 킬로미터 떨어져 사는 수컷이 그 종의 노래를 알아볼 수 있게 다른 모습으로 부른다는 것을 알아챘습니다. 각 지역 인구를 표시하는 독특한 떨림과 구절이 있었는데, 억양이 사람의 말을 표시하는 것과 같았습니다. 이른 산책에서 나도 직접 봤습니다. 한 공원의 참새는 몇 킬로미터 떨어진 공원의 참새와 소리가 꽤 다릅니다.\n실험을 보면 이런 방언이 어떻게 익혀지는지 알 수 있습니다. 어린 수컷은 생애 초기의 민감기에 어른 수컷의 노래를 듣고 배우며, 그다음 연습하는데, 처음에는 사람의 아기가 옹알이하는 것을 떠올리게 하는 두서없고 초보적인 소리를 내다가 굳어진 어른 노래로 자리를 잡습니다. 홀로 자란 새는 비정상적인 노래를 불렀고, 민감기에 특정 방언의 녹음을 들은 새는 자기 부모가 부른 방언이 아니어도 그 방언을 불렀습니다. 다시 말해 노래는 유전자에 완전히 들어 있는 것이 아니라 스승에게서 배워야 합니다.\n노래는 배우는 것이므로 바뀔 수 있습니다. 수십 년 간격으로 샌프란시스코 지역에서 만든 녹음을 비교한 연구자는 어떤 방언이 시간이 지나며 바뀌었다는 것을 찾았는데, 아마 교통 소음 때문일 수 있습니다(교통 소음은 낮은 소리를 덮고 더 높은 노래를 좋아하게 할 수 있습니다). 캐나다의 흰목참새라는 가까운 종에 대한 연구는 새로운 노래 모습이 서쪽에서 시작해 약 20년 안에 대륙을 가로질러 동쪽으로 퍼지며 많은 지역에서 옛 노래를 [u]supplanting[/u]했다는 것을 기록했습니다.\n이런 결과는 노래새를 음성 학습을 연구하는 값진 본보기로 만듭니다. 음성 학습은 사람, 앵무새, 벌새, 고래, 박쥐를 비롯해 비교적 적은 동물만 가진 능력입니다. 옹알이 단계에서 이른 노출의 중요성까지 사람 말과 눈에 띄게 닮은 점은 신경과학자가 비슷한 뇌의 움직임이 둘 다의 바탕인지 살펴보게 했습니다.\n글에서 알 수 있는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 48,
+     "points": 4,
+     "type": "독해",
+     "stem": "The underlined word \"supplanting\" is closest in meaning to:",
+     "passage": "Like human languages, the songs of many birds vary from place to place. The phenomenon has been studied most closely in the white-crowned sparrow — a small songbird of North America. In the 1960s researchers in California discerned that males living only a few kilometers apart sang recognizably different versions of the species' song, with distinctive trills and phrases that marked each local population much as an accent marks a human speaker. On early walks I have noticed this myself — the sparrows in one park do not sound quite like those a few kilometers away.\nExperiments illuminated how these dialects are acquired. Young males learn their songs by listening to adult males during a sensitive period early in life, then practicing, at first producing rambling, rudimentary sequences reminiscent of a human infant's babbling, before settling on a crystallized adult song. Birds raised in isolation sang abnormal songs, and birds exposed during the sensitive period to recordings of a particular dialect sang that dialect, even if it was not the one sung by their own parents. The song, in other words, is not fully encoded in the genes but must be learned from tutors.\nBecause the songs are learned, they are mutable. Researchers who compared recordings made decades apart in the San Francisco area found that some dialects had shifted over time, possibly in response to traffic noise (which masks lower frequencies and may favor songs pitched higher). A study of a related species, the white-throated sparrow in Canada, documented a new song variant that originated in the western part of its range and spread eastward across the continent within roughly two decades, [u]supplanting[/u] the older version in many areas.\nThese findings make songbirds a valuable model for studying vocal learning — a capacity shared by relatively few animals, among them humans, parrots, hummingbirds, whales, and bats. The striking parallels with human speech, from the babbling stage to the importance of early exposure, have encouraged neuroscientists to investigate whether similar brain mechanisms underlie both.",
+     "options": [
+      "imitating",
+      "replacing",
+      "protecting",
+      "accompanying"
+     ],
+     "answer": 2,
+     "key": "supplant는 '(밀어내고) 대신하다'라는 뜻이다. 새 노래가 서쪽에서 동쪽으로 퍼지며 여러 곳에서 옛 노래를 '대체했다'는 뜻이다.",
+     "why": [
+      "① imitating — '흉내 내다'라는 뜻으로, 대신했다는 뜻이 아니다.",
+      "② replacing — '대체하다'라는 뜻으로, 새 노래가 퍼지며 옛 노래를 대신했다는 내용에 맞다.",
+      "③ protecting — '지키다'라는 뜻으로, 대신했다는 뜻이 아니다.",
+      "④ accompanying — '함께하다'라는 뜻으로, 대신했다는 뜻이 아니다."
+     ],
+     "trap": "밑줄 친 말 앞의 흐름(새 노래가 퍼져 옛 노래를 밀어냈다)이 뜻을 정한다. 대신했다는 것이다.",
+     "trans": "사람의 언어처럼 많은 새의 노래도 장소마다 다릅니다. 그 현상은 북미의 작은 노래새인 흰관참새에서 가장 자세히 연구됐습니다. 1960년대 캘리포니아 연구자는 몇 킬로미터 떨어져 사는 수컷이 그 종의 노래를 알아볼 수 있게 다른 모습으로 부른다는 것을 알아챘습니다. 각 지역 인구를 표시하는 독특한 떨림과 구절이 있었는데, 억양이 사람의 말을 표시하는 것과 같았습니다. 이른 산책에서 나도 직접 봤습니다. 한 공원의 참새는 몇 킬로미터 떨어진 공원의 참새와 소리가 꽤 다릅니다.\n실험을 보면 이런 방언이 어떻게 익혀지는지 알 수 있습니다. 어린 수컷은 생애 초기의 민감기에 어른 수컷의 노래를 듣고 배우며, 그다음 연습하는데, 처음에는 사람의 아기가 옹알이하는 것을 떠올리게 하는 두서없고 초보적인 소리를 내다가 굳어진 어른 노래로 자리를 잡습니다. 홀로 자란 새는 비정상적인 노래를 불렀고, 민감기에 특정 방언의 녹음을 들은 새는 자기 부모가 부른 방언이 아니어도 그 방언을 불렀습니다. 다시 말해 노래는 유전자에 완전히 들어 있는 것이 아니라 스승에게서 배워야 합니다.\n노래는 배우는 것이므로 바뀔 수 있습니다. 수십 년 간격으로 샌프란시스코 지역에서 만든 녹음을 비교한 연구자는 어떤 방언이 시간이 지나며 바뀌었다는 것을 찾았는데, 아마 교통 소음 때문일 수 있습니다(교통 소음은 낮은 소리를 덮고 더 높은 노래를 좋아하게 할 수 있습니다). 캐나다의 흰목참새라는 가까운 종에 대한 연구는 새로운 노래 모습이 서쪽에서 시작해 약 20년 안에 대륙을 가로질러 동쪽으로 퍼지며 많은 지역에서 옛 노래를 [u]supplanting[/u]했다는 것을 기록했습니다.\n이런 결과는 노래새를 음성 학습을 연구하는 값진 본보기로 만듭니다. 음성 학습은 사람, 앵무새, 벌새, 고래, 박쥐를 비롯해 비교적 적은 동물만 가진 능력입니다. 옹알이 단계에서 이른 노출의 중요성까지 사람 말과 눈에 띄게 닮은 점은 신경과학자가 비슷한 뇌의 움직임이 둘 다의 바탕인지 살펴보게 했습니다.\n밑줄 친 말 \"supplanting\"과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (49~50번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "[49-50] Read the following passage and answer the questions.",
+   "items": [
+    {
+     "no": 49,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is the best title for the passage?",
+     "passage": "When Mount Vesuvius erupted in the year 79, it buried the Roman town of Herculaneum beneath deep layers of volcanic material. In the eighteenth century, excavators tunneling into a luxurious villa outside the town discovered a library of papyrus scrolls, the only intact library known to survive from the classical world. The searing heat of the eruption had carbonized the scrolls, turning them into fragile black cylinders that resembled lumps of charcoal. Attempts to unroll them, first by hand and later with ingenious machines, obliterated many and yielded only fragments, while hundreds remained unopened for more than two and a half centuries.\nIn recent decades scientists have tried to read the scrolls without unrolling them. The computer scientist Brent Seales and his colleagues developed methods of virtual unwrapping — high-resolution X-ray scans reveal the internal structure of a scroll, and software traces its tightly wound layers and flattens them digitally. A formidable obstacle remained, however. The ink used at Herculaneum was carbon-based, and in the scans it is scarcely distinguishable from the carbonized papyrus on which it lies.\nIn 2023 a competition called the Vesuvius Challenge offered prizes to anyone who could extract legible text from the scans. Participants trained machine-learning models to detect subtle traces of ink, and in October of that year the first word to be read from inside an unopened scroll was announced — a Greek word meaning purple. In early 2024 a team of three students was awarded the grand prize for revealing several columns of text (apparently a work by an Epicurean philosopher reflecting on pleasure).\nScholars hope that the techniques will eventually allow the entire collection to be read, and some speculate that further excavation of the villa, much of which remains buried, might uncover additional scrolls. The project has also become emblematic of a novel kind of collaboration, in which classicists, physicists, and amateur programmers around the world work together to retrieve texts long considered irretrievably lost.",
+     "options": [
+      "The Eruption That Destroyed Pompeii",
+      "How Papyrus Was Fabricated in Rome",
+      "Reading the Unreadable: The Herculaneum Scrolls",
+      "Epicurean Philosophy and the Pursuit of Pleasure"
+     ],
+     "answer": 3,
+     "key": "화산재에 탄 두루마리를 펼치지 않고 엑스선과 기계 학습으로 읽어 낸 과정을 다룬 글이다.",
+     "why": [
+      "① The Eruption That Destroyed Pompeii — 폼페이를 파괴한 분화가 글의 중심이 아니다. 헤르쿨라네움이 묻힌 것이 도입이다.",
+      "② How Papyrus Was Fabricated in Rome — 파피루스를 어떻게 만들었는지가 글의 중심이 아니다.",
+      "③ Reading the Unreadable: The Herculaneum Scrolls — 펼치지 않고 읽어 낸 헤르쿨라네움 두루마리의 과정을 다룬 글이다.",
+      "④ Epicurean Philosophy and the Pursuit of Pleasure — 에피쿠로스 철학은 읽어 낸 내용으로만 잠깐 나온다."
+     ],
+     "trap": "제목은 글의 중심(두루마리를 읽어 낸 과정)을 담아야 한다. 에피쿠로스 철학은 읽어 낸 내용일 뿐이다.",
+     "trans": "79년에 베수비오 산이 분화했을 때 로마의 도시 헤르쿨라네움이 화산 물질의 깊은 층 아래에 묻혔습니다. 18세기에 도시 밖의 호화로운 별장을 파고 들어가던 발굴자는 파피루스 두루마리 도서관을 발견했는데, 고전 세계에서 온전하게 남은 것으로 알려진 유일한 도서관입니다. 분화의 뜨거운 열은 두루마리를 탄화시켜 숯 덩어리처럼 보이는 약한 검은 원통으로 만들었습니다. 손으로, 나중에는 기발한 기계로 펴려는 시도는 많은 것을 없애고 조각만 남겼고, 수백 권은 250년이 넘도록 열리지 않은 채 남았습니다.\n최근 수십 년 동안 과학자는 두루마리를 펴지 않고 읽으려 했습니다. 컴퓨터 과학자 브렌트 실스와 동료는 가상으로 펴는 방법을 만들었습니다. 고해상도 엑스선 스캔은 두루마리의 안쪽 구조를 보여 주고, 소프트웨어는 단단히 감긴 층을 따라가서 디지털로 평평하게 펼칩니다. 하지만 만만찮은 장애물이 남았습니다. 헤르쿨라네움에서 쓴 잉크는 탄소 바탕이었고, 스캔에서는 그 위에 놓인 탄화된 파피루스와 거의 구별되지 않았습니다.\n2023년 베수비오 챌린지라는 대회는 스캔에서 읽을 수 있는 글을 뽑아내는 사람에게 상을 내걸었습니다. 참가자는 잉크의 미묘한 흔적을 찾도록 기계 학습 모델을 훈련했고, 그해 10월에 열리지 않은 두루마리 안에서 읽힌 첫 낱말이 발표됐습니다. 보라를 뜻하는 그리스어였습니다. 2024년 초 세 학생으로 이뤄진 한 팀은 여러 단의 글을 드러낸 공로로 대상을 받았습니다(쾌락에 대해 생각한 에피쿠로스 철학자의 작품으로 보입니다).\n학자는 그 기술이 결국 전체 소장품을 읽게 해 줄 것이라고 바라고, 어떤 이는 별장의 많은 부분이 아직 묻혀 있어 더 파면 두루마리가 더 나올 수 있다고 생각합니다. 그 사업은 또 새로운 종류의 협력의 상징이 됐습니다. 고전학자, 물리학자, 세계 곳곳의 아마추어 프로그래머가 함께 일해 돌이킬 수 없이 잃어버렸다고 여긴 글을 되찾습니다.\n이 글에 가장 알맞은 제목은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 50,
+     "points": 4,
+     "type": "독해",
+     "stem": "Why was it difficult to read the scrolls even in X-ray scans?",
+     "passage": "When Mount Vesuvius erupted in the year 79, it buried the Roman town of Herculaneum beneath deep layers of volcanic material. In the eighteenth century, excavators tunneling into a luxurious villa outside the town discovered a library of papyrus scrolls, the only intact library known to survive from the classical world. The searing heat of the eruption had carbonized the scrolls, turning them into fragile black cylinders that resembled lumps of charcoal. Attempts to unroll them, first by hand and later with ingenious machines, obliterated many and yielded only fragments, while hundreds remained unopened for more than two and a half centuries.\nIn recent decades scientists have tried to read the scrolls without unrolling them. The computer scientist Brent Seales and his colleagues developed methods of virtual unwrapping — high-resolution X-ray scans reveal the internal structure of a scroll, and software traces its tightly wound layers and flattens them digitally. A formidable obstacle remained, however. The ink used at Herculaneum was carbon-based, and in the scans it is scarcely distinguishable from the carbonized papyrus on which it lies.\nIn 2023 a competition called the Vesuvius Challenge offered prizes to anyone who could extract legible text from the scans. Participants trained machine-learning models to detect subtle traces of ink, and in October of that year the first word to be read from inside an unopened scroll was announced — a Greek word meaning purple. In early 2024 a team of three students was awarded the grand prize for revealing several columns of text (apparently a work by an Epicurean philosopher reflecting on pleasure).\nScholars hope that the techniques will eventually allow the entire collection to be read, and some speculate that further excavation of the villa, much of which remains buried, might uncover additional scrolls. The project has also become emblematic of a novel kind of collaboration, in which classicists, physicists, and amateur programmers around the world work together to retrieve texts long considered irretrievably lost.",
+     "options": [
+      "The scrolls were too voluminous to fit inside the X-ray scanners.",
+      "The carbon-based ink looked almost the same as the carbonized papyrus.",
+      "The text was written in a language that no scholar could read.",
+      "The earlier excavators had effaced the ink while unrolling them."
+     ],
+     "answer": 2,
+     "key": "둘째 문단에 헤르쿨라네움 잉크는 탄소로 만들어져 스캔에서 탄화된 파피루스와 거의 구별되지 않았다고 나와 있다.",
+     "why": [
+      "① The scrolls were too voluminous to fit inside the X-ray scanners. — 두루마리가 스캐너에 들어가지 않을 만큼 크다는 말은 글에 없다.",
+      "② The carbon-based ink looked almost the same as the carbonized papyrus. — 탄소 잉크가 탄화된 파피루스와 거의 구별되지 않았다고 나와 있다.",
+      "③ The text was written in a language that no scholar could read. — 그리스어로 읽혔으니 모르는 언어가 아니다.",
+      "④ The earlier excavators had effaced the ink while unrolling them. — 먼저 발굴한 사람이 펴면서 잉크를 지웠다는 말은 글에 없다."
+     ],
+     "trap": "글에 나온 까닭(잉크와 파피루스가 거의 구별되지 않는다)을 그대로 찾는다.",
+     "trans": "79년에 베수비오 산이 분화했을 때 로마의 도시 헤르쿨라네움이 화산 물질의 깊은 층 아래에 묻혔습니다. 18세기에 도시 밖의 호화로운 별장을 파고 들어가던 발굴자는 파피루스 두루마리 도서관을 발견했는데, 고전 세계에서 온전하게 남은 것으로 알려진 유일한 도서관입니다. 분화의 뜨거운 열은 두루마리를 탄화시켜 숯 덩어리처럼 보이는 약한 검은 원통으로 만들었습니다. 손으로, 나중에는 기발한 기계로 펴려는 시도는 많은 것을 없애고 조각만 남겼고, 수백 권은 250년이 넘도록 열리지 않은 채 남았습니다.\n최근 수십 년 동안 과학자는 두루마리를 펴지 않고 읽으려 했습니다. 컴퓨터 과학자 브렌트 실스와 동료는 가상으로 펴는 방법을 만들었습니다. 고해상도 엑스선 스캔은 두루마리의 안쪽 구조를 보여 주고, 소프트웨어는 단단히 감긴 층을 따라가서 디지털로 평평하게 펼칩니다. 하지만 만만찮은 장애물이 남았습니다. 헤르쿨라네움에서 쓴 잉크는 탄소 바탕이었고, 스캔에서는 그 위에 놓인 탄화된 파피루스와 거의 구별되지 않았습니다.\n2023년 베수비오 챌린지라는 대회는 스캔에서 읽을 수 있는 글을 뽑아내는 사람에게 상을 내걸었습니다. 참가자는 잉크의 미묘한 흔적을 찾도록 기계 학습 모델을 훈련했고, 그해 10월에 열리지 않은 두루마리 안에서 읽힌 첫 낱말이 발표됐습니다. 보라를 뜻하는 그리스어였습니다. 2024년 초 세 학생으로 이뤄진 한 팀은 여러 단의 글을 드러낸 공로로 대상을 받았습니다(쾌락에 대해 생각한 에피쿠로스 철학자의 작품으로 보입니다).\n학자는 그 기술이 결국 전체 소장품을 읽게 해 줄 것이라고 바라고, 어떤 이는 별장의 많은 부분이 아직 묻혀 있어 더 파면 두루마리가 더 나올 수 있다고 생각합니다. 그 사업은 또 새로운 종류의 협력의 상징이 됐습니다. 고전학자, 물리학자, 세계 곳곳의 아마추어 프로그래머가 함께 일해 돌이킬 수 없이 잃어버렸다고 여긴 글을 되찾습니다.\n엑스선 스캔에서도 두루마리를 읽기 어려웠던 까닭은 무엇인가?",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

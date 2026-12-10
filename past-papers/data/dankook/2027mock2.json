@@ -1,0 +1,1088 @@
+{
+ "school": "dankook",
+ "schoolKo": "단국대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "1~30번 각 2점(60점) + 31~40번 각 4점(40점) = 100점 · 오답 감점 없음(사이트 페이지·은행에 감점 규정 없음)",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-dankook",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~10번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 20,
+   "instr": "밑줄 친 낱말과 의미가 가장 가까운 것을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The usually [u]loquacious[/u] senator, notorious for speeches that stretched past midnight, answered every question at the hearing with a terse yes or no.",
+     "passage": null,
+     "options": [
+      "voluble",
+      "vigilant",
+      "volatile",
+      "venerable"
+     ],
+     "answer": 1,
+     "key": "loquacious는 '말이 많은, 수다스러운'이라는 뜻이다. 자정을 넘기는 연설로 이름난 사람이 이번에는 짧게만 답했다는 대비가 단서이다.",
+     "why": [
+      "① voluble '말이 술술 나오는, 수다스러운' — loquacious와 뜻이 가깝다.",
+      "② vigilant '경계하는' — 뜻이 다르다.",
+      "③ volatile '변덕스러운' — 뜻이 다르다.",
+      "④ venerable '존경받는' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 v로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "평소에는 자정을 넘기는 연설로 이름난 말이 많은 상원 의원이 이번 청문회에서는 모든 질문에 짧은 예·아니오로만 답했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The renovated train station remains [u]redolent[/u] of the industrial age, its iron arches and soot-darkened brickwork recalling an era when the city manufactured locomotives for half the continent.",
+     "passage": null,
+     "options": [
+      "evasive",
+      "exclusive",
+      "evocative",
+      "exhaustive"
+     ],
+     "answer": 3,
+     "key": "redolent of는 '~을 떠올리게 하는'이라는 뜻이다. 철제 아치와 그을린 벽돌이 기관차를 만들던 시대를 떠올리게 한다는 뒷말이 단서이다.",
+     "why": [
+      "① evasive '얼버무리는' — 뜻이 다르다.",
+      "② exclusive '배타적인' — 뜻이 다르다.",
+      "③ evocative '떠올리게 하는' — redolent와 뜻이 같다.",
+      "④ exhaustive '철저한' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 e로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "새로 단장한 기차역은 여전히 산업 시대의 느낌을 물씬 풍기는데, 철제 아치와 그을음으로 검게 변한 벽돌이 이 도시가 대륙 절반의 기관차를 만들던 시대를 떠올리게 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Investors who make [u]impetuous[/u] decisions during a market panic often sell their shares at the worst possible moment, locking in losses that patience would have reversed.",
+     "passage": null,
+     "options": [
+      "rigid",
+      "rash",
+      "rational",
+      "routine"
+     ],
+     "answer": 2,
+     "key": "impetuous는 '성급한, 충동적인'이라는 뜻이다. 공포에 휩쓸려 최악의 순간에 팔고, 참았으면 되돌릴 손실을 굳혔다는 내용이 단서이다.",
+     "why": [
+      "① rigid '뻣뻣한' — 뜻이 다르다.",
+      "② rash '성급한, 무모한' — impetuous와 뜻이 같다.",
+      "③ rational '이성적인' — 반대 방향의 뜻이다.",
+      "④ routine '일상적인' — 뜻이 다르다."
+     ],
+     "trap": "반대 뜻인 보기가 있으면 먼저 지워야 한다.",
+     "trans": "시장이 공포에 휩싸였을 때 성급하게 결정하는 투자자들은 흔히 최악의 순간에 주식을 팔아, 참았으면 되돌릴 수 있었던 손실을 굳혀 버린다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 2,
+     "type": "어휘",
+     "stem": "After a decade in prison, the man was finally [u]exonerated[/u] when DNA evidence showed that the hair recovered at the crime scene belonged to someone else entirely.",
+     "passage": null,
+     "options": [
+      "vindicated",
+      "vilified",
+      "validated",
+      "verified"
+     ],
+     "answer": 1,
+     "key": "exonerate는 '무죄임을 밝히다, 혐의를 벗기다'라는 뜻이다. 현장에서 나온 머리카락이 다른 사람의 것이었다는 DNA 증거가 단서이다.",
+     "why": [
+      "① vindicated '혐의를 벗은, 결백이 밝혀진' — exonerated와 뜻이 가깝다.",
+      "② vilified '비방당한' — 반대 방향의 뜻이다.",
+      "③ validated '확인된' — 사람에게 쓰면 '혐의를 벗었다'는 뜻이 되지 않는다.",
+      "④ verified '확인된' — 사람에게 쓰면 '혐의를 벗었다'는 뜻이 되지 않는다."
+     ],
+     "trap": "validated와 verified는 '확인된'이라는 뜻이지 '무죄가 밝혀진'이라는 뜻이 아니다.",
+     "trans": "10년을 감옥에서 보낸 뒤, 그 남자는 마침내 무죄가 밝혀졌다. 현장에서 나온 머리카락이 전혀 다른 사람의 것이라는 DNA 증거가 나왔기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Auditors flagged a [u]discrepancy[/u] between the charity's published accounts and its bank records, noting that nearly two million dollars in donations could not be traced.",
+     "passage": null,
+     "options": [
+      "indulgence",
+      "inconsistency",
+      "insolvency",
+      "incentive"
+     ],
+     "answer": 2,
+     "key": "discrepancy는 '불일치, 어긋남'이라는 뜻이다. 공개 장부와 은행 기록이 맞지 않아 기부금 2백만 달러를 추적할 수 없었다는 뒷말이 단서이다.",
+     "why": [
+      "① indulgence '방종' — 뜻이 다르다.",
+      "② inconsistency '불일치' — discrepancy와 뜻이 같다.",
+      "③ insolvency '지급 불능' — 두 기록 '사이'의 문제가 아니다.",
+      "④ incentive '유인' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 in-으로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "감사관들은 그 자선 단체가 공개한 장부와 은행 기록 사이의 불일치를 지적했는데, 기부금 거의 2백만 달러의 행방을 알 수 없었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Although the goal of planting a million trees is [u]laudable[/u], ecologists warn that saplings placed in unsuitable soil may wither within a year, squandering both money and effort.",
+     "passage": null,
+     "options": [
+      "commensurate",
+      "compatible",
+      "commendable",
+      "contentious"
+     ],
+     "answer": 3,
+     "key": "laudable은 '칭찬할 만한'이라는 뜻이다. Although로 '목표는 좋지만 실제로는 문제가 있다'고 이어지는 흐름이 단서이다.",
+     "why": [
+      "① commensurate '걸맞은' — 뜻이 다르다.",
+      "② compatible '양립하는' — 뜻이 다르다.",
+      "③ commendable '칭찬할 만한' — laudable과 뜻이 같다.",
+      "④ contentious '논란이 있는' — 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 co-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "나무 백만 그루를 심겠다는 목표는 칭찬할 만하지만, 생태학자들은 맞지 않는 땅에 심은 묘목이 1년 안에 시들어 돈과 노력이 모두 헛될 수 있다고 경고한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Residents were told to remain indoors until the storm [u]abated[/u], but many ventured out early to inspect the flooded streets and the fallen trees blocking their driveways.",
+     "passage": null,
+     "options": [
+      "subsided",
+      "subscribed",
+      "subsisted",
+      "substituted"
+     ],
+     "answer": 1,
+     "key": "abate는 '(기세가) 누그러지다, 잦아들다'라는 뜻이다. 폭풍이 잦아들 때까지 집에 있으라는 지시가 문맥이다.",
+     "why": [
+      "① subsided '가라앉은, 잦아든' — abated와 뜻이 가깝다.",
+      "② subscribed '구독한' — 생김새만 비슷하고 뜻이 다르다.",
+      "③ subsisted '근근이 산' — 생김새만 비슷하고 뜻이 다르다.",
+      "④ substituted '대신한' — 생김새만 비슷하고 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 sub-로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "주민들은 폭풍이 잦아들 때까지 실내에 머무르라는 말을 들었지만, 많은 사람이 일찍 나와 침수된 거리와 진입로를 막은 쓰러진 나무들을 살펴보았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 2,
+     "type": "어휘",
+     "stem": "News that executives had awarded themselves bonuses while freezing workers' wages provoked widespread [u]indignation[/u], and several unions announced strikes within days.",
+     "passage": null,
+     "options": [
+      "optimism",
+      "oblivion",
+      "outrage",
+      "obedience"
+     ],
+     "answer": 3,
+     "key": "indignation은 '(부당한 일에 대한) 분개'라는 뜻이다. 임원만 상여금을 챙기고 임금은 묶었다는 내용과 곧바로 이어진 파업이 단서이다.",
+     "why": [
+      "① optimism '낙관' — 뜻이 다르다.",
+      "② oblivion '망각' — 뜻이 다르다.",
+      "③ outrage '분노, 분개' — indignation과 뜻이 가깝다.",
+      "④ obedience '복종' — 반대 반응이다."
+     ],
+     "trap": "보기 네 개가 모두 o로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "임원들이 자기들에게는 상여금을 주면서 노동자 임금은 동결했다는 소식은 널리 분개를 불러일으켰고, 며칠 안에 여러 노조가 파업을 예고했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 9,
+     "points": 2,
+     "type": "어휘",
+     "stem": "Early drafts of the policy were so [u]amorphous[/u] that officials from different ministries could not agree on what problem it was meant to solve or how success would be measured.",
+     "passage": null,
+     "options": [
+      "nominal",
+      "numerous",
+      "neutral",
+      "nebulous"
+     ],
+     "answer": 4,
+     "key": "amorphous는 '형체가 없는, 막연한'이라는 뜻이다. 무슨 문제를 풀려는지조차 합의하지 못했다는 결과가 단서이다.",
+     "why": [
+      "① nominal '명목상의' — 뜻이 다르다.",
+      "② numerous '수많은' — 뜻이 다르다.",
+      "③ neutral '중립의' — 뜻이 다르다.",
+      "④ nebulous '흐릿한, 모호한' — amorphous와 뜻이 가깝다."
+     ],
+     "trap": "보기 네 개가 모두 n으로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "정책의 초기 초안이 너무 막연해서 서로 다른 부처의 관리들은 그 정책이 무슨 문제를 풀려는 것인지, 성공을 어떻게 잴 것인지 합의하지 못했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 2,
+     "type": "어휘",
+     "stem": "The [u]intrepid[/u] correspondent traveled alone through territory controlled by armed militias, documenting abuses in villages that international observers had been unable to reach.",
+     "passage": null,
+     "options": [
+      "fearless",
+      "feckless",
+      "fastidious",
+      "fraudulent"
+     ],
+     "answer": 1,
+     "key": "intrepid는 '두려움 없는, 대담한'이라는 뜻이다. 무장 세력이 장악한 지역을 혼자 다녔다는 내용이 단서이다.",
+     "why": [
+      "① fearless '두려움 없는' — intrepid와 뜻이 같다.",
+      "② feckless '무능한' — 생김새만 비슷하고 뜻이 다르다.",
+      "③ fastidious '까다로운' — 생김새만 비슷하고 뜻이 다르다.",
+      "④ fraudulent '사기의' — 생김새만 비슷하고 뜻이 다르다."
+     ],
+     "trap": "보기 네 개가 모두 f로 시작해서 생김새가 비슷하지만, 뜻을 따져야 한다.",
+     "trans": "대담한 그 특파원은 무장 민병대가 장악한 지역을 혼자 다니며 국제 감시단이 닿지 못했던 마을의 인권 침해를 기록했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 빈칸 (11~15번)",
+   "kind": "blank",
+   "kind_label": "문법 빈칸",
+   "part": "문법 빈칸",
+   "points": 10,
+   "instr": "빈칸에 들어갈 말로 어법상 가장 알맞은 것을 고르시오.",
+   "items": [
+    {
+     "no": 11,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Having been ____ twice by the same publisher, the poet decided to print her collection herself and sell copies at readings in local bookshops.",
+     "passage": null,
+     "options": [
+      "rejecting",
+      "rejected",
+      "reject",
+      "to reject"
+     ],
+     "answer": 2,
+     "key": "Having been 다음에는 과거분사가 와서 완료 수동 분사구문을 만든다. 시인은 출판사에게 '거절당한' 쪽이고, 그 일이 직접 출판을 결심한 것보다 먼저이다.",
+     "why": [
+      "① rejecting — 능동 분사라 시인이 무엇을 거절한다는 뜻이 된다.",
+      "② rejected — '거절당한'이라는 뜻의 과거분사로 맞다.",
+      "③ reject — Having been 뒤에 동사원형은 올 수 없다.",
+      "④ to reject — Having been 뒤에 to부정사는 올 수 없다."
+     ],
+     "trap": "Having been 뒤에는 과거분사가 온다는 규칙을 떠올려야 한다.",
+     "trans": "같은 출판사에게 두 번이나 거절당한 뒤, 그 시인은 시집을 직접 인쇄해 지역 서점의 낭독회에서 팔기로 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 12,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "It was ____ that the organizers had to postpone the outdoor concert and move the entire audience into the cramped gymnasium next door.",
+     "passage": null,
+     "options": [
+      "so a fierce storm",
+      "such fierce a storm",
+      "so fierce a storm",
+      "a so fierce storm"
+     ],
+     "answer": 3,
+     "key": "so를 쓰면 so + 형용사 + a + 명사 순서가 된다. such를 쓰면 such a fierce storm이어야 하므로 such fierce a storm은 틀리고, a so fierce storm도 쓰지 않는 어순이다.",
+     "why": [
+      "① so a fierce storm — so 뒤에 a가 바로 올 수 없다.",
+      "② such fierce a storm — such 뒤에는 a fierce storm 순서가 와야 한다.",
+      "③ so fierce a storm — so + 형용사 + a + 명사의 어순으로 맞다.",
+      "④ a so fierce storm — 쓰지 않는 어순이다."
+     ],
+     "trap": "so와 such의 어순을 헷갈리지 말아야 한다.",
+     "trans": "폭풍이 워낙 거세서 주최 측은 야외 음악회를 미루고 관객 전원을 옆의 비좁은 체육관으로 옮겨야 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "The museum honored a local physician ____ research on childhood malnutrition had shaped national health policy for nearly three decades.",
+     "passage": null,
+     "options": [
+      "who",
+      "whom",
+      "whose",
+      "what"
+     ],
+     "answer": 3,
+     "key": "빈칸 뒤 research가 '그 의사의 연구'이므로 소유격 관계대명사 whose가 맞다. who나 whom을 쓰면 research 앞에 소유를 나타낼 말이 없어 문장이 성립하지 않는다.",
+     "why": [
+      "① who — 뒤에 research의 소유를 나타낼 말이 없어 문장이 성립하지 않는다.",
+      "② whom — 뒤에 research의 소유를 나타낼 말이 없어 문장이 성립하지 않는다.",
+      "③ whose — '그 의사의'라는 뜻의 소유격 관계대명사이다.",
+      "④ what — what은 앞에 선행사가 올 수 없다."
+     ],
+     "trap": "빈칸 뒤 명사가 '누구의 것'인지 살펴야 한다.",
+     "trans": "그 박물관은 아동 영양실조에 대한 연구가 거의 30년 동안 국가 보건 정책을 이끌었던 지역 의사를 기렸다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 14,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Contrary ____ widespread belief, bulls are not enraged by the color red; they charge at the movement of the cape, which matadors wave precisely to provoke them.",
+     "passage": null,
+     "options": [
+      "to",
+      "with",
+      "from",
+      "against"
+     ],
+     "answer": 1,
+     "key": "'~와 반대로'는 contrary to로 쓴다. 전치사 짝이 정해진 표현이므로 with, from, against는 쓰지 않는다.",
+     "why": [
+      "① to — contrary to는 '~와 반대로'라는 정해진 표현이다.",
+      "② with — contrary with는 쓰지 않는다.",
+      "③ from — contrary from은 쓰지 않는다.",
+      "④ against — contrary against는 쓰지 않는다."
+     ],
+     "trap": "전치사 짝이 정해진 표현은 외워 두어야 한다.",
+     "trans": "널리 퍼진 믿음과는 달리, 황소는 붉은색에 화를 내는 것이 아니다. 황소는 투우사가 황소를 자극하려고 흔드는 망토의 움직임에 달려든다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 2,
+     "type": "문법 빈칸",
+     "stem": "Engineers ____ the cracked dam for nearly three months, and they still cannot say when it will be safe to refill the reservoir behind it.",
+     "passage": null,
+     "options": [
+      "had been inspecting",
+      "are inspected",
+      "inspect",
+      "have been inspecting"
+     ],
+     "answer": 4,
+     "key": "for nearly three months로 석 달 전부터 지금까지 이어지는 일을 말하고, 뒤에 still cannot이 현재이므로 현재완료진행 have been inspecting이 맞다.",
+     "why": [
+      "① had been inspecting — 과거완료진행은 과거 어느 때까지를 말하므로 현재와 맞지 않는다.",
+      "② are inspected — 수동이라 목적어 the dam을 받을 수 없다.",
+      "③ inspect — 현재형만으로는 석 달 동안 이어진 일을 나타낼 수 없다.",
+      "④ have been inspecting — 과거부터 지금까지 이어지는 일에 쓰는 현재완료진행이다."
+     ],
+     "trap": "for + 기간이 나오면 완료 시제인지 살펴야 한다.",
+     "trans": "기술자들이 금이 간 댐을 거의 석 달째 검사하고 있는데, 그 뒤 저수지를 다시 채워도 안전한 때가 언제인지 아직 말할 수 없다고 한다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (16~20번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 10,
+   "instr": "밑줄 친 ①~④ 가운데 어법상 옳지 않은 것을 고르시오.",
+   "items": [
+    {
+     "no": 16,
+     "points": 2,
+     "type": "문법",
+     "stem": "①[u]Discovered[/u] in a cave near the Dead Sea, the ancient manuscript ②[u]has been[/u] painstakingly restored, and scholars expect that its contents, ③[u]written[/u] in an obscure dialect of Aramaic, will ④[u]publish[/u] in a full English translation within two years.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "내용(contents)은 출판하는 쪽이 아니라 '출판되는' 쪽이므로 will be published처럼 수동이어야 한다. will publish는 능동이라 틀렸다.",
+     "why": [
+      "① Discovered — '발견된'이라는 뜻의 수동 분사로 맞다.",
+      "② has been — '복원되어 온'이라는 뜻의 현재완료 수동으로 맞다.",
+      "③ written — '쓰인'이라는 뜻의 과거분사로 맞다.",
+      "④ publish — 내용물은 출판되는 쪽이므로 수동 will be published여야 한다."
+     ],
+     "trap": "주어가 하는 쪽인지 당하는 쪽인지 따져야 한다.",
+     "trans": "사해 근처 동굴에서 발견된 고대 필사본은 공들여 복원되었고, 학자들은 그 내용물이 아람어의 잘 알려지지 않은 방언으로 쓰였으며 2년 안에 온전한 영어 번역으로 출판될 것으로 기대한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 17,
+     "points": 2,
+     "type": "문법",
+     "stem": "The committee praised the ①[u]applicant's[/u] ②[u]persistent[/u] in pursuing the project despite repeated ③[u]setbacks[/u], and it awarded her a grant ④[u]that[/u] will fund two more years of research.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "key": "소유격 applicant's 뒤에는 명사가 와야 하므로 형용사 persistent가 아니라 명사 persistence(끈기)가 맞다.",
+     "why": [
+      "① applicant's — 뒤에 명사가 와야 하는 소유격으로 맞다.",
+      "② persistent — 소유격 뒤에는 형용사가 아니라 명사 persistence가 와야 한다.",
+      "③ setbacks — '좌절'이라는 뜻의 명사로 맞다.",
+      "④ that — 보조금을 받는 관계대명사로 맞다."
+     ],
+     "trap": "소유격 뒤에는 명사가 온다는 것을 떠올려야 한다.",
+     "trans": "위원회는 거듭된 좌절에도 그 일을 끝까지 밀고 나간 지원자의 끈기를 칭찬하고, 그녀에게 2년 더 연구할 자금을 주는 보조금을 수여했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2,
+     "type": "문법",
+     "stem": "①[u]Exhausted[/u] after a twelve-hour shift, the nurse dozed off on the last train and awoke to find that her bag, ②[u]containing[/u] her keys and wallet, ③[u]had vanished[/u], ④[u]left[/u] her with no way of getting into her apartment.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "가방이 사라진 일의 결과를 덧붙이는 자리이므로 분사구문 leaving her ...가 되어야 한다. left로 쓰면 동사가 접속사 없이 또 나오게 된다.",
+     "why": [
+      "① Exhausted — '지쳐서'라는 뜻의 분사로 맞다.",
+      "② containing — '들어 있는'이라는 뜻의 분사로 맞다.",
+      "③ had vanished — 앞의 과거보다 먼저 일어난 일이므로 과거완료로 맞다.",
+      "④ left — 결과를 덧붙이는 자리이므로 분사 leaving이 와야 한다."
+     ],
+     "trap": "문장에 동사가 두 개가 되면 접속사나 분사구문이 필요한지 살펴야 한다.",
+     "trans": "12시간 근무 뒤에 지친 간호사는 막차에서 졸다가 깨어나 보니 열쇠와 지갑이 들어 있던 가방이 사라져서 집에 들어갈 방법이 없었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 19,
+     "points": 2,
+     "type": "문법",
+     "stem": "The family ①[u]whose[/u] fortune came from shipping donated the paintings ②[u]displayed[/u] in the east wing and required that each of the works ③[u]remain[/u] on public view; every one of them ④[u]are[/u] still exhibited there today.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "key": "every one of them은 단수 취급이므로 are가 아니라 is가 맞다.",
+     "why": [
+      "① whose — '그 가족의'라는 뜻의 소유격 관계대명사로 맞다.",
+      "② displayed — '전시된'이라는 뜻의 과거분사로 맞다.",
+      "③ remain — required that 뒤에는 동사원형을 쓰므로 맞다.",
+      "④ are — every one은 단수 취급이므로 is여야 한다."
+     ],
+     "trap": "every one of ...은 단수 취급한다는 것을 떠올려야 한다.",
+     "trans": "해운으로 재산을 모은 그 가족은 동관에 전시된 그림들을 기증하고 각 작품이 계속 공개되도록 했는데, 그 그림들은 오늘날에도 여전히 그곳에 전시되어 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2,
+     "type": "문법",
+     "stem": "The study examined the extent ①[u]to which[/u] social media use ②[u]affects[/u] adolescents' sleep, and it found that teenagers who ③[u]checks[/u] their phones after midnight were twice as likely to report fatigue ④[u]while[/u] they were at school.",
+     "passage": null,
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 3,
+     "key": "who의 선행사가 복수 teenagers이므로 관계사절의 동사도 check여야 한다. checks는 단수형이라 틀렸다.",
+     "why": [
+      "① to which — '어느 정도로'라는 뜻의 전치사+관계대명사로 맞다.",
+      "② affects — 주어 social media use가 단수이므로 맞다.",
+      "③ checks — 선행사가 복수 teenagers이므로 check여야 한다.",
+      "④ while — '학교에 있는 동안'이라는 뜻으로 맞다."
+     ],
+     "trap": "관계사절의 동사는 관계대명사 바로 앞의 선행사 수를 따라야 한다.",
+     "trans": "그 연구는 소셜 미디어 이용이 청소년의 수면에 어느 정도 영향을 주는지 살폈는데, 자정 이후에 휴대전화를 확인하는 청소년은 학교에 있는 동안 피로를 느낀다고 답할 가능성이 두 배였다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (21~23번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 21,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is most appropriate for the blank?",
+     "passage": "Few items of health advice are repeated as confidently as the injunction to drink eight glasses of water a day. Yet the rule's pedigree is surprisingly murky. It is often traced to a 1945 recommendation from the Food and Nutrition Board in the United States, which suggested that adults needed roughly 2.5 liters of water daily. The very next sentence, frequently omitted in later retellings, noted that most of this quantity is contained in prepared foods. Somewhere along the way, a sensible estimate of total intake hardened into a prescription for glasses of plain water.\n\nIn fact, the body obtains fluid from a wide range of sources. Fruit and vegetables are largely water, and soups, milk, and even coffee and tea contribute substantially; for habitual drinkers, the mild diuretic effect of caffeine does not cancel out the fluid these beverages supply. For most healthy adults in temperate climates, thirst is a reasonably reliable ____, prompting them to drink well before dehydration becomes hazardous.\n\nNone of this implies that hydration is trivial. Athletes exercising in the heat, outdoor laborers, and elderly people, whose sense of thirst tends to diminish with age, may need to drink deliberately rather than waiting for the urge. The point is that a single universal number obscures how much requirements vary with body size, exertion, climate, and diet. Drinking water is rarely harmful, but the eight-glass rule owes its longevity more to its memorable simplicity than to evidence.",
+     "options": [
+      "obstacle",
+      "guide",
+      "illusion",
+      "luxury"
+     ],
+     "answer": 2,
+     "key": "목마름이 탈수가 위험해지기 훨씬 전에 물을 마시게 해 준다는 뒷말이 단서이다. 언제 마실지 알려 주는 믿을 만한 '길잡이(guide)'라는 뜻이다.",
+     "why": [
+      "① obstacle '장애물' — 갈증이 마시는 일을 막는다고 하지 않았다.",
+      "② guide '길잡이' — 언제 마실지 알려 주는 믿을 만한 신호라는 뜻이다.",
+      "③ illusion '착각' — reliable(믿을 만한)과 어긋난다.",
+      "④ luxury '사치' — 뜻이 맞지 않는다."
+     ],
+     "trap": "reliable(믿을 만한)과 어울리는 말인지 살펴야 한다.",
+     "trans": "건강 조언 가운데 하루에 물 여덟 잔을 마시라는 말만큼 자신 있게 되풀이되는 것은 드물다. 그런데 그 규칙의 뿌리는 놀랍게도 흐릿하다. 흔히 그 규칙은 1945년 미국 식품영양위원회의 권고에서 나왔다고 하는데, 그 권고는 어른이 하루에 물 약 2.5리터가 필요하다고 했다. 바로 다음 문장은 나중에 다시 말해질 때 자주 빠졌는데, 그 양의 대부분은 조리된 음식에 들어 있다고 했다. 그러다 어느새 하루 전체 섭취량에 대한 타당한 추정이 맹물 여덟 잔에 대한 처방으로 굳어졌다.\n\n사실 몸은 여러 가지 곳에서 수분을 얻는다. 과일과 채소는 대부분 물이고, 수프와 우유, 심지어 커피와 차도 수분을 꽤 보탠다. 습관적으로 마시는 사람에게 카페인으로 인한 가벼운 이뇨 작용이 그 음료가 주는 수분을 없애지는 않는다. 온화한 기후에 사는 건강한 어른 대부분에게 갈증은 꽤 믿을 만한 ____인데, 탈수가 위험해지기 훨씬 전에 물을 마시게 해 준다.\n\n그렇다고 수분 섭취가 하찮다는 뜻은 아니다. 더위 속에서 운동하는 선수, 야외 노동자, 나이가 들면서 갈증을 느끼는 감각이 줄어드는 노인은 목마를 때까지 기다리기보다 일부러 마셔야 할 수 있다. 요점은 하나의 보편적인 숫자가 몸집, 운동량, 기후, 식단에 따라 필요량이 얼마나 다른지를 가린다는 것이다. 물을 마시는 일은 대개 해롭지 않지만, 여덟 잔 규칙이 오래 살아남은 것은 근거 때문이라기보다 외우기 쉬운 단순함 때문이다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best summarizes the passage?",
+     "passage": "Few items of health advice are repeated as confidently as the injunction to drink eight glasses of water a day. Yet the rule's pedigree is surprisingly murky. It is often traced to a 1945 recommendation from the Food and Nutrition Board in the United States, which suggested that adults needed roughly 2.5 liters of water daily. The very next sentence, frequently omitted in later retellings, noted that most of this quantity is contained in prepared foods. Somewhere along the way, a sensible estimate of total intake hardened into a prescription for glasses of plain water.\n\nIn fact, the body obtains fluid from a wide range of sources. Fruit and vegetables are largely water, and soups, milk, and even coffee and tea contribute substantially; for habitual drinkers, the mild diuretic effect of caffeine does not cancel out the fluid these beverages supply. For most healthy adults in temperate climates, thirst is a reasonably reliable ____, prompting them to drink well before dehydration becomes hazardous.\n\nNone of this implies that hydration is trivial. Athletes exercising in the heat, outdoor laborers, and elderly people, whose sense of thirst tends to diminish with age, may need to drink deliberately rather than waiting for the urge. The point is that a single universal number obscures how much requirements vary with body size, exertion, climate, and diet. Drinking water is rarely harmful, but the eight-glass rule owes its longevity more to its memorable simplicity than to evidence.",
+     "options": [
+      "The eight-glass rule rests on a misread recommendation and ignores how much fluid needs vary.",
+      "Caffeinated drinks such as coffee and tea still contribute to the body's fluid intake.",
+      "Elderly people may need to drink deliberately because their thirst declines with age.",
+      "Most adults suffer from mild dehydration without realizing it."
+     ],
+     "answer": 1,
+     "key": "1945년 권고의 '대부분은 음식에 들어 있다'는 말이 빠지면서 여덟 잔 규칙이 굳었고, 필요량은 몸집, 활동, 기후, 식단에 따라 다르다는 것이 글 전체 내용이다.",
+     "why": [
+      "① 여덟 잔 규칙은 잘못 읽힌 권고에 뿌리를 두고 있으며, 수분 필요량이 얼마나 다른지를 무시한다.",
+      "② 카페인 음료인 커피와 차도 몸의 수분 섭취에 보탬이 된다 — 한 부분의 내용일 뿐이다.",
+      "③ 노인은 갈증이 나이가 들면서 줄어들기 때문에 일부러 마셔야 할 수 있다 — 한 부분의 내용일 뿐이다.",
+      "④ 어른 대부분은 모르는 사이에 가벼운 탈수 상태에 있다 — 글에 없는 내용이다."
+     ],
+     "trap": "요약 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "건강 조언 가운데 하루에 물 여덟 잔을 마시라는 말만큼 자신 있게 되풀이되는 것은 드물다. 그런데 그 규칙의 뿌리는 놀랍게도 흐릿하다. 흔히 그 규칙은 1945년 미국 식품영양위원회의 권고에서 나왔다고 하는데, 그 권고는 어른이 하루에 물 약 2.5리터가 필요하다고 했다. 바로 다음 문장은 나중에 다시 말해질 때 자주 빠졌는데, 그 양의 대부분은 조리된 음식에 들어 있다고 했다. 그러다 어느새 하루 전체 섭취량에 대한 타당한 추정이 맹물 여덟 잔에 대한 처방으로 굳어졌다.\n\n사실 몸은 여러 가지 곳에서 수분을 얻는다. 과일과 채소는 대부분 물이고, 수프와 우유, 심지어 커피와 차도 수분을 꽤 보탠다. 습관적으로 마시는 사람에게 카페인으로 인한 가벼운 이뇨 작용이 그 음료가 주는 수분을 없애지는 않는다. 온화한 기후에 사는 건강한 어른 대부분에게 갈증은 꽤 믿을 만한 ____인데, 탈수가 위험해지기 훨씬 전에 물을 마시게 해 준다.\n\n그렇다고 수분 섭취가 하찮다는 뜻은 아니다. 더위 속에서 운동하는 선수, 야외 노동자, 나이가 들면서 갈증을 느끼는 감각이 줄어드는 노인은 목마를 때까지 기다리기보다 일부러 마셔야 할 수 있다. 요점은 하나의 보편적인 숫자가 몸집, 운동량, 기후, 식단에 따라 필요량이 얼마나 다른지를 가린다는 것이다. 물을 마시는 일은 대개 해롭지 않지만, 여덟 잔 규칙이 오래 살아남은 것은 근거 때문이라기보다 외우기 쉬운 단순함 때문이다.\n\n[문제] 이 글을 가장 잘 요약한 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 23,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Few items of health advice are repeated as confidently as the injunction to drink eight glasses of water a day. Yet the rule's pedigree is surprisingly murky. It is often traced to a 1945 recommendation from the Food and Nutrition Board in the United States, which suggested that adults needed roughly 2.5 liters of water daily. The very next sentence, frequently omitted in later retellings, noted that most of this quantity is contained in prepared foods. Somewhere along the way, a sensible estimate of total intake hardened into a prescription for glasses of plain water.\n\nIn fact, the body obtains fluid from a wide range of sources. Fruit and vegetables are largely water, and soups, milk, and even coffee and tea contribute substantially; for habitual drinkers, the mild diuretic effect of caffeine does not cancel out the fluid these beverages supply. For most healthy adults in temperate climates, thirst is a reasonably reliable ____, prompting them to drink well before dehydration becomes hazardous.\n\nNone of this implies that hydration is trivial. Athletes exercising in the heat, outdoor laborers, and elderly people, whose sense of thirst tends to diminish with age, may need to drink deliberately rather than waiting for the urge. The point is that a single universal number obscures how much requirements vary with body size, exertion, climate, and diet. Drinking water is rarely harmful, but the eight-glass rule owes its longevity more to its memorable simplicity than to evidence.",
+     "options": [
+      "Thirst may become a less reliable signal of the body's needs as people grow older.",
+      "The 1945 recommendation stated that all daily water should come from plain drinking water.",
+      "Caffeinated drinks can still contribute to a person's fluid intake.",
+      "How much fluid a person needs depends partly on body size, climate, diet, and physical exertion."
+     ],
+     "answer": 2,
+     "key": "1945년 권고는 그 양의 대부분이 조리된 음식에 들어 있다고 덧붙였으니, '모두 맹물로 채워야 한다'고 했다는 것은 글과 맞지 않는다.",
+     "why": [
+      "① 나이가 들수록 갈증은 몸의 필요를 알려 주는 신호로서 덜 믿을 만해질 수 있다.",
+      "② 1945년 권고는 하루 수분을 모두 맹물로 채워야 한다고 했다 — 권고는 대부분이 음식에 들어 있다고 했다.",
+      "③ 카페인 음료도 사람의 수분 섭취에 보탬이 될 수 있다.",
+      "④ 사람이 필요로 하는 수분량은 몸집, 기후, 식단, 신체 활동에 따라 부분적으로 달라진다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "건강 조언 가운데 하루에 물 여덟 잔을 마시라는 말만큼 자신 있게 되풀이되는 것은 드물다. 그런데 그 규칙의 뿌리는 놀랍게도 흐릿하다. 흔히 그 규칙은 1945년 미국 식품영양위원회의 권고에서 나왔다고 하는데, 그 권고는 어른이 하루에 물 약 2.5리터가 필요하다고 했다. 바로 다음 문장은 나중에 다시 말해질 때 자주 빠졌는데, 그 양의 대부분은 조리된 음식에 들어 있다고 했다. 그러다 어느새 하루 전체 섭취량에 대한 타당한 추정이 맹물 여덟 잔에 대한 처방으로 굳어졌다.\n\n사실 몸은 여러 가지 곳에서 수분을 얻는다. 과일과 채소는 대부분 물이고, 수프와 우유, 심지어 커피와 차도 수분을 꽤 보탠다. 습관적으로 마시는 사람에게 카페인으로 인한 가벼운 이뇨 작용이 그 음료가 주는 수분을 없애지는 않는다. 온화한 기후에 사는 건강한 어른 대부분에게 갈증은 꽤 믿을 만한 ____인데, 탈수가 위험해지기 훨씬 전에 물을 마시게 해 준다.\n\n그렇다고 수분 섭취가 하찮다는 뜻은 아니다. 더위 속에서 운동하는 선수, 야외 노동자, 나이가 들면서 갈증을 느끼는 감각이 줄어드는 노인은 목마를 때까지 기다리기보다 일부러 마셔야 할 수 있다. 요점은 하나의 보편적인 숫자가 몸집, 운동량, 기후, 식단에 따라 필요량이 얼마나 다른지를 가린다는 것이다. 물을 마시는 일은 대개 해롭지 않지만, 여덟 잔 규칙이 오래 살아남은 것은 근거 때문이라기보다 외우기 쉬운 단순함 때문이다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (24~25번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 24,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following best fills in blanks (A) and (B)?",
+     "passage": "Vertical farming once seemed poised to transform agriculture. By growing leafy greens in stacked trays under LED lights inside warehouses, start-ups promised crops free of pesticides, immune to drought, and harvested a few kilometers from the supermarkets that sold them. Venture capitalists invested billions in the industry during the late 2010s and early 2020s.\n\nThe reckoning arrived swiftly. Between 2023 and 2024, several prominent vertical-farming companies in the United States and Europe filed for bankruptcy or shut down entirely. The central difficulty was energy. A conventional farm receives its sunlight free of charge, whereas an indoor farm must pay to replace it, and when electricity prices surged after 2021, many operators found their costs (A) ____. Moreover, the crops that thrive indoors, such as lettuce and herbs, are low in calories and fetch modest prices, which limits the revenue each square meter can generate.\n\nAdvocates insist the idea is far from dead. They argue that cheaper renewable power and more efficient lighting could restore its economics, and that indoor farms make sense where arable land is scarce or the climate is extreme, as in Singapore or the Persian Gulf. Skeptics reply that the technology is likely to remain a (B) ____ rather than a substitute for fields, valuable in particular niches but incapable of feeding cities on its own.",
+     "options": [
+      "(A) negligible — (B) supplement",
+      "(A) unsustainable — (B) replacement",
+      "(A) manageable — (B) catastrophe",
+      "(A) unsustainable — (B) supplement"
+     ],
+     "answer": 4,
+     "key": "(A) 전기료가 치솟아 회사들이 문을 닫았다는 흐름이므로 비용을 '감당할 수 없었다(unsustainable)'이다. (B) 들판을 '대신하는 것(substitute)'이 아니라 일부 틈새에서만 쓸모 있는 '보탬(supplement)'이라는 대비이다.",
+     "why": [
+      "① (A) negligible — (B) supplement — 비용이 '무시할 만했다'면 회사들이 문을 닫지 않았을 것이다.",
+      "② (A) unsustainable — (B) replacement — replacement는 substitute와 같은 뜻이라 rather than과 맞지 않는다.",
+      "③ (A) manageable — (B) catastrophe — 비용이 '감당할 만했다'면 파산하지 않았을 것이다.",
+      "④ (A) unsustainable — (B) supplement — 비용이 감당할 수 없었고, 들판을 대신하는 것이 아니라 보탬에 머문다는 뜻이다."
+     ],
+     "trap": "rather than 앞뒤는 반대 뜻이어야 한다. replacement와 substitute는 같은 뜻이다.",
+     "trans": "수직 농장은 한때 농업을 바꿀 것처럼 보였다. 창고 안에서 LED 조명 아래 쌓아 올린 쟁반에 잎채소를 기르면서 신생 기업들은 농약이 없고, 가뭄에 끄떡없으며, 파는 슈퍼마켓에서 불과 몇 킬로미터 떨어진 곳에서 수확하는 작물을 약속했다. 2010년대 말과 2020년대 초에 벤처 투자자들은 이 산업에 수십억 달러를 투자했다.\n\n심판은 재빨리 찾아왔다. 2023년에서 2024년 사이에 미국과 유럽의 이름난 수직 농업 회사 여러 곳이 파산 신청을 하거나 문을 완전히 닫았다. 핵심 어려움은 에너지였다. 일반 농장은 햇빛을 공짜로 받지만 실내 농장은 그 햇빛을 돈 들여 대신해야 하는데, 2021년 이후 전기료가 치솟자 많은 운영자는 비용이 (A) ____하다는 것을 알게 되었다. 게다가 실내에서 잘 자라는 상추나 허브 같은 작물은 열량이 낮고 값도 그리 비싸지 않아서, 단위 면적당 벌 수 있는 돈이 제한된다.\n\n옹호자들은 그 생각이 결코 죽지 않았다고 주장한다. 더 값싼 재생 에너지와 더 효율적인 조명이 경제성을 되살릴 수 있고, 싱가포르나 페르시아만처럼 경작지가 부족하거나 기후가 극심한 곳에서는 실내 농장이 말이 된다고 말한다. 회의론자들은 그 기술이 들판을 대신하는 것(substitute)이라기보다는 (B) ____에 머물 가능성이 크다고 답하는데, 특정한 틈새에서는 쓸모 있지만 도시를 혼자 먹여 살릴 수는 없다는 것이다.\n\n[문제] 빈칸 (A)와 (B)에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Vertical farming once seemed poised to transform agriculture. By growing leafy greens in stacked trays under LED lights inside warehouses, start-ups promised crops free of pesticides, immune to drought, and harvested a few kilometers from the supermarkets that sold them. Venture capitalists invested billions in the industry during the late 2010s and early 2020s.\n\nThe reckoning arrived swiftly. Between 2023 and 2024, several prominent vertical-farming companies in the United States and Europe filed for bankruptcy or shut down entirely. The central difficulty was energy. A conventional farm receives its sunlight free of charge, whereas an indoor farm must pay to replace it, and when electricity prices surged after 2021, many operators found their costs (A) ____. Moreover, the crops that thrive indoors, such as lettuce and herbs, are low in calories and fetch modest prices, which limits the revenue each square meter can generate.\n\nAdvocates insist the idea is far from dead. They argue that cheaper renewable power and more efficient lighting could restore its economics, and that indoor farms make sense where arable land is scarce or the climate is extreme, as in Singapore or the Persian Gulf. Skeptics reply that the technology is likely to remain a (B) ____ rather than a substitute for fields, valuable in particular niches but incapable of feeding cities on its own.",
+     "options": [
+      "Vertical farms are most profitable when they grow high-calorie grains.",
+      "Every vertical-farming company had closed by the end of 2024.",
+      "Indoor farms must pay for the light that outdoor farms receive for free.",
+      "Advocates believe indoor farms can replace conventional agriculture in every region of the world."
+     ],
+     "answer": 3,
+     "key": "일반 농장은 햇빛을 공짜로 받지만 실내 농장은 그것을 돈 들여 대신해야 한다고 했다.",
+     "why": [
+      "① 수직 농장은 열량이 높은 곡물을 기를 때 가장 수익이 좋다 — 실내에서 잘 자라는 작물은 열량이 낮다고 했다.",
+      "② 모든 수직 농업 회사가 2024년 말까지 문을 닫았다 — 문을 닫은 회사는 '몇몇'이라고 했다.",
+      "③ 실내 농장은 야외 농장이 공짜로 받는 빛을 돈 주고 마련해야 한다.",
+      "④ 옹호자들은 실내 농장이 세계 모든 지역에서 일반 농업을 대신할 수 있다고 믿는다 — 땅이 부족한 곳에서 쓸모 있다고 했을 뿐이다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "수직 농장은 한때 농업을 바꿀 것처럼 보였다. 창고 안에서 LED 조명 아래 쌓아 올린 쟁반에 잎채소를 기르면서 신생 기업들은 농약이 없고, 가뭄에 끄떡없으며, 파는 슈퍼마켓에서 불과 몇 킬로미터 떨어진 곳에서 수확하는 작물을 약속했다. 2010년대 말과 2020년대 초에 벤처 투자자들은 이 산업에 수십억 달러를 투자했다.\n\n심판은 재빨리 찾아왔다. 2023년에서 2024년 사이에 미국과 유럽의 이름난 수직 농업 회사 여러 곳이 파산 신청을 하거나 문을 완전히 닫았다. 핵심 어려움은 에너지였다. 일반 농장은 햇빛을 공짜로 받지만 실내 농장은 그 햇빛을 돈 들여 대신해야 하는데, 2021년 이후 전기료가 치솟자 많은 운영자는 비용이 (A) ____하다는 것을 알게 되었다. 게다가 실내에서 잘 자라는 상추나 허브 같은 작물은 열량이 낮고 값도 그리 비싸지 않아서, 단위 면적당 벌 수 있는 돈이 제한된다.\n\n옹호자들은 그 생각이 결코 죽지 않았다고 주장한다. 더 값싼 재생 에너지와 더 효율적인 조명이 경제성을 되살릴 수 있고, 싱가포르나 페르시아만처럼 경작지가 부족하거나 기후가 극심한 곳에서는 실내 농장이 말이 된다고 말한다. 회의론자들은 그 기술이 들판을 대신하는 것(substitute)이라기보다는 (B) ____에 머물 가능성이 크다고 답하는데, 특정한 틈새에서는 쓸모 있지만 도시를 혼자 먹여 살릴 수는 없다는 것이다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (26~28번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 6,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 26,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is the most appropriate order of paragraphs (A), (B), and (C)?",
+     "passage": "In the late 1990s, a series of experiments seemed to reveal something fundamental about self-control: that it behaves like a muscle, growing fatigued with use.\n\n(A) The controversy has not settled whether willpower can ever be depleted; some researchers maintain that the effect exists but is smaller and more fragile than once believed. What it has done is change how psychologists conduct research. Registering hypotheses in advance and sharing raw data, once rare practices, have become increasingly common, precisely so that a seductive idea cannot again outrun its evidence.\n\n(B) In the best-known study, hungry participants who had been made to resist a plate of freshly baked cookies and eat radishes instead gave up sooner on an unsolvable puzzle than those who had been allowed to indulge. The researchers called the phenomenon ego depletion, and over the following decade hundreds of studies appeared to corroborate it, extending the idea to dieting, shopping, and even moral conduct.\n\n(C) Doubts gradually accumulated, however. Many of the original studies relied on small samples, and journals were far more inclined to publish striking positive results than null findings. In 2016 a coordinated replication involving more than twenty laboratories and over two thousand participants found an effect so slight that it was statistically indistinguishable from zero.",
+     "options": [
+      "(B) – (A) – (C)",
+      "(B) – (C) – (A)",
+      "(C) – (B) – (A)",
+      "(A) – (C) – (B)"
+     ],
+     "answer": 2,
+     "key": "첫 문장의 '일련의 실험'을 (B)가 In the best-known study로 받아 쿠키와 무 실험을 소개한다. (B)의 '수백 건이 뒷받침했다'를 (C)가 Doubts ... however로 뒤집고, (C)의 재현 실패를 (A)가 The controversy로 받아 마무리한다.",
+     "why": [
+      "① (B) – (A) – (C) — (A)는 재현 실패를 받는 마무리이므로 (C) 뒤에 와야 한다.",
+      "② (B) – (C) – (A) — 실험 소개, 의심과 재현 실패, 논란과 연구 방식 변화 순서로 이어진다.",
+      "③ (C) – (B) – (A) — (C)는 (B)의 '뒷받침했다'를 뒤집는 말이므로 (B) 뒤에 와야 한다.",
+      "④ (A) – (C) – (B) — (A)는 마무리이므로 맨 앞에 올 수 없다."
+     ],
+     "trap": "However, The controversy 같은 연결 말이 무엇을 받는지 살펴야 한다.",
+     "trans": "1990년대 말, 일련의 실험이 자기 통제에 대한 근본적인 무엇인가를 드러낸 듯했다. 자기 통제가 근육처럼 쓰면 지친다는 것이다.\n\n(A) 이 논란은 의지력이 정말로 고갈될 수 있는지를 두고 결론이 나지 않았다. 일부 연구자들은 그 효과가 존재하지만 한때 믿었던 것보다 작고 더 깨지기 쉽다고 주장한다. 이 논란이 한 일은 심리학자들이 연구하는 방식을 바꾼 것이다. 가설을 미리 등록하고 날것의 자료를 공유하는 일은 한때 드물었지만, 매혹적인 생각이 근거를 앞지르는 일이 다시는 일어나지 않도록 하기 위해 점점 흔해졌다.\n\n(B) 가장 잘 알려진 연구에서는 배고픈 참가자들이 갓 구운 쿠키 접시를 참아내고 무를 먹는 대신 쿠키를 참게 된 뒤, 마음껏 먹도록 허락받은 사람들보다 풀 수 없는 수수께끼를 더 일찍 포기했다. 연구자들은 이 현상을 자아 고갈이라고 불렀고, 그 뒤 10년 동안 수백 건의 연구가 이를 뒷받침하는 듯했고, 다이어트와 쇼핑, 심지어 도덕적 행동에까지 생각이 넓혀졌다.\n\n(C) 그러나 의심이 차츰 쌓였다. 원래 연구의 상당수는 표본이 작았고, 학술지는 효과가 없다는 결과보다 눈에 띄는 긍정적 결과를 훨씬 더 잘 실었다. 2016년에 20개가 넘는 연구실과 2천 명이 넘는 참가자가 참여한 공동 재현 연구에서는 효과가 너무 작아서 통계적으로 0과 구별되지 않았다.\n\n[문제] 글의 순서로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 2,
+     "type": "독해",
+     "stem": "What is the main idea of the passage?",
+     "passage": "In the late 1990s, a series of experiments seemed to reveal something fundamental about self-control: that it behaves like a muscle, growing fatigued with use.\n\n(A) The controversy has not settled whether willpower can ever be depleted; some researchers maintain that the effect exists but is smaller and more fragile than once believed. What it has done is change how psychologists conduct research. Registering hypotheses in advance and sharing raw data, once rare practices, have become increasingly common, precisely so that a seductive idea cannot again outrun its evidence.\n\n(B) In the best-known study, hungry participants who had been made to resist a plate of freshly baked cookies and eat radishes instead gave up sooner on an unsolvable puzzle than those who had been allowed to indulge. The researchers called the phenomenon ego depletion, and over the following decade hundreds of studies appeared to corroborate it, extending the idea to dieting, shopping, and even moral conduct.\n\n(C) Doubts gradually accumulated, however. Many of the original studies relied on small samples, and journals were far more inclined to publish striking positive results than null findings. In 2016 a coordinated replication involving more than twenty laboratories and over two thousand participants found an effect so slight that it was statistically indistinguishable from zero.",
+     "options": [
+      "A once-celebrated theory of self-control failed to replicate, prompting reforms in psychological research.",
+      "Hungry participants who resisted cookies gave up sooner on an unsolvable puzzle than others.",
+      "Psychologists now register hypotheses in advance and share their raw data more often.",
+      "Willpower has been proven to be unlimited and inexhaustible."
+     ],
+     "answer": 1,
+     "key": "널리 받아들여지던 자아 고갈 이론이 대규모 재현에서 거의 효과를 보이지 못했고, 그 일로 연구 방식이 바뀌었다는 것이 요지이다.",
+     "why": [
+      "① 한때 널리 칭송받던 자기 통제 이론이 재현에 실패했고, 그 일로 심리학 연구 방식이 바뀌었다.",
+      "② 배고픈 참가자들이 쿠키를 참은 뒤 풀 수 없는 수수께끼를 더 일찍 포기했다 — 한 부분의 내용일 뿐이다.",
+      "③ 심리학자들은 이제 가설을 미리 등록하고 날것의 자료를 더 자주 공유한다 — 한 부분의 내용일 뿐이다.",
+      "④ 의지력이 무한하고 고갈되지 않는다고 증명되었다 — 의지력이 고갈되는지는 아직 결론이 나지 않았다고 했다."
+     ],
+     "trap": "중심 내용 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "1990년대 말, 일련의 실험이 자기 통제에 대한 근본적인 무엇인가를 드러낸 듯했다. 자기 통제가 근육처럼 쓰면 지친다는 것이다.\n\n(A) 이 논란은 의지력이 정말로 고갈될 수 있는지를 두고 결론이 나지 않았다. 일부 연구자들은 그 효과가 존재하지만 한때 믿었던 것보다 작고 더 깨지기 쉽다고 주장한다. 이 논란이 한 일은 심리학자들이 연구하는 방식을 바꾼 것이다. 가설을 미리 등록하고 날것의 자료를 공유하는 일은 한때 드물었지만, 매혹적인 생각이 근거를 앞지르는 일이 다시는 일어나지 않도록 하기 위해 점점 흔해졌다.\n\n(B) 가장 잘 알려진 연구에서는 배고픈 참가자들이 갓 구운 쿠키 접시를 참아내고 무를 먹는 대신 쿠키를 참게 된 뒤, 마음껏 먹도록 허락받은 사람들보다 풀 수 없는 수수께끼를 더 일찍 포기했다. 연구자들은 이 현상을 자아 고갈이라고 불렀고, 그 뒤 10년 동안 수백 건의 연구가 이를 뒷받침하는 듯했고, 다이어트와 쇼핑, 심지어 도덕적 행동에까지 생각이 넓혀졌다.\n\n(C) 그러나 의심이 차츰 쌓였다. 원래 연구의 상당수는 표본이 작았고, 학술지는 효과가 없다는 결과보다 눈에 띄는 긍정적 결과를 훨씬 더 잘 실었다. 2016년에 20개가 넘는 연구실과 2천 명이 넘는 참가자가 참여한 공동 재현 연구에서는 효과가 너무 작아서 통계적으로 0과 구별되지 않았다.\n\n[문제] 이 글의 중심 내용은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 2,
+     "type": "독해",
+     "stem": "According to the passage, what did the 2016 replication find?",
+     "passage": "In the late 1990s, a series of experiments seemed to reveal something fundamental about self-control: that it behaves like a muscle, growing fatigued with use.\n\n(A) The controversy has not settled whether willpower can ever be depleted; some researchers maintain that the effect exists but is smaller and more fragile than once believed. What it has done is change how psychologists conduct research. Registering hypotheses in advance and sharing raw data, once rare practices, have become increasingly common, precisely so that a seductive idea cannot again outrun its evidence.\n\n(B) In the best-known study, hungry participants who had been made to resist a plate of freshly baked cookies and eat radishes instead gave up sooner on an unsolvable puzzle than those who had been allowed to indulge. The researchers called the phenomenon ego depletion, and over the following decade hundreds of studies appeared to corroborate it, extending the idea to dieting, shopping, and even moral conduct.\n\n(C) Doubts gradually accumulated, however. Many of the original studies relied on small samples, and journals were far more inclined to publish striking positive results than null findings. In 2016 a coordinated replication involving more than twenty laboratories and over two thousand participants found an effect so slight that it was statistically indistinguishable from zero.",
+     "options": [
+      "A stronger effect than the original study had reported",
+      "That only hungry participants showed signs of depletion",
+      "An effect too small to distinguish from no effect at all",
+      "That participants who ate the cookies gave up on the puzzle sooner"
+     ],
+     "answer": 3,
+     "key": "2016년 공동 재현은 효과가 너무 작아 통계적으로 0과 구별되지 않았다고 했다.",
+     "why": [
+      "① 원래 연구가 보고한 것보다 더 강한 효과가 나왔다 — 효과가 0과 구별되지 않았다고 했다.",
+      "② 배고픈 참가자에게서만 고갈 징후가 나타났다 — 글에 없는 내용이다.",
+      "③ 0과 전혀 구별할 수 없을 만큼 작은 효과가 나왔다.",
+      "④ 쿠키를 먹은 참가자들이 수수께끼를 더 일찍 포기했다 — 일찍 포기한 쪽은 무를 먹은 참가자들이었다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "1990년대 말, 일련의 실험이 자기 통제에 대한 근본적인 무엇인가를 드러낸 듯했다. 자기 통제가 근육처럼 쓰면 지친다는 것이다.\n\n(A) 이 논란은 의지력이 정말로 고갈될 수 있는지를 두고 결론이 나지 않았다. 일부 연구자들은 그 효과가 존재하지만 한때 믿었던 것보다 작고 더 깨지기 쉽다고 주장한다. 이 논란이 한 일은 심리학자들이 연구하는 방식을 바꾼 것이다. 가설을 미리 등록하고 날것의 자료를 공유하는 일은 한때 드물었지만, 매혹적인 생각이 근거를 앞지르는 일이 다시는 일어나지 않도록 하기 위해 점점 흔해졌다.\n\n(B) 가장 잘 알려진 연구에서는 배고픈 참가자들이 갓 구운 쿠키 접시를 참아내고 무를 먹는 대신 쿠키를 참게 된 뒤, 마음껏 먹도록 허락받은 사람들보다 풀 수 없는 수수께끼를 더 일찍 포기했다. 연구자들은 이 현상을 자아 고갈이라고 불렀고, 그 뒤 10년 동안 수백 건의 연구가 이를 뒷받침하는 듯했고, 다이어트와 쇼핑, 심지어 도덕적 행동에까지 생각이 넓혀졌다.\n\n(C) 그러나 의심이 차츰 쌓였다. 원래 연구의 상당수는 표본이 작았고, 학술지는 효과가 없다는 결과보다 눈에 띄는 긍정적 결과를 훨씬 더 잘 실었다. 2016년에 20개가 넘는 연구실과 2천 명이 넘는 참가자가 참여한 공동 재현 연구에서는 효과가 너무 작아서 통계적으로 0과 구별되지 않았다.\n\n[문제] 글에 따르면, 2016년 재현 연구는 무엇을 알아냈는가?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (29~30번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 4,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 29,
+     "points": 2,
+     "type": "독해",
+     "stem": "What does the underlined expression refer to?",
+     "passage": "In the second book of Plato's Republic, Glaucon recounts the legend of Gyges, a shepherd who discovers a golden ring that renders its wearer invisible whenever its setting is turned toward the palm. Armed with this power, Gyges seduces the queen, murders the king, and seizes the throne. Glaucon's purpose in telling the story is deliberately provocative. He contends that anyone who possessed such a ring, the just and the unjust alike, would eventually behave in the same way, because people refrain from wrongdoing only out of fear of being caught. Justice, on this view, is a reluctant compromise struck by [u]the weak[/u]: since most of us cannot commit injustice with impunity, we agree not to commit it so that we need not suffer it.\n\nSocrates devotes much of the remaining dialogue to a rebuttal. He argues that injustice corrupts the soul of the person who commits it, disordering its parts much as disease disorders the body, so that the unjust person is wretched whether or not anyone ever discovers the crime. Whether his answer succeeds has been debated for more than two millennia, but the question Glaucon posed retains its sting: would we remain honest if we knew that no one would ever find out?",
+     "options": [
+      "people whose bodies are frail or sickly",
+      "shepherds who serve powerful kings",
+      "people who cannot do wrong without risking punishment",
+      "rulers who fear rebellion by the many subjects they govern"
+     ],
+     "answer": 3,
+     "key": "바로 뒤 콜론 다음에 '대부분은 벌 받지 않고 부정을 저지를 수 없으니'라고 풀어 준다. 여기서 the weak는 몸이 약한 사람이 아니라 '들키지 않고 잘못을 저지를 힘이 없는 사람들'이다.",
+     "why": [
+      "① 몸이 허약하거나 아픈 사람들 — 글은 몸의 약함을 말하지 않는다.",
+      "② 힘센 왕을 섬기는 양치기들 — 글에 없는 내용이다.",
+      "③ 벌 받을 위험 없이 잘못을 저지를 수 없는 사람들 — 콜론 뒤 설명과 맞는다.",
+      "④ 다스리는 백성의 반란을 두려워하는 통치자들 — 글에 없는 내용이다."
+     ],
+     "trap": "밑줄 친 말 뒤에 오는 콜론 설명을 살펴야 한다.",
+     "trans": "플라톤의 『국가』 제2권에서 글라우콘은 기게스의 전설을 들려준다. 기게스는 양치기로, 금반지를 발견하는데, 그 반지의 장식을 손바닥 쪽으로 돌리면 착용자가 보이지 않게 된다. 그 힘을 얻은 기게스는 왕비를 꾀고, 왕을 죽이고, 왕좌를 빼앗는다. 글라우콘이 이 이야기를 들려주는 까닭은 일부러 도발적이다. 그는 그런 반지를 가진 사람은 누구든, 정의로운 사람이든 그렇지 않은 사람이든 결국 똑같이 행동할 것이라고 주장하는데, 사람들이 잘못을 저지르지 않는 것은 들킬까 봐 두려워하기 때문이라는 것이다. 이런 관점에서 정의는 약자들이 맺은 마지못한 타협이다. 우리 대부분은 벌 받지 않고 부정을 저지를 수 없으므로, 부정을 당하지 않으려고 부정을 저지르지 않기로 합의한다는 것이다.\n\n소크라테스는 남은 대화의 많은 부분을 반박에 쓴다. 그는 부정이 그것을 저지르는 사람의 영혼을 망가뜨려, 병이 몸을 어지럽히듯 그 영혼의 부분들을 어지럽히므로, 부정한 사람은 그 죄가 들키든 말든 비참하다고 주장한다. 그의 답이 성공했는지는 2천 년 넘게 논쟁되어 왔지만, 글라우콘이 던진 질문은 여전히 날카롭다. 아무도 알아내지 못할 것을 안다면 우리는 정직하게 남을 것인가?\n\n[문제] 밑줄 친 말이 가리키는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 2,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "In the second book of Plato's Republic, Glaucon recounts the legend of Gyges, a shepherd who discovers a golden ring that renders its wearer invisible whenever its setting is turned toward the palm. Armed with this power, Gyges seduces the queen, murders the king, and seizes the throne. Glaucon's purpose in telling the story is deliberately provocative. He contends that anyone who possessed such a ring, the just and the unjust alike, would eventually behave in the same way, because people refrain from wrongdoing only out of fear of being caught. Justice, on this view, is a reluctant compromise struck by [u]the weak[/u]: since most of us cannot commit injustice with impunity, we agree not to commit it so that we need not suffer it.\n\nSocrates devotes much of the remaining dialogue to a rebuttal. He argues that injustice corrupts the soul of the person who commits it, disordering its parts much as disease disorders the body, so that the unjust person is wretched whether or not anyone ever discovers the crime. Whether his answer succeeds has been debated for more than two millennia, but the question Glaucon posed retains its sting: would we remain honest if we knew that no one would ever find out?",
+     "options": [
+      "Socrates argues that injustice harms the wrongdoer even if it goes undetected.",
+      "Glaucon believes that only unjust people would misuse the ring.",
+      "Gyges used the ring to protect the king and queen from their enemies.",
+      "Scholars now generally agree that Socrates' rebuttal to Glaucon is entirely convincing."
+     ],
+     "answer": 1,
+     "key": "소크라테스는 부정이 저지른 사람의 영혼을 망가뜨려, 들키든 말든 그 사람을 비참하게 만든다고 했다.",
+     "why": [
+      "① 소크라테스는 부정이 들키지 않더라도 잘못을 저지른 사람을 해친다고 주장한다.",
+      "② 글라우콘은 부정한 사람만 반지를 오용할 것이라고 믿는다 — 정의로운 사람도 '똑같이' 행동할 것이라고 했다.",
+      "③ 기게스는 반지를 이용해 왕과 왕비를 적으로부터 지켰다 — 기게스는 왕을 죽였다.",
+      "④ 학자들은 이제 소크라테스의 반박이 완전히 설득력이 있다고 대체로 동의한다 — 소크라테스의 답이 성공했는지는 2천 년 넘게 논쟁 중이라고 했다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "플라톤의 『국가』 제2권에서 글라우콘은 기게스의 전설을 들려준다. 기게스는 양치기로, 금반지를 발견하는데, 그 반지의 장식을 손바닥 쪽으로 돌리면 착용자가 보이지 않게 된다. 그 힘을 얻은 기게스는 왕비를 꾀고, 왕을 죽이고, 왕좌를 빼앗는다. 글라우콘이 이 이야기를 들려주는 까닭은 일부러 도발적이다. 그는 그런 반지를 가진 사람은 누구든, 정의로운 사람이든 그렇지 않은 사람이든 결국 똑같이 행동할 것이라고 주장하는데, 사람들이 잘못을 저지르지 않는 것은 들킬까 봐 두려워하기 때문이라는 것이다. 이런 관점에서 정의는 약자들이 맺은 마지못한 타협이다. 우리 대부분은 벌 받지 않고 부정을 저지를 수 없으므로, 부정을 당하지 않으려고 부정을 저지르지 않기로 합의한다는 것이다.\n\n소크라테스는 남은 대화의 많은 부분을 반박에 쓴다. 그는 부정이 그것을 저지르는 사람의 영혼을 망가뜨려, 병이 몸을 어지럽히듯 그 영혼의 부분들을 어지럽히므로, 부정한 사람은 그 죄가 들키든 말든 비참하다고 주장한다. 그의 답이 성공했는지는 2천 년 넘게 논쟁되어 왔지만, 글라우콘이 던진 질문은 여전히 날카롭다. 아무도 알아내지 못할 것을 안다면 우리는 정직하게 남을 것인가?\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (31~33번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 31,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is closest in meaning to the underlined word?",
+     "passage": "At a growing number of airports, the boarding pass is giving way to the face. Travelers approach a camera at the gate, the system compares their image with a photograph on file, and the barrier opens within seconds. Proponents tout the technology as both faster and more secure than inspecting documents by eye, since a machine does not grow weary at the end of a long shift.\n\nGovernments have embraced it with particular enthusiasm at borders. In October 2025 the European Union began phasing in its Entry/Exit System, ____ records the fingerprints and facial images of most non-EU travelers on short stays and replaces the manual stamping of passports. In the United States, the Transportation Security Administration has expanded facial comparison at airport checkpoints, though passengers there may still decline and request a manual identity check.\n\nPrivacy advocates remain [u]wary[/u]. A stolen password can be changed; a face cannot. They worry that databases assembled for convenience could be repurposed for surveillance, and that error rates, which some studies have found to differ across demographic groups, could subject certain travelers to repeated and humiliating scrutiny. Supporters reply that images are often deleted shortly after verification and that the alternative, a human officer glancing at a photograph, is hardly infallible. The debate is therefore less about whether the technology works than about who controls the data it generates, and for how long.",
+     "options": [
+      "apprehensive",
+      "indifferent",
+      "enthusiastic",
+      "ignorant"
+     ],
+     "answer": 1,
+     "key": "wary는 '경계하는, 조심스러운'이라는 뜻이다. 비밀번호와 달리 얼굴은 바꿀 수 없다며 감시와 오류를 걱정한다는 뒷말이 단서이다.",
+     "why": [
+      "① apprehensive '걱정하는' — wary와 뜻이 가깝다.",
+      "② indifferent '무관심한' — 반대 뜻이다.",
+      "③ enthusiastic '열광하는' — 찬성하는 쪽의 태도이다.",
+      "④ ignorant '무지한' — 뜻이 다르다."
+     ],
+     "trap": "반대 뜻인 보기가 있으면 먼저 지워야 한다.",
+     "trans": "점점 더 많은 공항에서 탑승권이 얼굴로 바뀌고 있다. 여행자가 게이트의 카메라 앞에 서면 시스템이 그 이미지를 보관된 사진과 견주고, 몇 초 안에 차단기가 열린다. 찬성하는 쪽은 이 기술이 눈으로 서류를 확인하는 것보다 빠르고 안전하다고 내세우는데, 기계는 긴 근무가 끝날 때 지치지 않기 때문이다.\n\n정부는 특히 국경에서 이 기술을 열심히 받아들였다. 2025년 10월 유럽연합은 출입국 시스템을 단계적으로 들여오면서, 단기 체류하는 비유럽연합 여행자 대부분의 지문과 얼굴 이미지를 기록하고 여권에 손으로 도장을 찍는 일을 대신하게 되었다. 미국에서는 교통안전청이 공항 검색대에서 얼굴 대조를 넓혔지만, 그곳 승객은 여전히 거부하고 직원이 직접 신분을 확인하도록 요청할 수 있다.\n\n개인정보 옹호자들은 여전히 경계심이 많다. 도난당한 비밀번호는 바꿀 수 있지만 얼굴은 바꿀 수 없다. 그들은 편의를 위해 모은 데이터베이스가 감시에 다시 쓰일 수 있고, 일부 연구에서 인구 집단마다 다르다고 밝혀진 오류율이 특정 여행자에게 되풀이되는 굴욕적인 검사를 안길 수 있다고 걱정한다. 지지자들은 사진이 확인 직후에 곧 삭제되는 일이 많고, 대안인 사람이 사진을 흘끗 보는 일도 결코 틀림이 없다고 답한다. 그러니 논쟁은 기술이 잘 되느냐보다, 그 기술이 만들어 내는 데이터를 누가 얼마나 오래 관리하느냐에 대한 것이다.\n\n[문제] 밑줄 친 낱말과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is grammatically correct for the blank?",
+     "passage": "At a growing number of airports, the boarding pass is giving way to the face. Travelers approach a camera at the gate, the system compares their image with a photograph on file, and the barrier opens within seconds. Proponents tout the technology as both faster and more secure than inspecting documents by eye, since a machine does not grow weary at the end of a long shift.\n\nGovernments have embraced it with particular enthusiasm at borders. In October 2025 the European Union began phasing in its Entry/Exit System, ____ records the fingerprints and facial images of most non-EU travelers on short stays and replaces the manual stamping of passports. In the United States, the Transportation Security Administration has expanded facial comparison at airport checkpoints, though passengers there may still decline and request a manual identity check.\n\nPrivacy advocates remain [u]wary[/u]. A stolen password can be changed; a face cannot. They worry that databases assembled for convenience could be repurposed for surveillance, and that error rates, which some studies have found to differ across demographic groups, could subject certain travelers to repeated and humiliating scrutiny. Supporters reply that images are often deleted shortly after verification and that the alternative, a human officer glancing at a photograph, is hardly infallible. The debate is therefore less about whether the technology works than about who controls the data it generates, and for how long.",
+     "options": [
+      "what",
+      "which",
+      "that",
+      "it"
+     ],
+     "answer": 2,
+     "key": "쉼표 뒤에서 앞 명사 the Entry/Exit System을 받아 덧붙여 설명하는 자리이므로 계속적 용법의 관계대명사 which가 맞다.",
+     "why": [
+      "① what — what은 앞에 선행사가 올 수 없다.",
+      "② which — 쉼표 뒤 계속적 용법의 관계대명사로 맞다.",
+      "③ that — 쉼표 뒤 계속적 용법에는 that을 쓰지 않는다.",
+      "④ it — it을 쓰면 접속사 없이 두 문장이 붙는다."
+     ],
+     "trap": "쉼표 뒤 계속적 용법에는 that을 쓸 수 없다는 규칙을 떠올려야 한다.",
+     "trans": "점점 더 많은 공항에서 탑승권이 얼굴로 바뀌고 있다. 여행자가 게이트의 카메라 앞에 서면 시스템이 그 이미지를 보관된 사진과 견주고, 몇 초 안에 차단기가 열린다. 찬성하는 쪽은 이 기술이 눈으로 서류를 확인하는 것보다 빠르고 안전하다고 내세우는데, 기계는 긴 근무가 끝날 때 지치지 않기 때문이다.\n\n정부는 특히 국경에서 이 기술을 열심히 받아들였다. 2025년 10월 유럽연합은 출입국 시스템을 단계적으로 들여오면서, 단기 체류하는 비유럽연합 여행자 대부분의 지문과 얼굴 이미지를 기록하고 여권에 손으로 도장을 찍는 일을 대신하게 되었다. 미국에서는 교통안전청이 공항 검색대에서 얼굴 대조를 넓혔지만, 그곳 승객은 여전히 거부하고 직원이 직접 신분을 확인하도록 요청할 수 있다.\n\n개인정보 옹호자들은 여전히 경계심이 많다. 도난당한 비밀번호는 바꿀 수 있지만 얼굴은 바꿀 수 없다. 그들은 편의를 위해 모은 데이터베이스가 감시에 다시 쓰일 수 있고, 일부 연구에서 인구 집단마다 다르다고 밝혀진 오류율이 특정 여행자에게 되풀이되는 굴욕적인 검사를 안길 수 있다고 걱정한다. 지지자들은 사진이 확인 직후에 곧 삭제되는 일이 많고, 대안인 사람이 사진을 흘끗 보는 일도 결코 틀림이 없다고 답한다. 그러니 논쟁은 기술이 잘 되느냐보다, 그 기술이 만들어 내는 데이터를 누가 얼마나 오래 관리하느냐에 대한 것이다.\n\n[문제] 빈칸에 들어갈 말로 어법상 맞는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 33,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "At a growing number of airports, the boarding pass is giving way to the face. Travelers approach a camera at the gate, the system compares their image with a photograph on file, and the barrier opens within seconds. Proponents tout the technology as both faster and more secure than inspecting documents by eye, since a machine does not grow weary at the end of a long shift.\n\nGovernments have embraced it with particular enthusiasm at borders. In October 2025 the European Union began phasing in its Entry/Exit System, ____ records the fingerprints and facial images of most non-EU travelers on short stays and replaces the manual stamping of passports. In the United States, the Transportation Security Administration has expanded facial comparison at airport checkpoints, though passengers there may still decline and request a manual identity check.\n\nPrivacy advocates remain [u]wary[/u]. A stolen password can be changed; a face cannot. They worry that databases assembled for convenience could be repurposed for surveillance, and that error rates, which some studies have found to differ across demographic groups, could subject certain travelers to repeated and humiliating scrutiny. Supporters reply that images are often deleted shortly after verification and that the alternative, a human officer glancing at a photograph, is hardly infallible. The debate is therefore less about whether the technology works than about who controls the data it generates, and for how long.",
+     "options": [
+      "The EU system replaces the practice of stamping passports by hand.",
+      "Some studies have found that error rates vary across different demographic groups of travelers.",
+      "Supporters note that images are often deleted soon after verification.",
+      "Travelers in the United States are required to use facial comparison at checkpoints."
+     ],
+     "answer": 4,
+     "key": "미국 공항에서는 승객이 얼굴 대조를 거부하고 직원 확인을 요청할 수 있다고 했다. 그러니 '반드시 써야 한다'는 말은 글과 맞지 않는다.",
+     "why": [
+      "① 유럽연합 시스템은 여권에 손으로 도장을 찍는 일을 대신한다.",
+      "② 일부 연구에서 오류율이 여행자의 인구 집단마다 다르다고 밝혀졌다.",
+      "③ 지지자들은 사진이 확인 직후에 곧 삭제되는 일이 많다고 말한다.",
+      "④ 미국 여행자는 검색대에서 얼굴 대조를 반드시 써야 한다 — 거부하고 직원 확인을 요청할 수 있다고 했다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "점점 더 많은 공항에서 탑승권이 얼굴로 바뀌고 있다. 여행자가 게이트의 카메라 앞에 서면 시스템이 그 이미지를 보관된 사진과 견주고, 몇 초 안에 차단기가 열린다. 찬성하는 쪽은 이 기술이 눈으로 서류를 확인하는 것보다 빠르고 안전하다고 내세우는데, 기계는 긴 근무가 끝날 때 지치지 않기 때문이다.\n\n정부는 특히 국경에서 이 기술을 열심히 받아들였다. 2025년 10월 유럽연합은 출입국 시스템을 단계적으로 들여오면서, 단기 체류하는 비유럽연합 여행자 대부분의 지문과 얼굴 이미지를 기록하고 여권에 손으로 도장을 찍는 일을 대신하게 되었다. 미국에서는 교통안전청이 공항 검색대에서 얼굴 대조를 넓혔지만, 그곳 승객은 여전히 거부하고 직원이 직접 신분을 확인하도록 요청할 수 있다.\n\n개인정보 옹호자들은 여전히 경계심이 많다. 도난당한 비밀번호는 바꿀 수 있지만 얼굴은 바꿀 수 없다. 그들은 편의를 위해 모은 데이터베이스가 감시에 다시 쓰일 수 있고, 일부 연구에서 인구 집단마다 다르다고 밝혀진 오류율이 특정 여행자에게 되풀이되는 굴욕적인 검사를 안길 수 있다고 걱정한다. 지지자들은 사진이 확인 직후에 곧 삭제되는 일이 많고, 대안인 사람이 사진을 흘끗 보는 일도 결코 틀림이 없다고 답한다. 그러니 논쟁은 기술이 잘 되느냐보다, 그 기술이 만들어 내는 데이터를 누가 얼마나 오래 관리하느냐에 대한 것이다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (34~35번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 34,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "When people imagine how a major life event will affect them, they tend to picture the change itself and overlook what comes after it. A promotion, a new house, or a move to a sunnier city is expected to deliver lasting contentment. Psychologists who track well-being over many years, however, have documented a humbling regularity known as hedonic adaptation: after an initial surge, happiness usually drifts back toward its previous level as the novelty fades and the improvement becomes the new baseline.\n\nThe same process cushions people against misfortune. Many who suffer serious setbacks report, months later, levels of satisfaction far closer to their former state than they had predicted, although adaptation to some events, such as prolonged unemployment, appears to be slower and less complete. ____, our forecasts err in both directions, exaggerating the joy that good fortune will bring and the misery that adversity will inflict.\n\nResearchers have proposed ways to slow the fading of pleasure. Experiences that keep changing, such as travel or the mastery of a skill, tend to resist adaptation better than possessions, which remain static. Deliberately savoring small pleasures, or pausing to imagine one's life without a cherished advantage, can also restore a measure of the delight that familiarity erodes.",
+     "options": [
+      "Nevertheless",
+      "For instance",
+      "In short",
+      "Otherwise"
+     ],
+     "answer": 3,
+     "key": "앞에서 좋은 일에도 나쁜 일에도 생각보다 빨리 익숙해진다고 했다. 빈칸 뒤는 그 둘을 묶어 '예측이 양쪽으로 다 빗나간다'고 정리하므로 In short(요컨대)가 맞다.",
+     "why": [
+      "① Nevertheless '그럼에도 불구하고' — 양보의 흐름이 아니다.",
+      "② For instance '예를 들면' — 새 예를 드는 흐름이 아니다.",
+      "③ In short '요컨대' — 앞 내용을 묶어 정리하는 흐름이다.",
+      "④ Otherwise '그렇지 않으면' — 조건의 흐름이 아니다."
+     ],
+     "trap": "빈칸 뒤가 앞 내용을 정리하는 문장인지, 새 예를 드는 문장인지 살펴야 한다.",
+     "trans": "사람들이 큰 인생 사건이 자신에게 어떤 영향을 줄지 상상할 때, 그 변화 자체를 떠올리고 그 뒤에 오는 것을 놓치는 경향이 있다. 승진이나 새 집, 햇살 좋은 도시로의 이사는 오래가는 만족을 가져다줄 것으로 기대된다. 그러나 오랜 세월에 걸쳐 행복을 추적한 심리학자들은 쾌락 적응으로 알려진 겸손해지는 규칙을 기록해 왔다. 처음에는 기쁨이 솟구치지만, 새로움이 사라지고 나아진 상태가 새로운 기준이 되면서 행복은 대개 예전 수준으로 돌아간다.\n\n같은 과정이 불행에 대한 완충 역할도 한다. 심각한 좌절을 겪은 많은 사람이 몇 달 뒤에 예상했던 것보다 훨씬 예전 상태에 가까운 만족도를 보고하는데, 오랜 실업 같은 일부 일에 대한 적응은 더 느리고 덜 완전한 것으로 보인다. ____, 우리의 예측은 양쪽으로 다 빗나가서, 좋은 운이 가져다줄 기쁨과 역경이 안길 고통을 부풀린다.\n\n연구자들은 즐거움이 사라지는 속도를 늦추는 방법을 내놓았다. 여행이나 기술 익히기처럼 계속 바뀌는 경험은 그대로 있는 소유물보다 적응에 더 잘 버틴다. 작은 즐거움을 일부러 음미하거나, 아끼는 이점을 잃은 삶을 잠시 상상해 보는 일도 익숙함이 갉아먹는 기쁨을 어느 정도 되살릴 수 있다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 4,
+     "type": "독해",
+     "stem": "What is the main idea of the passage?",
+     "passage": "When people imagine how a major life event will affect them, they tend to picture the change itself and overlook what comes after it. A promotion, a new house, or a move to a sunnier city is expected to deliver lasting contentment. Psychologists who track well-being over many years, however, have documented a humbling regularity known as hedonic adaptation: after an initial surge, happiness usually drifts back toward its previous level as the novelty fades and the improvement becomes the new baseline.\n\nThe same process cushions people against misfortune. Many who suffer serious setbacks report, months later, levels of satisfaction far closer to their former state than they had predicted, although adaptation to some events, such as prolonged unemployment, appears to be slower and less complete. ____, our forecasts err in both directions, exaggerating the joy that good fortune will bring and the misery that adversity will inflict.\n\nResearchers have proposed ways to slow the fading of pleasure. Experiences that keep changing, such as travel or the mastery of a skill, tend to resist adaptation better than possessions, which remain static. Deliberately savoring small pleasures, or pausing to imagine one's life without a cherished advantage, can also restore a measure of the delight that familiarity erodes.",
+     "options": [
+      "Experiences such as travel resist adaptation better than possessions, which remain static.",
+      "Adaptation to some misfortunes, such as prolonged unemployment, appears to be slower and less complete.",
+      "Psychologists advise people to avoid major changes in their lives.",
+      "People adapt to good and bad changes more than they expect, skewing their forecasts."
+     ],
+     "answer": 4,
+     "key": "좋은 변화든 나쁜 변화든 행복이 원래 수준으로 돌아오는 쾌락 적응 때문에 앞날의 기쁨과 고통을 부풀려 예측한다는 것이 요지이다.",
+     "why": [
+      "① 여행 같은 경험은 그대로 있는 소유물보다 적응에 더 잘 버틴다 — 한 부분의 내용일 뿐이다.",
+      "② 오랜 실업 같은 일부 불행에 대한 적응은 더 느리고 덜 완전한 것으로 보인다 — 한 부분의 내용일 뿐이다.",
+      "③ 심리학자들은 사람들에게 인생의 큰 변화를 피하라고 조언한다 — 그런 조언은 글에 없다.",
+      "④ 사람들은 좋은 변화와 나쁜 변화에 예상보다 더 적응해서, 앞날을 잘못 예측한다."
+     ],
+     "trap": "중심 내용 문제는 글 전체를 아우르는 보기를 골라야 한다.",
+     "trans": "사람들이 큰 인생 사건이 자신에게 어떤 영향을 줄지 상상할 때, 그 변화 자체를 떠올리고 그 뒤에 오는 것을 놓치는 경향이 있다. 승진이나 새 집, 햇살 좋은 도시로의 이사는 오래가는 만족을 가져다줄 것으로 기대된다. 그러나 오랜 세월에 걸쳐 행복을 추적한 심리학자들은 쾌락 적응으로 알려진 겸손해지는 규칙을 기록해 왔다. 처음에는 기쁨이 솟구치지만, 새로움이 사라지고 나아진 상태가 새로운 기준이 되면서 행복은 대개 예전 수준으로 돌아간다.\n\n같은 과정이 불행에 대한 완충 역할도 한다. 심각한 좌절을 겪은 많은 사람이 몇 달 뒤에 예상했던 것보다 훨씬 예전 상태에 가까운 만족도를 보고하는데, 오랜 실업 같은 일부 일에 대한 적응은 더 느리고 덜 완전한 것으로 보인다. ____, 우리의 예측은 양쪽으로 다 빗나가서, 좋은 운이 가져다줄 기쁨과 역경이 안길 고통을 부풀린다.\n\n연구자들은 즐거움이 사라지는 속도를 늦추는 방법을 내놓았다. 여행이나 기술 익히기처럼 계속 바뀌는 경험은 그대로 있는 소유물보다 적응에 더 잘 버틴다. 작은 즐거움을 일부러 음미하거나, 아끼는 이점을 잃은 삶을 잠시 상상해 보는 일도 익숙함이 갉아먹는 기쁨을 어느 정도 되살릴 수 있다.\n\n[문제] 이 글의 중심 내용은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (36~38번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 12,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 36,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "The word quarantine carries the memory of a number. When the Black Death swept through Europe in the mid-fourteenth century, physicians had no conception of bacteria, yet many authorities sensed that the disease traveled with people and goods. In 1377 Ragusa, the Adriatic port now called Dubrovnik, ordered that ships arriving from infected areas must wait thirty days before their passengers and cargo could enter the city. Other harbors, Venice among them, later introduced similar rules, and the waiting time was ultimately lengthened to forty days; the Venetian phrase quaranta giorni gave English its word.\n\nWhy forty? The figure had no basis in what we would now call epidemiology. ____, it may have owed something to its resonance in Christian tradition, which associated forty days with purification, from the flood of Noah to the fast of Lent. Whatever its origin, the practice proved [u]prescient[/u]: separating the possibly infected from the healthy curbed contagion even though no one could explain why.\n\nPorts built lazarettos, isolated compounds where travelers and merchandise were detained, and where goods were aired or fumigated. Confinement was often grim and occasionally deadly, and merchants resented delays that strangled commerce. Yet the underlying principle has endured for more than six centuries, reappearing in virtually every subsequent epidemic, including the global outbreak of 2020.",
+     "options": [
+      "Instead",
+      "Consequently",
+      "Similarly",
+      "In addition"
+     ],
+     "answer": 1,
+     "key": "앞 문장은 40이라는 숫자에 의학적 근거가 없다고 했고, 빈칸 뒤는 '그 대신' 종교 전통에서 왔을 수 있다고 다른 이유를 댄다. 근거를 부정한 뒤 다른 설명을 내놓으므로 Instead가 맞다.",
+     "why": [
+      "① Instead '그 대신' — 의학적 근거가 아니라 다른 이유를 대는 흐름이다.",
+      "② Consequently '그 결과' — 앞 문장의 결과가 아니다.",
+      "③ Similarly '마찬가지로' — 같은 쪽 예를 더하는 흐름이 아니다.",
+      "④ In addition '게다가' — 내용을 덧붙이는 흐름이 아니다."
+     ],
+     "trap": "빈칸 앞이 '근거가 없다'는 부정인지 살펴야 한다.",
+     "trans": "quarantine이라는 단어는 숫자의 기억을 담고 있다. 14세기 중반 흑사병이 유럽을 휩쓸 때 의사들은 세균을 몰랐지만, 많은 당국자는 병이 사람과 물건을 따라 다닌다고 느꼈다. 1377년 라구사, 지금은 두브로브니크라고 부르는 아드리아해 항구는 감염 지역에서 온 배가 승객과 화물을 들여보내기 전에 30일을 기다려야 한다고 명령했다. 베네치아를 비롯한 다른 항구들도 나중에 비슷한 규칙을 들여왔고, 기다리는 시간은 결국 40일로 늘어났다. 베네치아 말 quaranta giorni가 영어 단어의 뿌리가 되었다.\n\n왜 40일이었을까? 그 숫자에는 지금 우리가 역학이라고 부를 만한 근거가 없었다. ____, 그 숫자는 기독교 전통에서 울림을 받았을 수 있는데, 기독교 전통은 노아의 홍수부터 사순절의 금식에 이르기까지 40일을 정화와 연결했다. 그 뿌리가 무엇이든, 그 관행은 선견지명이 있는 것으로 드러났다. 감염 가능성이 있는 사람을 건강한 사람과 떼어 놓으면 아무도 이유를 설명할 수 없었는데도 전염이 줄어들었기 때문이다.\n\n항구들은 여행자와 물건을 가두고 물건을 바람에 말리거나 훈증 소독을 하는 격리 시설인 라자레토를 지었다. 갇히는 일은 흔히 암울하고 때로는 치명적이었으며, 상인들은 장사를 옥죄는 지체를 못마땅해했다. 그러나 그 바탕에 있는 원칙은 6세기 넘게 이어졌고, 2020년의 세계적 유행을 비롯해 그 뒤의 거의 모든 유행병 때마다 다시 나타났다.\n\n[문제] 빈칸에 들어갈 말로 가장 알맞은 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is closest in meaning to the underlined word?",
+     "passage": "The word quarantine carries the memory of a number. When the Black Death swept through Europe in the mid-fourteenth century, physicians had no conception of bacteria, yet many authorities sensed that the disease traveled with people and goods. In 1377 Ragusa, the Adriatic port now called Dubrovnik, ordered that ships arriving from infected areas must wait thirty days before their passengers and cargo could enter the city. Other harbors, Venice among them, later introduced similar rules, and the waiting time was ultimately lengthened to forty days; the Venetian phrase quaranta giorni gave English its word.\n\nWhy forty? The figure had no basis in what we would now call epidemiology. ____, it may have owed something to its resonance in Christian tradition, which associated forty days with purification, from the flood of Noah to the fast of Lent. Whatever its origin, the practice proved [u]prescient[/u]: separating the possibly infected from the healthy curbed contagion even though no one could explain why.\n\nPorts built lazarettos, isolated compounds where travelers and merchandise were detained, and where goods were aired or fumigated. Confinement was often grim and occasionally deadly, and merchants resented delays that strangled commerce. Yet the underlying principle has endured for more than six centuries, reappearing in virtually every subsequent epidemic, including the global outbreak of 2020.",
+     "options": [
+      "futile",
+      "lucrative",
+      "arbitrary",
+      "farsighted"
+     ],
+     "answer": 4,
+     "key": "prescient는 '선견지명이 있는'이라는 뜻이다. 이유는 몰랐어도 격리가 실제로 전염을 막았다는 콜론 뒤 설명이 단서이다.",
+     "why": [
+      "① futile '헛된' — 반대 뜻이다.",
+      "② lucrative '돈이 되는' — 뜻이 다르다.",
+      "③ arbitrary '마음대로 정한' — 숫자가 임의적이었다는 것은 앞 문단 이야기라 이 자리에 맞지 않는다.",
+      "④ farsighted '선견지명이 있는' — prescient와 뜻이 같다."
+     ],
+     "trap": "밑줄 친 말이 있는 문장의 콜론 뒤 설명을 살펴야 한다.",
+     "trans": "quarantine이라는 단어는 숫자의 기억을 담고 있다. 14세기 중반 흑사병이 유럽을 휩쓸 때 의사들은 세균을 몰랐지만, 많은 당국자는 병이 사람과 물건을 따라 다닌다고 느꼈다. 1377년 라구사, 지금은 두브로브니크라고 부르는 아드리아해 항구는 감염 지역에서 온 배가 승객과 화물을 들여보내기 전에 30일을 기다려야 한다고 명령했다. 베네치아를 비롯한 다른 항구들도 나중에 비슷한 규칙을 들여왔고, 기다리는 시간은 결국 40일로 늘어났다. 베네치아 말 quaranta giorni가 영어 단어의 뿌리가 되었다.\n\n왜 40일이었을까? 그 숫자에는 지금 우리가 역학이라고 부를 만한 근거가 없었다. ____, 그 숫자는 기독교 전통에서 울림을 받았을 수 있는데, 기독교 전통은 노아의 홍수부터 사순절의 금식에 이르기까지 40일을 정화와 연결했다. 그 뿌리가 무엇이든, 그 관행은 선견지명이 있는 것으로 드러났다. 감염 가능성이 있는 사람을 건강한 사람과 떼어 놓으면 아무도 이유를 설명할 수 없었는데도 전염이 줄어들었기 때문이다.\n\n항구들은 여행자와 물건을 가두고 물건을 바람에 말리거나 훈증 소독을 하는 격리 시설인 라자레토를 지었다. 갇히는 일은 흔히 암울하고 때로는 치명적이었으며, 상인들은 장사를 옥죄는 지체를 못마땅해했다. 그러나 그 바탕에 있는 원칙은 6세기 넘게 이어졌고, 2020년의 세계적 유행을 비롯해 그 뒤의 거의 모든 유행병 때마다 다시 나타났다.\n\n[문제] 밑줄 친 낱말과 뜻이 가장 가까운 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "The word quarantine carries the memory of a number. When the Black Death swept through Europe in the mid-fourteenth century, physicians had no conception of bacteria, yet many authorities sensed that the disease traveled with people and goods. In 1377 Ragusa, the Adriatic port now called Dubrovnik, ordered that ships arriving from infected areas must wait thirty days before their passengers and cargo could enter the city. Other harbors, Venice among them, later introduced similar rules, and the waiting time was ultimately lengthened to forty days; the Venetian phrase quaranta giorni gave English its word.\n\nWhy forty? The figure had no basis in what we would now call epidemiology. ____, it may have owed something to its resonance in Christian tradition, which associated forty days with purification, from the flood of Noah to the fast of Lent. Whatever its origin, the practice proved [u]prescient[/u]: separating the possibly infected from the healthy curbed contagion even though no one could explain why.\n\nPorts built lazarettos, isolated compounds where travelers and merchandise were detained, and where goods were aired or fumigated. Confinement was often grim and occasionally deadly, and merchants resented delays that strangled commerce. Yet the underlying principle has endured for more than six centuries, reappearing in virtually every subsequent epidemic, including the global outbreak of 2020.",
+     "options": [
+      "Fourteenth-century physicians understood that bacteria caused the plague.",
+      "Ragusa's original isolation period was shorter than the later standard.",
+      "The forty-day period was chosen on the basis of careful medical observation.",
+      "Merchants generally welcomed quarantine because it protected trade."
+     ],
+     "answer": 2,
+     "key": "라구사는 처음에 30일을 정했고, 뒤에 40일로 늘었다고 했다.",
+     "why": [
+      "① 14세기 의사들은 세균이 흑사병의 원인인 줄 알았다 — 당시 의사들은 세균을 몰랐다고 했다.",
+      "② 라구사의 원래 격리 기간은 나중 기준보다 짧았다.",
+      "③ 40일이라는 기간은 세심한 의학적 관찰을 바탕으로 정해졌다 — 40일에는 의학적 근거가 없었다고 했다.",
+      "④ 상인들은 격리를 반겼다 — 상인들은 장사를 막는 지체에 분개했다고 했다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "quarantine이라는 단어는 숫자의 기억을 담고 있다. 14세기 중반 흑사병이 유럽을 휩쓸 때 의사들은 세균을 몰랐지만, 많은 당국자는 병이 사람과 물건을 따라 다닌다고 느꼈다. 1377년 라구사, 지금은 두브로브니크라고 부르는 아드리아해 항구는 감염 지역에서 온 배가 승객과 화물을 들여보내기 전에 30일을 기다려야 한다고 명령했다. 베네치아를 비롯한 다른 항구들도 나중에 비슷한 규칙을 들여왔고, 기다리는 시간은 결국 40일로 늘어났다. 베네치아 말 quaranta giorni가 영어 단어의 뿌리가 되었다.\n\n왜 40일이었을까? 그 숫자에는 지금 우리가 역학이라고 부를 만한 근거가 없었다. ____, 그 숫자는 기독교 전통에서 울림을 받았을 수 있는데, 기독교 전통은 노아의 홍수부터 사순절의 금식에 이르기까지 40일을 정화와 연결했다. 그 뿌리가 무엇이든, 그 관행은 선견지명이 있는 것으로 드러났다. 감염 가능성이 있는 사람을 건강한 사람과 떼어 놓으면 아무도 이유를 설명할 수 없었는데도 전염이 줄어들었기 때문이다.\n\n항구들은 여행자와 물건을 가두고 물건을 바람에 말리거나 훈증 소독을 하는 격리 시설인 라자레토를 지었다. 갇히는 일은 흔히 암울하고 때로는 치명적이었으며, 상인들은 장사를 옥죄는 지체를 못마땅해했다. 그러나 그 바탕에 있는 원칙은 6세기 넘게 이어졌고, 2020년의 세계적 유행을 비롯해 그 뒤의 거의 모든 유행병 때마다 다시 나타났다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (39~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 8,
+   "instr": "다음 글을 읽고 물음에 답하시오.",
+   "items": [
+    {
+     "no": 39,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is true according to the passage?",
+     "passage": "Much of what we do each day is not, strictly speaking, decided. In diary studies conducted by the psychologist Wendy Wood and her colleagues, participants recorded what they were doing and thinking at regular intervals; roughly 43 percent of their actions were performed almost daily in the same context, usually while their minds were occupied with something else. Such behaviors are habits: responses triggered by cues in the environment rather than by deliberate intention.\n\nThis insight has practical implications for anyone hoping to change their conduct. Because habits are bound to context, willpower is a feeble instrument for dismantling them; a resolution made in a tranquil moment is easily overridden when the familiar cue reappears. More effective strategies tend to alter the environment itself. People who move house, for instance, often find it easier to abandon old routines, since the cues that sustained them have vanished. Adding friction to undesirable behaviors, such as keeping snacks out of sight, and removing friction from desirable ones, such as laying out running shoes the night before, can accomplish more than repeated exhortations to try harder.\n\nNew habits, meanwhile, take time to form. One frequently cited study found that the period required for a behavior to become automatic varied enormously, from a few weeks to the better part of a year.",
+     "options": [
+      "Wood's studies found that most daily actions are carefully deliberated.",
+      "Changing one's surroundings can help break established habits.",
+      "Willpower is the most reliable means of dismantling habits.",
+      "New habits generally become automatic within a few days."
+     ],
+     "answer": 2,
+     "key": "이사한 사람이 옛 습관을 더 쉽게 버린다며 환경을 바꾸는 전략을 권했다.",
+     "why": [
+      "① 우드의 연구에서는 일상 행동의 대부분이 신중하게 숙고된다고 밝혀졌다 — 약 43%가 딴생각 중에 하는 습관이라고 했다.",
+      "② 주변 환경을 바꾸면 자리 잡은 습관을 깨는 데 도움이 될 수 있다.",
+      "③ 의지력은 습관을 허무는 가장 믿을 만한 방법이다 — 의지력은 약한 도구라고 했다.",
+      "④ 새 습관은 대개 며칠 안에 저절로 하게 된다 — 몇 주에서 1년 가까이 걸린다고 했다."
+     ],
+     "trap": "각 보기가 글의 어느 부분과 맞는지 하나씩 대조해야 한다.",
+     "trans": "우리가 매일 하는 일의 많은 부분은 엄밀히 말해 결정된 것이 아니다. 심리학자 웬디 우드와 동료들이 한 일기 연구에서는 참가자들이 일정한 간격으로 무엇을 하고 무엇을 생각하는지 기록했는데, 그들의 행동 중 약 43%는 거의 매일 같은 상황에서, 대개 마음이 다른 일에 빠져 있는 동안 이루어졌다. 그런 행동이 습관이다. 신중한 의도가 아니라 환경의 단서에 따라 일어나는 반응이다.\n\n이 깨달음은 행동을 바꾸고 싶은 사람에게 실제로 도움이 된다. 습관은 상황에 묶여 있기 때문에 의지력은 습관을 허무는 데 약한 도구이다. 고요한 순간에 한 결심은 익숙한 단서가 다시 나타나면 쉽게 무너진다. 더 나은 방법은 흔히 환경 자체를 바꾸는 것이다. 이를테면 이사한 사람은 옛 습관을 지탱하던 단서가 사라졌으므로 옛 일상을 버리기가 더 쉬운 경우가 많다. 과자를 눈에 안 띄게 두는 식으로 바람직하지 않은 행동에 불편함을 더하고, 전날 밤에 운동화를 꺼내 두는 식으로 바람직한 행동의 불편함을 덜면, 더 열심히 하라고 되풀이해 다그치는 것보다 더 많은 것을 이룰 수 있다.\n\n한편 새 습관이 자리 잡는 데는 시간이 걸린다. 자주 인용되는 한 연구에서는 어떤 행동이 저절로 하게 되는 데 걸리는 기간이 몇 주에서 1년 가까이까지 크게 달랐다고 한다.\n\n[문제] 글 내용과 맞는 것은?",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 4,
+     "type": "독해",
+     "stem": "Which of the following is NOT true according to the passage?",
+     "passage": "Much of what we do each day is not, strictly speaking, decided. In diary studies conducted by the psychologist Wendy Wood and her colleagues, participants recorded what they were doing and thinking at regular intervals; roughly 43 percent of their actions were performed almost daily in the same context, usually while their minds were occupied with something else. Such behaviors are habits: responses triggered by cues in the environment rather than by deliberate intention.\n\nThis insight has practical implications for anyone hoping to change their conduct. Because habits are bound to context, willpower is a feeble instrument for dismantling them; a resolution made in a tranquil moment is easily overridden when the familiar cue reappears. More effective strategies tend to alter the environment itself. People who move house, for instance, often find it easier to abandon old routines, since the cues that sustained them have vanished. Adding friction to undesirable behaviors, such as keeping snacks out of sight, and removing friction from desirable ones, such as laying out running shoes the night before, can accomplish more than repeated exhortations to try harder.\n\nNew habits, meanwhile, take time to form. One frequently cited study found that the period required for a behavior to become automatic varied enormously, from a few weeks to the better part of a year.",
+     "options": [
+      "Habits are triggered largely by cues in the environment.",
+      "Making unwanted behaviors less convenient can help reduce them.",
+      "The time needed for a new behavior to become automatic can vary very widely.",
+      "Moving to a new home tends to make old routines harder to abandon."
+     ],
+     "answer": 4,
+     "key": "이사하면 옛 습관을 지탱하던 단서가 사라져 버리기가 '더 쉬워진다'고 했으니, 더 어려워진다는 말은 글과 맞지 않는다.",
+     "why": [
+      "① 습관은 주로 환경의 단서에 따라 일어난다.",
+      "② 원하지 않는 행동을 덜 편하게 만들면 그것을 줄이는 데 도움이 될 수 있다.",
+      "③ 새 행동이 저절로 하게 되는 데 걸리는 시간은 크게 다를 수 있다.",
+      "④ 새 집으로 이사하면 옛 일상을 버리기가 더 어려워진다 — 버리기가 더 쉬워진다고 했다."
+     ],
+     "trap": "NOT true 문제는 맞는 보기 세 개를 먼저 지우고, 남은 하나를 골라야 한다.",
+     "trans": "우리가 매일 하는 일의 많은 부분은 엄밀히 말해 결정된 것이 아니다. 심리학자 웬디 우드와 동료들이 한 일기 연구에서는 참가자들이 일정한 간격으로 무엇을 하고 무엇을 생각하는지 기록했는데, 그들의 행동 중 약 43%는 거의 매일 같은 상황에서, 대개 마음이 다른 일에 빠져 있는 동안 이루어졌다. 그런 행동이 습관이다. 신중한 의도가 아니라 환경의 단서에 따라 일어나는 반응이다.\n\n이 깨달음은 행동을 바꾸고 싶은 사람에게 실제로 도움이 된다. 습관은 상황에 묶여 있기 때문에 의지력은 습관을 허무는 데 약한 도구이다. 고요한 순간에 한 결심은 익숙한 단서가 다시 나타나면 쉽게 무너진다. 더 나은 방법은 흔히 환경 자체를 바꾸는 것이다. 이를테면 이사한 사람은 옛 습관을 지탱하던 단서가 사라졌으므로 옛 일상을 버리기가 더 쉬운 경우가 많다. 과자를 눈에 안 띄게 두는 식으로 바람직하지 않은 행동에 불편함을 더하고, 전날 밤에 운동화를 꺼내 두는 식으로 바람직한 행동의 불편함을 덜면, 더 열심히 하라고 되풀이해 다그치는 것보다 더 많은 것을 이룰 수 있다.\n\n한편 새 습관이 자리 잡는 데는 시간이 걸린다. 자주 인용되는 한 연구에서는 어떤 행동이 저절로 하게 되는 데 걸리는 기간이 몇 주에서 1년 가까이까지 크게 달랐다고 한다.\n\n[문제] 글 내용과 맞지 않는 것은?",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}

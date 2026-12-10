@@ -1,0 +1,1108 @@
+{
+  "school": "hanyang",
+  "schoolKo": "한양대",
+  "year": 2027,
+  "kind": "mock",
+  "total": 40,
+  "minutes": 70,
+  "maxScore": 100,
+  "penalty": 0,
+  "choices": 5,
+  "pointNote": "은행 points 기준 1~8번 2점, 9~17번 3점, 18~40번 2점·3점 번갈아 (18번 2점, 40번 2점까지), 합계 100점. 페이지에 적힌 2026학년도 배점([2점] 20문항·[3점] 20문항, 합계 100점)과 일치한다 (2점 20문항·3점 20문항). 오답 감점 없음 (문제지에 오답 감점이 없다고 적혀 있음 — 페이지 확인).",
+  "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+  "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-hanyang",
+  "answerGrade": "사이트 제공",
+  "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+  "blocks": [
+    {
+      "label": "어휘 (1~4번)",
+      "kind": "vocab",
+      "kind_label": "어휘",
+      "part": "어휘",
+      "points": 8,
+      "instr": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+      "items": [
+        {
+          "no": 1,
+          "points": 2,
+          "type": "어휘",
+          "stem": "Architecture critics dismissed the casino hotel's lobby as [u]meretricious[/u], a riot of fake gold leaf, plastic marble, and gargantuan chandeliers designed to dazzle guests at first glance rather than to please them for long.",
+          "passage": null,
+          "options": [
+            "unadorned",
+            "tawdry",
+            "solvent",
+            "obdurate",
+            "transparent"
+          ],
+          "answer": 2,
+          "key": "meretricious는 '겉만 번지르르하고 값싼'이라는 뜻이라 tawdry와 뜻이 같다. 가짜 금박과 플라스틱 대리석으로 첫눈에만 현혹하려 했다는 말이 단서이다.",
+          "why": [
+            "① unadorned '꾸밈없는' — 꾸밈이 없다는 뜻이라, 겉만 번지르르하다는 뜻과 반대이다.",
+            "② tawdry '싸구려로 번지르르한' — 정답. meretricious와 뜻이 같다.",
+            "③ solvent '빚을 갚을 수 있는' — 돈이 있다는 뜻이라, 값싸다는 뜻과 다르다.",
+            "④ obdurate '고집 센, 완고한' — 마음을 바꾸지 않는다는 뜻이라, 겉모습을 말하는 낱말이 아니다.",
+            "⑤ transparent '투명한, 뻔히 보이는' — 속이 들여다보인다는 뜻이라, 겉만 번지르르하다는 뜻과 다르다."
+          ],
+          "trap": "가짜 금박과 플라스틱 대리석이 단서이다. 진짜 고급스러움이 아니라 겉치레로 번쩍인다는 뜻이어야 한다.",
+          "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 건축 비평가들은 카지노 호텔의 로비를 meretricious하다고 깎아내렸다. 가짜 금박과 플라스틱 대리석, 거대한 샹들리에가 가득해, 오래 두고 즐기기보다는 첫눈에 손님을 현혹하도록 만든 곳이었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 2,
+          "points": 2,
+          "type": "어휘",
+          "stem": "Even after his third restaurant closed within a year, Marco remained an [u]incorrigible[/u] optimist, already sketching plans for a fourth and assuring his weary investors that this one would surely succeed.",
+          "passage": null,
+          "options": [
+            "incurable",
+            "reluctant",
+            "tractable",
+            "sporadic",
+            "reticent"
+          ],
+          "answer": 1,
+          "key": "incorrigible은 '고칠 수 없는, 못 말리는'이라는 뜻이라 incurable과 뜻이 같다. 식당이 세 번 망해도 벌써 네 번째를 계획한다는 말이 단서이다.",
+          "why": [
+            "① incurable '고칠 수 없는, 못 말리는' — 정답. incorrigible과 뜻이 같다.",
+            "② reluctant '마지못한, 꺼리는' — 하기 싫어한다는 뜻이라, 낙천적으로 계속 나아간다는 내용과 맞지 않다.",
+            "③ tractable '다루기 쉬운, 순한' — 말을 잘 듣는다는 뜻이라, 고칠 수 없다는 뜻과 반대이다.",
+            "④ sporadic '가끔 일어나는' — 드문드문 있다는 뜻이라, 사람의 성격을 말하는 낱말이 아니다.",
+            "⑤ reticent '말을 아끼는' — 입을 잘 열지 않는다는 뜻이라, 낙천적이라는 내용과 맞지 않다."
+          ],
+          "trap": "세 번 망했는데도 벌써 네 번째 식당을 계획하고 이번에는 꼭 된다고 한다는 말이 단서이다. 고집스럽게 낙천적이라는 뜻이어야 한다.",
+          "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 세 번째 식당이 1년 안에 세 번째로 문을 닫은 뒤에도 마르코는 incorrigible한 낙천주의자로 남아 있었다. 그는 벌써 네 번째 식당을 계획하고 있었고, 지친 투자자들에게 이번에는 꼭 성공할 것이라고 장담했다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 3,
+          "points": 2,
+          "type": "어휘",
+          "stem": "As a young composer he was so [u]impecunious[/u] that he copied other people's scores by candlelight to pay his rent and sometimes went two days without a proper meal.",
+          "passage": null,
+          "options": [
+            "affluent",
+            "solvent",
+            "impoverished",
+            "garrulous",
+            "vitriolic"
+          ],
+          "answer": 3,
+          "key": "impecunious는 '돈이 없는, 가난한'이라는 뜻이라 impoverished와 뜻이 같다. 남의 악보를 베껴 방세를 내고 이틀씩 굶었다는 말이 단서이다.",
+          "why": [
+            "① affluent '부유한' — 돈이 많다는 뜻이라, 돈이 없다는 뜻과 반대이다.",
+            "② solvent '빚을 갚을 수 있는' — 빚을 갚을 돈이 있다는 뜻이라, 가난하다는 뜻과 반대이다.",
+            "③ impoverished '가난한, 궁핍한' — 정답. impecunious와 뜻이 같다.",
+            "④ garrulous '수다스러운' — 말이 많다는 뜻이라, 돈이 없다는 뜻과 다르다.",
+            "⑤ vitriolic '독설을 퍼붓는' — 몹시 신랄하다는 뜻이라, 돈이 없다는 뜻과 다르다."
+          ],
+          "trap": "악보를 베껴서 방세를 내고 이틀씩 제대로 먹지 못했다는 말이 단서이다. 돈이 없다는 뜻이어야 한다.",
+          "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 젊은 작곡가였던 그는 impecunious해서 촛불 아래 남의 악보를 베껴 방세를 내야 했고, 때로는 이틀씩 제대로 된 끼니를 먹지 못했다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 4,
+          "points": 2,
+          "type": "어휘",
+          "stem": "The defendant's letter to the victim's family expressed genuine [u]contrition[/u]; he did not ask for forgiveness, but he described in detail the harm he had caused and how he hoped to make amends.",
+          "passage": null,
+          "options": [
+            "hostility",
+            "complacency",
+            "audacity",
+            "remorse",
+            "deference"
+          ],
+          "answer": 4,
+          "key": "contrition은 '깊은 뉘우침'이라는 뜻이라 remorse와 뜻이 같다. 자기가 끼친 해를 자세히 적고 보상하려 했다는 말이 단서이다.",
+          "why": [
+            "① hostility '적대감' — 미워하고 맞선다는 뜻이라, 뉘우친다는 뜻과 반대이다.",
+            "② complacency '자기만족' — 스스로 만족한다는 뜻이라, 뉘우친다는 뜻과 맞지 않다.",
+            "③ audacity '대담함, 뻔뻔함' — 겁 없이 나선다는 뜻이라, 뉘우친다는 뜻과 다르다.",
+            "④ remorse '뉘우침, 가책' — 정답. contrition과 뜻이 같다.",
+            "⑤ deference '공손한 복종' — 남을 높여 따른다는 뜻이라, 뉘우친다는 뜻과 다르다."
+          ],
+          "trap": "genuine(진짜)이라는 말과, 용서를 구하지 않고 해를 자세히 적고 보상하려 했다는 말이 단서이다. 진심으로 뉘우친다는 뜻이어야 한다.",
+          "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 피고인이 피해자 가족에게 보낸 편지는 진심 어린 contrition을 담고 있었다. 그는 용서를 구하지는 않았지만, 자기가 끼친 해를 자세히 적고 어떻게 보상하고 싶은지를 적었다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "빈칸 (5~7번)",
+      "kind": "cloze",
+      "kind_label": "빈칸",
+      "part": "빈칸",
+      "points": 6,
+      "instr": "빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+      "items": [
+        {
+          "no": 5,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "The critic's review of the new opera was ____: she called the libretto incoherent, the staging slipshod, and the lead tenor's performance the weakest she had heard in twenty years.",
+          "passage": null,
+          "options": [
+            "effusive",
+            "scathing",
+            "laudatory",
+            "ambivalent",
+            "contingent"
+          ],
+          "answer": 2,
+          "key": "콜론 뒤에 대본·연출·주연을 모두 혹평하니, 평은 '신랄한'이라는 뜻이어야 한다. 그래서 scathing이 맞는다.",
+          "why": [
+            "① effusive '칭찬이 넘치는' — 칭찬이 가득하다는 뜻이라, 혹평하는 내용과 반대이다.",
+            "② scathing '신랄한, 혹독한' — 정답. 대본·연출·주연을 모두 혹평했다는 내용과 맞는다.",
+            "③ laudatory '칭찬하는' — 칭찬한다는 뜻이라, 혹평하는 내용과 반대이다.",
+            "④ ambivalent '이도 저도 아닌' — 좋기도 하고 나쁘기도 하다는 뜻이라, 한쪽으로 몰아 혹평하는 내용과 맞지 않다.",
+            "⑤ contingent '조건에 달린' — 경우에 따라 달라진다는 뜻이라, 평의 성격을 말하는 낱말이 아니다."
+          ],
+          "trap": "콜론 뒤에 이어지는 혹평 세 가지가 단서이다. 칭찬하는 말이 아니라 혹독하게 깎아내리는 말이어야 한다.",
+          "trans": "빈칸에 들어가기에 가장 알맞은 것을 고르시오. 새 오페라에 대한 비평가의 평은 ____했다. 그녀는 대본이 앞뒤가 맞지 않고, 연출이 엉성하며, 주역 테너의 연기가 20년 동안 들은 것 중 가장 약하다고 말했다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 6,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Only a junior clerk would have had the ____ to correct the chairman's arithmetic in front of the entire board, and only a chairman with a sense of humor would have promoted him for it.",
+          "passage": null,
+          "options": [
+            "diffidence",
+            "temerity",
+            "deference",
+            "reticence",
+            "complacency"
+          ],
+          "answer": 2,
+          "key": "이사회 앞에서 회장의 계산을 바로잡는 것은 겁 없는 행동이다. 그래서 '무모한 대담함'이라는 뜻인 temerity가 맞는다.",
+          "why": [
+            "① diffidence '자신 없음' — 자신을 믿지 못한다는 뜻이라, 회장 앞에서 계산을 바로잡는 행동과 맞지 않다.",
+            "② temerity '무모한 대담함' — 정답. 겁 없이 나선 행동이라는 내용과 맞는다.",
+            "③ deference '공손한 복종' — 남을 높여 따른다는 뜻이라, 회장의 잘못을 바로잡는 행동과 맞지 않다.",
+            "④ reticence '말을 아낌' — 입을 잘 열지 않는다는 뜻이라, 사람들 앞에서 잘못을 짚는 행동과 맞지 않다.",
+            "⑤ complacency '자기만족' — 스스로 만족한다는 뜻이라, 남의 잘못을 바로잡는 행동과 다르다."
+          ],
+          "trap": "Only(오직)라는 말이 단서이다. 평사원이 이사 전원 앞에서 회장의 계산을 바로잡으려면 보통 사람에게는 없는 대담함이 있어야 한다.",
+          "trans": "빈칸에 들어가기에 가장 알맞은 것을 고르시오. 오직 말단 사원만이 이사회 전원 앞에서 회장의 계산을 바로잡을 ____을 가지고 있었을 것이고, 오직 유머 감각이 있는 회장만이 그 일로 그를 승진시켰을 것이다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 7,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "In 1908 an Italian archaeologist excavating the Minoan palace of Phaistos on Crete found a small disc of fired clay, about sixteen centimeters across. Both faces are covered with symbols arranged in a spiral, and each symbol was pressed into the wet clay with a stamp, making the disc perhaps the earliest known example of printing with movable signs. Its forty-five distinct signs include walking figures, heads wearing plumed headdresses, fish, and tools. Because no other object bearing the same script has ever been found, scholars have almost nothing to compare it with, and the disc remains as ____ as on the day it was unearthed.",
+          "passage": null,
+          "options": [
+            "transparent",
+            "prodigal",
+            "mercenary",
+            "apposite",
+            "inscrutable"
+          ],
+          "answer": 5,
+          "key": "같은 글자가 적힌 물건이 하나도 없어 견줄 것이 없으니, 원반은 '헤아릴 수 없는' 상태로 남아 있다. 그래서 inscrutable이 맞는다.",
+          "why": [
+            "① transparent '뻔히 보이는' — 속이 다 보인다는 뜻이라, 견줄 것이 없어 알 수 없다는 내용과 반대이다.",
+            "② prodigal '낭비하는' — 돈을 마구 쓴다는 뜻이라, 알 수 없다는 내용과 다르다.",
+            "③ mercenary '돈만 밝히는' — 돈을 위해 일한다는 뜻이라, 알 수 없다는 내용과 다르다.",
+            "④ apposite '적절한' — 딱 맞는다는 뜻이라, 알 수 없다는 내용과 다르다.",
+            "⑤ inscrutable '헤아릴 수 없는' — 정답. 비교할 것이 없어 뜻을 알 수 없다는 내용과 맞는다."
+          ],
+          "trap": "Because(왜냐하면)로 시작하는 까닭이 단서이다. 같은 글자를 가진 물건이 하나도 없어 비교할 것이 없으니, 원반은 여전히 알 수 없는 채로 남아 있다.",
+          "trans": "빈칸에 들어가기에 가장 알맞은 것을 고르시오. 1908년, 한 이탈리아 고고학자가 크레타섬의 파이 스토스 미노아 궁전을 발굴하다가 지름 16센티미터쯤 되는 구운 점토로 만든 작은 원반을 찾았다. 양면 모두 나선 모양으로 배열된 기호로 덮여 있었고, 각 기호는 도장으로 젖은 점토에 눌러 새겨져 있었다. 그래서 이 원반은 움직이는 기호로 찍어낸 가장 이른 인쇄의 보기일지도 모른다. 45개의 서로 다른 기호에는 걷는 사람, 깃털 장식 모자를 쓴 머리, 물고기, 도구가 들어 있다. 같은 글자를 가진 물건이 하나도 나온 적이 없어, 학자들은 견줄 것이 거의 없었고, 원반은 발굴된 그날처럼 ____ 상태로 남아 있다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "문법 (8번)",
+      "kind": "grammar",
+      "kind_label": "문법",
+      "part": "문법",
+      "points": 2,
+      "instr": "다음 글의 밑줄 친 ①~⑤ 가운데 어법상 옳지 않은 것을 고르시오.",
+      "items": [
+        {
+          "no": 8,
+          "points": 2,
+          "type": "문법",
+          "stem": "Most of the large sarsen stones at Stonehenge ①[u]were brought from hills[/u] about twenty-five kilometers to the north. The smaller bluestones, however, came from much farther away. Each of these stones, some weighing two tonnes or more, ②[u]were thought to have been moved[/u] roughly two hundred kilometers from the Preseli Hills in Wales. In 2024 researchers reported that the central Altar Stone, ③[u]long assumed to be Welsh[/u], in fact came from northeastern Scotland, a journey ④[u]that would have covered[/u] some seven hundred kilometers. How Neolithic people managed such transport ⑤[u]remains a matter[/u] of debate.",
+          "passage": null,
+          "options": [
+            "①",
+            "②",
+            "③",
+            "④",
+            "⑤"
+          ],
+          "answer": 2,
+          "key": "주어는 Each of these stones이고, each는 늘 단수로 받는다. 그래서 were thought가 아니라 was thought가 맞다. 틀린 곳은 ②이다.",
+          "why": [
+            "① ① were brought — '가져왔다'는 뜻의 수동태로, 주어인 large sarsen stones가 복수라 were가 맞다.",
+            "② ② were thought — 정답(틀린 것). 주어는 Each이고 each는 단수라 was thought가 되어야 한다.",
+            "③ ③ long assumed to be Welsh — 분사구로 삽입된 말이라, 어법상 문제가 없다.",
+            "④ ④ that would have covered — a journey를 꾸미는 관계절이라, 어법상 문제가 없다.",
+            "⑤ ⑤ remains — 주어가 How ... transport라는 명사절이라 단수로 받으니 remains가 맞다."
+          ],
+          "trap": "② 뒤에 오는 some weighing two tonnes or more는 삽입구라 수에 영향을 주지 않는다. 주어가 stones(복수)처럼 보여도, 진짜 주어는 Each(단수)이다.",
+          "trans": "다음 글의 밑줄 친 ①~⑤ 가운데 어법상 옳지 않은 것을 고르시오. 스톤헨지의 큰 사르센 돌 대부분은 북쪽으로 약 25킬로미터 떨어진 언덕에서 ①가져왔다. 그러나 더 작은 블루스톤은 훨씬 더 먼 곳에서 왔다. 이 돌들 하나하나, 그중에는 무게가 2톤이 넘는 것도 있는데, ②웨일스의 프레셀리 언덕에서 약 200킬로미터를 옮겨 온 것으로 생각된다. 2024년 연구자들은 중앙의 제단 돌이 ③오랫동안 웨일스산으로 여겨졌지만, 사실은 스코틀랜드 북동쪽에서 왔으며, ④약 700킬로미터에 이르는 여정이었다고 보고했다. 신석기 시대 사람들이 어떻게 그런 운반을 해냈는지 ⑤는 여전히 논쟁거리이다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "빈칸 (9번)",
+      "kind": "cloze",
+      "kind_label": "빈칸",
+      "part": "빈칸",
+      "points": 3,
+      "instr": "빈칸 (A), (B)에 들어갈 말을 가장 알맞게 짝지은 것을 고르시오.",
+      "items": [
+        {
+          "no": 9,
+          "points": 3,
+          "type": "빈칸",
+          "stem": "Until the 1950s, the banana sold in most Western shops was not the variety familiar today but one called the Gros Michel, which many people remembered as creamier and more flavorful. It was decimated on commercial plantations by Panama disease, a soil fungus that attacks the roots. Growers replaced it with the Cavendish, which was largely (A) ____ to that strain of the fungus. Yet the Cavendish shares the weakness that doomed its predecessor. Commercial bananas are grown from cuttings rather than seeds, so the plants on a plantation are genetic clones, and a plantation is therefore extremely (B) ____: a disease able to kill one plant can kill them all. A newer strain of the fungus, known as Tropical Race 4, has already spread from Asia to Africa and Latin America.",
+          "passage": null,
+          "options": [
+            "(A) susceptible — (B) precarious",
+            "(A) resistant — (B) superfluous",
+            "(A) resistant — (B) precarious",
+            "(A) susceptible — (B) ornamental",
+            "(A) labyrinthine — (B) precarious"
+          ],
+          "answer": 3,
+          "key": "(A) 그로 미셸을 대신했다면 캐번디시는 그 곰팡이 균주에 잘 견뎌야 한다. (B) 한 그루를 죽이는 병이 모두를 죽이니 농장은 위태롭다. 그래서 resistant — precarious가 맞는다.",
+          "why": [
+            "① (A) susceptible — (B) precarious — (A)가 틀렸다. susceptible은 '걸리기 쉬운'이라는 뜻이라, 병에 약한 품종으로 바꿀 까닭이 없다.",
+            "② (A) resistant — (B) superfluous — (B)가 틀렸다. superfluous는 '쓸데없이 많은'이라는 뜻이라, 한 그루가 죽으면 모두가 죽는다는 내용과 맞지 않다.",
+            "③ (A) resistant — (B) precarious — 정답. resistant는 '잘 견디는', precarious는 '위태로운'이라는 뜻이다.",
+            "④ (A) susceptible — (B) ornamental — 둘 다 틀렸다. susceptible은 '걸리기 쉬운', ornamental은 '장식용의'라는 뜻이다.",
+            "⑤ (A) labyrinthine — (B) precarious — (A)가 틀렸다. labyrinthine은 '미로처럼 복잡한'이라는 뜻이라, 곰팡이에 대한 품종의 성질이 아니다."
+          ],
+          "trap": "(A)는 '대신했다'는 말이 단서이다. 병에 걸려 사라진 품종을 대신하려면 병에 잘 견디는 품종이어야 한다. (B)는 콜론 뒤의 풀이가 단서이다.",
+          "trans": "빈칸 (A), (B)에 들어갈 말을 가장 알맞게 짝지은 것을 고르시오. 1950년대까지 서양 가게에서 팔던 바나나는 오늘날 익숙한 품종이 아니라 그로 미셸이라는 품종이었다. 사람들은 그 바나나가 더 부드럽고 맛이 좋았다고 기억한다. 그 품종은 뿌리를 공격하는 토양 곰팡이인 파나마병 때문에 상업 농장에서 크게 줄었다. 재배자들은 캐번디시로 바꿨는데, 캐번디시는 그 곰팡이 균주에 대체로 (A) ____했다. 그런데 캐번디시는 앞서 사라진 품종을 망하게 한 약점을 그대로 가지고 있다. 상업용 바나나는 씨가 아니라 꺾꽂이로 키우니, 농장의 식물들은 유전적으로 똑같은 복제품이고, 그래서 농장은 몹시 (B) ____하다. 한 그루를 죽일 수 있는 병은 그들을 모두 죽일 수 있기 때문이다. 트로피컬 레이스 4호로 알려진 새 균주는 이미 아시아에서 아프리카와 남미로 퍼졌다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 (10~40번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 81,
+      "instr": "지문을 읽고 물음에 답하시오.",
+      "items": [
+        {
+          "no": 10,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "On the morning of June 30, 1908, witnesses in a remote part of Siberia saw a column of blue light streak across the sky, followed by a flash and a shock wave that knocked people off their feet dozens of kilometers away. Near the Tunguska River, some eighty million trees were leveled across an expanse of more than two thousand square kilometers. Because the region was so inaccessible, and because Russia was soon engulfed by war and revolution, no scientific expedition reached the site until 1927. Its leader, Leonid Kulik, anticipated finding a great crater and a buried meteorite, but he found neither; instead, the fallen trees radiated outward from a central zone where some trunks still stood upright, denuded of their branches. Most scientists now surmise that a rocky or icy body from space exploded in the air several kilometers above the ground, releasing its energy before it could strike the surface.",
+          "options": [
+            "The explosion probably took place in the air rather than on the ground.",
+            "Kulik's expedition found a large crater and fragments of a meteorite at the center of the site.",
+            "Scientists reached the area within a few weeks of the event.",
+            "The trees at the center were knocked down in every direction.",
+            "No one witnessed any light or sound at the time of the event."
+          ],
+          "answer": 1,
+          "key": "많은 과학자는 우주에서 온 물체가 땅 위 몇 킬로미터 공중에서 폭발했다고 본다. 구덩이와 운석은 찾지 못했다는 말이 단서이다.",
+          "why": [
+            "① The explosion probably took place in the air rather than on the ground. — 정답. 물체가 땅에 닿기 전에 공중에서 폭발해 에너지를 냈다고 했다.",
+            "② Kulik's expedition found a large crater and fragments of a meteorite at the center of the site. — 글과 다르다. 쿨리크는 큰 구덩이도 묻힌 운석도 찾지 못했다.",
+            "③ Scientists reached the area within a few weeks of the event. — 글과 다르다. 첫 탐사는 1927년에야 닿았다.",
+            "④ The trees at the center were knocked down in every direction. — 글과 다르다. 한가운데 나무는 가지만 잃고 서 있었다.",
+            "⑤ No one witnessed any light or sound at the time of the event. — 글과 다르다. 목격자들은 푸른 빛 기둥과 번쩍임, 충격파를 겪었다."
+          ],
+          "trap": "쿨리크가 '찾을 것으로 예상한 것'과 '실제로 찾은 것'을 헷갈리지 말아야 한다. 그는 구덩이와 운석을 예상했지만 찾지 못했다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 1908년 6월 30일 아침, 시베리아의 외딴 곳에서 목격자들은 푸른 빛 기둥이 하늘을 가로지르는 것을 보았고, 이어서 번쩍임과 충격파가 일어나 수십 킬로미터 밖에서도 사람들이 넘어졌다. 퉁구스카강 근처에서는 약 8천만 그루의 나무가 2천 제곱킬로미터가 넘는 넓이에 걸쳐 쓰러졌다. 그 지역이 너무 외딴 곳이었고, 곧 러시아에 전쟁과 혁명이 닥쳤기 때문에, 첫 과학 탐사는 1927년에야 그곳에 닿았다. 탐사 대장 레오니트 쿨리크는 큰 구덩이와 묻힌 운석을 찾을 것으로 예상했지만, 둘 다 찾지 못했다. 대신 쓰러진 나무들은 한가운데에서 바깥쪽으로 퍼져 있었고, 한가운데의 일부 줄기는 가지만 잃고 서 있었다. 오늘날 많은 과학자는 우주에서 온 돌이나 얼음 덩어리가 땅에 닿기 전, 땅 위 몇 킬로미터 공중에서 폭발해 에너지를 냈다고 본다. ① 폭발은 아마 땅이 아니라 공중에서 일어났을 것이다. ② 쿨리크의 탐사는 그곳 한가운데에서 큰 구덩이와 운석 조각을 찾았다. ③ 과학자들은 사건이 일어난 지 몇 주 안에 그 지역에 닿았다. ④ 한가운데의 나무들은 모든 방향으로 쓰러졌다. ⑤ 그때 빛이나 소리를 본 사람은 아무도 없었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 11,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "The word gentrification was coined in 1964 by the British sociologist Ruth Glass to characterize what she observed happening in parts of London: middle-class newcomers buying up dilapidated working-class houses, renovating them, and gradually transforming the character of whole districts. Six decades later, the term has migrated to cities around the world, and it has rarely been more contested. Critics point to escalating rents that displace long-time residents and the small shops that served them, replacing hardware stores and cheap cafés with boutiques that few locals can afford. Some economists, however, have found that low-income residents of gentrifying neighborhoods are not always more likely to move away than residents of poorer areas that remain unchanged, and that those who stay may profit from safer streets and better services. The debate is partly empirical and partly a matter of values: whether a neighborhood belongs chiefly to those who live there now or to anyone willing to pay to move in.",
+          "options": [
+            "Ruth Glass coined the word to praise the renovation of London houses.",
+            "The term gentrification first appeared in the twenty-first century.",
+            "Some research questions whether gentrification leads to greater displacement.",
+            "Critics argue that gentrification mainly benefits small local shops.",
+            "Economists agree that residents who stay behind gain nothing at all from the change."
+          ],
+          "answer": 3,
+          "key": "일부 경제학자는 젠트리피케이션 지역의 저소득 주민이 늘 더 많이 떠나지는 않는다는 결과를 냈다. 그래서 '일부 연구는 젠트리피케이션이 더 큰 이주를 부른다는 말에 의문을 던진다'가 맞는다.",
+          "why": [
+            "① Ruth Glass coined the word to praise the renovation of London houses. — 글과 다르다. 글래스는 현상을 '묘사'하려고 이 말을 만들었을 뿐, 칭찬하려고 만든 것이 아니다.",
+            "② The term gentrification first appeared in the twenty-first century. — 글과 다르다. 이 말은 1964년에 만들어졌다.",
+            "③ Some research questions whether gentrification leads to greater displacement. — 정답. 일부 경제학자는 저소득 주민이 늘 더 많이 떠나지는 않는다고 했다.",
+            "④ Critics argue that gentrification mainly benefits small local shops. — 글과 다르다. 비판자들은 작은 가게들이 밀려난다고 했다.",
+            "⑤ Economists agree that residents who stay behind gain nothing at all from the change. — 글과 다르다. 남은 주민은 더 안전한 거리와 더 나은 서비스를 얻을 수 있다고 했다."
+          ],
+          "trap": "비판자의 주장과 경제학자의 연구 결과를 헷갈리지 말아야 한다. 비판자는 이주를 걱정하지만, 연구 결과는 늘 더 많이 떠난다는 말에 의문을 던진다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 젠트리피케이션이라는 말은 1964년 영국 사회학자 루스 글래스가 런던 일부 지역에서 본 현상을 묘사하려고 만들었다. 중산층 새 주민들이 낡은 노동자 계층 주택을 사들여 고치고, 동네 전체의 모습을 조금씩 바꾸어 가는 현상이었다. 60년이 지난 지금, 이 말은 전 세계 도시로 퍼졌고, 그 어느 때보다 논쟁이 거세다. 비판자들은 치솟는 임대료가 오래 산 주민과 그들을 위해 있던 작은 가게들을 밀어내고, 철물점과 값싼 카페 자리에 동네 사람이 감당하기 어려운 부티크가 들어선다고 지적한다. 그러나 일부 경제학자는 젠트리피케이션이 진행되는 동네의 저소득 주민이 변하지 않은 채로 가난한 동네의 주민보다 늘 더 많이 떠나는 것은 아니며, 남은 사람들은 더 안전한 거리와 더 나은 서비스를 얻을 수 있다는 결과를 냈다. 논쟁은 일부는 사실 문제이고 일부는 가치 문제이다. 동네는 지금 그곳에 사는 사람들의 것이 먼저인지, 아니면 돈을 내고 들어오려는 누구의 것이기도 한지 말이다. ① 루스 글래스는 런던 주택의 개조를 칭찬하려고 이 말을 만들었다. ② 젠트리피케이션이라는 말은 21세기에 처음 나왔다. ③ 일부 연구는 젠트리피케이션이 더 큰 이주를 부른다는 말에 의문을 던진다. ④ 비판자들은 젠트리피케이션이 주로 작은 동네 가게들에 도움이 된다고 주장한다. ⑤ 경제학자들은 남은 주민이 그 변화에서 아무것도 얻지 못한다는 데 동의한다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 12,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "For most of the twentieth century, doctors presumed that stomach ulcers were caused mainly by stress, spicy food, and excess acid; treatment consisted of bland diets, antacids, and in grave cases surgery, and ulcers often came back. Around 1982 the Australian pathologist Robin Warren and a young physician, Barry Marshall, proposed an alternative explanation: a spiral-shaped bacterium, later named Helicobacter pylori, that colonized the stomach lining of many ulcer patients. The idea met fierce resistance, since most experts were convinced that no bacterium could survive for long in such an acidic environment. Unable to infect laboratory animals, Marshall took a drastic step in 1984: he drank a culture of the bacteria, developed acute stomach inflammation within days, and then cured himself with antibiotics. Over the following decade the evidence accumulated and antibiotic treatment became standard; in 2005 the two men were awarded a Nobel Prize for their discovery.",
+          "options": [
+            "Marshall developed an ulcer after drinking the bacteria and needed surgery.",
+            "The bacterium was first discovered in laboratory animals.",
+            "Many experts doubted that bacteria could survive in the acidic stomach.",
+            "Ulcers almost never returned under the older treatments.",
+            "Warren and Marshall received the Nobel Prize in the 1980s."
+          ],
+          "answer": 3,
+          "key": "대부분의 전문가는 그런 산성 환경에서 세균이 오래 살 수 없다고 확신했다고 했다. 그래서 '많은 전문가는 세균이 산성 위에서 살아남을 수 있을지 의심했다'가 맞는다.",
+          "why": [
+            "① Marshall developed an ulcer after drinking the bacteria and needed surgery. — 글과 다르다. 마셜은 심한 위염이 생겼다가 항생제로 스스로 고쳤다.",
+            "② The bacterium was first discovered in laboratory animals. — 글과 다르다. 마셜은 실험 동물을 감염시키는 데 실패했다.",
+            "③ Many experts doubted that bacteria could survive in the acidic stomach. — 정답. 대부분의 전문가는 세균이 그런 산성 환경에서 살 수 없다고 확신했다고 했다.",
+            "④ Ulcers almost never returned under the older treatments. — 글과 다르다. 옛 치료로는 궤양이 자주 다시 생겼다.",
+            "⑤ Warren and Marshall received the Nobel Prize in the 1980s. — 글과 다르다. 노벨상은 2005년에 받았다."
+          ],
+          "trap": "마셜이 '궤양'이 아니라 '급성 위염'이 생겼고 항생제로 고쳤다는 점을 놓치지 말아야 한다. 또 노벨상을 받은 해는 2005년이다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 20세기 대부분, 의사들은 위궤양이 주로 스트레스와 매운 음식, 과도한 위산 때문이라고 여겼다. 치료는 자극 없는 식단과 제산제, 심한 경우 수술이었고, 궤양은 자주 다시 생겼다. 1982년 무렵 오스트레일리아의 병리학자 로빈 워런과 젊은 의사 배리 마셜은 다른 설명을 내놓았다. 많은 궤양 환자의 위벽에 사는 나선 모양의 세균, 나중에 헬리코박터 파일로리라 이름 붙은 세균이 원인일 수 있다는 것이었다. 이 생각은 거센 반대에 부딪혔다. 대부분의 전문가는 그런 산성 환경에서 세균이 오래 살 수 없다고 확신했기 때문이다. 실험 동물을 감염시킬 수 없었던 마셜은 1984년에 과감한 행동을 했다. 세균 배양액을 마신 것이다. 며칠 안에 심한 위염이 생겼고, 그는 항생제로 스스로 고쳤다. 그 뒤 10년 동안 증거가 쌓였고 항생제 치료가 표준이 되었다. 2005년 두 사람은 이 발견으로 노벨상을 받았다. ① 마셜은 세균을 마신 뒤 궤양이 생겨 수술이 필요했다. ② 그 세균은 실험 동물에서 처음 발견되었다. ③ 많은 전문가는 세균이 산성 위에서 살아남을 수 있을지 의심했다. ④ 옛 치료법으로는 궤양이 거의 다시 생기지 않았다. ⑤ 워런과 마셜은 1980년대에 노벨상을 받았다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 13,
+          "points": 3,
+          "type": "NOT true",
+          "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+          "passage": "For more than a century the diamond industry extolled its gems as rare, eternal, and the quintessential symbol of lasting love — a message that now faces an unprecedented challenge. Diamonds grown in laboratories, either by replicating the crushing pressure and heat deep inside the Earth or by depositing carbon atoms layer by layer from a gas, are chemically and physically identical to mined stones. Even trained jewelers cannot differentiate them without specialized equipment that detects subtle discrepancies in how the crystals grew. As production has burgeoned, the price of laboratory diamonds has fallen steeply, and in some markets they now constitute a large share of engagement rings. Mined diamonds have also become cheaper. Producers of natural stones argue that their gems carry a story billions of years in the making, while critics reply that much of the value of any diamond was always a matter of marketing rather than of scarcity.",
+          "options": [
+            "Specialized equipment is needed to tell laboratory diamonds from mined ones.",
+            "Laboratory diamonds differ chemically from diamonds that are mined.",
+            "The price of laboratory diamonds has dropped sharply.",
+            "Some laboratory diamonds are made by depositing carbon from a gas.",
+            "The prices of mined diamonds have also declined."
+          ],
+          "answer": 2,
+          "key": "실험실 다이아몬드는 캐낸 돌과 화학적·물리적으로 같다고 했다. 그러니 '화학적으로 다르다'는 말이 글과 어긋난다. 들어맞지 않는 것은 ②이다.",
+          "why": [
+            "① Specialized equipment is needed to tell laboratory diamonds from mined ones. — 글과 같다. 훈련된 보석상도 결정이 자란 방식의 미세한 차이를 잡는 특수 장비 없이는 구별하지 못한다.",
+            "② Laboratory diamonds differ chemically from diamonds that are mined. — 정답(들어맞지 않는 것). 실험실 다이아몬드는 캐낸 돌과 화학적·물리적으로 같다고 했다.",
+            "③ The price of laboratory diamonds has dropped sharply. — 글과 같다. 생산이 늘면서 실험실 다이아몬드 값은 크게 내렸다.",
+            "④ Some laboratory diamonds are made by depositing carbon from a gas. — 글과 같다. 기체에서 탄소 원자를 층층이 쌓는 방식이 있다고 했다.",
+            "⑤ The prices of mined diamonds have also declined. — 글과 같다. 캐낸 다이아몬드도 싸졌다."
+          ],
+          "trap": "이 문제는 '들어맞지 않는 것'을 고르는 문제이다. 같다고 한 내용을 다르다고 바꾼 보기를 찾아야 한다.",
+          "trans": "글의 내용과 들어맞지 않는 것을 고르시오. 100년이 넘도록 다이아몬드 업계는 자기 보석을 희귀하고 영원하며 lasting love의 대표 상징이라고 자랑해 왔다. 그 말이 이제 전례 없는 도전에 부딪혔다. 실험실에서 키운 다이아몬드는 지구 깊은 곳의 짓누르는 압력과 열을 흉내 내 만들거나, 기체에서 탄소 원자를 층층이 쌓아 만들며, 캐낸 돌과 화학적·물리적으로 똑같다. 훈련된 보석상조차 결정이 자라는 방식의 미세한 차이를 잡는 특수 장비 없이는 구별하지 못한다. 생산이 늘면서 실험실 다이아몬드 값은 크게 내렸고, 일부 시장에서는 이제 약혼반지의 큰 몫을 차지한다. 캐낸 다이아몬드도 싸졌다. 천연석 생산업자들은 자기 보석에 수십억 년에 걸친 이야기가 담겼다고 주장하고, 비판자들은 다이아몬드의 값은 언제나 희소성보다는 마케팅의 문제였다고 답한다. ① 실험실 다이아몬드와 캐낸 다이아몬드를 구별하려면 특수 장비가 필요하다. ② 실험실 다이아몬드는 캐낸 다이아몬드와 화학적으로 다르다. ③ 실험실 다이아몬드 값은 크게 떨어졌다. ④ 일부 실험실 다이아몬드는 기체에서 탄소를 쌓아 만든다. ⑤ 캐낸 다이아몬드 값도 내렸다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 14,
+          "points": 3,
+          "type": "NOT true",
+          "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+          "passage": "When the Portuguese poet Fernando Pessoa died in Lisbon in 1935, he was known only to a small circle of readers, and just one book of his poetry in Portuguese had appeared under his own name. He left behind a trunk holding more than twenty-five thousand pages of manuscripts and typescripts, many of them written not as Pessoa at all. Over his lifetime he conceived dozens of literary personas, which he called heteronyms, each with its own biography, philosophy, and style. Alberto Caeiro was a country poet who distrusted thought and wished only to see things as they are; Ricardo Reis was a doctor who wrote restrained odes in a classical manner; Alvaro de Campos was a naval engineer whose poems teemed with noise and modern machines. These were not mere pseudonyms: Pessoa had them disagree with one another, critique one another's work, and he even cast their horoscopes. Scholars are still cataloguing the trunk's contents, and new texts continue to appear.",
+          "options": [
+            "Pessoa left a large collection of unpublished writing.",
+            "Each heteronym had a distinct biography and style.",
+            "Ricardo Reis wrote poems in a classical manner.",
+            "Pessoa published many books of poetry under his own name during his life.",
+            "Work on Pessoa's manuscripts is still continuing."
+          ],
+          "answer": 4,
+          "key": "살아 있을 때 자기 이름으로 낸 포르투갈어 시집은 한 권뿐이었다고 했다. 그러니 '여러 권 냈다'는 말이 글과 어긋난다. 들어맞지 않는 것은 ④이다.",
+          "why": [
+            "① Pessoa left a large collection of unpublished writing. — 글과 같다. 2만 5천 쪽이 넘는 원고와 타자본을 남겼다.",
+            "② Each heteronym had a distinct biography and style. — 글과 같다. 이명마다 저마다의 삶과 철학, 문체가 있었다.",
+            "③ Ricardo Reis wrote poems in a classical manner. — 글과 같다. 레이스는 고전적인 방식으로 절제된 송시를 쓴 의사였다.",
+            "④ Pessoa published many books of poetry under his own name during his life. — 정답(들어맞지 않는 것). 자기 이름으로 낸 포르투갈어 시집은 한 권뿐이었다.",
+            "⑤ Work on Pessoa's manuscripts is still continuing. — 글과 같다. 학자들은 여전히 트렁크 내용을 정리하고 있고 새 글이 계속 나온다."
+          ],
+          "trap": "이 문제는 '들어맞지 않는 것'을 고르는 문제이다. '한 권뿐'이라는 말을 '여러 권'으로 바꾼 보기를 찾아야 한다.",
+          "trans": "글의 내용과 들어맞지 않는 것을 고르시오. 포르투갈 시인 페르난두 페소아가 1935년 리스본에서 죽었을 때, 그는 소수의 독자에게만 알려져 있었고, 자기 이름으로 나온 포르투갈어 시집은 한 권뿐이었다. 그는 2만 5천 쪽이 넘는 원고와 타자본이 든 트렁크를 남겼는데, 그중 많은 글은 페소아 본인이 쓴 것이 아니었다. 그는 평생 수십 명의 문학 속 인물을 만들었는데, 이를 이명(heteronym)이라 불렀다. 이명마다 저마다의 삶과 철학, 문체가 있었다. 알베르투 카에이루는 생각을 믿지 않고 사물을 있는 그대로 보기를 바란 시골 시인이었고, 리카르두 레이스는 고전적인 방식으로 절제된 송시를 쓴 의사였으며, 알바루 드 캄푸스는 시에 소음과 현대 기계가 가득한 해군 기술자였다. 이들은 그저 가명이 아니었다. 페소아는 이명들이 서로 다투고 서로의 작품을 비평하게 했고, 심지어 이명들의 운세까지 보았다. 학자들은 아직 트렁크 내용을 정리하고 있고, 새 글이 계속 나온다. ① 페소아는 많은 미발표 글을 남겼다. ② 각 이명은 저마다 다른 삶과 문체를 가졌다. ③ 리카르두 레이스는 고전적인 방식으로 시를 썼다. ④ 페소아는 살아 있을 때 자기 이름으로 시집을 여러 권 냈다. ⑤ 페소아 원고에 대한 작업이 아직 이어지고 있다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 15,
+          "points": 3,
+          "type": "제목",
+          "stem": "글의 제목으로 가장 알맞은 것을 고르시오.",
+          "passage": "Why is water, without which no one can live, so cheap, while diamonds, which serve almost no utilitarian purpose, are so expensive? Adam Smith posed this conundrum in The Wealth of Nations in 1776, distinguishing between the value of a thing in use and its value in exchange. He did not fully resolve it. The resolution emerged about a century later, when several economists working independently, among them the Austrian Carl Menger and Léon Walras, a French economist working in Lausanne, developed the idea of marginal utility. What determines price, they argued, is not the total usefulness of a good but the usefulness of one more unit of it. Because water is usually abundant, an extra glass adds little to our well-being, so we will pay little for it; diamonds are scarce, so an additional one is prized. The calculus changes with circumstances: a traveler lost in a desert might gladly barter a diamond for a single bottle of water.",
+          "options": [
+            "How Adam Smith Discovered Marginal Utility",
+            "The Mining of Diamonds in the Eighteenth Century",
+            "Why Water Should Always Be Free",
+            "Why Scarcity, Not Usefulness, Sets Prices",
+            "A Traveler's Guide to Surviving in the Desert"
+          ],
+          "answer": 4,
+          "key": "값을 정하는 것은 물건 전체의 쓸모가 아니라 '하나 더'의 쓸모이고, 흔하면 싸고 드물면 비싸다. 이 한계효용 이야기가 글의 중심이다. 그래서 '왜 희소성이 쓸모가 아니라 값을 정하는가'가 제목으로 맞는다.",
+          "why": [
+            "① How Adam Smith Discovered Marginal Utility — 글과 다르다. 스미스는 수수께끼를 냈을 뿐, 한계효용을 발견하지 못했다.",
+            "② The Mining of Diamonds in the Eighteenth Century — 글과 다르다. 다이아몬드 채굴은 글의 주제가 아니다.",
+            "③ Why Water Should Always Be Free — 글과 다르다. 물이 늘 공짜여야 한다는 말은 글에 없다.",
+            "④ Why Scarcity, Not Usefulness, Sets Prices — 정답. 흔하면 싸고 드물면 비싸다는 한계효용 이야기가 글의 중심이다.",
+            "⑤ A Traveler's Guide to Surviving in the Desert — 글과 다르다. 사막의 여행자는 비유로 잠깐 나올 뿐이다."
+          ],
+          "trap": "스미스가 수수께끼를 냈다는 첫부분만 보고 ①을 고르기 쉽다. 그러나 글은 스미스가 풀지 못한 수수께끼를 한계효용으로 푼 이야기를 다룬다.",
+          "trans": "글의 제목으로 가장 알맞은 것을 고르시오. 아무도 없이 살 수 없는 물이 왜 그렇게 싸고, 쓸모가 거의 없는 다이아몬드가 왜 그렇게 비쌀까? 애덤 스미스는 1776년 《국부론》에서 이 수수께끼를 냈다. 물건의 사용 가치와 교환 가치를 나누면서 말이다. 그는 이를 완전히 풀지 못했다. 답은 약 100년 뒤에 나왔다. 오스트리아의 카를 멩거와 로잔에서 일하던 프랑스 경제학자 레옹 왈라스 등, 따로따로 일하던 몇몇 경제학자가 한계효용이라는 생각을 만들었다. 값을 정하는 것은 물건 전체의 쓸모가 아니라 '하나 더'의 쓸모라고 그들은 말했다. 물은 대개 풍부하니 한 잔 더 마셔도 삶이 크게 나아지지 않아서, 우리는 조금만 낼 것이다. 다이아몬드는 드물어서 하나 더 가지면 소중히 여긴다. 상황 따라 계산은 달라진다. 사막에서 길을 잃은 여행자는 다이아몬드 한 개를 물 한 병과 기꺼이 바꿀 것이다. ① 애덤 스미스가 한계효용을 발견한 방법 ② 18세기 다이아몬드 채굴 ③ 물이 늘 공짜여야 하는 까닭 ④ 왜 희소성이 쓸모가 아니라 값을 정하는가 ⑤ 사막에서 살아남기 위한 여행자 안내서",
+          "needsKimDecision": false
+        },
+        {
+          "no": 16,
+          "points": 3,
+          "type": "심경 변화",
+          "stem": "글에 드러난 '나'의 심경 변화로 가장 알맞은 것을 고르시오.",
+          "passage": "March 3. Experiment 14 failed, like the previous thirteen: the protein refuses to crystallize; every tray shows the same gray sludge, and my supervisor says nothing, which is worse than criticism; I have started to wonder whether I am simply not suited to this work.\nMarch 9. Changed the temperature again. Nothing. A first-year student asked me how long it usually takes to get crystals, and I laughed in a way that frightened us both.\nMarch 17. Tray 6, well C4: something glittering under the microscope. Too small to be sure. I did not tell anyone in case it vanishes by morning.\nMarch 18. It did not disappear. Three tiny needles, sharp-edged and translucent. I photographed them eleven times. My supervisor scrutinized them for a long while and said, \"Well. Now we have something to argue about.\" From him, that is practically an oration. I walked home in the rain without an umbrella and did not notice until I reached the door.",
+          "options": [
+            "complacent → disillusioned",
+            "apathetic → apprehensive",
+            "despondent → elated",
+            "envious → grateful",
+            "exhilarated → bored"
+          ],
+          "answer": 3,
+          "key": "처음에는 열네 번째 실험도 실패해 이 일이 맞지 않나 의심하며 낙담했다. 결정을 확인하고는 비를 맞으면서도 모를 만큼 들떴다. 그래서 despondent → elated가 맞는다.",
+          "why": [
+            "① complacent → disillusioned — 글과 다르다. '나'는 처음부터 자기만족에 빠진 것이 아니라 낙담했고, 나중에는 환멸이 아니라 들뜬 마음이 되었다.",
+            "② apathetic → apprehensive — 글과 다르다. '나'는 무관심하지도 않았고, 나중에는 걱정하는 마음이 아니라 들뜬 마음이었다.",
+            "③ despondent → elated — 정답. 처음에는 낙담했다가, 결정이 생기자 들뜬 마음으로 바뀌었다.",
+            "④ envious → grateful — 글과 다르다. '나'는 남을 부러워하지도 않았고, 고마워하는 마음으로 바뀐 것도 아니다.",
+            "⑤ exhilarated → bored — 글과 다르다. 순서가 반대이다. 처음에는 낙담했고 나중에서야 들떴다."
+          ],
+          "trap": "날짜가 적힌 일기 형식이라 마음의 흐름을 순서대로 따라가야 한다. 처음의 낙담과 나중의 들뜸이 대비된다.",
+          "trans": "글에 드러난 '나'의 심경 변화로 가장 알맞은 것을 고르시오. 3월 3일. 실험 14도 앞선 열세 번처럼 실패했다. 단백질이 결정이 되지 않는다. 모든 쟁반이 같은 회색 진흙뿐이고, 지도 교수는 아무 말도 하지 않는데, 비판보다 더 나쁘다. 나는 이 일이 내게 맞지 않는 것인지 궁금해지기 시작했다. 3월 9일. 온도를 다시 바꾸었다. 아무것도 없다. 1학년 학생이 결정을 얻는 데 보통 얼마나 걸리냐고 묻자, 나는 우리 둘 다 겁먹을 만큼 웃었다. 3월 17일. 6번 쟁반 C4 칸. 현미경 아래 뭔가 반짝이는 것이 있다. 확실하기에는 너무 작다. 아침이면 사라질까 봐 아무에게도 말하지 않았다. 3월 18일. 사라지지 않았다. 작고 날카로운 바늘 세 개, 반투명하다. 사진을 열한 번 찍었다. 지도 교수는 한참을 들여다보고 말했다. '자, 이제 논쟁할 거리가 생겼군.' 그에게는 그 말이 사실상 긴 연설이다. 나는 우산 없이 비를 맞으며 집으로 걸어갔고, 문에 닿을 때까지 비를 맞고 있다는 것을 알아채지 못했다. ① 자기만족 → 환멸 ② 무관심 → 걱정 ③ 낙담 → 들뜸 ④ 부러움 → 감사 ⑤ 들뜸 → 지루함",
+          "needsKimDecision": false
+        },
+        {
+          "no": 17,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "Weapons that can select and attack targets without a human decision at the moment of attack are no longer the stuff of science fiction. Rudimentary versions, such as defensive systems that automatically fire at incoming missiles, have existed for decades. What has changed is the proliferation of cheap drones and image-recognition software, which together make it possible to build machines that search for, identify, and strike targets autonomously. Reports from recent conflicts suggest that drones with increasing degrees of autonomy are already being deployed on the battlefield. Diplomats have deliberated over the issue since 2014 under a United Nations weapons convention in Geneva, but those talks operate by consensus, and a few states have been able to block binding rules. In December 2023 the UN General Assembly adopted its first resolution on lethal autonomous weapons, voicing apprehension about their risks, and the UN Secretary-General and the International Committee of the Red Cross jointly urged states to conclude a treaty by 2026. Many proposals revolve around the idea of meaningful human control: a person, not an algorithm, should remain responsible for decisions to use lethal force. Opponents of a ban contend that well-designed systems might make fewer errors than fatigued or frightened soldiers. Supporters reply that the real danger lies in removing ____ from killing, so that no identifiable person answers for a machine's mistake.",
+          "options": [
+            "Some states have blocked binding rules in talks that require consensus.",
+            "Automatic defensive weapons were invented only in the last few years.",
+            "The UN General Assembly adopted a binding treaty banning such weapons in 2023.",
+            "Supporters of a ban believe machines make fewer errors than soldiers.",
+            "International talks on the issue began after 2023."
+          ],
+          "answer": 1,
+          "key": "제네바 협상은 만장일치로 움직여 몇몇 나라가 구속력 있는 규칙을 막을 수 있었다고 했다. 그래서 '일부 나라가 만장일치를 요구하는 협상에서 구속력 있는 규칙을 막았다'가 맞는다.",
+          "why": [
+            "① Some states have blocked binding rules in talks that require consensus. — 정답. 협상은 만장일치로 움직이고, 몇몇 나라가 구속력 있는 규칙을 막을 수 있었다고 했다.",
+            "② Automatic defensive weapons were invented only in the last few years. — 글과 다르다. 방어용 자동 무기는 수십 년 전부터 있었다.",
+            "③ The UN General Assembly adopted a binding treaty banning such weapons in 2023. — 글과 다르다. 2023년 총회 결의는 우려 표명이었을 뿐, 구속력 있는 금지 조약이 아니다.",
+            "④ Supporters of a ban believe machines make fewer errors than soldiers. — 글과 다르다. 실수가 적을 수 있다는 말은 금지 '반대' 쪽 주장이다.",
+            "⑤ International talks on the issue began after 2023. — 글과 다르다. 논의는 2014년에 시작되었다."
+          ],
+          "trap": "찬반 양쪽의 주장을 헷갈리지 말아야 한다. 실수가 적다는 말은 금지 반대 쪽이 한 말이다. 또 2023년 결의와 조약은 다르다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 공격 순간에 사람의 결정 없이 표적을 골라 공격할 수 있는 무기는 더 이상 공상 과학 속 이야기가 아니다. 날아오는 미사일에 자동으로 발사하는 방어 체계 같은 초기 형태는 수십 년 전부터 있었다. 바뀐 것은 값싼 드론과 영상 인식 소프트웨어가 퍼지면서, 표적을 찾고 가려내고 스스로 공격하는 기계를 만들 수 있게 되었다는 점이다. 최근 분쟁 보고에 따르면, 자율성이 점점 커지는 드론이 이미 전장에서 쓰이고 있다. 외교관들은 2014년부터 제네바의 유엔 무기 협약 아래 이 문제를 논의해 왔지만, 그 협상은 만장일치로 움직여 몇몇 나라가 구속력 있는 규칙을 막을 수 있었다. 2023년 12월 유엔 총회는 살상 자율 무기에 대한 첫 결의를 채택해 그 위험에 대한 우려를 표명했고, 유엔 사무총장과 적십자 국제위원회는 함께 각국에 2026년까지 조약을 맺자고 촉구했다. 많은 제안은 의미 있는 인간 통제를 중심에 둔다. 치명적인 무력 사용 결정은 알고리즘이 아니라 사람이 책임져야 한다는 것이다. 금지 반대론자들은 잘 만든 체계가 지치거나 겁먹은 병사보다 실수를 덜 할 수 있다고 주장한다. 금지 지지자들은 진짜 위험은 살상에서 ____을 없애는 데 있다고 답한다. 그러면 기계의 실수에 답할 사람을 찾을 수 없게 된다. ① 일부 나라가 만장일치를 요구하는 협상에서 구속력 있는 규칙을 막았다. ② 자동 방어 무기는 지난 몇 년 사이에 발명되었다. ③ 유엔 총회는 2023년에 그런 무기를 금지하는 구속력 있는 조약을 채택했다. ④ 금지 지지자들은 기계가 병사보다 실수를 덜 한다고 믿는다. ⑤ 이 문제에 대한 국제 논의는 2023년 뒤에 시작되었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 18,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+          "passage": "Weapons that can select and attack targets without a human decision at the moment of attack are no longer the stuff of science fiction. Rudimentary versions, such as defensive systems that automatically fire at incoming missiles, have existed for decades. What has changed is the proliferation of cheap drones and image-recognition software, which together make it possible to build machines that search for, identify, and strike targets autonomously. Reports from recent conflicts suggest that drones with increasing degrees of autonomy are already being deployed on the battlefield. Diplomats have deliberated over the issue since 2014 under a United Nations weapons convention in Geneva, but those talks operate by consensus, and a few states have been able to block binding rules. In December 2023 the UN General Assembly adopted its first resolution on lethal autonomous weapons, voicing apprehension about their risks, and the UN Secretary-General and the International Committee of the Red Cross jointly urged states to conclude a treaty by 2026. Many proposals revolve around the idea of meaningful human control: a person, not an algorithm, should remain responsible for decisions to use lethal force. Opponents of a ban contend that well-designed systems might make fewer errors than fatigued or frightened soldiers. Supporters reply that the real danger lies in removing ____ from killing, so that no identifiable person answers for a machine's mistake.",
+          "options": [
+            "efficiency",
+            "accountability",
+            "automation",
+            "precision",
+            "complacency"
+          ],
+          "answer": 2,
+          "key": "빈칸 뒤에 '어떤 사람도 기계의 실수에 답하지 않게 된다'는 풀이가 있다. 없애면 안 되는 것은 '책임'이다. 그래서 accountability가 맞는다.",
+          "why": [
+            "① efficiency '효율' — 글과 다르다. 효율을 없애는 것이 위험이라는 말은 앞 내용과 이어지지 않는다.",
+            "② accountability '책임' — 정답. 사람이 책임을 져야 한다는 앞 내용과, 실수에 답할 사람이 없다는 뒤 풀이와 맞는다.",
+            "③ automation '자동화' — 글과 다르다. 자동화를 없애자는 말이 아니라, 자동화 속에서 사람의 책임을 지키자는 말이다.",
+            "④ precision '정밀함' — 글과 다르다. 정밀함을 없애는 것이 위험이라는 말은 앞 내용과 이어지지 않는다.",
+            "⑤ complacency '자기만족' — 글과 다르다. 자기만족을 없애는 것이 위험이라는 말은 앞 내용과 이어지지 않는다."
+          ],
+          "trap": "빈칸 뒤의 so that(그래서) 절이 단서이다. 기계의 실수에 답할 사람이 없어진다는 말이니, 없어지면 안 되는 것은 책임이다.",
+          "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오. 공격 순간에 사람의 결정 없이 표적을 골라 공격할 수 있는 무기는 더 이상 공상 과학 속 이야기가 아니다. 날아오는 미사일에 자동으로 발사하는 방어 체계 같은 초기 형태는 수십 년 전부터 있었다. 바뀐 것은 값싼 드론과 영상 인식 소프트웨어가 퍼지면서, 표적을 찾고 가려내고 스스로 공격하는 기계를 만들 수 있게 되었다는 점이다. 최근 분쟁 보고에 따르면, 자율성이 점점 커지는 드론이 이미 전장에서 쓰이고 있다. 외교관들은 2014년부터 제네바의 유엔 무기 협약 아래 이 문제를 논의해 왔지만, 그 협상은 만장일치로 움직여 몇몇 나라가 구속력 있는 규칙을 막을 수 있었다. 2023년 12월 유엔 총회는 살상 자율 무기에 대한 첫 결의를 채택해 그 위험에 대한 우려를 표명했고, 유엔 사무총장과 적십자 국제위원회는 함께 각국에 2026년까지 조약을 맺자고 촉구했다. 많은 제안은 의미 있는 인간 통제를 중심에 둔다. 치명적인 무력 사용 결정은 알고리즘이 아니라 사람이 책임져야 한다는 것이다. 금지 반대론자들은 잘 만든 체계가 지치거나 겁먹은 병사보다 실수를 덜 할 수 있다고 주장한다. 금지 지지자들은 진짜 위험은 살상에서 ____을 없애는 데 있다고 답한다. 그러면 기계의 실수에 답할 사람을 찾을 수 없게 된다. ① efficiency '효율' ② accountability '책임' ③ automation '자동화' ④ precision '정밀함' ⑤ complacency '자기만족'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 19,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "In 2014 a British company unveiled Vantablack, a coating made of tiny carbon tubes standing upright like a dense forest. Light entering the forest ricochets between the tubes until almost all of it is absorbed, and the original coating reflected only a minute fraction of the light that struck it. Objects covered in it seem to lose their shape and become flat holes in space. The substance itself was engineered for a scientific purpose: suppressing stray light in telescopes and satellite instruments. The art world took a different interest. In 2016 the sculptor Anish Kapoor acquired the exclusive right to use a version of Vantablack in art, and many artists were incensed that a single person could monopolize a color. One of them, the painter Stuart Semple, responded by releasing a vivid pink pigment that anyone could buy, except, according to its terms of sale, Anish Kapoor. Semple went on to produce affordable ultra-black paints of his own for general sale. The dispute raised a weighty question in a whimsical form. Artists have always depended on the materials at their disposal, but when a pigment is a patented industrial product rather than a pulverized mineral, access to color can become a matter of legal ____ rather than of skill.",
+          "options": [
+            "Vantablack reflects most of the light that strikes it.",
+            "Kapoor shared his right to use Vantablack freely with all artists who asked for it.",
+            "Semple's pink pigment was offered for sale to Kapoor as well.",
+            "Semple refused to sell any black paints of his own.",
+            "Vantablack was first designed for scientific instruments rather than for art."
+          ],
+          "answer": 5,
+          "key": "밴타블랙은 망원경과 위성 장비의 빛 번짐을 줄이려고 만든 과학용이었다. 예술용이 아니라 과학 기기용으로 먼저 만들었다는 말이 맞는다.",
+          "why": [
+            "① Vantablack reflects most of the light that strikes it. — 글과 다르다. 밴타블랙은 닿는 빛을 거의 다 흡수한다.",
+            "② Kapoor shared his right to use Vantablack freely with all artists who asked for it. — 글과 다르다. 카푸어는 예술 분야에서 쓸 독점권을 얻었다.",
+            "③ Semple's pink pigment was offered for sale to Kapoor as well. — 글과 다르다. 셈플의 분홍 물감은 판매 조건상 카푸어만 빼고 누구나 살 수 있었다.",
+            "④ Semple refused to sell any black paints of his own. — 글과 다르다. 셈플은 값싼 검정 물감을 만들어 일반에 팔았다.",
+            "⑤ Vantablack was first designed for scientific instruments rather than for art. — 정답. 망원경과 위성 장비의 빛 번짐을 줄이는 과학용으로 만들었다고 했다."
+          ],
+          "trap": "카푸어와 셈플의 다툼이 눈에 띄지만, 이 문제는 밴타블랙이 '처음에' 무엇용으로 만들어졌는지를 묻는다. 과학 기기용이라는 말이 단서이다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 2014년 한 영국 회사는 반타블랙을 공개했다. 빽빽한 숲처럼 곧게 서 있는 작은 탄소관으로 만든 코팅이다. 숲 안으로 들어간 빛은 관 사이에서 이리저리 튀다가 거의 다 흡수되고, 원래 코팅은 닿은 빛의 아주 작은 일부만 반사했다. 그것을 입힌 물건은 모양을 잃고 공간 속 평평한 구멍처럼 보인다. 이 물질 자체는 과학용으로 만들었다. 망원경과 위성 장비에서 흩어지는 빛을 줄이기 위해서였다. 미술계는 다르게 관심을 가졌다. 2016년 조각가 아니시 카푸어는 예술 분야에서 반타블랙의 한 버전을 쓸 독점권을 얻었고, 많은 예술가는 한 사람이 색을 독점할 수 있다는 데 화가 났다. 그중 한 사람인 화가 스튜어트 셈플은 선명한 분홍 물감을 내놓아 누구나 살 수 있게 했는데, 판매 조건상 아니시 카푸어만은 살 수 없었다. 셈플은 이어서 값싼 검정 물감도 직접 만들어 일반에 팔았다. 이 다툼은 장난 같은 모양으로 무거운 질문을 던졌다. 예술가는 늘 손에 있는 재료에 기대어 왔지만, 물감이 빻은 광물이 아니라 특허 받은 공업 제품이 되면, 색을 쓸 수 있느냐는 솜씨가 아니라 법적 ____의 문제가 될 수 있다. ① 반타블랙은 닿는 빛 대부분을 반사한다. ② 카푸어는 반타블랙을 쓸 권리를 물어본 모든 예술가와 자유롭게 나누었다. ③ 셈플의 분홍 물감은 카푸어에게도 팔았다. ④ 셈플은 자기 검정 물감을 일절 팔지 않았다. ⑤ 반타블랙은 예술용이 아니라 과학 기기용으로 처음 만들었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 20,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+          "passage": "In 2014 a British company unveiled Vantablack, a coating made of tiny carbon tubes standing upright like a dense forest. Light entering the forest ricochets between the tubes until almost all of it is absorbed, and the original coating reflected only a minute fraction of the light that struck it. Objects covered in it seem to lose their shape and become flat holes in space. The substance itself was engineered for a scientific purpose: suppressing stray light in telescopes and satellite instruments. The art world took a different interest. In 2016 the sculptor Anish Kapoor acquired the exclusive right to use a version of Vantablack in art, and many artists were incensed that a single person could monopolize a color. One of them, the painter Stuart Semple, responded by releasing a vivid pink pigment that anyone could buy, except, according to its terms of sale, Anish Kapoor. Semple went on to produce affordable ultra-black paints of his own for general sale. The dispute raised a weighty question in a whimsical form. Artists have always depended on the materials at their disposal, but when a pigment is a patented industrial product rather than a pulverized mineral, access to color can become a matter of legal ____ rather than of skill.",
+          "options": [
+            "alacrity",
+            "forbearance",
+            "prerogative",
+            "deference",
+            "temerity"
+          ],
+          "answer": 3,
+          "key": "특허 받은 공업 제품이면 색을 쓸 수 있느냐가 솜씨가 아니라 법적 '특권, 권리'의 문제가 된다. 카푸어의 독점권 이야기와 이어진다. 그래서 prerogative가 맞는다.",
+          "why": [
+            "① alacrity '민첩함, 재빠름' — 글과 다르다. 재빠름이 법적 문제가 된다는 말은 앞 내용과 이어지지 않는다.",
+            "② forbearance '자제, 인내' — 글과 다르다. 참고 견디는 것이 법적 문제가 된다는 말은 앞 내용과 이어지지 않는다.",
+            "③ prerogative '특권, 권리' — 정답. 카푸어가 독점권을 얻은 이야기와 이어진다.",
+            "④ deference '공손한 복종' — 글과 다르다. 남을 높여 따르는 것이 법적 문제가 된다는 말은 앞 내용과 이어지지 않는다.",
+            "⑤ temerity '무모한 대담함' — 글과 다르다. 무모한 대담함이 법적 문제가 된다는 말은 앞 내용과 이어지지 않는다."
+          ],
+          "trap": "rather than of skill(솜씨가 아니라)이라는 대비가 단서이다. 솜씨와 맞서는 것은 색을 쓸 수 있는 법적 권리이다.",
+          "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오. 2014년 한 영국 회사는 반타블랙을 공개했다. 빽빽한 숲처럼 곧게 서 있는 작은 탄소관으로 만든 코팅이다. 숲 안으로 들어간 빛은 관 사이에서 이리저리 튀다가 거의 다 흡수되고, 원래 코팅은 닿은 빛의 아주 작은 일부만 반사했다. 그것을 입힌 물건은 모양을 잃고 공간 속 평평한 구멍처럼 보인다. 이 물질 자체는 과학용으로 만들었다. 망원경과 위성 장비에서 흩어지는 빛을 줄이기 위해서였다. 미술계는 다르게 관심을 가졌다. 2016년 조각가 아니시 카푸어는 예술 분야에서 반타블랙의 한 버전을 쓸 독점권을 얻었고, 많은 예술가는 한 사람이 색을 독점할 수 있다는 데 화가 났다. 그중 한 사람인 화가 스튜어트 셈플은 선명한 분홍 물감을 내놓아 누구나 살 수 있게 했는데, 판매 조건상 아니시 카푸어만은 살 수 없었다. 셈플은 이어서 값싼 검정 물감도 직접 만들어 일반에 팔았다. 이 다툼은 장난 같은 모양으로 무거운 질문을 던졌다. 예술가는 늘 손에 있는 재료에 기대어 왔지만, 물감이 빻은 광물이 아니라 특허 받은 공업 제품이 되면, 색을 쓸 수 있느냐는 솜씨가 아니라 법적 ____의 문제가 될 수 있다. ① alacrity '민첩함, 재빠름' ② forbearance '자제, 인내' ③ prerogative '특권, 권리' ④ deference '공손한 복종' ⑤ temerity '무모한 대담함'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 21,
+          "points": 3,
+          "type": "NOT true",
+          "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+          "passage": "In June 2024 two veteran NASA astronauts, Butch Wilmore and Suni Williams, launched to the International Space Station aboard Boeing's Starliner capsule on its first crewed test flight. The visit was supposed to last about a week; during the approach to the station, however, several of the capsule's thrusters failed and small helium leaks were detected. Engineers spent weeks analyzing the malfunctions, and ultimately NASA concluded that bringing the crew home in Starliner was too risky. The capsule returned to Earth uncrewed in September, touching down safely, while the two astronauts remained on the station, where their stay was prolonged to more than nine months. They finally came home in March 2025 aboard a SpaceX Dragon capsule. Much of the public coverage described them as stranded, a word both astronauts politely rejected. They were seasoned professionals, they pointed out, aboard a well-supplied station, and they spent the extra months on routine station work, from experiments to repairs and spacewalks. The episode nevertheless dealt a blow to Boeing, whose program had already endured years of delays and cost overruns, and it underscored NASA's reliance on a single company for crew transport. Space agencies have long argued that keeping two independent ways to reach orbit is a matter of ____, not luxury.",
+          "options": [
+            "The mission was originally planned to last about a week.",
+            "Engineers found thruster failures and helium leaks.",
+            "The astronauts objected to being described as stranded.",
+            "The episode highlighted NASA's dependence on one company.",
+            "The astronauts returned to Earth aboard Starliner in September 2024."
+          ],
+          "answer": 5,
+          "key": "9월에 스타라이너는 '빈 채로' 돌아왔고 두 사람은 2025년 3월 스페이스X 드래건으로 귀환했다. 그러니 스타라이너를 타고 돌아왔다는 말이 글과 어긋난다. 들어맞지 않는 것은 ⑤이다.",
+          "why": [
+            "① The mission was originally planned to last about a week. — 글과 같다. 방문은 약 일주일로 계획되었다.",
+            "② Engineers found thruster failures and helium leaks. — 글과 같다. 추진기 몇 개가 고장 나고 작은 헬륨 누출이 발견되었다.",
+            "③ The astronauts objected to being described as stranded. — 글과 같다. 두 사람은 '고립되었다'는 말을 공손히 거부했다.",
+            "④ The episode highlighted NASA's dependence on one company. — 글과 같다. 한 회사에만 기대는 나사의 의존이 드러났다고 했다.",
+            "⑤ The astronauts returned to Earth aboard Starliner in September 2024. — 정답(들어맞지 않는 것). 스타라이너는 빈 채로 돌아왔고, 두 사람은 2025년 3월 드래건으로 돌아왔다."
+          ],
+          "trap": "이 문제는 '들어맞지 않는 것'을 고르는 문제이다. '빈 채로(uncrewed)'라는 말을 놓치면 ⑤를 글과 같다고 착각하기 쉽다.",
+          "trans": "글의 내용과 들어맞지 않는 것을 고르시오. 2024년 6월, 베테랑 나사 우주비행사 부치 윌모어와 수니 윌리엄스는 보잉 스타라이너 캡슐의 첫 유인 시험 비행을 타고 국제우주정거장으로 출발했다. 방문은 약 일주일로 계획되었다. 그러나 정거장에 다가가는 동안 캡슐의 추진기 몇 개가 고장 나고 작은 헬륨 누출이 발견되었다. 기술자들은 몇 주 동안 고장을 분석했고, 결국 나사는 승무원을 스타라이너로 데려오는 것이 너무 위험하다고 결론 내렸다. 캡슐은 9월에 빈 채로 지구로 돌아와 무사히 착륙했고, 두 우주비행사는 정거장에 남아 9개월 넘게 머물렀다. 이들은 마침내 2025년 3월 스페이스X 드래건 캡슐을 타고 귀환했다. 많은 언론 보도는 이들을 고립되었다고 묘사했는데, 두 우주비행사는 그 말을 공손히 거부했다. 이들은 노련한 전문가였고, 물자가 넉넉한 정거장에 있었으며, 늘어난 몇 달을 실험부터 수리와 우주 유영까지 일상의 정거장 일로 보냈다고 지적했다. 그럼에도 이 일은 보잉에 타격을 주었다. 보잉의 계획은 이미 수년간 지연과 비용 초과를 겪었기 때문이다. 또 이 일은 나사가 승무원 수송을 한 회사에만 기대고 있음을 드러냈다. 우주 기관들은 오래전부터 궤도에 닿는 두 가지 독립적인 길을 갖추는 것은 사치가 아니라 ____의 문제라고 주장해 왔다. ① 이 임무는 원래 약 일주일로 계획되었다. ② 기술자들은 추진기 고장과 헬륨 누출을 발견했다. ③ 우주비행사들은 고립되었다는 묘사에 반대했다. ④ 이 일은 나사가 한 회사에 기대고 있음을 드러냈다. ⑤ 우주비행사들은 2024년 9월 스타라이너를 타고 지구로 돌아왔다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 22,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+          "passage": "In June 2024 two veteran NASA astronauts, Butch Wilmore and Suni Williams, launched to the International Space Station aboard Boeing's Starliner capsule on its first crewed test flight. The visit was supposed to last about a week; during the approach to the station, however, several of the capsule's thrusters failed and small helium leaks were detected. Engineers spent weeks analyzing the malfunctions, and ultimately NASA concluded that bringing the crew home in Starliner was too risky. The capsule returned to Earth uncrewed in September, touching down safely, while the two astronauts remained on the station, where their stay was prolonged to more than nine months. They finally came home in March 2025 aboard a SpaceX Dragon capsule. Much of the public coverage described them as stranded, a word both astronauts politely rejected. They were seasoned professionals, they pointed out, aboard a well-supplied station, and they spent the extra months on routine station work, from experiments to repairs and spacewalks. The episode nevertheless dealt a blow to Boeing, whose program had already endured years of delays and cost overruns, and it underscored NASA's reliance on a single company for crew transport. Space agencies have long argued that keeping two independent ways to reach orbit is a matter of ____, not luxury.",
+          "options": [
+            "extravagance",
+            "profligacy",
+            "complacency",
+            "insouciance",
+            "prudence"
+          ],
+          "answer": 5,
+          "key": "luxury(사치)와 맞서는 자리이고, 한 회사에만 기대는 위험을 말했다. 두 길을 갖추는 것은 '신중함'의 문제이다. 그래서 prudence가 맞는다.",
+          "why": [
+            "① extravagance '낭비, 사치' — 글과 다르다. not luxury(사치가 아니라) 뒤에 들어갈 말이 사치와 같은 뜻이면 말이 서지 않는다.",
+            "② profligacy '낭비' — 글과 다르다. 사치와 같은 쪽의 말이니, not luxury 뒤에 들어갈 수 없다.",
+            "③ complacency '자기만족' — 글과 다르다. 스스로 만족하는 것이 두 길을 갖추는 까닭이 아니다.",
+            "④ insouciance '태평함, 걱정 없음' — 글과 다르다. 걱정 없이 지내는 것이 두 길을 갖추는 까닭이 아니다.",
+            "⑤ prudence '신중함' — 정답. 한 회사에만 기대는 위험을 줄이려면 두 길을 갖추는 것이 신중하다는 말과 맞는다."
+          ],
+          "trap": "not luxury라는 대비가 단서이다. 사치의 반대쪽, 곧 위험을 줄이는 신중함이라는 뜻이어야 한다.",
+          "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오. 2024년 6월, 베테랑 나사 우주비행사 부치 윌모어와 수니 윌리엄스는 보잉 스타라이너 캡슐의 첫 유인 시험 비행을 타고 국제우주정거장으로 출발했다. 방문은 약 일주일로 계획되었다. 그러나 정거장에 다가가는 동안 캡슐의 추진기 몇 개가 고장 나고 작은 헬륨 누출이 발견되었다. 기술자들은 몇 주 동안 고장을 분석했고, 결국 나사는 승무원을 스타라이너로 데려오는 것이 너무 위험하다고 결론 내렸다. 캡슐은 9월에 빈 채로 지구로 돌아와 무사히 착륙했고, 두 우주비행사는 정거장에 남아 9개월 넘게 머물렀다. 이들은 마침내 2025년 3월 스페이스X 드래건 캡슐을 타고 귀환했다. 많은 언론 보도는 이들을 고립되었다고 묘사했는데, 두 우주비행사는 그 말을 공손히 거부했다. 이들은 노련한 전문가였고, 물자가 넉넉한 정거장에 있었으며, 늘어난 몇 달을 실험부터 수리와 우주 유영까지 일상의 정거장 일로 보냈다고 지적했다. 그럼에도 이 일은 보잉에 타격을 주었다. 보잉의 계획은 이미 수년간 지연과 비용 초과를 겪었기 때문이다. 또 이 일은 나사가 승무원 수송을 한 회사에만 기대고 있음을 드러냈다. 우주 기관들은 오래전부터 궤도에 닿는 두 가지 독립적인 길을 갖추는 것은 사치가 아니라 ____의 문제라고 주장해 왔다. ① extravagance '낭비, 사치' ② profligacy '낭비' ③ complacency '자기만족' ④ insouciance '태평함, 걱정 없음' ⑤ prudence '신중함'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 23,
+          "points": 3,
+          "type": "제목",
+          "stem": "글의 제목으로 가장 알맞은 것을 고르시오.",
+          "passage": "In the early 1960s geologists began reporting an anomaly. Rocks deposited by glaciers, with their characteristic jumble of striated stones, kept turning up in layers roughly seven hundred million years old in places that, according to magnetic evidence, had then lain close to the equator. If ice had reached the tropics, had the whole planet frozen over? For years many geologists considered the idea barely [u]tenable[/u]. A frozen Earth would reflect so much sunlight back into space that it should have stayed frozen forever, yet life evidently survived and the ice eventually vanished. In 1992 the geologist Joseph Kirschvink gave the hypothesis its memorable name, Snowball Earth, and proposed a way out: even on an icy planet, volcanoes would continue to emit carbon dioxide. With oceans sealed under ice and little exposed rock to absorb the gas, it would slowly accumulate over millions of years until the greenhouse effect became potent enough to melt the ice, perhaps quite abruptly. Anomalous layers of carbonate rock lying directly on top of the glacial deposits seem to chronicle that abrupt warming, though debate continues over whether the oceans froze completely or left open water near the equator, a version some call Slushball Earth.",
+          "options": [
+            "How Glaciers Formed the Modern Continents",
+            "Volcanoes as the Main Cause of Ice Ages",
+            "Why Life Could Not Survive in Ancient Oceans",
+            "Did the Whole Earth Once Freeze Over?",
+            "Magnetic Evidence and the Age of the Earth"
+          ],
+          "answer": 4,
+          "key": "적도 근처까지 빙하가 있었다는 증거에서 출발해, 지구 전체가 얼었는지와 어떻게 풀려났는지를 다룬다. 그래서 '지구 전체가 한때 얼어붙은 적이 있을까?'가 제목으로 맞는다.",
+          "why": [
+            "① How Glaciers Formed the Modern Continents — 글과 다르다. 빙하가 오늘날 대륙을 만들었다는 말은 글에 없다.",
+            "② Volcanoes as the Main Cause of Ice Ages — 글과 다르다. 화산은 빙하기의 원인이 아니라, 얼음에서 벗어난 길로 나온다.",
+            "③ Why Life Could Not Survive in Ancient Oceans — 글과 다르다. 생명은 살아남았고 얼음도 결국 사라졌다고 했다.",
+            "④ Did the Whole Earth Once Freeze Over? — 정답. 적도까지 빙하가 닿았다는 증거에서 지구 전체가 얼었는지를 묻는 글이기 때문이다.",
+            "⑤ Magnetic Evidence and the Age of the Earth — 글과 다르다. 자력 증거는 적도에 있었다는 단서일 뿐, 글의 주제가 아니다."
+          ],
+          "trap": "화산 이야기가 글 뒤쪽에 나오지만, 화산은 지구가 얼었다는 가설의 반론을 푸는 길로 나온다. 글의 중심 질문은 지구 전체가 얼었는지이다.",
+          "trans": "글의 제목으로 가장 알맞은 것을 고르시오. 1960년대 초, 지질학자들은 이상한 현상을 보고하기 시작했다. 빙하가 남긴, 줄무늬가 새겨진 돌이 뒤섞인 퇴적암이 약 7억 년 된 지층에서 계속 나왔는데, 그곳은 자력 증거에 따르면 그 당시에 적도 가까이에 있었다. 얼음이 열대까지 닿았다면, 지구 전체가 얼어붙은 것일까? 수년간 많은 지질학자는 그 생각을 겨우 tenable하다고 여겼다. 얼어붙은 지구는 햇빛을 너무 많이 우주로 반사해서 영원히 얼어 있어야 하는데, 생명은 살아남았고 얼음은 결국 사라졌기 때문이다. 1992년 지질학자 조지프 커슈빙크는 이 가설에 스노볼 지구라는 기억에 남는 이름을 붙이고 벗어날 길을 내놓았다. 얼음으로 뒤덮인 행성에서도 화산은 계속 이산화탄소를 내뿜을 것이라는 말이다. 바다가 얼음 아래 갇히고 기체를 흡수할 드러난 바위가 거의 없으니, 가스는 수백만 년 동안 천천히 쌓여 온실 효과가 얼음을 녹일 만큼 강해졌을 것이고, 어쩌면 꽤 갑자기 녹았을 것이다. 빙하 퇴적층 바로 위에 놓인 이상한 탄산염 암석층은 그 갑작스러운 따뜻해짐을 보여 주는 듯하다. 다만 바다가 완전히 얼었는지, 적도 근처에 열린 물이 남았는지, 이른바 슬러시볼 지구였는지에 대해서는 논쟁이 이어진다. ① 빙하가 오늘날 대륙을 만든 방법 ② 화산, 빙하기의 주원인 ③ 고대 바다에서 생명이 살아남지 못한 까닭 ④ 지구 전체가 한때 얼어붙은 적이 있을까? ⑤ 자력 증거와 지구의 나이",
+          "needsKimDecision": false
+        },
+        {
+          "no": 24,
+          "points": 2,
+          "type": "밑줄 어휘",
+          "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+          "passage": "In the early 1960s geologists began reporting an anomaly. Rocks deposited by glaciers, with their characteristic jumble of striated stones, kept turning up in layers roughly seven hundred million years old in places that, according to magnetic evidence, had then lain close to the equator. If ice had reached the tropics, had the whole planet frozen over? For years many geologists considered the idea barely [u]tenable[/u]. A frozen Earth would reflect so much sunlight back into space that it should have stayed frozen forever, yet life evidently survived and the ice eventually vanished. In 1992 the geologist Joseph Kirschvink gave the hypothesis its memorable name, Snowball Earth, and proposed a way out: even on an icy planet, volcanoes would continue to emit carbon dioxide. With oceans sealed under ice and little exposed rock to absorb the gas, it would slowly accumulate over millions of years until the greenhouse effect became potent enough to melt the ice, perhaps quite abruptly. Anomalous layers of carbonate rock lying directly on top of the glacial deposits seem to chronicle that abrupt warming, though debate continues over whether the oceans froze completely or left open water near the equator, a version some call Slushball Earth.",
+          "options": [
+            "preposterous",
+            "incontrovertible",
+            "venal",
+            "defensible",
+            "prodigal"
+          ],
+          "answer": 4,
+          "key": "tenable은 '(주장이) 지킬 수 있는, 옹호할 만한'이라는 뜻이라 defensible과 가깝다. 얼어붙은 지구는 영원히 얼어 있어야 한다는 반론 때문에 '겨우 받아들일 만하다'고 여겼다는 문맥이 단서이다.",
+          "why": [
+            "① preposterous '터무니없는' — 글과 다르다. 터무니없다는 뜻은 받아들일 만하다는 뜻과 반대쪽이다.",
+            "② incontrovertible '논쟁할 수 없는' — 글과 다르다. 반박할 수 없다는 뜻은 '겨우' 받아들일 만하다는 말과 맞지 않다.",
+            "③ venal '매수될 수 있는, 부패한' — 글과 다르다. 돈으로 살 수 있다는 뜻이라, 주장이 지킬 만하다는 뜻과 다르다.",
+            "④ defensible '지킬 수 있는, 옹호할 만한' — 정답. tenable과 뜻이 같다.",
+            "⑤ prodigal '낭비하는' — 글과 다르다. 돈을 마구 쓴다는 뜻이라, 주장의 성질과 다르다."
+          ],
+          "trap": "barely(겨우)라는 말이 단서이다. 얼어붙은 지구는 영원히 얼어 있어야 한다는 반론 때문에, 그 생각은 간신히 받아들일 만하다고 여겨졌다.",
+          "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 1960년대 초, 지질학자들은 이상한 현상을 보고하기 시작했다. 빙하가 남긴, 줄무늬가 새겨진 돌이 뒤섞인 퇴적암이 약 7억 년 된 지층에서 계속 나왔는데, 그곳은 자력 증거에 따르면 그 당시에 적도 가까이에 있었다. 얼음이 열대까지 닿았다면, 지구 전체가 얼어붙은 것일까? 수년간 많은 지질학자는 그 생각을 겨우 tenable하다고 여겼다. 얼어붙은 지구는 햇빛을 너무 많이 우주로 반사해서 영원히 얼어 있어야 하는데, 생명은 살아남았고 얼음은 결국 사라졌기 때문이다. 1992년 지질학자 조지프 커슈빙크는 이 가설에 스노볼 지구라는 기억에 남는 이름을 붙이고 벗어날 길을 내놓았다. 얼음으로 뒤덮인 행성에서도 화산은 계속 이산화탄소를 내뿜을 것이라는 말이다. 바다가 얼음 아래 갇히고 기체를 흡수할 드러난 바위가 거의 없으니, 가스는 수백만 년 동안 천천히 쌓여 온실 효과가 얼음을 녹일 만큼 강해졌을 것이고, 어쩌면 꽤 갑자기 녹았을 것이다. 빙하 퇴적층 바로 위에 놓인 이상한 탄산염 암석층은 그 갑작스러운 따뜻해짐을 보여 주는 듯하다. 다만 바다가 완전히 얼었는지, 적도 근처에 열린 물이 남았는지, 이른바 슬러시볼 지구였는지에 대해서는 논쟁이 이어진다. ① preposterous '터무니없는' ② incontrovertible '논쟁할 수 없는' ③ venal '매수될 수 있는, 부패한' ④ defensible '지킬 수 있는, 옹호할 만한' ⑤ prodigal '낭비하는'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 25,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "Deep in the Brazilian Amazon, a few hundred people speak Pirahã, a language unrelated to any other living tongue. Much of what the outside world knows about it comes from Daniel Everett, an American who arrived in the 1970s as a missionary, spent years immersed among the Pirahã, and eventually became a linguist and renounced his religious faith. In 2005 Everett published a paper that provoked one of the fiercest debates in modern linguistics. He reported that Pirahã appeared to lack recursion, the ability to place one phrase or clause inside another of the same kind, as in the sentence I think that you said that it rained. Many linguists, following Noam Chomsky, had treated recursion as the defining feature shared by all human languages. Everett also claimed that the language had no words for exact numbers, only terms meaning roughly a small amount and a larger amount, and he attributed these features to a culture focused on immediate experience. Critics retorted sharply. Some reanalyzed his own recordings and argued that Pirahã does contain embedded structures, while others noted that few outsiders could verify his claims because so few people speak the language. The dispute remains unresolved, partly because the evidence comes from so ____ a source.",
+          "options": [
+            "Everett came to the Pirahã as a missionary before becoming a linguist.",
+            "Pirahã is closely related to several other living languages.",
+            "Everett claimed that Pirahã has words for exact numbers.",
+            "All linguists have accepted Everett's analysis of Pirahã without any reservations.",
+            "Chomsky argued that recursion is absent from most languages."
+          ],
+          "answer": 1,
+          "key": "에버렛은 1970년대에 선교사로 와서 피라항 사람들 속에 살다가 나중에 언어학자가 되었다. 그래서 '에버렛은 언어학자가 되기 전에 선교사로 피라항에 왔다'가 맞는다.",
+          "why": [
+            "① Everett came to the Pirahã as a missionary before becoming a linguist. — 정답. 1970년대에 선교사로 와서 나중에 언어학자가 되었다고 했다.",
+            "② Pirahã is closely related to several other living languages. — 글과 다르다. 피라항어는 살아 있는 어떤 언어와도 관련이 없다고 했다.",
+            "③ Everett claimed that Pirahã has words for exact numbers. — 글과 다르다. 에버렛은 정확한 수를 나타내는 말이 없다고 했다.",
+            "④ All linguists have accepted Everett's analysis of Pirahã without any reservations. — 글과 다르다. 비판이 거셌고 논쟁은 아직 풀리지 않았다.",
+            "⑤ Chomsky argued that recursion is absent from most languages. — 글과 다르다. 촘스키 쪽은 재귀를 모든 인간 언어의 공통된 핵심으로 보았다."
+          ],
+          "trap": "에버렛의 주장과 비판자의 반박을 헷갈리지 말아야 한다. 정확한 수의 말이 없다는 것은 에버렛의 주장이지, 반대쪽 말이 아니다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 브라질 아마존 깊숙한 곳에서, 몇백 명이 피라항어를 쓴다. 이 언어는 살아 있는 어떤 언어와도 관련이 없다. 바깥 세상이 이 언어에 대해 아는 것의 대부분은 대니얼 에버렛에게서 왔다. 미국인인 그는 1970년대에 선교사로 와서 피라항 사람들 속에서 수년을 살았고, 나중에는 언어학자가 되어 종교 신앙을 버렸다. 2005년 에버렛은 현대 언어학에서 가장 격렬한 논쟁 중 하나를 불러일으킨 논문을 냈다. 피라항어에는 재귀가 없어 보인다고 보고했기 때문이다. 재귀란 '비가 왔다고 네가 말했다고 나는 생각한다'처럼 같은 종류의 구나 절 안에 구나 절을 넣는 능력을 말한다. 노엄 촘스키를 따르는 많은 언어학자는 재귀를 모든 인간 언어가 공유하는 핵심으로 여겼다. 에버렛은 또 이 언어에 정확한 수를 나타내는 말이 없고, 대충 적은 양과 더 많은 양을 뜻하는 말만 있다고 주장했고, 이런 특징은 지금 당장의 경험에 집중하는 문화 때문이라고 했다. 비판자들은 날카롭게 반박했다. 어떤 이들은 에버렛 자신의 녹음을 다시 분석해 피라항어에도 안긴 구조가 있다고 주장했고, 다른 이들은 언어를 쓰는 사람이 너무 적어 바깥 사람이 그의 주장을 확인하기 어렵다고 지적했다. 논쟁은 아직 풀리지 않았는데, 일부는 증거가 그토록 ____한 출처에서 오기 때문이다. ① 에버렛은 언어학자가 되기 전에 선교사로 피라항에 왔다. ② 피라항어는 살아 있는 여러 언어와 밀접하게 관련 있다. ③ 에버렛은 피라항어에 정확한 수를 나타내는 말이 있다고 주장했다. ④ 모든 언어학자는 에버렛의 분석을 아무런 의심 없이 받아들였다. ⑤ 촘스키는 재귀가 대부분의 언어에 없다고 주장했다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 26,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+          "passage": "Deep in the Brazilian Amazon, a few hundred people speak Pirahã, a language unrelated to any other living tongue. Much of what the outside world knows about it comes from Daniel Everett, an American who arrived in the 1970s as a missionary, spent years immersed among the Pirahã, and eventually became a linguist and renounced his religious faith. In 2005 Everett published a paper that provoked one of the fiercest debates in modern linguistics. He reported that Pirahã appeared to lack recursion, the ability to place one phrase or clause inside another of the same kind, as in the sentence I think that you said that it rained. Many linguists, following Noam Chomsky, had treated recursion as the defining feature shared by all human languages. Everett also claimed that the language had no words for exact numbers, only terms meaning roughly a small amount and a larger amount, and he attributed these features to a culture focused on immediate experience. Critics retorted sharply. Some reanalyzed his own recordings and argued that Pirahã does contain embedded structures, while others noted that few outsiders could verify his claims because so few people speak the language. The dispute remains unresolved, partly because the evidence comes from so ____ a source.",
+          "options": [
+            "pervasive",
+            "prolific",
+            "cosmopolitan",
+            "redundant",
+            "circumscribed"
+          ],
+          "answer": 5,
+          "key": "말하는 사람이 몇백 명뿐이고 바깥 사람이 확인하기 어렵다. 그래서 증거가 '좁게 한정된' 출처에서 온다는 말이 맞는다. 그래서 circumscribed가 맞는다.",
+          "why": [
+            "① pervasive '널리 퍼진' — 글과 다르다. 널리 퍼졌다는 뜻은 몇백 명뿐이라는 내용과 반대이다.",
+            "② prolific '다작하는, 많이 낳는' — 글과 다르다. 많이 만들어 낸다는 뜻은 증거의 출처가 좁다는 내용과 맞지 않다.",
+            "③ cosmopolitan '세계적인' — 글과 다르다. 세계적이라는 뜻은 몇백 명뿐이라는 내용과 반대이다.",
+            "④ redundant '쓸데없이 중복된' — 글과 다르다. 중복되었다는 뜻은 증거를 확인하기 어렵다는 내용과 맞지 않다.",
+            "⑤ circumscribed '좁게 한정된' — 정답. 말하는 사람이 몇백 명뿐이라 증거의 출처가 좁다는 내용과 맞는다."
+          ],
+          "trap": "so ____ a source 앞의 문장이 단서이다. 언어를 쓰는 사람이 몇백 명뿐이고 바깥 사람이 확인하기 어려우니, 증거의 출처는 좁게 한정되어 있다.",
+          "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오. 브라질 아마존 깊숙한 곳에서, 몇백 명이 피라항어를 쓴다. 이 언어는 살아 있는 어떤 언어와도 관련이 없다. 바깥 세상이 이 언어에 대해 아는 것의 대부분은 대니얼 에버렛에게서 왔다. 미국인인 그는 1970년대에 선교사로 와서 피라항 사람들 속에서 수년을 살았고, 나중에는 언어학자가 되어 종교 신앙을 버렸다. 2005년 에버렛은 현대 언어학에서 가장 격렬한 논쟁 중 하나를 불러일으킨 논문을 냈다. 피라항어에는 재귀가 없어 보인다고 보고했기 때문이다. 재귀란 '비가 왔다고 네가 말했다고 나는 생각한다'처럼 같은 종류의 구나 절 안에 구나 절을 넣는 능력을 말한다. 노엄 촘스키를 따르는 많은 언어학자는 재귀를 모든 인간 언어가 공유하는 핵심으로 여겼다. 에버렛은 또 이 언어에 정확한 수를 나타내는 말이 없고, 대충 적은 양과 더 많은 양을 뜻하는 말만 있다고 주장했고, 이런 특징은 지금 당장의 경험에 집중하는 문화 때문이라고 했다. 비판자들은 날카롭게 반박했다. 어떤 이들은 에버렛 자신의 녹음을 다시 분석해 피라항어에도 안긴 구조가 있다고 주장했고, 다른 이들은 언어를 쓰는 사람이 너무 적어 바깥 사람이 그의 주장을 확인하기 어렵다고 지적했다. 논쟁은 아직 풀리지 않았는데, 일부는 증거가 그토록 ____한 출처에서 오기 때문이다. ① pervasive '널리 퍼진' ② prolific '다작하는, 많이 낳는' ③ cosmopolitan '세계적인' ④ redundant '쓸데없이 중복된' ⑤ circumscribed '좁게 한정된'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 27,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "For sale: baby shoes, never worn. These six words are often called the shortest story ever written, and they are almost always attributed to Ernest Hemingway. According to a popular legend, he wrote them to win a bet with fellow writers who doubted that a complete story could be told in so few words. The tale is beguiling, and it fits Hemingway's reputation for [u]terse[/u] prose, stripped of ornament and full of meaning left unsaid. Unfortunately, there is no evidence that he ever wrote it. The anecdote about the bet did not appear in print until decades after his death, and researchers have unearthed newspaper notices with strikingly similar wording from the early twentieth century, when Hemingway was still a child. The real history is in some ways more intriguing. Small advertisements were charged by the word, so sellers had every reason to be concise, and a notice offering unused baby clothes could allude to a private grief that the advertiser never spelled out. Readers seem to have felt the poignant power of such lines long before anyone credited them to a famous author. Today the phrase has spawned whole collections of six-word memoirs, in which ordinary people try to sum up their lives in the same compressed form.",
+          "options": [
+            "Similar wording appeared in newspapers before Hemingway became a writer.",
+            "Hemingway's notebooks contain the original draft of the story.",
+            "The bet with other writers was reported in newspapers during his lifetime.",
+            "Classified advertisements were usually printed free of charge.",
+            "The six-word memoir form was invented entirely by Hemingway himself."
+          ],
+          "answer": 1,
+          "key": "헤밍웨이가 아이였던 20세기 초 신문 광고에 아주 비슷한 문구가 있었다고 했다. 그래서 '헤밍웨이가 작가가 되기 전에 비슷한 문구가 신문에 나왔다'가 맞는다.",
+          "why": [
+            "① Similar wording appeared in newspapers before Hemingway became a writer. — 정답. 헤밍웨이가 아직 아이였던 20세기 초 신문 광고에 비슷한 문구가 있었다고 했다.",
+            "② Hemingway's notebooks contain the original draft of the story. — 글과 다르다. 그가 썼다는 증거가 없다고 했다.",
+            "③ The bet with other writers was reported in newspapers during his lifetime. — 글과 다르다. 내기 일화는 그가 죽고 수십 년 뒤에야 인쇄물로 나왔다.",
+            "④ Classified advertisements were usually printed free of charge. — 글과 다르다. 작은 광고는 낱말 수로 값을 받았다고 했다.",
+            "⑤ The six-word memoir form was invented entirely by Hemingway himself. — 글과 다르다. 여섯 낱말 회고록은 이 문구에서 영감을 얻어 나온 것이다."
+          ],
+          "trap": "널리 알려진 전설과 실제 역사를 헷갈리지 말아야 한다. 헤밍웨이가 썼다는 증거는 없고, 비슷한 문구는 그가 아이일 때 이미 신문에 있었다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 팔아요: 아기 신발, 한 번도 신지 않음. 이 여섯 낱말은 흔히 지금까지 쓰인 가장 짧은 이야기라 불리며, 거의 늘 어니스트 헤밍웨이의 작품으로 알려져 있다. 널리 알려진 전설에 따르면, 그는 이렇게 적은 낱말로 온전한 이야기를 전할 수 있을지 의심한 동료 작가들과의 내기를 이기려고 이를 썼다고 한다. 이 이야기는 마음을 끌고, 꾸밈을 걷어 내고 말하지 않은 뜻을 가득 담은 terse한 문체라는 헤밍웨이의 평판과 잘 맞는다. 안타깝게도 그가 이를 썼다는 증거는 없다. 내기에 대한 일화는 그가 죽은 지 수십 년이 지나서야 인쇄물로 나왔고, 연구자들은 헤밍웨이가 아직 아이였던 20세기 초 신문 광고에서 눈에 띄게 비슷한 문구를 찾아냈다. 진짜 역사는 어떤 면에서는 더 흥미롭다. 작은 광고는 낱말 수로 값을 받았기 때문에, 파는 사람은 간결하게 쓸 까닭이 충분했다. 쓰지 않은 아기 옷을 내놓는 광고는 광고주가 입 밖에 내지 않은 개인적인 슬픔을 비출 수 있었다. 독자들은 유명한 작가에게 돌리기 훨씬 전부터 그런 문장의 가슴 아픈 힘을 느꼈던 것 같다. 오늘날 이 문구는 여섯 낱말 회고록 모음집을 낳았는데, 평범한 사람들이 같은 압축된 형식으로 자기 삶을 요약해 보려 한다. ① 헤밍웨이가 작가가 되기 전에 비슷한 문구가 신문에 나왔다. ② 헤밍웨이의 노트에는 이 이야기의 원본 초고가 있다. ③ 다른 작가들과의 내기는 그가 살아 있을 때 신문에 보도되었다. ④ 분류 광고는 대개 무료로 실렸다. ⑤ 여섯 낱말 회고록 형식은 헤밍웨이 혼자서 만든 것이다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 28,
+          "points": 2,
+          "type": "밑줄 어휘",
+          "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+          "passage": "For sale: baby shoes, never worn. These six words are often called the shortest story ever written, and they are almost always attributed to Ernest Hemingway. According to a popular legend, he wrote them to win a bet with fellow writers who doubted that a complete story could be told in so few words. The tale is beguiling, and it fits Hemingway's reputation for [u]terse[/u] prose, stripped of ornament and full of meaning left unsaid. Unfortunately, there is no evidence that he ever wrote it. The anecdote about the bet did not appear in print until decades after his death, and researchers have unearthed newspaper notices with strikingly similar wording from the early twentieth century, when Hemingway was still a child. The real history is in some ways more intriguing. Small advertisements were charged by the word, so sellers had every reason to be concise, and a notice offering unused baby clothes could allude to a private grief that the advertiser never spelled out. Readers seem to have felt the poignant power of such lines long before anyone credited them to a famous author. Today the phrase has spawned whole collections of six-word memoirs, in which ordinary people try to sum up their lives in the same compressed form.",
+          "options": [
+            "verbose",
+            "effusive",
+            "refractory",
+            "solvent",
+            "succinct"
+          ],
+          "answer": 5,
+          "key": "terse는 '짧고 간결한'이라는 뜻이라 succinct과 가깝다. 꾸밈을 걷어 내고 말하지 않은 뜻을 담은 문체라는 뒤 설명이 단서이다.",
+          "why": [
+            "① verbose '말이 많은' — 글과 다르다. 말이 많다는 뜻은 간결하다는 뜻과 반대이다.",
+            "② effusive '감정이 넘치는' — 글과 다르다. 감정이 넘친다는 뜻은 간결하다는 뜻과 다르다.",
+            "③ refractory '고집 센, 다루기 힘든' — 글과 다르다. 다루기 힘들다는 뜻은 간결하다는 뜻과 다르다.",
+            "④ solvent '빚을 갚을 수 있는' — 글과 다르다. 빚을 갚을 수 있다는 뜻은 간결하다는 뜻과 다르다.",
+            "⑤ succinct '간결한' — 정답. terse와 뜻이 같다."
+          ],
+          "trap": "밑줄 뒤의 풀이가 단서이다. stripped of ornament(꾸밈을 걷어 낸)이라는 말은 문체가 짧고 간결하다는 뜻이다.",
+          "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 팔아요: 아기 신발, 한 번도 신지 않음. 이 여섯 낱말은 흔히 지금까지 쓰인 가장 짧은 이야기라 불리며, 거의 늘 어니스트 헤밍웨이의 작품으로 알려져 있다. 널리 알려진 전설에 따르면, 그는 이렇게 적은 낱말로 온전한 이야기를 전할 수 있을지 의심한 동료 작가들과의 내기를 이기려고 이를 썼다고 한다. 이 이야기는 마음을 끌고, 꾸밈을 걷어 내고 말하지 않은 뜻을 가득 담은 terse한 문체라는 헤밍웨이의 평판과 잘 맞는다. 안타깝게도 그가 이를 썼다는 증거는 없다. 내기에 대한 일화는 그가 죽은 지 수십 년이 지나서야 인쇄물로 나왔고, 연구자들은 헤밍웨이가 아직 아이였던 20세기 초 신문 광고에서 눈에 띄게 비슷한 문구를 찾아냈다. 진짜 역사는 어떤 면에서는 더 흥미롭다. 작은 광고는 낱말 수로 값을 받았기 때문에, 파는 사람은 간결하게 쓸 까닭이 충분했다. 쓰지 않은 아기 옷을 내놓는 광고는 광고주가 입 밖에 내지 않은 개인적인 슬픔을 비출 수 있었다. 독자들은 유명한 작가에게 돌리기 훨씬 전부터 그런 문장의 가슴 아픈 힘을 느꼈던 것 같다. 오늘날 이 문구는 여섯 낱말 회고록 모음집을 낳았는데, 평범한 사람들이 같은 압축된 형식으로 자기 삶을 요약해 보려 한다. ① verbose '말이 많은' ② effusive '감정이 넘치는' ③ refractory '고집 센, 다루기 힘든' ④ solvent '빚을 갚을 수 있는' ⑤ succinct '간결한'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 29,
+          "points": 3,
+          "type": "NOT true",
+          "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+          "passage": "Venezuela once had six glaciers high in the Andes, in the Sierra Nevada de Mérida — but by the twenty-first century only one remained, the Humboldt glacier, and it was receding fast. In 2024 scientists reported that it had dwindled to less than two hectares, far too small to be classified as a glacier, and it was reclassified as an ice field. With that, Venezuela became the first country in modern times known to have lost all of its glaciers. Researchers anticipate that others will follow; small glaciers in countries such as Indonesia, Mexico, and Slovenia are also shrinking. In late 2023 the Venezuelan government had attempted a salvage operation, covering part of the remaining ice with a large thermal blanket meant to reflect sunlight and slow the melting. Scientists were skeptical. The ice was already too diminished to salvage, they said, and the blanket might shed plastic fibers into the fragile mountain environment. Above all, they argued, such measures address [u]the symptom rather than the disease[/u]: tropical glaciers are vanishing because the planet is warming, and no covering on a single mountainside can change that. The loss is partly symbolic, since the glacier furnished little water, but it also eliminates a habitat and a landmark cherished by local communities for generations.",
+          "options": [
+            "Venezuela formerly had several glaciers in the Andes.",
+            "The Humboldt glacier was reclassified as an ice field in 2024.",
+            "Glaciers in other countries are also expected to disappear.",
+            "Scientists praised the thermal blanket as an effective way to save the glacier.",
+            "The loss of the glacier affects a habitat and a familiar landmark."
+          ],
+          "answer": 4,
+          "key": "과학자들은 단열 덮개에 시큰둥했고, 이미 늦었으며 플라스틱 섬유까지 걱정했다고 했다. 그러니 효과적이라고 칭찬했다는 말이 글과 어긋난다. 들어맞지 않는 것은 ④이다.",
+          "why": [
+            "① Venezuela formerly had several glaciers in the Andes. — 글과 같다. 베네수엘라에는 안데스 산맥에 빙하가 여섯 개 있었다.",
+            "② The Humboldt glacier was reclassified as an ice field in 2024. — 글과 같다. 2024년에 훔볼트 빙하는 얼음밭으로 다시 분류되었다.",
+            "③ Glaciers in other countries are also expected to disappear. — 글과 같다. 인도네시아와 멕시코, 슬로베니아 같은 나라의 작은 빙하도 줄고 있다.",
+            "④ Scientists praised the thermal blanket as an effective way to save the glacier. — 정답(들어맞지 않는 것). 과학자들은 덮개에 회의적이었고 이미 늦었다고 했다.",
+            "⑤ The loss of the glacier affects a habitat and a familiar landmark. — 글과 같다. 빙하를 잃으면 서식지와 오랫동안 아낀 명소가 사라진다."
+          ],
+          "trap": "이 문제는 '들어맞지 않는 것'을 고르는 문제이다. 정부가 덮개를 씌운 것과 과학자들이 이를 좋게 본 것은 다르다. 과학자들은 회의적이었다.",
+          "trans": "글의 내용과 들어맞지 않는 것을 고르시오. 베네수엘라에는 한때 안데스 산맥의 시에라네바다데메리다에 빙하가 여섯 개 있었다. 그러나 21세기에 이르러 남은 것은 훔볼트 빙하 하나뿐이었고, 그것도 빠르게 줄고 있었다. 2024년 과학자들은 빙하가 2헥타르도 안 되게 줄어 빙하라 부르기에는 너무 작아졌고, 얼음밭으로 다시 분류되었다고 보고했다. 그로써 베네수엘라는 현대에 빙하를 모두 잃은 것으로 알려진 첫 나라가 되었다. 연구자들은 다른 나라들도 뒤따를 것으로 본다. 인도네시아와 멕시코, 슬로베니아 같은 나라의 작은 빙하도 줄고 있기 때문이다. 2023년 말 베네수엘라 정부는 남은 얼음 일부를 큰 단열 덮개로 덮어 햇빛을 반사하고 녹는 속도를 늦추는 구출 작업을 시도했다. 과학자들은 회의적이었다. 얼음은 이미 구하기에는 너무 줄었고, 덮개가 약한 산 환경에 플라스틱 섬유를 떨어뜨릴 수도 있다고 했다. 무엇보다 이들은 그런 조치가 the symptom rather than the disease를 다룬다고 주장했다. 열대 빙하가 사라지는 것은 지구가 따뜻해지기 때문이며, 한 산비탈을 덮는 것으로는 바꿀 수 없다는 것이다. 빙하를 잃은 것은 일부 상징적인 일이기도 하다. 빙하가 물을 많이 대지 않았기 때문이다. 그러나 서식지와 오랫동안 동네 사람들이 아낀 명소도 사라진다. ① 베네수엘라에는 예전에 안데스 산맥에 빙하가 여러 개 있었다. ② 훔볼트 빙하는 2024년에 얼음밭으로 다시 분류되었다. ③ 다른 나라의 빙하도 사라질 것으로 보인다. ④ 과학자들은 단열 덮개를 빙하를 구하는 효과적인 방법이라고 칭찬했다. ⑤ 빙하를 잃으면 서식지와 익숙한 명소에 영향을 준다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 30,
+          "points": 2,
+          "type": "밑줄 의미",
+          "stem": "밑줄 친 부분이 뜻하는 바로 가장 알맞은 것을 고르시오.",
+          "passage": "Venezuela once had six glaciers high in the Andes, in the Sierra Nevada de Mérida — but by the twenty-first century only one remained, the Humboldt glacier, and it was receding fast. In 2024 scientists reported that it had dwindled to less than two hectares, far too small to be classified as a glacier, and it was reclassified as an ice field. With that, Venezuela became the first country in modern times known to have lost all of its glaciers. Researchers anticipate that others will follow; small glaciers in countries such as Indonesia, Mexico, and Slovenia are also shrinking. In late 2023 the Venezuelan government had attempted a salvage operation, covering part of the remaining ice with a large thermal blanket meant to reflect sunlight and slow the melting. Scientists were skeptical. The ice was already too diminished to salvage, they said, and the blanket might shed plastic fibers into the fragile mountain environment. Above all, they argued, such measures address [u]the symptom rather than the disease[/u]: tropical glaciers are vanishing because the planet is warming, and no covering on a single mountainside can change that. The loss is partly symbolic, since the glacier furnished little water, but it also eliminates a habitat and a landmark cherished by local communities for generations.",
+          "options": [
+            "Studying the glacier's history instead of its current condition.",
+            "Treating local melting instead of the global warming that causes it.",
+            "Protecting local water supplies instead of tourism.",
+            "Blaming scientists instead of the government.",
+            "Measuring the ice instead of photographing it."
+          ],
+          "answer": 2,
+          "key": "밑줄 바로 뒤에 풀이가 있다. 빙하가 사라지는 까닭은 지구 온난화인데, 산비탈 하나를 덮는 것은 원인이 아니라 겉으로 드러난 녹는 현상만 다룬다는 뜻이다. 그래서 ②가 맞는다.",
+          "why": [
+            "① Studying the glacier's history instead of its current condition. — 글과 다르다. 빙하의 역사를 공부하는 것과 지금 상태를 보는 것은 밑줄의 뜻이 아니다.",
+            "② Treating local melting instead of the global warming that causes it. — 정답. 원인이 아니라 겉으로 드러난 현상만 다룬다는 뒤 풀이와 맞는다.",
+            "③ Protecting local water supplies instead of tourism. — 글과 다르다. 물 공급과 관광은 밑줄의 뜻과 관련이 없다.",
+            "④ Blaming scientists instead of the government. — 글과 다르다. 누구를 탓한다는 말은 밑줄에 없다.",
+            "⑤ Measuring the ice instead of photographing it. — 글과 다르다. 얼음을 재는 것과 사진을 찍는 것은 밑줄의 뜻과 관련이 없다."
+          ],
+          "trap": "밑줄 바로 뒤의 콜론(:) 뒤 풀이가 단서이다. 열대 빙하가 사라지는 까닭은 지구 온난화이고, 산비탈 하나를 덮는 것은 그 원인을 바꾸지 못한다.",
+          "trans": "밑줄 친 부분이 뜻하는 바로 가장 알맞은 것을 고르시오. 베네수엘라에는 한때 안데스 산맥의 시에라네바다데메리다에 빙하가 여섯 개 있었다. 그러나 21세기에 이르러 남은 것은 훔볼트 빙하 하나뿐이었고, 그것도 빠르게 줄고 있었다. 2024년 과학자들은 빙하가 2헥타르도 안 되게 줄어 빙하라 부르기에는 너무 작아졌고, 얼음밭으로 다시 분류되었다고 보고했다. 그로써 베네수엘라는 현대에 빙하를 모두 잃은 것으로 알려진 첫 나라가 되었다. 연구자들은 다른 나라들도 뒤따를 것으로 본다. 인도네시아와 멕시코, 슬로베니아 같은 나라의 작은 빙하도 줄고 있기 때문이다. 2023년 말 베네수엘라 정부는 남은 얼음 일부를 큰 단열 덮개로 덮어 햇빛을 반사하고 녹는 속도를 늦추는 구출 작업을 시도했다. 과학자들은 회의적이었다. 얼음은 이미 구하기에는 너무 줄었고, 덮개가 약한 산 환경에 플라스틱 섬유를 떨어뜨릴 수도 있다고 했다. 무엇보다 이들은 그런 조치가 the symptom rather than the disease를 다룬다고 주장했다. 열대 빙하가 사라지는 것은 지구가 따뜻해지기 때문이며, 한 산비탈을 덮는 것으로는 바꿀 수 없다는 것이다. 빙하를 잃은 것은 일부 상징적인 일이기도 하다. 빙하가 물을 많이 대지 않았기 때문이다. 그러나 서식지와 오랫동안 동네 사람들이 아낀 명소도 사라진다. ① 빙하의 지금 상태 대신 빙하의 역사를 공부하는 것. ② 그 원인이 되는 지구 온난화 대신, 그 지역의 녹는 현상을 다루는 것. ③ 관광 대신 지역의 물 공급을 지키는 것. ④ 정부 대신 과학자들을 탓하는 것. ⑤ 얼음을 사진 찍는 대신 얼음을 재는 것.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 31,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "It is often said that William Shakespeare invented thousands of English words, and the claim has a reputable source. When the editors of the great Oxford English Dictionary began compiling examples in the nineteenth century, they relied heavily on eminent authors, and Shakespeare's works had been studied more closely than almost any other texts of his time. As a result, his plays often furnished the earliest recorded example of a word, and readers understandably inferred that he had coined it. The digital age has muddied this picture. Once millions of pages of sixteenth- and seventeenth-century books, pamphlets, and sermons were scanned and made searchable, researchers found many supposedly Shakespearean words in texts written years or decades before his plays. Such discoveries [u]belie[/u] the popular image of a lone genius stocking the language single-handedly. Shakespeare was still an extraordinary innovator. He combined existing words in fresh ways, turned nouns into verbs with remarkable audacity, and gave phrases a memorable form that ensured their survival. But he worked within a language that was expanding rapidly on its own, as writers borrowed freely from Latin, French, and other tongues. His real achievement, many scholars now maintain, was less to invent new words than to show what could be done with them.",
+          "options": [
+            "Searchable digital texts revealed earlier uses of words credited to Shakespeare.",
+            "Dictionary editors deliberately ignored the works of famous authors when collecting examples.",
+            "Shakespeare never used nouns as verbs in his plays.",
+            "English was borrowing very few foreign words in Shakespeare's time.",
+            "Scholars now deny that Shakespeare was an innovator at all."
+          ],
+          "answer": 1,
+          "key": "수백만 쪽을 검색할 수 있게 되자 셰익스피어의 낱말이라던 말이 더 이른 글에서 나왔다. 그래서 '검색할 수 있는 디지털 글이 셰익스피어에게 돌린 낱말의 더 이른 쓰임을 드러냈다'가 맞는다.",
+          "why": [
+            "① Searchable digital texts revealed earlier uses of words credited to Shakespeare. — 정답. 수백만 쪽을 검색하자 셰익스피어 낱말이라던 말이 더 이른 글에서 나왔다고 했다.",
+            "② Dictionary editors deliberately ignored the works of famous authors when collecting examples. — 글과 다르다. 사전 편집자는 오히려 유명 작가에게 크게 기댔다.",
+            "③ Shakespeare never used nouns as verbs in his plays. — 글과 다르다. 그는 명사를 동사로 바꾸는 일을 놀라운 대담함으로 해냈다.",
+            "④ English was borrowing very few foreign words in Shakespeare's time. — 글과 다르다. 당시 영어는 라틴어와 프랑스어 등에서 외래어를 자유롭게 들이며 빠르게 커지고 있었다.",
+            "⑤ Scholars now deny that Shakespeare was an innovator at all. — 글과 다르다. 학자들은 여전히 그를 대단한 혁신가로 본다."
+          ],
+          "trap": "셰익스피어가 낱말을 '만들었다'는 통념과 '이미 있던 낱말을 새롭게 썼다'는 실제 모습을 헷갈리지 말아야 한다. 학자들은 여전히 그를 혁신가로 본다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 윌리엄 셰익스피어가 수천 개의 영어 낱말을 만들었다는 말이 흔하고, 그 주장에는 믿을 만한 출처가 있다. 위대한 옥스퍼드 영어 사전의 편집자들이 19세기에 보기 문장을 모으기 시작했을 때, 이들은 저명한 작가들에게 크게 기댔고, 셰익스피어의 작품은 그 시대 다른 어떤 글보다도 면밀히 연구되었다. 그 결과 그의 희곡은 흔히 어떤 낱말의 가장 이른 기록 보기를 제공했고, 독자들은 그가 그 낱말을 만들었다고 자연스럽게 추측했다. 디지털 시대가 이 그림을 흐릿하게 만들었다. 16세기와 17세기의 책과 소책자, 설교 수백만 쪽이 스캔되어 검색할 수 있게 되자, 연구자들은 셰익스피어의 낱말이라던 많은 말이 그의 희곡보다 수년, 수십 년 앞선 글에서 나왔다는 것을 알았다. 그런 발견들은 혼자 힘으로 언어를 채운 외로운 천재라는 대중의 이미지를 belie한다. 셰익스피어는 여전히 대단한 혁신가였다. 그는 이미 있던 낱말들을 새로운 방식으로 합쳤고, 명사를 놀라운 대담함으로 동사로 바꾸었으며, 구절에 오래 살아남을 기억에 남는 모양을 주었다. 그러나 그는 작가들이 라틴어와 프랑스어, 다른 언어에서 자유롭게 빌리며 스스로 빠르게 커지던 언어 안에서 일했다. 많은 학자들이 지금 주장하듯, 그의 진짜 업적은 새 낱말을 만드는 것보다 그 낱말로 무엇을 할 수 있는지를 보여 주는 것이었다. ① 검색할 수 있는 디지털 글이 셰익스피어에게 돌린 낱말의 더 이른 쓰임을 드러냈다. ② 사전 편집자들은 보기를 모을 때 유명 작가의 작품을 일부러 무시했다. ③ 셰익스피어는 희곡에서 명사를 동사로 쓴 적이 없다. ④ 셰익스피어 시대 영어는 외래어를 거의 빌리지 않았다. ⑤ 학자들은 이제 셰익스피어가 혁신가였다는 것을 부정한다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 32,
+          "points": 2,
+          "type": "밑줄 어휘",
+          "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+          "passage": "It is often said that William Shakespeare invented thousands of English words, and the claim has a reputable source. When the editors of the great Oxford English Dictionary began compiling examples in the nineteenth century, they relied heavily on eminent authors, and Shakespeare's works had been studied more closely than almost any other texts of his time. As a result, his plays often furnished the earliest recorded example of a word, and readers understandably inferred that he had coined it. The digital age has muddied this picture. Once millions of pages of sixteenth- and seventeenth-century books, pamphlets, and sermons were scanned and made searchable, researchers found many supposedly Shakespearean words in texts written years or decades before his plays. Such discoveries [u]belie[/u] the popular image of a lone genius stocking the language single-handedly. Shakespeare was still an extraordinary innovator. He combined existing words in fresh ways, turned nouns into verbs with remarkable audacity, and gave phrases a memorable form that ensured their survival. But he worked within a language that was expanding rapidly on its own, as writers borrowed freely from Latin, French, and other tongues. His real achievement, many scholars now maintain, was less to invent new words than to show what could be done with them.",
+          "options": [
+            "vindicate",
+            "refute",
+            "substantiate",
+            "embellish",
+            "reinforce"
+          ],
+          "answer": 2,
+          "key": "belie는 '(사실이) ~이 틀렸음을 보여 주다, 어긋나다'라는 뜻이라 refute와 가깝다. 더 이른 쓰임이 나와 '혼자 다 만들었다'는 통념이 틀렸다는 문맥이 단서이다.",
+          "why": [
+            "① vindicate '옳음을 입증하다' — 글과 다르다. 옳음을 밝혀 준다는 뜻은 틀렸음을 보여 준다는 뜻과 반대이다.",
+            "② refute '반박하다, 틀렸음을 보이다' — 정답. belie와 뜻이 가깝다.",
+            "③ substantiate '입증하다' — 글과 다르다. 사실임을 밝혀 준다는 뜻은 틀렸음을 보여 준다는 뜻과 반대이다.",
+            "④ embellish '꾸미다' — 글과 다르다. 아름답게 꾸민다는 뜻은 틀렸음을 보여 준다는 뜻과 다르다.",
+            "⑤ reinforce '강화하다, 뒷받침하다' — 글과 다르다. 뒷받침한다는 뜻은 틀렸음을 보여 준다는 뜻과 반대이다."
+          ],
+          "trap": "더 이른 쓰임이 나왔다는 말이 단서이다. 그 발견은 대중의 이미지가 틀렸음을 보여 준다. 그래서 옳음을 입증하는 말이 아니라 틀렸음을 보이는 말이 와야 한다.",
+          "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 윌리엄 셰익스피어가 수천 개의 영어 낱말을 만들었다는 말이 흔하고, 그 주장에는 믿을 만한 출처가 있다. 위대한 옥스퍼드 영어 사전의 편집자들이 19세기에 보기 문장을 모으기 시작했을 때, 이들은 저명한 작가들에게 크게 기댔고, 셰익스피어의 작품은 그 시대 다른 어떤 글보다도 면밀히 연구되었다. 그 결과 그의 희곡은 흔히 어떤 낱말의 가장 이른 기록 보기를 제공했고, 독자들은 그가 그 낱말을 만들었다고 자연스럽게 추측했다. 디지털 시대가 이 그림을 흐릿하게 만들었다. 16세기와 17세기의 책과 소책자, 설교 수백만 쪽이 스캔되어 검색할 수 있게 되자, 연구자들은 셰익스피어의 낱말이라던 많은 말이 그의 희곡보다 수년, 수십 년 앞선 글에서 나왔다는 것을 알았다. 그런 발견들은 혼자 힘으로 언어를 채운 외로운 천재라는 대중의 이미지를 belie한다. 셰익스피어는 여전히 대단한 혁신가였다. 그는 이미 있던 낱말들을 새로운 방식으로 합쳤고, 명사를 놀라운 대담함으로 동사로 바꾸었으며, 구절에 오래 살아남을 기억에 남는 모양을 주었다. 그러나 그는 작가들이 라틴어와 프랑스어, 다른 언어에서 자유롭게 빌리며 스스로 빠르게 커지던 언어 안에서 일했다. 많은 학자들이 지금 주장하듯, 그의 진짜 업적은 새 낱말을 만드는 것보다 그 낱말로 무엇을 할 수 있는지를 보여 주는 것이었다. ① vindicate '옳음을 입증하다' ② refute '반박하다, 틀렸음을 보이다' ③ substantiate '입증하다' ④ embellish '꾸미다' ⑤ reinforce '강화하다, 뒷받침하다'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 33,
+          "points": 3,
+          "type": "제목",
+          "stem": "글의 제목으로 가장 알맞은 것을 고르시오.",
+          "passage": "Few countries have embraced digital payment as enthusiastically as Sweden. Cash now accounts for only a meager share of purchases there, many shops and cafés refuse banknotes altogether, and a mobile payment app is used by most of the adult population. For a time, Sweden was held up as a paragon of the cashless future, and its efficiency is undeniable: digital transactions are fast, easy to record, and difficult for criminals to hide. Lately, however, Swedish authorities have begun to have second thoughts, partly because some groups find digital payment daunting, including many elderly people, recent immigrants without bank accounts, and people with certain disabilities. A more pressing worry, though, concerns resilience. If power grids or communication networks falter, through storms, technical faults, or a deliberate attack, a society that has abandoned cash may find itself unable to procure food or medicine. Sweden's central bank has urged lawmakers to make sure that essential services continue to accept cash, and civil defense guidance encourages households to keep a small amount at home for emergencies. These efforts do not reflect antipathy toward technology. Their aim, which most observers consider [u]laudable[/u], is to ensure that convenience for the many does not become a snare for the vulnerable or a weakness in a crisis.",
+          "options": [
+            "Sweden's Second Thoughts about a Cashless Society",
+            "How Sweden Abolished Banknotes by Law",
+            "Why Criminals Prefer Digital Payment",
+            "The History of Sweden's Mobile Payment App",
+            "Elderly Swedes Who Refuse to Use Technology"
+          ],
+          "answer": 1,
+          "key": "현금 없는 사회의 본보기였던 스웨덴이 취약 계층과 위기 대비 때문에 현금을 지키려 한다는 글이다. 그래서 '현금 없는 사회에 대한 스웨덴의 재고'가 제목으로 맞는다.",
+          "why": [
+            "① Sweden's Second Thoughts about a Cashless Society — 정답. 현금 없는 사회를 앞장서 받아들인 스웨덴이 다시 생각하기 시작했다는 내용이 글의 중심이다.",
+            "② How Sweden Abolished Banknotes by Law — 글과 다르다. 스웨덴이 지폐를 법으로 없앴다는 말은 글에 없다.",
+            "③ Why Criminals Prefer Digital Payment — 글과 다르다. 디지털 거래는 범죄자가 숨기기 어렵다고 했다.",
+            "④ The History of Sweden's Mobile Payment App — 글과 다르다. 모바일 결제 앱의 역사는 글의 주제가 아니다.",
+            "⑤ Elderly Swedes Who Refuse to Use Technology — 글과 다르다. 노인들은 디지털 결제를 어렵게 느끼는 집단 중 하나일 뿐, 글의 주제가 아니다."
+          ],
+          "trap": "현금 없는 사회가 좋다는 첫부분만 보고 끝내지 말아야 한다. 글은 뒤쪽에서 스웨덴이 왜 다시 생각하는지로 넘어간다. 제목은 글 전체를 담아야 한다.",
+          "trans": "글의 제목으로 가장 알맞은 것을 고르시오. 스웨덴만큼 디지털 결제를 열심히 받아들인 나라는 거의 없다. 그곳에서는 현금이 구매에서 차지하는 몫이 아주 적고, 많은 가게와 카페는 지폐를 아예 받지 않으며, 성인 대부분이 모바일 결제 앱을 쓴다. 한때 스웨덴은 현금 없는 미래의 본보기로 꼽혔고, 그 효율은 분명하다. 디지털 거래는 빠르고, 기록하기 쉬우며, 범죄자가 숨기기 어렵다. 그러나 최근 스웨덴 당국은 다시 생각하기 시작했다. 일부 집단은 디지털 결제를 어렵게 느끼기 때문이다. 많은 노인과 은행 계좌가 없는 최근 이민자, 특정 장애가 있는 사람들이 그렇다. 더 급한 걱정은 회복력에 관한 것이다. 폭풍이나 기술 고장, 고의적인 공격으로 전력망이나 통신망이 멈추면, 현금을 버린 사회는 음식이나 약을 구하지 못할 수 있다. 스웨덴 중앙은행은 입법자들에게 필수 서비스가 계속 현금을 받도록 해 달라고 촉구했고, 민방위 안내는 가정에 비상용으로 현금을 조금 두라고 권한다. 이런 노력은 기술에 대한 반감이 아니다. 그 목적은, 대부분의 관찰자가 laudable하다고 보는 대로, 많은 사람의 편리함이 약자의 덫이 되거나 위기 속 약점이 되지 않게 하는 것이다. ① 현금 없는 사회에 대한 스웨덴의 재고 ② 스웨덴이 법으로 지폐를 없앤 방법 ③ 범죄자들이 디지털 결제를 좋아하는 까닭 ④ 스웨덴 모바일 결제 앱의 역사 ⑤ 기술을 쓰지 않으려는 스웨덴 노인들",
+          "needsKimDecision": false
+        },
+        {
+          "no": 34,
+          "points": 2,
+          "type": "밑줄 어휘",
+          "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+          "passage": "Few countries have embraced digital payment as enthusiastically as Sweden. Cash now accounts for only a meager share of purchases there, many shops and cafés refuse banknotes altogether, and a mobile payment app is used by most of the adult population. For a time, Sweden was held up as a paragon of the cashless future, and its efficiency is undeniable: digital transactions are fast, easy to record, and difficult for criminals to hide. Lately, however, Swedish authorities have begun to have second thoughts, partly because some groups find digital payment daunting, including many elderly people, recent immigrants without bank accounts, and people with certain disabilities. A more pressing worry, though, concerns resilience. If power grids or communication networks falter, through storms, technical faults, or a deliberate attack, a society that has abandoned cash may find itself unable to procure food or medicine. Sweden's central bank has urged lawmakers to make sure that essential services continue to accept cash, and civil defense guidance encourages households to keep a small amount at home for emergencies. These efforts do not reflect antipathy toward technology. Their aim, which most observers consider [u]laudable[/u], is to ensure that convenience for the many does not become a snare for the vulnerable or a weakness in a crisis.",
+          "options": [
+            "commendable",
+            "reprehensible",
+            "illusory",
+            "fallacious",
+            "ludicrous"
+          ],
+          "answer": 1,
+          "key": "laudable은 '칭찬할 만한'이라는 뜻이라 commendable과 같은 뜻이다. 편리함이 약자의 덫이 되지 않게 하려는 목표를 대부분이 좋게 본다는 문맥이 단서이다.",
+          "why": [
+            "① commendable '칭찬할 만한' — 정답. laudable과 뜻이 같다.",
+            "② reprehensible '비난받을 만한' — 글과 다르다. 비난받을 만하다는 뜻은 칭찬할 만하다는 뜻과 반대이다.",
+            "③ illusory '환상적인, 실체가 없는' — 글과 다르다. 실체가 없다는 뜻은 칭찬할 만하다는 뜻과 다르다.",
+            "④ fallacious '오류의, 그릇된' — 글과 다르다. 그릇되었다는 뜻은 칭찬할 만하다는 뜻과 다르다.",
+            "⑤ ludicrous '터무니없는' — 글과 다르다. 터무니없다는 뜻은 칭찬할 만하다는 뜻과 다르다."
+          ],
+          "trap": "which most observers consider(대부분의 관찰자가 ~라고 보는)라는 말이 단서이다. 그 목표를 대부분이 좋게 본다는 뜻이니, 칭찬할 만하다는 말이 와야 한다.",
+          "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 스웨덴만큼 디지털 결제를 열심히 받아들인 나라는 거의 없다. 그곳에서는 현금이 구매에서 차지하는 몫이 아주 적고, 많은 가게와 카페는 지폐를 아예 받지 않으며, 성인 대부분이 모바일 결제 앱을 쓴다. 한때 스웨덴은 현금 없는 미래의 본보기로 꼽혔고, 그 효율은 분명하다. 디지털 거래는 빠르고, 기록하기 쉬우며, 범죄자가 숨기기 어렵다. 그러나 최근 스웨덴 당국은 다시 생각하기 시작했다. 일부 집단은 디지털 결제를 어렵게 느끼기 때문이다. 많은 노인과 은행 계좌가 없는 최근 이민자, 특정 장애가 있는 사람들이 그렇다. 더 급한 걱정은 회복력에 관한 것이다. 폭풍이나 기술 고장, 고의적인 공격으로 전력망이나 통신망이 멈추면, 현금을 버린 사회는 음식이나 약을 구하지 못할 수 있다. 스웨덴 중앙은행은 입법자들에게 필수 서비스가 계속 현금을 받도록 해 달라고 촉구했고, 민방위 안내는 가정에 비상용으로 현금을 조금 두라고 권한다. 이런 노력은 기술에 대한 반감이 아니다. 그 목적은, 대부분의 관찰자가 laudable하다고 보는 대로, 많은 사람의 편리함이 약자의 덫이 되거나 위기 속 약점이 되지 않게 하는 것이다. ① commendable '칭찬할 만한' ② reprehensible '비난받을 만한' ③ illusory '환상적인, 실체가 없는' ④ fallacious '오류의, 그릇된' ⑤ ludicrous '터무니없는'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 35,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "In the summer of 1954 the social psychologist Muzafer Sherif conducted an experiment at a camp in Robbers Cave State Park in Oklahoma. Twenty-two eleven-year-old boys, homogeneous in background and strangers to one another, were divided into two groups and brought to the camp separately. For about a week each group bonded on its own, choosing a name, the Eagles and the Rattlers, and developing its own customs. Then the researchers introduced a tournament of competitive games with prizes for the winners, and hostility escalated quickly: the groups burned each other's flags, ransacked each other's cabins, and refused to eat together. Simply bringing the boys together for pleasant activities, such as watching films, did not defuse the conflict. What worked, Sherif reported, were superordinate goals, problems that neither group could solve alone, such as repairing a broken water supply or pooling money to rent a film. Cooperation on such tasks gradually eroded the rivalry. Later scholars have pointed out that Sherif's earlier attempt at a similar study had collapsed when the boys turned against the staff instead, and that the experimenters orchestrated events more than their reports acknowledged. The study remains influential, but perhaps more as a vivid illustration than as ____ proof.",
+          "options": [
+            "The boys were divided into groups according to their different backgrounds.",
+            "The groups competed against each other from the first day at the camp.",
+            "Sherif's earlier study produced the same results without any problems.",
+            "Pleasant shared activities alone did not end the hostility between the groups.",
+            "Watching films together was the most effective way to reduce conflict between the two groups."
+          ],
+          "answer": 4,
+          "key": "영화 보기 같은 즐거운 활동만으로는 갈등이 줄지 않았다고 했다. 그래서 '즐거운 공동 활동만으로는 두 집단 사이의 적대감이 끝나지 않았다'가 맞는다.",
+          "why": [
+            "① The boys were divided into groups according to their different backgrounds. — 글과 다르다. 아이들의 배경은 비슷했고, 서로 모르는 사이였다.",
+            "② The groups competed against each other from the first day at the camp. — 글과 다르다. 처음 일주일은 각 집단이 따로 지냈고, 그 뒤에 경쟁 게임이 시작되었다.",
+            "③ Sherif's earlier study produced the same results without any problems. — 글과 다르다. 앞선 연구는 아이들이 직원에게 맞서며 무너졌다.",
+            "④ Pleasant shared activities alone did not end the hostility between the groups. — 정답. 영화 보기 같은 즐거운 활동만으로는 갈등이 줄지 않았다고 했다.",
+            "⑤ Watching films together was the most effective way to reduce conflict between the two groups. — 글과 다르다. 효과가 있었던 것은 함께 풀어야 할 과제였다."
+          ],
+          "trap": "즐거운 활동과 '함께 풀어야 할 과제(superordinate goals)'를 헷갈리지 말아야 한다. 영화 보기는 갈등을 풀지 못했고, 과제를 함께 푸는 것이 효과가 있었다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 1954년 여름, 사회심리학자 무자퍼 셰리프는 오클라호마주 로버스 케이브 주립공원의 캠프에서 실험을 했다. 배경이 비슷하고 서로 모르는 사이인 열한 살 소년 22명을 두 집단으로 나누어 따로 캠프에 데려왔다. 약 일주일 동안 각 집단은 따로 지내며 유대감을 쌓았다. 독수리와 방울뱀이라는 이름을 정하고 저마다의 풍습을 만들었다. 그러고 나서 연구자들은 승자에게 상을 주는 경쟁 게임을 도입했고, 적대감은 빠르게 커졌다. 집단들은 서로의 깃발을 불태우고, 서로의 오두막을 뒤졌으며, 함께 밥을 먹지 않았다. 영화를 보는 것 같은 즐거운 활동으로 소년들을 함께 모으는 것만으로는 갈등이 풀리지 않았다. 효과가 있었던 것은 셰리프가 말한 상위 목표였다. 어느 한 집단만으로는 풀 수 없는 문제, 예를 들어 고장 난 급수 시설을 고치거나 영화를 빌릴 돈을 함께 모으는 일이었다. 그런 과제에 협력하면서 경쟁은 조금씩 잦아들었다. 나중 학자들은 셰리프의 앞선 비슷한 연구가 소년들이 직원에게 맞서며 무너졌고, 실험자들이 보고서에서 밝힌 것보다 사건을 더 많이 이끌었다고 지적했다. 이 연구는 여전히 영향력이 있지만, 어쩌면 ____ 증거라기보다는 생생한 예시에 가깝다. ① 소년들은 서로 다른 배경에 따라 집단으로 나뉘었다. ② 집단들은 캠프 첫날부터 서로 경쟁했다. ③ 셰리프의 앞선 연구는 아무 문제 없이 같은 결과를 냈다. ④ 즐거운 공동 활동만으로는 두 집단 사이의 적대감이 끝나지 않았다. ⑤ 함께 영화를 보는 것이 두 집단 사이의 갈등을 줄이는 가장 효과적인 방법이었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 36,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오.",
+          "passage": "In the summer of 1954 the social psychologist Muzafer Sherif conducted an experiment at a camp in Robbers Cave State Park in Oklahoma. Twenty-two eleven-year-old boys, homogeneous in background and strangers to one another, were divided into two groups and brought to the camp separately. For about a week each group bonded on its own, choosing a name, the Eagles and the Rattlers, and developing its own customs. Then the researchers introduced a tournament of competitive games with prizes for the winners, and hostility escalated quickly: the groups burned each other's flags, ransacked each other's cabins, and refused to eat together. Simply bringing the boys together for pleasant activities, such as watching films, did not defuse the conflict. What worked, Sherif reported, were superordinate goals, problems that neither group could solve alone, such as repairing a broken water supply or pooling money to rent a film. Cooperation on such tasks gradually eroded the rivalry. Later scholars have pointed out that Sherif's earlier attempt at a similar study had collapsed when the boys turned against the staff instead, and that the experimenters orchestrated events more than their reports acknowledged. The study remains influential, but perhaps more as a vivid illustration than as ____ proof.",
+          "options": [
+            "fallacious",
+            "ludicrous",
+            "ornamental",
+            "conclusive",
+            "labyrinthine"
+          ],
+          "answer": 4,
+          "key": "실험자가 사건을 보고서보다 더 많이 이끌었다는 비판이 뒤따른다. 그래서 이 연구는 생생한 예시일 뿐 '결정적인' 증거는 아니라는 말이 맞는다. 그래서 conclusive가 맞는다.",
+          "why": [
+            "① fallacious '오류의' — 글과 다르다. 오류의 증거라는 말은, 생생한 예시와 맞서는 자리에 들어갈 말이 아니다.",
+            "② ludicrous '터무니없는' — 글과 다르다. 터무니없는 증거라는 말은, 생생한 예시와 맞서는 자리에 들어갈 말이 아니다.",
+            "③ ornamental '장식용의' — 글과 다르다. 장식용 증거라는 말은, 생생한 예시와 맞서는 자리에 들어갈 말이 아니다.",
+            "④ conclusive '결정적인' — 정답. 생생한 예시일 뿐 결정적인 증거는 아니라는 말이 앞의 비판과 맞는다.",
+            "⑤ labyrinthine '미로처럼 복잡한' — 글과 다르다. 복잡한 증거라는 말은, 생생한 예시와 맞서는 자리에 들어갈 말이 아니다."
+          ],
+          "trap": "than as ____ proof 앞의 but perhaps more as(어쩌면 ~라기보다는)라는 대비가 단서이다. 생생한 예시와 맞서는 것은 결정적인 증거이다.",
+          "trans": "글의 빈칸에 들어가기에 가장 알맞은 것을 고르시오. 1954년 여름, 사회심리학자 무자퍼 셰리프는 오클라호마주 로버스 케이브 주립공원의 캠프에서 실험을 했다. 배경이 비슷하고 서로 모르는 사이인 열한 살 소년 22명을 두 집단으로 나누어 따로 캠프에 데려왔다. 약 일주일 동안 각 집단은 따로 지내며 유대감을 쌓았다. 독수리와 방울뱀이라는 이름을 정하고 저마다의 풍습을 만들었다. 그러고 나서 연구자들은 승자에게 상을 주는 경쟁 게임을 도입했고, 적대감은 빠르게 커졌다. 집단들은 서로의 깃발을 불태우고, 서로의 오두막을 뒤졌으며, 함께 밥을 먹지 않았다. 영화를 보는 것 같은 즐거운 활동으로 소년들을 함께 모으는 것만으로는 갈등이 풀리지 않았다. 효과가 있었던 것은 셰리프가 말한 상위 목표였다. 어느 한 집단만으로는 풀 수 없는 문제, 예를 들어 고장 난 급수 시설을 고치거나 영화를 빌릴 돈을 함께 모으는 일이었다. 그런 과제에 협력하면서 경쟁은 조금씩 잦아들었다. 나중 학자들은 셰리프의 앞선 비슷한 연구가 소년들이 직원에게 맞서며 무너졌고, 실험자들이 보고서에서 밝힌 것보다 사건을 더 많이 이끌었다고 지적했다. 이 연구는 여전히 영향력이 있지만, 어쩌면 ____ 증거라기보다는 생생한 예시에 가깝다. ① fallacious '오류의' ② ludicrous '터무니없는' ③ ornamental '장식용의' ④ conclusive '결정적인' ⑤ labyrinthine '미로처럼 복잡한'",
+          "needsKimDecision": false
+        },
+        {
+          "no": 37,
+          "points": 3,
+          "type": "주제",
+          "stem": "글의 주제로 가장 알맞은 것을 고르시오.",
+          "passage": "Ludwig van Beethoven began to lose his hearing in his late twenties, and by his late forties he could barely follow a conversation. From about 1818 his visitors therefore wrote their side of the exchange in notebooks, while Beethoven usually answered aloud. Some four hundred of these conversation books are thought to have existed, and the roughly 140 that survive are an invaluable record. They capture discussions of politics, money, his nephew's tribulations, and his music, along with shopping lists and grievances about servants — yet they are also a cautionary tale about historical sources. After Beethoven's death, his secretary and early biographer Anton Schindler retained the books, and he destroyed many of them. Worse, in the 1970s scholars ascertained that Schindler had added entries of his own after the composer's death, fabricating conversations that made himself appear a closer and more trusted friend than he had been. Some of the best-known anecdotes about Beethoven turned out to rest on these forgeries; yet the surviving genuine pages also enrich our sense of the man. At the premiere of his Ninth Symphony in 1824, Beethoven, unable to hear the applause, had to be turned around to see the audience on its feet, a scene that the books help to place within the long silence of his later years.",
+          "options": [
+            "the musical structure of Beethoven's Ninth Symphony",
+            "why Beethoven refused to speak aloud after losing his hearing",
+            "the medical causes of Beethoven's deafness",
+            "Schindler's career as a composer in Vienna",
+            "what Beethoven's conversation books reveal and how they were distorted"
+          ],
+          "answer": 5,
+          "key": "대화 노트가 베토벤의 삶을 얼마나 생생히 담았는지와, 신들러가 없애고 지어낸 기록이라는 경고를 함께 다룬다. 그래서 '베토벤의 대화 노트가 보여 주는 것과 그것이 어떻게 왜곡되었는지'가 주제로 맞는다.",
+          "why": [
+            "① the musical structure of Beethoven's Ninth Symphony — 글과 다르다. 9번 교향곡의 음악 구조는 다루지 않는다.",
+            "② why Beethoven refused to speak aloud after losing his hearing — 글과 다르다. 베토벤은 소리 내어 답했다고 했다. 말하기를 거부한 것이 아니다.",
+            "③ the medical causes of Beethoven's deafness — 글과 다르다. 난청의 의학적 원인은 다루지 않는다.",
+            "④ Schindler's career as a composer in Vienna — 글과 다르다. 신들러는 비서이자 초기 전기 작가로 나올 뿐, 작곡가로서의 경력은 다루지 않는다.",
+            "⑤ what Beethoven's conversation books reveal and how they were distorted — 정답. 대화 노트의 내용과 신들러의 왜곡을 함께 다룬 글이다."
+          ],
+          "trap": "마지막의 9번 교향곡 일화에만 눈이 가기 쉽다. 그러나 글 전체는 대화 노트라는 자료가 보여 주는 것과, 그 자료가 어떻게 왜곡되었는지를 다룬다.",
+          "trans": "글의 주제로 가장 알맞은 것을 고르시오. 루트비히 판 베토벤은 20대 후반에 청력을 잃기 시작했고, 40대 후반에는 대화를 거의 따라가지 못했다. 그래서 1818년 무렵부터 방문객들은 대화에서 자기 쪽 말을 노트에 썼고, 베토벤은 대개 소리 내어 답했다. 이런 대화 노트는 400권쯤 있었던 것으로 보이며, 살아남은 140권쯤은 귀중한 기록이다. 이 노트에는 정치와 돈, 조카의 고난, 음악에 대한 이야기가 담겨 있고, 쇼핑 목록과 하인에 대한 불만도 있다. 그러나 이 노트는 역사 자료에 대한 경고이기도 하다. 베토벤이 죽은 뒤, 비서이자 초기 전기 작가인 안톤 신들러가 노트를 보관했고, 그중 많은 권을 없앴다. 더 나쁜 것은, 1970년대에 학자들이 신들러가 작곡가가 죽은 뒤 자기 글을 덧붙여, 자기가 실제보다 더 가깝고 믿음직한 친구로 보이게 하는 대화를 지어냈다는 것을 확인했다는 점이다. 베토벤에 대한 가장 잘 알려진 일화 중 일부는 이런 위조에 기댄 것으로 드러났다. 그러나 살아남은 진짜 쪽들도 그 사람에 대한 이해를 풍부하게 한다. 1824년 9번 교향곡 초연에서, 박수 소리를 듣지 못한 베토벤은 관객이 일어서 있는 것을 보려고 몸을 돌려야 했다. 노트는 그 장면을 그의 말년의 긴 침묵 속에 자리매김하도록 돕는다. ① 베토벤 9번 교향곡의 음악 구조 ② 베토벤이 청력을 잃은 뒤 소리 내어 말하기를 거부한 까닭 ③ 베토벤 난청의 의학적 원인 ④ 빈에서 작곡가로 일한 신들러의 경력 ⑤ 베토벤의 대화 노트가 보여 주는 것과 그것이 어떻게 왜곡되었는지",
+          "needsKimDecision": false
+        },
+        {
+          "no": 38,
+          "points": 2,
+          "type": "NOT true",
+          "stem": "글의 내용과 들어맞지 않는 것을 고르시오.",
+          "passage": "Ludwig van Beethoven began to lose his hearing in his late twenties, and by his late forties he could barely follow a conversation. From about 1818 his visitors therefore wrote their side of the exchange in notebooks, while Beethoven usually answered aloud. Some four hundred of these conversation books are thought to have existed, and the roughly 140 that survive are an invaluable record. They capture discussions of politics, money, his nephew's tribulations, and his music, along with shopping lists and grievances about servants — yet they are also a cautionary tale about historical sources. After Beethoven's death, his secretary and early biographer Anton Schindler retained the books, and he destroyed many of them. Worse, in the 1970s scholars ascertained that Schindler had added entries of his own after the composer's death, fabricating conversations that made himself appear a closer and more trusted friend than he had been. Some of the best-known anecdotes about Beethoven turned out to rest on these forgeries; yet the surviving genuine pages also enrich our sense of the man. At the premiere of his Ninth Symphony in 1824, Beethoven, unable to hear the applause, had to be turned around to see the audience on its feet, a scene that the books help to place within the long silence of his later years.",
+          "options": [
+            "Visitors wrote their part of conversations in the notebooks.",
+            "Fewer than half of the conversation books survive today.",
+            "Schindler added false entries to make himself look more important.",
+            "Some well-known stories about Beethoven depend on forged entries.",
+            "Beethoven usually wrote his answers in the books as well."
+          ],
+          "answer": 5,
+          "key": "방문객은 써서 말하고 베토벤은 대개 '소리 내어' 답했다고 했다. 그러니 베토벤도 답을 썼다는 말이 글과 어긋난다. 들어맞지 않는 것은 ⑤이다.",
+          "why": [
+            "① Visitors wrote their part of conversations in the notebooks. — 글과 같다. 방문객들은 대화에서 자기 쪽 말을 노트에 썼다.",
+            "② Fewer than half of the conversation books survive today. — 글과 같다. 400권쯤 가운데 140권쯤만 남았다.",
+            "③ Schindler added false entries to make himself look more important. — 글과 같다. 신들러는 자기가 더 가깝고 믿음직한 친구로 보이게 하는 글을 지어 넣었다.",
+            "④ Some well-known stories about Beethoven depend on forged entries. — 글과 같다. 잘 알려진 일화 중 일부는 위조에 기댄 것으로 드러났다.",
+            "⑤ Beethoven usually wrote his answers in the books as well. — 정답(들어맞지 않는 것). 베토벤은 대개 소리 내어 답했다고 했다."
+          ],
+          "trap": "이 문제는 '들어맞지 않는 것'을 고르는 문제이다. 노트에 쓴 것은 방문객 쪽이고, 베토벤은 소리 내어 답했다.",
+          "trans": "글의 내용과 들어맞지 않는 것을 고르시오. 루트비히 판 베토벤은 20대 후반에 청력을 잃기 시작했고, 40대 후반에는 대화를 거의 따라가지 못했다. 그래서 1818년 무렵부터 방문객들은 대화에서 자기 쪽 말을 노트에 썼고, 베토벤은 대개 소리 내어 답했다. 이런 대화 노트는 400권쯤 있었던 것으로 보이며, 살아남은 140권쯤은 귀중한 기록이다. 이 노트에는 정치와 돈, 조카의 고난, 음악에 대한 이야기가 담겨 있고, 쇼핑 목록과 하인에 대한 불만도 있다. 그러나 이 노트는 역사 자료에 대한 경고이기도 하다. 베토벤이 죽은 뒤, 비서이자 초기 전기 작가인 안톤 신들러가 노트를 보관했고, 그중 많은 권을 없앴다. 더 나쁜 것은, 1970년대에 학자들이 신들러가 작곡가가 죽은 뒤 자기 글을 덧붙여, 자기가 실제보다 더 가깝고 믿음직한 친구로 보이게 하는 대화를 지어냈다는 것을 확인했다는 점이다. 베토벤에 대한 가장 잘 알려진 일화 중 일부는 이런 위조에 기댄 것으로 드러났다. 그러나 살아남은 진짜 쪽들도 그 사람에 대한 이해를 풍부하게 한다. 1824년 9번 교향곡 초연에서, 박수 소리를 듣지 못한 베토벤은 관객이 일어서 있는 것을 보려고 몸을 돌려야 했다. 노트는 그 장면을 그의 말년의 긴 침묵 속에 자리매김하도록 돕는다. ① 방문객들은 대화에서 자기 쪽 말을 노트에 썼다. ② 오늘날 대화 노트의 절반도 안 되는 분량이 남아 있다. ③ 신들러는 자기가 더 중요해 보이도록 거짓 글을 덧붙였다. ④ 베토벤에 대한 잘 알려진 이야기 중 일부는 위조된 글에 기댄다. ⑤ 베토벤도 대개 노트에 답을 썼다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 39,
+          "points": 3,
+          "type": "내용 일치",
+          "stem": "글의 내용과 가장 잘 들어맞는 것을 고르시오.",
+          "passage": "Does health insurance make people healthier? The question sounds straightforward, but it is hard to answer, because people who have insurance differ from those who do not in income, education, and myriad other ways. In 2008 the state of Oregon inadvertently created an ideal test. Having funds to enroll only some of the low-income adults who wanted to join its public insurance program, it held a lottery, randomly drawing names from a waiting list of about ninety thousand people. Researchers then compared the winners, who could apply for coverage, with those who were not chosen; the results, published over the following years, were mixed. Within two years, those given access to insurance used more health care, including doctor visits and prescriptions; they were far less likely to face catastrophic medical bills, and rates of depression were appreciably lower. However, the study found no statistically significant improvement in measures such as blood pressure and cholesterol. Each side of the American health care debate seized on the findings that bolstered its position. Many economists argued that the most [u]germane[/u] result was the reduction in financial strain, since protecting people from ruinous costs is the fundamental purpose of insurance.",
+          "options": [
+            "Oregon chose participants according to their medical needs.",
+            "Insurance clearly and quickly lowered the participants' blood pressure and cholesterol.",
+            "Lottery winners became less likely to face catastrophic medical bills.",
+            "Lottery winners used less health care than the others.",
+            "The study found no effect on depression."
+          ],
+          "answer": 3,
+          "key": "보험을 얻은 사람은 막대한 의료비를 떠안을 가능성이 크게 줄었다고 했다. 그래서 '추첨 당첨자는 막대한 의료비를 떠안을 가능성이 작아졌다'가 맞는다.",
+          "why": [
+            "① Oregon chose participants according to their medical needs. — 글과 다르다. 참가자는 무작위 추첨으로 뽑았다.",
+            "② Insurance clearly and quickly lowered the participants' blood pressure and cholesterol. — 글과 다르다. 혈압과 콜레스테롤에서는 뚜렷한 개선이 없었다.",
+            "③ Lottery winners became less likely to face catastrophic medical bills. — 정답. 보험을 얻은 사람은 막대한 의료비를 떠안을 가능성이 크게 줄었다고 했다.",
+            "④ Lottery winners used less health care than the others. — 글과 다르다. 보험을 얻은 사람은 진료와 처방을 포함해 의료 이용이 늘었다.",
+            "⑤ The study found no effect on depression. — 글과 다르다. 우울증 비율은 눈에 띄게 낮아졌다."
+          ],
+          "trap": "연구 결과가 '엇갈렸다(mixed)'는 말을 놓치지 말아야 한다. 의료비 부담과 우울증은 좋아졌지만, 혈압과 콜레스테롤은 뚜렷한 개선이 없었다.",
+          "trans": "글의 내용과 가장 잘 들어맞는 것을 고르시오. 건강 보험이 사람을 더 건강하게 만들까? 이 질문은 간단해 보이지만 답하기 어렵다. 보험이 있는 사람은 없는 사람과 소득과 교육, 셀 수 없이 많은 면에서 다르기 때문이다. 2008년 오리건주는 우연히 이상적인 검사를 만들었다. 공공 보험 프로그램에 들어가고 싶어 하는 저소득 성인 중 일부만 등록할 돈이 있었기 때문에, 주는 약 9만 명의 대기자 명단에서 이름을 무작위로 뽑는 추첨을 했다. 연구자들은 뽑힌 당첨자, 곧 보험을 신청할 수 있게 된 사람들과 뽑히지 않은 사람들을 비교했다. 그 뒤 수년에 걸쳐 나온 결과는 엇갈렸다. 2년 안에 보험을 얻은 사람들은 진료와 처방을 포함해 의료 이용이 늘었다. 이들은 막대한 의료비를 떠안을 가능성이 크게 줄었고, 우울증 비율도 눈에 띄게 낮아졌다. 그러나 이 연구는 혈압과 콜레스테롤 같은 수치에서 뚜렷한 개선을 찾지 못했다. 미국 의료 논쟁의 양쪽은 각자 자기 입장을 뒷받침하는 결과를 앞세웠다. 많은 경제학자는 가장 germane한 결과가 재정 부담의 감소라고 주장했다. 파멸적인 비용으로부터 사람을 지키는 것이 보험의 근본 목적이기 때문이다. ① 오리건주는 의료 필요에 따라 참가자를 골랐다. ② 보험은 참가자들의 혈압과 콜레스테롤을 분명하고 빠르게 낮췄다. ③ 추첨 당첨자는 막대한 의료비를 떠안을 가능성이 작아졌다. ④ 추첨 당첨자는 다른 사람들보다 의료 이용이 줄었다. ⑤ 이 연구는 우울증에 아무런 효과가 없었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 40,
+          "points": 2,
+          "type": "밑줄 어휘",
+          "stem": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.",
+          "passage": "Does health insurance make people healthier? The question sounds straightforward, but it is hard to answer, because people who have insurance differ from those who do not in income, education, and myriad other ways. In 2008 the state of Oregon inadvertently created an ideal test. Having funds to enroll only some of the low-income adults who wanted to join its public insurance program, it held a lottery, randomly drawing names from a waiting list of about ninety thousand people. Researchers then compared the winners, who could apply for coverage, with those who were not chosen; the results, published over the following years, were mixed. Within two years, those given access to insurance used more health care, including doctor visits and prescriptions; they were far less likely to face catastrophic medical bills, and rates of depression were appreciably lower. However, the study found no statistically significant improvement in measures such as blood pressure and cholesterol. Each side of the American health care debate seized on the findings that bolstered its position. Many economists argued that the most [u]germane[/u] result was the reduction in financial strain, since protecting people from ruinous costs is the fundamental purpose of insurance.",
+          "options": [
+            "extraneous",
+            "illusory",
+            "pertinent",
+            "irrelevant",
+            "prodigal"
+          ],
+          "answer": 3,
+          "key": "germane은 '밀접한 관련이 있는, 적절한'이라는 뜻이라 pertinent와 가깝다. 보험의 기본 목적과 가장 맞닿은 결과가 재정 부담 감소라는 문맥이 단서이다.",
+          "why": [
+            "① extraneous '관계없는' — 글과 다르다. 관계없다는 뜻은 관련 있다는 뜻과 반대이다.",
+            "② illusory '환상적인, 실체가 없는' — 글과 다르다. 실체가 없다는 뜻은 관련 있다는 뜻과 다르다.",
+            "③ pertinent '관련 있는, 적절한' — 정답. germane과 뜻이 가깝다.",
+            "④ irrelevant '관계없는' — 글과 다르다. 관계없다는 뜻은 관련 있다는 뜻과 반대이다.",
+            "⑤ prodigal '낭비하는' — 글과 다르다. 돈을 마구 쓴다는 뜻은 관련 있다는 뜻과 다르다."
+          ],
+          "trap": "the most germane result 뒤의 since(왜냐하면) 절이 단서이다. 보험의 근본 목적과 가장 맞닿은 결과가 재정 부담 감소라는 말이다.",
+          "trans": "글에서 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 건강 보험이 사람을 더 건강하게 만들까? 이 질문은 간단해 보이지만 답하기 어렵다. 보험이 있는 사람은 없는 사람과 소득과 교육, 셀 수 없이 많은 면에서 다르기 때문이다. 2008년 오리건주는 우연히 이상적인 검사를 만들었다. 공공 보험 프로그램에 들어가고 싶어 하는 저소득 성인 중 일부만 등록할 돈이 있었기 때문에, 주는 약 9만 명의 대기자 명단에서 이름을 무작위로 뽑는 추첨을 했다. 연구자들은 뽑힌 당첨자, 곧 보험을 신청할 수 있게 된 사람들과 뽑히지 않은 사람들을 비교했다. 그 뒤 수년에 걸쳐 나온 결과는 엇갈렸다. 2년 안에 보험을 얻은 사람들은 진료와 처방을 포함해 의료 이용이 늘었다. 이들은 막대한 의료비를 떠안을 가능성이 크게 줄었고, 우울증 비율도 눈에 띄게 낮아졌다. 그러나 이 연구는 혈압과 콜레스테롤 같은 수치에서 뚜렷한 개선을 찾지 못했다. 미국 의료 논쟁의 양쪽은 각자 자기 입장을 뒷받침하는 결과를 앞세웠다. 많은 경제학자는 가장 germane한 결과가 재정 부담의 감소라고 주장했다. 파멸적인 비용으로부터 사람을 지키는 것이 보험의 근본 목적이기 때문이다. ① extraneous '관계없는' ② illusory '환상적인, 실체가 없는' ③ pertinent '관련 있는, 적절한' ④ irrelevant '관계없는' ⑤ prodigal '낭비하는'",
+          "needsKimDecision": false
+        }
+      ]
+    }
+  ]
+}

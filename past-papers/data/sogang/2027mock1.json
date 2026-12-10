@@ -1,0 +1,918 @@
+{
+  "school": "sogang",
+  "schoolKo": "서강대",
+  "year": 2027,
+  "kind": "mock",
+  "total": 30,
+  "minutes": 60,
+  "maxScore": 100,
+  "penalty": 0,
+  "choices": 5,
+  "pointNote": "1~4번 2점, 5~16번 3점, 17~30번 4점 = 100점 (은행 points [[1, 4, 2], [5, 16, 3], [17, 30, 4]] 기준; 페이지 표기 \"배점은 2점 4문항·3점 12문항·4점 14문항으로 합계 100점\"과 일치). 오답 감점 없음 — 은행과 페이지 모두 감점 규정이 없음 (2026 모집요강 기준 100점 만점, 30점 미만이면 과락).",
+  "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+  "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-sogang",
+  "answerGrade": "사이트 제공",
+  "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+  "blocks": [
+    {
+      "label": "어휘 (1번)",
+      "kind": "vocab",
+      "kind_label": "어휘",
+      "part": "어휘",
+      "points": 4,
+      "instr": "Choose the one that is closest in meaning to the underlined word.",
+      "items": [
+        {
+          "no": 1,
+          "points": 2,
+          "type": "어휘",
+          "stem": "Choose the one that is closest in meaning to the underlined word.\nReviewers dismissed the debut novel's dialogue as [u]jejune[/u], complaining that its characters exchanged flat, predictable remarks that revealed nothing about who they were.",
+          "passage": null,
+          "options": [
+            "laconic",
+            "verbose",
+            "candid",
+            "vapid",
+            "placid"
+          ],
+          "answer": 4,
+          "key": "jejune은 “내용이 없고 따분한”이라는 뜻이라, “김빠지고 따분한” vapid와 가장 가깝다.",
+          "why": [
+            "① laconic — “말수가 적은”이라는 뜻이다. 말의 양을 말할 뿐, 내용이 없다는 뜻은 아니다.",
+            "② verbose — “말이 많은”이라는 뜻이다. 밑줄 친 낱말의 뜻과 반대 쪽이다.",
+            "③ candid — “솔직한”이라는 뜻이다. 내용의 빈곤과는 상관이 없다.",
+            "④ vapid — “김빠진, 따분한”이라는 뜻이다. 밋밋하고 뻔한 말만 오간다는 뒤 설명과 맞는다.",
+            "⑤ placid — “잔잔하고 차분한”이라는 뜻이다. 내용 없음과는 상관이 없다."
+          ],
+          "trap": "laconic과 verbose는 둘 다 “말투”에 대한 말이라 고르기 쉽다. 그러나 밑줄 친 낱말이 말하는 것은 말의 양이 아니라 내용의 빈곤이다.",
+          "trans": "[문항] 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n서평가들은 신인 소설의 대화를 jejune하다고 깎아내렸다. 등장인물들이 밋밋하고 뻔한 말만 주고받으며, 그들이 누구인지 아무것도 드러내지 않는다고 불평하면서 말이다.\n[보기] ① laconic 말수가 적은 ② verbose 말이 많은 ③ candid 솔직한 ④ vapid 김빠진, 따분한 ⑤ placid 잔잔한",
+          "needsKimDecision": false
+        },
+        {
+          "no": 2,
+          "points": 2,
+          "type": "어휘",
+          "stem": "Choose the one that is closest in meaning to the underlined word.\nColleagues found the new director [u]saturnine[/u] and rarely cheerful; he seldom smiled in meetings and greeted even good news with a heavy sigh.",
+          "passage": null,
+          "options": [
+            "gloomy",
+            "aloof",
+            "petulant",
+            "diffident",
+            "sanguine"
+          ],
+          "answer": 1,
+          "key": "saturnine은 “음울한, 침울한”이라는 뜻이라 gloomy와 가장 가깝다. 좀처럼 웃지 않고 좋은 소식에도 한숨을 쉰다는 내용이 단서이다.",
+          "why": [
+            "① gloomy — “우울한, 침울한”이라는 뜻이다. 좀처럼 웃지 않는다는 내용과 맞는다.",
+            "② aloof — “쌀쌀맞은, 거리를 두는”이라는 뜻이다. 차갑다는 뜻이지 음울하다는 뜻은 아니다.",
+            "③ petulant — “성마른, 심술궂은”이라는 뜻이다. 화를 잘 낸다는 뜻이지 침울하다는 뜻은 아니다.",
+            "④ diffident — “숫기 없는, 자신 없는”이라는 뜻이다. 수줍음이지 음울함이 아니다.",
+            "⑤ sanguine — “낙관적인, 밝은”이라는 뜻이다. 밑줄 친 낱말의 뜻과 반대이다."
+          ],
+          "trap": "aloof와 diffident는 둘 다 차갑고 어두운 성격처럼 보이지만, 밑줄 친 낱말이 뜻하는 것은 “침울함”이지 거리감이나 수줍음이 아니다.",
+          "trans": "[문항] 밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오.\n동료들은 새 국장을 saturnine하다고 여겼고, 그가 좀처럼 밝지 않다고 했다. 그는 회의에서 좀처럼 웃지 않았고, 좋은 소식을 들어도 무거운 한숨으로 맞았다.\n[보기] ① gloomy 우울한 ② aloof 쌀쌀맞은 ③ petulant 성마른 ④ diffident 숫기 없는 ⑤ sanguine 낙관적인",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "빈칸 (3번)",
+      "kind": "cloze",
+      "kind_label": "빈칸",
+      "part": "빈칸",
+      "points": 10,
+      "instr": "Choose the one that best completes the sentence.",
+      "items": [
+        {
+          "no": 3,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nThe professor's lectures were so ____ that students who missed a single class often found themselves unable to follow the next one; each idea depended on everything that had come before.",
+          "passage": null,
+          "options": [
+            "cursory",
+            "cumulative",
+            "capricious",
+            "convivial",
+            "candid"
+          ],
+          "answer": 2,
+          "key": "한 번만 빠져도 다음 강의를 따라갈 수 없고, 모든 내용이 앞 내용에 기대어 쌓인다는 뒤 설명이 빈칸을 다시 풀어 말한다. “누적되는” cumulative가 맞다.",
+          "why": [
+            "① cursory — “대충 하는, 겉핥는”이라는 뜻이다. 대충 하는 강의라면 빠져도 따라가기 쉬울 것이니 뒤 설명과 맞지 않는다.",
+            "② cumulative — “누적되는, 쌓이는”이라는 뜻이다. 각 생각이 앞에 나온 모든 것에 기대어 있다는 말과 맞는다.",
+            "③ capricious — “변덕스러운”이라는 뜻이다. 강의 내용이 쌓인다는 말과 상관이 없다.",
+            "④ convivial — “명랑하고 사교적인”이라는 뜻이다. 강의의 짜임과는 상관이 없다.",
+            "⑤ candid — “솔직한”이라는 뜻이다. 강의가 쌓인다는 말과 상관이 없다."
+          ],
+          "trap": "빈칸 앞의 “so ~ that”만 보면 어떤 형용사든 들어갈 것 같지만, 뒤에 오는 “각 생각이 앞에 나온 모든 것에 기대어 있다”는 말이 답을 정해 준다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n교수의 강의는 너무 ____해서, 한 번만 빠져도 다음 강의를 따라가기 어려워지는 학생이 많았다. 각 생각은 앞에 나온 모든 것에 기대어 있었기 때문이다.\n[보기] ① cursory 대충 하는 ② cumulative 누적되는 ③ capricious 변덕스러운 ④ convivial 명랑한 ⑤ candid 솔직한",
+          "needsKimDecision": false
+        },
+        {
+          "no": 4,
+          "points": 2,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nThe philosopher hosted lively dinners several nights a week and sought out strangers in taverns; far from being ____, he was known throughout the city for his warm good humor.",
+          "passage": null,
+          "options": [
+            "misanthropic",
+            "prolific",
+            "dogmatic",
+            "eclectic",
+            "cryptic"
+          ],
+          "answer": 1,
+          "key": "앞에서 저녁 모임을 열고 낯선 사람을 찾아다녔다고 했으니, “~이기는커녕” 뒤에는 그와 반대되는 “사람을 싫어하는” misanthropic이 와야 한다.",
+          "why": [
+            "① misanthropic — “사람을 싫어하는”이라는 뜻이다. 낯선 사람을 찾아다니는 모습과 정반대이다.",
+            "② prolific — “다작하는, 많이 만들어 내는”이라는 뜻이다. 사교성과 상관이 없다.",
+            "③ dogmatic — “독단적인”이라는 뜻이다. 사람들과 잘 어울리는지와 상관이 없다.",
+            "④ eclectic — “여러 곳에서 골라 모은”이라는 뜻이다. 사교성과 상관이 없다.",
+            "⑤ cryptic — “알아듣기 어려운, 수수께끼 같은”이라는 뜻이다. 사교성과 상관이 없다."
+          ],
+          "trap": "far from(~이기는커녕) 뒤에는 앞 내용과 반대되는 말이 와야 한다. 앞 내용이 사교적인 모습이므로, 그 반대인 “사람을 싫어하는”이 답이다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n그 철학자는 일주일에 여러 날 저녁 모임을 열고 술집에서 낯선 사람을 찾아다녔다. ____와는 거리가 멀게, 그는 따뜻하고 유쾌한 성격으로 도시 전체에 알려져 있었다.\n[보기] ① misanthropic 사람을 싫어하는 ② prolific 다작하는 ③ dogmatic 독단적인 ④ eclectic 골라 모은 ⑤ cryptic 수수께끼 같은",
+          "needsKimDecision": false
+        },
+        {
+          "no": 5,
+          "points": 3,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the passage.\nMost of what we know about the Roman army comes from official histories that celebrate generals and battles, but the wooden writing tablets found at Vindolanda, a fort near Hadrian's Wall, tell a different story. Written around the end of the first century, they include requests for warm socks, complaints about bad roads, and an invitation to a birthday party sent from one officer's wife to another. Because they were never intended for posterity, these notes offer a ____ glimpse of the ordinary people behind the imperial legend.",
+          "passage": null,
+          "options": [
+            "solemn",
+            "candid",
+            "spurious",
+            "pompous",
+            "sanctimonious"
+          ],
+          "answer": 2,
+          "key": "후세에 보이려고 쓴 글이 아니었기 때문에(Because) 꾸밈없는 모습이 드러난다는 인과이다. “솔직한” candid가 맞다.",
+          "why": [
+            "① solemn — “엄숙한”이라는 뜻이다. 장군과 전투를 기리는 공식 역사 쪽에 가깝지, 꾸밈없는 쪽지가 주는 모습이 아니다.",
+            "② candid — “솔직한, 꾸밈없는”이라는 뜻이다. 보이려고 쓴 글이 아니었으니 꾸밈없는 모습이 드러난다는 말과 맞는다.",
+            "③ spurious — “가짜의”라는 뜻이다. 쪽지가 진짜인지 가짜인지가 문제인 글이 아니다.",
+            "④ pompous — “거만한, 과장된”이라는 뜻이다. 꾸밈없다는 말과 반대이다.",
+            "⑤ sanctimonious — “거룩한 척하는”이라는 뜻이다. 꾸밈없다는 말과 반대이다."
+          ],
+          "trap": "공식 역사와 대비되는 말이므로 “엄숙한” 쪽이 끌릴 수 있지만, 글의 인과는 “보이려고 쓴 글이 아니었다 → 꾸밈없는 모습이 보인다”이다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n로마 군대에 대해 우리가 아는 대부분은 장군과 전투를 기리는 공식 역사에서 온다. 그러나 하드리아누스 방벽 근처 요새인 빈돌란다에서 나온 나무 글판은 다른 이야기를 들려준다. 1세기 말쯤에 쓰인 그 글판에는 따뜻한 양말을 보내 달라는 부탁, 나쁜 길에 대한 불평, 한 장교의 아내가 다른 아내에게 보낸 생일 초대장이 들어 있다. 그 쪽지들은 후세에 보이려고 쓴 것이 아니었기 때문에, 제국의 전설 뒤에 있는 평범한 사람들을 ____ 엿볼 수 있게 해 준다.\n[보기] ① solemn 엄숙한 ② candid 솔직한 ③ spurious 가짜의 ④ pompous 거만한 ⑤ sanctimonious 거룩한 척하는",
+          "needsKimDecision": false
+        },
+        {
+          "no": 6,
+          "points": 3,
+          "type": "빈칸",
+          "stem": "Choose the one that best completes the sentence.\nEach side suspected that the figures the other had placed on the table were invented, and so the negotiations collapsed not over the price itself but over mutual suspicion of ____.",
+          "passage": null,
+          "options": [
+            "mendacity",
+            "complacency",
+            "extravagance",
+            "arrogance",
+            "hubris"
+          ],
+          "answer": 1,
+          "key": "앞에서 서로 상대가 내놓은 숫자를 “지어낸 것”이라 의심했다고 했으니, 그 의심의 대상은 “거짓말하는 버릇” mendacity이다.",
+          "why": [
+            "① mendacity — “거짓말하는 버릇, 거짓됨”이라는 뜻이다. 숫자를 꾸며 냈다는 의심과 맞는다.",
+            "② complacency — “안일함, 자만”이라는 뜻이다. 숫자를 꾸며 냈다는 의심과는 맞지 않는다.",
+            "③ extravagance — “낭비, 사치”라는 뜻이다. 숫자를 꾸며 냈다는 의심과는 맞지 않는다.",
+            "④ arrogance — “오만함”이라는 뜻이다. 숫자를 꾸며 냈다는 의심과는 맞지 않는다.",
+            "⑤ hubris — “오만, 거만”이라는 뜻이다. arrogance와 비슷하게 숫자를 꾸며 냈다는 의심과는 맞지 않는다."
+          ],
+          "trap": "complacency, arrogance, hubris는 모두 협상에서 나쁜 태도이지만, 글에서 의심한 것은 “숫자를 지어냈다”는 것이므로 거짓말에 대한 말이 답이다.",
+          "trans": "[문항] 빈칸에 가장 잘 들어갈 말을 고르시오.\n양쪽은 상대가 내놓은 숫자를 지어낸 것이라고 서로 의심했고, 그래서 협상은 가격 자체가 아니라 ____에 대한 서로의 의심 때문에 깨졌다.\n[보기] ① mendacity 거짓말하는 버릇 ② complacency 안일함 ③ extravagance 낭비 ④ arrogance 오만함 ⑤ hubris 오만",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "순서 배열 (7번)",
+      "kind": "logic",
+      "kind_label": "순서 배열",
+      "part": "논리",
+      "points": 9,
+      "instr": "Choose the most logical order of the sentences Ⓐ through Ⓔ.",
+      "items": [
+        {
+          "no": 7,
+          "points": 3,
+          "type": "순서 배열",
+          "stem": "Choose the most logical order of the sentences Ⓐ through Ⓔ.\nⒶ Curious, he is said to have weighed the hammers and found that the harmonious pairs stood in simple ratios, such as two to one.\nⒷ The underlying discovery, however, was real: strings whose lengths stand in simple ratios do produce consonant intervals, such as the octave.\nⒸ According to an ancient legend, Pythagoras was walking past a blacksmith's workshop when he noticed that some hammer blows sounded pleasing together while others clashed.\nⒹ This insight that musical harmony could be expressed in numbers encouraged the Pythagorean belief that the whole universe was ordered by mathematics.\nⒺ Later writers pointed out that the story cannot be literally true, since hammers of different weights striking the same anvil do not behave that way.",
+          "passage": null,
+          "options": [
+            "Ⓒ - Ⓔ - Ⓐ - Ⓑ - Ⓓ",
+            "Ⓒ - Ⓐ - Ⓑ - Ⓔ - Ⓓ",
+            "Ⓒ - Ⓐ - Ⓔ - Ⓑ - Ⓓ",
+            "Ⓐ - Ⓒ - Ⓔ - Ⓑ - Ⓓ",
+            "Ⓒ - Ⓐ - Ⓔ - Ⓓ - Ⓑ"
+          ],
+          "answer": 3,
+          "key": "대장간 앞을 지나던 피타고라스의 전설이 먼저, 망치 무게를 달아 봤다는 문장이 다음이다. 이어 그 이야기가 사실일 수 없다는 지적, “그래도” 발견 자체는 진짜였다는 문장, 그 통찰이 수학적 우주관으로 이어졌다는 결론 순서이다.",
+          "why": [
+            "① Ⓒ - Ⓔ - Ⓐ - Ⓑ - Ⓓ — Ⓔ(나중 작가들의 지적)가 Ⓐ(망치를 달아 봤다는 일)보다 앞에 오면, 아직 나오지 않은 일을 두고 “그 이야기는 사실일 수 없다”고 지적하게 되어 어색하다.",
+            "② Ⓒ - Ⓐ - Ⓑ - Ⓔ - Ⓓ — Ⓑ의 “그러나”는 앞의 지적(Ⓔ)과 대비되는 말이므로, Ⓔ 없이 Ⓑ가 바로 오면 대비가 되지 않는다.",
+            "③ Ⓒ - Ⓐ - Ⓔ - Ⓑ - Ⓓ — 전설 소개, 망치 무게를 달아 본 일, 그 이야기가 사실일 수 없다는 지적, “그러나” 발견 자체는 진짜였다는 말, 그 통찰이 우주관으로 이어졌다는 결론으로 자연스럽게 이어진다.",
+            "④ Ⓐ - Ⓒ - Ⓔ - Ⓑ - Ⓓ — Ⓐ의 “he(그)”가 누구를 가리키는지 아직 나오지 않았으니, Ⓐ가 맨 앞에 올 수 없다.",
+            "⑤ Ⓒ - Ⓐ - Ⓔ - Ⓓ - Ⓑ — Ⓓ의 “This insight(그 통찰)”은 Ⓑ의 발견을 가리키므로, Ⓑ보다 앞에 올 수 없다."
+          ],
+          "trap": "Ⓑ의 “however(그러나)”와 Ⓓ의 “This insight(그 통찰)”가 각각 무엇을 받는지가 순서의 열쇠이다. Ⓑ는 Ⓔ의 지적을 받고, Ⓓ는 Ⓑ의 발견을 받는다.",
+          "trans": "[문항] Ⓐ부터 Ⓔ까지의 문장을 가장 논리적인 순서로 배열한 것을 고르시오.\nⒶ 호기심이 생긴 그는 망치를 달아 보았다고 전해진다. 그리고 잘 어울리는 쌍은 2 대 1 같은 간단한 비율을 이룬다는 것을 알았다.\nⒷ 그러나 그 바탕에 있는 발견은 진짜였다. 길이가 간단한 비율을 이루는 줄은 옥타브 같은 어울리는 음정을 낸다.\nⒸ 오래된 전설에 따르면, 피타고라스는 대장간 앞을 지나가다가 어떤 망치 소리는 함께 듣기 좋고 어떤 소리는 어긋난다는 것을 알아차렸다.\nⒹ 음악의 조화를 숫자로 나타낼 수 있다는 그 통찰은 온 우주가 수학으로 질서를 이룬다는 피타고라스 학파의 믿음을 북돋웠다.\nⒺ 나중 작가들은 그 이야기가 글자 그대로 사실일 수는 없다고 지적했다. 무게가 다른 망치가 같은 모루를 칠 때 그렇게 되지 않기 때문이다.\n[보기] ① Ⓒ - Ⓔ - Ⓐ - Ⓑ - Ⓓ ② Ⓒ - Ⓐ - Ⓑ - Ⓔ - Ⓓ ③ Ⓒ - Ⓐ - Ⓔ - Ⓑ - Ⓓ ④ Ⓐ - Ⓒ - Ⓔ - Ⓑ - Ⓓ ⑤ Ⓒ - Ⓐ - Ⓔ - Ⓓ - Ⓑ",
+          "needsKimDecision": false
+        },
+        {
+          "no": 8,
+          "points": 3,
+          "type": "순서 배열",
+          "stem": "Choose the most logical order of the sentences Ⓐ through Ⓔ.\nⒶ They taped the insect into the log beside a dry note recording the first actual case of a bug being found.\nⒷ Engineers had used the word bug for mechanical faults since at least the time of Thomas Edison.\nⒸ That year, operators of the Harvard Mark II computer traced a malfunction to a moth trapped in one of its relays.\nⒹ The joke worked precisely because the word was already familiar, so the story shows how popular the term was rather than where it came from.\nⒺ Even so, a famous logbook entry from 1947 is often credited with giving the term its modern meaning.",
+          "passage": null,
+          "options": [
+            "Ⓑ - Ⓔ - Ⓐ - Ⓒ - Ⓓ",
+            "Ⓑ - Ⓔ - Ⓒ - Ⓐ - Ⓓ",
+            "Ⓑ - Ⓒ - Ⓔ - Ⓐ - Ⓓ",
+            "Ⓔ - Ⓑ - Ⓒ - Ⓐ - Ⓓ",
+            "Ⓑ - Ⓔ - Ⓒ - Ⓓ - Ⓐ"
+          ],
+          "answer": 2,
+          "key": "에디슨 때부터 bug를 썼다는 문장 뒤에 “그런데도” 1947년 기록이 기원으로 꼽힌다는 문장이 온다. 그해 나방을 찾은 일, 그 벌레를 일지에 붙인 일이 이어지고, 농담이 통한 까닭을 짚는 문장이 끝이다.",
+          "why": [
+            "① Ⓑ - Ⓔ - Ⓐ - Ⓒ - Ⓓ — Ⓐ의 “the insect(그 벌레)”는 Ⓒ의 나방을 가리키므로, Ⓒ보다 앞에 올 수 없다.",
+            "② Ⓑ - Ⓔ - Ⓒ - Ⓐ - Ⓓ — 에디슨 때부터 쓰던 말, “그런데도” 1947년 기록이 기원으로 꼽힌다는 말, 그해 나방을 찾은 일, 그 벌레를 일지에 붙인 일, 농담이 통한 까닭으로 자연스럽게 이어진다.",
+            "③ Ⓑ - Ⓒ - Ⓔ - Ⓐ - Ⓓ — Ⓒ의 “That year(그해)”는 Ⓔ의 1947년을 받아야 하므로, Ⓔ보다 앞에 올 수 없다.",
+            "④ Ⓔ - Ⓑ - Ⓒ - Ⓐ - Ⓓ — Ⓔ의 “Even so(그런데도)”는 앞의 Ⓑ와 대비되는 말이므로, Ⓑ보다 앞에 올 수 없다.",
+            "⑤ Ⓑ - Ⓔ - Ⓒ - Ⓓ - Ⓐ — Ⓓ의 “the story(이야기)”는 Ⓐ까지의 일을 가리키므로, Ⓐ보다 앞에 올 수 없다."
+          ],
+          "trap": "“the insect(그 벌레)”와 “That year(그해)” 같은 지시어가 무엇을 받는지가 순서의 열쇠이다. 지시어는 앞에 나온 말을 받아야 한다.",
+          "trans": "[문항] Ⓐ부터 Ⓔ까지의 문장을 가장 논리적인 순서로 배열한 것을 고르시오.\nⒶ 그들은 그 벌레를 일지에 테이프로 붙였는데, 벌레가 발견된 첫 실제 사례를 적은 건조한 메모 옆이었다.\nⒷ 기술자들은 토머스 에디슨 때부터 적어도 그때부터 기계 고장을 가리켜 bug라는 말을 썼다.\nⒸ 그해, 하버드 마크 II 컴퓨터를 다루던 사람들은 고장의 원인을 계전기 안에 갇힌 나방에서 찾았다.\nⒹ 그 농담이 통한 까닭은 바로 그 말이 이미 익숙했기 때문이었다. 그래서 그 이야기는 그 말이 어디서 왔는지보다 얼마나 널리 쓰였는지를 보여 준다.\nⒺ 그런데도 1947년의 유명한 일지 기록이 그 말에 오늘의 뜻을 주었다고 흔히 말한다.\n[보기] ① Ⓑ - Ⓔ - Ⓐ - Ⓒ - Ⓓ ② Ⓑ - Ⓔ - Ⓒ - Ⓐ - Ⓓ ③ Ⓑ - Ⓒ - Ⓔ - Ⓐ - Ⓓ ④ Ⓔ - Ⓑ - Ⓒ - Ⓐ - Ⓓ ⑤ Ⓑ - Ⓔ - Ⓒ - Ⓓ - Ⓐ",
+          "needsKimDecision": false
+        },
+        {
+          "no": 9,
+          "points": 3,
+          "type": "순서 배열",
+          "stem": "Choose the most logical order of the sentences Ⓐ through Ⓔ.\nⒶ Over the following centuries it took on a series of other senses, including shy and, later, precise or fussy.\nⒷ Words often drift far from their original meanings, and few have travelled as far as nice.\nⒸ Only in the eighteenth century did the word begin to acquire the warm, rather vague sense of pleasant that it carries now.\nⒹ It comes from the Latin nescius, meaning ignorant, and when it entered English in the Middle Ages it meant foolish or silly.\nⒺ A trace of that last sense survives today in phrases such as a nice distinction, meaning a fine or subtle one.",
+          "passage": null,
+          "options": [
+            "Ⓑ - Ⓓ - Ⓐ - Ⓒ - Ⓔ",
+            "Ⓑ - Ⓐ - Ⓓ - Ⓔ - Ⓒ",
+            "Ⓓ - Ⓑ - Ⓐ - Ⓔ - Ⓒ",
+            "Ⓑ - Ⓓ - Ⓐ - Ⓔ - Ⓒ",
+            "Ⓑ - Ⓓ - Ⓔ - Ⓐ - Ⓒ"
+          ],
+          "answer": 4,
+          "key": "nice를 소개하는 문장 뒤에 라틴어 어원(It comes from)이 온다. 이어 여러 뜻을 거쳐 “정확한”이 된 문장, 그 “마지막 뜻”이 a nice distinction에 남았다는 문장이 붙는다. “즐거운”이라는 지금 뜻은 18세기 이야기라 맨 끝이다.",
+          "why": [
+            "① Ⓑ - Ⓓ - Ⓐ - Ⓒ - Ⓔ — Ⓔ의 “that last sense(그 마지막 뜻)”는 Ⓐ의 “정확한”을 받아야 하는데, Ⓒ의 “즐거운” 뒤에 오면 뜻풀이가 맞지 않는다.",
+            "② Ⓑ - Ⓐ - Ⓓ - Ⓔ - Ⓒ — Ⓐ의 “다른 뜻들”은 Ⓓ의 처음 뜻(어리석은) 뒤에 와야 하므로, Ⓓ보다 앞에 올 수 없다.",
+            "③ Ⓓ - Ⓑ - Ⓐ - Ⓔ - Ⓒ — Ⓓ의 “It(그것)”이 nice를 가리키려면 nice를 소개하는 Ⓑ가 먼저 나와야 한다.",
+            "④ Ⓑ - Ⓓ - Ⓐ - Ⓔ - Ⓒ — 소개, 라틴어 어원과 처음 뜻, 여러 뜻을 거쳐 “정확한”이 된 일, 그 마지막 뜻이 남은 예, 18세기에 “즐거운” 뜻을 얻은 일로 자연스럽게 이어진다.",
+            "⑤ Ⓑ - Ⓓ - Ⓔ - Ⓐ - Ⓒ — Ⓔ의 “that last sense(그 마지막 뜻)”는 Ⓐ의 “정확한”을 받아야 하므로, Ⓐ보다 앞에 올 수 없다."
+          ],
+          "trap": "“that last sense(그 마지막 뜻)”가 가리키는 것은 바로 앞에 나온 “정확한”이다. Ⓔ가 Ⓒ 뒤에 오면 “마지막 뜻”이 “즐거운”이 되어, “fine or subtle(미묘한)”이라는 풀이와 맞지 않는다.",
+          "trans": "[문항] Ⓐ부터 Ⓔ까지의 문장을 가장 논리적인 순서로 배열한 것을 고르시오.\nⒶ 그 뒤 몇 세기 동안 그 말은 부끄러움을 타는 뜻을 비롯해 여러 뜻을 거쳤고, 나중에는 정확하거나 까다롭다는 뜻도 얻었다.\nⒷ 낱말은 흔히 처음 뜻에서 멀리 떠내려 가고, nice만큼 멀리 간 낱말도 드물다.\nⒸ 18세기에 이르러서야 그 말은 지금의 따뜻하고 다소 막연한 “즐거운” 뜻을 얻기 시작했다.\nⒹ 그 말은 “모른다”는 뜻의 라틴어 nescius에서 왔고, 중세에 영어로 들어왔을 때는 어리석거나 바보 같다는 뜻이었다.\nⒺ 그 마지막 뜻의 흔적은 오늘날 “a nice distinction(미묘한 차이)” 같은 말에 남아 있다. “미묘한”이라는 뜻이다.\n[보기] ① Ⓑ - Ⓓ - Ⓐ - Ⓒ - Ⓔ ② Ⓑ - Ⓐ - Ⓓ - Ⓔ - Ⓒ ③ Ⓓ - Ⓑ - Ⓐ - Ⓔ - Ⓒ ④ Ⓑ - Ⓓ - Ⓐ - Ⓔ - Ⓒ ⑤ Ⓑ - Ⓓ - Ⓔ - Ⓐ - Ⓒ",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "문법 (10번)",
+      "kind": "grammar",
+      "kind_label": "문법",
+      "part": "문법",
+      "points": 18,
+      "instr": "Which of the underlined parts is grammatically NOT acceptable?",
+      "items": [
+        {
+          "no": 10,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nIn 1901, sponge divers working off the Greek island of Antikythera Ⓐ[u]recovered[/u] a lump of corroded bronze from an ancient shipwreck. For decades the object was an enigma to scholars. Only when X-ray images Ⓑ[u]revealed[/u] dozens of minuscule interlocking gears Ⓒ[u]did[/u] scholars realize that the object was a calculating device. It Ⓓ[u]was used[/u] to predict the positions of the sun and moon and even the dates of eclipses, and nothing of comparable complexity Ⓔ[u]is appeared[/u] in the surviving record for more than a thousand years afterward.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 5,
+          "key": "appear는 목적어를 받지 않는 자동사라 수동태(is appeared)로 쓸 수 없다. appears가 맞다.",
+          "why": [
+            "① recovered — “찾아냈다”는 과거형으로, 1901년에 일어난 일을 말하니 맞다.",
+            "② revealed — “드러냈다”는 과거형으로, X선 사진이 보여 준 일을 말하니 맞다.",
+            "③ did — “Only when ~”이 앞에 나와 생긴 도치라 맞다.",
+            "④ was used — “쓰였다”는 수동태로, 그 기계가 쓰인 쪽이니 맞다.",
+            "⑤ is appeared — appear는 목적어를 받지 않는 자동사라 수동태로 쓸 수 없다. appears가 맞다."
+          ],
+          "trap": "Ⓒ의 도치가 어색해 보일 수 있지만, Only가 앞에 오면 도치가 일어난다. 진짜 틀린 곳은 자동사를 수동태로 쓴 Ⓔ이다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n1901년, 그리스 안티키테라 섬 근처에서 일하던 해면 채취 잠수부들은 오래된 난파선에서 부식된 청동 덩어리를 Ⓐ찾아냈다. 수십 년 동안 그 물건은 학자들에게 수수께끼였다. X선 사진이 수십 개의 아주 작은 맞물린 톱니바퀴를 Ⓑ드러낸 뒤에야 학자들은 Ⓒ그 물건이 계산 장치라는 것을 깨달았다. 그 물건은 태양과 달의 위치, 심지어 일식 날짜까지 예측하는 데 Ⓓ쓰였다. 그리고 그만큼 복잡한 물건은 그 뒤 천 년 넘게 남아 있는 기록에 Ⓔ나타나지 않았다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 11,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nWhen Gustave Flaubert began writing Madame Bovary in 1851, he Ⓐ[u]resolved[/u] that the novel would be told in a plain, impersonal voice, and the task ultimately Ⓑ[u]took[/u] him nearly five years. By the time the book was serialized in 1856, Flaubert Ⓒ[u]rewrites[/u] countless sentences, many of them Ⓓ[u]tested[/u] by being shouted aloud in a room he called his gueuloir. His letters from those years are full of laments about the agony of style, and readers still enjoy Ⓔ[u]quoting[/u] them.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 3,
+          "key": "“By the time the book was serialized(책이 연재될 무렵까지)”는 과거의 한 시점까지 이미 끝난 일을 말하므로 과거완료 had rewritten이 되어야 한다. 현재형 rewrites는 시제가 맞지 않는다.",
+          "why": [
+            "① resolved — “결심했다”는 과거형으로, 1851년에 시작한 일을 말하니 맞다.",
+            "② took — “걸렸다”는 과거형으로, 5년 가까이 걸린 일을 말하니 맞다.",
+            "③ rewrites — By the time ~ was serialized는 과거의 한 시점까지 이미 끝난 일을 말하므로 과거완료 had rewritten이 되어야 한다. 현재형은 시제가 맞지 않는다.",
+            "④ tested — “시험해 본”이라는 분사로, 문장을 꾸미는 말이니 맞다.",
+            "⑤ quoting — enjoy 뒤에는 동명사가 오므로 quoting이 맞다."
+          ],
+          "trap": "Ⓓ의 tested는 수동처럼 보이지만, 문장들이 “시험을 받았다”는 뜻의 분사구라 맞다. 시제를 묻는 문제에서는 By the time을 단서로 삼아야 한다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n귀스타브 플로베르가 1851년에 『보바리 부인』을 쓰기 시작했을 때, 그는 소설을 평범하고 무정한 목소리로 들려주겠다고 Ⓐ결심했고, 그 일은 끝내 그에게 거의 5년이 Ⓑ걸렸다. 1856년에 책이 연재될 무렵까지 플로베르는 Ⓒ수없이 많은 문장을 다시 썼는데, 그 가운데 많은 문장은 그가 게욜루아르라 부르던 방에서 소리 내어 읽으며 Ⓓ시험해 본 것들이었다. 그 시절 그의 편지에는 문체에 대한 고통의 한탄이 가득했고, 독자들은 지금도 그 편지들을 Ⓔ인용하며 즐긴다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 12,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nTravellers who visit Iceland in midsummer often find it hard to sleep, because the sun barely sets. The inhabitants, however, Ⓐ[u]are used to[/u] the endless light, Ⓑ[u]that[/u] they shut out simply by hanging thick curtains over their windows. Visitors, by contrast, cannot help Ⓒ[u]feeling[/u] restless at midnight, when the sky still looks like late afternoon. Many end up Ⓓ[u]wandering[/u] the streets, Ⓔ[u]surprised[/u] to find cafés full of people who seem in no hurry to go home.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 2,
+          "key": "쉼표 뒤에서 앞 명사(the endless light)를 덧붙여 설명하는 계속적 용법에는 that을 쓸 수 없다. which가 맞다.",
+          "why": [
+            "① are used to — “~에 익숙하다”는 말로, 주민들이 끝없는 빛에 익숙하다는 뜻이니 맞다.",
+            "② that — 쉼표 뒤에서 앞 명사를 덧붙여 설명하는 계속적 용법에는 that을 쓸 수 없다. which가 맞다.",
+            "③ feeling — cannot help 뒤에는 동명사가 오므로 feeling이 맞다.",
+            "④ wandering — end up 뒤에는 동명사가 오므로 wandering이 맞다.",
+            "⑤ surprised — “놀라서”라는 분사로, 거리를 걷는 사람들을 꾸미는 말이니 맞다."
+          ],
+          "trap": "that과 which는 둘 다 관계대명사이지만, 쉼표 뒤에서 덧붙여 설명할 때는 that을 쓸 수 없다. 이것이 이 문제의 함정이다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n한여름에 아이슬란드를 찾는 여행자는 잠들기 어렵다고 자주 느낀다. 해가 거의 지지 않기 때문이다. 그러나 주민들은 끝없는 빛에 Ⓐ익숙한데, Ⓑ그 빛을 두꺼운 커튼을 걸어 가릴 뿐이다. 이와 달리 방문객은 자정에도 하늘이 아직 늦은 오후처럼 보이는 데에 Ⓒ안절부절못하지 않을 수 없다. 많은 사람이 Ⓓ거리를 헤매다가, Ⓔ놀라서 집에 갈 생각이 없어 보이는 사람들로 가득한 카페를 발견한다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 13,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nBartolomeo Cristofori, an instrument maker employed by Ⓐ[u]the[/u] Medici family in Florence, is generally credited with building Ⓑ[u]a[/u] first piano around 1700. Earlier keyboard instruments such as the harpsichord plucked their strings, so players could not make a note louder by pressing Ⓒ[u]harder[/u]. Cristofori's design struck the strings with small hammers instead, Ⓓ[u]allowing[/u] performers to shade every phrase. Its original Italian name, which described this ability to play both soft and loud, Ⓔ[u]was[/u] later shortened to piano.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 2,
+          "key": "first처럼 순서를 정하는 말 앞에는 정관사가 온다. a가 아니라 the가 맞다(the first piano).",
+          "why": [
+            "① the — “메디치 가문”처럼 정해진 가문 앞에는 정관사가 오므로 맞다.",
+            "② a — first처럼 순서를 정하는 말 앞에는 정관사가 온다. a first piano가 아니라 the first piano가 맞다.",
+            "③ harder — “더 세게”라는 부사로, 누르는 동작을 꾸미는 말이니 맞다.",
+            "④ allowing — “~할 수 있게 하면서”라는 분사로, 앞 내용을 덧붙이는 말이니 맞다.",
+            "⑤ was — 주어 Its original Italian name은 단수이므로 was가 맞다."
+          ],
+          "trap": "Ⓔ의 주어는 꾸밈말이 길어 복수처럼 보이지만, 중심 낱말은 name 하나라 단수이다. 이 문제의 틀린 곳은 관사이다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n피렌체에서 Ⓐ메디치 가문에 고용된 악기 제작자 바르톨로메오 크리스토포리는 1700년쯤 Ⓑ첫 피아노를 만들었다고 흔히 알려져 있다. 하프시코드 같은 그보다 앞선 건반 악기는 줄을 뜯었으므로, 연주자는 Ⓒ더 세게 눌러서 음을 크게 만들 수 없었다. 크리스토포리의 설계는 대신 작은 망치로 줄을 쳐서, 연주자가 모든 구절을 Ⓓ미묘하게 다르게 연주할 수 있게 했다. 부드럽게도 크게도 연주할 수 있다는 능력을 말해 주는 그 원래 이탈리아 이름은 나중에 Ⓔ피아노로 줄었다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 14,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nNew Caledonian crows are among the few animals that make tools rather than simply use them; in the wild, they Ⓐ[u]carefully[/u] strip leaves from twigs and shape the ends into hooks Ⓑ[u]that[/u] can draw insect larvae out of holes in dead wood. In laboratory tests, some birds have solved puzzles Ⓒ[u]requiring[/u] several steps in a fixed order. Researchers say the crows plan their actions Ⓓ[u]remarkable[/u] well, Ⓔ[u]suggesting[/u] abilities once thought unique to primates.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 4,
+          "key": "well이라는 부사를 꾸미는 말도 부사여야 해서 remarkably well이 맞다. 형용사 remarkable은 틀리다.",
+          "why": [
+            "① carefully — “조심스럽게”라는 부사로, 잎을 벗기는 동작을 꾸미는 말이니 맞다.",
+            "② that — “유충을 끌어낼 수 있는”이라는 말로, 갈고리를 꾸미는 관계대명사이니 맞다.",
+            "③ requiring — “~을 필요로 하는”이라는 능동 분사로, 수수께끼를 꾸미는 말이니 맞다.",
+            "④ remarkable — well이라는 부사를 꾸미는 말도 부사여야 한다. remarkably well이 맞다. 형용사 remarkable은 틀리다.",
+            "⑤ suggesting — “~을 암시하면서”라는 분사로, 앞 내용을 덧붙이는 말이니 맞다."
+          ],
+          "trap": "remarkable well은 말할 때 자연스럽게 들릴 수 있지만, 부사를 꾸미는 말은 부사(-ly)여야 한다. 이것이 이 문제의 함정이다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n뉴칼레도니아 까마귀는 도구를 그저 쓰는 것이 아니라 만드는 몇 안 되는 동물 가운데 하나이다. 야생에서 그들은 나뭇가지에서 잎을 Ⓐ조심스럽게 벗기고 끝을 갈고리 모양으로 만들어, 죽은 나무의 구멍에서 벌레 애벌레를 끌어낼 수 있는 갈고리를 만든다. 실험실 검사에서 일부 새들은 정해진 순서로 여러 단계를 Ⓒ필요로 하는 수수께끼를 풀었다. 연구자들은 까마귀가 자기 행동을 Ⓓ놀라울 만큼 잘 계획한다고 말하는데, 이는 한때 영장류에게만 있는 줄 알았던 능력을 Ⓔ암시한다.",
+          "needsKimDecision": false
+        },
+        {
+          "no": 15,
+          "points": 3,
+          "type": "문법",
+          "stem": "Which of the underlined parts is grammatically NOT acceptable?\nIn 1915 the ship Endurance, Ⓐ[u]trapped[/u] in the pack ice of the Weddell Sea, was slowly crushed and sank. Astonishingly, not one of the men aboard Ⓑ[u]was[/u] lost during the long ordeal that followed, and their survival Ⓒ[u]depended[/u] on a perilous voyage in a small open boat across hundreds of miles of stormy ocean. The wreck itself Ⓓ[u]were[/u] finally located in 2022, lying about three thousand meters below the surface and Ⓔ[u]remarkably[/u] well preserved.",
+          "passage": null,
+          "options": [
+            "Ⓐ",
+            "Ⓑ",
+            "Ⓒ",
+            "Ⓓ",
+            "Ⓔ"
+          ],
+          "answer": 4,
+          "key": "주어 The wreck itself는 단수라 동사는 was가 맞다. were는 수 일치가 틀리다.",
+          "why": [
+            "① trapped — “갇힌”이라는 수동 분사로, 배가 얼음에 갇힌 쪽이니 맞다.",
+            "② was — not one of the men은 “한 명”이 중심이라 단수 동사 was가 맞다.",
+            "③ depended — “~에 달려 있었다”는 과거형으로, 과거의 일을 말하니 맞다.",
+            "④ were — 주어 The wreck itself는 단수이므로 was가 맞다. were는 수 일치가 틀리다.",
+            "⑤ remarkably — “놀라울 만큼”이라는 부사로, well preserved를 꾸미는 말이니 맞다."
+          ],
+          "trap": "Ⓑ의 not one of the men도 단수 취급을 받으므로 was가 맞다. 틀린 곳은 주어가 단수인 Ⓓ이다.",
+          "trans": "[문항] 밑줄 친 부분 가운데 문법적으로 맞지 않는 것을 고르시오.\n1915년, 웨들해의 얼음 속에 Ⓐ갇힌 배 엔듀어런스호는 천천히 으스러져 가라앉았다. 놀랍게도 배에 탄 사람 가운데 한 명도 그 뒤에 이어진 긴 시련 동안 Ⓑ잃지 않았고, 그들의 생존은 수백 마일에 이르는 거친 바다를 작은 열린 배로 항해하는 위험한 일에 Ⓒ달려 있었다. 난파선 자체는 마침내 2022년에 Ⓓ발견되었는데, 수면 아래 약 3천 미터에 놓여 있었고 Ⓔ놀라울 만큼 잘 보존되어 있었다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "바꿔 말하기 (16번)",
+      "kind": "reading",
+      "kind_label": "바꿔 말하기",
+      "part": "독해",
+      "points": 3,
+      "instr": "Choose the one that best restates the underlined part.",
+      "items": [
+        {
+          "no": 16,
+          "points": 3,
+          "type": "바꿔 말하기",
+          "stem": "Choose the one that best restates the underlined part.\n[u]Not until the last guests had left did the host allow himself to sit down[/u], and even then he spent the rest of the evening worrying about the leftover food.",
+          "passage": null,
+          "options": [
+            "The host sat down only after the last guests had left.",
+            "The host sat down only after the first guests had left.",
+            "The host stood up only after the last guests had left.",
+            "The host never sat down, even after the guests had left.",
+            "The guests refused to leave until the host had sat down."
+          ],
+          "answer": 1,
+          "key": "“Not until A did B”는 “A 하고 나서야 비로소 B 했다”라는 뜻이다. 마지막 손님이 떠난 뒤에야 앉았다는 것이니 only after로 바꾼 문장이 같다.",
+          "why": [
+            "① The host sat down only after the last guests had left. — “주인은 마지막 손님이 떠난 뒤에야 앉았다”는 뜻으로, 밑줄 친 부분과 같다.",
+            "② The host sat down only after the first guests had left. — “첫 손님”이 떠난 뒤라고 하면 시점이 달라진다.",
+            "③ The host stood up only after the last guests had left. — “일어섰다”는 “앉았다”와 반대이다.",
+            "④ The host never sat down, even after the guests had left. — even then이 나오니 결국 앉기는 했다. “앉지 않았다”는 틀리다.",
+            "⑤ The guests refused to leave until the host had sat down. — 손님이 떠나기를 거부했다는 말은 글에 없다. 주어와 뜻이 모두 뒤바뀌었다."
+          ],
+          "trap": "한 낱말만 다른 보기가 많다. first와 last, sat과 stood, never 같은 작은 차이가 뜻을 완전히 바꾼다.",
+          "trans": "[문항] 밑줄 친 부분과 뜻이 가장 같은 것을 고르시오.\n마지막 손님이 떠난 뒤에야 주인은 비로소 앉았다. 그래도 그 뒤 저녁 내내 남은 음식을 걱정하며 보냈다.\n[보기] ① 주인은 마지막 손님이 떠난 뒤에야 앉았다. ② 주인은 첫 손님이 떠난 뒤에야 앉았다. ③ 주인은 마지막 손님이 떠난 뒤에야 일어섰다. ④ 주인은 손님이 떠난 뒤에도 앉지 않았다. ⑤ 손님들은 주인이 앉을 때까지 떠나기를 거부했다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 얼굴 인식 (17번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "What is the passage mainly about?",
+      "items": [
+        {
+          "no": 17,
+          "points": 4,
+          "type": "독해",
+          "stem": "What is the passage mainly about?",
+          "passage": "It is often said that people with nothing to hide have nothing to fear from cameras. That reassurance rests on an assumption that is fast becoming (A) ____. A camera on a city street once registered only what passed in front of it; matching a face to a name required a human witness who fortuitously recognized it. Facial recognition software has removed that limit. Algorithms trained on millions of images can now compare a passing face against a database in a fraction of a second, and police forces in many countries deploy such systems to scour crowds, or footage amassed after a crime, for suspects.\nSupporters cite arrests that might otherwise never have been made, whereas critics retort that the technology, for all its speed, is less trustworthy than its promotion implies. A 2019 study by a United States federal laboratory found that many algorithms generated erroneous matches far more often for some demographic groups than for others, and several Americans have been mistakenly arrested after a computer flagged them as suspects. Such errors, in other words, are (B) ____ rather than random.\nYet even a flawless system would raise a deeper problem — one that, I would argue, deserves more attention than any error rate. In a society where anyone can be identified anywhere, the anonymity in public that people have long taken for granted imperceptibly (C) ____. Legislators have responded unevenly: some American cities have barred their own agencies from deploying the technology, while the European Union's AI Act, adopted in 2024, stringently curtails real-time identification in public spaces by police, permitting it only in a narrow set of exceptional cases.",
+          "options": [
+            "cybersecurity",
+            "censorship",
+            "surveillance",
+            "espionage",
+            "automation"
+          ],
+          "answer": 3,
+          "key": "얼굴인식으로 누구나 어디서든 알아볼 수 있는 세상, 그 오류와 익명성의 사라짐, 각국의 제한을 다룬 글이므로 주제는 “감시” surveillance이다.",
+          "why": [
+            "① cybersecurity — “정보 보안”이라는 뜻이다. 해킹이나 자료 보호가 글의 중심이 아니다.",
+            "② censorship — “검열”이라는 뜻이다. 말을 막는 일이 글의 중심이 아니다.",
+            "③ surveillance — “감시”라는 뜻이다. 얼굴 인식으로 사람을 알아보는 일이 글 전체의 중심이다.",
+            "④ espionage — “첩보”라는 뜻이다. 몰래 정보를 캐는 일이 글의 중심이 아니다.",
+            "⑤ automation — “자동화”라는 뜻이다. 기술이 자동으로 돌아가는 일이 글의 중심이 아니다."
+          ],
+          "trap": "cybersecurity와 espionage는 얼굴 인식과 같은 분야의 말이라 끌릴 수 있지만, 글이 다루는 것은 “사람을 알아보고 지켜보는 일” 자체이다.",
+          "trans": "[지문] 사람들은 흔히 숨길 것이 없는 사람은 카메라를 두려워할 필요가 없다고 말한다. 그러나 그 안심은 빠르게 (A) 낡아 가는 가정에 기대고 있다. 한때 길거리 카메라는 눈앞을 지나가는 것만 기록했다. 얼굴과 이름을 맞추려면 우연히 알아본 사람의 증언이 필요했다. 얼굴 인식 프로그램이 그 한계를 없앴다. 수백만 장의 사진으로 배운 프로그램은 지나가는 얼굴을 순식간에 자료와 견줄 수 있고, 많은 나라 경찰이 이런 장치를 써서 군중이나 범죄 뒤에 모인 영상을 뒤져 용의자를 찾는다. 지지자들은 그렇지 않으면 잡지 못했을 체포를 예로 든다. 반면 비판자들은 이 기술이 아무리 빨라도 선전만큼 믿을 만하지 않다고 맞선다. 2019년 미국 연방 연구소의 조사에서 많은 프로그램이 일부 집단에서 훨씬 더 자주 틀린 짝을 내놓았고, 몇몇 미국인이 컴퓨터가 용의자로 찍은 뒤에 잘못 체포되기도 했다. 다시 말해 그런 오류는 우연이 아니라 (B) 체계적이다. 그러나 흠 없는 장치라도 더 깊은 문제를 일으킨다. 그 문제는 오류율보다 더 주목받을 만하다고 나는 생각한다. 누구나 어디서든 알아볼 수 있는 사회에서는 사람들이 오래 당연하게 여긴 공공장소의 익명성이 알아차리기도 전에 (C) 서서히 사라진다. 법을 만드는 사람들은 제각각 대응했다. 미국의 일부 도시는 자기 기관이 이 기술을 쓰는 것을 막았고, 2024년에 나온 유럽연합의 인공지능법은 경찰이 공공장소에서 실시간으로 사람을 가려내는 것을 엄격히 줄여서, 아주 좁은 예외인 경우에만 허락한다.\n\n[문항] 이 글의 주제는 무엇인가?\n[보기] ① cybersecurity 정보 보안 ② censorship 검열 ③ surveillance 감시 ④ espionage 첩보 ⑤ automation 자동화",
+          "needsKimDecision": false
+        },
+        {
+          "no": 18,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following best fills in blanks (A), (B), and (C)?",
+          "passage": "It is often said that people with nothing to hide have nothing to fear from cameras. That reassurance rests on an assumption that is fast becoming (A) ____. A camera on a city street once registered only what passed in front of it; matching a face to a name required a human witness who fortuitously recognized it. Facial recognition software has removed that limit. Algorithms trained on millions of images can now compare a passing face against a database in a fraction of a second, and police forces in many countries deploy such systems to scour crowds, or footage amassed after a crime, for suspects.\nSupporters cite arrests that might otherwise never have been made, whereas critics retort that the technology, for all its speed, is less trustworthy than its promotion implies. A 2019 study by a United States federal laboratory found that many algorithms generated erroneous matches far more often for some demographic groups than for others, and several Americans have been mistakenly arrested after a computer flagged them as suspects. Such errors, in other words, are (B) ____ rather than random.\nYet even a flawless system would raise a deeper problem — one that, I would argue, deserves more attention than any error rate. In a society where anyone can be identified anywhere, the anonymity in public that people have long taken for granted imperceptibly (C) ____. Legislators have responded unevenly: some American cities have barred their own agencies from deploying the technology, while the European Union's AI Act, adopted in 2024, stringently curtails real-time identification in public spaces by police, permitting it only in a narrow set of exceptional cases.",
+          "options": [
+            "obsolete — accidental — erodes",
+            "universal — systematic — flourishes",
+            "obsolete — systematic — strengthens",
+            "indisputable — accidental — endures",
+            "obsolete — systematic — erodes"
+          ],
+          "answer": 5,
+          "key": "(A) 뒤 문장들이 “예전엔 사람이 알아봐야 했지만 이제 프로그램이 그 한계를 없앴다”고 풀어 주니, 그 안심은 “낡아 가는” obsolete이다. (B) 바로 앞 문장의 “특정 집단에서 훨씬 자주 틀린다”를 다시 받아 무작위가 아니라 “체계적인” systematic이다. (C) 예전엔 이름을 알려면 사람이 알아봐야 했다고 한 것과 견주어, 누구나 알아볼 수 있는 사회에서는 익명성이 “서서히 깎여 나간다” erodes이다.",
+          "why": [
+            "① obsolete — accidental — erodes — (A)는 맞지만 (B)가 틀리다. 오류가 “우연한” 것이 아니라 “체계적”이라는 것이 글의 말이다.",
+            "② universal — systematic — flourishes — (A)가 틀리다. 그 안심은 보편적이 된 것이 아니라 낡아 간 것이다. (C)도 틀리다. 익명성은 번성하지 않고 사라진다.",
+            "③ obsolete — systematic — strengthens — (A)와 (B)는 맞지만 (C)가 틀리다. 익명성은 강해지지 않고 깎여 나간다.",
+            "④ indisputable — accidental — endures — 세 빈칸이 모두 글의 흐름과 맞지 않는다. 안심은 “논쟁할 수 없는” 것이 아니라 낡아 가는 것이고, 오류는 우연이 아니며, 익명성은 이어지지 않는다.",
+            "⑤ obsolete — systematic — erodes — (A) 낡아 가는 가정, (B) 체계적인 오류, (C) 서서히 깎여 나가는 익명성으로 모두 글과 맞는다."
+          ],
+          "trap": "(B)는 “rather than random(무작위가 아니라)” 뒤에 오는 말이므로, 무작위와 반대되는 “체계적인”을 골라야 한다. (C)는 “imperceptibly(알아차리기도 전에)”와 어울리는 서서히 사라지는 말이다.",
+          "trans": "[지문] 사람들은 흔히 숨길 것이 없는 사람은 카메라를 두려워할 필요가 없다고 말한다. 그러나 그 안심은 빠르게 (A) 낡아 가는 가정에 기대고 있다. 한때 길거리 카메라는 눈앞을 지나가는 것만 기록했다. 얼굴과 이름을 맞추려면 우연히 알아본 사람의 증언이 필요했다. 얼굴 인식 프로그램이 그 한계를 없앴다. 수백만 장의 사진으로 배운 프로그램은 지나가는 얼굴을 순식간에 자료와 견줄 수 있고, 많은 나라 경찰이 이런 장치를 써서 군중이나 범죄 뒤에 모인 영상을 뒤져 용의자를 찾는다. 지지자들은 그렇지 않으면 잡지 못했을 체포를 예로 든다. 반면 비판자들은 이 기술이 아무리 빨라도 선전만큼 믿을 만하지 않다고 맞선다. 2019년 미국 연방 연구소의 조사에서 많은 프로그램이 일부 집단에서 훨씬 더 자주 틀린 짝을 내놓았고, 몇몇 미국인이 컴퓨터가 용의자로 찍은 뒤에 잘못 체포되기도 했다. 다시 말해 그런 오류는 우연이 아니라 (B) 체계적이다. 그러나 흠 없는 장치라도 더 깊은 문제를 일으킨다. 그 문제는 오류율보다 더 주목받을 만하다고 나는 생각한다. 누구나 어디서든 알아볼 수 있는 사회에서는 사람들이 오래 당연하게 여긴 공공장소의 익명성이 알아차리기도 전에 (C) 서서히 사라진다. 법을 만드는 사람들은 제각각 대응했다. 미국의 일부 도시는 자기 기관이 이 기술을 쓰는 것을 막았고, 2024년에 나온 유럽연합의 인공지능법은 경찰이 공공장소에서 실시간으로 사람을 가려내는 것을 엄격히 줄여서, 아주 좁은 예외인 경우에만 허락한다.\n\n[문항] 빈칸 (A), (B), (C)에 가장 잘 들어갈 말은 무엇인가?\n[보기] ① obsolete 낡아 가는 — accidental 우연한 — erodes 깎아 나간다 ② universal 보편적인 — systematic 체계적인 — flourishes 번성한다 ③ obsolete 낡아 가는 — systematic 체계적인 — strengthens 강해진다 ④ indisputable 논쟁할 수 없는 — accidental 우연한 — endures 이어진다 ⑤ obsolete 낡아 가는 — systematic 체계적인 — erodes 깎여 나간다",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 보에티우스 (19번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "Which of the following best fills in blanks (A), (B), and (C)?",
+      "items": [
+        {
+          "no": 19,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following best fills in blanks (A), (B), and (C)?",
+          "passage": "In 523 or 524, the Roman statesman Boethius, once the most influential official at the court of the Ostrogothic king Theodoric, was arrested on charges of treason and imprisoned near Pavia. While awaiting execution, he wrote The Consolation of Philosophy, a dialogue between himself and a majestic figure who materializes in his cell — Philosophy herself, in human form.\nAt first Boethius is (A) ____: he laments bitterly that he has lost his wealth, his honors, and his good name, and he cannot comprehend why a righteous man should suffer while the wicked prosper. Philosophy does not deny his misfortune, but she diagnoses his despair as a malady that calls for gentle remedies before strong ones. Fortune, she reminds him, spins a wheel; anyone who ascends it has no right to grumble when it carries him down again. The goods that Fortune bestows were never truly his, and their loss is therefore less (B) ____ than it appears. The true good, Philosophy contends, resides in what no one can confiscate: a mind ordered toward wisdom and virtue.\nThe book was transcribed and translated throughout the Middle Ages, and both King Alfred and Chaucer rendered it into English. Its enduring appeal may derive partly from its setting, for the claim that external fortune is (C) ____ carries far more weight when it comes from a man who has just lost everything.",
+          "options": [
+            "inconsolable — negligible — unimportant",
+            "serene — devastating — paramount",
+            "inconsolable — devastating — paramount",
+            "serene — negligible — paramount",
+            "inconsolable — devastating — unimportant"
+          ],
+          "answer": 5,
+          "key": "(A) 바로 뒤 문장이 “몹시 한탄하고 왜 바른 사람이 고통받는지 알 수 없다”고 구체화하니 “위로할 길 없는” inconsolable이다. (B) 앞에서 운명이 준 것은 애초에 그의 것이 아니었다고 했으니, 잃은 것도 보이는 것만큼 “치명적” devastating이지 않다. (C) 앞 단락에서 참된 선은 빼앗길 수 없는 마음에 있다고 했으니, 바깥 운은 “중요하지 않다” unimportant는 주장이다.",
+          "why": [
+            "① inconsolable — negligible — unimportant — (A)와 (C)는 맞지만 (B)가 틀리다. 잃은 일이 “사소한” 것이 아니라 보이는 것보다 덜 “치명적”이라는 말이 글의 뜻이다.",
+            "② serene — devastating — paramount — (A)가 틀리다. 보에티우스는 평온하지 않고 몹시 한탄한다. (C)도 틀리다. 바깥 운은 가장 중요한 것이 아니다.",
+            "③ inconsolable — devastating — paramount — (A)와 (B)는 맞지만 (C)가 틀리다. 바깥 운은 가장 중요한 것이 아니라 중요하지 않다는 것이 글의 주장이다.",
+            "④ serene — negligible — paramount — (A)와 (B)와 (C)가 모두 글과 맞지 않는다.",
+            "⑤ inconsolable — devastating — unimportant — (A) 위로할 길 없는 슬픔, (B) 보이는 것보다 덜 치명적인 손실, (C) 중요하지 않은 바깥 운으로 모두 글과 맞는다."
+          ],
+          "trap": "(B)는 “less ~ than it appears(보이는 것보다 덜 ~하다)” 꼴이다. “덜 치명적이다”가 되어야 하므로, devastating이 들어가야 한다. negligible을 넣으면 “덜 사소하다”가 되어 뜻이 뒤집힌다.",
+          "trans": "[지문] 523년이나 524년, 로마의 정치가 보에티우스는 한때 동고트 왕 테오도리크의 궁정에서 가장 힘 있는 관리였으나 반역죄로 잡혀 파비아 근처에 갇혔다. 처형을 기다리며 그는 『철학의 위안』을 썼다. 감방에 나타난 위엄 있는 여인, 곧 사람이 된 철학 그 자체와 나누는 대화이다. 처음에 보에티우스는 (A) 위로할 길 없이 슬프다. 재물과 명예와 좋은 이름을 잃었다고 몹시 한탄하고, 바른 사람이 왜 고통받고 나쁜 사람이 잘 사는지 알 수 없다고 한다. 철학은 그의 불행을 부정하지 않지만, 그의 절망을 센 약보다 먼저 부드러운 약이 필요한 병으로 본다. 운명은 바퀴를 돌린다고 그녀는 일깨운다. 바퀴를 타고 올라간 사람은 바퀴가 다시 내려갈 때 불평할 권리가 없다. 운명이 주는 것은 애초에 그의 것이 아니었으니, 그것을 잃은 일은 보이는 것만큼 (B) 치명적이지 않다. 참된 선은 누구도 빼앗을 수 없는 곳에 있다고 철학은 말한다. 지혜와 덕으로 향한 마음이다. 이 책은 중세 내내 베껴지고 번역되었고, 알프레드 왕과 초서도 영어로 옮겼다. 이 책이 오래 사랑받은 까닭은 partly 배경에 있을지 모른다. 바깥의 운은 (C) 중요하지 않다는 말은 모든 것을 막 잃은 사람의 입에서 나올 때 훨씬 더 무게가 실리기 때문이다.\n\n[문항] 빈칸 (A), (B), (C)에 가장 잘 들어갈 말은 무엇인가?\n[보기] ① inconsolable 위로할 길 없는 — negligible 사소한 — unimportant 중요하지 않은 ② serene 평온한 — devastating 치명적인 — paramount 가장 중요한 ③ inconsolable 위로할 길 없는 — devastating 치명적인 — paramount 가장 중요한 ④ serene 평온한 — negligible 사소한 — paramount 가장 중요한 ⑤ inconsolable 위로할 길 없는 — devastating 치명적인 — unimportant 중요하지 않은",
+          "needsKimDecision": false
+        },
+        {
+          "no": 20,
+          "points": 4,
+          "type": "독해",
+          "stem": "With which of the following statements would Philosophy, as presented in the passage, most likely agree?",
+          "passage": "In 523 or 524, the Roman statesman Boethius, once the most influential official at the court of the Ostrogothic king Theodoric, was arrested on charges of treason and imprisoned near Pavia. While awaiting execution, he wrote The Consolation of Philosophy, a dialogue between himself and a majestic figure who materializes in his cell — Philosophy herself, in human form.\nAt first Boethius is (A) ____: he laments bitterly that he has lost his wealth, his honors, and his good name, and he cannot comprehend why a righteous man should suffer while the wicked prosper. Philosophy does not deny his misfortune, but she diagnoses his despair as a malady that calls for gentle remedies before strong ones. Fortune, she reminds him, spins a wheel; anyone who ascends it has no right to grumble when it carries him down again. The goods that Fortune bestows were never truly his, and their loss is therefore less (B) ____ than it appears. The true good, Philosophy contends, resides in what no one can confiscate: a mind ordered toward wisdom and virtue.\nThe book was transcribed and translated throughout the Middle Ages, and both King Alfred and Chaucer rendered it into English. Its enduring appeal may derive partly from its setting, for the claim that external fortune is (C) ____ carries far more weight when it comes from a man who has just lost everything.",
+          "options": [
+            "Boethius was right to blame heaven for his suffering.",
+            "Wealth and honors rightly belong to those who have earned them.",
+            "Strong remedies should be applied to despair before gentle ones.",
+            "A person's real good depends on the state of the mind, not on possessions.",
+            "Studying the stars and the planets is the surest route to lasting peace of mind."
+          ],
+          "answer": 4,
+          "key": "철학의 여신은 참된 선이 누구도 빼앗을 수 없는 마음, 곧 지혜와 덕으로 향한 정신에 있다고 했다. 재산보다 마음 상태가 중요하다는 문장에 동의할 것이다.",
+          "why": [
+            "① Boethius was right to blame heaven for his suffering. — “보에티우스가 고통을 하늘 탓으로 돌린 것이 옳았다”는 말이다. 철학은 그의 한탄을 병으로 진단했으니 동의하지 않는다.",
+            "② Wealth and honors rightly belong to those who have earned them. — “재물과 명예는 번 사람에게 마땅히 속한다”는 말이다. 철학은 운명이 준 것은 애초에 그의 것이 아니었다고 했으니 동의하지 않는다.",
+            "③ Strong remedies should be applied to despair before gentle ones. — “절망에는 센 약을 부드러운 약보다 먼저 써야 한다”는 말이다. 글은 부드러운 약이 먼저라고 했으니 정반대이다.",
+            "④ A person's real good depends on the state of the mind, not on possessions. — “사람의 참된 선은 가진 것이 아니라 마음 상태에 달려 있다”는 말이다. 철학이 말한 참된 선과 같다.",
+            "⑤ Studying the stars and the planets is the surest route to lasting peace of mind. — “별과 행성을 공부하는 것이 마음의 평화에 이르는 가장 확실한 길이다”라는 말이다. 글에 없는 내용이다."
+          ],
+          "trap": "③은 글의 “gentle remedies before strong ones(센 약보다 먼저 부드러운 약)”를 뒤집은 말이다. 순서를 바꾸면 뜻이 정반대가 된다.",
+          "trans": "[지문] 523년이나 524년, 로마의 정치가 보에티우스는 한때 동고트 왕 테오도리크의 궁정에서 가장 힘 있는 관리였으나 반역죄로 잡혀 파비아 근처에 갇혔다. 처형을 기다리며 그는 『철학의 위안』을 썼다. 감방에 나타난 위엄 있는 여인, 곧 사람이 된 철학 그 자체와 나누는 대화이다. 처음에 보에티우스는 (A) 위로할 길 없이 슬프다. 재물과 명예와 좋은 이름을 잃었다고 몹시 한탄하고, 바른 사람이 왜 고통받고 나쁜 사람이 잘 사는지 알 수 없다고 한다. 철학은 그의 불행을 부정하지 않지만, 그의 절망을 센 약보다 먼저 부드러운 약이 필요한 병으로 본다. 운명은 바퀴를 돌린다고 그녀는 일깨운다. 바퀴를 타고 올라간 사람은 바퀴가 다시 내려갈 때 불평할 권리가 없다. 운명이 주는 것은 애초에 그의 것이 아니었으니, 그것을 잃은 일은 보이는 것만큼 (B) 치명적이지 않다. 참된 선은 누구도 빼앗을 수 없는 곳에 있다고 철학은 말한다. 지혜와 덕으로 향한 마음이다. 이 책은 중세 내내 베껴지고 번역되었고, 알프레드 왕과 초서도 영어로 옮겼다. 이 책이 오래 사랑받은 까닭은 partly 배경에 있을지 모른다. 바깥의 운은 (C) 중요하지 않다는 말은 모든 것을 막 잃은 사람의 입에서 나올 때 훨씬 더 무게가 실리기 때문이다.\n\n[문항] 글에 나온 철학이 가장 동의할 만한 말은 무엇인가?\n[보기] ① 보에티우스가 고통을 하늘 탓으로 돌린 것이 옳았다. ② 재물과 명예는 번 사람에게 마땅히 속한다. ③ 절망에는 센 약을 부드러운 약보다 먼저 써야 한다. ④ 사람의 참된 선은 가진 것이 아니라 마음 상태에 달려 있다. ⑤ 별과 행성을 공부하는 것이 마음의 평화에 이르는 가장 확실한 길이다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 하멜 (21번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "According to the passage, the survivors' long detention was chiefly the result of Joseon's ____.",
+      "items": [
+        {
+          "no": 21,
+          "points": 4,
+          "type": "독해",
+          "stem": "According to the passage, the survivors' long detention was chiefly the result of Joseon's ____.",
+          "passage": "In August 1653 the Dutch merchant ship Sperwer, bound for Japan, was wrecked in a tempest off the coast of Jeju Island. Of its crew of sixty-four, thirty-six reached the shore alive, among them Hendrick Hamel, the ship's bookkeeper — a man with no training as a writer and no reason to expect that his name would outlive the voyage. Joseon at the time admitted virtually no foreigners, and the survivors were forbidden to leave. They were taken to the capital, assigned to military units, and later scattered among provincial towns, where they dwelt for years as curiosities, sometimes begging to survive.\nIn 1666, after thirteen years in the country, Hamel and seven companions contrived to obtain a small boat and escaped to Nagasaki, where the Dutch kept an outpost. There Hamel compiled an account of the shipwreck and of the realm in which he had been detained, partly to support a claim for the wages owed to the crew for the years of their captivity. Published in the Netherlands in 1668, it became one of the first thorough descriptions of Korea accessible to European readers.\nThe account is invaluable precisely because its author was not a scholar: Hamel depicted what he encountered, from dwellings and punishments to the education of children and the way ordinary people treated strangers, without a theory to defend, and his sometimes mistaken judgments now tell historians as much about European assumptions as about Korea itself.",
+          "options": [
+            "mercantilism",
+            "colonialism",
+            "isolationism",
+            "militarism",
+            "feudalism"
+          ],
+          "answer": 3,
+          "key": "조선이 당시 외국인을 거의 들이지 않아 살아남은 사람들이 떠날 수 없었다고 했으니, 오랜 억류의 원인은 “쇄국” isolationism이다.",
+          "why": [
+            "① mercantilism — “중상주의”라는 뜻이다. 무역을 늘려 부를 쌓는 정책이지, 외국인을 들이지 않은 까닭이 아니다.",
+            "② colonialism — “식민주의”라는 뜻이다. 다른 땅을 차지하는 일이지, 외국인을 들이지 않은 까닭이 아니다.",
+            "③ isolationism — “쇄국, 고립주의”라는 뜻이다. 외국인을 거의 들이지 않았다는 글의 내용과 맞는다.",
+            "④ militarism — “군국주의”라는 뜻이다. 군대를 앞세우는 일이지, 외국인을 들이지 않은 까닭이 아니다.",
+            "⑤ feudalism — “봉건주의”라는 뜻이다. 땅과 신분으로 짜인 사회이지, 외국인을 들이지 않은 까닭이 아니다."
+          ],
+          "trap": "다섯 보기 모두 “~주의”로 끝나는 정치·경제 말이라 비슷해 보이지만, 글의 단서는 “외국인을 거의 들이지 않았다”는 한 줄이다.",
+          "trans": "[지문] 1653년 8월, 일본으로 가던 네덜란드 상선 스페르베르호가 제주도 앞바다에서 폭풍을 만나 부서졌다. 선원 64명 가운데 36명이 살아서 해안에 닿았는데, 그 가운데 배의 서기 헨드릭 하멜도 있었다. 글을 쓰는 훈련을 받은 적도 없고, 자기 이름이 이 항해보다 오래 남을 까닭도 없는 사람이었다. 당시 조선은 외국인을 거의 들이지 않았고, 살아남은 사람들은 떠날 수 없었다. 그들은 수도로 끌려가 군대에 딸린 뒤 나중에 지방 고을로 흩어졌고, 그곳에서 여러 해를 구경거리로 살며 때로는 빌어먹으며 살아야 했다. 1666년, 그 나라에서 13년을 보낸 뒤 하멜과 동료 일곱 명은 작은 배를 구해 나가사키로 달아났다. 네덜란드가 거점을 둔 곳이었다. 거기서 하멜은 배가 부서진 일과 자기가 갇혀 있던 나라에 대한 기록을 썼다. 억류된 여러 해 동안 받지 못한 선원들의 임금을 달라는 청구를 뒷받침하려는 뜻도 있었다. 1668년 네덜란드에서 나온 이 기록은 유럽 독자들이 볼 수 있는 한국에 대한 처음의 자세한 글 가운데 하나가 되었다. 이 기록이 값진 까닭은 바로 지은이가 학자가 아니었기 때문이다. 하멜은 집과 벌, 아이들 교육, 평범한 사람들이 낯선 사람을 대하는 모습까지, 본 것을 그대로 그렸다. 지킬 이론이 없었다. 그래서 그의 때로 틀린 판단도 이제 역사가들에게 유럽의 생각이 어땠는지 한국 자체만큼이나 알려 준다.\n\n[문항] 글에 따르면, 살아남은 사람들이 오래 갇혀 있었던 까닭은 주로 조선의 ____ 때문이다.\n[보기] ① mercantilism 중상주의 ② colonialism 식민주의 ③ isolationism 쇄국 ④ militarism 군국주의 ⑤ feudalism 봉건주의",
+          "needsKimDecision": false
+        },
+        {
+          "no": 22,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following CANNOT be inferred from the passage?",
+          "passage": "In August 1653 the Dutch merchant ship Sperwer, bound for Japan, was wrecked in a tempest off the coast of Jeju Island. Of its crew of sixty-four, thirty-six reached the shore alive, among them Hendrick Hamel, the ship's bookkeeper — a man with no training as a writer and no reason to expect that his name would outlive the voyage. Joseon at the time admitted virtually no foreigners, and the survivors were forbidden to leave. They were taken to the capital, assigned to military units, and later scattered among provincial towns, where they dwelt for years as curiosities, sometimes begging to survive.\nIn 1666, after thirteen years in the country, Hamel and seven companions contrived to obtain a small boat and escaped to Nagasaki, where the Dutch kept an outpost. There Hamel compiled an account of the shipwreck and of the realm in which he had been detained, partly to support a claim for the wages owed to the crew for the years of their captivity. Published in the Netherlands in 1668, it became one of the first thorough descriptions of Korea accessible to European readers.\nThe account is invaluable precisely because its author was not a scholar: Hamel depicted what he encountered, from dwellings and punishments to the education of children and the way ordinary people treated strangers, without a theory to defend, and his sometimes mistaken judgments now tell historians as much about European assumptions as about Korea itself.",
+          "options": [
+            "More than a third of the Sperwer's crew did not survive the wreck.",
+            "Joseon at the time strictly limited contact with foreigners.",
+            "Hamel's mistaken judgments can themselves be useful to historians.",
+            "Not all of the survivors escaped from Korea together with Hamel.",
+            "Hamel stayed in the capital for the whole of his time in Joseon."
+          ],
+          "answer": 5,
+          "key": "살아남은 사람들은 수도로 갔다가 나중에 지방 고을로 흩어졌다고 했다. 내내 수도에 머물렀다는 말은 끌어낼 수 없다.",
+          "why": [
+            "① More than a third of the Sperwer's crew did not survive the wreck. — “스페르베르호 선원 가운데 3분의 1 넘게 살아남지 못했다”는 말이다. 64명 가운데 36명만 살아남았으니 맞다.",
+            "② Joseon at the time strictly limited contact with foreigners. — “당시 조선은 외국인과 접촉을 엄격히 제한했다”는 말이다. 외국인을 거의 들이지 않았다는 글과 맞는다.",
+            "③ Hamel's mistaken judgments can themselves be useful to historians. — “하멜의 틀린 판단도 그 자체로 역사가들에게 쓸모가 있다”는 말이다. 글의 끝 단락과 맞는다.",
+            "④ Not all of the survivors escaped from Korea together with Hamel. — “살아남은 사람 모두가 하멜과 함께 한국을 빠져나간 것은 아니다”라는 말이다. 하멜을 포함해 여덟 명만 달아났으니 맞다.",
+            "⑤ Hamel stayed in the capital for the whole of his time in Joseon. — “하멜은 조선에 있는 동안 내내 수도에 머물렀다”는 말이다. 수도로 갔다가 나중에 지방 고을로 흩어졌다고 했으니 끌어낼 수 없다."
+          ],
+          "trap": "①은 숫자를 세어 봐야 한다. 64명 가운데 36명이 살았으니 28명이 죽었고, 이는 3분의 1(21명 남짓)보다 많다.",
+          "trans": "[지문] 1653년 8월, 일본으로 가던 네덜란드 상선 스페르베르호가 제주도 앞바다에서 폭풍을 만나 부서졌다. 선원 64명 가운데 36명이 살아서 해안에 닿았는데, 그 가운데 배의 서기 헨드릭 하멜도 있었다. 글을 쓰는 훈련을 받은 적도 없고, 자기 이름이 이 항해보다 오래 남을 까닭도 없는 사람이었다. 당시 조선은 외국인을 거의 들이지 않았고, 살아남은 사람들은 떠날 수 없었다. 그들은 수도로 끌려가 군대에 딸린 뒤 나중에 지방 고을로 흩어졌고, 그곳에서 여러 해를 구경거리로 살며 때로는 빌어먹으며 살아야 했다. 1666년, 그 나라에서 13년을 보낸 뒤 하멜과 동료 일곱 명은 작은 배를 구해 나가사키로 달아났다. 네덜란드가 거점을 둔 곳이었다. 거기서 하멜은 배가 부서진 일과 자기가 갇혀 있던 나라에 대한 기록을 썼다. 억류된 여러 해 동안 받지 못한 선원들의 임금을 달라는 청구를 뒷받침하려는 뜻도 있었다. 1668년 네덜란드에서 나온 이 기록은 유럽 독자들이 볼 수 있는 한국에 대한 처음의 자세한 글 가운데 하나가 되었다. 이 기록이 값진 까닭은 바로 지은이가 학자가 아니었기 때문이다. 하멜은 집과 벌, 아이들 교육, 평범한 사람들이 낯선 사람을 대하는 모습까지, 본 것을 그대로 그렸다. 지킬 이론이 없었다. 그래서 그의 때로 틀린 판단도 이제 역사가들에게 유럽의 생각이 어땠는지 한국 자체만큼이나 알려 준다.\n\n[문항] 글에서 끌어낼 수 없는 것은 무엇인가?\n[보기] ① 스페르베르호 선원 가운데 3분의 1 넘게 살아남지 못했다. ② 당시 조선은 외국인과 접촉을 엄격히 제한했다. ③ 하멜의 틀린 판단도 그 자체로 역사가들에게 쓸모가 있다. ④ 살아남은 사람 모두가 하멜과 함께 한국을 빠져나간 것은 아니다. ⑤ 하멜은 조선에 있는 동안 내내 수도에 머물렀다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 부정적 역량 (23번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "Which paragraph does NOT contribute to the main argument of the passage?",
+      "items": [
+        {
+          "no": 23,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which paragraph does NOT contribute to the main argument of the passage?",
+          "passage": "(A) In December 1817, the young poet John Keats wrote a letter to his brothers describing an attribute he believed every eminent writer possessed. He called it negative capability: the capacity for being in uncertainties, mysteries, and doubts without any irritable reaching after fact and reason.\n(B) Keats found the supreme example in Shakespeare, whose plays give voice to murderers and saints, fools and kings, without ever settling into a single verdict on them. A mediocre writer, Keats implied, cannot endure leaving a question open and hastens to resolve it, sacrificing the richness of experience for the solace of an answer.\n(C) Keats had trained as a surgeon's apprentice and qualified as an apothecary before abandoning medicine for poetry, a decision that dismayed the guardian who controlled the family's finances.\n(D) The phrase has since migrated far beyond poetry. Psychoanalysts have adopted it to denote the patience a therapist needs to sit with a patient's confusion rather than imposing an early interpretation, and instructors in design invoke it to admonish students against settling on the first workable solution.\n(E) What these uses share is a suspicion of premature certainty. Negative capability is not a refusal to think but a discipline of thinking — the willingness to let a difficulty remain difficult long enough to be understood.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": 3,
+          "key": "글은 “불확실함을 견디는 힘”이라는 개념을 소개하고(A), 셰익스피어 예(B), 다른 분야로 퍼진 쓰임(D), 공통점(E)으로 이어진다. 키츠가 의학을 그만둔 이력(C)은 이 주장에 보탬이 되지 않는 배경 단락이다.",
+          "why": [
+            "① (A) — 개념을 소개하는 단락으로, 글의 주장에 꼭 필요하다.",
+            "② (B) — 셰익스피어를 예로 들어 개념을 보여 주는 단락으로, 글의 주장에 꼭 필요하다.",
+            "③ (C) — 키츠가 의학을 그만두고 시를 택했다는 이력으로, 개념 자체나 주장에는 보탬이 되지 않는다.",
+            "④ (D) — 그 말이 다른 분야로 퍼진 쓰임을 보여 주는 단락으로, 글의 주장에 꼭 필요하다.",
+            "⑤ (E) — 여러 쓰임이 함께 가진 점을 정리하는 단락으로, 글의 주장에 꼭 필요하다."
+          ],
+          "trap": "(C)는 키츠에 대한 사실이라 글과 관계 있어 보이지만, “불확실함을 견디는 힘”이라는 주장을 펼치는 데에는 쓰이지 않는다. 배경과 근거를 가려야 한다.",
+          "trans": "[지문] (A) 1817년 12월, 젊은 시인 존 키츠는 형제들에게 보낸 편지에서 모든 뛰어난 작가가 가졌다고 믿는 재주를 말했다. 그는 그것을 부정적 역량이라 불렀다. 불확실함과 신비와 의심 속에 머물면서, 사실과 이성을 애써 찾으려 하지 않는 힘이다. (B) 키츠는 가장 좋은 예를 셰익스피어에서 찾았다. 셰익스피어의 희곡은 살인자와 성자, 바보와 왕에게 말을 주면서도 그들에 대해 하나의 판단을 내리는 데에 머물지 않는다. 못한 작가는 키츠가 말하기를, 질문을 열어 두는 것을 견디지 못하고 서둘러 답을 내서, 답이 주는 위안을 위해 경험의 풍요로움을 버린다. (C) 키츠는 외과 의사의 수습생으로 훈련받고 약사로 자격을 딴 뒤 의학을 버리고 시를 택했다. 그 선택은 집안 돈을 맡은 후견인을 실망시켰다. (D) 이 말은 그 뒤 시를 훨씬 넘어 퍼졌다. 정신분석가들은 환자의 혼란 앞에 앉아 서둘러 풀이를 내놓지 않는 치료사의 인내심을 가리키는 말로 이를 받아들였고, 디자인 선생들은 학생들에게 처음의 쓸 만한 답에 머물지 말라고 타이르며 이 말을 쓴다. (E) 이런 쓰임이 함께 가진 것은 서두른 확신에 대한 의심이다. 부정적 역량은 생각을 거부하는 것이 아니라 생각을 단련하는 것이다. 어려운 일을 오래 어렵게 둔 채 이해하려는 마음가짐이다.\n\n[문항] 글의 중심 주장에 보탬이 되지 않는 단락은 어느 것인가?\n[보기] ① (A) ② (B) ③ (C) ④ (D) ⑤ (E)",
+          "needsKimDecision": false
+        },
+        {
+          "no": 24,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following can be inferred from the passage?",
+          "passage": "(A) In December 1817, the young poet John Keats wrote a letter to his brothers describing an attribute he believed every eminent writer possessed. He called it negative capability: the capacity for being in uncertainties, mysteries, and doubts without any irritable reaching after fact and reason.\n(B) Keats found the supreme example in Shakespeare, whose plays give voice to murderers and saints, fools and kings, without ever settling into a single verdict on them. A mediocre writer, Keats implied, cannot endure leaving a question open and hastens to resolve it, sacrificing the richness of experience for the solace of an answer.\n(C) Keats had trained as a surgeon's apprentice and qualified as an apothecary before abandoning medicine for poetry, a decision that dismayed the guardian who controlled the family's finances.\n(D) The phrase has since migrated far beyond poetry. Psychoanalysts have adopted it to denote the patience a therapist needs to sit with a patient's confusion rather than imposing an early interpretation, and instructors in design invoke it to admonish students against settling on the first workable solution.\n(E) What these uses share is a suspicion of premature certainty. Negative capability is not a refusal to think but a discipline of thinking — the willingness to let a difficulty remain difficult long enough to be understood.",
+          "options": [
+            "Keats believed that Shakespeare's plays lacked moral seriousness because they never judged their characters.",
+            "Negative capability means refusing to think about difficult problems until they resolve themselves.",
+            "Keats prized tolerating open questions over supplying quick answers.",
+            "Psychoanalysts were the first to use the phrase negative capability, long before Keats did.",
+            "Keats regarded medicine as a more respectable career than poetry and later returned to it."
+          ],
+          "answer": 3,
+          "key": "키츠는 질문을 열어 두지 못하고 서둘러 답을 내는 작가를 “못한 작가”라 했고, 끝 단락은 확실성을 서두르지 않는 태도로 정리한다. 열린 질문을 견디는 힘을 더 높이 쳤다는 것을 끌어낼 수 있다.",
+          "why": [
+            "① Keats believed that Shakespeare's plays lacked moral seriousness because they never judged their characters. — “키츠는 셰익스피어의 희곡이 등장인물을 판단하지 않으므로 도덕적 진지함이 없다고 믿었다”는 말이다. 글은 이를 최고의 예로 들었으니 반대이다.",
+            "② Negative capability means refusing to think about difficult problems until they resolve themselves. — “부정적 역량은 어려운 문제가 저절로 풀릴 때까지 생각하기를 거부하는 것이다”라는 말이다. 글은 생각을 거부하는 것이 아니라고 분명히 했다.",
+            "③ Keats prized tolerating open questions over supplying quick answers. — “키츠는 서둘러 답을 내는 것보다 열린 질문을 견디는 것을 더 높이 쳤다”는 말이다. 글의 내용과 맞는다.",
+            "④ Psychoanalysts were the first to use the phrase negative capability, long before Keats did. — “정신분석가들이 키츠보다 훨씬 먼저 이 말을 처음 썼다”는 말이다. 말을 만든 사람은 키츠이다.",
+            "⑤ Keats regarded medicine as a more respectable career than poetry and later returned to it. — “키츠는 의학을 시보다 더 떳떳한 일로 여겨 나중에 의학으로 돌아갔다”는 말이다. 글에 없는 내용이다."
+          ],
+          "trap": "②는 끝 단락의 “not a refusal to think(생각을 거부하는 것이 아니다)”를 뒤집은 말이다. “생각하지 않는다”와 “서둘러 답하지 않는다”는 다르다.",
+          "trans": "[지문] (A) 1817년 12월, 젊은 시인 존 키츠는 형제들에게 보낸 편지에서 모든 뛰어난 작가가 가졌다고 믿는 재주를 말했다. 그는 그것을 부정적 역량이라 불렀다. 불확실함과 신비와 의심 속에 머물면서, 사실과 이성을 애써 찾으려 하지 않는 힘이다. (B) 키츠는 가장 좋은 예를 셰익스피어에서 찾았다. 셰익스피어의 희곡은 살인자와 성자, 바보와 왕에게 말을 주면서도 그들에 대해 하나의 판단을 내리는 데에 머물지 않는다. 못한 작가는 키츠가 말하기를, 질문을 열어 두는 것을 견디지 못하고 서둘러 답을 내서, 답이 주는 위안을 위해 경험의 풍요로움을 버린다. (C) 키츠는 외과 의사의 수습생으로 훈련받고 약사로 자격을 딴 뒤 의학을 버리고 시를 택했다. 그 선택은 집안 돈을 맡은 후견인을 실망시켰다. (D) 이 말은 그 뒤 시를 훨씬 넘어 퍼졌다. 정신분석가들은 환자의 혼란 앞에 앉아 서둘러 풀이를 내놓지 않는 치료사의 인내심을 가리키는 말로 이를 받아들였고, 디자인 선생들은 학생들에게 처음의 쓸 만한 답에 머물지 말라고 타이르며 이 말을 쓴다. (E) 이런 쓰임이 함께 가진 것은 서두른 확신에 대한 의심이다. 부정적 역량은 생각을 거부하는 것이 아니라 생각을 단련하는 것이다. 어려운 일을 오래 어렵게 둔 채 이해하려는 마음가짐이다.\n\n[문항] 글에서 끌어낼 수 있는 것은 무엇인가?\n[보기] ① 키츠는 셰익스피어의 희곡이 등장인물을 판단하지 않으므로 도덕적 진지함이 없다고 믿었다. ② 부정적 역량은 어려운 문제가 저절로 풀릴 때까지 생각하기를 거부하는 것이다. ③ 키츠는 서둘러 답을 내는 것보다 열린 질문을 견디는 것을 더 높이 쳤다. ④ 정신분석가들이 키츠보다 훨씬 먼저 이 말을 처음 썼다. ⑤ 키츠는 의학을 시보다 더 떳떳한 일로 여겨 나중에 의학으로 돌아갔다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 스마트폰 약속 (25번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "Which of the following best describes the tone of the passage?",
+      "items": [
+        {
+          "no": 25,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following best describes the tone of the passage?",
+          "passage": "Last spring, a dozen parents in my daughter's class met in a school gym and signed a short pledge: none of us would give our children a smartphone before the age of fourteen. It was not an act of nostalgia, since most of us work on screens all day and rely on them more than we care to concede. What united us was a more basic fear — that whichever family held out alone would be turning its child into an outcast.\nThat fear is the engine of the whole problem, for few parents I know genuinely want their eleven-year-olds carrying a device that offers endless video and the ceaseless judgment of classmates. They give in because everyone else seems to be giving in, and a pact, by binding families to one another, breaks that spiral, which is why comparable agreements have proliferated among parents in Britain and elsewhere since 2024, when the social psychologist Jonathan Haidt's book The Anxious Generation drew considerable attention to escalating anxiety among adolescents.\nI do not contend that the evidence is conclusive; researchers still dispute how much of that surge can be attributed to smartphones. Nor is our pledge a ban on technology, since our children can still text from a rudimentary phone and use the family computer. But I would rather we err on the side of a prolonged childhood than discover, belatedly, that the skeptics were mistaken. Waiting, after all, can be undone. A lost childhood cannot.",
+          "options": [
+            "sardonic",
+            "earnest",
+            "nostalgic",
+            "detached",
+            "alarmist"
+          ],
+          "answer": 2,
+          "key": "글쓴이는 약속을 진지하게 옹호하면서도 증거가 아직 확실하지 않다고 인정하고, 기술을 금지하는 것도 아니라고 선을 긋는다. 어조는 “진지한” earnest이다.",
+          "why": [
+            "① sardonic — “비꼬는”이라는 뜻이다. 글쓴이는 약속을 비꼬지 않고 진지하게 옹호한다.",
+            "② earnest — “진지한”이라는 뜻이다. 약속을 옹호하면서도 증거의 한계를 인정하는 태도와 맞는다.",
+            "③ nostalgic — “옛날을 그리워하는”이라는 뜻이다. 글쓴이는 옛날이 그리워서가 아니라고 직접 밝혔다.",
+            "④ detached — “거리를 두는, 무심한”이라는 뜻이다. 글쓴이는 약속에 직접 서명했고 자기 의견을 분명히 말한다.",
+            "⑤ alarmist — “공포를 부추기는”이라는 뜻이다. 글쓴이는 증거가 확실하지 않다고 인정하며 차분하게 말한다."
+          ],
+          "trap": "글쓴이가 두려움을 말하므로 alarmist가 끌릴 수 있지만, 그는 증거가 확실하지 않다고 인정하고 금지하자는 말도 하지 않는다. 두려움의 이유를 차분히 밝히는 글이다.",
+          "trans": "[지문] 지난 봄, 우리 딸 반 학부모 열두 명이 학교 체육관에서 만나 짧은 약속에 서명했다. 우리 가운데 누구도 열네 살이 되기 전에 아이에게 스마트폰을 주지 않겠다는 약속이었다. 옛날이 그리워서 한 일이 아니었다. 우리 대부분은 하루 종일 화면 앞에서 일하고, 화면에 기대는 것을 인정하고 싶지 않을 만큼 기대고 있기 때문이다. 우리를 하나로 묶은 것은 더 바탕에 있는 두려움이었다. 혼자 끝까지 버티는 집은 아이를 따돌림받는 아이로 만들 것이라는 두려움이었다. 그 두려움이 이 문제 전체를 굴리는 힘이다. 내가 아는 학부모 가운데 열한 살 아이가 끝없는 영상과 급우들의 쉴 새 없는 판단을 담은 기계를 들고 다니기를 진심으로 바라는 사람은 거의 없기 때문이다. 그들은 남들도 다 양보하는 것 같아 양보한다. 약속은 집들을 서로 묶어 그 소용돌이를 끊는다. 그래서 비슷한 약속이 2024년부터 영국과 다른 나라 학부모들 사이에 퍼졌다. 사회심리학자 조너선 하이트의 책 『불안한 세대』가 청소년 사이에 커지는 불안에 많은 관심을 끌었던 해이다. 증거가 확실하다고 나는 주장하지 않는다. 연구자들은 그 커짐 가운데 얼마를 스마트폰 탓으로 돌릴 수 있는지 아직 다투고 있다. 또 우리 약속은 기술을 금지하는 것이 아니다. 아이들은 아직 간단한 전화기로 문자를 주고받을 수 있고 집 컴퓨터를 쓸 수 있기 때문이다. 하지만 나는 회의론자들이 틀렸다는 것을 뒤늦게 알게 되는 것보다, 차라리 어린 시절을 오래 두는 쪽으로 잘못 판단하고 싶다. 기다리는 일은 되돌릴 수 있다. 잃어버린 어린 시절은 되돌릴 수 없다.\n\n[문항] 이 글의 어조를 가장 잘 말한 것은 무엇인가?\n[보기] ① sardonic 비꼬는 ② earnest 진지한 ③ nostalgic 옛날을 그리워하는 ④ detached 거리를 두는 ⑤ alarmist 공포를 부추기는",
+          "needsKimDecision": false
+        },
+        {
+          "no": 26,
+          "points": 4,
+          "type": "독해",
+          "stem": "Who is most likely the author of the passage?",
+          "passage": "Last spring, a dozen parents in my daughter's class met in a school gym and signed a short pledge: none of us would give our children a smartphone before the age of fourteen. It was not an act of nostalgia, since most of us work on screens all day and rely on them more than we care to concede. What united us was a more basic fear — that whichever family held out alone would be turning its child into an outcast.\nThat fear is the engine of the whole problem, for few parents I know genuinely want their eleven-year-olds carrying a device that offers endless video and the ceaseless judgment of classmates. They give in because everyone else seems to be giving in, and a pact, by binding families to one another, breaks that spiral, which is why comparable agreements have proliferated among parents in Britain and elsewhere since 2024, when the social psychologist Jonathan Haidt's book The Anxious Generation drew considerable attention to escalating anxiety among adolescents.\nI do not contend that the evidence is conclusive; researchers still dispute how much of that surge can be attributed to smartphones. Nor is our pledge a ban on technology, since our children can still text from a rudimentary phone and use the family computer. But I would rather we err on the side of a prolonged childhood than discover, belatedly, that the skeptics were mistaken. Waiting, after all, can be undone. A lost childhood cannot.",
+          "options": [
+            "pediatrician",
+            "legislator",
+            "researcher",
+            "parent",
+            "teacher"
+          ],
+          "answer": 4,
+          "key": "“우리 딸 반 학부모 열두 명”과 함께 약속에 서명했다고 1인칭으로 쓴 글이므로 글쓴이는 “학부모” parent이다.",
+          "why": [
+            "① pediatrician — “소아과 의사”라는 뜻이다. 글쓴이는 의사로 나온 적이 없다.",
+            "② legislator — “법 만드는 사람”이라는 뜻이다. 글쓴이는 법을 만들자는 말이 아니라 학부모끼리의 약속을 말한다.",
+            "③ researcher — “연구자”라는 뜻이다. 글쓴이는 증거가 아직 정리되지 않았다고 했으니 연구자가 아니다.",
+            "④ parent — “학부모”라는 뜻이다. 딸 반 학부모들과 함께 약속에 서명했다고 썼다.",
+            "⑤ teacher — “선생님”이라는 뜻이다. 학교 체육관은 모인 장소일 뿐이고, 글쓴이는 선생님이 아니다."
+          ],
+          "trap": "하이트의 책과 연구를 인용하므로 researcher가 끌릴 수 있지만, 글쓴이는 연구 결과를 전하는 학부모이지 연구자 자신이 아니다.",
+          "trans": "[지문] 지난 봄, 우리 딸 반 학부모 열두 명이 학교 체육관에서 만나 짧은 약속에 서명했다. 우리 가운데 누구도 열네 살이 되기 전에 아이에게 스마트폰을 주지 않겠다는 약속이었다. 옛날이 그리워서 한 일이 아니었다. 우리 대부분은 하루 종일 화면 앞에서 일하고, 화면에 기대는 것을 인정하고 싶지 않을 만큼 기대고 있기 때문이다. 우리를 하나로 묶은 것은 더 바탕에 있는 두려움이었다. 혼자 끝까지 버티는 집은 아이를 따돌림받는 아이로 만들 것이라는 두려움이었다. 그 두려움이 이 문제 전체를 굴리는 힘이다. 내가 아는 학부모 가운데 열한 살 아이가 끝없는 영상과 급우들의 쉴 새 없는 판단을 담은 기계를 들고 다니기를 진심으로 바라는 사람은 거의 없기 때문이다. 그들은 남들도 다 양보하는 것 같아 양보한다. 약속은 집들을 서로 묶어 그 소용돌이를 끊는다. 그래서 비슷한 약속이 2024년부터 영국과 다른 나라 학부모들 사이에 퍼졌다. 사회심리학자 조너선 하이트의 책 『불안한 세대』가 청소년 사이에 커지는 불안에 많은 관심을 끌었던 해이다. 증거가 확실하다고 나는 주장하지 않는다. 연구자들은 그 커짐 가운데 얼마를 스마트폰 탓으로 돌릴 수 있는지 아직 다투고 있다. 또 우리 약속은 기술을 금지하는 것이 아니다. 아이들은 아직 간단한 전화기로 문자를 주고받을 수 있고 집 컴퓨터를 쓸 수 있기 때문이다. 하지만 나는 회의론자들이 틀렸다는 것을 뒤늦게 알게 되는 것보다, 차라리 어린 시절을 오래 두는 쪽으로 잘못 판단하고 싶다. 기다리는 일은 되돌릴 수 있다. 잃어버린 어린 시절은 되돌릴 수 없다.\n\n[문항] 글쓴이는 가장 어떤 사람일까?\n[보기] ① pediatrician 소아과 의사 ② legislator 법 만드는 사람 ③ researcher 연구자 ④ parent 학부모 ⑤ teacher 선생님",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 대사들 (27번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "Which of the following best fills in blanks (A), (B), and (C)?",
+      "items": [
+        {
+          "no": 27,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following best fills in blanks (A), (B), and (C)?",
+          "passage": "Few paintings so thoroughly defeat the (A) ____ glance as Hans Holbein's The Ambassadors, painted in 1533 and now in the National Gallery in London. Visitors who stand directly in front of it behold two sumptuously attired young Frenchmen posed beside a set of shelves cluttered with objects that proclaim learning and affluence: a celestial globe, a terrestrial globe, sundials, a book of arithmetic, a hymnbook, and a lute. Across the floor at the men's feet, however, stretches an eerie pale shape that looks at first like a smear or a bone. Only when the viewer walks to the side of the painting and looks back at an oblique angle does the shape (B) ____ into a human skull.\nThe technique, called anamorphosis, deliberately distorts an image so that it can be seen correctly only from one viewpoint. Holbein used it to convey a message that the remainder of the picture seems contrived to conceal: the instruments and books celebrate human knowledge, but the skull reminds the viewer that death awaits every scholar and statesman, however accomplished, and even the lute, on close inspection, has a snapped string — a conventional emblem of discord.\nSome historians speculate that the painting was meant to hang beside a doorway or staircase, so that people leaving the room would glimpse the skull as they passed. If so, the effect was carefully (C) ____: the viewer, having admired the splendor of worldly achievement face to face, would discover its limits only on turning away.",
+          "options": [
+            "casual — resolve — staged",
+            "casual — dissolve — accidental",
+            "patient — resolve — accidental",
+            "patient — dissolve — staged",
+            "casual — fade — random"
+          ],
+          "answer": 1,
+          "key": "(A) 글 전체가 정면에서 보면 해골을 놓치고 옆으로 가서야 보인다고 하니, 이 그림이 무너뜨리는 것은 “대충 보는” casual 눈길이다. (B) 앞에서 처음엔 얼룩이나 뼈처럼 보인다고 했으니 비스듬히 보면 해골로 “또렷해진다” resolve into이다. (C) 뒤의 설명처럼 돌아설 때에야 한계를 깨닫게 짰다면 그 효과는 치밀하게 “연출된” staged 것이다.",
+          "why": [
+            "① casual — resolve — staged — (A) 대충 보는 눈길, (B) 해골로 또렷해지는 모양, (C) 치밀하게 연출된 효과로 모두 글과 맞는다.",
+            "② casual — dissolve — accidental — (B)가 틀리다. 모양이 “사라지는” 것이 아니라 해골로 “또렷해지는” 것이다. (C)도 틀리다. 우연이 아니라 치밀하게 짠 것이다.",
+            "③ patient — resolve — accidental — (A)가 틀리다. 그림이 무너뜨리는 것은 “인내심 있는” 눈길이 아니라 “대충 보는” 눈길이다.",
+            "④ patient — dissolve — staged — (A)와 (B)가 틀리다.",
+            "⑤ casual — fade — random — (B)와 (C)가 틀리다. 모양이 “바래는” 것이 아니라 또렷해지고, 효과는 “무작위”가 아니라 연출된 것이다."
+          ],
+          "trap": "(B)는 “does the shape ~ into a skull(그 모양이 해골로 ~한다)” 꼴이다. 얼룩처럼 보이던 모양이 해골로 “또렷해진다”는 말이 되어야 한다.",
+          "trans": "[지문] 한스 홀바인의 『대사들』만큼 (A) 대충 보는 눈길을 철저히 무너뜨리는 그림은 드물다. 1533년에 그렸고 지금 런던 내셔널 갤러리에 있다. 정면에서 서서 보는 사람은 호화롭게 차려입은 두 젊은 프랑스인을 본다. 배우고 부유함을 알리는 물건들로 어지러운 선반 곁에 서 있다. 천체 지구의, 땅의 지구의, 해시계, 산수 책, 찬송가 책, 류트이다. 그런데 두 사람 발치의 바닥에는 처음에는 얼룩이나 뼈처럼 보이는 으스스한 옅은 모양이 길게 뻗어 있다. 보는 사람이 그림 옆으로 걸어가 비스듬한 각도로 다시 볼 때에야 그 모양은 (B) 사람의 해골로 또렷해진다. 아나모르포시스라 부르는 이 기법은 그림을 일부러 비틀어서 하나의 자리에서만 바르게 볼 수 있게 한다. 홀바인은 이를 써서 그림의 나머지가 감추려는 듯한 말을 전했다. 도구와 책은 사람의 앎을 기리지만, 해골은 아무리 뛰어난 학자나 정치가라도 죽음이 기다린다는 것을 일깨운다. 류트도 가까이 보면 줄 하나가 끊어져 있다. 불화의 오랜 상징이다. 일부 역사가들은 이 그림이 문이나 계단 곁에 걸렸으리라 짐작한다. 방을 나가는 사람들이 지나가며 해골을 언뜻 보게 하려는 뜻이었을 것이다. 그렇다면 그 효과는 치밀하게 (C) 연출된 것이다. 보는 사람은 세상의 성취가 빛나는 모습을 마주 보고 감탄한 뒤, 돌아설 때에야 그 한계를 깨닫게 된다.\n\n[문항] 빈칸 (A), (B), (C)에 가장 잘 들어갈 말은 무엇인가?\n[보기] ① casual 대충 보는 — resolve 또렷해지다 — staged 연출된 ② casual 대충 보는 — dissolve 사라지다 — accidental 우연한 ③ patient 인내심 있는 — resolve 또렷해지다 — accidental 우연한 ④ patient 인내심 있는 — dissolve 사라지다 — staged 연출된 ⑤ casual 대충 보는 — fade 바래다 — random 무작위의",
+          "needsKimDecision": false
+        },
+        {
+          "no": 28,
+          "points": 4,
+          "type": "독해",
+          "stem": "Which of the following can be inferred from the passage?",
+          "passage": "Few paintings so thoroughly defeat the (A) ____ glance as Hans Holbein's The Ambassadors, painted in 1533 and now in the National Gallery in London. Visitors who stand directly in front of it behold two sumptuously attired young Frenchmen posed beside a set of shelves cluttered with objects that proclaim learning and affluence: a celestial globe, a terrestrial globe, sundials, a book of arithmetic, a hymnbook, and a lute. Across the floor at the men's feet, however, stretches an eerie pale shape that looks at first like a smear or a bone. Only when the viewer walks to the side of the painting and looks back at an oblique angle does the shape (B) ____ into a human skull.\nThe technique, called anamorphosis, deliberately distorts an image so that it can be seen correctly only from one viewpoint. Holbein used it to convey a message that the remainder of the picture seems contrived to conceal: the instruments and books celebrate human knowledge, but the skull reminds the viewer that death awaits every scholar and statesman, however accomplished, and even the lute, on close inspection, has a snapped string — a conventional emblem of discord.\nSome historians speculate that the painting was meant to hang beside a doorway or staircase, so that people leaving the room would glimpse the skull as they passed. If so, the effect was carefully (C) ____: the viewer, having admired the splendor of worldly achievement face to face, would discover its limits only on turning away.",
+          "options": [
+            "The full meaning of the painting depends partly on where exactly the viewer stands.",
+            "Holbein added the skull by accident while correcting an error.",
+            "The objects on the shelves were meant to mock learning as worthless.",
+            "The skull is clearly visible to anyone standing in front of the painting.",
+            "Holbein painted several other works using the same distorting technique."
+          ],
+          "answer": 1,
+          "key": "해골은 옆에서 비스듬히 볼 때만 드러나고, 그래야 지식과 부 뒤의 죽음이라는 뜻이 완성된다. 보는 자리에 따라 그림의 뜻이 달라진다는 추론이 맞다.",
+          "why": [
+            "① The full meaning of the painting depends partly on where exactly the viewer stands. — “그림의 온전한 뜻은 보는 사람이 정확히 어디에 서 있는지에 부분적으로 달려 있다”는 말이다. 해골이 비스듬히 볼 때만 드러나니 맞다.",
+            "② Holbein added the skull by accident while correcting an error. — “홀바인은 실수를 고치다가 우연히 해골을 더했다”는 말이다. 글은 그 효과가 치밀하게 연출된 것이라고 했다.",
+            "③ The objects on the shelves were meant to mock learning as worthless. — “선반 위 물건들은 배움을 쓸모없다고 조롱하려고 둔 것이다”라는 말이다. 글은 도구와 책이 사람의 앎을 기린다고 했다.",
+            "④ The skull is clearly visible to anyone standing in front of the painting. — “해골은 그림 정면에 선 누구에게나 또렷하게 보인다”는 말이다. 정면에서는 얼룩처럼 보일 뿐이다.",
+            "⑤ Holbein painted several other works using the same distorting technique. — “홀바인은 같은 비틀기 기법으로 다른 작품을 여러 점 그렸다”는 말이다. 글에 없는 내용이다."
+          ],
+          "trap": "③은 해골의 뜻(죽음이 기다린다)을 선반 위 물건에까지 잘못 넓힌 말이다. 물건들은 앎을 기리고, 해골이 그 한계를 보여 준다.",
+          "trans": "[지문] 한스 홀바인의 『대사들』만큼 (A) 대충 보는 눈길을 철저히 무너뜨리는 그림은 드물다. 1533년에 그렸고 지금 런던 내셔널 갤러리에 있다. 정면에서 서서 보는 사람은 호화롭게 차려입은 두 젊은 프랑스인을 본다. 배우고 부유함을 알리는 물건들로 어지러운 선반 곁에 서 있다. 천체 지구의, 땅의 지구의, 해시계, 산수 책, 찬송가 책, 류트이다. 그런데 두 사람 발치의 바닥에는 처음에는 얼룩이나 뼈처럼 보이는 으스스한 옅은 모양이 길게 뻗어 있다. 보는 사람이 그림 옆으로 걸어가 비스듬한 각도로 다시 볼 때에야 그 모양은 (B) 사람의 해골로 또렷해진다. 아나모르포시스라 부르는 이 기법은 그림을 일부러 비틀어서 하나의 자리에서만 바르게 볼 수 있게 한다. 홀바인은 이를 써서 그림의 나머지가 감추려는 듯한 말을 전했다. 도구와 책은 사람의 앎을 기리지만, 해골은 아무리 뛰어난 학자나 정치가라도 죽음이 기다린다는 것을 일깨운다. 류트도 가까이 보면 줄 하나가 끊어져 있다. 불화의 오랜 상징이다. 일부 역사가들은 이 그림이 문이나 계단 곁에 걸렸으리라 짐작한다. 방을 나가는 사람들이 지나가며 해골을 언뜻 보게 하려는 뜻이었을 것이다. 그렇다면 그 효과는 치밀하게 (C) 연출된 것이다. 보는 사람은 세상의 성취가 빛나는 모습을 마주 보고 감탄한 뒤, 돌아설 때에야 그 한계를 깨닫게 된다.\n\n[문항] 글에서 끌어낼 수 있는 것은 무엇인가?\n[보기] ① 그림의 온전한 뜻은 보는 사람이 정확히 어디에 서 있는지에 부분적으로 달려 있다. ② 홀바인은 실수를 고치다가 우연히 해골을 더했다. ③ 선반 위 물건들은 배움을 쓸모없다고 조롱하려고 둔 것이다. ④ 해골은 그림 정면에 선 누구에게나 또렷하게 보인다. ⑤ 홀바인은 같은 비틀기 기법으로 다른 작품을 여러 점 그렸다.",
+          "needsKimDecision": false
+        }
+      ]
+    },
+    {
+      "label": "독해 · 종자 저장고 (29번)",
+      "kind": "reading",
+      "kind_label": "독해",
+      "part": "독해",
+      "points": 8,
+      "instr": "According to the speaker, the vault is best understood as a form of ____.",
+      "items": [
+        {
+          "no": 29,
+          "points": 4,
+          "type": "독해",
+          "stem": "According to the speaker, the vault is best understood as a form of ____.",
+          "passage": "What would you do with something the whole world could not afford to lose? Before I talk about my own work, I want to tell you about a building most of you will never visit. It is carved into a mountain on Spitsbergen, an island in the Norwegian Arctic about thirteen hundred kilometers from the North Pole, and since it opened in 2008 the Svalbard Global Seed Vault has received duplicate samples of crop seeds from gene banks around the world — well over a million of them by now — and safeguarded them in chambers kept at about minus eighteen degrees Celsius.\nPeople sometimes dub it the doomsday vault, as if it were waiting for the end of the world. The truth is less sensational and more pragmatic: in 2015, researchers whose gene bank near Aleppo had been disrupted by the Syrian civil war asked for some of their deposited seeds back; they used them to rebuild their collections in Lebanon and Morocco, and later returned fresh samples to the mountain. The vault, in other words, worked exactly as intended: not as a monument to catastrophe but as an ordinary backup copy.\nI tell you this story because many of you are about to embark on careers in agriculture and science, and you will be tempted to think that consequential work must be glamorous. Most of it is not. It is painstaking, repetitive, and easy to overlook, like labeling a box of seeds and placing it on a cold shelf in case someone, someday, needs it.",
+          "options": [
+            "monument",
+            "museum",
+            "laboratory",
+            "fortress",
+            "insurance"
+          ],
+          "answer": 5,
+          "key": "연사는 저장고가 재앙의 기념물이 아니라 평범한 백업이며, 끝 문장처럼 “언젠가 누군가 필요할 때를 대비해” 두는 것이라고 했다. 그 성격을 한 낱말로 끌어올리면 “보험” insurance이다.",
+          "why": [
+            "① monument — “기념물”이라는 뜻이다. 연사는 저장고가 재앙의 기념물이 “아니라”고 직접 말했다.",
+            "② museum — “박물관”이라는 뜻이다. 종자를 전시하는 곳이 아니라 보관하는 곳이다.",
+            "③ laboratory — “실험실”이라는 뜻이다. 연구를 하는 곳이 아니라 보관하는 곳이다.",
+            "④ fortress — “요새”라는 뜻이다. 적을 막는 곳이 아니라 종자를 맡아 두는 곳이다.",
+            "⑤ insurance — “보험”이라는 뜻이다. 나중에 필요할 때를 대비해 맡아 두는 백업이라는 말과 맞는다."
+          ],
+          "trap": "monument는 글에 그대로 나오지만, 연사는 그것을 부정하는 말로 썼다. 글에 나온 낱말이라고 답이 되는 것은 아니다.",
+          "trans": "[지문] 세상 전체가 잃어서는 안 될 물건이 있다면 여러분은 그것을 어떻게 하겠습니까? 제 일 이야기를 하기 전에, 여러분 대부분은 가 본 적도 없을 건물을 이야기하고 싶습니다. 북극에서 1300킬로미터쯤 떨어진 노르웨이 북극의 스발바르 섬 산을 파서 만든 건물입니다. 2008년에 문을 연 뒤 스발바르 세계 종자 저장고는 세계 각지의 유전자 은행에서 보낸 작물 종자의 복사본을 받아 왔다. 지금은 백만 개가 훨씬 넘습니다. 섭씨 영하 18도쯤으로 유지되는 방에 보관합니다. 사람들은 때로 이곳을 종말의 저장고라 부릅니다. 마치 세상 끝을 기다리는 듯합니다. 사실은 덜 자극적이고 더 실제적입니다. 2015년, 시리아 내전으로 알레포 근처 유전자 은행이 망가진 연구자들이 맡겨 두었던 종자 일부를 돌려 달라고 했습니다. 그들은 그 종자로 레바논과 모로코에서 자기 모음을 다시 세웠고, 나중에 새 종자를 산으로 돌려보냈습니다. 다시 말해 저장고는 의도한 대로 정확히 일했습니다. 재앙의 기념물이 아니라 평범한 백업 복사본으로서 말입니다. 여러분 가운데 많은 사람이 농업과 과학 분야에서 일을 시작하려 하기 때문에 이 이야기를 들려줍니다. 중요한 일은 멋져야 한다고 생각하고 싶어질 것입니다. 대부분은 그렇지 않습니다. 꼼꼼하고, 반복적이고, 눈에 잘 띄지 않는 일입니다. 종자 상자에 이름표를 붙여 차가운 선반에 올려 두는 일과 같습니다. 언젠가 누군가 필요로 할 때를 대비해서 말입니다.\n\n[문항] 연사에 따르면, 이 저장고는 가장 어떤 것으로 이해해야 하는가?\n[보기] ① monument 기념물 ② museum 박물관 ③ laboratory 실험실 ④ fortress 요새 ⑤ insurance 보험",
+          "needsKimDecision": false
+        },
+        {
+          "no": 30,
+          "points": 4,
+          "type": "독해",
+          "stem": "What kind of text is the passage most likely taken from?",
+          "passage": "What would you do with something the whole world could not afford to lose? Before I talk about my own work, I want to tell you about a building most of you will never visit. It is carved into a mountain on Spitsbergen, an island in the Norwegian Arctic about thirteen hundred kilometers from the North Pole, and since it opened in 2008 the Svalbard Global Seed Vault has received duplicate samples of crop seeds from gene banks around the world — well over a million of them by now — and safeguarded them in chambers kept at about minus eighteen degrees Celsius.\nPeople sometimes dub it the doomsday vault, as if it were waiting for the end of the world. The truth is less sensational and more pragmatic: in 2015, researchers whose gene bank near Aleppo had been disrupted by the Syrian civil war asked for some of their deposited seeds back; they used them to rebuild their collections in Lebanon and Morocco, and later returned fresh samples to the mountain. The vault, in other words, worked exactly as intended: not as a monument to catastrophe but as an ordinary backup copy.\nI tell you this story because many of you are about to embark on careers in agriculture and science, and you will be tempted to think that consequential work must be glamorous. Most of it is not. It is painstaking, repetitive, and easy to overlook, like labeling a box of seeds and placing it on a cold shelf in case someone, someday, needs it.",
+          "options": [
+            "editorial",
+            "report",
+            "memoir",
+            "brochure",
+            "speech"
+          ],
+          "answer": 5,
+          "key": "청중에게 질문을 던지며 시작하고, “제 일 이야기를 하기 전에”라고 말을 꺼낸 뒤, 곧 농업·과학 분야로 나갈 “여러분”에게 교훈을 건네며 끝난다. 학생들 앞에서 한 “연설” speech이다.",
+          "why": [
+            "① editorial — “사설”이라는 뜻이다. 신문에 실리는 의견 글이 아니라 청중 앞에서 한 말이다.",
+            "② report — “보고서”라는 뜻이다. 온도 같은 사실은 이야기의 배경일 뿐이고, 글은 청중에게 말을 건네는 글이다.",
+            "③ memoir — “회고록”이라는 뜻이다. 자기 삶을 적은 글이 아니라 청중에게 교훈을 건네는 말이다.",
+            "④ brochure — “안내 책자”라는 뜻이다. 정보를 알리는 인쇄물이 아니라 청중 앞에서 한 말이다.",
+            "⑤ speech — “연설”이라는 뜻이다. 질문으로 시작해 “여러분”에게 말을 건네며 끝나는 글이다."
+          ],
+          "trap": "온도나 종자 개수 같은 사실이 많으므로 report가 끌릴 수 있지만, 글의 짜임은 “여러분”에게 말을 건네는 연설이다. 사실은 교훈을 위한 배경이다.",
+          "trans": "[지문] 세상 전체가 잃어서는 안 될 물건이 있다면 여러분은 그것을 어떻게 하겠습니까? 제 일 이야기를 하기 전에, 여러분 대부분은 가 본 적도 없을 건물을 이야기하고 싶습니다. 북극에서 1300킬로미터쯤 떨어진 노르웨이 북극의 스발바르 섬 산을 파서 만든 건물입니다. 2008년에 문을 연 뒤 스발바르 세계 종자 저장고는 세계 각지의 유전자 은행에서 보낸 작물 종자의 복사본을 받아 왔다. 지금은 백만 개가 훨씬 넘습니다. 섭씨 영하 18도쯤으로 유지되는 방에 보관합니다. 사람들은 때로 이곳을 종말의 저장고라 부릅니다. 마치 세상 끝을 기다리는 듯합니다. 사실은 덜 자극적이고 더 실제적입니다. 2015년, 시리아 내전으로 알레포 근처 유전자 은행이 망가진 연구자들이 맡겨 두었던 종자 일부를 돌려 달라고 했습니다. 그들은 그 종자로 레바논과 모로코에서 자기 모음을 다시 세웠고, 나중에 새 종자를 산으로 돌려보냈습니다. 다시 말해 저장고는 의도한 대로 정확히 일했습니다. 재앙의 기념물이 아니라 평범한 백업 복사본으로서 말입니다. 여러분 가운데 많은 사람이 농업과 과학 분야에서 일을 시작하려 하기 때문에 이 이야기를 들려줍니다. 중요한 일은 멋져야 한다고 생각하고 싶어질 것입니다. 대부분은 그렇지 않습니다. 꼼꼼하고, 반복적이고, 눈에 잘 띄지 않는 일입니다. 종자 상자에 이름표를 붙여 차가운 선반에 올려 두는 일과 같습니다. 언젠가 누군가 필요로 할 때를 대비해서 말입니다.\n\n[문항] 이 글은 가장 어떤 종류의 글에서 가져온 것일까?\n[보기] ① editorial 사설 ② report 보고서 ③ memoir 회고록 ④ brochure 안내 책자 ⑤ speech 연설",
+          "needsKimDecision": false
+        }
+      ]
+    }
+  ]
+}

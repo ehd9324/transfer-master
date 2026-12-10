@@ -1,0 +1,1138 @@
+{
+ "school": "gachon",
+ "schoolKo": "가천대",
+ "year": 2027,
+ "kind": "mock",
+ "total": 40,
+ "minutes": 60,
+ "maxScore": 100,
+ "penalty": 0,
+ "choices": 4,
+ "pointNote": "은행 points 기준: 1~8번 각 1.2점, 9~13번 각 2.1점, 14~21번 각 2.4점, 22~31번 각 3.1점, 32~40번 각 3.3점. 합계 9.6+10.5+19.2+31+29.7=100점. 페이지 표기(1~8번 1.2점, 9~13번 2.1점, 14~21번 2.4점, 22~31번 3.1점, 32~40번 3.3점)와 일치. 오답 감점 없음 (2026학년도 모집요강 기준, 페이지 FAQ 확인).",
+ "source": "dailyfreetoolbox 2027 예상 모의고사 (사이트 제공)",
+ "sourceDetail": "기출 유형을 분석해 새로 만든 연습문제입니다. 실제 기출이 아니고, 학원의 '적중 예상' 상품도 아닙니다. 출처: dailyfreetoolbox.com/transfer-gachon",
+ "answerGrade": "사이트 제공",
+ "answerSource": "dailyfreetoolbox 은행 정답 (사이트 제공 정답, 공식 정답 아님)",
+ "blocks": [
+  {
+   "label": "어휘 (1~8번)",
+   "kind": "vocab",
+   "kind_label": "어휘",
+   "part": "어휘",
+   "points": 9.6,
+   "instr": "밑줄 친 부분과 가장 비슷한 의미의 표현을 고르시오.",
+   "items": [
+    {
+     "no": 1,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Despite three consecutive quarters of dwindling sales, the company's chief executive remained [u]sanguine[/u] about its prospects, contending that the new product line would restore profits well before the end of the fiscal year.",
+     "options": [
+      "solvent",
+      "upbeat",
+      "obsequious",
+      "disconsolate"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② upbeat** — sanguine은 '낙관하는, 자신만만한'이라는 뜻이다. 매출이 줄었는데도 곧 이익이 돌아온다고 장담했다는 말이 단서이다.",
+     "why": [
+      "① solvent — '빚을 갚을 능력이 있는'이라는 뜻이다. 회사 돈 사정을 말할 뿐, 최고경영자의 태도가 아니다.",
+      "② upbeat — '낙관적인'이라는 뜻이다. sanguine과 뜻이 같다.",
+      "③ obsequious — '아첨하는'이라는 뜻이다. 낙관과 관계가 없다.",
+      "④ disconsolate — '낙담한'이라는 뜻이다. sanguine과 반대이다."
+     ],
+     "trap": "solvent는 회사와 돈 이야기에 나와서 끌리게 만든 보기이다. 하지만 묻는 것은 최고경영자의 '태도'이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 세 분기 연속으로 매출이 줄었는데도, 회사 최고경영자는 새 제품군이 회계연도가 끝나기 훨씬 전에 이익을 되찾아 줄 것이라며 회사의 앞날에 대해 낙관적인 태도를 지켰다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 2,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Although she had been privy to the entire negotiation, the former aide was notably [u]reticent[/u] when correspondents queried her about it, issuing only a terse written statement and rebuffing every request for an interview.",
+     "options": [
+      "strident",
+      "vindictive",
+      "taciturn",
+      "ostentatious"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ taciturn** — reticent는 '말을 아끼는, 과묵한'이라는 뜻이다. 짧은 서면 입장만 내고 인터뷰를 모두 거절했다는 말이 단서이다.",
+     "why": [
+      "① strident — '목소리가 귀에 거슬리는'이라는 뜻이다. 말을 아끼는 것과는 반대 쪽이다.",
+      "② vindictive — '앙심을 품은'이라는 뜻이다. 과묵함과 관계가 없다.",
+      "③ taciturn — '과묵한'이라는 뜻이다. reticent와 뜻이 같다.",
+      "④ ostentatious — '과시하는'이라는 뜻이다. 말을 아끼는 것과 반대이다."
+     ],
+     "trap": "strident는 말투를 말하는 낱말이라 끌리게 만든 보기이다. 하지만 reticent는 '말을 적게 하는' 것이고, strident는 '크게 떠드는' 쪽이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 협상 전말을 다 알고 있었는데도, 전직 보좌관은 기자들이 그 일을 물을 때 눈에 띄게 말을 아꼈고, 짧은 서면 입장만 내놓고 인터뷰 요청을 모두 거절했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 3,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Several economists cautioned that cutting interest rates too quickly could [u]exacerbate[/u] inflation rather than relieve it, since cheaper credit would embolden households to spend even more on goods that were already scarce.",
+     "options": [
+      "subsidize",
+      "aggravate",
+      "embellish",
+      "conceal"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② aggravate** — exacerbate는 '(나쁜 상황을) 더 악화시키다'라는 뜻이다. '누그러뜨리기는커녕(rather than relieve it)'이라는 말이 단서이다.",
+     "why": [
+      "① subsidize — '보조금을 주다'라는 뜻이다. 경제 정책 낱말이지만 뜻이 다르다.",
+      "② aggravate — '악화시키다'라는 뜻이다. exacerbate와 뜻이 같다.",
+      "③ embellish — '꾸미다'라는 뜻이다. 물가를 악화시키는 것과 관계가 없다.",
+      "④ conceal — '감추다'라는 뜻이다. 뜻이 다르다."
+     ],
+     "trap": "subsidize는 금리·경제 이야기에 나와서 끌리게 만든 보기이다. 하지만 묻는 것은 '나쁜 상황을 더 나쁘게 하다'이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 몇몇 경제학자는 금리를 너무 빨리 내리면 물가를 누그러뜨리기는커녕 오히려 더 악화시킬 수 있다고 경고했다. 돈 빌리기가 쉬워지면 이미 부족한 물건을 가정이 더 많이 사게 될 것이기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 4,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "The fellowship committee was dismayed to learn that the recipient had [u]squandered[/u] most of the grant on lavish travel instead of the laboratory equipment he had itemized in his application.",
+     "options": [
+      "reimbursed",
+      "amassed",
+      "venerated",
+      "dissipated"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ dissipated** — squander는 '(돈·시간을) 헛되이 낭비하다'라는 뜻이다. 실험 장비 대신 호화 여행에 썼다는 대비가 단서이다.",
+     "why": [
+      "① reimbursed — '돈을 갚았다'라는 뜻이다. 돈 처리 낱말이지만 뜻이 다르다.",
+      "② amassed — '모았다'라는 뜻이다. 낭비와 반대이다.",
+      "③ venerated — '숭배했다'라는 뜻이다. 돈을 쓰는 것과 관계가 없다.",
+      "④ dissipated — '탕진했다'라는 뜻이다. squander와 뜻이 같다."
+     ],
+     "trap": "reimbursed는 돈 이야기에 나와서 끌리게 만든 보기이다. 하지만 묻는 것은 돈을 '헛되이 써 버렸다'는 뜻이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 장학금 위원회는 받는 사람이 신청서에 적어 낸 실험 장비가 아니라 호화 여행에 지원금 대부분을 써 버렸다는 것을 알고 실망했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 5,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "The candidate's housing plans remained [u]opaque[/u] throughout the campaign; she spoke incessantly of fairness and opportunity but never specified how many homes would be built or who would finance them.",
+     "options": [
+      "obscure",
+      "inflammatory",
+      "abstemious",
+      "intrepid"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① obscure** — opaque는 원래 '불투명한'이고, 계획·설명에 쓰면 '알기 어려운, 모호한'이라는 뜻이다. 몇 채를 지을지, 누가 돈을 낼지 끝내 설명하지 않았다는 말이 단서이다.",
+     "why": [
+      "① obscure — '알기 어려운, 모호한'이라는 뜻이다. opaque와 뜻이 같다.",
+      "② inflammatory — '선동적인'이라는 뜻이다. 선거 연설에 붙는 낱말이지만 '모호함'과는 다르다.",
+      "③ abstemious — '절제하는'이라는 뜻이다. 계획이 모호하다는 것과 관계가 없다.",
+      "④ intrepid — '대담한'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "inflammatory는 선거 연설 이야기에 나와서 끌리게 만든 보기이다. 하지만 묻는 것은 계획이 '알아보기 어렵다'는 뜻이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 그 후보자의 주택 계획은 선거 내내 알기 어려웠다. 그녀는 공정과 기회에 대해 끊임없이 말했지만, 집을 몇 채 지을지, 누가 돈을 낼지는 한 번도 분명히 밝히지 않았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 6,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "In a scathing editorial, the broadsheet [u]castigated[/u] the city council for sanctioning the stadium project without convening a single public hearing on what it would ultimately cost local taxpayers.",
+     "options": [
+      "retracted",
+      "lauded",
+      "rebuked",
+      "emulated"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ rebuked** — castigate는 '혹독하게 꾸짖다, 비난하다'라는 뜻이다. '신랄한(scathing)' 사설이라는 앞말이 단서이다.",
+     "why": [
+      "① retracted — '기사를 철회했다'라는 뜻이다. 신문 일에 쓰는 낱말이지만 뜻이 다르다.",
+      "② lauded — '칭찬했다'라는 뜻이다. 비난과 반대이다.",
+      "③ rebuked — '꾸짖었다'라는 뜻이다. castigate와 뜻이 같다.",
+      "④ emulated — '본받았다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "retracted는 신문 이야기에 나와서 끌리게 만든 보기이다. 하지만 묻는 것은 시의회를 '혹독하게 꾸짖었다'는 뜻이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 신랄한 사설에서, 그 신문은 시의회가 지역 납세자에게 결국 얼마가 들지 공청회를 한 번도 열지 않고 경기장 사업을 승인했다며 혹독하게 꾸짖었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 7,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "As online classes became ubiquitous across the country, demand for reliable home internet [u]burgeoned[/u], and rural providers that had languished for years suddenly found themselves unable to cope with the deluge of new orders.",
+     "options": [
+      "oscillated",
+      "capitulated",
+      "proliferated",
+      "recanted"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ proliferated** — burgeon은 '급격히 늘다, 싹트듯 불어나다'라는 뜻이다. 주문을 따라가지 못할 만큼 수요가 늘었다는 말이 단서이다.",
+     "why": [
+      "① oscillated — '오르내렸다'라는 뜻이다. 수요를 말하는 낱말이지만 한 방향으로 크게 늘었다는 뜻이 없다.",
+      "② capitulated — '굴복했다'라는 뜻이다. 뜻이 다르다.",
+      "③ proliferated — '급증했다'라는 뜻이다. burgeon과 뜻이 같다.",
+      "④ recanted — '철회했다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "oscillated는 수요를 말하는 낱말이라 끌리게 만든 보기이다. 하지만 묻는 것은 수요가 '한 방향으로 크게 늘었다'는 뜻이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 온라인 수업이 전국에서 흔해지면서 믿을 만한 집 인터넷에 대한 수요가 급증했고, 수년간 고전하던 시골 통신사들은 갑자기 쏟아지는 새 주문을 감당하지 못하게 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 8,
+     "points": 1.2,
+     "type": "어휘",
+     "part": "어휘",
+     "text": null,
+     "stem": "Choose the one that is closest in meaning to the underlined word.",
+     "passage": "Epidemiologists argue that the most [u]pernicious[/u] effect of online misinformation is not any single spurious claim but the gradual erosion of trust, which prompts people to doubt even sound medical counsel.",
+     "options": [
+      "apocryphal",
+      "injurious",
+      "conspicuous",
+      "belligerent"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② injurious** — pernicious는 '(서서히) 큰 해를 끼치는'이라는 뜻이다. 신뢰가 천천히 무너진다는 설명이 단서이다.",
+     "why": [
+      "① apocryphal — '출처가 의심스러운'이라는 뜻이다. 잘못된 정보를 말하는 낱말이지만 '해로움'이 아니다.",
+      "② injurious — '해로운'이라는 뜻이다. pernicious와 뜻이 같다.",
+      "③ conspicuous — '눈에 띄는'이라는 뜻이다. 뜻이 다르다.",
+      "④ belligerent — '호전적인'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "apocryphal은 잘못된 정보 이야기에 나와서 끌리게 만든 보기이다. 하지만 묻는 것은 '해를 끼치는' 효과이다.",
+     "trans": "밑줄 친 낱말과 뜻이 가장 가까운 것을 고르시오. 전염병학자들은 온라인 잘못된 정보가 끼치는 가장 해로운 영향은 어떤 하나의 거짓 주장 자체가 아니라 신뢰가 서서히 무너지는 것이며, 그 때문에 사람들이 올바른 의료 조언까지도 의심하게 된다고 말한다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "문법 (9~11번)",
+   "kind": "grammar",
+   "kind_label": "문법",
+   "part": "문법",
+   "points": 6.3,
+   "instr": "문법적으로 틀린 것을 고르시오.",
+   "items": [
+    {
+     "no": 9,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Which of the underlined parts is grammatically incorrect?",
+     "passage": "The collection of letters that a local historian discovered in an attic in Lisbon ①[u]offer[/u] a rare glimpse into the daily lives of merchants in the sixteenth century. Written in a mixture of Portuguese and Latin, the letters ②[u]describe[/u] prices, shipwrecks, and family feuds in meticulous detail. Scholars ③[u]who[/u] have perused them say the manuscripts will change how the period ④[u]is understood[/u].",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① offer** — 문장의 주어 중심은 단수 the collection이다. of letters that ... in Lisbon은 꾸밈말이라 동사는 offers가 되어야 한다.",
+     "why": [
+      "① offer — 주어가 단수 the collection이므로 offers가 되어야 한다. 틀린 부분이다.",
+      "② describe — 주어가 복수 the letters이므로 describe가 맞다.",
+      "③ who — scholars를 받는 관계대명사로 맞다.",
+      "④ is understood — '이해되는'이라는 수동태로 맞다."
+     ],
+     "trap": "of letters라는 복수 낱말이 바로 앞에 있어 동사를 복수로 쓰고 싶어진다. 하지만 주어의 중심은 the collection이다.",
+     "trans": "밑줄 친 부분 가운데 문법적으로 틀린 것을 고르시오. 리스본의 다락방에서 한 지역 역사가가 발견한 편지 모음은 16세기 상인들의 일상을 흔치 않게 엿볼 수 있게 해 준다. 포르투갈어와 라틴어가 섞인 글로 쓰인 그 편지들은 가격, 난파, 가문 사이의 다툼을 아주 자세히 적고 있다. 편지를 꼼꼼히 읽은 학자들은 그 원고가 그 시대를 이해하는 방식을 바꿀 것이라고 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 10,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Which of the underlined parts is grammatically incorrect?",
+     "passage": "Herpetologists are studying the small island ①[u]on which[/u] the rare lizards were first recorded, hoping to ascertain ②[u]why[/u] the population has declined so precipitously. Some conjecture that rats ③[u]introduced[/u] by passing ships a century ago are responsible, while others blame a pathogen ④[u]what[/u] spread from the mainland in the 1990s.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ what** — a pathogen이라는 선행사가 있으므로 관계대명사는 that 또는 which여야 한다. what은 선행사를 품은 관계대명사라 앞에 명사가 올 수 없다.",
+     "why": [
+      "① on which — '그 섬에서'라는 뜻으로 맞는 관계대명사이다.",
+      "② why — '왜 인구가 줄었는지'라는 뜻으로 맞는 의문사이다.",
+      "③ introduced — '들여온'이라는 과거분사로 rats를 꾸며서 맞다.",
+      "④ what — 앞에 명사 a pathogen이 있으므로 that이나 which가 되어야 한다. 틀린 부분이다."
+     ],
+     "trap": "what이 관계대명사처럼 보여서 그냥 넘어가기 쉽다. 하지만 what은 앞에 받을 명사가 있을 때는 쓸 수 없다.",
+     "trans": "밑줄 친 부분 가운데 문법적으로 틀린 것을 고르시오. 파충류 학자들은 희귀 도마뱀이 처음 기록된 작은 섬을 연구하면서, 개체 수가 왜 그렇게 갑자기 줄었는지 알아내려 하고 있다. 어떤 사람들은 한 세기 전 지나가던 배가 들여온 쥐가 원인이라고 추측하고, 다른 사람들은 1990년대에 본토에서 퍼진 병원균을 탓한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 11,
+     "points": 2.1,
+     "type": "문법",
+     "part": "문법",
+     "text": null,
+     "stem": "Which of the underlined parts is grammatically incorrect?",
+     "passage": "The mountaineers reached the summit only minutes before the blizzard arrived. ①[u]Had[/u] the team left base camp an hour later, its members would ②[u]be trapped[/u] on the exposed ridge throughout that night, with meager provisions and no shelter. The guide later conceded that the decision ③[u]to depart[/u] early had been ④[u]largely[/u] a matter of luck rather than prudent planning.",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② be trapped** — Had the team left ...는 if를 뺀 가정법 과거완료(If the team had left ...)이다. 그날 밤이라는 지난 일을 가정하므로 주절도 would have been trapped가 되어야 한다.",
+     "why": [
+      "① Had — if를 빼고 도치한 가정법이라 맞다.",
+      "② be trapped — 지난 일을 가정하므로 would have been trapped가 되어야 한다. 틀린 부분이다.",
+      "③ to depart — '일찍 떠나기로 한 결정'이라는 뜻으로 맞는 to부정사이다.",
+      "④ largely — '대체로'라는 부사로 맞다."
+     ],
+     "trap": "would 뒤에 be trapped가 자연스러워 보인다. 하지만 가정하는 일이 '지난 일'이면 주절에도 have been이 필요하다.",
+     "trans": "밑줄 친 부분 가운데 문법적으로 틀린 것을 고르시오. 등반대는 눈보라가 오기 불과 몇 분 전에 정상에 올랐다. 팀이 베이스캠프를 한 시간 늦게 떠났더라면, 대원들은 그날 밤 내내 먹을 것도 거의 없고 피할 곳도 없는 노출된 능선에 갇혔을 것이다. 안내자는 나중에 일찍 출발하기로 한 결정이 신중한 계획이라기보다는 대체로 운이었다고 인정했다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "빈칸 (12~22번)",
+   "kind": "cloze",
+   "kind_label": "빈칸",
+   "part": "빈칸",
+   "points": 26.5,
+   "instr": "빈칸에 들어갈 가장 적절한 표현을 고르시오.",
+   "items": [
+    {
+     "no": 12,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Most visitors to the provincial museum walk past the small bronze figure without a second glance. Yet the statuette, ____ in a dry riverbed by a farmer in 1923, is now believed to be among the oldest metal sculptures in the region. Its anonymous maker managed to capture the poise of a dancer with remarkable economy of line.",
+     "options": [
+      "discovering",
+      "which discovered",
+      "was discovered",
+      "discovered"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ discovered** — 조각상은 농부에게 '발견된' 것이라 수동의 과거분사 discovered가 들어가 앞 명사를 꾸민다.",
+     "why": [
+      "① discovering — '발견하는'이라는 능동이라 조각상이 농부를 발견하는 말이 된다. 맞지 않는다.",
+      "② which discovered — '발견한'이라는 능동 관계절이라 맞지 않는다.",
+      "③ was discovered — 이미 동사 is가 있어 들어갈 수 없다.",
+      "④ discovered — '발견된'이라는 수동 과거분사로 앞 명사를 꾸민다. 정답이다."
+     ],
+     "trap": "was discovered는 뜻으로는 맞아 보인다. 하지만 문장에 이미 is라는 동사가 있어 was를 또 넣으면 동사가 두 개가 된다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 지방 박물관을 찾는 대부분의 손님은 작은 청동 조각상을 두 번 쳐다보지도 않고 지나친다. 그런데 1923년에 농부가 마른 강바닥에서 발견한 그 조각상은 지금 이 지역에서 가장 오래된 금속 조각 가운데 하나로 여겨진다. 이름 모를 그 작가는 놀라울 만큼 절제된 선으로 무용수의 우아한 자세를 담아냈다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 13,
+     "points": 2.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "The city library had spent months compiling its new online catalog. ____ the system gone live than staff began fielding complaints from patrons who could no longer locate books by browsing the customary shelf numbers. Within a week, the librarians had discreetly restored the old card index as a backup, at least until the software could be refined.",
+     "options": [
+      "No sooner did",
+      "Not sooner had",
+      "No sooner had",
+      "No sooner"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ No sooner had** — '~하자마자 …했다'는 No sooner had + 주어 + 과거분사 ~ than 꼴이다. 뒤에 gone이 있으니 had가 필요하다.",
+     "why": [
+      "① No sooner did — did 뒤에는 gone이 올 수 없다.",
+      "② Not sooner had — Not sooner라는 표현은 없다.",
+      "③ No sooner had — '막 …하자마자'라는 뜻의 올바른 꼴이다.",
+      "④ No sooner — 뒤에 주어와 동사가 없어 문장이 되지 않는다."
+     ],
+     "trap": "No sooner did도 '~하자마자'처럼 보인다. 하지만 뒤에 과거분사 gone이 있으니 had가 와야 한다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 시립 도서관은 새 온라인 목록을 만드는 데 몇 달을 썼다. 시스템이 막 가동되자마자 직원들은 익숙한 서가 번호로 책을 찾아 더 이상 책을 찾을 수 없게 된 이용자들의 불만을 받기 시작했다. 일주일 안에 사서들은 소프트웨어를 다듬을 때까지 대비책으로 조용히 옛 카드 목록을 다시 꺼내 두었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 14,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Supermarkets often place staple goods such as milk and eggs at the very back of the store, compelling shoppers to walk past long aisles of enticing snacks on the way. ____, the most lucrative items are usually positioned at adult eye level, where they are hardest to miss. Sugary cereals, by contrast, tend to sit lower on the shelf, right at the eye level of the youngest customers.",
+     "options": [
+      "Nevertheless",
+      "Similarly",
+      "Otherwise",
+      "In other words"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② Similarly** — 앞 문장도, 빈칸 뒤 문장도 손님이 더 사게 만드는 진열 방법을 하나씩 드는 예이다. 같은 방향의 예를 더하므로 Similarly가 맞다.",
+     "why": [
+      "① Nevertheless — '그럼에도'라는 뜻으로, 앞뒤가 반대일 때 쓴다. 두 문장은 같은 방향이다.",
+      "② Similarly — '마찬가지로'라는 뜻으로, 같은 방향의 예를 더할 때 쓴다.",
+      "③ Otherwise — '그렇지 않으면'이라는 뜻으로 맞지 않는다.",
+      "④ In other words — '다시 말해'라는 뜻으로, 같은 말을 바꿔 말할 때 쓴다. 두 문장은 서로 다른 방법이다."
+     ],
+     "trap": "In other words는 두 문장이 비슷해 보여서 끌린다. 하지만 두 문장은 같은 말이 아니라 '서로 다른' 진열 방법이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 슈퍼마켓은 흔히 우유나 달걀 같은 기본 물건을 가게 가장 안쪽에 두어, 손님이 가는 길에 긴 진열대의 맛있는 간식을 지나치게 만든다. 마찬가지로, 가장 돈을 많이 버는 물건은 흔히 어른 눈높이에 두어 눈에 띄지 않을 수 없게 한다. 단맛 나는 시리얼은 이와 달리 선반 아래쪽, 어린 손님의 눈높이에 두는 경향이 있다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 15,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Archaeologists once presumed that prehistoric hunter-gatherers led ____ lives, always one bad season away from starvation. Ethnographies of contemporary foraging societies suggest otherwise: many groups procured enough food in a few hours a day and spent the rest of their time resting, visiting relatives, and recounting stories.",
+     "options": [
+      "untroubled",
+      "sedentary",
+      "opulent",
+      "precarious"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ precarious** — '늘 굶주림 바로 앞에 있었다'는 설명과 맞으려면 '불안정하고 위태로운(precarious)' 삶이어야 한다.",
+     "why": [
+      "① untroubled — '걱정 없는'이라는 뜻이다. 뒤에 나오는 실제 모습 쪽이라 '예전 가정'에는 맞지 않는다.",
+      "② sedentary — '한곳에 머무는'이라는 뜻이다. 굶주림과 관계가 없다.",
+      "③ opulent — '풍요로운'이라는 뜻이다. 굶주림 바로 앞이라는 말과 반대이다.",
+      "④ precarious — '위태로운'이라는 뜻이다. 늘 굶주림 바로 앞에 있었다는 말과 맞는다."
+     ],
+     "trap": "untroubled는 뒤에 나오는 실제 모습(음식을 금방 구하고 쉰다)과 맞아 보인다. 하지만 빈칸은 '예전에 사람들이 믿었던' 삶에 대한 말이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 고고학자들은 한때 선사 시대 수렵 채집인이 위태로운 삶을 살았고, 나쁜 계절 한 번이면 늘 굶주림 바로 앞에 있었다고 여겼다. 오늘날 채집 사회에 대한 민족지 연구는 그와 다르다고 말한다. 많은 무리가 하루 몇 시간 만에 먹을 것을 충분히 구하고 나머지 시간은 쉬고, 친척을 만나고, 이야기를 나누며 보냈다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 16,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Critics had disparaged the composer's early symphonies as derivative, little more than polished imitations of his mentors. His later works, however, were strikingly ____, abandoning conventional harmony and interweaving the cadences of folk songs he had collected in secluded mountain villages.",
+     "options": [
+      "derivative",
+      "insipid",
+      "iconoclastic",
+      "apologetic"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ iconoclastic** — however로 초기작의 '모방'과 대비되고, 관습적 화성을 버렸다고 하니 '틀을 깨는(iconoclastic)'이 맞다.",
+     "why": [
+      "① derivative — '남의 것을 본뜬'이라는 뜻이다. 초기작 쪽 설명이라 후기작에는 맞지 않는다.",
+      "② insipid — '김빠진'이라는 뜻이다. 칭찬하는 흐름과 맞지 않는다.",
+      "③ iconoclastic — '틀을 깨는'이라는 뜻이다. 관습적 화성을 버렸다는 말과 맞는다.",
+      "④ apologetic — '사과하는'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "derivative는 문장에 이미 나와서 끌린다. 하지만 그것은 비평가들이 '초기작'을 두고 한 말이고, 빈칸은 however 뒤의 '후기작'에 대한 말이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 비평가들은 그 작곡가의 초기 교향곡을 스승을 본뜬 세련된 모방에 지나지 않는다며 깎아내렸다. 그러나 그의 후기작은 눈에 띄게 틀을 깨는 것이었고, 관습적인 화성을 버리고 외딴 산골에서 모은 민요의 가락을 엮어 넣었다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 17,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "When a chatbot generates a confident answer that proves to be fictitious, engineers quip that the system has hallucinated. The term is somewhat misleading, because the software has no perceptions to distort; it merely predicts plausible strings of words. Still, the problem is far from ____: attorneys have been sanctioned for submitting briefs that cited court cases which did not exist.",
+     "options": [
+      "pervasive",
+      "intentional",
+      "negligible",
+      "deliberate"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ negligible** — 변호사가 징계까지 받았다는 뒤 예는 문제가 '하찮지(negligible)' 않다는 근거이다. far from은 '전혀 ~가 아닌'이라 far from negligible은 '결코 가볍지 않다'가 된다.",
+     "why": [
+      "① pervasive — '널리 퍼진'이라는 뜻이다. far from pervasive는 '별로 퍼지지 않았다'가 되어 뒤 예와 맞지 않는다.",
+      "② intentional — '일부러 한'이라는 뜻이다. 프로그램이 일부러 지어내는 것이 아니다.",
+      "③ negligible — '하찮은'이라는 뜻이다. far from negligible은 '결코 하찮지 않다'가 된다.",
+      "④ deliberate — '고의적인'이라는 뜻이다. 프로그램이 고의로 지어내는 것이 아니다."
+     ],
+     "trap": "intentional과 deliberate는 챗봇이 거짓 답을 '만들어 낸다'는 말에 끌린다. 하지만 문제는 고의가 아니라 '가볍지 않다'는 정도이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 챗봇이 그럴듯하지만 실은 지어낸 답을 내놓으면, 기술자들은 그 시스템이 환각을 봤다고 농담하곤 한다. 그 말은 다소 오해의 소지가 있다. 소프트웨어는 왜곡할 감각이 없고, 그럴듯한 낱말의 나열을 예측할 뿐이기 때문이다. 그래도 그 문제는 결코 가볍지 않다. 변호사들이 존재하지도 않는 판례를 인용한 서류를 냈다가 징계를 받기도 했다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 18,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "In many coastal towns, the rise of short-term rental platforms has ____ an existing housing shortage. Landlords who once leased apartments to local families now find it more profitable to host tourists by the night, leaving teachers, nurses, and shop workers to compete for a dwindling pool of long-term leases.",
+     "options": [
+      "compounded",
+      "alleviated",
+      "overstated",
+      "vindicated"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① compounded** — 장기 임대 물량이 줄어 주민끼리 다투게 됐다는 결과이니 원래 있던 주택난을 '더 키웠다(compounded)'가 맞다.",
+     "why": [
+      "① compounded — '더 키웠다'라는 뜻이다. 주택난이 더 심해졌다는 결과와 맞는다.",
+      "② alleviated — '덜었다'라는 뜻이다. 뒤 결과와 반대이다.",
+      "③ overstated — '과장했다'라는 뜻이다. 주택난을 키웠다는 내용과 맞지 않는다.",
+      "④ vindicated — '옳음을 입증했다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "alleviated는 임대 물건이 늘어난다는 말처럼 보일 수 있다. 하지만 글은 집주인이 관광객에게 방을 내주어 장기 임대가 줄었다고 말한다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 많은 해안 도시에서 단기 임대 플랫폼이 생기면서 이미 있던 주택 부족이 더 심해졌다. 한때 지역 가정에 아파트를 빌려 주던 집주인들은 이제 관광객에게 하룻밤씩 방을 내주는 편이 더 돈이 된다고 여겨, 교사와 간호사, 가게 직원들은 줄어드는 장기 임대 물건을 두고 다투게 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 19,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Unlike the tidy narratives found in school textbooks, historical records are often fragmentary and ____. A single skirmish may be described by one chronicler as a glorious victory and by another as a humiliating retreat, leaving historians to weigh competing accounts against the sparse physical evidence.",
+     "options": [
+      "contradictory",
+      "exhaustive",
+      "dispassionate",
+      "sequential"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① contradictory** — 같은 전투를 한쪽은 승리, 다른 쪽은 굴욕적 후퇴로 적었다는 예는 기록이 '서로 어긋난다(contradictory)'는 뜻이다.",
+     "why": [
+      "① contradictory — '서로 어긋나는'이라는 뜻이다. 같은 전투를 두고 말이 다르다는 예와 맞는다.",
+      "② exhaustive — '빠짐없는'이라는 뜻이다. fragmentary(조각난)와 맞지 않는다.",
+      "③ dispassionate — '공정한'이라는 뜻이다. 서로 다른 기록과는 반대 쪽이다.",
+      "④ sequential — '순서대로 된'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "dispassionate는 역사 기록을 말할 때 어울려 보인다. 하지만 글의 예는 기록이 '공정하지 않다'가 아니라 '서로 다르다'는 것이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 학교 교과서에 나오는 깔끔한 이야기와 달리, 역사 기록은 흔히 조각나 있고 서로 어긋난다. 하나의 작은 전투를 한 기록자는 빛나는 승리로, 다른 기록자는 굴욕적인 후퇴로 적어, 역사가들은 드문 물적 증거와 견주어 서로 다른 기록을 저울질해야 한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 20,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Some desert plants endure years without rain by entering a state of ____ in which their metabolism decelerates almost to a standstill. When a downpour finally arrives, the seemingly lifeless stems turn green within hours, and the plants resume growing as if nothing had happened.",
+     "options": [
+      "agitation",
+      "spoilage",
+      "torpor",
+      "rampage"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ torpor** — 대사가 거의 멈춘 채 버티다가 비가 오면 다시 자라니 '휴면, 무기력 상태(torpor)'이다.",
+     "why": [
+      "① agitation — '동요'라는 뜻이다. 거의 멈춘 대사와 반대이다.",
+      "② spoilage — '부패'라는 뜻이다. 썩었다면 다시 살아날 수 없다.",
+      "③ torpor — '휴면, 무기력 상태'라는 뜻이다. 대사가 거의 멈췄다는 말과 맞는다.",
+      "④ rampage — '광란'이라는 뜻이다. 반대 쪽이다."
+     ],
+     "trap": "spoilage는 식물이 죽은 것처럼 보인다는 말에 끌린다. 하지만 글은 비가 오면 다시 살아난다고 말한다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 어떤 사막 식물은 비 없이 몇 년을 견디는데, 그때는 대사가 거의 멈춘 휴면 상태에 들어간다. 마침내 비가 쏟아지면 죽은 듯 보이던 줄기가 몇 시간 안에 초록색으로 돌아오고, 식물은 아무 일도 없었던 듯 다시 자라기 시작한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 21,
+     "points": 2.4,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Psychologists use the term spotlight effect for our tendency to ____ how closely other people notice us. Someone who spills coffee on a shirt before a meeting may assume that everyone will remember the stain, yet when observers are queried afterward, few have paid it any attention.",
+     "options": [
+      "belittle",
+      "conceal",
+      "overestimate",
+      "relish"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ overestimate** — 다들 얼룩을 기억할 거라 여기지만 실제로는 거의 보지 않았다는 예이니, 남이 나를 보는 정도를 '실제보다 크게 짐작한다(overestimate)'가 맞다.",
+     "why": [
+      "① belittle — '얕보다'라는 뜻이다. 크게 짐작한다는 말과 반대 방향이다.",
+      "② conceal — '감추다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "③ overestimate — '실제보다 크게 짐작하다'라는 뜻이다. 예와 맞는다.",
+      "④ relish — '즐기다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "belittle은 남의 시선을 말하는 낱말이라 끌린다. 하지만 글은 남이 나를 '적게' 보는 것이 아니라 '크게' 짐작한다는 말이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 심리학자들은 사람들이 남이 자신을 얼마나 자세히 보는지를 실제보다 크게 짐작하는 경향을 조명 효과라고 부른다. 회의 전에 셔츠에 커피를 쏟은 사람은 다들 그 얼룩을 기억할 거라고 생각할 수 있지만, 나중에 물어보면 본 사람이 거의 없다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 22,
+     "points": 3.1,
+     "type": "빈칸",
+     "part": "빈칸",
+     "text": null,
+     "stem": "Choose the word or phrase that best completes the passage.",
+     "passage": "Economists use the word shrinkflation for a practice that shoppers often fail to ____. Rather than raising the price of a product, a manufacturer surreptitiously reduces the quantity inside the package: a chocolate bar loses a few grams, or a bag of crisps holds more air, while the price on the shelf remains precisely the same.",
+     "options": [
+      "condone",
+      "endorse",
+      "diffuse",
+      "detect"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ detect** — 가격은 그대로 두고 몰래(surreptitiously) 양만 줄이는 방식이라 소비자가 '알아채지(detect)' 못한다는 흐름이다.",
+     "why": [
+      "① condone — '눈감아 주다'라는 뜻이다. 알아챈 뒤에나 할 일이다.",
+      "② endorse — '지지하다'라는 뜻이다. 알아챈 뒤에나 할 일이다.",
+      "③ diffuse — '퍼뜨리다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ detect — '알아채다'라는 뜻이다. 몰래 양을 줄인다는 말과 맞는다."
+     ],
+     "trap": "condone과 endorse는 소비자가 어떻게 반응하는지를 묻는 것처럼 보인다. 하지만 글은 소비자가 '알아채지 못한다'는 말이다.",
+     "trans": "지문을 가장 잘 완성하는 낱말이나 구를 고르시오. 경제학자들은 소비자가 흔히 알아채지 못하는 방식을 슈링크플레이션이라고 부른다. 가격을 올리는 대신 제조사는 몰래 포장 속 양을 줄인다. 초콜릿 바는 몇 그램 줄고, 감자칩 봉지는 공기가 더 많아지는데, 선반에 붙은 가격은 정확히 그대로이다.",
+     "needsKimDecision": false
+    }
+   ]
+  },
+  {
+   "label": "독해 (23~40번)",
+   "kind": "reading",
+   "kind_label": "독해",
+   "part": "독해",
+   "points": 57.6,
+   "instr": "다음 글을 읽고 질문에 답하시오.",
+   "items": [
+    {
+     "no": 23,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "As companies in several countries experiment with a four-day week, the two-day weekend feels so inevitable that it is easy to forget how recent an invention it is. In nineteenth-century Britain, many craftsmen habitually skipped work on Mondays, a custom facetiously dubbed Saint Monday, to recuperate from their Sunday carousing. Employers, eager for a more dependable workforce, grudgingly conceded a Saturday half-holiday in exchange for punctual attendance at the start of the week. In the United States, Henry Ford granted his assembly-line workers a five-day week in 1926, reasoning that people with leisure time would purchase more cars and other goods. The weekend, in other words, was not a pure gift of munificence but the product of ____ between workers and employers.",
+     "options": [
+      "a series of bargains",
+      "a sudden revolution",
+      "a shared religious tradition",
+      "a scientific discovery"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① a series of bargains** — 월요일 결근을 줄이는 대신 토요일 반휴를 주고, 포드도 여가가 소비를 늘릴 거라 계산했다. 서로 주고받은 '거래(bargains)'의 결과라는 뜻이다. not a pure gift of munificence(순전한 관대함의 선물이 아니었다)도 단서이다.",
+     "why": [
+      "① a series of bargains — '잇따른 거래'라는 뜻이다. 서로 주고받은 끝에 생겼다는 글과 맞는다.",
+      "② a sudden revolution — '갑작스러운 혁명'이라는 뜻이다. 주말은 천천히 타협으로 생겼지 혁명이 아니다.",
+      "③ a shared religious tradition — '공유된 종교 전통'이라는 뜻이다. 글에 종교 이야기가 없다.",
+      "④ a scientific discovery — '과학적 발견'이라는 뜻이다. 주말은 발견이 아니다."
+     ],
+     "trap": "a sudden revolution은 주말이 '최근의 발명'이라는 말에 끌린다. 하지만 글은 주말이 천천히 주고받으며 만들어졌다고 말한다.",
+     "trans": "다음 중 빈칸에 가장 잘 들어가는 것은 무엇인가? 여러 나라 회사가 주4일제를 시도하는 요즘, 이틀 주말은 너무 당연하게 느껴져서 그것이 얼마나 최근에 생긴 것인지 잊기 쉽다. 19세기 영국에서는 많은 장인이 일요일에 마신 술에서 회복하려고 월요일에 습관적으로 일을 빠졌고, 그 관습은 농담 삼아 '성 월요일'이라 불렸다. 고용주는 더 믿음직한 노동자를 원해서 월요일 시작 시간에 제때 나오면 토요일 반휴를 내주는 것으로 마지못해 타협했다. 미국에서는 헨리 포드가 1926년에 조립 라인 노동자에게 주5일제를 주었는데, 여가 시간이 있는 사람이 차와 다른 물건을 더 많이 살 거라고 생각했기 때문이다. 다시 말해 주말은 순전한 관대함의 선물이 아니라 노동자와 고용주 사이의 잇따른 거래의 결과였다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 24,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Plants cannot flee from the insects that eat them, but a growing body of research suggests that they are far from defenseless. When caterpillars begin gnawing on a leaf, many plants emit a cloud of volatile chemicals, and neighboring plants that perceive these compounds start synthesizing bitter toxins before the insects ever reach them. Some species even lure parasitic wasps that deposit their eggs inside the caterpillars. In effect, a wounded plant sounds an alarm, giving neighboring plants time to [u]bolster[/u] their defenses.",
+     "options": [
+      "camouflage",
+      "publicize",
+      "reinforce",
+      "postpone"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ reinforce** — bolster는 '북돋우다, 강화하다'라는 뜻이다. 이웃 식물이 벌레가 오기 전에 미리 독소를 만든다는 앞 내용이 단서이다.",
+     "why": [
+      "① camouflage — '위장하다'라는 뜻이다. 방어에 쓰는 낱말이지만 '강하게 하다'가 아니다.",
+      "② publicize — '알리다'라는 뜻이다. 뜻이 다르다.",
+      "③ reinforce — '강화하다'라는 뜻이다. bolster와 뜻이 같다.",
+      "④ postpone — '미루다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "camouflage는 방어에 쓰는 낱말이라 끌린다. 하지만 묻는 것은 식물이 방어를 '강하게 하다'는 뜻이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 식물은 자신을 먹는 벌레로부터 도망칠 수 없지만, 자라는 연구 결과는 식물이 전혀 무방비 상태가 아니라고 말한다. 애벌레가 잎을 갉아 먹기 시작하면 많은 식물은 휘발성 화학물질의 구름을 내뿜고, 그 물질을 느낀 이웃 식물은 벌레가 닿기도 전에 쓴 독소를 만들기 시작한다. 어떤 종은 애벌레 안에 알을 낳는 기생 말벌을 끌어들이기까지 한다. 결국 다친 식물은 경보를 울려, 이웃 식물이 방어력을 강화할 시간을 벌어 준다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 25,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which pair of words best fills in blanks (A) and (B)?",
+     "passage": "In a renowned experiment, researchers presented volunteers with pairs of photographs of faces and asked them to pick the more appealing one. The experimenter then handed over the chosen photo for closer scrutiny, except that, through a deft sleight of hand, it was sometimes the face the volunteer had (A) ____. Remarkably, most people were oblivious to the switch. More astonishing still, they went on to justify why they had preferred that face, citing features such as earrings that were present only in the photo they had not picked. The finding implies that the reasons we give for our choices are often (B) ____ after the fact rather than the true causes of our decisions.",
+     "options": [
+      "(A) chosen — (B) documented",
+      "(A) rejected — (B) forgotten",
+      "(A) memorized — (B) rediscovered",
+      "(A) rejected — (B) constructed"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ (A) rejected — (B) constructed** — (A) 손재주로 몰래 바꿔 건넸으니 고르지 않은, 즉 '버린(rejected)' 얼굴이다. (B) 고르지도 않은 사진의 특징을 이유로 댔으니 이유는 나중에 '지어낸(constructed)' 것이라는 결론이다.",
+     "why": [
+      "① (A) chosen — (B) documented — 고른 얼굴이라면 바꿔 건넸다는 말과 맞지 않는다. 이유를 '기록했다'도 아니다.",
+      "② (A) rejected — (B) forgotten — (A)는 맞지만, 이유는 잊어버린 것이 아니라 나중에 지어낸 것이다.",
+      "③ (A) memorized — (B) rediscovered — 사진을 외웠다는 말도, 이유를 다시 찾았다는 말도 글과 맞지 않는다.",
+      "④ (A) rejected — (B) constructed — 버린 얼굴을 건네받고, 이유는 나중에 지어낸 것이다. 정답이다."
+     ],
+     "trap": "(A)에 chosen을 넣으면 '고른 사진'이라는 말이 자연스러워 보인다. 하지만 글은 사진을 '몰래 바꿨다'고 말한다.",
+     "trans": "다음 중 빈칸 (A)와 (B)에 가장 잘 들어가는 낱말 짝은 무엇인가? 유명한 실험에서 연구자들은 사람들에게 얼굴 사진 두 장을 보여 주고 더 마음에 드는 쪽을 고르게 했다. 실험자는 고른 사진을 자세히 보라고 건네주었는데, 다만 손재주 좋은 속임수로 때로는 그 사람이 버린 얼굴이 건네졌다. 놀랍게도 대부분의 사람은 바뀐 것을 알아채지 못했다. 더 놀라운 것은, 사람들이 그 얼굴을 왜 좋아했는지 계속 설명하면서, 고르지 않은 사진에만 있는 귀걸이 같은 특징을 이유로 댔다는 점이다. 그 결과는 우리가 선택에 대해 대는 이유가 종종 결정의 진짜 원인이 아니라 나중에 지어낸 것이라는 뜻이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 26,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the underlined words is NOT appropriate in the context?",
+     "passage": "For centuries, painters ground their own pigments and mixed them with oil in the studio, storing the paste in animal bladders that were prone to burst. In 1841 the American portrait painter John Goffe Rand patented a Ⓐ[u]collapsible[/u] metal tube that kept paint moist and could be sealed with a cap. The invention seems unremarkable, yet it Ⓑ[u]transformed[/u] the practice of art. Liberated from the studio, artists could transport dozens of hues into fields and along riverbanks and paint directly from nature. The Impressionists, who strove to capture transient light in a few hours outdoors, relied heavily on this Ⓒ[u]cumbersome[/u] new convenience. A modest technical innovation thus helped make possible a movement that would Ⓓ[u]reshape[/u] modern painting.",
+     "options": [
+      "Ⓐ",
+      "Ⓑ",
+      "Ⓒ",
+      "Ⓓ"
+     ],
+     "answer": 3,
+     "answerGrade": "비공식",
+     "key": "**③ Ⓒ cumbersome** — 튜브 덕분에 물감을 들판으로 들고 나갈 수 있었다는 글이라, 그 편리함은 '다루기 번거로운(cumbersome)'이 아니라 '들고 다니기 쉬운' 것이어야 한다.",
+     "why": [
+      "① Ⓐ collapsible — '접을 수 있는, 짜서 쓰는'이라는 뜻으로 튜브 설명에 맞다.",
+      "② Ⓑ transformed — '바꾸어 놓았다'라는 뜻으로, 예술의 방식이 달라졌다는 말과 맞다.",
+      "③ Ⓒ cumbersome — '번거로운'이라는 뜻이다. 들고 다니기 쉬워졌다는 글과 반대이다. 틀린 부분이다.",
+      "④ Ⓓ reshape — '다시 만들다'라는 뜻으로, 근대 회화가 달라졌다는 말과 맞다."
+     ],
+     "trap": "cumbersome은 '번거로운'이라는 뜻이라 튜브가 불편한 물건처럼 느껴질 수 있다. 하지만 글 전체는 튜브가 그림을 '들고 나가기 쉽게' 만들었다고 말한다.",
+     "trans": "다음 중 문맥에 맞지 않는 밑줄 친 낱말은 무엇인가? 수 세기 동안 화가들은 직접 안료를 갈아 작업실에서 기름과 섞어, 터지기 쉬운 동물 방광에 반죽을 보관했다. 1841년에 미국의 초상화가 존 고프 랜드는 물감을 촉촉하게 유지하고 마개로 닫을 수 있는 접을 수 있는 금속 튜브의 특허를 받았다. 그 발명은 대수롭지 않아 보이지만, 예술의 방식을 바꾸어 놓았다. 작업실에서 벗어난 화가들은 수십 가지 색을 들판과 강둑으로 들고 가서 자연을 직접 보며 그릴 수 있게 됐다. 몇 시간 안에 바깥에서 덧없는 빛을 담으려 애쓴 인상파는 이 번거로운 새 편의 물건에 크게 의존했다. 이렇게 작은 기술 혁신이 근대 회화를 다시 만든 운동을 가능하게 하는 데 도움이 됐다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 27,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "The fourteenth-century English friar William of Ockham is remembered today principally for a principle that bears his name, though he never articulated it in its modern form. Occam's razor counsels that, when two explanations account for the same data equally well, we should prefer the one that requires fewer postulates. The principle does not assert that the most economical theory is always true; nature is under no obligation to be tidy. Rather, it is a ____ guide: it tells inquirers where to begin, not where they must end.",
+     "options": [
+      "infallible",
+      "theological",
+      "mathematical",
+      "practical"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ practical** — 가장 단순한 이론이 늘 참이라고 주장하지 않고, 어디서 '시작할지'만 알려 준다고 했다. 절대적 진리가 아닌 '실용적인(practical)' 길잡이다.",
+     "why": [
+      "① infallible — '틀림없는'이라는 뜻이다. 가장 단순한 이론이 늘 옳다고 주장하지 않는다는 말과 반대이다.",
+      "② theological — '신학의'라는 뜻이다. 글은 설명을 고르는 원리를 말한다.",
+      "③ mathematical — '수학의'라는 뜻이다. 가정의 수와는 다른 말이다.",
+      "④ practical — '실용적인'이라는 뜻이다. 어디서 시작할지만 알려 주는 길잡이라는 말과 맞는다."
+     ],
+     "trap": "infallible은 '틀림없는' 원리처럼 보인다. 하지만 글은 그 원리가 늘 옳다고 주장하지 않는다고 분명히 말한다.",
+     "trans": "다음 중 빈칸에 가장 잘 들어가는 것은 무엇인가? 14세기 영국의 수도사 오컴의 윌리엄은 오늘날 그의 이름을 딴 원리로 주로 기억되지만, 그는 그 원리를 지금의 형태로 말한 적이 없다. 오컴의 면도날은 두 설명이 같은 자료를 똑같이 잘 설명할 때, 가정이 더 적은 쪽을 고르라고 권한다. 그 원리는 가장 경제적인 이론이 늘 옳다고 주장하지 않는다. 자연은 깔끔할 의무가 없다. 오히려 그것은 실용적인 길잡이이다. 탐구자에게 어디서 시작해야 하는지를 알려 줄 뿐, 어디서 끝나야 하는지를 말하지 않는다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 28,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following best fills in the blank?",
+     "passage": "When chatbots adept at composing fluent essays became widely accessible in late 2022, many schools reacted with consternation. New York City's public school system, the largest in the United States, blocked access to one prominent chatbot on its networks in early 2023, only to lift the ban a few months later. Teachers who had hoped that detection software would catch machine-written homework were also disillusioned. Such tools frequently misattributed students' own writing to machines, and in 2023 one major AI developer shelved its own detector, citing its dismal accuracy. Many educators have since redirected their attention from catching students to overhauling assignments; some require drafts written in class, oral defenses of written work, or candid reflections on how an AI tool was used. Others contend that schools should teach students to scrutinize chatbot answers, which can sound authoritative while being entirely ____.",
+     "options": [
+      "fabricated",
+      "accurate",
+      "concise",
+      "anonymous"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① fabricated** — while 앞뒤가 맞서는 자리이다. 그럴듯하게 들리지만(sound authoritative) 사실은 '지어낸(fabricated)' 답일 수 있으니 따져 보게(scrutinize) 가르치자는 말이다.",
+     "why": [
+      "① fabricated — '지어낸'이라는 뜻이다. 권위 있게 들리지만 사실과 다를 수 있다는 말과 맞는다.",
+      "② accurate — '정확한'이라는 뜻이다. 정확하다면 따져 볼 까닭이 없다.",
+      "③ concise — '간결한'이라는 뜻이다. while의 대조와 맞지 않는다.",
+      "④ anonymous — '익명의'라는 뜻이다. 대조와 맞지 않는다."
+     ],
+     "trap": "accurate는 챗봇 답이 '그럴듯하게 들린다'는 말에 끌린다. 하지만 글은 따져 봐야 한다고 말하니 답이 틀렸을 수 있다는 뜻이다.",
+     "trans": "다음 중 빈칸에 가장 잘 들어가는 것은 무엇인가? 유창한 글을 잘 쓰는 챗봇이 2022년 말에 널리 쓰이게 되자, 많은 학교가 당황하며 반응했다. 미국에서 가장 큰 뉴욕시 공립학교는 2023년 초에 네트워크에서 한 유명 챗봇을 차단했다가 몇 달 만에 금지를 풀었다. 탐지 소프트웨어가 기계가 쓴 숙제를 잡아낼 거라고 바랐던 교사들도 실망했다. 그런 도구는 학생 자신의 글을 기계가 쓴 것으로 잘못 지목하는 일이 잦았고, 2023년에는 한 큰 인공지능 개발사가 정확도가 형편없다는 이유로 자기 탐지기를 접었다. 그 뒤 많은 교육자는 학생을 잡는 일에서 과제를 고치는 일로 관심을 돌렸다. 어떤 교사는 수업 시간에 초안을 쓰게 하거나, 쓴 글에 대해 말로 설명하게 하거나, 인공지능 도구를 어떻게 썼는지 솔직히 적게 한다. 또 어떤 이들은 학교가 학생에게 챗봇의 답을 따져 보라고 가르쳐야 한다고 말한다. 챗봇의 답은 권위 있게 들리면서도 완전히 지어낸 것일 수 있기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 29,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "When chatbots adept at composing fluent essays became widely accessible in late 2022, many schools reacted with consternation. New York City's public school system, the largest in the United States, blocked access to one prominent chatbot on its networks in early 2023, only to lift the ban a few months later. Teachers who had hoped that detection software would catch machine-written homework were also disillusioned. Such tools frequently misattributed students' own writing to machines, and in 2023 one major AI developer shelved its own detector, citing its dismal accuracy. Many educators have since redirected their attention from catching students to overhauling assignments; some require drafts written in class, oral defenses of written work, or candid reflections on how an AI tool was used. Others contend that schools should teach students to scrutinize chatbot answers, which can sound authoritative while being entirely ____.",
+     "options": [
+      "Chatbot answers are invariably fabricated and should never be used in class.",
+      "Schools may need to redesign assignments rather than rely on detection software alone.",
+      "Most teachers now want AI tools banned from schools.",
+      "Students who use chatbots tend to earn lower grades."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② Schools may need to redesign assignments rather than rely on detection software alone.** — 탐지 프로그램은 정확도가 낮아 개발사도 접었고, 교사들은 과제를 다시 짜는 쪽으로 옮겨 갔다고 했다.",
+     "why": [
+      "① Chatbot answers are invariably fabricated and should never be used in class. — '챗봇 답은 언제나 지어낸 것이고 수업에서 절대 써서는 안 된다'는 뜻이다. 글은 '지어낸 것일 수 있다'고만 했다.",
+      "② Schools may need to redesign assignments rather than rely on detection software alone. — '학교는 탐지 소프트웨어에만 기대지 말고 과제를 다시 짤 필요가 있을지 모른다'는 뜻이다. 탐지기가 실패하고 교사들이 과제를 고쳤다는 글과 맞는다.",
+      "③ Most teachers now want AI tools banned from schools. — '대부분의 교사가 이제 학교에서 인공지능 도구를 금지하기를 바란다'는 뜻이다. 글에 그런 말이 없다.",
+      "④ Students who use chatbots tend to earn lower grades. — '챗봇을 쓰는 학생은 성적이 낮은 경향이 있다'는 뜻이다. 성적 비교는 글에 없다."
+     ],
+     "trap": "①번은 '지어낼 수 있다(can)'는 말을 '언제나 그렇다'로 부풀린 단정이다. can과 invariably는 다르다.",
+     "trans": "다음 중 글에서 추론할 수 있는 것은 무엇인가? 유창한 글을 잘 쓰는 챗봇이 2022년 말에 널리 쓰이게 되자, 많은 학교가 당황하며 반응했다. 미국에서 가장 큰 뉴욕시 공립학교는 2023년 초에 네트워크에서 한 유명 챗봇을 차단했다가 몇 달 만에 금지를 풀었다. 탐지 소프트웨어가 기계가 쓴 숙제를 잡아낼 거라고 바랐던 교사들도 실망했다. 그런 도구는 학생 자신의 글을 기계가 쓴 것으로 잘못 지목하는 일이 잦았고, 2023년에는 한 큰 인공지능 개발사가 정확도가 형편없다는 이유로 자기 탐지기를 접었다. 그 뒤 많은 교육자는 학생을 잡는 일에서 과제를 고치는 일로 관심을 돌렸다. 어떤 교사는 수업 시간에 초안을 쓰게 하거나, 쓴 글에 대해 말로 설명하게 하거나, 인공지능 도구를 어떻게 썼는지 솔직히 적게 한다. 또 어떤 이들은 학교가 학생에게 챗봇의 답을 따져 보라고 가르쳐야 한다고 말한다. 챗봇의 답은 권위 있게 들리면서도 완전히 지어낸 것일 수 있기 때문이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 30,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "The phrase Silk Road [u]conjures up[/u] images of a single highway along which camel caravans plodded from China to Rome. The reality was far more haphazard, and the term itself was coined only in 1877 by the German geographer Ferdinand von Richthofen, long after the trade it describes had waned. What it actually denoted was a protean web of routes across deserts, mountains and seas, and few merchants ever traversed its full length. Instead, goods passed from hand to hand through a chain of intermediaries, each exacting a profit before selling them on. Silk was only one of myriad commodities. Creeds, technologies and pathogens migrated along these paths too, and their influence often proved far more enduring than that of any bale of cloth.",
+     "options": [
+      "evokes",
+      "dispels",
+      "distorts",
+      "demands"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① evokes** — conjure up은 '(머릿속에 모습을) 떠올리게 하다'라는 뜻이다. 하나의 큰길 '이미지'를 떠올리게 한다는 문맥이다.",
+     "why": [
+      "① evokes — '떠올리게 하다'라는 뜻이다. conjure up과 뜻이 같다.",
+      "② dispels — '떨쳐 버리다'라는 뜻이다. 이미지를 떠올린다는 말과 반대이다.",
+      "③ distorts — '일그러뜨리다'라는 뜻이다. 이미지와 어울리는 낱말이지만 뜻이 다르다.",
+      "④ demands — '요구하다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "distorts는 '이미지'를 말하는 낱말이라 끌린다. 하지만 묻는 것은 이미지를 '떠올리게 한다'는 뜻이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? '실크로드'라는 말은 낙타 대상이 중국에서 로마까지 가는 하나의 큰길 모습을 떠올리게 한다. 실제는 훨씬 더 우연히 얽힌 모습이었고, 그 말 자체도 그 무역이 쇠퇴한 뒤 한참 뒤인 1877년에 독일 지리학자 페르디난트 폰 리히트호펜이 만든 것이다. 실제로 그 말이 가리킨 것은 사막과 산, 바다를 가로지르는 모습을 수시로 바꾸는 길의 그물이었고, 상인 가운데 그 전체를 다 걸은 사람은 거의 없었다. 대신 물건은 중개인의 손을 거쳐 전해지며, 각자 이익을 붙여 다음에 팔았다. 비단은 수많은 물건 가운데 하나에 불과했다. 종교와 기술, 병원균도 이 길을 따라 이동했고, 그 영향은 한 자루의 천보다 훨씬 더 오래 남았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 31,
+     "points": 3.1,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the main point of the passage?",
+     "passage": "The phrase Silk Road [u]conjures up[/u] images of a single highway along which camel caravans plodded from China to Rome. The reality was far more haphazard, and the term itself was coined only in 1877 by the German geographer Ferdinand von Richthofen, long after the trade it describes had waned. What it actually denoted was a protean web of routes across deserts, mountains and seas, and few merchants ever traversed its full length. Instead, goods passed from hand to hand through a chain of intermediaries, each exacting a profit before selling them on. Silk was only one of myriad commodities. Creeds, technologies and pathogens migrated along these paths too, and their influence often proved far more enduring than that of any bale of cloth.",
+     "options": [
+      "The Silk Road was a shifting web of exchange whose deepest legacy lay in the ideas and diseases it carried.",
+      "The name Silk Road was coined by a German geographer in 1877.",
+      "Silk was the only commodity that truly mattered to the merchants who traveled these long routes.",
+      "Camel caravans were the fastest and safest means of carrying goods across Central Asia."
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① The Silk Road was a shifting web of exchange whose deepest legacy lay in the ideas and diseases it carried.** — 하나의 큰길이라는 이미지와 달리 여러 길이 얽힌 그물이었고, 비단보다 종교·기술·질병의 영향이 더 오래 남았다는 글이다.",
+     "why": [
+      "① The Silk Road was a shifting web of exchange whose deepest legacy lay in the ideas and diseases it carried. — '실크로드는 모습을 바꾸는 교류의 그물이었고, 가장 깊은 유산은 실은 생각과 질병에 있었다'는 뜻이다. 글의 요지와 맞는다.",
+      "② The name Silk Road was coined by a German geographer in 1877. — '실크로드라는 이름은 1877년 독일 지리학자가 만들었다'는 뜻이다. 사실이지만 한 대목일 뿐이다.",
+      "③ Silk was the only commodity that truly mattered to the merchants who traveled these long routes. — '비단은 그 긴 길을 다닌 상인에게 진정으로 중요했던 유일한 물건이었다'는 뜻이다. 글은 비단이 '여럿 중 하나'라고 했다.",
+      "④ Camel caravans were the fastest and safest means of carrying goods across Central Asia. — '낙타 대상은 중앙아시아를 가로질러 물건을 나르는 가장 빠르고 안전한 방법이었다'는 뜻이다. 낙타의 속도는 글에 없다."
+     ],
+     "trap": "②번은 사실이지만 글의 한 대목일 뿐이다. 요지는 '하나의 큰길이 아니라 그물'이었고 '비단보다 생각이 오래 남았다'는 점이다.",
+     "trans": "다음 중 글의 요지는 무엇인가? '실크로드'라는 말은 낙타 대상이 중국에서 로마까지 가는 하나의 큰길 모습을 떠올리게 한다. 실제는 훨씬 더 우연히 얽힌 모습이었고, 그 말 자체도 그 무역이 쇠퇴한 뒤 한참 뒤인 1877년에 독일 지리학자 페르디난트 폰 리히트호펜이 만든 것이다. 실제로 그 말이 가리킨 것은 사막과 산, 바다를 가로지르는 모습을 수시로 바꾸는 길의 그물이었고, 상인 가운데 그 전체를 다 걸은 사람은 거의 없었다. 대신 물건은 중개인의 손을 거쳐 전해지며, 각자 이익을 붙여 다음에 팔았다. 비단은 수많은 물건 가운데 하나에 불과했다. 종교와 기술, 병원균도 이 길을 따라 이동했고, 그 영향은 한 자루의 천보다 훨씬 더 오래 남았다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 32,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which pair of words best fills in blanks (A) and (B)?",
+     "passage": "Ice shelves are floating platforms of ice tethered to the Antarctic coast, replenished by glaciers that flow down from the interior. Because they are already buoyant, their melting does not directly raise sea levels, much as melting ice cubes do not make a glass overflow. Their significance lies elsewhere: they act as a (A) ____, holding back the glaciers behind them. When the Larsen B ice shelf disintegrated within a few weeks in 2002, the glaciers it had restrained began sliding seaward several times faster than before. Icebergs break off from shelves spontaneously, sometimes on a colossal scale: the iceberg known as A23a calved from the Filchner Ice Shelf in 1986 and remained lodged on the seafloor for more than three decades before finally drifting away in recent years. Glaciologists caution that a single iceberg reveals little in isolation; what (B) ____ them is the inexorable thinning of the shelves.",
+     "options": [
+      "(A) brake — (B) reassures",
+      "(A) funnel — (B) amuses",
+      "(A) mirror — (B) delights",
+      "(A) brake — (B) worries"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ (A) brake — (B) worries** — (A) 뒤에서 빙하를 '붙잡아 둔다(holding back)'고 했으니 '브레이크(brake)' 구실이다. (B) 빙산 하나로는 알 수 없고 빙붕이 오래 얇아지는 흐름이 과학자들을 '걱정시킨다(worries)'는 말이다. 앞의 caution과도 이어진다.",
+     "why": [
+      "① (A) brake — (B) reassures — (A)는 맞지만, (B)는 '안심시킨다'는 뜻이라 글과 반대이다.",
+      "② (A) funnel — (B) amuses — 빙하를 '모아 보내는 깔때기'도, 과학자를 '즐겁게 한다'는 말도 글과 맞지 않는다.",
+      "③ (A) mirror — (B) delights — '거울'도, '기쁘게 한다'도 글과 맞지 않는다.",
+      "④ (A) brake — (B) worries — 빙하를 붙잡는 브레이크 구실이고, 빙붕이 얇아지는 것이 과학자를 걱정시킨다. 정답이다."
+     ],
+     "trap": "①번은 (A) brake가 맞아 보인다. 하지만 (B) reassures는 '안심시킨다'는 뜻이라, 빙붕이 얇아지는 것을 걱정한다는 글과 반대이다.",
+     "trans": "다음 중 빈칸 (A)와 (B)에 가장 잘 들어가는 낱말 짝은 무엇인가? 빙붕은 남극 해안에 붙어 떠다니는 얼음 덩어리로, 내륙에서 흘러내려오는 빙하가 채워 준다. 이미 물에 떠 있으므로 녹아도 해수면을 직접 올리지는 않는다. 얼음 조각이 녹아도 잔이 넘치지 않는 것과 같다. 빙붕의 중요성은 다른 데 있다. 빙붕은 브레이크 구실을 하며 뒤의 빙하를 붙잡아 둔다. 2002년에 라르센 B 빙붕이 몇 주 만에 무너지자, 붙잡혀 있던 빙하가 그전보다 몇 배 빨리 바다 쪽으로 미끄러지기 시작했다. 빙산은 빙붕에서 저절로 떨어지기도 하고, 때로는 엄청나게 크다. A23a로 알려진 빙산은 1986년에 필히너 빙붕에서 떨어져 나온 뒤 30년 넘게 바닷바닥에 박혀 있다가 최근에야 떠내려 가기 시작했다. 빙하학자들은 빙산 하나만으로는 거의 알 수 없다고 경고한다. 그들을 걱정시키는 것은 빙붕이 멈추지 않고 얇아지는 일이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 33,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "Ice shelves are floating platforms of ice tethered to the Antarctic coast, replenished by glaciers that flow down from the interior. Because they are already buoyant, their melting does not directly raise sea levels, much as melting ice cubes do not make a glass overflow. Their significance lies elsewhere: they act as a (A) ____, holding back the glaciers behind them. When the Larsen B ice shelf disintegrated within a few weeks in 2002, the glaciers it had restrained began sliding seaward several times faster than before. Icebergs break off from shelves spontaneously, sometimes on a colossal scale: the iceberg known as A23a calved from the Filchner Ice Shelf in 1986 and remained lodged on the seafloor for more than three decades before finally drifting away in recent years. Glaciologists caution that a single iceberg reveals little in isolation; what (B) ____ them is the inexorable thinning of the shelves.",
+     "options": [
+      "Melting ice shelves are the sole cause of rising sea levels.",
+      "A23a is expected to melt completely within the next decade.",
+      "Most climate scientists now rely on satellites rather than on field research.",
+      "The loss of ice shelves can indirectly contribute to rising sea levels."
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ The loss of ice shelves can indirectly contribute to rising sea levels.** — 빙붕은 녹아도 해수면을 직접 올리지 않지만, 무너지면 뒤의 빙하가 몇 배 빨리 바다로 미끄러진다고 했다.",
+     "why": [
+      "① Melting ice shelves are the sole cause of rising sea levels. — '녹는 빙붕이 해수면 상승의 유일한 원인이다'는 뜻이다. 글과 어긋나는 단정이다.",
+      "② A23a is expected to melt completely within the next decade. — 'A23a가 앞으로 10년 안에 완전히 녹을 것으로 예상된다'는 뜻이다. 글에 그런 말이 없다.",
+      "③ Most climate scientists now rely on satellites rather than on field research. — '대부분의 기후 과학자가 이제 현장 연구보다 위성에 의존한다'는 뜻이다. 글에 없다.",
+      "④ The loss of ice shelves can indirectly contribute to rising sea levels. — '빙붕이 사라지면 해수면 상승에 간접적으로 기여할 수 있다'는 뜻이다. 빙하가 더 빨리 바다로 미끄러진다는 글과 맞는다."
+     ],
+     "trap": "①번은 '유일한 원인(sole cause)'이라는 단정이 문제이다. 글은 빙붕이 해수면을 '직접' 올리지 않는다고 했다.",
+     "trans": "다음 중 글에서 추론할 수 있는 것은 무엇인가? 빙붕은 남극 해안에 붙어 떠다니는 얼음 덩어리로, 내륙에서 흘러내려오는 빙하가 채워 준다. 이미 물에 떠 있으므로 녹아도 해수면을 직접 올리지는 않는다. 얼음 조각이 녹아도 잔이 넘치지 않는 것과 같다. 빙붕의 중요성은 다른 데 있다. 빙붕은 브레이크 구실을 하며 뒤의 빙하를 붙잡아 둔다. 2002년에 라르센 B 빙붕이 몇 주 만에 무너지자, 붙잡혀 있던 빙하가 그전보다 몇 배 빨리 바다 쪽으로 미끄러지기 시작했다. 빙산은 빙붕에서 저절로 떨어지기도 하고, 때로는 엄청나게 크다. A23a로 알려진 빙산은 1986년에 필히너 빙붕에서 떨어져 나온 뒤 30년 넘게 바닷바닥에 박혀 있다가 최근에야 떠내려 가기 시작했다. 빙하학자들은 빙산 하나만으로는 거의 알 수 없다고 경고한다. 그들을 걱정시키는 것은 빙붕이 멈추지 않고 얇아지는 일이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 34,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "\"Again,\" said Mr. Oh, nudging a fresh bowl of flour across the steel table. It was nearly three in the morning, and I had just [u]botched[/u] an entire batch of rolls by forgetting the salt. I had taken the night shift at the bakery near the bus terminal imagining something idyllic: warm ovens, the aroma of bread, the city slumbering outside. Instead, my first week was a tedious blur of scrubbing trays and scorching my wrists on racks I had been cautioned twice not to touch. The head baker was famously taciturn and I had braced myself for a tirade, yet he offered nothing but that single word. Within a few months I could shape a hundred rolls an hour. What lingers in my memory, though, is not the skill but the quiet dignity of being trusted with a second chance.",
+     "options": [
+      "ruined",
+      "kneaded",
+      "hoarded",
+      "priced"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① ruined** — botch는 '서툴러서 망치다'라는 뜻이다. 소금을 빠뜨려서(by forgetting the salt) 한 판을 다시 하게 됐다는 문맥이다.",
+     "why": [
+      "① ruined — '망쳤다'라는 뜻이다. botch와 뜻이 같다.",
+      "② kneaded — '반죽했다'라는 뜻이다. 빵 만들기 동작이지만 '망쳤다'는 뜻이 없다.",
+      "③ hoarded — '쌓아 두었다'라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ priced — '값을 매겼다'라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "kneaded는 빵 만들기 동작이라 끌린다. 하지만 묻는 것은 빵 한 판을 '망쳤다'는 뜻이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? \"다시,\" 오 씨가 말했다. 새 밀가루 그릇을 철제 탁자 너머로 밀면서. 새벽 세 시가 다 되어 가는데, 나는 소금을 넣는 것을 잊어버려서 롤빵 한 판을 통째로 망쳐 버린 참이었다. 버스 터미널 근처 빵집에서 야간 근무를 맡으며 나는 따뜻한 오븐과 빵 냄새, 잠든 도시 같은 목가적인 모습을 상상했다. 대신 첫 주는 쟁반을 닦고, 만지지 말라고 두 번이나 주의를 들은 선반에 손목을 데는 지루한 나날의 연속이었다. 주방장은 말수가 적은 것으로 유명했고 나는 호통을 각오했지만, 그는 그 한마디 말고는 아무 말도 하지 않았다. 몇 달 안에 나는 한 시간에 롤빵 백 개를 만들 수 있게 됐다. 그런데 기억에 남는 것은 솜씨가 아니라 두 번째 기회를 믿고 맡겨 준 조용한 품위이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 35,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following would be the most suitable title for the passage?",
+     "passage": "\"Again,\" said Mr. Oh, nudging a fresh bowl of flour across the steel table. It was nearly three in the morning, and I had just [u]botched[/u] an entire batch of rolls by forgetting the salt. I had taken the night shift at the bakery near the bus terminal imagining something idyllic: warm ovens, the aroma of bread, the city slumbering outside. Instead, my first week was a tedious blur of scrubbing trays and scorching my wrists on racks I had been cautioned twice not to touch. The head baker was famously taciturn and I had braced myself for a tirade, yet he offered nothing but that single word. Within a few months I could shape a hundred rolls an hour. What lingers in my memory, though, is not the skill but the quiet dignity of being trusted with a second chance.",
+     "options": [
+      "A Second Chance in a Night Bakery",
+      "How to Bake Bread at Home",
+      "The Romance of the Sleeping City",
+      "Why Adolescents Should Shun Work at Night"
+     ],
+     "answer": 1,
+     "answerGrade": "비공식",
+     "key": "**① A Second Chance in a Night Bakery** — 빵집 야간 근무에서 실수를 꾸중 대신 '다시'로 받아 준 주방장과 그 기억을 다룬 글이다.",
+     "why": [
+      "① A Second Chance in a Night Bakery — '야간 빵집에서의 두 번째 기회'라는 뜻이다. 실수를 '다시'로 받아 준 주방장 이야기가 글의 중심이다.",
+      "② How to Bake Bread at Home — '집에서 빵 굽는 법'이라는 뜻이다. 글에 그런 내용이 없다.",
+      "③ The Romance of the Sleeping City — '잠든 도시의 낭만'이라는 뜻이다. 처음에 상상한 모습 한 대목만 다룬다.",
+      "④ Why Adolescents Should Shun Work at Night — '청소년이 야간 근무를 피해야 하는 이유'라는 뜻이다. 글에 그런 말이 없다."
+     ],
+     "trap": "③번은 '잠든 도시'라는 첫 상상만 다룬 보기이다. 글 전체는 '두 번째 기회'에 대한 이야기이다.",
+     "trans": "다음 중 글에 가장 잘 맞는 제목은 무엇인가? \"다시,\" 오 씨가 말했다. 새 밀가루 그릇을 철제 탁자 너머로 밀면서. 새벽 세 시가 다 되어 가는데, 나는 소금을 넣는 것을 잊어버려서 롤빵 한 판을 통째로 망쳐 버린 참이었다. 버스 터미널 근처 빵집에서 야간 근무를 맡으며 나는 따뜻한 오븐과 빵 냄새, 잠든 도시 같은 목가적인 모습을 상상했다. 대신 첫 주는 쟁반을 닦고, 만지지 말라고 두 번이나 주의를 들은 선반에 손목을 데는 지루한 나날의 연속이었다. 주방장은 말수가 적은 것으로 유명했고 나는 호통을 각오했지만, 그는 그 한마디 말고는 아무 말도 하지 않았다. 몇 달 안에 나는 한 시간에 롤빵 백 개를 만들 수 있게 됐다. 그런데 기억에 남는 것은 솜씨가 아니라 두 번째 기회를 믿고 맡겨 준 조용한 품위이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 36,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Tulip mania, the speculative frenzy that gripped the Dutch Republic in the 1630s, is often invoked as the first great financial bubble. In the conventional telling, prices for rare bulbs skyrocketed until a single bulb could fetch the price of a house. Then they plummeted overnight in early 1637, impoverishing thousands of families and plunging the nation into despair. The historian Anne Goldgar, who scrutinized contracts and court records for a widely reviewed 2007 book, paints a far more [u]sober[/u] picture. She found that comparatively few buyers were gravely harmed, that much of the trading involved affluent merchants who could weather their losses, and that the wider Dutch economy continued to flourish. The more lurid version, she argues, owes much to moralizing pamphlets disseminated after the crash, which exploited the episode to condemn greed.",
+     "options": [
+      "abstinent",
+      "temperate",
+      "pious",
+      "nostalgic"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② temperate** — sober는 흔히 '술 취하지 않은'이지만 여기서는 과장된 통설(lurid version)과 맞서는 '절제된, 차분한' 그림이라 temperate와 가깝다.",
+     "why": [
+      "① abstinent — '술을 끊은'이라는 뜻이다. sober의 흔한 뜻에 기댄 함정이다.",
+      "② temperate — '절제된, 차분한'이라는 뜻이다. 과장된 통설과 맞서는 그림이라는 말과 맞는다.",
+      "③ pious — '경건한'이라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ nostalgic — '향수 어린'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "abstinent는 sober의 흔한 뜻인 '술을 끊었다'에 끌리게 만든 보기이다. 하지만 여기서는 과장된 이야기와 맞서는 '절제된' 그림이라는 뜻이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 1630년대 네덜란드 공화국을 휩쓴 투기 광풍인 튤립 광기는 흔히 첫 번째 큰 금융 거품으로 거론된다. 흔히 전해지는 이야기에서는 희귀한 구근 가격이 치솟아 구근 하나가 집 한 채 값이 될 정도였다가, 1637년 초 하룻밤 사이에 폭락해 수천 가구가 가난해지고 나라가 절망에 빠졌다고 한다. 2007년에 널리 검토된 책을 위해 계약서와 법정 기록을 샅샅이 살핀 역사학자 앤 골드가는 훨씬 더 절제된 그림을 그린다. 그녀는 크게 다친 구매자가 비교적 적었고, 거래 대부분은 손실을 감당할 수 있는 부유한 상인이 했으며, 네덜란드 경제 전체는 계속 번창했다고 밝혔다. 더 자극적인 이야기는, 그 사건을 이용해 탐욕을 비난한 폭락 뒤의 도덕 설교 전단에서 크게 비롯되었다고 그녀는 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 37,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following can be inferred from the passage?",
+     "passage": "Tulip mania, the speculative frenzy that gripped the Dutch Republic in the 1630s, is often invoked as the first great financial bubble. In the conventional telling, prices for rare bulbs skyrocketed until a single bulb could fetch the price of a house. Then they plummeted overnight in early 1637, impoverishing thousands of families and plunging the nation into despair. The historian Anne Goldgar, who scrutinized contracts and court records for a widely reviewed 2007 book, paints a far more [u]sober[/u] picture. She found that comparatively few buyers were gravely harmed, that much of the trading involved affluent merchants who could weather their losses, and that the wider Dutch economy continued to flourish. The more lurid version, she argues, owes much to moralizing pamphlets disseminated after the crash, which exploited the episode to condemn greed.",
+     "options": [
+      "No Dutch buyer suffered any loss when bulb prices fell in 1637.",
+      "Popular accounts of tulip mania may exaggerate its economic repercussions.",
+      "Tulip bulbs were first brought to the Dutch Republic from Turkey.",
+      "Bulb prices recovered completely within three years of the crash."
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② Popular accounts of tulip mania may exaggerate its economic repercussions.** — 기록을 살핀 역사학자는 크게 다친 사람이 비교적 적었고 경제도 계속 번창했다고 했다.",
+     "why": [
+      "① No Dutch buyer suffered any loss when bulb prices fell in 1637. — '1637년에 구근 값이 떨어졌을 때 어떤 네덜란드 구매자도 손실을 보지 않았다'는 뜻이다. '비교적 적었다'를 '아무도 없었다'로 바꾼 단정이다.",
+      "② Popular accounts of tulip mania may exaggerate its economic repercussions. — '튤립 광기에 대한 흔한 이야기는 그 경제적 여파를 과장했을 수 있다'는 뜻이다. 역사학자의 발견과 맞는다.",
+      "③ Tulip bulbs were first brought to the Dutch Republic from Turkey. — '튤립 구근은 터키에서 네덜란드 공화국으로 처음 들어왔다'는 뜻이다. 튤립이 들어온 경로는 글에 없다.",
+      "④ Bulb prices recovered completely within three years of the crash. — '구근 값은 폭락 뒤 3년 안에 완전히 회복됐다'는 뜻이다. 값 회복 시기는 글에 없다."
+     ],
+     "trap": "①번은 '비교적 적었다'는 말을 '아무도 없었다'로 바꾼 단정이다. comparatively few와 no one은 다르다.",
+     "trans": "다음 중 글에서 추론할 수 있는 것은 무엇인가? 1630년대 네덜란드 공화국을 휩쓴 투기 광풍인 튤립 광기는 흔히 첫 번째 큰 금융 거품으로 거론된다. 흔히 전해지는 이야기에서는 희귀한 구근 가격이 치솟아 구근 하나가 집 한 채 값이 될 정도였다가, 1637년 초 하룻밤 사이에 폭락해 수천 가구가 가난해지고 나라가 절망에 빠졌다고 한다. 2007년에 널리 검토된 책을 위해 계약서와 법정 기록을 샅샅이 살핀 역사학자 앤 골드가는 훨씬 더 절제된 그림을 그린다. 그녀는 크게 다친 구매자가 비교적 적었고, 거래 대부분은 손실을 감당할 수 있는 부유한 상인이 했으며, 네덜란드 경제 전체는 계속 번창했다고 밝혔다. 더 자극적인 이야기는, 그 사건을 이용해 탐욕을 비난한 폭락 뒤의 도덕 설교 전단에서 크게 비롯되었다고 그녀는 말한다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 38,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which pair of words best fills in blanks (A) and (B)?",
+     "passage": "Every new medium seems to arrive with a chorus of censure, and in the eighteenth century the culprit was the novel. Clergymen, physicians, and essayists admonished readers that prose fiction would (A) ____ young readers, especially young women, filling their heads with fanciful expectations of love and leaving them unfit for the duties of quotidian life. Some critics described compulsive novel reading almost as an affliction, lamenting that readers lost track of time, neglected their families, and stayed up by candlelight to finish one more chapter.\nTo modern ears, these complaints sound faintly risible. The novel is now taught in schools as a cornerstone of literary culture, and parents who once would have confiscated a romance now fret that their children read too few books. Yet the structure of the old argument has proved remarkably [u]durable[/u]. Radio, television and smartphones have each been indicted for the same crimes: monopolizing attention, corrupting morals, and alienating the young from real life.\nNone of this demonstrates that every worry about new technology is misplaced; some concerns have proved warranted. But history counsels a measure of humility: the dire predictions of moral ruin made about earlier media were largely (B) ____, and we would do well to scrutinize the evidence before repeating them.",
+     "options": [
+      "(A) educate — (B) heeded",
+      "(A) corrupt — (B) confirmed",
+      "(A) bore — (B) fulfilled",
+      "(A) corrupt — (B) mistaken"
+     ],
+     "answer": 4,
+     "answerGrade": "비공식",
+     "key": "**④ (A) corrupt — (B) mistaken** — (A) 사랑에 대한 비현실적 기대를 심고 일상을 못 하게 만든다는 경고이니 젊은 독자를 '타락시킨다(corrupt)'이다. (B) 지금 소설은 학교에서 가르치니 옛 파멸 예언은 대체로 '틀렸다(mistaken)'는 결론이다.",
+     "why": [
+      "① (A) educate — (B) heeded — 소설이 젊은이를 '교육한다'도, 예언이 '주목받았다'도 글과 맞지 않는다.",
+      "② (A) corrupt — (B) confirmed — (A)는 맞지만, (B)는 '확인됐다'는 뜻이라 옛 예언이 틀렸다는 결론과 반대이다.",
+      "③ (A) bore — (B) fulfilled — '지루하게 했다'도, 예언이 '이루어졌다'도 글과 맞지 않는다.",
+      "④ (A) corrupt — (B) mistaken — 젊은 독자를 타락시킨다는 경고이고, 옛 파멸 예언은 대체로 틀렸다. 정답이다."
+     ],
+     "trap": "②번은 (A) corrupt가 맞아 보인다. 하지만 (B) confirmed는 '옛 예언이 맞았다'는 뜻이라, 지금 소설을 학교에서 가르친다는 말과 어긋난다.",
+     "trans": "다음 중 빈칸 (A)와 (B)에 가장 잘 들어가는 낱말 짝은 무엇인가? 새로운 매체는 언제나 비난의 합창과 함께 오는 듯하고, 18세기에는 그 범인이 소설이었다. 성직자와 의사, 수필가들은 산문 소설이 젊은 독자, 특히 젊은 여성을 타락시켜 사랑에 대한 공상적인 기대를 머릿속에 심고 일상의 의무를 못 하게 만들 거라고 독자에게 경고했다. 어떤 비평가는 강박적인 소설 읽기를 거의 병에 비유하며, 독자가 시간을 잊고 가족을 돌보지 않으며 한 장을 더 읽으려고 촛불을 켜고 밤을 샜다고 한탄했다.\n오늘날 귀로는 이런 불만이 살짝 우스꽝스럽게 들린다. 소설은 이제 문학 문화의 초석으로 학교에서 가르치고, 한때 로맨스 소설을 압수했을 부모는 이제 자녀가 책을 너무 적게 읽는다고 걱정한다. 그런데 옛 주장의 뼈대는 놀랍도록 오래갔다. 라디오와 텔레비전, 스마트폰도 같은 죄목으로 고발됐다. 주의를 독점하고, 도덕을 타락시키고, 젊은이를 실제 삶에서 멀어지게 한다는 것이다.\n이것이 새 기술에 대한 모든 걱정이 잘못된 자리라는 뜻은 아니다. 어떤 걱정은 옳았다고 밝혀졌다. 그러나 역사는 어느 정도 겸손을 가르친다. 앞선 매체에 대한 파멸의 무시무시한 예측은 대체로 틀렸고, 그것을 되풀이하기 전에 증거를 따져 보는 것이 좋을 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 39,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "Which of the following is closest in meaning to the underlined expression?",
+     "passage": "Every new medium seems to arrive with a chorus of censure, and in the eighteenth century the culprit was the novel. Clergymen, physicians, and essayists admonished readers that prose fiction would (A) ____ young readers, especially young women, filling their heads with fanciful expectations of love and leaving them unfit for the duties of quotidian life. Some critics described compulsive novel reading almost as an affliction, lamenting that readers lost track of time, neglected their families, and stayed up by candlelight to finish one more chapter.\nTo modern ears, these complaints sound faintly risible. The novel is now taught in schools as a cornerstone of literary culture, and parents who once would have confiscated a romance now fret that their children read too few books. Yet the structure of the old argument has proved remarkably [u]durable[/u]. Radio, television and smartphones have each been indicted for the same crimes: monopolizing attention, corrupting morals, and alienating the young from real life.\nNone of this demonstrates that every worry about new technology is misplaced; some concerns have proved warranted. But history counsels a measure of humility: the dire predictions of moral ruin made about earlier media were largely (B) ____, and we would do well to scrutinize the evidence before repeating them.",
+     "options": [
+      "modish",
+      "persistent",
+      "obscure",
+      "lucrative"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② persistent** — durable은 '오래가는, 질긴'이라는 뜻이다. 라디오부터 스마트폰까지 같은 비난이 되풀이됐다는 뒤 문장이 단서이다.",
+     "why": [
+      "① modish — '유행하는'이라는 뜻이다. 시대 흐름을 말하는 낱말이지만 '오래간다'는 뜻이 없다.",
+      "② persistent — '오래가는, 질긴'이라는 뜻이다. durable과 뜻이 같다.",
+      "③ obscure — '모호한'이라는 뜻이다. 뜻이 맞지 않는다.",
+      "④ lucrative — '돈이 되는'이라는 뜻이다. 뜻이 맞지 않는다."
+     ],
+     "trap": "modish는 시대 흐름을 말하는 낱말이라 끌린다. 하지만 묻는 것은 비난의 뼈대가 '오래간다'는 뜻이다.",
+     "trans": "다음 중 밑줄 친 표현과 뜻이 가장 가까운 것은 무엇인가? 새로운 매체는 언제나 비난의 합창과 함께 오는 듯하고, 18세기에는 그 범인이 소설이었다. 성직자와 의사, 수필가들은 산문 소설이 젊은 독자, 특히 젊은 여성을 타락시켜 사랑에 대한 공상적인 기대를 머릿속에 심고 일상의 의무를 못 하게 만들 거라고 독자에게 경고했다. 어떤 비평가는 강박적인 소설 읽기를 거의 병에 비유하며, 독자가 시간을 잊고 가족을 돌보지 않으며 한 장을 더 읽으려고 촛불을 켜고 밤을 샜다고 한탄했다.\n오늘날 귀로는 이런 불만이 살짝 우스꽝스럽게 들린다. 소설은 이제 문학 문화의 초석으로 학교에서 가르치고, 한때 로맨스 소설을 압수했을 부모는 이제 자녀가 책을 너무 적게 읽는다고 걱정한다. 그런데 옛 주장의 뼈대는 놀랍도록 오래갔다. 라디오와 텔레비전, 스마트폰도 같은 죄목으로 고발됐다. 주의를 독점하고, 도덕을 타락시키고, 젊은이를 실제 삶에서 멀어지게 한다는 것이다.\n이것이 새 기술에 대한 모든 걱정이 잘못된 자리라는 뜻은 아니다. 어떤 걱정은 옳았다고 밝혀졌다. 그러나 역사는 어느 정도 겸손을 가르친다. 앞선 매체에 대한 파멸의 무시무시한 예측은 대체로 틀렸고, 그것을 되풀이하기 전에 증거를 따져 보는 것이 좋을 것이다.",
+     "needsKimDecision": false
+    },
+    {
+     "no": 40,
+     "points": 3.3,
+     "type": "독해",
+     "part": "독해",
+     "text": null,
+     "stem": "What is the author's attitude toward present-day alarm about new technologies?",
+     "passage": "Every new medium seems to arrive with a chorus of censure, and in the eighteenth century the culprit was the novel. Clergymen, physicians, and essayists admonished readers that prose fiction would (A) ____ young readers, especially young women, filling their heads with fanciful expectations of love and leaving them unfit for the duties of quotidian life. Some critics described compulsive novel reading almost as an affliction, lamenting that readers lost track of time, neglected their families, and stayed up by candlelight to finish one more chapter.\nTo modern ears, these complaints sound faintly risible. The novel is now taught in schools as a cornerstone of literary culture, and parents who once would have confiscated a romance now fret that their children read too few books. Yet the structure of the old argument has proved remarkably [u]durable[/u]. Radio, television and smartphones have each been indicted for the same crimes: monopolizing attention, corrupting morals, and alienating the young from real life.\nNone of this demonstrates that every worry about new technology is misplaced; some concerns have proved warranted. But history counsels a measure of humility: the dire predictions of moral ruin made about earlier media were largely (B) ____, and we would do well to scrutinize the evidence before repeating them.",
+     "options": [
+      "wholeheartedly supportive",
+      "cautiously skeptical",
+      "openly contemptuous",
+      "utterly indifferent"
+     ],
+     "answer": 2,
+     "answerGrade": "비공식",
+     "key": "**② cautiously skeptical** — 글쓴이는 걱정이 모두 틀린 건 아니라고 인정하면서도(some concerns ... warranted), 옛 예언이 대체로 틀렸으니 증거부터 보자고 한다. 조심스럽게 '의심하는' 태도이다.",
+     "why": [
+      "① wholeheartedly supportive — '전적으로 지지하는'이라는 뜻이다. 글쓴이는 옛 예언이 틀렸다고 말한다.",
+      "② cautiously skeptical — '조심스럽게 의심하는'이라는 뜻이다. 걱정이 모두 틀린 건 아니지만 증거부터 보자는 말과 맞는다.",
+      "③ openly contemptuous — '노골적으로 비웃는'이라는 뜻이다. 글쓴이는 경고를 비웃지 않는다.",
+      "④ utterly indifferent — '완전히 무관심한'이라는 뜻이다. 글쓴이는 증거를 따져 보자고 말한다."
+     ],
+     "trap": "③번은 '우스꽝스럽게(risible)' 들린다는 말에 끌린다. 하지만 그것은 18세기 소설 비난에 대한 말이고, 글쓴이는 오늘날 경고에 대해서는 증거를 보자고 말한다.",
+     "trans": "다음 중 새 기술에 대한 오늘날의 경고에 대한 글쓴이의 태도는 무엇인가? 새로운 매체는 언제나 비난의 합창과 함께 오는 듯하고, 18세기에는 그 범인이 소설이었다. 성직자와 의사, 수필가들은 산문 소설이 젊은 독자, 특히 젊은 여성을 타락시켜 사랑에 대한 공상적인 기대를 머릿속에 심고 일상의 의무를 못 하게 만들 거라고 독자에게 경고했다. 어떤 비평가는 강박적인 소설 읽기를 거의 병에 비유하며, 독자가 시간을 잊고 가족을 돌보지 않으며 한 장을 더 읽으려고 촛불을 켜고 밤을 샜다고 한탄했다.\n오늘날 귀로는 이런 불만이 살짝 우스꽝스럽게 들린다. 소설은 이제 문학 문화의 초석으로 학교에서 가르치고, 한때 로맨스 소설을 압수했을 부모는 이제 자녀가 책을 너무 적게 읽는다고 걱정한다. 그런데 옛 주장의 뼈대는 놀랍도록 오래갔다. 라디오와 텔레비전, 스마트폰도 같은 죄목으로 고발됐다. 주의를 독점하고, 도덕을 타락시키고, 젊은이를 실제 삶에서 멀어지게 한다는 것이다.\n이것이 새 기술에 대한 모든 걱정이 잘못된 자리라는 뜻은 아니다. 어떤 걱정은 옳았다고 밝혀졌다. 그러나 역사는 어느 정도 겸손을 가르친다. 앞선 매체에 대한 파멸의 무시무시한 예측은 대체로 틀렸고, 그것을 되풀이하기 전에 증거를 따져 보는 것이 좋을 것이다.",
+     "needsKimDecision": false
+    }
+   ]
+  }
+ ]
+}
