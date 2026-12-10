@@ -1844,7 +1844,16 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     var maps = [window.__DIRECT__, DATA.direct];
     for (var i = 0; i < maps.length; i++) {
       var m = maps[i];
-      if (m && typeof m === 'object' && m[key]) { var v = m[key]; return (v && v.direct) ? v.direct : v; }
+      if (!m || typeof m !== 'object') continue;
+      if (m[key]) { var v = m[key]; return (v && v.direct) ? v.direct : v; }
+      /* 회차별로 묶어 넣은 형식: [회차]['q12'] · [회차]['b3'](지문 블록) */
+      var byEx = m[S.examNo];
+      if (byEx && typeof byEx === 'object') {
+        var cand = [byEx['q' + (it && it.no)], byEx[String(it && it.no)], byEx['b' + (u && u.idx)], byEx[String(u && u.idx)]];
+        for (var j = 0; j < cand.length; j++) {
+          if (cand[j]) { var v2 = cand[j]; return (v2 && v2.direct) ? v2.direct : v2; }
+        }
+      }
     }
     return null;
   }
