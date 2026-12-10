@@ -730,6 +730,12 @@ function starToggleHtml(key, variant) {
 }
 /* 지금 화면에서 ★로 담을 수 있는 단어 (문제 화면이 아니면 null) */
 function currentStarKey() {
+  if (UI.screen === 'pre' && pre) {
+    var pcd = pre.cards[pre.idx];
+    if (!pcd || !pcd.word) return null;
+    var pk = String(pcd.word.w || '').toLowerCase();
+    return BY_WORD[pk] ? pk : null;
+  }
   if (UI.screen === 'card' && session) {
     var c = currentCard();
     return c ? String(c.word.w).toLowerCase() : null;
@@ -4567,7 +4573,7 @@ function showPreBar() {
   bar.innerHTML = '<div class="inner"><div class="pre-actions">'
     + '<button class="btn-secondary" type="button" data-act="preagain">한 번 더 <kbd>1</kbd></button>'
     + '<button class="cta" type="button" data-act="preknow">외웠어요 <kbd>2</kbd></button>'
-    + '</div><p class="kbd-hint bar-hint"><kbd>Space</kbd> 뒤집기 · <kbd>Enter</kbd> 다음 · <kbd>1</kbd> 한 번 더 · <kbd>2</kbd> 외웠어요</p></div>';
+    + '</div><p class="kbd-hint bar-hint prebar-hint"><kbd>Space</kbd> 뒤집기 · <kbd>Enter</kbd> 다음 · <kbd>1</kbd> 한 번 더 · <kbd>2</kbd> 외웠어요 · <span class="nw"><kbd>0</kbd> 안 외움 담기</span></p></div>';
   document.body.appendChild(bar);
   document.body.classList.add('has-bar');
   var a = bar.querySelector('[data-act="preagain"]');
@@ -4593,6 +4599,9 @@ function renderPreCard() {
   html += '<section class="card precard">';
   html += '<div class="study-head"><span class="kind blue">먼저 외우기</span>'
     + '<span class="kind">' + esc(pre.label || (idio ? '회화·관용표현' : '연상 · 어원')) + '</span></div>';
+  /* ★ 안 외워짐 담기 — 단어 보관함에 있는 일반 단어만 (회화·관용표현은 BY_WORD에 없어요) */
+  var preKey = String(e.w || '').toLowerCase();
+  if (BY_WORD[preKey]) html += starToggleHtml(preKey);
   html += '<div class="word-row"><span class="word' + (idio || String(e.w).indexOf(' ') !== -1 ? ' word-phrase' : '') + '">'
     + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
   html += '<p class="pos center">' + esc(e.pos || '') + '</p>';

@@ -627,6 +627,9 @@
   .actionbar .inner { max-width: 600px; margin: 0 auto; }
   .actionbar .cta { min-height: 54px; box-shadow: none; }
   .actionbar .bar-hint { margin: 6px 0 0; font-size: 11.5px; line-height: 1.2; }
+  /* 먼저 외우기 하단 힌트 — 칩 6개가 390px 한 줄에 들어가게 칩 좌우 여백을 살짝 줄여요 */
+  .actionbar .bar-hint.prebar-hint kbd { padding: 2px 4px; }
+  .bar-hint .nw { white-space: nowrap; }
   body.has-bar main { padding-bottom: calc(122px + env(safe-area-inset-bottom, 0px)); }
 
   /* 어려운 단어 안내 */
