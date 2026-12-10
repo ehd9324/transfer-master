@@ -713,6 +713,7 @@ function openExamAny(slug, id, fresh, isMock) {
     }
     exam = j; examSlug = slug; examYear = id;
     UNITS = buildUnits(j);
+    hideToast(); /* 이전 시험에서 뜬 토스트가 새 시험 화면에 따라오지 않게 */
     QMAP = {};
     allItems().forEach(function (it) { QMAP[it.no] = it; });
     var saved = readExamState(slug, id);
@@ -1383,10 +1384,10 @@ document.addEventListener('click', function (e) {
 }, true);
 
 function handleAct(act, el) {
-  if (act === 'go-home') { stopTick(); curSchool = null; renderHome(); return; }
-  if (act === 'open-school') { renderSchool(el.dataset.school, 'years'); return; }
-  if (act === 'school-tab') { renderSchool(curSchool, el.dataset.tab); return; }
-  if (act === 'back-school') { stopTick(); if (curSchool) renderSchool(curSchool, 'years'); else renderHome(); return; }
+  if (act === 'go-home') { stopTick(); hideToast(); curSchool = null; renderHome(); return; }
+  if (act === 'open-school') { hideToast(); renderSchool(el.dataset.school, 'years'); return; }
+  if (act === 'school-tab') { hideToast(); renderSchool(curSchool, el.dataset.tab); return; }
+  if (act === 'back-school') { stopTick(); hideToast(); if (curSchool) renderSchool(curSchool, 'years'); else renderHome(); return; }
   if (act === 'start-exam') {
     var slug = el.dataset.school, file = el.dataset.file;
     if (file) {
@@ -1460,6 +1461,6 @@ document.addEventListener('DOMContentLoaded', function () {
     applyTheme(themeMode() === 'dark' ? 'light' : 'dark');
   });
   var logo = $('#logoBtn');
-  if (logo) logo.addEventListener('click', function () { stopTick(); curSchool = null; renderHome(); });
+  if (logo) logo.addEventListener('click', function () { stopTick(); hideToast(); curSchool = null; renderHome(); });
   renderHome();
 });
