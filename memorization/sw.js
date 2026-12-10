@@ -1,4 +1,4 @@
-/* 단어 외우기 — 오프라인용 서비스 워커 (v23)
+/* 단어 외우기 — 오프라인용 서비스 워커 (v24)
  * 앱 셸과 단어 데이터(words.json, confusables.json, prefixes.json)는 모두 network-first:
  * 온라인이면 언제나 서버의 최신 파일을 받아요. (HTTP 캐시도 건너뛰어요)
  * 오프라인일 때만 캐시를 써요. 아이콘 png만 cache-first예요.
@@ -26,8 +26,10 @@
  * embroil·partnership의 어원 칸에 남아 있던 검수용 메모 문장도 바로잡았어요.
  * v23은 나머지 1,106개(두 번째 뜻 동의어·동사 어간까지 훑은 잔여분)도 같은 방식으로 다시 써서
  * 연상 문장 6,557개 전체에서 정답 뜻을 없앴어요. 3번 이상 틀린 단어의 풀기 전 힌트도 연상만 써요.
+ * v24는 '먼저 외우기(연상·어원)' 칸, 접두사 32종 모아 외우기+집중 테스트, 전치사·어법 짝 팁,
+ * 중앙대 대비 회화·관용표현 164개(idioms.json), 토스트를 화면 위쪽으로 옮긴 것까지 담았어요.
  */
-var CACHE = 'memapp-v23';
+var CACHE = 'memapp-v24';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
@@ -35,7 +37,7 @@ var CORE = [
 ];
 /* 단어 데이터: 설치 때 CORE와 함께(같은 Promise.all 안에서) 캐시해요.
  * 한 파일이 실패해도 설치는 그대로 진행되고, 다음 접속의 fetch에서 다시 받아 갱신돼요. */
-var DATA = ['words.json', 'confusables.json', 'prefixes.json'];
+var DATA = ['words.json', 'confusables.json', 'prefixes.json', 'idioms.json'];
 
 function precache(cache, file) {
   return fetch(new Request(file, { cache: 'reload' })).then(function (res) {
@@ -79,7 +81,7 @@ function isFresh(request) {
   if (request.mode === 'navigate') return true;
   var p = '';
   try { p = new URL(request.url).pathname; } catch (e) { return false; }
-  return /(\/|^)(index\.html|app\.js|sw\.js|manifest\.webmanifest|words\.json|confusables\.json|prefixes\.json)$/.test(p);
+  return /(\/|^)(index\.html|app\.js|sw\.js|manifest\.webmanifest|words\.json|confusables\.json|prefixes\.json|idioms\.json)$/.test(p);
 }
 
 self.addEventListener('fetch', function (e) {

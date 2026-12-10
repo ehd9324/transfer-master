@@ -291,7 +291,8 @@ var ORDERS = [
 /* 빠른 퀴즈 유형·문항 수 — 0은 '전체'(지금 범위·유형에서 낼 수 있는 만큼 끝까지)예요 */
 var QUIZ_TYPES = ['mean', 'write', 'syn', 'conf', 'mix'];
 var QUIZ_ALL = 0;
-var QUIZ_TYPE_LABEL = { mean: '뜻 고르기', write: '뜻 적기', syn: '동의어', conf: '비슷한 단어', mix: '종합 믹스' };
+var QUIZ_TYPE_LABEL = { mean: '뜻 고르기', write: '뜻 적기', syn: '동의어', conf: '비슷한 단어', mix: '종합 믹스',
+  mixw: '섞어서', blank: '대화 빈칸' };
 var QUIZ_TYPE_HINT = {
   mean: '영단어를 보고 한국어 뜻을 골라요',
   write: '영단어를 보고 한국어 뜻을 직접 적어요. 핵심 뜻만 적어도 맞아요',
@@ -525,7 +526,7 @@ function buildMcOptions(entry, words, byWord, nearOnly, targetMean) {
 function blankState() {
   return { v: 1, diagDone: false, diag: {}, diagCount: 20, prog: {}, known: {}, star: {}, newPerDay: 30,
     difficulty: 'all', order: 'random', targetExam: 'auto', quizType: 'mean', quizCount: 10,
-    studyMode: 'mix', answerMode: 'write', created: dayStr(new Date()) };
+    studyMode: 'mix', answerMode: 'write', preCount: 20, preSeen: {}, created: dayStr(new Date()) };
 }
 function loadState() {
   try {
@@ -538,6 +539,8 @@ function loadState() {
         if (!s.prog || typeof s.prog !== 'object') s.prog = {};
         if (!s.known || typeof s.known !== 'object') s.known = {};
         if (!s.star || typeof s.star !== 'object') s.star = {};
+        if (!s.preSeen || typeof s.preSeen !== 'object') s.preSeen = {};
+        if ([10, 20, 30, 50].indexOf(s.preCount) === -1) s.preCount = 20;
         if (!s.newPerDay) s.newPerDay = 30;
         if (s.difficulty !== 'basic' && s.difficulty !== 'mid' && s.difficulty !== 'hard' && s.difficulty !== 'bg28') s.difficulty = 'all';
         if (s.order !== 'hard-first' && s.order !== 'freq') s.order = 'random';
@@ -1189,6 +1192,8 @@ function runBackAction() {
   if (s === 'prefixRoot') { renderPrefixHome('roots'); return; }
   if (s === 'prefixQuiz') { prefixQuizQuit(); return; }
   if (s === 'prefixQuizResult') { renderPrefixHome(prefixUi.tab || 'map'); return; }
+  if (s === 'pre') { preQuit(); return; }
+  if (s === 'preDone') { pre = null; renderHome(); return; }
   if (s === 'card') { finishSession(true); return; }
   if (s === 'diag') { diagQuit(); return; }
   renderHome();
@@ -1278,6 +1283,7 @@ function refreshCurrentScreen() {
   else if (s === 'starList') renderStarList();
   else if (s === 'confList') renderConfList();
   else if (s === 'prefixHome') renderPrefixHome(prefixUi.tab);
+  else if (s === 'idiomHome') renderIdiomHome();
   else if (s === 'prefixRoot' && prefixRootById(prefixUi.rid)) renderPrefixRoot(prefixUi.rid);
   else setDday();
 }
@@ -1301,6 +1307,7 @@ var ICON = {
   check: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4L16 6"/></svg>',
   list: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12"/><path d="M4 10h12"/><path d="M4 14h8"/></svg>',
   puzzle: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.6 3.6h4.2a1.8 1.8 0 1 0 3.6 0h2.4a1.2 1.2 0 0 1 1.2 1.2v3a1.8 1.8 0 1 1 0 3.6v3a1.2 1.2 0 0 1-1.2 1.2h-3a1.8 1.8 0 1 0-3.6 0h-3.6a1.2 1.2 0 0 1-1.2-1.2v-3a1.8 1.8 0 1 1 0-3.6v-3a1.2 1.2 0 0 1 1.2-1.2Z"/></svg>',
+  chat: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 4.6h13.6v8.2H8.6L5 16.2v-3.4H3.2z"/><path d="M6.6 8.2h6.8"/></svg>',
   eye: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 10S5 4.8 10 4.8 17.8 10 17.8 10 15 15.2 10 15.2 2.2 10 2.2 10Z"/><circle cx="10" cy="10" r="2.4"/></svg>',
   reset: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.8 10a5.8 5.8 0 1 1-1.8-4.2"/><path d="M15.6 3.4v3.4h-3.4"/></svg>',
   out: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12.5V3.4"/><path d="M6.6 6.8 10 3.4l3.4 3.4"/><path d="M3.6 12.6v2.8a1.4 1.4 0 0 0 1.4 1.4h10a1.4 1.4 0 0 0 1.4-1.4v-2.8"/></svg>',
@@ -1381,6 +1388,10 @@ function renderHome() {
   if (isCramMode(now)) {
     html += bannerHtml('⏰', 'warn', '시험이 <b>' + dleft + '일</b> 남았어요. 벼락치기 모드로 복습 간격을 시험 날짜에 맞췄어요.');
   }
+
+  /* ① 먼저 외우기 (연상·어원 선행 학습) — 오늘 공부보다 앞, 화면 맨 위에 */
+  var preAvail = prePool().length;
+  html += preCardHtml(preAvail);
 
   /* 오늘의 현황 */
   html += '<section class="card">';
@@ -1469,6 +1480,15 @@ function renderHome() {
   html += '<p class="note center">' + diffLabel(state.difficulty) + ' 단어 · 완전 외움으로 뺀 단어는 빼고 나와요</p>';
   html += '</section>';
 
+  /* 학습 도구: 먼저 외우기와 짝이 되는 접두사·회화 (진단 전에도 열 수 있어요) */
+  if (IDIOMS.length || PREFIXES.length) {
+    html += '<div class="menu">';
+    html += '<p class="menu-k">학습 도구</p>';
+    if (IDIOMS.length) html += menuRow('idioms', ICON.chat, '회화 · 관용표현', '중앙대 대비 ' + IDIOMS.length + '개');
+    if (PREFIXES.length) html += menuRow('prefixes', ICON.puzzle, '접두사별 모아 외우기', PREFIXES.length + '종 · 테스트');
+    html += '</div>';
+  }
+
   /* 보조 메뉴 */
   if (state.diagDone) {
     var knownN = knownList().length;
@@ -1478,7 +1498,6 @@ function renderHome() {
     html += menuRow('wrong-list', ICON.alert, '틀린 단어 모아보기', wrongs.length ? wrongs.length + '개' : '');
     if (knownN) html += menuRow('known-list', ICON.eye, '완전 외움(제외) 단어', knownN + '개');
     if (CONFUSABLES.length) html += menuRow('confusables', ICON.swap, '헷갈리는 단어 비교', '');
-    if (PREFIXES.length) html += menuRow('prefixes', ICON.puzzle, '접두사·어근 정복', '방향 지도 · 짝꿍 비교');
     html += menuRow('diag', ICON.check, '실력 확인 다시 하기', '');
     html += menuRow('reset', ICON.reset, '처음부터 다시', '', 'danger');
     html += '</div>';
@@ -1525,6 +1544,8 @@ function bindHome() {
       else if (act === 'star-list') renderStarList();
       else if (act === 'leeches') renderWrongList('focus');
       else if (act === 'confusables') renderConfList();
+      else if (act === 'idioms') renderIdiomHome();
+      else if (act === 'pre-start') startPreFromToday();
       else if (act === 'prefixes') renderPrefixHome(prefixUi.tab || 'map');
       else if (act === 'quiz-start') startQuiz(quizType(), quizCount() === QUIZ_ALL ? QUIZ_ALL : quizNowCount());
       else if (act === 'export') exportProgress();
@@ -1574,6 +1595,12 @@ function bindHome() {
       state.difficulty = pick;
       saveState(state); renderHomeKeepScroll();
       toast(pick === 'all' ? '전체 단어로 바뀌었어요' : diffLabel(pick) + ' 단어만 나와요');
+    });
+  });
+  el('app').querySelectorAll('[data-prec]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.preCount = parseInt(b.getAttribute('data-prec'), 10);
+      saveState(state); renderHomeKeepScroll();
     });
   });
   el('app').querySelectorAll('[data-order]').forEach(function (b) {
@@ -1666,14 +1693,16 @@ function detailsHtml(entry, opts) {
   if (entry.tip) rows += infoRow('어원', esc(entry.tip));
   if (entry.der) rows += infoRow('파생어', esc(entry.der));
   if (entry.assoc) rows += infoRow('연상', esc(entry.assoc));
-  if (entry.ex) {
+  /* 회화·관용표현은 A/B 대화로 따로 보여 주니 여기서는 빼요 */
+  if (entry.ex && !entry.exA) {
     rows += infoRow('예문', '<span class="en">' + esc(entry.ex) + '</span>'
       + (entry.ko ? '<span class="sub">' + esc(entry.ko) + '</span>' : ''));
   }
   var descBox = bgDescHtml(entry);
   var infoBox = rows ? '<div class="info' + (otherRows ? ' othermean-box' : '') + '">' + rows + '</div>' : '';
-  if (!descBox && !infoBox) return '';
-  return descBox + infoBox;
+  var out = descBox + dialogueHtml(entry) + infoBox + grammarTipHtml(entry) + pairHtml(entry);
+  if (!descBox && !infoBox && !entry.exA && !entry.gt) return '';
+  return out;
 }
 function leechBoxHtml(entry, key) {
   var p = state.prog[key];
@@ -2198,40 +2227,36 @@ function prefixRootById(id) {
   for (var i = 0; i < PREFIX_ROOTS.length; i++) if (PREFIX_ROOTS[i].id === id) return PREFIX_ROOTS[i];
   return null;
 }
-/* 그 접두사로 '철자가 시작하는' 수록 단어 전부 (빈도 높은 순) */
+/* 그 접두사로 시작하며 어원이 맞는 단어만 (prefixes.json에 손으로 검수해 둔 목록).
+ * 예전에는 starts로 '철자만 보고' 모아서 desk→de-, desire→de- 같은 오탐이 섞였어요. */
 function prefixPool(p) {
   if (!p) return [];
   if (_prefixPool[p.id]) return _prefixPool[p.id];
-  var st = p.starts || [];
-  var ex = p.exclude || [];
   var out = [];
-  for (var i = 0; i < WORDS.length; i++) {
-    var w = WORDS[i];
-    var k = String(w.w || '').toLowerCase();
-    var hit = false, bad = false, j;
-    for (j = 0; j < st.length; j++) { if (k.indexOf(st[j]) === 0) { hit = true; break; } }
-    if (!hit) continue;
-    for (j = 0; j < ex.length; j++) { if (k.indexOf(ex[j]) === 0) { bad = true; break; } }
-    if (bad) continue;
-    out.push(w);
-  }
-  out.sort(function (a, b) { return (a.rank || 0) - (b.rank || 0); });
+  (p.words || []).forEach(function (w) {
+    var e = BY_WORD[String(w).toLowerCase()];
+    if (e && out.indexOf(e) === -1) out.push(e);
+  });
+  /* 자주 보는 단어부터 (빈도 z 높은 순) */
+  out.sort(function (a, b) { return wordZipf(b) - wordZipf(a); });
   _prefixPool[p.id] = out;
   return out;
 }
-/* 보여 줄 목록: 손으로 고른 대표 단어를 먼저, 그 뒤에 나머지 수록 단어 */
-function prefixShowList(p) {
-  var pool = prefixPool(p);
-  var seen = {}, list = [];
-  (p.words || []).forEach(function (w) {
-    var e = BY_WORD[String(w).toLowerCase()];
-    if (e && !seen[e.w.toLowerCase()]) { seen[e.w.toLowerCase()] = 1; list.push(e); }
-  });
-  pool.forEach(function (e) {
-    var k = String(e.w).toLowerCase();
-    if (!seen[k]) { seen[k] = 1; list.push(e); }
-  });
-  return list;
+/* 보여 줄 목록: 검수한 단어 순서 그대로 (빈도 높은 순) */
+function prefixShowList(p) { return prefixPool(p); }
+/* 접두사 단어만 먼저 외우기 / 테스트 */
+function prefixEntries(p) {
+  return prefixPool(p).filter(function (e) { return !isKnown(String(e.w).toLowerCase()); });
+}
+function startPrefixStudy(p) {
+  var es = shuffle(prefixEntries(p)).slice(0, 20);
+  if (!es.length) { toast('이 접두사 단어를 다 외웠어요'); return; }
+  startPreStudy(es, { label: p.chip + ' 접두사', source: 'prefix', testMode: 'mean' });
+}
+function startPrefixTest(p, mode) {
+  var es = shuffle(prefixEntries(p)).slice(0, 15);
+  if (!es.length) { toast('이 접두사 단어를 다 외웠어요'); return; }
+  startPreTest(mode, es, p.chip + ' 접두사');
 }
 function pWordRow(e) {
   return '<div class="wrow"><div class="wrow-top"><span class="ww">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>'
@@ -2278,6 +2303,11 @@ function renderPrefixHome(tab) {
   if (qb) qb.addEventListener('click', function () { startPrefixQuiz(null, 10); });
   var mb = el('app').querySelector('[data-act="pmore"]');
   if (mb) mb.addEventListener('click', function () { prefixUi.page = (prefixUi.page || 0) + 1; renderPrefixHome('map'); });
+  var sb = el('app').querySelector('[data-act="pstudy"]');
+  if (sb) sb.addEventListener('click', function () { startPrefixStudy(prefixById(prefixUi.pid)); });
+  el('app').querySelectorAll('[data-act="ptest"]').forEach(function (b) {
+    b.addEventListener('click', function () { startPrefixTest(prefixById(prefixUi.pid), b.getAttribute('data-mode')); });
+  });
   var hb = el('app').querySelector('[data-act="phome"]');
   if (hb) hb.addEventListener('click', renderHome);
 }
@@ -2286,21 +2316,35 @@ function prefixMapHtml() {
   var p = prefixById(prefixUi.pid) || PREFIXES[0];
   if (!p) return '';
   prefixUi.pid = p.id;
-  var html = '<div class="pchips">';
-  PREFIXES.forEach(function (x) {
-    html += '<button class="pchip" type="button" data-ppfx="' + esc(x.id) + '" aria-pressed="' + (x.id === p.id ? 'true' : 'false') + '">' + esc(x.chip) + '</button>';
-  });
-  html += '</div>';
-  html += '<p class="note" style="padding:0 2px">칩에 같이 적힌 철자는 같은 접두사가 뒤 철자에 맞춰 바뀐 모양이에요 (in / im, ob / of, con / com …).</p>';
+  var pn = prefixEntries(p).length;
 
-  html += '<section class="card">';
+  /* ① 고른 접두사 상세 + 바로 학습·테스트 */
+  var html = '<section class="card">';
   html += '<span class="pf-key">' + esc(p.key) + '</span>';
   html += '<p class="pf-form">' + esc(p.form) + '</p>';
   html += '<p class="pf-dir">' + esc(p.dir) + '</p>';
   html += '<p class="note">' + esc(p.sense) + '</p>';
   html += '<div class="diffbox"><b>함정 · 구별 포인트</b>' + esc(p.trap) + '</div>';
+  html += '<div class="btn-row2">'
+    + '<button class="btn-secondary" type="button" data-act="pstudy"' + (pn ? '' : ' disabled') + '>💡 먼저 외우기</button>'
+    + '<button class="btn-secondary" type="button" data-act="ptest" data-mode="mean"' + (pn ? '' : ' disabled') + '>4지선다</button>'
+    + '</div>'
+    + '<button class="btn-quiet" type="button" data-act="ptest" data-mode="write"' + (pn ? '' : ' disabled') + '>뜻 적기 테스트</button>';
+  html += '<p class="note">이 접두사 단어 <b>' + fmt(pn) + '개</b>만 모아서 외우고 바로 시험 볼 수 있어요.</p>';
   html += '</section>';
 
+  /* ② 접두사 카드 32개 */
+  html += '<div class="pgrid">';
+  PREFIXES.forEach(function (x) {
+    html += '<button class="pcard" type="button" data-ppfx="' + esc(x.id) + '" aria-pressed="' + (x.id === p.id ? 'true' : 'false') + '">'
+      + '<span class="pcard-f">' + esc(x.chip) + '</span>'
+      + '<span class="pcard-k">' + esc(x.key) + '</span>'
+      + '<span class="pcard-n">' + fmt((x.words || []).length) + '단어</span></button>';
+  });
+  html += '</div>';
+  html += '<p class="note" style="padding:0 2px">카드에 같이 적힌 철자는 같은 접두사가 뒤 철자에 맞춰 바뀐 모양이에요 (in / im, ob / of, con / com …).</p>';
+
+  /* ③ 그 접두사 단어 목록 */
   var list = prefixShowList(p);
   var per = 8;
   var pages = Math.max(1, Math.ceil(list.length / per));
@@ -2309,8 +2353,8 @@ function prefixMapHtml() {
   prefixUi.page = page;
   var chunk = list.slice(page * per, page * per + per);
   html += '<section class="card tight">';
-  html += '<p class="card-k">단어장 수록 단어 <span class="cnt">' + fmt(list.length) + '개 · ' + (page + 1) + '/' + pages + '</span></p>';
-  html += '<p class="note">먼저 이 접두사로 시작하는 대표 단어를 보여 주고, 그 뒤에는 단어장에서 ' + esc(p.form) + '으로 시작하는 단어가 이어져요.</p>';
+  html += '<p class="card-k">' + esc(p.chip) + ' 단어 <span class="cnt">' + fmt(list.length) + '개 · ' + (page + 1) + '/' + pages + '</span></p>';
+  html += '<p class="note">어원이 ' + esc(p.form) + '으로 설명되는 단어만 골라 두었어요 (철자만 같은 단어는 뺐어요).</p>';
   html += '<div class="wlist">' + chunk.map(pWordRow).join('') + '</div>';
   if (pages > 1) html += '<button class="btn-quiet" type="button" data-act="pmore">다른 단어 보기</button>';
   html += '</section>';
@@ -2900,7 +2944,8 @@ function renderQuizCard() {
   var writing = q.kind === 'write';
   var html = topbarHtml(quiz.idx, quizTotal(), 'quiz-quit');
   html += '<section class="card">';
-  html += '<div class="study-head"><span class="kind blue">퀴즈 · ' + quizKindLabel(q.kind) + '</span></div>';
+  var qk = (quiz && quiz.type === 'blank') ? '대화 빈칸' : quizKindLabel(q.kind);
+  html += '<div class="study-head"><span class="kind blue">퀴즈 · ' + qk + '</span></div>';
   html += starToggleHtml(q.key);
   if (q.kind === 'conf') {
     var sent = esc(q.sentence).replace(/_{2,}/g, '<b class="blank">______</b>');
@@ -2966,7 +3011,7 @@ function quizExplain(q, picked) {
     if (ants.length) body += infoRow('반의어', ants.map(function (s) { return esc(s[0]) + (s[1] ? ' · ' + esc(s[1]) : ''); }).join('<br>'));
     body += '</div>';
   }
-  if (q.kind === 'conf') {
+  if (q.kind === 'conf' && q.group) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 ok">✓</span><span>' + esc(q.target) + ' — ' + esc((q.group.diff && q.group.diff[q.target]) || e.mean) + '</span></div></div>';
   }
   if (picked && !picked.correct) {
@@ -2974,7 +3019,7 @@ function quizExplain(q, picked) {
       + josa(picked.text, '은', '는') + ' ' + esc(picked.mean || '다른 단어') + '예요.</span></div></div>';
   }
   body += detailsHtml(e);
-  if (q.kind === 'conf' && q.ko) body += '<p class="note">' + esc(q.ko) + '</p>';
+  if (q.kind === 'conf' && q.ko && !e.exA) body += '<p class="note">' + esc(q.ko) + '</p>';
   return body;
 }
 
@@ -3092,7 +3137,8 @@ function finishQuiz() {
   noteNav('quizResult');
   setDday();
   var html = '<section class="card">';
-  html += '<p class="card-k">퀴즈 결과 · ' + QUIZ_TYPE_LABEL[quiz.type] + '</p>';
+  var qlabel = quiz.preLabel || QUIZ_TYPE_LABEL[quiz.type] || '퀴즈';
+  html += '<p class="card-k">퀴즈 결과 · ' + qlabel + '</p>';
   html += '<p class="result-num">' + quiz.correct + '<small>/ ' + tried + ' 맞았어요</small></p>';
   html += '<div class="result-row"><span>푼 문제</span><b>' + tried + '개</b></div>';
   html += '<div class="result-row"><span>틀린 문제</span><b' + (wrong.length ? ' class="red"' : '') + '>' + wrong.length + '개</b></div>';
@@ -3103,7 +3149,7 @@ function finishQuiz() {
     html += '<p class="card-k">틀린 단어 <span class="cnt">' + wrong.length + '개</span></p>';
     html += '<div class="wlist">';
     wrong.forEach(function (it) {
-      var e = BY_WORD[it.key];
+      var e = entryByKey(it.key);
       if (!e) return;
       html += '<div class="wrow"><div class="wrow-top"><span class="ww">' + esc(e.w) + '</span>'
         + '<span class="badge">' + quizKindLabel(it.kind) + '</span></div>'
@@ -3114,15 +3160,29 @@ function finishQuiz() {
     html += '</section>';
   }
   html += '<section class="card">';
-  html += '<button class="' + (wrong.length ? 'btn-secondary' : 'cta') + '" type="button" data-act="quiz-again">새 퀴즈 다시 풀기 (' + QUIZ_TYPE_LABEL[quiz.type] + ' ' + fmt(total) + '문제)</button>';
+  html += '<button class="' + (wrong.length ? 'btn-secondary' : 'cta') + '" type="button" data-act="quiz-again">'
+    + (quiz.preMode ? '방금 단어로 한 번 더 (' + qlabel + ' ' + fmt(total) + '문제)' : '새 퀴즈 다시 풀기 (' + QUIZ_TYPE_LABEL[quiz.type] + ' ' + fmt(total) + '문제)') + '</button>';
   html += '<button class="btn-secondary" type="button" data-act="quiz-review">복습 목록 보기</button>';
   html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
   html += '</section>';
   el('app').innerHTML = html;
   var retryBtn = el('app').querySelector('[data-act="quiz-retry"]');
-  if (retryBtn) retryBtn.addEventListener('click', function () { startQuiz(quiz.type, quiz.count, wrong); });
+  if (retryBtn) retryBtn.addEventListener('click', function () {
+    if (quiz && quiz.preMode) {
+      var es = wrong.map(function (it) { return entryByKey(it.key); }).filter(Boolean);
+      var m = quiz.type === 'mixw' ? 'mix' : quiz.type;
+      startPreTest(m, es, quiz.preLabel);
+      return;
+    }
+    startQuiz(quiz.type, quiz.count, wrong);
+  });
   el('app').querySelector('[data-act="quiz-again"]').addEventListener('click', function () {
     /* ★ 보관함에서 시작한 퀴즈는 다시 풀어도 보관함 단어에서만 내요 */
+    if (quiz && quiz.preMode) {
+      var m = quiz.type === 'mixw' ? 'mix' : quiz.type;
+      startPreTest(m, quiz.preEntries || [], quiz.preLabel);
+      return;
+    }
     if (quiz && quiz.starMode) startStarQuiz(quiz.type);
     else startQuiz(quiz.type, quiz.count);
   });
@@ -4061,6 +4121,21 @@ function onKeyDown(e) {
     return;
   }
 
+  /* 먼저 외우기: Space/Enter 뒤집기·다음, 1 한 번 더, 2 외웠어요 */
+  if (UI.screen === 'pre' && pre) {
+    var pc = pre.cards[pre.idx];
+    if (!pc) return;
+    if (k === '1') { e.preventDefault(); preAgain(); return; }
+    if (k === '2') { e.preventDefault(); preKnown(); return; }
+    if (isSpaceKey(e) || k === 'Enter' || k === 'ArrowRight') {
+      e.preventDefault();
+      if (e.repeat) return;
+      if (!pc.flip) preToggle(); else preKnown();
+      return;
+    }
+    return;
+  }
+
   if (UI.screen === 'card' && session) {
     /* 9 = 완전 외움 · 제외 (답을 적는 중이면 그대로 입력, 비어 있으면 단축키) */
     if (isExcludeKey(e) && (!typing || answerBoxEmpty())) { e.preventDefault(); skipAsKnown(); return; }
@@ -4205,6 +4280,458 @@ function onKeyDown(e) {
   }
 }
 
+/* ============================================================
+ * ① 먼저 외우기 (연상·어원 선행 학습)
+ * ② 접두사별 모아 외우기 + 집중 테스트
+ * ③ 전치사·어법 짝 팁
+ * ④ 회화·관용표현 (중앙대 대비)
+ * ============================================================ */
+var IDIOMS = [];              /* idioms.json 항목 */
+var IDIOM_BY_WORD = {};
+var pre = null;               /* {cards, idx, viewed:[], again, label} — 세션 전용 */
+var idiomUi = { kind: 'all', page: 0 };
+
+function entryByKey(k) {
+  k = String(k || '').toLowerCase();
+  return BY_WORD[k] || IDIOM_BY_WORD[k] || null;
+}
+function isIdiomEntry(e) { return !!(e && e.exA); }
+
+/* ---------- 공통 조각: 대화 예문(A/B 줄 분리) · 어법 짝 · 짝 단어 ---------- */
+function dialogueHtml(entry) {
+  if (!entry || !entry.exA) return '';
+  function row(who, en, ko) {
+    return '<div class="dlg-row"><span class="dlg-who">' + who + '</span><span class="dlg-txt">' + esc(en)
+      + (ko ? '<span class="dlg-ko">' + esc(ko) + '</span>' : '') + '</span></div>';
+  }
+  return '<div class="dlg"><div class="dlg-k">대화 예문</div>'
+    + row('A', entry.exA, entry.koA || '')
+    + (entry.exB ? row('B', entry.exB, entry.koB || '') : '')
+    + '</div>';
+}
+function exampleBlockHtml(entry) {
+  if (!entry) return '';
+  if (entry.exA) return dialogueHtml(entry);
+  if (!entry.ex) return '';
+  return '<div class="pre-ex"><b>예문</b><p class="pre-en">' + esc(entry.ex) + '</p>'
+    + (entry.ko ? '<p class="pre-ko">' + esc(entry.ko) + '</p>' : '') + '</div>';
+}
+function grammarTipHtml(entry) {
+  if (!entry || !entry.gt) return '';
+  return '<div class="gtip"><span class="gtip-k">🔗 전치사·어법 짝</span><p class="gtip-v">' + esc(entry.gt) + '</p></div>';
+}
+function pairHtml(entry) {
+  var ps = (entry && entry.pair) || [];
+  if (!ps.length) return '';
+  var rows = '';
+  ps.forEach(function (w) {
+    var e = entryByKey(w);
+    if (!e) return;
+    rows += '<span class="chipx"><b>' + esc(e.w) + '</b> ' + esc(e.mean) + '</span>';
+  });
+  if (!rows) return '';
+  return '<div class="pre-syn"><b>같이 외우기</b> ' + rows + '</div>';
+}
+function synChipsHtml(entry) {
+  var syn = (entry && entry.syn) || [];
+  if (!syn.length) return '';
+  return '<div class="pre-syn"><b>동의어</b> ' + syn.map(function (s) {
+    return '<span class="chipx">' + esc(s[0]) + (s[1] ? ' · ' + esc(s[1]) : '') + '</span>';
+  }).join('') + '</div>';
+}
+
+/* ---------- 오늘 먼저 외울 단어 고르기 ---------- */
+function preCountWanted() {
+  var n = state.preCount;
+  return [10, 20, 30, 50].indexOf(n) === -1 ? 20 : n;
+}
+function preTodaySeen() {
+  var t = todayStr(), n = 0;
+  Object.keys(state.preSeen || {}).forEach(function (k) { if (state.preSeen[k] === t) n++; });
+  return n;
+}
+function markPreSeen(key) {
+  if (!state.preSeen) state.preSeen = {};
+  var t = todayStr();
+  Object.keys(state.preSeen).forEach(function (k) { if (state.preSeen[k] !== t) delete state.preSeen[k]; });
+  state.preSeen[key] = t;
+  saveState(state);
+}
+function prePool() {
+  var today = todayStr();
+  var out = [], seenK = {};
+  function push(e) {
+    if (!e || !e.w) return;
+    var k = String(e.w).toLowerCase();
+    if (seenK[k] || isKnown(k)) return;
+    if (state.preSeen && state.preSeen[k] === today) return;
+    seenK[k] = 1; out.push(e);
+  }
+  /* ① 오늘 새로 배울 단어부터 */
+  try {
+    var news = pickNewWords(WORDS, state, today, Math.max(state.newPerDay || 30, preCountWanted()),
+      GROUPS, state.difficulty, state.order);
+    news.forEach(push);
+  } catch (err) {}
+  /* ② 아직 안 본 단어 (이어서 더 볼 때) */
+  var rest = [];
+  for (var i = 0; i < WORDS.length; i++) {
+    var w = WORDS[i];
+    if (!tierMatch(w, state.difficulty)) continue;
+    var kk = String(w.w).toLowerCase();
+    if (state.prog[kk] || isKnown(kk)) continue;
+    rest.push(w);
+  }
+  orderWords(rest, state.order).forEach(push);
+  /* ③ 그래도 모자라면 오늘 복습할 단어로 채워요 */
+  if (out.length < preCountWanted()) {
+    dueReviews(Date.now()).forEach(function (k) { push(BY_WORD[k]); });
+  }
+  return out;
+}
+function startPreFromToday() {
+  var entries = prePool().slice(0, preCountWanted());
+  if (!entries.length) { toast('오늘 먼저 외울 단어가 없어요'); return; }
+  startPreStudy(entries, { label: '', source: 'word', back: renderHome });
+}
+
+/* ---------- 먼저 외우기 세션 ---------- */
+function startPreStudy(entries, opts) {
+  opts = opts || {};
+  var list = (entries || []).filter(Boolean);
+  if (!list.length) { toast('먼저 외울 단어가 없어요'); return; }
+  pre = {
+    cards: list.map(function (e) { return { word: e, flip: false, hint: false }; }),
+    idx: 0, viewed: [], again: 0, label: opts.label || '', source: opts.source || 'word',
+    testMode: opts.testMode || 'mean'
+  };
+  renderPreCard();
+}
+
+function showPreBar() {
+  var old = el('actionbar');
+  if (old && old.parentNode) old.parentNode.removeChild(old);
+  var bar = document.createElement('div');
+  bar.className = 'actionbar';
+  bar.id = 'actionbar';
+  bar.innerHTML = '<div class="inner"><div class="pre-actions">'
+    + '<button class="btn-secondary" type="button" data-act="preagain">한 번 더 <kbd>1</kbd></button>'
+    + '<button class="cta" type="button" data-act="preknow">외웠어요 <kbd>2</kbd></button>'
+    + '</div><p class="kbd-hint bar-hint"><kbd>Space</kbd> 뒤집기 · <kbd>1</kbd> 한 번 더 · <kbd>2</kbd> 외웠어요</p></div>';
+  document.body.appendChild(bar);
+  document.body.classList.add('has-bar');
+  var a = bar.querySelector('[data-act="preagain"]');
+  var b = bar.querySelector('[data-act="preknow"]');
+  if (a) a.addEventListener('click', function (ev) { ev.stopPropagation(); preAgain(); });
+  if (b) b.addEventListener('click', function (ev) { ev.stopPropagation(); preKnown(); });
+  UI.nextFn = null;
+}
+
+function renderPreCard() {
+  if (!pre) { renderHome(); return; }
+  if (pre.idx >= pre.cards.length) { renderPreDone(false); return; }
+  UI.screen = 'pre'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  setBack(function () { preQuit(); });
+  noteNav('pre');
+  document.body.classList.add('cardview');
+  setDday();
+  var c = pre.cards[pre.idx];
+  var e = c.word;
+  var idio = isIdiomEntry(e);
+  var html = topbarHtml(pre.idx, pre.cards.length, 'prequit');
+  html += '<section class="card precard">';
+  html += '<div class="study-head"><span class="kind blue">먼저 외우기</span>'
+    + '<span class="kind">' + esc(pre.label || (idio ? '회화·관용표현' : '연상 · 어원')) + '</span></div>';
+  html += '<div class="word-row"><span class="word' + (idio || String(e.w).indexOf(' ') !== -1 ? ' word-phrase' : '') + '">'
+    + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
+  html += '<p class="pos center">' + esc(e.pos || '') + '</p>';
+  if (!c.flip) {
+    html += '<button class="pre-hint-btn" type="button" data-act="prehint">'
+      + (c.hint ? '힌트 닫기' : '💡 연상 힌트 먼저 보기') + '</button>';
+    if (c.hint) html += '<div class="pre-hint"><b>연상</b> ' + esc(e.assoc || '') + '</div>';
+    html += '<p class="pre-flip"><kbd>Space</kbd> 또는 카드를 누르면 뜻 · 연상 · 어원이 나와요</p>';
+  } else {
+    html += '<div class="pre-mean">' + esc(e.mean) + '</div>';
+    var ms = (e.ms || []).filter(Boolean);
+    if (ms.length) {
+      html += '<div class="pre-ms">' + ms.map(function (m, i) {
+        return '<span class="pre-msno">' + (i + 2) + '.</span> ' + esc(m);
+      }).join('<br>') + '</div>';
+    }
+    html += '<div class="pre-two">'
+      + '<div class="pre-box"><b>연상</b><p>' + esc(e.assoc || '-') + '</p></div>'
+      + '<div class="pre-box"><b>어원</b><p>' + esc(e.tip || '-') + '</p></div>'
+      + '</div>';
+    html += exampleBlockHtml(e);
+    html += synChipsHtml(e);
+    html += grammarTipHtml(e);
+    html += pairHtml(e);
+  }
+  html += '</section>';
+  el('app').innerHTML = html;
+  bindSpeak();
+  var cardEl = el('app').querySelector('.precard');
+  if (cardEl) {
+    cardEl.addEventListener('click', function (ev) {
+      if (ev.target && ev.target.closest && ev.target.closest('button')) return;
+      preToggle();
+    });
+  }
+  var hb = el('app').querySelector('[data-act="prehint"]');
+  if (hb) hb.addEventListener('click', function (ev) { ev.stopPropagation(); preToggleHint(); });
+  var qb = el('app').querySelector('[data-act="prequit"]');
+  if (qb) qb.addEventListener('click', preQuit);
+  showPreBar();
+}
+
+function preToggle() {
+  if (!pre) return;
+  var c = pre.cards[pre.idx];
+  if (!c) return;
+  c.flip = !c.flip;
+  if (c.flip && pre.viewed.indexOf(c.word) === -1) pre.viewed.push(c.word);
+  renderPreCard();
+}
+function preToggleHint() {
+  var c = pre && pre.cards[pre.idx];
+  if (!c) return;
+  c.hint = !c.hint;
+  renderPreCard();
+}
+function preAgain() {
+  if (!pre || !pre.cards.length) return;
+  var c = pre.cards[pre.idx];
+  if (!c) return;
+  pre.again = (pre.again || 0) + 1;
+  c.flip = false; c.hint = false;
+  pre.cards.push(c);
+  pre.idx++;
+  renderPreCard();
+}
+function preKnown() {
+  if (!pre || !pre.cards.length) return;
+  var c = pre.cards[pre.idx];
+  if (c) {
+    markPreSeen(String(c.word.w).toLowerCase());
+    if (pre.viewed.indexOf(c.word) === -1) pre.viewed.push(c.word);
+  }
+  pre.idx++;
+  renderPreCard();
+}
+function preQuit() {
+  if (!pre) { renderHome(); return; }
+  if (!pre.viewed.length) { pre = null; renderHome(); return; }
+  renderPreDone(true);
+}
+
+function renderPreDone(quit) {
+  if (!pre) { renderHome(); return; }
+  UI.screen = 'preDone'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  setBack(function () { pre = null; renderHome(); });
+  noteNav('preDone');
+  setDday();
+  var viewed = pre.viewed.slice();
+  var mode = pre.testMode || 'mean';
+  var modeLabel = mode === 'write' ? '뜻 적기' : (mode === 'mix' ? '섞어서' : '4지선다');
+  var html = '<section class="card">';
+  html += '<p class="card-k">먼저 외우기' + (quit ? ' · 여기까지' : '') + (pre.label ? ' · ' + esc(pre.label) : '') + '</p>';
+  html += '<p class="result-num">' + viewed.length + '<small>개 봤어요</small></p>';
+  if (pre.again) html += '<div class="result-row"><span>한 번 더 본 단어</span><b>' + pre.again + '개</b></div>';
+  html += '<p class="muted">방금 본 단어로 바로 시험을 보면 기억이 오래 남아요. 틀린 단어는 복습 목록에 쌓여요.</p>';
+  html += '</section>';
+  html += '<section class="card tight">';
+  html += '<p class="card-k">방금 본 단어 바로 시험 보기</p>';
+  html += '<div class="seg dense" role="group" aria-label="시험 방식">';
+  [['write', '뜻 적기'], ['mean', '4지선다'], ['mix', '섞어서']].forEach(function (o) {
+    html += '<button type="button" data-pretestmode="' + o[0] + '" aria-pressed="' + (mode === o[0] ? 'true' : 'false') + '">' + o[1] + '</button>';
+  });
+  html += '</div>';
+  html += '<button class="cta" type="button" data-act="pretest">' + modeLabel + '로 ' + viewed.length + '문제 풀기</button>';
+  html += '<button class="btn-secondary" type="button" data-act="premore">이어서 더 먼저 외우기</button>';
+  html += '<button class="btn-quiet" type="button" data-act="prehome">홈으로</button>';
+  html += '</section>';
+  el('app').innerHTML = html;
+  el('app').querySelectorAll('[data-pretestmode]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!pre) return;
+      pre.testMode = b.getAttribute('data-pretestmode');
+      renderPreDone(quit);
+    });
+  });
+  el('app').querySelector('[data-act="pretest"]').addEventListener('click', function () {
+    if (!pre) return;
+    var es = pre.viewed.slice(), label = pre.label, m = pre.testMode || 'mean';
+    pre = null;
+    startPreTest(m, es, label);
+  });
+  el('app').querySelector('[data-act="premore"]').addEventListener('click', function () {
+    pre = null;
+    startPreFromToday();
+  });
+  el('app').querySelector('[data-act="prehome"]').addEventListener('click', function () { pre = null; renderHome(); });
+}
+
+/* ---------- 먼저 본 단어 시험 (기존 퀴즈 화면 그대로 사용) ---------- */
+function startPreTest(mode, entries, label) {
+  var list = (entries || []).filter(Boolean);
+  if (!list.length) { toast('시험 볼 단어가 없어요'); return; }
+  var queue = [];
+  list.forEach(function (e, i) {
+    var kind = mode === 'blank' ? 'conf' : (mode === 'mix' ? (i % 2 ? 'mean' : 'write') : mode);
+    var q;
+    if (kind === 'conf') q = buildIdiomBlankQuestion(e, IDIOMS);
+    else if (kind === 'write') q = buildWriteQuestion(e);
+    else q = buildMeanQuestion(e);
+    if (q) queue.push(q);
+  });
+  if (!queue.length) { toast('문제를 만들 수 없어요'); return; }
+  var map = {};
+  list.forEach(function (e) { map[String(e.w).toLowerCase()] = e; });
+  quiz = {
+    type: mode === 'mix' ? 'mixw' : mode, count: queue.length, queue: queue, idx: 0,
+    correct: 0, wrong: [], answered: false,
+    preMode: 1, preEntries: list.slice(), preMap: map,
+    preLabel: label || '먼저 외우기 시험'
+  };
+  renderQuizCard();
+}
+
+/* ---------- 회화·관용표현 대화 빈칸 문제 ---------- */
+function buildIdiomBlankQuestion(entry, pool) {
+  if (!entry || !entry.exA) return null;
+  var src = entry.exB || entry.exA;
+  var pat = String(entry.w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  var re = new RegExp('\\b' + pat + '\\b', 'i');
+  if (!re.test(src)) return null;
+  var sent = src.replace(re, '______');
+  var others = [];
+  shuffle(pool.filter(function (x) { return x && x.w !== entry.w; })).forEach(function (x) {
+    if (others.length >= 3) return;
+    if (meaningClash(x.mean, entry.mean)) return;
+    for (var i = 0; i < others.length; i++) if (meaningClash(others[i].mean, x.mean)) return;
+    others.push(x);
+  });
+  if (others.length < 3) return null;
+  var opts = [{ text: entry.w, correct: true, mean: entry.mean, word: entry.w }].concat(
+    others.map(function (x) { return { text: x.w, correct: false, mean: x.mean, word: x.w }; }));
+  return {
+    kind: 'conf', key: String(entry.w).toLowerCase(), entry: entry,
+    /* 문제 화면에서는 B의 해석을 감춰요 (해석이 곧 정답이 되니까) */
+    opts: shuffle(opts), sentence: sent, ko: entry.koA ? 'A: ' + entry.koA : ''
+  };
+}
+
+/* ---------- 회화·관용표현 화면 ---------- */
+function idiomKinds() {
+  var m = { all: IDIOMS.length };
+  IDIOMS.forEach(function (e) { m[e.pos] = (m[e.pos] || 0) + 1; });
+  return m;
+}
+function idiomList() {
+  return IDIOMS.filter(function (e) { return idiomUi.kind === 'all' || e.pos === idiomUi.kind; });
+}
+function renderIdiomHome(kind) {
+  UI.screen = 'idiomHome'; UI.answered = false; UI.nextFn = null;
+  clearActionBar();
+  setBack(renderHome);
+  noteNav('idiomHome');
+  setDday();
+  if (kind) idiomUi.kind = kind;
+  var k = idiomUi.kind;
+  var list = idiomList();
+  var counts = idiomKinds();
+  var per = 20;
+  var pages = Math.max(1, Math.ceil(list.length / per));
+  if (idiomUi.page >= pages) idiomUi.page = 0;
+  var chunk = list.slice(idiomUi.page * per, idiomUi.page * per + per);
+
+  var html = '<section class="card">';
+  html += '<p class="card-k">중앙대 대비 · 회화</p>';
+  html += '<p class="h2">💬 회화 · 관용표현</p>';
+  html += '<p class="muted">편입 회화에 자주 나오는 <b>관용표현 · 구동사 · 대화 응답</b>을 모았어요. 연상으로 뜻을 잡고, 대화 예문으로 쓰임을 확인한 뒤 바로 시험까지 봐요.</p>';
+  html += '<div class="tiles">';
+  html += '<div class="tile"><span class="t-k">전체</span><span class="t-v">' + fmt(counts.all || 0) + '<small>개</small></span></div>';
+  html += '<div class="tile"><span class="t-k">관용표현</span><span class="t-v">' + fmt(counts['관용표현'] || 0) + '<small>개</small></span></div>';
+  html += '<div class="tile"><span class="t-k">구동사</span><span class="t-v">' + fmt(counts['구동사'] || 0) + '<small>개</small></span></div>';
+  html += '<div class="tile"><span class="t-k">회화 응답</span><span class="t-v">' + fmt(counts['회화'] || 0) + '<small>개</small></span></div>';
+  html += '</div></section>';
+
+  var n = Math.min(20, list.length);
+  html += '<section class="card tight">';
+  html += '<p class="card-k">먼저 외우기 · 바로 시험</p>';
+  html += '<button class="cta" type="button" data-act="idiom-pre"' + (n ? '' : ' disabled') + '>💡 연상·어원으로 먼저 외우기 (' + n + '개)</button>';
+  html += '<div class="btn-row2">';
+  html += '<button class="btn-secondary" type="button" data-act="idiom-test" data-mode="mean"' + (n ? '' : ' disabled') + '>4지선다 ' + Math.min(15, list.length) + '문제</button>';
+  html += '<button class="btn-secondary" type="button" data-act="idiom-test" data-mode="write"' + (n ? '' : ' disabled') + '>뜻 적기 ' + Math.min(15, list.length) + '문제</button>';
+  html += '</div>';
+  html += '<button class="btn-quiet" type="button" data-act="idiom-test" data-mode="blank"' + (n ? '' : ' disabled') + '>대화 빈칸 ' + Math.min(15, list.length) + '문제</button>';
+  html += '</section>';
+
+  html += '<div class="seg dense wrap" role="group" aria-label="표현 종류">';
+  [['all', '전체'], ['관용표현', '관용표현'], ['구동사', '구동사'], ['회화', '회화 응답']].forEach(function (o) {
+    html += '<button type="button" data-ikind="' + o[0] + '" aria-pressed="' + (k === o[0] ? 'true' : 'false') + '">'
+      + o[1] + ' ' + (counts[o[0]] || 0) + '</button>';
+  });
+  html += '</div>';
+
+  html += '<section class="card tight">';
+  html += '<p class="card-k">표현 목록 <span class="cnt">' + fmt(list.length) + '개 · ' + (idiomUi.page + 1) + '/' + pages + '</span></p>';
+  html += '<div class="wlist">';
+  chunk.forEach(function (e) {
+    html += '<div class="wrow"><div class="wrow-top"><span class="ww">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>'
+      + '<p class="wm">' + esc(e.mean) + '</p></div>';
+  });
+  html += '</div>';
+  if (pages > 1) html += '<button class="btn-quiet" type="button" data-act="idiom-more">다른 표현 보기</button>';
+  html += '</section>';
+  html += '<button class="btn-secondary" type="button" data-act="idiom-home">홈으로</button>';
+
+  el('app').innerHTML = html;
+  bindSpeak();
+  el('app').querySelectorAll('[data-ikind]').forEach(function (b) {
+    b.addEventListener('click', function () { idiomUi.page = 0; renderIdiomHome(b.getAttribute('data-ikind')); });
+  });
+  var preBtn = el('app').querySelector('[data-act="idiom-pre"]');
+  if (preBtn) preBtn.addEventListener('click', function () {
+    var es = shuffle(list.slice()).slice(0, Math.min(20, list.length));
+    startPreStudy(es, { label: '회화·관용표현', source: 'idiom', testMode: 'blank' });
+  });
+  el('app').querySelectorAll('[data-act="idiom-test"]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var mode = b.getAttribute('data-mode');
+      var es = shuffle(list.slice()).slice(0, Math.min(15, list.length));
+      startPreTest(mode, es, '회화·관용표현');
+    });
+  });
+  var more = el('app').querySelector('[data-act="idiom-more"]');
+  if (more) more.addEventListener('click', function () { idiomUi.page += 1; renderIdiomHome(); });
+  el('app').querySelector('[data-act="idiom-home"]').addEventListener('click', renderHome);
+}
+
+/* ---------- 홈: 먼저 외우기 카드 ---------- */
+function preCardHtml(avail) {
+  var want = preCountWanted();
+  var n = Math.min(want, avail);
+  var seenN = preTodaySeen();
+  var html = '<section class="card precard-home">';
+  html += '<div class="pre-badge">💡 연상 · 어원 먼저 외우기</div>';
+  html += '<p class="h2">먼저 외우기</p>';
+  html += '<p class="muted">뜻을 맞히기 전에 <b>연상법과 어원</b>부터 보고, 카드를 뒤집어 확인한 뒤 <b>바로 시험</b>으로 이어져요.</p>';
+  html += '<div class="seg dense" role="group" aria-label="먼저 외울 단어 수">';
+  [10, 20, 30, 50].forEach(function (k) {
+    html += '<button type="button" data-prec="' + k + '" aria-pressed="' + (want === k ? 'true' : 'false') + '">' + k + '개</button>';
+  });
+  html += '</div>';
+  html += '<button class="cta" type="button" data-act="pre-start"' + (n ? '' : ' disabled') + '>'
+    + (seenN ? '이어서 먼저 외우기' : '연상·어원으로 먼저 외우기') + ' (' + n + '개)</button>';
+  html += '<p class="note">' + (seenN ? '오늘 <b>' + seenN + '개</b>를 이미 훑었어요. ' : '')
+    + (avail ? '아직 안 본 단어 <b>' + fmt(avail) + '개</b>' : '오늘 훑을 새 단어가 없어요 — 복습할 단어로 채워요') + '</p>';
+  html += '</section>';
+  return html;
+}
+
 /* ---------- 시작 ---------- */
 function boot() {
   initTheme();
@@ -4235,7 +4762,8 @@ function boot() {
   var confP = fetch('confusables.json').then(function (r) { return r.json(); }).catch(function () { return []; });
   /* 접두사·어근 정복: 못 불러와도 나머지는 그대로 돌아가요 */
   var preP = fetch('prefixes.json').then(function (r) { return r.json(); }).catch(function () { return null; });
-  Promise.all([wordsP, confP, preP]).then(function (res) {
+  var idioP = fetch('idioms.json').then(function (r) { return r.json(); }).catch(function () { return null; });
+  Promise.all([wordsP, confP, preP, idioP]).then(function (res) {
     WORDS = res[0];
     WORDS.forEach(function (w) { BY_WORD[w.w.toLowerCase()] = w; });
     GROUPS = buildGroups(WORDS);
@@ -4244,6 +4772,9 @@ function boot() {
     PREFIXES = (pre && Array.isArray(pre.prefixes)) ? pre.prefixes : [];
     PREFIX_ROOTS = (pre && Array.isArray(pre.roots)) ? pre.roots : [];
     if (PREFIXES.length && !prefixById(prefixUi.pid)) prefixUi.pid = PREFIXES[0].id;
+    var idio = res[3];
+    IDIOMS = (idio && Array.isArray(idio.items)) ? idio.items : [];
+    IDIOMS.forEach(function (x) { IDIOM_BY_WORD[String(x.w).toLowerCase()] = x; });
     renderHome();
   }).catch(function (e) {
     el('app').innerHTML = '<section class="card"><p class="h2">단어 파일을 못 불러왔어요 😢</p>'
@@ -4302,5 +4833,6 @@ if (typeof module !== 'undefined' && module.exports) {
     prefixPool: prefixPool, buildPrefixQuestions: buildPrefixQuestions, prefixQuizSets: prefixQuizSets,
     prefixLine: prefixLine, pDecomp: pDecomp, primaryMean: primaryMean,
     QUIZ_TYPES: QUIZ_TYPES, QUIZ_COUNTS: QUIZ_COUNTS, QUIZ_TYPE_LABEL: QUIZ_TYPE_LABEL,
+    buildIdiomBlankQuestion: buildIdiomBlankQuestion, prePool: prePool, preCountWanted: preCountWanted,
   };
 }
