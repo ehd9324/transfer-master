@@ -642,6 +642,7 @@ function currentStarKey() {
   }
   if (UI.screen === 'quiz' && quiz) {
     var q = quizItem(quiz.idx);
+    if (q && q.entry && q.entry.exA) return null;   /* 회화 표현은 단어 보관함에 담지 않아요 */
     return q ? String(q.key).toLowerCase() : null;
   }
   if (UI.screen === 'confDrill' && confDrill) {
@@ -2946,7 +2947,8 @@ function renderQuizCard() {
   html += '<section class="card">';
   var qk = (quiz && quiz.type === 'blank') ? '대화 빈칸' : quizKindLabel(q.kind);
   html += '<div class="study-head"><span class="kind blue">퀴즈 · ' + qk + '</span></div>';
-  html += starToggleHtml(q.key);
+  var idiomQ = !!(e && e.exA);
+  if (!idiomQ) html += starToggleHtml(q.key);
   if (q.kind === 'conf') {
     var sent = esc(q.sentence).replace(/_{2,}/g, '<b class="blank">______</b>');
     html += '<p class="quiz-sent">' + sent + '</p>';
@@ -2960,7 +2962,7 @@ function renderQuizCard() {
       html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
       html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
         + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
-      html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+      if (!idiomQ) html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
       html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
     } else {
       html += '<p class="prompt">' + (q.kind === 'syn'
@@ -2976,7 +2978,7 @@ function renderQuizCard() {
     });
     html += '</div>';
     html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button></div>';
-    html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+    if (!idiomQ) html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
     html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
@@ -2989,13 +2991,15 @@ function renderQuizCard() {
     if (wInput) wInput.focus();
     el('quiz-check').addEventListener('click', function () { quizSubmitTyped(false); });
     el('quiz-dontknow').addEventListener('click', function () { quizSubmitTyped(true); });
-    el('quiz-known').addEventListener('click', quizSkipKnown);
+    var kb1 = el('quiz-known');
+    if (kb1) kb1.addEventListener('click', quizSkipKnown);
   } else {
     el('app').querySelectorAll('.opt').forEach(function (b) {
       b.addEventListener('click', function () { quizAnswer(parseInt(b.getAttribute('data-i'), 10)); });
     });
     el('app').querySelector('#quiz-unknown').addEventListener('click', quizUnknown);
-    el('app').querySelector('#quiz-known').addEventListener('click', quizSkipKnown);
+    var kb2 = el('quiz-known');
+    if (kb2) kb2.addEventListener('click', quizSkipKnown);
   }
 }
 
@@ -3112,6 +3116,7 @@ function quizSkipKnown() {
   if (!quiz) return;
   var q = quizItem(quiz.idx);
   if (!q) return;
+  if (q.entry && q.entry.exA) return;   /* 회화 표현은 '완전 외움' 대상이 아니에요 */
   excludeWithUndo(q.key, q.entry);
   quiz.knownCount = (quiz.knownCount || 0) + 1;
   UI.answered = true;
@@ -4606,6 +4611,12 @@ function buildIdiomBlankQuestion(entry, pool) {
   var re = new RegExp('\\b' + pat + '\\b', 'i');
   if (!re.test(src)) return null;
   var sent = src.replace(re, '______');
+  /* 회화 문제는 A/B 두 줄을 함께 보여 줘야 문맥이 살아요 (B만 있으면 정답이 뻔해지기도 해요) */
+  var withA = false;
+  if (entry.exA && entry.exA !== src) {
+    sent = 'A: ' + entry.exA + '  B: ' + sent;
+    withA = true;
+  }
   var others = [];
   shuffle(pool.filter(function (x) { return x && x.w !== entry.w; })).forEach(function (x) {
     if (others.length >= 3) return;
@@ -4619,7 +4630,7 @@ function buildIdiomBlankQuestion(entry, pool) {
   return {
     kind: 'conf', key: String(entry.w).toLowerCase(), entry: entry,
     /* 문제 화면에서는 B의 해석을 감춰요 (해석이 곧 정답이 되니까) */
-    opts: shuffle(opts), sentence: sent, ko: entry.koA ? 'A: ' + entry.koA : ''
+    opts: shuffle(opts), sentence: sent, ko: (!withA && entry.koA) ? 'A: ' + entry.koA : ''
   };
 }
 
