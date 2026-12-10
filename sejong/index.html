@@ -3569,11 +3569,19 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026 기출 (60문항)", "kind":
     });
     INK.bar = bar; return bar;
   }
+  function inkOpen(el) {
+    var d = el.closest ? el.closest('details') : null;
+    return !d || d.open;
+  }
   function inkSync() {
     var tg = inkTargets(), el = tg[0] || null, bar = inkBar();
     if (!el) { if (bar.parentNode) bar.parentNode.removeChild(bar); return; }
+    /* 오답 복습 카드처럼 <details> 안에 필기 면이 있으면 '펼쳐 둔 카드'를 기준으로 삼습니다.
+       (접힌 카드에 막대가 붙어 화면에서 사라지는 문제) */
+    var shownTg = tg.filter(inkOpen);
+    var pick = shownTg[0] || el;
     /* 툴바는 화면 영역(.exambody) 앞에 한 번만 — 지문·문제 각각의 필기 면 안으로 들어가지 않게 */
-    var anchor = document.querySelector('.exambody') || el;
+    var anchor = document.querySelector('.exambody') || pick;
     if (bar.parentNode !== anchor.parentNode || bar.nextElementSibling !== anchor) anchor.parentNode.insertBefore(bar, anchor);
     bar.classList.toggle('on', INK.on);
     [].forEach.call(bar.querySelectorAll('[data-ink-t]'), function (b) {
