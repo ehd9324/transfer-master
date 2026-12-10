@@ -880,7 +880,6 @@ html{scroll-padding-top:78px}
 .tr-tag{margin-left:auto; font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; white-space:nowrap}
 .tr-tag.ok{background:var(--okbg); color:var(--ok); border:1px solid var(--ok-line)}
 .tr-tag.bad{background:var(--badbg); color:var(--bad); border:1px solid var(--bad-line)}
-.tr-segres-en{font-size:13px; color:var(--muted); margin-top:5px; line-height:1.5}
 .tr-segres-ko{font-size:14.5px; color:var(--ink); margin-top:3px; line-height:1.55}
 .tr-segres.bad .tr-segres-ko{color:var(--ink2)}
 .tr-miss{display:flex; flex-wrap:wrap; gap:5px; align-items:center; margin-top:6px; font-size:11.5px; color:var(--bad); font-weight:700}
@@ -3981,13 +3980,11 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     if (res.manual) head = '✓ 내 해석으로 통과 처리 — 이 문장은 통과로 저장했습니다';
     else if (res.ok) head = '✓ 통과 — ' + res.total + '구간 모두 뜻이 맞습니다';
     else head = '구간 ' + res.pass + '/' + res.total + ' 통과 — ' + (res.total - res.pass) + '구간이 빠졌거나 다른 말로 옮겨졌습니다';
-    var ens = String(q.en).split(' / ');
     var rows = res.segs.map(function (s, i) {
       return '<div class="tr-segres ' + (s.ok ? 'ok' : 'bad') + '">' +
         '<div class="tr-segres-head"><span class="tr-mark">' + (s.ok ? '✓' : '!') + '</span>' +
         '<span>' + (i + 1) + '구간</span>' +
         '<span class="tr-tag ' + (s.ok ? 'ok' : 'bad') + '">' + (s.ok ? '통과' : '이 부분이 빠졌어요') + '</span></div>' +
-        '<div class="tr-segres-en serif">' + trEnFmt(ens[i] || '') + '</div>' +
         '<div class="tr-segres-ko">' + esc(s.ko) + '</div>' +
         (!s.ok && s.miss.length ? '<div class="tr-miss">빠진 말 ' + s.miss.map(function (k) { return '<span class="tr-k">' + esc(k) + '</span>'; }).join('') + '</div>' : '') +
         '</div>';
@@ -4005,7 +4002,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     if (!q) { TR.stage = 'block'; renderTransBlock(host); return; }
     var rec = TRD.s[q.key];
     var text = TR.drafts[q.key] || '';
-    var prevChip = rec ? '<span class="chip ' + (rec.ok ? 'ok' : '') + '">지난 기록 · 구간 ' + rec.p + '/' + rec.t + (rec.manual ? ' (내 해석 인정)' : '') + '</span>' : '';
+    var prevChip = (rec && !(TR.res && TR.res.key === q.key))
+      ? '<span class="chip ' + (rec.ok ? 'ok' : '') + '">지난 기록 · 구간 ' + rec.p + '/' + rec.t + (rec.manual ? ' (내 해석 인정)' : '') + '</span>' : '';
     host.innerHTML =
       '<div class="row wrapf" style="margin-bottom:10px">' +
       '<button class="btn sm ghost" data-tact="tr-back">← 문장 목록</button><span class="spacer"></span>' +
@@ -4016,7 +4014,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<span class="spacer"></span>' +
       '<button class="btn sm ghost" data-tact="tr-seg">' + (TR.segView ? '구간 숨기기' : '구간 보기') + '</button></div>' +
       trSegHTML(q) +
-      (TR.segView ? '<div class="tiny muted" style="margin-top:2px">구간 ' + String(q.en).split(' / ').length + '개로 끊어 읽습니다. 영어 어순 그대로 우리말을 붙여 보세요.</div>' : '') +
+      (TR.segView ? '<div class="tiny muted" style="margin-top:2px">영어를 의미 단위 ' + String(q.en).split(' / ').length + '개로 끊어 봅니다. 우리말 구간 순서와 다를 수 있으니, 끊어 읽으며 우리말을 붙여 보세요.</div>' : '') +
       '<label class="tr-lbl" for="trInput">한국어 해석</label>' +
       '<textarea id="trInput" class="tr-input" rows="4" placeholder="예) AI가 점점 …">' + esc(text) + '</textarea>' +
       '<div class="row" style="gap:8px; margin-top:9px">' +
