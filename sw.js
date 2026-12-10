@@ -1,5 +1,5 @@
 /* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
-const CACHE = 'transfer-master-v10';
+const CACHE = 'transfer-master-v11';
 // 이 서비스워커가 서빙하는 기준 경로 (예: '/transfer-master/')
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
@@ -44,6 +44,7 @@ self.addEventListener('fetch', (e) => {
   if (reqPath.startsWith(BASE + 'khu/')) return;
   // /cau/ 는 자체 서비스워커(cau/sw.js)를 쓴다. 루트 SW가 탐색을 가로채 cau 화면을 루트 캐시에 넣지 않게 한다.
   if (reqPath.startsWith(BASE + 'cau/')) return;
+  if (reqPath.startsWith(BASE + 'sejong/')) return;
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
