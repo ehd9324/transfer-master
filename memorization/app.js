@@ -1585,6 +1585,7 @@ function bindHome() {
       else if (act === 'confusables') renderConfList();
       else if (act === 'idioms') renderIdiomHome();
       else if (act === 'pre-start') startPreFromToday();
+      else if (act === 'prestart-home') startPreFromStart();
       else if (act === 'prefixes') renderPrefixHome(prefixUi.tab || 'map');
       else if (act === 'quiz-start') startQuiz(quizType(), quizCount() === QUIZ_ALL ? QUIZ_ALL : quizNowCount());
       else if (act === 'export') exportProgress();
@@ -4181,7 +4182,15 @@ function onKeyDown(e) {
     if (!pc) return;
     if (k === '1') { e.preventDefault(); preAgain(); return; }
     if (k === '2') { e.preventDefault(); preKnown(); return; }
-    if (isSpaceKey(e) || k === 'Enter' || k === 'ArrowRight') {
+    /* Space = 뜻 보기(뒤집기)만. 이미 뒤집힌 카드에서는 아무것도 하지 않아요 —
+     * 한 번 더 눌러 넘어가던 동작은 없앴어요(넘어가려면 Enter·→ 아님 2). */
+    if (isSpaceKey(e)) {
+      e.preventDefault();
+      if (e.repeat) return;
+      if (!pc.flip) preToggle();
+      return;
+    }
+    if (k === 'Enter' || k === 'ArrowRight') {
       e.preventDefault();
       if (e.repeat) return;
       if (!pc.flip) preToggle(); else preKnown();
@@ -4449,6 +4458,20 @@ function startPreFromToday() {
   if (!entries.length) { toast('오늘 먼저 외울 단어가 없어요'); return; }
   startPreStudy(entries, { label: '', source: 'word', back: renderHome });
 }
+/* '처음부터' — 이미 외운 단어·오늘 본 단어도 빼지 않고 단어장 맨 앞부터 훑어요. */
+function startPreFromStart() {
+  var list = [];
+  for (var i = 0; i < WORDS.length; i++) {
+    var w = WORDS[i];
+    if (!tierMatch(w, state.difficulty)) continue;
+    if (examOnly() && !hasExamTag(w)) continue;   /* 기출 없는 단어 빼기 */
+    list.push(w);
+  }
+  var sorted = orderWords(list, state.order);
+  var entries = sorted.slice(0, preCountWanted());
+  if (!entries.length) { toast('처음부터 볼 단어가 없어요'); return; }
+  startPreStudy(entries, { label: '처음부터', source: 'word', back: renderHome });
+}
 
 /* ---------- 먼저 외우기 세션 ---------- */
 function startPreStudy(entries, opts) {
@@ -4472,7 +4495,7 @@ function showPreBar() {
   bar.innerHTML = '<div class="inner"><div class="pre-actions">'
     + '<button class="btn-secondary" type="button" data-act="preagain">한 번 더 <kbd>1</kbd></button>'
     + '<button class="cta" type="button" data-act="preknow">외웠어요 <kbd>2</kbd></button>'
-    + '</div><p class="kbd-hint bar-hint"><kbd>Space</kbd> 뒤집기 · <kbd>1</kbd> 한 번 더 · <kbd>2</kbd> 외웠어요</p></div>';
+    + '</div><p class="kbd-hint bar-hint"><kbd>Space</kbd> 뒤집기 · <kbd>Enter</kbd> 다음 · <kbd>1</kbd> 한 번 더 · <kbd>2</kbd> 외웠어요</p></div>';
   document.body.appendChild(bar);
   document.body.classList.add('has-bar');
   var a = bar.querySelector('[data-act="preagain"]');
@@ -4605,6 +4628,7 @@ function renderPreDone(quit) {
   html += '</div>';
   html += '<button class="cta" type="button" data-act="pretest">' + modeLabel + '로 ' + viewed.length + '문제 풀기</button>';
   html += '<button class="btn-secondary" type="button" data-act="premore">이어서 더 먼저 외우기</button>';
+  html += '<button class="btn-secondary" type="button" data-act="prestart">처음부터 다시 먼저 외우기</button>';
   html += '<button class="btn-quiet" type="button" data-act="prehome">홈으로</button>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -4624,6 +4648,10 @@ function renderPreDone(quit) {
   el('app').querySelector('[data-act="premore"]').addEventListener('click', function () {
     pre = null;
     startPreFromToday();
+  });
+  el('app').querySelector('[data-act="prestart"]').addEventListener('click', function () {
+    pre = null;
+    startPreFromStart();
   });
   el('app').querySelector('[data-act="prehome"]').addEventListener('click', function () { pre = null; renderHome(); });
 }
@@ -4800,8 +4828,10 @@ function preCardHtml(avail) {
   html += '</div>';
   html += '<button class="cta" type="button" data-act="pre-start"' + (n ? '' : ' disabled') + '>'
     + (seenN ? '이어서 먼저 외우기' : '연상·어원으로 먼저 외우기') + ' (' + n + '개)</button>';
+  html += '<button class="btn-quiet" type="button" data-act="prestart-home">처음부터 훑기</button>';
   html += '<p class="note">' + (seenN ? '오늘 <b>' + seenN + '개</b>를 이미 훑었어요. ' : '')
-    + (avail ? '아직 안 본 단어 <b>' + fmt(avail) + '개</b>' : '오늘 훑을 새 단어가 없어요 — 복습할 단어로 채워요') + '</p>';
+    + (avail ? '아직 안 본 단어 <b>' + fmt(avail) + '개</b>.' : '오늘 훑을 새 단어가 없어요 — 복습할 단어로 채워요.')
+    + ' <b>처음부터 훑기</b>는 단어장 맨 앞부터 다시 봐요.</p>';
   html += '</section>';
   return html;
 }
