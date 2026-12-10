@@ -799,9 +799,11 @@ function qcardHTML(u, it, mode) {
   return body;
 }
 function reviewBody(it, mine) {
+  /* 오답감점 시험에서 틀린 문항은 0점이 아니라 배점의 1/4이 깎여요 — 총점과 표기를 일치시킴 */
+  var gotTxt = mine === it.answer ? pts(it.points) : (mine != null && exam.penalty ? '-' + pts(0.25 * (+it.points || 0)) : '0점');
   var html = '<div class="ansline"><span>내 답 <b>' + (mine == null ? '미응답' : CIRC[mine - 1]) + '</b></span>' +
     '<span>정답 <b>' + CIRC[it.answer - 1] + '</b></span>' +
-    '<span>획득 <b>' + (mine === it.answer ? pts(it.points) : '0점') + '</b> / ' + pts(it.points) + '</span></div>';
+    '<span>획득 <b>' + gotTxt + '</b> / ' + pts(it.points) + '</span></div>';
   var key = it.key;
   var why = it.why;
   var trap = it.trap;
