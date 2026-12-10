@@ -1088,7 +1088,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
   }
   function exOverSuffix(ex) {
     var rem = remOf(ex);
-    return (ex.status === 'running' && rem < 0) ? ' · 초과 ' + mmssOver(rem) : '';
+    return rem < 0 ? ' · 초과 ' + mmssOver(rem) : '';
   }
   function hhmm(ms) {
     var s = Math.max(0, Math.round(ms / 1000)), h = Math.floor(s / 3600);
@@ -1801,7 +1801,7 @@ window.__DATA__ = {"exams": [{"no": 1, "name": "2026학년도 기출", "kind": "
     var mockN = EXAM_N - EXAMS.filter(function (e) { return !e.hide && examKind(e) === 'real'; }).length;
     var realN = EXAM_N - mockN;
     var examLine = EXAM_N > 1
-      ? (running ? esc(running.name) + ' 진행 중 · ' + doneN + '/' + EXAM_N + '회 채점' + exOverSuffix(running)
+      ? (running ? esc(running.name) + ' 진행 중 · ' + doneN + '/' + EXAM_N + '회 채점' + exOverSuffix(S.exams[String(running.no)])
         : doneN ? doneN + '/' + EXAM_N + '회 채점 · 최근 ' + esc(lastDone.e.name) + ' ' + (Math.round(lastDone.s.result.score * 10) / 10) + '점'
           : '동형 ' + mockN + '회 · 실제 기출 ' + realN + '개년 · 아직 미응시')
       : ex.status === 'running' ? '진행 중 · ' + exTimeTxt(ex)

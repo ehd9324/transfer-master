@@ -1052,7 +1052,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
   }
   function exOverSuffix(ex) {
     var rem = remOf(ex);
-    return (ex.status === 'running' && rem < 0) ? ' · 초과 ' + mmssOver(rem) : '';
+    return rem < 0 ? ' · 초과 ' + mmssOver(rem) : '';
   }
   function hhmm(ms) {
     var s = Math.max(0, Math.round(ms / 1000)), h = Math.floor(s / 3600);
