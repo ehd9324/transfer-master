@@ -159,6 +159,11 @@ function toast(msg, ms) {
   clearTimeout(toast._t);
   toast._t = setTimeout(function () { t.classList.remove('on'); }, ms || 1900);
 }
+function hideToast() {
+  var t = $('#toast'); if (!t) return;
+  clearTimeout(toast._t);
+  t.classList.remove('on');
+}
 function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 function lsSet(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } }
 function lsDel(k) { try { localStorage.removeItem(k); } catch (e) {} }
@@ -695,6 +700,7 @@ function submitExam(auto) {
     maxScore: exam.maxScore, date: new Date().toISOString().slice(0, 10),
     minutesUsed: Math.round(examElapsed() / 60000)
   });
+  hideToast(); /* 제출 확인 문구("아직 N문항이 비어 있어요")를 결과 화면에 남기지 않음 */
   if (auto) toast('시간이 끝나서 자동으로 제출했어요', 2600);
   renderResult();
 }
@@ -960,10 +966,12 @@ function reviewListHTML() {
     items.forEach(function (it) {
       var mine = S.answers[it.no];
       var ok = mine === it.answer;
+      /* 오답감점 시험에서 틀린 문항은 0점이 아니라 배점의 1/4이 깎여요 — 총점과 표기를 일치시킴 */
+      var ptsTxt = ok ? pts(it.points) : (mine != null && exam.penalty ? '-' + pts(0.25 * (+it.points || 0)) : '0점');
       out += '<details class="revcard"><summary><span class="qno">' + it.no + '</span>' +
         '<span class="stem-short">' + shortStem(it) + '</span>' +
         '<span class="badge ' + (mine == null ? 'grey' : (ok ? 'ok' : 'bad')) + '">' + (mine == null ? '미응답' : (ok ? '정답' : '오답')) + '</span>' +
-        '<span class="tiny muted">' + (ok ? pts(it.points) : '0점') + '</span></summary>' +
+        '<span class="tiny muted">' + ptsTxt + '</span></summary>' +
         '<div class="revbody">' + qcardHTML(u, it, 'review') + '</div></details>';
     });
   });
