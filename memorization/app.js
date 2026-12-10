@@ -3413,7 +3413,8 @@ function renderCard() {
     html += '<p class="prompt">1번 뜻은 <b>' + esc(entry.mean) + '</b>. 지금은 <b>두 번째 뜻</b>을 외워요.</p>';
   }
   if (isLeech(p)) {
-    html += '<div class="leech"><span>⚠️ 이 단어는 ' + (p.fails || 0) + '번 틀렸어요. <b>연상</b> ' + esc(entry.assoc || entry.tip || '') + '</span></div>';
+    /* 풀기 전 힌트라서 연상만 보여 줘요 (어원 tip은 정답을 담을 수 있어 빼요) */
+    html += '<div class="leech"><span>⚠️ 이 단어는 ' + (p.fails || 0) + '번 틀렸어요. <b>연상</b> ' + esc(entry.assoc || '') + '</span></div>';
   }
   if (isMc) {
     html += '<p class="prompt">' + (c.mcSense2
