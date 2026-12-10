@@ -4604,12 +4604,25 @@ function startPreTest(mode, entries, label) {
 }
 
 /* ---------- 회화·관용표현 대화 빈칸 문제 ---------- */
+/* 표현이 문장에서 활용형으로 나와도(beating, carried out, put it off) 찾아내는 패턴 */
+function idiomBlankRe(phrase) {
+  var toks = String(phrase).toLowerCase().match(/[a-z']+/g) || [];
+  if (!toks.length) return null;
+  var first = toks[0];
+  var stem = first.length >= 4 ? first.replace(/[ey]$/, '') : first;
+  var escRe = function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
+  var pat = '\\b' + escRe(stem) + '[a-z]*';
+  var PRON = { "someone's": 1, "one's": 1, 'someone': 1, 'one': 1, 'oneself': 1 };
+  for (var i = 1; i < toks.length; i++) {
+    pat += "(?:\\s+[\\w'-]+)?\\s+" + (PRON[toks[i]] ? "[\\w']+" : escRe(toks[i]));
+  }
+  return new RegExp(pat + '\\b', 'i');
+}
 function buildIdiomBlankQuestion(entry, pool) {
   if (!entry || !entry.exA) return null;
   var src = entry.exB || entry.exA;
-  var pat = String(entry.w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  var re = new RegExp('\\b' + pat + '\\b', 'i');
-  if (!re.test(src)) return null;
+  var re = idiomBlankRe(entry.w);
+  if (!re || !re.test(src)) return null;
   var sent = src.replace(re, '______');
   /* 회화 문제는 A/B 두 줄을 함께 보여 줘야 문맥이 살아요 (B만 있으면 정답이 뻔해지기도 해요) */
   var withA = false;
