@@ -1567,7 +1567,7 @@ function renderHome() {
   html += '<button type="button" data-examonly="0" aria-pressed="' + (examOnly() ? 'false' : 'true') + '">끄기</button>';
   html += '</div>';
   html += '<p class="note">' + (examOnly()
-    ? '편입 기출 17개 대학(경희·중앙·숭실·건국·세종·동국·인하·단국·이화·가천·한양·홍익·외대·서강·숙명·성균관·서울시립)에 나온 <b>' + fmt(examWordCount()) + '단어</b>만 봐요.'
+    ? '편입 기출 17개 대학에 나온 <b>' + fmt(examWordCount()) + '단어</b>만 봐요.'
     : '기출에 안 나온 단어까지 전체 <b>' + fmt(WORDS.length) + '단어</b>를 다 봐요.') + '</p>';
   html += '</section>';
 
