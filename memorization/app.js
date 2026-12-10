@@ -324,7 +324,11 @@ function buildGroups(words) {
  *   그 사이                       → mid    중급·실전
  * 근거: z(Wordfreq)는 실제 영어 사용 빈도, 기출 겹침은 여러 학교가 같은 단어를 냈다는 뜻이에요.
  */
-var UNIV_SRC = { dongguk: 1, konkuk: 1, khu: 1, sejong: 1, cau: 1, inha: 1, ssu: 1 };
+/* 기출로 인정하는 학교 태그. 2026-12-10에 past-papers/data의 실제 기출 14개 대학 어휘를
+ * 단어장에 반영하면서, 지원선 7개교 밖 대학(단국·이화·가천·한양·홍익·외대·서강·숙명·성균관·서울시립)의
+ * 태그도 기출로 세도록 늘렸어요. (ssu=숭실, skku=성균관) */
+var UNIV_SRC = { dongguk: 1, konkuk: 1, khu: 1, sejong: 1, cau: 1, inha: 1, ssu: 1,
+  dankook: 1, ewha: 1, gachon: 1, hanyang: 1, hongik: 1, hufs: 1, sogang: 1, sookmyung: 1, skku: 1, uos: 1 };
 var TIER_LABEL = { basic: '기초·필수', mid: '중급·실전', hard: '고난도' };
 var DIFFICULTIES = [
   { id: 'all', label: '전체' },
@@ -1563,7 +1567,7 @@ function renderHome() {
   html += '<button type="button" data-examonly="0" aria-pressed="' + (examOnly() ? 'false' : 'true') + '">끄기</button>';
   html += '</div>';
   html += '<p class="note">' + (examOnly()
-    ? '경희·중앙·숭실·건국·세종·동국·인하 기출에 나온 <b>' + fmt(examWordCount()) + '단어</b>만 봐요.'
+    ? '편입 기출 17개 대학(경희·중앙·숭실·건국·세종·동국·인하·단국·이화·가천·한양·홍익·외대·서강·숙명·성균관·서울시립)에 나온 <b>' + fmt(examWordCount()) + '단어</b>만 봐요.'
     : '기출에 안 나온 단어까지 전체 <b>' + fmt(WORDS.length) + '단어</b>를 다 봐요.') + '</p>';
   html += '</section>';
 

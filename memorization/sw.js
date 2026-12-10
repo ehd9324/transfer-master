@@ -34,8 +34,11 @@
  * 다음은 Enter·→·2), 결과 화면과 홈 카드에 '처음부터' 시작(단어장 맨 앞부터, 이미 외운 단어 포함)을 더했어요.
  * v28은 '먼저 외우기' 풀기 전 힌트에서 정답·연상을 빼고 어원만 보여 줘요.
  * v29는 '먼저 외우기' 카드에도 ★ 안 외워짐 담기 버튼과 0 키를 더했어요.
+ * v30은 past-papers/data의 실제 기출 14개 대학 어휘에서 빠져 있던 단어 152개(upshot·slipshod·upstart·amass·erudition·turpitude 등)를
+ * 단어장에 넣고, 단어장에는 있었지만 기출 태그가 없어 숨겨져 있던 248개(vehement·abstemious·chasten 등)에 실제 출제 학교 태그를 붙였어요.
+ * 그에 맞춰 기출로 인정하는 학교 태그를 17개 대학으로 늘렸어요(단국·이화·가천·한양·홍익·외대·서강·숙명·성균관·서울시립 추가).
  */
-var CACHE = 'memapp-v29';
+var CACHE = 'memapp-v30';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
