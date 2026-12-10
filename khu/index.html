@@ -823,6 +823,79 @@ html{scroll-padding-top:78px}
 .exbox.clue{background:var(--info-bg); border-color:var(--info-line)}
 .exbox.clue .lab{color:var(--info-ink)}
 /* (구) 고정 px 규칙 — 위 STEP 블록의 변수 규칙으로 통합 */
+
+/* ---------- ✍️ 해석 연습 (문장별 타이핑 채점) ---------- */
+.tr-chips{display:flex; gap:6px; overflow-x:auto; padding:0 0 3px; margin:0 -2px; scrollbar-width:none}
+.tr-chips::-webkit-scrollbar{display:none}
+.tr-chips .chip{flex:0 0 auto}
+.tr-list{display:grid; gap:8px}
+.tr-row{
+  display:flex; align-items:center; gap:12px; width:100%; text-align:left;
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 14px;
+  box-shadow:var(--shadow); transition:transform .1s ease, background .15s;
+}
+.tr-row:active{transform:translateY(1px)}
+.tr-row.done{border-color:var(--ok-line); background:color-mix(in srgb, var(--okbg) 52%, var(--card))}
+.tr-row .tr-lab{
+  flex:0 0 auto; min-width:42px; text-align:center; font-size:12px; font-weight:800;
+  color:var(--accent-text); background:var(--tint3); border:1px solid var(--line2);
+  border-radius:9px; padding:5px 7px; font-variant-numeric:tabular-nums;
+}
+.tr-row .tr-mid{min-width:0; flex:1}
+.tr-row .tr-mid b{display:block; font-size:14.5px; letter-spacing:-.01em}
+.tr-row .tr-sub{display:block; font-size:12px; color:var(--muted); margin-top:1px}
+.tr-row .tr-go{flex:0 0 auto; font-size:16px; font-weight:800; color:var(--faint)}
+.tr-row.done .tr-go{color:var(--ok)}
+.tr-prev{
+  font-family:var(--serif); font-size:13px; color:var(--ink2); line-height:1.45; margin-top:3px;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+}
+.tr-en{font-family:var(--serif); font-size:var(--f-passage); line-height:1.8; margin:12px 0 2px; letter-spacing:.002em}
+.tr-en-segs{margin-top:10px}
+.tr-en-segs .tr-segline{display:block; position:relative; padding:3px 0 3px 20px; border-bottom:1px dashed var(--line2)}
+.tr-en-segs .tr-segline:last-child{border-bottom:0}
+.tr-en-segs .tr-segline i{
+  position:absolute; left:0; top:6px; font-style:normal; font-family:var(--sans);
+  font-size:10.5px; font-weight:800; color:var(--faint);
+}
+.tr-blank{display:inline-block; min-width:50px; border-bottom:2px solid var(--line); border-radius:2px}
+.tr-lbl{display:block; font-size:12.5px; font-weight:800; color:var(--ink2); margin:16px 0 6px}
+.tr-input{
+  display:block; width:100%; min-height:98px; resize:vertical; padding:13px 14px;
+  border-radius:14px; border:1px solid var(--line); background:var(--tint3); color:var(--ink);
+  font-size:16.5px; line-height:1.6; -webkit-appearance:none;
+}
+.tr-input::placeholder{color:var(--faint); font-size:14.5px}
+.tr-input:focus{outline:none; border-color:var(--accent); background:var(--card); box-shadow:0 0 0 3px color-mix(in srgb,var(--a) 14%,transparent)}
+.tr-verdict{font-size:14px; font-weight:800; border-radius:13px; padding:11px 13px; margin:14px 0 10px; line-height:1.5}
+.tr-verdict.ok{background:var(--okbg); border:1px solid var(--ok-line); color:var(--ok)}
+.tr-verdict.bad{background:var(--badbg); border:1px solid var(--bad-line); color:var(--bad)}
+.tr-segres{border-left:3px solid var(--line); padding:7px 0 7px 11px; margin:0 0 10px}
+.tr-segres.ok{border-left-color:var(--ok)}
+.tr-segres.bad{border-left-color:var(--bad)}
+.tr-segres-head{display:flex; align-items:center; gap:7px; font-size:11.5px; font-weight:800; color:var(--muted)}
+.tr-mark{width:17px; height:17px; border-radius:50%; display:grid; place-items:center; font-size:10.5px; color:#fff; flex:0 0 auto}
+.tr-segres.ok .tr-mark{background:var(--ok)}
+.tr-segres.bad .tr-mark{background:var(--bad)}
+.tr-tag{margin-left:auto; font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; white-space:nowrap}
+.tr-tag.ok{background:var(--okbg); color:var(--ok); border:1px solid var(--ok-line)}
+.tr-tag.bad{background:var(--badbg); color:var(--bad); border:1px solid var(--bad-line)}
+.tr-segres-en{font-size:13px; color:var(--muted); margin-top:5px; line-height:1.5}
+.tr-segres-ko{font-size:14.5px; color:var(--ink); margin-top:3px; line-height:1.55}
+.tr-segres.bad .tr-segres-ko{color:var(--ink2)}
+.tr-miss{display:flex; flex-wrap:wrap; gap:5px; align-items:center; margin-top:6px; font-size:11.5px; color:var(--bad); font-weight:700}
+.tr-k{background:var(--badbg); border:1px solid var(--bad-line); color:var(--bad); border-radius:6px; padding:1px 7px; font-size:11.5px; font-weight:800}
+.tr-ref{margin-top:4px; border-top:1px dashed var(--line); padding-top:9px}
+.tr-ref summary{font-size:12.5px; font-weight:800; color:var(--accent-text); cursor:pointer}
+.tr-ref p{font-size:14.5px; color:var(--ink2); margin:7px 0 0; line-height:1.72}
+.tr-nav{display:flex; gap:8px; margin-top:12px}
+.tr-nav .btn{flex:1; padding:12px 8px}
+.tr-head-meta{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:2px}
+@media(max-width:420px){
+  .tr-row{padding:11px 12px; gap:10px}
+  .tr-row .tr-lab{min-width:38px; font-size:11.5px; padding:4px 5px}
+  .tr-en{font-size:17px}
+}
 </style>
 </head>
 <body>
@@ -848,6 +921,7 @@ html{scroll-padding-top:78px}
     <button class="tab" data-tab="home" role="tab" aria-selected="true">홈</button>
     <button class="tab" data-tab="exam" role="tab" aria-selected="false">모의고사·기출</button>
     <button class="tab" data-tab="nb" role="tab" aria-selected="false">오답복습</button>
+    <button class="tab" data-tab="trans" role="tab" aria-selected="false">해석 연습</button>
     <button class="tab" data-tab="drill" role="tab" aria-selected="false">드릴</button>
     <button class="tab" data-tab="vocab" role="tab" aria-selected="false">어휘 300</button>
     <button class="tab" data-tab="grammar" role="tab" aria-selected="false">논리·구조 30</button>
@@ -863,6 +937,8 @@ html{scroll-padding-top:78px}
     <section data-view="exam"><div id="examRoot"></div></section>
 
     <section data-view="nb"><div id="nbRoot"></div></section>
+
+    <section data-view="trans"><div id="transRoot"></div></section>
 
     <section data-view="drill"><div id="drillRoot"></div></section>
 
@@ -1412,7 +1488,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   }
 
   /* ---------------- tabs ---------------- */
-  var VIEWS = ['home', 'exam', 'nb', 'drill', 'vocab', 'grammar', 'strategy', 'analysis'];
+  var VIEWS = ['home', 'exam', 'nb', 'trans', 'drill', 'vocab', 'grammar', 'strategy', 'analysis'];
   function showTab(name) {
     if (VIEWS.indexOf(name) < 0) name = 'home';
     S.ui.tab = name; save();
@@ -1422,6 +1498,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     if (name === 'home') renderHome();
     if (name === 'exam') renderExam();
     if (name === 'nb') renderNb();
+    if (name === 'trans') renderTrans();
     if (name === 'drill') renderDrill();
     if (name === 'vocab') renderVocab();
     if (name === 'grammar') renderGrammar();
@@ -3666,6 +3743,383 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
     };
     fr.readAsText(file);
   }
+
+  /* ============================================================
+     ✍️ 문장별 해석 연습 — 영어 문장 한 줄 → 한국어 타이핑 → 구간 채점
+     · 데이터: exams[].blocks[].items[].direct = [{en, ko}] (en·ko 모두 " / " 구간)
+     · 기록은 별도 키(pkl.<앱id>.trans.v1)에만 저장한다. 기존 진도 키는 그대로.
+     ============================================================ */
+  var TR_LS = 'pkl.' + CFG.id + '.trans.v1';
+  var TR = { stage: 'pick', examNo: 0, blockIdx: -1, qs: [], i: 0, segView: false, focus: false, res: null, drafts: {} };
+
+  var TRD = (function () {
+    var d = null;
+    try { d = JSON.parse(localStorage.getItem(TR_LS) || 'null'); } catch (e) { d = null; }
+    if (!d || typeof d !== 'object') d = {};
+    if (!d.s || typeof d.s !== 'object') d.s = {};
+    if (!d.last || typeof d.last !== 'object') d.last = {};
+    d.v = 1;
+    return d;
+  })();
+  function trSaveData() { try { localStorage.setItem(TR_LS, JSON.stringify(TRD)); } catch (e) { } }
+  function trExamOf(no) { return EXAMS.filter(function (e) { return e.no === no; })[0] || null; }
+  function trDefaultExamNo() {
+    var e = EXAMS.filter(function (x) { return String(x.name).indexOf('2026') >= 0; })[0];
+    return e ? e.no : EXAMS[0].no;
+  }
+  TR.examNo = trExamOf(Number(TRD.last.examNo)) ? Number(TRD.last.examNo) : trDefaultExamNo();
+
+  /* ---- 문장 목록: direct 가 있는 문항만, 없는 문항·지문은 조용히 뺀다 ---- */
+  function trSentences(no) {
+    var ex = trExamOf(Number(no));
+    if (!ex) return [];
+    var out = [];
+    (ex.blocks || []).forEach(function (b, bi) {
+      var list = [];
+      (b.items || []).forEach(function (it) {
+        var ds = it.direct || [];
+        var many = ds.length > 1;
+        for (var si = 0; si < ds.length; si++) {
+          var d = ds[si];
+          if (!d || !d.en || !d.ko) continue;
+          list.push({
+            key: no + ':' + it.no + ':' + si, no: it.no, si: si,
+            lab: String(it.no) + (many ? '-' + (si + 1) : ''),
+            en: d.en, ko: d.ko, item: it, block: b, bi: bi
+          });
+        }
+      });
+      if (list.length) out.push({ bi: bi, block: b, list: list });
+    });
+    return out;
+  }
+  function trPassed(key) { var r = TRD.s[key]; return !!(r && r.ok); }
+  function trExamProgress(no) {
+    var all = 0, ok = 0;
+    trSentences(no).forEach(function (g) { g.list.forEach(function (s) { all++; if (trPassed(s.key)) ok++; }); });
+    return { all: all, ok: ok, pct: all ? Math.round(ok / all * 100) : 0 };
+  }
+  function trBlockProgress(g) {
+    var ok = 0;
+    g.list.forEach(function (s) { if (trPassed(s.key)) ok++; });
+    return { all: g.list.length, ok: ok, pct: g.list.length ? Math.round(ok / g.list.length * 100) : 0 };
+  }
+
+  /* ---- 한국어 채점: 구간별 핵심어 → 사용자 입력에 그 말이 있는지 ---- */
+  var TR_SUF = ['으로서', '으로써', '에서는', '에게는', '이라고', '이라는', '보다는', '하면서', '하려는', '되었던',
+    '에서', '에게', '에는', '에도', '으로', '부터', '까지', '처럼', '보다', '라고', '라는', '이나', '든지',
+    '마저', '조차', '밖에', '이며', '이든', '로서', '로써', '하기', '하는', '한다', '되었', '였다', '이었',
+    '하게', '되게', '되고', '하며', '하여', '해서', '하러', '하려', '되어', '들이', '들에', '들로',
+    '했', '였', '렸', '켰', '났', '갔', '왔', '한', '할', '함', '된', '될', '드는', '들어',
+    '은', '는', '이', '가', '을', '를', '의', '에', '와', '과', '도', '만', '로', '나', '든', '인', '들', '다', '요'];
+  TR_SUF = TR_SUF.slice().sort(function (a, b) { return b.length - a.length; });
+  var TR_STOP = {};
+  ('그것 이것 그들 그녀 그는 그들이 그것은 이것은 이를 이는 또한 그러나 그리고 그래서 따라서 즉 위해 대한 통해 '
+    + '위한 등의 등이 있다 없다 것이다 때문 이다 한다 된다 자신 매우 아주 가장 더욱 바로 결국 물론 특히 만약 '
+    + '이렇게 그렇게 저렇게 모든 어떤 이러한 그러한 하나 이제 및 또 안 못 좀 잘 해 그 이 저 것 수 때 등 더 왜 '
+    + '왔다 갔다 했다 하게 되게 되면서 하면서 이었다 였다 있는 없는 없던 있던 한다는 하다는 같다 같은 듯 '
+    + '않는 않은 않았다 않으면 않기 있다고 있다는 있기 있던 있었던 이라 라고 라는 것들 그중 대해서 개의 '
+    + '그들 그들의 그들은 그녀 그녀의 그녀는 그는 그의 그것 그것은 그것을 그것이 이것 이것은 이것이 이것을 '
+    + '무엇 무엇을 어느 누구 우리 우리가 우리는 저것 하는지 인지').split(' ')
+    .forEach(function (w) { if (w) TR_STOP[w] = 1; });
+
+  function trNorm(s) {
+    return String(s == null ? '' : s)
+      .replace(/[\s\u00a0]+/g, '')
+      .replace(/[.,;:!?'"“”‘’·…‥~\-—–―()\[\]{}<>《》〈〉\/\\|*]/g, '')
+      .toLowerCase();
+  }
+  function trStems(tok) {
+    var out = [tok], t = tok;
+    for (var n = 0; n < 4; n++) {
+      var hit = '';
+      for (var i = 0; i < TR_SUF.length; i++) {
+        var sf = TR_SUF[i];
+        if (t.length - sf.length >= 2 && t.slice(-sf.length) === sf) { hit = sf; break; }
+      }
+      if (!hit) break;
+      t = t.slice(0, -hit.length);
+      out.push(t);
+    }
+    return out;
+  }
+  function trKeys(ko) {
+    var s = String(ko || '').replace(/[\[\]]/g, ' ');
+    var out = [], seen = {};
+    s.split(/[^0-9A-Za-z가-힣_]+/).forEach(function (raw) {
+      if (!raw || raw.indexOf('_') >= 0) return;
+      var t = raw.replace(/^[^0-9A-Za-z가-힣]+|[^0-9A-Za-z가-힣]+$/g, '');
+      if (!t || TR_STOP[t]) return;
+      if (/^[있없]/.test(t) && t.length <= 4) return;
+      if (/^것/.test(t) && t.length <= 3) return;
+      var fs = trStems(t).filter(function (f) { return f.length >= 2 && !TR_STOP[f]; });
+      if (!fs.length) return;
+      var k = fs[fs.length - 1];
+      if (seen[k]) return;
+      seen[k] = 1;
+      out.push({ k: k, f: fs });
+    });
+    return out;
+  }
+  function trGradeText(ko, user) {
+    var u = trNorm(user), segs = [], pass = 0;
+    String(ko || '').split(' / ').forEach(function (part) {
+      var ks = trKeys(part), miss = [];
+      ks.forEach(function (k) {
+        var hit = false;
+        for (var i = 0; i < k.f.length; i++) {
+          var f = k.f[i].toLowerCase();
+          if (f.length >= 2 && u.indexOf(f) >= 0) { hit = true; break; }
+        }
+        if (!hit) miss.push(k.k);
+      });
+      var n = ks.length, m = n - miss.length;
+      var ok = (n === 0) || (m * 2 >= n);   /* 핵심어 절반 이상 → 그 구간 통과 */
+      if (ok) pass++;
+      segs.push({ ko: part, ok: ok, miss: miss, n: n, m: m });
+    });
+    return { segs: segs, pass: pass, total: segs.length, ok: segs.length > 0 && pass === segs.length };
+  }
+  function trRecord(key, res, manual) {
+    var old = TRD.s[key] || { p: 0, t: res.total, ok: 0, at: 0, manual: 0, tries: 0 };
+    TRD.s[key] = {
+      p: Math.max(old.p || 0, res.pass || 0),
+      t: res.total || old.t || 0,
+      ok: (old.ok || res.ok || manual) ? 1 : 0,
+      at: Date.now(),
+      manual: (old.manual || manual) ? 1 : 0,
+      tries: (old.tries || 0) + 1
+    };
+    trSaveData();
+    return TRD.s[key];
+  }
+
+  /* ---- 화면 ---- */
+  function renderTrans() {
+    var host = $('#transRoot');
+    if (!host) return;
+    if (TR.stage === 'run' && TR.qs.length) { renderTransRun(host); return; }
+    if (TR.stage === 'block' && TR.qs.length) { renderTransBlock(host); return; }
+    TR.stage = 'pick';
+    renderTransPick(host);
+  }
+
+  function renderTransPick(host) {
+    var groups = trSentences(TR.examNo), pr = trExamProgress(TR.examNo);
+    var chips = EXAMS.map(function (e) {
+      return '<button class="chip' + (e.no === TR.examNo ? ' on' : '') + '" data-tact="tr-exam" data-no="' + e.no + '">' + esc(e.name) + '</button>';
+    }).join('');
+    var rows = groups.map(function (g) {
+      var p = trBlockProgress(g), done = p.all > 0 && p.ok === p.all;
+      return '<button class="tr-row' + (done ? ' done' : '') + '" data-tact="tr-block" data-b="' + g.bi + '">' +
+        '<span class="tr-lab">' + esc(g.block.label || '') + '</span>' +
+        '<span class="tr-mid"><b>' + esc(g.block.kind_label || '지문') + '</b>' +
+        '<span class="tr-sub">' + p.all + '문장 · ' + (p.ok ? p.ok + ' 통과' : '아직 0') + '</span></span>' +
+        '<span class="tr-go">' + (done ? '✓' : '›') + '</span></button>';
+    }).join('');
+    host.innerHTML =
+      '<div class="card pad">' +
+      '<div class="row wrapf"><h3 style="font-size:16px">✍️ 문장별 해석 연습</h3><span class="spacer"></span><span class="chip gold">직독직해</span></div>' +
+      '<div class="tiny muted" style="margin:5px 0 12px">영어 문장 한 줄을 우리말로 옮겨 적으면 <b>구간별 핵심 단어</b>로 채점하고, 빠졌거나 다르게 옮긴 구간을 짚어 줍니다. 해석이 맞는데 단어가 달라 틀렸다면 <b>내 해석도 맞아요</b>로 넘기면 됩니다.</div>' +
+      '<div class="tr-chips">' + chips + '</div>' +
+      '<div class="stat3"><div><b>' + pr.ok + '</b><span>통과 문장</span></div>' +
+      '<div><b>' + pr.all + '</b><span>이 회차 문장</span></div>' +
+      '<div><b>' + pr.pct + '%</b><span>진행률</span></div></div>' +
+      '<div class="bar" style="margin-top:10px"><i style="width:' + pr.pct + '%"></i></div>' +
+      '</div>' +
+      '<div class="sec-h"><h2>지문 고르기</h2><span class="sub">문장이 있는 지문만 나옵니다</span></div>' +
+      (rows ? '<div class="tr-list">' + rows + '</div>'
+        : '<div class="card pad muted small">이 회차에는 해석 연습 문장이 없습니다.</div>');
+  }
+
+  function renderTransBlock(host) {
+    var groups = trSentences(TR.examNo), g = null;
+    for (var i = 0; i < groups.length; i++) { if (groups[i].bi === TR.blockIdx) { g = groups[i]; break; } }
+    if (!g) { TR.stage = 'pick'; renderTransPick(host); return; }
+    TR.qs = g.list;
+    TR.i = Math.min(TR.i, g.list.length - 1);
+    var p = trBlockProgress(g);
+    var rows = g.list.map(function (s, idx) {
+      var rec = TRD.s[s.key];
+      var tag = rec && rec.ok ? (rec.manual ? '내 해석 인정' : '통과') : (rec ? '구간 ' + rec.p + '/' + rec.t : '아직');
+      var cls = rec && rec.ok ? 'tr-tag ok' : (rec ? 'tr-tag bad' : 'tr-tag');
+      return '<button class="tr-row' + (rec && rec.ok ? ' done' : '') + '" data-tact="tr-open" data-i="' + idx + '">' +
+        '<span class="tr-lab">' + esc(s.lab) + '</span>' +
+        '<span class="tr-mid"><span class="tr-prev serif">' + trEnFmt(s.en.split(' / ').join(' ')) + '</span></span>' +
+        '<span class="' + cls + '" style="flex:0 0 auto">' + tag + '</span></button>';
+    }).join('');
+    host.innerHTML =
+      '<div class="row wrapf" style="margin-bottom:10px">' +
+      '<button class="btn sm ghost" data-tact="tr-pick">← 회차·지문</button><span class="spacer"></span>' +
+      '<span class="tiny muted">' + esc(trExamOf(TR.examNo).name) + '</span></div>' +
+      '<div class="card pad">' +
+      '<div class="row wrapf"><h3 style="font-size:16px">' + esc(g.block.label || '') + ' ' + esc(g.block.kind_label || '') + '</h3>' +
+      '<span class="spacer"></span><span class="chip' + (p.ok === p.all ? ' ok' : '') + '">' + p.ok + '/' + p.all + ' 통과</span></div>' +
+      '<div class="tiny muted" style="margin:4px 0 10px">문장을 누르면 해석을 타이핑하는 화면이 열립니다. 한 문장씩 끝까지 해석하는 것이 목표입니다.</div>' +
+      '<div class="bar"><i style="width:' + p.pct + '%"></i></div>' +
+      '</div>' +
+      '<div class="sec-h"><h2>문장 목록</h2><span class="sub">' + g.list.length + '문장</span></div>' +
+      '<div class="tr-list">' + rows + '</div>';
+  }
+
+  function trEnFmt(s) {
+    var t = esc(s);
+    t = t.replace(/\[\s*([^\]\n]{1,60})\s*\]/g, '<u class="u">$1</u>');
+    t = t.replace(/_{3,}/g, '<span class="tr-blank"></span>');
+    return t;
+  }
+  function trSegHTML(q) {
+    var parts = String(q.en).split(' / ');
+    if (!TR.segView) return '<div class="tr-en serif">' + trEnFmt(parts.join(' ')) + '</div>';
+    return '<div class="tr-en serif tr-en-segs">' + parts.map(function (p, i) {
+      return '<span class="tr-segline"><i>' + (i + 1) + '</i>' + trEnFmt(p) + '</span>';
+    }).join('') + '</div>';
+  }
+  function trResultHTML(q, res) {
+    if (!res || res.key !== q.key) return '';
+    var head;
+    if (res.manual) head = '✓ 내 해석으로 통과 처리 — 이 문장은 통과로 저장했습니다';
+    else if (res.ok) head = '✓ 통과 — ' + res.total + '구간 모두 뜻이 맞습니다';
+    else head = '구간 ' + res.pass + '/' + res.total + ' 통과 — ' + (res.total - res.pass) + '구간이 빠졌거나 다른 말로 옮겨졌습니다';
+    var ens = String(q.en).split(' / ');
+    var rows = res.segs.map(function (s, i) {
+      return '<div class="tr-segres ' + (s.ok ? 'ok' : 'bad') + '">' +
+        '<div class="tr-segres-head"><span class="tr-mark">' + (s.ok ? '✓' : '!') + '</span>' +
+        '<span>' + (i + 1) + '구간</span>' +
+        '<span class="tr-tag ' + (s.ok ? 'ok' : 'bad') + '">' + (s.ok ? '통과' : '이 부분이 빠졌어요') + '</span></div>' +
+        '<div class="tr-segres-en serif">' + trEnFmt(ens[i] || '') + '</div>' +
+        '<div class="tr-segres-ko">' + esc(s.ko) + '</div>' +
+        (!s.ok && s.miss.length ? '<div class="tr-miss">빠진 말 ' + s.miss.map(function (k) { return '<span class="tr-k">' + esc(k) + '</span>'; }).join('') + '</div>' : '') +
+        '</div>';
+    }).join('');
+    return '<div id="trResult">' +
+      '<div class="tr-verdict ' + (res.ok || res.manual ? 'ok' : 'bad') + '">' + head + '</div>' +
+      (rows ? '<div>' + rows + '</div>' : '') +
+      (res.manual || res.ok ? '' : '<button class="btn ghost" style="width:100%" data-tact="tr-manual">내 해석도 맞아요 · 정답 처리</button>') +
+      '<details class="tr-ref"><summary>모범 해석 보기</summary><p>' + esc(String(q.ko).split(' / ').join(' ')) + '</p></details>' +
+      '</div>';
+  }
+
+  function renderTransRun(host) {
+    var q = TR.qs[TR.i];
+    if (!q) { TR.stage = 'block'; renderTransBlock(host); return; }
+    var rec = TRD.s[q.key];
+    var text = TR.drafts[q.key] || '';
+    var prevChip = rec ? '<span class="chip ' + (rec.ok ? 'ok' : '') + '">지난 기록 · 구간 ' + rec.p + '/' + rec.t + (rec.manual ? ' (내 해석 인정)' : '') + '</span>' : '';
+    host.innerHTML =
+      '<div class="row wrapf" style="margin-bottom:10px">' +
+      '<button class="btn sm ghost" data-tact="tr-back">← 문장 목록</button><span class="spacer"></span>' +
+      '<span class="tiny muted">' + esc(trExamOf(TR.examNo).name) + ' · ' + esc(q.block.label || '') + ' · ' + (TR.i + 1) + '/' + TR.qs.length + '</span></div>' +
+      '<div class="card pad">' +
+      '<div class="tr-head-meta"><span class="chip">' + esc(q.lab) + '번</span>' +
+      (q.item && q.item.points ? '<span class="chip gold">' + esc(String(q.item.points)) + '점</span>' : '') + prevChip +
+      '<span class="spacer"></span>' +
+      '<button class="btn sm ghost" data-tact="tr-seg">' + (TR.segView ? '구간 숨기기' : '구간 보기') + '</button></div>' +
+      trSegHTML(q) +
+      (TR.segView ? '<div class="tiny muted" style="margin-top:2px">구간 ' + String(q.en).split(' / ').length + '개로 끊어 읽습니다. 영어 어순 그대로 우리말을 붙여 보세요.</div>' : '') +
+      '<label class="tr-lbl" for="trInput">한국어 해석</label>' +
+      '<textarea id="trInput" class="tr-input" rows="4" placeholder="예) AI가 점점 …">' + esc(text) + '</textarea>' +
+      '<div class="row" style="gap:8px; margin-top:9px">' +
+      '<button class="btn primary" style="flex:1; padding:14px 10px" data-tact="tr-grade">채점</button>' +
+      '<button class="btn ghost sm" data-tact="tr-clear">지우기</button></div>' +
+      '<div class="tiny muted" style="margin-top:8px">띄어쓰기·조사·문장부호는 달라도 됩니다. 뜻이 통하면 통과합니다.</div>' +
+      trResultHTML(q, TR.res) +
+      '</div>' +
+      '<div class="tr-nav">' +
+      '<button class="btn"' + (TR.i === 0 ? ' disabled' : '') + ' data-tact="tr-prev">← 이전</button>' +
+      '<button class="btn"' + (TR.i >= TR.qs.length - 1 ? ' disabled' : '') + ' data-tact="tr-next">다음 →</button></div>';
+    if (TR.focus) {
+      TR.focus = false;
+      setTimeout(function () {
+        var el = $('#trInput');
+        if (!el || !el.focus) return;
+        el.focus();
+        try { el.setSelectionRange(el.value.length, el.value.length); } catch (e) { }
+      }, 70);
+    }
+  }
+
+  /* ---- 동작 ---- */
+  function trPickExam(no) {
+    no = Number(no);
+    if (!trExamOf(no)) return;
+    TR.examNo = no; TRD.last.examNo = no; trSaveData();
+    TR.stage = 'pick'; TR.blockIdx = -1; TR.i = 0; TR.qs = []; TR.res = null;
+    renderTrans();
+  }
+  function trOpenBlock(bi) {
+    TR.blockIdx = bi; TR.stage = 'block'; TR.i = 0; TR.res = null;
+    renderTrans();
+  }
+  function trOpenSentence(i) {
+    TR.i = Math.max(0, Math.min(TR.qs.length - 1, Number(i) || 0));
+    TR.stage = 'run'; TR.res = null; TR.focus = true;
+    renderTrans();
+  }
+  function trBack() { TR.stage = 'block'; TR.res = null; renderTrans(); }
+  function trStep(d) {
+    var n = TR.i + d;
+    if (n < 0) { toast('첫 문장입니다', 1300); return; }
+    if (n >= TR.qs.length) { toast('마지막 문장입니다', 1300); return; }
+    TR.i = n; TR.res = null; TR.focus = true; renderTrans();
+  }
+  function trGradeNow() {
+    var q = TR.qs[TR.i]; if (!q) return;
+    var el = $('#trInput');
+    var txt = el ? el.value : (TR.drafts[q.key] || '');
+    TR.drafts[q.key] = txt;
+    if (trNorm(txt).length < 2) { toast('해석을 먼저 적어 주세요', 1700); if (el) el.focus(); return; }
+    var res = trGradeText(q.ko, txt);
+    res.key = q.key;
+    TR.res = res;
+    trRecord(q.key, res, false);
+    renderTrans();
+    if (res.ok) toast('통과! ' + res.total + '구간 모두 뜻이 맞습니다', 1900);
+    var r = $('#trResult');
+    if (r && r.scrollIntoView) setTimeout(function () { r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+  }
+  function trManual() {
+    var q = TR.qs[TR.i]; if (!q) return;
+    var base = (TR.res && TR.res.key === q.key) ? TR.res : null;
+    var total = base ? base.total : String(q.ko).split(' / ').length;
+    TR.res = {
+      key: q.key, manual: 1, ok: true, pass: total, total: total,
+      segs: base ? base.segs.map(function (s) { return { ko: s.ko, ok: true, miss: [], n: s.n, m: s.n }; }) : []
+    };
+    trRecord(q.key, TR.res, true);
+    renderTrans();
+    toast('내 해석으로 통과 처리했습니다', 1700);
+  }
+
+  document.addEventListener('click', function (ev) {
+    var t = ev.target && ev.target.closest ? ev.target.closest('[data-tact]') : null;
+    if (!t || !t.closest('#transRoot')) return;
+    var a = t.getAttribute('data-tact');
+    if (a === 'tr-exam') { trPickExam(t.getAttribute('data-no')); return; }
+    if (a === 'tr-block') { trOpenBlock(Number(t.getAttribute('data-b'))); return; }
+    if (a === 'tr-open') { trOpenSentence(t.getAttribute('data-i')); return; }
+    if (a === 'tr-pick') { TR.stage = 'pick'; TR.res = null; renderTrans(); return; }
+    if (a === 'tr-back') { trBack(); return; }
+    if (a === 'tr-seg') { TR.segView = !TR.segView; renderTrans(); return; }
+    if (a === 'tr-grade') { trGradeNow(); return; }
+    if (a === 'tr-manual') { trManual(); return; }
+    if (a === 'tr-clear') {
+      var q = TR.qs[TR.i];
+      if (q) {
+        TR.drafts[q.key] = ''; TR.res = null;
+        renderTrans();
+        setTimeout(function () { var el = $('#trInput'); if (el) el.focus(); }, 60);
+      }
+      return;
+    }
+    if (a === 'tr-prev') { trStep(-1); return; }
+    if (a === 'tr-next') { trStep(1); return; }
+  });
+  document.addEventListener('input', function (ev) {
+    if (!ev.target || ev.target.id !== 'trInput') return;
+    var q = TR.qs[TR.i];
+    if (q) TR.drafts[q.key] = ev.target.value;
+  });
 
   /* ---------------- events ---------------- */
   document.addEventListener('click', function (ev) {
