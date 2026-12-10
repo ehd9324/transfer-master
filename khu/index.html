@@ -3781,12 +3781,22 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
         for (var si = 0; si < ds.length; si++) {
           var d = ds[si];
           if (!d || !d.en || !d.ko) continue;
+          if (!trKeys(d.ko).length) continue;   /* '( Ⓐ )'·'______' 같은 조각은 연습 문장이 아니다 */
           list.push({
             key: no + ':' + it.no + ':' + si, no: it.no, si: si,
             lab: String(it.no) + (many ? '-' + (si + 1) : ''),
             en: d.en, ko: d.ko, item: it, block: b, bi: bi
           });
         }
+      });
+      /* 독해 지문 문장 — block.direct (문항이 아니라 지문 전체의 한 줄들) */
+      (b.direct || []).forEach(function (d, si) {
+        if (!d || !d.en || !d.ko) return;
+        if (!trKeys(d.ko).length) return;
+        list.push({
+          key: no + ':b' + bi + ':' + si, no: null, si: si, lab: '문장 ' + (si + 1),
+          en: d.en, ko: d.ko, item: null, block: b, bi: bi
+        });
       });
       if (list.length) out.push({ bi: bi, block: b, list: list });
     });
@@ -3877,6 +3887,9 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       if (ok) pass++;
       segs.push({ ko: part, ok: ok, miss: miss, n: n, m: m });
     });
+    var nk = 0;
+    segs.forEach(function (s) { nk += s.n; });
+    if (!nk) return { segs: segs, pass: 0, total: segs.length, ok: false, ungraded: 1 };
     return { segs: segs, pass: pass, total: segs.length, ok: segs.length > 0 && pass === segs.length };
   }
   function trRecord(key, res, manual) {
@@ -3926,7 +3939,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<div><b>' + pr.pct + '%</b><span>진행률</span></div></div>' +
       '<div class="bar" style="margin-top:10px"><i style="width:' + pr.pct + '%"></i></div>' +
       '</div>' +
-      '<div class="sec-h"><h2>지문 고르기</h2><span class="sub">문장이 있는 지문만 나옵니다</span></div>' +
+      '<div class="sec-h"><h2>지문 고르기</h2><span class="sub">어휘·빈칸 문장과 독해 지문 문장</span></div>' +
       (rows ? '<div class="tr-list">' + rows + '</div>'
         : '<div class="card pad muted small">이 회차에는 해석 연습 문장이 없습니다.</div>');
   }
@@ -3977,7 +3990,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
   function trResultHTML(q, res) {
     if (!res || res.key !== q.key) return '';
     var head;
-    if (res.manual) head = '✓ 내 해석으로 통과 처리 — 이 문장은 통과로 저장했습니다';
+    if (res.ungraded) head = '이 문장은 채점할 핵심어가 없습니다 — 모범 해석과 직접 비교해 보세요';
+    else if (res.manual) head = '✓ 내 해석으로 통과 처리 — 이 문장은 통과로 저장했습니다';
     else if (res.ok) head = '✓ 통과 — ' + res.total + '구간 모두 뜻이 맞습니다';
     else head = '구간 ' + res.pass + '/' + res.total + ' 통과 — ' + (res.total - res.pass) + '구간이 빠졌거나 다른 말로 옮겨졌습니다';
     var rows = res.segs.map(function (s, i) {
@@ -3990,7 +4004,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
         '</div>';
     }).join('');
     return '<div id="trResult">' +
-      '<div class="tr-verdict ' + (res.ok || res.manual ? 'ok' : 'bad') + '">' + head + '</div>' +
+      '<div class="tr-verdict ' + (res.ungraded ? '' : (res.ok || res.manual ? 'ok' : 'bad')) + '">' + head + '</div>' +
       (rows ? '<div>' + rows + '</div>' : '') +
       (res.manual || res.ok ? '' : '<button class="btn ghost" style="width:100%" data-tact="tr-manual">내 해석도 맞아요 · 정답 처리</button>') +
       '<details class="tr-ref"><summary>모범 해석 보기</summary><p>' + esc(String(q.ko).split(' / ').join(' ')) + '</p></details>' +
@@ -4009,7 +4023,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"동형 제1회","kind":"mock","pace"
       '<button class="btn sm ghost" data-tact="tr-back">← 문장 목록</button><span class="spacer"></span>' +
       '<span class="tiny muted">' + esc(trExamOf(TR.examNo).name) + ' · ' + esc(q.block.label || '') + ' · ' + (TR.i + 1) + '/' + TR.qs.length + '</span></div>' +
       '<div class="card pad">' +
-      '<div class="tr-head-meta"><span class="chip">' + esc(q.lab) + '번</span>' +
+      '<div class="tr-head-meta"><span class="chip">' + esc(q.lab) + (q.item ? '번' : '') + '</span>' +
       (q.item && q.item.points ? '<span class="chip gold">' + esc(String(q.item.points)) + '점</span>' : '') + prevChip +
       '<span class="spacer"></span>' +
       '<button class="btn sm ghost" data-tact="tr-seg">' + (TR.segView ? '구간 숨기기' : '구간 보기') + '</button></div>' +
