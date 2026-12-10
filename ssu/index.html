@@ -1039,6 +1039,21 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     var s = Math.round(ms / 1000);
     return pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
   }
+  /* 시간 초과 표시 — 0초 아래로 내려가도 계속 풀 수 있게 음수 시간을 그대로 쓴다 */
+  function mmssOver(ms) {
+    var s = Math.ceil(Math.abs(ms) / 1000);
+    return '+' + pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
+  }
+  function clockTxt(ms) { return ms < 0 ? mmssOver(ms) : mmss(ms); }
+  function remOf(ex) { return ex.endAt ? (ex.endAt - Date.now()) : ex.remaining; }
+  function exTimeTxt(ex) {
+    var rem = remOf(ex);
+    return rem < 0 ? '시간 초과 ' + mmssOver(rem) : '남은 시간 ' + mmss(rem);
+  }
+  function exOverSuffix(ex) {
+    var rem = remOf(ex);
+    return (ex.status === 'running' && rem < 0) ? ' · 초과 ' + mmssOver(rem) : '';
+  }
   function hhmm(ms) {
     var s = Math.max(0, Math.round(ms / 1000)), h = Math.floor(s / 3600);
     var m = Math.floor((s % 3600) / 60);
@@ -1235,7 +1250,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     var sumLine = MOCKS.map(function (e) {
       var s = S.exams[String(e.no)] || examDefault();
       return e.name + ' ' + (s.result ? (Math.round(s.result.score * 10) / 10) + '점'
-        : s.status === 'running' ? '진행 중' : s.status === 'paused' ? '일시정지' : '미응시');
+        : s.status === 'running' ? '진행 중' + exOverSuffix(s) : s.status === 'paused' ? '일시정지' : '미응시');
     }).join(' · ');
     var doneN = MOCKS.filter(function (e) { var s = S.exams[String(e.no)]; return s && s.result; }).length;
     var realDone = 0, realSum = 0;
@@ -1246,8 +1261,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     var realLine = REAL_N ? ('응시 ' + realDone + '/' + REAL_N + (realDone ? ' · 평균 ' + (Math.round(realSum / realDone * 10) / 10) + '점' : ' · 원문 그대로 풀기')) : '';
     var wrongN = wrongList().length, drHist = (S.drill && S.drill.hist) || [], drLast = drHist[drHist.length - 1];
     var examLine = EXAM_N > 1 ? sumLine
-      : ex.status === 'running' ? '진행 중 · 남은 시간 ' + mmss(ex.remaining)
-        : ex.status === 'paused' ? '⏸ 일시정지 · 남은 시간 ' + mmss(ex.remaining)
+      : ex.status === 'running' ? '진행 중 · ' + exTimeTxt(ex)
+        : ex.status === 'paused' ? '⏸ 일시정지 · ' + exTimeTxt(ex)
           : res ? '최근 ' + (Math.round(res.score * 10) / 10) + '점 · ' + kdate(ex.submittedAt) : '아직 응시하지 않았습니다';
     $('#homeRoot').innerHTML =
       '<div class="hero">' +
@@ -1379,9 +1394,9 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
 
   /* ---------------- exam core ---------------- */
   var host = null;
-  var tickId = null, warn5 = false, warn1 = false, unitEnter = 0;
+  var tickId = null, warn5 = false, warn1 = false, warnOver = false, unitEnter = 0;
 
-  function examElapsed() { return Math.max(0, Math.min(CFG.minutes * 60000, CFG.minutes * 60000 - S.exam.remaining)); }
+  function examElapsed() { return Math.max(0, CFG.minutes * 60000 - S.exam.remaining); }
   function examMinutes() { return EXAM.minutes || CFG.minutes; }
   function examTargets() { return EXAM.targets || CFG.targets; }
   function answeredN() { return Object.keys(S.exam.answers).length; }
@@ -1391,7 +1406,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     S.exam.status = 'running';
     S.exam.startedAt = Date.now();
     S.exam.endAt = Date.now() + S.exam.remaining;
-    warn5 = warn1 = false;
+    warn5 = warn1 = warnOver = false;
     save(); showTab('exam');
     startTick(); unitEnter = Date.now();
   }
@@ -1404,7 +1419,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
   }
   function pauseExam() {
     flushUnit();
-    S.exam.remaining = Math.max(0, (S.exam.endAt || Date.now()) - Date.now());
+    S.exam.remaining = (S.exam.endAt ? S.exam.endAt - Date.now() : S.exam.remaining);
     S.exam.status = 'paused'; S.exam.endAt = null;
     stopTick(); save(); renderExam();
   }
@@ -1413,20 +1428,24 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
   function tick() {
     if (S.exam.status !== 'running') return;
     var left = S.exam.endAt - Date.now();
-    S.exam.remaining = Math.max(0, left);
+    S.exam.remaining = left;
     paintTimer();
-    if (left <= 0) { stopTick(); submitExam(true); return; }
+    if (left <= 0) {
+      if (!warnOver) { warnOver = true; toast('시간 초과 · 계속 풀 수 있습니다', 2800); }
+      return;
+    }
     if (left <= 60000 && !warn1) { warn1 = true; toast('1분 남았습니다', 2600); }
     else if (left <= 300000 && !warn5) { warn5 = true; toast('5분 남았습니다', 2400); }
   }
   function paintTimer() {
     var t = $('#clockT'); if (!t) return;
-    t.textContent = mmss(S.exam.remaining);
+    var over = S.exam.remaining < 0;
+    t.textContent = clockTxt(S.exam.remaining);
     var c = t.parentNode;
     c.classList.toggle('low', S.exam.remaining <= 300000 && S.exam.remaining > 60000);
     c.classList.toggle('crit', S.exam.remaining <= 60000);
     var m = $('#clockM');
-    if (m) m.innerHTML = '남음 · 경과 ' + mmss(examElapsed());
+    if (m) m.innerHTML = (over ? '초과' : '남음') + ' · 경과 ' + mmss(examElapsed());
     paintPace();
   }
 
@@ -1531,7 +1550,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
       '<div class="card pad" style="max-width:540px;margin:24px auto;text-align:center">' +
       '<div style="font-size:40px">⏸</div>' +
       '<h2 style="font-size:20px;margin:6px 0">일시정지</h2>' +
-      '<p class="muted" style="font-size:13.5px">남은 시간 <b style="color:var(--ink)">' + mmss(S.exam.remaining) + '</b> · 응답 ' + answeredN() + '/' + TOTAL + '문항<br>재개하면 남은 시간부터 다시 흐릅니다.</p>' +
+      '<p class="muted" style="font-size:13.5px">' + (S.exam.remaining < 0 ? '초과 시간 <b style="color:var(--ink)">' + mmssOver(S.exam.remaining) + '</b> · 계속 풀 수 있습니다' : '남은 시간 <b style="color:var(--ink)">' + mmss(S.exam.remaining) + '</b>') + ' · 응답 ' + answeredN() + '/' + TOTAL + '문항<br>' + (S.exam.remaining < 0 ? '재개하면 초과 시간이 이어서 흐릅니다.' : '재개하면 남은 시간부터 다시 흐릅니다.') + '</p>' +
       '<button class="btn primary big" data-act="resume">계속 풀기</button>' +
       '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="go-home">홈으로 (답안 유지)</button>' +
       '</div>';
@@ -1657,7 +1676,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     var u = UNITS[S.exam.unit], two = !!u.passage;
     host.innerHTML =
       '<div class="examhead">' +
-      '<div class="clock" id="clock"><b id="clockT">' + mmss(S.exam.remaining) + '</b><span class="meta" id="clockM">남음</span></div>' +
+      '<div class="clock" id="clock"><b id="clockT">' + clockTxt(S.exam.remaining) + '</b><span class="meta" id="clockM">남음</span></div>' +
       '<span class="chip"><span class="lbl">응답 </span><b id="ansN" style="font-variant-numeric:tabular-nums">' + answeredN() + '</b>/' + TOTAL + '</span>' +
       '<span class="spacer"></span>' +
       themeBtnHTML('btn sm ghost') +
@@ -1789,7 +1808,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
   function submitExam(auto) {
     if (S.exam.status === 'done') return;
     flushUnit();
-    S.exam.remaining = Math.max(0, S.exam.endAt ? S.exam.endAt - Date.now() : S.exam.remaining);
+    S.exam.remaining = S.exam.endAt ? S.exam.endAt - Date.now() : S.exam.remaining;
     stopTick();
     var res = grade();
     S.exam.result = res; S.exam.status = 'done'; S.exam.submittedAt = Date.now(); S.exam.endAt = null;
@@ -3299,9 +3318,8 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     applyFs();
     applyTheme(THEME); bindThemeBtn();
     if (S.exam.status === 'running') {
-      if (S.exam.endAt) S.exam.remaining = Math.min(CFG.minutes * 60000, Math.max(0, S.exam.endAt - Date.now()));
+      if (S.exam.endAt) S.exam.remaining = S.exam.endAt - Date.now();
       else S.exam.endAt = Date.now() + S.exam.remaining;
-      if (S.exam.remaining <= 0) submitExam(true);
     }
     $$('.tab').forEach(function (b) {
       b.addEventListener('click', function () { showTab(b.getAttribute('data-tab')); });
@@ -3311,7 +3329,7 @@ window.__DATA__ = {"exams":[{"no":1,"name":"제1회","blocks":[{"label":"[1-2]",
     window.addEventListener('beforeunload', function () {
       if (S.exam.status === 'running') {
         flushUnit();
-        S.exam.remaining = Math.max(0, (S.exam.endAt || Date.now()) - Date.now());
+        S.exam.remaining = (S.exam.endAt ? S.exam.endAt - Date.now() : S.exam.remaining);
         store(JSON.stringify(snapObj()));
       }
     });

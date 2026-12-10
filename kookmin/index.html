@@ -460,6 +460,13 @@ function mmss(ms) {
   var s = Math.round(ms / 1000);
   return pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
 }
+/* 시간 초과 표시 — 0초 아래로 내려가도 계속 풀 수 있게 음수 시간을 그대로 쓴다 */
+function mmssOver(ms) {
+  var s = Math.ceil(Math.abs(ms) / 1000);
+  return '+' + pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
+}
+function clockTxt(ms) { return ms < 0 ? mmssOver(ms) : mmss(ms); }
+function remOf(ex) { return ex.endAt ? (ex.endAt - Date.now()) : ex.remaining; }
 function pts(n) { return (Math.round(n * 10) / 10) + '점'; }
 function toast(msg, ms) {
   var t = $('#toast'); t.textContent = msg; t.classList.add('on');
@@ -617,7 +624,7 @@ function mockCard(n) {
   for (var k in st.answers) if (st.answers[k] != null) ans++;
   var last = st.result;
   var pausedNote = (st.status === 'paused')
-    ? '<div class="note warn" style="margin-bottom:10px">⏸ 일시정지 중 · 남은 시간 <b>' + mmss(st.remaining) + '</b></div>' : '';
+    ? '<div class="note warn" style="margin-bottom:10px">⏸ 일시정지 중 · ' + (st.remaining < 0 ? '초과 시간 <b>' + mmssOver(st.remaining) + '</b> · 계속 풀 수 있습니다' : '남은 시간 <b>' + mmss(st.remaining) + '</b>') + '</div>' : '';
   var btns = (st.status === 'paused' || (st.status !== 'done' && ans > 0))
     ? '<button class="btn primary big" data-act="resume" data-mock="' + n + '">이어서 풀기 · ' + ans + '문항 응답됨</button>' +
       '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh" data-mock="' + n + '">처음부터 다시 시작</button>'
@@ -657,31 +664,35 @@ function renderHome() {
 }
 
 /* ---------------- timer ---------------- */
-var tickId = null, warn5 = false, warn1 = false, unitEnter = 0;
+var tickId = null, warn5 = false, warn1 = false, warnOver = false, unitEnter = 0;
 function startTick() { stopTick(); tickId = setInterval(tick, 250); tick(); }
 function stopTick() { if (tickId) { clearInterval(tickId); tickId = null; } }
 function tick() {
   if (S.status !== 'running') return;
   var left = S.endAt - Date.now();
-  S.remaining = Math.max(0, left);
+  S.remaining = left;
   paintTimer();
-  if (left <= 0) { stopTick(); submitExam(true); return; }
+  if (left <= 0) {
+    if (!warnOver) { warnOver = true; toast('시간 초과 · 계속 풀 수 있습니다', 2800); }
+    return;
+  }
   if (left <= 60000 && !warn1) { warn1 = true; toast('1분 남았습니다', 2600); }
   else if (left <= 300000 && !warn5) { warn5 = true; toast('5분 남았습니다', 2400); }
 }
 function paintTimer() {
   var t = $('#clockT'); if (!t) return;
-  t.textContent = mmss(S.remaining);
+  var txt = clockTxt(S.remaining), lbl = (S.remaining < 0 ? '초과' : '남음') + ' · 경과 ' + mmss(examElapsed());
+  t.textContent = txt;
   var c = t.parentNode;
   c.classList.toggle('low', S.remaining <= 300000 && S.remaining > 60000);
   c.classList.toggle('crit', S.remaining <= 60000);
   var m = $('#clockM');
-  if (m) m.textContent = '남음 · 경과 ' + mmss(examElapsed());
+  if (m && m.textContent !== lbl) m.textContent = lbl;
 }
 function startExam(fresh) {
   if (fresh) {
     S = defaultState();
-    warn5 = false; warn1 = false;
+    warn5 = false; warn1 = false; warnOver = false;
   }
   S.status = 'running';
   if (!S.startedAt) S.startedAt = Date.now();
@@ -692,7 +703,7 @@ function startExam(fresh) {
 }
 function pauseExam() {
   if (S.status !== 'running') return;
-  S.remaining = Math.max(0, (S.endAt || Date.now()) - Date.now());
+  S.remaining = S.endAt ? S.endAt - Date.now() : S.remaining;
   S.status = 'paused'; S.endAt = null;
   stopTick(); save(); renderExam();
 }
@@ -710,7 +721,7 @@ function submitExam(auto) {
   stopTick();
   S.status = 'done';
   S.submittedAt = Date.now();
-  S.remaining = Math.max(0, (S.endAt || Date.now()) - Date.now());
+  S.remaining = S.endAt ? S.endAt - Date.now() : S.remaining;
   S.endAt = null;
   S.result = grade();
   save();
@@ -792,7 +803,7 @@ function renderExam() {
       '<div class="card pad" style="max-width:540px;margin:24px auto;text-align:center">' +
       '<div style="font-size:40px">⏸</div>' +
       '<h2 style="font-size:20px;margin:6px 0">일시정지 · ' + mockLabel(MOCK_NO) + '</h2>' +
-      '<p class="muted" style="font-size:13.5px">남은 시간 <b style="color:var(--ink)">' + mmss(S.remaining) + '</b> · 응답 ' + answeredN() + '/' + TOTAL + '문항<br>재개하면 남은 시간부터 다시 흐릅니다.</p>' +
+      '<p class="muted" style="font-size:13.5px">' + (S.remaining < 0 ? '초과 시간 <b style="color:var(--ink)">' + mmssOver(S.remaining) + '</b> · 계속 풀 수 있습니다' : '남은 시간 <b style="color:var(--ink)">' + mmss(S.remaining) + '</b>') + ' · 응답 ' + answeredN() + '/' + TOTAL + '문항<br>' + (S.remaining < 0 ? '재개하면 초과 시간이 이어서 흐릅니다.' : '재개하면 남은 시간부터 다시 흐릅니다.') + '</p>' +
       '<button class="btn primary big" data-act="resume">계속 풀기</button>' +
       '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="go-home">홈으로 (답안 유지)</button>' +
       '</div>';
@@ -815,7 +826,7 @@ function renderRun() {
   }
   host.innerHTML =
     '<div class="examhead">' +
-    '<div class="clock" id="clock"><b id="clockT">' + mmss(S.remaining) + '</b><span class="meta" id="clockM">남음</span></div>' +
+    '<div class="clock" id="clock"><b id="clockT">' + clockTxt(S.remaining) + '</b><span class="meta" id="clockM">남음</span></div>' +
     '<span class="chip">' + mockLabel(MOCK_NO) + '</span>' +
     '<span class="chip"><span>응답 </span><b id="ansN" style="font-variant-numeric:tabular-nums">' + answeredN() + '</b>/' + TOTAL + '</span>' +
     '<span class="spacer"></span>' +
