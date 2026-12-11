@@ -175,7 +175,7 @@
   .divider { height: 1px; background: var(--line); margin: 2px 0; }
   .center { text-align: center; }
   .muted { color: var(--text-2); font-size: 15px; line-height: 1.6; }
-  .note { color: var(--text-3); font-size: 13px; line-height: 1.65; letter-spacing: -0.01em; }
+  .note { color: var(--text-3); font-size: 13px; line-height: 1.65; letter-spacing: -0.01em; word-break: keep-all; }
   .note b { color: var(--text-2); font-weight: 700; }
   .note.warn { color: var(--amber); }
   .hidden { display: none !important; }
@@ -407,6 +407,11 @@
   /* 퀴즈 유형처럼 항목이 많은 세그먼트는 두 줄로 접어요 (390px에서도 잘리지 않게) */
   .seg.wrap { flex-wrap: wrap; }
   .seg.wrap button { flex: 0 0 calc(33.333% - 3px); }
+  /* 퀴즈 유형 7개: 좁은 화면은 4+3, 넓은 화면(아이패드)은 한 줄 */
+  .seg.q7 button { font-size: 12.5px; flex: 0 0 calc(25% - 3px); }
+  @media (min-width: 700px) { .seg.wrap button { flex: 1 1 0; } .seg.q7 button { font-size: 13px; } }
+  /* 아주 좁은 화면(320px)은 3개씩 */
+  @media (max-width: 340px) { .seg.q7 button { flex: 0 0 calc(33.333% - 3px); } }
   /* 항목 4개짜리 세그먼트(회화 종류)는 좁은 화면에서 2×2, 넓은 화면에서 한 줄 */
   .seg.quad button { flex: 0 0 calc(50% - 2px); }
   @media (min-width: 700px) { .seg.quad button { flex: 1 1 0; } }
@@ -511,7 +516,7 @@
   .speak svg { width: 18px; height: 18px; }
   .speak.playing { color: var(--blue); background: var(--blue-weak); }
 
-  .prompt { font-size: 14px; color: var(--text-3); text-align: center; line-height: 1.55; }
+  .prompt { font-size: 14px; color: var(--text-3); text-align: center; line-height: 1.55; word-break: keep-all; }
 
   input[type="text"], textarea {
     width: 100%; font-family: var(--sans); font-size: 17px; font-weight: 500;
@@ -729,6 +734,30 @@
     letter-spacing: -0.005em; color: var(--text);
   }
   .quiz-sent b.blank { color: var(--blue); letter-spacing: -.06em; }
+  /* 퀴즈: 단어 적기 — 한국어 뜻을 크게 보여 주고 영단어는 숨겨요 */
+  .quiz-ko {
+    font-size: 24px; font-weight: 700; line-height: 1.4; text-align: center;
+    letter-spacing: -0.02em; color: var(--text); padding: 8px 0 2px; word-break: keep-all;
+  }
+  /* 단어 적기 첫 글자 힌트: b _ _ _ _ _ _ _ */
+  .letter-hint {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 4px;
+    font-family: var(--serif); font-size: 20px; font-weight: 700;
+    color: var(--blue); line-height: 1.2; margin: 4px 0 0; min-height: 30px;
+  }
+  .letter-hint .lh-c { padding: 0 1px; }
+  .letter-hint .lh-b {
+    display: inline-block; width: 12px; height: 1.05em;
+    border-bottom: 2px solid rgba(45, 111, 240, .55);
+  }
+  .letter-hint .lh-gap { display: inline-block; width: 8px; }
+  .letter-hint .lh-n {
+    font-family: var(--sans); font-size: 12.5px; font-weight: 600; letter-spacing: 0; color: var(--text-3);
+    margin-left: 6px; align-self: center;
+  }
+  /* 영단어를 적는 입력창은 시험지 느낌으로 세리프 */
+  input.ans-en { font-family: var(--serif); font-size: 19px; letter-spacing: .01em; }
+  @media (max-width: 380px) { .quiz-ko { font-size: 21px; } .letter-hint { font-size: 17px; } }
   /* 비슷한 단어 채점 뒤 문장 해석 — 정답 자리를 채운 영어 문장 + 한국어 해석 */
   .conf-ko { padding: 0 3px; }
   .conf-ko b { color: var(--blue); font-weight: 700; }

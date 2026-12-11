@@ -363,16 +363,22 @@ var ORDERS = [
   { id: 'random', label: '랜덤' }
 ];
 /* 빠른 퀴즈 유형·문항 수 — 0은 '전체'(지금 범위·유형에서 낼 수 있는 만큼 끝까지)예요 */
-var QUIZ_TYPES = ['mean', 'write', 'syn', 'conf', 'mix'];
+var QUIZ_TYPES = ['mean', 'write', 'spell', 'syn', 'conf', 'conf4', 'mix'];
 var QUIZ_ALL = 0;
-var QUIZ_TYPE_LABEL = { mean: '뜻 고르기', write: '뜻 적기', syn: '동의어', conf: '비슷한 단어', mix: '종합 믹스',
+/* conf4 = 헷갈리는 단어 빈칸을 보기 4개 중에서 고르기, conf = 같은 빈칸을 보기 없이 직접 쓰기
+ * (390px 폭에서 7개 버튼이 한 줄에 안 들어가므로 버튼 이름은 짧게 '빈칸 고르기'·'빈칸 쓰기'로 둬요.
+ *  설명은 아래 HINT가 맡아요.) */
+var QUIZ_TYPE_LABEL = { mean: '뜻 고르기', write: '뜻 적기', spell: '단어 적기', syn: '동의어',
+  conf: '빈칸 쓰기', conf4: '빈칸 고르기', mix: '종합 믹스',
   mixw: '섞어서', blank: '대화 빈칸' };
 var QUIZ_TYPE_HINT = {
   mean: '영단어를 보고 한국어 뜻을 골라요',
   write: '영단어를 보고 한국어 뜻을 직접 적어요. 핵심 뜻만 적어도 맞아요',
+  spell: '한국어 뜻을 보고 영단어를 직접 써요. 막히면 첫 글자 힌트를 봐요',
   syn: '밑줄 친 단어와 뜻이 가장 가까운 영어 단어를 골라요',
-  conf: '문장 빈칸에 알맞은 단어를 골라요',
-  mix: '뜻·동의어·비슷한 단어를 섞어서 나와요'
+  conf: '헷갈리는 단어 — 문장 빈칸에 알맞은 단어를 보기 없이 직접 써요',
+  conf4: '헷갈리는 단어 — 문장 빈칸에 알맞은 단어를 4개 중에서 골라요',
+  mix: '뜻 고르기·동의어·빈칸 고르기를 섞어서 나와요'
 };
 var QUIZ_COUNTS = [10, 20, 30, 50, 100, QUIZ_ALL];
 function quizCountLabel(n) { return n === QUIZ_ALL ? '전체' : n + '문제'; }
@@ -1582,7 +1588,7 @@ function renderHome() {
   /* 빠른 퀴즈 */
   html += '<section class="card tight">';
   html += '<p class="card-k">⚡ 빠른 퀴즈</p>';
-  html += '<div class="seg dense wrap" role="group" aria-label="퀴즈 유형">';
+  html += '<div class="seg dense wrap q7" role="group" aria-label="퀴즈 유형">';
   QUIZ_TYPES.forEach(function (t) {
     html += '<button type="button" data-quiztype="' + t + '" aria-pressed="' + (quizType() === t ? 'true' : 'false') + '">' + QUIZ_TYPE_LABEL[t] + '</button>';
   });
@@ -1595,7 +1601,9 @@ function renderHome() {
   html += '</div>';
   html += '<button class="btn-quiz" type="button" data-act="quiz-start"' + (quizNowCount() ? '' : ' disabled') + '>'
     + '⚡ ' + QUIZ_TYPE_LABEL[quizType()] + ' ' + fmt(quizNowCount()) + '문제 풀기</button>';
-  if (!quizNowCount()) html += '<p class="note warn">이 범위에는 ‘비슷한 단어’ 문제가 없어요. 다른 유형을 골라요.</p>';
+  if (!quizNowCount()) html += '<p class="note warn">' + ((quizType() === 'conf' || quizType() === 'conf4')
+    ? '이 범위에는 헷갈리는 단어(빈칸) 문제가 없어요. 다른 유형을 골라요.'
+    : '이 범위에는 낼 수 있는 문제가 없어요. 다른 유형을 골라요.') + '</p>';
   html += '<p class="note center">' + diffLabel(state.difficulty) + ' 단어 · 완전 외움으로 뺀 단어는 빼고 나와요</p>';
   html += '</section>';
 
@@ -2758,28 +2766,42 @@ function quizCount() { return QUIZ_COUNTS.indexOf(state.quizCount) === -1 ? 10 :
 function confQuizAvailable() {
   return buildQuizQueue('conf', CONFUSABLES.length).length;
 }
+/* 같은 문장을 보기 4개로 내는 유형 — 낼 수 있는 문제 수도 따로 세요 (범위를 좁히면 달라져요) */
+function conf4QuizAvailable() {
+  return buildQuizQueue('conf4', CONFUSABLES.length).length;
+}
 /* 지금 범위·유형에서 낼 수 있는 최대 문항 수 ('전체'를 골랐을 때 쓰는 수) */
 function quizAvailable(type) {
   if (type === 'conf') return confQuizAvailable();
+  if (type === 'conf4') return conf4QuizAvailable();
   var pool = quizPool();
   if (type === 'syn') {
     var synN = 0;
     for (var i = 0; i < pool.length; i++) if ((pool[i].syn || []).length) synN++;
     return synN;
   }
-  if (type === 'mix') return pool.length + confQuizAvailable();
+  if (type === 'spell') {
+    var spN = 0;
+    for (var j = 0; j < pool.length; j++) if (pool[j].w && pool[j].mean) spN++;
+    return spN;
+  }
+  if (type === 'mix') return pool.length + conf4QuizAvailable();
   return pool.length; /* 뜻 고르기·뜻 적기 */
 }
 /* 버튼에 쓰는 실제 문제 수: 비슷한 단어·전체는 범위에 따라 달라져요 */
 function quizNowCount() {
   var n = quizCount();
-  if (n === QUIZ_ALL) n = quizAvailable(quizType());
-  if (quizType() === 'conf') n = Math.min(n, confQuizAvailable());
+  var t = quizType();
+  if (n === QUIZ_ALL) n = quizAvailable(t);
+  if (t === 'conf' || t === 'conf4') n = Math.min(n, quizAvailable(t));
   return n;
 }
 function quizKindLabel(kind) {
   if (kind === 'syn') return '동의어';
-  if (kind === 'conf') return '비슷한 단어';
+  if (kind === 'conf') return '빈칸 쓰기';
+  if (kind === 'conf4') return '빈칸 고르기';
+  if (kind === 'blank') return '대화 빈칸';
+  if (kind === 'spell') return '단어 적기';
   if (kind === 'write') return '뜻 적기';
   return '뜻 고르기';
 }
@@ -2898,6 +2920,8 @@ function confGroupFor(word) {
   }
   return null;
 }
+/* 빈칸 쓰기(conf): 같은 묶음 단어를 보기로 내지 않고 직접 쓰게 해요.
+ * opts는 보기별 뜻 표(해설)에 그대로 쓰고, 보기 4지선다는 conf4가 따로 만들어요. */
 function buildConfQuestion(g, target) {
   if (!g) return null;
   var words = g.words.filter(function (w) { return !!BY_WORD[String(w).toLowerCase()]; });
@@ -2912,23 +2936,88 @@ function buildConfQuestion(g, target) {
   return { kind: 'conf', key: String(t).toLowerCase(), entry: entry, group: g, target: t, sentence: d.en, ko: d.ko || '', opts: opts };
 }
 
-/* 문제 목록 만들기 (type: mean/write/syn/conf/mix, count: 문항 수) */
+/* 빈칸 고르기(conf4): 같은 문장을 보기 4개로 내요.
+ * 1) 정답  2) 같은 묶음의 다른 단어(진짜 헷갈리는 보기)  3) 다른 묶음 단어(같은 품사 먼저)로 채워요.
+ * 정답의 동의어와 뜻이 겹치는 단어는 보기에서 빼요 — 정답이 둘처럼 보이는 버그를 막으려고요.
+ * 4개를 못 채우면 3개까지만 내고, 2지선다는 만들지 않아요.
+ */
+function buildConf4Question(g, target) {
+  if (!g) return null;
+  var words = (g.words || []).filter(function (w) { return !!BY_WORD[String(w).toLowerCase()]; });
+  if (words.length < 2) return null;
+  var t = target && words.filter(function (w) { return String(w).toLowerCase() === String(target).toLowerCase(); })[0];
+  if (!t) t = words[Math.floor(Math.random() * words.length)];
+  var d = (g.drill && g.drill[t]) || null;
+  if (!d || !d.en) return null;
+  var entry = BY_WORD[String(t).toLowerCase()];
+  if (!entry) return null;
+  var tkey = String(t).toLowerCase();
+  var opts = [{ text: t, correct: true, word: t, mean: entry.mean || '' }];
+  var used = {}; used[tkey] = 1;
+  var banned = {};                       /* 정답의 동의어는 뜻이 같아서 보기로 두면 정답이 둘 */
+  (entry.syn || []).forEach(function (s) { if (s && s[0]) banned[String(s[0]).toLowerCase()] = 1; });
+  function fits(w) {
+    var k = String(w || '').toLowerCase();
+    if (!k || used[k] || banned[k]) return false;
+    var e2 = BY_WORD[k];
+    if (!e2 || !e2.w) return false;
+    if (clashesWithEntry(e2.mean, entry)) return false;   /* 뜻이 겹치는 보기는 정답이 둘처럼 보여요 */
+    return true;
+  }
+  function push(w) {
+    var e2 = BY_WORD[String(w).toLowerCase()];
+    used[String(w).toLowerCase()] = 1;
+    opts.push({ text: w, correct: false, word: w, mean: (e2 && e2.mean) || '' });
+  }
+  /* 1) 같은 묶음의 다른 단어 */
+  shuffle(words.filter(function (w) { return String(w).toLowerCase() !== tkey; })).forEach(function (w) {
+    if (opts.length >= 4) return;
+    if (fits(w)) push(w);
+  });
+  /* 2) 다른 묶음 단어 — 같은 품사를 먼저 (품사가 다르면 너무 쉽게 걸러져요) */
+  if (opts.length < 4) {
+    var samePos = [], anyPos = [];
+    CONFUSABLES.forEach(function (g2) {
+      if (g2 === g) return;
+      (g2.words || []).forEach(function (w) {
+        var e2 = BY_WORD[String(w).toLowerCase()];
+        if (!e2 || !e2.w) return;
+        var k = String(w).toLowerCase();
+        if (used[k] || banned[k]) return;
+        if (clashesWithEntry(e2.mean, entry)) return;
+        if (e2.pos === entry.pos) samePos.push(w); else anyPos.push(w);
+      });
+    });
+    shuffle(samePos).concat(shuffle(anyPos)).forEach(function (w) {
+      if (opts.length >= 4) return;
+      if (fits(w)) push(w);
+    });
+  }
+  if (opts.length < 3) return null;       /* 2지선다는 안 만들어요 */
+  return { kind: 'conf4', key: tkey, entry: entry, group: g, target: t, sentence: d.en, ko: d.ko || '', opts: shuffle(opts) };
+}
+
+/* 문제 목록 만들기 (type: mean/write/spell/syn/conf/conf4/mix, count: 문항 수) */
 var QUIZ_BUILDERS = {
   mean: function (w) { return buildMeanQuestion(w); },
   write: function (w) { return buildWriteQuestion(w); },
+  spell: function (w) { return buildSpellQuestion(w); },
   syn: function (w) { return buildSynQuestion(w); },
-  conf: function (w) { return buildConfQuestion(confGroupFor(w.w), w.w); }
+  conf: function (w) { return buildConfQuestion(confGroupFor(w.w), w.w); },
+  conf4: function (w) { return buildConf4Question(confGroupFor(w.w), w.w); }
 };
 function buildQuizQueue(type, count) {
   var out = [];
   var want = Math.max(1, count | 0);
   var pool = quizPool();
-  var kinds = type === 'mix' ? ['mean', 'syn', 'conf'] : [type];
+  var kinds = type === 'mix' ? ['mean', 'syn', 'conf4'] : [type];
 
-  if (type === 'conf' || type === 'mix') {
+  if (type === 'conf' || type === 'conf4' || type === 'mix') {
+    /* 종합 믹스는 빠른 회상 위주로 고르기(conf4)를 섞고, 빈칸 쓰기는 따로 골랐을 때만 내요 */
+    var confKind = type === 'mix' ? 'conf4' : type;
     var groups = shuffle(CONFUSABLES.slice());
     var confQueue = [];
-    /* 난이도나 배경지식 28을 골랐으면 그 범위 안의 단어만 문제로 내요 (보기는 원래 묶음 그대로) */
+    /* 난이도나 배경지식 28·기출 없는 단어 빼기를 골랐으면 그 범위 안의 단어만 문제로 내요 */
     var poolSet = null;
     if ((state.difficulty && state.difficulty !== 'all') || examOnly()) {
       poolSet = {};
@@ -2939,13 +3028,14 @@ function buildQuizQueue(type, count) {
       if (poolSet) {
         var targets = (g.words || []).filter(function (w) { return poolSet[String(w).toLowerCase()]; });
         if (!targets.length) return;
-        q = buildConfQuestion(g, targets[Math.floor(Math.random() * targets.length)]);
+        var tgt = targets[Math.floor(Math.random() * targets.length)];
+        q = confKind === 'conf4' ? buildConf4Question(g, tgt) : buildConfQuestion(g, tgt);
       } else {
-        q = buildConfQuestion(g);
+        q = confKind === 'conf4' ? buildConf4Question(g) : buildConfQuestion(g);
       }
       if (q) confQueue.push(q);
     });
-    if (type === 'conf') return confQueue.slice(0, want);
+    if (type !== 'mix') return confQueue.slice(0, want);
     /* 믹스: 3개 중 1개꼴로 비슷한 단어 */
     var confShare = Math.ceil(want / 3);
     confQueue.slice(0, confShare).forEach(function (q) { out.push(q); });
@@ -2986,6 +3076,11 @@ function buildWriteQuestion(entry) {
   if (!entry || !entry.w || !entry.mean) return null;
   return { kind: 'write', key: String(entry.w).toLowerCase(), entry: entry };
 }
+/* 단어 적기 문제: 반대로 한국어 뜻(대표 뜻)과 품사만 보여 주고 영단어를 입력받아요 */
+function buildSpellQuestion(entry) {
+  if (!entry || !entry.w || !entry.mean) return null;
+  return { kind: 'spell', key: String(entry.w).toLowerCase(), entry: entry, hintUsed: false };
+}
 
 /* ---------- '전체' 퀴즈: 문제를 그때그때 만들기 ----------
  * 동의어 전체는 6,000문제가 넘어요. 한 번에 다 만들면 휴대폰이 몇십 초 멈춰서
@@ -2993,13 +3088,15 @@ function buildWriteQuestion(entry) {
 function quizAllPool(type) {
   var pool = shuffle(quizPool());
   if (type === 'syn') return pool.filter(function (w) { return (w.syn || []).length; });
-  if (type === 'mean' || type === 'write') return pool.filter(function (w) { return !!(w && w.w && w.mean); });
+  if (type === 'mean' || type === 'write' || type === 'spell') return pool.filter(function (w) { return !!(w && w.w && w.mean); });
   return pool;
 }
 function startAllQuiz(type) {
-  var pool = type === 'conf' ? [] : quizAllPool(type);
-  var conf = (type === 'conf' || type === 'mix') ? buildQuizQueue('conf', CONFUSABLES.length) : [];
-  var total = type === 'conf' ? conf.length : pool.length + conf.length;
+  var confKind = (type === 'conf' || type === 'conf4');
+  var pool = confKind ? [] : quizAllPool(type);
+  /* 믹스는 고르기 위주로 — 비슷한 단어는 conf4(보기 4개)로 섞어요 */
+  var conf = (confKind || type === 'mix') ? buildQuizQueue(confKind ? type : 'conf4', CONFUSABLES.length) : [];
+  var total = confKind ? conf.length : pool.length + conf.length;
   if (!total) { renderEmptySession(); return; }
   quiz = {
     type: type, count: QUIZ_ALL, queue: [], total: total,
@@ -3012,7 +3109,7 @@ function startAllQuiz(type) {
 function buildQuizAllItem() {
   var a = quiz && quiz.all;
   if (!a) return null;
-  if (quiz.type === 'conf') return a.conf.length ? a.conf.shift() : null;
+  if (quiz.type === 'conf' || quiz.type === 'conf4') return a.conf.length ? a.conf.shift() : null;
   if (quiz.type === 'mix' && a.conf.length && quiz.queue.length % 3 === 2) return a.conf.shift();
   var kind = quiz.type === 'mix' ? ((a.kindFlip++ % 2) ? 'syn' : 'mean') : quiz.type;
   var build = QUIZ_BUILDERS[kind];
@@ -3052,8 +3149,10 @@ function startQuiz(type, count, retryItems) {
       if (!entry) return;
       var q = it.kind === 'syn' ? buildSynQuestion(entry)
         : it.kind === 'conf' ? buildConfQuestion(confGroupFor(it.key), entry.w)
-          : it.kind === 'write' ? buildWriteQuestion(entry)
-            : buildMeanQuestion(entry);
+          : it.kind === 'conf4' ? buildConf4Question(confGroupFor(it.key), entry.w)
+            : it.kind === 'spell' ? buildSpellQuestion(entry)
+              : it.kind === 'write' ? buildWriteQuestion(entry)
+                : buildMeanQuestion(entry);
       if (q) queue.push(q);
     });
   } else if (count === QUIZ_ALL) {
@@ -3081,37 +3180,57 @@ function renderQuizCard() {
   document.body.classList.add('cardview');
   setDday();
   var e = q.entry;
+  /* 직접 적는 유형: 뜻 적기(한국어) · 빈칸 쓰기(영단어) · 단어 적기(영단어) */
   var writing = q.kind === 'write';
+  var typing = (q.kind === 'write' || q.kind === 'spell' || q.kind === 'conf');
+  var blankKind = (q.kind === 'conf' || q.kind === 'conf4' || q.kind === 'blank');
   var html = topbarHtml(quiz.idx, quizTotal(), 'quiz-quit');
   html += '<section class="card">';
   var qk = (quiz && quiz.type === 'blank') ? '대화 빈칸' : quizKindLabel(q.kind);
   html += '<div class="study-head"><span class="kind blue">퀴즈 · ' + qk + '</span></div>';
   var idiomQ = !!(e && e.exA);
   if (!idiomQ) html += starToggleHtml(q.key);
-  if (q.kind === 'conf') {
+  if (blankKind) {
     var sent = esc(q.sentence).replace(/_{2,}/g, '<b class="blank">______</b>');
     html += '<p class="quiz-sent">' + sent + '</p>';
     /* 문장 한국어 해석(q.ko)은 풀기 전에 보여 주지 않아요 — 해석이 곧 정답이 돼요.
      * 채점한 뒤 quizExplain에서 정답·보기 뜻과 함께 보여 줘요. */
-    html += '<p class="prompt">빈칸에 알맞은 단어를 골라요.</p>';
+    if (q.kind === 'conf') html += '<p class="prompt">빈칸에 알맞은 단어를 <b>직접 써요.</b> 보기는 없어요.</p>';
+  } else if (q.kind === 'spell') {
+    /* 영단어는 숨기고 한국어 뜻(대표 뜻)과 품사만 보여 줘요 */
+    html += '<p class="quiz-ko">' + esc(e.mean) + '</p>';
+    html += '<p class="pos center">' + esc(e.pos) + '</p>';
+    html += '<p class="prompt">이 뜻의 <b>영단어</b>를 써 봐요.<br>막히면 첫 글자 힌트를 봐요.</p>';
+    html += '<div id="letter-hint"></div>';
+    if (!idiomQ) html += '<button class="btn-quiet" type="button" id="quiz-hint">🔤 첫 글자 보기</button>';
   } else {
     html += '<div class="word-row"><span class="word">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
     html += '<p class="pos center">' + esc(e.pos) + '</p>';
-    if (writing) {
-      html += '<p class="prompt">뜻을 한국말로 적어 봐요. <b>핵심 뜻만 적어도 맞아요.</b><br>모르면 <b>몰라요</b>를 눌러요.</p>';
-      html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
-      html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
-        + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
-      if (!idiomQ) html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
-      html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
-    } else {
-      html += '<p class="prompt">' + (q.kind === 'syn'
-        ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
-        : '이 단어의 뜻을 골라요. 모르면 <b>모르겠어요</b>를 눌러요.') + '</p>';
-    }
   }
-  /* 보기가 있는 유형(뜻 고르기·동의어·비슷한 단어) */
-  if (!writing) {
+  if (typing) {
+    if (writing) {
+      html += '<p class="prompt">뜻을 한국말로 적어 봐요. <b>핵심 뜻만 적어도 맞아요.</b></p>';
+      html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
+    } else if (q.kind === 'spell') {
+      html += '<input type="text" id="answer" class="ans-en" placeholder="영단어를 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
+    } else {
+      html += '<input type="text" id="answer" class="ans-en" placeholder="빈칸에 들어갈 단어" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
+    }
+    html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
+      + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
+    if (!idiomQ) html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+  } else {
+    html += '<p class="prompt">' + (q.kind === 'syn'
+      ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
+      : (q.kind === 'conf4'
+        ? '빈칸에 알맞은 단어를 <b>4개 중에서</b> 골라요. 모르면 <b>모르겠어요</b>를 눌러요.'
+        : (q.kind === 'blank'
+          ? '빈칸에 알맞은 표현을 골라요. 모르면 <b>모르겠어요</b>를 눌러요.'
+          : '이 단어의 뜻을 골라요. 모르면 <b>모르겠어요</b>를 눌러요.'))) + '</p>';
+  }
+  /* 보기가 있는 유형(뜻 고르기·동의어·빈칸 고르기·대화 빈칸) */
+  if (!typing) {
     html += '<div class="opts">';
     q.opts.forEach(function (o, i) {
       html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o.text) + '</span></button>';
@@ -3126,9 +3245,20 @@ function renderQuizCard() {
   el('app').innerHTML = html;
   bindSpeak();
   el('app').querySelector('[data-act="quiz-quit"]').addEventListener('click', finishQuiz);
-  if (writing) {
+  if (typing) {
     var wInput = el('answer');
-    if (wInput) wInput.focus();
+    /* 빈칸 쓰기는 문장을 먼저 읽어야 해서 키보드를 자동으로 띄우지 않아요 */
+    if (wInput && q.kind !== 'conf') wInput.focus();
+    var hintBtn = el('quiz-hint');
+    if (hintBtn) hintBtn.addEventListener('click', function () {
+      q.hintUsed = true;
+      var box = el('letter-hint');
+      if (box) box.innerHTML = spellHintHtml(e.w);
+      /* 힌트를 한 번 보면 버튼은 숨겨요 (자리만 차지하지 않게) */
+      hintBtn.style.display = 'none';
+      var wIn = el('answer');
+      if (wIn) wIn.focus();
+    });
     el('quiz-check').addEventListener('click', function () { quizSubmitTyped(false); });
     el('quiz-dontknow').addEventListener('click', function () { quizSubmitTyped(true); });
     var kb1 = el('quiz-known');
@@ -3144,7 +3274,14 @@ function renderQuizCard() {
 }
 
 /* 정답 확인 뒤 해설 */
-function quizExplain(q, picked) {
+function groupDiffOf(g, w) {
+  if (!g || !g.diff) return '';
+  var k = String(w || '').toLowerCase();
+  var keys = Object.keys(g.diff);
+  for (var i = 0; i < keys.length; i++) { if (keys[i].toLowerCase() === k) return g.diff[keys[i]]; }
+  return '';
+}
+function quizExplain(q, picked, typed) {
   var e = q.entry;
   var body = '';
   if (q.kind === 'syn') {
@@ -3155,36 +3292,52 @@ function quizExplain(q, picked) {
     if (ants.length) body += infoRow('반의어', ants.map(function (s) { return esc(s[0]) + (s[1] ? ' · ' + esc(s[1]) : ''); }).join('<br>'));
     body += '</div>';
   }
-  /* 비슷한 단어: 정답만이 아니라 보기마다 뜻을 한 표에 모아 보여 줘요 —
+  /* 비슷한 단어(빈칸 쓰기·빈칸 고르기): 정답만이 아니라 보기마다 뜻을 한 표에 모아 보여 줘요 —
    * 헷갈리는 두 단어의 차이를 그 자리에서 비교할 수 있게. 맞혔든, 틀렸든,
    * 모르겠어요를 눌렀든 같은 표 + 문장 해석이 나와요. */
-  if (q.kind === 'conf' && q.group) {
+  if ((q.kind === 'conf' || q.kind === 'conf4') && q.group) {
     var gd = q.group.diff || {};
     var meanFor = function (w, fallback) {
       return gd[w] || fallback || ((BY_WORD[String(w).toLowerCase()] || {}).mean) || '';
+    };
+    var mineWord = picked ? String(picked.text || '') : String(typed || '');
+    var isMine = function (w) {
+      return !!mineWord && String(w).toLowerCase() === mineWord.toLowerCase() && mineWord.toLowerCase() !== String(q.target).toLowerCase();
     };
     var confRows = '<div class="r"><span class="mk2 ok">✓</span><span><b class="qen">' + esc(q.target)
       + '</b> · ' + esc(meanFor(q.target, e.mean)) + '</span></div>';
     (q.opts || []).forEach(function (o) {
       if (String(o.text).toLowerCase() === String(q.target).toLowerCase()) return;
-      var mine = !!(picked && String(picked.text).toLowerCase() === String(o.text).toLowerCase());
+      var mine = isMine(o.text);
       confRows += '<div class="r' + (mine ? ' mine' : '') + '"><span class="mk2' + (mine ? ' no' : '') + '">'
         + (mine ? '✕' : '·') + '</span><span><b class="qen">' + esc(o.text) + '</b> · '
         + esc(meanFor(o.text, o.mean)) + '</span></div>';
     });
     body += '<div class="fb-explain srcmap"><p class="srcmap-k">보기별 뜻</p>' + confRows + '</div>';
+    /* 묶음에 없는 단어를 적었으면 그것도 따로 보여 줘요 (표에 이미 있는 단어는 또 쓰지 않아요) */
+    var inOpts = false;
+    (q.opts || []).forEach(function (o) { if (String(o.text).toLowerCase() === mineWord.toLowerCase()) inOpts = true; });
+    if (mineWord && !inOpts) {
+      body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>'
+        + (q.kind === 'conf4' ? '고른 보기 ‘' + esc(mineWord) + '’' : '내가 적은 답 · ' + esc(mineWord))
+        + '</span></div></div>';
+    }
     /* 문장 해석은 채점 뒤에만 — 정답 자리를 채운 문장과 한국어 해석을 같이 보여 줘요 */
     if (q.ko) {
       body += '<p class="note conf-ko">'
         + esc(q.sentence).replace(/_{2,}/g, '<b>' + esc(q.target) + '</b>')
         + '<br>' + esc(q.ko) + '</p>';
     }
+  } else if (typed && String(typed).trim()) {
+    /* 뜻 적기·단어 적기: 내가 적은 답 */
+    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>내가 적은 답 · ' + esc(typed) + '</span></div></div>';
   }
-  if (picked && !picked.correct && !(q.kind === 'conf' && q.group)) {
+  if (picked && !picked.correct && !((q.kind === 'conf' || q.kind === 'conf4') && q.group)) {
     body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>고른 보기 ‘' + esc(picked.text) + '’'
       + josa(picked.text, '은', '는') + ' ' + esc(picked.mean || '다른 단어') + (/다$/.test(picked.mean || '') ? '' : '예요') + '.</span></div></div>';
   }
   body += detailsHtml(e, { otherRows: '' });
+  if (q.kind === 'spell' && q.hintUsed) body += '<p class="note">첫 글자 힌트를 보고 풀었어요. 채점에는 영향이 없어요.</p>';
   return body;
 }
 
@@ -3242,32 +3395,70 @@ function quizDisableControls() {
   var input = el('answer'); if (input) input.disabled = true;
 }
 
-/* 뜻 적기 채점: 기존 관대한 한국어 채점(checkAnswer)을 그대로 써요 */
+/* ---------- 직접 적기 채점: 뜻 적기(한국어) · 빈칸 쓰기·단어 적기(영단어) ---------- */
+/* 영어 답 정리: 소문자 · 앞뒤 공백 · 연속 공백 1칸 · 끄트머리 마침표·따옴표 */
+function normEn(s) {
+  return String(s == null ? '' : s).toLowerCase()
+    .replace(/[‘’`´]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^[.,!?;:'"\(\)]+|[.,!?;:'"\(\)]+$/g, '')
+    .trim();
+}
+/* 아포스트로피·하이픈·띄어쓰기를 무시한 모양 (Alzheimer's disease ↔ alzheimersdisease) */
+function looseEn(s) { return normEn(s).replace(/[^0-9a-z]/g, ''); }
+function spellMatch(typed, target) {
+  var a = normEn(typed), b = normEn(target);
+  if (!a || !b) return false;
+  if (a === b) return true;
+  return looseEn(a) === looseEn(b);
+}
+function isTypedKind(kind) { return kind === 'write' || kind === 'spell' || kind === 'conf'; }
+function gradeTyped(q, typed) {
+  if (!q) return false;
+  if (q.kind === 'write') return checkAnswer(typed, q.entry);   /* 기존 관대한 한국어 채점 */
+  if (q.kind === 'spell') return spellMatch(typed, q.entry && q.entry.w);
+  if (q.kind === 'conf') return spellMatch(typed, q.target);
+  return false;
+}
+/* 첫 글자 힌트: 글자마다 자리를 보이고 첫 글자만 열어 줘요 (띄어쓴 단어는 낱말마다 첫 글자) */
+function spellHintHtml(word) {
+  var w = String(word == null ? '' : word);
+  var parts = [];
+  var prevGap = true;
+  for (var i = 0; i < w.length; i++) {
+    var c = w.charAt(i);
+    if (/\s/.test(c)) { parts.push('<span class="lh-gap"></span>'); prevGap = true; continue; }
+    if (prevGap) { parts.push('<span class="lh-c">' + esc(c) + '</span>'); prevGap = false; }
+    else if (c === "'") parts.push('<span class="lh-c">’</span>');
+    else parts.push('<span class="lh-b"></span>');
+  }
+  var letters = w.replace(/[^A-Za-z]/g, '').length;
+  return '<p class="letter-hint">' + parts.join('')
+    + '<span class="lh-n">' + letters + '글자</span></p>';
+}
 function quizSubmitTyped(dontKnow) {
   if (!quiz || UI.answered) return;
   var q = quizItem(quiz.idx);
-  if (!q || q.kind !== 'write') return;
+  if (!q || !isTypedKind(q.kind)) return;
   var entry = q.entry;
   var input = el('answer');
   var typed = dontKnow ? '' : (input ? input.value.trim() : '');
   /* 입력창에 '.'만 치고 Enter를 누른 경우도 '몰라요'로 처리 (모바일 키보드) */
   if (!dontKnow && typed === '.') { dontKnow = true; typed = ''; }
   if (!dontKnow && !typed) {
-    toast('뜻을 적어 보거나 몰라요를 눌러요');
+    toast(q.kind === 'write' ? '뜻을 적어 보거나 몰라요를 눌러요' : '답을 적어 보거나 몰라요를 눌러요');
     if (input) input.focus();
     return;
   }
-  var ok = !dontKnow && checkAnswer(typed, entry);
+  var ok = !dontKnow && gradeTyped(q, typed);
   var now = new Date();
   UI.answered = true;
   if (ok) quiz.correct++;
-  else { quiz.wrong.push({ kind: 'write', key: q.key }); recordFail(q.key, now); saveState(state); }
-  var body = '';
-  if (!ok && typed) {
-    body += '<div class="fb-explain"><div class="r"><span class="mk2 no">✕</span><span>내가 적은 답 · ' + esc(typed) + '</span></div></div>';
-  }
-  body += quizExplain(q, null);
-  el('fb').innerHTML = feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), sensesHtml(entry), body);
+  else { quiz.wrong.push({ kind: q.kind, key: q.key }); recordFail(q.key, now); saveState(state); }
+  var body = quizExplain(q, null, ok ? '' : typed);
+  var answerHtml = q.kind === 'write' ? sensesHtml(entry) : (answerWordHtml(entry.w) + sensesHtml(entry));
+  el('fb').innerHTML = feedbackPanel(ok, ok ? '맞았어요' : (dontKnow ? '괜찮아요' : '틀렸어요'), answerHtml, body);
   revealFeedback();
   quizDisableControls();
   showActionBar('다음 →', quizNext);
@@ -3983,7 +4174,7 @@ function listSectionHtml(title, keys, hide, nowMs, emptyText, showWhen) {
 }
 
 /* ---------- ★ 안 외워지는 단어 보관함 ---------- */
-var STAR_QUIZ_TYPES = ['mean', 'write', 'syn'];
+var STAR_QUIZ_TYPES = ['mean', 'write', 'spell', 'syn'];
 function starQuizType() {
   return STAR_QUIZ_TYPES.indexOf(UI.starQuizType) === -1 ? 'mean' : UI.starQuizType;
 }
@@ -3995,6 +4186,7 @@ function starQuizAvail(keys, type) {
     if (!e) return;
     if (type === 'syn') { if ((e.syn || []).length) n++; }
     else if (type === 'write') { if (e.mean) n++; }
+    else if (type === 'spell') { if (e.w && e.mean) n++; }
     else n++;
   });
   return n;
@@ -4004,7 +4196,10 @@ function buildStarQuizQueue(keys, type) {
   shuffle(keys.slice()).forEach(function (k) {
     var e = BY_WORD[k];
     if (!e) return;
-    var q = type === 'syn' ? buildSynQuestion(e) : type === 'write' ? buildWriteQuestion(e) : buildMeanQuestion(e);
+    var q = type === 'syn' ? buildSynQuestion(e)
+      : type === 'write' ? buildWriteQuestion(e)
+        : type === 'spell' ? buildSpellQuestion(e)
+          : buildMeanQuestion(e);
     if (q) out.push(q);
   });
   return out;
@@ -4417,7 +4612,7 @@ function onKeyDown(e) {
         return;
       }
       /* 한글 조합 중(Enter·.)에 건드리지 않아요 — 조합을 끝내는 키를 채점에 쓰지 않음 */
-      if (qq.kind === 'write') {
+      if (isTypedKind(qq.kind)) {
         if (k === 'Process' || e.isComposing || e.keyCode === 229) return;
         if (k === 'K' || (k === 'k' && e.shiftKey)) { e.preventDefault(); quizSkipKnown(); return; }
         if (k === '.') {
@@ -4779,9 +4974,9 @@ function startPreTest(mode, entries, label) {
   if (!list.length) { toast('시험 볼 단어가 없어요'); return; }
   var queue = [];
   list.forEach(function (e, i) {
-    var kind = mode === 'blank' ? 'conf' : (mode === 'mix' ? (i % 2 ? 'mean' : 'write') : mode);
+    var kind = mode === 'blank' ? 'blank' : (mode === 'mix' ? (i % 2 ? 'mean' : 'write') : mode);
     var q;
-    if (kind === 'conf') q = buildIdiomBlankQuestion(e, IDIOMS);
+    if (kind === 'blank') q = buildIdiomBlankQuestion(e, IDIOMS);
     else if (kind === 'write') q = buildWriteQuestion(e);
     else q = buildMeanQuestion(e);
     if (q) queue.push(q);
@@ -4836,7 +5031,8 @@ function buildIdiomBlankQuestion(entry, pool) {
   var opts = [{ text: entry.w, correct: true, mean: entry.mean, word: entry.w }].concat(
     others.map(function (x) { return { text: x.w, correct: false, mean: x.mean, word: x.w }; }));
   return {
-    kind: 'conf', key: String(entry.w).toLowerCase(), entry: entry,
+    /* 회화 빈칸은 보기에서 고르는 유형이라 빈칸 쓰기(conf)와 종류를 나눠요 (kind: 'blank') */
+    kind: 'blank', key: String(entry.w).toLowerCase(), entry: entry,
     /* 문제 화면에서는 B의 해석을 감춰요 (해석이 곧 정답이 되니까) */
     opts: shuffle(opts), sentence: sent, ko: (!withA && entry.koA) ? 'A: ' + entry.koA : ''
   };
@@ -5050,6 +5246,9 @@ if (typeof module !== 'undefined' && module.exports) {
     buildSynOptions: buildSynOptions, buildMeanQuestion: buildMeanQuestion,
     buildWriteQuestion: buildWriteQuestion,
     buildSynQuestion: buildSynQuestion, buildConfQuestion: buildConfQuestion,
+    buildConf4Question: buildConf4Question, buildSpellQuestion: buildSpellQuestion,
+    spellHintHtml: spellHintHtml, spellMatch: spellMatch, gradeTyped: gradeTyped, normEn: normEn,
+    quizKindLabel: quizKindLabel, QUIZ_BUILDERS: QUIZ_BUILDERS, groupDiffOf: groupDiffOf,
     buildQuizQueue: buildQuizQueue, confGroupFor: confGroupFor,
     prefixById: prefixById, prefixRootById: prefixRootById,
     prefixPool: prefixPool, buildPrefixQuestions: buildPrefixQuestions, prefixQuizSets: prefixQuizSets,
