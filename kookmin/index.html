@@ -453,6 +453,25 @@ html.fs-3{--f-passage:21px; --f-qtext:22px; --f-opt:20px; --f-stem:17.5px; --lh-
 #examRoot.ink-on .ink-cv.ink-armed{pointer-events:auto; touch-action:none}
 .inktools{position:sticky; top:calc(var(--tb) + 52px); z-index:20; backdrop-filter:blur(8px)}
 html[data-theme="dark"] .optrow.strike .opt{color:var(--faint)}
+
+/* ============================================================
+   2026-12-11 (2차) — 지시문/영문 예문 줄바꿈 + Apple Pencil 스크롤 차단
+   ============================================================ */
+/* 지시문(한국어)과 영어 예문을 확실히 다른 줄로 나눈다 */
+.stem-q{font-size:var(--f-stem); font-weight:700; color:var(--ink2); line-height:1.6; margin:0}
+.stem-ex{font-size:var(--f-qtext); color:var(--ink); line-height:1.72; margin:8px 0 9px}
+.stem-ex p{margin:0}
+@media(max-width:520px){.stem-ex{font-size:var(--f-opt); line-height:1.66}}
+
+/* 펜슬을 길게 대도 텍스트 선택·돋보기(콜아웃)가 뜨지 않게 */
+.ink-surface,.ink-cv,.ink-surface .stem,.ink-surface .qtext{
+  -webkit-touch-callout:none; -webkit-user-select:none; -moz-user-select:none; user-select:none;
+}
+/* 필기 ON: 표면은 손가락 스크롤을 허용(manipulation = 더블탭 확대만 끔),
+   펜이 닿거나 호버한 동안(ink-armed)에는 touch-action:none 으로 스크롤을 원천 차단 */
+#examRoot.ink-on .ink-surface{touch-action:manipulation}
+#examRoot.ink-on .ink-surface.ink-armed,
+#examRoot.ink-on .ink-surface.ink-armed .ink-cv{touch-action:none}
 </style>
 </head>
 <body>
@@ -927,6 +946,26 @@ function navQ(dir) {
   }
   save(); renderRun();
 }
+/* 지시문(한국어) 바로 뒤에 영어 예문이 붙어 있으면 줄을 나눠 렌더한다.
+   예) "다음 문장에서 어법상 틀린 부분을 고르시오. Neither the manager ..."
+       →  <div class="stem-q">…고르시오.</div><div class="stem-ex serif">Neither …</div>
+   [u], [1], ①②③④ 등 기존 표기 파싱(fmt)은 그대로 쓴다. */
+function stemSplit(s) {
+  var t = String(s == null ? '' : s);
+  var m = t.match(/^([\s\S]*?[가-힣][.?!])\s+([\[A-Za-z][\s\S]*)$/);
+  if (!m) return null;
+  var head = m[1], body = m[2];
+  if (!head || !body) return null;
+  /* 지시문이 너무 길면(영어 문장 일부를 한글로 오인한 경우) 나누지 않는다 */
+  if (head.length > 90) return null;
+  return [head, body];
+}
+function stemHTML(q) {
+  var s = String(q && q.stem != null ? q.stem : '');
+  var sp = stemSplit(s);
+  if (!sp) return '<div class="stem">' + fmt(s) + '</div>';
+  return '<div class="stem-q">' + fmt(sp[0]) + '</div><div class="stem-ex serif">' + fmt(sp[1]) + '</div>';
+}
 function qcardHTML(u, q, mode) {
   var mine = S.answers[q.q];
   var show = (mode === 'review');
@@ -954,7 +993,7 @@ function qcardHTML(u, q, mode) {
     (show ? '' : '<button class="btn sm ghost" data-act="flag" data-q="' + q.q + '" aria-pressed="' + (flag ? 'true' : 'false') + '">' + (flag ? '★ 찜' : '☆ 찜') + '</button>') +
     '</div>' +
     '<div class="ink-surface" data-ink-q="' + q.q + '">' +
-    '<div class="stem">' + fmt(q.stem) + '</div>' +
+    stemHTML(q) +
     ((q.passage && !u.passage) ? '<div class="qtext serif">' + paras(q.passage) + '</div>' : '') +
     '</div>' +
     '<div class="opts">' + opts + '</div>';
@@ -1309,6 +1348,7 @@ function handleAct(act, el) {
    - 저장 키 kookmin.mock1.v1 / kookmin.mock2.v1 / kookmin.mock.sel.v1, 답안 상태 S는 건드리지 않음 */
 var INK = {on:false, color:'black', width:2, hl:false, erase:false, anyPointer:false,
   strokesByKey:{}, drawing:false, cur:null, curKey:null, curSurface:null, curCv:null, curRec:null,
+  curSrc:null, lastPtAt:0, penDownAt:0,
   lastKey:null, lastSurface:null, observers:[]};
 var INK_MAX_STROKES = 300;
 function inkTheme(){ return document.documentElement.getAttribute('data-theme') || ''; }
@@ -1461,80 +1501,170 @@ function inkRedrawAll() {
 function inkRedrawSurface(key, surf) {
   INK_RECS.forEach(function (r) { if (r.key === key && r.surf === surf) inkPaint(r); });
 }
-function inkPos(e, rec) {
+function inkPosXY(x, y, rec) {
   var r = rec.el.getBoundingClientRect();
   var off = inkRecOff(rec);
-  return [e.clientX - r.left + off[0], e.clientY - r.top + off[1]];
+  return [x - r.left + off[0], y - r.top + off[1]];
 }
-function inkDown(e) {
-  if (!INK.on) return;
-  if (e.pointerType !== 'pen' && !INK.anyPointer) return; /* 펜 전용 — 손가락은 스크롤·답 선택 */
-  e.preventDefault();
-  inkStartStroke(e, e.currentTarget);
+function inkPos(e, rec) { return inkPosXY(e.clientX, e.clientY, rec); }
+function inkRecByCv(cv) {
+  for (var i = 0; i < INK_RECS.length; i++) { if (INK_RECS[i].cv === cv) return INK_RECS[i]; }
+  return null;
 }
-function inkStartStroke(e, cv) {
-  var rec = null;
-  for (var i = 0; i < INK_RECS.length; i++) { if (INK_RECS[i].cv === cv) rec = INK_RECS[i]; }
-  if (!rec) return;
-  try { if (e.pointerId !== undefined) cv.setPointerCapture(e.pointerId); } catch (err) {}
+function inkPenLike(e) { return (e.pointerType === 'pen') || !!INK.anyPointer; }
+
+/* ---- 스트로크 시작/이어그리기 (포인터·터치 두 경로가 같은 획을 공유한다) ---- */
+function inkBegin(rec, pt, src, pointerId) {
+  if (!rec || !rec.cv) return;
+  if (INK.drawing) return; /* 이미 그리는 중인 획은 새로 만들지 않는다(중복 획 방지) */
+  if (pointerId !== undefined && pointerId !== null) {
+    try { rec.cv.setPointerCapture(pointerId); } catch (err) {}
+  }
   INK.drawing = true;
-  INK.curKey = rec.key; INK.curSurface = rec.surf; INK.curCv = cv; INK.curRec = rec;
+  INK.curSrc = src || 'pen';
+  INK.curKey = rec.key; INK.curSurface = rec.surf; INK.curCv = rec.cv; INK.curRec = rec;
   INK.lastKey = rec.key; INK.lastSurface = rec.surf;
   var arr = inkStrokes(rec.key, rec.surf);
   if (arr.length >= INK_MAX_STROKES) { arr.shift(); toast('이 문항 필기가 너무 많아 오래된 것부터 지웠어요', 2400); inkPaint(rec); }
-  INK.cur = { color: INK.hl ? 'hl' : INK.color, width: INK.hl ? 16 : INK.width, erase: INK.erase, hl: INK.hl, pts: [inkPos(e, rec)] };
+  INK.cur = { color: INK.hl ? 'hl' : INK.color, width: INK.hl ? 16 : INK.width, erase: INK.erase, hl: INK.hl, pts: [pt] };
   arr.push(INK.cur);
+  INK.lastPtAt = Date.now();
   var ctx = inkCtxLive(rec);
   inkStrokeStyle(ctx, INK.cur);
   ctx.beginPath();
-  ctx.arc(INK.cur.pts[0][0], INK.cur.pts[0][1], Math.max(1.2, INK.cur.width / 2.4), 0, Math.PI * 2);
+  ctx.arc(pt[0], pt[1], Math.max(1.2, INK.cur.width / 2.4), 0, Math.PI * 2);
   ctx.fill();
+}
+function inkAppendXY(x, y, rec, ctx) {
+  if (!INK.cur) return;
+  var pts = INK.cur.pts;
+  var last = pts[pts.length - 1];
+  if (last && Math.abs(last[0] - x) < 0.4 && Math.abs(last[1] - y) < 0.4) return;
+  pts.push([x, y]);
+  INK.lastPtAt = Date.now();
+  var c = ctx || inkCtxLive(rec);
+  inkStrokeStyle(c, INK.cur);
+  var n = pts.length;
+  c.beginPath();
+  if (n === 2) {
+    c.moveTo(pts[0][0], pts[0][1]);
+    c.lineTo(pts[1][0], pts[1][1]);
+  } else {
+    var p0 = pts[n - 3], p1 = pts[n - 2], p2 = pts[n - 1];
+    c.moveTo((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2);
+    c.quadraticCurveTo(p1[0], p1[1], (p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2);
+  }
+  c.stroke();
+}
+
+/* ---- 포인터(펜) 경로 ---- */
+function inkDown(e) {
+  if (!INK.on || !inkPenLike(e)) return;
+  if (e.cancelable) e.preventDefault();
+  INK.penDownAt = Date.now();
+  var cv = e.currentTarget, rec = inkRecByCv(cv);
+  if (!rec) return;
+  /* 터치 경로로 시작된 획이 up 없이 남아 있으면(사파리 이벤트 순서) 닫고 새로 시작한다 */
+  if (INK.drawing && INK.curSrc === 'touch') inkUp('touch');
+  inkArm(cv);
+  inkBegin(rec, inkPos(e, rec), 'pen', e.pointerId);
 }
 function inkMove(e) {
   if (!INK.drawing || !INK.cur) return;
-  if (e.pointerType !== 'pen' && !INK.anyPointer) return;
-  e.preventDefault();
+  if (!inkPenLike(e)) return;
+  if (INK.curSrc === 'touch') return; /* 터치 경로가 그리고 있는 획은 건드리지 않는다 */
+  if (e.cancelable) e.preventDefault();
   var rec = INK.curRec;
   if (!rec || !rec.cv) return;
+  var ctx = inkCtxLive(rec);
   var evs = (e.getCoalescedEvents && e.getCoalescedEvents().length) ? e.getCoalescedEvents() : [e];
-  var ctx = null;
   for (var k = 0; k < evs.length; k++) {
-    var p = inkPos(evs[k], rec);
-    var pts = INK.cur.pts;
-    var last = pts[pts.length - 1];
-    if (last && Math.abs(last[0] - p[0]) < 0.4 && Math.abs(last[1] - p[1]) < 0.4) continue;
-    pts.push(p);
-    var n = pts.length;
-    if (!ctx) { ctx = inkCtxLive(rec); inkStrokeStyle(ctx, INK.cur); }
-    ctx.beginPath();
-    if (n === 2) {
-      ctx.moveTo(pts[0][0], pts[0][1]);
-      ctx.lineTo(pts[1][0], pts[1][1]);
-    } else {
-      var p0 = pts[n - 3], p1 = pts[n - 2], p2 = pts[n - 1];
-      ctx.moveTo((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2);
-      ctx.quadraticCurveTo(p1[0], p1[1], (p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2);
-    }
-    ctx.stroke();
+    var p = inkPosXY(evs[k].clientX, evs[k].clientY, rec);
+    inkAppendXY(p[0], p[1], rec, ctx);
   }
 }
-function inkArm(cv) { if (cv) cv.classList.add('ink-armed'); }
+
+/* ---- armed(펜 대기) 상태: 캔버스 + 표면 모두 touch-action:none ---- */
+function inkArm(cv) {
+  if (!cv) return;
+  cv.classList.add('ink-armed');
+  var rec = inkRecByCv(cv);
+  if (rec && rec.el) rec.el.classList.add('ink-armed');
+}
 function inkDisarm(cv) {
   if (!cv) return;
   cv.classList.remove('ink-armed');
   cv.style.touchAction = '';
+  var rec = inkRecByCv(cv);
+  if (rec && rec.el) { rec.el.classList.remove('ink-armed'); rec.el.style.touchAction = ''; }
 }
-function inkUp() {
+function inkDisarmAll() { INK_RECS.forEach(function (r) { inkDisarm(r.cv); }); }
+function inkUp(src) {
   if (!INK.drawing) return;
-  INK.drawing = false;
-  var key = INK.curKey;
-  var cv = INK.curCv;
-  var rec = INK.curRec;
-  INK.cur = null; INK.curCv = null; INK.curRec = null;
+  if (src && INK.curSrc && INK.curSrc !== src) return; /* 다른 입력 경로의 up은 무시 */
+  var key = INK.curKey, cv = INK.curCv, rec = INK.curRec;
+  INK.drawing = false; INK.cur = null; INK.curCv = null; INK.curRec = null; INK.curSrc = null;
   if (cv) inkDisarm(cv);
   if (key) inkSave(key);
   if (rec) inkPaint(rec);
 }
+
+/* ---- 터치 경로: iPad Safari에서 펜슬이 화면을 끌고 스크롤되는 것을 막는다 ----
+   iPad Safari는 펜슬이 닿는 순간 이미 네이티브 스크롤 제스처를 시작하므로
+   pointerdown의 preventDefault만으로는 부족하다. touchstart/touchmove를
+   passive:false로 잡아 touchType === 'stylus'인 터치를 즉시 preventDefault 한다.
+   손가락(direct)은 막지 않고, 펜 대기 상태만 풀어 스크롤·답 선택을 그대로 둔다. */
+function inkStylusOf(e) {
+  var out = [], l = (e.changedTouches && e.changedTouches.length) ? e.changedTouches : e.touches;
+  if (!l) return out;
+  for (var i = 0; i < l.length; i++) { if (l[i] && l[i].touchType === 'stylus') out.push(l[i]); }
+  return out;
+}
+function inkTouchGuard(e) {
+  if (!INK.on || e.__inkSeen) return;
+  var er = document.getElementById('examRoot');
+  if (!er) return;
+  var tg = e.target;
+  var surf = (tg && tg.closest) ? tg.closest('.ink-surface') : null;
+  if (!surf || !er.contains(surf)) return;
+  var st = inkStylusOf(e);
+  if (!st.length && (Date.now() - (INK.penDownAt || 0)) > 300) {
+    /* 손가락 — preventDefault 하지 않는다(스크롤·답 선택 정상 동작) */
+    if (e.type === 'touchstart') inkDisarmAll();
+    return;
+  }
+  e.__inkSeen = true;
+  if (e.cancelable) e.preventDefault(); /* 스크롤·바운스·텍스트 선택·돋보기 차단 */
+  var rec = inkRecOf(surf);
+  if (!rec || !rec.cv) return;
+  var t = st[0] || (e.changedTouches && e.changedTouches[0]) || (e.touches && e.touches[0]);
+  if (!t) return;
+  var p = inkPosXY(t.clientX, t.clientY, rec);
+  if (!INK.drawing) { inkArm(rec.cv); inkBegin(rec, p, 'touch'); return; }
+  if (INK.curSrc === 'pen') {
+    /* 포인터 이벤트가 정상으로 오고 있으면 그대로 두고, 끊겼으면 터치로 이어 그린다 */
+    if (INK.curRec === rec && (Date.now() - (INK.lastPtAt || 0)) < 90) return;
+    INK.curSrc = 'touch'; INK.curCv = rec.cv; INK.curRec = rec;
+  }
+  if (INK.curRec === rec) inkAppendXY(p[0], p[1], rec);
+}
+function inkTouchEnd(e) {
+  if (!INK.on || !INK.drawing || INK.curSrc !== 'touch') return;
+  if (e.type === 'touchcancel') { inkUp('touch'); return; }
+  if (inkStylusOf(e).length) { inkUp('touch'); return; }
+  if (e.touches && e.touches.length === 0) inkUp('touch');
+}
+var INK_DOC_TOUCH_BOUND = false;
+function inkBindTouchGuard() {
+  if (INK_DOC_TOUCH_BOUND) return;
+  INK_DOC_TOUCH_BOUND = true;
+  document.addEventListener('touchstart', inkTouchGuard, { passive: false, capture: true });
+  document.addEventListener('touchmove', inkTouchGuard, { passive: false, capture: true });
+  document.addEventListener('touchend', inkTouchEnd, { passive: false, capture: true });
+  document.addEventListener('touchcancel', inkTouchEnd, { passive: true, capture: true });
+}
+
+/* ---- 표면(지문/문항/선지)에 캔버스·리스너 연결 ---- */
 function inkBindSurface(surfaceEl, key, surfName) {
   if (!surfaceEl) return;
   surfaceEl.classList.add('ink-surface');
@@ -1553,27 +1683,36 @@ function inkBindSurface(surfaceEl, key, surfName) {
   INK_RECS.push(rec);
   cv.addEventListener('pointerdown', inkDown);
   cv.addEventListener('pointermove', inkMove);
-  cv.addEventListener('pointerup', inkUp);
-  cv.addEventListener('pointercancel', inkUp);
+  cv.addEventListener('pointerup', function () { inkUp('pen'); });
+  cv.addEventListener('pointercancel', function () { inkUp('pen'); });
   /* 펜 호버 → 그때만 캔버스가 이벤트를 받아(ink-armed) 펜 드래그가 스크롤로 새지 않는다 */
-  var arm = function (e) { if (INK.on && (e.pointerType === 'pen' || INK.anyPointer)) inkArm(cv); };
+  var arm = function (e) { if (INK.on && inkPenLike(e)) inkArm(cv); };
   var disarm = function () { if (INK.drawing && INK.curRec === rec) return; inkDisarm(cv); };
   cv.addEventListener('pointerover', arm);
   cv.addEventListener('pointerleave', disarm);
   surfaceEl.addEventListener('pointerover', arm);
   surfaceEl.addEventListener('pointerleave', disarm);
   surfaceEl.addEventListener('pointermove', inkMove);
-  surfaceEl.addEventListener('pointerup', inkUp);
-  surfaceEl.addEventListener('pointercancel', inkUp);
+  surfaceEl.addEventListener('pointerup', function () { inkUp('pen'); });
+  surfaceEl.addEventListener('pointercancel', function () { inkUp('pen'); });
   /* 호버 없이 바로 닿는 펜 폴백 (capture) */
   surfaceEl.addEventListener('pointerdown', function (e) {
-    if (!INK.on || (e.pointerType !== 'pen' && !INK.anyPointer)) return;
-    e.preventDefault();
-    e.stopPropagation();
+    if (!INK.on || !inkPenLike(e)) return;
+    if (e.cancelable) e.preventDefault();
+    INK.penDownAt = Date.now();
+    if (INK.drawing && INK.curSrc === 'touch') inkUp('touch');
     cv.style.touchAction = 'none';
     inkArm(cv);
-    inkStartStroke(e, cv);
+    inkBegin(rec, inkPos(e, rec), 'pen', e.pointerId);
   }, true);
+  /* 펜슬 터치 차단 — 표면마다 passive:false + capture 로 등록 */
+  if (!surfaceEl.__inkTouchBound) {
+    surfaceEl.__inkTouchBound = true;
+    surfaceEl.addEventListener('touchstart', inkTouchGuard, { passive: false, capture: true });
+    surfaceEl.addEventListener('touchmove', inkTouchGuard, { passive: false, capture: true });
+    surfaceEl.addEventListener('touchend', inkTouchEnd, { passive: false, capture: true });
+    surfaceEl.addEventListener('touchcancel', inkTouchEnd, { passive: true, capture: true });
+  }
   if (rec.scroll) {
     rec.onScroll = function () {
       if (rec.raf) return;
@@ -1590,8 +1729,9 @@ function inkBindSurface(surfaceEl, key, surfName) {
   }
 }
 function inkMountAll() {
+  inkBindTouchGuard();
   if (INK.drawing && INK.curKey) inkSave(INK.curKey);
-  INK.drawing = false; INK.cur = null; INK.curKey = null; INK.curCv = null; INK.curRec = null;
+  INK.drawing = false; INK.cur = null; INK.curKey = null; INK.curCv = null; INK.curRec = null; INK.curSrc = null;
   INK.observers.forEach(function (o) { try { o.disconnect(); } catch (e) {} });
   INK.observers = [];
   INK_RECS.forEach(function (r) { if (r.onScroll) { try { r.el.removeEventListener('scroll', r.onScroll); } catch (e) {} } });
@@ -1656,7 +1796,9 @@ function inkShowUI(inExam){
 }
 function toggleInk(){
   INK.on = !INK.on;
-  $$('.ink-cv').forEach(function (cv){ inkDisarm(cv); }); /* armed 클래스 + 폴백 inline touch-action까지 전부 해제 */
+  INK.drawing = false; INK.cur = null; INK.curSrc = null;
+  inkDisarmAll(); /* armed 클래스 + 폴백 inline touch-action까지 전부 해제 */
+  if (INK.on) inkBindTouchGuard();
   var er = document.getElementById('examRoot');
   if (er) er.classList.toggle('ink-on', INK.on);
   inkShowUI(true);
