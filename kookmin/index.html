@@ -803,9 +803,10 @@ function renderHome() {
     '</div>' +
     mockCard(1) + mockCard(2) + mockCard(3) + mockCard(4) +
     '<div class="card pad" style="margin-top:12px">' +
-    '<h3 style="font-size:15px;margin-bottom:6px">문항 구성</h3>' +
+    '<h3 style="font-size:15px;margin-bottom:6px">문항 구성 · ' + mockLabel(MOCK_NO) + '</h3>' +
     '<div class="tbl-wrap"><table class="tbl"><thead><tr><th>번호</th><th>유형</th><th class="num">문항</th><th class="num">배점</th></tr></thead><tbody>' +
     compRows() + '</tbody></table></div>' +
+    '<div class="tiny muted" style="margin-top:8px">제1회·제2회는 문법 5 · 어휘 5 · 논리 3 · 독해 27, 제3회·제4회는 실제 국민대 인문계 비율인 문법 4 · 어휘 6 · 논리 4 · 독해 26으로 구성되어 있습니다.</div>' +
     '</div>';
   showView('home');
 }
