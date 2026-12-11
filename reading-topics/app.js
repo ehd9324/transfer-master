@@ -1653,7 +1653,7 @@
       '<span class="kc-chev" aria-hidden="true">›</span></button>' +
       '<div class="kc-def">' + esc(t.def) + '</div>' +
       '<div class="kc-staterow">' + kStateHTML(t.id) + '</div>' +
-      '<div class="kc-body">' + kBodyHTML(t) + '</div>' +
+      '<div class="kc-body" data-kbody="' + t.id + '">' + (open ? kBodyHTML(t) : '') + '</div>' +
       '</article>';
   }
 
@@ -1739,6 +1739,9 @@
       card.classList.toggle('open', open);
       el.setAttribute('aria-expanded', open ? 'true' : 'false');
       if (open) {
+        var body = card.querySelector('[data-kbody]');
+        var kt = ktById(kid);
+        if (body && kt && !body.innerHTML.trim()) body.innerHTML = kBodyHTML(kt);
         KOPEN[kid] = 1;
         if (!KS.seen[kid]) { KS.seen[kid] = 1; kmSave(); kRefreshState(kid); }
       } else delete KOPEN[kid];
