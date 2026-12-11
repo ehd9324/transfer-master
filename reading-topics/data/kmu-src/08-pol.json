@@ -1,0 +1,178 @@
+{
+  "topics": [
+    {
+      "id": 20,
+      "f": "pol",
+      "ko": "포퓰리즘과 민주주의 후퇴",
+      "en": "Populism and Democratic Backsliding",
+      "freq": "보통",
+      "def": "정치를 '순수한 국민 대 부패한 엘리트'의 대립으로 단순화하며 기존 제도를 공격하는 방식이 포퓰리즘이고, 선거로 뽑힌 지도자가 제도를 조금씩 약화시키는 것이 민주주의 후퇴다.",
+      "concept": [
+        "포퓰리즘(populism)은 '국민'과 '엘리트'를 맞세우고, 자신만이 국민 전체를 대표한다고 주장하는 정치 논리다. 좌우 어느 쪽에서도 나타난다.",
+        "정치학자 뮐러는 포퓰리즘의 핵심을 반엘리트주의가 아니라 반다원주의로 보았다. 반대 의견도 국민의 일부라는 사실을 인정하지 않는다는 것이다.",
+        "포퓰리즘이 힘을 얻는 배경에는 대표성의 위기가 있다. 불평등, 이민, 세계화의 소외감, 정치 신뢰의 하락이 겹친다.",
+        "민주주의 후퇴(democratic backsliding)는 쿠데타 없이 선거와 헌법의 형식을 유지하면서 권력이 한곳에 모이고 견제가 약해지는 과정이다.",
+        "수단은 합법의 외양을 갖는다. 사법부를 압박하고, 언론을 길들이고, 선거 규칙을 바꾸고, 공무원을 충성 인사로 채우고, 야당을 약화시킨다.",
+        "그래서 감시 장치(guardrail)가 중요하다. 독립된 사법부, 자유로운 언론, 시민사회, 선거 관리 기구가 권력을 나눠 견제한다.",
+        "포퓰리즘을 어떻게 볼지는 논쟁이다. 민주주의의 병으로 보는 쪽과, 소외된 목소리를 제도 안으로 되돌리는 교정 장치로 보는 쪽이 맞선다.",
+        "시험에서는 포퓰리즘을 특정 정당이나 이념과 묶지 말고, 후퇴를 쿠데타로만 한정하지 않는 것이 중요하다."
+      ],
+      "vs": {
+        "a": "포퓰리즘 = 민주주의의 교정",
+        "b": "포퓰리즘 = 민주주의의 위협",
+        "rows": [
+          { "k": "보는 이유", "a": "엘리트가 독점한 대표성을 되찾음", "b": "반대 의견을 국민의 일부로 인정하지 않음" },
+          { "k": "제도에 대한 태도", "a": "참여의 문을 넓힘", "b": "견제 기구를 약화시킴" },
+          { "k": "판단 기준", "a": "누가 소외되었는가", "b": "권력이 얼마나 견제되는가" }
+        ]
+      },
+      "vocab": [
+        { "w": "populism", "pos": "n.", "ko": "포퓰리즘, 대중영합주의", "nuance": "국민 전체를 대표한다고 주장하며 엘리트를 공격하는 정치", "ex": "Populism claims to speak for the whole people against a corrupt few.", "syn": "anti-elite politics" },
+        { "w": "elite", "pos": "n.", "ko": "엘리트, 지배층", "nuance": "권력과 자원을 쥔 소수", "ex": "The movement defined every institution as an elite conspiracy.", "syn": "establishment, ruling class" },
+        { "w": "minority", "pos": "n.", "ko": "소수파, 소수 집단", "nuance": "다수와 다른 쪽에 있는 사람들", "ex": "Anti-pluralism refuses to treat the minority as part of the people.", "syn": "smaller group, opposition" },
+        { "w": "backsliding", "pos": "n.", "ko": "후퇴, 되돌아감", "nuance": "나아가던 것이 조용히 되돌아가는", "ex": "Backsliding rarely begins with tanks in the street.", "syn": "regression, reversal" },
+        { "w": "guardrail", "pos": "n.", "ko": "보호 장치, 안전장치", "nuance": "넘어가지 못하게 막는 울타리", "ex": "Courts and a free press are the guardrails of a democracy.", "syn": "safeguard, check" },
+        { "w": "judiciary", "pos": "n.", "ko": "사법부", "nuance": "법으로 권력을 심판하는 기구", "ex": "Packing the judiciary is one of the first moves.", "syn": "courts, legal branch" },
+        { "w": "legitimacy", "pos": "n.", "ko": "정당성", "nuance": "그 권력을 인정할 만한 근거", "ex": "Elections confer legitimacy, but they do not guarantee restraint.", "syn": "validity, authority" },
+        { "w": "demagogue", "pos": "n.", "ko": "선동 정치가", "nuance": "두려움과 분노를 자극해 지지를 얻는 사람", "ex": "A demagogue promises that only one voice is the real people.", "syn": "agitator, rabble-rouser" },
+        { "w": "institution", "pos": "n.", "ko": "제도, 기구", "nuance": "규칙과 역할이 굳어져 만들어진 틀", "ex": "Institutions matter most when they are inconvenient for the powerful.", "syn": "body, establishment" },
+        { "w": "erosion", "pos": "n.", "ko": "침식, 잠식", "nuance": "조금씩 깎여 약해지는 것", "ex": "The erosion of checks is gradual and legal at every step.", "syn": "wearing away, weakening" },
+        { "w": "incumbent", "pos": "n.", "ko": "현직자", "nuance": "지금 그 자리에 있는 사람", "ex": "An incumbent can use the state to make re-election easier.", "syn": "officeholder, current leader" },
+        { "w": "referendum", "pos": "n.", "ko": "국민투표", "nuance": "쟁점을 국민에게 직접 묻는 투표", "ex": "A referendum may look popular and still bypass deliberation.", "syn": "plebiscite, public vote" }
+      ],
+      "sent": [
+        { "en": "Populism is less a set of policies than a claim about who legitimately belongs to the people.", "ko": "포퓰리즘은 정책 묶음이라기보다 누가 정당하게 '국민'인가에 대한 주장이다." },
+        { "en": "Backsliding is slow by design: each step is legal, and each one makes the next easier.", "ko": "민주주의 후퇴는 설계된 것처럼 느리다. 한 걸음 한 걸음이 합법이고, 그 한 걸음이 다음을 더 쉽게 만든다." },
+        { "en": "Courts, newspapers, and election boards are dull institutions until they are the only thing standing between a leader and a permanent majority.", "ko": "법원과 신문, 선거 관리 기구는 지루한 기구다. 지도자와 영구 다수 사이에 서 있는 것이 그것뿐일 때까지는." },
+        { "en": "The debate is not whether populist movements express real grievances, but whether they can govern without shrinking the circle of citizens.", "ko": "논쟁은 포퓰리즘 운동이 실제 불만을 대변하느냐가 아니라, 국민의 범위를 좁히지 않고 통치할 수 있느냐다." }
+      ],
+      "trap": [
+        "포퓰리즘을 특정 정당이나 좌우 이념 하나에만 묶은 선지는 오답이다. 좌우 모두에서 나타난다.",
+        "민주주의 후퇴를 '탱크가 거리에 나오는 쿠데타'로만 정의한 선지는 범위를 좁힌 것이다. 형식은 지키면서 내용이 비는 경우가 핵심이다.",
+        "'포퓰리즘은 언제나 민주주의를 파괴한다'는 단정도 논쟁을 무시한 것이다. 교정 장치로 보는 해석이 있다."
+      ],
+      "sum": [
+        "포퓰리즘은 국민과 엘리트를 맞세우고 자신만이 국민을 대표한다고 주장하는 정치 논리다.",
+        "민주주의 후퇴는 쿠데타가 아니라 합법의 형식을 빌려 견제를 하나씩 약화시키는 과정이다.",
+        "사법부와 언론, 시민사회의 독립이 그 후퇴를 막는 안전장치다.",
+        "지문은 대개 포퓰리즘의 불만은 인정하면서도 다원주의와 견제의 문제로 결론을 옮긴다."
+      ]
+    },
+    {
+      "id": 21,
+      "f": "pol",
+      "ko": "여론조사와 미디어 편향",
+      "en": "Public Opinion Polls and Media Bias",
+      "freq": "높음",
+      "def": "여론조사는 표본과 질문 방식에 따라 결과가 달라지고, 미디어는 무엇을 크게 다루고 어떻게 틀 짓는지로 여론에 영향을 준다.",
+      "concept": [
+        "여론조사(poll)는 모집단의 일부인 표본(sample)으로 전체의 의견을 추정한다. 핵심은 무작위 표집이다.",
+        "1936년 미국 대선에서 잡지 Literary Digest는 240만 명에게 물었지만 전화와 자동차 명부에 치우친 표본 때문에 결과를 틀렸다. 더 작은 표본을 쓴 갤럽은 맞혔다.",
+        "표본오차(margin of error)는 확률 표집에서 생기는 우연한 오차 범위다. 편향(bias)은 이와 다르다. 표본을 아무리 늘려도 편향은 줄지 않는다.",
+        "무응답 편향(nonresponse bias)은 응답하지 않는 사람이 특정 집단에 몰릴 때 생긴다. 요즘은 전화 응답률이 낮아 가중치(weighting)로 보정한다.",
+        "질문의 순서와 표현도 결과를 바꾼다. 답을 유도하는 질문은 push poll이라 불리며, 조사가 아니라 캠페인 수단이 되기도 한다.",
+        "미디어 편향은 여러 층으로 나뉜다. 무엇을 중요하게 보이게 하는지(agenda-setting), 어떤 틀로 설명하는지(framing), 어떤 뉴스를 더 보게 되는지(selective exposure)가 다르다.",
+        "에코 체임버와 필터 버블은 논쟁 중인 개념이다. 비슷한 의견만 보게 된다는 연구와, 실제 효과가 생각보다 작다는 연구가 맞선다.",
+        "좋은 보도는 사실 확인, 출처의 다양화, 반대 입장 취재로 편향을 줄인다. 규제 논쟁은 공정성 원칙, 플랫폼 책임, 표현의 자유 사이에서 이어진다."
+      ],
+      "vs": {
+        "a": "표본오차 (sampling error)",
+        "b": "편향 (bias)",
+        "rows": [
+          { "k": "원인", "a": "일부만 뽑았기 때문", "b": "특정 쪽이 더 뽑히거나 더 응답함" },
+          { "k": "표본을 늘리면", "a": "줄어든다", "b": "줄지 않는다" },
+          { "k": "해결", "a": "표본 크기와 무작위성", "b": "표집 설계와 가중치" }
+        ]
+      },
+      "vocab": [
+        { "w": "sample", "pos": "n.", "ko": "표본", "nuance": "전체를 대표하도록 뽑은 일부", "ex": "A sample is only useful if every member had a chance to be chosen.", "syn": "selection, subset" },
+        { "w": "poll", "pos": "n.", "ko": "여론조사", "nuance": "사람들의 생각을 물어 수치로 만든 것", "ex": "The poll was accurate within its margin, and the headline ignored it.", "syn": "survey, canvass" },
+        { "w": "margin", "pos": "n.", "ko": "오차 범위, 격차", "nuance": "결과가 흔들릴 수 있는 폭", "ex": "A two-point lead inside the margin is not a lead.", "syn": "range, gap" },
+        { "w": "skew", "pos": "v.", "ko": "한쪽으로 기울다, 치우치게 하다", "nuance": "한쪽으로 기울게 만드는", "ex": "A question that names a suspect answer skews the result.", "syn": "distort, slant" },
+        { "w": "respondent", "pos": "n.", "ko": "응답자", "nuance": "조사에 답한 사람", "ex": "Respondents who stay on the line differ from those who hang up.", "syn": "participant, interviewee" },
+        { "w": "nonresponse", "pos": "n.", "ko": "무응답", "nuance": "답하지 않고 빠지는 것", "ex": "High nonresponse makes a random sample less random in practice.", "syn": "silence, refusal" },
+        { "w": "weighting", "pos": "n.", "ko": "가중치 조정", "nuance": "빠진 집단을 수치로 보정하는 일", "ex": "Weighting can correct a known imbalance but not an unknown one.", "syn": "adjustment, rebalancing" },
+        { "w": "agenda", "pos": "n.", "ko": "의제", "nuance": "무엇을 논의할지 정하는 목록", "ex": "Setting the agenda is more powerful than taking a side.", "syn": "priority, list of issues" },
+        { "w": "headline", "pos": "n.", "ko": "표제, 머리기사", "nuance": "기사에서 가장 크게 뽑는 한 줄", "ex": "The headline said surge; the body reported a small rise.", "syn": "title, banner" },
+        { "w": "echo chamber", "pos": "n.", "ko": "에코 체임버, 같은 말만 되울리는 공간", "nuance": "비슷한 의견만 들리는 닫힌 환경", "ex": "The echo chamber metaphor is vivid, but its measured size is disputed.", "syn": "closed loop, bubble" },
+        { "w": "credible", "pos": "adj.", "ko": "신뢰할 만한", "nuance": "믿을 근거가 있는", "ex": "A credible poll discloses its sample, questions, and funding.", "syn": "believable, reliable" },
+        { "w": "outlet", "pos": "n.", "ko": "보도 매체", "nuance": "뉴스를 내보내는 통로", "ex": "Different outlets covered the same report with opposite frames.", "syn": "medium, broadcaster" }
+      ],
+      "sent": [
+        { "en": "A poll of two million people can still be wrong if the two million are not a random slice of the country.", "ko": "200만 명을 조사해도 그 200만 명이 나라의 무작위 표본이 아니면 틀릴 수 있다." },
+        { "en": "Sampling error shrinks as the sample grows; bias does not.", "ko": "표본오차는 표본이 커지면 줄어든다. 편향은 줄지 않는다." },
+        { "en": "Agenda-setting is not telling people what to think but telling them what to think about.", "ko": "의제 설정은 사람들에게 무엇을 생각할지 말하는 것이 아니라 무엇에 대해 생각할지를 정하는 것이다." },
+        { "en": "The same unemployment figure can lead the evening news as a crisis or as a recovery, and the number is the same.", "ko": "같은 실업률 수치가 저녁 뉴스에서 위기로도, 회복으로도 머리기사가 될 수 있다. 숫자는 같다." }
+      ],
+      "trap": [
+        "표본오차와 편향을 같은 것으로 설명한 선지는 오답이다. 편향은 표본을 늘려도 줄지 않는다.",
+        "여론조사를 '조작'으로만 보거나 '항상 정확하다'고 보는 극단 선지는 모두 틀렸다.",
+        "에코 체임버의 효과를 '확립된 사실'로 단정한 선지는 논쟁 중인 연구를 확정처럼 쓴 것이다."
+      ],
+      "sum": [
+        "여론조사의 정확성은 표본의 크기보다 무작위성과 편향 통제에 달려 있다.",
+        "미디어는 무엇을 다루고 어떤 틀로 설명하는지로 여론에 영향을 준다.",
+        "같은 수치도 제목과 틀에 따라 다른 결론처럼 보인다.",
+        "지문은 대개 '숫자는 중립적이지 않다'는 결론으로 독자를 이끈다."
+      ]
+    },
+    {
+      "id": 22,
+      "f": "pol",
+      "ko": "규제와 혁신",
+      "en": "Regulation and Innovation",
+      "freq": "보통",
+      "def": "규제는 위험과 폐해를 막기 위해 시장에 규칙을 두는 것이고, 혁신은 새 기술과 사업으로 그 규칙의 경계를 다시 묻는 일이라 둘은 늘 긴장한다.",
+      "concept": [
+        "규제(regulation)의 근거는 시장 실패다. 외부효과, 정보 비대칭, 독점, 금융 불안정처럼 가격이 스스로 해결하지 못하는 문제를 다룬다.",
+        "규제에는 비용이 따른다. 기업은 준수 비용(compliance cost)을 부담하고, 작은 회사일수록 그 부담이 크다. 진입 장벽이 되면 기존 사업자를 보호하는 셈이 된다.",
+        "포획 이론(capture theory)은 규제 기관이 시간이 지나면서 규제 대상 산업의 이익에 끌려간다고 설명한다.",
+        "혁신(innovation)은 새 제품, 공정, 조직을 도입해 생산성을 높이는 것이다. 슘페터는 이를 '창조적 파괴'라 불렀다.",
+        "규제가 혁신을 늦춘다는 주장과, 규칙이 있어야 시장이 넓어진다는 주장이 맞선다. 표준과 신뢰, 상호운용성이 없으면 새 기술은 확산되기 어렵다.",
+        "플랫폼 규제는 대표적인 현재 사례다. 경쟁, 개인정보, 콘텐츠 책임을 어디까지 물을지가 쟁점이고, 유럽연합은 디지털 시장법과 디지털 서비스법을 도입했다.",
+        "설계의 선택지도 여러 가지다. 출시 전에 기준을 맞추는 사전 규제, 문제가 생긴 뒤 책임을 묻는 사후 책임, 일정 기간 규칙을 풀어 보는 규제 샌드박스가 있다.",
+        "시험에서는 '규제는 반혁신' 또는 '규제가 해결책'으로 단정하지 말고, 어떤 위험과 어떤 비용을 맞바꾸는지 묻는 쪽이 정답에 가깝다."
+      ],
+      "vs": {
+        "a": "사전 규제 (ex ante)",
+        "b": "사후 책임 (ex post)",
+        "rows": [
+          { "k": "시점", "a": "출시 전에 기준을 맞춤", "b": "문제가 생긴 뒤 책임을 물음" },
+          { "k": "장점", "a": "위험을 미리 줄임", "b": "혁신의 속도를 늦추지 않음" },
+          { "k": "한계", "a": "진입 비용과 혁신 지연", "b": "피해가 난 뒤에야 바로잡음" }
+        ]
+      },
+      "vocab": [
+        { "w": "regulation", "pos": "n.", "ko": "규제", "nuance": "정부가 시장에 두는 규칙", "ex": "Regulation can be a floor under safety or a wall around incumbents.", "syn": "rule, control" },
+        { "w": "compliance", "pos": "n.", "ko": "준수, 규칙을 따름", "nuance": "정해진 기준을 맞추는 일", "ex": "Compliance costs fall hardest on small firms.", "syn": "conformity, adherence" },
+        { "w": "innovation", "pos": "n.", "ko": "혁신", "nuance": "새로운 방식으로 가치를 만드는 것", "ex": "Innovation is not only a new device but a new way of organizing work.", "syn": "novelty, invention" },
+        { "w": "barrier", "pos": "n.", "ko": "장벽", "nuance": "들어가거나 지나가기 어렵게 막는 것", "ex": "A licensing rule can become a barrier that keeps competitors out.", "syn": "obstacle, hurdle" },
+        { "w": "capture", "pos": "n.", "ko": "포획, 사로잡힘", "nuance": "규제 기관이 업계에 붙들리는 것", "ex": "Regulatory capture turns a watchdog into a partner.", "syn": "takeover, seizure" },
+        { "w": "antitrust", "pos": "n.", "ko": "반독점", "nuance": "독점을 막는 법과 정책", "ex": "Antitrust law asks whether a merger removes a rival or a threat.", "syn": "competition policy" },
+        { "w": "interoperability", "pos": "n.", "ko": "상호운용성", "nuance": "서로 다른 시스템이 맞물려 작동하는 것", "ex": "Interoperability lowers the cost of switching and raises competition.", "syn": "compatibility" },
+        { "w": "sandbox", "pos": "n.", "ko": "규제 샌드박스", "nuance": "정해진 범위에서 규칙을 풀어 보는 시험대", "ex": "A sandbox lets a firm test a service under supervision.", "syn": "test bed, trial zone" },
+        { "w": "liability", "pos": "n.", "ko": "법적 책임", "nuance": "손해가 나면 물어야 하는 책임", "ex": "Shifting liability to the platform changes how carefully it moderates.", "syn": "responsibility, accountability" },
+        { "w": "mandate", "pos": "n.", "ko": "의무화, 명령", "nuance": "반드시 하라고 정해진 것", "ex": "A mandate is a stronger tool than a nudge.", "syn": "requirement, order" },
+        { "w": "trade-off", "pos": "n.", "ko": "맞바꿈, 상충", "nuance": "하나를 얻으면 하나를 잃는 관계", "ex": "Every rule involves a trade-off between safety and speed.", "syn": "balance, compromise" },
+        { "w": "sunset clause", "pos": "n.", "ko": "일몰 조항", "nuance": "기간이 지나면 자동으로 끝나는 규정", "ex": "A sunset clause forces lawmakers to justify the rule again.", "syn": "expiry provision" }
+      ],
+      "sent": [
+        { "en": "Regulation is not the opposite of innovation; it is one of the conditions that decides which innovations can reach a market.", "ko": "규제는 혁신의 반대말이 아니다. 어떤 혁신이 시장에 나올 수 있는지를 정하는 조건 가운데 하나다." },
+        { "en": "Compliance costs fall hardest on small firms, which is why rules written for giants can quietly protect them.", "ko": "준수 비용은 작은 회사에 가장 무겁다. 그래서 거대 기업을 기준으로 쓴 규칙이 조용히 그들을 보호하기도 한다." },
+        { "en": "A sunset clause forces lawmakers to ask again whether a rule still earns its cost.", "ko": "일몰 조항은 그 규칙이 여전히 비용을 정당화하는지 다시 묻게 만든다." },
+        { "en": "The interesting question is not whether to regulate a platform but where the responsibility should sit when its algorithm causes harm.", "ko": "흥미로운 질문은 플랫폼을 규제할지가 아니라, 그 알고리즘이 해를 끼쳤을 때 책임이 어디에 있어야 하는가다." }
+      ],
+      "trap": [
+        "'규제는 언제나 혁신을 막는다'는 단정은 오답이다. 표준과 신뢰가 시장 확장을 돕는 경우가 있다.",
+        "'규제를 없애면 혁신이 저절로 온다'는 선지도 지나친 단순화다.",
+        "규제 포획을 '기업이 규제를 피해 간다'는 뜻으로 쓴 선지는 개념을 벗어난다. 규제 기관이 업계 이익에 끌려가는 것이다."
+      ],
+      "sum": [
+        "규제의 근거는 시장이 스스로 해결하지 못하는 위험과 정보의 비대칭이다.",
+        "규제는 준수 비용과 진입 장벽을 만들고, 때로는 기존 사업자를 보호한다.",
+        "혁신과 규제는 적과 아군이 아니라, 어떤 위험을 어떤 비용으로 줄일지의 문제다.",
+        "지문은 대개 '양쪽의 논거를 인정하고 균형점을 찾는' 결론을 요구한다."
+      ]
+    }
+  ]
+}

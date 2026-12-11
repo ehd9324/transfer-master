@@ -1,0 +1,120 @@
+{
+  "topics": [
+    {
+      "id": 18,
+      "f": "lang",
+      "ko": "사피어-워프 가설과 언어 습득",
+      "en": "The Sapir-Whorf Hypothesis and Language Acquisition",
+      "freq": "보통",
+      "def": "언어가 사고에 영향을 준다는 가설이 사피어-워프 가설이고, 아이가 언어를 배우는 과정을 설명하는 이론들이 언어 습득론이다.",
+      "concept": [
+        "사피어-워프 가설(Sapir-Whorf hypothesis)은 언어적 상대성(linguistic relativity)이라고도 불린다. 언어의 구조가 사고와 인식에 영향을 준다는 주장이다.",
+        "이 가설에는 강한 판과 약한 판이 있다. 강한 판은 언어 결정론으로, 언어가 사고의 범위를 정한다고 본다.",
+        "강한 판은 대체로 기각되었다. 단어가 없어도 개념을 생각할 수 있고, 번역이 불가능한 문화도 없다.",
+        "약한 판은 살아남았다. 언어가 습관적으로 표시하는 범주가 사람들이 무엇을 먼저 알아차리는지에 영향을 준다는 증거가 있다.",
+        "예를 들어 색을 두 가지 이름으로 나누는 언어의 사용자는 그 경계에서 색을 더 빨리 구별한다. 공간을 절대 방향으로 말하는 언어의 사용자는 방향 기억 과제에서 다르게 수행한다.",
+        "다만 효과의 크기와 해석에는 논쟁이 있다. 언어가 사고를 '결정'한다기보다 '기울게 한다'는 정도로 이해하는 쪽이 많다.",
+        "언어 습득(language acquisition)은 별개의 논쟁이다. 행동주의는 모방과 강화로 설명하고, 생득주의는 타고난 언어 능력을 전제한다.",
+        "촘스키는 아이가 너무 빠르고 적은 자극으로 문법을 배운다며 '자극의 빈곤'을 근거로 보편문법을 주장했다. 오늘날에는 사회적 상호작용과 사용 빈도를 함께 보는 설명이 널리 받아들여진다."
+      ],
+      "vs": {
+        "a": "언어 결정론 (강한 판)",
+        "b": "언어 상대성 (약한 판)",
+        "rows": [
+          { "k": "주장", "a": "언어가 사고의 범위를 정한다", "b": "언어가 주의와 기억의 방식에 영향을 준다" },
+          { "k": "증거", "a": "번역 불가·개념 결여를 내세움", "b": "색·공간·시간 과제의 수행 차이" },
+          { "k": "현재 평가", "a": "대체로 기각", "b": "부분 지지, 효과 크기는 논쟁" }
+        ]
+      },
+      "vocab": [
+        { "w": "relativity", "pos": "n.", "ko": "상대성", "nuance": "절대 기준 없이 서로에 따라 달라짐", "ex": "Linguistic relativity claims that categories differ across languages.", "syn": "dependence, contingency" },
+        { "w": "linguistic", "pos": "adj.", "ko": "언어의, 언어학적인", "nuance": "말과 문법에 관한", "ex": "Linguistic categories can guide attention without controlling it.", "syn": "verbal, language-related" },
+        { "w": "category", "pos": "n.", "ko": "범주, 갈래", "nuance": "묶어서 부르는 같은 종류", "ex": "A language may divide the same spectrum into different categories.", "syn": "class, group" },
+        { "w": "acquisition", "pos": "n.", "ko": "습득", "nuance": "배워서 내 것이 되는 과정", "ex": "Language acquisition happens fastest in early childhood.", "syn": "learning, attainment" },
+        { "w": "inborn", "pos": "adj.", "ko": "타고난", "nuance": "배우기 전부터 있는", "ex": "Nativists argue that an inborn capacity for grammar guides the child.", "syn": "innate, native" },
+        { "w": "imitate", "pos": "v.", "ko": "모방하다, 따라 하다", "nuance": "보고 그대로 해 보는", "ex": "Children imitate sounds long before they understand words.", "syn": "mimic, copy" },
+        { "w": "reinforcement", "pos": "n.", "ko": "강화, 보상으로 굳히기", "nuance": "칭찬과 반응이 행동을 늘리는 것", "ex": "Behaviorists explained speech as imitation plus reinforcement.", "syn": "reward, encouragement" },
+        { "w": "grammar", "pos": "n.", "ko": "문법", "nuance": "말을 이루는 규칙의 체계", "ex": "Children produce grammar rules they were never taught.", "syn": "syntax, rules" },
+        { "w": "interaction", "pos": "n.", "ko": "상호작용", "nuance": "주고받으며 영향을 주는 것", "ex": "Social interaction gives the child both input and feedback.", "syn": "exchange, communication" },
+        { "w": "bilingual", "pos": "adj.", "ko": "두 언어를 쓰는", "nuance": "두 개의 말을 함께 쓰는", "ex": "Bilingual children switch frames as well as words.", "syn": "two-language, multilingual" },
+        { "w": "exposure", "pos": "n.", "ko": "접함, 노출", "nuance": "그 환경에 얼마나 오래 있었는지", "ex": "Amount of exposure predicts vocabulary growth.", "syn": "contact, experience" },
+        { "w": "milestone", "pos": "n.", "ko": "이정표, 발달 단계", "nuance": "넘어가면 다음 단계로 가는 지점", "ex": "First words are a milestone, not a deadline.", "syn": "landmark, marker" }
+      ],
+      "sent": [
+        { "en": "The strong version of the hypothesis, that a language without a word for a concept cannot express it, has been largely abandoned.", "ko": "어떤 개념을 가리키는 단어가 없으면 그 개념을 표현할 수 없다는 강한 판은 대체로 포기되었다." },
+        { "en": "The weaker claim survives: the categories a language habitually marks can shape what speakers notice first.", "ko": "약한 주장은 살아남았다. 언어가 습관적으로 표시하는 범주가 화자가 무엇을 먼저 알아차리는지에 영향을 줄 수 있다." },
+        { "en": "Chomsky argued that children acquire grammar too quickly and from too little evidence for imitation alone to explain it.", "ko": "촘스키는 아이가 문법을 너무 빠르고 너무 적은 증거로 배우므로 모방만으로는 설명할 수 없다고 주장했다." },
+        { "en": "A child who says goed instead of went is not copying adults; the child is applying a rule that has not yet met its exceptions.", "ko": "went 대신 goed라고 말하는 아이는 어른을 따라 하는 것이 아니다. 아직 예외를 만나지 못한 규칙을 적용하는 것이다." }
+      ],
+      "trap": [
+        "사피어-워프 가설을 '언어가 사고를 완전히 결정한다'는 확립된 사실로 쓴 선지는 오답이다. 강한 판은 기각되었다.",
+        "언어 습득을 '모방과 칭찬만으로 이루어진다'고 단정한 선지는 지나친 단순화다.",
+        "'언어가 사고에 전혀 영향을 주지 않는다'는 반대 극단도 틀렸다. 약한 판의 증거가 있다."
+      ],
+      "sum": [
+        "사피어-워프 가설은 언어가 사고에 영향을 준다는 주장이고, 강한 판은 기각되고 약한 판이 남았다.",
+        "언어는 사고를 결정하기보다 주의와 기억의 방향을 기울게 한다.",
+        "언어 습득은 모방·타고난 능력·사회적 상호작용을 함께 보는 쪽으로 정리되었다.",
+        "지문은 대개 '언어가 사고를 정한다'와 '언어가 사고를 기울게 한다'를 구분하는 결론을 낸다."
+      ]
+    },
+    {
+      "id": 19,
+      "f": "lang",
+      "ko": "개념적 은유와 실어증",
+      "en": "Conceptual Metaphor and Aphasia",
+      "freq": "보통",
+      "def": "추상적인 개념을 몸과 경험에 기댄 비유로 이해하는 것이 개념적 은유이고, 뇌 손상으로 언어 능력의 일부를 잃는 것이 실어증이다.",
+      "concept": [
+        "개념적 은유(conceptual metaphor)는 레이코프와 존슨이 1980년 『삶으로서의 은유』에서 정리한 개념이다. 은유를 문장의 장식이 아니라 사고의 방식으로 본다.",
+        "예를 들어 우리는 논쟁을 전쟁처럼 이해한다. 주장을 '공격'하고, 근거를 '방어'하고, 토론에서 '이긴다'. 이 구조가 사고를 이끈다.",
+        "시간을 돈처럼 다루는 것도 마찬가지다. 시간을 '아끼고', '쓰고', '낭비한다'고 말한다.",
+        "방향 은유도 흔하다. '더 많음은 위', '좋음은 위'라는 식으로 신체 경험이 추상 개념의 틀이 된다.",
+        "모든 은유가 보편적인 것은 아니다. 문화에 따라 다르게 쓰이는 은유도 있고, 어디까지 보편적인지는 논쟁이 있다.",
+        "실어증(aphasia)은 뇌의 언어 영역이 손상되어 말하기, 이해하기, 읽기, 쓰기 중 일부가 어려워지는 상태다. 지능 자체가 사라지는 것과는 다르다.",
+        "브로카 실어증은 1861년 브로카가 보고한 유형으로, 말을 만들어 내는 일이 힘들고 문장이 끊긴다. 이해는 비교적 유지되는 경우가 많다.",
+        "베르니케 실어증은 1874년 베르니케가 보고한 유형으로, 말은 유창하지만 의미가 엉키고 상대의 말을 이해하기 어렵다. 언어 기능은 대개 왼쪽 반구에 치우쳐 있다."
+      ],
+      "vs": {
+        "a": "브로카 실어증",
+        "b": "베르니케 실어증",
+        "rows": [
+          { "k": "말하기", "a": "끊기고 힘들다(비유창성)", "b": "유창하지만 의미가 흐트러진다" },
+          { "k": "이해", "a": "비교적 유지된다", "b": "어렵다" },
+          { "k": "손상 부위", "a": "전두엽의 브로카 영역", "b": "측두엽의 베르니케 영역" }
+        ]
+      },
+      "vocab": [
+        { "w": "metaphor", "pos": "n.", "ko": "은유, 비유", "nuance": "다른 것에 빗대어 이해하는 말", "ex": "We understand argument through the metaphor of war.", "syn": "figure of speech, analogy" },
+        { "w": "literal", "pos": "adj.", "ko": "문자 그대로의", "nuance": "비유가 아닌 실제 뜻", "ex": "The metaphor is not literal: no one is actually wounded in a debate.", "syn": "exact, word-for-word" },
+        { "w": "abstraction", "pos": "n.", "ko": "추상, 추상적 개념", "nuance": "손에 잡히지 않는 생각", "ex": "Metaphors give bodily shape to an abstraction such as time.", "syn": "general idea, concept" },
+        { "w": "embodied", "pos": "adj.", "ko": "몸에 기반한", "nuance": "신체 경험에서 나온", "ex": "The theory holds that meaning is embodied rather than purely verbal.", "syn": "physical, bodily" },
+        { "w": "fluent", "pos": "adj.", "ko": "유창한, 거침없는", "nuance": "막힘없이 흘러나오는", "ex": "Speech may be fluent and still carry little meaning.", "syn": "smooth, flowing" },
+        { "w": "comprehension", "pos": "n.", "ko": "이해", "nuance": "들은 말의 뜻을 잡아내는 일", "ex": "Comprehension is the first thing lost in Wernicke's aphasia.", "syn": "understanding, grasp" },
+        { "w": "impairment", "pos": "n.", "ko": "손상, 기능 장애", "nuance": "정상 기능이 약해지거나 빠진 상태", "ex": "Language impairment can occur without any loss of intelligence.", "syn": "deficit, damage" },
+        { "w": "lesion", "pos": "n.", "ko": "병변, 손상 부위", "nuance": "조직이 다친 자리", "ex": "The size and place of the lesion predict the pattern of loss.", "syn": "wound, injury" },
+        { "w": "hemisphere", "pos": "n.", "ko": "반구", "nuance": "뇌의 좌우 절반", "ex": "In most people, language is handled mainly by the left hemisphere.", "syn": "half, side" },
+        { "w": "lateralize", "pos": "v.", "ko": "한쪽으로 치우치다", "nuance": "기능이 좌우 한쪽에 자리 잡는", "ex": "Language functions lateralize gradually during childhood.", "syn": "specialize, localize" },
+        { "w": "rehabilitation", "pos": "n.", "ko": "재활", "nuance": "잃은 기능을 되찾는 훈련", "ex": "Recovery depends on rehabilitation as much as on the injury.", "syn": "restoration, therapy" },
+        { "w": "gesture", "pos": "n.", "ko": "몸짓", "nuance": "말 대신 손으로 하는 표현", "ex": "Patients often gesture when the word will not come.", "syn": "sign, motion" }
+      ],
+      "sent": [
+        { "en": "We do not merely decorate an argument with war imagery; we understand arguing through the idea of attack and defense.", "ko": "우리는 논쟁을 전쟁 이미지로 꾸미기만 하는 것이 아니라, 공격과 방어라는 생각으로 논쟁을 이해한다." },
+        { "en": "In Broca's aphasia, speech is halting and effortful, while understanding of simple sentences may remain intact.", "ko": "브로카 실어증에서는 말이 끊기고 힘들지만, 단순한 문장의 이해는 비교적 온전하게 남을 수 있다." },
+        { "en": "In Wernicke's aphasia, speech flows easily but the words carry little meaning to the listener.", "ko": "베르니케 실어증에서는 말이 쉽게 흘러나오지만 듣는 사람에게 그 말은 거의 의미를 전하지 못한다." },
+        { "en": "Language is mostly lateralized to the left hemisphere, but recovery after injury depends on age, lesion size, and therapy.", "ko": "언어는 대개 왼쪽 반구에 치우쳐 있지만, 손상 뒤 회복은 나이와 병변의 크기, 재활에 달려 있다." }
+      ],
+      "trap": [
+        "은유를 '문학에서만 쓰는 장식'으로 설명한 선지는 오답이다. 개념적 은유는 일상 사고의 구조다.",
+        "브로카와 베르니케 실어증을 뒤바꾼 선지가 단골이다. 브로카는 말 산출의 곤란, 베르니케는 이해의 곤란이다.",
+        "실어증을 '지능이 떨어지는 병'으로 쓴 선지는 틀렸다. 언어 기능의 손상이다."
+      ],
+      "sum": [
+        "개념적 은유는 추상 개념을 몸과 경험에 기댄 비유로 이해하는 사고의 틀이다.",
+        "논쟁을 전쟁으로, 시간을 돈으로 다루는 표현이 그 예이고, 문화에 따라 달라지기도 한다.",
+        "실어증은 언어 영역의 손상으로 생기며, 브로카는 산출, 베르니케는 이해의 문제가 두드러진다.",
+        "지문은 대개 '은유는 장식이 아니라 사고의 구조'라는 결론을 낸다."
+      ]
+    }
+  ]
+}

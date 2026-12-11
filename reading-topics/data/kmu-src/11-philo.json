@@ -1,0 +1,236 @@
+{
+  "topics": [
+    {
+      "id": 27,
+      "f": "philo",
+      "ko": "공리주의 vs 의무론",
+      "en": "Utilitarianism versus Deontology",
+      "freq": "높음",
+      "def": "결과가 만드는 좋고 나쁨으로 옳음을 판단하는 것이 공리주의이고, 결과와 무관하게 지켜야 할 의무가 있다고 보는 것이 의무론이다.",
+      "concept": [
+        "공리주의(utilitarianism)는 벤담과 밀이 정리한 입장이다. 행위의 옳고 그름은 그 결과가 만드는 전체 행복의 크기로 정해진다.",
+        "'최대 다수의 최대 행복'이라는 말이 상징이다. 다만 소수의 행복도 똑같이 계산에 들어간다는 점이 중요하다.",
+        "행위 공리주의는 매번 결과를 계산하라고 하고, 규칙 공리주의는 일반적으로 유용한 규칙을 따르라고 한다.",
+        "의무론(deontology)은 칸트에서 대표성을 얻는다. 결과가 아니라 동기와 의무가 옳음을 정한다.",
+        "칸트의 정언명령은 두 가지 형태로 자주 소개된다. 첫째, 네 의지의 준칙이 보편 법칙이 될 수 있도록 행동하라. 둘째, 인간을 수단으로만 대하지 말고 동시에 목적으로 대하라.",
+        "트롤리 문제는 이 대립을 압축한다. 다섯 명을 살리려 레버를 당기는 것과, 한 사람을 다리에서 밀어 떨어뜨리는 것은 결과는 같아도 수단이 다르다.",
+        "이중효과 원리는 좋은 결과를 노리면서 나쁜 결과를 예상만 한 경우와, 나쁜 결과를 수단으로 쓰는 경우를 구분한다.",
+        "비판도 맞선다. 공리주의는 개인의 권리를 희생할 수 있고, 의무론은 결과가 나빠도 책임지기 어렵다. 실제 윤리 이론은 대개 둘을 섞는다."
+      ],
+      "vs": {
+        "a": "공리주의 (utilitarianism)",
+        "b": "의무론 (deontology)",
+        "rows": [
+          { "k": "판단 기준", "a": "결과가 만든 전체 행복", "b": "동기와 의무, 보편 규칙" },
+          { "k": "트롤리 문제", "a": "다섯 명을 살리려 레버를 당김", "b": "한 사람을 수단으로 쓰지 않음" },
+          { "k": "대표 비판", "a": "개인의 권리를 희생할 수 있다", "b": "결과가 나빠도 책임지기 어렵다" }
+        ]
+      },
+      "vocab": [
+        { "w": "utility", "pos": "n.", "ko": "효용, 쓸모", "nuance": "행복이나 만족의 총량", "ex": "The theory adds up utility across everyone affected.", "syn": "usefulness, welfare" },
+        { "w": "duty", "pos": "n.", "ko": "의무", "nuance": "해야 한다고 스스로 인정하는 것", "ex": "Kant held that duty, not outcome, gives an action its worth.", "syn": "obligation, responsibility" },
+        { "w": "imperative", "pos": "n.", "ko": "당위, 무조건적 요구", "nuance": "조건 없이 따르라는 요구", "ex": "The categorical imperative is binding regardless of what we want.", "syn": "command, requirement" },
+        { "w": "principle", "pos": "n.", "ko": "원리, 준칙", "nuance": "판단의 바탕이 되는 규칙", "ex": "The principle must be one everyone could act on.", "syn": "rule, standard" },
+        { "w": "consequence", "pos": "n.", "ko": "귀결, 파장", "nuance": "행동 뒤에 따라오는 일", "ex": "Consequences matter, but the question is how much they matter.", "syn": "outcome, result" },
+        { "w": "intention", "pos": "n.", "ko": "의도", "nuance": "하려고 마음먹은 것", "ex": "For a Kantian, the intention can make an act wrong even when it helps.", "syn": "aim, purpose" },
+        { "w": "motive", "pos": "n.", "ko": "동기", "nuance": "행동을 밀어낸 이유", "ex": "A shopkeeper who is honest only for profit acts from the wrong motive.", "syn": "reason, impulse" },
+        { "w": "sacrifice", "pos": "n.", "ko": "희생", "nuance": "더 큰 것을 위해 하나를 포기함", "ex": "Utilitarianism can justify sacrificing one person for many.", "syn": "giving up, loss" },
+        { "w": "respect", "pos": "n.", "ko": "존중", "nuance": "상대를 목적 자체로 대하는 태도", "ex": "Respect for persons forbids treating them as mere tools.", "syn": "regard, esteem" },
+        { "w": "universalize", "pos": "v.", "ko": "보편화하다", "nuance": "누구에게나 적용되는 규칙으로 만드는", "ex": "Test the rule by asking whether it could be universalized.", "syn": "generalize, apply to all" },
+        { "w": "permissible", "pos": "adj.", "ko": "허용되는", "nuance": "해도 된다고 인정되는", "ex": "The doctrine asks whether foreseeing harm is permissible.", "syn": "allowed, acceptable" },
+        { "w": "dilemma", "pos": "n.", "ko": "딜레마", "nuance": "어느 쪽을 골라도 손실이 있는 상황", "ex": "The trolley dilemma isolates the moment of choosing.", "syn": "predicament, quandary" }
+      ],
+      "sent": [
+        { "en": "For a utilitarian, the question is what the action will bring about; for a Kantian, it is what the action means.", "ko": "공리주의자에게 질문은 그 행동이 무엇을 가져오느냐이고, 칸트주의자에게는 그 행동이 무엇을 뜻하느냐이다." },
+        { "en": "Kant's humanity formula forbids using a person merely as a means, even when the sum of good outcomes is larger.", "ko": "칸트의 인간성 정식은 좋은 결과의 합이 더 클 때조차 사람을 단지 수단으로 쓰는 것을 금한다." },
+        { "en": "The trolley problem is powerful because the arithmetic favors one answer and the sense of agency favors another.", "ko": "트롤리 문제가 강력한 이유는 계산은 한 답을, 행위의 주체라는 감각은 다른 답을 지지하기 때문이다." },
+        { "en": "The doctrine of double effect tries to explain why foreseeing a death can be permissible when intending one is not.", "ko": "이중효과 원리는 죽음을 예상하는 것은 허용될 수 있지만 의도하는 것은 그렇지 않은 이유를 설명하려 한다." }
+      ],
+      "trap": [
+        "공리주의를 '자기 이익을 최대화하는 이론'으로 설명한 선지는 오답이다. 전체 행복의 합을 본다.",
+        "의무론을 '결과를 전혀 고려하지 않는다'로 극단화한 선지도 함정이다. 결과보다 의무를 앞세운다는 뜻이다.",
+        "트롤리 문제를 '정답이 정해진 실험'으로 쓴 선지는 논쟁의 성격을 놓친 것이다."
+      ],
+      "sum": [
+        "공리주의는 결과가 만드는 전체 행복으로 옳음을 재고, 의무론은 동기와 의무로 옳음을 정한다.",
+        "트롤리 문제는 결과는 같지만 수단이 다른 두 행동을 갈라 놓는다.",
+        "공리주의는 권리 침해를, 의무론은 결과에 대한 무책임을 비판받는다.",
+        "지문은 대개 '결과와 원칙 중 무엇이 먼저인가'라는 질문을 남긴다."
+      ]
+    },
+    {
+      "id": 28,
+      "f": "philo",
+      "ko": "자유의지 vs 결정론",
+      "en": "Free Will versus Determinism",
+      "freq": "높음",
+      "def": "모든 사건에는 원인이 있다는 것이 결정론이고, 그럼에도 우리가 선택한다고 느끼는 것이 자유의지이며, 양립가능론은 둘이 함께 성립할 수 있다고 본다.",
+      "concept": [
+        "결정론(determinism)은 모든 사건이 앞선 원인과 법칙에 따라 일어난다는 입장이다. 라플라스의 악마는 모든 상태를 알면 미래를 계산할 수 있다는 비유다.",
+        "자유의지(free will)는 다른 선택도 할 수 있었던 능력, 또는 자기 행동의 근원이 되는 능력을 말한다.",
+        "강한 결정론은 자유의지가 환상이라고 본다. 그렇다면 도덕적 책임도 다시 설명해야 한다.",
+        "자유지상주의적 자유의지는 결정론과 양립할 수 없으며 자유의지가 실재한다고 본다. 정치적 자유지상주의와는 다른 말이다.",
+        "양립가능론(compatibilism)은 자유를 '외부 강제 없이 자기 동기에 따라 행동하는 것'으로 정의한다. 그렇다면 결정론과 충돌하지 않는다.",
+        "도덕적 책임의 조건도 쟁점이다. 프랑크푸르트 사례는 원하던 대로 행동했지만 다른 선택지가 없었던 경우를 다룬다.",
+        "리벳 실험은 뇌의 준비 전위가 의식적 선택보다 먼저 나타난다고 보고했다. 다만 그 해석을 둘러싼 논쟁이 크고, '자유의지가 없다'는 결론으로 단정할 수 없다.",
+        "함정은 개념을 바꿔치기하는 것이다. 결정론을 숙명론으로, 양립가능론을 결정론 부정으로 바꾸면 오독이다."
+      ],
+      "vs": {
+        "a": "양립불가능론 (incompatibilism)",
+        "b": "양립가능론 (compatibilism)",
+        "rows": [
+          { "k": "자유와 결정론", "a": "함께 성립할 수 없다", "b": "함께 성립할 수 있다" },
+          { "k": "자유의 뜻", "a": "다른 선택이 가능했어야 함", "b": "외부 강제 없이 자기 의도대로 행동" },
+          { "k": "책임", "a": "자유의지가 있어야 책임이 있다", "b": "반응 능력과 규범으로 책임을 설명" }
+        ]
+      },
+      "vocab": [
+        { "w": "determinism", "pos": "n.", "ko": "결정론", "nuance": "모든 일에 원인이 있다는 입장", "ex": "Determinism claims that every choice has a cause.", "syn": "causalism, predestination" },
+        { "w": "free will", "pos": "n.", "ko": "자유의지", "nuance": "스스로 선택하는 능력", "ex": "The debate asks whether free will can survive causation.", "syn": "volition, autonomy" },
+        { "w": "compatibilism", "pos": "n.", "ko": "양립가능론", "nuance": "자유와 결정론을 함께 인정하는 입장", "ex": "Compatibilism redefines freedom so that it fits a caused world.", "syn": "reconciliation, soft determinism" },
+        { "w": "inevitability", "pos": "n.", "ko": "불가피성, 필연성", "nuance": "피할 수 없는 성질", "ex": "Inevitability is not the same as compulsion.", "syn": "certainty, unavoidability" },
+        { "w": "causation", "pos": "n.", "ko": "인과, 원인과 결과의 관계", "nuance": "무엇이 무엇을 일으키는가", "ex": "Hume questioned whether causation can ever be observed directly.", "syn": "causality, connection" },
+        { "w": "deliberate", "pos": "adj.", "ko": "의도적인, 숙고한", "nuance": "생각하고 고른", "ex": "A deliberate act is one we can ask the person to justify.", "syn": "intentional, considered" },
+        { "w": "constraint", "pos": "n.", "ko": "제약", "nuance": "선택을 좁히는 조건", "ex": "Freedom is measured by the absence of external constraint, not of causes.", "syn": "restriction, limit" },
+        { "w": "blame", "pos": "n.", "ko": "비난, 탓함", "nuance": "잘못을 물리는 태도", "ex": "Blame may survive even if a grand free will does not.", "syn": "reproach, censure" },
+        { "w": "foreseeable", "pos": "adj.", "ko": "예견 가능한", "nuance": "앞서 알 수 있었던", "ex": "We hold people responsible for foreseeable results of their choices.", "syn": "predictable, expected" },
+        { "w": "spontaneous", "pos": "adj.", "ko": "스스로 일어나는, 자연발생적인", "nuance": "밖에서 시키지 않아도 나오는", "ex": "A spontaneous act can still have a history of causes.", "syn": "voluntary, unprompted" },
+        { "w": "fatalism", "pos": "n.", "ko": "숙명론", "nuance": "결과가 정해져 있다는 체념", "ex": "Fatalism is a mood; determinism is a claim about causes.", "syn": "resignation, predestination" },
+        { "w": "choice", "pos": "n.", "ko": "선택", "nuance": "여럿 중 하나를 고르는 일", "ex": "The compatibilist says choice is real even when it is caused.", "syn": "selection, option" }
+      ],
+      "sent": [
+        { "en": "Determinism does not say that we cannot choose; it says that the choosing itself has causes.", "ko": "결정론은 우리가 선택할 수 없다고 말하지 않는다. 선택 자체에도 원인이 있다고 말한다." },
+        { "en": "The compatibilist redefines freedom as acting from one's own desires without external interference.", "ko": "양립가능론자는 자유를 외부 간섭 없이 자기 욕구에 따라 행동하는 것으로 다시 정의한다." },
+        { "en": "If the readiness potential precedes the awareness of deciding, does that show the decision was made for us?", "ko": "준비 전위가 결정을 의식하기보다 먼저 나타난다면, 그것은 결정이 우리 대신 내려졌다는 증거인가?" },
+        { "en": "Blame may survive determinism even if a certain picture of free will does not.", "ko": "어떤 자유의지 그림이 무너져도 비난이라는 관행은 결정론 아래에서 살아남을 수 있다." }
+      ],
+      "trap": [
+        "결정론을 '아무것도 바꿀 수 없다는 숙명론'으로 바꾼 선지는 오답이다. 원인과 법칙의 문제이지 체념이 아니다.",
+        "양립가능론을 '결정론을 부정하는 입장'으로 쓴 선지는 정반대다. 둘을 함께 인정한다.",
+        "리벳 실험을 '자유의지가 없다는 증명'으로 단정한 선지는 해석 논쟁을 무시한 것이다."
+      ],
+      "sum": [
+        "결정론은 모든 사건에 원인이 있다고 보고, 자유의지는 다른 선택의 능력을 말한다.",
+        "양립가능론은 자유를 외부 강제의 부재로 정의해 둘을 함께 성립시킨다.",
+        "리벳 실험은 해석이 갈리는 관측이지 자유의지의 종결이 아니다.",
+        "지문은 대개 '책임은 자유의지 없이도 가능한가'라는 질문으로 끝난다."
+      ]
+    },
+    {
+      "id": 29,
+      "f": "philo",
+      "ko": "인간 본성: 경쟁 vs 협력",
+      "en": "Human Nature: Competition versus Cooperation",
+      "freq": "높음",
+      "def": "인간은 이기적이라 규칙과 권력이 필요하다는 홉스의 그림과, 사회 속에서 선하게 자란다는 루소의 그림이 맞서고, 현대 과학은 협력의 조건을 묻는다.",
+      "concept": [
+        "홉스는 1651년 『리바이어던』에서 자연상태를 만인의 만인에 대한 투쟁으로 그렸다. 그래서 공통의 권력과 계약이 필요하다고 보았다.",
+        "루소는 1762년 『사회계약론』 등에서 자연상태를 더 평화롭게 보았고, 사회가 불평등과 경쟁을 만든다고 보았다. 흔히 말하는 '고상한 야만인'은 단순화된 이미지다.",
+        "현대 진화생물학은 협력을 유전자와 상호작용의 문제로 설명한다. 혈연 선택은 가까운 친족을 돕는 행동을, 상호이타주의는 되돌아오는 이득을 설명한다.",
+        "죄수의 딜레마에서는 각자 배신하는 것이 우세 전략이다. 그런데 같은 상대와 반복해서 만나면 협력 전략이 더 좋은 결과를 낼 수 있다.",
+        "공공재 게임에서는 무임승차 유인이 생긴다. 처벌과 규범, 신뢰가 없으면 협력은 무너지기 쉽다.",
+        "집단 선택 논쟁은 집단을 위한 형질이 자연선택될 수 있는가를 다룬다. 다수는 개체·유전자·집단이 겹치는 다층 선택으로 설명한다.",
+        "문화와 제도도 변수다. 시장, 법, 신뢰의 수준이 협력의 범위를 넓히거나 좁힌다.",
+        "그래서 질문은 '인간은 선한가 악한가'가 아니라 '어떤 조건에서 협력하는가'로 옮겨 간다."
+      ],
+      "vs": {
+        "a": "홉스: 경쟁과 통제",
+        "b": "루소: 협력과 사회",
+        "rows": [
+          { "k": "자연상태", "a": "만인의 투쟁", "b": "비교적 평화, 불평등은 사회가 만듦" },
+          { "k": "필요한 것", "a": "주권과 계약, 강제", "b": "좋은 제도와 교육" },
+          { "k": "인간", "a": "이기적 존재", "b": "선하게 태어나 사회에 오염" }
+        ]
+      },
+      "vocab": [
+        { "w": "self-interest", "pos": "n.", "ko": "자기 이익", "nuance": "나에게 유리한 쪽을 좇는 마음", "ex": "Self-interest alone cannot explain why strangers return a lost wallet.", "syn": "selfishness, personal gain" },
+        { "w": "altruism", "pos": "n.", "ko": "이타심", "nuance": "남을 위해 자신을 내놓는 태도", "ex": "Altruism toward kin can be explained without assuming kindness.", "syn": "selflessness, generosity" },
+        { "w": "reciprocity", "pos": "n.", "ko": "호혜, 상호성", "nuance": "주고받음이 되돌아오는 관계", "ex": "Reciprocity works only when cheating can be detected.", "syn": "mutual exchange, give-and-take" },
+        { "w": "competition", "pos": "n.", "ko": "경쟁", "nuance": "같은 것을 두고 겨루는", "ex": "Competition and cooperation usually appear in the same society.", "syn": "rivalry, contest" },
+        { "w": "cooperation", "pos": "n.", "ko": "협력", "nuance": "함께 힘을 모으는", "ex": "Cooperation spreads when the game is repeated and reputations matter.", "syn": "collaboration, teamwork" },
+        { "w": "sovereign", "pos": "n.", "ko": "주권자", "nuance": "최종적인 권위를 가진 존재", "ex": "Hobbes gives the sovereign the power to keep the peace.", "syn": "ruler, authority" },
+        { "w": "contract", "pos": "n.", "ko": "계약", "nuance": "서로 지키기로 한 약속", "ex": "The social contract trades some freedom for security.", "syn": "agreement, pact" },
+        { "w": "state of nature", "pos": "n.", "ko": "자연상태", "nuance": "사회 제도가 없을 때의 가정", "ex": "The state of nature is a thought experiment, not a historical report.", "syn": "pre-social condition" },
+        { "w": "kin", "pos": "n.", "ko": "혈족, 친족", "nuance": "피로 이어진 가까운 사람", "ex": "Kin selection predicts help that follows shared genes.", "syn": "relatives, family" },
+        { "w": "mutual", "pos": "adj.", "ko": "상호의, 서로의", "nuance": "양쪽이 함께 하는", "ex": "Mutual benefit is the simplest form of cooperation.", "syn": "reciprocal, shared" },
+        { "w": "defection", "pos": "n.", "ko": "배신, 이탈", "nuance": "약속을 깨고 자기 쪽으로 빠지는", "ex": "One defection can end a long run of cooperation.", "syn": "betrayal, desertion" },
+        { "w": "trust", "pos": "n.", "ko": "신뢰", "nuance": "상대가 배신하지 않으리라 믿는 마음", "ex": "Trust lowers the cost of cooperating with strangers.", "syn": "confidence, reliance" }
+      ],
+      "sent": [
+        { "en": "Hobbes did not claim that people are cruel by nature; he claimed that without a common power even decent people have reason to strike first.", "ko": "홉스는 사람이 타고나게 잔인하다고 주장하지 않았다. 공통의 권력이 없으면 선량한 사람도 먼저 치려는 이유가 생긴다고 했다." },
+        { "en": "Rousseau's state of nature is less a history lesson than a way of asking what society adds to human character.", "ko": "루소의 자연상태는 역사 수업이라기보다 사회가 인간의 성격에 무엇을 더하는지 묻는 방식이다." },
+        { "en": "Reciprocal altruism works when the same partners meet again and cheaters can be remembered.", "ko": "상호이타주의는 같은 상대가 다시 만나고 배신자를 기억할 수 있을 때 작동한다." },
+        { "en": "The interesting question is not whether humans are selfish but under what conditions they stop being so.", "ko": "흥미로운 질문은 인간이 이기적인가가 아니라 어떤 조건에서 이기적이기를 멈추는가다." }
+      ],
+      "trap": [
+        "'인간은 본래 이기적이다' 또는 '본래 선하다'를 확립된 과학적 결론으로 쓴 선지는 오답이다. 조건과 제도가 결과를 바꾼다.",
+        "홉스와 루소의 자연상태를 '실제 역사'로 읽은 선지는 사고 실험의 성격을 놓친 것이다.",
+        "동물의 협력 사례를 '인간 도덕의 증거'로 직역한 선지도 과잉 해석이다."
+      ],
+      "sum": [
+        "홉스는 공통의 권력이 없으면 투쟁이 생긴다고 보고, 루소는 사회가 불평등을 만든다고 보았다.",
+        "현대 진화생물학은 혈연 선택과 상호이타주의로 협력의 조건을 설명한다.",
+        "협력은 반복되는 관계와 감시, 신뢰가 있을 때 유지된다.",
+        "지문은 대개 '인간의 본성'보다 '제도와 조건'으로 결론을 옮긴다."
+      ]
+    },
+    {
+      "id": 30,
+      "f": "philo",
+      "ko": "정의와 분배",
+      "en": "Justice and Distributive Justice",
+      "freq": "높음",
+      "def": "무엇이 공정한 몫인가를 다루는 것이 분배 정의이고, 롤스는 무지의 베일 뒤에서 고른 원칙을, 자유지상주의는 자발적 거래의 결과를 중시한다.",
+      "concept": [
+        "분배 정의(distributive justice)는 사회의 이익과 부담을 누구에게 얼마나 나눌 것인가를 다룬다.",
+        "롤스는 1971년 『정의론』에서 무지의 베일(veil of ignorance)을 제안했다. 자기 위치를 모르는 상태에서 합의할 원칙이 공정하다는 것이다.",
+        "롤스의 두 원칙은 기본적 자유의 평등과 차등 원칙이다. 불평등은 최소 수혜자에게 이득이 될 때만 정당하다.",
+        "노직은 1974년 『무정부, 국가, 유토피아』에서 소유 정당성 이론을 폈다. 정당하게 취득하고 자발적으로 이전한 것은 다시 나눌 대상이 아니다.",
+        "능력주의(meritocracy)는 몫이 능력과 노력에 비례해야 한다고 본다. 비판은 두 갈래다. 재능 자체가 운이라는 비판과, 성과 측정이 편향된다는 비판이다.",
+        "평등주의도 하나가 아니다. 결과의 평등, 기회의 평등, 기본적 능력의 평등은 서로 다른 요구를 한다.",
+        "현실 정책은 원칙의 이름으로 정당화된다. 누진세, 기본소득, 무상 의료와 교육, 상속세는 각각 다른 정의론에 기댄다.",
+        "함정은 이론을 단순화하는 것이다. 롤스를 결과의 완전 평등으로, 노직을 무정부주의로 바꾸면 오독이다."
+      ],
+      "vs": {
+        "a": "롤스: 정의론",
+        "b": "노직: 자유지상주의",
+        "rows": [
+          { "k": "출발점", "a": "무지의 베일 뒤 합의", "b": "개인의 정당한 소유" },
+          { "k": "불평등", "a": "최소 수혜자에게 이득일 때만 허용", "b": "자발적 거래의 결과라면 허용" },
+          { "k": "정부 역할", "a": "재분배와 기회 보장", "b": "최소한의 국가, 개입 최소화" }
+        ]
+      },
+      "vocab": [
+        { "w": "justice", "pos": "n.", "ko": "정의", "nuance": "공정하게 나누고 대우하는 원리", "ex": "The debate is about what justice requires, not whether it matters.", "syn": "fairness, equity" },
+        { "w": "distribution", "pos": "n.", "ko": "분배", "nuance": "나누어 주는 방식", "ex": "Distribution asks who gets what and on what grounds.", "syn": "allocation, sharing" },
+        { "w": "egalitarian", "pos": "adj.", "ko": "평등주의의", "nuance": "평등을 앞세우는", "ex": "An egalitarian may still accept some inequality.", "syn": "equalitarian, leveling" },
+        { "w": "liberty", "pos": "n.", "ko": "자유", "nuance": "방해받지 않고 행동할 수 있음", "ex": "Liberty and equality are often traded against each other.", "syn": "freedom, independence" },
+        { "w": "entitlement", "pos": "n.", "ko": "정당한 몫, 권리", "nuance": "마땅히 가질 수 있는 것", "ex": "Nozick asks whether a holding came from a just entitlement.", "syn": "right, claim" },
+        { "w": "merit", "pos": "n.", "ko": "공로, 능력", "nuance": "노력과 실적으로 인정받는 가치", "ex": "Merit is easy to reward and hard to measure fairly.", "syn": "desert, worth" },
+        { "w": "desert", "pos": "n.", "ko": "마땅히 받아야 할 몫", "nuance": "행동에 걸맞은 대가", "ex": "Reward according to desert sounds simple until desert is defined.", "syn": "due, rightful share" },
+        { "w": "inequality", "pos": "n.", "ko": "불평등", "nuance": "몫이나 조건이 고르지 않은 상태", "ex": "Inequality of outcome and inequality of opportunity are different problems.", "syn": "disparity, unevenness" },
+        { "w": "redistribution", "pos": "n.", "ko": "재분배", "nuance": "이미 나뉜 몫을 다시 나눔", "ex": "Redistribution is justified by some theories and rejected by others.", "syn": "reallocation, sharing out" },
+        { "w": "veil", "pos": "n.", "ko": "베일, 장막", "nuance": "가려서 보이지 않게 하는 것", "ex": "Behind the veil, no one knows whether they will be rich or poor.", "syn": "cover, curtain" },
+        { "w": "inheritance", "pos": "n.", "ko": "상속", "nuance": "물려받는 재산과 조건", "ex": "Inheritance is the clearest case where merit and luck blur.", "syn": "bequest, legacy" },
+        { "w": "safety net", "pos": "n.", "ko": "안전망", "nuance": "떨어져도 받쳐 주는 장치", "ex": "A safety net expresses a view about what no one should lack.", "syn": "support system, cushion" }
+      ],
+      "sent": [
+        { "en": "Rawls asks us to choose the rules of society without knowing which place in it we will occupy.", "ko": "롤스는 사회에서 자신이 어떤 자리에 놓일지 모르는 상태에서 사회의 규칙을 고르라고 한다." },
+        { "en": "Nozick argues that a pattern of holdings is just if it arose from just acquisition and free exchange, however unequal it looks.", "ko": "노직은 소유가 정당한 취득과 자유로운 교환에서 나왔다면, 아무리 불평등해 보여도 정의롭다고 주장한다." },
+        { "en": "Meritocracy rewards talent, but talent is partly a gift of birth and circumstance.", "ko": "능력주의는 재능에 보상하지만, 재능은 부분적으로 출생과 환경이 준 선물이다." },
+        { "en": "Every tax policy embodies a theory of justice, even when it is presented as mere accounting.", "ko": "모든 조세 정책은 단순한 회계처럼 제시될 때조차 정의론을 담고 있다." }
+      ],
+      "trap": [
+        "롤스를 '모든 소득을 똑같이 나누는 이론'으로 설명한 선지는 오답이다. 불평등을 조건부로 허용한다.",
+        "노직을 '국가를 없애자는 무정부주의'로 쓴 선지도 틀렸다. 최소 국가를 인정한다.",
+        "능력주의를 '완전히 공정한 원칙'으로 단정한 선지는 재능의 운과 측정 편향을 무시한 것이다."
+      ],
+      "sum": [
+        "분배 정의는 사회의 이익과 부담을 누구에게 얼마나 줄 것인가를 다룬다.",
+        "롤스는 무지의 베일 뒤 합의와 최소 수혜자 기준을, 노직은 정당한 소유와 자발적 교환을 앞세운다.",
+        "능력주의는 재능이 운이라는 비판과 성과 측정의 편향이라는 비판을 받는다.",
+        "지문은 대개 '평등과 자유 중 무엇을 우선하는가'라는 질문을 남긴다."
+      ]
+    }
+  ]
+}

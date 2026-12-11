@@ -1,0 +1,120 @@
+{
+  "topics": [
+    {
+      "id": 7,
+      "f": "social",
+      "ko": "동조와 복종 (애시·밀그램)",
+      "en": "Conformity and Obedience: Asch and Milgram",
+      "freq": "높음",
+      "def": "여럿이 같은 답을 말하면 나도 따라 말하게 되는 것이 동조이고, 권위자가 시키면 양심에 걸려도 따르게 되는 것이 복종이다.",
+      "concept": [
+        "동조(conformity)는 집단 다수의 판단에 맞추려고 자기 판단을 바꾸는 것이다. 솔로몬 애시(Solomon Asch)는 1951년부터 이 현상을 실험으로 보여 주었다.",
+        "실험은 간단했다. 여러 사람에게 길이가 분명히 다른 막대를 보여 주고 어느 것이 기준과 같은지 답하게 했다. 배심원 역할의 사람들이 일부러 틀린 답을 말하면 상당수 피험자가 따라 틀렸다.",
+        "애시의 결과는 대략 37퍼센트의 응답이 동조였고, 피험자의 약 4분의 3이 최소 한 번은 다수에 맞췄다는 정도로 정리된다. 답이 눈에 보이는데도 흔들렸다는 점이 충격이었다.",
+        "결정적인 것은 만장일치였다. 단 한 명의 반대자가 있어도 동조가 크게 줄었다. 압력은 숫자보다 '아무도 다르게 말하지 않는다'는 데서 나온다.",
+        "복종(obedience)은 권위자의 명령에 따르는 것이다. 스탠리 밀그램(Stanley Milgram)은 1961년부터 예일대에서 실험을 진행했다.",
+        "실험에서 참가자는 학습자에게 전기 충격을 주는 역할을 맡았다. 권위자가 계속하라고 하자 상당수가 최고 단계까지 갔다는 결과가 보고됐다. 실제로 충격은 없었지만 참가자는 몰랐다.",
+        "이 실험은 큰 반향과 함께 윤리 비판을 받았다. 기만, 스트레스, 이후의 재현성 문제가 논쟁이 되었고, 부분 재현 연구에서도 비슷한 복종 경향이 관찰됐다.",
+        "해석은 갈린다. 밀그램은 상황의 힘이 개인의 성격을 압도한다고 읽혔고, 후대 연구자들은 개인차와 각자의 해석 여지를 강조한다. 어느 쪽이든 '인간은 잔인하다'는 단정은 과잉 해석이다."
+      ],
+      "vs": {
+        "a": "동조 (conformity)",
+        "b": "복종 (obedience)",
+        "rows": [
+          { "k": "압력의 출처", "a": "또래 집단의 다수", "b": "권위자·상사의 명령" },
+          { "k": "갈등의 내용", "a": "내 눈에 보이는 사실과 다수의 말", "b": "내 양심과 명령" },
+          { "k": "줄어드는 조건", "a": "반대자가 한 명만 있어도", "b": "권위의 책임을 물을 수 있을 때" }
+        ]
+      },
+      "vocab": [
+        { "w": "peer", "pos": "n.", "ko": "또래, 동료", "nuance": "같은 자리에 있는 사람들이라는 무게", "ex": "Peer pressure works without anyone giving an order.", "syn": "equal, colleague" },
+        { "w": "dissent", "pos": "n.", "ko": "반대 의견", "nuance": "다수와 다른 목소리", "ex": "A single voice of dissent loosened the majority's grip.", "syn": "disagreement, objection" },
+        { "w": "pressure", "pos": "n.", "ko": "압력", "nuance": "보이지 않게 밀어붙이는 힘", "ex": "The pressure to agree was stronger than the evidence on the card.", "syn": "force, strain" },
+        { "w": "defiance", "pos": "n.", "ko": "저항, 반항", "nuance": "시키는 대로 하지 않겠다는 태도", "ex": "Defiance is easier when someone else refuses first.", "syn": "resistance, disobedience" },
+        { "w": "shock", "pos": "n.", "ko": "충격", "nuance": "몸에 가해지는 자극, 또는 놀람", "ex": "Subjects believed they were delivering a painful shock to a stranger.", "syn": "jolt, blow" },
+        { "w": "administer", "pos": "v.", "ko": "시행하다, (약·처벌을) 주다", "nuance": "절차에 따라 집행하는", "ex": "The experimenter told the subject to administer the next level.", "syn": "apply, dispense" },
+        { "w": "participant", "pos": "n.", "ko": "참가자", "nuance": "실험에 들어와 있는 사람", "ex": "Most participants were ordinary adults with no history of violence.", "syn": "subject, volunteer" },
+        { "w": "deception", "pos": "n.", "ko": "속임, 기만", "nuance": "실험의 진짜 목적을 숨기는 일", "ex": "The use of deception raised serious ethical objections.", "syn": "trickery, misleading" },
+        { "w": "ethics", "pos": "n.", "ko": "윤리", "nuance": "무엇을 해도 되는지 따지는 기준", "ex": "Research ethics now requires informed consent and the right to stop.", "syn": "morality, principles" },
+        { "w": "replicate", "pos": "v.", "ko": "재현하다, 반복 실험하다", "nuance": "같은 결과가 나오는지 다시 해 보는", "ex": "Later teams tried to replicate the finding with milder procedures.", "syn": "reproduce, duplicate" },
+        { "w": "proximity", "pos": "n.", "ko": "가까움, 거리", "nuance": "권위자나 피해자와 얼마나 가까운지", "ex": "Proximity to the victim changed how willing subjects were to continue.", "syn": "nearness, closeness" },
+        { "w": "majority", "pos": "n.", "ko": "다수, 대다수", "nuance": "숫자로 이기는 쪽", "ex": "The majority was unanimous, and that unanimity was the pressure.", "syn": "greater number, bulk" }
+      ],
+      "sent": [
+        { "en": "In Asch's line test, the correct answer was obvious, and that is exactly what made the conformity disturbing.", "ko": "애시의 선분 실험에서 정답은 뻔했다. 바로 그 점이 동조를 불편하게 만들었다." },
+        { "en": "One dissenting voice was enough to free many subjects from the majority, which suggests that unanimity, not numbers alone, does the work.", "ko": "반대 목소리 하나가 많은 피험자를 다수에서 풀어 주었다. 압력을 만드는 것은 숫자만이 아니라 만장일치라는 뜻이다." },
+        { "en": "Milgram's subjects were not cruel; they were ordinary people who kept obeying because each step was small and the authority took responsibility.", "ko": "밀그램의 피험자는 잔인한 사람들이 아니었다. 한 걸음이 작았고 권위자가 책임을 진다고 했기 때문에 계속 따르던 평범한 사람들이었다." },
+        { "en": "Later researchers argue over how far the laboratory travels, but the basic finding that situation shapes conduct has held up.", "ko": "후대 연구자들은 실험실의 결과가 어디까지 일반화되는지 논쟁한다. 그래도 상황이 행동을 빚는다는 기본 발견은 유지됐다." }
+      ],
+      "trap": [
+        "동조와 복종을 같은 현상으로 설명한 선지는 오답이다. 압력이 다수에서 오는지 권위자에서 오는지가 갈린다.",
+        "밀그램 실험을 '인간은 타고나게 잔인하다'로 일반화한 선지는 과잉 해석이다. 실험의 초점은 상황과 권위다.",
+        "결과를 '모두가 최고 단계까지 갔다'로 과장한 선지도 함정이다. 비율과 함께 윤리·재현성 논쟁을 기억해야 한다."
+      ],
+      "sum": [
+        "동조는 다수의 답에 내 판단을 맞추는 것이고, 복종은 권위자의 명령에 따르는 것이다.",
+        "애시는 만장일치가, 밀그램은 권위의 책임 회피가 사람을 움직인다는 것을 보여 주었다.",
+        "두 실험은 상황의 힘을 드러냈지만, 윤리와 재현성 논쟁도 함께 남겼다.",
+        "지문은 대개 개인의 성격보다 상황과 역할을 원인으로 지목하는 결론을 취한다."
+      ]
+    },
+    {
+      "id": 8,
+      "f": "social",
+      "ko": "방관자 효과·집단사고",
+      "en": "Bystander Effect and Groupthink",
+      "freq": "높음",
+      "def": "주변에 사람이 많을수록 책임이 나뉘어 오히려 나서지 않게 되는 것이 방관자 효과이고, 집단이 만장일치를 중시하다 열등한 결정을 내리는 것이 집단사고다.",
+      "concept": [
+        "방관자 효과(bystander effect)는 긴급 상황에서 목격자가 많을수록 그중 누군가 나설 확률이 낮아지는 현상이다.",
+        "다즐리와 라타네(Darley & Latané)는 1968년 실험에서 피험자가 혼자일 때보다 여럿일 때 도움을 줄 확률이 낮아지는 것을 확인했다.",
+        "원인은 책임 분산(diffusion of responsibility)이다. '내가 안 해도 누군가 하겠지'라는 생각이 행동을 멈춘다.",
+        "여기에 다수 무시(pluralistic ignorance)가 겹친다. 모두가 조용하니 모두가 '별일 아니다'라고 읽는다.",
+        "1964년 키티 제노비스 사건은 '수십 명이 보고도 외면했다'는 이야기로 방관자 효과의 상징이 되었지만, 후대 검증에서 초기 보도가 과장된 측면이 드러났다. 개념의 사례로는 쓰되 사건 수치를 확정 사실처럼 다루면 안 된다.",
+        "집단사고(groupthink)는 어빙 재니스(Irving Janis)가 1972년에 정리한 개념이다. 응집력이 강한 집단이 화합을 지키려고 반대 의견을 억누르면서 나쁜 결정을 내린다.",
+        "증상은 자기 검열, 불패 신화, 외부 집단에 대한 고정관념, 만장일치처럼 보이는 분위기다. 재니스는 케네디 행정부의 피그만 침공 실패를 대표 사례로 분석했다.",
+        "예방은 제도로 한다. 익명으로 의견을 모으고, 일부러 반대 역할을 맡기고, 리더가 처음부터 자기 입장을 밝히지 않고, 외부 전문가를 부른다."
+      ],
+      "vs": {
+        "a": "개인의 도덕성",
+        "b": "상황과 집단 구조",
+        "rows": [
+          { "k": "행동을 정하는 것", "a": "그 사람의 성격과 가치관", "b": "목격자 수, 역할의 명확성, 집단 규범" },
+          { "k": "사람이 많으면", "a": "도울 사람이 많아 안심", "b": "책임이 나뉘어 아무도 나서지 않음" },
+          { "k": "해결책", "a": "개인에게 도덕 교육", "b": "역할을 지목하고 반대 의견을 제도화" }
+        ]
+      },
+      "vocab": [
+        { "w": "bystander", "pos": "n.", "ko": "방관자, 곁에 있던 사람", "nuance": "보고 있지만 나서지 않는 사람", "ex": "A bystander who does nothing is not necessarily indifferent.", "syn": "onlooker, witness" },
+        { "w": "diffusion", "pos": "n.", "ko": "분산, 퍼짐", "nuance": "한곳에 모여야 할 것이 흩어지는", "ex": "Diffusion of responsibility grows with every extra witness.", "syn": "spread, dispersal" },
+        { "w": "emergency", "pos": "n.", "ko": "긴급 상황", "nuance": "바로 손을 써야 하는 순간", "ex": "In an emergency, a crowd can be less helpful than a single passerby.", "syn": "crisis, urgency" },
+        { "w": "censor", "pos": "v.", "ko": "검열하다, 삭제하다", "nuance": "나오려는 말을 스스로 막는", "ex": "Members censor doubts to avoid spoiling the group's mood.", "syn": "suppress, stifle" },
+        { "w": "cohesion", "pos": "n.", "ko": "응집력, 뭉치는 힘", "nuance": "서로 끌어당겨 하나로 붙는 정도", "ex": "The stronger the cohesion, the harder it is to say no.", "syn": "unity, solidarity" },
+        { "w": "objection", "pos": "n.", "ko": "이의, 문제 제기", "nuance": "문제가 있다고 제기하는 말", "ex": "A single objection, properly recorded, can change a decision.", "syn": "protest, challenge" },
+        { "w": "suppress", "pos": "v.", "ko": "억누르다, 진압하다", "nuance": "드러나지 않게 눌러 두는", "ex": "Groups suppress information that threatens agreement.", "syn": "stifle, quash" },
+        { "w": "illusion", "pos": "n.", "ko": "착각", "nuance": "실재하지 않는 것을 있다고 믿는", "ex": "Unanimity is often an illusion produced by silence.", "syn": "delusion, misperception" },
+        { "w": "ambiguous", "pos": "adj.", "ko": "모호한, 여러 뜻으로 읽히는", "nuance": "어느 쪽으로도 볼 수 있는", "ex": "An ambiguous situation is exactly where crowds freeze.", "syn": "unclear, equivocal" },
+        { "w": "responsibility", "pos": "n.", "ko": "책임", "nuance": "내 몫이라고 인정하는 무게", "ex": "Responsibility that belongs to everyone belongs to no one.", "syn": "duty, liability" },
+        { "w": "designate", "pos": "v.", "ko": "지목하다, 지정하다", "nuance": "이 사람, 이 일이라고 콕 집는", "ex": "Designate one person to call for help instead of asking the crowd.", "syn": "assign, name" },
+        { "w": "inaction", "pos": "n.", "ko": "무행동, 아무것도 하지 않음", "nuance": "나설 수 있었는데 나서지 않은 상태", "ex": "Inaction in a crowd is a social product, not a personal defect.", "syn": "passivity, idleness" }
+      ],
+      "sent": [
+        { "en": "The more people who witness an emergency, the less likely any one of them is to act, because each assumes someone else will.", "ko": "긴급 상황을 목격한 사람이 많을수록 그중 누군가 행동할 가능성은 낮아진다. 각자 다른 사람이 하겠다고 생각하기 때문이다." },
+        { "en": "Pluralistic ignorance keeps a crowd still: no one moves, so everyone reads the situation as less urgent than it is.", "ko": "다수 무시는 군중을 멈춰 세운다. 아무도 움직이지 않으니 모두가 상황을 실제보다 덜 긴급하다고 읽는다." },
+        { "en": "Groupthink is not stupidity but a social pressure that makes doubt feel like disloyalty.", "ko": "집단사고는 우둔함이 아니라, 의심을 배신처럼 느끼게 만드는 사회적 압력이다." },
+        { "en": "Naming a person and a task, such as asking the man in the blue jacket to call an ambulance, breaks the spell that numbers cast.", "ko": "파란 재킷을 입은 분께 구급차를 불러 달라고 하듯 사람과 일을 콕 집어 말하면, 숫자가 만든 주문이 깨진다." }
+      ],
+      "trap": [
+        "'사람이 많을수록 도움을 받을 가능성이 높다'는 통념을 그대로 쓴 선지는 오답이다. 방관자 효과는 그 반대를 보여 준다.",
+        "집단사고를 '집단은 개인보다 항상 우둔하다'로 일반화한 선지도 함정이다. 응집력과 만장일치 압력이 조건이다.",
+        "키티 제노비스 사건의 목격자 수를 확정 수치로 제시한 선지는 조심해야 한다. 초기 보도는 과장된 부분이 있다."
+      ],
+      "sum": [
+        "방관자 효과는 목격자가 많을수록 책임이 흩어져 아무도 나서지 않는 현상이다.",
+        "집단사고는 화합을 지키려는 압력이 반대 의견을 지우고 나쁜 결정을 남기는 것이다.",
+        "둘 다 개인의 됨됨이보다 상황과 구조가 행동을 정한다는 사실을 보여 준다.",
+        "그래서 해법도 개인 탓이 아니라 역할 지목과 반대 의견의 제도화에 있다."
+      ]
+    }
+  ]
+}

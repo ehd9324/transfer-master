@@ -1,0 +1,236 @@
+{
+  "topics": [
+    {
+      "id": 9,
+      "f": "med",
+      "ko": "항생제 내성",
+      "en": "Antibiotic Resistance",
+      "freq": "보통",
+      "def": "항생제가 세균을 줄이는 동안 일부가 살아남아, 그 약이 듣지 않는 세균이 늘어나는 현상이다.",
+      "concept": [
+        "항생제(antibiotic)는 세균을 죽이거나 번식을 막는 약이다. 감기나 독감을 일으키는 바이러스에는 듣지 않는다.",
+        "내성(resistance)은 세균이 항생제에 견디는 힘을 얻는 것이다. 사람의 몸이 약해지는 것이 아니라 세균 쪽이 변하는 것이다.",
+        "원리는 자연선택이다. 항생제가 내성 없는 세균을 먼저 줄이고, 살아남은 소수가 번식하면서 내성이 넓어진다.",
+        "세균은 여러 방식으로 버틴다. 약을 분해하는 효소를 만들거나, 약을 밖으로 내보내는 펌프를 쓰거나, 약이 붙는 표적을 바꾼다.",
+        "내성 유전자는 작은 DNA 고리인 플라스미드(plasmid)를 통해 세균 사이를 옮겨 다닐 수 있다. 그래서 내성이 한 종 안에 머물지 않고 퍼진다.",
+        "내성을 부추기는 것은 필요 없는 처방, 증상이 나아지면 스스로 끊는 복용, 축산에서의 과도한 사용, 병원 안 감염이다.",
+        "결과는 흔한 감염이 치료하기 어려워지는 것이다. 수술이나 항암 치료처럼 면역이 약해지는 순간이 특히 위험해진다.",
+        "대응은 적정 사용, 감염 예방, 신속한 진단, 새 항생제 개발이다. 다만 새 약 개발은 수익성이 낮아 연구가 뜸하다는 문제가 있다."
+      ],
+      "vs": {
+        "a": "내성 = 사람의 몸이 약해짐",
+        "b": "내성 = 세균이 변함",
+        "rows": [
+          { "k": "변하는 대상", "a": "사람의 면역력", "b": "세균의 유전자" },
+          { "k": "약을 많이 쓰면", "a": "몸이 버티는 힘이 줄어듦", "b": "내성 세균이 선택됨" },
+          { "k": "퍼지는 방식", "a": "사람끼리 체질이 전염됨", "b": "세균이 번식하고 유전자를 주고받음" }
+        ]
+      },
+      "vocab": [
+        { "w": "antibiotic", "pos": "n.", "ko": "항생제", "nuance": "세균을 겨냥하는 약, 바이러스에는 안 듣는", "ex": "An antibiotic kills bacteria or stops them from dividing, but it does nothing to a virus.", "syn": "antibacterial drug" },
+        { "w": "resistance", "pos": "n.", "ko": "내성, 견디는 힘", "nuance": "약이 들어와도 버티는 능력", "ex": "Resistance emerges when treatment leaves a few survivors behind.", "syn": "tolerance, immunity" },
+        { "w": "bacterium", "pos": "n.", "ko": "세균", "nuance": "단세포로 스스로 분열하는 미생물", "ex": "A single bacterium can multiply into a resistant population within days.", "syn": "microbe, germ" },
+        { "w": "strain", "pos": "n.", "ko": "균주, 변종", "nuance": "같은 종 안에서 성질이 다른 갈래", "ex": "Hospitals track each strain to see where resistance is spreading.", "syn": "variant, lineage" },
+        { "w": "mutation", "pos": "n.", "ko": "돌연변이", "nuance": "유전자에 생긴 작은 변화", "ex": "A random mutation can make a bacterium less sensitive to a drug.", "syn": "alteration, change" },
+        { "w": "enzyme", "pos": "n.", "ko": "효소", "nuance": "반응을 일으키는 단백질 도구", "ex": "Some bacteria produce an enzyme that breaks the drug apart.", "syn": "catalyst, protein" },
+        { "w": "prescribe", "pos": "v.", "ko": "처방하다", "nuance": "의사가 약을 지정해 주는", "ex": "Doctors are urged not to prescribe antibiotics for a common cold.", "syn": "order, recommend" },
+        { "w": "misuse", "pos": "n.", "ko": "오용, 잘못 씀", "nuance": "필요 없는 곳에 쓰거나 방식이 틀린", "ex": "Misuse at home and on farms speeds up the same process.", "syn": "abuse, wrong use" },
+        { "w": "livestock", "pos": "n.", "ko": "가축", "nuance": "기르는 소·돼지·닭 같은 동물", "ex": "Antibiotics given to livestock can select resistant bacteria that reach people.", "syn": "farm animals, cattle" },
+        { "w": "infection", "pos": "n.", "ko": "감염", "nuance": "병원체가 몸에 들어와 자리 잡은 상태", "ex": "A routine infection becomes dangerous when the first drug fails.", "syn": "contagion, disease" },
+        { "w": "susceptible", "pos": "adj.", "ko": "취약한, 걸리기 쉬운", "nuance": "방어가 약해 공격을 받기 쉬운", "ex": "Newborns and cancer patients are especially susceptible.", "syn": "vulnerable, prone" },
+        { "w": "stewardship", "pos": "n.", "ko": "절제된 관리, 책임 있는 운용", "nuance": "아껴 쓰고 지키는 태도", "ex": "Antimicrobial stewardship means using the right drug only when it is needed.", "syn": "careful management" }
+      ],
+      "sent": [
+        { "en": "An antibiotic does not make the body stronger; it removes competitors so that the body's own defenses can finish the job.", "ko": "항생제는 몸을 강하게 만드는 것이 아니다. 경쟁자를 없애 몸의 방어가 일을 마칠 수 있게 한다." },
+        { "en": "Every course of treatment is also a selection experiment, and the survivors are the ones the next course will miss.", "ko": "모든 치료 과정은 선택 실험이기도 하다. 살아남은 세균이 다음 치료가 놓치는 세균이 된다." },
+        { "en": "Resistance travels not only from a parent cell to its daughters but also between species, carried on small loops of DNA.", "ko": "내성은 모세포에서 딸세포로만 가지 않는다. 작은 DNA 고리에 실려 종 사이를 옮겨 다니기도 한다." },
+        { "en": "The paradox of stewardship is that using less of a drug today is what keeps it useful tomorrow.", "ko": "절제된 사용의 역설은 오늘 약을 덜 써야 내일도 그 약이 쓸모 있다는 것이다." }
+      ],
+      "trap": [
+        "항생제 내성을 '사람의 면역이 약해진 것'으로 설명한 선지는 오답이다. 변하는 것은 세균이다.",
+        "감기나 독감에 항생제가 듣는다는 전제의 선지도 함정이다. 바이러스에는 듣지 않는다.",
+        "'내성은 한 사람의 몸 안에서만 생긴다'는 선지도 틀렸다. 유전자가 세균 사이에서 옮겨 간다."
+      ],
+      "sum": [
+        "항생제 내성은 세균이 약에 견디는 힘을 얻는 것이고, 사람의 몸이 약해지는 것이 아니다.",
+        "약이 남긴 소수만 살아남아 번식하고, 유전자가 세균 사이를 옮겨 가며 넓어진다.",
+        "그래서 필요한 때만 쓰는 절제, 감염 예방, 새 약 개발이 함께 필요하다.",
+        "지문은 대개 '사람의 부주의'와 '자연선택의 원리'를 연결해 결론을 낸다."
+      ]
+    },
+    {
+      "id": 10,
+      "f": "med",
+      "ko": "백신과 집단면역",
+      "en": "Vaccines and Herd Immunity",
+      "freq": "높음",
+      "def": "백신은 면역계에 병원체를 미리 연습시켜 기억을 만들고, 충분히 많은 사람이 면역을 가지면 병이 퍼질 길이 줄어드는 것이 집단면역이다.",
+      "concept": [
+        "백신(vaccine)은 약해지거나 죽인 병원체, 또는 그 일부를 몸에 넣어 면역계가 항체와 기억세포를 만들도록 하는 것이다.",
+        "실제로 병에 걸리지 않고도 면역 기억을 얻는 셈이다. 나중에 진짜 병원체가 들어오면 몸이 훨씬 빠르게 대응한다.",
+        "그래서 백신은 이미 걸린 병을 치료하는 약이 아니라, 미리 대비하게 하는 훈련이다.",
+        "집단면역(herd immunity)은 인구의 충분한 비율이 면역을 가져 병원체의 전파 사슬이 끊기는 상태다.",
+        "필요한 비율은 병의 전파력에 따라 다르다. 홍역처럼 전파력이 매우 높은 병은 인구의 90퍼센트대 면역이 필요하고, 전파력이 낮은 병은 그보다 적다.",
+        "집단면역은 백신을 맞을 수 없는 사람을 간접적으로 보호한다. 신생아나 면역이 억제된 환자는 스스로를 지킬 방법이 적기 때문이다.",
+        "백신에는 접종 부위 통증이나 발열 같은 흔한 반응과 드물게 중증 이상반응이 있다. 위험이 0은 아니지만 대개 감염이 주는 위험보다 작다.",
+        "정책 논쟁은 따로 있다. 접종 의무화, 학교 등록 요건, 백신 접근의 불평등은 과학적 사실과 별개의 선택 문제다."
+      ],
+      "vs": {
+        "a": "개인 면역",
+        "b": "집단면역",
+        "rows": [
+          { "k": "보호 대상", "a": "접종한 사람 자신", "b": "접종할 수 없는 사람까지" },
+          { "k": "필요 조건", "a": "항체와 기억세포 형성", "b": "인구의 충분한 비율이 면역" },
+          { "k": "성격", "a": "개인의 준비", "b": "전파 사슬의 차단" }
+        ]
+      },
+      "vocab": [
+        { "w": "vaccine", "pos": "n.", "ko": "백신", "nuance": "면역을 미리 연습시키는 주사·약", "ex": "A vaccine teaches the immune system without causing the disease.", "syn": "immunization, inoculation" },
+        { "w": "immunity", "pos": "n.", "ko": "면역", "nuance": "병원체를 알아보고 막아내는 힘", "ex": "Immunity can come from infection or from vaccination.", "syn": "resistance, protection" },
+        { "w": "immunization", "pos": "n.", "ko": "예방접종", "nuance": "면역을 만들어 주는 시행", "ex": "Routine immunization erased smallpox from the world by 1980.", "syn": "vaccination, inoculation" },
+        { "w": "pathogen", "pos": "n.", "ko": "병원체", "nuance": "병을 일으키는 미생물", "ex": "A pathogen needs susceptible hosts to keep spreading.", "syn": "germ, infectious agent" },
+        { "w": "antibody", "pos": "n.", "ko": "항체", "nuance": "병원체에 붙어 표시하는 단백질", "ex": "Antibodies mark the invader so that other cells can destroy it.", "syn": "immune protein" },
+        { "w": "outbreak", "pos": "n.", "ko": "발생, 유행", "nuance": "병이 갑자기 한 지역에 번지는 일", "ex": "An outbreak slows when the virus runs out of people to infect.", "syn": "epidemic, flare-up" },
+        { "w": "transmission", "pos": "n.", "ko": "전파", "nuance": "병원체가 사람에서 사람으로 옮는 것", "ex": "Transmission depends on contact, air, and how long a person stays infectious.", "syn": "spread, transfer" },
+        { "w": "contagious", "pos": "adj.", "ko": "전염성 있는", "nuance": "옮기 쉬운", "ex": "Measles is so contagious that a high share of the population must be immune.", "syn": "infectious, communicable" },
+        { "w": "eradicate", "pos": "v.", "ko": "근절하다, 뿌리 뽑다", "nuance": "세상에서 완전히 없애는", "ex": "Vaccination campaigns eradicated smallpox, a feat achieved only once.", "syn": "eliminate, wipe out" },
+        { "w": "efficacy", "pos": "n.", "ko": "효능, 효과의 정도", "nuance": "통제된 조건에서 실제로 듣는 힘", "ex": "Efficacy is measured in trials; effectiveness is measured in the real world.", "syn": "effectiveness, potency" },
+        { "w": "coverage", "pos": "n.", "ko": "접종률, 적용 범위", "nuance": "필요한 사람 중 실제로 받은 비율", "ex": "Coverage fell in some districts, and outbreaks followed.", "syn": "reach, uptake" },
+        { "w": "exemption", "pos": "n.", "ko": "면제", "nuance": "의무에서 빠져나가는 허락", "ex": "Easy exemptions can pull coverage below the threshold.", "syn": "waiver, exception" }
+      ],
+      "sent": [
+        { "en": "A vaccine is a rehearsal: it shows the immune system a harmless version of the enemy so that the real one meets a ready answer.", "ko": "백신은 예행연습이다. 면역계에 적의 무해한 모습을 보여 주어, 진짜 적을 만났을 때 준비된 대응이 나오게 한다." },
+        { "en": "Herd immunity is not a wall but a thinning of the paths a pathogen can take.", "ko": "집단면역은 벽이 아니라 병원체가 지나갈 길이 줄어드는 것이다." },
+        { "en": "The threshold depends on how contagious the disease is, which is why measles demands a higher share of immune people than influenza.", "ko": "필요한 비율은 병의 전파력에 달려 있다. 그래서 홍역은 독감보다 더 많은 사람이 면역을 가져야 한다." },
+        { "en": "When enough parents delay vaccination, the protection of children who cannot be vaccinated quietly disappears.", "ko": "접종을 미루는 부모가 충분히 늘면, 백신을 맞을 수 없는 아이들의 보호막이 조용히 사라진다." }
+      ],
+      "trap": [
+        "집단면역을 '모든 사람이 면역을 가진 상태'로 정의한 선지는 오답이다. 충분한 비율이 면역을 가져 전파가 줄어드는 상태다.",
+        "백신을 '감염된 뒤 치료하는 약'으로 설명한 선지는 개념을 벗어난다. 미리 면역을 준비시키는 것이다.",
+        "'백신 부작용은 전혀 없다'거나 '백신은 해롭기만 하다'는 극단 선지는 모두 오답이다. 위험과 이익을 함께 본다."
+      ],
+      "sum": [
+        "백신은 병에 걸리지 않고 면역 기억을 만드는 훈련이고, 집단면역은 그 면역이 충분히 모여 전파를 줄이는 상태다.",
+        "집단면역은 스스로를 지키기 어려운 사람을 간접적으로 보호한다.",
+        "필요한 면역 비율은 병의 전파력에 따라 달라지고, 정책 논쟁은 과학과 별개로 이어진다.",
+        "지문은 대개 '개인의 선택이 공동체의 안전과 연결된다'는 결론을 향한다."
+      ]
+    },
+    {
+      "id": 11,
+      "f": "med",
+      "ko": "위약효과와 임상시험",
+      "en": "Placebo Effects and Clinical Trials",
+      "freq": "높음",
+      "def": "효과가 없는 처치라도 낫겠다는 기대 때문에 증상이 좋아지는 것이 위약효과이고, 진짜 약효와 이를 가르는 장치가 대조군과 이중맹검이다.",
+      "concept": [
+        "위약(placebo)은 약효 성분이 없는 처치다. 위약효과(placebo effect)는 그 처치를 받는다는 기대와 치료받는 분위기 때문에 증상이 달라지는 현상이다.",
+        "위약효과는 주로 통증, 메스꺼움, 피로처럼 스스로 느끼는 증상에서 관찰된다. 병의 원인 자체를 없애는 힘으로 일반화하면 안 된다.",
+        "반대로 기대가 부정적이면 증상이 더 나빠질 수 있다. 이것을 노시보 효과(nocebo effect)라고 한다.",
+        "임상시험(clinical trial)은 새 치료가 정말 효과가 있는지 가리는 절차다. 무작위 배정(randomization)으로 두 집단의 조건을 비슷하게 맞춘다.",
+        "대조군(control group)은 비교의 기준이다. 위약을 주는 대조군이 흔하고, 이미 효과가 알려진 치료가 있으면 그것과 비교한다.",
+        "이중맹검(double-blind)은 참가자와 평가자 모두 어느 쪽이 진짜 약인지 모르게 하는 것이다. 기대와 평가의 편향을 함께 막는다.",
+        "결과는 효과의 크기, 신뢰구간, 부작용과 함께 읽어야 한다. 통계적으로 유의하다는 말이 환자에게 중요한 변화라는 뜻은 아니다.",
+        "그래서 좋은 지문은 '위약효과가 있다'와 '위약이 병을 고친다'를 구분하고, 시험 설계의 이유를 묻는다."
+      ],
+      "vs": {
+        "a": "위약효과 (placebo effect)",
+        "b": "진짜 약효 (specific effect)",
+        "rows": [
+          { "k": "원인", "a": "기대·신뢰·치료받는 의식", "b": "약의 생물학적 작용" },
+          { "k": "가려내는 방법", "a": "위약을 주는 대조군", "b": "무작위 배정과 이중맹검" },
+          { "k": "크기", "a": "증상과 상황에 따라 달라짐", "b": "약마다 다르고 측정 가능" }
+        ]
+      },
+      "vocab": [
+        { "w": "placebo", "pos": "n.", "ko": "위약, 가짜 약", "nuance": "성분은 없지만 기대를 싣는 처치", "ex": "The placebo group improved, but the drug group improved more.", "syn": "dummy treatment" },
+        { "w": "nocebo", "pos": "n.", "ko": "노시보, 나쁜 기대의 효과", "nuance": "걱정이 증상을 키우는 쪽", "ex": "Warning patients about a side effect can produce a nocebo response.", "syn": "negative placebo" },
+        { "w": "trial", "pos": "n.", "ko": "임상시험", "nuance": "사람을 대상으로 효과를 확인하는 절차", "ex": "A trial compares the new treatment with the best available alternative.", "syn": "test, experiment" },
+        { "w": "randomize", "pos": "v.", "ko": "무작위로 배정하다", "nuance": "찍듯 나눠 치우침을 없애는", "ex": "Participants were randomized so that neither group was healthier at the start.", "syn": "assign randomly, shuffle" },
+        { "w": "control", "pos": "n.", "ko": "대조군, 비교 집단", "nuance": "효과를 재는 자의 영점", "ex": "Without a control, improvement cannot be attributed to the drug.", "syn": "comparison group, baseline" },
+        { "w": "blind", "pos": "adj.", "ko": "맹검의, 어느 쪽인지 모르는", "nuance": "눈을 가려 기대를 막는", "ex": "In a double-blind study, neither patient nor doctor knows the assignment.", "syn": "unaware, masked" },
+        { "w": "symptom", "pos": "n.", "ko": "증상", "nuance": "환자가 느끼는 병의 겉모습", "ex": "Placebo effects are strongest for symptoms such as pain and nausea.", "syn": "sign, complaint" },
+        { "w": "expectation", "pos": "n.", "ko": "기대", "nuance": "앞으로 그럴 것이라고 미리 그리는 마음", "ex": "Expectation alone can change how a symptom is felt.", "syn": "anticipation, hope" },
+        { "w": "significant", "pos": "adj.", "ko": "유의미한, 통계적으로 유의한", "nuance": "우연이라고 보기 어려운 정도", "ex": "A statistically significant result may still be clinically small.", "syn": "meaningful, notable" },
+        { "w": "outcome", "pos": "n.", "ko": "결과, 성과", "nuance": "시험이 재는 최종 상태", "ex": "The trial's main outcome was the number of hospital admissions.", "syn": "result, endpoint" },
+        { "w": "inert", "pos": "adj.", "ko": "활성이 없는, 아무 작용도 하지 않는", "nuance": "화학적으로는 아무 일도 안 하는", "ex": "The placebo pill is inert, but the ritual around it is not.", "syn": "inactive, neutral" },
+        { "w": "perception", "pos": "n.", "ko": "지각, 느낌", "nuance": "감각을 해석해 받아들이는 방식", "ex": "The drug changed the perception of pain more than the injury itself.", "syn": "awareness, sensation" }
+      ],
+      "sent": [
+        { "en": "The placebo effect is real, but it is a change in how a symptom is felt, not a cure for the disease that causes it.", "ko": "위약효과는 실재한다. 다만 증상을 느끼는 방식의 변화이지, 그 병을 고치는 치료는 아니다." },
+        { "en": "Randomization exists because the groups must be alike in every way except the treatment being tested.", "ko": "무작위 배정이 있는 이유는 시험하는 치료 말고는 모든 면에서 두 집단이 같아야 하기 때문이다." },
+        { "en": "Double blinding protects the trial from the hopes of the patient and the expectations of the doctor.", "ko": "이중맹검은 환자의 바람과 의사의 기대에서 시험을 지켜 준다." },
+        { "en": "A result can be statistically significant and still too small to matter to a patient.", "ko": "결과가 통계적으로 유의해도 환자에게 중요할 만큼 크지 않을 수 있다." }
+      ],
+      "trap": [
+        "위약효과를 '마음이 병을 직접 고친다'로 확대한 선지는 오답이다. 주로 주관적 증상의 변화다.",
+        "이중맹검을 '두 명의 의사가 검사한다'거나 '약을 두 번 먹인다'로 설명한 선지는 개념을 벗어난다.",
+        "통계적 유의성을 임상적 중요성과 같다고 쓴 선지도 함정이다. 효과의 크기를 따로 봐야 한다."
+      ],
+      "sum": [
+        "위약효과는 기대와 치료받는 분위기 때문에 증상이 달라지는 것이고, 병의 원인을 없애는 힘은 아니다.",
+        "임상시험은 무작위 배정과 대조군, 이중맹검으로 진짜 약효와 기대 효과를 갈라낸다.",
+        "통계적 유의성과 환자에게 중요한 효과의 크기는 다른 문제다.",
+        "지문은 대개 '믿음의 힘'을 인정하면서도 '증명의 절차'로 결론을 옮긴다."
+      ]
+    },
+    {
+      "id": 12,
+      "f": "med",
+      "ko": "만성질환과 생활습관",
+      "en": "Chronic Disease and Lifestyle",
+      "freq": "보통",
+      "def": "오래 이어지는 비만·당뇨·심혈관 질환은 유전만으로 설명되지 않고, 식사·활동·수면·환경 같은 생활 조건이 겹쳐 생긴다.",
+      "concept": [
+        "만성질환(chronic disease)은 몇 달 이상 이어지며 완치보다 관리가 중심이 되는 병이다. 제2형 당뇨, 심혈관 질환, 일부 암, 만성 호흡기 질환이 대표적이다.",
+        "제2형 당뇨는 인슐린 저항성(insulin resistance)이 커져 혈당 조절이 어려워지는 병이다. 유전 소인과 체중, 활동량, 수면, 스트레스가 함께 작용한다.",
+        "심혈관 질환은 고혈압, 이상지질혈증, 흡연, 당뇨 같은 위험 요인이 오래 쌓여 생긴다. 위험 요인은 하나보다 여럿이 겹칠 때 위험이 커진다.",
+        "비만은 체지방이 과도하게 쌓인 상태로 정의된다. 체질량지수(BMI)는 편리한 지표지만 근육량과 지방 분포를 반영하지 못하는 한계가 있다.",
+        "생활습관(lifestyle) 요인은 개인의 의지 문제로만 환원되지 않는다. 먹을거리의 가격과 접근성, 걷기 좋은 환경, 근무 시간이 선택을 좌우한다.",
+        "그래서 예방은 개인 교육만이 아니라 표시제, 가격 정책, 도시 설계, 의료 접근성 같은 환경 개입을 함께 다룬다.",
+        "만성질환 관리에서 중요한 것은 꾸준함이다. 단기간의 강한 의지보다 다시 시작하게 만드는 구조가 효과적이다.",
+        "독해에서는 '생활습관병'이라는 말을 '본인 잘못'으로 읽거나, 유전자를 운명으로 단정하는 선지가 함정이 된다."
+      ],
+      "vs": {
+        "a": "개인의 책임",
+        "b": "환경과 구조",
+        "rows": [
+          { "k": "원인으로 보는 것", "a": "식습관·의지·자기관리", "b": "가격·접근성·근무환경·도시 설계" },
+          { "k": "해법", "a": "교육과 경고", "b": "환경 설계와 규제, 의료 접근" },
+          { "k": "한계", "a": "낙인과 자책을 부름", "b": "개인의 선택을 지나치게 지움" }
+        ]
+      },
+      "vocab": [
+        { "w": "chronic", "pos": "adj.", "ko": "만성의, 오래가는", "nuance": "급히 끝나지 않고 계속되는", "ex": "Chronic conditions are managed for years rather than cured once.", "syn": "persistent, long-term" },
+        { "w": "obesity", "pos": "n.", "ko": "비만", "nuance": "체지방이 과도하게 쌓인 상태", "ex": "Obesity raises the risk of diabetes and heart disease but does not determine them.", "syn": "excess weight" },
+        { "w": "cardiovascular", "pos": "adj.", "ko": "심혈관의", "nuance": "심장과 혈관에 관한", "ex": "Cardiovascular risk accumulates quietly over decades.", "syn": "heart and vessel" },
+        { "w": "hypertension", "pos": "n.", "ko": "고혈압", "nuance": "혈압이 높은 상태가 오래 이어지는 병", "ex": "Hypertension often has no symptoms until damage is done.", "syn": "high blood pressure" },
+        { "w": "sedentary", "pos": "adj.", "ko": "앉아 지내는", "nuance": "몸을 거의 움직이지 않는", "ex": "A sedentary week can undo the benefit of a weekend walk.", "syn": "inactive, seated" },
+        { "w": "metabolism", "pos": "n.", "ko": "신진대사", "nuance": "몸이 에너지를 쓰고 저장하는 과정", "ex": "Sleep loss disturbs metabolism and appetite regulation.", "syn": "energy processing" },
+        { "w": "lifestyle", "pos": "n.", "ko": "생활 방식", "nuance": "매일 반복되는 먹고 움직이고 자는 방식", "ex": "Lifestyle change works only when the surroundings make it possible.", "syn": "way of living, habits" },
+        { "w": "predisposition", "pos": "n.", "ko": "소인, 타고난 경향", "nuance": "병에 더 기울어지게 하는 바탕", "ex": "A genetic predisposition is a tendency, not a sentence.", "syn": "susceptibility, tendency" },
+        { "w": "prevalence", "pos": "n.", "ko": "유병률, 퍼져 있는 정도", "nuance": "어느 시점에 얼마나 많은 사람이 앓는지", "ex": "The prevalence of diabetes has risen with changes in diet and work.", "syn": "frequency, commonness" },
+        { "w": "prevention", "pos": "n.", "ko": "예방", "nuance": "병이 오기 전에 막는 일", "ex": "Prevention is cheaper than treatment but harder to sell.", "syn": "avoidance, precaution" },
+        { "w": "adherence", "pos": "n.", "ko": "꾸준히 따름, 복약 순응", "nuance": "처방과 습관을 계속 지키는 정도", "ex": "Adherence falls when a routine demands too many small decisions.", "syn": "compliance, persistence" },
+        { "w": "stigma", "pos": "n.", "ko": "낙인", "nuance": "병이나 몸집에 붙는 사회적 표", "ex": "Stigma keeps people from seeking care for a manageable condition.", "syn": "shame, mark" }
+      ],
+      "sent": [
+        { "en": "Chronic diseases are managed rather than cured, which makes the daily routine more important than the dramatic intervention.", "ko": "만성질환은 완치보다 관리의 대상이므로, 극적인 치료보다 매일의 습관이 더 중요해진다." },
+        { "en": "BMI is a convenient screening tool, but it cannot tell muscle from fat or where fat is stored.", "ko": "BMI는 편리한 선별 도구지만 근육과 지방을 구별하지 못하고 지방이 어디에 쌓였는지도 알려 주지 않는다." },
+        { "en": "The phrase lifestyle disease can quietly turn a social problem into a personal failing.", "ko": "생활습관병이라는 말은 사회적 문제를 조용히 개인의 실패로 바꿔 놓을 수 있다." },
+        { "en": "Prevention works best when the healthy choice is also the easy choice.", "ko": "예방은 건강한 선택이 쉬운 선택일 때 가장 잘 작동한다." }
+      ],
+      "trap": [
+        "만성질환을 '유전자가 정한 운명'으로 단정한 선지는 오답이다. 유전 소인과 환경이 함께 작용한다.",
+        "'생활습관병'을 '개인의 의지 부족'으로만 설명한 선지도 함정이다. 사회적 조건이 선택을 좌우한다.",
+        "BMI를 체지방의 정확한 측정값으로 쓴 선지는 그 한계를 무시한 것이다."
+      ],
+      "sum": [
+        "만성질환은 유전 소인과 식사·활동·수면·환경이 겹쳐 생기고, 완치보다 관리가 중심이다.",
+        "생활습관은 개인의 의지만이 아니라 가격과 접근성, 도시와 노동 환경이 만든 선택이다.",
+        "그래서 예방은 교육과 환경 설계를 함께 다뤄야 하며, 낙인은 치료를 막는다.",
+        "지문은 대개 '개인 책임 대 구조'의 대립을 지나 구조 쪽으로 무게를 옮긴다."
+      ]
+    }
+  ]
+}

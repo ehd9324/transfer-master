@@ -4,6 +4,7 @@
 
   var TOPICS = window.RT_TOPICS || [];
   var CONN = window.RT_CONN || null;
+  var KMU = window.RT_KMU || { fields: [], topics: [] };
 
   var CATS = [
     { id: 'behavior', name: '행동경제·사회심리', short: '행동·심리' },
@@ -39,7 +40,7 @@
     }, 120);
   }
 
-  var UI = { cat: 'all', special: null, vocab: '', vocabStar: false };
+  var UI = { cat: 'all', special: null, vocab: '', vocabStar: false, kfield: 'all' };
 
   /* ── helpers ───────────────────────────────────────────── */
   function esc(s) {
@@ -111,17 +112,25 @@
     loadVoices();
     speechSynthesis.onvoiceschanged = loadVoices;
   }
-  function speak(text) {
+  function speak(text, lang) {
     if (!window.speechSynthesis) { toast('이 브라우저에서는 소리를 낼 수 없습니다'); return; }
+    var ko = lang === 'ko-KR';
     var u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-US'; u.rate = 0.92; u.pitch = 1;
+    u.lang = ko ? 'ko-KR' : 'en-US'; u.rate = ko ? 0.99 : 0.92; u.pitch = 1;
     var pick = null;
-    for (var i = 0; i < voices.length; i++) {
-      var v = voices[i];
-      if (/^en[-_]/i.test(v.lang) && /Samantha|Google US English|Aria|Jenny|Zira|Allison|Ava|Serena/i.test(v.name)) { pick = v; break; }
+    if (ko) {
+      for (var a = 0; a < voices.length; a++) {
+        if (/^ko/i.test(voices[a].lang) && /Yuna|Sora|Gyeong|Google 한국의|Korean/i.test(voices[a].name)) { pick = voices[a]; break; }
+      }
+      if (!pick) for (var b = 0; b < voices.length; b++) { if (/^ko/i.test(voices[b].lang)) { pick = voices[b]; break; } }
+    } else {
+      for (var i = 0; i < voices.length; i++) {
+        var v = voices[i];
+        if (/^en[-_]/i.test(v.lang) && /Samantha|Google US English|Aria|Jenny|Zira|Allison|Ava|Serena/i.test(v.name)) { pick = v; break; }
+      }
+      if (!pick) for (var j = 0; j < voices.length; j++) { if (/^en[-_]US/i.test(voices[j].lang)) { pick = voices[j]; break; } }
+      if (!pick) for (var k = 0; k < voices.length; k++) { if (/^en/i.test(voices[k].lang)) { pick = voices[k]; break; } }
     }
-    if (!pick) for (var j = 0; j < voices.length; j++) { if (/^en[-_]US/i.test(voices[j].lang)) { pick = voices[j]; break; } }
-    if (!pick) for (var k = 0; k < voices.length; k++) { if (/^en/i.test(voices[k].lang)) { pick = voices[k]; break; } }
     if (pick) u.voice = pick;
     try { speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
   }
@@ -199,6 +208,13 @@
       html += '<a class="cbanner" href="#/conn">' +
         '<span class="cic">27·28</span>' +
         '<span class="ct"><b>' + esc(CONN.ko) + '</b><span>' + esc(CONN.en) + ' · however / yet / nevertheless / on the other hand / conversely</span></span>' +
+        '<span class="arw">›</span></a>';
+    }
+
+    if (KMU && KMU.topics && KMU.topics.length) {
+      html += '<a class="cbanner kmu" href="#/kmu">' +
+        '<span class="cic">KM</span>' +
+        '<span class="ct"><b>국민대 소재 ' + KMU.topics.length + '</b><span>심리·경제·의약·우주·정치·철학… 분야별 배경지식 · A vs B · 핵심 어휘 ' + KWL.length + '</span></span>' +
         '<span class="arw">›</span></a>';
     }
 
@@ -312,10 +328,12 @@
 
   /* 이벤트 위임 — 채점 후 카드가 다시 그려져도 동작한다 */
   function onAppClick(ev) {
-    var el = ev.target.closest && ev.target.closest('[data-say],[data-vbm],[data-bmtopic],[data-bm],[data-submit],[data-retry],.ch');
+    var el = ev.target.closest && ev.target.closest('[data-say],[data-sayko],[data-sayen],[data-vbm],[data-bmtopic],[data-bm],[data-submit],[data-retry],.ch');
     if (!el) return;
 
     if (el.hasAttribute('data-say')) { speak(el.getAttribute('data-say')); return; }
+    if (el.hasAttribute('data-sayko')) { speak(el.getAttribute('data-sayko'), 'ko-KR'); return; }
+    if (el.hasAttribute('data-sayen')) { speak(el.getAttribute('data-sayen')); return; }
 
     if (el.hasAttribute('data-vbm')) {
       var k = el.getAttribute('data-vbm');
@@ -798,6 +816,23 @@
       WM[k] = o; WL.push(o);
     });
   });
+
+  /* 국민대 소재 어휘 — 같은 암기카드·테스트 흐름을 쓰되 기존 259단어 풀(WL)은 그대로 둔다 */
+  var KWL = [];
+  if (KMU && KMU.topics) {
+    KMU.topics.forEach(function (t) {
+      (t.vocab || []).forEach(function (v, i) {
+        var k = 'k' + t.id + ':' + (i + 1);
+        WM[k] = {
+          key: k, tid: t.id, tname: '국민대 ' + t.ko, tcat: 'kmu', deck: 'kmu',
+          label: 'K' + pad2(t.id) + ' ' + t.ko,
+          w: v.w, pos: v.pos || '', ko: v.ko || '', syn: v.syn || '', ant: v.ant || '',
+          ex: v.ex || '', nu: v.nuance || ''
+        };
+        KWL.push(k);
+      });
+    });
+  }
   function liveCount(map) {
     var n = 0;
     Object.keys(map).forEach(function (k) { if (map[k] && WM[k]) n++; });
@@ -830,12 +865,20 @@
       if (!t) return [];
       return t.vocab.map(function (v, i) { return 't' + t.id + ':' + (i + 1); });
     }
+    if (scope === 'kt') {
+      var kt = ktById(+arg);
+      if (!kt) return [];
+      return kt.vocab.map(function (v, i) { return 'k' + kt.id + ':' + (i + 1); });
+    }
+    if (scope === 'kmu') return KWL.slice();
     if (scope === 'review') return shuf(reviewKeys());
     var all = WL.map(function (w) { return w.key; });
     return scope === 'rand' ? shuf(all) : all;
   }
   function scopeLabel(scope, arg) {
     if (scope === 't') { var t = topicById(+arg); return t ? (pad2(t.id) + ' ' + t.ko) : '주제'; }
+    if (scope === 'kt') { var kt = ktById(+arg); return kt ? ('K' + pad2(kt.id) + ' ' + kt.ko) : '국민대 소재'; }
+    if (scope === 'kmu') return '국민대 소재 전체 ' + KWL.length + '단어';
     if (scope === 'review') return '모르는·틀린 단어';
     if (scope === 'rand') return '랜덤 259단어';
     return '전체 259단어';
@@ -1070,6 +1113,13 @@
     });
     h += '</div></section>';
 
+    if (KMU && KMU.topics && KMU.topics.length) {
+      var kbase = m === 'cards' ? '#/cards/kmu' : '#/test/kmu/20';
+      h += '<section class="sec"><div class="sech"><span class="secn">3</span><span class="sect">국민대 소재</span><span class="secs">' + KMU.topics.length + '소재 · ' + KWL.length + '단어</span></div>' +
+        '<div class="scopes"><a class="scope" href="' + kbase + '"><span class="sc-ic a">K</span><span class="sc-t"><b>국민대 소재 ' + KWL.length + '단어</b><span>분야별 배경지식 어휘 · ' + (m === 'cards' ? '카드로 외우기' : '20문항 실전처럼') + '</span></span><span class="arw">›</span></a></div>' +
+        '<div class="seghint">소재별로 좁혀 외우려면 <a href="#/kmu" style="color:var(--brand-2);font-weight:700">국민대 소재 30</a>에서 카드의 암기 버튼을 쓰세요.</div></section>';
+    }
+
     h += '<div class="study-links"><a href="#/review">모르는·틀린 단어 보기 ›</a><a href="#/vocab">어휘 모아보기 ›</a></div>';
 
     $('#app').innerHTML = h;
@@ -1119,7 +1169,8 @@
     return '<div class="cf-back">' +
       '<div class="cf-word sm" style="font-size:' + (wordFontSize(w.w) > 30 ? 26 : 22) + 'px">' + esc(w.w) + '</div>' +
       '<div class="cf-ko">' + esc(w.ko) + '</div>' +
-      '<div class="cf-topic">' + pad2(w.tid) + ' ' + esc(w.tname) + '</div>' +
+      (w.nu ? '<div class="cf-nu">' + esc(w.nu) + '</div>' : '') +
+      '<div class="cf-topic">' + esc(w.label || (pad2(w.tid) + ' ' + w.tname)) + '</div>' +
       (ex ? '<div class="cf-ex">' + ex + '</div>' : '') +
       '<div class="cf-meta">' +
       (w.syn ? '<span class="syn"><b>SYN</b> ' + esc(w.syn) + '</span>' : '') +
@@ -1263,7 +1314,7 @@
     if (!w) return '';
     return '<div class="wli">' +
       '<div class="wl-h"><b>' + esc(w.w) + '</b><span class="pos">' + esc(w.pos) + '</span>' +
-      '<span class="t">' + pad2(w.tid) + ' ' + esc(w.tname) + '</span></div>' +
+      '<span class="t">' + esc(w.label || (pad2(w.tid) + ' ' + w.tname)) + '</span></div>' +
       '<div class="wl-k">' + esc(w.ko) + '</div>' +
       (extra ? '<div class="wl-x">' + extra + '</div>' : '') +
       '<button class="spk mini" data-say="' + esc(w.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
@@ -1288,7 +1339,7 @@
   function renderTest(scope, arg, cnt) {
     var keys = scopeKeys(scope, arg);
     var n = cnt ? parseInt(cnt, 10) : 0;
-    if (scope === 'all' || scope === 'rand') {
+    if (scope === 'all' || scope === 'rand' || scope === 'kmu') {
       keys = shuf(keys).slice(0, n > 0 ? n : 20);
     } else if (keys.length > 40) {
       keys = shuf(keys).slice(0, 40);
@@ -1500,6 +1551,224 @@
     paintHead();
   }
 
+  /* ── 국민대 소재: 분야별 배경지식 30 ────────────────────── */
+  var KM_KEY = 'rt.kmu.v1';
+  var KS = { seen: {}, known: {} };
+  try {
+    var ksRaw = localStorage.getItem(KM_KEY);
+    if (ksRaw) { var ksP = JSON.parse(ksRaw); KS.seen = ksP.seen || {}; KS.known = ksP.known || {}; }
+  } catch (e) {}
+  function kmSave() { try { localStorage.setItem(KM_KEY, JSON.stringify(KS)); } catch (e) {} }
+
+  var KF = {}, KT = {}, KOPEN = {};
+  (KMU.fields || []).forEach(function (f) { KF[f.id] = f; });
+  (KMU.topics || []).forEach(function (t) { KT[t.id] = t; });
+  function ktById(id) { return KT[id] || null; }
+
+  function escAttr(s) { return esc(s).replace(/"/g, '&quot;'); }
+  function kSentText(t) { return (t.sent || []).map(function (s) { return s.en; }).join(' '); }
+  function kSumText(t) { return (t.sum || []).join(' '); }
+
+  function kCounts() {
+    var seen = 0, known = 0, list = KMU.topics || [];
+    list.forEach(function (t) { if (KS.seen[t.id]) seen++; if (KS.known[t.id]) known++; });
+    return { seen: seen, known: known, total: list.length };
+  }
+  function kStateBtns(id) {
+    return '<button class="kck seen' + (KS.seen[id] ? ' on' : '') + '" data-kseen="' + id + '" aria-pressed="' + (KS.seen[id] ? 'true' : 'false') + '">' + (KS.seen[id] ? '✓ 봤음' : '봤음') + '</button>' +
+      '<button class="kck known' + (KS.known[id] ? ' on' : '') + '" data-kknown="' + id + '" aria-pressed="' + (KS.known[id] ? 'true' : 'false') + '">' + (KS.known[id] ? '✓ 외움' : '외움') + '</button>';
+  }
+  function kStateHTML(id) { return '<span class="kstate" data-kst="' + id + '">' + kStateBtns(id) + '</span>'; }
+  function kRefreshState(id) {
+    $$('[data-kst="' + id + '"]').forEach(function (el) { el.innerHTML = kStateBtns(id); });
+    kPaintProgress();
+  }
+  function kPaintProgress() {
+    var c = kCounts();
+    var box = document.querySelector('[data-kprog]');
+    if (!box) return;
+    box.innerHTML = '<span>봤음 <b>' + c.seen + '</b> · 외움 <b>' + c.known + '</b> / ' + c.total + '</span>' +
+      '<span class="kprogbar"><i style="width:' + Math.round(c.known / c.total * 100) + '%"></i></span>';
+  }
+
+  function kblk(n, title, inner) {
+    return '<section class="kblk"><div class="kblk-h"><span class="kblk-n">' + n + '</span><span class="kblk-t">' + title + '</span></div>' + inner + '</section>';
+  }
+
+  function kVsHTML(vs) {
+    if (!vs) return '';
+    var h = '<div class="vs"><div class="vshead"><div class="vsa">' + esc(vs.a) + '</div><div class="vsb">' + esc(vs.b) + '</div></div>';
+    (vs.rows || []).forEach(function (r) {
+      h += '<div class="vsrow"><div class="vsa"><b>' + esc(r.k) + '</b>' + esc(r.a) + '</div><div class="vsb"><b>' + esc(r.k) + '</b>' + esc(r.b) + '</div></div>';
+    });
+    return h + '</div>';
+  }
+
+  function kVocabHTML(t) {
+    var h = '<div class="vlist">';
+    (t.vocab || []).forEach(function (v, i) {
+      var vid = 'k' + t.id + ':' + (i + 1);
+      h += '<div class="vrow"><div class="vtop"><span class="vhead"><span class="vw">' + esc(v.w) + '</span><span class="vpos">' + esc(v.pos) + '</span><span class="vko">' + esc(v.ko) + '</span></span>' +
+        '<span class="vact"><button class="spk" data-say="' + escAttr(v.w) + '" aria-label="발음 듣기">' + SPK + '</button>' +
+        '<button class="spk" data-vbm="' + vid + '" aria-label="어휘 북마크" style="color:' + (S.vbm[vid] ? 'var(--amber)' : 'var(--text-3)') + ';background:' + (S.vbm[vid] ? 'var(--amber-weak)' : 'var(--surface-3)') + '">' + (S.vbm[vid] ? STAR_ON : STAR) + '</button></span></div>' +
+        '<div class="vnu">' + esc(v.nuance) + '</div>' +
+        (v.ex ? '<div class="vex">' + exHTML(v.ex, v.w) + '</div>' : '') +
+        '</div>';
+    });
+    return h + '</div>';
+  }
+
+  function kBodyHTML(t) {
+    var h = '';
+    h += kblk(1, '한 줄 정의', '<p class="kdef">' + esc(t.def) + '</p>');
+    h += kblk(2, '한국어 개념 설명', '<div class="kconc">' + (t.concept || []).map(function (s) { return '<p>' + esc(s) + '</p>'; }).join('') + '</div>');
+    h += kblk(3, 'A vs B 대립 구도', kVsHTML(t.vs));
+    h += kblk(4, '핵심 어휘 ' + (t.vocab || []).length + '개', kVocabHTML(t));
+
+    var sents = t.sent || [];
+    h += kblk(5, '영어 원문 예상 문장 ' + sents.length + '개',
+      '<div class="kengbar"><button class="btn soft sm" data-keng="' + t.id + '" aria-expanded="false">영어 문장 펼치기</button>' +
+      '<button class="btn ghost sm" data-sayen="' + escAttr(kSentText(t)) + '">' + SPK + '영어 전체 듣기</button></div>' +
+      '<div class="keng" data-kengbox="' + t.id + '" hidden>' +
+      sents.map(function (s) {
+        return '<div class="kpair"><div class="en"><button class="spk ks" data-say="' + escAttr(s.en) + '" aria-label="발음 듣기">' + SPK + '</button>' + esc(s.en) + '</div>' +
+          '<div class="ko">' + esc(s.ko) + '</div></div>';
+      }).join('') + '</div>');
+
+    h += kblk(6, '출제 포인트 · 함정', '<ul class="ktrap">' + (t.trap || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>');
+    h += kblk(7, '1분 요약', '<div class="ksum">' + (t.sum || []).map(function (s) { return '<p>' + esc(s) + '</p>'; }).join('') +
+      '<button class="btn ghost sm" data-sayko="' + escAttr(kSumText(t)) + '">' + SPK + '한국어 요약 듣기</button></div>');
+
+    h += '<div class="kact"><a class="btn soft sm" href="#/cards/kt/' + t.id + '">' + IC_CARDS + '이 소재 어휘 암기카드</a>' +
+      '<a class="btn ghost sm" href="#/test/kt/' + t.id + '">' + IC_TEST + '실전 테스트</a></div>';
+    return h;
+  }
+
+  function kCardHTML(t, open) {
+    return '<article class="kcard' + (open ? ' open' : '') + '" id="kc-' + t.id + '" data-kid="' + t.id + '">' +
+      '<button class="kc-head" data-kopen="' + t.id + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+      '<span class="kc-n">' + pad2(t.id) + '</span>' +
+      '<span class="kc-t"><b>' + esc(t.ko) + '</b><em>' + esc(t.en) + '</em></span>' +
+      '<span class="kfreq ' + (t.freq === '높음' ? 'hi' : 'mid') + '">' + esc(t.freq) + '</span>' +
+      '<span class="kc-chev" aria-hidden="true">›</span></button>' +
+      '<div class="kc-def">' + esc(t.def) + '</div>' +
+      '<div class="kc-staterow">' + kStateHTML(t.id) + '</div>' +
+      '<div class="kc-body">' + kBodyHTML(t) + '</div>' +
+      '</article>';
+  }
+
+  function renderKmu() {
+    document.body.classList.remove('studying');
+    var c = kCounts();
+    var hi = (KMU.topics || []).filter(function (t) { return t.freq === '높음'; }).length;
+    var h = '<header class="dhead kmuhead"><div class="dnum">KOOKMIN · 분야별 배경지식</div>' +
+      '<h1>국민대 소재 30</h1>' +
+      '<div class="den">개념 · A vs B · 핵심 어휘 · 영어 예상 문장</div>' +
+      '<div class="dpills"><span class="pill b">' + (KMU.fields || []).length + '개 분야</span><span class="pill">어휘 ' + KWL.length + '개</span>' +
+      '<span class="pill a">빈출 높음 ' + hi + '</span><span class="pill g">외움 ' + c.known + '/' + c.total + '</span></div>' +
+      '<div class="kprog" data-kprog></div>' +
+      '<div class="khelp">한국어 설명은 카드를 펼치면 바로 나오고, 영어 문장은 접혀 있습니다. 시험 전에는 <b>빈도 높음</b>부터 보세요. 빈도 높음은 국민대 동형·기출에 나온 소재이거나 편입 독해 단골입니다.</div>' +
+      '<div class="khelp sub">의약·질병 소재는 독해 개념 정리이며 의학적 조언이 아닙니다.</div>' +
+      '</header>';
+
+    h += '<div class="chips kchips" id="kfilters">';
+    h += '<button class="chip' + (UI.kfield === 'all' ? ' on' : '') + '" data-kfield="all">전체<span class="cnt">' + (KMU.topics || []).length + '</span></button>';
+    (KMU.fields || []).forEach(function (f) {
+      var n = (KMU.topics || []).filter(function (t) { return t.f === f.id; }).length;
+      h += '<button class="chip' + (UI.kfield === f.id ? ' on' : '') + '" data-kfield="' + f.id + '">' + esc(f.name) + '<span class="cnt">' + n + '</span></button>';
+    });
+    h += '</div>';
+
+    var list = (KMU.topics || []).filter(function (t) { return UI.kfield === 'all' || t.f === UI.kfield; });
+    if (!list.length) {
+      h += '<div class="empty"><b>해당하는 소재가 없습니다</b>필터를 풀고 다시 보세요.</div>';
+    } else {
+      if (!list.some(function (t) { return KOPEN[t.id]; })) {
+        KOPEN[list[0].id] = 1;
+        if (!KS.seen[list[0].id]) { KS.seen[list[0].id] = 1; kmSave(); }
+      }
+      if (UI.kfield === 'all') {
+        (KMU.fields || []).forEach(function (f) {
+          var ts = list.filter(function (t) { return t.f === f.id; });
+          if (!ts.length) return;
+          h += '<div class="ksec"><h3 class="ksech">' + esc(f.name) + '<i></i><span>' + ts.length + '</span></h3>';
+          ts.forEach(function (t) { h += kCardHTML(t, !!KOPEN[t.id]); });
+          h += '</div>';
+        });
+      } else {
+        list.forEach(function (t) { h += kCardHTML(t, !!KOPEN[t.id]); });
+      }
+    }
+
+    $('#app').innerHTML = h;
+    kPaintProgress();
+    topPage();
+    paintHead();
+  }
+
+  function renderKmuOne(id) {
+    var t = ktById(id);
+    if (!t) { location.hash = '#/kmu'; return; }
+    document.body.classList.remove('studying');
+    if (!KS.seen[id]) { KS.seen[id] = 1; kmSave(); }
+    var f = KF[t.f] || {};
+    var h = '<div class="backrow"><a class="back" href="#/kmu">' + BACK + '국민대 소재 30</a></div>';
+    h += '<header class="dhead"><div class="dnum">KOOKMIN · K' + pad2(t.id) + '</div><h1>' + esc(t.ko) + '</h1>' +
+      '<div class="den">' + esc(t.en) + '</div>' +
+      '<div class="dpills"><span class="pill b">' + esc(f.name || '') + '</span><span class="pill ' + (t.freq === '높음' ? 'a' : '') + '">빈도 ' + esc(t.freq) + '</span></div>' +
+      '<div class="kc-staterow">' + kStateHTML(t.id) + '</div></header>';
+    h += '<section class="sec">' + kBodyHTML(t) + '</section>';
+    h += '<div class="backrow" style="margin-top:18px">';
+    if (ktById(id - 1)) h += '<a class="back" href="#/kmu/' + (id - 1) + '">‹ 이전 소재</a>';
+    if (ktById(id + 1)) h += '<a class="back" href="#/kmu/' + (id + 1) + '" style="margin-left:auto">다음 소재 ›</a>';
+    h += '</div>';
+    $('#app').innerHTML = h;
+    topPage();
+    paintHead();
+  }
+
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest && ev.target.closest('[data-kfield],[data-kopen],[data-kseen],[data-kknown],[data-keng]');
+    if (!el) return;
+    if (el.hasAttribute('data-kfield')) { UI.kfield = el.getAttribute('data-kfield'); renderKmu(); return; }
+    if (el.hasAttribute('data-kopen')) {
+      var card = el.closest('.kcard');
+      if (!card) return;
+      var kid = +el.getAttribute('data-kopen');
+      var open = !card.classList.contains('open');
+      card.classList.toggle('open', open);
+      el.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        KOPEN[kid] = 1;
+        if (!KS.seen[kid]) { KS.seen[kid] = 1; kmSave(); kRefreshState(kid); }
+      } else delete KOPEN[kid];
+      return;
+    }
+    if (el.hasAttribute('data-kseen')) {
+      var sid = +el.getAttribute('data-kseen');
+      if (KS.seen[sid]) { delete KS.seen[sid]; delete KS.known[sid]; }
+      else KS.seen[sid] = 1;
+      kmSave(); kRefreshState(sid);
+      return;
+    }
+    if (el.hasAttribute('data-kknown')) {
+      var nid = +el.getAttribute('data-kknown');
+      if (KS.known[nid]) delete KS.known[nid];
+      else { KS.known[nid] = 1; KS.seen[nid] = 1; }
+      kmSave(); kRefreshState(nid);
+      return;
+    }
+    if (el.hasAttribute('data-keng')) {
+      var box = document.querySelector('[data-kengbox="' + el.getAttribute('data-keng') + '"]');
+      if (!box) return;
+      var show = box.hidden;
+      box.hidden = !show;
+      el.setAttribute('aria-expanded', show ? 'true' : 'false');
+      el.textContent = show ? '영어 문장 접기' : '영어 문장 펼치기';
+      return;
+    }
+  });
+
   /* ── 키보드 ────────────────────────────────────────────── */
   document.addEventListener('keydown', function (e) {
     if (!CARD || cardBusy) return;
@@ -1541,18 +1810,27 @@
     window.scrollTo(0, 0);
     if (p[0] !== 'cards') CARD = null;
     if (p[0] !== 'test') TEST = null;
+    paintTabs(p);
     if (p[0] === 't' && p[1]) renderTopic(+p[1], p[3]);
     else if (p[0] === 'vocab') renderVocabAll();
     else if (p[0] === 'wrong') renderWrong();
     else if (p[0] === 'conn') renderConn();
     else if (p[0] === 'study') renderStudy(p[1]);
+    else if (p[0] === 'kmu') { if (p[1]) renderKmuOne(+p[1]); else renderKmu(); }
     else if (p[0] === 'cards') renderCards(p[1] || 'all', p[2]);
     else if (p[0] === 'test') {
-      var cnt = (p[1] === 'all' || p[1] === 'rand') ? (p[2] || null) : null;
-      renderTest(p[1] || 'all', p[1] === 't' ? p[2] : null, cnt);
+      var cnt = (p[1] === 'all' || p[1] === 'rand' || p[1] === 'kmu') ? (p[2] || null) : null;
+      renderTest(p[1] || 'all', (p[1] === 't' || p[1] === 'kt') ? p[2] : null, cnt);
     }
     else if (p[0] === 'review') renderReview();
     else renderList();
+  }
+
+  function paintTabs(p) {
+    var cur = p[0] === 'kmu' ? 'kmu' : ((p[0] === 'cards' || p[0] === 'test' || p[0] === 'study' || p[0] === 'review') ? 'study' : 'main');
+    $$('[data-ktab]').forEach(function (a) {
+      a.classList.toggle('on', a.getAttribute('data-ktab') === cur);
+    });
   }
 
   window.addEventListener('hashchange', route);

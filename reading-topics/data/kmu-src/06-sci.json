@@ -1,0 +1,120 @@
+{
+  "topics": [
+    {
+      "id": 16,
+      "f": "sci",
+      "ko": "자연선택·수렴진화·공생",
+      "en": "Natural Selection, Convergent Evolution, and Symbiosis",
+      "freq": "높음",
+      "def": "환경에 더 잘 맞는 개체가 더 많이 번식해 형질이 퍼지는 것이 자연선택이고, 다른 계통이 비슷한 해법에 도달하는 것이 수렴진화, 서로 이득을 주고받는 관계가 공생이다.",
+      "concept": [
+        "자연선택(natural selection)은 다윈이 1859년 『종의 기원』에서 정리한 원리다. 개체마다 차이가 있고, 그 차이가 유전되며, 환경에 따라 번식 성공률이 다르면 형질의 비율이 달라진다.",
+        "'적자생존'이라는 말은 오해를 부른다. 강한 자가 아니라 그 환경에 더 잘 맞는 자가 남는다. 목적도 없고 더 나은 쪽으로 나아가는 진보도 없다.",
+        "수렴진화(convergent evolution)는 서로 다른 계통이 비슷한 환경에서 비슷한 형질을 따로 진화시키는 것이다. 눈, 날개, 유선형 몸이 대표적이다.",
+        "이때 생긴 구조를 상사(analogous) 구조라 한다. 기능은 같지만 기원이 다르다. 새의 날개와 곤충의 날개, 돌고래와 상어의 체형이 그렇다.",
+        "반대로 상동(homologous) 구조는 공통 조상에서 물려받은 같은 구조다. 사람의 팔, 고래의 지느러미, 박쥐의 날개 뼈는 뼈의 배열이 닮았다.",
+        "공생(symbiosis)은 서로 다른 종이 오래 함께 사는 관계다. 둘 다 이득이면 상리공생, 한쪽만 이득이면 편리공생, 한쪽이 해를 입으면 기생이다.",
+        "지의류는 곰팡이와 조류의 결합이고, 식물 뿌리와 곰팡이의 균근도 서로 영양을 주고받는다. 진핵세포의 미토콘드리아는 세균이 세포 안으로 들어온 내공생에서 출발했다는 설명이 널리 지지된다.",
+        "논쟁도 있다. 자연선택이 작동하는 단위가 유전자인지 개체인지, 집단선택을 어디까지 인정할지, 후성유전학이 진화 설명을 얼마나 바꾸는지는 계속 논의된다. 다만 변이·유전·차등 번식이라는 뼈대는 확립되어 있다."
+      ],
+      "vs": {
+        "a": "상동 (homology)",
+        "b": "상사 (analogy)",
+        "rows": [
+          { "k": "기원", "a": "공통 조상의 같은 구조", "b": "서로 다른 조상에서 따로 진화" },
+          { "k": "예", "a": "사람 팔·고래 지느러미·박쥐 날개 뼈", "b": "새 날개·곤충 날개, 돌고래·상어 체형" },
+          { "k": "말해 주는 것", "a": "계통이 가깝다는 것", "b": "비슷한 환경이 비슷한 해법을 낳았다는 것" }
+        ]
+      },
+      "vocab": [
+        { "w": "variation", "pos": "n.", "ko": "변이, 개체차", "nuance": "같은 종 안에서도 조금씩 다른 것", "ex": "Natural selection can only work on variation that already exists.", "syn": "difference, diversity" },
+        { "w": "inherit", "pos": "v.", "ko": "물려받다", "nuance": "부모에게서 이어받는", "ex": "Traits that are not inherited cannot spread through a population.", "syn": "receive, pass down" },
+        { "w": "reproduction", "pos": "n.", "ko": "번식", "nuance": "다음 세대를 남기는 일", "ex": "Success is measured by reproduction, not by survival alone.", "syn": "breeding, propagation" },
+        { "w": "adaptation", "pos": "n.", "ko": "적응, 적응 형질", "nuance": "환경에 맞춰 생긴 변화", "ex": "The thick coat is an adaptation to a colder climate.", "syn": "adjustment, fit" },
+        { "w": "lineage", "pos": "n.", "ko": "계통, 혈통", "nuance": "이어져 내려오는 갈래", "ex": "Two lineages can arrive at the same solution independently.", "syn": "ancestry, descent" },
+        { "w": "analogous", "pos": "adj.", "ko": "유사한, 기능이 같은", "nuance": "겉과 쓰임은 닮았지만 기원이 다른", "ex": "A bird's wing and a fly's wing are analogous structures.", "syn": "comparable, similar" },
+        { "w": "homologous", "pos": "adj.", "ko": "상동의, 기원이 같은", "nuance": "같은 뼈에서 출발한", "ex": "The human arm and the whale flipper are homologous.", "syn": "corresponding, same-origin" },
+        { "w": "mutualism", "pos": "n.", "ko": "상리공생", "nuance": "둘 다 이득을 보는 동거", "ex": "The partnership between flowers and bees is a classic mutualism.", "syn": "cooperation, reciprocal benefit" },
+        { "w": "parasite", "pos": "n.", "ko": "기생생물", "nuance": "남의 몸에 붙어 사는 쪽", "ex": "A parasite can be fitter than its host without being stronger.", "syn": "hanger-on, freeloader" },
+        { "w": "symbiosis", "pos": "n.", "ko": "공생", "nuance": "다른 종이 오래 함께 사는 관계", "ex": "Symbiosis ranges from mutual benefit to one-sided harm.", "syn": "coexistence, partnership" },
+        { "w": "evolve", "pos": "v.", "ko": "진화하다", "nuance": "세대를 거치며 형질이 바뀌는", "ex": "Species evolve in response to pressures, not toward a goal.", "syn": "develop, change over time" },
+        { "w": "trait", "pos": "n.", "ko": "형질, 특징", "nuance": "유전되어 나타나는 성질", "ex": "A trait that raises survival may lower reproduction, and vice versa.", "syn": "characteristic, feature" }
+      ],
+      "sent": [
+        { "en": "Natural selection has no goal; it is simply the uneven survival of variants that already exist.", "ko": "자연선택에는 목적이 없다. 이미 존재하는 변이들이 고르지 않게 살아남는 것뿐이다." },
+        { "en": "The wings of a bat and the wings of a moth do the same job but were built from different parts, which is why they are analogous rather than homologous.", "ko": "박쥐의 날개와 나방의 날개는 같은 일을 하지만 다른 부위에서 만들어졌다. 그래서 상동이 아니라 상사 구조다." },
+        { "en": "Lichens are a partnership: a fungus provides shelter, and an alga supplies sugar.", "ko": "지의류는 동업이다. 곰팡이는 거처를 주고 조류는 당을 공급한다." },
+        { "en": "Fitness is measured in offspring, not in strength, which is why a parasite can be fitter than a lion.", "ko": "적합도는 힘이 아니라 남긴 자손으로 재므로, 기생생물이 사자보다 적합할 수 있다." }
+      ],
+      "trap": [
+        "자연선택을 '강한 자가 살아남는다'로 요약한 선지는 오답이다. 환경에 더 잘 맞는 자가 남는다.",
+        "수렴진화와 상동을 뒤바꾼 선지가 단골 함정이다. 수렴은 다른 조상에서 같은 기능, 상동은 같은 조상에서 다른 기능이다.",
+        "진화를 '더 복잡하고 우월해지는 과정'으로 쓴 선지도 오독이다. 방향도 목적도 없다."
+      ],
+      "sum": [
+        "자연선택은 변이·유전·차등 번식이라는 세 조건이 맞물려 형질의 비율을 바꾸는 과정이다.",
+        "수렴진화는 다른 계통이 비슷한 환경에서 같은 해법에 이르는 것이고, 그 결과가 상사 구조다.",
+        "공생은 이득과 해악의 스펙트럼 위에 있고, 진화는 목적이나 진보를 향하지 않는다.",
+        "지문은 대개 '강자 생존'이라는 통념을 '환경 적합'으로 바로잡는 결론을 낸다."
+      ]
+    },
+    {
+      "id": 17,
+      "f": "sci",
+      "ko": "패러다임 전환·반증가능성·귀납의 문제",
+      "en": "Paradigm Shifts, Falsifiability, and the Problem of Induction",
+      "freq": "높음",
+      "def": "한 시대의 과학이 공유하는 틀이 패러다임이고, 위기 뒤에 그것이 통째로 바뀌는 것이 패러다임 전환이다. 반증가능성은 좋은 이론의 조건, 귀납의 문제는 관찰로 법칙을 확정할 수 없다는 난점이다.",
+      "concept": [
+        "토머스 쿤은 1962년 『과학혁명의 구조』에서 과학이 패러다임(paradigm)이라는 공유된 틀 안에서 문제를 푸는 활동이라고 보았다.",
+        "정상과학(normal science)은 그 틀을 의심하지 않고 퍼즐을 푼다. 그런데 틀에 맞지 않는 변칙(anomaly)이 쌓이면 위기가 되고, 결국 새 패러다임으로 교체된다.",
+        "천동설에서 지동설로, 뉴턴 역학에서 상대성이론으로의 전환이 대표적 사례다.",
+        "쿤은 전환이 순수한 논리만으로 이뤄지지 않는다고 보았다. 패러다임 사이에는 공약불가능성(incommensurability)이 있어 문제와 기준 자체가 달라진다는 것이다. 이 점이 상대주의 논쟁을 불렀다.",
+        "칼 포퍼는 좋은 이론의 조건을 반증가능성(falsifiability)에서 찾았다. 어떤 관측으로도 반박될 수 없는 이론은 과학이 아니라는 것이다.",
+        "포퍼는 사례를 아무리 많이 모아도 법칙을 증명할 수 없다고 보았다. 그래서 확인보다 반증을 중시했고, 정신분석이나 점성술을 이 기준으로 비판했다.",
+        "귀납의 문제(problem of induction)는 흄이 제기한 난점이다. 지금까지 해가 떴다는 사실이 내일도 뜬다는 것을 논리적으로 보장하지는 않는다. 검은 백조가 나타나기 전까지 모든 백조는 희다는 명제가 그렇다.",
+        "쿤과 포퍼는 자주 대립 구도로 출제된다. 쿤은 역사와 공동체를, 포퍼는 논리와 방법을 앞세운다. 현대 과학철학은 단일 기준보다 재현성과 통계적 추론 같은 실천 문제로 범위를 넓혔다."
+      ],
+      "vs": {
+        "a": "포퍼: 반증 가능성",
+        "b": "쿤: 패러다임과 혁명",
+        "rows": [
+          { "k": "과학의 기준", "a": "반증될 수 있는가", "b": "공동체가 공유하는 틀 안에서 문제를 푸는가" },
+          { "k": "변화의 방식", "a": "가설을 반증하며 점진적으로 수정", "b": "위기 뒤 패러다임이 통째로 교체" },
+          { "k": "판단의 근거", "a": "논리와 실험", "b": "역사와 공동체의 합의" }
+        ]
+      },
+      "vocab": [
+        { "w": "paradigm", "pos": "n.", "ko": "패러다임, 공유된 틀", "nuance": "한 시대가 당연하게 여기는 사고의 얼개", "ex": "A paradigm tells scientists what counts as a good question.", "syn": "framework, model" },
+        { "w": "falsify", "pos": "v.", "ko": "거짓으로 드러내다, 논파하다", "nuance": "관측으로 이론을 무너뜨리는", "ex": "A theory that no observation could falsify is not testable.", "syn": "disprove, refute" },
+        { "w": "hypothesis", "pos": "n.", "ko": "가설", "nuance": "검증을 기다리는 잠정적 설명", "ex": "The hypothesis made a prediction that could be checked.", "syn": "proposition, supposition" },
+        { "w": "empirical", "pos": "adj.", "ko": "경험적인, 관측에 기반한", "nuance": "이론이 아니라 실제 관측에서 온", "ex": "The claim must be settled by empirical evidence, not by preference.", "syn": "observational, experimental" },
+        { "w": "revolution", "pos": "n.", "ko": "혁명, 근본적 전환", "nuance": "틀이 통째로 뒤집히는 변화", "ex": "Kuhn called the change a revolution because the questions themselves changed.", "syn": "upheaval, transformation" },
+        { "w": "skeptic", "pos": "n.", "ko": "회의론자", "nuance": "쉽게 믿지 않고 따지는 사람", "ex": "A skeptic asks what evidence would change the claim.", "syn": "doubter, questioner" },
+        { "w": "criterion", "pos": "n.", "ko": "기준", "nuance": "가름하는 잣대", "ex": "Falsifiability was offered as a criterion of science.", "syn": "standard, test" },
+        { "w": "demarcation", "pos": "n.", "ko": "경계 긋기, 구분", "nuance": "과학과 비과학을 나누는 일", "ex": "The demarcation problem asks where science ends and pseudoscience begins.", "syn": "boundary, division" },
+        { "w": "tentative", "pos": "adj.", "ko": "잠정적인, 임시의", "nuance": "확정되지 않아 바뀔 수 있는", "ex": "Scientific conclusions are tentative and open to revision.", "syn": "provisional, unconfirmed" },
+        { "w": "refutation", "pos": "n.", "ko": "논파, 반박", "nuance": "틀렸음을 보여 주는 논거", "ex": "One clean refutation outweighs a hundred confirmations.", "syn": "disproof, rebuttal" },
+        { "w": "generalize", "pos": "v.", "ko": "일반화하다", "nuance": "사례 몇 개로 넓게 말하는", "ex": "It is risky to generalize from a single laboratory result.", "syn": "extrapolate, universalize" },
+        { "w": "premise", "pos": "n.", "ko": "전제", "nuance": "결론을 받치고 있는 출발점", "ex": "The argument rests on a premise that the experiments never tested.", "syn": "assumption, basis" }
+      ],
+      "sent": [
+        { "en": "Popper argued that a theory which cannot be contradicted by any possible observation explains nothing.", "ko": "포퍼는 어떤 관측으로도 반박될 수 없는 이론은 아무것도 설명하지 못한다고 주장했다." },
+        { "en": "Kuhn noticed that scientists spend most of their time solving puzzles inside a framework they never question.", "ko": "쿤은 과학자들이 대부분의 시간을 의심하지 않는 틀 안에서 퍼즐을 푸는 데 쓴다는 점을 알아차렸다." },
+        { "en": "The problem of induction is that no number of white swans proves that the next swan will not be black.", "ko": "귀납의 문제는 아무리 많은 흰 백조를 보아도 다음 백조가 검지 않다는 것을 증명하지 못한다는 것이다." },
+        { "en": "A paradigm shift is not a single experiment but a slow accumulation of results that the old framework can no longer absorb.", "ko": "패러다임 전환은 실험 하나가 아니라, 옛 틀이 더는 흡수하지 못하는 결과가 천천히 쌓인 결과다." }
+      ],
+      "trap": [
+        "패러다임 전환을 '새 사실 하나가 발견되어 즉시 바뀌는 것'으로 설명한 선지는 오답이다. 변칙의 축적과 위기가 조건이다.",
+        "반증가능성을 '이론이 틀렸다는 증거'로만 읽은 선지도 함정이다. 반증될 수 있는 형태여야 과학이라는 기준이다.",
+        "귀납의 문제를 '관찰이 부정확하다'는 문제로 바꾼 선지는 벗어난다. 관찰에서 법칙을 확정할 수 없다는 논리 문제다."
+      ],
+      "sum": [
+        "쿤의 패러다임은 과학 공동체가 공유하는 틀이고, 변칙이 쌓이면 위기를 거쳐 교체된다.",
+        "포퍼는 반증될 수 없는 이론은 과학이 아니라고 보아 기준을 논리에서 찾았다.",
+        "흄의 귀납 문제는 관찰이 아무리 많아도 미래를 보장하지 않는다는 난점이다.",
+        "지문은 대개 '과학은 확실한 지식의 쌓기'라는 통념을 흔드는 쪽으로 결론을 낸다."
+      ]
+    }
+  ]
+}

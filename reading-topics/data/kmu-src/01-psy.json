@@ -1,0 +1,176 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "f": "psy",
+      "ko": "확증편향·인지부조화",
+      "en": "Confirmation Bias & Cognitive Dissonance",
+      "freq": "높음",
+      "def": "내 생각과 맞는 증거만 골라 보는 습관이 확증편향이고, 서로 어긋나는 두 생각을 함께 들 때 생기는 불편이 인지부조화다.",
+      "concept": [
+        "확증편향(confirmation bias)은 자기 생각과 맞는 정보는 쉽게 받아들이고, 어긋나는 정보는 의심하고 무시하는 경향이다.",
+        "영국 심리학자 피터 와슨(Peter Wason)의 1960년대 실험에서 사람들은 숫자 규칙을 맞힐 때 규칙에 맞는 사례만 더 확인하고, 규칙을 깨뜨릴 사례는 거의 시도하지 않았다.",
+        "그래서 정보를 많이 모아도 확신은 줄지 않는다. 같은 자료를 양쪽이 서로 다르게 읽으면 판단은 오히려 더 굳는다.",
+        "인지부조화(cognitive dissonance)는 리언 페스팅거(Leon Festinger)가 1957년에 정리한 개념으로, 내 행동과 내 믿음이 어긋날 때 느끼는 불편한 긴장이다.",
+        "사람은 이 긴장을 줄이려고 믿음을 바꾸거나 행동을 바꾸거나, 아니면 행동을 그럴듯하게 합리화한다. 보통은 바꾸기 쉬운 쪽인 해석을 손본다.",
+        "1959년 페스팅거와 칼스미스의 실험에서 지루한 일을 하고 1달러를 받은 사람들이 20달러를 받은 사람들보다 그 일을 더 재미있다고 평가했다.",
+        "두 개념은 함께 움직인다. 확증편향은 들어오는 정보를 걸러 내고, 인지부조화는 그렇게 걸러 낸 결론이 편하도록 등을 밀어 준다.",
+        "그래서 토론에서 이기려고 자료를 모으기보다, 내 주장이 틀렸다면 어떤 증거가 나와야 하는지 먼저 정하는 편이 판단을 바꾸는 데 낫다."
+      ],
+      "vs": {
+        "a": "확증편향 (confirmation bias)",
+        "b": "반증 추구 (falsification)",
+        "rows": [
+          { "k": "찾는 증거", "a": "내 주장과 맞는 사례", "b": "내 주장이 틀렸음을 보여 줄 사례" },
+          { "k": "정보가 늘면", "a": "확신이 더 강해짐", "b": "가설의 범위가 좁혀짐" },
+          { "k": "마음의 상태", "a": "편안하지만 틀릴 수 있음", "b": "불편하지만 정확해짐" }
+        ]
+      },
+      "vocab": [
+        { "w": "dissonance", "pos": "n.", "ko": "어긋남, 불협화음", "nuance": "소리가 안 맞듯 생각과 행동이 부딪히는 느낌", "ex": "The discomfort of dissonance is often relieved by changing the story rather than the behavior.", "syn": "conflict, discord" },
+        { "w": "rationalize", "pos": "v.", "ko": "그럴듯하게 합리화하다", "nuance": "틀린 걸 인정하는 대신 이유를 붙여 넘기는 쪽", "ex": "Smokers rationalize the risk by pointing to an uncle who lived to ninety.", "syn": "justify, excuse" },
+        { "w": "justification", "pos": "n.", "ko": "정당화, 변명거리", "nuance": "행동을 한 뒤에 붙이는 이유", "ex": "The smaller fee gave subjects a weaker justification for saying they had enjoyed a boring task.", "syn": "defense, rationale" },
+        { "w": "conviction", "pos": "n.", "ko": "굳은 믿음, 신념", "nuance": "증거보다 감정에 가까운 단단함", "ex": "More evidence can harden a conviction instead of testing it.", "syn": "certainty, belief" },
+        { "w": "scrutinize", "pos": "v.", "ko": "꼼꼼히 따져 보다", "nuance": "의심스러운 쪽을 돋보기로 들여다보는 것", "ex": "We scrutinize studies that contradict us and skim the ones that agree.", "syn": "examine, inspect" },
+        { "w": "selective", "pos": "adj.", "ko": "골라 보는, 선별적인", "nuance": "전부 보지 않고 마음에 드는 것만 고르는", "ex": "Selective reading produces confident people with narrow information.", "syn": "discriminating, partial" },
+        { "w": "disconfirm", "pos": "v.", "ko": "반증하다, 틀렸음을 보이다", "nuance": "가설을 무너뜨리는 쪽으로 확인하는 일", "ex": "Good researchers look for evidence that would disconfirm their favorite explanation.", "syn": "refute, contradict" },
+        { "w": "inconsistency", "pos": "n.", "ko": "앞뒤가 맞지 않음", "nuance": "말과 행동 사이의 틈", "ex": "The experiment created an inconsistency between what subjects did and what they believed.", "syn": "discrepancy, mismatch" },
+        { "w": "dismissive", "pos": "adj.", "ko": "일축하는, 무시하는", "nuance": "검토도 없이 손사래 치는 태도", "ex": "A dismissive reply to criticism is often a sign of a closed conclusion.", "syn": "disdainful, scornful" },
+        { "w": "self-serving", "pos": "adj.", "ko": "자기에게 유리한 쪽으로 해석하는", "nuance": "결과가 나에게 좋게 기울도록 읽는", "ex": "Self-serving interpretation turns every ambiguous result into support.", "syn": "biased, convenient" },
+        { "w": "entrenched", "pos": "adj.", "ko": "굳어진, 뿌리내린", "nuance": "파고들어 고치기 어려울 만큼 자리 잡은", "ex": "Once a belief is entrenched, contrary facts feel like personal attacks.", "syn": "deep-rooted, ingrained" },
+        { "w": "warrant", "pos": "v.", "ko": "근거가 되다", "nuance": "그 결론을 끌어낼 만한 이유가 되다", "ex": "A single anecdote does not warrant a general claim about human nature.", "syn": "justify, merit" }
+      ],
+      "sent": [
+        { "en": "People do not collect evidence; they collect reassurance. Given a free hour online, most of us read the article that agrees with us and skip the one that does not.", "ko": "사람들은 증거를 모으는 게 아니라 위안을 모은다. 온라인에서 자유 시간이 한 시간 생기면, 대부분은 자기 의견에 동의하는 글을 읽고 아닌 글은 건너뛴다." },
+        { "en": "In Wason's number task, subjects tested only triples that fitted their guess, so the rule they never tried to break was the rule they never found.", "ko": "와슨의 숫자 과제에서 피험자들은 자기 추측에 맞는 세 숫자만 시험했다. 그래서 깨뜨리려 하지 않은 규칙은 끝내 찾지 못한 규칙이 되었다." },
+        { "en": "Festinger argued that when belief and behavior collide, it is usually belief that gives way, but only enough to keep the behavior intact.", "ko": "페스팅거는 믿음과 행동이 부딪히면 보통 믿음이 물러난다고 보았다. 다만 행동을 그대로 유지할 만큼만 물러난다." },
+        { "en": "The uncomfortable implication is that more information does not correct a closed mind; it merely gives the closed mind more material to sort.", "ko": "불편한 함의는 정보가 많아진다고 닫힌 마음이 고쳐지지 않는다는 것이다. 닫힌 마음에 분류할 재료만 더 늘어난다." }
+      ],
+      "trap": [
+        "인지부조화를 '논리적 모순'이나 '지능 부족'으로 설명한 선지는 오답이다. 핵심은 믿음과 행동이 어긋날 때 생기는 정서적 불편이다.",
+        "확증편향을 '정보가 부족해서 생기는 착각'으로 푼 선지도 함정이다. 정보가 많아도 편향은 남는다.",
+        "실험 결과를 '사람은 항상 자기 이익을 계산한다'로 일반화한 선지는 과잉 해석이다. 실험은 합리화의 방향을 보여 줄 뿐이다."
+      ],
+      "sum": [
+        "확증편향은 내 편 증거만 골라 보는 습관이고, 인지부조화는 믿음과 행동이 어긋날 때 생기는 불편이다.",
+        "사람은 그 불편을 없애려고 해석을 바꾸고 행동을 합리화하며, 정보가 늘어도 확신은 오히려 굳는다.",
+        "그래서 판단을 바꾸는 힘은 자료의 양이 아니라 스스로 반증할 용기에서 나온다.",
+        "시험 지문은 대개 '정보가 많아질수록 확신이 세진다'는 역설을 결론으로 둔다."
+      ]
+    },
+    {
+      "id": 2,
+      "f": "psy",
+      "ko": "프레이밍·넛지",
+      "en": "Framing Effects & Nudges",
+      "freq": "높음",
+      "def": "같은 사실도 어떻게 제시하느냐에 따라 판단이 달라지는 것이 프레이밍이고, 선택의 구조를 바꿔 더 나은 쪽으로 살짝 미는 것이 넛지다.",
+      "concept": [
+        "프레이밍 효과(framing effect)는 내용은 같고 표현만 다른 두 문장이 서로 다른 선택을 낳는 현상이다.",
+        "1981년 트버스키와 카너먼의 '아시아 질병 문제'에서 같은 정책을 '100명이 살아남는다'고 하면 확실한 안을, '100명이 죽는다'고 하면 도박적인 안을 더 많이 골랐다.",
+        "넛지(nudge)는 선택을 금지하거나 강요하지 않고, 기본값(default)이나 안내 문구 같은 장치로 행동을 바꾸는 설계다. 리처드 세일러와 캐스 선스타인이 2008년에 이 이름을 널리 퍼뜨렸다.",
+        "대표 사례가 장기 기증 동의 방식이다. 직접 동의해야 기증자가 되는 나라보다, 싫으면 빼겠다고 해야 하는 나라에서 동의율이 훨씬 높다.",
+        "넛지는 벌금이나 의무화와 다르고, 단순한 정보 제공과도 다르다. 선택의 자유를 남겨 둔 채 귀찮음과 기본값을 조정한다는 점이 핵심이다.",
+        "그래서 반대편에서는 두 가지를 문제 삼는다. 무엇이 좋은 선택인지 누가 정하느냐는 온정적 간섭(paternalism) 논쟁, 그리고 그 설계가 보이지 않을 수 있다는 투명성 문제다.",
+        "독해에서는 넛지를 '강제'로 읽으면 안 되고, 프레이밍을 '거짓 정보'로 읽어도 안 된다. 둘 다 사실을 바꾸지 않고 제시 구조를 바꾼다."
+      ],
+      "vs": {
+        "a": "프레이밍 (framing)",
+        "b": "넛지 (nudge)",
+        "rows": [
+          { "k": "바꾸는 것", "a": "같은 사실의 표현과 강조점", "b": "선택지의 구조와 기본값" },
+          { "k": "작동 지점", "a": "이익과 손실 중 어디에 눈이 가는가", "b": "귀찮음과 관성 중 어디서 멈추는가" },
+          { "k": "강제성", "a": "없음, 정보 제시일 뿐", "b": "없음, 선택은 그대로 남음" }
+        ]
+      },
+      "vocab": [
+        { "w": "default", "pos": "n.", "ko": "기본값, 따로 고르지 않을 때의 상태", "nuance": "아무것도 안 해도 자동으로 정해지는 쪽", "ex": "Most people keep the default because changing it costs a click.", "syn": "preset, standard" },
+        { "w": "opt-out", "pos": "n.", "ko": "빼겠다고 해야 빠지는 방식", "nuance": "가만히 있으면 포함되는 구조", "ex": "An opt-out system raises donation rates without forbidding refusal.", "syn": "automatic enrollment" },
+        { "w": "opt-in", "pos": "n.", "ko": "동의해야 들어가는 방식", "nuance": "가만히 있으면 빠져 있는 구조", "ex": "Under an opt-in rule, inertia works against participation.", "syn": "explicit consent" },
+        { "w": "salience", "pos": "n.", "ko": "눈에 띄는 정도, 두드러짐", "nuance": "기억과 판단을 끌어당기는 선명함", "ex": "Framing works by raising the salience of one feature of the choice.", "syn": "prominence, visibility" },
+        { "w": "wording", "pos": "n.", "ko": "표현, 문구", "nuance": "같은 내용을 담는 그릇의 모양", "ex": "A single change of wording shifted the majority from one option to the other.", "syn": "phrasing, formulation" },
+        { "w": "presentation", "pos": "n.", "ko": "제시 방식", "nuance": "내용이 아니라 놓는 순서와 모양", "ex": "The presentation of the same data can support opposite conclusions.", "syn": "display, arrangement" },
+        { "w": "voluntary", "pos": "adj.", "ko": "자발적인, 강제가 아닌", "nuance": "하기 싫으면 안 해도 되는", "ex": "A nudge is voluntary, but it is not neutral.", "syn": "optional, unforced" },
+        { "w": "coercive", "pos": "adj.", "ko": "강제하는, 억지로 시키는", "nuance": "거절할 수 없게 만드는 힘", "ex": "Critics confuse a nudge with a coercive rule, although the choice remains open.", "syn": "compulsory, forceful" },
+        { "w": "disclosure", "pos": "n.", "ko": "공개, 알림", "nuance": "숨기지 않고 먼저 말하는 것", "ex": "Mandatory disclosure lets consumers see the terms before they choose.", "syn": "revelation, notice" },
+        { "w": "uptake", "pos": "n.", "ko": "이용률, 받아들이는 정도", "nuance": "제도나 혜택이 실제로 쓰이는 비율", "ex": "Simplifying the form nearly doubled uptake of the benefit.", "syn": "adoption, take-up" },
+        { "w": "friction", "pos": "n.", "ko": "번거로움, 걸리는 마찰", "nuance": "하려던 일을 멈추게 하는 작은 장애물", "ex": "Removing friction is often more effective than adding incentives.", "syn": "resistance, hassle" },
+        { "w": "steer", "pos": "v.", "ko": "방향을 잡아 이끌다", "nuance": "억지로 끌지 않고 방향만 틀어 주는", "ex": "The design steers people toward the safer option without removing the other.", "syn": "guide, direct" }
+      ],
+      "sent": [
+        { "en": "Framing does not change the facts; it changes which fact the reader notices first.", "ko": "프레이밍은 사실을 바꾸지 않는다. 독자가 어느 사실을 먼저 알아차리는지를 바꾼다." },
+        { "en": "The same program, described once by the number of lives saved and once by the number of deaths, wins different majorities.", "ko": "같은 정책이 살아난 사람 수로 소개될 때와 죽은 사람 수로 소개될 때 서로 다른 다수를 얻는다." },
+        { "en": "A nudge preserves the freedom to choose badly; it merely makes the better choice the path of least resistance.", "ko": "넛지는 잘못 고를 자유를 그대로 둔다. 다만 더 나은 선택을 가장 저항이 적은 길로 만든다." },
+        { "en": "Critics ask who decides which choice is better, and whether a government that designs defaults can still call the result free.", "ko": "비판자들은 어떤 선택이 더 나은지 누가 정하느냐고 묻는다. 그리고 기본값을 설계한 정부가 그 결과를 여전히 자유라고 부를 수 있느냐고도 묻는다." }
+      ],
+      "trap": [
+        "넛지를 '금지·처벌·의무화'로 설명한 선지는 오답이다. 넛지는 선택의 자유를 남긴다.",
+        "프레이밍을 '거짓 정보를 흘리는 것'으로만 읽은 선지도 어긋난다. 사실은 그대로 두고 제시 방식을 바꾸는 것이 핵심이다.",
+        "'기본값이 행동을 바꾼다'는 결과를 '사람들이 기본값을 좋아한다'는 취향 문제로 바꾼 선지는 함정이다."
+      ],
+      "sum": [
+        "프레이밍은 같은 사실을 다르게 제시해 판단을 흔드는 것이고, 넛지는 기본값 같은 장치로 더 나은 선택을 쉽게 만드는 것이다.",
+        "둘 다 강제하지 않지만 선택의 구조를 설계하므로, 결과에 책임이 따르는 힘을 가진다.",
+        "그래서 논쟁은 효과의 크기가 아니라 누가 그 구조를 정할 권한을 갖느냐로 옮겨 간다.",
+        "시험에서는 '설명'과 '권고'를 뒤집는 선지, 넛지를 규제로 바꾸는 선지가 단골 함정이다."
+      ]
+    },
+    {
+      "id": 3,
+      "f": "psy",
+      "ko": "기억의 재구성과 목격자 기억",
+      "en": "Reconstructive Memory & Eyewitness Error",
+      "freq": "보통",
+      "def": "기억은 그대로 재생되는 녹화본이 아니라 꺼낼 때마다 다시 조립하는 장면이라, 질문 방식과 나중에 들어온 정보에 따라 내용이 바뀐다.",
+      "concept": [
+        "재구성 기억(reconstructive memory)은 기억이 저장된 영상을 재생하는 것이 아니라, 조각을 모아 그때그때 다시 만드는 과정이라는 설명이다.",
+        "엘리자베스 로프터스(Elizabeth Loftus)의 1974년 실험에서 사고 장면을 본 사람들에게 '부딪혔다'와 '박살났다'라는 동사를 다르게 써서 물었더니, 속도 추정과 깨진 유리 기억이 달라졌다.",
+        "이후 연구에서는 실제로 없었던 사건을 심어 줄 수 있다는 결과도 나왔다. 쇼핑몰에서 길을 잃었다는 이야기를 들려주자 일부 성인이 그 일을 겪었다고 '기억'했다.",
+        "목격자 오인(misidentification)은 범인을 잘못 지목하는 오류다. 무기를 오래 바라보느라 얼굴을 못 보는 무기 집중(weapon focus), 다른 인종 얼굴을 잘 구별하지 못하는 현상, 줄세우기(lineup) 절차의 압박이 원인이 된다.",
+        "미국에서 DNA 검사로 무죄가 확인된 사건들을 보면 목격자의 잘못된 지목이 큰 비중을 차지한다. 그래서 수사 절차를 바꾸자는 요구가 이어졌다.",
+        "기억은 스키마(schema), 즉 이미 가지고 있는 틀에 빈틈을 채워 넣는다. 그래서 같은 사건을 본 두 사람이 서로 다른 장면을 자신 있게 말할 수 있다.",
+        "확신과 정확성의 관계도 약하다. 목격자가 아주 확신해도 틀릴 수 있고, 그래서 확신만으로 증언의 신뢰성을 판단하면 위험하다."
+      ],
+      "vs": {
+        "a": "기억 = 재생 (replay)",
+        "b": "기억 = 재구성 (reconstruction)",
+        "rows": [
+          { "k": "저장 방식", "a": "장면이 영상처럼 통째로 저장됨", "b": "조각으로 남아 인출 때마다 조립됨" },
+          { "k": "질문의 영향", "a": "없음, 꺼내기만 하면 됨", "b": "질문의 표현이 기억 내용을 바꿈" },
+          { "k": "확신과 정확성", "a": "확신하면 정확함", "b": "확신해도 틀릴 수 있음" }
+        ]
+      },
+      "vocab": [
+        { "w": "recall", "pos": "v.", "ko": "떠올리다, 기억해 내다", "nuance": "저장된 것을 다시 불러오는 행위", "ex": "Witnesses recall the same event differently after each retelling.", "syn": "remember, retrieve" },
+        { "w": "retrieval", "pos": "n.", "ko": "인출, 기억을 꺼내는 일", "nuance": "창고에서 물건을 꺼내는 과정", "ex": "Retrieval is a rebuilding process, not a playback.", "syn": "recall, recovery" },
+        { "w": "distort", "pos": "v.", "ko": "왜곡하다", "nuance": "원래 모양에서 비뚤어지게 바꾸는", "ex": "Leading questions distort memory without the witness noticing.", "syn": "twist, deform" },
+        { "w": "contaminate", "pos": "v.", "ko": "오염시키다", "nuance": "다른 것이 섞여 순수함이 깨지는", "ex": "Discussing the case with other witnesses can contaminate memory.", "syn": "taint, pollute" },
+        { "w": "suggestive", "pos": "adj.", "ko": "암시적인, 넌지시 이끄는", "nuance": "답을 슬쩍 알려 주는 듯한", "ex": "The interviewer asked suggestive questions that supplied the missing detail.", "syn": "leading, evocative" },
+        { "w": "lineup", "pos": "n.", "ko": "목격자 식별 줄세우기", "nuance": "용의자들 사이에서 골라내게 하는 절차", "ex": "A fair lineup does not tell the witness who the suspect is.", "syn": "identification parade" },
+        { "w": "eyewitness", "pos": "n.", "ko": "목격자", "nuance": "직접 본 사람이라는 무게가 붙은 말", "ex": "Eyewitness testimony feels more reliable than it is.", "syn": "observer, witness" },
+        { "w": "misidentification", "pos": "n.", "ko": "잘못 지목함", "nuance": "범인으로 엉뚱한 사람을 고르는 오류", "ex": "Misidentification is a leading cause of wrongful conviction.", "syn": "mistaken identity" },
+        { "w": "implant", "pos": "v.", "ko": "(기억을) 심다", "nuance": "없던 장면을 머릿속에 박아 넣는", "ex": "Researchers can implant a false memory with a few suggestive interviews.", "syn": "instill, embed" },
+        { "w": "schema", "pos": "n.", "ko": "도식, 머릿속의 틀", "nuance": "빈틈을 채우는 익숙한 얼개", "ex": "A schema fills gaps in memory with what usually happens.", "syn": "framework, pattern" },
+        { "w": "fabricate", "pos": "v.", "ko": "꾸며 내다, 지어내다", "nuance": "없는 것을 그럴듯하게 만드는", "ex": "The mind can fabricate details without any intent to deceive.", "syn": "invent, concoct" },
+        { "w": "confidence", "pos": "n.", "ko": "자신 있음, 확신하는 마음", "nuance": "맞다고 느끼는 강도이지 정확성은 아님", "ex": "Confidence and accuracy are only loosely connected in eyewitness reports.", "syn": "assurance, certainty" }
+      ],
+      "sent": [
+        { "en": "Memory is not a recording but a reconstruction, assembled from fragments each time it is recalled.", "ko": "기억은 녹화본이 아니라 재구성이다. 떠올릴 때마다 조각을 모아 다시 조립한다." },
+        { "en": "In Loftus and Palmer's study, the verb used in a question changed not only speed estimates but whether subjects remembered broken glass.", "ko": "로프터스와 파머의 연구에서 질문에 쓴 동사는 속도 추정뿐 아니라 피험자가 깨진 유리를 기억하는지까지 바꾸었다." },
+        { "en": "The confidence of an eyewitness is a poor guide to accuracy, which is why courts are urged to weigh procedure as much as certainty.", "ko": "목격자의 확신은 정확성을 가늠하는 데 믿을 만한 지표가 아니다. 그래서 법정에는 확신만큼 절차도 따져 보라는 요구가 이어진다." },
+        { "en": "Because every retelling is also an edit, an interview conducted with leading questions can create the very memory it is trying to recover.", "ko": "모든 재진술이 편집이기도 하므로, 유도 질문으로 진행한 면담은 찾으려던 기억을 새로 만들어 낼 수 있다." }
+      ],
+      "trap": [
+        "'기억은 한 번 저장되면 변하지 않는다'를 전제로 깔은 선지는 오답이다. 재구성과 오염이 핵심이다.",
+        "확신이 강한 목격자를 곧 정확한 목격자로 등치한 선지도 함정이다. 확신과 정확성의 상관은 약하다.",
+        "재구성을 '의도적 거짓말'이나 '조작된 증언'으로 읽은 선지는 개념을 벗어난다. 기억은 의도 없이도 틀어진다."
+      ],
+      "sum": [
+        "기억은 저장된 영상이 아니라 꺼낼 때마다 다시 조립하는 장면이다.",
+        "질문의 표현, 다른 목격자와의 대화, 머릿속 틀이 빈틈을 채우면서 내용이 바뀐다.",
+        "그래서 목격자의 확신은 정확성의 증거가 아니며, 수사와 재판은 절차를 의심해야 한다.",
+        "지문은 대개 '기억의 확신'과 '기억의 정확성'을 갈라 놓는 결론으로 끝난다."
+      ]
+    }
+  ]
+}

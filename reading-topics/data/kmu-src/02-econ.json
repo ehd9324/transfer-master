@@ -1,0 +1,177 @@
+{
+  "topics": [
+    {
+      "id": 4,
+      "f": "econ",
+      "ko": "손실회피·매몰비용·닻 내림",
+      "en": "Loss Aversion, Sunk Cost, and Anchoring",
+      "freq": "높음",
+      "def": "같은 크기의 이익보다 손실이 더 아프게 느껴지는 것이 손실회피이고, 이미 쓴 돈에 매달리는 것이 매몰비용, 처음 본 숫자에 판단이 끌리는 것이 닻 내림이다.",
+      "concept": [
+        "손실회피(loss aversion)는 카너먼과 트버스키가 1979년에 내놓은 전망 이론(prospect theory)의 핵심 개념이다.",
+        "사람은 최종 재산의 절대적인 크기보다 지금 가진 것에서 얼마나 늘고 줄었는지를 기준으로 판단하며, 같은 크기의 손실을 이익보다 더 크게 느낀다.",
+        "그래서 물건을 가진 사람은 그것을 내놓을 때 더 비싼 값을 부르고, 사려는 사람은 더 낮은 값을 부른다. 이것을 소유 효과(endowment effect)라고 한다.",
+        "매몰비용(sunk cost)은 이미 써 버려 어떤 선택을 해도 돌아오지 않는 비용이다. 합리적 판단은 이 비용을 잊고 앞으로의 손익만 따져야 한다.",
+        "그런데 사람은 이미 쓴 돈과 시간을 아까워서 계속 투자한다. 재미없는 영화표를 샀다는 이유로 끝까지 보고, 적자 사업에 돈을 더 넣는 것이 매몰비용 오류다.",
+        "닻 내림(anchoring)은 처음 제시된 숫자가 이후 추정의 기준점이 되는 현상이다. 트버스키와 카너먼의 실험에서 룰렛으로 나온 무작위 숫자가 유엔의 아프리카 국가 비율 추정치를 그쪽으로 끌어당겼다.",
+        "세 개념은 따로 놀지 않는다. 손실회피는 이미 잃은 것을 지키게 만들고, 닻은 그 손실이 얼마나 큰지 가늠하는 자를 비뚤게 만든다."
+      ],
+      "vs": {
+        "a": "합리적 경제인 (homo economicus)",
+        "b": "실제 인간 (prospect theory)",
+        "rows": [
+          { "k": "판단의 기준", "a": "최종 재산의 절대적 수준", "b": "지금 가진 것 대비 늘고 준 정도" },
+          { "k": "이익과 손실", "a": "같은 크기면 같은 무게", "b": "손실이 더 무겁게 느껴짐" },
+          { "k": "이미 쓴 돈", "a": "잊고 앞으로의 손익만 계산", "b": "만회하려고 더 투자함" }
+        ]
+      },
+      "vocab": [
+        { "w": "loss", "pos": "n.", "ko": "손실, 잃음", "nuance": "가진 것이 줄어드는 쪽의 사건", "ex": "The pain of a loss weighs more than the pleasure of an equal gain.", "syn": "deficit, setback" },
+        { "w": "endowment effect", "pos": "n.", "ko": "소유 효과", "nuance": "가져 보면 갑자기 비싸지는 마음", "ex": "The endowment effect explains why owners ask more than buyers offer.", "syn": "ownership bias" },
+        { "w": "anchor", "pos": "n.", "ko": "닻, 처음 붙잡는 값", "nuance": "처음 본 숫자가 붙잡는 자리", "ex": "The first price quoted becomes an anchor for every later offer.", "syn": "reference point" },
+        { "w": "prospect", "pos": "n.", "ko": "전망, 앞으로의 가능성", "nuance": "아직 오지 않은 결과를 그려 보는 것", "ex": "People weigh prospects against what they already hold.", "syn": "outlook, likelihood" },
+        { "w": "forgo", "pos": "v.", "ko": "포기하다, 하지 않다", "nuance": "얻을 수 있었지만 손에서 놓는", "ex": "Sunk costs tempt investors to forgo a better use of their money.", "syn": "relinquish, pass up" },
+        { "w": "stake", "pos": "n.", "ko": "걸린 것, 판돈", "nuance": "잃으면 아픈 만큼 걸어 둔 것", "ex": "The larger the stake, the harder it is to walk away.", "syn": "wager, interest" },
+        { "w": "baseline", "pos": "n.", "ko": "기준선, 비교의 출발점", "nuance": "비교가 시작되는 출발점", "ex": "Losses are measured against a baseline that the mind sets quickly.", "syn": "reference, starting point" },
+        { "w": "threshold", "pos": "n.", "ko": "문턱, 넘으면 달라지는 경계", "nuance": "넘으면 판단이 달라지는 경계", "ex": "A small loss below the threshold is shrugged off; a large one is not.", "syn": "limit, cutoff" },
+        { "w": "diminish", "pos": "v.", "ko": "줄어들다, 줄이다", "nuance": "가치나 힘이 점점 작아지는", "ex": "The value of an extra gain diminishes as the pile grows.", "syn": "decrease, lessen" },
+        { "w": "premium", "pos": "n.", "ko": "웃돈, 할증", "nuance": "기본값 위에 더 얹는 값", "ex": "Buyers pay a premium to avoid a possible loss later.", "syn": "surcharge, markup" },
+        { "w": "deviation", "pos": "n.", "ko": "벗어남, 편차", "nuance": "기준에서 얼마나 비껴갔는지", "ex": "Every deviation from the reference point is felt as gain or loss.", "syn": "departure, divergence" },
+        { "w": "gamble", "pos": "v.", "ko": "걸다, 도박하다", "nuance": "결과를 모른 채 판에 올리는", "ex": "Faced with a sure loss, people gamble to avoid closing it out.", "syn": "bet, wager" }
+      ],
+      "sent": [
+        { "en": "The same sum of money feels larger when it is lost than when it is won, so people demand more to give up a mug than they would pay to buy it.", "ko": "같은 금액도 잃을 때 더 크게 느껴진다. 그래서 사람들은 머그잔을 내놓을 때 받으려는 값이 사려고 낼 값보다 크다." },
+        { "en": "A sunk cost is not a reason to continue; it is only a reason to regret having begun.", "ko": "매몰비용은 계속할 이유가 아니다. 시작했다는 사실을 아파할 이유일 뿐이다." },
+        { "en": "In the anchoring study, a number produced by a spinning wheel moved estimates of an unrelated fact.", "ko": "닻 내림 실험에서 돌아가는 룰렛이 만든 숫자가 전혀 무관한 사실에 대한 추정치를 움직였다." },
+        { "en": "Prospect theory replaces the rational calculator with a person who judges every outcome against a reference point.", "ko": "전망 이론은 합리적 계산기를, 모든 결과를 기준점과 견주어 판단하는 사람으로 바꿔 놓는다." }
+      ],
+      "trap": [
+        "매몰비용 오류와 손실회피를 같은 개념으로 설명한 선지는 부정확하다. 하나는 이미 쓴 비용, 다른 하나는 손실의 고통이다.",
+        "'손실회피'를 '사람은 항상 손해를 정확히 계산해 피한다'는 뜻으로 푼 선지는 오답이다. 오히려 계산을 왜곡한다.",
+        "닻 내림을 '처음 숫자가 정확해서 생기는 현상'으로 설명한 선지도 함정이다. 숫자가 무작위여도 나타난다."
+      ],
+      "sum": [
+        "사람은 최종 재산이 아니라 지금 가진 것 대비 변화로 판단하고, 손실을 이익보다 무겁게 느낀다.",
+        "그래서 이미 쓴 돈을 만회하려 더 투자하고, 처음 본 숫자에 추정을 붙인다.",
+        "합리적 판단은 매몰비용을 잊고, 닻이 어디서 왔는지 의심하는 데서 시작한다.",
+        "지문은 대개 '합리적 인간' 모형을 흔드는 사례로 시작해 행동경제학의 결론으로 닫는다."
+      ]
+    },
+    {
+      "id": 5,
+      "f": "econ",
+      "ko": "외부효과·공유지의 비극",
+      "en": "Externalities and the Tragedy of the Commons",
+      "freq": "높음",
+      "def": "거래 당사자가 아닌 제3자에게 생기는 이익이나 손실이 외부효과이고, 모두가 함께 쓰는 자원을 각자 이기적으로 쓰다 고갈시키는 것이 공유지의 비극이다.",
+      "concept": [
+        "외부효과(externality)는 어떤 거래나 활동이 당사자가 아닌 사람에게 이익이나 손해를 남기는데, 그 값이 가격에 반영되지 않는 경우다.",
+        "공장이 강에 폐수를 버리면 주민이 피해를 입지만 공장 가격에는 그 비용이 들어가지 않는다. 반대로 백신을 맞으면 주변 사람도 감염 위험에서 벗어나는 이익을 얻는다.",
+        "손해를 남기는 외부효과가 있으면 시장은 그 활동을 사회가 감당할 수 있는 양보다 많이 만들어 내고, 이익을 남기는 외부효과는 너무 적게 만든다.",
+        "해결책으로는 세금과 보조금, 규제, 배출권 거래가 쓰인다. 코즈(Coase)는 재산권이 분명하고 협상 비용이 작으면 당사자끼리 협상해 해결할 수 있다고 보았다.",
+        "공유지의 비극(tragedy of the commons)은 하딘이 1968년에 발표한 개념이다. 목초지를 여럿이 함께 쓰면 각자 소를 한 마리씩 더 풀어 결국 풀이 사라진다.",
+        "각자에게는 이득이 자기 몫이고 손실은 나누어지므로, 합리적인 선택이 모두에게 파멸이 된다.",
+        "하딘의 글은 오랫동안 '공유지는 사유화하거나 국가가 규제해야 한다'는 주장으로 읽혔지만, 엘리노어 오스트롬은 1990년 연구에서 공동체가 스스로 규칙을 만들어 관리한 사례를 여럿 정리했다.",
+        "그래서 오늘날의 결론은 비극이 필연이 아니라는 쪽에 가깝다. 경계를 정하고, 서로 감시하고, 어길 때 벌을 주는 제도가 있으면 공유지는 유지될 수 있다."
+      ],
+      "vs": {
+        "a": "시장의 자율 조정",
+        "b": "제도와 규제 설계",
+        "rows": [
+          { "k": "외부효과가 있을 때", "a": "가격이 사회적 비용을 반영한다", "b": "가격이 놓친 비용을 세금·규제로 교정한다" },
+          { "k": "공유지 문제", "a": "사유화하면 해결된다", "b": "공동체 규칙으로도 관리할 수 있다" },
+          { "k": "근거", "a": "코즈의 협상 이론, 재산권", "b": "오스트롬의 현장 연구, 피구세" }
+        ]
+      },
+      "vocab": [
+        { "w": "externality", "pos": "n.", "ko": "외부효과", "nuance": "거래 밖 사람에게 떨어지는 이익이나 손해", "ex": "Pollution is a negative externality because the factory does not pay for the river it spoils.", "syn": "side effect, spillover" },
+        { "w": "spillover", "pos": "n.", "ko": "파급 효과", "nuance": "한쪽에서 넘쳐 다른 곳에 번지는", "ex": "Vaccination produces a positive spillover for people who are not vaccinated.", "syn": "knock-on effect" },
+        { "w": "exhaustible", "pos": "adj.", "ko": "고갈될 수 있는", "nuance": "쓰면 없어지는 한정된", "ex": "Groundwater is an exhaustible resource when pumping exceeds recharge.", "syn": "finite, depletable" },
+        { "w": "depletion", "pos": "n.", "ko": "고갈, 바닥남", "nuance": "있던 것이 다 쓰여 없어짐", "ex": "Overfishing led to the depletion of the cod stock.", "syn": "exhaustion, drain" },
+        { "w": "free-rider", "pos": "n.", "ko": "무임승차자", "nuance": "값은 안 내고 이득은 챙기는 사람", "ex": "A free-rider enjoys clean air without paying for the filter that cleans it.", "syn": "freeloader" },
+        { "w": "commons", "pos": "n.", "ko": "공유지, 공동 자원", "nuance": "여럿이 함께 쓰는 넓은 자리", "ex": "The atmosphere is a global commons that no single country owns.", "syn": "shared resource" },
+        { "w": "privatize", "pos": "v.", "ko": "사유화하다", "nuance": "공동의 것을 개인 소유로 넘기는", "ex": "Some governments privatize the pasture; others let villages write rules.", "syn": "sell off, denationalize" },
+        { "w": "curb", "pos": "v.", "ko": "억제하다, 고삐를 당기다", "nuance": "늘어나는 것을 눌러 줄이는", "ex": "A carbon tax curbs emissions without banning them.", "syn": "restrain, limit" },
+        { "w": "subsidy", "pos": "n.", "ko": "보조금", "nuance": "장려하려고 정부가 얹어 주는 돈", "ex": "A subsidy for clean stoves reduces indoor smoke and outdoor damage alike.", "syn": "grant, support" },
+        { "w": "enforce", "pos": "v.", "ko": "집행하다, 지키게 하다", "nuance": "규칙을 실제로 작동시키는 힘", "ex": "Rules without monitoring are hard to enforce.", "syn": "implement, apply" },
+        { "w": "toll", "pos": "n.", "ko": "통행료, 대가", "nuance": "쓴 만큼 내는 값", "ex": "Congestion pricing charges a toll for the road space a driver takes.", "syn": "fee, charge" },
+        { "w": "conservation", "pos": "n.", "ko": "절약, 아껴 씀", "nuance": "없어지지 않게 지키는 관리", "ex": "Conservation works when users can see the resource and the rule together.", "syn": "preservation, protection" }
+      ],
+      "sent": [
+        { "en": "A factory that pours waste into a river pays for labor and machines but not for the water it spoils, so its private cost is lower than the cost it imposes on others.", "ko": "강에 폐수를 버리는 공장은 인건비와 기계 값은 내지만 더럽힌 물값은 내지 않는다. 그래서 개인 비용이 남에게 지우는 비용보다 작다." },
+        { "en": "Hardin's herdsman adds one more animal because the gain is his and the loss is shared; the arithmetic that is rational for each herder is ruinous for the pasture.", "ko": "하딘의 목동은 이득은 자기 것이고 손실은 나뉘므로 소를 한 마리 더 들인다. 각 목동에게 합리적인 계산이 목초지에는 파멸이 된다." },
+        { "en": "Ostrom's fieldwork showed that communities can write and enforce their own rules when boundaries, monitoring, and penalties are clear.", "ko": "오스트롬의 현장 연구는 경계와 감시, 벌칙이 분명하면 공동체가 스스로 규칙을 만들고 집행할 수 있음을 보여 주었다." },
+        { "en": "The lesson is not that people are greedy by nature but that institutions decide whether greed has somewhere to go.", "ko": "교훈은 사람이 타고나게 탐욕스럽다는 것이 아니라, 제도가 탐욕이 향할 곳을 정한다는 것이다." }
+      ],
+      "trap": [
+        "공유지의 비극을 '인간은 선천적으로 이기적이다'라는 본성론으로 일반화한 선지는 오답이다. 제도와 규칙이 결과를 바꾼다.",
+        "외부효과를 '시장에서 거래되는 부수적 이익'으로만 설명한 선지도 함정이다. 제3자에게 생기고 가격에 반영되지 않는 것이 핵심이다.",
+        "오스트롬의 연구를 '공유지는 반드시 사유화해야 한다'로 뒤집은 선지는 정반대다. 공동체의 자기 규칙을 보여 준 사례다."
+      ],
+      "sum": [
+        "외부효과는 거래 밖의 사람에게 생기는 이익이나 손해가 가격에 반영되지 않는 것이다.",
+        "공유지는 각자에게 합리적인 사용이 전체를 망칠 수 있지만, 그 비극은 필연이 아니다.",
+        "경계·감시·벌칙을 갖춘 공동체 규칙, 세금과 배출권 같은 제도가 자원을 지킬 수 있다.",
+        "지문은 대개 '인간 본성'이 아니라 '제도 설계'로 결론을 옮긴다."
+      ]
+    },
+    {
+      "id": 6,
+      "f": "econ",
+      "ko": "정보 비대칭·시장 실패",
+      "en": "Information Asymmetry and Market Failure",
+      "freq": "보통",
+      "def": "거래 한쪽이 다른 쪽보다 정보를 많이 가질 때 나쁜 상품이 좋은 상품을 밀어내는 등 시장이 제대로 작동하지 못하는 것이 정보 비대칭과 시장 실패다.",
+      "concept": [
+        "정보 비대칭(information asymmetry)은 계약 당사자 사이에 정보의 양이나 질 차이가 있는 상태다. 중고차 판매자와 구매자, 의사와 환자, 보험사와 가입자가 대표적이다.",
+        "애커로프(Akerlof)는 1970년 논문에서 중고차 시장을 예로 들었다. 품질을 모르는 구매자는 평균 가격만 부르고, 좋은 차 주인은 그 값에 팔지 않아 시장을 떠난다.",
+        "그러면 시장에는 나쁜 차만 남고, 그것을 아는 구매자는 다시 값을 낮춘다. 이렇게 정보의 차이가 시장 자체를 무너뜨리는 현상을 역선택(adverse selection)이라 한다.",
+        "도덕적 해이(moral hazard)는 계약을 맺은 뒤 감시가 어려워지면서 더 위험하게 행동하는 것이다. 보험에 들었다고 문단속을 소홀히 하는 경우가 그렇다.",
+        "정보를 가진 쪽이 믿을 만한 증거를 보내는 것을 신호(signaling)라 한다. 학위, 보증서, 오래된 브랜드가 대표적이며, 나쁜 쪽이 흉내 내기 어려울수록 신호의 값이 높다.",
+        "반대로 정보가 적은 쪽이 상대를 가려내는 장치를 선별(screening)이라 한다. 시험, 자기부담금, 계약 조건이 여기에 해당한다.",
+        "시장 실패(market failure)는 독점, 외부효과, 공공재, 정보 비대칭처럼 가격 기구가 효율적인 결과를 내지 못하는 경우를 묶어 이르는 말이다.",
+        "시장 실패는 정부 개입의 근거가 되지만, 정부도 정보를 다 갖지 못하고 유인을 왜곡할 수 있다. 그래서 '시장 실패 대 정부 실패'가 함께 논의된다."
+      ],
+      "vs": {
+        "a": "신호 보내기 (signaling)",
+        "b": "가려내기 (screening)",
+        "rows": [
+          { "k": "하는 쪽", "a": "정보를 가진 쪽(판매자·구직자)", "b": "정보가 없는 쪽(구매자·회사)" },
+          { "k": "도구", "a": "학위·보증서·브랜드", "b": "시험·자기부담금·계약 조건" },
+          { "k": "목적", "a": "좋은 유형임을 스스로 증명", "b": "나쁜 유형을 걸러 냄" }
+        ]
+      },
+      "vocab": [
+        { "w": "imbalance", "pos": "n.", "ko": "불균형", "nuance": "한쪽으로 기운 상태", "ex": "An imbalance of information lets one side set the terms.", "syn": "disparity, inequality" },
+        { "w": "lemon", "pos": "n.", "ko": "불량품, 결함 있는 중고차", "nuance": "겉은 멀쩡한데 속이 상한 물건", "ex": "Buyers who fear a lemon will not pay a fair price for a good car.", "syn": "defective good, dud" },
+        { "w": "adverse", "pos": "adj.", "ko": "불리한, 역으로 작용하는", "nuance": "의도와 반대로 해가 되는", "ex": "Adverse selection leaves the insurer with the costliest customers.", "syn": "unfavorable, harmful" },
+        { "w": "hazard", "pos": "n.", "ko": "위험, 해로운 요소", "nuance": "사고를 부를 수 있는 숨은 위험", "ex": "Full coverage can create a moral hazard by dulling caution.", "syn": "risk, peril" },
+        { "w": "exploit", "pos": "v.", "ko": "이용하다, 착취하다", "nuance": "상대의 약점을 값으로 바꾸는", "ex": "Sellers exploit what buyers cannot see.", "syn": "capitalize on, take advantage of" },
+        { "w": "warranty", "pos": "n.", "ko": "보증서, 품질 보증", "nuance": "문제가 생기면 책임지겠다는 약속", "ex": "A long warranty is credible only if bad products would cost the seller dearly.", "syn": "guarantee, assurance" },
+        { "w": "credential", "pos": "n.", "ko": "자격 증명, 학위", "nuance": "실력을 대신 말해 주는 증서", "ex": "Employers read a credential as a signal of persistence.", "syn": "qualification, certificate" },
+        { "w": "screening", "pos": "n.", "ko": "선별, 걸러 내기", "nuance": "조건을 걸어 유형을 가려내는 일", "ex": "Deductibles are a screening device that keeps careless drivers out.", "syn": "filtering, vetting" },
+        { "w": "insurance", "pos": "n.", "ko": "보험", "nuance": "큰 손실을 나누어 막는 장치", "ex": "Insurance markets are especially exposed to hidden information.", "syn": "coverage, protection" },
+        { "w": "opaque", "pos": "adj.", "ko": "불투명한, 속을 알 수 없는", "nuance": "들여다봐도 안이 안 보이는", "ex": "Opaque pricing makes comparison impossible for ordinary buyers.", "syn": "unclear, murky" },
+        { "w": "verify", "pos": "v.", "ko": "확인하다, 검증하다", "nuance": "사실인지 직접 확인하는", "ex": "When quality is hard to verify, reputation does the work of inspection.", "syn": "confirm, validate" },
+        { "w": "inefficiency", "pos": "n.", "ko": "비효율", "nuance": "더 적게 들여 더 많이 낼 수 있었는데 못 하는 상태", "ex": "The result is inefficiency: good trades that never happen.", "syn": "waste, misallocation" }
+      ],
+      "sent": [
+        { "en": "When buyers cannot tell a good car from a bad one, they offer the average price, and the owners of good cars stay home.", "ko": "구매자가 좋은 차와 나쁜 차를 구별하지 못하면 평균 가격만 부른다. 그러면 좋은 차 주인은 거래를 포기한다." },
+        { "en": "Insurance attracts those who expect to need it, which is why premiums rise and healthy customers drift away.", "ko": "보험은 필요할 것 같은 사람을 끌어들인다. 그래서 보험료가 오르고 건강한 가입자가 빠져나간다." },
+        { "en": "A warranty is a signal precisely because it is expensive for a bad seller to offer.", "ko": "보증서가 신호가 되는 까닭은 나쁜 판매자에게 그것을 내미는 일이 비싸기 때문이다." },
+        { "en": "Market failure does not mean the market has vanished; it means the price no longer carries the information that efficient trade requires.", "ko": "시장 실패는 시장이 사라졌다는 뜻이 아니다. 효율적 거래에 필요한 정보를 가격이 더 이상 담지 못한다는 뜻이다." }
+      ],
+      "trap": [
+        "정보 비대칭을 '정보가 전혀 없는 상태'로 정의한 선지는 오답이다. 한쪽이 더 많이 아는 차이가 핵심이다.",
+        "역선택과 도덕적 해이를 뒤바꾼 선지가 단골 함정이다. 역선택은 계약 전, 도덕적 해이는 계약 뒤에 생긴다.",
+        "시장 실패를 '시장이 없어지는 것'으로 읽은 선지도 어긋난다. 가격이 효율을 내지 못하는 상태다."
+      ],
+      "sum": [
+        "정보 비대칭은 거래 한쪽이 더 많이 아는 상태이고, 그 차이가 나쁜 상품만 남기는 역선택을 만든다.",
+        "계약 뒤 감시가 약해지면 도덕적 해이가 생기고, 신호와 선별이 그 틈을 메우려 한다.",
+        "시장 실패는 가격이 효율을 내지 못하는 상태로, 정부 개입의 근거이면서 정부 실패의 위험도 함께 불러온다.",
+        "지문은 대개 '정보의 흐름을 고치는 제도'로 결론을 향한다."
+      ]
+    }
+  ]
+}

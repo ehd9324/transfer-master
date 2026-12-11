@@ -1,0 +1,120 @@
+{
+  "topics": [
+    {
+      "id": 25,
+      "f": "hist",
+      "ko": "산업혁명·인쇄술과 지식 확산",
+      "en": "The Industrial Revolution, Printing, and the Spread of Knowledge",
+      "freq": "보통",
+      "def": "18세기 영국에서 증기기관과 공장이 생산 방식을 바꾼 것이 산업혁명이고, 15세기 활판 인쇄가 지식을 대량으로 퍼뜨린 것이 인쇄 혁명이다.",
+      "concept": [
+        "산업혁명(Industrial Revolution)은 18세기 후반 영국에서 시작되었다. 증기기관의 개량, 방적기와 직조기, 철과 석탄, 공장제 생산이 맞물렸다.",
+        "왜 영국이었는가는 여전히 논쟁이다. 석탄이 가까웠고, 식민지 시장이 있었고, 특허와 금융 제도가 갖춰졌고, 임금이 높아 기계를 쓸 유인이 있었다.",
+        "결과는 양면적이다. 생산성과 인구가 늘고 도시가 커졌지만, 노동 조건은 나빠지고 오염과 빈곤이 함께 커졌다.",
+        "인쇄 혁명은 1450년대 구텐베르크의 활판 인쇄에서 출발한다. 금속 활자와 기름먹인 잉크, 인쇄기를 결합해 책을 빠르게 찍어 냈다.",
+        "한국의 직지심체요절은 1377년에 금속 활자로 찍혀 현존하는 가장 오래된 금속활자본으로 인정된다. 활자 기술 자체는 동아시아에 먼저 있었다.",
+        "인쇄는 책 값을 낮추고 문해율을 높였으며, 종교개혁의 논쟁을 빠르게 퍼뜨리고, 과학 지식의 축적과 재현을 가능하게 했다.",
+        "다만 인쇄술이 종교개혁을 '일으켰다'고 말하기는 어렵다. 이미 있던 불만과 갈등을 증폭하고 확산시킨 쪽에 가깝다.",
+        "기술 결정론(technological determinism)은 기술이 사회를 일방적으로 바꾼다고 본다. 반대편은 제도와 조건이 기술의 효과를 정한다고 본다. 인터넷과 인쇄술을 비교할 때도 이 구분이 필요하다."
+      ],
+      "vs": {
+        "a": "기술 결정론",
+        "b": "사회적 조건론",
+        "rows": [
+          { "k": "변화의 원인", "a": "기술이 사회를 바꾼다", "b": "제도·경제·문화가 기술의 효과를 정한다" },
+          { "k": "인쇄술", "a": "종교개혁을 일으켰다", "b": "이미 있던 불만을 빠르게 퍼뜨렸다" },
+          { "k": "산업혁명", "a": "증기기관이 원인이다", "b": "석탄·제도·시장이 함께 작동했다" }
+        ]
+      },
+      "vocab": [
+        { "w": "industrial", "pos": "adj.", "ko": "산업의, 공업의", "nuance": "공장과 기계 생산에 관한", "ex": "Industrial production moved work from the home to the factory.", "syn": "manufacturing, factory-based" },
+        { "w": "steam", "pos": "n.", "ko": "증기", "nuance": "물을 끓여 만든 힘의 원천", "ex": "Steam power could be placed wherever coal could be carried.", "syn": "vapor, steam power" },
+        { "w": "textile", "pos": "n.", "ko": "섬유, 직물", "nuance": "실과 천을 만드는 산업", "ex": "The textile mills were the first factories to scale up.", "syn": "fabric, cloth" },
+        { "w": "literacy", "pos": "n.", "ko": "문해율, 읽고 쓰는 능력", "nuance": "글을 읽을 수 있는 사람의 비율", "ex": "Cheap print raised literacy within a few generations.", "syn": "reading ability, letters" },
+        { "w": "movable type", "pos": "n.", "ko": "활자", "nuance": "하나씩 조립해 쓰는 글자", "ex": "Movable type made every page cheaper than a hand-copied one.", "syn": "movable letters" },
+        { "w": "manuscript", "pos": "n.", "ko": "필사본, 원고", "nuance": "손으로 베껴 쓴 책", "ex": "A manuscript took months to copy and cost as much as a house.", "syn": "handwritten copy, text" },
+        { "w": "press", "pos": "n.", "ko": "인쇄기, 언론", "nuance": "찍어 내는 기계, 또는 그 매체", "ex": "The press turned a private argument into a public one.", "syn": "printing machine, media" },
+        { "w": "disseminate", "pos": "v.", "ko": "퍼뜨리다, 보급하다", "nuance": "널리 흩어 알게 하는", "ex": "Print did not create the idea; it disseminated it faster than any authority could stop.", "syn": "spread, circulate" },
+        { "w": "censorship", "pos": "n.", "ko": "검열", "nuance": "내보내기 전에 막고 고치는 일", "ex": "Printing also made censorship cheaper, because the press could be seized.", "syn": "suppression, restriction" },
+        { "w": "patent", "pos": "n.", "ko": "특허", "nuance": "발명에 주는 독점 권리", "ex": "A patent rewards disclosure by granting a temporary monopoly.", "syn": "exclusive right, license" },
+        { "w": "urbanization", "pos": "n.", "ko": "도시화", "nuance": "사람이 도시로 모이는 과정", "ex": "Urbanization outran housing, and disease followed.", "syn": "city growth, migration to cities" },
+        { "w": "productivity", "pos": "n.", "ko": "생산성", "nuance": "같은 시간에 더 많이 만들어 내는 정도", "ex": "Productivity rose, but the gains were not shared equally.", "syn": "efficiency, output" }
+      ],
+      "sent": [
+        { "en": "The printing press did not create the ideas of the Reformation, but it made it impossible to contain them within a single region.", "ko": "인쇄기는 종교개혁의 사상을 만들어 내지 않았다. 다만 그 사상을 한 지역 안에 가둬 둘 수 없게 만들었다." },
+        { "en": "Steam power mattered because it could be located anywhere, not because it was stronger than a horse.", "ko": "증기 동력이 중요했던 까닭은 말보다 힘이 세서가 아니라 어디에나 놓을 수 있었기 때문이다." },
+        { "en": "Industrialization raised output and life expectancy in the long run while shortening lives in the mills in the short run.", "ko": "산업화는 장기적으로 생산과 기대수명을 높였지만, 단기적으로는 공장에서 사람들의 삶을 갉아먹었다." },
+        { "en": "Technological determinism is tempting because the machine is visible and the institution is not.", "ko": "기술 결정론이 솔깃한 이유는 기계는 눈에 보이고 제도는 보이지 않기 때문이다." }
+      ],
+      "trap": [
+        "인쇄술이 종교개혁을 '단독으로 일으켰다'고 단정한 선지는 오답이다. 촉진과 확산의 관계다.",
+        "산업혁명을 '증기기관 하나의 발명'으로 설명한 선지는 석탄·시장·제도라는 조건을 무시한 것이다.",
+        "기술의 효과를 '어디서나 같다'고 일반화한 선지도 함정이다. 제도와 조건에 따라 결과가 달라진다."
+      ],
+      "sum": [
+        "산업혁명은 증기기관과 공장, 석탄과 시장이 영국에서 맞물려 생산 방식을 바꾼 변화다.",
+        "인쇄 혁명은 책 값을 낮추고 지식의 확산과 검열이라는 두 얼굴을 함께 만들었다.",
+        "기술은 사회를 일방적으로 바꾸기보다, 제도와 조건 속에서 그 효과가 결정된다.",
+        "지문은 대개 '기술이 원인인가 조건인가'를 묻는 결론으로 향한다."
+      ]
+    },
+    {
+      "id": 26,
+      "f": "hist",
+      "ko": "집단기억·문화유산과 재현",
+      "en": "Collective Memory, Heritage, and Representation",
+      "freq": "보통",
+      "def": "한 사회가 과거를 함께 기억하는 방식이 집단기억이고, 그 기억을 무엇으로 남기고 어떻게 보여 줄지가 문화유산과 재현의 문제다.",
+      "concept": [
+        "집단기억(collective memory)은 모리스 알프바흐스가 정리한 개념이다. 기억하는 것은 개인이지만, 무엇을 중요하게 기억할지 정하는 틀은 사회가 준다.",
+        "기억은 있는 그대로 보관되는 것이 아니라 선택과 망각으로 만들어진다. 기념비, 기념일, 교과서, 영화가 기억을 구성한다.",
+        "역사(history)와 기억(memory)은 겹치지만 같지 않다. 역사는 증거로 과거를 재구성하려 하고, 기억은 현재의 정체성을 위해 과거를 소환한다.",
+        "문화유산(heritage)은 유형과 무형으로 나뉜다. 건축과 유물은 유형, 의례와 언어와 기술은 무형이다.",
+        "유네스코는 1972년 세계유산협약과 2003년 무형유산협약으로 보호 체계를 만들었다. 등재는 보호이자 관광과 정치의 자원이 되기도 한다.",
+        "재현(representation)은 유물을 어디에 두고 누구의 이름으로 보여 줄 것인가의 문제다. 식민지 시기에 옮겨 간 유물의 반환 요구가 대표적이다.",
+        "진정성(authenticity)도 쟁점이다. 복원과 재현이 원형을 얼마나 살렸는지, 관광과 상품화가 문화를 바꾸는지를 둘러싼 논쟁이 있다.",
+        "기억의 정치에서는 누구의 희생을 기리고 누구를 지우는지가 문제가 된다. 기념비를 세우고 철거하는 일이 그래서 정치적이다."
+      ],
+      "vs": {
+        "a": "역사 (history)",
+        "b": "기억 (memory)",
+        "rows": [
+          { "k": "목표", "a": "증거로 과거를 재구성", "b": "현재의 정체성을 위해 과거를 소환" },
+          { "k": "검증", "a": "사료와 비판", "b": "경험과 서사" },
+          { "k": "변화", "a": "새 증거로 수정", "b": "사회적 필요에 따라 강조점이 바뀜" }
+        ]
+      },
+      "vocab": [
+        { "w": "collective", "pos": "adj.", "ko": "집단의, 공동의", "nuance": "여럿이 함께 만드는", "ex": "Collective memory is shared, but it is not identical for everyone.", "syn": "shared, communal" },
+        { "w": "heritage", "pos": "n.", "ko": "유산", "nuance": "세대를 거쳐 물려받는 것", "ex": "Heritage is not only what survives but what a society chooses to keep.", "syn": "legacy, inheritance" },
+        { "w": "monument", "pos": "n.", "ko": "기념비, 기념물", "nuance": "기억을 붙여 세운 구조물", "ex": "A monument fixes one version of the past in stone.", "syn": "memorial, statue" },
+        { "w": "commemorate", "pos": "v.", "ko": "기리다, 기념하다", "nuance": "잊지 않겠다고 표시하는", "ex": "The day commemorates a massacre that the textbooks once omitted.", "syn": "honor, remember" },
+        { "w": "remembrance", "pos": "n.", "ko": "기억, 추모", "nuance": "떠올리며 지키는 마음", "ex": "Remembrance is a practice, not a storage of facts.", "syn": "memory, recollection" },
+        { "w": "artifact", "pos": "n.", "ko": "유물, 인공물", "nuance": "사람이 만들어 남긴 물건", "ex": "The museum returned the artifacts to the country they came from.", "syn": "relic, object" },
+        { "w": "repatriation", "pos": "n.", "ko": "반환, 본국 송환", "nuance": "떠나 있던 것을 원래 자리로 돌려보냄", "ex": "Repatriation is argued in law, but it is felt as memory.", "syn": "return, restoration" },
+        { "w": "preservation", "pos": "n.", "ko": "보존, 지킴", "nuance": "없어지지 않게 지키는 일", "ex": "Preservation costs money, and someone decides what is worth it.", "syn": "conservation, protection" },
+        { "w": "restoration", "pos": "n.", "ko": "복원", "nuance": "망가진 것을 원래 모습으로 되돌림", "ex": "Restoration always chooses a moment in the building's life to restore.", "syn": "repair, rebuilding" },
+        { "w": "archive", "pos": "n.", "ko": "기록보관소, 기록", "nuance": "나중을 위해 모아 둔 자료", "ex": "The archive decides which voices will be available to historians.", "syn": "record, repository" },
+        { "w": "exhibit", "pos": "v.", "ko": "전시하다", "nuance": "보여 주려고 내놓는", "ex": "The museum exhibits the object with a label that tells one story only.", "syn": "display, show" },
+        { "w": "erasure", "pos": "n.", "ko": "지움, 말소", "nuance": "기록에서 사라지게 하는 일", "ex": "The erasure of a name from a plaque can be as political as its addition.", "syn": "deletion, removal" }
+      ],
+      "sent": [
+        { "en": "Collective memory is not a storage room but a workshop in which each generation rebuilds the past it needs.", "ko": "집단기억은 창고가 아니라 작업장이다. 세대마다 필요한 과거를 다시 만든다." },
+        { "en": "A monument tells you what a society decided to remember and, by omission, what it decided to forget.", "ko": "기념비는 사회가 무엇을 기억하기로 했는지, 그리고 빠뜨림으로써 무엇을 잊기로 했는지 알려 준다." },
+        { "en": "The restitution debate asks not only who owns an object but whose story the museum is telling.", "ko": "반환 논쟁은 그 물건이 누구 것인가뿐 아니라, 박물관이 누구의 이야기를 들려주고 있는가를 묻는다." },
+        { "en": "Restoration always involves a choice: the building as it was built, as it was used, or as we wish it had been.", "ko": "복원에는 언제나 선택이 따른다. 지어질 때의 모습, 쓰일 때의 모습, 우리가 바랐던 모습 중 하나를 고른다." }
+      ],
+      "trap": [
+        "역사와 집단기억을 같은 것으로 설명한 선지는 오답이다. 검증과 정체성이라는 목적이 다르다.",
+        "문화유산을 '시간이 지나면 자연히 보존되는 것'으로 쓴 선지는 보존의 선택과 비용을 무시한 것이다.",
+        "복원을 '원형을 그대로 되살리는 일'로 단정한 선지는 재현의 선택 문제를 놓친 것이다."
+      ],
+      "sum": [
+        "집단기억은 사회가 선택하고 망각하며 만드는 과거의 그림자다.",
+        "문화유산은 무엇을 남길지, 누구의 이름으로 보여 줄지, 어떻게 되돌려 줄지를 묻는다.",
+        "역사는 증거로, 기억은 정체성으로 과거를 다루며 둘은 겹치지만 같지 않다.",
+        "지문은 대개 '기억은 발견되는 것이 아니라 만들어진다'는 결론으로 향한다."
+      ]
+    }
+  ]
+}

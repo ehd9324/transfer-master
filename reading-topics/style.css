@@ -638,3 +638,92 @@ kbd{font-family:var(--serif);font-size:10.5px;font-weight:700;border:1px solid v
 }
 .wl-sent{font-family:var(--serif);font-size:13px;color:var(--text-2);line-height:1.62;margin:2px 0 5px}
 .wl-sent .blk{color:var(--brand-2);font-weight:700}
+
+/* ── 상단 탭 (주제 28 · 단어 암기 · 국민대 소재) ─────────── */
+.ktabs{max-width:1080px;margin:0 auto;padding:0 18px 8px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ktabs::-webkit-scrollbar{display:none}
+.ktab{flex:0 0 auto;padding:5px 11px;border-radius:9px;font-size:12px;font-weight:700;letter-spacing:-.02em;color:var(--text-3);border:1px solid transparent;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.ktab.on{background:var(--surface-2);color:var(--text);border-color:var(--line)}
+.cbanner.kmu{background:linear-gradient(135deg,var(--green-weak),var(--surface))}
+.cbanner.kmu .cic{background:var(--green);font-size:13px}
+
+/* ── 국민대 소재 ─────────────────────────────────────────── */
+.kchips{flex-wrap:wrap;overflow:visible;margin:14px -2px 2px;padding-bottom:0}
+.kchips .chip{flex:0 0 auto}
+.kmuhead .kprog{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--text-3);font-weight:650}
+.kmuhead .kprog b{color:var(--text-2);font-weight:750}
+.kprogbar{flex:1;height:6px;border-radius:99px;background:var(--surface-3);overflow:hidden;min-width:80px}
+.kprogbar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2));border-radius:99px;transition:width .35s}
+.khelp{margin-top:10px;font-size:12.5px;line-height:1.6;color:var(--text-3);word-break:keep-all}
+.khelp b{color:var(--text-2)}
+.ksec{margin-top:17px}
+.ksech{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;color:var(--text-3);letter-spacing:.02em;margin-bottom:2px}
+.ksech i{flex:1;height:1px;background:var(--line)}
+.ksech span{font-variant-numeric:tabular-nums;font-weight:700;color:var(--text-3)}
+
+.kcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);margin-top:8px;overflow:hidden}
+.kc-head{width:100%;display:flex;align-items:flex-start;gap:9px;padding:13px 14px 10px;text-align:left}
+.kc-n{font-family:var(--serif);font-size:11.5px;font-weight:700;color:var(--brand-2);background:var(--brand-weak);border-radius:7px;padding:2px 6px;flex:0 0 auto;margin-top:2px}
+.kc-t{flex:1 1 auto;min-width:0}
+.kc-t b{display:block;font-size:15px;font-weight:750;letter-spacing:-.035em;line-height:1.34;word-break:keep-all}
+.kc-t em{display:block;font-family:var(--serif);font-style:normal;font-size:11.5px;color:var(--text-3);margin-top:2px;line-height:1.4}
+.kc-meta{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;color:var(--text-3)}
+.kfreq{font-size:10.5px;font-weight:750;padding:3px 7px;border-radius:99px;flex:0 0 auto;margin-top:1px}
+.kfreq.hi{background:var(--amber-weak);color:var(--amber)}
+.kfreq.mid{background:var(--surface-3);color:var(--text-3)}
+.kc-chev{flex:0 0 auto;color:var(--text-3);font-size:17px;line-height:1;margin-top:1px;transition:transform .18s}
+.kcard.open .kc-chev{transform:rotate(90deg)}
+.kc-def{padding:0 14px 11px 44px;font-size:12.8px;line-height:1.62;color:var(--text-2);word-break:keep-all}
+.kcard.open .kc-def{display:none}
+.kc-staterow{padding:0 14px 12px 44px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.kcard.open .kc-staterow{padding-bottom:10px}
+.dhead .kc-staterow{padding:10px 0 0}
+.kstate{display:inline-flex;gap:5px}
+.kck{font-size:11px;font-weight:700;padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--text-3);background:var(--surface)}
+.kck:active{transform:scale(.97)}
+.kck.on.seen{background:var(--brand-weak);color:var(--brand-2);border-color:transparent}
+.kck.on.known{background:var(--green-weak);color:var(--green);border-color:transparent}
+.kc-body{display:none;padding:4px 14px 15px;border-top:1px solid var(--line);margin-top:10px}
+.kcard.open .kc-body{display:block}
+
+.kblk{margin-top:15px}
+.kblk-h{display:flex;align-items:center;gap:7px;margin-bottom:7px}
+.kblk-n{width:20px;height:20px;flex:0 0 20px;border-radius:6px;background:var(--brand-weak);color:var(--brand-2);display:grid;place-items:center;font-family:var(--serif);font-size:10.5px;font-weight:700}
+.kblk-t{font-size:13.5px;font-weight:800;letter-spacing:-.03em}
+.kdef{font-size:14.5px;line-height:1.7;color:var(--text);font-weight:650;letter-spacing:-.02em;word-break:keep-all}
+.kconc p{font-size:13.8px;line-height:1.8;color:var(--text-2);word-break:keep-all}
+.kconc p+p{margin-top:7px}
+.vnu{font-size:12px;color:var(--text-3);margin-top:5px;line-height:1.5;word-break:keep-all}
+.vnu::before{content:"어감 — ";font-weight:750;font-size:10.5px;color:var(--text-3);opacity:.8}
+.kengbar{display:flex;gap:6px;flex-wrap:wrap}
+.ksum .btn svg,.kengbar .btn svg{width:16px;height:16px;flex:0 0 16px}
+.kengbar .btn,.ksum .btn{white-space:nowrap;flex:0 0 auto}
+.keng{margin-top:9px;display:grid;gap:7px}
+.keng[hidden]{display:none}
+.kpair{border:1px solid var(--line);border-radius:var(--r-md);padding:11px 12px;background:var(--surface-2)}
+.kpair .en{font-family:var(--serif);font-size:14px;line-height:1.72;color:var(--text);padding-right:32px;position:relative;overflow-wrap:normal}
+.kpair .ko{font-size:12.6px;line-height:1.62;color:var(--text-3);margin-top:5px;word-break:keep-all}
+.spk.ks{position:absolute;right:-3px;top:-3px;width:26px;height:26px;flex:0 0 26px;border-radius:8px}
+.spk.ks svg{width:13px;height:13px}
+.ktrap{list-style:none;display:grid;gap:6px}
+.ktrap li{position:relative;padding-left:13px;font-size:13.2px;line-height:1.68;color:var(--text-2);word-break:keep-all}
+.ktrap li::before{content:"";position:absolute;left:1px;top:9px;width:4px;height:4px;border-radius:50%;background:var(--amber);opacity:.8}
+.ksum{background:linear-gradient(160deg,var(--brand-weak),var(--surface) 70%);border:1px solid var(--line-2);border-radius:var(--r-md);padding:13px 14px}
+.ksum p{font-size:13.5px;line-height:1.76;color:var(--text-2);word-break:keep-all}
+.ksum p+p{margin-top:5px}
+.ksum .btn{margin-top:11px}
+.kact{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.kact .btn{font-size:12.5px;padding:9px 12px;gap:6px}
+.kact .btn svg{width:15px;height:15px;flex:0 0 15px}
+.cf-nu{font-size:12.5px;color:var(--text-3);margin-top:7px;line-height:1.5}
+
+@media (max-width:420px){
+  .ktabs{padding:0 14px 7px}
+  .kc-head{padding:12px 12px 9px;gap:8px}
+  .kc-def,.kc-staterow{padding-left:12px;padding-right:12px}
+  .kc-body{padding:4px 12px 14px}
+  .kdef{font-size:14px}
+  .kconc p{font-size:13.4px}
+  .kmuhead .kprog{flex-wrap:wrap}
+}
+.khelp.sub{opacity:.85;margin-top:4px;font-size:11.5px}

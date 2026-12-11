@@ -1,0 +1,178 @@
+{
+  "topics": [
+    {
+      "id": 13,
+      "f": "space",
+      "ko": "빅뱅과 우주팽창",
+      "en": "The Big Bang and Cosmic Expansion",
+      "freq": "보통",
+      "def": "우주가 약 138억 년 전 뜨겁고 빽빽한 상태에서 시작해 지금도 팽창한다는 설명이 빅뱅 우주론이고, 은하가 멀수록 빨리 멀어지는 관측이 핵심 근거다.",
+      "concept": [
+        "빅뱅(Big Bang)은 우주가 공간 속에서 폭발한 사건이 아니라, 공간 자체가 아주 작고 뜨거운 상태에서 팽창해 왔다는 설명이다.",
+        "첫 번째 근거는 허블(Edwin Hubble)의 1929년 관측이다. 은하까지의 거리와 적색편이(redshift)가 비례한다는 것을 보였다.",
+        "적색편이는 빛의 파장이 늘어나 붉은 쪽으로 옮겨 가는 현상이다. 우주 공간이 늘어나면 그 속을 지나온 빛의 파장도 함께 늘어난다.",
+        "두 번째 근거는 우주배경복사(cosmic microwave background)다. 1965년 펜지어스와 윌슨이 우연히 발견했고, 우주 어디서나 약 2.7켈빈의 복사가 온다.",
+        "이 복사는 초기 우주가 뜨겁고 빽빽했을 때의 빛이 팽창하며 식어 남은 잔열로 설명된다.",
+        "세 번째 근거는 수소와 헬륨의 비율이다. 초기 우주의 핵합성이 예측한 값과 관측값이 잘 맞는다.",
+        "1998년에는 먼 초신성 관측으로 팽창이 느려지는 것이 아니라 빨라진다는 사실이 드러났다. 이 가속을 설명하려고 암흑에너지 개념이 들어왔다.",
+        "정리하면 빅뱅은 관측으로 지지되는 모형이다. 다만 허블 상수의 측정값이 방법에 따라 조금씩 달라 '허블 긴장'이라는 논쟁이 있고, 빅뱅 이전이나 다중우주는 아직 가설 영역이다."
+      ],
+      "vs": {
+        "a": "정상우주론 (steady state)",
+        "b": "빅뱅 우주론 (Big Bang)",
+        "rows": [
+          { "k": "우주의 상태", "a": "영원히 변하지 않음", "b": "과거에 뜨겁고 빽빽, 지금은 팽창" },
+          { "k": "배경복사", "a": "설명하지 못함", "b": "초기 우주의 잔열로 설명" },
+          { "k": "은하의 후퇴", "a": "새 물질 생성으로 상쇄된다고 봄", "b": "공간 팽창의 자연스러운 결과" }
+        ]
+      },
+      "vocab": [
+        { "w": "expansion", "pos": "n.", "ko": "팽창", "nuance": "부풀어 넓어지는 것", "ex": "The expansion of space stretches the light that travels through it.", "syn": "growth, enlargement" },
+        { "w": "redshift", "pos": "n.", "ko": "적색편이", "nuance": "빛이 붉은 쪽으로 밀리는 현상", "ex": "A larger redshift means the galaxy was farther away and receding faster.", "syn": "spectral shift" },
+        { "w": "galaxy", "pos": "n.", "ko": "은하", "nuance": "별 수천억 개가 모인 큰 덩어리", "ex": "Every distant galaxy appears to be moving away from every other one.", "syn": "star system" },
+        { "w": "cosmic", "pos": "adj.", "ko": "우주의, 우주적인", "nuance": "규모가 우주 전체에 걸친", "ex": "The cosmic background is the same in every direction.", "syn": "universal, galactic" },
+        { "w": "radiation", "pos": "n.", "ko": "복사, 방사", "nuance": "열이나 빛이 퍼져 나가는 것", "ex": "The radiation left over from the early universe has cooled for billions of years.", "syn": "emission, rays" },
+        { "w": "remnant", "pos": "n.", "ko": "잔여물, 남은 흔적", "nuance": "큰 일이 지나간 뒤 남은 것", "ex": "The microwave background is a remnant of a hotter phase.", "syn": "trace, leftover" },
+        { "w": "primordial", "pos": "adj.", "ko": "태초의, 원시의", "nuance": "아주 처음 생겨난", "ex": "Primordial helium was forged in the first minutes of the universe.", "syn": "original, earliest" },
+        { "w": "accelerate", "pos": "v.", "ko": "가속하다, 빨라지다", "nuance": "속도가 점점 붙는", "ex": "The expansion began to accelerate about five billion years ago.", "syn": "speed up, quicken" },
+        { "w": "uniform", "pos": "adj.", "ko": "균일한, 고른", "nuance": "어디서나 같은", "ex": "The background radiation is strikingly uniform in all directions.", "syn": "even, consistent" },
+        { "w": "spectrum", "pos": "n.", "ko": "스펙트럼, 빛의 성분", "nuance": "빛을 파장별로 펼친 것", "ex": "Lines in a galaxy's spectrum reveal how fast it is moving.", "syn": "range, band" },
+        { "w": "observable", "pos": "adj.", "ko": "관측 가능한", "nuance": "지금 우리가 볼 수 있는 범위의", "ex": "The observable universe is only the part whose light has reached us.", "syn": "visible, detectable" },
+        { "w": "epoch", "pos": "n.", "ko": "시대, 시기", "nuance": "우주 역사의 한 구간", "ex": "Each epoch of cosmic history left a different signature.", "syn": "era, period" }
+      ],
+      "sent": [
+        { "en": "Hubble's law says that the farther a galaxy is, the faster it appears to recede, and the simplest explanation is that space itself is stretching.", "ko": "허블의 법칙은 은하가 멀수록 더 빨리 멀어지는 것처럼 보인다고 말한다. 가장 단순한 설명은 공간 자체가 늘어난다는 것이다." },
+        { "en": "The cosmic microwave background is the afterglow of a universe that was once hot enough to glow.", "ko": "우주배경복사는 한때 빛날 만큼 뜨거웠던 우주가 남긴 잔광이다." },
+        { "en": "The abundances of hydrogen and helium match predictions from the first few minutes of nuclear fusion in the early universe.", "ko": "수소와 헬륨의 비율은 초기 우주의 몇 분 동안 일어난 핵융합이 예측한 값과 맞는다." },
+        { "en": "In 1998, distant supernovae showed that the expansion is speeding up, which required a new component now called dark energy.", "ko": "1998년 먼 초신성 관측은 팽창이 빨라지고 있음을 보여 주었다. 그래서 지금 암흑에너지라 부르는 새 성분이 필요해졌다." }
+      ],
+      "trap": [
+        "빅뱅을 '공간 속에서 일어난 폭발'로 설명한 선지는 오답이다. 폭발한 것은 공간 자체의 팽창이다.",
+        "적색편이를 '은하가 내는 소리'나 '빛이 늙어서 붉어짐'으로 바꾼 선지도 함정이다. 파장이 늘어나는 현상이다.",
+        "빅뱅 이전이나 다중우주를 '확립된 관측 사실'로 쓴 선지는 사실과 가설을 섞은 것이다."
+      ],
+      "sum": [
+        "빅뱅은 우주가 공간 속에서 폭발한 사건이 아니라, 공간 자체가 팽창해 온 과정이라는 설명이다.",
+        "적색편이, 우주배경복사, 가벼운 원소의 비율이 이 모형을 지지한다.",
+        "1998년 이후에는 팽창이 가속한다는 사실이 더해져 암흑에너지가 등장했다.",
+        "지문은 대개 '관측 사실'과 '아직 모르는 것'을 구분하는 결론을 요구한다."
+      ]
+    },
+    {
+      "id": 14,
+      "f": "space",
+      "ko": "암흑물질·암흑에너지",
+      "en": "Dark Matter and Dark Energy",
+      "freq": "보통",
+      "def": "빛을 내지 않아 보이지 않지만 중력으로 존재가 확인되는 질량이 암흑물질이고, 우주 팽창을 가속하는 정체 불명의 성분이 암흑에너지다.",
+      "concept": [
+        "우리가 아는 보통 물질, 즉 별과 가스와 먼지는 우주 전체 에너지의 약 5퍼센트에 불과하다고 추정된다. 나머지는 암흑물질 약 27퍼센트, 암흑에너지 약 68퍼센트다.",
+        "암흑물질(dark matter)은 빛을 내지 않고 빛과 거의 상호작용하지 않지만, 중력으로 다른 물질에 영향을 준다.",
+        "첫 번째 근거는 은하 회전 곡선이다. 은하 바깥쪽 별이 보이는 질량만으로 계산한 속도보다 빠르게 돈다. 베라 루빈의 관측이 대표적이다.",
+        "두 번째 근거는 중력 렌즈와 은하단 충돌이다. 총알 은하단처럼 가스와 중력 질량이 분리되는 모습은 보이지 않는 질량이 따로 있음을 시사한다.",
+        "세 번째 근거는 우주배경복사의 요동 패턴과 우주 구조 형성 시뮬레이션이다. 보이는 물질만으로는 은하가 그렇게 빨리 뭉치기 어렵다.",
+        "정체는 아직 모른다. WIMP, 악시온, 수정 중력 이론 같은 후보가 있지만 확정되지 않았고, 지구에서의 직접 검출도 아직 없다.",
+        "암흑에너지(dark energy)는 1998년 먼 초신성 관측에서 팽창이 가속한다는 사실이 드러나면서 도입된 개념이다. 우주를 밀어내는 효과를 가진 무언가로 설명한다.",
+        "둘은 다른 문제다. 암흑물질은 '중력으로 확인되는 질량'이고, 암흑에너지는 '팽창 가속을 설명하는 에너지'다."
+      ],
+      "vs": {
+        "a": "암흑물질 (dark matter)",
+        "b": "암흑에너지 (dark energy)",
+        "rows": [
+          { "k": "하는 일", "a": "은하를 묶어 두는 중력", "b": "팽창을 밀어내는 힘" },
+          { "k": "근거", "a": "회전 곡선·중력 렌즈·은하단 충돌", "b": "먼 초신성의 밝기, 팽창 가속" },
+          { "k": "비중", "a": "약 27퍼센트", "b": "약 68퍼센트" }
+        ]
+      },
+      "vocab": [
+        { "w": "invisible", "pos": "adj.", "ko": "보이지 않는", "nuance": "눈에 잡히지 않는", "ex": "Dark matter is invisible, but its gravity is not.", "syn": "unseen, hidden" },
+        { "w": "gravitational", "pos": "adj.", "ko": "중력의", "nuance": "질량이 서로 끌어당기는 힘에 관한", "ex": "Gravitational lensing bends light around a massive cluster.", "syn": "gravity-related" },
+        { "w": "lensing", "pos": "n.", "ko": "중력 렌즈 현상", "nuance": "질량이 빛의 길을 휘게 하는 것", "ex": "Lensing maps show mass where no star can be seen.", "syn": "light bending" },
+        { "w": "rotation", "pos": "n.", "ko": "회전", "nuance": "축을 중심으로 도는 운동", "ex": "The rotation curve of a galaxy stays flat far from its center.", "syn": "spin, revolution" },
+        { "w": "cluster", "pos": "n.", "ko": "은하단, 무리", "nuance": "여럿이 중력으로 모인 덩어리", "ex": "A cluster collision separates hot gas from unseen mass.", "syn": "group, gathering" },
+        { "w": "comprise", "pos": "v.", "ko": "구성하다, 차지하다", "nuance": "전체를 이루는 부분이 되다", "ex": "Ordinary matter comprises only a small fraction of the universe.", "syn": "constitute, make up" },
+        { "w": "repulsive", "pos": "adj.", "ko": "밀어내는, 척력의", "nuance": "끌어당기는 대신 밀어내는", "ex": "A repulsive force at cosmic scales would explain the acceleration.", "syn": "pushing, repellent" },
+        { "w": "cosmological", "pos": "adj.", "ko": "우주론의, 우주 규모의", "nuance": "우주 전체를 다루는", "ex": "The cosmological constant is the simplest candidate for dark energy.", "syn": "universal, cosmic" },
+        { "w": "constant", "pos": "n.", "ko": "상수", "nuance": "변하지 않는 고정된 값", "ex": "Einstein's cosmological constant was later revived to explain cosmic acceleration.", "syn": "fixed value" },
+        { "w": "detect", "pos": "v.", "ko": "검출하다, 찾아내다", "nuance": "숨은 신호를 잡아내는", "ex": "Laboratories deep underground try to detect a dark matter particle.", "syn": "find, discover" },
+        { "w": "candidate", "pos": "n.", "ko": "후보", "nuance": "아직 확정되지 않은 가능성", "ex": "Several candidates for dark matter have been ruled out by experiment.", "syn": "possibility, contender" },
+        { "w": "mysterious", "pos": "adj.", "ko": "수수께끼 같은", "nuance": "설명이 아직 없는", "ex": "The most mysterious part of the universe is the largest part.", "syn": "puzzling, unexplained" }
+      ],
+      "sent": [
+        { "en": "Stars at the edge of a galaxy move faster than the visible mass can explain, as if a hidden mass were holding them in.", "ko": "은하 가장자리의 별은 보이는 질량으로 설명할 수 있는 것보다 빠르게 움직인다. 마치 보이지 않는 질량이 이들을 붙잡고 있는 것 같다." },
+        { "en": "When two galaxy clusters collide, the gas slows down but the gravity keeps going, a separation that points to unseen matter.", "ko": "두 은하단이 충돌하면 가스는 느려지지만 중력은 계속 나아간다. 이 분리가 보이지 않는 물질을 가리킨다." },
+        { "en": "Dark energy was inferred from the brightness of distant supernovae, which showed that the expansion is not slowing but growing.", "ko": "암흑에너지는 먼 초신성의 밝기에서 추론되었다. 팽창이 느려지는 것이 아니라 커지고 있음을 보여 주었기 때문이다." },
+        { "en": "The honest summary is that most of the universe is made of things we can measure but cannot yet name.", "ko": "정직하게 요약하면, 우주의 대부분은 측정할 수는 있지만 아직 이름 붙이지 못한 것으로 이루어져 있다." }
+      ],
+      "trap": [
+        "암흑물질과 암흑에너지를 같은 것으로 설명한 선지는 오답이다. 하나는 질량, 다른 하나는 팽창을 미는 에너지다.",
+        "암흑물질을 '빛을 흡수하는 검은 구름'으로 설명한 선지는 틀렸다. 빛과 거의 상호작용하지 않는다.",
+        "암흑물질의 정체가 밝혀졌다는 선지는 사실이 아니다. 후보 이론만 있고 확정되지 않았다."
+      ],
+      "sum": [
+        "암흑물질은 빛을 내지 않지만 중력으로 존재가 드러나는 질량이고, 우주의 약 27퍼센트를 차지한다.",
+        "암흑에너지는 팽창 가속을 설명하기 위해 도입된 성분으로, 약 68퍼센트를 차지한다.",
+        "둘 다 정체가 확인되지 않았고, 관측은 간접 증거에 기대고 있다.",
+        "지문은 대개 '측정된 것'과 '아직 모르는 것'을 구분하라는 결론을 낸다."
+      ]
+    },
+    {
+      "id": 15,
+      "f": "space",
+      "ko": "블랙홀·외계행성 탐사",
+      "en": "Black Holes and Exoplanet Exploration",
+      "freq": "보통",
+      "def": "빛조차 빠져나오지 못하는 중력의 영역이 블랙홀이고, 태양이 아닌 별 주위를 도는 행성을 찾아내는 일이 외계행성 탐사다.",
+      "concept": [
+        "블랙홀(black hole)은 질량이 아주 좁은 영역에 모여, 사건의 지평선(event horizon) 안에서는 빛도 빠져나오지 못하는 천체다.",
+        "출발점은 아인슈타인의 일반상대성이론(1915)이다. 이후 무거운 별이 연료를 다 쓰고 중력 붕괴를 겪으면 블랙홀이 될 수 있다는 설명이 자리 잡았다.",
+        "항성질량 블랙홀은 무거운 별의 붕괴로 생기고, 초대질량 블랙홀은 은하 중심에 있으며 태양 질량의 수백만에서 수십억 배에 이른다.",
+        "관측은 최근에 크게 늘었다. 2019년 사건지평선망원경(EHT)이 M87 은하 중심 블랙홀의 그림자를 공개했고, 2022년에는 우리 은하 중심의 궁수자리 A*를 관측했다.",
+        "2015년에는 LIGO가 두 블랙홀이 합쳐질 때 나온 중력파를 처음 검출했다. 블랙홀은 이제 이론이 아니라 관측 대상이다.",
+        "블랙홀은 '우주를 빨아들이는 청소기'가 아니다. 멀리 떨어져 있으면 같은 질량의 보통 천체와 비슷한 중력을 준다.",
+        "외계행성(exoplanet)은 태양이 아닌 별을 도는 행성이다. 1995년 51 Pegasi b가 처음 확인되었고, 이후 케플러와 TESS가 수천 개를 찾아냈다.",
+        "찾는 방법은 별 앞을 지날 때 밝기가 줄어드는 트랜짓(transit), 별의 흔들림을 재는 시선속도, 직접 촬영, 중력 렌즈 등이다. 거주 가능 구역은 액체 물이 가능한 거리일 뿐 생명의 증거는 아니다."
+      ],
+      "vs": {
+        "a": "블랙홀 = 모든 것을 빨아들이는 구멍",
+        "b": "블랙홀 = 질량이 극단적으로 모인 천체",
+        "rows": [
+          { "k": "중력의 범위", "a": "무한히 당겨 온다", "b": "질량과 거리에 따라 작용한다" },
+          { "k": "빛", "a": "무조건 흡수한다", "b": "지평선 안에서만 빠져나오지 못한다" },
+          { "k": "형성", "a": "공간에 뚫린 구멍", "b": "무거운 별의 붕괴 또는 초대질량 성장" }
+        ]
+      },
+      "vocab": [
+        { "w": "horizon", "pos": "n.", "ko": "지평선, 사건의 경계", "nuance": "넘으면 돌아올 수 없는 선", "ex": "Nothing that crosses the event horizon can send a signal back.", "syn": "boundary, threshold" },
+        { "w": "gravity", "pos": "n.", "ko": "중력", "nuance": "질량이 서로 끌어당기는 힘", "ex": "At a distance, the gravity of a black hole is ordinary.", "syn": "attraction, pull" },
+        { "w": "collapse", "pos": "n.", "ko": "붕괴", "nuance": "버티던 것이 안으로 무너지는", "ex": "The collapse of a massive star can leave a black hole behind.", "syn": "implosion, falling in" },
+        { "w": "stellar", "pos": "adj.", "ko": "별의", "nuance": "항성에 관한", "ex": "Stellar black holes are a few times heavier than the sun.", "syn": "sidereal, star-related" },
+        { "w": "supermassive", "pos": "adj.", "ko": "초대질량의", "nuance": "상상을 넘게 무거운", "ex": "A supermassive black hole sits at the center of most large galaxies.", "syn": "ultramassive, gigantic" },
+        { "w": "orbit", "pos": "n.", "ko": "궤도", "nuance": "한 천체가 다른 천체를 도는 길", "ex": "A planet in a tight orbit passes in front of its star often.", "syn": "path, revolution" },
+        { "w": "transit", "pos": "n.", "ko": "통과, 별 앞을 지나감", "nuance": "관측자와 별 사이를 가로지르는", "ex": "During a transit, the star dims by a tiny but regular amount.", "syn": "crossing, passage" },
+        { "w": "dim", "pos": "v.", "ko": "어두워지다", "nuance": "밝기가 줄어드는", "ex": "The star dims when a planet blocks a fraction of its light.", "syn": "fade, darken" },
+        { "w": "observe", "pos": "v.", "ko": "관측하다", "nuance": "기기를 통해 살펴보는", "ex": "Astronomers observe the same star for months to confirm a planet.", "syn": "monitor, watch" },
+        { "w": "infer", "pos": "v.", "ko": "추론하다", "nuance": "직접 본 것이 아니라 짐작해 끌어내는", "ex": "From the wobble of a star, we infer the mass of its planet.", "syn": "deduce, conclude" },
+        { "w": "habitable", "pos": "adj.", "ko": "거주 가능한, 살 수 있는", "nuance": "조건이 맞으면 살 만한", "ex": "A habitable zone is about distance, not about life.", "syn": "livable, suitable" },
+        { "w": "atmosphere", "pos": "n.", "ko": "대기", "nuance": "행성을 둘러싼 기체층", "ex": "Telescopes can now read the atmosphere of some exoplanets.", "syn": "air, gaseous envelope" }
+      ],
+      "sent": [
+        { "en": "A black hole is not a cosmic vacuum cleaner; at a safe distance its gravity is no different from that of any object of the same mass.", "ko": "블랙홀은 우주 청소기가 아니다. 안전한 거리에서는 같은 질량의 어떤 천체와도 중력이 다르지 않다." },
+        { "en": "The Event Horizon Telescope did not photograph the hole itself but the shadow it cast on the glowing gas around it.", "ko": "사건지평선망원경이 찍은 것은 블랙홀 자체가 아니라 주변의 빛나는 가스에 드리운 그림자였다." },
+        { "en": "Most exoplanets are found by watching a star dim slightly as a planet crosses its face.", "ko": "대부분의 외계행성은 행성이 별 앞을 지날 때 별이 살짝 어두워지는 것을 보고 찾아낸다." },
+        { "en": "A planet in the habitable zone has the right distance for liquid water, not a guarantee of life.", "ko": "거주 가능 구역의 행성은 액체 물이 가능한 거리를 가졌다는 뜻이지, 생명을 보장한다는 뜻이 아니다." }
+      ],
+      "trap": [
+        "블랙홀을 '주변의 모든 것을 무한히 빨아들이는 구멍'으로 설명한 선지는 오답이다. 중력은 질량과 거리에 따라 작용한다.",
+        "외계행성의 발견을 '생명체 발견'으로 확대한 선지는 과잉 해석이다.",
+        "거주 가능 구역의 행성을 '물이 반드시 있는 행성'으로 단정한 선지도 함정이다."
+      ],
+      "sum": [
+        "블랙홀은 질량이 극단적으로 모여 지평선 안에서 빛도 빠져나오지 못하는 천체다.",
+        "2019년 이후 사건지평선망원경과 중력파 검출로 블랙홀은 직접 관측되는 대상이 되었다.",
+        "외계행성은 트랜짓과 시선속도 같은 간접 방법으로 수천 개가 발견되었다.",
+        "지문은 대개 '관측이 확인한 것'과 '아직 모르는 것'을 나누는 결론을 낸다."
+      ]
+    }
+  ]
+}
