@@ -1965,9 +1965,10 @@ function detailsHtml(entry, opts) {
   var rows = otherRows;
   /* 배경지식 주제는 아래 '설명' 칸 머리에 이미 나오므로, 그 칸이 있으면 줄을 따로 두지 않아요 */
   if (isBgWord(entry) && !entry.bgDesc) rows += infoRow('배경지식 주제', esc(bgTopicTitle(entry.bg)));
+  /* 암기팁(연상)을 맨 위에 — 어원·파생어보다 먼저 눈에 들어오게 */
+  if (entry.assoc) rows += infoRow('연상', esc(entry.assoc));
   if (entry.tip) rows += infoRow('어원', esc(entry.tip));
   if (entry.der) rows += infoRow('파생어', esc(entry.der));
-  if (entry.assoc) rows += infoRow('연상', esc(entry.assoc));
   /* 회화·관용표현은 A/B 대화로 따로 보여 주니 여기서는 빼요 */
   if (entry.ex && !entry.exA) {
     rows += infoRow('예문', '<span class="en">' + esc(entry.ex) + '</span>'
@@ -3983,11 +3984,12 @@ function renderCard() {
   if (c.kind === 'sense2') {
     html += '<p class="prompt">1번 뜻은 <b>' + esc(entry.mean) + '</b>. 지금은 <b>두 번째 뜻</b>을 외워요.</p>';
   }
-  if (isLeech(p)) {
-    /* 풀기 전 힌트: 연상은 답을 그대로 말해 버려서 빼고, 어원만(정답 잘라 내고) 보여 줘요 */
-    var etym = etymHintOnly(entry);
-    html += '<div class="leech"><span>⚠️ 이 단어는 ' + (p.fails || 0) + '번 틀렸어요.'
-      + (etym ? ' <b>어원</b> ' + esc(etym) : '') + '</span></div>';
+  /* 두 번 이상 틀린 단어는 풀기 전에 암기팁을 먼저 펼쳐 줘요.
+   * (암기팁은 뜻을 그대로 말하지 않아 답이 새지 않아요) */
+  var failsN = (p && p.fails) || 0;
+  if (failsN >= 2) {
+    html += '<div class="leech"><span>💡 ' + failsN + '번 틀린 단어 · 암기팁'
+      + (entry.assoc ? ' <b>' + esc(entry.assoc) + '</b>' : '') + '</span></div>';
   }
   if (isMc) {
     html += '<p class="prompt">' + (c.mcSense2
@@ -4523,8 +4525,8 @@ function starDeepBodyHtml(entry) {
   if (!entry) return '';
   var html = '<div class="pre-mean">' + sensesHtml(entry) + '</div>';
   html += '<div class="pre-two">'
-    + '<div class="pre-box"><b>어원</b><p>' + esc(entry.tip || '-') + '</p></div>'
     + '<div class="pre-box"><b>연상</b><p>' + esc(entry.assoc || '-') + '</p></div>'
+    + '<div class="pre-box"><b>어원</b><p>' + esc(entry.tip || '-') + '</p></div>'
     + '</div>';
   html += derBlockHtml(entry);
   html += exampleBlockHtml(entry);
