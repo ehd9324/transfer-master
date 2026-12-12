@@ -1137,7 +1137,6 @@ function qcardHTML(u, q, mode) {
   var body = '<article class="qcard' + ((!show && S.focusOn) ? ' focus' : '') + '" data-card="' + q.q + '" id="q' + q.q + '">' +
     '<div class="qhead"><span class="qno">' + q.q + '</span>' +
     '<span class="pts">' + pts(q.points) + '</span>' +
-    (show ? lvChip(q) : '') +
     '<span class="spacer"></span>' +
     (show ? '' : '<button class="btn sm ghost" data-act="flag" data-q="' + q.q + '" aria-pressed="' + (flag ? 'true' : 'false') + '">' + (flag ? '★ 찜' : '☆ 찜') + '</button>') +
     '</div>' +
@@ -1290,9 +1289,12 @@ function analysisHTML() {
   var ePt = Math.round(KMU.englishFinal * st.score / 100 * 10) / 10;
   var fin = Math.round((ePt + KMU.gpa) * 10) / 10;
   var okFinal = st.score >= KMU.designScore;
-  var el = examElapsed(), elMin = Math.max(0, Math.round(el / 60000)), perQ = Math.round(el / 1000 / 40);
-  var over = el - 60 * 60000;
-  var overTxt = over > 0 ? ('초과 ' + Math.max(1, Math.round(over / 60000)) + '분') : ('여유 ' + Math.round(Math.abs(over) / 60000) + '분');
+  var el = examElapsed();
+  if (!(el >= 0 && el <= 3 * 60 * 60000)) el = null;   /* 이어풀기로 시작점이 오래된 경우 등 이상값은 표시하지 않는다 */
+  var elMin = el == null ? '—' : Math.max(0, Math.round(el / 60000));
+  var perQ = el == null ? '—' : Math.round(el / 1000 / 40);
+  var over = el == null ? null : el - 60 * 60000;
+  var overTxt = el == null ? '—' : (over > 0 ? ('초과 ' + Math.max(1, Math.round(over / 60000)) + '분') : ('여유 ' + Math.round(Math.abs(over) / 60000) + '분'));
   var secRows = st.per.map(function (x) {
     return '<tr><td>' + x.name + ' ' + x.from + '–' + x.to + '</td><td class="num">' + x.n + '</td><td class="num">' + x.tot + '</td>' +
       '<td class="num">' + x.pts + '</td><td class="num">' + pctOf(x.pts, x.tot) + '%</td>' +
@@ -1383,7 +1385,8 @@ function renderResult() {
   host = $('#resultRoot');
   inkShowUI(false);
   var r = grade();
-  var mins = Math.round(examElapsed() / 60000);
+  var elRaw = examElapsed();
+  var mins = (elRaw >= 0 && elRaw <= 3 * 60 * 60000) ? Math.round(elRaw / 60000) : '—';
   var rows = '';
   SECTIONS.forEach(function (s) {
     var p = r.per[s.name];
