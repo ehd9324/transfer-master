@@ -1800,7 +1800,7 @@ function renderHome() {
   if (!quizNowCount()) html += '<p class="note warn">' + ((quizType() === 'conf' || quizType() === 'conf4')
     ? '이 범위에는 헷갈리는 단어(빈칸) 문제가 없어요. 다른 유형을 골라요.'
     : '이 범위에는 낼 수 있는 문제가 없어요. 다른 유형을 골라요.') + '</p>';
-  html += '<p class="note center">' + diffLabel(state.difficulty) + ' 단어 · 완전 외움으로 뺀 단어는 빼고 나와요</p>';
+  html += '<p class="note center">' + diffLabel(state.difficulty) + ' 단어 · ✅ 아는 단어·📕 모르는 단어·★ 안 외워짐은 빼고 나와요</p>';
   html += '</section>';
 
   /* 학습 도구: 먼저 외우기와 짝이 되는 접두사·회화 (진단 전에도 열 수 있어요) */
