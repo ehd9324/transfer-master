@@ -2149,7 +2149,7 @@ function renderDiagCard() {
   html += '</div>';
   html += '<div class="row"><button class="btn-secondary" type="button" data-skip="1">모르겠어요</button></div>';
   html += '<button class="btn-exclude" type="button" id="diag-exclude">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>5</kbd> 또는 <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -2476,7 +2476,7 @@ function renderConfDrill() {
     html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t">' + esc(o) + '</span></button>';
   });
   html += '</div>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + opts.length + '</kbd> 보기 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + opts.length + '</kbd> 보기 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   html += '<button class="btn-exclude" type="button" id="cd-exclude">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
   html += '<div id="fb"></div>';
   html += '</section>';
@@ -2866,7 +2866,7 @@ function renderPrefixQuiz() {
     html += '<button class="opt" type="button" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><span class="t"><span class="qen">' + esc(o.w) + '</span></span></button>';
   });
   html += '</div>';
-  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+  html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -4679,7 +4679,7 @@ function starDeepDrillHtml(entry) {
     var body = opts ? mcSourceMapHtml(entry, opts, starDeep.picked, false) : '';
     if (q.ko) body += '<p class="note">' + esc(q.ko) + '</p>';
     html += feedbackPanel(ok, ok ? '맞았어요' : (starDeep.picked == null ? '괜찮아요' : '틀렸어요'), ans, body);
-    html += '<p class="kbd-hint"><kbd>Space</kbd> 다음 단어 · <kbd>9</kbd> 이제 외웠어요 · <kbd>0</kbd> 아직 헷갈려요</p>';
+    html += '<p class="kbd-hint"><kbd>Space</kbd> 다음 단어 · <kbd>9</kbd> 안다 · <kbd>0</kbd> 모른다 · <kbd>/</kbd> 암기팁</p>';
   }
   return html;
 }
