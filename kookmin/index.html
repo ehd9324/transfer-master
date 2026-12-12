@@ -993,6 +993,7 @@ function startExam(fresh) {
   if (!fresh && answeredN() === 0) {
     /* 남은 답안이 없으면(새로 시작) 이전 세션의 위치·타이머를 물려받지 않는다 */
     S.unit = 0; S.focusQ = null; S.remaining = MINUTES * 60000; S.startedAt = null; S.submittedAt = null;
+    S.answers = {}; S.elim = {}; S.flags = {}; S.focusOn = false; S.result = null;
   }
   S.status = 'running';
   if (!S.startedAt) S.startedAt = Date.now();
