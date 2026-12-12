@@ -502,6 +502,9 @@ html[data-theme="dark"] .optrow.strike .opt{color:var(--faint)}
 .bandbar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
 .bandbar .bmark{position:absolute;top:-5px;width:2px;height:24px;background:var(--bad)}
 .bandbar .bmark b{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:10.5px;color:var(--bad);white-space:nowrap;font-weight:800}
+@media(min-width:760px){
+  .card .tbl-wrap > table.tbl{max-width:680px}
+}
 @media(max-width:430px){
   .ancard .anrow b{font-size:27px}
   .progrow{grid-template-columns:86px 1fr 64px;gap:7px;font-size:12.5px}
@@ -906,10 +909,17 @@ function mockCard(n) {
   var last = ans > 0 ? { score: graded.score, correct: graded.correct } : null;
   var pausedNote = (st.status === 'paused')
     ? '<div class="note warn" style="margin-bottom:10px">⏸ 일시정지 중 · ' + (st.remaining < 0 ? '초과 시간 <b>' + mmssOver(st.remaining) + '</b> · 계속 풀 수 있습니다' : '남은 시간 <b>' + mmss(st.remaining) + '</b>') + '</div>' : '';
-  var btns = (st.status === 'paused' || (st.status !== 'done' && ans > 0))
-    ? '<button class="btn primary big" data-act="resume" data-mock="' + n + '">이어서 풀기 · ' + ans + '문항 응답됨</button>' +
-      '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh" data-mock="' + n + '">처음부터 다시 시작</button>'
-    : '<button class="btn primary big" data-act="start" data-mock="' + n + '">시험 시작</button>';
+  var isDone = (st.status === 'done' && ans > 0);
+  var btns;
+  if (st.status === 'paused') {
+    btns = '<button class="btn primary big" data-act="resume" data-mock="' + n + '">이어서 풀기 · ' + ans + '문항 응답됨</button>' +
+      '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh" data-mock="' + n + '">처음부터 다시 시작</button>';
+  } else if (isDone) {
+    btns = '<button class="btn primary big" data-act="to-result" data-mock="' + n + '">채점 결과 · 해설 보기 (' + last.score + '점)</button>' +
+      '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh" data-mock="' + n + '">답안 지우고 처음부터 다시 풀기</button>';
+  } else {
+    btns = '<button class="btn primary big" data-act="start" data-mock="' + n + '">시험 시작</button>';
+  }
   return '<div class="card pad" style="margin-top:12px">' +
     '<div class="row wrapf"><span class="chip gold">동형 모의고사</span><span class="chip">국민대 · 4지선다</span><span class="chip">' + mockLabel(n) + '</span><span class="chip">실제 비율 4·6·4·26</span><span class="chip lvchip">난이도 ' + MOCK_META[n].levelBand + '</span></div>' +
     '<h2 style="font-size:20px;margin:11px 0 5px">국민대 동형 ' + mockLabel(n) + ' — 편입영어 실전 모의고사</h2>' +
@@ -926,7 +936,7 @@ function mockCard(n) {
     '시작하면 타이머가 흐릅니다. 오른쪽 위의 ⏸ 일시정지 버튼을 누르면 타이머가 멈추고, 계속 풀기로 남은 시간부터 이어서 풀 수 있습니다. 답을 고를 때마다 자동 저장되므로 앱을 닫아도 이어서 풀 수 있습니다. <b>선지 오른쪽 ✕</b>를 누르면 헷갈리는 오답을 회색으로 지워 가며 풀 수 있고, <b>한 문제씩</b> 버튼을 켜면 한 번에 한 문항만 크게 볼 수 있습니다. 아이패드에서는 ✏️ 필기로 지문·문제에 밑줄을 그을 수 있습니다. 제출하면 배점대로 즉시 채점되고, 해설을 전체·틀린 문항·찜한 문항으로 골라 볼 수 있습니다.</div>' +
     '<div style="margin-top:12px">' + pausedNote + btns + '</div>' +
     '<div class="tiny muted" style="margin-top:10px">' + ptsNote(MOCK_DATA[n]) + '</div>' +
-    (last ? '<div class="divider"></div><div class="row" style="justify-content:space-between"><span class="small"><b>현재 기록</b> ' + last.score + '점 · ' + last.correct + '/40문항 정답 <span class="tiny muted">(저장된 답안으로 다시 채점)</span></span><span style="display:flex;gap:6px"><button class="btn sm" data-act="to-result" data-mock="' + n + '">리포트 보기</button><button class="btn sm" data-act="start-fresh" data-mock="' + n + '">다시 풀기</button></span></div>' : '') +
+    (last ? '<div class="divider"></div><div class="row" style="justify-content:space-between"><span class="small"><b>현재 기록</b> ' + last.score + '점 · ' + last.correct + '/40문항 정답 <span class="tiny muted">(저장된 답안으로 다시 채점)</span></span><span style="display:flex;gap:6px">' + (isDone ? '' : '<button class="btn sm" data-act="to-result" data-mock="' + n + '">리포트 보기</button><button class="btn sm" data-act="start-fresh" data-mock="' + n + '">다시 풀기</button>') + '</span></div>' : '') +
     '</div>';
 }
 function renderHome() {
@@ -978,6 +988,10 @@ function startExam(fresh) {
   if (fresh) {
     S = defaultState();
     warn5 = false; warn1 = false; warnOver = false;
+  }
+  if (!fresh && answeredN() === 0 && S.status !== 'paused') {
+    /* 남은 답안이 없으면(새로 시작) 이전 세션의 위치·타이머를 물려받지 않는다 */
+    S.unit = 0; S.focusQ = null; S.remaining = MINUTES * 60000; S.startedAt = null; S.submittedAt = null;
   }
   S.status = 'running';
   if (!S.startedAt) S.startedAt = Date.now();
