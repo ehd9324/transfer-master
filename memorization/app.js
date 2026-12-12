@@ -5587,7 +5587,8 @@ function renderPreDone(quit) {
     html += '<button type="button" data-pretestmode="' + o[0] + '" aria-pressed="' + (mode === o[0] ? 'true' : 'false') + '">' + o[1] + '</button>';
   });
   html += '</div>';
-  html += '<button class="cta" type="button" data-act="pretest">' + modeLabel + '로 ' + viewed.length + '문제 풀기</button>';
+  html += '<button class="cta" type="button" data-act="pretest"' + (viewed.length ? '' : ' disabled') + '>' + modeLabel + '로 ' + viewed.length + '문제 풀기</button>';
+  if (!viewed.length) html += '<p class="note">카드를 뒤집어 뜻을 보면 그 단어로 바로 시험을 볼 수 있어요. 9·0으로 넘긴 단어는 시험에 안 넣어요.</p>';
   html += '<button class="btn-secondary" type="button" data-act="premore">이어서 더 먼저 외우기</button>';
   html += '<button class="btn-secondary" type="button" data-act="prestart">처음부터 다시 먼저 외우기</button>';
   var doneN = preDoneKeys().length;
