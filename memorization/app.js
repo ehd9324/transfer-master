@@ -5517,7 +5517,8 @@ function preExclude() {
   var key = String(c.word.w || '').toLowerCase();
   if (!BY_WORD[key]) return;                 /* 회화·관용표현은 '완전 외움' 대상이 아니에요 */
   excludeWithUndo(key, c.word);
-  pre.excluded = (pre.excluded || 0) + 1;
+  if (!pre.excluded) pre.excluded = {};
+  pre.excluded[key] = 1;                     /* 되돌리기가 눌린 단어는 결과에서 빠져요 */
   markPreSeen(key);
   pre.idx++;
   renderPreCard();
@@ -5544,9 +5545,14 @@ function preStarNext() {
 /* 예전 이름 — 다른 곳에서 부르는 곳이 있어 남겨 둬요 (이제 평가 바로 동작) */
 function preAgain() { preRate(0); }
 function preKnown() { preRate(2); }
+/* 먼저 외우기에서 완전 외움으로 뺀 단어 수 — 되돌린 단어는 빠지고 지금 state.known 기준으로 세요 */
+function preExcludedCount() {
+  var m = (pre && pre.excluded) || {};
+  return Object.keys(m).filter(function (k) { return isKnown(k); }).length;
+}
 function preQuit() {
   if (!pre) { renderHome(); return; }
-  if (!pre.viewed.length && !pre.excluded) { pre = null; renderHome(); return; }
+  if (!pre.viewed.length && !preExcludedCount()) { pre = null; renderHome(); return; }
   renderPreDone(true);
 }
 
@@ -5570,7 +5576,8 @@ function renderPreDone(quit) {
     html += '<div class="result-row"><span>모르겠어요</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '개</b></div>';
   }
   if (pre.again) html += '<div class="result-row"><span>한 번 더 본 단어</span><b>' + pre.again + '개</b></div>';
-  if (pre.excluded) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + pre.excluded + '개</b></div>';
+  var exN = preExcludedCount();
+  if (exN) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + exN + '개</b></div>';
   html += '<p class="muted">방금 본 단어로 바로 시험을 보면 기억이 오래 남아요. <b>알아요</b>로 넘긴 단어는 다음 먼저 외우기에서 빼고, 애매·모름은 다시 나올 수 있어요.</p>';
   html += '</section>';
   html += '<section class="card tight">';
