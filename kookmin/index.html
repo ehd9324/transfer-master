@@ -1774,7 +1774,7 @@ function doImport(rec, mode) {
     try { localStorage.setItem(MOCK_KEYS[n], JSON.stringify(use)); }
     catch (e) { toast('저장 공간이 부족해 ' + mockLabel(n) + '를 저장하지 못했습니다', 3200); continue; }
     var sc = statsFor(use, n);
-    if (answeredIn(use)) histPushOnce(n, use.submittedAt || use.startedAt || use.importedAt, sc.score, sc.correct);
+    if (answeredIn(use) && use.status === 'done') histPushOnce(n, use.submittedAt || use.startedAt || use.importedAt, sc.score, sc.correct);
     wrote.push(n);
   }
   closeVeil();
