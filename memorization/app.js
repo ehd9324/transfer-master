@@ -438,7 +438,7 @@ function poolStats(diff) {
     if (examOnly() && !hasExamTag(w)) continue;   /* 기출 없는 단어 빼기 — 남은 수·전체 수도 같이 줄여요 */
     total++;
     var k = String(w.w).toLowerCase();
-    if ((state.prog && state.prog[k]) || isKnown(k) || isStarred(k)) continue;   /* ★ 담은 단어는 일반 학습에서 빼요 */
+    if ((state.prog && state.prog[k]) || isKnown(k) || isStarred(k) || isUnknownBoxed(k)) continue;   /* ★·📕 담은 단어는 일반 학습에서 빼요 */
     left++;
   }
   return { total: total, left: left };
@@ -533,6 +533,7 @@ function pickNewWords(words, state, today, count, groups, diff, order) {
     if (state.known && state.known[key]) continue;       /* 이미 안다고 표시한 단어 제외 */
     /* ★ 안 외워지는 단어는 일반 새 단어에 섞지 않아요 — 보관함에서만 따로 외워요 */
     if (state.star && state.star[key]) continue;
+    if (state.unknownBox && state.unknownBox[key]) continue;  /* 📕 모르는 단어도 일반 새 단어에 안 섞여요 */
     if (state.diag[key] === 'known') continue;          /* 진단에서 아는 단어는 나중에 확인만 */
     if (!tierMatch(w, diff)) continue;                  /* 고른 난이도 밖 단어 제외 */
     if (examOnly() && !hasExamTag(w)) continue;          /* '기출 없는 단어 빼기' 켜짐 */
@@ -667,7 +668,7 @@ function buildMcOptions(entry, words, byWord, nearOnly, targetMean) {
 
 /* ---------- 상태 ---------- */
 function blankState() {
-  return { v: 1, diagDone: false, diag: {}, diagCount: 20, prog: {}, known: {}, star: {}, newPerDay: 30,
+  return { v: 1, diagDone: false, diag: {}, diagCount: 20, prog: {}, known: {}, star: {}, unknownBox: {}, newPerDay: 30,
     difficulty: 'all', order: 'freq', orderMigrated: 1, examOnly: true, targetExam: 'auto',
     quizType: 'mean', quizCount: 10,
     studyMode: 'mix', answerMode: 'write', preCount: 20, preSeen: {}, preProg: {}, autoSpeak: true,
@@ -740,6 +741,42 @@ function knownList() {
  * '완전 외움(제외)'와는 따로 모아요. 문제 풀다 0을 누르면 여기 담기고,
  * 목록에서 이 단어들만 집중 공부·빠른 퀴즈로 돌릴 수 있어요. */
 function isStarred(key) { return !!(state.star && state.star[key]); }
+
+/* ---------- 📕 모르는 단어 (먼저 외우기 '모른다' 1번) ----------
+ * ★ 안 외워지는 단어(state.star, 0번)와 ✅ 아는 단어(state.known)와는 완전히 따로 모아요.
+ * 여기 담긴 단어는 일반 복습·새 단어·먼저 외우기·빠른 퀴즈에서 아예 빠지고,
+ * 홈·먼저 외우기의 '📕 모르는 단어' 칸에서만 따로 공부해요. */
+function isUnknownBoxed(key) {
+  return !!(state.unknownBox && state.unknownBox[String(key == null ? '' : key).toLowerCase()]);
+}
+function unknownBoxStore() {
+  if (!state.unknownBox || typeof state.unknownBox !== 'object') state.unknownBox = {};
+  return state.unknownBox;
+}
+function unknownBoxKeys() {
+  var m = state.unknownBox || {};
+  var list = Object.keys(m).filter(function (k) { return !!BY_WORD[k]; });
+  list.sort(function (a, b) {
+    var ta = Date.parse(m[a] || '') || 0, tb = Date.parse(m[b] || '') || 0;
+    if (tb !== ta) return tb - ta;
+    return String(BY_WORD[a].w).localeCompare(String(BY_WORD[b].w));
+  });
+  return list;
+}
+function unknownBoxCount() { return unknownBoxKeys().length; }
+function addUnknownBox(key) {
+  key = String(key == null ? '' : key).toLowerCase();
+  if (!BY_WORD[key]) return false;
+  var m = unknownBoxStore();
+  if (!m[key]) { m[key] = new Date().toISOString(); saveState(state); }
+  return true;
+}
+function removeUnknownBox(key) {
+  key = String(key == null ? '' : key).toLowerCase();
+  var m = unknownBoxStore();
+  if (m[key]) { delete m[key]; saveState(state); return true; }
+  return false;
+}
 function starKeys() {
   var list = Object.keys(state.star || {}).filter(function (k) { return !!BY_WORD[k]; });
   list.sort(function (a, b) {
@@ -842,7 +879,9 @@ function buildExportObject(now) {
   Object.keys(state.known || {}).forEach(function (k) { known[k] = state.known[k]; });
   var starred = {};
   Object.keys(state.star || {}).forEach(function (k) { starred[k] = state.star[k]; });
-  return { version: 1, exportedAt: (now || new Date()).toISOString(), progress: state.prog || {}, known: known, starred: starred, subProg: state.subProg || {} };
+  var unknown = {};
+  Object.keys(state.unknownBox || {}).forEach(function (k) { unknown[k] = state.unknownBox[k]; });
+  return { version: 1, exportedAt: (now || new Date()).toISOString(), progress: state.prog || {}, known: known, starred: starred, unknown: unknown, subProg: state.subProg || {} };
 }
 function exportProgress() {
   var data = buildExportObject(new Date());
@@ -918,6 +957,13 @@ function importProgressFile(file, done) {
         if (!state.star) state.star = {};
         Object.keys(data.starred).forEach(function (k) {
           if (!state.star[k]) { state.star[k] = data.starred[k] || new Date().toISOString(); starAdded++; }
+        });
+      }
+      /* 📕 모르는 단어도 같이 옮겨요 (예전 파일에는 없어요 — 없으면 건너뜀) */
+      if (data.unknown && typeof data.unknown === 'object') {
+        if (!state.unknownBox) state.unknownBox = {};
+        Object.keys(data.unknown).forEach(function (k) {
+          if (!state.unknownBox[k]) state.unknownBox[k] = data.unknown[k] || new Date().toISOString();
         });
       }
       /* 🃏 암기카드 진도(헷갈리는 단어·회화·접두사)도 같이 옮겨요 (예전 파일에는 없어요 — 없으면 건너뜀) */
@@ -1038,6 +1084,8 @@ function excludeWithUndo(key, entry) {
 function clearActionBar() {
   var bar = el('actionbar');
   if (bar && bar.parentNode) bar.parentNode.removeChild(bar);
+  var ovl = el('assoc-overlay');
+  if (ovl && ovl.parentNode) ovl.parentNode.removeChild(ovl);
   if (document.body) {
     document.body.classList.remove('has-bar');
     document.body.classList.remove('cardview');
@@ -1316,6 +1364,7 @@ function dueReviews(nowMs) {
     var p = state.prog[k];
     if (isKnown(k)) return;
     if (isStarred(k)) return;                    /* ★ 안 외워지는 단어는 일반 복습에 끼지 않아요 (보관함에서만) */
+    if (isUnknownBoxed(k)) return;              /* 📕 모르는 단어도 일반 복습에 끼지 않아요 (모르는 단어 칸에서만) */
     if (!inRangeKey(k)) return;                 /* 고른 난이도·배경지식 28 밖 단어는 오늘 복습에서 빼요 */
     if (p.due && p.due <= nowMs && !isMastered(p)) list.push(k);
   });
@@ -1338,6 +1387,7 @@ function reviewBuckets(nowMs) {
     var p = state.prog[k];
     if (!p || !p.due || isMastered(p) || isKnown(k)) return;
     if (isStarred(k)) return;                    /* ★ 담은 단어는 복습 목록에도 넣지 않아요 */
+    if (isUnknownBoxed(k)) return;              /* 📕 모르는 단어도 복습 목록에 넣지 않아요 */
     if (!inRangeKey(k)) return;                 /* 목록도 지금 고른 범위만 보여요 */
     if (p.due <= nowMs) nowList.push(k);
     else if (p.due <= end) todayList.push(k);
@@ -1355,7 +1405,7 @@ function reviewBuckets(nowMs) {
 function wrongList(minFails) {
   var m = minFails || 1;
   var list = Object.keys(state.prog).filter(function (k) {
-    return !!BY_WORD[k] && (state.prog[k].fails || 0) >= m && !isKnown(k) && !isStarred(k);
+    return !!BY_WORD[k] && (state.prog[k].fails || 0) >= m && !isKnown(k) && !isStarred(k) && !isUnknownBoxed(k);
   });
   list.sort(function (a, b) {
     var f = (state.prog[b].fails || 0) - (state.prog[a].fails || 0);
@@ -1434,6 +1484,7 @@ function runBackAction() {
   if (s === 'preDone') { pre = null; renderHome(); return; }
   if (s === 'starDeep') { starDeep = null; renderStarList(); return; }
   if (s === 'starDeepDone') { starDeep = null; renderStarList(); return; }
+  if (s === 'unknownList') { renderHome(); return; }
   if (s === 'card') { finishSession(true); return; }
   if (s === 'diag') { diagQuit(); return; }
   renderHome();
@@ -1668,6 +1719,26 @@ function renderHome() {
       : '문제 풀다 <kbd>0</kbd>을 누르면 여기 담겨요. 나중에 이 단어들만 모아 공부해요.') + '</span>'
     + '<span class="sc-go">보관함 열기 ›</span></button>';
 
+  /* 📕 모르는 단어 — 먼저 외우기에서 '모른다(1)'로 따로 담은 단어 */
+  var unkHomeN = unknownBoxCount();
+  html += '<button class="unknown-card" type="button" data-act="unknown-list">'
+    + '<span class="sc-top"><span class="sc-k">📕 모르는 단어</span>'
+    + '<span class="sc-n"><span id="unknown-count">' + unkHomeN + '</span><small>개</small></span></span>'
+    + '<span class="sc-sub">' + (unkHomeN
+      ? '‘모른다’로 담아둔 ' + fmt(unkHomeN) + '개예요. 일반 복습·퀴즈에 섞이지 않고 여기서만 공부해요.'
+      : '먼저 외우기에서 <kbd>1</kbd> 모른다를 누르면 여기 담겨요.') + '</span>'
+    + '<span class="sc-go">모르는 단어 공부하기 ›</span></button>';
+
+  /* ✅ 아는 단어 — 안다(2)·완전 외움(9)으로 뺀 단어 */
+  var knownHomeN = knownList().length;
+  html += '<button class="known-card" type="button" data-act="known-list">'
+    + '<span class="sc-top"><span class="sc-k">✅ 아는 단어</span>'
+    + '<span class="sc-n"><span id="known-count">' + knownHomeN + '</span><small>개</small></span></span>'
+    + '<span class="sc-sub">' + (knownHomeN
+      ? '안다·완전 외움으로 뺀 ' + fmt(knownHomeN) + '개예요. 뜻·암기팁을 다시 보고 넣을 수 있어요.'
+      : '안다(<kbd>2</kbd>)·완전 외움(<kbd>9</kbd>)으로 뺀 단어가 여기 모여요.') + '</span>'
+    + '<span class="sc-go">아는 단어 보기 ›</span></button>';
+
   /* 출제 설정: 난이도 + 순서 */
   html += '<section class="card tight">';
   html += '<p class="card-k">난이도</p>';
@@ -1748,7 +1819,7 @@ function renderHome() {
     html += menuRow('review-list', ICON.list, '복습 목록 보기', due.length ? '지금 ' + due.length + '개' : '');
     html += menuRow('review-only', ICON.review, '복습만 하기', due.length ? due.length + '개' : '');
     html += menuRow('wrong-list', ICON.alert, '틀린 단어 모아보기', wrongs.length ? wrongs.length + '개' : '');
-    if (knownN) html += menuRow('known-list', ICON.eye, '완전 외움(제외) 단어', knownN + '개');
+    if (knownN) html += menuRow('known-list', ICON.eye, '✅ 아는 단어', knownN + '개');
     if (CONFUSABLES.length) html += menuRow('confusables', ICON.swap, '헷갈리는 단어 비교', '');
     html += menuRow('diag', ICON.check, '실력 확인 다시 하기', '');
     html += menuRow('reset', ICON.reset, '처음부터 다시', '', 'danger');
@@ -1794,11 +1865,13 @@ function bindHome() {
       else if (act === 'wrong-list') renderWrongList();
       else if (act === 'known-list') renderKnownList();
       else if (act === 'star-list') renderStarList();
+      else if (act === 'unknown-list') renderUnknownBox();
       else if (act === 'leeches') renderWrongList('focus');
       else if (act === 'confusables') renderConfList();
       else if (act === 'idioms') renderIdiomHome();
       else if (act === 'pre-start') startPreFromToday();
       else if (act === 'prestart-home') startPreFromStart();
+      else if (act === 'pre-unknown-study') renderUnknownBox();
       else if (act === 'prefixes') renderPrefixHome(prefixUi.tab || 'map');
       else if (act === 'quiz-start') startQuiz(quizType(), quizCount() === QUIZ_ALL ? QUIZ_ALL : quizNowCount());
       else if (act === 'export') exportProgress();
@@ -2291,8 +2364,8 @@ function renderConfList() {
   html += '<p class="card-k">🃏 암기카드로 외우기</p>';
   html += '<p class="note">묶음 하나가 카드 한 장이에요. 앞면은 헷갈리는 단어만, 뒤집으면 <b>뜻 · 구별 포인트 · 예문</b>이 한 번에 나와요.</p>';
   html += '<button class="cta" type="button" data-act="conf-cards">🃏 헷갈리는 단어 암기카드 (' + fmt(CONFUSABLES.length) + '장)</button>';
-  html += '<p class="note">알아요 <b>' + fmt(confSum.yes) + '</b> · 애매해요 <b>' + fmt(confSum.vague) + '</b> · 모름 <b>'
-    + fmt(confSum.no) + '</b> · 아직 안 봄 <b>' + fmt(confSum.none) + '</b></p>';
+  html += '<p class="note">안다 <b>' + fmt(confSum.yes) + '</b> · 모른다 <b>'
+    + fmt(confSum.no + confSum.vague) + '</b> · 아직 안 봄 <b>' + fmt(confSum.none) + '</b></p>';
   html += '</section>';
   html += '<div class="menu">';
   CONFUSABLES.forEach(function (g) {
@@ -2962,6 +3035,7 @@ function quizPool() {
     if (examOnly() && !hasExamTag(w)) continue;
     if (isKnown(String(w.w).toLowerCase())) continue;
     if (isStarred(String(w.w).toLowerCase())) continue;   /* ★ 담은 단어는 일반 빠른 퀴즈에 섞지 않아요 */
+    if (isUnknownBoxed(String(w.w).toLowerCase())) continue;   /* 📕 모르는 단어도 일반 퀴즈에 안 나와요 */
     pool.push(w);
   }
   return pool;
@@ -3355,6 +3429,9 @@ function renderQuizCard() {
     html += '<div class="word-row"><span class="word">' + esc(e.w) + '</span>' + speakBtn(e.w) + '</div>';
     html += '<p class="pos center">' + esc(e.pos) + '</p>';
   }
+  /* 💡 암기팁만 보기 — '/' 또는 8. 정답·보기·평가 버튼은 함께 나오지 않아요. */
+  html += tipToggleBtnHtml();
+  html += tipBoxHtml('quiz-tip-box');
   if (typing) {
     if (writing) {
       html += '<p class="prompt">뜻을 한국말로 적어 봐요. <b>핵심 뜻만 적어도 맞아요.</b></p>';
@@ -3367,7 +3444,7 @@ function renderQuizCard() {
     html += '<div class="row"><button class="cta" type="button" id="quiz-check" style="min-height:52px;font-size:16px">답 확인</button>'
       + '<button class="btn-secondary" type="button" id="quiz-dontknow" style="flex:0 0 34%">몰라요</button></div>';
     if (!idiomQ) html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
-    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   } else {
     html += '<p class="prompt">' + (q.kind === 'syn'
       ? '밑줄 친 단어와 <b>뜻이 가장 가까운</b> 단어를 골라요.'
@@ -3386,12 +3463,14 @@ function renderQuizCard() {
     html += '</div>';
     html += '<div class="row"><button class="btn-quiet" type="button" id="quiz-unknown">모르겠어요</button></div>';
     if (!idiomQ) html += '<button class="btn-exclude" type="button" id="quiz-known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
-    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>' + q.opts.length + '</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
   html += '</section>';
   el('app').innerHTML = html;
   bindSpeak();
+  var qTip = el('tip-toggle');
+  if (qTip) qTip.addEventListener('click', function () { toggleAssocOnly('quiz-tip-box', e); });
   el('app').querySelector('[data-act="quiz-quit"]').addEventListener('click', finishQuiz);
   if (typing) {
     var wInput = el('answer');
@@ -3763,7 +3842,7 @@ function buildSessionCards(opts) {
     if (!opts.newOnly) {
       var confirm = [];
       Object.keys(state.diag).forEach(function (k) {
-        if (state.diag[k] === 'known' && !state.prog[k] && !isKnown(k) && !isStarred(k) && BY_WORD[k]
+        if (state.diag[k] === 'known' && !state.prog[k] && !isKnown(k) && !isStarred(k) && !isUnknownBoxed(k) && BY_WORD[k]
           && tierMatch(BY_WORD[k], state.difficulty)
           && (!examOnly() || hasExamTag(BY_WORD[k]))) confirm.push(BY_WORD[k]);
       });
@@ -3981,6 +4060,9 @@ function renderCard() {
   html += starToggleHtml(key);
   html += '<div class="word-row"><span class="word">' + esc(entry.w) + '</span>' + speakBtn(entry.w) + '</div>';
   html += '<p class="pos center">' + esc(entry.pos) + '</p>';
+  /* 💡 암기팁만 보기 — '/' 또는 8. 정답·보기·평가 버튼은 함께 나오지 않아요. */
+  html += tipToggleBtnHtml();
+  html += tipBoxHtml('card-tip-box');
   if (c.kind === 'sense2') {
     html += '<p class="prompt">1번 뜻은 <b>' + esc(entry.mean) + '</b>. 지금은 <b>두 번째 뜻</b>을 외워요.</p>';
   }
@@ -4002,20 +4084,22 @@ function renderCard() {
     html += '</div>';
     html += '<div class="row"><button class="btn-quiet" type="button" id="mc-unknown">모르겠어요</button></div>';
     html += '<button class="btn-exclude" type="button" id="known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
-    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+    html += '<p class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 · <kbd>.</kbd> 모르겠어요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   } else {
     html += '<p class="prompt">뜻을 한국말로 써 봐요. <b>핵심 뜻만 적어도 맞아요.</b><br>모르면 <b>몰라요</b>를 눌러요.</p>';
     html += '<input type="text" id="answer" placeholder="뜻을 써 보세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">';
     html += '<div class="row"><button class="cta" type="button" id="check" style="min-height:52px;font-size:16px">답 확인</button>'
       + '<button class="btn-secondary" type="button" id="dontknow" style="flex:0 0 34%">몰라요</button></div>';
     html += '<button class="btn-exclude" type="button" id="known">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
-    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>Space</kbd> 다음</p>';
+    html += '<p class="kbd-hint"><kbd>Enter</kbd> 답 확인 · <kbd>.</kbd> 몰라요 · <kbd>9</kbd> 완전 외움 · <kbd>0</kbd> 안 외움 담기 · <kbd>/</kbd> 암기팁 · <kbd>Space</kbd> 다음</p>';
   }
   html += '<div id="fb"></div>';
   html += '</section>';
 
   el('app').innerHTML = html;
   bindSpeak();
+  var tipBtn = el('tip-toggle');
+  if (tipBtn) tipBtn.addEventListener('click', function () { toggleAssocOnly('card-tip-box', entry); });
   el('app').querySelector('[data-act="quit"]').addEventListener('click', function () { finishSession(true); });
   var knownBtn = el('known');
   if (knownBtn) knownBtn.addEventListener('click', skipAsKnown);
@@ -4402,8 +4486,9 @@ function renderStarList() {
   var html = '';
   html += '<section class="card">';
   html += '<p class="card-k">★ 안 외워지는 단어 <span class="cnt">' + keys.length + '개</span></p>';
+  html += '<p class="muted">공부하다 <b>안다</b>를 누르면 ✅ 아는 단어 칸으로 옮겨져요.</p>';
   html += '<p class="h2">' + (keys.length ? keys.length + '개를 따로 모았어요' : '아직 담아둔 단어가 없어요') + '</p>';
-  html += '<p class="muted">문제 풀다 <kbd>0</kbd>을 누르면 그 단어가 여기 담겨요. <b>완전 외움(제외)</b>과는 따로 모여요. 담아둔 단어는 <b>일반 복습·새 단어에 섞이지 않고</b> 여기서만 외워요.</p>';
+  html += '<p class="muted">문제 풀다 <kbd>0</kbd>을 누르면 그 단어가 여기 담겨요. <b>✅ 아는 단어</b>·<b>📕 모르는 단어</b>와는 따로 모여요. 담아둔 단어는 <b>일반 복습·새 단어에 섞이지 않고</b> 여기서만 외워요.</p>';
   if (keys.length) {
     html += '<button class="cta" type="button" data-act="star-deep"' + (studyKeys.length ? '' : ' disabled') + '>🔬 집중 파헤치기 · 하나씩 깊게 (' + studyKeys.length + '개)</button>';
     html += '<button class="btn-secondary" type="button" data-act="star-study"' + (inRangeStudyKeys.length ? '' : ' disabled') + '>★ 이 단어들만 집중 공부 (' + inRangeStudyKeys.length + '개)</button>';
@@ -4440,6 +4525,7 @@ function renderStarList() {
         + '<div class="wm">' + esc(e.mean) + '</div>'
         + sub
         + '<button class="mini star-mini" type="button" data-startoggle="' + esc(k) + '" data-starkey="' + esc(k) + '" aria-pressed="true">★ 해제</button>'
+        + '<button class="mini" type="button" data-knownfromstar="' + esc(k) + '">✅ 안다로 빼기</button>'
         + '</div>';
     });
     html += '</div></section>';
@@ -4457,6 +4543,17 @@ function renderStarList() {
   el('app').querySelectorAll('[data-starquiz]').forEach(function (b) {
     b.addEventListener('click', function () {
       UI.starQuizType = b.getAttribute('data-starquiz');
+      renderStarList();
+    });
+  });
+  el('app').querySelectorAll('[data-knownfromstar]').forEach(function (b) {
+    b.addEventListener('click', function (ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      var k = b.getAttribute('data-knownfromstar');
+      if (isStarred(k)) toggleStar(k);
+      removeUnknownBox(k);
+      markKnown(k);
+      toast('✅ 아는 단어로 옮겼어요 · ' + (BY_WORD[k] ? BY_WORD[k].w : k));
       renderStarList();
     });
   });
@@ -4667,11 +4764,11 @@ function showStarDeepBar() {
   else if (starDeep && starDeep.answered) hint = '<kbd>Space</kbd> 다음 · ';
   bar.innerHTML = '<div class="inner">'
     + '<div class="rate">'
-    + '<button class="r-no" type="button" data-deepkeep><span>아직 헷갈려요</span><span class="rk">0</span></button>'
-    + '<button class="r-yes" type="button" data-deepgrad><span>이제 외웠어요</span><span class="rk">9</span></button>'
+    + '<button class="r-no" type="button" data-deepkeep><span>모른다 · 보관함에</span><span class="rk">0</span></button>'
+    + '<button class="r-yes" type="button" data-deepgrad><span>안다 · ✅ 아는 단어로</span><span class="rk">9</span></button>'
     + '</div>'
     + '<p class="kbd-hint bar-hint prebar-hint">' + hint
-    + '<kbd>9</kbd> 외웠어요 · <kbd>0</kbd> 헷갈려요</p></div>';
+    + '<kbd>/</kbd> 암기팁 · <kbd>9</kbd> 안다 · <kbd>0</kbd> 모른다</p></div>';
   document.body.appendChild(bar);
   document.body.classList.add('has-bar');
   var kb = bar.querySelector('[data-deepkeep]');
@@ -4722,11 +4819,14 @@ function starDeepGraduate() {
   if (!starDeep) return;
   var key = starDeep.keys[starDeep.idx];
   if (!key) { renderStarDeep(); return; }
-  toggleStar(key);                 /* state.star에서 빼기 (완전 외움과는 달라요) */
-  try { recordRetrySuccess(key, new Date()); } catch (e) {}   /* 다음 확인은 내일 아침 */
+  /* ★ 보관함에서 빼고 ✅ 아는 단어로 졸업 — 복습·문제 어디에도 다시 안 나와요 */
+  if (isStarred(key)) toggleStar(key);
+  removeUnknownBox(key);
+  markKnown(key);
+  try { recordRetrySuccess(key, new Date()); } catch (e) {}
   starDeep.graduated.push(key);
   var entry = BY_WORD[key];
-  toast('★ 빼고 내일 아침 복습으로 넘겼어요 · ' + (entry ? entry.w : key));
+  toast('✅ 아는 단어로 옮겼어요 · ' + (entry ? entry.w : key));
   starDeep.idx++;
   starDeep.q = null; starDeep.picked = null; starDeep.answered = false; starDeep.ok = false; starDeep.typed = ''; starDeep.drillMode = '';
   renderStarDeep();
@@ -4742,9 +4842,9 @@ function renderStarDeepDone() {
   var html = '<section class="card">';
   html += '<p class="card-k">집중 파헤치기 · 끝</p>';
   html += '<p class="result-num">' + g + '<small>개 졸업</small></p>';
-  html += '<div class="result-row"><span>이제 외웠어요 (보관함에서 뺌)</span><b>' + g + '개</b></div>';
-  html += '<div class="result-row"><span>아직 헷갈려요 (보관함에 남음)</span><b>' + k + '개</b></div>';
-  html += '<p class="muted">졸업한 단어는 내일 아침 복습에서 한 번 더 확인해요. 헷갈린 단어는 보관함에 그대로 있어요.</p>';
+  html += '<div class="result-row"><span>안다 (✅ 아는 단어로 졸업)</span><b>' + g + '개</b></div>';
+  html += '<div class="result-row"><span>모른다 (보관함에 남음)</span><b>' + k + '개</b></div>';
+  html += '<p class="muted">안다로 졸업한 단어는 ✅ 아는 단어 칸으로 옮겼어요. 모른다로 남긴 단어는 ★ 보관함에 그대로 있어요.</p>';
   html += '</section>';
   html += '<section class="card tight">';
   if (starDeepKeys().length) {
@@ -4864,9 +4964,14 @@ function renderKnownList() {
   setDday();
   var keys = knownList();
   var html = '<section class="card">';
-  html += '<p class="card-k">완전 외움(제외) 단어 <span class="cnt">' + keys.length + '개</span></p>';
+  html += '<p class="card-k">✅ 아는 단어 <span class="cnt">' + keys.length + '개</span></p>';
   html += '<p class="h2">' + keys.length + '개는 다시 내지 않아요</p>';
-  html += '<p class="muted">학습 중에 <b>완전 외움 · 제외</b>(또는 <kbd>9</kbd> 키)를 누른 단어예요. 실력 확인·오늘 공부·빠른 퀴즈 어디에도 나오지 않아요. 실수로 뺐다면 <b>되돌리기</b>로 다시 출제에 넣어요.</p>';
+  html += '<p class="muted"><b>안다</b>(먼저 외우기 <kbd>2</kbd>)나 <b>완전 외움 · 제외</b>(<kbd>9</kbd>)를 누른 단어예요. 실력 확인·오늘 공부·복습·빠른 퀴즈·먼저 외우기 어디에도 나오지 않아요. 실수로 뺐다면 <b>다시 넣기</b>로 다시 출제에 넣어요.</p>';
+  html += '<p class="note">📕 모르는 단어·★ 안 외워지는 단어와는 따로 모여요.</p>';
+  html += '<div class="btn-row2">';
+  html += '<button class="btn-secondary" type="button" data-act="to-unknown">📕 모르는 단어 (' + fmt(unknownBoxCount()) + ')</button>';
+  html += '<button class="btn-secondary" type="button" data-act="to-star">★ 안 외워짐 (' + fmt(starCount()) + ')</button>';
+  html += '</div>';
   html += '</section>';
   if (keys.length) {
     html += '<section class="card tight"><div class="wlist">';
@@ -4880,6 +4985,10 @@ function renderKnownList() {
   html += '<button class="btn-secondary" type="button" data-act="home">홈으로</button>';
   el('app').innerHTML = html;
   el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
+  var tu = el('app').querySelector('[data-act="to-unknown"]');
+  if (tu) tu.addEventListener('click', renderUnknownBox);
+  var ts = el('app').querySelector('[data-act="to-star"]');
+  if (ts) ts.addEventListener('click', renderStarList);
   el('app').querySelectorAll('[data-unmark]').forEach(function (b) {
     b.addEventListener('click', function () {
       unmarkKnown(b.getAttribute('data-unmark'));
@@ -4887,6 +4996,92 @@ function renderKnownList() {
       renderKnownList();
     });
   });
+}
+
+/* ---------- 📕 모르는 단어 — 먼저 외우기 '모른다'(1)로 따로 담은 단어만 공부 ----------
+ * ★ 안 외워지는 단어(state.star)와 ✅ 아는 단어(state.known)와는 별개예요.
+ * 여기 단어는 일반 복습·새 단어·먼저 외우기·빠른 퀴즈에 나오지 않고 이 화면에서만 나와요.
+ * 공부하다 '안다'를 누르면 ✅ 아는 단어로 옮겨지고 이 칸에서 빠져요. */
+function renderUnknownBox() {
+  UI.screen = 'unknownList';
+  clearActionBar();
+  setBack(renderHome);
+  noteNav('unknownList');
+  setDday();
+  var keys = unknownBoxKeys();
+  var html = '<section class="card">';
+  html += '<p class="card-k">📕 모르는 단어 <span class="cnt">' + keys.length + '개</span></p>';
+  html += '<p class="h2">' + (keys.length ? keys.length + '개만 따로 모았어요' : '아직 담아둔 단어가 없어요') + '</p>';
+  html += '<p class="muted">먼저 외우기에서 <b>모른다(1)</b>를 누른 단어예요. 일반 복습·새 단어·빠른 퀴즈에는 나오지 않고 <b>여기서만</b> 공부해요. 공부하며 <b>안다</b>를 누르면 ✅ 아는 단어로 옮겨져요.</p>';
+  if (keys.length) {
+    html += '<button class="cta" type="button" data-act="unk-cards">📕 암기카드로 외우기 (' + fmt(keys.length) + '개)</button>';
+    html += '<div class="btn-row2">';
+    html += '<button class="btn-secondary" type="button" data-act="unk-quiz" data-mode="write">✍️ 뜻 쓰기 ' + Math.min(10, keys.length) + '문제</button>';
+    html += '<button class="btn-secondary" type="button" data-act="unk-quiz" data-mode="mean">4지선다 ' + Math.min(10, keys.length) + '문제</button>';
+    html += '</div>';
+    html += '<p class="note">공부 화면에서 <kbd>/</kbd>를 누르면 정답 없이 <b>암기팁(연상)만</b> 볼 수 있어요.</p>';
+  } else {
+    html += '<p class="note">먼저 외우기에서 카드를 뒤집은 뒤 <b>1 모른다</b>를 누르면 그 단어가 이 칸에 담겨요.</p>';
+  }
+  html += '<button class="btn-quiet" type="button" data-act="home">홈으로</button>';
+  html += '</section>';
+  if (keys.length) {
+    html += '<section class="card tight">';
+    html += '<p class="card-k">담아둔 단어 <span class="cnt">' + keys.length + '개</span></p><div class="wlist">';
+    keys.forEach(function (k) {
+      var e = BY_WORD[k];
+      if (!e) return;
+      html += '<div class="wrow">'
+        + '<div class="wrow-top"><span class="ww">' + esc(e.w) + '</span>' + speakBtn(e.w) + '<span class="stars">' + starsHtml(state.prog[k]) + '</span></div>'
+        + '<div class="wm">' + esc(e.mean) + '</div>'
+        + (e.assoc ? '<div class="we">💡 ' + esc(e.assoc) + '</div>' : '')
+        + '<div class="row-mini">'
+        + '<button class="mini" type="button" data-unkknown="' + esc(k) + '">✅ 안다로 빼기</button>'
+        + '<button class="mini" type="button" data-unkdel="' + esc(k) + '">목록에서 빼기</button>'
+        + '</div>'
+        + '</div>';
+    });
+    html += '</div></section>';
+  }
+  el('app').innerHTML = html;
+  bindSpeak();
+  el('app').querySelector('[data-act="home"]').addEventListener('click', renderHome);
+  var cb = el('app').querySelector('[data-act="unk-cards"]');
+  if (cb) cb.addEventListener('click', startUnknownCards);
+  el('app').querySelectorAll('[data-act="unk-quiz"]').forEach(function (b) {
+    b.addEventListener('click', function () { startUnknownQuiz(b.getAttribute('data-mode')); });
+  });
+  el('app').querySelectorAll('[data-unkknown]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-unkknown');
+      removeUnknownBox(k);
+      markKnown(k);
+      toast('✅ 아는 단어로 옮겼어요 · ' + (BY_WORD[k] ? BY_WORD[k].w : k));
+      renderUnknownBox();
+    });
+  });
+  el('app').querySelectorAll('[data-unkdel]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-unkdel');
+      removeUnknownBox(k);
+      toast('목록에서 뺐어요 · ' + (BY_WORD[k] ? BY_WORD[k].w : k));
+      renderUnknownBox();
+    });
+  });
+}
+/* 📕 모르는 단어 암기카드 — 먼저 외우기와 같은 흐름(연상 먼저 → 뒤집기 → 모른다/안다) */
+function startUnknownCards() {
+  var keys = unknownBoxKeys().filter(function (k) { return !isKnown(k); });
+  if (!keys.length) { toast('담아둔 단어가 없어요'); return; }
+  startPreStudy(keys.map(function (k) { return BY_WORD[k]; }).filter(Boolean),
+    { label: '📕 모르는 단어', source: 'unknownBox', back: renderUnknownBox });
+}
+/* 📕 모르는 단어만으로 뜻 쓰기·4지선다 (최대 10문제) */
+function startUnknownQuiz(mode) {
+  var keys = unknownBoxKeys().filter(function (k) { return !isKnown(k); });
+  if (!keys.length) { toast('담아둔 단어가 없어요'); return; }
+  var es = keys.slice(0, 10).map(function (k) { return BY_WORD[k]; }).filter(Boolean);
+  startPreTest(mode === 'mean' ? 'mean' : 'write', es, '📕 모르는 단어');
 }
 
 /* ---------- 키보드 단축키 (리스너는 한 번만 붙여요) ---------- */
@@ -4906,6 +5101,100 @@ function isExcludeKey(e) {
 /* '0' = ★ 안 외워지는 단어 담기/해제 (상단 숫자 0과 넘패드 0 둘 다) */
 function isStarKey(e) {
   return e.key === '0' || e.code === 'Digit0' || e.code === 'Numpad0';
+}
+/* '/' = 💡 암기팁(연상)만 보기 — '.' 몰라요 바로 옆 키. 보조로 8도 받아요. */
+function isAssocSlashKey(e) {
+  return e.key === '/' || e.code === 'Slash' || e.code === 'NumpadDivide';
+}
+function isAssocKey(e) {
+  return isAssocSlashKey(e) || e.key === '8' || e.code === 'Digit8' || e.code === 'Numpad8';
+}
+
+/* ---------- 💡 암기팁(연상)만 보기 ----------
+ * 연상(entry.assoc) 하나만 보여 줘요. 정답(mean)·어원(tip)·파생어·예문·평가 버튼은 절대 같이 나오지 않아요. */
+function assocOnlyHtml(entry) {
+  var a = (entry && entry.assoc) ? String(entry.assoc) : '';
+  if (!a) return '<div class="assoc-tip none"><b>💡 암기팁</b><span>이 단어는 암기팁이 없어요</span></div>';
+  return '<div class="assoc-tip"><b>💡 암기팁(연상)</b><span>' + esc(a) + '</span></div>';
+}
+function tipToggleBtnHtml() {
+  return '<button class="tip-toggle" type="button" id="tip-toggle" aria-pressed="false">'
+    + '<span class="tt-lbl">💡 암기팁만 보기</span> <kbd>/</kbd></button>';
+}
+function tipBoxHtml(boxId) {
+  return '<div class="tip-box" id="' + boxId + '" data-open="0" hidden></div>';
+}
+/* 화면을 다시 그리지 않고 암기팁 상자만 켜고 꺼요 — 입력창 포커스·적던 답이 그대로 남아요. */
+function toggleAssocOnly(boxId, entry) {
+  var box = el(boxId);
+  if (!box) return false;
+  var open = box.getAttribute('data-open') === '1';
+  var btn = el('tip-toggle');
+  var lbl = btn ? btn.querySelector('.tt-lbl') : null;
+  if (open) {
+    box.innerHTML = '';
+    box.hidden = true;
+    box.setAttribute('data-open', '0');
+    if (btn) btn.setAttribute('aria-pressed', 'false');
+    if (lbl) lbl.textContent = '💡 암기팁만 보기';
+    return true;
+  }
+  box.innerHTML = assocOnlyHtml(entry);
+  box.hidden = false;
+  box.setAttribute('data-open', '1');
+  if (btn) btn.setAttribute('aria-pressed', 'true');
+  if (lbl) lbl.textContent = '💡 암기팁 닫기';
+  return true;
+}
+/* 지금 화면이 '암기팁만 보기'를 받아 줄 수 있는지 — 퀴즈 화면까지 넓게 */
+function assocAnyEntry() {
+  if (UI.answered) return null;
+  if (UI.screen === 'card' && session) {
+    var c = currentCard();
+    return c ? c.word : null;
+  }
+  if (UI.screen === 'quiz' && quiz) {
+    var q = quizItem(quiz.idx);
+    return q ? q.entry : null;
+  }
+  if (UI.screen === 'diag' && diag) {
+    return diag.words[diag.idx] || null;
+  }
+  if (UI.screen === 'confDrill' && confDrill) {
+    var ck = confDrill.queue[confDrill.idx];
+    return ck ? BY_WORD[String(ck).toLowerCase()] || null : null;
+  }
+  if (UI.screen === 'prefixQuiz' && prefixQuiz) {
+    var pq = prefixQuiz.queue[prefixQuiz.idx];
+    return pq && pq.target ? BY_WORD[String(pq.target.w).toLowerCase()] || null : null;
+  }
+  if (UI.screen === 'starDeep' && starDeep) {
+    var sk = starDeep.keys[starDeep.idx];
+    return sk ? BY_WORD[sk] || null : null;
+  }
+  return null;
+}
+/* 카드·퀴즈는 카드 안 상자로, 나머지 퀴즈 화면은 화면 위에 잠깐 뜨는 상자로 보여 줘요 */
+function openAssocTip(entry) {
+  var boxId = UI.screen === 'quiz' ? 'quiz-tip-box' : (UI.screen === 'card' ? 'card-tip-box' : '');
+  if (boxId && el(boxId)) { toggleAssocOnly(boxId, entry); return true; }
+  toggleAssocOverlay(entry);
+  return true;
+}
+/* 다른 퀴즈 화면용 — 화면을 다시 그리지 않고 상자만 띄우고 닫아요. 연상만 나옵니다. */
+function toggleAssocOverlay(entry) {
+  var box = el('assoc-overlay');
+  if (box) {
+    if (box.parentNode) box.parentNode.removeChild(box);
+    return;
+  }
+  box = document.createElement('div');
+  box.id = 'assoc-overlay';
+  box.className = 'assoc-overlay';
+  box.setAttribute('role', 'status');
+  box.innerHTML = assocOnlyHtml(entry) + '<button class="ao-close" type="button">닫기 <kbd>/</kbd></button>';
+  box.addEventListener('click', function () { if (box.parentNode) box.parentNode.removeChild(box); });
+  document.body.appendChild(box);
 }
 /* 답을 적는 중이어도 입력창이 비어 있으면 9는 단축키로 봐요 (쓰던 답을 방해하지 않게) */
 function answerBoxEmpty() {
@@ -4927,6 +5216,25 @@ function onKeyDown(e) {
   var space = isSpaceKey(e);
   if (k === 'Escape' && el('exam-sheet')) { closeExamSheet(); return; }
 
+  /* 💡 '/' 또는 8 = 암기팁(연상)만 보기 — 정답·보기·평가 버튼 없이 연상만 토글해요.
+   * '/'는 입력창에 포커스가 있어도 글자가 안 들어가고 바로 토글, 8은 입력창이 빈 칸일 때만 받아요. */
+  if (isAssocKey(e)) {
+    if (UI.screen === 'pre' && pre) {
+      var pcs = pre.cards[pre.idx];
+      if (pcs && !pcs.flip) { e.preventDefault(); if (!e.repeat) preToggleHint(); return; }
+    } else if (UI.screen === 'subCard' && subCard) {
+      var scs = subCard.cards[subCard.idx];
+      if (scs && !subCard.flip) { e.preventDefault(); if (!e.repeat) subToggleHint(); return; }
+    } else if (isAssocSlashKey(e) || !typing || answerBoxEmpty()) {
+      var aEntry = assocAnyEntry();
+      if (aEntry) {
+        e.preventDefault();
+        if (!e.repeat) openAssocTip(aEntry);
+        return;
+      }
+    }
+  }
+
   /* 0 = ★ 안 외워지는 단어 담기/해제 — 담기만 하고 지금 흐름은 끊지 않아요.
    * 뜻 적기 입력창에 글자를 쓰는 중이면 숫자 0은 그대로 입력돼요. */
   if (isStarKey(e) && UI.screen !== 'pre' && currentStarKey() && !(typing && !answerBoxEmpty())) {
@@ -4935,7 +5243,7 @@ function onKeyDown(e) {
     return;
   }
 
-  /* 먼저 외우기: 암기카드와 똑같이 Space/Enter/→ 뒤집기, 뜻을 본 뒤 1 모르겠어요 · 2 애매해요 · 3 알아요 */
+  /* 먼저 외우기: 암기카드와 똑같이 Space/Enter/→ 뒤집기, 뜻을 본 뒤 1 모른다 · 2 안다 */
   if (UI.screen === 'pre' && pre) {
     var pc = pre.cards[pre.idx];
     if (!pc) return;
@@ -4949,10 +5257,10 @@ function onKeyDown(e) {
       if (!pc.flip) preToggle();     /* 뒤집힌 카드에서 또 누르면 아무것도 안 해요 (평가는 1·2·3) */
       return;
     }
-    if (pc.flip && k.length === 1 && k >= '1' && k <= '3') {
+    if (pc.flip && k.length === 1 && k >= '1' && k <= '2') {
       e.preventDefault();
       if (e.repeat) return;
-      preRate(parseInt(k, 10) - 1);
+      preRate(k === '1' ? 0 : 2);
       return;
     }
     return;
@@ -4992,9 +5300,9 @@ function onKeyDown(e) {
       if (!subCard.flip) subFlip();
       return;
     }
-    if (subCard.flip && k.length === 1 && k >= '1' && k <= '3') {
+    if (subCard.flip && k.length === 1 && k >= '1' && k <= '2') {
       e.preventDefault();
-      subRateCurrent(parseInt(k, 10) - 1);
+      subRateCurrent(k === '1' ? 0 : 2);
       return;
     }
     return;
@@ -5232,10 +5540,11 @@ function preGet(key) {
   if (!e) return null;
   return (typeof e.s === 'number') ? e.s : 0;
 }
-function preMark(key, s) {
+function preMark(key, s, knownFlag) {
   var m = preStore(), k = String(key == null ? '' : key);
   var cur = m[k] || {};
-  m[k] = { s: s, n: (cur.n || 0) + 1, t: new Date().toISOString() };   /* s: 0 모름 · 1 애매 · 2 알아요 */
+  m[k] = { s: s, n: (cur.n || 0) + 1, t: new Date().toISOString() };   /* s: 0 모른다 · 2 안다 (1은 옛 '애매') */
+  if (knownFlag) m[k].k = 1;   /* '안다'로 ✅ 아는 단어가 된 단어 — 되돌리기에서 같이 빼요 */
   saveState(state);
 }
 function preDoneKeys() {
@@ -5246,7 +5555,10 @@ function preDoneKeys() {
 function preUnmarkDone() {
   var m = preStore(), n = 0;
   Object.keys(m).forEach(function (k) {
-    if (m[k] && m[k].s === 2) { delete m[k]; n++; }
+    if (m[k] && m[k].s === 2) {
+      if (m[k].k === 1) unmarkKnown(k);   /* '안다'로 ✅ 아는 단어가 된 단어는 아는 단어에서도 빼요 */
+      delete m[k]; n++;
+    }
   });
   saveState(state);
   return n;
@@ -5295,7 +5607,7 @@ function prePool() {
   function push(e) {
     if (!e || !e.w) return;
     var k = String(e.w).toLowerCase();
-    if (seenK[k] || isKnown(k) || isStarred(k)) return;
+    if (seenK[k] || isKnown(k) || isStarred(k) || isUnknownBoxed(k)) return;
     if (!preTierOf(e)) return;                     /* 빈출·독해 핵심어만 */
     if (preGet(k) === 2) return;                   /* 알아요 → 다음 먼저 외우기에서 빼요 */
     if (state.preSeen && state.preSeen[k] === today) return;   /* 오늘 이미 훑은 단어 */
@@ -5314,7 +5626,7 @@ function prePool() {
     if (!preTierOf(w)) continue;
     if (!tierMatch(w, state.difficulty)) continue;
     var kk = String(w.w).toLowerCase();
-    if (state.prog[kk] || isKnown(kk) || isStarred(kk)) continue;
+    if (state.prog[kk] || isKnown(kk) || isStarred(kk) || isUnknownBoxed(kk)) continue;
     rest.push(w);
   }
   orderWords(rest, state.order).forEach(push);
@@ -5341,7 +5653,7 @@ function startPreFromStart() {
     if (!preTierOf(w)) continue;                     /* 먼저 외우기는 빈출·독해 핵심어만 */
     if (!tierMatch(w, state.difficulty)) continue;
     var k = String(w.w).toLowerCase();
-    if (isKnown(k) || isStarred(k)) continue;
+    if (isKnown(k) || isStarred(k) || isUnknownBoxed(k)) continue;
     if (preGet(k) === 2) continue;                   /* 알아요로 넘긴 단어는 확실히 빼요 */
     list.push(w);
   }
@@ -5377,9 +5689,9 @@ function showPreBar(flipped) {
       + '<button class="cta" type="button" data-act="preflip">뒤집어서 뜻 보기</button>'
       + '<p class="kbd-hint bar-hint"><kbd>Space</kbd> 카드 뒤집기</p></div>';
   } else {
-    /* 뒷면: 헷갈리는 단어·회화·접두사 암기카드와 똑같은 평가 바 — 1 모르겠어요 · 2 애매해요 · 3 알아요 */
+    /* 뒷면: 헷갈리는 단어·회화·접두사 암기카드와 똑같은 평가 바 — 1 모른다 · 2 안다 */
     bar.innerHTML = '<div class="inner">' + subRateHtml()
-      + '<p class="kbd-hint bar-hint"><kbd>1</kbd> 모르겠어요 · <kbd>2</kbd> 애매해요 · <kbd>3</kbd> 알아요</p></div>';
+      + '<p class="kbd-hint bar-hint"><kbd>1</kbd> 모른다 · <kbd>2</kbd> 안다</p></div>';
   }
   document.body.appendChild(bar);
   document.body.classList.add('has-bar');
@@ -5428,9 +5740,10 @@ function renderPreCard() {
   html += '<p class="pos center">' + esc(e.pos || '') + '</p>';
   if (!c.flip) {
     html += '<button class="pre-hint-btn" type="button" data-act="prehint">'
-      + (c.hint ? '힌트 닫기' : '💡 연상 힌트 먼저 보기') + '</button>';
-    if (c.hint) html += '<div class="pre-hint"><b>연상</b> ' + esc(e.assoc || '') + '</div>';
+      + (c.hint ? '💡 암기팁 닫기' : '💡 암기팁만 보기') + ' <kbd>/</kbd></button>';
+    if (c.hint) html += assocOnlyHtml(e);
     html += '<p class="pre-flip"><kbd>Space</kbd> 또는 카드를 누르면 뜻 · 연상 · 어원이 나와요</p>';
+    html += '<p class="kbd-hint"><kbd>/</kbd> 암기팁만 보기 · <kbd>Space</kbd> 뜻 보기</p>';
   } else {
     html += '<div class="pre-mean">' + sensesHtml(e) + '</div>';
     html += '<div class="pre-two">'
@@ -5477,7 +5790,7 @@ function preToggle() {
 }
 function preToggleHint() {
   var c = pre && pre.cards[pre.idx];
-  if (!c) return;
+  if (!c || c.flip) return;
   c.hint = !c.hint;
   renderPreCard();
 }
@@ -5489,24 +5802,31 @@ function preRate(v) {
   var c = pre.cards[pre.idx];
   if (!c) return;
   if (!c.flip) return;                     /* 뜻을 본 뒤에만 평가해요 */
-  var key = String(c.word.w).toLowerCase();
-  preMark(key, v);
+  var key = String(c.word.w || '').toLowerCase();
+  var entry = BY_WORD[key] ? c.word : null;   /* 회화·관용표현은 BY_WORD에 없어요 */
+  if (!pre.rated) pre.rated = { yes: 0, vague: 0, no: 0 };
+  if (v === 2) {
+    pre.rated.yes++;
+    if (entry) {
+      preMark(key, 2, 1);
+      removeUnknownBox(key);
+      if (!isKnown(key)) {
+        markKnown(key);
+        toast('✅ 완전 외움으로 바로 제외했어요 · ' + entry.w);
+      }
+    } else preMark(key, 2);
+  } else {
+    pre.rated.no++;
+    if (entry) {
+      preMark(key, 0);
+      addUnknownBox(key);
+      toast('📕 모르는 단어에 따로 담아 뒀어요 · ' + entry.w);
+      if (!pre.unknown) pre.unknown = [];
+      if (pre.unknown.indexOf(key) === -1) pre.unknown.push(key);
+    } else preMark(key, 0);
+  }
   markPreSeen(key);
   if (pre.viewed.indexOf(c.word) === -1) pre.viewed.push(c.word);
-  if (!pre.rated) pre.rated = { yes: 0, vague: 0, no: 0 };
-  if (v === 2) pre.rated.yes++;
-  else if (v === 1) pre.rated.vague++;
-  else pre.rated.no++;
-  if (v === 0) {
-    /* 모르겠어요 — 이번 세션 맨 뒤에 한 번 더 (같은 카드를 세 번 넣지는 않아요) */
-    var dupes = 0;
-    pre.cards.forEach(function (x) { if (x === c) dupes++; });
-    if (dupes < 2) {
-      pre.again = (pre.again || 0) + 1;
-      c.flip = false; c.hint = false;
-      pre.cards.push(c);
-    }
-  }
   pre.idx++;
   renderPreCard();
 }
@@ -5572,15 +5892,14 @@ function renderPreDone(quit) {
   html += '<p class="card-k">먼저 외우기' + (quit ? ' · 여기까지' : '') + (pre.label ? ' · ' + esc(pre.label) : '') + '</p>';
   html += '<p class="result-num">' + viewed.length + '<small>개 봤어요</small></p>';
   var r = pre.rated || { yes: 0, vague: 0, no: 0 };
-  if (r.yes || r.vague || r.no) {
-    html += '<div class="result-row"><span>알아요 · 다음부터 빼요</span><b>' + r.yes + '개</b></div>';
-    html += '<div class="result-row"><span>애매해요</span><b>' + r.vague + '개</b></div>';
-    html += '<div class="result-row"><span>모르겠어요</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '개</b></div>';
+  if (r.yes || r.no) {
+    html += '<div class="result-row"><span>안다 · ✅ 아는 단어로</span><b>' + r.yes + '개</b></div>';
+    html += '<div class="result-row"><span>모른다 · 📕 모르는 단어로</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '개</b></div>';
   }
   if (pre.again) html += '<div class="result-row"><span>한 번 더 본 단어</span><b>' + pre.again + '개</b></div>';
   var exN = preExcludedCount();
   if (exN) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + exN + '개</b></div>';
-  html += '<p class="muted">방금 본 단어로 바로 시험을 보면 기억이 오래 남아요. <b>알아요</b>로 넘긴 단어는 다음 먼저 외우기에서 빼고, 애매·모름은 다시 나올 수 있어요.</p>';
+  html += '<p class="muted">방금 본 단어로 바로 시험을 보면 기억이 오래 남아요. <b>안다</b>는 단어는 오늘 공부·복습·퀴즈에 다시 나오지 않고 ✅ 아는 단어로, <b>모른다</b>는 단어는 📕 모르는 단어 칸에서만 따로 공부해요.</p>';
   html += '</section>';
   html += '<section class="card tight">';
   html += '<p class="card-k">방금 본 단어 바로 시험 보기</p>';
@@ -5591,10 +5910,16 @@ function renderPreDone(quit) {
   html += '</div>';
   html += '<button class="cta" type="button" data-act="pretest"' + (viewed.length ? '' : ' disabled') + '>' + modeLabel + '로 ' + viewed.length + '문제 풀기</button>';
   if (!viewed.length) html += '<p class="note">카드를 뒤집어 뜻을 보면 그 단어로 바로 시험을 볼 수 있어요. 9·0으로 넘긴 단어는 시험에 안 넣어요.</p>';
-  html += '<button class="btn-secondary" type="button" data-act="premore">이어서 더 먼저 외우기</button>';
-  html += '<button class="btn-secondary" type="button" data-act="prestart">처음부터 다시 먼저 외우기</button>';
+  if (pre.source !== 'unknownBox') {
+    html += '<button class="btn-secondary" type="button" data-act="premore">이어서 더 먼저 외우기</button>';
+    html += '<button class="btn-secondary" type="button" data-act="prestart">처음부터 다시 먼저 외우기</button>';
+  }
+  var preUnkN = unknownBoxCount();
+  html += '<button class="btn-secondary" type="button" data-act="pre-unknown-study"' + (preUnkN ? '' : ' disabled') + '>📕 모르는 단어만 따로 공부하기 (' + fmt(preUnkN) + '개)</button>';
+  var preKnownN = knownList().length;
+  if (preKnownN) html += '<button class="btn-quiet" type="button" data-act="pre-known-list">✅ 아는 단어 (' + fmt(preKnownN) + '개) 보기</button>';
   var doneN = preDoneKeys().length;
-  if (doneN) html += '<button class="btn-quiet" type="button" data-act="preundo">알아요로 넘긴 단어 ' + doneN + '개 다시 넣기</button>';
+  if (doneN) html += '<button class="btn-quiet" type="button" data-act="preundo">안다로 뺀 단어 ' + doneN + '개 다시 넣기</button>';
   html += '<button class="btn-quiet" type="button" data-act="prehome">홈으로</button>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -5611,14 +5936,20 @@ function renderPreDone(quit) {
     pre = null;
     startPreTest(m, es, label);
   });
-  el('app').querySelector('[data-act="premore"]').addEventListener('click', function () {
+  var pmb = el('app').querySelector('[data-act="premore"]');
+  if (pmb) pmb.addEventListener('click', function () {
     pre = null;
     startPreFromToday();
   });
-  el('app').querySelector('[data-act="prestart"]').addEventListener('click', function () {
+  var psb = el('app').querySelector('[data-act="prestart"]');
+  if (psb) psb.addEventListener('click', function () {
     pre = null;
     startPreFromStart();
   });
+  var pus = el('app').querySelector('[data-act="pre-unknown-study"]');
+  if (pus) pus.addEventListener('click', function () { pre = null; renderUnknownBox(); });
+  var pkl = el('app').querySelector('[data-act="pre-known-list"]');
+  if (pkl) pkl.addEventListener('click', function () { pre = null; renderKnownList(); });
   var ub = el('app').querySelector('[data-act="preundo"]');
   if (ub) ub.addEventListener('click', function () {
     var n = preUnmarkDone();
@@ -5738,8 +6069,8 @@ function renderIdiomHome(kind) {
   html += '<p class="card-k">먼저 외우기 · 암기카드 · 바로 시험</p>';
   var idiomSum = subSummary('idiom', list.map(function (e) { return String(e.w).toLowerCase(); }));
   html += '<button class="cta" type="button" data-act="idiom-cards"' + (list.length ? '' : ' disabled') + '>🃏 암기카드로 외우기 (' + fmt(list.length) + '장)</button>';
-  html += '<p class="note">앞면은 표현만, 뒤집으면 <b>뜻 · 연상 · 대화 예문</b>이 나와요. 알아요 <b>' + fmt(idiomSum.yes)
-    + '</b> · 애매 <b>' + fmt(idiomSum.vague) + '</b> · 모름 <b>' + fmt(idiomSum.no) + '</b> · 아직 안 봄 <b>' + fmt(idiomSum.none) + '</b></p>';
+  html += '<p class="note">앞면은 표현만, 뒤집으면 <b>뜻 · 연상 · 대화 예문</b>이 나와요. 안다 <b>' + fmt(idiomSum.yes)
+    + '</b> · 모른다 <b>' + fmt(idiomSum.no + idiomSum.vague) + '</b> · 아직 안 봄 <b>' + fmt(idiomSum.none) + '</b></p>';
   html += '<button class="btn-secondary" type="button" data-act="idiom-pre"' + (n ? '' : ' disabled') + '>💡 연상·어원으로 먼저 외우기 (' + n + '개)</button>';
   html += '<div class="btn-row2">';
   html += '<button class="btn-secondary" type="button" data-act="idiom-test" data-mode="mean"' + (n ? '' : ' disabled') + '>4지선다 ' + Math.min(15, list.length) + '문제</button>';
@@ -5828,7 +6159,7 @@ function subSummary(kind, keys) {
   });
   return out;
 }
-function subWord(v) { return v === 2 ? '알아요' : (v === 1 ? '애매해요' : '모르겠어요'); }
+function subWord(v) { return v === 2 ? '안다' : '모른다'; }
 
 /* ---------- 카드 만들기 ---------- */
 function confCards() {
@@ -5877,11 +6208,10 @@ function renderSubIntro() {
   var html = '<section class="card">';
   html += '<p class="card-k">🃏 암기카드 · ' + esc(SUB_LABEL[s.kind] || '') + '</p>';
   html += '<p class="h2">' + esc(s.label || SUB_LABEL[s.kind] || '') + '</p>';
-  html += '<p class="muted">앞면을 보고 <b>카드를 눌러 뒤집은 뒤</b> 모르겠어요 · 애매해요 · 알아요를 눌러요. 뜻·차이·예문은 뒷면에 한 번에 나와요.</p>';
+  html += '<p class="muted">앞면을 보고 <b>카드를 눌러 뒤집은 뒤</b> 모른다 · 안다를 눌러요. 뜻·차이·예문은 뒷면에 한 번에 나오고, <kbd>/</kbd>를 누르면 정답 없이 암기팁만 볼 수 있어요.</p>';
   html += '<div class="tiles">';
-  html += tileHtml('알아요', fmt(sum.yes), '개', 'blue');
-  html += tileHtml('애매해요', fmt(sum.vague), '개');
-  html += tileHtml('모르겠어요', fmt(sum.no), '개', sum.no ? 'warn' : '');
+  html += tileHtml('안다', fmt(sum.yes), '개', 'blue');
+  html += tileHtml('모른다', fmt(sum.no + sum.vague), '개', (sum.no + sum.vague) ? 'warn' : '');
   html += tileHtml('아직 안 봤어요', fmt(sum.none), '개');
   html += '</div>';
   html += '<div class="seg dense" role="group" aria-label="볼 카드 범위">';
@@ -5893,7 +6223,7 @@ function renderSubIntro() {
   html += '<button type="button" data-submix="0" aria-pressed="' + (subUi.mix ? 'false' : 'true') + '">순서대로</button>';
   html += '</div>';
   html += '<button class="cta" type="button" data-act="substart"' + (pickN ? '' : ' disabled') + '>🃏 암기카드 시작 (' + fmt(pickN) + '장)</button>';
-  if (!pickN) html += '<p class="note">이 카드는 다 <b>알아요</b>예요. <b>전체</b>로 바꾸면 한 번 더 볼 수 있어요.</p>';
+  if (!pickN) html += '<p class="note">이 카드는 다 <b>안다</b>로 넘겼어요. <b>전체</b>로 바꾸면 한 번 더 볼 수 있어요.</p>';
   html += '<button class="btn-secondary" type="button" data-act="subback">돌아가기</button>';
   html += '</section>';
   el('app').innerHTML = html;
@@ -6049,9 +6379,8 @@ function subBackHtml(c) {
 
 function subRateHtml() {
   return '<div class="rate">'
-    + '<button class="r-no" type="button" data-rate="0"><span>모르겠어요</span><span class="rk">1</span></button>'
-    + '<button class="r-vague" type="button" data-rate="1"><span>애매해요</span><span class="rk">2</span></button>'
-    + '<button class="r-yes" type="button" data-rate="2"><span>알아요</span><span class="rk">3</span></button>'
+    + '<button class="r-no" type="button" data-rate="0"><span>모른다</span><span class="rk">1</span></button>'
+    + '<button class="r-yes" type="button" data-rate="2"><span>안다</span><span class="rk">2</span></button>'
     + '</div>';
 }
 
@@ -6091,13 +6420,13 @@ function renderSubCard() {
   html += subFrontHtml(c);
   if (!s.flip) {
     if (s.hint) html += subHintHtml(c);
-    html += '<button class="pre-hint-btn" type="button" data-act="subhint">' + (s.hint ? '힌트 닫기' : '💡 힌트 먼저 보기') + '</button>';
+    html += '<button class="pre-hint-btn" type="button" data-act="subhint">' + (s.hint ? '힌트 닫기' : '💡 힌트만 보기') + ' <kbd>/</kbd></button>';
     html += '<button class="cta" type="button" data-act="subflip">뒤집어서 뜻 보기</button>';
     html += '<p class="pre-flip"><kbd>Space</kbd> 또는 카드를 누르면 뒤집혀요</p>';
   } else {
     html += '<div class="divider"></div>';
     html += subBackHtml(c);
-    html += '<p class="kbd-hint" style="margin-top:10px"><kbd>1</kbd> 모르겠어요 · <kbd>2</kbd> 애매해요 · <kbd>3</kbd> 알아요</p>';
+    html += '<p class="kbd-hint" style="margin-top:10px"><kbd>1</kbd> 모른다 · <kbd>2</kbd> 안다</p>';
   }
   html += '</section>';
   el('app').innerHTML = html;
@@ -6126,7 +6455,7 @@ function subFlip() {
   subCard.flip = !subCard.flip;
   renderSubCard();
 }
-/* 카드 아래에 고정하는 평가 버튼 줄 (모르겠어요 · 애매해요 · 알아요) */
+/* 카드 아래에 고정하는 평가 버튼 줄 (모른다 · 안다) */
 function showSubBar() {
   var old = el('actionbar');
   if (old && old.parentNode) old.parentNode.removeChild(old);
@@ -6134,7 +6463,7 @@ function showSubBar() {
   bar.className = 'actionbar';
   bar.id = 'actionbar';
   bar.innerHTML = '<div class="inner">' + subRateHtml()
-    + '<p class="kbd-hint bar-hint"><kbd>1</kbd> 모르겠어요 · <kbd>2</kbd> 애매해요 · <kbd>3</kbd> 알아요</p></div>';
+    + '<p class="kbd-hint bar-hint"><kbd>1</kbd> 모른다 · <kbd>2</kbd> 안다</p></div>';
   document.body.appendChild(bar);
   document.body.classList.add('has-bar');
   bar.querySelectorAll('[data-rate]').forEach(function (b) {
@@ -6187,21 +6516,20 @@ function renderSubDone(quit) {
   var r = sc.rated || { yes: 0, vague: 0, no: 0 };
   var done = Math.min(sc.idx, sc.cards.length);
   var rest = Math.max(0, sc.cards.length - done);
-  var again = r.vague + r.no;
+  var again = r.no;
   var html = '<section class="card">';
   html += '<p class="card-k">암기카드 · ' + esc(SUB_LABEL[sc.kind] || '') + (quit ? ' · 여기까지' : ' 끝') + '</p>';
   html += '<p class="result-num">' + done + '<small>장 봤어요</small></p>';
-  html += '<div class="result-row"><span>알아요</span><b>' + r.yes + '장</b></div>';
-  html += '<div class="result-row"><span>애매해요</span><b>' + r.vague + '장</b></div>';
-  html += '<div class="result-row"><span>모르겠어요</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '장</b></div>';
+  html += '<div class="result-row"><span>안다</span><b>' + r.yes + '장</b></div>';
+  html += '<div class="result-row"><span>모른다</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '장</b></div>';
   if (quit && rest) html += '<p class="note">여기까지 누른 평가는 그대로 저장됐어요. 남은 <b>' + rest + '장</b>은 이어서 볼 수 있어요.</p>';
-  html += '<p class="muted">애매·모름으로 남긴 카드는 <b>미완료</b>로 남아서 다음에 다시 나와요.</p>';
+  html += '<p class="muted">모른다로 남긴 카드는 <b>미완료</b>로 남아서 다음에 다시 나와요.</p>';
   html += '</section>';
   html += '<section class="card">';
   if (rest) {
     html += '<button class="cta" type="button" data-act="submore">남은 ' + rest + '장 이어서</button>';
   } else if (again) {
-    html += '<button class="cta" type="button" data-act="subagain">애매·모름 ' + again + '장 한 번 더</button>';
+    html += '<button class="cta" type="button" data-act="subagain">모른 카드 ' + again + '장 한 번 더</button>';
   }
   html += '<button class="btn-secondary" type="button" data-act="suball">전체 한 번 더 보기</button>';
   html += '<button class="btn-secondary" type="button" data-act="subbacklist">목록으로</button>';
@@ -6282,12 +6610,16 @@ function preCardHtml(avail) {
   html += '<button class="cta" type="button" data-act="pre-start"' + (n ? '' : ' disabled') + '>'
     + (seenN ? '이어서 먼저 외우기' : '연상·어원으로 먼저 외우기') + ' (' + n + '개)</button>';
   html += '<button class="btn-quiet" type="button" data-act="prestart-home">처음부터 훑기</button>';
+  var unkBtnN = unknownBoxCount();
+  html += '<button class="btn-secondary" type="button" data-act="pre-unknown-study"' + (unkBtnN ? '' : ' disabled') + '>📕 모르는 단어만 따로 공부하기 (' + fmt(unkBtnN) + '개)</button>';
+  var knownBtnN = knownList().length;
+  if (knownBtnN) html += '<button class="btn-quiet" type="button" data-act="known-list">✅ 아는 단어 (' + fmt(knownBtnN) + '개) 보기</button>';
   html += '<p class="note">' + (seenN ? '오늘 <b>' + seenN + '개</b>를 이미 훑었어요. ' : '')
     + (avail ? '아직 안 본 빈출 단어 <b>' + fmt(avail) + '개</b>.' : '오늘 훑을 새 빈출 단어가 없어요 — 기출에 나온 복습 단어로 채워요.')
     + ' <b>처음부터 훑기</b>는 빈출 단어를 맨 앞부터 다시 봐요.</p>';
   var doneN = preDoneKeys().length;
   html += '<p class="note">기출 2곳 이상 + 기출 1곳·빈도 높은 단어 <b>' + fmt(preCoreWords().length) + '개</b>만 봐요 (기출 없는 단어·아주 드문 난해어는 빼고).'
-    + (doneN ? ' 알아요로 넘긴 <b>' + fmt(doneN) + '개</b>도 빼고 나와요.' : '') + '</p>';
+    + (doneN ? ' <b>안다</b>로 뺀 <b>' + fmt(doneN) + '개</b>도 빼고 나와요.' : '') + '</p>';
   html += '</section>';
   return html;
 }
