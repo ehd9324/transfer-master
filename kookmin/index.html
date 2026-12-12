@@ -1746,6 +1746,15 @@ function pickFile() {
 }
 
 /* mode: 'merge' = 회차마다 더 최근 기록 유지, 'over' = 파일 내용으로 교체 */
+function sameState(a, b) {
+  var f = function (x) {
+    return JSON.stringify({
+      a: x.answers, e: x.elim, f: x.flags, s: x.status,
+      r: Math.round(x.remaining || 0), st: x.startedAt || 0, su: x.submittedAt || 0
+    });
+  };
+  return f(a) === f(b);
+}
 function doImport(rec, mode) {
   var wrote = [], kept = [], n;
   for (n = 1; n <= MOCK_COUNT; n++) {
@@ -1753,12 +1762,15 @@ function doImport(rec, mode) {
     if (!raw) continue;
     var inc = normRound(raw, n), cur = readMockState(n), use = inc;
     if (mode !== 'over') {
-      if (!answeredIn(cur) && !cur.startedAt) use = inc;
-      else if (!answeredIn(inc)) use = cur;
+      /* 답안이 있는 쪽을 우선하고, 둘 다 비었거나 둘 다 답안이 있으면 더 최근 응시를 남긴다 */
+      var ca = answeredIn(cur), ia = answeredIn(inc);
+      if (!ca && ia) use = inc;
+      else if (ca && !ia) use = cur;
       else use = (recency(inc) >= recency(cur)) ? inc : cur;
+      if (use === cur || sameState(use, cur)) { kept.push(n); continue; }
     }
-    if (use === cur) { kept.push(n); continue; }
     use.importedAt = Date.now();
+    if (mode === 'over' && sameState(use, cur)) { kept.push(n); continue; }
     try { localStorage.setItem(MOCK_KEYS[n], JSON.stringify(use)); }
     catch (e) { toast('저장 공간이 부족해 ' + mockLabel(n) + '를 저장하지 못했습니다', 3200); continue; }
     var sc = statsFor(use, n);
@@ -1767,6 +1779,9 @@ function doImport(rec, mode) {
   }
   closeVeil();
   BK_PENDING = null;
+  /* 지금 보고 있는 회차를 새로 썼으면 저장소 내용을 S로 다시 읽는다 — 그러지 않으면
+     화면의 응답 수가 0으로 남아 '이어서 풀기'가 방금 불러온 답안을 지운다. */
+  if (wrote.indexOf(MOCK_NO) >= 0) loadState();
   /* 지금 보고 있는 회차에 기록이 없고 불러온 회차가 있으면, 가장 최근 회차로 옮겨 보여 준다 */
   var curSt = readMockState(MOCK_NO);
   if (wrote.length && !answeredIn(curSt) && !curSt.startedAt) {
