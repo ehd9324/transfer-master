@@ -75,7 +75,7 @@
  *   카드 버튼과 9 키(뒤집기 전/후 모두)로 state.known에 넣고 되돌리기 토스트를 띄운 뒤 바로 다음 카드로.
  *   0(★ 안 외움 담기)도 담으면 보관함으로 빠지고 다음 카드로 넘어가요.
  */
-var CACHE = 'memapp-v48';
+var CACHE = 'memapp-v49';
 /* 앱 셸: 설치 때 반드시 캐시 (새 버전이 빨리 켜지도록 작은 파일만 기다려요) */
 var CORE = [
   'index.html', 'app.js', 'sw.js', 'manifest.webmanifest',
