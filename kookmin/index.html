@@ -511,6 +511,25 @@ html[data-theme="dark"] .optrow.strike .opt{color:var(--faint)}
   .ancard table.tbl{font-size:12.5px}
   .ancard table.tbl th,.ancard table.tbl td{padding:7px 6px}
 }
+/* ============================================================
+   2026-12-12 — 기록 백업(내보내기 · 불러오기)
+   ============================================================ */
+#backupCard .bakrow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
+#backupCard .bakrow .btn{flex:1 1 132px; min-height:44px}
+#backupCard table.tbl td{vertical-align:middle}
+#backupCard table.tbl td .tiny{margin-top:1px}
+.veil{position:fixed; inset:0; z-index:80; background:rgba(15,25,35,.55); backdrop-filter:blur(4px);
+  display:flex; align-items:flex-end; justify-content:center; padding:14px}
+@media(min-width:700px){ .veil{align-items:center} }
+.veilbox{background:var(--card); border:1px solid var(--line); border-radius:20px; width:100%; max-width:560px;
+  padding:17px 17px 15px; max-height:88vh; overflow:auto; box-shadow:0 30px 60px -34px rgba(6,14,24,.6)}
+.veilbox h3{font-size:16px; margin-bottom:6px}
+.veilbox textarea{width:100%; height:146px; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:11.5px;
+  line-height:1.5; border:1px solid var(--line); border-radius:12px; padding:10px; background:var(--tint);
+  color:var(--ink); resize:vertical; -webkit-user-select:text; user-select:text}
+.veilbox .veilbtns{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+.veilbox .veilbtns .btn{flex:1 1 116px; min-height:44px}
+.veilbox table.tbl td{vertical-align:middle}
 </style>
 </head>
 <body>
@@ -700,7 +719,9 @@ function splitExpl(ex) {
 function defaultState() {
   return {
     status: 'idle', answers: {}, flags: {}, elim: {}, remaining: MINUTES * 60000, endAt: null,
-    unit: 0, startedAt: null, submittedAt: null, result: null, focusQ: null, focusOn: false
+    unit: 0, startedAt: null, submittedAt: null, result: null, focusQ: null, focusOn: false,
+    /* qv: 저장 구조 버전 — migrateState 가 한 번만 옛 답안을 정리하도록 상태에 남긴다 */
+    qv: 3, importedAt: null
   };
 }
 var S = defaultState();
@@ -922,7 +943,8 @@ function mockCard(n) {
     btns = '<button class="btn primary big" data-act="start" data-mock="' + n + '">시험 시작</button>';
   }
   return '<div class="card pad" style="margin-top:12px">' +
-    '<div class="row wrapf"><span class="chip gold">동형 모의고사</span><span class="chip">국민대 · 4지선다</span><span class="chip">' + mockLabel(n) + '</span><span class="chip">실제 비율 4·6·4·26</span><span class="chip lvchip">난이도 ' + MOCK_META[n].levelBand + '</span></div>' +
+    '<div class="row wrapf"><span class="chip gold">동형 모의고사</span><span class="chip">국민대 · 4지선다</span><span class="chip">' + mockLabel(n) + '</span><span class="chip">실제 비율 4·6·4·26</span><span class="chip lvchip">난이도 ' + MOCK_META[n].levelBand + '</span>' +
+    (st.importedAt ? '<span class="chip">📥 ' + fmtDate(st.importedAt) + ' 불러옴</span>' : '') + '</div>' +
     '<h2 style="font-size:20px;margin:11px 0 5px">국민대 동형 ' + mockLabel(n) + ' — 편입영어 실전 모의고사</h2>' +
     '<p class="muted" style="font-size:13.5px">국민대 인문계 편입영어 형식(40문항 · 60분 · 4지선다)에 맞춘 동형 모의고사입니다. 실제 기출이 아닌 모의고사이고, 문항마다 <b>정답 근거(지문 문장 인용) · 오답 선지 소거 · 함정 · 다시 나올 어휘 · 전체 해석</b>과 <b>난이도(상·중·하)</b>가 붙어 있습니다. 채점하면 점수가 국민대 경쟁률·배수 기준으로 어디인지 분석해 줍니다.</p>' +
     '<div class="note" style="margin-top:10px"><span class="t">난이도 ' + MOCK_META[n].levelBand + '</span>' + MOCK_META[n].levelLine +
@@ -955,7 +977,8 @@ function renderHome() {
     '<div class="tbl-wrap"><table class="tbl"><thead><tr><th>번호</th><th>유형</th><th class="num">문항</th><th class="num">배점</th></tr></thead><tbody>' +
     compRows() + '</tbody></table></div>' +
     '<div class="tiny muted" style="margin-top:8px">네 회차 모두 실제 국민대 인문계 비율(문법 4 · 어휘 6 · 논리 4 · 독해 26, 앞 14문항 30점 · 독해 26문항 70점)로 맞췄습니다. 제1회·제2회는 기본 난이도, 제3회·제4회는 어휘와 지문 난도를 올린 회차입니다 — 1·2회로 감을 잡고 3·4회로 실전을 재면 됩니다.</div>' +
-    '</div>';
+    '</div>' +
+    backupCardHTML();
   showView('home');
 }
 
@@ -1478,6 +1501,284 @@ function setRevAll(open) {
   if (b) b.textContent = open ? '모두 접기' : '모두 펼치기';
 }
 
+/* ---------------- 기록 백업 (내보내기 · 불러오기) --------------
+   저장 위치: 이 기기의 localStorage (kookmin.mock1.v1 … mock4.v1).
+   파일·코드 어느 쪽이든 같은 JSON 한 덩어리이고, 외부로 자동 전송하지 않는다. */
+var REC_APP = 'kookmin-mock', REC_VERSION = 1;
+var BK_PENDING = null;
+
+function answeredIn(st) {
+  var n = 0, a = (st && st.answers) || {};
+  for (var k in a) if (a[k] != null) n++;
+  return n;
+}
+/* 저장된 상태 하나를 회차 기준으로 채점 (grade() 와 같은 결과를 다른 상태에도) */
+function gradeFor(st, n) {
+  var s = statsFor(st, n), per = {};
+  s.per.forEach(function (x) { per[x.name] = { ok: x.ok, n: x.n, pts: x.pts, tot: x.tot }; });
+  return { score: s.score, correct: s.correct, per: per };
+}
+function recency(st) { return (st && (st.submittedAt || st.startedAt)) || 0; }
+function recStamp(d) {
+  return '' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + '-' + pad2(d.getHours()) + pad2(d.getMinutes());
+}
+
+function collectRecord() {
+  var rounds = {}, summary = [];
+  for (var n = 1; n <= MOCK_COUNT; n++) {
+    var st = readMockState(n), ans = answeredIn(st);
+    if (!ans && !st.startedAt && !st.submittedAt) continue;
+    var g = gradeFor(st, n);
+    rounds[String(n)] = {
+      answers: st.answers, elim: st.elim, flags: st.flags,
+      status: st.status, remaining: st.remaining, endAt: null,
+      startedAt: st.startedAt, submittedAt: st.submittedAt,
+      importedAt: st.importedAt || null, qv: 3,
+      result: ans ? g : null
+    };
+    summary.push({
+      round: n, score: g.score, correct: g.correct, answered: ans,
+      total: TOTAL, max: TOTAL_PTS, status: st.status,
+      startedAt: st.startedAt || null, submittedAt: st.submittedAt || null
+    });
+  }
+  return { app: REC_APP, version: REC_VERSION, exportedAt: new Date().toISOString(), rounds: rounds, summary: summary };
+}
+
+function backupCardHTML() {
+  var rows = '', any = 0;
+  for (var n = 1; n <= MOCK_COUNT; n++) {
+    var st = readMockState(n), ans = answeredIn(st);
+    if (!ans) {
+      rows += '<tr><td>' + mockLabel(n) + '</td><td class="num">—</td><td class="num">—</td><td class="tiny muted">기록 없음</td></tr>';
+      continue;
+    }
+    var g = gradeFor(st, n), at = st.submittedAt || st.startedAt;
+    any++;
+    rows += '<tr><td>' + mockLabel(n) + '</td><td class="num"><b>' + g.score + '</b></td><td class="num">' + g.correct + '/40</td>' +
+      '<td class="tiny muted">' + (at ? fmtDate(at) : '시각 없음') + (st.importedAt ? ' · 불러옴' : '') + '</td></tr>';
+  }
+  return '<div class="card pad" id="backupCard" style="margin-top:12px">' +
+    '<div class="row wrapf"><span class="chip gold">기록 백업</span><span class="chip">내보내기 · 불러오기</span><span class="spacer"></span>' +
+    '<span class="tiny muted">' + (any ? any + '회차 기록 있음' : '아직 기록 없음') + '</span></div>' +
+    '<h3 style="font-size:15px;margin:10px 0 5px">푼 기록을 파일로 저장하고, 다시 불러오기</h3>' +
+    '<p class="tiny muted">답안 · 소거(✕) · 찜 · 남은 시간 · 채점 결과가 한 파일에 담깁니다. 파일은 <b>JSON</b>이라 열어 보면 점수가 그대로 보이고, 채팅으로 보내 주시면 제가 유형별 누수를 읽어 드립니다.</p>' +
+    '<div class="tbl-wrap" style="margin-top:10px"><table class="tbl"><thead><tr><th>회차</th><th class="num">점수</th><th class="num">정답</th><th>응시</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+    '<div class="bakrow">' +
+    '<button class="btn" data-act="bk-file">파일로 저장</button>' +
+    '<button class="btn" data-act="bk-code">코드 복사</button>' +
+    '<button class="btn" data-act="bk-report">성적표 복사</button>' +
+    '</div>' +
+    '<div class="bakrow">' +
+    '<button class="btn primary" data-act="bk-pick">파일 불러오기</button>' +
+    '<button class="btn" data-act="bk-paste">코드로 불러오기</button>' +
+    '<input type="file" id="bkFile" accept=".json,application/json,text/plain" hidden>' +
+    '</div>' +
+    '<p class="tiny muted" style="margin:10px 0 0">내보내기·불러오기는 이 기기 안에서만 일어나고, 어디로도 자동 전송되지 않습니다.</p>' +
+    '</div>';
+}
+
+function exportFile() {
+  var rec = collectRecord(), cnt = Object.keys(rec.rounds).length;
+  if (!cnt) { toast('아직 저장된 기록이 없습니다 — 회차를 풀고 채점하면 만들 수 있어요', 3000); return; }
+  var txt = JSON.stringify(rec, null, 1);
+  var blob = new Blob([txt], { type: 'application/json' });
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'kookmin-mock-record-' + recStamp(new Date()) + '.json';
+  document.body.appendChild(a); a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); if (a.parentNode) a.remove(); }, 1600);
+  toast('기록 파일을 내려받았습니다 · ' + cnt + '회차 (' + Math.round(txt.length / 102.4) / 10 + 'KB)', 2600);
+}
+function copyText(txt, okMsg, panelTitle) {
+  function fallback() { showCodePanel(panelTitle, txt); }
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { toast(okMsg, 2600); }, fallback);
+    } else fallback();
+  } catch (e) { fallback(); }
+}
+function exportCode() {
+  var rec = collectRecord();
+  if (!Object.keys(rec.rounds).length) { toast('아직 저장된 기록이 없습니다 — 회차를 풀고 채점하면 만들 수 있어요', 3000); return; }
+  var txt = JSON.stringify(rec);
+  copyText(txt, '기록 코드를 복사했습니다 (' + txt.length + '자) — 불러오기에 붙여넣으세요', '기록 코드');
+}
+function reportText() {
+  var lines = [];
+  for (var n = 1; n <= MOCK_COUNT; n++) {
+    var st = readMockState(n);
+    if (!answeredIn(st)) continue;
+    var s = statsFor(st, n), at = st.submittedAt || st.startedAt;
+    var lv = ['상', '중', '하'].map(function (k) {
+      var x = s.lvs[k];
+      return k + ' ' + (x.n ? pctOf(x.pts, x.tot) + '%' : '—');
+    }).join(' ');
+    lines.push(mockLabel(n) + ' ' + s.score + '점/100 · 정답 ' + s.correct + '/40' +
+      ' · ' + (at ? fmtDate(at) : '시각 없음') + ' 응시' + (st.status === 'done' ? '' : ' (미채점)'));
+    lines.push(' 유형 ' + s.per.map(function (x) {
+      return x.name + ' ' + (Math.round(x.pts * 10) / 10) + '/' + (Math.round(x.tot * 10) / 10) + '점';
+    }).join(' · ') + ' | 난이도 ' + lv);
+  }
+  if (!lines.length) return '';
+  return ['국민대 동형 모의고사 기록 (' + fmtDate(Date.now()) + ' 기준)', lines.join('\n')].join('\n');
+}
+function copyReport() {
+  var txt = reportText();
+  if (!txt) { toast('아직 채점한 회차가 없습니다', 2600); return; }
+  copyText(txt, '성적표를 복사했습니다 — 채팅에 붙여넣으세요', '성적표');
+}
+
+/* ---------- 패널(모달) ---------- */
+function openVeil(html) {
+  var v = document.getElementById('veilRoot');
+  if (!v) return;
+  v.innerHTML = '<div class="veil"><div class="veilbox">' + html + '</div></div>';
+}
+function closeVeil() {
+  var v = document.getElementById('veilRoot');
+  if (v) v.innerHTML = '';
+}
+function showCodePanel(title, txt) {
+  openVeil('<h3>' + esc(title) + '</h3>' +
+    '<p class="small muted">자동 복사가 막혔습니다. 아래 내용을 길게 눌러 전체 선택한 뒤 복사하세요.</p>' +
+    '<textarea id="bkCode" readonly spellcheck="false">' + esc(txt) + '</textarea>' +
+    '<div class="veilbtns"><button class="btn" data-act="bk-close">닫기</button></div>');
+  var ta = document.getElementById('bkCode');
+  if (ta) { try { ta.focus(); ta.select(); } catch (e) {} }
+}
+function openPastePanel() {
+  openVeil('<h3>코드로 불러오기</h3>' +
+    '<p class="small muted">내보낸 <b>기록 코드</b>를 붙여넣고 불러오기를 누르세요.</p>' +
+    '<textarea id="bkPaste" placeholder="여기에 기록 코드(JSON)를 붙여넣으세요" spellcheck="false"></textarea>' +
+    '<div class="veilbtns"><button class="btn" data-act="bk-close">닫기</button>' +
+    '<button class="btn primary" data-act="bk-paste-go">불러오기</button></div>');
+  var ta = document.getElementById('bkPaste');
+  if (ta) ta.focus();
+}
+
+/* ---------- 검사 · 정규화 ---------- */
+function validateRecord(o) {
+  if (!o || typeof o !== 'object' || Array.isArray(o)) return '기록 파일 형식이 아닙니다 (JSON 객체가 아닙니다)';
+  if (o.app !== REC_APP) return o.app ? '다른 앱의 기록입니다 (' + String(o.app).slice(0, 28) + ')' : '앱 이름이 없어 국민대 동형 기록으로 볼 수 없습니다';
+  if (o.version !== REC_VERSION) return '지원하지 않는 기록 버전입니다 (v' + o.version + ' · 이 앱은 v' + REC_VERSION + ')';
+  if (!o.rounds || typeof o.rounds !== 'object' || Array.isArray(o.rounds)) return '회차 기록(rounds)이 없습니다';
+  var keys = Object.keys(o.rounds).filter(function (k) { return +k >= 1 && +k <= MOCK_COUNT; });
+  if (!keys.length) return '제1회~제4회 기록이 하나도 들어 있지 않습니다';
+  for (var i = 0; i < keys.length; i++) {
+    if (!o.rounds[keys[i]] || typeof o.rounds[keys[i]] !== 'object') return mockLabel(+keys[i]) + ' 기록이 깨져 있습니다';
+  }
+  return null;
+}
+/* 불러온 회차를 앱이 쓰는 상태 모양으로 맞춘다 (답안 번호·선지 번호 범위 검사) */
+function normRound(raw, n) {
+  var d = defaultState(), st = {}, k;
+  for (k in d) st[k] = (raw[k] === undefined ? d[k] : raw[k]);
+  st.answers = {}; st.elim = {}; st.flags = {};
+  var a = raw.answers || {};
+  for (k in a) { var q = +k; if (q >= 1 && q <= TOTAL && +a[k] >= 1 && +a[k] <= 4) st.answers[q] = +a[k]; }
+  var e = raw.elim || {};
+  for (k in e) {
+    var q2 = +k; if (!(q2 >= 1 && q2 <= TOTAL)) continue;
+    var m = e[k] || {}, keep = {}, o;
+    for (o in m) { if (+o >= 1 && +o <= 4 && m[o]) keep[+o] = true; }
+    if (Object.keys(keep).length) st.elim[q2] = keep;
+  }
+  var f = raw.flags || {};
+  for (k in f) { var q3 = +k; if (q3 >= 1 && q3 <= TOTAL && f[k]) st.flags[q3] = true; }
+  st.status = (raw.status === 'done' || raw.status === 'paused' || raw.status === 'idle')
+    ? raw.status : (answeredIn(st) ? 'paused' : 'idle');
+  st.remaining = (typeof raw.remaining === 'number' && isFinite(raw.remaining))
+    ? Math.max(-24 * 3600 * 1000, Math.min(MINUTES * 60000, raw.remaining)) : MINUTES * 60000;
+  st.startedAt = (typeof raw.startedAt === 'number' && raw.startedAt > 0) ? raw.startedAt : null;
+  st.submittedAt = (typeof raw.submittedAt === 'number' && raw.submittedAt > 0) ? raw.submittedAt : null;
+  st.endAt = null;
+  st.result = null;                 /* 불러온 뒤 즉시 재채점 */
+  st.unit = 0; st.focusQ = null; st.focusOn = false;
+  st.qv = 3;
+  if (st.status === 'done' && !st.submittedAt) st.submittedAt = st.startedAt || Date.now();
+  return migrateState(st, n);
+}
+
+function parseAndPreview(text, srcName) {
+  text = String(text || '').trim().replace(/^\uFEFF/, '');
+  if (!text) { toast('내용이 비어 있습니다', 2400); return; }
+  var o;
+  try { o = JSON.parse(text); } catch (e) { toast('JSON을 읽을 수 없습니다 — 기록 파일이 아니거나 일부가 잘렸습니다', 3400); return; }
+  var err = validateRecord(o);
+  if (err) { toast(err, 3400); return; }
+  openImportPanel(o, srcName);
+}
+function openImportPanel(rec, srcName) {
+  var rows = '';
+  for (var n = 1; n <= MOCK_COUNT; n++) {
+    var raw = rec.rounds[String(n)];
+    if (!raw) continue;
+    var inc = normRound(raw, n), ic = answeredIn(inc);
+    var cur = readMockState(n), cc = answeredIn(cur);
+    var ig = ic ? gradeFor(inc, n) : null, cg = cc ? gradeFor(cur, n) : null;
+    var incAt = inc.submittedAt || inc.startedAt;
+    rows += '<tr><td>' + mockLabel(n) + '</td>' +
+      '<td class="num">' + (cg ? cg.score + '점' : '—') + '<div class="tiny muted">' + (cc ? cg.correct + '/40' : '기록 없음') + '</div></td>' +
+      '<td class="num">' + (ig ? ig.score + '점' : '—') + '<div class="tiny muted">' + (ic ? ig.correct + '/40' : '빈 기록') + '</div></td>' +
+      '<td class="tiny muted">' + (incAt ? fmtDate(incAt) : '—') + '</td></tr>';
+  }
+  openVeil('<h3>기록을 불러올까요?</h3>' +
+    '<p class="small muted">' + (srcName ? esc(srcName) + ' · ' : '') + '파일에 담긴 회차입니다. 이 기기의 기록과 <b>합칠지</b>, 파일 내용으로 <b>바꿀지</b> 고르세요.</p>' +
+    '<div class="tbl-wrap"><table class="tbl"><thead><tr><th>회차</th><th class="num">이 기기</th><th class="num">파일</th><th>파일 응시</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+    '<p class="tiny muted" style="margin-top:8px">병합 — 회차마다 더 최근에 푼 기록을 남깁니다(파일 쪽이 비어 있으면 기기 기록 유지).<br>덮어쓰기 — 파일에 있는 회차를 파일 내용으로 바꿉니다.</p>' +
+    '<div class="veilbtns"><button class="btn" data-act="bk-close">취소</button>' +
+    '<button class="btn primary" data-act="bk-merge">병합</button>' +
+    '<button class="btn" data-act="bk-over">덮어쓰기</button></div>');
+  BK_PENDING = rec;
+}
+function histPushOnce(m, at, s, c) {
+  var a = histLoad();
+  for (var i = 0; i < a.length; i++) if (a[i].m === m && a[i].at === at) return;
+  a.push({ m: m, s: s, c: c, at: at, imported: 1 });
+  histSave(a);
+}
+function pickFile() {
+  var el = document.getElementById('bkFile');
+  if (!el) return;
+  el.value = '';
+  el.click();
+}
+
+/* mode: 'merge' = 회차마다 더 최근 기록 유지, 'over' = 파일 내용으로 교체 */
+function doImport(rec, mode) {
+  var wrote = [], kept = [], n;
+  for (n = 1; n <= MOCK_COUNT; n++) {
+    var raw = rec.rounds[String(n)];
+    if (!raw) continue;
+    var inc = normRound(raw, n), cur = readMockState(n), use = inc;
+    if (mode !== 'over') {
+      if (!answeredIn(cur) && !cur.startedAt) use = inc;
+      else if (!answeredIn(inc)) use = cur;
+      else use = (recency(inc) >= recency(cur)) ? inc : cur;
+    }
+    if (use === cur) { kept.push(n); continue; }
+    use.importedAt = Date.now();
+    try { localStorage.setItem(MOCK_KEYS[n], JSON.stringify(use)); }
+    catch (e) { toast('저장 공간이 부족해 ' + mockLabel(n) + '를 저장하지 못했습니다', 3200); continue; }
+    var sc = statsFor(use, n);
+    if (answeredIn(use)) histPushOnce(n, use.submittedAt || use.startedAt || use.importedAt, sc.score, sc.correct);
+    wrote.push(n);
+  }
+  closeVeil();
+  BK_PENDING = null;
+  /* 지금 보고 있는 회차에 기록이 없고 불러온 회차가 있으면, 가장 최근 회차로 옮겨 보여 준다 */
+  var curSt = readMockState(MOCK_NO);
+  if (wrote.length && !answeredIn(curSt) && !curSt.startedAt) {
+    var best = 0, bestAt = -1;
+    wrote.forEach(function (x) { var st2 = readMockState(x), at = recency(st2); if (at >= bestAt) { bestAt = at; best = x; } });
+    if (best && best !== MOCK_NO) { selectMock(best); }
+    else renderHome();
+  } else renderHome();
+  if (!wrote.length) toast('이 기기에 이미 같은 회차 기록이 있어 그대로 두었습니다', 3000);
+  else toast((mode === 'over' ? '덮어쓰기' : '병합') + ' 완료 — ' + wrote.map(mockLabel).join('·') + ' 불러옴', 3200);
+}
+
 /* ---------------- actions ---------------- */
 document.addEventListener('click', function (e) {
   var t = e.target;
@@ -1586,6 +1887,16 @@ function handleAct(act, el) {
   }
   if (act === 'rev-filter') { applyRevFilter(el.getAttribute('data-f')); return; }
   if (act === 'rev-expand') { setRevAll(!revAllOpen); return; }
+  /* --- 기록 백업 --- */
+  if (act === 'bk-file') { exportFile(); return; }
+  if (act === 'bk-code') { exportCode(); return; }
+  if (act === 'bk-report') { copyReport(); return; }
+  if (act === 'bk-pick') { pickFile(); return; }
+  if (act === 'bk-paste') { openPastePanel(); return; }
+  if (act === 'bk-paste-go') { var pta = document.getElementById('bkPaste'); parseAndPreview(pta ? pta.value : '', '붙여넣은 코드'); return; }
+  if (act === 'bk-merge') { if (BK_PENDING) doImport(BK_PENDING, 'merge'); return; }
+  if (act === 'bk-over') { if (BK_PENDING) doImport(BK_PENDING, 'over'); return; }
+  if (act === 'bk-close') { closeVeil(); return; }
   if (act === 'flag') {
     var q = +el.dataset.q;
     S.flags[q] = !S.flags[q];
@@ -1599,6 +1910,23 @@ function handleAct(act, el) {
   }
 }
 
+
+/* 기록 파일 선택 → 미리보기 */
+document.addEventListener('change', function (e) {
+  var t = e.target;
+  if (!t || t.id !== 'bkFile' || !t.files || !t.files.length) return;
+  var f = t.files[0];
+  if (f.size > 4 * 1024 * 1024) { toast('파일이 너무 큽니다 (4MB 이하 기록 파일)', 2800); return; }
+  var fr = new FileReader();
+  fr.onload = function () { parseAndPreview(String(fr.result || ''), f.name); };
+  fr.onerror = function () { toast('파일을 읽지 못했습니다', 2600); };
+  fr.readAsText(f);
+});
+/* 백그라운드(어두은 바탕)를 누르면 패널을 닫는다 */
+document.addEventListener('click', function (e) {
+  var v = document.getElementById('veilRoot');
+  if (v && v.firstChild && e.target === v.firstChild) closeVeil();
+});
 
 /* ---------------- 필기 (Apple Pencil) — 펜 우선 엔진 v2 ----------------
    2026-12-11 재작성. 이전 엔진은 iPad에서 펜슬의 touch 이벤트가 pointer 이벤트보다

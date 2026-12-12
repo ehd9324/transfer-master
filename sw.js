@@ -1,5 +1,5 @@
 /* 편입영어 올인원 마스터 서비스워커 — 오프라인 단일 캐시 */
-const CACHE = 'transfer-master-v14';
+const CACHE = 'transfer-master-v15';
 // 이 서비스워커가 서빙하는 기준 경로 (예: '/transfer-master/')
 const BASE = self.location.pathname.replace(/[^/]*$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
@@ -22,10 +22,11 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  // 경로 판정은 아래 모든 예외 규칙보다 먼저 필요하다(예전에는 선언보다 위에서 썼다).
+  const reqPath = new URL(req.url).pathname;
   // /reading-topics/ 는 독립 학습 페이지다. 루트 SW가 탐색·캐시를 가로채지 않는다.
   if (reqPath.startsWith(BASE + 'reading-topics/')) return;
   // /diagnosis/ 는 이 앱과 별도로 배포되는 페이지다. 탐색·캐시를 가로채지 않는다.
-  const reqPath = new URL(req.url).pathname;
   if (reqPath.startsWith(BASE + 'diagnosis/')) return;
   // /vocab-lab/ 은 독립 앱이다. 루트 SW가 탐색을 가로채 index.html을 돌려주지 않는다.
   if (reqPath.startsWith(BASE + 'vocab-lab/')) return;
@@ -45,6 +46,9 @@ self.addEventListener('fetch', (e) => {
   // /cau/ 는 자체 서비스워커(cau/sw.js)를 쓴다. 루트 SW가 탐색을 가로채 cau 화면을 루트 캐시에 넣지 않게 한다.
   if (reqPath.startsWith(BASE + 'cau/')) return;
   if (reqPath.startsWith(BASE + 'sejong/')) return;
+  // /kookmin/ 도 자체 페이지다. 루트 SW가 탐색을 가로채 kookmin 화면을 루트 index.html 캐시에
+  // 넣으면 오프라인 때 엉뚱한 앱이 열리므로 건드리지 않는다.
+  if (reqPath.startsWith(BASE + 'kookmin/')) return;
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
