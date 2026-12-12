@@ -510,6 +510,15 @@ function inRangeKey(k) {
   return tierMatch(e, state.difficulty);
 }
 
+/* 최근에 띄운 단어를 뒤로 밀어요 (그 외 순서는 그대로) — 복습 목록에도 같은 규칙을 써요.
+ * 예: 복습 7개 중 2개를 보고 나갔으면, 다음에는 안 본 5개가 먼저 나오고 본 2개가 뒤로 가요. */
+function demoteRecentKeys(list) {
+  if (!list || !list.length) return list;
+  var fresh = [], seen = [];
+  list.forEach(function (k) { (isRecentlyShown(k) ? seen : fresh).push(k); });
+  return seen.length ? fresh.concat(seen) : list;
+}
+
 /* ---------- 새 단어 고르기: 고른 난이도·순서 + 오늘 이미 낸 헷갈림 묶음은 미룸 ---------- */
 function pickNewWords(words, state, today, count, groups, diff, order) {
   var todayIntroduced = {};
@@ -3665,7 +3674,7 @@ function buildSessionCards(opts) {
   /* '새 단어만': 복습 카드는 하나도 섞지 않아요 (오늘 복습이 밀려 있어도 새 단어만) */
   var keys = opts.newOnly ? []
     : (opts.keys ? opts.keys.slice()
-      : (opts.leechesOnly ? wrongList(LEECH_FAILS) : dueReviews(nowMs)));
+      : (opts.leechesOnly ? wrongList(LEECH_FAILS) : demoteRecentKeys(dueReviews(nowMs))));
   /* 고른 범위(난이도·배경지식 28) 안의 단어만 냅니다.
    * 목록(복습·틀린 단어·★보관함·진단 다시 풀기)에서 받아온 키도 여기서 걸러요.
    * (예전에는 목록으로 받은 키는 안 걸러서, 난이도를 바꿔도 범위 밖 단어가 나왔어요.) */
@@ -3887,9 +3896,9 @@ function renderCard() {
   var c = currentCard();
   var entry = c.word;
   var key = entry.w.toLowerCase();
-  /* 아직 진도가 없는(새) 단어만 '최근에 띄운 단어'로 기록해요 — 다음 세션에서 뒤로 밀려요.
-   * 복습 카드는 이미 진도가 있어 순서에 영향이 없으니 기록하지 않아요. */
-  if (!state.prog[key]) markShown(key);
+  /* 아직 띄운 단어는 '최근에 띄운 단어'로 기록해요 — 다음 세션에서 뒤로 밀려요.
+   * (복습 카드도 기록해요. 세션을 다 안 풀고 나가도 같은 카드가 또 맨 앞에 오지 않게) */
+  markShown(key);
   var p = state.prog[key];
   /* 4지선다 카드인지 먼저 정하고, 보기를 만들 수 없으면 뜻 직접 쓰기로 되돌려요.
    * (상단 라벨·키보드 1~4·보기 렌더가 모두 이 값 하나를 따라가게) */
@@ -4939,8 +4948,8 @@ function renderPreCard() {
   setDday();
   var c = pre.cards[pre.idx];
   var e = c.word;
-  /* 먼저 외우기도 같은 순서 설정을 쓰니 '최근에 띄운 단어'로 기록해요 (복습 단어는 순서와 상관없어 제외). */
-  if (!state.prog[String(e.w).toLowerCase()]) markShown(e.w);
+  /* 먼저 외우기도 같은 순서 설정을 쓰니 '최근에 띄운 단어'로 기록해요. */
+  markShown(e.w);
   var idio = isIdiomEntry(e);
   var html = topbarHtml(pre.idx, pre.cards.length, 'prequit');
   html += '<section class="card precard">';
