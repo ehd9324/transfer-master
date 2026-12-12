@@ -739,6 +739,7 @@ function readMockState(n) {
     if (!o || typeof o !== 'object') return defaultState();
     var d = defaultState();
     for (var k in d) d[k] = (o[k] === undefined ? d[k] : o[k]);
+    if (d.status === 'running') d.status = 'paused';
     return d;
   } catch (e) { return defaultState(); }
 }
@@ -989,7 +990,7 @@ function startExam(fresh) {
     S = defaultState();
     warn5 = false; warn1 = false; warnOver = false;
   }
-  if (!fresh && answeredN() === 0 && S.status !== 'paused') {
+  if (!fresh && answeredN() === 0) {
     /* 남은 답안이 없으면(새로 시작) 이전 세션의 위치·타이머를 물려받지 않는다 */
     S.unit = 0; S.focusQ = null; S.remaining = MINUTES * 60000; S.startedAt = null; S.submittedAt = null;
   }
