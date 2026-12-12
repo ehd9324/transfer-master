@@ -4927,7 +4927,7 @@ function onKeyDown(e) {
 
   /* 0 = ★ 안 외워지는 단어 담기/해제 — 담기만 하고 지금 흐름은 끊지 않아요.
    * 뜻 적기 입력창에 글자를 쓰는 중이면 숫자 0은 그대로 입력돼요. */
-  if (isStarKey(e) && currentStarKey() && !(typing && !answerBoxEmpty())) {
+  if (isStarKey(e) && UI.screen !== 'pre' && currentStarKey() && !(typing && !answerBoxEmpty())) {
     e.preventDefault();
     if (!e.repeat) toggleStarCurrent();
     return;
@@ -4937,6 +4937,10 @@ function onKeyDown(e) {
   if (UI.screen === 'pre' && pre) {
     var pc = pre.cards[pre.idx];
     if (!pc) return;
+    /* 9 = 완전 외움 · 제외 — 메인 카드·퀴즈와 똑같이 뒤집기 전/후 모두, 누르면 바로 다음 카드로 */
+    if (isExcludeKey(e)) { e.preventDefault(); if (!e.repeat) preExclude(); return; }
+    /* 0 = ★ 안 외워짐 담기 — 담으면 보관함으로 빠지고 바로 다음 카드로 */
+    if (isStarKey(e)) { e.preventDefault(); if (!e.repeat) preStarNext(); return; }
     if (isSpaceKey(e) || k === 'Enter' || k === 'ArrowRight' || k === 'ArrowDown') {
       e.preventDefault();
       if (e.repeat) return;
@@ -5390,6 +5394,12 @@ function showPreBar(flipped) {
 
 function renderPreCard() {
   if (!pre) { renderHome(); return; }
+  /* 이미 완전 외움으로 뺀 단어(state.known)는 이번 세션 카드에 남아 있어도 건너뛰어요 */
+  while (pre.idx < pre.cards.length) {
+    var skipCard = pre.cards[pre.idx];
+    if (skipCard && isKnown(String((skipCard.word || {}).w || '').toLowerCase())) { pre.idx++; continue; }
+    break;
+  }
   if (pre.idx >= pre.cards.length) { renderPreDone(false); return; }
   UI.screen = 'pre'; UI.answered = false; UI.nextFn = null;
   clearActionBar();
@@ -5430,7 +5440,11 @@ function renderPreCard() {
     html += synChipsHtml(e);
     html += grammarTipHtml(e);
     html += pairHtml(e);
-    if (BY_WORD[preKey]) html += '<p class="kbd-hint"><kbd>0</kbd> 안 외움 담기</p>';
+  }
+  /* 메인 카드·퀴즈와 같은 '완전 외움 · 제외' — 버튼과 9 키 어느 쪽이든 다음 카드로 넘어가요 */
+  if (BY_WORD[preKey]) {
+    html += '<button class="btn-exclude" type="button" data-act="preexclude">🚫 완전 외움 · 제외 <span class="hk"><kbd>9</kbd></span></button>';
+    html += '<p class="kbd-hint"><kbd>9</kbd> 완전 외움 · 제외 · <kbd>0</kbd> 안 외움 담기</p>';
   }
   html += '</section>';
   el('app').innerHTML = html;
@@ -5446,6 +5460,8 @@ function renderPreCard() {
   if (hb) hb.addEventListener('click', function (ev) { ev.stopPropagation(); preToggleHint(); });
   var qb = el('app').querySelector('[data-act="prequit"]');
   if (qb) qb.addEventListener('click', preQuit);
+  var xb = el('app').querySelector('[data-act="preexclude"]');
+  if (xb) xb.addEventListener('click', function (ev) { ev.stopPropagation(); preExclude(); });
   showPreBar(!!c.flip);
 }
 
@@ -5492,12 +5508,45 @@ function preRate(v) {
   pre.idx++;
   renderPreCard();
 }
+/* 9 = 완전 외움 · 제외 — 메인 카드·퀴즈(skipAsKnown·quizSkipKnown)와 똑같이
+ * state.known에 넣고(되돌리기 토스트 포함) 바로 다음 카드로 넘어가요. */
+function preExclude() {
+  if (!pre || UI.screen !== 'pre') return;
+  var c = pre.cards[pre.idx];
+  if (!c) return;
+  var key = String(c.word.w || '').toLowerCase();
+  if (!BY_WORD[key]) return;                 /* 회화·관용표현은 '완전 외움' 대상이 아니에요 */
+  excludeWithUndo(key, c.word);
+  pre.excluded = (pre.excluded || 0) + 1;
+  markPreSeen(key);
+  pre.idx++;
+  renderPreCard();
+}
+/* 0 = ★ 안 외워짐 담기 — 새로 담았을 때만 보관함으로 빠지고 다음 카드로 넘어가요.
+ * 이미 담긴 단어에서 다시 누르면 담기를 풀고 카드에 그대로 머물러요. */
+function preStarNext() {
+  if (!pre || UI.screen !== 'pre') return;
+  var c = pre.cards[pre.idx];
+  if (!c) return;
+  var key = String(c.word.w || '').toLowerCase();
+  if (!BY_WORD[key]) return;
+  var was = isStarred(key);
+  toggleStar(key);
+  var entry = BY_WORD[key];
+  toast(isStarred(key) ? '★ 안 외워지는 단어에 담았어요 · ' + (entry ? entry.w : '')
+    : '★ 보관함에서 뺐어요 · ' + (entry ? entry.w : ''));
+  if (!was) {                                /* 새로 담았을 때만 다음 카드로 */
+    markPreSeen(key);
+    pre.idx++;
+    renderPreCard();
+  }
+}
 /* 예전 이름 — 다른 곳에서 부르는 곳이 있어 남겨 둬요 (이제 평가 바로 동작) */
 function preAgain() { preRate(0); }
 function preKnown() { preRate(2); }
 function preQuit() {
   if (!pre) { renderHome(); return; }
-  if (!pre.viewed.length) { pre = null; renderHome(); return; }
+  if (!pre.viewed.length && !pre.excluded) { pre = null; renderHome(); return; }
   renderPreDone(true);
 }
 
@@ -5521,6 +5570,7 @@ function renderPreDone(quit) {
     html += '<div class="result-row"><span>모르겠어요</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '개</b></div>';
   }
   if (pre.again) html += '<div class="result-row"><span>한 번 더 본 단어</span><b>' + pre.again + '개</b></div>';
+  if (pre.excluded) html += '<div class="result-row"><span>완전 외움으로 뺀 단어</span><b>' + pre.excluded + '개</b></div>';
   html += '<p class="muted">방금 본 단어로 바로 시험을 보면 기억이 오래 남아요. <b>알아요</b>로 넘긴 단어는 다음 먼저 외우기에서 빼고, 애매·모름은 다시 나올 수 있어요.</p>';
   html += '</section>';
   html += '<section class="card tight">';
