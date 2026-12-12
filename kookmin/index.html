@@ -912,7 +912,7 @@ function mockCard(n) {
     ? '<div class="note warn" style="margin-bottom:10px">⏸ 일시정지 중 · ' + (st.remaining < 0 ? '초과 시간 <b>' + mmssOver(st.remaining) + '</b> · 계속 풀 수 있습니다' : '남은 시간 <b>' + mmss(st.remaining) + '</b>') + '</div>' : '';
   var isDone = (st.status === 'done' && ans > 0);
   var btns;
-  if (st.status === 'paused') {
+  if (st.status === 'paused' && ans > 0) {
     btns = '<button class="btn primary big" data-act="resume" data-mock="' + n + '">이어서 풀기 · ' + ans + '문항 응답됨</button>' +
       '<button class="btn ghost" style="width:100%;margin-top:8px" data-act="start-fresh" data-mock="' + n + '">처음부터 다시 시작</button>';
   } else if (isDone) {
