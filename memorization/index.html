@@ -491,7 +491,7 @@
   }
   .quit:active { color: var(--text-2); }
 
-  .study-head { display: flex; align-items: center; gap: 8px; }
+  .study-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .kind {
     font-size: 12px; font-weight: 700; color: var(--text-3);
     background: var(--surface-2); border-radius: 999px; padding: 5px 10px;
@@ -911,6 +911,30 @@
   .pcard-n { font-size: 11px; font-weight: 700; color: var(--blue); }
   .pcard[aria-pressed="true"] { background: var(--blue-weak); border-color: var(--blue); }
   [data-theme="dark"] .pcard[aria-pressed="true"] { background: #1B2B46; }
+
+  /* ---------- 🃏 암기카드 (헷갈리는 단어 · 회화 · 접두사) ---------- */
+  .cf-list { display: flex; flex-direction: column; gap: 8px; padding: 6px 0 2px; align-items: center; }
+  .cf-row { display: flex; align-items: baseline; gap: 8px; }
+  .cf-list .word { font-size: clamp(1.9rem, 7.6vw, 2.5rem); line-height: 1.15; }
+  .cf-list.many .word { font-size: clamp(1.45rem, 6vw, 1.95rem); }
+  .cf-block { display: flex; flex-direction: column; gap: 8px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .cf-block:first-child { border-top: 0; padding-top: 2px; }
+  .cf-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .cf-w { font-family: var(--serif); font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+  .rate { display: flex; gap: 8px; margin-top: 2px; }
+  .rate button {
+    flex: 1 1 0; min-width: 0; min-height: 56px; border-radius: 14px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+    font-family: var(--sans); font-size: 14px; font-weight: 700; letter-spacing: -0.03em;
+    border: 1px solid transparent;
+  }
+  .rate button .rk { font-size: 10px; font-weight: 700; opacity: .55; letter-spacing: 0; }
+  .rate .r-no { background: var(--red-weak); color: var(--red); border-color: rgba(240, 68, 82, .26); }
+  .rate .r-vague { background: var(--amber-weak); color: var(--amber); border-color: rgba(224, 140, 0, .30); }
+  .rate .r-yes { background: var(--green-weak); color: var(--green); border-color: rgba(11, 170, 106, .26); }
+  .rate button:active { filter: brightness(.97); }
+  .subcard .pre-mean { margin-top: 2px; }
+
   @media (max-width: 380px) {
     .pre-two { grid-template-columns: 1fr; }
     .pcard-f { font-size: 15px; }
