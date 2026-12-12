@@ -1257,7 +1257,7 @@ function toggleAutoSpeak() {
   state.autoSpeak = !autoSpeakOn();
   saveState(state);
   syncAutoSpeakBtn();
-  toast(state.autoSpeak ? '🔊 카드가 바뀔 때 발음을 읽어 줄게요' : '🔇 발음 자동 재생을 꺼어요');
+  toast(state.autoSpeak ? '🔊 카드가 바뀔 때 발음을 읽어 줄게요' : '🔇 발음 자동 재생을 껐어요');
   if (state.autoSpeak) {
     /* 방금 보고 있는 카드부터 다시 들어 볼 수 있게 */
     resetAutoSpeak();
@@ -5516,7 +5516,7 @@ function renderPreDone(quit) {
   html += '<p class="result-num">' + viewed.length + '<small>개 봤어요</small></p>';
   var r = pre.rated || { yes: 0, vague: 0, no: 0 };
   if (r.yes || r.vague || r.no) {
-    html += '<div class="result-row"><span>알아요 · 다음부터 뻐요</span><b>' + r.yes + '개</b></div>';
+    html += '<div class="result-row"><span>알아요 · 다음부터 빼요</span><b>' + r.yes + '개</b></div>';
     html += '<div class="result-row"><span>애매해요</span><b>' + r.vague + '개</b></div>';
     html += '<div class="result-row"><span>모르겠어요</span><b' + (r.no ? ' class="red"' : '') + '>' + r.no + '개</b></div>';
   }
