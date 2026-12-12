@@ -5543,13 +5543,12 @@ function renderSubCard() {
   } else {
     html += '<div class="divider"></div>';
     html += subBackHtml(c);
-    html += '<div class="divider"></div>';
-    html += subRateHtml();
-    html += '<p class="kbd-hint"><kbd>1</kbd> 모르겠어요 · <kbd>2</kbd> 애매해요 · <kbd>3</kbd> 알아요</p>';
+    html += '<p class="kbd-hint" style="margin-top:10px"><kbd>1</kbd> 모르겠어요 · <kbd>2</kbd> 애매해요 · <kbd>3</kbd> 알아요</p>';
   }
   html += '</section>';
   el('app').innerHTML = html;
   bindSpeak();
+  if (s.flip) showSubBar();   /* 평가 버튼은 화면 아래에 고정 — 해설이 길어도 바로 누를 수 있게 */
   var cardEl = el('app').querySelector('.subcard');
   if (cardEl) {
     cardEl.addEventListener('click', function (ev) {
@@ -5572,6 +5571,25 @@ function subFlip() {
   if (!subCard) return;
   subCard.flip = !subCard.flip;
   renderSubCard();
+}
+/* 카드 아래에 고정하는 평가 버튼 줄 (모르겠어요 · 애매해요 · 알아요) */
+function showSubBar() {
+  var old = el('actionbar');
+  if (old && old.parentNode) old.parentNode.removeChild(old);
+  var bar = document.createElement('div');
+  bar.className = 'actionbar';
+  bar.id = 'actionbar';
+  bar.innerHTML = '<div class="inner">' + subRateHtml()
+    + '<p class="kbd-hint bar-hint"><kbd>1</kbd> 모르겠어요 · <kbd>2</kbd> 애매해요 · <kbd>3</kbd> 알아요</p></div>';
+  document.body.appendChild(bar);
+  document.body.classList.add('has-bar');
+  bar.querySelectorAll('[data-rate]').forEach(function (b) {
+    b.addEventListener('click', function (ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      subRateCurrent(parseInt(b.getAttribute('data-rate'), 10));
+    });
+  });
+  UI.nextFn = null;
 }
 function subToggleHint() {
   if (!subCard) return;
