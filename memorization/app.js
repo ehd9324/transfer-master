@@ -5497,8 +5497,8 @@ function subBackHtml(c) {
   var h = '<div class="diffbox"><b>접두사 방향</b>' + esc(p.chip) + ' = ' + esc(p.key)
     + (p.dir ? ' — ' + esc(p.dir) : '') + '</div>';
   h += '<div class="pre-mean">' + sensesHtml(e) + '</div>';
-  var ex = detailsHtml(e, { otherRows: '' });
-  if (ex) h += ex;
+  if (e.ex) h += '<div class="pre-ex"><b>예문</b><p class="pre-en">' + esc(e.ex) + '</p>'
+    + (e.ko ? '<p class="pre-ko">' + esc(e.ko) + '</p>' : '') + '</div>';
   var sib = prefixPool(p).filter(function (o) { return String(o.w).toLowerCase() !== String(e.w).toLowerCase(); }).slice(0, 6);
   if (sib.length) {
     h += '<div class="pre-syn"><b>같은 접두사 연결 단어</b> ' + sib.map(function (o) {
