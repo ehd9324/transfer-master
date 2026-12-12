@@ -5474,10 +5474,8 @@ function subBackHtml(c) {
   }
   if (c.set) {
     var x = c.x, set = c.set;
-    var b = '<div class="pdec"><span class="pp"><b>' + esc(x.pf) + '</b><i>' + esc(x.pd) + '</i></span>'
-      + '<span class="pops">+</span><span class="pp"><b>' + esc(x.rt || set.root) + '</b><i>'
-      + esc(x.rt ? '' : set.rootKo) + '</i></span></div>';
-    b += '<div class="diffbox"><b>접두사 방향</b>' + esc(x.pf) + ' = ' + esc(x.pd)
+    /* 앞면에 이미 '접두사 + 어근' 칸이 있으니, 뒷면은 방향 의미부터 시작해요 */
+    var b = '<div class="diffbox"><b>접두사 방향</b>' + esc(x.pf) + ' = ' + esc(x.pd)
       + ' · 어근 ' + esc(x.rt || set.root) + ' = ' + esc(x.rt ? '' : set.rootKo) + '</div>';
     b += '<p class="pmean"><span class="pops">→</span> ' + esc(x.mean) + '</p>';
     if (x.nu) b += '<p class="pnu">' + esc(x.nu) + '</p>';
